@@ -18,6 +18,16 @@ export function getLegacyRouteRedirects() {
       permanent: true,
     },
     {
+      source: "/progress",
+      destination: WORKSHOP_PATH,
+      permanent: true,
+    },
+    {
+      source: "/:locale/progress",
+      destination: `/:locale${WORKSHOP_PATH}`,
+      permanent: true,
+    },
+    {
       source: LEGACY_ACCOUNT_LOGIN_PATH,
       destination: AUTH_ACCOUNT_PATH,
       permanent: true,
