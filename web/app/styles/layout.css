@@ -1,11 +1,5 @@
 .page-shell {
-  @apply mx-auto mt-0 w-full max-w-7xl space-y-5 px-4 pt-0 pb-4 sm:space-y-6 sm:px-6 sm:pb-6 lg:px-7 lg:pb-7;
-}
-
-@media (width < theme(--breakpoint-lg)) {
-  .page-shell {
-    @apply pt-4;
-  }
+  @apply mx-auto mt-0 w-full max-w-7xl space-y-5 px-4 pt-4 pb-4 sm:space-y-6 sm:px-6 sm:pb-6 lg:px-7 lg:pt-6 lg:pb-7;
 }
 
 .page-title {

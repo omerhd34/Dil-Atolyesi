@@ -165,12 +165,12 @@ export function VocabularyQuizView() {
             {t("quizBackToStudied")}
           </ButtonLink>
           <ButtonLink
-            href="/progress"
+            href="/dashboard"
             onClick={() => {
               void refetch();
             }}
           >
-            {t("backToProgress")}
+            {t("backToDashboard")}
           </ButtonLink>
         </div>
       </div>
@@ -201,9 +201,9 @@ export function VocabularyQuizView() {
             {t("quizNextDue", { time: formatDurationHms(remainingMs) })}
           </p>
         ) : null}
-        <ButtonLink href="/progress" variant="outline">
+        <ButtonLink href="/dashboard" variant="outline">
           <ArrowLeft className="size-4" aria-hidden />
-          {t("backToProgress")}
+          {t("backToDashboard")}
         </ButtonLink>
       </div>
     );
@@ -221,11 +221,7 @@ export function VocabularyQuizView() {
   return (
     <div className="mx-auto max-w-2xl space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <ButtonLink
-          href="/vocabulary/today-worked"
-          variant="outline"
-          size="sm"
-        >
+        <ButtonLink href="/vocabulary/today-worked" variant="outline" size="sm">
           <ArrowLeft className="size-4" aria-hidden />
           {t("quizBackToStudied")}
         </ButtonLink>
