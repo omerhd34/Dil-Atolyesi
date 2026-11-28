@@ -425,3 +425,21 @@ export async function changePassword(
 
   return { message: "Password updated" };
 }
+
+export async function deleteUserAccount(userId: string) {
+  const prisma = getPrisma();
+  const user = await prisma.user.findUnique({
+    where: { id: userId },
+    select: { id: true, emailVerifiedAt: true },
+  });
+
+  if (!user || !user.emailVerifiedAt) {
+    throw new AppError("User not found", 404, "NOT_FOUND");
+  }
+
+  await prisma.user.delete({
+    where: { id: userId },
+  });
+
+  return { message: "Account deleted" };
+}

@@ -60,6 +60,10 @@ export type ChangePasswordPayload = {
   message: string;
 };
 
+export type DeleteAccountPayload = {
+  message: string;
+};
+
 export type VocabularyWordStatusValue = "KNOWN" | "LEARNING";
 
 export type VocabularyStatusPayload = {

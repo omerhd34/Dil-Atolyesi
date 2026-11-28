@@ -7,6 +7,7 @@ import type {
   AuthUser,
   ChangePasswordBody,
   ChangePasswordPayload,
+  DeleteAccountPayload,
   LoginBody,
   RegisterBody,
   RegisterPayload,
@@ -30,6 +31,7 @@ type AuthState = {
   isChangingPassword: boolean;
   isUpdatingAvatar: boolean;
   isUpdatingProfile: boolean;
+  isDeletingAccount: boolean;
   setCredentials: (payload: { user: AuthUser; accessToken: string }) => void;
   clearCredentials: () => void;
   setAnonymous: () => void;
@@ -41,6 +43,7 @@ type AuthState = {
   changePassword: (body: ChangePasswordBody) => Promise<ChangePasswordPayload>;
   updateProfile: (body: UpdateProfileBody) => Promise<AuthUser>;
   logout: () => Promise<void>;
+  deleteAccount: () => Promise<DeleteAccountPayload>;
   uploadAvatar: (dataUrl: string) => Promise<AuthUser>;
   removeAvatar: () => Promise<AuthUser>;
 };
@@ -57,6 +60,7 @@ export const useAuthStore = create<AuthState>((set, get) => ({
   isChangingPassword: false,
   isUpdatingAvatar: false,
   isUpdatingProfile: false,
+  isDeletingAccount: false,
 
   setCredentials: ({ user, accessToken }) => {
     set({
@@ -218,6 +222,20 @@ export const useAuthStore = create<AuthState>((set, get) => ({
       return data.user;
     } finally {
       set({ isUpdatingAvatar: false });
+    }
+  },
+
+  deleteAccount: async () => {
+    set({ isDeletingAccount: true });
+    try {
+      const data = await apiRequest<DeleteAccountPayload>("/auth/me", {
+        method: "DELETE",
+        accessToken: get().accessToken,
+      });
+      get().clearCredentials();
+      return data;
+    } finally {
+      set({ isDeletingAccount: false });
     }
   },
 }));
