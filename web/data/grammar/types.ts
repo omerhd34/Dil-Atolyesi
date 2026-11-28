@@ -202,8 +202,18 @@ export type TopicQuizItem =
   | ErrorCorrectionExercise
   | ListeningExercise;
 
+import type { CefrLevel } from "@/data/grammar/cefrLevel";
+import type { GrammarIntro } from "@/lib/grammar/grammarIntro";
+
+export type { CefrLevel };
+
 export type TopicContent = {
   topicId: string;
+  level: CefrLevel;
+  title: string;
+  titleEng: string;
+  titleEx: string;
+  intro?: GrammarIntro;
   viewMinutes?: number;
   quizQuestionCount?: number;
   quizFillBlankCount?: number;

@@ -1,4 +1,19 @@
-import type { GrammarHeading } from "@/data/grammar/grammarHeading";
+import type { CefrLevel } from "@/data/grammar/cefrLevel";
+import type { GrammarIntro } from "@/lib/grammar/grammarIntro";
+
+export type GrammarHeading = {
+  id: string;
+  level: CefrLevel;
+  title: string;
+  titleEng: string;
+  titleEx: string;
+  intro: GrammarIntro;
+};
+import {
+  grammarIntroAsText,
+  grammarIntroParagraphs,
+  hasGrammarIntro,
+} from "@/lib/grammar/grammarIntro";
 
 const TEMPLATE_MARKERS = [
   "Kartta gördüğün kalıplar",
@@ -7,8 +22,8 @@ const TEMPLATE_MARKERS = [
   "Günlük konuşma ve okuma metinlerinde bu kalıpları",
 ];
 
-export function isTemplateIntro(intro: string): boolean {
-  const text = intro.trim();
+export function isTemplateIntro(intro: GrammarIntro): boolean {
+  const text = grammarIntroAsText(intro);
   if (!text) {
     return true;
   }
@@ -51,12 +66,12 @@ function joinNatural(titleEx: string): string {
 }
 
 const LOCKED_INTROS: Record<string, string> = {
-  "1": "Doğru okuma ve heceleme İngilizce yolculuğunun ilk adımıdır. Bu derste **26 harflik** alfabeyi, harf adlarını ve kelime içindeki **ses değerlerini** öğreneceksin. **Ünlü** ve **ünsüz** ayrımı, **\\C\\**, **\\G\\**, **\\Y\\** ile değişen sesler ve **\\sh, ch, th\\** ikilileri dersin omurgasıdır. Kısa ve uzun ünlü ipuçlarıyla yeni kelimeleri daha güvenle seslendireceksin.",
-  "2": "Özne zamirleri cümlenin konusunu gösterir. İngilizcede **\\I\\**, **\\you\\**, **\\he\\**, **\\she\\**, **\\it\\**, **\\we\\** ve **\\they\\** olmak üzere yedidir; karttaki kalıpların tamamını bu derste işlersin. **\\I\\** her zaman büyük harfle yazılır; **\\you\\** tekil ve çoğul için ortaktır. **\\He\\**, **\\she\\** ve **\\it\\** kişi ya da nesne ayrımını netleştirir.",
-  "3": "**\\To be\\** cümlede durum, kimlik ve konum bildirir. **\\Am\\** yalnızca **\\I\\** ile; **\\is\\** tekil öznelerle; **\\are\\** çoğul öznelerle gelir. Olumsuz **\\am not / isn't / aren't\\** ve soru **\\Am I / Is she / Are they\\** yapılarını aynı derste kurup kısa cevaplarla pekiştirirsin.",
-  "6": "İngilizcede **\\a\\**, **\\an\\** ve **\\the\\** en sık kullanılan tanımlıklardır. **\\A\\** ve **\\an\\** belirsiz tekil isimlerde, konu ilk kez söz konusu ediliyorsa kullanılır. **\\The\\** dinleyicinin veya okuyucunun bildiği, ya da bağlamda netleşmiş isimlerin önünde yer alır. **\\An\\**, ünlü sesle başlayan kelimelerde **\\a\\** yerine tercih edilir. Günlük tanıtım ve liste cümlelerinde doğru tanımlığı seçmeyi öğrenirsin.",
-  "8": "**\\have got\\** ve **\\has got\\** İngiliz İngilizcesinde sık duyulan sahiplik kalıplarıdır. **\\I, we, they\\** ile **\\have got\\**; **\\he, she, it\\** ile **\\has got\\** kuralını öğreneceksin. Olumsuz **\\haven't got\\**, soru ve kısa cevaplar da aynı derste. Aile, eşya ve fiziksel özellik anlatımında doğrudan kullanırsın.",
-  "9": "Bir yerde ne olduğunu **\\There is\\** ve **\\There are\\** ile söylersin. Tekil ve çoğul isim seçimi fiili belirler. Olumsuz **\\isn't / aren't\\**, soru **\\Is there / Are there\\** ve kısa cevaplar aynı pakette. Oda, şehir veya masa üstü tarifinde doğal kalıp budur.",
+  "1": "Bu derste **26 harflik alfabe**, harf adları ve temel ses kuralları kartlarla işlenir;.",
+  "2": "**\\I\\**–**\\they\\** yedi **özne zamiri** cümlenin konusunu gösterir; örnekler ve alıştırmalar tabloda.",
+  "3": "**\\Am / is / are\\** ile kimlik, duygu ve konum; olumlu, olumsuz, soru ve kısaltmalar alt başlıklarda.",
+  "6": "**\\a\\**, **\\an\\** ve **\\the\\** tekil isimlerde belirsiz–belirli ayrımını yapar; **\\an\\** ünlü **sesle** başlayan kelimelerdedir.",
+  "8": "**\\have got / has got\\** ile sahiplik bildirirsin; özneye göre **\\have\\** veya **\\has\\** seçilir.",
+  "9": "**\\There is / There are\\** bir yerde **ne var** sorusuna yanıt verir; isim tekil mi çoğul mu fiili belirler.",
   "11": "**\\Some\\** olumlu cümlelerde ve tekliflerde; **\\any\\** soru ve olumsuzda sık görülür. **\\Much\\** sayılamayan, **\\many\\** sayılabilen isimlerle kullanılır. **\\A lot of\\** ve **\\lots of\\** her iki grup için de doğaldır; isim türünü seçerek miktar anlatırsın.",
   "15": "**\\Can\\** yetenek ve izin sorar; **\\can't\\** yasak veya imkânsızlık bildirir. **\\Can I ...?\\** ile izin iste, **\\I can swim\\** ile yeteneğini anlat. Kısa cevaplarda **\\Yes, you can\\** veya **\\No, you can't\\** yeterlidir.",
   "18": "Soru kelimeleri bilgi türünü seçer: **\\What\\** nesne veya iş; **\\Who\\** kişi; **\\Where\\** yer; **\\When\\** zaman; **\\Why\\** sebep; **\\How\\** yöntem. **\\Which\\** sınırlı seçenek, **\\Whose\\** sahiplik sorar. Soru cümlesinde **\\do / does\\** veya **\\am, is, are\\** yerleşimini de görürsün.",
@@ -64,10 +79,10 @@ const LOCKED_INTROS: Record<string, string> = {
 };
 
 const INTROS_BY_ID: Record<string, string> = {
-  "4": "İyelik sıfatları ismin hemen önünde durur ve kime ait olduğunu söyler. ${P} özne zamirine göre değişir; isimle birlikte tek bir öbek oluşturur. Kendini ve çevreni tanıtırken **\\my book\\**, **\\their house\\** gibi cümleler kurarsın.",
-  "5": "İyelik zamirleri isim yerine geçer; cümlede yalnız başına kullanılır. ${P} kalıpları **\\This is mine\\**, **\\Those are theirs\\** gibi cevaplarda görülür. İyelik sıfatlarıyla karıştırmamak için sona gelip gelmediğine dikkat edersin.",
-  "7": "İngilizcede çoğu isim çoğulda **\\-s\\** veya **\\-es\\** alır; **\\-y\\** sonu bazen **\\-ies\\** olur. Düzensiz çoğullar ezberlenir. Tekil–çoğul seçimi **\\there is/are\\**, miktar belirteçleri ve fiil uyumu için zorunludur.",
-  "10": "Sayılabilen isimler sayılabilir ve **\\a/an\\** alır; sayılamayanlar genelde ölçüsüz kalır. ${P} ayrımı **\\much/many\\**, **\\a few/a little\\** ve tanımlık seçimini belirler. Alışveriş ve yemek listelerinde doğru isim türünü seçersin.",
+  "4": "**\\my\\**, **\\your\\**, **\\his\\** … iyelik sıfatları ismin önünde **kime ait** olduğunu söyler.",
+  "5": "**\\mine\\**, **\\yours\\**, **\\theirs\\** gibi iyelik zamirleri ismin yerine geçer; sıfatlarla karıştırmamaya dikkat.",
+  "7": "Çoğulda **\\-s\\**, **\\-es\\**, **\\-ies\\** ve düzensiz biçimler; tabloda tekil–çoğul yan yana.",
+  "10": "Sayılabilen ve sayılamayan isimler **\\much/many\\** ve **\\a/an\\** seçimini değiştirir; ayrıntılar kartlarda.",
   "12": "Yer edatları ismin nerede olduğunu gösterir. ${P} kalıpları oda tarifi, adres ve yön bulma cümlelerinde kullanılır. **\\In\\** kapalı alan, **\\on\\** yüzey, **\\at\\** belirli nokta gibi ayrımları örneklerle ayırırsın.",
   "13": "Zaman edatları gün, saat, dönem ve süre ifade eder. ${P} yapıları randevu, rutin ve geçmiş–gelecek anlatımında sık çıkar. **\\In\\** ay ve yıl, **\\on\\** gün, **\\at\\** saat eşleşmesini pekiştirirsin.",
   "14": "Emir cümlelerinde özne genelde gizlidir; fiil veya **\\let's\\** doğrudan başlar. ${P} örnekleri yönerge, rica ve uyarı anlatır. **\\Don't\\** ile olumsuz emir kurmayı günlük iletişimde kullanırsın.",
@@ -229,21 +244,25 @@ function craftByEnglish(heading: GrammarHeading): string {
   if (heading.level === "B2") {
     return `**${title}** orta-ileri düzeyde sınav ve iş İngilizcesinde sık görülür. ${patterns} kalıplarını örnek metinlerde tanıyıp üretmeyi hedeflersin.`;
   }
-  return `${title} konusunda ${patterns} yapıları ${heading.level} düzeyinde işlenir. Kuralı örnek cümlelerle görür, alıştırmalarla kalıcı hâle getirirsin.`;
+  return `**${title}**: ${patterns} — ${heading.level} düzeyinde örnekler ve alıştırmalarla.`;
 }
 
 export function craftGrammarIntro(
   heading: GrammarHeading,
   options?: { force?: boolean },
-): string {
+): GrammarIntro {
+  if (
+    hasGrammarIntro(heading.intro) &&
+    !isTemplateIntro(heading.intro) &&
+    !options?.force
+  ) {
+    const paragraphs = grammarIntroParagraphs(heading.intro);
+    return paragraphs.length === 1 ? paragraphs[0] : paragraphs;
+  }
+
   const locked = LOCKED_INTROS[heading.id];
   if (locked && !options?.force) {
     return locked;
-  }
-
-  const current = heading.intro.trim();
-  if (current && !isTemplateIntro(current) && !options?.force) {
-    return current;
   }
 
   const byIdTemplate = INTROS_BY_ID[heading.id];
