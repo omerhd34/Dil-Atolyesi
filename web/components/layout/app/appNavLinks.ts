@@ -3,7 +3,6 @@ import {
   BookA,
   BookOpen,
   CalendarDays,
-  ChartColumnIncreasing,
   CircleCheck,
   CircleHelp,
   Headphones,
@@ -17,9 +16,9 @@ import {
 import { WORKSHOP_PATH } from "@/lib/appPaths";
 import {
   WORKSHOP_GRAMMER_PATH,
+  WORKSHOP_GRAMMER_TENSES_PATH,
   WORKSHOP_HELP_PATH,
   WORKSHOP_LISTENING_PATH,
-  WORKSHOP_PROGRESS_PATH,
   WORKSHOP_READING_PATH,
   WORKSHOP_SPEAKING_PATH,
   WORKSHOP_VOCABULARY_PATH,
@@ -35,6 +34,7 @@ export function appNavTooltipKey(labelKey: AppNavLabelKey): AppNavTooltipKey {
 export type AppNavLabelKey =
   | "home"
   | "topics"
+  | "grammarTenses"
   | "vocabulary"
   | "vocabularyStudiedToday"
   | "vocabularyKnown"
@@ -45,7 +45,6 @@ export type AppNavLabelKey =
   | "speaking"
   | "reading"
   | "exercises"
-  | "progress"
   | "help";
 
 export type AppNavLink = {
@@ -53,6 +52,16 @@ export type AppNavLink = {
   labelKey: AppNavLabelKey;
   Icon: LucideIcon;
 };
+
+export const grammarSubNav = [
+  {
+    href: WORKSHOP_GRAMMER_TENSES_PATH,
+    labelKey: "grammarTenses",
+  },
+] as const satisfies readonly {
+  href: string;
+  labelKey: AppNavLabelKey;
+}[];
 
 export const vocabularySubNav = [
   {
@@ -112,12 +121,6 @@ export const appNavLinks: AppNavLink[] = [
     href: WORKSHOP_SPEAKING_PATH,
     labelKey: "speaking",
     Icon: Mic,
-  },
-
-  {
-    href: WORKSHOP_PROGRESS_PATH,
-    labelKey: "progress",
-    Icon: ChartColumnIncreasing,
   },
   {
     href: WORKSHOP_HELP_PATH,

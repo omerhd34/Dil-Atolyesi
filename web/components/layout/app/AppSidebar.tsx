@@ -11,6 +11,7 @@ import {
 } from "@/components/layout/app/appNavLinks";
 import { sidebarNavButtonClassName } from "@/components/layout/app/sidebarNavButton";
 import { BrandHomeLink } from "@/components/brand/BrandHomeLink";
+import { GrammarNavItem } from "@/components/layout/app/GrammarNavItem";
 import { VocabularyNavItem } from "@/components/layout/app/VocabularyNavItem";
 import { NotificationsMenu } from "@/components/features/dashboard/NotificationsMenu";
 import { ProfileAvatar } from "@/components/features/profile/ProfileAvatar";
@@ -147,7 +148,12 @@ export function AppSidebar({ user, isLoggingOut, onLogout }: AppSidebarProps) {
             <nav aria-label={t("menu")}>
               <SidebarMenu className="gap-1 group-data-[collapsible=icon]:gap-1">
                 {appNavLinks.map((item) =>
-                  item.labelKey === "vocabulary" ? (
+                  item.labelKey === "topics" ? (
+                    <GrammarNavItem
+                      key={item.labelKey}
+                      onNavigate={handleNavClick}
+                    />
+                  ) : item.labelKey === "vocabulary" ? (
                     <VocabularyNavItem
                       key={item.labelKey}
                       onNavigate={handleNavClick}

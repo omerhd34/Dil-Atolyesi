@@ -2,12 +2,12 @@ import { WORKSHOP_PATH } from "@/lib/appPaths";
 import type { ContinueActivitySkill } from "@/lib/continueActivityStorage";
 
 export const WORKSHOP_GRAMMER_PATH = "/grammer";
+export const WORKSHOP_GRAMMER_TENSES_PATH = `${WORKSHOP_GRAMMER_PATH}/tenses`;
 export const WORKSHOP_VOCABULARY_PATH = "/vocabulary";
 export const WORKSHOP_READING_PATH = "/reading";
 export const WORKSHOP_LISTENING_PATH = "/listening";
 export const WORKSHOP_WRITING_PATH = "/writing";
 export const WORKSHOP_SPEAKING_PATH = "/speaking";
-export const WORKSHOP_PROGRESS_PATH = "/progress";
 export const WORKSHOP_HELP_PATH = "/help";
 export const WORKSHOP_NOTIFICATIONS_PATH = "/notifications";
 export const WORKSHOP_SETTINGS_PATH = "/settings";
@@ -19,7 +19,7 @@ export const LEGACY_WORKSHOP_HASH_TO_SEGMENT: Record<string, string> = {
   listening: "listening",
   writing: "writing",
   speaking: "speaking",
-  progress: "progress",
+  progress: "dashboard",
   help: "help",
 };
 

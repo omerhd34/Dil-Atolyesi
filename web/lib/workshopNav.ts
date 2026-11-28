@@ -3,9 +3,13 @@ import {
   LEGACY_WORKSHOP_REDIRECT_PREFIX,
   WORKSHOP_PATH,
 } from "@/lib/appPaths";
-import { WORKSHOP_VOCABULARY_PATH } from "@/lib/workshopSectionRoutes";
+import {
+  WORKSHOP_GRAMMER_PATH,
+  WORKSHOP_VOCABULARY_PATH,
+} from "@/lib/workshopSectionRoutes";
 
 const LEGACY_VOCABULARY_PREFIX = `${LEGACY_WORKSHOP_REDIRECT_PREFIX}/vocabulary`;
+const LEGACY_GRAMMER_PREFIX = `${LEGACY_WORKSHOP_REDIRECT_PREFIX}/grammer`;
 
 export function isWorkshopDashboardPath(pathname: string): boolean {
   return (
@@ -26,6 +30,27 @@ export function isVocabularyRoutePath(pathname: string): boolean {
 
 export function isVocabularyNavSectionActive(pathname: string): boolean {
   return isVocabularyRoutePath(pathname);
+}
+
+export function isGrammarRoutePath(pathname: string): boolean {
+  return (
+    pathname === WORKSHOP_GRAMMER_PATH ||
+    pathname.startsWith(`${WORKSHOP_GRAMMER_PATH}/`) ||
+    pathname === LEGACY_GRAMMER_PREFIX ||
+    pathname.startsWith(`${LEGACY_GRAMMER_PREFIX}/`)
+  );
+}
+
+export function isGrammarNavSectionActive(pathname: string): boolean {
+  return isGrammarRoutePath(pathname);
+}
+
+export function isGrammarTenseSubNavItemActive(
+  pathname: string,
+  href: string,
+): boolean {
+  const path = hrefPath(href);
+  return pathname === path || pathname.startsWith(`${path}/`);
 }
 
 function hrefPath(href: string): string {
