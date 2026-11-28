@@ -2,37 +2,41 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContentExamB2: TopicContent = {
   topicId: "exam-b2",
+  level: "B2",
+  title: "B2 Yeterlilik Sınavı",
+  titleEng: "B2 Proficiency Exam",
+  titleEx: "B2 Proficiency Exam",
+  intro: "**B2 Yeterlilik Sınavı** konusuna giriş;.",
   lesson: {
-        title: "B2 Yeterlilik Sınavı",
-        titleEn: "B2 Proficiency Exam",
-        paragraphs: [
-          '"B2 Yeterlilik Sınavı" başlığında B2 Yeterlilik Sınavı konusunun önemli noktalarını adım adım görürsün.',
-          "Bu bölümde kalıpları tanı, örnekleri sesli tekrarla ve ardından alıştırmalara geç. B2 seviyesinde düzenli tekrar yeterlidir.",
-          "Bu bir yeterlilik sınavı bölümüdür: önceki konuları hatırlayarak ilerlemeyi hedefle.",
-        ],
-        examples: [
-          {
-            en: "I understand this topic.",
-            tr: "Bu konuyu anlıyorum.",
-            note: "B2 Yeterlilik Sınavı — örnek 1",
-          },
-          {
-            en: "Topic focus: B2 Yeterlilik Sınavı",
-            tr: "Konu odağı: B2 Yeterlilik Sınavı",
-          },
-          {
-            en: "Subtopic: B2 Yeterlilik Sınavı",
-            tr: "Alt konu: B2 Yeterlilik Sınavı",
-          },
-        ],
-      
+    title: "B2 Yeterlilik Sınavı",
+    titleEn: "B2 Proficiency Exam",
+    paragraphs: [
+      '"B2 Yeterlilik Sınavı" başlığında B2 Yeterlilik Sınavı konusunun önemli noktalarını adım adım görürsün.',
+      "Bu bölümde kalıpları tanı, örnekleri sesli tekrarla ve ardından alıştırmalara geç. B2 seviyesinde düzenli tekrar yeterlidir.",
+      "Bu bir yeterlilik sınavı bölümüdür: önceki konuları hatırlayarak ilerlemeyi hedefle.",
+    ],
+    examples: [
+      {
+        en: "I understand this topic.",
+        tr: "Bu konuyu anlıyorum.",
+        note: "B2 Yeterlilik Sınavı — örnek 1",
+      },
+      {
+        en: "Topic focus: B2 Yeterlilik Sınavı",
+        tr: "Konu odağı: B2 Yeterlilik Sınavı",
+      },
+      {
+        en: "Subtopic: B2 Yeterlilik Sınavı",
+        tr: "Alt konu: B2 Yeterlilik Sınavı",
+      },
+    ],
   },
   exercises: [
     {
       id: "exam-b2-ex-126-1-1",
       subtopicId: "exam-b2-1",
       type: "multiple_choice",
-      prompt: "\"B2 Yeterlilik Sınavı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"B2 Yeterlilik Sınavı" alt konusu hangi ana konuya aittir?',
       options: [
         "B2 Yeterlilik Sınavı",
         "Tamamen farklı bir konu",
@@ -40,13 +44,14 @@ export const topicContentExamB2: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"B2 Yeterlilik Sınavı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "B2 Yeterlilik Sınavı" başlığı altındadır.',
     },
     {
       id: "exam-b2-ex-126-1-2",
       subtopicId: "exam-b2-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"B2 Yeterlilik Sınavı\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "B2 Yeterlilik Sınavı" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -60,19 +65,18 @@ export const topicContentExamB2: TopicContent = {
       id: "exam-b2-tf-126-1-1",
       subtopicId: "exam-b2-1",
       type: "true_false",
-      prompt: "\"B2 Yeterlilik Sınavı\" başlığı \"B2 Yeterlilik Sınavı\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"B2 Yeterlilik Sınavı" başlığı "B2 Yeterlilik Sınavı" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"B2 Yeterlilik Sınavı\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "B2 Yeterlilik Sınavı" konusu altında işlenir.',
     },
     {
       id: "exam-b2-fb-126-1-1",
       subtopicId: "exam-b2-1",
       type: "fill_blank",
-      prompt: "\"B2 Yeterlilik Sınavı\" konusu _____ seviyesine uygundur.",
+      prompt: '"B2 Yeterlilik Sınavı" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },

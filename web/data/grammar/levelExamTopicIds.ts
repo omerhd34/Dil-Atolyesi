@@ -1,4 +1,4 @@
-import type { CefrLevel } from "./grammarHeading";
+import type { CefrLevel } from "./cefrLevel";
 
 export const LEVEL_EXAM_TOPIC_IDS = new Set([
   "exam-a1",

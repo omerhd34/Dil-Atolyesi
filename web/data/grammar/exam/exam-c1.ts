@@ -2,6 +2,11 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContentExamC1: TopicContent = {
   topicId: "exam-c1",
+  level: "C1",
+  title: "C1 Yeterlilik Sınavı",
+  titleEng: "C1 Proficiency Exam",
+  titleEx: "C1 Proficiency Exam",
+  intro: "**C1 Yeterlilik Sınavı** konusuna giriş;.",
   lesson: {
     title: "C1 Yeterlilik Sınavı",
     titleEn: "C1 Proficiency Exam",

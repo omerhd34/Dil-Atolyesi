@@ -418,6 +418,10 @@ const topicContentById: Record<string, TopicContent> = {
   "207": topicContent207,
 };
 
+export function listAllTopicContents(): TopicContent[] {
+  return Object.values(topicContentById);
+}
+
 export function getTopicContent(topicId: string): TopicContent | null {
   const direct = topicContentById[topicId];
   if (direct) {

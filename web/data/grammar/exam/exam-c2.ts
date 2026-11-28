@@ -2,37 +2,41 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContentExamC2: TopicContent = {
   topicId: "exam-c2",
+  level: "C2",
+  title: "C2 Yeterlilik Sınavı",
+  titleEng: "C2 Proficiency Exam",
+  titleEx: "C2 Proficiency Exam",
+  intro: "**C2 Yeterlilik Sınavı** konusuna giriş;.",
   lesson: {
-        title: "C2 Yeterlilik Sınavı",
-        titleEn: "C2 Proficiency Exam",
-        paragraphs: [
-          '"C2 Yeterlilik Sınavı" başlığında C2 Yeterlilik Sınavı konusunun önemli noktalarını adım adım görürsün.',
-          "Bu bölümde kalıpları tanı, örnekleri sesli tekrarla ve ardından alıştırmalara geç. C2 seviyesinde düzenli tekrar yeterlidir.",
-          "Bu bir yeterlilik sınavı bölümüdür: önceki konuları hatırlayarak ilerlemeyi hedefle.",
-        ],
-        examples: [
-          {
-            en: "This is a useful example.",
-            tr: "Bu faydalı bir örnek.",
-            note: "C2 Yeterlilik Sınavı — örnek 1",
-          },
-          {
-            en: "Topic focus: C2 Yeterlilik Sınavı",
-            tr: "Konu odağı: C2 Yeterlilik Sınavı",
-          },
-          {
-            en: "Subtopic: C2 Yeterlilik Sınavı",
-            tr: "Alt konu: C2 Yeterlilik Sınavı",
-          },
-        ],
-      
+    title: "C2 Yeterlilik Sınavı",
+    titleEn: "C2 Proficiency Exam",
+    paragraphs: [
+      '"C2 Yeterlilik Sınavı" başlığında C2 Yeterlilik Sınavı konusunun önemli noktalarını adım adım görürsün.',
+      "Bu bölümde kalıpları tanı, örnekleri sesli tekrarla ve ardından alıştırmalara geç. C2 seviyesinde düzenli tekrar yeterlidir.",
+      "Bu bir yeterlilik sınavı bölümüdür: önceki konuları hatırlayarak ilerlemeyi hedefle.",
+    ],
+    examples: [
+      {
+        en: "This is a useful example.",
+        tr: "Bu faydalı bir örnek.",
+        note: "C2 Yeterlilik Sınavı — örnek 1",
+      },
+      {
+        en: "Topic focus: C2 Yeterlilik Sınavı",
+        tr: "Konu odağı: C2 Yeterlilik Sınavı",
+      },
+      {
+        en: "Subtopic: C2 Yeterlilik Sınavı",
+        tr: "Alt konu: C2 Yeterlilik Sınavı",
+      },
+    ],
   },
   exercises: [
     {
       id: "exam-c2-ex-128-1-1",
       subtopicId: "exam-c2-1",
       type: "multiple_choice",
-      prompt: "\"C2 Yeterlilik Sınavı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"C2 Yeterlilik Sınavı" alt konusu hangi ana konuya aittir?',
       options: [
         "C2 Yeterlilik Sınavı",
         "Tamamen farklı bir konu",
@@ -40,13 +44,14 @@ export const topicContentExamC2: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"C2 Yeterlilik Sınavı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "C2 Yeterlilik Sınavı" başlığı altındadır.',
     },
     {
       id: "exam-c2-ex-128-1-2",
       subtopicId: "exam-c2-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"C2 Yeterlilik Sınavı\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "C2 Yeterlilik Sınavı" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -60,19 +65,18 @@ export const topicContentExamC2: TopicContent = {
       id: "exam-c2-tf-128-1-1",
       subtopicId: "exam-c2-1",
       type: "true_false",
-      prompt: "\"C2 Yeterlilik Sınavı\" başlığı \"C2 Yeterlilik Sınavı\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"C2 Yeterlilik Sınavı" başlığı "C2 Yeterlilik Sınavı" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"C2 Yeterlilik Sınavı\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "C2 Yeterlilik Sınavı" konusu altında işlenir.',
     },
     {
       id: "exam-c2-fb-128-1-1",
       subtopicId: "exam-c2-1",
       type: "fill_blank",
-      prompt: "\"C2 Yeterlilik Sınavı\" konusu _____ seviyesine uygundur.",
+      prompt: '"C2 Yeterlilik Sınavı" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },

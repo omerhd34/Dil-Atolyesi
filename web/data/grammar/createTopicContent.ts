@@ -1,5 +1,10 @@
 import type { DashboardTopic } from "@/data/grammar/dashboardTopics";
-import type { GrammarHeading } from "@/data/grammar/grammarHeading";
+import type { TopicContent as TopicContentType } from "@/data/grammar/types";
+
+export type TopicCatalogSeed = Pick<
+  TopicContentType,
+  "topicId" | "level" | "title" | "titleEng" | "titleEx"
+>;
 import type {
   MultipleChoiceExercise,
   TopicContent,
@@ -293,6 +298,11 @@ export function createTopicContent(topic: DashboardTopic): TopicContent {
 
   return {
     topicId: topic.id,
+    level: topic.level,
+    title: topic.title,
+    titleEng: topic.titleEng,
+    titleEx: topic.titleEx,
+    intro: `**${topic.title}** konusuna giriş;.`,
     lesson: {
       title: topic.title,
       titleEn: topic.titleEng || topic.titleEx,
@@ -314,20 +324,23 @@ export function createTopicContent(topic: DashboardTopic): TopicContent {
   };
 }
 
-function headingToDashboardTopic(heading: GrammarHeading): DashboardTopic {
+function seedToDashboardTopic(
+  seed: TopicCatalogSeed,
+  isExam = false,
+): DashboardTopic {
   return {
-    id: heading.id,
-    title: heading.title,
-    titleEng: heading.titleEng,
-    titleEx: heading.titleEx,
-    intro: heading.intro,
-    level: heading.level,
+    id: seed.topicId,
+    title: seed.title,
+    titleEng: seed.titleEng,
+    titleEx: seed.titleEx,
+    level: seed.level,
+    isExam: isExam || undefined,
     subtopics: [
       {
-        id: `${heading.id}-1`,
-        title: heading.title,
-        titleEng: heading.titleEng,
-        titleEx: heading.titleEx,
+        id: `${seed.topicId}-1`,
+        title: seed.title,
+        titleEng: seed.titleEng,
+        titleEx: seed.titleEx,
         progress: 0,
       },
     ],
@@ -395,20 +408,18 @@ function examplesBlockMeta(titleEx: string): {
   };
 }
 
-export function createTopicContentFromHeading(
-  heading: GrammarHeading,
+export function createTopicContentFromSeed(
+  seed: TopicCatalogSeed,
 ): TopicContent {
-  const topic = headingToDashboardTopic(heading);
+  const topic = seedToDashboardTopic(seed, seed.topicId.startsWith("exam-"));
   const base = createTopicContent(topic);
-  const introParagraphs = heading.intro.trim()
-    ? [heading.intro.trim()]
-    : [
-        `"${heading.title}" (${heading.titleEng}) konusunun temel kalıplarını bu bölümde görürsün.`,
-      ];
+  const introParagraphs = [
+    `**${seed.title}** (${seed.titleEng}) için aşağıdaki tabloda temel kalıplar var. Açıklama paragraflarını bu dosyada güncelle.`,
+  ];
 
-  const examples = examplesFromTitleEx(heading.titleEx);
+  const examples = examplesFromTitleEx(seed.titleEx);
   if (examples.length === 0) {
-    const samples = pickSamples(heading.id, 3);
+    const samples = pickSamples(seed.topicId, 3);
     examples.push(
       ...samples.map((sample, index) => ({
         en: sample.en,
@@ -418,19 +429,24 @@ export function createTopicContentFromHeading(
     );
   }
 
-  const exampleMeta = examplesBlockMeta(heading.titleEx);
+  const exampleMeta = examplesBlockMeta(seed.titleEx);
 
   return {
     ...base,
-    topicId: heading.id,
+    topicId: seed.topicId,
+    level: seed.level,
+    title: seed.title,
+    titleEng: seed.titleEng,
+    titleEx: seed.titleEx,
+    intro: `**${seed.title.trim()}** (${seed.titleEng.trim()}) konusuna giriş;.`,
     viewMinutes: 10,
-    quizIntro: `${heading.title} konusunu pekiştiren quiz. Başarılar.`,
+    quizIntro: `${seed.title} konusunu pekiştiren quiz. Başarılar.`,
     lesson: {
       parts: [
         {
-          id: `${heading.id}-1`,
-          title: heading.title.trim(),
-          titleEn: heading.titleEng.trim(),
+          id: `${seed.topicId}-1`,
+          title: seed.title.trim(),
+          titleEn: seed.titleEng.trim(),
           paragraphs: introParagraphs,
           ...(examples.length > 0
             ? {

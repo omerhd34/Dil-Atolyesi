@@ -1,9 +1,10 @@
+import type { CefrLevel } from "@/data/grammar/cefrLevel";
+import type { TopicContent } from "@/data/grammar/types";
 import {
-  allGrammarHeadings,
-  type CefrLevel,
-  type GrammarHeading,
-} from "./grammarHeading";
-import { levelExamTopicId, resolveLevelExamTopicId } from "./levelExamTopicIds";
+  isLevelExamTopicId,
+  resolveLevelExamTopicId,
+} from "./levelExamTopicIds";
+import { getOrderedGrammarTopicContents } from "./topicRegistry";
 
 export type { CefrLevel };
 
@@ -20,68 +21,58 @@ export type DashboardTopic = {
   title: string;
   titleEng: string;
   titleEx: string;
-  intro: string;
   level: CefrLevel;
   isExam?: boolean;
   subtopics: DashboardSubtopic[];
 };
 
-const levelExamSeeds: GrammarHeading[] = (
-  [
-    ["A1", "A1 Yeterlilik Sınavı", "A1 Proficiency Exam"],
-    ["A2", "A2 Yeterlilik Sınavı", "A2 Proficiency Exam"],
-    ["B1", "B1 Yeterlilik Sınavı", "B1 Proficiency Exam"],
-    ["B2", "B2 Yeterlilik Sınavı", "B2 Proficiency Exam"],
-    ["C1", "C1 Yeterlilik Sınavı", "C1 Proficiency Exam"],
-    ["C2", "C2 Yeterlilik Sınavı", "C2 Proficiency Exam"],
-  ] as const
-).map(([level, title, titleEng]) => ({
-  id: levelExamTopicId(level),
-  level,
-  title,
-  titleEng,
-  titleEx: titleEng,
-  intro: "",
-}));
+function subtopicsFromContent(content: TopicContent): DashboardSubtopic[] {
+  const parts = content.lesson.parts;
+  if (parts && parts.length > 0) {
+    return parts.map((part) => ({
+      id: part.id,
+      title: part.title,
+      titleEng: part.titleEn ?? content.titleEng,
+      titleEx: part.shortTitle ?? part.title,
+      progress: 0,
+    }));
+  }
+  return [
+    {
+      id: `${content.topicId}-1`,
+      title: content.title,
+      titleEng: content.titleEng,
+      titleEx: content.titleEx,
+      progress: 0,
+    },
+  ];
+}
 
-function toTopic(seed: GrammarHeading, isExam = false): DashboardTopic {
+function toDashboardTopic(content: TopicContent): DashboardTopic {
   return {
-    id: seed.id,
-    title: seed.title,
-    titleEng: seed.titleEng,
-    titleEx: seed.titleEx,
-    intro: seed.intro,
-    level: seed.level,
-    isExam: isExam || undefined,
-    subtopics: [
-      {
-        id: `${seed.id}-1`,
-        title: seed.title,
-        titleEng: seed.titleEng,
-        titleEx: seed.titleEx,
-        progress: 0,
-      },
-    ],
+    id: content.topicId,
+    title: content.title,
+    titleEng: content.titleEng,
+    titleEx: content.titleEx,
+    level: content.level,
+    isExam: isLevelExamTopicId(content.topicId) || undefined,
+    subtopics: subtopicsFromContent(content),
   };
 }
 
-const grammarTopics = allGrammarHeadings.map((seed) => toTopic(seed));
-const levelExams = levelExamSeeds.map((seed) => toTopic(seed, true));
+const LEVEL_ORDER: CefrLevel[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
 
-export const dashboardTopics: DashboardTopic[] = [
-  ...grammarTopics.filter((topic) => topic.level === "A1"),
-  ...levelExams.filter((topic) => topic.level === "A1"),
-  ...grammarTopics.filter((topic) => topic.level === "A2"),
-  ...levelExams.filter((topic) => topic.level === "A2"),
-  ...grammarTopics.filter((topic) => topic.level === "B1"),
-  ...levelExams.filter((topic) => topic.level === "B1"),
-  ...grammarTopics.filter((topic) => topic.level === "B2"),
-  ...levelExams.filter((topic) => topic.level === "B2"),
-  ...grammarTopics.filter((topic) => topic.level === "C1"),
-  ...levelExams.filter((topic) => topic.level === "C1"),
-  ...grammarTopics.filter((topic) => topic.level === "C2"),
-  ...levelExams.filter((topic) => topic.level === "C2"),
-];
+export const dashboardTopics: DashboardTopic[] = LEVEL_ORDER.flatMap(
+  (level) => {
+    const topics = getOrderedGrammarTopicContents().filter(
+      (c) => c.level === level && !isLevelExamTopicId(c.topicId),
+    );
+    const exams = getOrderedGrammarTopicContents().filter(
+      (c) => c.level === level && isLevelExamTopicId(c.topicId),
+    );
+    return [...topics, ...exams].map(toDashboardTopic);
+  },
+);
 
 export function getDashboardTopicById(
   topicId: string,
