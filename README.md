@@ -61,7 +61,7 @@ eng_web/
 └── web/                          # Tek uygulama (frontend + backend)
     ├── app/
     │   ├── [locale]/             # Locale tabanlı sayfalar (/tr/...)
-    │   │   ├── atolye/            # Öğrenme atölyesi (grammer, vocabulary, skills)
+    │   │   ├── (workshop)/        # Dashboard, grammer, vocabulary, skills (kök URL’ler)
     │   │   ├── register → dilAtolyesi/hesap, verify-email, ...
     │   └── api/v1/                 # REST API
     ├── components/
