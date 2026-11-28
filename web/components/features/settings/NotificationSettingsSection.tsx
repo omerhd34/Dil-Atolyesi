@@ -60,7 +60,7 @@ function NotificationRow({
         </span>
         <span
           className={cn(
-            "inline-flex size-6 shrink-0 items-center justify-center rounded-full transition-colors",
+            "settings-tile-check inline-flex size-6 shrink-0 items-center justify-center rounded-full transition-colors",
             checked
               ? "bg-sky-600 text-white dark:bg-sky-500 dark:text-sky-950"
               : "bg-brand-100 text-transparent dark:bg-brand-900",

@@ -9,6 +9,8 @@ import { ProgressResetSection } from "@/components/features/settings/ProgressRes
 import { SettingsSection } from "@/components/features/settings/SettingsSection";
 import { LocaleSetting } from "@/components/features/settings/LocaleSetting";
 import { ThemeSetting } from "@/components/features/settings/ThemeSetting";
+import { DeleteAccountSection } from "@/components/features/settings/DeleteAccountSection";
+import { SpeechAccentControl } from "@/components/features/settings/SpeechAccentControl";
 import { SpeechRateControl } from "@/components/features/vocabulary/SpeechRateControl";
 import { SpeechVoiceControl } from "@/components/features/vocabulary/SpeechVoiceControl";
 
@@ -49,6 +51,7 @@ export function SettingsView() {
         >
           <div className="space-y-6">
             <SpeechVoiceControl />
+            <SpeechAccentControl />
             <SpeechRateControl />
           </div>
         </SettingsSection>
@@ -58,6 +61,8 @@ export function SettingsView() {
         <ChangePasswordSection />
         <ProgressResetSection />
       </div>
+
+      <DeleteAccountSection />
     </div>
   );
 }

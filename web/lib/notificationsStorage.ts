@@ -26,7 +26,7 @@ export const NOTIFICATIONS_CHANGED_EVENT = clientStorageEvent(
 );
 
 const NOTIFICATION_HREF_BY_TYPE: Record<AppNotificationType, string> = {
-  quiz_ready: "/atolye/vocabulary/today-worked",
+  quiz_ready: "/vocabulary/today-worked",
   learn_missed_day: WORKSHOP_VOCABULARY_PATH,
 };
 
@@ -34,7 +34,7 @@ export function resolveNotificationHref(
   type: AppNotificationType,
   href?: string,
 ): string {
-  const resolved = NOTIFICATION_HREF_BY_TYPE[type] ?? href ?? "/atolye";
+  const resolved = NOTIFICATION_HREF_BY_TYPE[type] ?? href ?? "/dashboard";
   return resolveLegacyWorkshopHref(resolved);
 }
 
