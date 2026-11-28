@@ -1,4 +1,5 @@
 import { isTurkishLetterNameSpeechChunk } from "@/lib/lessonSpeakText";
+import { getEnglishSpeakLang } from "@/lib/speechEnglishAccent";
 import {
   getSpeechVoiceGender,
   pickSpeechVoiceForLang,
@@ -13,6 +14,25 @@ export {
   SPEECH_VOICE_GENDER_CHANGED_EVENT,
   type SpeechVoiceGender,
 } from "@/lib/speechVoiceGender";
+
+export {
+  DEFAULT_SPEECH_ENGLISH_ACCENT,
+  getEnglishSpeakLang,
+  getSpeechEnglishAccent,
+  setSpeechEnglishAccent,
+  SPEECH_ENGLISH_ACCENTS,
+  SPEECH_ENGLISH_ACCENT_CHANGED_EVENT,
+  type EnglishSpeakLang,
+  type SpeechEnglishAccent,
+} from "@/lib/speechEnglishAccent";
+
+function resolveSpeakLang(lang: string): string {
+  const normalized = lang.trim().toLowerCase();
+  if (normalized === "en-us" || normalized === "en") {
+    return getEnglishSpeakLang();
+  }
+  return lang;
+}
 
 import {
   clientStorageEvent,
@@ -406,7 +426,7 @@ function buildSpeakSequenceItems(
     items.push({
       chunks,
       gender: line.gender ?? defaultGender,
-      lang: line.lang ?? defaultLang,
+      lang: resolveSpeakLang(line.lang ?? defaultLang),
     });
   }
   return items;
@@ -782,9 +802,10 @@ export function speakText(
   callbacks?: SpeakTextCallbacks,
   playback?: SpeakPlaybackOptions,
 ): void {
+  const resolvedLang = resolveSpeakLang(lang);
   startSpeechSequence(
-    buildSpeakSequenceItems([{ text, lang }], lang),
-    lang,
+    buildSpeakSequenceItems([{ text, lang: resolvedLang }], resolvedLang),
+    resolvedLang,
     rate,
     callbacks,
     playback,
@@ -798,9 +819,10 @@ export function speakDialogue(
   callbacks?: SpeakTextCallbacks,
   playback?: SpeakPlaybackOptions,
 ): void {
+  const resolvedLang = resolveSpeakLang(lang);
   startSpeechSequence(
-    buildSpeakSequenceItems(lines, lang),
-    lang,
+    buildSpeakSequenceItems(lines, resolvedLang),
+    resolvedLang,
     rate,
     callbacks,
     playback,

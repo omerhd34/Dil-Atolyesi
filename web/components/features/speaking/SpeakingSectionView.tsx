@@ -22,8 +22,8 @@ function speakingSectionHref(
   tab: SpeakingSectionTab,
 ): string {
   return tab === "practice"
-    ? `/atolye/speaking/${sectionId}?tab=practice`
-    : `/atolye/speaking/${sectionId}`;
+    ? `/speaking/${sectionId}?tab=practice`
+    : `/speaking/${sectionId}`;
 }
 
 export function SpeakingSectionView({ section }: SpeakingSectionViewProps) {

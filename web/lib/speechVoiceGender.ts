@@ -3,6 +3,7 @@ import {
   clientStorageKey,
   migrateLocalStorageKey,
 } from "@/lib/clientStorageKeys";
+import { getEnglishSpeakLang } from "@/lib/speechEnglishAccent";
 
 const SPEECH_VOICE_GENDER_SUFFIX = "speech-voice-gender";
 export const SPEECH_VOICE_GENDER_STORAGE_KEY = clientStorageKey(
@@ -132,18 +133,95 @@ function localePreferenceScore(
   return 0;
 }
 
+function isEnglishRegionalLang(lang: string): boolean {
+  const normalized = lang.trim().toLowerCase();
+  return normalized === "en-us" || normalized === "en-gb";
+}
+
+function englishLocaleMatchScore(
+  voice: SpeechSynthesisVoice,
+  lang: string,
+): number {
+  const target = lang.trim().toLowerCase();
+  const voiceLang = voice.lang.toLowerCase();
+  const label = `${voice.name} ${voice.voiceURI}`.toLowerCase();
+
+  const looksBritish =
+    voiceLang.startsWith("en-gb") ||
+    /\benglish\s*\(uk\)|\benglish\s*\(united kingdom\)|\bbritish\b/.test(label);
+  const looksAmerican =
+    voiceLang.startsWith("en-us") ||
+    voiceLang === "en" ||
+    /\benglish\s*\(us\)|\benglish\s*\(united states\)|\bamerican\b/.test(label);
+
+  if (target === "en-gb") {
+    if (voiceLang === "en-gb" || voiceLang.startsWith("en-gb-")) {
+      return 100;
+    }
+    if (looksBritish && !looksAmerican) {
+      return 85;
+    }
+    if (looksBritish) {
+      return 70;
+    }
+    if (looksAmerican || voiceLang.startsWith("en-us")) {
+      return 0;
+    }
+    if (voiceLang.startsWith("en")) {
+      return 12;
+    }
+    return 0;
+  }
+
+  if (voiceLang === "en-us" || voiceLang.startsWith("en-us-")) {
+    return 100;
+  }
+  if (looksAmerican && !looksBritish) {
+    return 85;
+  }
+  if (voiceLang === "en") {
+    return 75;
+  }
+  if (looksAmerican) {
+    return 70;
+  }
+  if (looksBritish || voiceLang.startsWith("en-gb")) {
+    return 0;
+  }
+  if (voiceLang.startsWith("en")) {
+    return 45;
+  }
+  return 0;
+}
+
+function localeScoreForPick(
+  voice: SpeechSynthesisVoice,
+  lang: string,
+): number {
+  if (isEnglishRegionalLang(lang)) {
+    return englishLocaleMatchScore(voice, lang);
+  }
+  return localePreferenceScore(voice, lang);
+}
+
 function compareVoices(
   a: { voice: SpeechSynthesisVoice; quality: number },
   b: { voice: SpeechSynthesisVoice; quality: number },
   lang: string,
 ): number {
+  if (isEnglishRegionalLang(lang)) {
+    const localeDiff =
+      localeScoreForPick(b.voice, lang) - localeScoreForPick(a.voice, lang);
+    if (localeDiff !== 0) {
+      return localeDiff;
+    }
+  }
+
   const qualityDiff = b.quality - a.quality;
   if (qualityDiff !== 0) {
     return qualityDiff;
   }
-  return (
-    localePreferenceScore(b.voice, lang) - localePreferenceScore(a.voice, lang)
-  );
+  return localeScoreForPick(b.voice, lang) - localeScoreForPick(a.voice, lang);
 }
 
 function localePrefixFromLang(lang: string): string {
@@ -205,7 +283,7 @@ function compareScoredVoicesWithLocaleBias(
   lang: string,
 ): number {
   const localeDiff =
-    localePreferenceScore(b.voice, lang) - localePreferenceScore(a.voice, lang);
+    localeScoreForPick(b.voice, lang) - localeScoreForPick(a.voice, lang);
   if (localeDiff !== 0) {
     return localeDiff;
   }
@@ -248,9 +326,25 @@ export function pickSpeechVoiceForLang(
 
   const localePrefix = localePrefixFromLang(lang);
   const scored = scoreSpeechVoices(voices, lang, gender);
-  const forLocale = scored.filter((entry) =>
+  let forLocale = scored.filter((entry) =>
     voiceMatchesLocalePrefix(entry.voice, localePrefix),
   );
+
+  if (isEnglishRegionalLang(lang)) {
+    const strict = forLocale.filter(
+      (entry) => localeScoreForPick(entry.voice, lang) >= 70,
+    );
+    if (strict.length > 0) {
+      forLocale = strict;
+    } else {
+      const relaxed = forLocale.filter(
+        (entry) => localeScoreForPick(entry.voice, lang) > 0,
+      );
+      if (relaxed.length > 0) {
+        forLocale = relaxed;
+      }
+    }
+  }
 
   const fromLocaleWithGender = pickVoiceWithGender(forLocale, gender, lang);
   if (fromLocaleWithGender) {
@@ -292,7 +386,7 @@ export function pickEnglishSpeechVoice(
   voices: SpeechSynthesisVoice[],
   gender: SpeechVoiceGender,
 ): SpeechSynthesisVoice | null {
-  return pickSpeechVoiceForLang(voices, "en", gender);
+  return pickSpeechVoiceForLang(voices, getEnglishSpeakLang(), gender);
 }
 
 export function getBrowserSpeechVoices(): SpeechSynthesisVoice[] {

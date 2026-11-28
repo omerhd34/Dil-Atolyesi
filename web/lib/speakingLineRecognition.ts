@@ -1,3 +1,5 @@
+import { getEnglishSpeakLang } from "@/lib/speechEnglishAccent";
+
 type RecognitionResultEvent = {
   resultIndex: number;
   results: {
@@ -66,7 +68,7 @@ export function createSpeechRecognitionSession(
   const finalParts: string[] = [];
   let latestInterim = "";
 
-  recognition.lang = "en-US";
+  recognition.lang = getEnglishSpeakLang();
   recognition.continuous = true;
   recognition.interimResults = true;
   recognition.maxAlternatives = 1;
