@@ -48,7 +48,7 @@ export function LevelStatusCard({
         ariaLabel={t("levelStatusProgressAria", { level, percent })}
       />
 
-      <p className="mt-2 text-xs text-brand-600 dark:text-brand-400">
+      <p className="dashboard-text-dim mt-2 text-xs font-medium">
         {complete
           ? t("levelStatusComplete", { level })
           : showSkillBreakdown

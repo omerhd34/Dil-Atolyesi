@@ -40,7 +40,7 @@ export function ProgressFocusCard() {
         <Target className="size-4" aria-hidden />
         {t("progressFocusTitle")}
       </p>
-      <p className="mt-1 text-xs leading-relaxed text-brand-600 dark:text-brand-400">
+      <p className="dashboard-text-dim mt-1 text-xs font-medium leading-relaxed">
         {t("progressFocusSubtitle")}
       </p>
 
@@ -69,7 +69,7 @@ export function ProgressFocusCard() {
               <p className="truncate font-display text-base font-semibold tracking-tight text-brand-950 dark:text-brand-50">
                 {label}
               </p>
-              <p className="mt-0.5 text-xs text-brand-600 dark:text-brand-400">
+              <p className="dashboard-text-dim mt-0.5 text-xs font-medium">
                 {t("progressFocusRemaining")}
               </p>
             </div>
@@ -115,7 +115,7 @@ export function ProgressFocusCard() {
             strokeWidth={1.5}
             aria-hidden
           />
-          <p className="mt-3 text-sm leading-relaxed text-brand-700 dark:text-brand-300">
+          <p className="dashboard-text-dim mt-3 text-sm font-medium leading-relaxed">
             {t("progressFocusAllBalanced")}
           </p>
         </div>

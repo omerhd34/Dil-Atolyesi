@@ -8,6 +8,8 @@ import { workshopSkillHubPath } from "@/lib/workshopSectionRoutes";
 
 export const QUICK_CONTINUE_DISPLAY_LIMIT = 2;
 
+export const HOME_CONTINUE_DISPLAY_LIMIT = 6;
+
 const SUGGESTED_SKILL_ORDER: readonly ContinueActivitySkill[] = [
   "vocabulary",
   "topics",
@@ -26,11 +28,22 @@ function skillHubSuggestion(skill: ContinueActivitySkill): ContinueActivity {
   };
 }
 
+type QuickContinueDisplayOptions = {
+  padWithSkillHubs?: boolean;
+};
+
 export function quickContinueActivitiesForDisplay(
   stored: ContinueActivity[],
   limit: number = QUICK_CONTINUE_DISPLAY_LIMIT,
+  options?: QuickContinueDisplayOptions,
 ): ContinueActivity[] {
   const cap = Math.min(Math.max(1, limit), CONTINUE_ACTIVITY_LIMIT);
+  const padWithSkillHubs = options?.padWithSkillHubs ?? true;
+
+  if (!padWithSkillHubs) {
+    return stored.slice(0, cap);
+  }
+
   const result = stored.slice(0, cap);
   const covered = new Set<ContinueActivitySkill>();
 

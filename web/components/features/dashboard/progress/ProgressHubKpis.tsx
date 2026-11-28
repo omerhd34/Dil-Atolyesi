@@ -110,7 +110,7 @@ export function ProgressHubKpis() {
         <Skeleton className="h-30 rounded-2xl" />
       ) : (
         <KpiCard
-          href="/atolye/vocabulary/known-words"
+          href="/vocabulary/known-words"
           icon={<BookMarked className="size-4" strokeWidth={1.75} />}
           iconWrapClass="bg-teal-500/15 text-teal-700 dark:bg-teal-400/15 dark:text-teal-200"
           title={t("progressKnownWordsKpi")}

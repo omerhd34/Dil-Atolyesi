@@ -73,3 +73,89 @@
     var(--glass)
   );
 }
+
+.dashboard-home .workshop-card {
+  color: var(--brand-950);
+}
+
+.dark .dashboard-home .workshop-card {
+  color: var(--brand-50);
+}
+
+.dashboard-home .workshop-card__label {
+  color: var(--brand-800);
+  font-weight: 600;
+}
+
+.dark .dashboard-home .workshop-card__label {
+  color: var(--brand-100);
+}
+
+.dashboard-home .workshop-card__label svg {
+  color: var(--brand-800);
+}
+
+.dark .dashboard-home .workshop-card__label svg {
+  color: var(--brand-100);
+}
+
+.dashboard-home .dashboard-text-dim {
+  color: var(--brand-800);
+}
+
+.dark .dashboard-home .dashboard-text-dim {
+  color: var(--brand-200);
+}
+
+.dashboard-home .dashboard-text-title {
+  color: var(--brand-950);
+}
+
+.dark .dashboard-home .dashboard-text-title {
+  color: var(--brand-50);
+}
+
+.dashboard-quick-action-chip {
+  @apply inline-flex h-9 items-center gap-1.5 rounded-full px-3.5 text-xs font-semibold outline-none;
+  text-decoration: none;
+  color: var(--brand-950);
+  background: var(--glass-3);
+  box-shadow: var(--glass-btn-shadow);
+  transition-property: background-color, color, box-shadow, filter;
+  transition-duration: 0.35s;
+  transition-timing-function: cubic-bezier(0.33, 0, 0.2, 1);
+}
+
+.dark .dashboard-quick-action-chip {
+  color: var(--brand-50);
+  background: var(--glass-2);
+}
+
+.dashboard-quick-action-chip svg {
+  color: var(--brand-800);
+}
+
+.dark .dashboard-quick-action-chip svg {
+  color: var(--brand-100);
+}
+
+.dashboard-quick-action-chip:hover {
+  background: var(--glass-btn-hover);
+  color: var(--brand-900);
+}
+
+.dark .dashboard-quick-action-chip:hover {
+  color: var(--brand-50);
+}
+
+.dashboard-quick-action-chip:hover svg {
+  color: rgb(3 105 161);
+}
+
+.dark .dashboard-quick-action-chip:hover svg {
+  color: rgb(186 230 253);
+}
+
+.dashboard-quick-action-chip:focus-visible {
+  @apply ring-3 ring-ring/50;
+}

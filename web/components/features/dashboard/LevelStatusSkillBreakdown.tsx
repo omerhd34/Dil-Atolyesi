@@ -32,10 +32,10 @@ export function LevelStatusSkillBreakdown({
         return (
           <li key={key} className="min-w-0">
             <div className="flex items-baseline justify-between gap-1">
-              <span className="truncate text-sm font-medium text-brand-700 dark:text-brand-300">
+              <span className="truncate text-sm font-semibold text-brand-900 dark:text-brand-100">
                 {label}
               </span>
-              <span className="shrink-0 text-sm font-semibold tabular-nums text-brand-950 dark:text-brand-100">
+              <span className="shrink-0 text-sm font-bold tabular-nums text-brand-950 dark:text-brand-50">
                 %{percent}
               </span>
             </div>

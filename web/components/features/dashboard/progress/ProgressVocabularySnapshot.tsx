@@ -60,12 +60,12 @@ export function ProgressVocabularySnapshot() {
       <div className="mt-4 flex flex-wrap gap-2">
         <StartStudyTimerButton />
         {dueCount > 0 ? (
-          <ButtonLink href="/atolye/vocabulary/exam" size="sm">
+          <ButtonLink href="/vocabulary/exam" size="sm">
             <ClipboardCheck className="size-3.5" aria-hidden />
             {t("quizCardCta")}
           </ButtonLink>
         ) : null}
-        <ButtonLink href="/atolye/vocabulary" variant="outline" size="sm">
+        <ButtonLink href="/vocabulary" variant="outline" size="sm">
           <BookOpen className="size-3.5" aria-hidden />
           {t("selectWord")}
         </ButtonLink>

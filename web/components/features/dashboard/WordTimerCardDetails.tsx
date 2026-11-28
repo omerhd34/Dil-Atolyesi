@@ -64,7 +64,7 @@ export function WordTimerCardDetails({ className }: WordTimerCardDetailsProps) {
       ) : null}
 
       {showPendingHint ? (
-        <p className="text-xs leading-relaxed text-brand-600 dark:text-brand-400">
+        <p className="dashboard-text-dim text-xs font-medium leading-relaxed">
           {t("studyTimerPendingHint", { count: pending })}
         </p>
       ) : null}
@@ -82,7 +82,7 @@ export function WordTimerCardDetails({ className }: WordTimerCardDetailsProps) {
       ) : null}
 
       {showIdle ? (
-        <p className="truncate text-xs text-brand-600 dark:text-brand-400">
+        <p className="dashboard-text-dim truncate text-xs font-medium">
           {t("wordTimerIdleHint")}
         </p>
       ) : null}

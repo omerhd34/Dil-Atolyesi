@@ -57,7 +57,7 @@ export function QuizReadyNotificationWatcher() {
       type: "quiz_ready" as const,
       title: t("quizReadyNotificationTitle"),
       body: t("quizReadyNotificationBody", { count: unseen.length }),
-      href: "/atolye/vocabulary/today-worked",
+      href: "/vocabulary/today-worked",
       createdAt: new Date().toISOString(),
       read: false,
     };

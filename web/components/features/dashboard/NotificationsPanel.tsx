@@ -296,7 +296,7 @@ export function NotificationsPanel({
           </Link>
         ) : null}
         <Link
-          href="/atolye/ayarlar#bildirimler"
+          href="/settings#bildirimler"
           data-btn-motion="off"
           onClick={onItemOpen}
           className={cn(

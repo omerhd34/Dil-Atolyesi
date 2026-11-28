@@ -56,8 +56,8 @@ function parseReadingActivity(
   return {
     kind: isPractice ? "reading_exercises" : "reading_text",
     href: isPractice
-      ? `/atolye/reading/${sectionId}#${READING_SECTION_ANCHORS.practice}`
-      : `/atolye/reading/${sectionId}`,
+      ? `/reading/${sectionId}#${READING_SECTION_ANCHORS.practice}`
+      : `/reading/${sectionId}`,
     readingId: sectionId,
   };
 }
@@ -69,14 +69,11 @@ export function parseContinueActivityFromPath(
 ): Omit<ContinueActivity, "updatedAt"> | null {
   let path = pathname.replace(/\/+$/, "") || "/";
   path = normalizeLegacyWorkshopPath(path);
-  if (path.startsWith(`${WORKSHOP_PATH}/kelime`)) {
-    path = path.replace(
-      new RegExp(`^${WORKSHOP_PATH}/kelime`),
-      `${WORKSHOP_PATH}/vocabulary`,
-    );
+  if (path.startsWith("/kelime")) {
+    path = path.replace(/^\/kelime/, "/vocabulary");
   }
   if (
-    path === "/atolye/vocabulary/sinav" ||
+    path === "/vocabulary/sinav" ||
     path.endsWith("/bilinen") ||
     path.endsWith("/bugun-calisilan")
   ) {
@@ -86,14 +83,14 @@ export function parseContinueActivityFromPath(
       .replace(/\/bugun-calisilan$/, "/today-worked");
   }
 
-  if (path === "/atolye/vocabulary/exam") {
+  if (path === "/vocabulary/exam") {
     return {
       kind: "vocabulary_quiz",
-      href: "/atolye/vocabulary/exam",
+      href: "/vocabulary/exam",
     };
   }
 
-  const vocabularyMatch = path.match(/^\/atolye\/vocabulary\/([^/]+)$/);
+  const vocabularyMatch = path.match(/^\/vocabulary\/([^/]+)$/);
   if (vocabularyMatch) {
     const segment = vocabularyMatch[1];
     const params = new URLSearchParams(
@@ -103,8 +100,8 @@ export function parseContinueActivityFromPath(
 
     if (isVocabularyReferenceId(segment)) {
       const href = query
-        ? `/atolye/vocabulary/${segment}?${query}`
-        : `/atolye/vocabulary/${segment}`;
+        ? `/vocabulary/${segment}?${query}`
+        : `/vocabulary/${segment}`;
       const isVerbExercises =
         segment === "verbs" && params.get("tab") === "exercises";
       return {
@@ -119,8 +116,8 @@ export function parseContinueActivityFromPath(
     const tab = params.get("tab");
     const isExercises = tab === "exercises";
     const href = isExercises
-      ? `/atolye/vocabulary/${segment}?tab=exercises`
-      : `/atolye/vocabulary/${segment}`;
+      ? `/vocabulary/${segment}?tab=exercises`
+      : `/vocabulary/${segment}`;
 
     return {
       kind: isExercises ? "vocabulary_exercises" : "vocabulary_category",
@@ -129,17 +126,17 @@ export function parseContinueActivityFromPath(
     };
   }
 
-  const combinedMatch = path.match(/^\/atolye\/grammer\/combined\/([^/]+)$/);
+  const combinedMatch = path.match(/^\/grammer\/combined\/([^/]+)$/);
   if (combinedMatch) {
     return {
       kind: "combined_exercise",
-      href: `/atolye/grammer/combined/${combinedMatch[1]}`,
+      href: `/grammer/combined/${combinedMatch[1]}`,
       combinedId: combinedMatch[1],
     };
   }
 
   const topicMatch = path.match(
-    /^\/atolye\/grammer\/([^/]+)\/(lesson|exercises|exam)$/,
+    /^\/grammer\/([^/]+)\/(lesson|exercises|exam)$/,
   );
   if (topicMatch) {
     const topicId = topicMatch[1];
@@ -153,13 +150,13 @@ export function parseContinueActivityFromPath(
 
     return {
       kind,
-      href: `/atolye/grammer/${topicId}/${section}`,
+      href: `/grammer/${topicId}/${section}`,
       topicId,
     };
   }
 
   const readingNestedMatch = path.match(
-    /^\/atolye\/reading\/([^/]+)\/(text|practice|exam)$/,
+    /^\/reading\/([^/]+)\/(text|practice|exam)$/,
   );
   if (readingNestedMatch) {
     const nestedHash =
@@ -169,12 +166,12 @@ export function parseContinueActivityFromPath(
     return parseReadingActivity(readingNestedMatch[1], nestedHash, "");
   }
 
-  const readingMatch = path.match(/^\/atolye\/reading\/([^/]+)$/);
+  const readingMatch = path.match(/^\/reading\/([^/]+)$/);
   if (readingMatch) {
     return parseReadingActivity(readingMatch[1], hash, search);
   }
 
-  const listeningMatch = path.match(/^\/atolye\/listening\/([^/]+)$/);
+  const listeningMatch = path.match(/^\/listening\/([^/]+)$/);
   if (listeningMatch) {
     const sectionId = listeningMatch[1];
     if (!getListeningSectionById(sectionId)) {
@@ -185,13 +182,13 @@ export function parseContinueActivityFromPath(
     return {
       kind: isPractice ? "listening_exercises" : "listening_audio",
       href: isPractice
-        ? `/atolye/listening/${sectionId}#${LISTENING_SECTION_ANCHORS.practice}`
-        : `/atolye/listening/${sectionId}`,
+        ? `/listening/${sectionId}#${LISTENING_SECTION_ANCHORS.practice}`
+        : `/listening/${sectionId}`,
       listeningId: sectionId,
     };
   }
 
-  const writingMatch = path.match(/^\/atolye\/writing\/([^/]+)$/);
+  const writingMatch = path.match(/^\/writing\/([^/]+)$/);
   if (writingMatch) {
     const sectionId = writingMatch[1];
     if (!getWritingSectionById(sectionId)) {
@@ -202,13 +199,13 @@ export function parseContinueActivityFromPath(
     return {
       kind: isPractice ? "writing_exercises" : "writing_model",
       href: isPractice
-        ? `/atolye/writing/${sectionId}#${WRITING_SECTION_ANCHORS.practice}`
-        : `/atolye/writing/${sectionId}`,
+        ? `/writing/${sectionId}#${WRITING_SECTION_ANCHORS.practice}`
+        : `/writing/${sectionId}`,
       writingId: sectionId,
     };
   }
 
-  const speakingMatch = path.match(/^\/atolye\/speaking\/([^/]+)$/);
+  const speakingMatch = path.match(/^\/speaking\/([^/]+)$/);
   if (speakingMatch) {
     const sectionId = speakingMatch[1];
     if (!getSpeakingSectionById(sectionId)) {
@@ -224,8 +221,8 @@ export function parseContinueActivityFromPath(
     return {
       kind: isPractice ? "speaking_exercises" : "speaking_model",
       href: isPractice
-        ? `/atolye/speaking/${sectionId}?tab=practice`
-        : `/atolye/speaking/${sectionId}`,
+        ? `/speaking/${sectionId}?tab=practice`
+        : `/speaking/${sectionId}`,
       speakingId: sectionId,
     };
   }
@@ -239,10 +236,10 @@ export function parseContinueActivityFromPath(
     };
   }
 
-  if (path === "/atolye" || path === "/") {
+  if (path === "/dashboard" || path === "/") {
     const legacySegment = LEGACY_WORKSHOP_HASH_TO_SEGMENT[hashIdFrom(hash)];
     const legacySkill = legacySegment
-      ? parseWorkshopSkillHubSegment(`${WORKSHOP_PATH}/${legacySegment}`)
+      ? parseWorkshopSkillHubSegment(`/${legacySegment}`)
       : null;
     if (legacySkill) {
       return {

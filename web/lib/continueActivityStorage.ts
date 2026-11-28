@@ -51,7 +51,7 @@ const STORAGE_SUFFIX = "continue-activity";
 export const CONTINUE_ACTIVITY_CHANGED_EVENT = clientStorageEvent(
   "continue-activity-changed",
 );
-export const CONTINUE_ACTIVITY_LIMIT = 4;
+export const CONTINUE_ACTIVITY_LIMIT = 6;
 
 const CONTINUE_ACTIVITY_KINDS: readonly ContinueActivityKind[] = [
   "vocabulary_category",

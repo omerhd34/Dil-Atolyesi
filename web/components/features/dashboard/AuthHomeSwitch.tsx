@@ -14,7 +14,7 @@ export function AuthHomeSwitch({ children }: AuthHomeSwitchProps) {
 
   useEffect(() => {
     if (status === "authenticated") {
-      router.replace("/atolye");
+      router.replace("/dashboard");
     }
   }, [router, status]);
 

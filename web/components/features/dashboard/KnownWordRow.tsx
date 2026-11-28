@@ -84,7 +84,7 @@ export function KnownWordRow({ word, compact = false }: KnownWordRowProps) {
           {t("knownWordsRelearn")}
         </Button>
         <ButtonLink
-          href={`/atolye/vocabulary/${word.categoryId}`}
+          href={`/vocabulary/${word.categoryId}`}
           size="sm"
           variant="outline"
         >

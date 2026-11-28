@@ -80,7 +80,7 @@ export function StudiedTodayWordRow({
         ) : null}
       </div>
       <ButtonLink
-        href={`/atolye/vocabulary/${word.categoryId}`}
+        href={`/vocabulary/${word.categoryId}`}
         size="sm"
         variant="outline"
       >
