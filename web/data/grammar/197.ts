@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent197: TopicContent = {
   topicId: "197",
+  level: "C2",
+  title: "Edimbilimsel Anlam",
+  titleEng: "Pragmatic Meaning",
+  titleEx: "Pragmatics, Context, Speaker Meaning",
+  intro:
+    "Bu bölümde **Edimbilimsel Anlam** konusunda **\\Pragmatics\\**, **\\Context\\**, **\\Speaker Meaning\\** kullanarak bağlama göre anlam ve üslup seçimini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent197: TopicContent = {
         title: "Edimbilimsel Anlam",
         titleEn: "Pragmatic Meaning",
         paragraphs: [
-          "Bu bölüm metnin akışını, üslubunu ve bağlama uygun dil seçimini güçlendirir. Kartta gördüğün kalıplar arasında **\\Pragmatics\\**, **\\Context\\**, **\\Speaker Meaning\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**Edimbilimsel Anlam** ****\\Pragmatics\\**, **\\Context\\**, **\\Speaker Meaning\\**** sözcüğün bağlamdaki gerçek işlevini inceler; sözlük anlamı yetmez.",
+          "**\\Pragmatics\\** ve **\\Context\\** konuşmacı niyetini belirler. **\\Speaker Meaning\\** bazen kelime kelime çeviriden farklıdır.",
+          "**\\Implicature\\**, **\\Presupposition\\**, **\\Grice\\** ima teorisiyle ilişkilidir. **\\Register\\**, **\\Irony\\**, **\\Collocations\\** üslup seçimini etkiler.",
+          "Kısa diyalog yaz: bir cümlede **\\Pragmatics\\**, birinde **\\Speaker Meaning\\** farkını hissettir.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Pragmatics",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Pragmatics\\ studies meaning in real situations.",
+            tr: "Edimbilim anlamı gerçek durumlarda inceler.",
+            note: "Pragmatics",
           },
           {
-            en: "Context",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Pragmatics\\ explains why polite words can still offend.",
+            tr: "Edimbilim kibar sözcüklerin neden kırıcı olabileceğini açıklar.",
+            note: "Pragmatics",
           },
           {
-            en: "Speaker Meaning",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Context\\ can reverse the literal sense.",
+            tr: "Bağlam gerçek anlamı tersine çevirebilir.",
+            note: "Context",
+          },
+          {
+            en: "Always read quotes in \\context\\.",
+            tr: "Alıntıları her zaman bağlamında oku.",
+            note: "Context",
+          },
+          {
+            en: "\\Speaker meaning\\ may differ from sentence meaning.",
+            tr: "Konuşmacı anlamı cümle anlamından farklı olabilir.",
+            note: "Speaker Meaning",
+          },
+          {
+            en: "Irony relies on \\speaker meaning\\.",
+            tr: "İroni konuşmacı anlamına dayanır.",
+            note: "Speaker Meaning",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent197: TopicContent = {
       id: "197-ex-197-1-1",
       subtopicId: "197-1",
       type: "multiple_choice",
-      prompt: "\"Edimbilimsel Anlam\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Edimbilimsel Anlam" alt konusu hangi ana konuya aittir?',
       options: [
         "Edimbilimsel Anlam",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent197: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Edimbilimsel Anlam\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Edimbilimsel Anlam" başlığı altındadır.',
     },
     {
       id: "197-ex-197-1-2",
       subtopicId: "197-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"Edimbilimsel Anlam\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "Edimbilimsel Anlam" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,17 @@ export const topicContent197: TopicContent = {
       id: "197-tf-197-1-1",
       subtopicId: "197-1",
       type: "true_false",
-      prompt: "\"Edimbilimsel Anlam\" başlığı \"Edimbilimsel Anlam\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Edimbilimsel Anlam" başlığı "Edimbilimsel Anlam" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Edimbilimsel Anlam\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Edimbilimsel Anlam" konusu altında işlenir.',
     },
     {
       id: "197-fb-197-1-1",
       subtopicId: "197-1",
       type: "fill_blank",
-      prompt: "\"Edimbilimsel Anlam\" konusu _____ seviyesine uygundur.",
+      prompt: '"Edimbilimsel Anlam" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -169,7 +192,7 @@ export const topicContent197: TopicContent = {
       id: "quiz-197-197-1-1",
       subtopicId: "197-1",
       type: "multiple_choice",
-      prompt: "\"Edimbilimsel Anlam\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Edimbilimsel Anlam" alt konusu hangi ana konuya aittir?',
       options: [
         "Hiçbiri",
         "Edimbilimsel Anlam",
@@ -177,13 +200,14 @@ export const topicContent197: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: "Bu alt konu \"Edimbilimsel Anlam\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Edimbilimsel Anlam" başlığı altındadır.',
     },
     {
       id: "quiz-197-197-1-2",
       subtopicId: "197-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"Edimbilimsel Anlam\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "Edimbilimsel Anlam" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +221,7 @@ export const topicContent197: TopicContent = {
       id: "quiz-197-197-1-3",
       subtopicId: "197-1",
       type: "multiple_choice",
-      prompt: "\"Edimbilimsel Anlam\" çalışırken hangisi doğrudur?",
+      prompt: '"Edimbilimsel Anlam" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -211,13 +235,8 @@ export const topicContent197: TopicContent = {
       id: "quiz-197-level",
       subtopicId: "197-1",
       type: "multiple_choice",
-      prompt: "\"Edimbilimsel Anlam\" konusu hangi seviyeye aittir?",
-      options: [
-        "C2",
-        "Seviye yok",
-        "Belirsiz",
-        "Yanlış seviye",
-      ],
+      prompt: '"Edimbilimsel Anlam" konusu hangi seviyeye aittir?',
+      options: ["C2", "Seviye yok", "Belirsiz", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu C2 seviyesindedir.",
     },

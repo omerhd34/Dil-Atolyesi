@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent121: TopicContent = {
   topicId: "121",
+  level: "B2",
+  title: "Participle Cümlecikleri",
+  titleEng: "Participle Clauses",
+  titleEx: "-ing Clause, V3 Clause, While Doing",
+  intro:
+    "Bu bölümde **Participle Cümlecikleri** konusunda **\\-ing Clause\\**, **\\V3 Clause\\**, **\\While Doing\\** kullanarak yan cümlecikleri kısaltmayı ve zaman–özne ilişkisini netleştirmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent121: TopicContent = {
         title: "Participle Cümlecikleri",
         titleEn: "Participle Clauses",
         paragraphs: [
-          "Participle yapıları yan cümleleri kısaltır ve metni sıkılaştırır. Kartta gördüğün kalıplar arasında **\\-ing Clause\\**, **\\V3 Clause\\**, **\\While Doing\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**Participle Cümlecikleri** (Participle Clauses) B2 düzeyinde ana cümleyi kısaltmak için **zarf-fiil** ve **participle** cümlecikleri kullanır; kartta **\\-ing Clause\\**, **\\V3 Clause\\**, **\\While Doing\\** kalıpları bir arada görülür.",
+          "**\\-ing\\** ve **\\V3\\** biçimlerinde öznenin aynı kalması gerekir: **\\Walking home, she called her mother.\\** doğruyken farklı özne hatalıdır. **\\While Doing\\** ile eşzamanlı eylem netleşir.",
+          "**\\While Doing\\** ile eşzamanlı eylemi **\\-ing\\** biçimiyle yan yana kurarsın. **\\V3\\** cümlecikleri çoğu zaman pasif veya tamamlanmış durum taşır; anlamı ana cümleyle test et.",
+          "Önce iki örneği sesli oku; ardından aynı **\\-ing Clause\\** yapısıyla kendi cümleni kur ve alıştırmada özne uyumunu kontrol et.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "-ing Clause",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Walking\\ down the street, she noticed a familiar face.",
+            tr: "Sokakta yürürken tanıdık bir yüz fark etti.",
+            note: "present participle (aynı özne)",
           },
           {
-            en: "V3 Clause",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Not knowing\\ the answer, he stayed quiet.",
+            tr: "Cevabı bilmediği için sessiz kaldı.",
+            note: "olumsuz -ing clause",
           },
           {
-            en: "While Doing",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Built\\ in 1900, the museum attracts tourists.",
+            tr: "1900'de inşa edilen müze turist çeker.",
+            note: "past participle (pasif anlam)",
+          },
+          {
+            en: "\\Exhausted\\ by the journey, we went straight to bed.",
+            tr: "Yolculuktan bitkin düştüğümüz için doğruca yattık.",
+            note: "durum bildiren V3",
+          },
+          {
+            en: "\\While waiting\\ for the bus, I read the news.",
+            tr: "Otobüsü beklerken haberleri okudum.",
+            note: "while + -ing",
+          },
+          {
+            en: "She called me \\while cooking\\ dinner.",
+            tr: "Akşam yemeği pişirirken beni aradı.",
+            note: "eşzamanlı iki eylem",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent121: TopicContent = {
       id: "121-ex-121-1-1",
       subtopicId: "121-1",
       type: "multiple_choice",
-      prompt: "\"Participle Cümlecikleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Participle Cümlecikleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Participle Cümlecikleri",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent121: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Participle Cümlecikleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Participle Cümlecikleri" başlığı altındadır.',
     },
     {
       id: "121-ex-121-1-2",
       subtopicId: "121-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Participle Cümlecikleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Participle Cümlecikleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,18 @@ export const topicContent121: TopicContent = {
       id: "121-tf-121-1-1",
       subtopicId: "121-1",
       type: "true_false",
-      prompt: "\"Participle Cümlecikleri\" başlığı \"Participle Cümlecikleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Participle Cümlecikleri" başlığı "Participle Cümlecikleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Participle Cümlecikleri\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Participle Cümlecikleri" konusu altında işlenir.',
     },
     {
       id: "121-fb-121-1-1",
       subtopicId: "121-1",
       type: "fill_blank",
-      prompt: "\"Participle Cümlecikleri\" konusu _____ seviyesine uygundur.",
+      prompt: '"Participle Cümlecikleri" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -169,7 +193,7 @@ export const topicContent121: TopicContent = {
       id: "quiz-121-121-1-1",
       subtopicId: "121-1",
       type: "multiple_choice",
-      prompt: "\"Participle Cümlecikleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Participle Cümlecikleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Sadece kelime listesi",
@@ -177,13 +201,14 @@ export const topicContent121: TopicContent = {
         "Participle Cümlecikleri",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Participle Cümlecikleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Participle Cümlecikleri" başlığı altındadır.',
     },
     {
       id: "quiz-121-121-1-2",
       subtopicId: "121-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Participle Cümlecikleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Participle Cümlecikleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +222,7 @@ export const topicContent121: TopicContent = {
       id: "quiz-121-121-1-3",
       subtopicId: "121-1",
       type: "multiple_choice",
-      prompt: "\"Participle Cümlecikleri\" çalışırken hangisi doğrudur?",
+      prompt: '"Participle Cümlecikleri" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -211,13 +236,8 @@ export const topicContent121: TopicContent = {
       id: "quiz-121-level",
       subtopicId: "121-1",
       type: "multiple_choice",
-      prompt: "\"Participle Cümlecikleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "B2",
-        "Yanlış seviye",
-        "Belirsiz",
-        "Seviye yok",
-      ],
+      prompt: '"Participle Cümlecikleri" konusu hangi seviyeye aittir?',
+      options: ["B2", "Yanlış seviye", "Belirsiz", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu B2 seviyesindedir.",
     },

@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent196: TopicContent = {
   topicId: "196",
+  level: "C2",
+  title: "İleri Bilgi Yapısı",
+  titleEng: "Advanced Information Structure",
+  titleEx: "Given, New, Topic, Focus",
+  intro:
+    "Bu bölümde **İleri Bilgi Yapısı** konusunda **\\Given\\**, **\\New\\**, **\\Topic\\** ve **\\Focus\\** yapılarını kullanarak verilen–yeni bilgi ve odak düzenini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,48 @@ export const topicContent196: TopicContent = {
         title: "İleri Bilgi Yapısı",
         titleEn: "Advanced Information Structure",
         paragraphs: [
-          "İleri düzeyde anlamı milimetrik seçer, karmaşık metinleri güvenle kurarsın. Kartta gördüğün kalıplar arasında **\\Given\\**, **\\New\\**, **\\Topic\\**, **\\Focus\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Bilgi Yapısı** ****\\Given\\**, **\\New\\**, **\\Topic\\**, **\\Focus\\**** dinleyicinin bildiği ve yeni bilgiyi ayırır.",
+          "**\\Given\\** ve **\\New\\** bilgi sırası cümle sonunda yeni bilgiyle biter ( **\\End-Focus\\** ). **\\Focus\\** ve **\\Prominence\\** vurgu araçlarıyla birleşir.",
+          "**\\Theme\\** cümle başında konuyu sabitler; Türkçe SOV akışıyla karşılaştır.",
+          "Aynı olayı iki cümleyle ver: birinde **\\Given\\** önce, diğerinde **\\new\\** bilgi sonda.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Given",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Given\\ the risks, we postponed launch.",
+            tr: "Riskler göz önüne alındığında lansmanı erteledik.",
+            note: "Given",
           },
           {
-            en: "New",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Given\\ what you said, I changed my mind.",
+            tr: "Söylediklerine göre fikrimi değiştirdim.",
+            note: "Given",
           },
           {
-            en: "Topic",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Place \\new\\ information after given information.",
+            tr: "Yeni bilgiyi verilen bilgiden sonra koy.",
+            note: "New",
           },
           {
-            en: "Focus",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The last stress often falls on \\new\\ words.",
+            tr: "Son vurgu çoğu zaman yeni sözcüklerdedir.",
+            note: "New",
+          },
+          {
+            en: "As for the \\topic\\ of fees, we will decide later.",
+            tr: "Ücret konusuna gelince sonra karar vereceğiz.",
+            note: "Topic",
+          },
+          {
+            en: "The main \\topic\\ kept shifting during the debate.",
+            tr: "Ana konu tartışma boyunca sürekli değişti.",
+            note: "Topic",
           },
         ],
       },
@@ -48,7 +67,7 @@ export const topicContent196: TopicContent = {
       id: "196-ex-196-1-1",
       subtopicId: "196-1",
       type: "multiple_choice",
-      prompt: "\"İleri Bilgi Yapısı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Bilgi Yapısı" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Bilgi Yapısı",
         "Tamamen farklı bir konu",
@@ -56,13 +75,14 @@ export const topicContent196: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Bilgi Yapısı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Bilgi Yapısı" başlığı altındadır.',
     },
     {
       id: "196-ex-196-1-2",
       subtopicId: "196-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Bilgi Yapısı\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Bilgi Yapısı" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +96,17 @@ export const topicContent196: TopicContent = {
       id: "196-tf-196-1-1",
       subtopicId: "196-1",
       type: "true_false",
-      prompt: "\"İleri Bilgi Yapısı\" başlığı \"İleri Bilgi Yapısı\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Bilgi Yapısı" başlığı "İleri Bilgi Yapısı" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Bilgi Yapısı\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "İleri Bilgi Yapısı" konusu altında işlenir.',
     },
     {
       id: "196-fb-196-1-1",
       subtopicId: "196-1",
       type: "fill_blank",
-      prompt: "\"İleri Bilgi Yapısı\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Bilgi Yapısı" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -174,7 +192,7 @@ export const topicContent196: TopicContent = {
       id: "quiz-196-196-1-1",
       subtopicId: "196-1",
       type: "multiple_choice",
-      prompt: "\"İleri Bilgi Yapısı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Bilgi Yapısı" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Hiçbiri",
@@ -182,13 +200,14 @@ export const topicContent196: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"İleri Bilgi Yapısı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Bilgi Yapısı" başlığı altındadır.',
     },
     {
       id: "quiz-196-196-1-2",
       subtopicId: "196-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Bilgi Yapısı\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Bilgi Yapısı" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -202,7 +221,7 @@ export const topicContent196: TopicContent = {
       id: "quiz-196-196-1-3",
       subtopicId: "196-1",
       type: "multiple_choice",
-      prompt: "\"İleri Bilgi Yapısı\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Bilgi Yapısı" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -216,13 +235,8 @@ export const topicContent196: TopicContent = {
       id: "quiz-196-level",
       subtopicId: "196-1",
       type: "multiple_choice",
-      prompt: "\"İleri Bilgi Yapısı\" konusu hangi seviyeye aittir?",
-      options: [
-        "Seviye yok",
-        "C2",
-        "Yanlış seviye",
-        "Belirsiz",
-      ],
+      prompt: '"İleri Bilgi Yapısı" konusu hangi seviyeye aittir?',
+      options: ["Seviye yok", "C2", "Yanlış seviye", "Belirsiz"],
       correctIndex: 1,
       explanation: "Bu konu C2 seviyesindedir.",
     },

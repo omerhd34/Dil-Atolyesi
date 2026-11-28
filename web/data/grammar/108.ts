@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent108: TopicContent = {
   topicId: "108",
+  level: "B2",
+  title: "Devrik Koşul Cümleleri",
+  titleEng: "Inverted Conditionals",
+  titleEx: "Had I Known, Were I You, Should You Need",
+  intro:
+    "Bu bölümde **\\Had I known\\**, **\\Were I you\\**, **\\Should you need\\** gibi **devrik koşul** kalıplarını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent108: TopicContent = {
         title: "Devrik Koşul Cümleleri",
         titleEn: "Inverted Conditionals",
         paragraphs: [
-          "Koşul cümlelerinde şart ve sonuç ilişkisini net kurarsın. Kartta gördüğün kalıplar arasında **\\Had I Known\\**, **\\Were I You\\**, **\\Should You Need\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Devrik düzen resmi ve edebi: **\\Had I known, I would have come.\\** (= **\\If I had known…\\**)",
+          "**\\Were\\** başta: **\\Were I rich, I would travel.\\** **\\Should\\** «eğer … olursa» (nadir): **\\Should you need help, call me.\\**",
+          "**\\If\\** atlanır; yardımcı fiil öznenin önünde.",
+          "Bir **\\If I had\\** cümlesini devrik biçime çevir.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Devrik koşul",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Had I Known",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Had I known\\, I \\would have told\\ you.",
+            tr: "Bilseydim sana söylerdim.",
+            note: "Had + özne",
           },
           {
-            en: "Were I You",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Were I\\ in your position, I \\would refuse\\.",
+            tr: "Senin yerinde olsam reddederdim.",
+            note: "Were I",
           },
           {
-            en: "Should You Need",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Should you need\\ anything, \\call\\ us.",
+            tr: "Bir şeye ihtiyacınız olursa arayın.",
+            note: "Should you",
           },
+          {
+            en: "\\Had they arrived\\ earlier, they \\would have seen\\ her.",
+            tr: "Daha erken gelselerdi onu görürlerdi.",
+            note: "Had they",
+          },
+          {
+            en: "\\Were\\ it \\not for\\ your help, I \\would fail\\.",
+            tr: "Yardımın olmasa başarısız olurdum.",
+            note: "were it not for",
+          },
+          {
+            en: "\\Had\\ we \\left\\ sooner, we \\wouldn't be\\ stuck.",
+            tr: "Daha erken çıksaydık sıkışmış olmazdık.",
+            note: "karma + devrik",
+          }
         ],
       },
     ],
@@ -43,7 +67,7 @@ export const topicContent108: TopicContent = {
       id: "108-ex-108-1-1",
       subtopicId: "108-1",
       type: "multiple_choice",
-      prompt: "\"Devrik Koşul Cümleleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Devrik Koşul Cümleleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Devrik Koşul Cümleleri",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent108: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Devrik Koşul Cümleleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Devrik Koşul Cümleleri" başlığı altındadır.',
     },
     {
       id: "108-ex-108-1-2",
       subtopicId: "108-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Devrik Koşul Cümleleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Devrik Koşul Cümleleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,18 @@ export const topicContent108: TopicContent = {
       id: "108-tf-108-1-1",
       subtopicId: "108-1",
       type: "true_false",
-      prompt: "\"Devrik Koşul Cümleleri\" başlığı \"Devrik Koşul Cümleleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Devrik Koşul Cümleleri" başlığı "Devrik Koşul Cümleleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Devrik Koşul Cümleleri\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Devrik Koşul Cümleleri" konusu altında işlenir.',
     },
     {
       id: "108-fb-108-1-1",
       subtopicId: "108-1",
       type: "fill_blank",
-      prompt: "\"Devrik Koşul Cümleleri\" konusu _____ seviyesine uygundur.",
+      prompt: '"Devrik Koşul Cümleleri" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -169,7 +193,7 @@ export const topicContent108: TopicContent = {
       id: "quiz-108-108-1-1",
       subtopicId: "108-1",
       type: "multiple_choice",
-      prompt: "\"Devrik Koşul Cümleleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Devrik Koşul Cümleleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Hiçbiri",
@@ -177,13 +201,14 @@ export const topicContent108: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Devrik Koşul Cümleleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Devrik Koşul Cümleleri" başlığı altındadır.',
     },
     {
       id: "quiz-108-108-1-2",
       subtopicId: "108-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Devrik Koşul Cümleleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Devrik Koşul Cümleleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -197,7 +222,7 @@ export const topicContent108: TopicContent = {
       id: "quiz-108-108-1-3",
       subtopicId: "108-1",
       type: "multiple_choice",
-      prompt: "\"Devrik Koşul Cümleleri\" çalışırken hangisi doğrudur?",
+      prompt: '"Devrik Koşul Cümleleri" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -211,13 +236,8 @@ export const topicContent108: TopicContent = {
       id: "quiz-108-level",
       subtopicId: "108-1",
       type: "multiple_choice",
-      prompt: "\"Devrik Koşul Cümleleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Seviye yok",
-        "B2",
-        "Belirsiz",
-      ],
+      prompt: '"Devrik Koşul Cümleleri" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Seviye yok", "B2", "Belirsiz"],
       correctIndex: 2,
       explanation: "Bu konu B2 seviyesindedir.",
     },

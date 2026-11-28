@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent187: TopicContent = {
   topicId: "187",
+  level: "C2",
+  title: "Üslupsal Devrik Yapılar",
+  titleEng: "Stylistic Inversion",
+  titleEx: "Stylistic Inversion, Literary Style",
+  intro:
+    "Bu bölümde **Üslupsal Devrik Yapılar** konusunda **\\Stylistic Inversion\\**, **\\Literary Style\\** kullanarak ögeyi öne taşıyarak vurgu ve devrik düzen kurmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,25 +15,38 @@ export const topicContent187: TopicContent = {
         title: "Üslupsal Devrik Yapılar",
         titleEn: "Stylistic Inversion",
         paragraphs: [
-          "Vurgu ve üslup için kelime sırasını bilinçli değiştirirsin. Kartta gördüğün kalıplar arasında **\\Stylistic Inversion\\**, **\\Literary Style\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**Üslupsal Devrik Yapılar** (Stylistic Inversion) C2 düzeyinde ****\\Stylistic Inversion\\**, **\\Literary Style\\**** ile cümlenin başına taşınan ögeye vurgu kazandırır; dinleyici önce konuyu, sonra yorumu duyar.",
+          "**\\Fronting\\** yer zarfı, nesne veya tamamlayıcıyı öne alır; fiil bazen özneden önce gelir (**\\Down the road came a car.\\**). **\\Topicalisation\\** konuyu konuşmanın merkezine çeker.",
+          "**\\Here Comes\\** / **\\There Goes\\** kalıpları sahne anlatımında yaygındır; fiil özneden önce gelir ve dikkati olaya çeker.",
+          "Yazılı metinde aşırı devrik yapıdan kaçın; konuşmada kısa bir **\\Stylistic Inversion\\** cümlesi doğal vurgu verir. Örnekleri taklit ederek ritmi yakala.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Stylistic Inversion",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Stylistic inversion\\ adds drama but can sound literary.",
+            tr: "Üslupsal devrik yapı dramatiklik katar ama edebî duyulabilir.",
+            note: "Stylistic Inversion",
           },
           {
-            en: "Literary Style",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Use \\stylistic inversion\\ once per paragraph at most.",
+            tr: "Paragraf başına en fazla bir üslupsal devrik kullan.",
+            note: "Stylistic Inversion",
+          },
+          {
+            en: "\\Literary style\\ tolerates inversion and long metaphors.",
+            tr: "Edebi üslup devrik yapı ve uzun metaforlara tolerans gösterir.",
+            note: "Literary Style",
+          },
+          {
+            en: "\\Literary style\\ still demands clear subjects.",
+            tr: "Edebi üslup yine de net özne ister.",
+            note: "Literary Style",
           },
         ],
       },
@@ -38,7 +57,7 @@ export const topicContent187: TopicContent = {
       id: "187-ex-187-1-1",
       subtopicId: "187-1",
       type: "multiple_choice",
-      prompt: "\"Üslupsal Devrik Yapılar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Üslupsal Devrik Yapılar" alt konusu hangi ana konuya aittir?',
       options: [
         "Üslupsal Devrik Yapılar",
         "Tamamen farklı bir konu",
@@ -46,13 +65,14 @@ export const topicContent187: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Üslupsal Devrik Yapılar\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Üslupsal Devrik Yapılar" başlığı altındadır.',
     },
     {
       id: "187-ex-187-1-2",
       subtopicId: "187-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"Üslupsal Devrik Yapılar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "Üslupsal Devrik Yapılar" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +86,18 @@ export const topicContent187: TopicContent = {
       id: "187-tf-187-1-1",
       subtopicId: "187-1",
       type: "true_false",
-      prompt: "\"Üslupsal Devrik Yapılar\" başlığı \"Üslupsal Devrik Yapılar\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Üslupsal Devrik Yapılar" başlığı "Üslupsal Devrik Yapılar" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Üslupsal Devrik Yapılar\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Üslupsal Devrik Yapılar" konusu altında işlenir.',
     },
     {
       id: "187-fb-187-1-1",
       subtopicId: "187-1",
       type: "fill_blank",
-      prompt: "\"Üslupsal Devrik Yapılar\" konusu _____ seviyesine uygundur.",
+      prompt: '"Üslupsal Devrik Yapılar" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -164,7 +183,7 @@ export const topicContent187: TopicContent = {
       id: "quiz-187-187-1-1",
       subtopicId: "187-1",
       type: "multiple_choice",
-      prompt: "\"Üslupsal Devrik Yapılar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Üslupsal Devrik Yapılar" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -172,13 +191,14 @@ export const topicContent187: TopicContent = {
         "Üslupsal Devrik Yapılar",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Üslupsal Devrik Yapılar\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Üslupsal Devrik Yapılar" başlığı altındadır.',
     },
     {
       id: "quiz-187-187-1-2",
       subtopicId: "187-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"Üslupsal Devrik Yapılar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "Üslupsal Devrik Yapılar" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -192,7 +212,7 @@ export const topicContent187: TopicContent = {
       id: "quiz-187-187-1-3",
       subtopicId: "187-1",
       type: "multiple_choice",
-      prompt: "\"Üslupsal Devrik Yapılar\" çalışırken hangisi doğrudur?",
+      prompt: '"Üslupsal Devrik Yapılar" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -206,13 +226,8 @@ export const topicContent187: TopicContent = {
       id: "quiz-187-level",
       subtopicId: "187-1",
       type: "multiple_choice",
-      prompt: "\"Üslupsal Devrik Yapılar\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Belirsiz",
-        "Seviye yok",
-        "C2",
-      ],
+      prompt: '"Üslupsal Devrik Yapılar" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Belirsiz", "Seviye yok", "C2"],
       correctIndex: 3,
       explanation: "Bu konu C2 seviyesindedir.",
     },

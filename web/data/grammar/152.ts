@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent152: TopicContent = {
   topicId: "152",
+  level: "C1",
+  title: "İleri Edilgen Yapılar",
+  titleEng: "Advanced Passive Constructions",
+  titleEx: "Advanced Passive, Impersonal Passive",
+  intro:
+    "Bu bölümde **İleri Edilgen Yapılar** konusunda **\\Advanced Passive\\**, **\\Impersonal Passive\\** kullanarak edilgen ve ettirgen yapıları öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,25 +15,38 @@ export const topicContent152: TopicContent = {
         title: "İleri Edilgen Yapılar",
         titleEn: "Advanced Passive Constructions",
         paragraphs: [
-          "Edilgen yapıda özne eylemi yapan değil, eylemden etkilenendir. Kartta gördüğün kalıplar arasında **\\Advanced Passive\\**, **\\Impersonal Passive\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Edilgen Yapılar** ****\\Advanced Passive\\**, **\\Impersonal Passive\\**** özneyi eylemden çok sürece taşır.",
+          "**\\Advanced Passive\\** / **\\Impersonal Passive\\** (ör. **\\It is said that…\\**) raporlarda sıktır. **\\To Be Done\\**, **\\Being Done\\**, **\\Passive -ing\\** tamamlama kalıplarıdır.",
+          "**\\Has Been Done\\** / **\\Had Been Built\\** perfect pasif zinciri kurar. **\\Have Done\\** / **\\Get Done\\** ettirgen varyantlardır.",
+          "Haber cümlesi: aktifi pasife çevir; **\\Advanced Passive\\** ile özne bilinmiyorsa impersonel kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Advanced Passive",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Advanced Passive\\ — The proposal was approved after long debate.",
+            tr: "Teklif uzun tartışmadan sonra onaylandı.",
+            note: "Advanced Passive",
           },
           {
-            en: "Impersonal Passive",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Advanced Passive\\ — All entries must be submitted by midnight.",
+            tr: "Tüm başvurular gece yarısına kadar gönderilmelidir.",
+            note: "Advanced Passive",
+          },
+          {
+            en: "\\Impersonal Passive\\ — It is believed that the ship sank in the storm.",
+            tr: "Geminin fırtınada battığına inanılıyor.",
+            note: "Impersonal Passive",
+          },
+          {
+            en: "\\Impersonal Passive\\ — It was reported that prices would rise.",
+            tr: "Fiyatların artacağı bildirildi.",
+            note: "Impersonal Passive",
           },
         ],
       },
@@ -38,7 +57,7 @@ export const topicContent152: TopicContent = {
       id: "152-ex-152-1-1",
       subtopicId: "152-1",
       type: "multiple_choice",
-      prompt: "\"İleri Edilgen Yapılar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Edilgen Yapılar" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Edilgen Yapılar",
         "Tamamen farklı bir konu",
@@ -46,13 +65,14 @@ export const topicContent152: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Edilgen Yapılar\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Edilgen Yapılar" başlığı altındadır.',
     },
     {
       id: "152-ex-152-1-2",
       subtopicId: "152-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Edilgen Yapılar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Edilgen Yapılar" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +86,18 @@ export const topicContent152: TopicContent = {
       id: "152-tf-152-1-1",
       subtopicId: "152-1",
       type: "true_false",
-      prompt: "\"İleri Edilgen Yapılar\" başlığı \"İleri Edilgen Yapılar\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Edilgen Yapılar" başlığı "İleri Edilgen Yapılar" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Edilgen Yapılar\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Edilgen Yapılar" konusu altında işlenir.',
     },
     {
       id: "152-fb-152-1-1",
       subtopicId: "152-1",
       type: "fill_blank",
-      prompt: "\"İleri Edilgen Yapılar\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Edilgen Yapılar" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -164,7 +183,7 @@ export const topicContent152: TopicContent = {
       id: "quiz-152-152-1-1",
       subtopicId: "152-1",
       type: "multiple_choice",
-      prompt: "\"İleri Edilgen Yapılar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Edilgen Yapılar" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Edilgen Yapılar",
         "Sadece kelime listesi",
@@ -172,13 +191,14 @@ export const topicContent152: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Edilgen Yapılar\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Edilgen Yapılar" başlığı altındadır.',
     },
     {
       id: "quiz-152-152-1-2",
       subtopicId: "152-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Edilgen Yapılar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Edilgen Yapılar" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -192,7 +212,7 @@ export const topicContent152: TopicContent = {
       id: "quiz-152-152-1-3",
       subtopicId: "152-1",
       type: "multiple_choice",
-      prompt: "\"İleri Edilgen Yapılar\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Edilgen Yapılar" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -206,13 +226,8 @@ export const topicContent152: TopicContent = {
       id: "quiz-152-level",
       subtopicId: "152-1",
       type: "multiple_choice",
-      prompt: "\"İleri Edilgen Yapılar\" konusu hangi seviyeye aittir?",
-      options: [
-        "C1",
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-      ],
+      prompt: '"İleri Edilgen Yapılar" konusu hangi seviyeye aittir?',
+      options: ["C1", "Belirsiz", "Seviye yok", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu C1 seviyesindedir.",
     },

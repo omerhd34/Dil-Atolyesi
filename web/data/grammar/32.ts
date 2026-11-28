@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent32: TopicContent = {
   topicId: "32",
+  level: "A2",
+  title: "Düzenli & Düzensiz Fiiller",
+  titleEng: "Regular and Irregular Verbs",
+  titleEx: "Regular Verbs, Irregular Verbs, -ed, V2",
+  intro:
+    "Bu bölümde **Past Simple** için **V2** (geçmiş biçim) oluşturmayı öğrenirsin: düzenli fiillerde **\\-ed\\**, düzensiz fiillerde değişen kök ve yaygın **V1 → V2** çiftleri.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,53 @@ export const topicContent32: TopicContent = {
         title: "Düzenli & Düzensiz Fiiller",
         titleEn: "Regular and Irregular Verbs",
         paragraphs: [
-          "**Düzenli ve Düzensiz Fiiller** konusu A2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Regular Verbs\\**, **\\Irregular Verbs\\**, **\\-ed\\**, **\\V2\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**Düzenli fiiller** geçmişte çoğunlukla **\\-ed\\** alır: **\\work → worked\\**, **\\play → played\\**. Yazımda sessiz **\\-e\\** ile bitenlere yalnızca **\\-d\\** eklenir (**\\live → lived\\**). **\\-y\\** sonrası **\\-ied\\** olabilir (**\\study → studied\\**).",
+          "**Düzensiz fiillerde** kök değişir; kural ezberlenmez, liste çalışılır. **\\go → went\\**, **\\see → saw\\**, **\\buy → bought\\** gibi çiftler günlük metinlerde sık geçer.",
+          "Olumlu cümlede asıl fiil **V2** olur; **\\did\\** gelince fiil tekrar **V1**e döner (**\\I didn't go.\\**). Bu yüzden **V2** biçimini tek başına iyi tanımak gerekir.",
+          "Beş fiil seç: üçü düzenli (**\\-ed\\**), ikisi düzensiz; her biri için **V1 → V2** satırı yaz ve kısa bir Türkçe anlam ekle.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "V1 → V2",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
-          en: "İngilizce",
-          tr: "Açıklama",
+          en: "V1",
+          tr: "V2",
         },
         examples: [
           {
-            en: "Regular Verbs",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "walk",
+            tr: "walked",
+            note: "düzenli (-ed)",
+            note2: "Yürüdü",
+            note3: "Yürümek",
           },
           {
-            en: "Irregular Verbs",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "watch",
+            tr: "watched",
+            note: "düzenli (-ed)",
+            note2: "İzledi",
+            note3: "İzlemek",
           },
           {
-            en: "-ed",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "study",
+            tr: "studied",
+            note: "düzenli (-ied)",
+            note2: "Çalıştı",
+            note3: "Çalışmak",
           },
           {
-            en: "V2",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "go",
+            tr: "went",
+            note: "düzensiz",
+            note2: "Gitti",
+            note3: "Gitmek",
+          },
+          {
+            en: "eat",
+            tr: "ate",
+            note: "düzensiz",
+            note2: "Yedi",
+            note3: "Yemek",
           },
         ],
       },
@@ -48,7 +72,8 @@ export const topicContent32: TopicContent = {
       id: "32-ex-32-1-1",
       subtopicId: "32-1",
       type: "multiple_choice",
-      prompt: "\"Düzenli ve Düzensiz Fiiller\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Düzenli ve Düzensiz Fiiller" alt konusu hangi ana konuya aittir?',
       options: [
         "Düzenli & Düzensiz Fiiller",
         "Tamamen farklı bir konu",
@@ -56,13 +81,15 @@ export const topicContent32: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Düzenli ve Düzensiz Fiiller\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Düzenli ve Düzensiz Fiiller" başlığı altındadır.',
     },
     {
       id: "32-ex-32-1-2",
       subtopicId: "32-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Düzenli ve Düzensiz Fiiller\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Düzenli ve Düzensiz Fiiller" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +103,18 @@ export const topicContent32: TopicContent = {
       id: "32-tf-32-1-1",
       subtopicId: "32-1",
       type: "true_false",
-      prompt: "\"Düzenli ve Düzensiz Fiiller\" başlığı \"Düzenli ve Düzensiz Fiiller\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Düzenli ve Düzensiz Fiiller" başlığı "Düzenli ve Düzensiz Fiiller" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Düzenli ve Düzensiz Fiiller\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Düzenli ve Düzensiz Fiiller" konusu altında işlenir.',
     },
     {
       id: "32-fb-32-1-1",
       subtopicId: "32-1",
       type: "fill_blank",
-      prompt: "\"Düzenli ve Düzensiz Fiiller\" konusu _____ seviyesine uygundur.",
+      prompt: '"Düzenli ve Düzensiz Fiiller" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -174,7 +200,8 @@ export const topicContent32: TopicContent = {
       id: "quiz-32-32-1-1",
       subtopicId: "32-1",
       type: "multiple_choice",
-      prompt: "\"Düzenli ve Düzensiz Fiiller\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Düzenli ve Düzensiz Fiiller" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -182,13 +209,15 @@ export const topicContent32: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Düzenli ve Düzensiz Fiiller\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Düzenli ve Düzensiz Fiiller" başlığı altındadır.',
     },
     {
       id: "quiz-32-32-1-2",
       subtopicId: "32-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Düzenli ve Düzensiz Fiiller\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Düzenli ve Düzensiz Fiiller" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -202,7 +231,7 @@ export const topicContent32: TopicContent = {
       id: "quiz-32-32-1-3",
       subtopicId: "32-1",
       type: "multiple_choice",
-      prompt: "\"Düzenli ve Düzensiz Fiiller\" çalışırken hangisi doğrudur?",
+      prompt: '"Düzenli ve Düzensiz Fiiller" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -216,13 +245,8 @@ export const topicContent32: TopicContent = {
       id: "quiz-32-level",
       subtopicId: "32-1",
       type: "multiple_choice",
-      prompt: "\"Düzenli ve Düzensiz Fiiller\" konusu hangi seviyeye aittir?",
-      options: [
-        "A2",
-        "Belirsiz",
-        "Yanlış seviye",
-        "Seviye yok",
-      ],
+      prompt: '"Düzenli ve Düzensiz Fiiller" konusu hangi seviyeye aittir?',
+      options: ["A2", "Belirsiz", "Yanlış seviye", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu A2 seviyesindedir.",
     },

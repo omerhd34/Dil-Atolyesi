@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent91: TopicContent = {
   topicId: "91",
+  level: "B1",
+  title: "Alışkanlık Yapıları",
+  titleEng: "Used To / Be Used To / Get Used To",
+  titleEx: "Used To, Be Used To, Get Used To",
+  intro:
+    "Bu bölümde **\\used to\\**, **\\be used to\\** ve **\\get used to\\** arasındaki farkı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent91: TopicContent = {
         title: "Alışkanlık Yapıları",
         titleEn: "Used To / Be Used To / Get Used To",
         paragraphs: [
-          "**Alışkanlık Yapıları** konusu B1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Used To\\**, **\\Be Used To\\**, **\\Get Used To\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Used to + V1\\** geçmişte olup artık olmayan alışkanlık: **\\I used to smoke.\\** (artık içmiyorum)",
+          "**\\Be used to + noun / -ing\\** «…‑e alışkın olmak»: **\\I am used to getting up early.\\**",
+          "**\\Get used to\\** «…‑e alışmak (süreç)»: **\\She is getting used to the noise.\\**",
+          "Üç yapıyı karıştırma: geçmiş alışkanlık / alışkınlık / alışma süreci.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Alışkanlık yapıları",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Used To",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\used to play\\ football every week.",
+            tr: "Her hafta futbol oynardım.",
+            note: "used to (geçmiş)",
           },
           {
-            en: "Be Used To",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "We \\are used to\\ the cold weather.",
+            tr: "Soğuk havaya alışkınız.",
+            note: "be used to + noun",
           },
           {
-            en: "Get Used To",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He \\is getting used to\\ living alone.",
+            tr: "Yalnız yaşamaya alışıyor.",
+            note: "get used to + -ing",
           },
+          {
+            en: "There \\used to be\\ a cinema here.",
+            tr: "Burada bir sinema vardı (eskiden).",
+            note: "used to be",
+          },
+          {
+            en: "I \\am not used to\\ driving on the left.",
+            tr: "Soldan sürmeye alışık değilim.",
+            note: "olumsuz",
+          },
+          {
+            en: "She \\got used to\\ the new job quickly.",
+            tr: "Yeni işe çabuk alıştı.",
+            note: "got used to",
+          }
         ],
       },
     ],
@@ -43,7 +67,7 @@ export const topicContent91: TopicContent = {
       id: "91-ex-91-1-1",
       subtopicId: "91-1",
       type: "multiple_choice",
-      prompt: "\"Alışkanlık Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Alışkanlık Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "Alışkanlık Yapıları",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent91: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Alışkanlık Yapıları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Alışkanlık Yapıları" başlığı altındadır.',
     },
     {
       id: "91-ex-91-1-2",
       subtopicId: "91-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Alışkanlık Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Alışkanlık Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,18 @@ export const topicContent91: TopicContent = {
       id: "91-tf-91-1-1",
       subtopicId: "91-1",
       type: "true_false",
-      prompt: "\"Alışkanlık Yapıları\" başlığı \"Alışkanlık Yapıları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Alışkanlık Yapıları" başlığı "Alışkanlık Yapıları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Alışkanlık Yapıları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Alışkanlık Yapıları" konusu altında işlenir.',
     },
     {
       id: "91-fb-91-1-1",
       subtopicId: "91-1",
       type: "fill_blank",
-      prompt: "\"Alışkanlık Yapıları\" konusu _____ seviyesine uygundur.",
+      prompt: '"Alışkanlık Yapıları" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -169,7 +193,7 @@ export const topicContent91: TopicContent = {
       id: "quiz-91-91-1-1",
       subtopicId: "91-1",
       type: "multiple_choice",
-      prompt: "\"Alışkanlık Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Alışkanlık Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Tamamen farklı bir konu",
@@ -177,13 +201,14 @@ export const topicContent91: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Alışkanlık Yapıları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Alışkanlık Yapıları" başlığı altındadır.',
     },
     {
       id: "quiz-91-91-1-2",
       subtopicId: "91-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Alışkanlık Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Alışkanlık Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Konuyu tamamen atlamak",
@@ -197,7 +222,7 @@ export const topicContent91: TopicContent = {
       id: "quiz-91-91-1-3",
       subtopicId: "91-1",
       type: "multiple_choice",
-      prompt: "\"Alışkanlık Yapıları\" çalışırken hangisi doğrudur?",
+      prompt: '"Alışkanlık Yapıları" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Hiç örnek okumamak",
@@ -211,13 +236,8 @@ export const topicContent91: TopicContent = {
       id: "quiz-91-level",
       subtopicId: "91-1",
       type: "multiple_choice",
-      prompt: "\"Alışkanlık Yapıları\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "B1",
-        "Seviye yok",
-        "Belirsiz",
-      ],
+      prompt: '"Alışkanlık Yapıları" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "B1", "Seviye yok", "Belirsiz"],
       correctIndex: 1,
       explanation: "Bu konu B1 seviyesindedir.",
     },

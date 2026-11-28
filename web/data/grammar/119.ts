@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent119: TopicContent = {
   topicId: "119",
+  level: "B2",
+  title: "İleri Dolaylı Anlatım ve Reporting Verbs",
+  titleEng: "Advanced Reported Speech",
+  titleEx: "Deny, Accuse, Apologise, Reporting Verbs",
+  intro:
+    "Bu bölümde **\\deny\\**, **\\accuse\\**, **\\apologise for\\** gibi **reporting verb**'lerle karmaşık dolaylı anlatım kurmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,36 +15,49 @@ export const topicContent119: TopicContent = {
         title: "İleri Dolaylı Anlatım ve Reporting Verbs",
         titleEn: "Advanced Reported Speech",
         paragraphs: [
-          "Dolaylı anlatımda zaman ve zamir kaymasıyla başkasının sözünü aktarırsın. Kartta gördüğün kalıplar arasında **\\Deny\\**, **\\Accuse\\**, **\\Apologise\\**, **\\Reporting Verbs\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Fiile göre yapı değişir: **\\deny + -ing\\**, **\\accuse + of\\**, **\\apologise for\\**.",
+          "**\\He denied stealing.\\** **\\She accused him of lying.\\**",
+          "Resmi raporlarda reporting verb çeşitliliği metni canlı tutar.",
+          "Kısa haber parçasında üç farklı reporting verb kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Reporting verbs",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Deny",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He \\denied\\ \\taking\\ the money.",
+            tr: "Parayı aldığını inkâr etti.",
+            note: "deny + -ing",
           },
           {
-            en: "Accuse",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\accused\\ him \\of\\ cheating.",
+            tr: "Onu kopya çekmekle suçladı.",
+            note: "accuse of",
           },
           {
-            en: "Apologise",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He \\apologised for\\ \\being\\ late.",
+            tr: "Geç kaldığı için özür diledi.",
+            note: "apologise for",
           },
           {
-            en: "Reporting Verbs",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They \\claimed\\ (that) they \\were innocent\\.",
+            tr: "Masum olduklarını iddia ettiler.",
+            note: "claim + that",
           },
+          {
+            en: "She \\promised\\ \\not to tell\\ anyone.",
+            tr: "Kimseye söylemeyeceğine söz verdi.",
+            note: "promise + not to",
+          },
+          {
+            en: "He \\refused\\ \\to answer\\.",
+            tr: "Cevap vermeyi reddetti.",
+            note: "refuse + to",
+          }
         ],
       },
     ],
@@ -48,7 +67,8 @@ export const topicContent119: TopicContent = {
       id: "119-ex-119-1-1",
       subtopicId: "119-1",
       type: "multiple_choice",
-      prompt: "\"İleri Dolaylı Anlatım ve Reporting Verbs\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Dolaylı Anlatım ve Reporting Verbs" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Dolaylı Anlatım ve Reporting Verbs",
         "Tamamen farklı bir konu",
@@ -56,13 +76,15 @@ export const topicContent119: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Dolaylı Anlatım ve Reporting Verbs\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Dolaylı Anlatım ve Reporting Verbs" başlığı altındadır.',
     },
     {
       id: "119-ex-119-1-2",
       subtopicId: "119-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"İleri Dolaylı Anlatım ve Reporting Verbs\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "İleri Dolaylı Anlatım ve Reporting Verbs" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +98,19 @@ export const topicContent119: TopicContent = {
       id: "119-tf-119-1-1",
       subtopicId: "119-1",
       type: "true_false",
-      prompt: "\"İleri Dolaylı Anlatım ve Reporting Verbs\" başlığı \"İleri Dolaylı Anlatım ve Reporting Verbs\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Dolaylı Anlatım ve Reporting Verbs" başlığı "İleri Dolaylı Anlatım ve Reporting Verbs" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Dolaylı Anlatım ve Reporting Verbs\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Dolaylı Anlatım ve Reporting Verbs" konusu altında işlenir.',
     },
     {
       id: "119-fb-119-1-1",
       subtopicId: "119-1",
       type: "fill_blank",
-      prompt: "\"İleri Dolaylı Anlatım ve Reporting Verbs\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"İleri Dolaylı Anlatım ve Reporting Verbs" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -174,7 +196,8 @@ export const topicContent119: TopicContent = {
       id: "quiz-119-119-1-1",
       subtopicId: "119-1",
       type: "multiple_choice",
-      prompt: "\"İleri Dolaylı Anlatım ve Reporting Verbs\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Dolaylı Anlatım ve Reporting Verbs" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -182,13 +205,15 @@ export const topicContent119: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"İleri Dolaylı Anlatım ve Reporting Verbs\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Dolaylı Anlatım ve Reporting Verbs" başlığı altındadır.',
     },
     {
       id: "quiz-119-119-1-2",
       subtopicId: "119-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"İleri Dolaylı Anlatım ve Reporting Verbs\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "İleri Dolaylı Anlatım ve Reporting Verbs" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -202,7 +227,8 @@ export const topicContent119: TopicContent = {
       id: "quiz-119-119-1-3",
       subtopicId: "119-1",
       type: "multiple_choice",
-      prompt: "\"İleri Dolaylı Anlatım ve Reporting Verbs\" çalışırken hangisi doğrudur?",
+      prompt:
+        '"İleri Dolaylı Anlatım ve Reporting Verbs" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -216,17 +242,14 @@ export const topicContent119: TopicContent = {
       id: "quiz-119-level",
       subtopicId: "119-1",
       type: "multiple_choice",
-      prompt: "\"İleri Dolaylı Anlatım ve Reporting Verbs\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Seviye yok",
-        "Belirsiz",
-        "B2",
-      ],
+      prompt:
+        '"İleri Dolaylı Anlatım ve Reporting Verbs" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Seviye yok", "Belirsiz", "B2"],
       correctIndex: 3,
       explanation: "Bu konu B2 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "İleri Dolaylı Anlatım ve Reporting Verbs konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "İleri Dolaylı Anlatım ve Reporting Verbs konusunu pekiştiren quiz. Başarılar.",
 };

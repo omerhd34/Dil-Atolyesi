@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent160: TopicContent = {
   topicId: "160",
+  level: "C1",
+  title: "Kısaltılmış Zarf Cümlecikleri",
+  titleEng: "Reduced Adverbial Clauses",
+  titleEx: "While Walking, If Asked, Reduced Adverbials",
+  intro:
+    "Bu bölümde **Kısaltılmış Zarf Cümlecikleri** konusunda **\\While Walking\\**, **\\If Asked\\**, **\\Reduced Adverbials\\** kullanarak zarf cümlecikleriyle neden–sonuç ve zamanı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent160: TopicContent = {
         title: "Kısaltılmış Zarf Cümlecikleri",
         titleEn: "Reduced Adverbial Clauses",
         paragraphs: [
-          "**Kısaltılmış Zarf Cümlecikleri** konusu C1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\While Walking\\**, **\\If Asked\\**, **\\Reduced Adverbials\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**Kısaltılmış Zarf Cümlecikleri** ****\\While Walking\\**, **\\If Asked\\**, **\\Reduced Adverbials\\**** zaman, neden, sonuç ve taviz ilişkisini yan cümlede gösterir.",
+          "**\\While Walking\\** / **\\If Asked\\** kısaltılmış zarf cümlecikleridir. **\\Reduced Adverbials\\** bağlaç düşürür.",
+          "**\\Concession\\**, **\\Purpose\\**, **\\Result Clauses\\** farklı bağlaçlarla gelir; anlam kayması için biçime dikkat et.",
+          "Ana cümleye iki zarf cümleciği ekle: biri **\\While Walking\\**, biri **\\Purpose\\**.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "While Walking",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\While walking\\ home, I noticed the streetlights were out.",
+            tr: "Eve yürürken sokak lambalarının söndüğünü fark ettim.",
+            note: "While Walking",
           },
           {
-            en: "If Asked",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She tripped \\while walking\\ on the icy pavement.",
+            tr: "Buzlu kaldırımda yürürken tökezledi.",
+            note: "While Walking",
           },
           {
-            en: "Reduced Adverbials",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\If asked\\, I would support the new policy.",
+            tr: "Sorulursa yeni politikayı desteklerdim.",
+            note: "If Asked",
+          },
+          {
+            en: "\\If asked\\ directly, most staff prefer flexible hours.",
+            tr: "Doğrudan sorulursa çoğu personel esnek saatleri tercih eder.",
+            note: "If Asked",
+          },
+          {
+            en: "\\Reduced Adverbials\\ — When finished, the report must be filed.",
+            tr: "Bitince rapor arşivlenmeli.",
+            note: "reduced when-clause",
+          },
+          {
+            en: "\\Reduced Adverbials\\ — Though tired, she kept working.",
+            tr: "Yorgun olmasına rağmen çalışmaya devam etti.",
+            note: "Reduced Adverbials",
           },
         ],
       },
@@ -43,7 +67,8 @@ export const topicContent160: TopicContent = {
       id: "160-ex-160-1-1",
       subtopicId: "160-1",
       type: "multiple_choice",
-      prompt: "\"Kısaltılmış Zarf Cümlecikleri\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Kısaltılmış Zarf Cümlecikleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Kısaltılmış Zarf Cümlecikleri",
         "Tamamen farklı bir konu",
@@ -51,13 +76,15 @@ export const topicContent160: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Kısaltılmış Zarf Cümlecikleri\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Kısaltılmış Zarf Cümlecikleri" başlığı altındadır.',
     },
     {
       id: "160-ex-160-1-2",
       subtopicId: "160-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"Kısaltılmış Zarf Cümlecikleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "Kısaltılmış Zarf Cümlecikleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +98,19 @@ export const topicContent160: TopicContent = {
       id: "160-tf-160-1-1",
       subtopicId: "160-1",
       type: "true_false",
-      prompt: "\"Kısaltılmış Zarf Cümlecikleri\" başlığı \"Kısaltılmış Zarf Cümlecikleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Kısaltılmış Zarf Cümlecikleri" başlığı "Kısaltılmış Zarf Cümlecikleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Kısaltılmış Zarf Cümlecikleri\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Kısaltılmış Zarf Cümlecikleri" konusu altında işlenir.',
     },
     {
       id: "160-fb-160-1-1",
       subtopicId: "160-1",
       type: "fill_blank",
-      prompt: "\"Kısaltılmış Zarf Cümlecikleri\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"Kısaltılmış Zarf Cümlecikleri" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -169,7 +196,8 @@ export const topicContent160: TopicContent = {
       id: "quiz-160-160-1-1",
       subtopicId: "160-1",
       type: "multiple_choice",
-      prompt: "\"Kısaltılmış Zarf Cümlecikleri\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Kısaltılmış Zarf Cümlecikleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Hiçbiri",
         "Kısaltılmış Zarf Cümlecikleri",
@@ -177,13 +205,15 @@ export const topicContent160: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: "Bu alt konu \"Kısaltılmış Zarf Cümlecikleri\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Kısaltılmış Zarf Cümlecikleri" başlığı altındadır.',
     },
     {
       id: "quiz-160-160-1-2",
       subtopicId: "160-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"Kısaltılmış Zarf Cümlecikleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "Kısaltılmış Zarf Cümlecikleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -197,7 +227,7 @@ export const topicContent160: TopicContent = {
       id: "quiz-160-160-1-3",
       subtopicId: "160-1",
       type: "multiple_choice",
-      prompt: "\"Kısaltılmış Zarf Cümlecikleri\" çalışırken hangisi doğrudur?",
+      prompt: '"Kısaltılmış Zarf Cümlecikleri" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -211,17 +241,13 @@ export const topicContent160: TopicContent = {
       id: "quiz-160-level",
       subtopicId: "160-1",
       type: "multiple_choice",
-      prompt: "\"Kısaltılmış Zarf Cümlecikleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-        "C1",
-      ],
+      prompt: '"Kısaltılmış Zarf Cümlecikleri" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "Yanlış seviye", "C1"],
       correctIndex: 3,
       explanation: "Bu konu C1 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Kısaltılmış Zarf Cümlecikleri konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "Kısaltılmış Zarf Cümlecikleri konusunu pekiştiren quiz. Başarılar.",
 };

@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent80: TopicContent = {
   topicId: "80",
+  level: "B1",
+  title: "Edilgen Yapı",
+  titleEng: "Passive Voice",
+  titleEx: "Present Passive, Past Passive, Future Passive, Be + V3",
+  intro:
+    "Bu bölümde **\\be\\** + üçüncü hâl ile kurulan **edilgen (passive)** cümleleri şimdiki, geçmiş ve gelecek zamanlarda kullanmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,36 +15,49 @@ export const topicContent80: TopicContent = {
         title: "Edilgen Yapı",
         titleEn: "Passive Voice",
         paragraphs: [
-          "Edilgen yapıda özne eylemi yapan değil, eylemden etkilenendir. Kartta gördüğün kalıplar arasında **\\Present Passive\\**, **\\Past Passive\\**, **\\Future Passive\\**, **\\Be + V3\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Edilgende **özne eylemi yapan değil, eyleme maruz kalandır**: **\\The letter was written by Anna.\\** Yapı: **\\be + V3\\**; **\\by\\** + fail (isteğe bağlı).",
+          "Zaman **\\be\\** fiilinde taşınır: **\\is made\\**, **\\was built\\**, **\\will be sent\\**. **\\Present Perfect\\** edilgen: **\\has been repaired\\**.",
+          "Etken **\\Someone stole my bike.\\** → Edilgen **\\My bike was stolen.\\** Fail belirsiz veya önemsizse **\\by\\** atlanır.",
+          "Günlük haber başlığı gibi üç edilgen cümle yaz (farklı zamanlar).",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Edilgen yapı",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Present Passive",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "English \\is spoken\\ in many countries.",
+            tr: "Birçok ülkede İngilizce konuşulur.",
+            note: "present passive",
           },
           {
-            en: "Past Passive",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The bridge \\was built\\ in 1990.",
+            tr: "Köprü 1990'da inşa edildi.",
+            note: "past passive",
           },
           {
-            en: "Future Passive",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The report \\will be finished\\ tomorrow.",
+            tr: "Rapor yarın bitirilecek.",
+            note: "future passive",
           },
           {
-            en: "Be + V3",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "My phone \\has been fixed\\.",
+            tr: "Telefonum tamir edildi.",
+            note: "present perfect passive",
           },
+          {
+            en: "The cake \\was made\\ by my grandmother.",
+            tr: "Kek büyükannem tarafından yapıldı.",
+            note: "by + fail",
+          },
+          {
+            en: "Visitors \\are asked\\ not to smoke.",
+            tr: "Ziyaretçilerden sigara içmemeleri istenir.",
+            note: "genel kural",
+          }
         ],
       },
     ],
@@ -48,7 +67,7 @@ export const topicContent80: TopicContent = {
       id: "80-ex-80-1-1",
       subtopicId: "80-1",
       type: "multiple_choice",
-      prompt: "\"Edilgen Yapı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Edilgen Yapı" alt konusu hangi ana konuya aittir?',
       options: [
         "Edilgen Yapı",
         "Tamamen farklı bir konu",
@@ -56,13 +75,13 @@ export const topicContent80: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Edilgen Yapı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Edilgen Yapı" başlığı altındadır.',
     },
     {
       id: "80-ex-80-1-2",
       subtopicId: "80-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Edilgen Yapı\" için doğru yaklaşım hangisidir?",
+      prompt: 'B1 seviyesindeki "Edilgen Yapı" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +95,16 @@ export const topicContent80: TopicContent = {
       id: "80-tf-80-1-1",
       subtopicId: "80-1",
       type: "true_false",
-      prompt: "\"Edilgen Yapı\" başlığı \"Edilgen Yapı\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt: '"Edilgen Yapı" başlığı "Edilgen Yapı" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Edilgen Yapı\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Edilgen Yapı" konusu altında işlenir.',
     },
     {
       id: "80-fb-80-1-1",
       subtopicId: "80-1",
       type: "fill_blank",
-      prompt: "\"Edilgen Yapı\" konusu _____ seviyesine uygundur.",
+      prompt: '"Edilgen Yapı" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -174,7 +190,7 @@ export const topicContent80: TopicContent = {
       id: "quiz-80-80-1-1",
       subtopicId: "80-1",
       type: "multiple_choice",
-      prompt: "\"Edilgen Yapı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Edilgen Yapı" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -182,13 +198,13 @@ export const topicContent80: TopicContent = {
         "Edilgen Yapı",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Edilgen Yapı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Edilgen Yapı" başlığı altındadır.',
     },
     {
       id: "quiz-80-80-1-2",
       subtopicId: "80-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Edilgen Yapı\" için doğru yaklaşım hangisidir?",
+      prompt: 'B1 seviyesindeki "Edilgen Yapı" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Konuyu tamamen atlamak",
@@ -202,7 +218,7 @@ export const topicContent80: TopicContent = {
       id: "quiz-80-80-1-3",
       subtopicId: "80-1",
       type: "multiple_choice",
-      prompt: "\"Edilgen Yapı\" çalışırken hangisi doğrudur?",
+      prompt: '"Edilgen Yapı" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Hiç örnek okumamak",
@@ -216,13 +232,8 @@ export const topicContent80: TopicContent = {
       id: "quiz-80-level",
       subtopicId: "80-1",
       type: "multiple_choice",
-      prompt: "\"Edilgen Yapı\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-        "B1",
-      ],
+      prompt: '"Edilgen Yapı" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "Yanlış seviye", "B1"],
       correctIndex: 3,
       explanation: "Bu konu B1 seviyesindedir.",
     },

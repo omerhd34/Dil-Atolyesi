@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent103: TopicContent = {
   topicId: "103",
+  level: "B2",
+  title: "Gelecekte Tamamlanmış Eylemler",
+  titleEng: "Future Perfect",
+  titleEx: "Will Have + V3, By June, By Then",
+  intro:
+    "Bu bölümde **\\will have\\** + üçüncü hâl ile gelecekte belirli bir ana kadar tamamlanmış olacak eylemi (**\\Future Perfect\\**) öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent103: TopicContent = {
         title: "Gelecekte Tamamlanmış Eylemler",
         titleEn: "Future Perfect",
         paragraphs: [
-          "Gelecek zamanı tahmin, plan veya programla eşleştirirsin. Kartta gördüğün kalıplar arasında **\\Will Have + V3\\**, **\\By June\\**, **\\By Then\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Will have + V3\\** + **\\by\\** zaman: **\\By June, I will have finished university.\\**",
+          "**\\By the time\\** + **\\Present\\**, ana cümle **\\will have\\**: **\\By the time you arrive, I will have left.\\**",
+          "Planlama ve hedef takibinde sık kullanılır.",
+          "Kariyer veya proje hedefini **\\by\\** ile **\\Future Perfect\\** cümlesi yaz.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Future Perfect",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Will Have + V3",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\will have saved\\ enough \\by December\\.",
+            tr: "Aralığa kadar yeterince biriktirmiş olacağım.",
+            note: "by + ay",
           },
           {
-            en: "By June",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\By the time\\ we \\land\\, they \\will have closed\\.",
+            tr: "İndiğimizde kapanmış olacaklar.",
+            note: "by the time",
           },
           {
-            en: "By Then",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\will have worked\\ here \\for ten years\\ \\by next month\\.",
+            tr: "Gelecek ay on yılı doldurmuş olacak.",
+            note: "süre + by",
           },
+          {
+            en: "We \\won't have finished\\ \\by Friday\\.",
+            tr: "Cumaya kadar bitirmiş olmayacağız.",
+            note: "olumsuz",
+          },
+          {
+            en: "\\By 2030\\, most people \\will have switched\\ to electric cars.",
+            tr: "2030'a kadar çoğu insan elektrikli arabaya geçmiş olacak.",
+            note: "tahmin",
+          },
+          {
+            en: "He \\will have read\\ the book \\by tomorrow\\.",
+            tr: "Yarına kadar kitabı okumuş olacak.",
+            note: "tamamlanmış iş",
+          }
         ],
       },
     ],
@@ -43,7 +67,8 @@ export const topicContent103: TopicContent = {
       id: "103-ex-103-1-1",
       subtopicId: "103-1",
       type: "multiple_choice",
-      prompt: "\"Gelecekte Tamamlanmış Eylemler\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Gelecekte Tamamlanmış Eylemler" alt konusu hangi ana konuya aittir?',
       options: [
         "Gelecekte Tamamlanmış Eylemler",
         "Tamamen farklı bir konu",
@@ -51,13 +76,15 @@ export const topicContent103: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Gelecekte Tamamlanmış Eylemler\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Gelecekte Tamamlanmış Eylemler" başlığı altındadır.',
     },
     {
       id: "103-ex-103-1-2",
       subtopicId: "103-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Gelecekte Tamamlanmış Eylemler\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Gelecekte Tamamlanmış Eylemler" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +98,19 @@ export const topicContent103: TopicContent = {
       id: "103-tf-103-1-1",
       subtopicId: "103-1",
       type: "true_false",
-      prompt: "\"Gelecekte Tamamlanmış Eylemler\" başlığı \"Gelecekte Tamamlanmış Eylemler\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Gelecekte Tamamlanmış Eylemler" başlığı "Gelecekte Tamamlanmış Eylemler" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Gelecekte Tamamlanmış Eylemler\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Gelecekte Tamamlanmış Eylemler" konusu altında işlenir.',
     },
     {
       id: "103-fb-103-1-1",
       subtopicId: "103-1",
       type: "fill_blank",
-      prompt: "\"Gelecekte Tamamlanmış Eylemler\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"Gelecekte Tamamlanmış Eylemler" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -169,7 +196,8 @@ export const topicContent103: TopicContent = {
       id: "quiz-103-103-1-1",
       subtopicId: "103-1",
       type: "multiple_choice",
-      prompt: "\"Gelecekte Tamamlanmış Eylemler\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Gelecekte Tamamlanmış Eylemler" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Tamamen farklı bir konu",
@@ -177,13 +205,15 @@ export const topicContent103: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Gelecekte Tamamlanmış Eylemler\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Gelecekte Tamamlanmış Eylemler" başlığı altındadır.',
     },
     {
       id: "quiz-103-103-1-2",
       subtopicId: "103-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Gelecekte Tamamlanmış Eylemler\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Gelecekte Tamamlanmış Eylemler" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +227,7 @@ export const topicContent103: TopicContent = {
       id: "quiz-103-103-1-3",
       subtopicId: "103-1",
       type: "multiple_choice",
-      prompt: "\"Gelecekte Tamamlanmış Eylemler\" çalışırken hangisi doğrudur?",
+      prompt: '"Gelecekte Tamamlanmış Eylemler" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -211,17 +241,13 @@ export const topicContent103: TopicContent = {
       id: "quiz-103-level",
       subtopicId: "103-1",
       type: "multiple_choice",
-      prompt: "\"Gelecekte Tamamlanmış Eylemler\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Yanlış seviye",
-        "B2",
-        "Seviye yok",
-      ],
+      prompt: '"Gelecekte Tamamlanmış Eylemler" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Yanlış seviye", "B2", "Seviye yok"],
       correctIndex: 2,
       explanation: "Bu konu B2 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Gelecekte Tamamlanmış Eylemler konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "Gelecekte Tamamlanmış Eylemler konusunu pekiştiren quiz. Başarılar.",
 };

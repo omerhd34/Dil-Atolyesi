@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent189: TopicContent = {
   topicId: "189",
+  level: "C2",
+  title: "İleri Vurgu Cümleleri",
+  titleEng: "Advanced Cleft Constructions",
+  titleEx: "Cleft, Pseudo-Cleft, Emphasis",
+  intro:
+    "Bu bölümde **İleri Vurgu Cümleleri** konusunda **\\Cleft\\**, **\\Pseudo-Cleft\\**, **\\Emphasis\\** kullanarak cleft ve pseudo-cleft ile odak vurgusunu öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent189: TopicContent = {
         title: "İleri Vurgu Cümleleri",
         titleEn: "Advanced Cleft Constructions",
         paragraphs: [
-          "Vurgu ve üslup için kelime sırasını bilinçli değiştirirsin. Kartta gördüğün kalıplar arasında **\\Cleft\\**, **\\Pseudo-Cleft\\**, **\\Emphasis\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Vurgu Cümleleri** ****\\Cleft\\**, **\\Pseudo-Cleft\\**, **\\Emphasis\\**** cümlede vurgulanacak ögeyi ayırır.",
+          "**\\It-Cleft\\**: **\\It was John who called.\\** **\\Wh-Cleft\\** / **\\What I Need Is\\** konuşmada vurguludur.",
+          "**\\Pseudo-Cleft\\** «ne … o» yapısına yakındır. **\\Emphasis\\** için ton ve odak birlikte kullanılır.",
+          "Olayı anlat, ardından aynı bilgiyi **\\Cleft\\** ile yeniden vurgula.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Cleft",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Cleft\\ sentences highlight one constituent.",
+            tr: "Cleft cümleler tek bir ögeyi vurgular.",
+            note: "Cleft",
           },
           {
-            en: "Pseudo-Cleft",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "It was the budget that \\cleft\\ the committee.",
+            tr: "Bütçü komiteyi ikiye böldü.",
+            note: "wordplay",
           },
           {
-            en: "Emphasis",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Pseudo-Cleft\\ — What I hate is waiting without explanation.",
+            tr: "Nefret ettiğim şey açıklama olmadan beklemektir.",
+            note: "Pseudo-Cleft",
+          },
+          {
+            en: "\\Pseudo-Cleft\\ — What she did was call the supplier.",
+            tr: "Yaptığı şey tedarikçiyi aramaktı.",
+            note: "Pseudo-Cleft",
+          },
+          {
+            en: "I do want to help, \\emphasis\\ on do.",
+            tr: "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
+            note: "Emphasis",
+          },
+          {
+            en: "What we need is \\emphasis\\ on clarity, not length.",
+            tr: "İhtiyacımız olan uzunluk değil açıklığa vurgu.",
+            note: "Emphasis",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent189: TopicContent = {
       id: "189-ex-189-1-1",
       subtopicId: "189-1",
       type: "multiple_choice",
-      prompt: "\"İleri Vurgu Cümleleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Vurgu Cümleleri" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Vurgu Cümleleri",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent189: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Vurgu Cümleleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Vurgu Cümleleri" başlığı altındadır.',
     },
     {
       id: "189-ex-189-1-2",
       subtopicId: "189-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Vurgu Cümleleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Vurgu Cümleleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,18 @@ export const topicContent189: TopicContent = {
       id: "189-tf-189-1-1",
       subtopicId: "189-1",
       type: "true_false",
-      prompt: "\"İleri Vurgu Cümleleri\" başlığı \"İleri Vurgu Cümleleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Vurgu Cümleleri" başlığı "İleri Vurgu Cümleleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Vurgu Cümleleri\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Vurgu Cümleleri" konusu altında işlenir.',
     },
     {
       id: "189-fb-189-1-1",
       subtopicId: "189-1",
       type: "fill_blank",
-      prompt: "\"İleri Vurgu Cümleleri\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Vurgu Cümleleri" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -169,7 +193,7 @@ export const topicContent189: TopicContent = {
       id: "quiz-189-189-1-1",
       subtopicId: "189-1",
       type: "multiple_choice",
-      prompt: "\"İleri Vurgu Cümleleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Vurgu Cümleleri" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Vurgu Cümleleri",
         "Sadece kelime listesi",
@@ -177,13 +201,14 @@ export const topicContent189: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Vurgu Cümleleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Vurgu Cümleleri" başlığı altındadır.',
     },
     {
       id: "quiz-189-189-1-2",
       subtopicId: "189-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Vurgu Cümleleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Vurgu Cümleleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +222,7 @@ export const topicContent189: TopicContent = {
       id: "quiz-189-189-1-3",
       subtopicId: "189-1",
       type: "multiple_choice",
-      prompt: "\"İleri Vurgu Cümleleri\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Vurgu Cümleleri" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -211,13 +236,8 @@ export const topicContent189: TopicContent = {
       id: "quiz-189-level",
       subtopicId: "189-1",
       type: "multiple_choice",
-      prompt: "\"İleri Vurgu Cümleleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Seviye yok",
-        "C2",
-        "Belirsiz",
-      ],
+      prompt: '"İleri Vurgu Cümleleri" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Seviye yok", "C2", "Belirsiz"],
       correctIndex: 2,
       explanation: "Bu konu C2 seviyesindedir.",
     },

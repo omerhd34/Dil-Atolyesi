@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent155: TopicContent = {
   topicId: "155",
+  level: "C1",
+  title: "Karmaşık Aktarım Yapıları",
+  titleEng: "Complex Reporting Structures",
+  titleEx: "Reported Speech, Patterns, That-Clause",
+  intro:
+    "Bu bölümde **Karmaşık Aktarım Yapıları** konusunda **\\Reported Speech\\**, **\\Patterns\\**, **\\That-Clause\\** kullanarak dolaylı anlatımda zaman uyumunu öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent155: TopicContent = {
         title: "Karmaşık Aktarım Yapıları",
         titleEn: "Complex Reporting Structures",
         paragraphs: [
-          "**Karmaşık Aktarım Yapıları** konusu C1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Reported Speech\\**, **\\Patterns\\**, **\\That-Clause\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**Karmaşık Aktarım Yapıları** ****\\Reported Speech\\**, **\\Patterns\\**, **\\That-Clause\\**** başkasının sözünü aktarırken zaman ve deiksi kaydırır.",
+          "**\\Reported Speech\\** giriş fiili geçmişteyse zaman bir adım geri gider. **\\That-Clause\\** içerik taşır.",
+          "**\\Patterns\\** sabit aktarım kalıplarıdır (advise + to, suggest + -ing). Liste halinde öğrenmek hatayı azaltır.",
+          "Doğrudan alıntıyı rapora çevir; **\\Reported Speech\\** ile bir **\\that\\** yan cümlesi kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Reported Speech",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Reported Speech\\ — She said she was tired and wanted to leave.",
+            tr: "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
+            note: "Reported Speech",
           },
           {
-            en: "Patterns",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Reported Speech\\ — He asked whether we had finished the report.",
+            tr: "Raporu bitirip bitirmediğimizi sordu.",
+            note: "Reported Speech",
           },
           {
-            en: "That-Clause",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Patterns\\ — This verb pattern takes a gerund, not an infinitive.",
+            tr: "Bu fiil kalıbı infinitive değil gerund alır.",
+            note: "Patterns",
+          },
+          {
+            en: "Memorise common \\patterns\\ to avoid careless mistakes.",
+            tr: "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
+            note: "Patterns",
+          },
+          {
+            en: "\\That-Clause\\ — The fact that she resigned surprised everyone.",
+            tr: "İstifa ettiği gerçeği herkesi şaşırttı.",
+            note: "That-Clause",
+          },
+          {
+            en: "\\That-Clause\\ — I hope that you will reconsider.",
+            tr: "Yeniden düşünmeni umuyorum.",
+            note: "That-Clause",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent155: TopicContent = {
       id: "155-ex-155-1-1",
       subtopicId: "155-1",
       type: "multiple_choice",
-      prompt: "\"Karmaşık Aktarım Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Karmaşık Aktarım Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "Karmaşık Aktarım Yapıları",
         "Tamamen farklı bir konu",
@@ -51,13 +75,15 @@ export const topicContent155: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Karmaşık Aktarım Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Karmaşık Aktarım Yapıları" başlığı altındadır.',
     },
     {
       id: "155-ex-155-1-2",
       subtopicId: "155-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"Karmaşık Aktarım Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "Karmaşık Aktarım Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +97,18 @@ export const topicContent155: TopicContent = {
       id: "155-tf-155-1-1",
       subtopicId: "155-1",
       type: "true_false",
-      prompt: "\"Karmaşık Aktarım Yapıları\" başlığı \"Karmaşık Aktarım Yapıları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Karmaşık Aktarım Yapıları" başlığı "Karmaşık Aktarım Yapıları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Karmaşık Aktarım Yapıları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Karmaşık Aktarım Yapıları" konusu altında işlenir.',
     },
     {
       id: "155-fb-155-1-1",
       subtopicId: "155-1",
       type: "fill_blank",
-      prompt: "\"Karmaşık Aktarım Yapıları\" konusu _____ seviyesine uygundur.",
+      prompt: '"Karmaşık Aktarım Yapıları" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -169,7 +194,7 @@ export const topicContent155: TopicContent = {
       id: "quiz-155-155-1-1",
       subtopicId: "155-1",
       type: "multiple_choice",
-      prompt: "\"Karmaşık Aktarım Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Karmaşık Aktarım Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -177,13 +202,15 @@ export const topicContent155: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Karmaşık Aktarım Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Karmaşık Aktarım Yapıları" başlığı altındadır.',
     },
     {
       id: "quiz-155-155-1-2",
       subtopicId: "155-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"Karmaşık Aktarım Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "Karmaşık Aktarım Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +224,7 @@ export const topicContent155: TopicContent = {
       id: "quiz-155-155-1-3",
       subtopicId: "155-1",
       type: "multiple_choice",
-      prompt: "\"Karmaşık Aktarım Yapıları\" çalışırken hangisi doğrudur?",
+      prompt: '"Karmaşık Aktarım Yapıları" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -211,13 +238,8 @@ export const topicContent155: TopicContent = {
       id: "quiz-155-level",
       subtopicId: "155-1",
       type: "multiple_choice",
-      prompt: "\"Karmaşık Aktarım Yapıları\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Belirsiz",
-        "Seviye yok",
-        "C1",
-      ],
+      prompt: '"Karmaşık Aktarım Yapıları" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Belirsiz", "Seviye yok", "C1"],
       correctIndex: 3,
       explanation: "Bu konu C1 seviyesindedir.",
     },

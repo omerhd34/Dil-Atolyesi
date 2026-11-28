@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent49: TopicContent = {
   topicId: "49",
+  level: "A2",
+  title: "İleri Miktar Belirteçleri",
+  titleEng: "Advanced Quantity Specifiers",
+  titleEx: "A Few, Few, A Little, Little, Too Much, Too Many, Enough",
+  intro:
+    "Bu bölümde **\\a few / few\\**, **\\a little / little\\**, **\\too much / many\\** ve **\\enough\\** ile **sayılabilir ve sayılamayan** isimlerde miktar ifade etmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,50 +15,38 @@ export const topicContent49: TopicContent = {
         title: "İleri Miktar Belirteçleri",
         titleEn: "Advanced Quantity Specifiers",
         paragraphs: [
-          "Miktar belirteçleri sayılabilen ve sayılamayan isimlerle eşleşir. Kartta gördüğün kalıplar arasında **\\A Few\\**, **\\Few\\**, **\\A Little\\**, **\\Little\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\A few\\** + çoğul sayılabilir = «biraz, yeterli kadar»; **\\few\\** = «çok az, yetersiz». **\\A little\\** + sayılamayan; **\\little\\** «çok az».",
+          "**\\Too many\\** + çoğul; **\\too much\\** + sayılamayan: **\\too much sugar\\**.",
+          "**\\Enough\\** yeterlilik: **\\enough friends\\**, **\\enough water\\**.",
+          "Buzdolabı veya harcama listenden **a few / a little / too much** ile üç cümle kur.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Quantity",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "A Few",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I have \\a few\\ friends here.",
+            tr: "Burada birkaç arkadaşım var.",
+            note: "a few",
           },
           {
-            en: "Few",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "There is \\little\\ time left.",
+            tr: "Çok az zaman kaldı.",
+            note: "little",
           },
           {
-            en: "A Little",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Too many\\ people came.",
+            tr: "Fazla insan geldi.",
+            note: "too many",
           },
           {
-            en: "Little",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "Too Much",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "Too Many",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "Enough",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "We need \\enough\\ chairs.",
+            tr: "Yeterli sandalye lazım.",
+            note: "enough",
           },
         ],
       },
@@ -63,7 +57,7 @@ export const topicContent49: TopicContent = {
       id: "49-ex-49-1-1",
       subtopicId: "49-1",
       type: "multiple_choice",
-      prompt: "\"İleri Miktar Belirteçleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Miktar Belirteçleri" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Miktar Belirteçleri",
         "Tamamen farklı bir konu",
@@ -71,13 +65,15 @@ export const topicContent49: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Miktar Belirteçleri\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Miktar Belirteçleri" başlığı altındadır.',
     },
     {
       id: "49-ex-49-1-2",
       subtopicId: "49-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"İleri Miktar Belirteçleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "İleri Miktar Belirteçleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -91,19 +87,18 @@ export const topicContent49: TopicContent = {
       id: "49-tf-49-1-1",
       subtopicId: "49-1",
       type: "true_false",
-      prompt: "\"İleri Miktar Belirteçleri\" başlığı \"İleri Miktar Belirteçleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Miktar Belirteçleri" başlığı "İleri Miktar Belirteçleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Miktar Belirteçleri\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Miktar Belirteçleri" konusu altında işlenir.',
     },
     {
       id: "49-fb-49-1-1",
       subtopicId: "49-1",
       type: "fill_blank",
-      prompt: "\"İleri Miktar Belirteçleri\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Miktar Belirteçleri" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -189,7 +184,7 @@ export const topicContent49: TopicContent = {
       id: "quiz-49-49-1-1",
       subtopicId: "49-1",
       type: "multiple_choice",
-      prompt: "\"İleri Miktar Belirteçleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Miktar Belirteçleri" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Miktar Belirteçleri",
         "Hiçbiri",
@@ -197,13 +192,15 @@ export const topicContent49: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Miktar Belirteçleri\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Miktar Belirteçleri" başlığı altındadır.',
     },
     {
       id: "quiz-49-49-1-2",
       subtopicId: "49-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"İleri Miktar Belirteçleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "İleri Miktar Belirteçleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -217,7 +214,7 @@ export const topicContent49: TopicContent = {
       id: "quiz-49-49-1-3",
       subtopicId: "49-1",
       type: "multiple_choice",
-      prompt: "\"İleri Miktar Belirteçleri\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Miktar Belirteçleri" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -231,13 +228,8 @@ export const topicContent49: TopicContent = {
       id: "quiz-49-level",
       subtopicId: "49-1",
       type: "multiple_choice",
-      prompt: "\"İleri Miktar Belirteçleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "A2",
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-      ],
+      prompt: '"İleri Miktar Belirteçleri" konusu hangi seviyeye aittir?',
+      options: ["A2", "Belirsiz", "Seviye yok", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu A2 seviyesindedir.",
     },

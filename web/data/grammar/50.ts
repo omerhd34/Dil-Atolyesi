@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent50: TopicContent = {
   topicId: "50",
+  level: "A2",
+  title: "Hareket Edatları",
+  titleEng: "Prepositions of Movement",
+  titleEx: "To, Into, Out Of, Across, Through, Along, Over",
+  intro:
+    "Bu bölümde **hareket edatlarını** (**\\to\\**, **\\into\\**, **\\out of\\**, **\\across\\**, **\\through\\** vb.) bir yerden bir yere gidişi betimlemek için kullanmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,50 +15,38 @@ export const topicContent50: TopicContent = {
         title: "Hareket Edatları",
         titleEn: "Prepositions of Movement",
         paragraphs: [
-          "Edatlar yer, zaman veya hareket ilişkisini isimle bağlar. Kartta gördüğün kalıplar arasında **\\To\\**, **\\Into\\**, **\\Out Of\\**, **\\Across\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\To\\** genel yön: **\\go to school\\**. **\\Into\\** içeri girme; **\\out of\\** dışarı çıkma.",
+          "**\\Across\\** karşıdan karşıya; **\\through\\** bir şeyin içinden geçme; **\\along\\** boyunca; **\\over\\** üzerinden.",
+          "Edat + isim; hareket fiili (**\\go\\**, **\\walk\\**, **\\run\\**) ile birlikte kullanılır.",
+          "Evden okula gidişini tek paragrafta en az dört farklı hareket edatıyla anlat.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Movement prepositions",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "To",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She walked \\into\\ the room.",
+            tr: "Odaya girdi.",
+            note: "into",
           },
           {
-            en: "Into",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He ran \\out of\\ the house.",
+            tr: "Evden koşarak çıktı.",
+            note: "out of",
           },
           {
-            en: "Out Of",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "We swam \\across\\ the river.",
+            tr: "Nehrin karşısına yüzdük.",
+            note: "across",
           },
           {
-            en: "Across",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "Through",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "Along",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "Over",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They drove \\through\\ the tunnel.",
+            tr: "Tünelden geçtiler.",
+            note: "through",
           },
         ],
       },
@@ -63,7 +57,7 @@ export const topicContent50: TopicContent = {
       id: "50-ex-50-1-1",
       subtopicId: "50-1",
       type: "multiple_choice",
-      prompt: "\"Hareket Edatları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Hareket Edatları" alt konusu hangi ana konuya aittir?',
       options: [
         "Hareket Edatları",
         "Tamamen farklı bir konu",
@@ -71,13 +65,14 @@ export const topicContent50: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Hareket Edatları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Hareket Edatları" başlığı altındadır.',
     },
     {
       id: "50-ex-50-1-2",
       subtopicId: "50-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Hareket Edatları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Hareket Edatları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -91,19 +86,17 @@ export const topicContent50: TopicContent = {
       id: "50-tf-50-1-1",
       subtopicId: "50-1",
       type: "true_false",
-      prompt: "\"Hareket Edatları\" başlığı \"Hareket Edatları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Hareket Edatları" başlığı "Hareket Edatları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Hareket Edatları\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Hareket Edatları" konusu altında işlenir.',
     },
     {
       id: "50-fb-50-1-1",
       subtopicId: "50-1",
       type: "fill_blank",
-      prompt: "\"Hareket Edatları\" konusu _____ seviyesine uygundur.",
+      prompt: '"Hareket Edatları" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -189,7 +182,7 @@ export const topicContent50: TopicContent = {
       id: "quiz-50-50-1-1",
       subtopicId: "50-1",
       type: "multiple_choice",
-      prompt: "\"Hareket Edatları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Hareket Edatları" alt konusu hangi ana konuya aittir?',
       options: [
         "Hareket Edatları",
         "Tamamen farklı bir konu",
@@ -197,13 +190,14 @@ export const topicContent50: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Hareket Edatları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Hareket Edatları" başlığı altındadır.',
     },
     {
       id: "quiz-50-50-1-2",
       subtopicId: "50-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Hareket Edatları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Hareket Edatları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -217,7 +211,7 @@ export const topicContent50: TopicContent = {
       id: "quiz-50-50-1-3",
       subtopicId: "50-1",
       type: "multiple_choice",
-      prompt: "\"Hareket Edatları\" çalışırken hangisi doğrudur?",
+      prompt: '"Hareket Edatları" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -231,13 +225,8 @@ export const topicContent50: TopicContent = {
       id: "quiz-50-level",
       subtopicId: "50-1",
       type: "multiple_choice",
-      prompt: "\"Hareket Edatları\" konusu hangi seviyeye aittir?",
-      options: [
-        "A2",
-        "Belirsiz",
-        "Yanlış seviye",
-        "Seviye yok",
-      ],
+      prompt: '"Hareket Edatları" konusu hangi seviyeye aittir?',
+      options: ["A2", "Belirsiz", "Yanlış seviye", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu A2 seviyesindedir.",
     },

@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent81: TopicContent = {
   topicId: "81",
+  level: "B1",
+  title: "Etken ve Edilgen Yapı",
+  titleEng: "Active vs Passive Voice",
+  titleEx: "Active Voice, Passive Voice",
+  intro:
+    "Bu bölümde **etken** ve **edilgen** cümleleri aynı olayı farklı odakla anlatarak karşılaştırmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,26 +15,49 @@ export const topicContent81: TopicContent = {
         title: "Etken ve Edilgen Yapı",
         titleEn: "Active vs Passive Voice",
         paragraphs: [
-          "Edilgen yapıda özne eylemi yapan değil, eylemden etkilenendir. Kartta gördüğün kalıplar arasında **\\Active Voice\\**, **\\Passive Voice\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Etken cümlede **fail öznedir**: **\\The chef cooked the meal.\\** Edilgende **nesne özne olur**: **\\The meal was cooked by the chef.\\**",
+          "Bilim ve resmi metinlerde edilgen yaygındır çünkü süreç önemlidir, fail değil. Haberlerde «polis tutukladı» yerine «tutuklandı» benzeri.",
+          "Aynı cümleyi etken ve edilgene çevirirken zaman ve **\\be\\** biçimine dikkat et; fiil her zaman **\\V3\\** olur.",
+          "Bir olayı etken yaz, ardından edilgen karşılığını ekle; **\\by\\** ile faili belirt veya at.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Etken ve edilgen",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Active Voice",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Someone \\stole\\ my wallet.",
+            tr: "Birisi cüzdanımı çaldı.",
+            note: "etken",
           },
           {
-            en: "Passive Voice",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "My wallet \\was stolen\\.",
+            tr: "Cüzdanım çalındı.",
+            note: "edilgen",
           },
+          {
+            en: "They \\are building\\ a new hospital.",
+            tr: "Yeni bir hastane inşa ediyorlar.",
+            note: "continuous active",
+          },
+          {
+            en: "A new hospital \\is being built\\.",
+            tr: "Yeni bir hastane inşa ediliyor.",
+            note: "continuous passive",
+          },
+          {
+            en: "The company \\employs\\ 200 people.",
+            tr: "Şirket 200 kişi istihdam ediyor.",
+            note: "etken",
+          },
+          {
+            en: "200 people \\are employed\\ by the company.",
+            tr: "200 kişi şirket tarafından istihdam ediliyor.",
+            note: "by",
+          }
         ],
       },
     ],
@@ -38,7 +67,7 @@ export const topicContent81: TopicContent = {
       id: "81-ex-81-1-1",
       subtopicId: "81-1",
       type: "multiple_choice",
-      prompt: "\"Etken ve Edilgen Yapı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Etken ve Edilgen Yapı" alt konusu hangi ana konuya aittir?',
       options: [
         "Etken ve Edilgen Yapı",
         "Tamamen farklı bir konu",
@@ -46,13 +75,14 @@ export const topicContent81: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Etken ve Edilgen Yapı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Etken ve Edilgen Yapı" başlığı altındadır.',
     },
     {
       id: "81-ex-81-1-2",
       subtopicId: "81-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Etken ve Edilgen Yapı\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Etken ve Edilgen Yapı" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +96,18 @@ export const topicContent81: TopicContent = {
       id: "81-tf-81-1-1",
       subtopicId: "81-1",
       type: "true_false",
-      prompt: "\"Etken ve Edilgen Yapı\" başlığı \"Etken ve Edilgen Yapı\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Etken ve Edilgen Yapı" başlığı "Etken ve Edilgen Yapı" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Etken ve Edilgen Yapı\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Etken ve Edilgen Yapı" konusu altında işlenir.',
     },
     {
       id: "81-fb-81-1-1",
       subtopicId: "81-1",
       type: "fill_blank",
-      prompt: "\"Etken ve Edilgen Yapı\" konusu _____ seviyesine uygundur.",
+      prompt: '"Etken ve Edilgen Yapı" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -164,7 +193,7 @@ export const topicContent81: TopicContent = {
       id: "quiz-81-81-1-1",
       subtopicId: "81-1",
       type: "multiple_choice",
-      prompt: "\"Etken ve Edilgen Yapı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Etken ve Edilgen Yapı" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -172,13 +201,14 @@ export const topicContent81: TopicContent = {
         "Etken ve Edilgen Yapı",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Etken ve Edilgen Yapı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Etken ve Edilgen Yapı" başlığı altındadır.',
     },
     {
       id: "quiz-81-81-1-2",
       subtopicId: "81-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Etken ve Edilgen Yapı\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Etken ve Edilgen Yapı" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -192,7 +222,7 @@ export const topicContent81: TopicContent = {
       id: "quiz-81-81-1-3",
       subtopicId: "81-1",
       type: "multiple_choice",
-      prompt: "\"Etken ve Edilgen Yapı\" çalışırken hangisi doğrudur?",
+      prompt: '"Etken ve Edilgen Yapı" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -206,13 +236,8 @@ export const topicContent81: TopicContent = {
       id: "quiz-81-level",
       subtopicId: "81-1",
       type: "multiple_choice",
-      prompt: "\"Etken ve Edilgen Yapı\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Yanlış seviye",
-        "B1",
-        "Seviye yok",
-      ],
+      prompt: '"Etken ve Edilgen Yapı" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Yanlış seviye", "B1", "Seviye yok"],
       correctIndex: 2,
       explanation: "Bu konu B1 seviyesindedir.",
     },

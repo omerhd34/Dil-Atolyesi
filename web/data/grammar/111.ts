@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent111: TopicContent = {
   topicId: "111",
+  level: "B2",
+  title: "Tercih Yapıları",
+  titleEng: "Would Rather / Would Prefer",
+  titleEx: "Would Rather, Would Prefer, Than",
+  intro:
+    "Bu bölümde **\\would rather\\** ve **\\would prefer\\** ile tercih ve kişisel seçim bildirmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent111: TopicContent = {
         title: "Tercih Yapıları",
         titleEn: "Would Rather / Would Prefer",
         paragraphs: [
-          "**Tercih Yapıları** konusu B2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Would Rather\\**, **\\Would Prefer\\**, **\\Than\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Would rather\\** + **\\V1\\**: **\\I'd rather stay home.\\** Başkası için: **\\I'd rather you didn't smoke.\\** (+ **\\Past\\**)",
+          "**\\Would prefer\\** + **\\to\\** veya **\\‑ing\\**: **\\I'd prefer to walk.\\**",
+          "**\\Than\\** karşılaştırma: **\\I prefer tea to coffee.\\**",
+          "Akşam planın için **\\would rather\\** ve **\\would prefer\\** kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Tercih yapıları",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Would Rather",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\would rather\\ stay \\than\\ go out.",
+            tr: "Dışarı çıkmaktansa kalmayı tercih ederim.",
+            note: "rather + V1",
           },
           {
-            en: "Would Prefer",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\would prefer\\ \\to drive\\.",
+            tr: "Araba kullanmayı tercih eder.",
+            note: "prefer + to",
           },
           {
-            en: "Than",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I'd \\rather you \\didn't\\ mention it.",
+            tr: "Keşke bundan bahsetmesen.",
+            note: "rather + Past",
           },
+          {
+            en: "We \\would prefer\\ \\eating\\ at home.",
+            tr: "Evde yemeyi tercih ederiz.",
+            note: "prefer + -ing",
+          },
+          {
+            en: "He \\would rather\\ \\not\\ talk about it.",
+            tr: "Bundan konuşmak istemez.",
+            note: "rather not",
+          },
+          {
+            en: "I'd \\prefer\\ tea \\to\\ coffee.",
+            tr: "Kahveye göre çayı tercih ederim.",
+            note: "prefer to",
+          }
         ],
       },
     ],

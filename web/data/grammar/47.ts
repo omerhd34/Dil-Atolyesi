@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent47: TopicContent = {
   topicId: "47",
+  level: "A2",
+  title: "Belirsiz Zamirler",
+  titleEng: "Indefinite Pronouns",
+  titleEx: "Someone, Anyone, No One, Everyone, Something, Anything, Nothing, Everything",
+  intro:
+    "Bu bölümde **\\some-\\** / **\\any-\\** ailesindeki **belirsiz zamirleri** (**\\someone\\**, **\\anything\\**, **\\everyone\\** vb.) olumlu, olumsuz ve soru cümlelerinde kullanmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,55 +15,38 @@ export const topicContent47: TopicContent = {
         title: "Belirsiz Zamirler",
         titleEn: "Indefinite Pronouns",
         paragraphs: [
-          "Zamirler özne, nesne veya dönüşlü görevde kelimenin yerini tutar. Kartta gördüğün kalıplar arasında **\\Someone\\**, **\\Anyone\\**, **\\No One\\**, **\\Everyone\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Olumlu cümlede çoğunlukla **\\some-\\**: **\\Someone called you.\\** **\\Something\\** isim yerine geçer.",
+          "Olumsuz ve soruda **\\any-\\**: **\\I didn't see anyone.\\** **\\Is there anything to eat?\\**",
+          "**\\No one\\** / **\\nobody\\** = hiç kimse; **\\everyone\\** = herkes. Tekil fiil sık görülür: **\\Everyone is here.\\**",
+          "Parti veya okul ortamında **some-/any-/every-** ile dört cümle yaz.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Indefinite pronouns",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Someone",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Someone\\ left a message.",
+            tr: "Biri mesaj bıraktı.",
+            note: "someone",
           },
           {
-            en: "Anyone",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I didn't buy \\anything\\.",
+            tr: "Hiçbir şey almadım.",
+            note: "anything — olumsuz",
           },
           {
-            en: "No One",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Everyone\\ enjoyed the party.",
+            tr: "Herkes partiden keyif aldı.",
+            note: "everyone",
           },
           {
-            en: "Everyone",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "Something",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "Anything",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "Nothing",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "Everything",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Is \\anybody\\ home?",
+            tr: "Evde kimse var mı?",
+            note: "anybody — soru",
           },
         ],
       },

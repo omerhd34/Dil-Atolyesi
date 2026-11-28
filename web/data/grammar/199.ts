@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent199: TopicContent = {
   topicId: "199",
+  level: "C2",
+  title: "Anlam Belirsizliği ve Giderilmesi",
+  titleEng: "Ambiguity and Disambiguation",
+  titleEx: "Ambiguity, Disambiguation, Scope",
+  intro:
+    "Bu bölümde **Anlam Belirsizliği ve Giderilmesi** konusunda **\\Ambiguity\\**, **\\Disambiguation\\**, **\\Scope\\** kullanarak bağlama göre anlam ve üslup seçimini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent199: TopicContent = {
         title: "Anlam Belirsizliği ve Giderilmesi",
         titleEn: "Ambiguity and Disambiguation",
         paragraphs: [
-          "İleri düzeyde anlamı milimetrik seçer, karmaşık metinleri güvenle kurarsın. Kartta gördüğün kalıplar arasında **\\Ambiguity\\**, **\\Disambiguation\\**, **\\Scope\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**Anlam Belirsizliği ve Giderilmesi** ****\\Ambiguity\\**, **\\Disambiguation\\**, **\\Scope\\**** sözcüğün bağlamdaki gerçek işlevini inceler; sözlük anlamı yetmez.",
+          "**\\Pragmatics\\** ve **\\Context\\** konuşmacı niyetini belirler. **\\Speaker Meaning\\** bazen kelime kelime çeviriden farklıdır.",
+          "**\\Implicature\\**, **\\Presupposition\\**, **\\Grice\\** ima teorisiyle ilişkilidir. **\\Register\\**, **\\Irony\\**, **\\Collocations\\** üslup seçimini etkiler.",
+          "Kısa diyalog yaz: bir cümlede **\\Ambiguity\\**, birinde **\\Scope\\** farkını hissettir.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Ambiguity",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Ambiguity\\ in headlines causes funny mistakes.",
+            tr: "Başlıklardaki belirsizlik komik hatalara yol açar.",
+            note: "Ambiguity",
           },
           {
-            en: "Disambiguation",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Remove \\ambiguity\\ with one clear referent.",
+            tr: "Belirsizliği tek net referansla gider.",
+            note: "Ambiguity",
           },
           {
-            en: "Scope",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Disambiguation\\ often needs extra context.",
+            tr: "Anlamı netleştirmek çoğu zaman ek bağlam ister.",
+            note: "Disambiguation",
+          },
+          {
+            en: "A comma can aid \\disambiguation\\.",
+            tr: "Virgül anlamı netleştirmeye yardım eder.",
+            note: "Disambiguation",
+          },
+          {
+            en: "\\Scope\\ of negation changes the whole meaning.",
+            tr: "Olumsuzluğun kapsamı tüm anlamı değiştirir.",
+            note: "Scope",
+          },
+          {
+            en: "Only sometimes has narrow \\scope\\.",
+            tr: "Only bazen dar kapsama sahiptir.",
+            note: "Scope",
           },
         ],
       },
@@ -43,7 +67,8 @@ export const topicContent199: TopicContent = {
       id: "199-ex-199-1-1",
       subtopicId: "199-1",
       type: "multiple_choice",
-      prompt: "\"Anlam Belirsizliği ve Giderilmesi\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Anlam Belirsizliği ve Giderilmesi" alt konusu hangi ana konuya aittir?',
       options: [
         "Anlam Belirsizliği ve Giderilmesi",
         "Tamamen farklı bir konu",
@@ -51,13 +76,15 @@ export const topicContent199: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Anlam Belirsizliği ve Giderilmesi\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Anlam Belirsizliği ve Giderilmesi" başlığı altındadır.',
     },
     {
       id: "199-ex-199-1-2",
       subtopicId: "199-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"Anlam Belirsizliği ve Giderilmesi\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "Anlam Belirsizliği ve Giderilmesi" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +98,19 @@ export const topicContent199: TopicContent = {
       id: "199-tf-199-1-1",
       subtopicId: "199-1",
       type: "true_false",
-      prompt: "\"Anlam Belirsizliği ve Giderilmesi\" başlığı \"Anlam Belirsizliği ve Giderilmesi\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Anlam Belirsizliği ve Giderilmesi" başlığı "Anlam Belirsizliği ve Giderilmesi" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Anlam Belirsizliği ve Giderilmesi\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Anlam Belirsizliği ve Giderilmesi" konusu altında işlenir.',
     },
     {
       id: "199-fb-199-1-1",
       subtopicId: "199-1",
       type: "fill_blank",
-      prompt: "\"Anlam Belirsizliği ve Giderilmesi\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"Anlam Belirsizliği ve Giderilmesi" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -169,7 +196,8 @@ export const topicContent199: TopicContent = {
       id: "quiz-199-199-1-1",
       subtopicId: "199-1",
       type: "multiple_choice",
-      prompt: "\"Anlam Belirsizliği ve Giderilmesi\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Anlam Belirsizliği ve Giderilmesi" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Sadece kelime listesi",
@@ -177,13 +205,15 @@ export const topicContent199: TopicContent = {
         "Anlam Belirsizliği ve Giderilmesi",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Anlam Belirsizliği ve Giderilmesi\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Anlam Belirsizliği ve Giderilmesi" başlığı altındadır.',
     },
     {
       id: "quiz-199-199-1-2",
       subtopicId: "199-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"Anlam Belirsizliği ve Giderilmesi\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "Anlam Belirsizliği ve Giderilmesi" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +227,8 @@ export const topicContent199: TopicContent = {
       id: "quiz-199-199-1-3",
       subtopicId: "199-1",
       type: "multiple_choice",
-      prompt: "\"Anlam Belirsizliği ve Giderilmesi\" çalışırken hangisi doğrudur?",
+      prompt:
+        '"Anlam Belirsizliği ve Giderilmesi" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -211,17 +242,14 @@ export const topicContent199: TopicContent = {
       id: "quiz-199-level",
       subtopicId: "199-1",
       type: "multiple_choice",
-      prompt: "\"Anlam Belirsizliği ve Giderilmesi\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Yanlış seviye",
-        "C2",
-        "Seviye yok",
-      ],
+      prompt:
+        '"Anlam Belirsizliği ve Giderilmesi" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Yanlış seviye", "C2", "Seviye yok"],
       correctIndex: 2,
       explanation: "Bu konu C2 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Anlam Belirsizliği ve Giderilmesi konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "Anlam Belirsizliği ve Giderilmesi konusunu pekiştiren quiz. Başarılar.",
 };

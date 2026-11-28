@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent7: TopicContent = {
   topicId: "7",
+  level: "A1",
+  title: "Tekil & Çoğul İsimler",
+  titleEng: "Singular & Plural Nouns",
+  titleEx: "-s, -es, -ies, Irregular Plurals",
+  intro:
+    "Bu bölümde İngilizcede isimlerin **tekil ve çoğul** hâllerini, düzenli çoğul eklerini (**\\-s\\**, **\\-es\\**, **\\-ies\\**) ve düzensiz çoğul biçimlerini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,7 +15,10 @@ export const topicContent7: TopicContent = {
         title: "Tekil & Çoğul İsimler",
         titleEn: "Singular & Plural Nouns",
         paragraphs: [
-          "**Tekil ve Çoğul İsimler** konusu A1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Singular\\**, **\\Plural\\**, **\\-s\\**, **\\-es\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "İngilizcede bir şeyden **birden fazla** söz ederken isim çoğula döner. Çoğulun sonuna gelen ek çoğu zaman **\\-s\\** veya **\\-es\\** biçimindedir. Tekil hâl sözlük biçimidir; **\\book\\** tekil, **\\books\\** çoğuldur — anlam kartlarda **Tekil / Çoğul** sütunlarıyla yan yana verilir.",
+          "Düzenli çoğulda çoğu kelime **\\-s\\** alır: **\\cat → cats\\**, **\\engineer → engineers\\**. **\\-s\\**, **\\-sh\\**, **\\-ch\\**, **\\-x\\** veya **\\-o\\** ile biten birçok kelimede **\\-es\\** duyulur: **\\box → boxes\\**, **\\watch → watches\\**, **\\potato → potatoes\\**.",
+          "Sessiz + **\\y\\** ile biten kelimelerde **\\y\\** düşer, **\\-ies\\** gelir: **\\city → cities\\**, **\\party → parties\\**. Ünlü + **\\y\\** ile bitenlerde çoğu zaman yalnızca **\\-s\\** eklenir (**\\boy → boys\\**). Bu kuralın istisnaları vardır; karttaki **\\-ies\\** örneklerini ezber grupları hâlinde çalış.",
+          "Bazı isimler **düzensiz** çoğul alır; kök değişir: **\\man → men\\**, **\\mouse → mice\\**, **\\foot → feet\\**. Bunlar sınırlı sayıda kalıp içinde öğrenilir. Çoğul seçimi **\\There are\\**, sayılar ve **\\many\\** gibi kelimelerle birlikte doğru fiil seçmek için şarttır; tek tek kelimeleri karttan okuyup Türkçe karşılığına bak.",
         ],
         examplesTitle: "İşlenecek kalıplar",
         examplesLayout: "columns",

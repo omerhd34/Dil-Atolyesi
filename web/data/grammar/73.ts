@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent73: TopicContent = {
   topicId: "73",
+  level: "B1",
+  title: "İkinci Koşul",
+  titleEng: "Second Conditional",
+  titleEx: "If + Past Simple, Would + Verb",
+  intro:
+    "Bu bölümde **\\if\\** + **\\Past Simple\\**, **\\would\\** + fiil ile kurulan **ikinci koşul** (gerçek dışı şimdi/gelecek) cümlelerini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,26 +15,49 @@ export const topicContent73: TopicContent = {
         title: "İkinci Koşul",
         titleEn: "Second Conditional",
         paragraphs: [
-          "Koşul cümlelerinde şart ve sonuç ilişkisini net kurarsın. Kartta gördüğün kalıplar arasında **\\If + Past Simple\\**, **\\Would + Verb\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Second conditional\\** hayali veya düşük olasılıklı durumlar: **\\If I had money, I would buy a car.\\** (şu an parası yok). **\\If\\** kısmı **\\Past Simple\\**, sonuç **\\would + V1\\**.",
+          "**\\Were\\** tüm özneler için resmi yazımda tercih edilebilir: **\\If I were you, I would rest.\\**",
+          "Asıl cümle **\\If\\** ile başlayabilir; virgül kullanımına dikkat et. Ters çevrilmiş düzen de yaygındır: **\\I would travel more if I had time.\\**",
+          "İki gerçek dışı durum hayal et; biri tavsiye (**\\If I were you\\**), biri istek biçiminde yaz.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Second conditional",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "If + Past Simple",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\If I won\\ the lottery, I \\would travel\\ the world.",
+            tr: "Piyangoyu kazansam dünyayı gezerdim.",
+            note: "hayal",
           },
           {
-            en: "Would + Verb",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\If she \\were\\ here, she \\would help\\ us.",
+            tr: "Burada olsaydı bize yardım ederdi.",
+            note: "were",
           },
+          {
+            en: "I \\would buy\\ a house \\if I had\\ enough savings.",
+            tr: "Yeterli birikimim olsa ev alırdım.",
+            note: "ters düzen",
+          },
+          {
+            en: "\\If it didn't rain\\, we \\could\\ have a picnic.",
+            tr: "Yağmur yağmasa piknik yapabilirdik.",
+            note: "could",
+          },
+          {
+            en: "What \\would you do\\ \\if you lost\\ your job?",
+            tr: "İşini kaybetsen ne yapardın?",
+            note: "soru",
+          },
+          {
+            en: "\\If I were you\\, I \\wouldn't worry\\.",
+            tr: "Senin yerinde olsam endişelenmezdim.",
+            note: "tavsiye",
+          }
         ],
       },
     ],
@@ -38,7 +67,7 @@ export const topicContent73: TopicContent = {
       id: "73-ex-73-1-1",
       subtopicId: "73-1",
       type: "multiple_choice",
-      prompt: "\"İkinci Koşul\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İkinci Koşul" alt konusu hangi ana konuya aittir?',
       options: [
         "İkinci Koşul",
         "Tamamen farklı bir konu",
@@ -46,13 +75,13 @@ export const topicContent73: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İkinci Koşul\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İkinci Koşul" başlığı altındadır.',
     },
     {
       id: "73-ex-73-1-2",
       subtopicId: "73-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"İkinci Koşul\" için doğru yaklaşım hangisidir?",
+      prompt: 'B1 seviyesindeki "İkinci Koşul" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +95,16 @@ export const topicContent73: TopicContent = {
       id: "73-tf-73-1-1",
       subtopicId: "73-1",
       type: "true_false",
-      prompt: "\"İkinci Koşul\" başlığı \"İkinci Koşul\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt: '"İkinci Koşul" başlığı "İkinci Koşul" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İkinci Koşul\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "İkinci Koşul" konusu altında işlenir.',
     },
     {
       id: "73-fb-73-1-1",
       subtopicId: "73-1",
       type: "fill_blank",
-      prompt: "\"İkinci Koşul\" konusu _____ seviyesine uygundur.",
+      prompt: '"İkinci Koşul" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -164,7 +190,7 @@ export const topicContent73: TopicContent = {
       id: "quiz-73-73-1-1",
       subtopicId: "73-1",
       type: "multiple_choice",
-      prompt: "\"İkinci Koşul\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İkinci Koşul" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Hiçbiri",
@@ -172,13 +198,13 @@ export const topicContent73: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"İkinci Koşul\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İkinci Koşul" başlığı altındadır.',
     },
     {
       id: "quiz-73-73-1-2",
       subtopicId: "73-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"İkinci Koşul\" için doğru yaklaşım hangisidir?",
+      prompt: 'B1 seviyesindeki "İkinci Koşul" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Konuyu tamamen atlamak",
@@ -192,7 +218,7 @@ export const topicContent73: TopicContent = {
       id: "quiz-73-73-1-3",
       subtopicId: "73-1",
       type: "multiple_choice",
-      prompt: "\"İkinci Koşul\" çalışırken hangisi doğrudur?",
+      prompt: '"İkinci Koşul" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -206,13 +232,8 @@ export const topicContent73: TopicContent = {
       id: "quiz-73-level",
       subtopicId: "73-1",
       type: "multiple_choice",
-      prompt: "\"İkinci Koşul\" konusu hangi seviyeye aittir?",
-      options: [
-        "Seviye yok",
-        "B1",
-        "Yanlış seviye",
-        "Belirsiz",
-      ],
+      prompt: '"İkinci Koşul" konusu hangi seviyeye aittir?',
+      options: ["Seviye yok", "B1", "Yanlış seviye", "Belirsiz"],
       correctIndex: 1,
       explanation: "Bu konu B1 seviyesindedir.",
     },

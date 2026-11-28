@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent116: TopicContent = {
   topicId: "116",
+  level: "B2",
+  title: "İleri Edilgen Yapılar",
+  titleEng: "Advanced Passive Voice",
+  titleEx: "Passive Modals, Get Passive, Have Something Done",
+  intro:
+    "Bu bölümde **modal edilgen**, **\\get\\** edilgeni ve **\\have something done\\** gibi **ileri edilgen** kalıpları öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent116: TopicContent = {
         title: "İleri Edilgen Yapılar",
         titleEn: "Advanced Passive Voice",
         paragraphs: [
-          "Edilgen yapıda özne eylemi yapan değil, eylemden etkilenendir. Kartta gördüğün kalıplar arasında **\\Passive Modals\\**, **\\Get Passive\\**, **\\Have Something Done\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Modal + **\\be\\** + **\\V3\\**: **\\This can be done\\**, **\\It must be finished today.\\**",
+          "**\\Get\\** edilgeni konuşma dili: **\\I got fired.\\** (= **\\I was fired\\**)",
+          "**\\Have something done\\** hizmet edilgeni ile birleşir.",
+          "İş yerinden üç farklı edilgen örnek yaz.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "İleri edilgen",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Passive Modals",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The work \\must be completed\\ today.",
+            tr: "İş bugün tamamlanmalı.",
+            note: "modal passive",
           },
           {
-            en: "Get Passive",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "This \\can be fixed\\ easily.",
+            tr: "Bu kolayca tamir edilebilir.",
+            note: "can be + V3",
           },
           {
-            en: "Have Something Done",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He \\got arrested\\ last night.",
+            tr: "Dün gece tutuklandı.",
+            note: "get passive",
           },
+          {
+            en: "The room \\is being painted\\.",
+            tr: "Oda boyanıyor.",
+            note: "continuous passive",
+          },
+          {
+            en: "Reports \\are said to be\\ ready.",
+            tr: "Raporların hazır olduğu söyleniyor.",
+            note: "are said to",
+          },
+          {
+            en: "I \\had my teeth cleaned\\.",
+            tr: "Dişlerimi temizlettim.",
+            note: "have done",
+          }
         ],
       },
     ],
@@ -43,7 +67,7 @@ export const topicContent116: TopicContent = {
       id: "116-ex-116-1-1",
       subtopicId: "116-1",
       type: "multiple_choice",
-      prompt: "\"İleri Edilgen Yapılar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Edilgen Yapılar" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Edilgen Yapılar",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent116: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Edilgen Yapılar\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Edilgen Yapılar" başlığı altındadır.',
     },
     {
       id: "116-ex-116-1-2",
       subtopicId: "116-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"İleri Edilgen Yapılar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "İleri Edilgen Yapılar" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,18 @@ export const topicContent116: TopicContent = {
       id: "116-tf-116-1-1",
       subtopicId: "116-1",
       type: "true_false",
-      prompt: "\"İleri Edilgen Yapılar\" başlığı \"İleri Edilgen Yapılar\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Edilgen Yapılar" başlığı "İleri Edilgen Yapılar" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Edilgen Yapılar\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Edilgen Yapılar" konusu altında işlenir.',
     },
     {
       id: "116-fb-116-1-1",
       subtopicId: "116-1",
       type: "fill_blank",
-      prompt: "\"İleri Edilgen Yapılar\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Edilgen Yapılar" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -169,7 +193,7 @@ export const topicContent116: TopicContent = {
       id: "quiz-116-116-1-1",
       subtopicId: "116-1",
       type: "multiple_choice",
-      prompt: "\"İleri Edilgen Yapılar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Edilgen Yapılar" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Edilgen Yapılar",
         "Sadece kelime listesi",
@@ -177,13 +201,14 @@ export const topicContent116: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Edilgen Yapılar\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Edilgen Yapılar" başlığı altındadır.',
     },
     {
       id: "quiz-116-116-1-2",
       subtopicId: "116-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"İleri Edilgen Yapılar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "İleri Edilgen Yapılar" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -197,7 +222,7 @@ export const topicContent116: TopicContent = {
       id: "quiz-116-116-1-3",
       subtopicId: "116-1",
       type: "multiple_choice",
-      prompt: "\"İleri Edilgen Yapılar\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Edilgen Yapılar" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -211,13 +236,8 @@ export const topicContent116: TopicContent = {
       id: "quiz-116-level",
       subtopicId: "116-1",
       type: "multiple_choice",
-      prompt: "\"İleri Edilgen Yapılar\" konusu hangi seviyeye aittir?",
-      options: [
-        "B2",
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-      ],
+      prompt: '"İleri Edilgen Yapılar" konusu hangi seviyeye aittir?',
+      options: ["B2", "Belirsiz", "Seviye yok", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu B2 seviyesindedir.",
     },

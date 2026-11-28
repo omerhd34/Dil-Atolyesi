@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent3: TopicContent = {
   topicId: "3",
+  level: "A1",
+  title: "To Be – Olumlu, Olumsuz ve Soru Yapıları",
+  titleEng: "To Be – Affirmative, Negative, and Interrogative Forms",
+  titleEx: "Am, Is, Are",
+  intro:
+    "Bu bölümde **\\Am\\**, **\\Is\\**, **\\Are\\** yardımcı fiillerini kullanarak kim olduğunu, nasıl hissettiğini ve nerede bulunduğunu ifade etmeyi; olumlu, olumsuz ve soru cümleleri kurmayı öğrenirsin.",
   viewMinutes: 8,
   quizIntro:
     "Bu quiz **\\To Be\\** çekimlerini ölçer: olumlu, olumsuz, soru ve kısaltmalar. Özneye göre doğru **\\Am\\**, **\\Is\\**, **\\Are\\** seçimine dikkat et.",
@@ -12,9 +18,10 @@ export const topicContent3: TopicContent = {
         title: "Olmak Fiili: Olumlu Cümleler",
         titleEn: "To Be — Affirmative",
         paragraphs: [
-          "**\\To be\\** fiili Türkçedeki **olmak / -dır / -dir** anlamına gelir. Şimdiki durumu anlatırken üç biçimi kullanılır: **\\am\\**, **\\is\\**, **\\are\\**. Hangisini kullanacağın özneye bağlıdır.",
-          "**\\I\\** ile her zaman **\\am\\** gelir: **\\I am a student.\\** **\\He, she, it\\** ile **\\is\\** kullanılır: **\\She is happy.\\** **\\You, we, they\\** ile ise **\\are\\** gelir: **\\They are teachers.\\**",
-          "Temel kalıp şöyledir: **özne + \\am/is/are\\ + tamamlayıcı**. Tamamlayıcı bir meslek , bir sıfat veya bir yer olabilir. Bu yapı kendini tanıtmak, duygu söylemek ve konum bildirmek için günlük İngilizcenin omurgasıdır.",
+          "Olumlu **\\to be\\** cümlelerinde sıra şöyledir: **özne + \\am / is / are\\ + tamamlayıcı**. Tamamlayıcı meslek (**\\a doctor\\**), sıfat (**\\happy\\**) veya yer (**\\at home\\**) olabilir. Cümle Türkçede çoğu zaman **-dır / -dir** veya **olmak** ile karşılanır; İngilizcede ise bu anlamı taşıyan fiil ayrı bir kelimedir.",
+          "**\\I\\** ile yalnızca **\\am\\** kullanılır: **\\I am tired.\\** **\\He\\**, **\\she\\**, **\\it\\** tekil öznelerle **\\is\\** gelir. **\\You\\**, **\\we\\**, **\\they\\** ile **\\are\\** kullanılır. Tabloda her özne için hazır bir örnek cümle göreceksin; önce özneyi oku, ardından doğru fiili söylemeye alış.",
+          "Meslek bildirirken çoğu zaman tekil, sayılabilir isimlerden önce **\\a\\** veya **\\an\\** gelir: **\\I am a student.\\**, **\\He is an engineer.\\** (Ses bilgisi ileride tanımlıklar konusunda ayrıntılanır.) Sıfatlar ve yer ifadelerinde tanımlık şart değildir: **\\She is happy.\\**, **\\They are at home.\\**",
+          "Bu bölüm yalnızca **olumlu** yapıya odaklanır. Olumsuz (**\\is not\\**, **\\aren't\\**), soru (**\\Is she…?\\**) ve konuşmadaki kısaltmalar (**\\I'm\\**, **\\you're\\**) aşağıdaki alt başlıklarda aynı örnek öznelerle pekiştirilir.",
         ],
         examplesTitle: "Olumlu örnekler",
         examplesLayout: "columns",

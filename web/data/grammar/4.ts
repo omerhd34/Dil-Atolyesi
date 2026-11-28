@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent4: TopicContent = {
   topicId: "4",
+  level: "A1",
+  title: "İyelik Sıfatları",
+  titleEng: "Possessive Adjectives",
+  titleEx: "My, Your, His, Her, Its, Our, Their",
+  intro:
+    "Bu bölümde **\\My\\**, **\\Your\\**, **\\His\\**, **\\Her\\**, **\\Its\\**, **\\Our\\**, **\\Their\\** iyelik sıfatlarını, Türkçe karşılıklarını ve bir eşyanın ya da varlığın kime ait olduğunu belirtmek için cümle içinde nasıl kullanıldıklarını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,7 +15,10 @@ export const topicContent4: TopicContent = {
         title: "İyelik Sıfatları",
         titleEn: "Possessive Adjectives",
         paragraphs: [
-          "**İyelik Sıfatları** konusu A1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\My\\**, **\\Your\\**, **\\His\\**, **\\Her\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "İyelik sıfatları (**\\my\\**, **\\your\\**, **\\his\\** …) her zaman **ismin hemen önünde** durur. Türkçedeki **benim kitabım** ifadesindeki **benim** kısmına benzerler; fakat İngilizcede isim tekil kalsa bile iyelik sıfatı **çoğullaşmaz**: **\\my book\\**, **\\their car\\**.",
+          "Hangi sıfatın geleceği **sahibin kim olduğuna** bağlıdır, ismin cinsiyetine değil. Erkek birine ait şey için **\\his pen\\**, kadına ait şey için **\\her bag\\** dersin. **\\Its\\** yalnızca hayvan, eşya veya soyut varlıklar için kullanılır; günlük konuşmada sık duyulmaz ama **\\The dog is hungry. Its bowl is empty.\\** gibi cümlelerde gereklidir.",
+          "**\\Your\\** tekil ve çoğul karşıda olan kişi için ortaktır. **\\Our\\** konuşanı da içeren gruba, **\\their\\** ise başkalarına ait çoklu şeylere işaret eder. Özne zamirleriyle eşleştir: **\\I\\** → **\\my\\**, **\\you\\** → **\\your\\**, **\\he\\** → **\\his\\**, **\\she\\** → **\\her\\**, **\\it\\** → **\\its\\**, **\\we\\** → **\\our\\**, **\\they\\** → **\\their\\**.",
+          "İyelik sıfatından sonra gelen ismin önüne bir daha özne veya iyelik sıfatı koymazsın. **\\My your book\\** veya **\\His her phone\\** gibi üst üste gelen yapılar yanlıştır. Karttaki sıfatları ezbere değil, küçük cümleler kurarak (**\\This is my key.\\**, **\\Their house is big.\\**) çalış.",
         ],
         examplesTitle: "İşlenecek kalıplar",
         examplesLayout: "columns",

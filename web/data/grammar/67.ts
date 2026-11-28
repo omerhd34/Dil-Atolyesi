@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent67: TopicContent = {
   topicId: "67",
+  level: "B1",
+  title: "Geçmişte Süreklilik",
+  titleEng: "Past Continuous",
+  titleEx: "Was / Were + V-ing, While, When",
+  intro:
+    "Bu bölümde **\\was\\** / **\\were\\** + **\\-ing\\** ile geçmişte **belirli bir anda devam eden** eylemi anlatan **\\Past Continuous\\** yapısını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent67: TopicContent = {
         title: "Geçmişte Süreklilik",
         titleEn: "Past Continuous",
         paragraphs: [
-          "Geçmişte süren veya kesilen eylemleri zaman çizgisinde ayırmayı öğrenirsin. Kartta gördüğün kalıplar arasında **\\Was / Were + V-ing\\**, **\\While\\**, **\\When\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Past Continuous\\**: **\\was/were + V-ing\\**. Geçmişte bir an veya süre içinde «o sırada oluyordu»: **\\I was cooking at seven.\\**",
+          "**\\When\\** ile kesişen olaylarda uzun eylem **\\Continuous\\**, kısa kesen eylem **\\Past Simple\\**: **\\I was sleeping when the phone rang.\\**",
+          "**\\While\\** genelde iki paralel **\\Continuous\\** eylemi bağlar: **\\While I was walking, it started to rain.\\**",
+          "Dün akşamını anlat: bir **\\Past Continuous\\** arka plan, bir **\\Past Simple\\** kesen olay kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Past Continuous örnekleri",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Was / Were + V-ing",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\was watching\\ TV at nine.",
+            tr: "Saat dokuzda televizyon izliyordum.",
+            note: "belirli an",
           },
           {
-            en: "While",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They \\were playing\\ in the garden.",
+            tr: "Bahçede oynuyorlardı.",
+            note: "were + V-ing",
           },
           {
-            en: "When",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\was studying\\ while he \\was cooking\\.",
+            tr: "O yemek yaparken o ders çalışıyordu.",
+            note: "while",
           },
+          {
+            en: "I \\was sleeping\\ when you \\called\\.",
+            tr: "Aradığında uyuyordum.",
+            note: "when + Past Simple",
+          },
+          {
+            en: "It \\was raining\\ all morning.",
+            tr: "Bütün sabah yağmur yağıyordu.",
+            note: "süre",
+          },
+          {
+            en: "What \\were you doing\\ at midnight?",
+            tr: "Gece yarısı ne yapıyordun?",
+            note: "soru",
+          }
         ],
       },
     ],
@@ -43,7 +67,7 @@ export const topicContent67: TopicContent = {
       id: "67-ex-67-1-1",
       subtopicId: "67-1",
       type: "multiple_choice",
-      prompt: "\"Geçmişte Süreklilik\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Geçmişte Süreklilik" alt konusu hangi ana konuya aittir?',
       options: [
         "Geçmişte Süreklilik",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent67: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Geçmişte Süreklilik\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Geçmişte Süreklilik" başlığı altındadır.',
     },
     {
       id: "67-ex-67-1-2",
       subtopicId: "67-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Geçmişte Süreklilik\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Geçmişte Süreklilik" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,18 @@ export const topicContent67: TopicContent = {
       id: "67-tf-67-1-1",
       subtopicId: "67-1",
       type: "true_false",
-      prompt: "\"Geçmişte Süreklilik\" başlığı \"Geçmişte Süreklilik\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Geçmişte Süreklilik" başlığı "Geçmişte Süreklilik" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Geçmişte Süreklilik\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Geçmişte Süreklilik" konusu altında işlenir.',
     },
     {
       id: "67-fb-67-1-1",
       subtopicId: "67-1",
       type: "fill_blank",
-      prompt: "\"Geçmişte Süreklilik\" konusu _____ seviyesine uygundur.",
+      prompt: '"Geçmişte Süreklilik" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -169,7 +193,7 @@ export const topicContent67: TopicContent = {
       id: "quiz-67-67-1-1",
       subtopicId: "67-1",
       type: "multiple_choice",
-      prompt: "\"Geçmişte Süreklilik\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Geçmişte Süreklilik" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -177,13 +201,14 @@ export const topicContent67: TopicContent = {
         "Geçmişte Süreklilik",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Geçmişte Süreklilik\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Geçmişte Süreklilik" başlığı altındadır.',
     },
     {
       id: "quiz-67-67-1-2",
       subtopicId: "67-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Geçmişte Süreklilik\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Geçmişte Süreklilik" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -197,7 +222,7 @@ export const topicContent67: TopicContent = {
       id: "quiz-67-67-1-3",
       subtopicId: "67-1",
       type: "multiple_choice",
-      prompt: "\"Geçmişte Süreklilik\" çalışırken hangisi doğrudur?",
+      prompt: '"Geçmişte Süreklilik" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -211,13 +236,8 @@ export const topicContent67: TopicContent = {
       id: "quiz-67-level",
       subtopicId: "67-1",
       type: "multiple_choice",
-      prompt: "\"Geçmişte Süreklilik\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Yanlış seviye",
-        "B1",
-        "Seviye yok",
-      ],
+      prompt: '"Geçmişte Süreklilik" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Yanlış seviye", "B1", "Seviye yok"],
       correctIndex: 2,
       explanation: "Bu konu B1 seviyesindedir.",
     },

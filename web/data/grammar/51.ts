@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent51: TopicContent = {
   topicId: "51",
+  level: "A2",
+  title: "Gerund ve Mastar – Verb + -  ing / To + Verb",
+  titleEng: "Gerund ve Infinitive – Verb + -  ing / To + Verb",
+  titleEx: "Verb + -ing, Verb + To Infinitive, Like Doing, Want To",
+  intro:
+    "Bu bölümde **\\verb + -ing\\** (gerund) ve **\\verb + to\\** (mastar) kalıplarının temel anlam farkını ve yaygın fiilleri öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,38 @@ export const topicContent51: TopicContent = {
         title: "Gerund ve Mastar – Verb + -  ing / To + Verb",
         titleEn: "Gerund ve Infinitive – Verb + -  ing / To + Verb",
         paragraphs: [
-          "Fiilden türeyen **\\-ing\\** ve **\\to\\** kalıpları fiil yan yana getirir. Kartta gördüğün kalıplar arasında **\\Verb + -ing\\**, **\\Verb + To Infinitive\\**, **\\Like Doing\\**, **\\Want To\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Like / love / hate\\** sonrası **\\-ing\\** veya **\\to\\** mümkün: **\\I like swimming.\\** / **\\I like to swim.\\** Anlam çoğu zaman yakındır.",
+          "**\\Want\\**, **\\need\\**, **\\decide\\** genelde **\\to\\** alır: **\\I want to learn.\\**",
+          "**\\Enjoy\\**, **\\finish\\** çoğunlukla yalnızca **\\-ing\\**: **\\She enjoys reading.\\**",
+          "Beş fiil seç; hangisinin **-ing**, hangisinin **to** istediğini not et ve örnek cümle yaz.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Gerund & infinitive",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Verb + -ing",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I enjoy \\reading\\.",
+            tr: "Okumaktan hoşlanırım.",
+            note: "enjoy + -ing",
           },
           {
-            en: "Verb + To Infinitive",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She wants \\to travel\\.",
+            tr: "Seyahat etmek istiyor.",
+            note: "want + to",
           },
           {
-            en: "Like Doing",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He likes \\cooking\\.",
+            tr: "Yemek yapmayı sever.",
+            note: "like + -ing",
           },
           {
-            en: "Want To",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They decided \\to stay\\.",
+            tr: "Kalmaya karar verdiler.",
+            note: "decide + to",
           },
         ],
       },
@@ -48,7 +57,8 @@ export const topicContent51: TopicContent = {
       id: "51-ex-51-1-1",
       subtopicId: "51-1",
       type: "multiple_choice",
-      prompt: "\"Gerund ve Mastar – Verb + -  ing / To + Verb\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Gerund ve Mastar – Verb + -  ing / To + Verb" alt konusu hangi ana konuya aittir?',
       options: [
         "Gerund ve Mastar – Verb + -  ing / To + Verb",
         "Tamamen farklı bir konu",
@@ -56,13 +66,15 @@ export const topicContent51: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Gerund ve Mastar – Verb + -  ing / To + Verb\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Gerund ve Mastar – Verb + -  ing / To + Verb" başlığı altındadır.',
     },
     {
       id: "51-ex-51-1-2",
       subtopicId: "51-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Gerund ve Mastar – Verb + -  ing / To + Verb\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Gerund ve Mastar – Verb + -  ing / To + Verb" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +88,19 @@ export const topicContent51: TopicContent = {
       id: "51-tf-51-1-1",
       subtopicId: "51-1",
       type: "true_false",
-      prompt: "\"Gerund ve Mastar – Verb + -  ing / To + Verb\" başlığı \"Gerund ve Mastar – Verb + -  ing / To + Verb\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Gerund ve Mastar – Verb + -  ing / To + Verb" başlığı "Gerund ve Mastar – Verb + -  ing / To + Verb" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Gerund ve Mastar – Verb + -  ing / To + Verb\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Gerund ve Mastar – Verb + -  ing / To + Verb" konusu altında işlenir.',
     },
     {
       id: "51-fb-51-1-1",
       subtopicId: "51-1",
       type: "fill_blank",
-      prompt: "\"Gerund ve Mastar – Verb + -  ing / To + Verb\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"Gerund ve Mastar – Verb + -  ing / To + Verb" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -174,7 +186,8 @@ export const topicContent51: TopicContent = {
       id: "quiz-51-51-1-1",
       subtopicId: "51-1",
       type: "multiple_choice",
-      prompt: "\"Gerund ve Mastar – Verb + -  ing / To + Verb\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Gerund ve Mastar – Verb + -  ing / To + Verb" alt konusu hangi ana konuya aittir?',
       options: [
         "Gerund ve Mastar – Verb + -  ing / To + Verb",
         "Sadece kelime listesi",
@@ -182,13 +195,15 @@ export const topicContent51: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Gerund ve Mastar – Verb + -  ing / To + Verb\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Gerund ve Mastar – Verb + -  ing / To + Verb" başlığı altındadır.',
     },
     {
       id: "quiz-51-51-1-2",
       subtopicId: "51-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Gerund ve Mastar – Verb + -  ing / To + Verb\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Gerund ve Mastar – Verb + -  ing / To + Verb" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -202,7 +217,8 @@ export const topicContent51: TopicContent = {
       id: "quiz-51-51-1-3",
       subtopicId: "51-1",
       type: "multiple_choice",
-      prompt: "\"Gerund ve Mastar – Verb + -  ing / To + Verb\" çalışırken hangisi doğrudur?",
+      prompt:
+        '"Gerund ve Mastar – Verb + -  ing / To + Verb" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Hiç örnek okumamak",
@@ -216,17 +232,14 @@ export const topicContent51: TopicContent = {
       id: "quiz-51-level",
       subtopicId: "51-1",
       type: "multiple_choice",
-      prompt: "\"Gerund ve Mastar – Verb + -  ing / To + Verb\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Belirsiz",
-        "Seviye yok",
-        "A2",
-      ],
+      prompt:
+        '"Gerund ve Mastar – Verb + -  ing / To + Verb" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Belirsiz", "Seviye yok", "A2"],
       correctIndex: 3,
       explanation: "Bu konu A2 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Gerund ve Mastar – Verb + -  ing / To + Verb konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "Gerund ve Mastar – Verb + -  ing / To + Verb konusunu pekiştiren quiz. Başarılar.",
 };

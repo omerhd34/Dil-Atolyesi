@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent171: TopicContent = {
   topicId: "171",
+  level: "C1",
+  title: "İsim Cümlecikleri",
+  titleEng: "Noun Clause Structures",
+  titleEx: "That-Clause, Wh-Clause, Whether",
+  intro:
+    "Bu bölümde **İsim Cümlecikleri** konusunda **\\That-Clause\\**, **\\Wh-Clause\\**, **\\Whether\\** kullanarak uzun isim öbeklerini doğru sırayla kurmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent171: TopicContent = {
         title: "İsim Cümlecikleri",
         titleEn: "Noun Clause Structures",
         paragraphs: [
-          "**İsim Cümlecikleri** konusu C1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\That-Clause\\**, **\\Wh-Clause\\**, **\\Whether\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İsim Cümlecikleri** ****\\That-Clause\\**, **\\Wh-Clause\\**, **\\Whether\\**** ile isim öbeğini ön ve arka eklerle genişletir; C1 metinlerde yoğun bilgi taşır.",
+          "**\\Pre-Modifiers\\** sıfat ve belirteç sırasını sabitler (opinion–size–age–shape…). **\\Post-Modifiers\\** participle veya relative clause ile ismi genişletir.",
+          "**\\Noun Phrase\\** tek başına özne veya nesne olabilir; çekirdek ismi bulmak için önce post-modifier'ı ayır.",
+          "Uzun bir **\\Whether\\** öznesi seç; Türkçeye çevirirken parçalara bölerek anlamı koru.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "That-Clause",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\That-Clause\\ — The fact that she resigned surprised everyone.",
+            tr: "İstifa ettiği gerçeği herkesi şaşırttı.",
+            note: "That-Clause",
           },
           {
-            en: "Wh-Clause",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\That-Clause\\ — I hope that you will reconsider.",
+            tr: "Yeniden düşünmeni umuyorum.",
+            note: "That-Clause",
           },
           {
-            en: "Whether",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Wh-Clause\\ — I wonder what she meant.",
+            tr: "Ne demek istediğini merak ediyorum.",
+            note: "Wh-Clause",
+          },
+          {
+            en: "\\Wh-Clause\\ — Tell me where they hid the key.",
+            tr: "Anahtarı nereye sakladıklarını söyle.",
+            note: "Wh-Clause",
+          },
+          {
+            en: "I doubt \\whether\\ he will agree.",
+            tr: "Kabul edip etmeyeceğinden şüpheliyim.",
+            note: "Whether",
+          },
+          {
+            en: "She asked \\whether\\ the fee includes tax.",
+            tr: "Ücretin vergiyi kapsayıp kapsamadığını sordu.",
+            note: "Whether",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent171: TopicContent = {
       id: "171-ex-171-1-1",
       subtopicId: "171-1",
       type: "multiple_choice",
-      prompt: "\"İsim Cümlecikleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İsim Cümlecikleri" alt konusu hangi ana konuya aittir?',
       options: [
         "İsim Cümlecikleri",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent171: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İsim Cümlecikleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İsim Cümlecikleri" başlığı altındadır.',
     },
     {
       id: "171-ex-171-1-2",
       subtopicId: "171-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İsim Cümlecikleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İsim Cümlecikleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,17 @@ export const topicContent171: TopicContent = {
       id: "171-tf-171-1-1",
       subtopicId: "171-1",
       type: "true_false",
-      prompt: "\"İsim Cümlecikleri\" başlığı \"İsim Cümlecikleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İsim Cümlecikleri" başlığı "İsim Cümlecikleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İsim Cümlecikleri\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "İsim Cümlecikleri" konusu altında işlenir.',
     },
     {
       id: "171-fb-171-1-1",
       subtopicId: "171-1",
       type: "fill_blank",
-      prompt: "\"İsim Cümlecikleri\" konusu _____ seviyesine uygundur.",
+      prompt: '"İsim Cümlecikleri" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -169,7 +192,7 @@ export const topicContent171: TopicContent = {
       id: "quiz-171-171-1-1",
       subtopicId: "171-1",
       type: "multiple_choice",
-      prompt: "\"İsim Cümlecikleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İsim Cümlecikleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -177,13 +200,14 @@ export const topicContent171: TopicContent = {
         "İsim Cümlecikleri",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"İsim Cümlecikleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İsim Cümlecikleri" başlığı altındadır.',
     },
     {
       id: "quiz-171-171-1-2",
       subtopicId: "171-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İsim Cümlecikleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İsim Cümlecikleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +221,7 @@ export const topicContent171: TopicContent = {
       id: "quiz-171-171-1-3",
       subtopicId: "171-1",
       type: "multiple_choice",
-      prompt: "\"İsim Cümlecikleri\" çalışırken hangisi doğrudur?",
+      prompt: '"İsim Cümlecikleri" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -211,13 +235,8 @@ export const topicContent171: TopicContent = {
       id: "quiz-171-level",
       subtopicId: "171-1",
       type: "multiple_choice",
-      prompt: "\"İsim Cümlecikleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "Seviye yok",
-        "C1",
-        "Yanlış seviye",
-        "Belirsiz",
-      ],
+      prompt: '"İsim Cümlecikleri" konusu hangi seviyeye aittir?',
+      options: ["Seviye yok", "C1", "Yanlış seviye", "Belirsiz"],
       correctIndex: 1,
       explanation: "Bu konu C1 seviyesindedir.",
     },

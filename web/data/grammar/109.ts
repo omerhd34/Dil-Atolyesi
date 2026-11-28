@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent109: TopicContent = {
   topicId: "109",
+  level: "B2",
+  title: "İleri Wish Yapıları",
+  titleEng: "Advanced Wish Structures",
+  titleEx: "Wish + Past, Wish + Past Perfect",
+  intro:
+    "Bu bölümde **\\wish\\**, **\\would rather\\** ve geçmiş formlarla ileri düzey **dilek ve hayal** ifadelerini pekiştirirsin.",
   lesson: {
     parts: [
       {
@@ -9,26 +15,49 @@ export const topicContent109: TopicContent = {
         title: "İleri Wish Yapıları",
         titleEn: "Advanced Wish Structures",
         paragraphs: [
-          "**İleri Wish Yapıları** konusu B2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Wish + Past\\**, **\\Wish + Past Perfect\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\I wish\\** + **\\would\\** başkasının davranışı için şikâyet: **\\I wish you would listen.\\**",
+          "**\\Wish\\** + **\\could\\** yetenek dileği: **\\I wish I could fly.\\**",
+          "Geçmiş formlar pişmanlık ve gerçek dışılığı güçlendirir.",
+          "Komşu gürültüsü senaryosunda **\\wish\\** + **\\would\\** cümlesi kur.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "İleri wish",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Wish + Past",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\wish\\ you \\would\\ stop interrupting.",
+            tr: "Keşke sözümü kesmeyi bıraksan.",
+            note: "wish + would",
           },
           {
-            en: "Wish + Past Perfect",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\wish\\ I \\could\\ play the piano.",
+            tr: "Keşke piyano çalabilseydim.",
+            note: "wish + could",
           },
+          {
+            en: "She \\wishes\\ she \\hadn't said\\ that.",
+            tr: "Keşke onu söylemeseydi.",
+            note: "Past Perfect",
+          },
+          {
+            en: "I \\wish\\ it \\would\\ stop raining.",
+            tr: "Keşke yağmur yağmayı kesse.",
+            note: "hava",
+          },
+          {
+            en: "He \\wishes\\ he \\were\\ taller.",
+            tr: "Keşke daha uzun olsa.",
+            note: "were",
+          },
+          {
+            en: "We \\wish\\ we \\had bought\\ tickets earlier.",
+            tr: "Keşke biletleri daha erken alsaydık.",
+            note: "pişmanlık",
+          }
         ],
       },
     ],
@@ -38,7 +67,7 @@ export const topicContent109: TopicContent = {
       id: "109-ex-109-1-1",
       subtopicId: "109-1",
       type: "multiple_choice",
-      prompt: "\"İleri Wish Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Wish Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Wish Yapıları",
         "Tamamen farklı bir konu",
@@ -46,13 +75,14 @@ export const topicContent109: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Wish Yapıları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Wish Yapıları" başlığı altındadır.',
     },
     {
       id: "109-ex-109-1-2",
       subtopicId: "109-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"İleri Wish Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "İleri Wish Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +96,18 @@ export const topicContent109: TopicContent = {
       id: "109-tf-109-1-1",
       subtopicId: "109-1",
       type: "true_false",
-      prompt: "\"İleri Wish Yapıları\" başlığı \"İleri Wish Yapıları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Wish Yapıları" başlığı "İleri Wish Yapıları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Wish Yapıları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Wish Yapıları" konusu altında işlenir.',
     },
     {
       id: "109-fb-109-1-1",
       subtopicId: "109-1",
       type: "fill_blank",
-      prompt: "\"İleri Wish Yapıları\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Wish Yapıları" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -164,7 +193,7 @@ export const topicContent109: TopicContent = {
       id: "quiz-109-109-1-1",
       subtopicId: "109-1",
       type: "multiple_choice",
-      prompt: "\"İleri Wish Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Wish Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Wish Yapıları",
         "Sadece kelime listesi",
@@ -172,13 +201,14 @@ export const topicContent109: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Wish Yapıları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Wish Yapıları" başlığı altındadır.',
     },
     {
       id: "quiz-109-109-1-2",
       subtopicId: "109-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"İleri Wish Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "İleri Wish Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -192,7 +222,7 @@ export const topicContent109: TopicContent = {
       id: "quiz-109-109-1-3",
       subtopicId: "109-1",
       type: "multiple_choice",
-      prompt: "\"İleri Wish Yapıları\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Wish Yapıları" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -206,13 +236,8 @@ export const topicContent109: TopicContent = {
       id: "quiz-109-level",
       subtopicId: "109-1",
       type: "multiple_choice",
-      prompt: "\"İleri Wish Yapıları\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "B2",
-        "Yanlış seviye",
-      ],
+      prompt: '"İleri Wish Yapıları" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "B2", "Yanlış seviye"],
       correctIndex: 2,
       explanation: "Bu konu B2 seviyesindedir.",
     },

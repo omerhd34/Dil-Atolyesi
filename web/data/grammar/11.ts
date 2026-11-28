@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent11: TopicContent = {
   topicId: "11",
+  level: "A1",
+  title: "Miktar Belirteçleri",
+  titleEng: "Quantifiers",
+  titleEx: "Some, Any, Much, Many, A Lot Of, Lots Of",
+  intro:
+    "Bu bölümde **\\Some\\**, **\\Any\\**, **\\Much\\**, **\\Many\\**, **\\A Lot Of\\**, **\\Lots Of\\** miktar belirteçlerini, Türkçe karşılıklarını ve sayılabilen veya sayılamayan isimlerle olumlu, olumsuz ve soru cümlelerinde nasıl kullanıldıklarını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,45 +15,48 @@ export const topicContent11: TopicContent = {
         title: "Miktar Belirteçleri",
         titleEn: "Quantifiers",
         paragraphs: [
-          "**\\Some\\** olumlu cümlelerde ve tekliflerde; **\\any\\** soru ve olumsuzda sık görülür. **\\Much\\** sayılamayan, **\\many\\** sayılabilen isimlerle kullanılır. **\\A lot of\\** ve **\\lots of\\** her iki grup için de doğaldır; isim türünü seçerek miktar anlatırsın.",
+          "Miktar belirteçleri isimden **önce** gelir ve **ne kadar** veya **yaklaşık ne miktarda** olduğunu anlatır. Önce ismin **sayılabilen** mi **sayılamayan** mı olduğunu bilmen gerekir; aynı kelime her iki türde çalışmaz.",
+          "**\\Some\\** olumlu cümlelerde ve kibar tekliflerde kullanılır: **\\I have some friends.\\**, **\\Would you like some tea?\\** **\\Any\\** çoğu olumsuz ve soruda «herhangi / hiç» nuansı verir: **\\I don't have any money.\\**, **\\Do you have any brothers?\\** Olumlu günlük cümlede **\\any\\** de mümkündür; A1 düzeyinde önce olumsuz–soru ile eşleştirmeyi öğren.",
+          "**\\Much\\** sayılamayan isimlerle, **\\many\\** sayılabilen çoğullarla gelir. **\\A lot of\\** ve **\\lots of\\** (konuşma dili) her iki türde de doğaldır: **\\a lot of time\\**, **\\lots of people\\**. **\\Much\\** olumlu kısa cümlede daha resmi kalır; günlük dilde **\\a lot of\\** tercih edilir.",
+          "Cümle kurarken şu sırayı izle: olumlu mu olumsuz mu? → isim türü → uygun belirteç. Karttaki örnekleri sesli okuyup **\\some\\** ile **\\any\\** çiftini aynı isimle karşılaştırmayı dene.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Some",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I have \\some\\ apples.",
+            tr: "Biraz elmam var.",
+            note: "Some — olumlu, sayılabilen",
           },
           {
-            en: "Any",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "There isn't \\any\\ milk.",
+            tr: "Hiç süt yok.",
+            note: "Any — olumsuz",
           },
           {
-            en: "Much",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Do you have \\any\\ questions?",
+            tr: "Herhangi bir sorunuz var mı?",
+            note: "Any — soru",
           },
           {
-            en: "Many",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She has \\many\\ books.",
+            tr: "Çok kitabı var.",
+            note: "Many — countable",
           },
           {
-            en: "A Lot Of",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "We don't have \\much\\ time.",
+            tr: "Çok vaktimiz yok.",
+            note: "Much — uncountable",
           },
           {
-            en: "Lots Of",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "There are \\a lot of\\ students.",
+            tr: "Çok öğrenci var.",
+            note: "A lot of — her iki tür",
           },
         ],
       },

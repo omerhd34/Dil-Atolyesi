@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent104: TopicContent = {
   topicId: "104",
+  level: "B2",
+  title: "Süregenen Bitmiş Gelecek Zaman",
+  titleEng: "Future Perfect Continuous",
+  titleEx: "Will Have Been + V-ing, For Ten Years",
+  intro:
+    "Bu bölümde **\\will have been\\** + **\\-ing\\** ile gelecekte bir ana kadar süregelen eylemi (**\\Future Perfect Continuous\\**) öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,26 +15,49 @@ export const topicContent104: TopicContent = {
         title: "Süregenen Bitmiş Gelecek Zaman",
         titleEn: "Future Perfect Continuous",
         paragraphs: [
-          "Gelecek zamanı tahmin, plan veya programla eşleştirirsin. Kartta gördüğün kalıplar arasında **\\Will Have Been + V-ing\\**, **\\For Ten Years\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Will have been + V-ing\\**: **\\By next year, I will have been working here for five years.\\**",
+          "Süre vurgusu **\\for\\** ile gelir; **\\by\\** bitiş anını işaret eder.",
+          "**\\Future Perfect\\** bitmiş iş; **\\Future Perfect Continuous\\** o ana kadar süren faaliyet.",
+          "**\\for\\** + süre içeren bir **\\Future Perfect Continuous\\** cümlesi kur.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Future Perfect Continuous",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Will Have Been + V-ing",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\By July\\, I \\will have been studying\\ English \\for three years\\.",
+            tr: "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
+            note: "for + by",
           },
           {
-            en: "For Ten Years",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\will have been waiting\\ \\for two hours\\ \\by then\\.",
+            tr: "O zamana kadar iki saattir bekliyor olacak.",
+            note: "süre",
           },
+          {
+            en: "They \\will have been travelling\\ \\for a month\\ \\by Christmas\\.",
+            tr: "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
+            note: "by Christmas",
+          },
+          {
+            en: "He \\will have been living\\ in Berlin \\for a decade\\ next spring.",
+            tr: "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
+            note: "decade",
+          },
+          {
+            en: "We \\will have been repairing\\ the roof \\all week\\.",
+            tr: "Bütün hafta çatıyı onarıyor olacağız.",
+            note: "all week",
+          },
+          {
+            en: "\\How long\\ will you \\have been working\\ \\by\\ retirement?",
+            tr: "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
+            note: "soru",
+          }
         ],
       },
     ],
@@ -38,7 +67,8 @@ export const topicContent104: TopicContent = {
       id: "104-ex-104-1-1",
       subtopicId: "104-1",
       type: "multiple_choice",
-      prompt: "\"Süregenen Bitmiş Gelecek Zaman\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Süregenen Bitmiş Gelecek Zaman" alt konusu hangi ana konuya aittir?',
       options: [
         "Süregenen Bitmiş Gelecek Zaman",
         "Tamamen farklı bir konu",
@@ -46,13 +76,15 @@ export const topicContent104: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Süregenen Bitmiş Gelecek Zaman\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Süregenen Bitmiş Gelecek Zaman" başlığı altındadır.',
     },
     {
       id: "104-ex-104-1-2",
       subtopicId: "104-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Süregenen Bitmiş Gelecek Zaman\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Süregenen Bitmiş Gelecek Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +98,19 @@ export const topicContent104: TopicContent = {
       id: "104-tf-104-1-1",
       subtopicId: "104-1",
       type: "true_false",
-      prompt: "\"Süregenen Bitmiş Gelecek Zaman\" başlığı \"Süregenen Bitmiş Gelecek Zaman\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Süregenen Bitmiş Gelecek Zaman" başlığı "Süregenen Bitmiş Gelecek Zaman" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Süregenen Bitmiş Gelecek Zaman\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Süregenen Bitmiş Gelecek Zaman" konusu altında işlenir.',
     },
     {
       id: "104-fb-104-1-1",
       subtopicId: "104-1",
       type: "fill_blank",
-      prompt: "\"Süregenen Bitmiş Gelecek Zaman\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"Süregenen Bitmiş Gelecek Zaman" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -164,7 +196,8 @@ export const topicContent104: TopicContent = {
       id: "quiz-104-104-1-1",
       subtopicId: "104-1",
       type: "multiple_choice",
-      prompt: "\"Süregenen Bitmiş Gelecek Zaman\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Süregenen Bitmiş Gelecek Zaman" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Tamamen farklı bir konu",
@@ -172,13 +205,15 @@ export const topicContent104: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Süregenen Bitmiş Gelecek Zaman\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Süregenen Bitmiş Gelecek Zaman" başlığı altındadır.',
     },
     {
       id: "quiz-104-104-1-2",
       subtopicId: "104-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Süregenen Bitmiş Gelecek Zaman\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Süregenen Bitmiş Gelecek Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -192,7 +227,7 @@ export const topicContent104: TopicContent = {
       id: "quiz-104-104-1-3",
       subtopicId: "104-1",
       type: "multiple_choice",
-      prompt: "\"Süregenen Bitmiş Gelecek Zaman\" çalışırken hangisi doğrudur?",
+      prompt: '"Süregenen Bitmiş Gelecek Zaman" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -206,17 +241,13 @@ export const topicContent104: TopicContent = {
       id: "quiz-104-level",
       subtopicId: "104-1",
       type: "multiple_choice",
-      prompt: "\"Süregenen Bitmiş Gelecek Zaman\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Seviye yok",
-        "B2",
-        "Belirsiz",
-      ],
+      prompt: '"Süregenen Bitmiş Gelecek Zaman" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Seviye yok", "B2", "Belirsiz"],
       correctIndex: 2,
       explanation: "Bu konu B2 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Süregenen Bitmiş Gelecek Zaman konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "Süregenen Bitmiş Gelecek Zaman konusunu pekiştiren quiz. Başarılar.",
 };

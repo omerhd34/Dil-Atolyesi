@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent48: TopicContent = {
   topicId: "48",
+  level: "A2",
+  title: "Seçim ve Birliktelik Yapıları",
+  titleEng: "Structures for Selection and Combination",
+  titleEx: "Both / Either / Neither",
+  intro:
+    "Bu bölümde **\\both\\**, **\\either\\** ve **\\neither\\** ile **ikili seçim** ve **«ikisi de / hiçbiri»** anlamlarını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,20 +15,38 @@ export const topicContent48: TopicContent = {
         title: "Seçim ve Birliktelik Yapıları",
         titleEn: "Structures for Selection and Combination",
         paragraphs: [
-          "**Seçim ve Birliktelik Yapıları** konusu A2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Both / Either / Neither\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Both\\** = ikisi de: **\\Both answers are correct.\\** **\\Both of them\\** veya **\\both + plural noun\\**.",
+          "**\\Either\\** = ikisinden biri (olumlu); **\\Either day is fine.\\** Soruda **\\Either … or …\\**.",
+          "**\\Neither\\** = ikisi de değil: **\\Neither option is good.\\** **\\Neither … nor …\\** yapısı.",
+          "İki seçenek sunan bir soruya **both / either / neither** ile cevap veren diyalog yaz.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Both / either / neither",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Both / Either / Neither",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Both\\ sisters live in Ankara.",
+            tr: "İki kız kardeş de Ankara'da.",
+            note: "both",
+          },
+          {
+            en: "You can take \\either\\ road.",
+            tr: "İki yoldan birini seçebilirsin.",
+            note: "either",
+          },
+          {
+            en: "\\Neither\\ film was interesting.",
+            tr: "İki film de ilginç değildi.",
+            note: "neither",
+          },
+          {
+            en: "\\Either\\ tea \\or\\ coffee is fine.",
+            tr: "Çay ya da kahve olur.",
+            note: "either … or",
           },
         ],
       },
@@ -33,7 +57,8 @@ export const topicContent48: TopicContent = {
       id: "48-ex-48-1-1",
       subtopicId: "48-1",
       type: "multiple_choice",
-      prompt: "\"Seçim ve Birliktelik Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Seçim ve Birliktelik Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "Seçim ve Birliktelik Yapıları",
         "Tamamen farklı bir konu",
@@ -41,13 +66,15 @@ export const topicContent48: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Seçim ve Birliktelik Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Seçim ve Birliktelik Yapıları" başlığı altındadır.',
     },
     {
       id: "48-ex-48-1-2",
       subtopicId: "48-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Seçim ve Birliktelik Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Seçim ve Birliktelik Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -61,19 +88,19 @@ export const topicContent48: TopicContent = {
       id: "48-tf-48-1-1",
       subtopicId: "48-1",
       type: "true_false",
-      prompt: "\"Seçim ve Birliktelik Yapıları\" başlığı \"Seçim ve Birliktelik Yapıları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Seçim ve Birliktelik Yapıları" başlığı "Seçim ve Birliktelik Yapıları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Seçim ve Birliktelik Yapıları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Seçim ve Birliktelik Yapıları" konusu altında işlenir.',
     },
     {
       id: "48-fb-48-1-1",
       subtopicId: "48-1",
       type: "fill_blank",
-      prompt: "\"Seçim ve Birliktelik Yapıları\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"Seçim ve Birliktelik Yapıları" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -159,7 +186,8 @@ export const topicContent48: TopicContent = {
       id: "quiz-48-48-1-1",
       subtopicId: "48-1",
       type: "multiple_choice",
-      prompt: "\"Seçim ve Birliktelik Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Seçim ve Birliktelik Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Sadece kelime listesi",
@@ -167,13 +195,15 @@ export const topicContent48: TopicContent = {
         "Seçim ve Birliktelik Yapıları",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Seçim ve Birliktelik Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Seçim ve Birliktelik Yapıları" başlığı altındadır.',
     },
     {
       id: "quiz-48-48-1-2",
       subtopicId: "48-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Seçim ve Birliktelik Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Seçim ve Birliktelik Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -187,7 +217,7 @@ export const topicContent48: TopicContent = {
       id: "quiz-48-48-1-3",
       subtopicId: "48-1",
       type: "multiple_choice",
-      prompt: "\"Seçim ve Birliktelik Yapıları\" çalışırken hangisi doğrudur?",
+      prompt: '"Seçim ve Birliktelik Yapıları" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Hiç örnek okumamak",
@@ -201,17 +231,13 @@ export const topicContent48: TopicContent = {
       id: "quiz-48-level",
       subtopicId: "48-1",
       type: "multiple_choice",
-      prompt: "\"Seçim ve Birliktelik Yapıları\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "A2",
-        "Seviye yok",
-        "Belirsiz",
-      ],
+      prompt: '"Seçim ve Birliktelik Yapıları" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "A2", "Seviye yok", "Belirsiz"],
       correctIndex: 1,
       explanation: "Bu konu A2 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Seçim ve Birliktelik Yapıları konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "Seçim ve Birliktelik Yapıları konusunu pekiştiren quiz. Başarılar.",
 };

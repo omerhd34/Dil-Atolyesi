@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent203: TopicContent = {
   topicId: "203",
+  level: "C2",
+  title: "İroni, Alay ve Hiciv",
+  titleEng: "Irony, Sarcasm and Satire",
+  titleEx: "Irony, Sarcasm, Satire, Tone",
+  intro:
+    "Bu bölümde **İroni, Alay ve Hiciv** konusunda **\\Irony\\**, **\\Sarcasm\\**, **\\Satire\\** ve **\\Tone\\** yapılarını kullanarak bağlama göre anlam ve üslup seçimini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,48 @@ export const topicContent203: TopicContent = {
         title: "İroni, Alay ve Hiciv",
         titleEn: "Irony, Sarcasm and Satire",
         paragraphs: [
-          "İleri düzeyde anlamı milimetrik seçer, karmaşık metinleri güvenle kurarsın. Kartta gördüğün kalıplar arasında **\\Irony\\**, **\\Sarcasm\\**, **\\Satire\\**, **\\Tone\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İroni, Alay ve Hiciv** ****\\Irony\\**, **\\Sarcasm\\**, **\\Satire\\**, **\\Tone\\**** sözcüğün bağlamdaki gerçek işlevini inceler; sözlük anlamı yetmez.",
+          "**\\Pragmatics\\** ve **\\Context\\** konuşmacı niyetini belirler. **\\Speaker Meaning\\** bazen kelime kelime çeviriden farklıdır.",
+          "**\\Implicature\\**, **\\Presupposition\\**, **\\Grice\\** ima teorisiyle ilişkilidir. **\\Register\\**, **\\Irony\\**, **\\Collocations\\** üslup seçimini etkiler.",
+          "Kısa diyalog yaz: bir cümlede **\\Irony\\**, birinde **\\Tone\\** farkını hissettir.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Irony",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Irony\\ says one thing but means another.",
+            tr: "İroni bir şey söyler ama başkasını kasteder.",
+            note: "Irony",
           },
           {
-            en: "Sarcasm",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Tone of voice often signals \\irony\\.",
+            tr: "Ses tonu çoğu zaman ironiyi işaret eder.",
+            note: "Irony",
           },
           {
-            en: "Satire",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Sarcasm\\ can wound even when it sounds funny.",
+            tr: "Alaycılık komik duysa bile yaralayabilir.",
+            note: "Sarcasm",
           },
           {
-            en: "Tone",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Avoid \\sarcasm\\ in sensitive feedback.",
+            tr: "Hassas geri bildirimde alaycılıktan kaçın.",
+            note: "Sarcasm",
+          },
+          {
+            en: "\\Satire\\ criticises society through exaggeration.",
+            tr: "Hiciv toplumu abartıyla eleştirir.",
+            note: "Satire",
+          },
+          {
+            en: "Readers must recognise \\satire\\ to get the joke.",
+            tr: "Şakayı anlamak için okuyucu hicivi tanımalıdır.",
+            note: "Satire",
           },
         ],
       },
@@ -48,7 +67,7 @@ export const topicContent203: TopicContent = {
       id: "203-ex-203-1-1",
       subtopicId: "203-1",
       type: "multiple_choice",
-      prompt: "\"İroni, Alay ve Hiciv\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İroni, Alay ve Hiciv" alt konusu hangi ana konuya aittir?',
       options: [
         "İroni, Alay ve Hiciv",
         "Tamamen farklı bir konu",
@@ -56,13 +75,14 @@ export const topicContent203: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İroni, Alay ve Hiciv\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İroni, Alay ve Hiciv" başlığı altındadır.',
     },
     {
       id: "203-ex-203-1-2",
       subtopicId: "203-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İroni, Alay ve Hiciv\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İroni, Alay ve Hiciv" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +96,18 @@ export const topicContent203: TopicContent = {
       id: "203-tf-203-1-1",
       subtopicId: "203-1",
       type: "true_false",
-      prompt: "\"İroni, Alay ve Hiciv\" başlığı \"İroni, Alay ve Hiciv\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İroni, Alay ve Hiciv" başlığı "İroni, Alay ve Hiciv" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İroni, Alay ve Hiciv\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İroni, Alay ve Hiciv" konusu altında işlenir.',
     },
     {
       id: "203-fb-203-1-1",
       subtopicId: "203-1",
       type: "fill_blank",
-      prompt: "\"İroni, Alay ve Hiciv\" konusu _____ seviyesine uygundur.",
+      prompt: '"İroni, Alay ve Hiciv" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -174,7 +193,7 @@ export const topicContent203: TopicContent = {
       id: "quiz-203-203-1-1",
       subtopicId: "203-1",
       type: "multiple_choice",
-      prompt: "\"İroni, Alay ve Hiciv\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İroni, Alay ve Hiciv" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -182,13 +201,14 @@ export const topicContent203: TopicContent = {
         "İroni, Alay ve Hiciv",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"İroni, Alay ve Hiciv\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İroni, Alay ve Hiciv" başlığı altındadır.',
     },
     {
       id: "quiz-203-203-1-2",
       subtopicId: "203-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İroni, Alay ve Hiciv\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İroni, Alay ve Hiciv" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -202,7 +222,7 @@ export const topicContent203: TopicContent = {
       id: "quiz-203-203-1-3",
       subtopicId: "203-1",
       type: "multiple_choice",
-      prompt: "\"İroni, Alay ve Hiciv\" çalışırken hangisi doğrudur?",
+      prompt: '"İroni, Alay ve Hiciv" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -216,13 +236,8 @@ export const topicContent203: TopicContent = {
       id: "quiz-203-level",
       subtopicId: "203-1",
       type: "multiple_choice",
-      prompt: "\"İroni, Alay ve Hiciv\" konusu hangi seviyeye aittir?",
-      options: [
-        "C2",
-        "Seviye yok",
-        "Belirsiz",
-        "Yanlış seviye",
-      ],
+      prompt: '"İroni, Alay ve Hiciv" konusu hangi seviyeye aittir?',
+      options: ["C2", "Seviye yok", "Belirsiz", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu C2 seviyesindedir.",
     },

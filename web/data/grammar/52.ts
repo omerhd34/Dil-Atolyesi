@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent52: TopicContent = {
   topicId: "52",
+  level: "A2",
+  title: "Fiil Kalıpları",
+  titleEng: "Verb Patterns",
+  titleEx: "Enjoy Doing, Decide To, Stop -ing, Verb Patterns",
+  intro:
+    "Bu bölümde belirli fiillerin **sabit kalıplarını** (**\\enjoy doing\\**, **\\decide to\\**, **\\stop -ing\\**) doğru tamamlamayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,38 @@ export const topicContent52: TopicContent = {
         title: "Fiil Kalıpları",
         titleEn: "Verb Patterns",
         paragraphs: [
-          "**Fiil Kalıpları** konusu A2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Enjoy Doing\\**, **\\Decide To\\**, **\\Stop -ing\\**, **\\Verb Patterns\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Fiil kalıbı ezberlenir; **\\enjoy\\** ardından **\\-ing\\** gelir, **\\decide\\** ardından **\\to\\**.",
+          "**\\Stop + -ing\\** = bir şeyi yapmayı bırakma: **\\stop smoking\\**. **\\Stop + to\\** = bir şey yapmak için durmak: **\\stopped to rest\\**.",
+          "**\\Remember / forget + -ing\\** geçmişteki eylemi; **\\+ to\\** gelecekteki görevi işaret eder (ileri seviyede ayrılır).",
+          "Üç farklı kalıp fiille kısa diyalog yaz.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Verb patterns",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Enjoy Doing",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I enjoy \\playing\\ tennis.",
+            tr: "Tenis oynamaktan hoşlanırım.",
+            note: "enjoy + -ing",
           },
           {
-            en: "Decide To",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "We decided \\to leave\\ early.",
+            tr: "Erken ayrılmaya karar verdik.",
+            note: "decide + to",
           },
           {
-            en: "Stop -ing",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She stopped \\talking\\.",
+            tr: "Konuşmayı kesti.",
+            note: "stop + -ing",
           },
           {
-            en: "Verb Patterns",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He stopped \\to buy\\ milk.",
+            tr: "Süt almak için durdu.",
+            note: "stop + to",
           },
         ],
       },
@@ -48,7 +57,7 @@ export const topicContent52: TopicContent = {
       id: "52-ex-52-1-1",
       subtopicId: "52-1",
       type: "multiple_choice",
-      prompt: "\"Fiil Kalıpları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Fiil Kalıpları" alt konusu hangi ana konuya aittir?',
       options: [
         "Fiil Kalıpları",
         "Tamamen farklı bir konu",
@@ -56,13 +65,14 @@ export const topicContent52: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Fiil Kalıpları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Fiil Kalıpları" başlığı altındadır.',
     },
     {
       id: "52-ex-52-1-2",
       subtopicId: "52-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Fiil Kalıpları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Fiil Kalıpları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +86,17 @@ export const topicContent52: TopicContent = {
       id: "52-tf-52-1-1",
       subtopicId: "52-1",
       type: "true_false",
-      prompt: "\"Fiil Kalıpları\" başlığı \"Fiil Kalıpları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Fiil Kalıpları" başlığı "Fiil Kalıpları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Fiil Kalıpları\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Fiil Kalıpları" konusu altında işlenir.',
     },
     {
       id: "52-fb-52-1-1",
       subtopicId: "52-1",
       type: "fill_blank",
-      prompt: "\"Fiil Kalıpları\" konusu _____ seviyesine uygundur.",
+      prompt: '"Fiil Kalıpları" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -174,7 +182,7 @@ export const topicContent52: TopicContent = {
       id: "quiz-52-52-1-1",
       subtopicId: "52-1",
       type: "multiple_choice",
-      prompt: "\"Fiil Kalıpları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Fiil Kalıpları" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Fiil Kalıpları",
@@ -182,13 +190,14 @@ export const topicContent52: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: "Bu alt konu \"Fiil Kalıpları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Fiil Kalıpları" başlığı altındadır.',
     },
     {
       id: "quiz-52-52-1-2",
       subtopicId: "52-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Fiil Kalıpları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Fiil Kalıpları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -202,7 +211,7 @@ export const topicContent52: TopicContent = {
       id: "quiz-52-52-1-3",
       subtopicId: "52-1",
       type: "multiple_choice",
-      prompt: "\"Fiil Kalıpları\" çalışırken hangisi doğrudur?",
+      prompt: '"Fiil Kalıpları" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -216,13 +225,8 @@ export const topicContent52: TopicContent = {
       id: "quiz-52-level",
       subtopicId: "52-1",
       type: "multiple_choice",
-      prompt: "\"Fiil Kalıpları\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "A2",
-        "Yanlış seviye",
-      ],
+      prompt: '"Fiil Kalıpları" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "A2", "Yanlış seviye"],
       correctIndex: 2,
       explanation: "Bu konu A2 seviyesindedir.",
     },

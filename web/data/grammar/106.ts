@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent106: TopicContent = {
   topicId: "106",
+  level: "B2",
+  title: "Karma Koşul Cümleleri",
+  titleEng: "Mixed Conditionals",
+  titleEx: "If I Had, I Would Be, Mixed Types",
+  intro:
+    "Bu bölümde farklı koşul türlerinin karıştığı **karma koşul cümlelerini** öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent106: TopicContent = {
         title: "Karma Koşul Cümleleri",
         titleEn: "Mixed Conditionals",
         paragraphs: [
-          "Koşul cümlelerinde şart ve sonuç ilişkisini net kurarsın. Kartta gördüğün kalıplar arasında **\\If I Had\\**, **\\I Would Be\\**, **\\Mixed Types\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Klasik karma: geçmiş koşul + şimdiki sonuç **\\If I had studied medicine, I would be a doctor now.\\**",
+          "Tersi: şimdiki koşul + geçmiş sonuç **\\If I were braver, I would have asked her out.\\**",
+          "Zaman çizgisi karışık olsa da anlam net olmalı.",
+          "Bir karma koşul cümlesi yaz ve Türkçe karşılığını kontrol et.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Karma koşullar",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "If I Had",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\If I had taken\\ the job, I \\would be\\ richer now.",
+            tr: "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
+            note: "past → present",
           },
           {
-            en: "I Would Be",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\If I were\\ better at maths, I \\would have passed\\.",
+            tr: "Matematikte daha iyi olsaydım geçerdin.",
+            note: "present → past",
           },
           {
-            en: "Mixed Types",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\If she hadn't missed\\ the train, she \\would be\\ here.",
+            tr: "Treni kaçırmasaydı burada olurdu.",
+            note: "karma",
           },
+          {
+            en: "\\If I spoke\\ French, I \\would have understood\\.",
+            tr: "Fransızca konuşsaydım anlardım.",
+            note: "second + third sonuç",
+          },
+          {
+            en: "\\If he had saved\\ money, he \\could buy\\ a car now.",
+            tr: "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
+            note: "could",
+          },
+          {
+            en: "\\If they were\\ more careful, they \\wouldn't have lost\\ it.",
+            tr: "Daha dikkatli olsalardı kaybetmezlerdi.",
+            note: "karma zıtlık",
+          }
         ],
       },
     ],
@@ -43,7 +67,7 @@ export const topicContent106: TopicContent = {
       id: "106-ex-106-1-1",
       subtopicId: "106-1",
       type: "multiple_choice",
-      prompt: "\"Karma Koşul Cümleleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Karma Koşul Cümleleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Karma Koşul Cümleleri",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent106: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Karma Koşul Cümleleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Karma Koşul Cümleleri" başlığı altındadır.',
     },
     {
       id: "106-ex-106-1-2",
       subtopicId: "106-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Karma Koşul Cümleleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Karma Koşul Cümleleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,18 @@ export const topicContent106: TopicContent = {
       id: "106-tf-106-1-1",
       subtopicId: "106-1",
       type: "true_false",
-      prompt: "\"Karma Koşul Cümleleri\" başlığı \"Karma Koşul Cümleleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Karma Koşul Cümleleri" başlığı "Karma Koşul Cümleleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Karma Koşul Cümleleri\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Karma Koşul Cümleleri" konusu altında işlenir.',
     },
     {
       id: "106-fb-106-1-1",
       subtopicId: "106-1",
       type: "fill_blank",
-      prompt: "\"Karma Koşul Cümleleri\" konusu _____ seviyesine uygundur.",
+      prompt: '"Karma Koşul Cümleleri" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -169,7 +193,7 @@ export const topicContent106: TopicContent = {
       id: "quiz-106-106-1-1",
       subtopicId: "106-1",
       type: "multiple_choice",
-      prompt: "\"Karma Koşul Cümleleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Karma Koşul Cümleleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -177,13 +201,14 @@ export const topicContent106: TopicContent = {
         "Karma Koşul Cümleleri",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Karma Koşul Cümleleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Karma Koşul Cümleleri" başlığı altındadır.',
     },
     {
       id: "quiz-106-106-1-2",
       subtopicId: "106-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Karma Koşul Cümleleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Karma Koşul Cümleleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -197,7 +222,7 @@ export const topicContent106: TopicContent = {
       id: "quiz-106-106-1-3",
       subtopicId: "106-1",
       type: "multiple_choice",
-      prompt: "\"Karma Koşul Cümleleri\" çalışırken hangisi doğrudur?",
+      prompt: '"Karma Koşul Cümleleri" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -211,13 +236,8 @@ export const topicContent106: TopicContent = {
       id: "quiz-106-level",
       subtopicId: "106-1",
       type: "multiple_choice",
-      prompt: "\"Karma Koşul Cümleleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Seviye yok",
-        "Belirsiz",
-        "B2",
-      ],
+      prompt: '"Karma Koşul Cümleleri" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Seviye yok", "Belirsiz", "B2"],
       correctIndex: 3,
       explanation: "Bu konu B2 seviyesindedir.",
     },

@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent19: TopicContent = {
   topicId: "19",
+  level: "A1",
+  title: "Nesne Zamirleri",
+  titleEng: "Object Pronouns",
+  titleEx: "Me, You, Him, Her, It, Us, Them",
+  intro:
+    "Bu bölümde **\\Me\\**, **\\You\\**, **\\Him\\**, **\\Her\\**, **\\It\\**, **\\Us\\**, **\\Them\\** nesne zamirlerini; fiilin veya edatın **nesnesi** olarak özne zamirlerinin yerine nasıl kullanıldıklarını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,50 +15,53 @@ export const topicContent19: TopicContent = {
         title: "Nesne Zamirleri",
         titleEn: "Object Pronouns",
         paragraphs: [
-          "Zamirler özne, nesne veya dönüşlü görevde kelimenin yerini tutar. Kartta gördüğün kalıplar arasında **\\Me\\**, **\\You\\**, **\\Him\\**, **\\Her\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Nesne zamirleri fiilin veya edatın **nesnesi** olduğunda özne zamirinin yerini alır. Özne cümle başında (**\\I\\**, **\\he\\**…), nesne genelde fiilden sonra (**\\me\\**, **\\him\\**…) gelir: **\\She loves me.\\** — Beni seviyor.",
+          "Özne–nesne çiftleri: **\\I → me\\**, **\\you → you\\**, **\\he → him\\**, **\\she → her\\**, **\\it → it\\**, **\\we → us\\**, **\\they → them\\**. **\\You\\** hem özne hem nesne biçimi aynıdır. **\\It\\** de her iki görevde aynı yazılır.",
+          "Edatlardan sonra da nesne zamiri gelir: **\\with me\\**, **\\for them\\**, **\\to her\\**. Özne zamiri edat sonrası yazmak yaygın hata: **\\with she\\** yanlış, **\\with her\\** doğru.",
+          "Cümle kurarken önce kime / neye yönelik olduğunu sor; nesne ise tablodaki karşılığı kullan. Özne zamirleri dersiyle bu tabloyu yan yana çalış.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Nesne zamirleri",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
-          en: "İngilizce",
-          tr: "Açıklama",
+          en: "Özne → Nesne",
+          tr: "Örnek cümle",
         },
         examples: [
           {
-            en: "Me",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I → \\me\\",
+            tr: "Call \\me\\ tomorrow.",
+            note: "Beni / bana",
           },
           {
-            en: "You",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "you → \\you\\",
+            tr: "I see \\you\\.",
+            note: "Seni / sana",
           },
           {
-            en: "Him",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "he → \\him\\",
+            tr: "She knows \\him\\.",
+            note: "Onu (erkek)",
           },
           {
-            en: "Her",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "she → \\her\\",
+            tr: "I met \\her\\ yesterday.",
+            note: "Onu (kadın)",
           },
           {
-            en: "It",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "it → \\it\\",
+            tr: "Open \\it\\, please.",
+            note: "Onu (nesne)",
           },
           {
-            en: "Us",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "we → \\us\\",
+            tr: "They invited \\us\\.",
+            note: "Bizi / bize",
           },
           {
-            en: "Them",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "they → \\them\\",
+            tr: "Help \\them\\, please.",
+            note: "Onları",
           },
         ],
       },
@@ -63,7 +72,7 @@ export const topicContent19: TopicContent = {
       id: "19-ex-19-1-1",
       subtopicId: "19-1",
       type: "multiple_choice",
-      prompt: "\"Nesne Zamirleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Nesne Zamirleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Nesne Zamirleri",
         "Tamamen farklı bir konu",
@@ -71,13 +80,14 @@ export const topicContent19: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Nesne Zamirleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Nesne Zamirleri" başlığı altındadır.',
     },
     {
       id: "19-ex-19-1-2",
       subtopicId: "19-1",
       type: "multiple_choice",
-      prompt: "A1 seviyesindeki \"Nesne Zamirleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A1 seviyesindeki "Nesne Zamirleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -91,19 +101,17 @@ export const topicContent19: TopicContent = {
       id: "19-tf-19-1-1",
       subtopicId: "19-1",
       type: "true_false",
-      prompt: "\"Nesne Zamirleri\" başlığı \"Nesne Zamirleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Nesne Zamirleri" başlığı "Nesne Zamirleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Nesne Zamirleri\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Nesne Zamirleri" konusu altında işlenir.',
     },
     {
       id: "19-fb-19-1-1",
       subtopicId: "19-1",
       type: "fill_blank",
-      prompt: "\"Nesne Zamirleri\" konusu _____ seviyesine uygundur.",
+      prompt: '"Nesne Zamirleri" konusu _____ seviyesine uygundur.',
       answer: "A1",
       explanation: "Bu konu A1 seviyesindedir.",
     },
@@ -189,7 +197,7 @@ export const topicContent19: TopicContent = {
       id: "quiz-19-19-1-1",
       subtopicId: "19-1",
       type: "multiple_choice",
-      prompt: "\"Nesne Zamirleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Nesne Zamirleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Nesne Zamirleri",
         "Sadece kelime listesi",
@@ -197,13 +205,14 @@ export const topicContent19: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Nesne Zamirleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Nesne Zamirleri" başlığı altındadır.',
     },
     {
       id: "quiz-19-19-1-2",
       subtopicId: "19-1",
       type: "multiple_choice",
-      prompt: "A1 seviyesindeki \"Nesne Zamirleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A1 seviyesindeki "Nesne Zamirleri" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Konuyu tamamen atlamak",
@@ -217,7 +226,7 @@ export const topicContent19: TopicContent = {
       id: "quiz-19-19-1-3",
       subtopicId: "19-1",
       type: "multiple_choice",
-      prompt: "\"Nesne Zamirleri\" çalışırken hangisi doğrudur?",
+      prompt: '"Nesne Zamirleri" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Hiç örnek okumamak",
@@ -231,13 +240,8 @@ export const topicContent19: TopicContent = {
       id: "quiz-19-level",
       subtopicId: "19-1",
       type: "multiple_choice",
-      prompt: "\"Nesne Zamirleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Yanlış seviye",
-        "A1",
-        "Seviye yok",
-      ],
+      prompt: '"Nesne Zamirleri" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Yanlış seviye", "A1", "Seviye yok"],
       correctIndex: 2,
       explanation: "Bu konu A1 seviyesindedir.",
     },

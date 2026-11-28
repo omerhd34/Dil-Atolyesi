@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent45: TopicContent = {
   topicId: "45",
+  level: "A2",
+  title: "Fazlalık ve Yeterlilik",
+  titleEng: "Excess and Sufficiency",
+  titleEx: "Too / Enough",
+  intro:
+    "Bu bölümde **\\too\\** ile **aşırılığı**, **\\enough\\** ile **yeterli dereceyi** sıfat ve zarfla birlikte kullanmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,20 +15,38 @@ export const topicContent45: TopicContent = {
         title: "Fazlalık ve Yeterlilik",
         titleEn: "Excess and Sufficiency",
         paragraphs: [
-          "**Fazlalık ve Yeterlilik** konusu A2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Too / Enough\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Too + sıfat/zarf\\** = fazla / aşırı: **\\too hot\\**, **\\too quickly\\**. Olumsuz sonuç ima eder: **\\It's too late.\\**",
+          "**\\Adjective + enough\\**: **\\old enough\\**. **\\Enough + noun\\**: **\\enough money\\**. **\\Enough\\** yeterlilik bildirir.",
+          "**\\Too\\**den sonra fiil gelirse **\\to + V1\\**: **\\too tired to go out\\**. **\\Enough\\**den sonra da **\\to\\** mümkün: **\\strong enough to lift it\\**.",
+          "Günlük hayattan iki **too** ve iki **enough** cümlesi kur.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Too / enough",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Too / Enough",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The coffee is \\too\\ hot.",
+            tr: "Kahve fazla sıcak.",
+            note: "too + adj",
+          },
+          {
+            en: "She's \\old enough\\ to drive.",
+            tr: "Sürmek için yeterince yaşlı.",
+            note: "adj + enough",
+          },
+          {
+            en: "I don't have \\enough\\ time.",
+            tr: "Yeterli zamanım yok.",
+            note: "enough + noun",
+          },
+          {
+            en: "He ran \\too\\ fast.",
+            tr: "Fazla hızlı koştu.",
+            note: "too + adverb",
           },
         ],
       },
@@ -33,7 +57,7 @@ export const topicContent45: TopicContent = {
       id: "45-ex-45-1-1",
       subtopicId: "45-1",
       type: "multiple_choice",
-      prompt: "\"Fazlalık ve Yeterlilik\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Fazlalık ve Yeterlilik" alt konusu hangi ana konuya aittir?',
       options: [
         "Fazlalık ve Yeterlilik",
         "Tamamen farklı bir konu",
@@ -41,13 +65,14 @@ export const topicContent45: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Fazlalık ve Yeterlilik\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Fazlalık ve Yeterlilik" başlığı altındadır.',
     },
     {
       id: "45-ex-45-1-2",
       subtopicId: "45-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Fazlalık ve Yeterlilik\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Fazlalık ve Yeterlilik" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -61,19 +86,18 @@ export const topicContent45: TopicContent = {
       id: "45-tf-45-1-1",
       subtopicId: "45-1",
       type: "true_false",
-      prompt: "\"Fazlalık ve Yeterlilik\" başlığı \"Fazlalık ve Yeterlilik\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Fazlalık ve Yeterlilik" başlığı "Fazlalık ve Yeterlilik" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Fazlalık ve Yeterlilik\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Fazlalık ve Yeterlilik" konusu altında işlenir.',
     },
     {
       id: "45-fb-45-1-1",
       subtopicId: "45-1",
       type: "fill_blank",
-      prompt: "\"Fazlalık ve Yeterlilik\" konusu _____ seviyesine uygundur.",
+      prompt: '"Fazlalık ve Yeterlilik" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -159,7 +183,7 @@ export const topicContent45: TopicContent = {
       id: "quiz-45-45-1-1",
       subtopicId: "45-1",
       type: "multiple_choice",
-      prompt: "\"Fazlalık ve Yeterlilik\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Fazlalık ve Yeterlilik" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -167,13 +191,14 @@ export const topicContent45: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Fazlalık ve Yeterlilik\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Fazlalık ve Yeterlilik" başlığı altındadır.',
     },
     {
       id: "quiz-45-45-1-2",
       subtopicId: "45-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Fazlalık ve Yeterlilik\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Fazlalık ve Yeterlilik" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -187,7 +212,7 @@ export const topicContent45: TopicContent = {
       id: "quiz-45-45-1-3",
       subtopicId: "45-1",
       type: "multiple_choice",
-      prompt: "\"Fazlalık ve Yeterlilik\" çalışırken hangisi doğrudur?",
+      prompt: '"Fazlalık ve Yeterlilik" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -201,13 +226,8 @@ export const topicContent45: TopicContent = {
       id: "quiz-45-level",
       subtopicId: "45-1",
       type: "multiple_choice",
-      prompt: "\"Fazlalık ve Yeterlilik\" konusu hangi seviyeye aittir?",
-      options: [
-        "A2",
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-      ],
+      prompt: '"Fazlalık ve Yeterlilik" konusu hangi seviyeye aittir?',
+      options: ["A2", "Belirsiz", "Seviye yok", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu A2 seviyesindedir.",
     },

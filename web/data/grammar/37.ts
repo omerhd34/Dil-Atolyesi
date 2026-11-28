@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent37: TopicContent = {
   topicId: "37",
+  level: "A2",
+  title: "Yetenek ve İzin Bildiren Modallar",
+  titleEng: "Modals Expressing Ability and Permission",
+  titleEx: "Can / Could",
+  intro:
+    "Bu bölümde **\\can\\** ile **yetenek** ve **günlük izin**; **\\could\\** ile **geçmişteki yetenek** ve **kibar rica** ifade etmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,20 +15,38 @@ export const topicContent37: TopicContent = {
         title: "Yetenek ve İzin Bildiren Modallar",
         titleEn: "Modals Expressing Ability and Permission",
         paragraphs: [
-          "Modal fiiller zorunluluk, olasılık, izin ve çıkarım gibi anlamları taşır. Kartta gördüğün kalıplar arasında **\\Can / Could\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Can\\** + **V1**: **\\I can swim.\\** = Yüzebilirim. İzin: **\\Can I sit here?\\** — **\\Yes, you can.\\**",
+          "Olumsuz **\\can't\\**: **\\She can't drive.\\** Soru: **\\Can you help me?\\** Modalden sonra asıl fiil **V1** kalır.",
+          "**\\Could\\** geçmiş yetenek: **\\When I was young, I could run fast.\\** Rica için **\\Could you…?\\** **\\Can you…?\\**den daha kibar duyulur.",
+          "Dört cümle yaz: yetenek, izin sorusu, geçmiş yetenek, kibar rica.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Can / could",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Can / Could",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\can\\ speak German.",
+            tr: "Almanca konuşabilirim.",
+            note: "can — yetenek",
+          },
+          {
+            en: "\\Can\\ we leave early?",
+            tr: "Erken çıkabilir miyiz?",
+            note: "can — izin",
+          },
+          {
+            en: "He \\couldn't\\ read \\at five\\.",
+            tr: "Beş yaşındayken okuyamazdı.",
+            note: "couldn't — geçmiş",
+          },
+          {
+            en: "\\Could\\ you open the door?",
+            tr: "Kapıyı açar mısınız?",
+            note: "could — rica",
           },
         ],
       },
@@ -33,7 +57,8 @@ export const topicContent37: TopicContent = {
       id: "37-ex-37-1-1",
       subtopicId: "37-1",
       type: "multiple_choice",
-      prompt: "\"Yetenek ve İzin Bildiren Modallar\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Yetenek ve İzin Bildiren Modallar" alt konusu hangi ana konuya aittir?',
       options: [
         "Yetenek ve İzin Bildiren Modallar",
         "Tamamen farklı bir konu",
@@ -41,13 +66,15 @@ export const topicContent37: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Yetenek ve İzin Bildiren Modallar\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Yetenek ve İzin Bildiren Modallar" başlığı altındadır.',
     },
     {
       id: "37-ex-37-1-2",
       subtopicId: "37-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Yetenek ve İzin Bildiren Modallar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Yetenek ve İzin Bildiren Modallar" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -61,19 +88,19 @@ export const topicContent37: TopicContent = {
       id: "37-tf-37-1-1",
       subtopicId: "37-1",
       type: "true_false",
-      prompt: "\"Yetenek ve İzin Bildiren Modallar\" başlığı \"Yetenek ve İzin Bildiren Modallar\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Yetenek ve İzin Bildiren Modallar" başlığı "Yetenek ve İzin Bildiren Modallar" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Yetenek ve İzin Bildiren Modallar\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Yetenek ve İzin Bildiren Modallar" konusu altında işlenir.',
     },
     {
       id: "37-fb-37-1-1",
       subtopicId: "37-1",
       type: "fill_blank",
-      prompt: "\"Yetenek ve İzin Bildiren Modallar\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"Yetenek ve İzin Bildiren Modallar" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -159,7 +186,8 @@ export const topicContent37: TopicContent = {
       id: "quiz-37-37-1-1",
       subtopicId: "37-1",
       type: "multiple_choice",
-      prompt: "\"Yetenek ve İzin Bildiren Modallar\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Yetenek ve İzin Bildiren Modallar" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Hiçbiri",
@@ -167,13 +195,15 @@ export const topicContent37: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Yetenek ve İzin Bildiren Modallar\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Yetenek ve İzin Bildiren Modallar" başlığı altındadır.',
     },
     {
       id: "quiz-37-37-1-2",
       subtopicId: "37-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Yetenek ve İzin Bildiren Modallar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Yetenek ve İzin Bildiren Modallar" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Konuyu tamamen atlamak",
@@ -187,7 +217,8 @@ export const topicContent37: TopicContent = {
       id: "quiz-37-37-1-3",
       subtopicId: "37-1",
       type: "multiple_choice",
-      prompt: "\"Yetenek ve İzin Bildiren Modallar\" çalışırken hangisi doğrudur?",
+      prompt:
+        '"Yetenek ve İzin Bildiren Modallar" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Hiç örnek okumamak",
@@ -201,17 +232,14 @@ export const topicContent37: TopicContent = {
       id: "quiz-37-level",
       subtopicId: "37-1",
       type: "multiple_choice",
-      prompt: "\"Yetenek ve İzin Bildiren Modallar\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-        "A2",
-      ],
+      prompt:
+        '"Yetenek ve İzin Bildiren Modallar" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "Yanlış seviye", "A2"],
       correctIndex: 3,
       explanation: "Bu konu A2 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Yetenek ve İzin Bildiren Modallar konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "Yetenek ve İzin Bildiren Modallar konusunu pekiştiren quiz. Başarılar.",
 };

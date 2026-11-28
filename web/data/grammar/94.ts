@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent94: TopicContent = {
   topicId: "94",
+  level: "B1",
+  title: "Deyimsel Fiiller",
+  titleEng: "Phrasal Verbs",
+  titleEx: "Look After, Give Up, Turn On, Phrasal Verbs",
+  intro:
+    "Bu bölümde günlük dilde sık kullanılan **deyimsel phrasal verb** kalıplarını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,36 +15,49 @@ export const topicContent94: TopicContent = {
         title: "Deyimsel Fiiller",
         titleEn: "Phrasal Verbs",
         paragraphs: [
-          "Öbek fiiller edatla birleşen günlük kalıplardır; anlamı bağlamla öğrenilir. Kartta gördüğün kalıplar arasında **\\Look After\\**, **\\Give Up\\**, **\\Turn On\\**, **\\Phrasal Verbs\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Phrasal verb fiil + edat/zarf; anlamı çoğu zaman tek kelimelik karşılığından farklıdır: **\\look after\\** = bakmak, **\\give up\\** = bırakmak.",
+          "Bağlam cümle anlamını belirler; aynı fiil farklı edatlarla farklı anlamlar taşır.",
+          "Yeni öğrendiğin her phrasal verbi tam cümle içinde kullan.",
+          "Günlük rutininden üç phrasal verb seç ve cümle kur.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Deyimsel phrasal verb",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Look After",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Can you \\look after\\ my cat?",
+            tr: "Kedime bakabilir misin?",
+            note: "look after",
           },
           {
-            en: "Give Up",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He \\gave up\\ sweets for a month.",
+            tr: "Bir ay tatlıyı bıraktı.",
+            note: "give up",
           },
           {
-            en: "Turn On",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Please \\turn off\\ the lights.",
+            tr: "Lütfen ışıkları kapat.",
+            note: "turn off",
           },
           {
-            en: "Phrasal Verbs",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\ran into\\ an old friend.",
+            tr: "Eski bir arkadaşa rastladım.",
+            note: "run into",
           },
+          {
+            en: "She \\took up\\ yoga last year.",
+            tr: "Geçen yıl yogaya başladı.",
+            note: "take up",
+          },
+          {
+            en: "They \\put off\\ the meeting.",
+            tr: "Toplantıyı ertelediler.",
+            note: "put off",
+          }
         ],
       },
     ],

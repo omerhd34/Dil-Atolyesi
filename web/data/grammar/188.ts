@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent188: TopicContent = {
   topicId: "188",
+  level: "C2",
+  title: "Öne Taşıma ve Odaklama",
+  titleEng: "Advanced Fronting and Focus",
+  titleEx: "Focus, End-Focus, Prominence",
+  intro:
+    "Bu bölümde **Öne Taşıma ve Odaklama** konusunda **\\Focus\\**, **\\End-Focus\\**, **\\Prominence\\** kullanarak verilen–yeni bilgi ve odak düzenini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent188: TopicContent = {
         title: "Öne Taşıma ve Odaklama",
         titleEn: "Advanced Fronting and Focus",
         paragraphs: [
-          "İleri düzeyde anlamı milimetrik seçer, karmaşık metinleri güvenle kurarsın. Kartta gördüğün kalıplar arasında **\\Focus\\**, **\\End-Focus\\**, **\\Prominence\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**Öne Taşıma ve Odaklama** ****\\Focus\\**, **\\End-Focus\\**, **\\Prominence\\**** dinleyicinin bildiği ve yeni bilgiyi ayırır.",
+          "**\\Given\\** ve **\\New\\** bilgi sırası cümle sonunda yeni bilgiyle biter ( **\\End-Focus\\** ). **\\Focus\\** ve **\\Prominence\\** vurgu araçlarıyla birleşir.",
+          "**\\Theme\\** cümle başında konuyu sabitler; Türkçe SOV akışıyla karşılaştır.",
+          "Aynı olayı iki cümleyle ver: birinde **\\Focus\\** önce, diğerinde **\\new\\** bilgi sonda.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Focus",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The \\focus\\ of the meeting was safety.",
+            tr: "Toplantının odağı güvenlikti.",
+            note: "Focus",
           },
           {
-            en: "End-Focus",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Place \\focus\\ on verbs, not only nouns.",
+            tr: "Yalnızca isimlere değil fiillere odaklan.",
+            note: "Focus",
           },
           {
-            en: "Prominence",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\End-focus\\ places new information at the sentence end.",
+            tr: "Son odak yeni bilgiyi cümle sonuna koyar.",
+            note: "End-Focus",
+          },
+          {
+            en: "\\End-focus\\ explains why passive is common in reports.",
+            tr: "Son odak raporlarda pasifi yaygınlaştırır.",
+            note: "End-Focus",
+          },
+          {
+            en: "\\Prominence\\ can be achieved through cleft sentences.",
+            tr: "Öne çıkarma cleft cümlelerle sağlanabilir.",
+            note: "Prominence",
+          },
+          {
+            en: "Give \\prominence\\ to the result, not every detail.",
+            tr: "Her ayrıntıya değil sonuca öne çıkarma ver.",
+            note: "Prominence",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent188: TopicContent = {
       id: "188-ex-188-1-1",
       subtopicId: "188-1",
       type: "multiple_choice",
-      prompt: "\"Öne Taşıma ve Odaklama\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Öne Taşıma ve Odaklama" alt konusu hangi ana konuya aittir?',
       options: [
         "Öne Taşıma ve Odaklama",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent188: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Öne Taşıma ve Odaklama\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Öne Taşıma ve Odaklama" başlığı altındadır.',
     },
     {
       id: "188-ex-188-1-2",
       subtopicId: "188-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"Öne Taşıma ve Odaklama\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "Öne Taşıma ve Odaklama" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,18 @@ export const topicContent188: TopicContent = {
       id: "188-tf-188-1-1",
       subtopicId: "188-1",
       type: "true_false",
-      prompt: "\"Öne Taşıma ve Odaklama\" başlığı \"Öne Taşıma ve Odaklama\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Öne Taşıma ve Odaklama" başlığı "Öne Taşıma ve Odaklama" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Öne Taşıma ve Odaklama\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Öne Taşıma ve Odaklama" konusu altında işlenir.',
     },
     {
       id: "188-fb-188-1-1",
       subtopicId: "188-1",
       type: "fill_blank",
-      prompt: "\"Öne Taşıma ve Odaklama\" konusu _____ seviyesine uygundur.",
+      prompt: '"Öne Taşıma ve Odaklama" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -169,7 +193,7 @@ export const topicContent188: TopicContent = {
       id: "quiz-188-188-1-1",
       subtopicId: "188-1",
       type: "multiple_choice",
-      prompt: "\"Öne Taşıma ve Odaklama\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Öne Taşıma ve Odaklama" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Sadece kelime listesi",
@@ -177,13 +201,14 @@ export const topicContent188: TopicContent = {
         "Öne Taşıma ve Odaklama",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Öne Taşıma ve Odaklama\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Öne Taşıma ve Odaklama" başlığı altındadır.',
     },
     {
       id: "quiz-188-188-1-2",
       subtopicId: "188-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"Öne Taşıma ve Odaklama\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "Öne Taşıma ve Odaklama" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -197,7 +222,7 @@ export const topicContent188: TopicContent = {
       id: "quiz-188-188-1-3",
       subtopicId: "188-1",
       type: "multiple_choice",
-      prompt: "\"Öne Taşıma ve Odaklama\" çalışırken hangisi doğrudur?",
+      prompt: '"Öne Taşıma ve Odaklama" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -211,13 +236,8 @@ export const topicContent188: TopicContent = {
       id: "quiz-188-level",
       subtopicId: "188-1",
       type: "multiple_choice",
-      prompt: "\"Öne Taşıma ve Odaklama\" konusu hangi seviyeye aittir?",
-      options: [
-        "C2",
-        "Seviye yok",
-        "Belirsiz",
-        "Yanlış seviye",
-      ],
+      prompt: '"Öne Taşıma ve Odaklama" konusu hangi seviyeye aittir?',
+      options: ["C2", "Seviye yok", "Belirsiz", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu C2 seviyesindedir.",
     },

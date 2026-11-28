@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent118: TopicContent = {
   topicId: "118",
+  level: "B2",
+  title: "İleri Ettirgen Yapılar",
+  titleEng: "Advanced Causative Structures",
+  titleEx: "Have / Get Something Done, Make / Let / Get",
+  intro:
+    "Bu bölümde **\\have\\** / **\\get\\** ettirgen yapıların ileri kullanımlarını ve **\\make\\** / **\\let\\** / **\\get\\** ayrımını pekiştirirsin.",
   lesson: {
     parts: [
       {
@@ -9,26 +15,49 @@ export const topicContent118: TopicContent = {
         title: "İleri Ettirgen Yapılar",
         titleEn: "Advanced Causative Structures",
         paragraphs: [
-          "**İleri Ettirgen Yapılar** konusu B2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Have / Get Something Done\\**, **\\Make / Let / Get\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Get someone to do\\** ikna veya zorla: **\\I got him to admit the truth.\\**",
+          "**\\Have someone do\\** (Amerikan) / **\\have something done\\** (hizmet).",
+          "**\\Make\\** zorunluluk, **\\let\\** izin, **\\get\\** «ikna ederek yaptırma».",
+          "Aynı olayı üç farklı fiille ifade etmeyi dene.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "İleri ettirgen",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Have / Get Something Done",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\got\\ him \\to confess\\.",
+            tr: "İtiraf etmesini sağladım.",
+            note: "get to do",
           },
           {
-            en: "Make / Let / Get",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\had\\ her assistant \\type\\ the letter.",
+            tr: "Asistanına mektubu yazdırdı.",
+            note: "have + do (AE)",
           },
+          {
+            en: "We \\had the roof repaired\\.",
+            tr: "Çatıyı tamir ettirdik.",
+            note: "have + V3",
+          },
+          {
+            en: "They \\made\\ him \\sign\\ the contract.",
+            tr: "Sözleşmeyi imzalamaya zorladılar.",
+            note: "make",
+          },
+          {
+            en: "My parents \\let\\ me \\stay\\ out late.",
+            tr: "Ailem geç saate kadar dışarıda kalmama izin verdi.",
+            note: "let",
+          },
+          {
+            en: "He \\got\\ his car \\washed\\.",
+            tr: "Arabasını yıkattı.",
+            note: "get + washed",
+          }
         ],
       },
     ],
@@ -38,7 +67,7 @@ export const topicContent118: TopicContent = {
       id: "118-ex-118-1-1",
       subtopicId: "118-1",
       type: "multiple_choice",
-      prompt: "\"İleri Ettirgen Yapılar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Ettirgen Yapılar" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Ettirgen Yapılar",
         "Tamamen farklı bir konu",
@@ -46,13 +75,14 @@ export const topicContent118: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Ettirgen Yapılar\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Ettirgen Yapılar" başlığı altındadır.',
     },
     {
       id: "118-ex-118-1-2",
       subtopicId: "118-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"İleri Ettirgen Yapılar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "İleri Ettirgen Yapılar" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +96,18 @@ export const topicContent118: TopicContent = {
       id: "118-tf-118-1-1",
       subtopicId: "118-1",
       type: "true_false",
-      prompt: "\"İleri Ettirgen Yapılar\" başlığı \"İleri Ettirgen Yapılar\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Ettirgen Yapılar" başlığı "İleri Ettirgen Yapılar" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Ettirgen Yapılar\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Ettirgen Yapılar" konusu altında işlenir.',
     },
     {
       id: "118-fb-118-1-1",
       subtopicId: "118-1",
       type: "fill_blank",
-      prompt: "\"İleri Ettirgen Yapılar\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Ettirgen Yapılar" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -156,7 +185,10 @@ export const topicContent118: TopicContent = {
       prompt: "Dinlediğini İngilizce olarak yaz.",
       speakText: "Have / Get Something Done",
       answer: "Have / Get Something Done",
-      acceptedAnswers: ["Have / Get Something Done", "have / get something done"],
+      acceptedAnswers: [
+        "Have / Get Something Done",
+        "have / get something done",
+      ],
     },
   ],
   quiz: [
@@ -164,7 +196,7 @@ export const topicContent118: TopicContent = {
       id: "quiz-118-118-1-1",
       subtopicId: "118-1",
       type: "multiple_choice",
-      prompt: "\"İleri Ettirgen Yapılar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Ettirgen Yapılar" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Ettirgen Yapılar",
         "Sadece kelime listesi",
@@ -172,13 +204,14 @@ export const topicContent118: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Ettirgen Yapılar\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Ettirgen Yapılar" başlığı altındadır.',
     },
     {
       id: "quiz-118-118-1-2",
       subtopicId: "118-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"İleri Ettirgen Yapılar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "İleri Ettirgen Yapılar" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -192,7 +225,7 @@ export const topicContent118: TopicContent = {
       id: "quiz-118-118-1-3",
       subtopicId: "118-1",
       type: "multiple_choice",
-      prompt: "\"İleri Ettirgen Yapılar\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Ettirgen Yapılar" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -206,13 +239,8 @@ export const topicContent118: TopicContent = {
       id: "quiz-118-level",
       subtopicId: "118-1",
       type: "multiple_choice",
-      prompt: "\"İleri Ettirgen Yapılar\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Yanlış seviye",
-        "B2",
-        "Seviye yok",
-      ],
+      prompt: '"İleri Ettirgen Yapılar" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Yanlış seviye", "B2", "Seviye yok"],
       correctIndex: 2,
       explanation: "Bu konu B2 seviyesindedir.",
     },

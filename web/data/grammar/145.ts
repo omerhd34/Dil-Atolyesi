@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent145: TopicContent = {
   topicId: "145",
+  level: "C1",
+  title: "İleri Gelecek Zaman İfadeleri",
+  titleEng: "Advanced Future Expressions",
+  titleEx: "By Then, By The Time, Within",
+  intro:
+    "Bu bölümde **İleri Gelecek Zaman İfadeleri** konusunda **\\By Then\\**, **\\By The Time\\**, **\\Within\\** kullanarak gelecek zamanı tamamlayıcı zarflarla öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent145: TopicContent = {
         title: "İleri Gelecek Zaman İfadeleri",
         titleEn: "Advanced Future Expressions",
         paragraphs: [
-          "Gelecek zamanı tahmin, plan veya programla eşleştirirsin. Kartta gördüğün kalıplar arasında **\\By Then\\**, **\\By The Time\\**, **\\Within\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Gelecek Zaman İfadeleri** ****\\By Then\\**, **\\By The Time\\**, **\\Within\\**** gelecek zamanı zaman zarflarıyla netleştirir.",
+          "**\\By Then\\** belirli gelecek ana kadar tamamlanmayı ima eder. **\\By The Time\\** iki eylemin kesişimini kurar.",
+          "**\\Within\\** süre sınırı verir: **\\within two weeks\\**. Perfect formlarla sık eşleşir.",
+          "Plan cümlesi yaz: **\\By Then\\** ve **\\By The Time\\** ile iki farklı son tarih ifade et.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "By Then",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\By then\\, the conference will already have started.",
+            tr: "O zamana kadar konferans çoktan başlamış olacak.",
+            note: "By Then",
           },
           {
-            en: "By The Time",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I hope to finish \\by then\\.",
+            tr: "Umarım o zamana kadar bitiririm.",
+            note: "By Then",
           },
           {
-            en: "Within",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\By the time\\ we arrived, the film had begun.",
+            tr: "Vardığımızda film başlamıştı.",
+            note: "By The Time",
+          },
+          {
+            en: "\\By the time\\ she calls, I will have left.",
+            tr: "O arayana kadar gitmiş olacağım.",
+            note: "By The Time",
+          },
+          {
+            en: "We must respond \\within\\ 48 hours.",
+            tr: "48 saat içinde yanıt vermeliyiz.",
+            note: "Within",
+          },
+          {
+            en: "The pain faded \\within\\ minutes.",
+            tr: "Ağrı dakikalar içinde geçti.",
+            note: "Within",
           },
         ],
       },
@@ -43,7 +67,8 @@ export const topicContent145: TopicContent = {
       id: "145-ex-145-1-1",
       subtopicId: "145-1",
       type: "multiple_choice",
-      prompt: "\"İleri Gelecek Zaman İfadeleri\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Gelecek Zaman İfadeleri" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Gelecek Zaman İfadeleri",
         "Tamamen farklı bir konu",
@@ -51,13 +76,15 @@ export const topicContent145: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Gelecek Zaman İfadeleri\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Gelecek Zaman İfadeleri" başlığı altındadır.',
     },
     {
       id: "145-ex-145-1-2",
       subtopicId: "145-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Gelecek Zaman İfadeleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Gelecek Zaman İfadeleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +98,19 @@ export const topicContent145: TopicContent = {
       id: "145-tf-145-1-1",
       subtopicId: "145-1",
       type: "true_false",
-      prompt: "\"İleri Gelecek Zaman İfadeleri\" başlığı \"İleri Gelecek Zaman İfadeleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Gelecek Zaman İfadeleri" başlığı "İleri Gelecek Zaman İfadeleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Gelecek Zaman İfadeleri\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Gelecek Zaman İfadeleri" konusu altında işlenir.',
     },
     {
       id: "145-fb-145-1-1",
       subtopicId: "145-1",
       type: "fill_blank",
-      prompt: "\"İleri Gelecek Zaman İfadeleri\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"İleri Gelecek Zaman İfadeleri" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -169,7 +196,8 @@ export const topicContent145: TopicContent = {
       id: "quiz-145-145-1-1",
       subtopicId: "145-1",
       type: "multiple_choice",
-      prompt: "\"İleri Gelecek Zaman İfadeleri\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Gelecek Zaman İfadeleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -177,13 +205,15 @@ export const topicContent145: TopicContent = {
         "İleri Gelecek Zaman İfadeleri",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"İleri Gelecek Zaman İfadeleri\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Gelecek Zaman İfadeleri" başlığı altındadır.',
     },
     {
       id: "quiz-145-145-1-2",
       subtopicId: "145-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Gelecek Zaman İfadeleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Gelecek Zaman İfadeleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +227,7 @@ export const topicContent145: TopicContent = {
       id: "quiz-145-145-1-3",
       subtopicId: "145-1",
       type: "multiple_choice",
-      prompt: "\"İleri Gelecek Zaman İfadeleri\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Gelecek Zaman İfadeleri" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -211,17 +241,13 @@ export const topicContent145: TopicContent = {
       id: "quiz-145-level",
       subtopicId: "145-1",
       type: "multiple_choice",
-      prompt: "\"İleri Gelecek Zaman İfadeleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "C1",
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-      ],
+      prompt: '"İleri Gelecek Zaman İfadeleri" konusu hangi seviyeye aittir?',
+      options: ["C1", "Belirsiz", "Seviye yok", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu C1 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "İleri Gelecek Zaman İfadeleri konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "İleri Gelecek Zaman İfadeleri konusunu pekiştiren quiz. Başarılar.",
 };

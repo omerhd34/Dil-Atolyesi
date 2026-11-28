@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent43: TopicContent = {
   topicId: "43",
+  level: "A2",
+  title: "Üstünlük Sıfatları",
+  titleEng: "Superlatives",
+  titleEx: "The Biggest, The Most, -est, -iest, Superlatives",
+  intro:
+    "Bu bölümde **\\the …-est\\**, **\\the most …\\** ve düzensiz **superlative** yapılarla **bir grup içinde en üstün** öğeyi ifade etmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,40 +15,38 @@ export const topicContent43: TopicContent = {
         title: "Üstünlük Sıfatları",
         titleEn: "Superlatives",
         paragraphs: [
-          "Karşılaştırma yapıları iki veya daha fazla şeyi derecelendirir. Kartta gördüğün kalıplar arasında **\\The Biggest\\**, **\\The Most\\**, **\\-est\\**, **\\-iest\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\The\\** süperlatiften önce gelir: **\\the tallest boy\\**. Kısa sıfatlarda **\\-est\\**: **\\small → the smallest\\**.",
+          "Uzun sıfatlarda **\\the most + sıfat\\**: **\\the most beautiful city\\**. **\\Good → the best\\**, **\\bad → the worst\\**.",
+          "**\\-y\\** ile bitenlerde **\\-iest\\**: **\\happy → the happiest\\**. Grup içinde **tek** üstünlük vurgulanır.",
+          "Sınıfında veya şehrinde **the most / the -est** kullanan üç cümle yaz.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Superlatives",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "The Biggest",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She is \\the tallest\\ student.",
+            tr: "Sınıfın en uzun öğrencisi.",
+            note: "the -est",
           },
           {
-            en: "The Most",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "It was \\the most boring\\ film.",
+            tr: "En sıkıcı filmdi.",
+            note: "the most …",
           },
           {
-            en: "-est",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "This is \\the best\\ coffee.",
+            tr: "Bu en iyi kahve.",
+            note: "the best",
           },
           {
-            en: "-iest",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "Superlatives",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Mount Everest is \\the highest\\ mountain.",
+            tr: "Everest en yüksek dağ.",
+            note: "the highest",
           },
         ],
       },
@@ -53,7 +57,7 @@ export const topicContent43: TopicContent = {
       id: "43-ex-43-1-1",
       subtopicId: "43-1",
       type: "multiple_choice",
-      prompt: "\"Üstünlük Sıfatları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Üstünlük Sıfatları" alt konusu hangi ana konuya aittir?',
       options: [
         "Üstünlük Sıfatları",
         "Tamamen farklı bir konu",
@@ -61,13 +65,14 @@ export const topicContent43: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Üstünlük Sıfatları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Üstünlük Sıfatları" başlığı altındadır.',
     },
     {
       id: "43-ex-43-1-2",
       subtopicId: "43-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Üstünlük Sıfatları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Üstünlük Sıfatları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -81,19 +86,17 @@ export const topicContent43: TopicContent = {
       id: "43-tf-43-1-1",
       subtopicId: "43-1",
       type: "true_false",
-      prompt: "\"Üstünlük Sıfatları\" başlığı \"Üstünlük Sıfatları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Üstünlük Sıfatları" başlığı "Üstünlük Sıfatları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Üstünlük Sıfatları\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Üstünlük Sıfatları" konusu altında işlenir.',
     },
     {
       id: "43-fb-43-1-1",
       subtopicId: "43-1",
       type: "fill_blank",
-      prompt: "\"Üstünlük Sıfatları\" konusu _____ seviyesine uygundur.",
+      prompt: '"Üstünlük Sıfatları" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -179,7 +182,7 @@ export const topicContent43: TopicContent = {
       id: "quiz-43-43-1-1",
       subtopicId: "43-1",
       type: "multiple_choice",
-      prompt: "\"Üstünlük Sıfatları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Üstünlük Sıfatları" alt konusu hangi ana konuya aittir?',
       options: [
         "Hiçbiri",
         "Üstünlük Sıfatları",
@@ -187,13 +190,14 @@ export const topicContent43: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: "Bu alt konu \"Üstünlük Sıfatları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Üstünlük Sıfatları" başlığı altındadır.',
     },
     {
       id: "quiz-43-43-1-2",
       subtopicId: "43-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Üstünlük Sıfatları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Üstünlük Sıfatları" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -207,7 +211,7 @@ export const topicContent43: TopicContent = {
       id: "quiz-43-43-1-3",
       subtopicId: "43-1",
       type: "multiple_choice",
-      prompt: "\"Üstünlük Sıfatları\" çalışırken hangisi doğrudur?",
+      prompt: '"Üstünlük Sıfatları" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -221,13 +225,8 @@ export const topicContent43: TopicContent = {
       id: "quiz-43-level",
       subtopicId: "43-1",
       type: "multiple_choice",
-      prompt: "\"Üstünlük Sıfatları\" konusu hangi seviyeye aittir?",
-      options: [
-        "A2",
-        "Yanlış seviye",
-        "Belirsiz",
-        "Seviye yok",
-      ],
+      prompt: '"Üstünlük Sıfatları" konusu hangi seviyeye aittir?',
+      options: ["A2", "Yanlış seviye", "Belirsiz", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu A2 seviyesindedir.",
     },

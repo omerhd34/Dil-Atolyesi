@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent24: TopicContent = {
   topicId: "24",
+  level: "A1",
+  title: "İstek Bildirme",
+  titleEng: "Expressing Wishes",
+  titleEx: "Would Like",
+  intro:
+    "Bu bölümde **\\Would like\\** kalıbıyla kibar **istek ve arzu** bildirmeyi; restoran, alışveriş ve günlük ricada nasıl kullanıldığını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,20 +15,38 @@ export const topicContent24: TopicContent = {
         title: "İstek Bildirme",
         titleEn: "Expressing Wishes",
         paragraphs: [
-          "**İstek Bildirme** konusu A1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Would Like\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Would like\\** «… istiyorum / … isterim» anlamında **kibar** bir istek kurar; doğrudan **\\I want\\** yerine sosyal ortamlarda daha yaygındır. Yapı: **özne + would like + isim** veya **özne + would like + to + V1**: **\\I'd like a coffee.\\** **\\She'd like to travel.\\**",
+          "Kısaltmalar konuşmada sık: **\\I'd\\**, **\\you'd\\**, **\\he'd\\**. Olumsuz **\\wouldn't like\\**, soru **\\Would you like…?\\** — teklif ve davet için ideal: **\\Would you like some tea?\\**",
+          "**\\Want\\** daha doğrudan ve gündelik; **\\would like\\** aynı bağlamda yumuşatır. A1’de ikisini de tanı; restoran diyaloglarında **\\would like\\** tercih et.",
+          "Kendi sipariş listeni İngilizce kur: **\\I'd like the soup and a glass of water, please.\\**",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Would like",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Would Like",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\would like\\ a sandwich.",
+            tr: "Bir sandviç istiyorum.",
+            note: "would like + isim",
+          },
+          {
+            en: "We \\would like\\ to sit outside.",
+            tr: "Dışarıda oturmak istiyoruz.",
+            note: "would like to + V1",
+          },
+          {
+            en: "\\Would you like\\ some cake?",
+            tr: "Biraz kek ister misiniz?",
+            note: "kibar teklif",
+          },
+          {
+            en: "She \\wouldn't like\\ fish.",
+            tr: "Balık istemez.",
+            note: "olumsuz",
           },
         ],
       },
@@ -33,7 +57,7 @@ export const topicContent24: TopicContent = {
       id: "24-ex-24-1-1",
       subtopicId: "24-1",
       type: "multiple_choice",
-      prompt: "\"İstek Bildirme\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İstek Bildirme" alt konusu hangi ana konuya aittir?',
       options: [
         "İstek Bildirme",
         "Tamamen farklı bir konu",
@@ -41,13 +65,14 @@ export const topicContent24: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İstek Bildirme\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İstek Bildirme" başlığı altındadır.',
     },
     {
       id: "24-ex-24-1-2",
       subtopicId: "24-1",
       type: "multiple_choice",
-      prompt: "A1 seviyesindeki \"İstek Bildirme\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A1 seviyesindeki "İstek Bildirme" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -61,19 +86,17 @@ export const topicContent24: TopicContent = {
       id: "24-tf-24-1-1",
       subtopicId: "24-1",
       type: "true_false",
-      prompt: "\"İstek Bildirme\" başlığı \"İstek Bildirme\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İstek Bildirme" başlığı "İstek Bildirme" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İstek Bildirme\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "İstek Bildirme" konusu altında işlenir.',
     },
     {
       id: "24-fb-24-1-1",
       subtopicId: "24-1",
       type: "fill_blank",
-      prompt: "\"İstek Bildirme\" konusu _____ seviyesine uygundur.",
+      prompt: '"İstek Bildirme" konusu _____ seviyesine uygundur.',
       answer: "A1",
       explanation: "Bu konu A1 seviyesindedir.",
     },
@@ -159,7 +182,7 @@ export const topicContent24: TopicContent = {
       id: "quiz-24-24-1-1",
       subtopicId: "24-1",
       type: "multiple_choice",
-      prompt: "\"İstek Bildirme\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İstek Bildirme" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -167,13 +190,14 @@ export const topicContent24: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"İstek Bildirme\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İstek Bildirme" başlığı altındadır.',
     },
     {
       id: "quiz-24-24-1-2",
       subtopicId: "24-1",
       type: "multiple_choice",
-      prompt: "A1 seviyesindeki \"İstek Bildirme\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A1 seviyesindeki "İstek Bildirme" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -187,7 +211,7 @@ export const topicContent24: TopicContent = {
       id: "quiz-24-24-1-3",
       subtopicId: "24-1",
       type: "multiple_choice",
-      prompt: "\"İstek Bildirme\" çalışırken hangisi doğrudur?",
+      prompt: '"İstek Bildirme" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Hiç örnek okumamak",
@@ -201,13 +225,8 @@ export const topicContent24: TopicContent = {
       id: "quiz-24-level",
       subtopicId: "24-1",
       type: "multiple_choice",
-      prompt: "\"İstek Bildirme\" konusu hangi seviyeye aittir?",
-      options: [
-        "A1",
-        "Belirsiz",
-        "Yanlış seviye",
-        "Seviye yok",
-      ],
+      prompt: '"İstek Bildirme" konusu hangi seviyeye aittir?',
+      options: ["A1", "Belirsiz", "Yanlış seviye", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu A1 seviyesindedir.",
     },

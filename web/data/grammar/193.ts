@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent193: TopicContent = {
   topicId: "193",
+  level: "C2",
+  title: "İleri Bağımsız Yapılar",
+  titleEng: "Advanced Absolute Constructions",
+  titleEx: "Absolute, Independent Participial",
+  intro:
+    "Bu bölümde **İleri Bağımsız Yapılar** konusunda **\\Absolute\\**, **\\Independent Participial\\** kullanarak yan cümlecikleri kısaltmayı ve zaman–özne ilişkisini netleştirmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,25 +15,38 @@ export const topicContent193: TopicContent = {
         title: "İleri Bağımsız Yapılar",
         titleEn: "Advanced Absolute Constructions",
         paragraphs: [
-          "İleri düzeyde anlamı milimetrik seçer, karmaşık metinleri güvenle kurarsın. Kartta gördüğün kalıplar arasında **\\Absolute\\**, **\\Independent Participial\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Bağımsız Yapılar** (Advanced Absolute Constructions) C2 düzeyinde ana cümleyi kısaltmak için **zarf-fiil** ve **participle** cümlecikleri kullanır; kartta **\\Absolute\\**, **\\Independent Participial\\** kalıpları bir arada görülür.",
+          "**\\-ing\\** ve **\\V3\\** biçimlerinde öznenin aynı kalması gerekir: **\\Walking home, she called her mother.\\** doğruyken farklı özne hatalıdır. **\\While Doing\\** ile eşzamanlı eylem netleşir.",
+          "Perfect participle (**\\Absolute\\**, **\\Independent Participial\\**) önce tamamlanan eylemi ana cümleden önce gösterir; sırada önce–sonra ilişkisini Türkçe «-dıktan sonra» ile karşılaştır.",
+          "Önce iki örneği sesli oku; ardından aynı **\\Absolute\\** yapısıyla kendi cümleni kur ve alıştırmada özne uyumunu kontrol et.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Absolute",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Absolute\\ — The storm over, we continued our walk.",
+            tr: "Fırtına bitince yürüyüşe devam ettik.",
+            note: "absolute clause",
           },
           {
-            en: "Independent Participial",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Absolute\\ — All things being equal, option B is cheaper.",
+            tr: "Her şey eşitse B seçeneği daha ucuz.",
+            note: "Absolute",
+          },
+          {
+            en: "\\Independent participial\\ clauses set scene or condition.",
+            tr: "Bağımsız participial cümlecikler sahne veya koşul kurar.",
+            note: "Independent Participial",
+          },
+          {
+            en: "Weather permitting is an \\independent participial\\ phrase.",
+            tr: "Weather permitting bağımsız participial öbektir.",
+            note: "Independent Participial",
           },
         ],
       },
@@ -38,7 +57,7 @@ export const topicContent193: TopicContent = {
       id: "193-ex-193-1-1",
       subtopicId: "193-1",
       type: "multiple_choice",
-      prompt: "\"İleri Bağımsız Yapılar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Bağımsız Yapılar" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Bağımsız Yapılar",
         "Tamamen farklı bir konu",
@@ -46,13 +65,14 @@ export const topicContent193: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Bağımsız Yapılar\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Bağımsız Yapılar" başlığı altındadır.',
     },
     {
       id: "193-ex-193-1-2",
       subtopicId: "193-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Bağımsız Yapılar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Bağımsız Yapılar" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +86,18 @@ export const topicContent193: TopicContent = {
       id: "193-tf-193-1-1",
       subtopicId: "193-1",
       type: "true_false",
-      prompt: "\"İleri Bağımsız Yapılar\" başlığı \"İleri Bağımsız Yapılar\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Bağımsız Yapılar" başlığı "İleri Bağımsız Yapılar" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Bağımsız Yapılar\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Bağımsız Yapılar" konusu altında işlenir.',
     },
     {
       id: "193-fb-193-1-1",
       subtopicId: "193-1",
       type: "fill_blank",
-      prompt: "\"İleri Bağımsız Yapılar\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Bağımsız Yapılar" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -164,7 +183,7 @@ export const topicContent193: TopicContent = {
       id: "quiz-193-193-1-1",
       subtopicId: "193-1",
       type: "multiple_choice",
-      prompt: "\"İleri Bağımsız Yapılar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Bağımsız Yapılar" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Bağımsız Yapılar",
         "Sadece kelime listesi",
@@ -172,13 +191,14 @@ export const topicContent193: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Bağımsız Yapılar\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Bağımsız Yapılar" başlığı altındadır.',
     },
     {
       id: "quiz-193-193-1-2",
       subtopicId: "193-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Bağımsız Yapılar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Bağımsız Yapılar" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -192,7 +212,7 @@ export const topicContent193: TopicContent = {
       id: "quiz-193-193-1-3",
       subtopicId: "193-1",
       type: "multiple_choice",
-      prompt: "\"İleri Bağımsız Yapılar\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Bağımsız Yapılar" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -206,13 +226,8 @@ export const topicContent193: TopicContent = {
       id: "quiz-193-level",
       subtopicId: "193-1",
       type: "multiple_choice",
-      prompt: "\"İleri Bağımsız Yapılar\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "C2",
-        "Yanlış seviye",
-      ],
+      prompt: '"İleri Bağımsız Yapılar" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "C2", "Yanlış seviye"],
       correctIndex: 2,
       explanation: "Bu konu C2 seviyesindedir.",
     },

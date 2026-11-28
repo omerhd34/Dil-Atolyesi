@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent70: TopicContent = {
   topicId: "70",
+  level: "B1",
+  title: "Past Perfect vs Past Simple",
+  titleEng: "Past Perfect vs Past Simple",
+  titleEx: "Had + V3, Past Simple, By The Time",
+  intro:
+    "Bu bölümde **\\Past Perfect\\** ile **\\Past Simple\\** arasındaki zaman ilişkisini ve **\\by the time\\** kalıbını pekiştirirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent70: TopicContent = {
         title: "Past Perfect vs Past Simple",
         titleEn: "Past Perfect vs Past Simple",
         paragraphs: [
-          "Past perfect iki geçmiş olayı sıraya koyar; önce tamamlanan eylemi işaret eder. Kartta gördüğün kalıplar arasında **\\Had + V3\\**, **\\Past Simple\\**, **\\By The Time\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Past Simple\\** geçmişte tek olay; **\\Past Perfect\\** aynı geçmiş zaman çizgisinde daha erken olay. Türkçede çoğu zaman «-mişti» çevirisi **\\Past Perfect\\**e gider.",
+          "Yalnızca kronolojik sıra net değilse **\\Past Perfect\\** zorunlu değildir; bağlam yeterince açıksa iki **\\Past Simple\\** de kullanılabilir — sınav ve resmi metinlerde önce olanı **\\had + V3\\** ile yazmak tercih edilir.",
+          "**\\By the time\\** + **\\Past Simple\\** cümlesi, ardından **\\Past Perfect\\** ana eylemi gelir.",
+          "Aynı hikâyeyi iki versiyonda yaz: birinde **\\Past Perfect\\** ile önceliği netleştir.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Past Perfect vs Past Simple",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Had + V3",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "When I \\got\\ home, dinner \\was\\ ready.",
+            tr: "Eve vardığımda yemek hazırdı.",
+            note: "Past Simple (durum)",
           },
           {
-            en: "Past Simple",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "When I \\got\\ home, she \\had cooked\\ dinner.",
+            tr: "Eve vardığımda yemeği pişirmişti.",
+            note: "Past Perfect",
           },
           {
-            en: "By The Time",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\lost\\ the keys I \\had bought\\ the day before.",
+            tr: "Bir gün önce aldığım anahtarları kaybettim.",
+            note: "önce alma",
           },
+          {
+            en: "\\By the time\\ he \\woke up\\, we \\had left\\.",
+            tr: "Uyandığında çoktan gitmiştik.",
+            note: "by the time",
+          },
+          {
+            en: "She \\didn't know\\ he \\had resigned\\.",
+            tr: "İstifa ettiğini bilmiyordu.",
+            note: "dolaylı bilgi",
+          },
+          {
+            en: "They \\arrived\\ after the film \\had started\\.",
+            tr: "Film başladıktan sonra geldiler.",
+            note: "after + Perfect",
+          }
         ],
       },
     ],

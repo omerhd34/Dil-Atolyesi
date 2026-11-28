@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent89: TopicContent = {
   topicId: "89",
+  level: "B1",
+  title: "İleri Gerund ve Infinitive",
+  titleEng: "Advanced Gerunds and Infinitives",
+  titleEx: "Verb + -ing, Verb + To Infinitive, Enjoy Doing",
+  intro:
+    "Bu bölümde fiilden sonra **\\‑ing\\** mi **\\to\\** mu geldiğini bileceğin **ileri gerund ve infinitive** kalıplarını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent89: TopicContent = {
         title: "İleri Gerund ve Infinitive",
         titleEn: "Advanced Gerunds and Infinitives",
         paragraphs: [
-          "Fiilden türeyen **\\-ing\\** ve **\\to\\** kalıpları fiil yan yana getirir. Kartta gördüğün kalıplar arasında **\\Verb + -ing\\**, **\\Verb + To Infinitive\\**, **\\Enjoy Doing\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Bazı fiillerden sonra yalnızca **\\‑ing\\**: **\\enjoy\\**, **\\avoid\\**, **\\finish\\**: **\\I enjoy reading.\\**",
+          "Yalnızca **\\to\\**: **\\decide\\**, **\\hope\\**, **\\want\\**: **\\She decided to leave.\\**",
+          "İkisi de mümkün, anlam farkı: **\\remember doing\\** (geçmişi hatırlama) / **\\remember to do\\** (yapmayı unutmama). **\\Stop doing\\** / **\\stop to do\\**.",
+          "Beş fiili listele: üçü **\\‑ing\\**, ikisi **\\to\\** alır — örnek cümleyle.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Gerund ve infinitive",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Verb + -ing",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\enjoy\\ \\cooking\\.",
+            tr: "Yemek yapmayı seviyorum.",
+            note: "enjoy + -ing",
           },
           {
-            en: "Verb + To Infinitive",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\decided\\ \\to study\\ abroad.",
+            tr: "Yurtdışında okumaya karar verdi.",
+            note: "decide + to",
           },
           {
-            en: "Enjoy Doing",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\remember\\ \\meeting\\ him before.",
+            tr: "Onunla daha önce tanıştığımı hatırlıyorum.",
+            note: "remember + -ing",
           },
+          {
+            en: "Remember \\to lock\\ the door.",
+            tr: "Kapıyı kilitlemeyi unutma.",
+            note: "remember + to",
+          },
+          {
+            en: "He \\stopped\\ \\smoking\\ last year.",
+            tr: "Geçen yıl sigarayı bıraktı.",
+            note: "stop + -ing",
+          },
+          {
+            en: "We \\stopped\\ \\to buy\\ milk.",
+            tr: "Süt almak için durduk.",
+            note: "stop + to",
+          }
         ],
       },
     ],
@@ -43,7 +67,8 @@ export const topicContent89: TopicContent = {
       id: "89-ex-89-1-1",
       subtopicId: "89-1",
       type: "multiple_choice",
-      prompt: "\"İleri Gerund ve Infinitive\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Gerund ve Infinitive" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Gerund ve Infinitive",
         "Tamamen farklı bir konu",
@@ -51,13 +76,15 @@ export const topicContent89: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Gerund ve Infinitive\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Gerund ve Infinitive" başlığı altındadır.',
     },
     {
       id: "89-ex-89-1-2",
       subtopicId: "89-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"İleri Gerund ve Infinitive\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "İleri Gerund ve Infinitive" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +98,18 @@ export const topicContent89: TopicContent = {
       id: "89-tf-89-1-1",
       subtopicId: "89-1",
       type: "true_false",
-      prompt: "\"İleri Gerund ve Infinitive\" başlığı \"İleri Gerund ve Infinitive\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Gerund ve Infinitive" başlığı "İleri Gerund ve Infinitive" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Gerund ve Infinitive\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Gerund ve Infinitive" konusu altında işlenir.',
     },
     {
       id: "89-fb-89-1-1",
       subtopicId: "89-1",
       type: "fill_blank",
-      prompt: "\"İleri Gerund ve Infinitive\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Gerund ve Infinitive" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -169,7 +195,8 @@ export const topicContent89: TopicContent = {
       id: "quiz-89-89-1-1",
       subtopicId: "89-1",
       type: "multiple_choice",
-      prompt: "\"İleri Gerund ve Infinitive\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Gerund ve Infinitive" alt konusu hangi ana konuya aittir?',
       options: [
         "Hiçbiri",
         "İleri Gerund ve Infinitive",
@@ -177,13 +204,15 @@ export const topicContent89: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: "Bu alt konu \"İleri Gerund ve Infinitive\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Gerund ve Infinitive" başlığı altındadır.',
     },
     {
       id: "quiz-89-89-1-2",
       subtopicId: "89-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"İleri Gerund ve Infinitive\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "İleri Gerund ve Infinitive" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -197,7 +226,7 @@ export const topicContent89: TopicContent = {
       id: "quiz-89-89-1-3",
       subtopicId: "89-1",
       type: "multiple_choice",
-      prompt: "\"İleri Gerund ve Infinitive\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Gerund ve Infinitive" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -211,13 +240,8 @@ export const topicContent89: TopicContent = {
       id: "quiz-89-level",
       subtopicId: "89-1",
       type: "multiple_choice",
-      prompt: "\"İleri Gerund ve Infinitive\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Yanlış seviye",
-        "B1",
-        "Seviye yok",
-      ],
+      prompt: '"İleri Gerund ve Infinitive" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Yanlış seviye", "B1", "Seviye yok"],
       correctIndex: 2,
       explanation: "Bu konu B1 seviyesindedir.",
     },

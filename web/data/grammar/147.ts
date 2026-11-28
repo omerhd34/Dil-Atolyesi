@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent147: TopicContent = {
   topicId: "147",
+  level: "C1",
+  title: "İleri Modal Çıkarım Yapıları",
+  titleEng: "Advanced Modal Deduction",
+  titleEx: "Must Have, Can't Have, Deduction",
+  intro:
+    "Bu bölümde **İleri Modal Çıkarım Yapıları** konusunda **\\Must Have\\**, **\\Can't Have\\**, **\\Deduction\\** kullanarak modal perfect ile geçmişe yönelik çıkarımı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent147: TopicContent = {
         title: "İleri Modal Çıkarım Yapıları",
         titleEn: "Advanced Modal Deduction",
         paragraphs: [
-          "Modal fiiller zorunluluk, olasılık, izin ve çıkarım gibi anlamları taşır. Kartta gördüğün kalıplar arasında **\\Must Have\\**, **\\Can't Have\\**, **\\Deduction\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Modal Çıkarım Yapıları** ****\\Must Have\\**, **\\Can't Have\\**, **\\Deduction\\**** geçmişe dönük olasılık ve çıkarım kurar.",
+          "**\\Could Have Been\\** / **\\Might Have Been\\** düşük kesinlikli geçmiş olasılık verir.",
+          "**\\Must Have\\** güçlü çıkarım, **\\Can't Have\\** imkânsızlık bildirir. **\\Deduction\\** bağlam kanıtıyla güçlenir.",
+          "Olay anlat: izlerden **\\Must Have\\** ile kesin, **\\Can't Have\\** ile elenen yorum yap.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Must Have",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "You \\must have\\ left your bag on the bus.",
+            tr: "Çantanı otobüste bırakmış olmalısın.",
+            note: "Must Have",
           },
           {
-            en: "Can't Have",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\must have\\ studied hard to score that high.",
+            tr: "Bu kadar yüksek almak için çok çalışmış olmalı.",
+            note: "Must Have",
           },
           {
-            en: "Deduction",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He \\can't have\\ forgotten; he wrote it down.",
+            tr: "Unutmuş olamaz; yazmıştı.",
+            note: "Can't Have",
+          },
+          {
+            en: "They \\can't have\\ arrived yet; the flight landed ten minutes ago.",
+            tr: "Henüz varmış olamazlar; uçak on dakika önce indi.",
+            note: "Can't Have",
+          },
+          {
+            en: "From muddy footprints, \\deduction\\ pointed to the garden path.",
+            tr: "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
+            note: "Deduction",
+          },
+          {
+            en: "Logical \\deduction\\ often beats wild guessing.",
+            tr: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
+            note: "Deduction",
           },
         ],
       },
@@ -43,7 +67,8 @@ export const topicContent147: TopicContent = {
       id: "147-ex-147-1-1",
       subtopicId: "147-1",
       type: "multiple_choice",
-      prompt: "\"İleri Modal Çıkarım Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Modal Çıkarım Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Modal Çıkarım Yapıları",
         "Tamamen farklı bir konu",
@@ -51,13 +76,15 @@ export const topicContent147: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Modal Çıkarım Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Modal Çıkarım Yapıları" başlığı altındadır.',
     },
     {
       id: "147-ex-147-1-2",
       subtopicId: "147-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Modal Çıkarım Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Modal Çıkarım Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +98,19 @@ export const topicContent147: TopicContent = {
       id: "147-tf-147-1-1",
       subtopicId: "147-1",
       type: "true_false",
-      prompt: "\"İleri Modal Çıkarım Yapıları\" başlığı \"İleri Modal Çıkarım Yapıları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Modal Çıkarım Yapıları" başlığı "İleri Modal Çıkarım Yapıları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Modal Çıkarım Yapıları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Modal Çıkarım Yapıları" konusu altında işlenir.',
     },
     {
       id: "147-fb-147-1-1",
       subtopicId: "147-1",
       type: "fill_blank",
-      prompt: "\"İleri Modal Çıkarım Yapıları\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"İleri Modal Çıkarım Yapıları" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -169,7 +196,8 @@ export const topicContent147: TopicContent = {
       id: "quiz-147-147-1-1",
       subtopicId: "147-1",
       type: "multiple_choice",
-      prompt: "\"İleri Modal Çıkarım Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Modal Çıkarım Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Modal Çıkarım Yapıları",
         "Hiçbiri",
@@ -177,13 +205,15 @@ export const topicContent147: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Modal Çıkarım Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Modal Çıkarım Yapıları" başlığı altındadır.',
     },
     {
       id: "quiz-147-147-1-2",
       subtopicId: "147-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Modal Çıkarım Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Modal Çıkarım Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -197,7 +227,7 @@ export const topicContent147: TopicContent = {
       id: "quiz-147-147-1-3",
       subtopicId: "147-1",
       type: "multiple_choice",
-      prompt: "\"İleri Modal Çıkarım Yapıları\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Modal Çıkarım Yapıları" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -211,17 +241,13 @@ export const topicContent147: TopicContent = {
       id: "quiz-147-level",
       subtopicId: "147-1",
       type: "multiple_choice",
-      prompt: "\"İleri Modal Çıkarım Yapıları\" konusu hangi seviyeye aittir?",
-      options: [
-        "C1",
-        "Belirsiz",
-        "Yanlış seviye",
-        "Seviye yok",
-      ],
+      prompt: '"İleri Modal Çıkarım Yapıları" konusu hangi seviyeye aittir?',
+      options: ["C1", "Belirsiz", "Yanlış seviye", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu C1 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "İleri Modal Çıkarım Yapıları konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "İleri Modal Çıkarım Yapıları konusunu pekiştiren quiz. Başarılar.",
 };

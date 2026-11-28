@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent9: TopicContent = {
   topicId: "9",
+  level: "A1",
+  title: "Varlık Bildirme",
+  titleEng: "Declaration of Assets",
+  titleEx: "There is / There are",
+  intro:
+    "Bu bölümde **\\There is\\**, **\\There are\\** yapılarını kullanarak bir yerde nelerin bulunduğunu veya bulunmadığını ifade etmeyi; tekil ve çoğul isimlerle olumlu, olumsuz ve soru cümleleri kurmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,7 +15,10 @@ export const topicContent9: TopicContent = {
         title: "Varlık Bildirme",
         titleEn: "Declaration of Assets",
         paragraphs: [
-          "Bir yerde ne olduğunu **\\There is\\** ve **\\There are\\** ile söylersin. Tekil ve çoğul isim seçimi fiili belirler. Olumsuz **\\isn't / aren't\\**, soru **\\Is there / Are there\\** ve kısa cevaplar aynı pakette. Oda, şehir veya masa üstü tarifinde doğal kalıp budur.",
+          "**\\There is\\** ve **\\There are\\** ile bir **yerde ne olduğunu** veya **ne olmadığını** anlatırsın. Cümlenin öznesi aslında **\\there\\** değil; **\\there\\** burada **yer tutucu** görevi görür, asıl bilgi isimdedir. Türkçede çoğu zaman özne gizlenir: **Masada bir kitap var.** → **\\There is a book on the table.\\**",
+          "Tekil (veya sayılamayan) isimle **\\There is\\**, çoğul isimle **\\There are\\** kullanılır. **\\There is a hospital near my house.\\** — Hastane tekil. **\\There are three bedrooms in this house.\\** — Yatak odası çoğul. Yanlış fiil seçimi dinleyicide hemen fark edilir; önce ismin tekil mi çoğul mu olduğuna bak.",
+          "Olumsuzda **\\not\\** fiile eklenir: **\\There isn't\\** any milk…, **\\There aren't\\** any students…**. Soruda **\\Is there…?\\** / **\\Are there…?\\** kalıbı kullanılır. **\\any\\** çoğu soru ve olumsuz cümlede «herhangi bir / hiç» nuansı verir; olumlu günlük cümlelerde bazen **\\some\\** tercih edilir (ileri seviyede).",
+          "Bu yapı oda tarifi, şehir anlatımı veya liste verirken çok kullanılır. Önce **ne var?** sorusunu sor, sonra tekil mi çoğul mu netleştir, en son **\\There is\\** veya **\\There are\\** seç. Karttaki her örneği kendi çevrende uyarlamayı dene: **\\There is a pharmacy around here.\\** gibi.",
         ],
         examplesTitle: "İşlenecek kalıplar",
         examplesLayout: "columns",
@@ -21,7 +30,37 @@ export const topicContent9: TopicContent = {
         examples: [
           {
             en: "There is / There are",
-            tr: "Var / Vardır",
+            tr: "Bir yerde ne olduğunu \\var / vardır\\ ile söylersin.",
+          },
+          {
+            en: "\\There is\\ a hospital near my house.",
+            tr: "Evimin yakınında bir hastane \\var\\.",
+            note: "There is + tekil isim",
+          },
+          {
+            en: "\\There are\\ three bedrooms in this house.",
+            tr: "Bu evde üç yatak odası \\var\\.",
+            note: "There are + çoğul isim",
+          },
+          {
+            en: "\\There isn't\\ any milk in the fridge.",
+            tr: "Buzdolabında hiç süt \\yok\\.",
+            note: "There isn't + sayılamayan isim",
+          },
+          {
+            en: "\\There aren't\\ any students in the classroom.",
+            tr: "Sınıfta hiç öğrenci \\yok\\.",
+            note: "There aren't + çoğul isim",
+          },
+          {
+            en: "\\Are there\\ any restaurants near the hotel?",
+            tr: "Otelin yakınında restoran \\var mı\\?",
+            note: "Are there + çoğul isim",
+          },
+          {
+            en: "\\Is there\\ a pharmacy around here?",
+            tr: "Buralarda bir eczane \\var mı\\?",
+            note: "Is there + tekil isim",
           },
         ],
       },

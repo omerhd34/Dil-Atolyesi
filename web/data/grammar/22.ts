@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent22: TopicContent = {
   topicId: "22",
+  level: "A1",
+  title: "İyelik Eki",
+  titleEng: "Possessive's",
+  titleEx: "Omer's Car, Nisa's Book",
+  intro:
+    "Bu bölümde isimlere **\\'s\\** iyelik ekini ekleyerek **\\Ömer'in arabası\\** gibi **kime ait** olduğunu; kişi ve şey isimleriyle nasıl kurulduğunu öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,43 @@ export const topicContent22: TopicContent = {
         title: "İyelik Eki",
         titleEn: "Possessive's",
         paragraphs: [
-          "**İyelik Eki** konusu A1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\John's Car\\**, **\\Mary's Book\\**, **\\Possessive 's\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "İngilizcede kişi veya hayvan ismine **\\'s\\** eklenerek sahiplik kurulur: **\\Omer's car\\** = Ömer'in arabası. Ek, **sahibin ismine** gelir; sahip olunan isim çoğu zaman hemen sonra gelir ve tanımlık seçimi ayrı kurallara tabidir.",
+          "Tekil isim **\\-s\\** ile bitiyorsa yazım çoğu zaman **\\'s\\** kalır: **\\James's book\\** veya **\\James' book\\** (her iki biçim görülür). Çoğul **\\-s\\** ile biten isimlerde yalnızca **kesme** yeterli olabilir: **\\the students' room\\** — öğrencilerin odası.",
+          "Bu yapı **\\my / your\\** iyelik zamirlerinden farklıdır; isimle birlikte **sahibin adını** vurgular. **\\Whose\\** sorusuyla eşleştir: **\\Whose car is this? — It's Omer's.\\**",
+          "Kendi adınla veya aile üyeleriyle üç örnek yaz; **\\'s\\** ekini sesli okuyarak **\\z\\** veya **\\s\\** sessiz ekini alış.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Possessive 's",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "John's Car",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Omer's\\ car",
+            tr: "Ömer'in arabası",
+            note: "isim + 's",
           },
           {
-            en: "Mary's Book",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Nisa's\\ book",
+            tr: "Nisa'nın kitabı",
+            note: "isim + 's",
           },
           {
-            en: "Possessive 's",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "My \\sister's\\ phone",
+            tr: "Kız kardeşimin telefonu",
+            note: "tekil isim",
+          },
+          {
+            en: "The \\children's\\ toys",
+            tr: "Çocukların oyuncakları",
+            note: "düzensiz çoğul + 's",
+          },
+          {
+            en: "\\Whose\\ bag is this?",
+            tr: "Bu kimin çantası?",
+            note: "soru",
           },
         ],
       },
@@ -43,7 +62,7 @@ export const topicContent22: TopicContent = {
       id: "22-ex-22-1-1",
       subtopicId: "22-1",
       type: "multiple_choice",
-      prompt: "\"İyelik Eki\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İyelik Eki" alt konusu hangi ana konuya aittir?',
       options: [
         "İyelik Eki",
         "Tamamen farklı bir konu",
@@ -51,13 +70,13 @@ export const topicContent22: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İyelik Eki\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İyelik Eki" başlığı altındadır.',
     },
     {
       id: "22-ex-22-1-2",
       subtopicId: "22-1",
       type: "multiple_choice",
-      prompt: "A1 seviyesindeki \"İyelik Eki\" için doğru yaklaşım hangisidir?",
+      prompt: 'A1 seviyesindeki "İyelik Eki" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +90,16 @@ export const topicContent22: TopicContent = {
       id: "22-tf-22-1-1",
       subtopicId: "22-1",
       type: "true_false",
-      prompt: "\"İyelik Eki\" başlığı \"İyelik Eki\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt: '"İyelik Eki" başlığı "İyelik Eki" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İyelik Eki\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "İyelik Eki" konusu altında işlenir.',
     },
     {
       id: "22-fb-22-1-1",
       subtopicId: "22-1",
       type: "fill_blank",
-      prompt: "\"İyelik Eki\" konusu _____ seviyesine uygundur.",
+      prompt: '"İyelik Eki" konusu _____ seviyesine uygundur.',
       answer: "A1",
       explanation: "Bu konu A1 seviyesindedir.",
     },
@@ -169,7 +185,7 @@ export const topicContent22: TopicContent = {
       id: "quiz-22-22-1-1",
       subtopicId: "22-1",
       type: "multiple_choice",
-      prompt: "\"İyelik Eki\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İyelik Eki" alt konusu hangi ana konuya aittir?',
       options: [
         "Hiçbiri",
         "İyelik Eki",
@@ -177,13 +193,13 @@ export const topicContent22: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: "Bu alt konu \"İyelik Eki\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İyelik Eki" başlığı altındadır.',
     },
     {
       id: "quiz-22-22-1-2",
       subtopicId: "22-1",
       type: "multiple_choice",
-      prompt: "A1 seviyesindeki \"İyelik Eki\" için doğru yaklaşım hangisidir?",
+      prompt: 'A1 seviyesindeki "İyelik Eki" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -197,7 +213,7 @@ export const topicContent22: TopicContent = {
       id: "quiz-22-22-1-3",
       subtopicId: "22-1",
       type: "multiple_choice",
-      prompt: "\"İyelik Eki\" çalışırken hangisi doğrudur?",
+      prompt: '"İyelik Eki" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -211,13 +227,8 @@ export const topicContent22: TopicContent = {
       id: "quiz-22-level",
       subtopicId: "22-1",
       type: "multiple_choice",
-      prompt: "\"İyelik Eki\" konusu hangi seviyeye aittir?",
-      options: [
-        "A1",
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-      ],
+      prompt: '"İyelik Eki" konusu hangi seviyeye aittir?',
+      options: ["A1", "Belirsiz", "Seviye yok", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu A1 seviyesindedir.",
     },

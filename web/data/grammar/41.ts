@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent41: TopicContent = {
   topicId: "41",
+  level: "A2",
+  title: "Olasılık",
+  titleEng: "Probability",
+  titleEx: "May / Might",
+  intro:
+    "Bu bölümde **\\may\\** ve **\\might\\** ile **olasılık** ve **belirsiz gelecek** ifade etmeyi; **\\can\\** kesin yetenekten ayırmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,20 +15,38 @@ export const topicContent41: TopicContent = {
         title: "Olasılık",
         titleEn: "Probability",
         paragraphs: [
-          "**Olasılık** konusu A2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\May / Might\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\May\\** ve **\\might\\** + **V1** «belki …-er / olur» anlatır. **\\It may rain.\\** / **\\It might rain.\\** **\\Might\\** çoğu zaman biraz daha zayıf olasılık duygusu verir.",
+          "Olumsuz **\\may not\\**, **\\might not\\** mümkün. Soruda **\\May I…?\\** resmî **izin** ister (**\\May I come in?\\**).",
+          "**\\Can\\** yetenek ve günlük izin içindir; **\\may / might\\** tahmin içindir.",
+          "Yarın için üç olasılık cümlesi yaz; en az birinde **\\might\\** kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "May / might",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "May / Might",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\may\\ be late.",
+            tr: "Geç kalabilir.",
+            note: "may — olasılık",
+          },
+          {
+            en: "We \\might\\ go to the beach.",
+            tr: "Plaja gidebiliriz (belki).",
+            note: "might",
+          },
+          {
+            en: "It \\might not\\ work.",
+            tr: "İşe yaramayabilir.",
+            note: "might not",
+          },
+          {
+            en: "\\May\\ I ask a question?",
+            tr: "Bir soru sorabilir miyim?",
+            note: "may — izin",
           },
         ],
       },
@@ -33,7 +57,7 @@ export const topicContent41: TopicContent = {
       id: "41-ex-41-1-1",
       subtopicId: "41-1",
       type: "multiple_choice",
-      prompt: "\"Olasılık\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Olasılık" alt konusu hangi ana konuya aittir?',
       options: [
         "Olasılık",
         "Tamamen farklı bir konu",
@@ -41,13 +65,13 @@ export const topicContent41: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Olasılık\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Olasılık" başlığı altındadır.',
     },
     {
       id: "41-ex-41-1-2",
       subtopicId: "41-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Olasılık\" için doğru yaklaşım hangisidir?",
+      prompt: 'A2 seviyesindeki "Olasılık" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -61,19 +85,16 @@ export const topicContent41: TopicContent = {
       id: "41-tf-41-1-1",
       subtopicId: "41-1",
       type: "true_false",
-      prompt: "\"Olasılık\" başlığı \"Olasılık\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt: '"Olasılık" başlığı "Olasılık" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Olasılık\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Olasılık" konusu altında işlenir.',
     },
     {
       id: "41-fb-41-1-1",
       subtopicId: "41-1",
       type: "fill_blank",
-      prompt: "\"Olasılık\" konusu _____ seviyesine uygundur.",
+      prompt: '"Olasılık" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -159,7 +180,7 @@ export const topicContent41: TopicContent = {
       id: "quiz-41-41-1-1",
       subtopicId: "41-1",
       type: "multiple_choice",
-      prompt: "\"Olasılık\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Olasılık" alt konusu hangi ana konuya aittir?',
       options: [
         "Olasılık",
         "Hiçbiri",
@@ -167,13 +188,13 @@ export const topicContent41: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Olasılık\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Olasılık" başlığı altındadır.',
     },
     {
       id: "quiz-41-41-1-2",
       subtopicId: "41-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Olasılık\" için doğru yaklaşım hangisidir?",
+      prompt: 'A2 seviyesindeki "Olasılık" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -187,7 +208,7 @@ export const topicContent41: TopicContent = {
       id: "quiz-41-41-1-3",
       subtopicId: "41-1",
       type: "multiple_choice",
-      prompt: "\"Olasılık\" çalışırken hangisi doğrudur?",
+      prompt: '"Olasılık" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -201,13 +222,8 @@ export const topicContent41: TopicContent = {
       id: "quiz-41-level",
       subtopicId: "41-1",
       type: "multiple_choice",
-      prompt: "\"Olasılık\" konusu hangi seviyeye aittir?",
-      options: [
-        "A2",
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-      ],
+      prompt: '"Olasılık" konusu hangi seviyeye aittir?',
+      options: ["A2", "Belirsiz", "Seviye yok", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu A2 seviyesindedir.",
     },

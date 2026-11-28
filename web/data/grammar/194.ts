@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent194: TopicContent = {
   topicId: "194",
+  level: "C2",
+  title: "İsimleştirme ve Fiilleştirme",
+  titleEng: "Advanced Nominalisation and Verbalisation",
+  titleEx: "Nominalisation, Verbalisation",
+  intro:
+    "Bu bölümde **İsimleştirme ve Fiilleştirme** konusunda **\\Nominalisation\\**, **\\Verbalisation\\** kullanarak fiilleri isimleştirerek akademik yoğunluk oluşturmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,25 +15,38 @@ export const topicContent194: TopicContent = {
         title: "İsimleştirme ve Fiilleştirme",
         titleEn: "Advanced Nominalisation and Verbalisation",
         paragraphs: [
-          "İleri düzeyde anlamı milimetrik seçer, karmaşık metinleri güvenle kurarsın. Kartta gördüğün kalıplar arasında **\\Nominalisation\\**, **\\Verbalisation\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İsimleştirme ve Fiilleştirme** ****\\Nominalisation\\**, **\\Verbalisation\\**** fiil köklerini isim yaparak cümleyi yoğunlaştırır.",
+          "**\\-tion\\**, **\\-ment\\**, **\\-ness\\** yaygın eklerdir. **\\Verb To Noun\\** akademik özetlerde fiil sayısını düşürür.",
+          "**\\Nominalisation\\** ve **\\Abstract Nouns\\** metni daha nesnel gösterir; özne–yüklem dengesini izle.",
+          "Bir fiil cümlesini **\\Nominalisation\\** ile isim ağırlıklı cümleye dönüştür.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Nominalisation",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Nominalisation\\ makes paragraphs denser but more formal.",
+            tr: "İsimleştirme paragrafları yoğunlaştırır ama daha resmî yapar.",
+            note: "Nominalisation",
           },
           {
-            en: "Verbalisation",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Prefer \\nominalisation\\ in abstracts, not in dialogue.",
+            tr: "Özetlerde isimleştirmeyi tercih et, diyalogda değil.",
+            note: "Nominalisation",
+          },
+          {
+            en: "\\Verbalisation\\ turns nouns back into verbs for clarity.",
+            tr: "Fiilleştirme netlik için isimleri fiile çevirir.",
+            note: "Verbalisation",
+          },
+          {
+            en: "Use \\verbalisation\\ when agents must be visible.",
+            tr: "Öznenin görünmesi gerektiğinde fiilleştirme kullan.",
+            note: "Verbalisation",
           },
         ],
       },
@@ -38,7 +57,8 @@ export const topicContent194: TopicContent = {
       id: "194-ex-194-1-1",
       subtopicId: "194-1",
       type: "multiple_choice",
-      prompt: "\"İsimleştirme ve Fiilleştirme\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İsimleştirme ve Fiilleştirme" alt konusu hangi ana konuya aittir?',
       options: [
         "İsimleştirme ve Fiilleştirme",
         "Tamamen farklı bir konu",
@@ -46,13 +66,15 @@ export const topicContent194: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İsimleştirme ve Fiilleştirme\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İsimleştirme ve Fiilleştirme" başlığı altındadır.',
     },
     {
       id: "194-ex-194-1-2",
       subtopicId: "194-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İsimleştirme ve Fiilleştirme\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İsimleştirme ve Fiilleştirme" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +88,19 @@ export const topicContent194: TopicContent = {
       id: "194-tf-194-1-1",
       subtopicId: "194-1",
       type: "true_false",
-      prompt: "\"İsimleştirme ve Fiilleştirme\" başlığı \"İsimleştirme ve Fiilleştirme\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İsimleştirme ve Fiilleştirme" başlığı "İsimleştirme ve Fiilleştirme" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İsimleştirme ve Fiilleştirme\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İsimleştirme ve Fiilleştirme" konusu altında işlenir.',
     },
     {
       id: "194-fb-194-1-1",
       subtopicId: "194-1",
       type: "fill_blank",
-      prompt: "\"İsimleştirme ve Fiilleştirme\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"İsimleştirme ve Fiilleştirme" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -164,7 +186,8 @@ export const topicContent194: TopicContent = {
       id: "quiz-194-194-1-1",
       subtopicId: "194-1",
       type: "multiple_choice",
-      prompt: "\"İsimleştirme ve Fiilleştirme\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İsimleştirme ve Fiilleştirme" alt konusu hangi ana konuya aittir?',
       options: [
         "İsimleştirme ve Fiilleştirme",
         "Sadece kelime listesi",
@@ -172,13 +195,15 @@ export const topicContent194: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İsimleştirme ve Fiilleştirme\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İsimleştirme ve Fiilleştirme" başlığı altındadır.',
     },
     {
       id: "quiz-194-194-1-2",
       subtopicId: "194-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İsimleştirme ve Fiilleştirme\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İsimleştirme ve Fiilleştirme" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -192,7 +217,7 @@ export const topicContent194: TopicContent = {
       id: "quiz-194-194-1-3",
       subtopicId: "194-1",
       type: "multiple_choice",
-      prompt: "\"İsimleştirme ve Fiilleştirme\" çalışırken hangisi doğrudur?",
+      prompt: '"İsimleştirme ve Fiilleştirme" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -206,17 +231,13 @@ export const topicContent194: TopicContent = {
       id: "quiz-194-level",
       subtopicId: "194-1",
       type: "multiple_choice",
-      prompt: "\"İsimleştirme ve Fiilleştirme\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-        "C2",
-      ],
+      prompt: '"İsimleştirme ve Fiilleştirme" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "Yanlış seviye", "C2"],
       correctIndex: 3,
       explanation: "Bu konu C2 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "İsimleştirme ve Fiilleştirme konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "İsimleştirme ve Fiilleştirme konusunu pekiştiren quiz. Başarılar.",
 };

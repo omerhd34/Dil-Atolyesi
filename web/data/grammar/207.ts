@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent207: TopicContent = {
   topicId: "207",
+  level: "C2",
+  title: "İleri Noktalama ve Üslup",
+  titleEng: "Advanced Punctuation and Style",
+  titleEx: "Punctuation, Style, Typography",
+  intro:
+    "Bu bölümde **İleri Noktalama ve Üslup** konusunda **\\Punctuation\\**, **\\Style\\**, **\\Typography\\** kullanarak noktalama ile anlam ve ritmi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent207: TopicContent = {
         title: "İleri Noktalama ve Üslup",
         titleEn: "Advanced Punctuation and Style",
         paragraphs: [
-          "İleri düzeyde anlamı milimetrik seçer, karmaşık metinleri güvenle kurarsın. Kartta gördüğün kalıplar arasında **\\Punctuation\\**, **\\Style\\**, **\\Typography\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Noktalama ve Üslup** ****\\Punctuation\\**, **\\Style\\**, **\\Typography\\**** anlamı netleştiren işaretlerle cümle ritmini kurar.",
+          "**\\Semicolon\\** yakın cümleleri bağlar. **\\Colon\\** liste ve açıklama açar. **\\Dash\\** ara düşünce ekler.",
+          "**\\Parentheses\\** yan bilgi verir. **\\Typography\\** ve **\\Style\\** yazı tipi ile birlikte okunabilirliği etkiler.",
+          "Aynı paragrafı üç kez düzenle: biri **\\Punctuation\\**, biri **\\colon\\**, biri **\\dash\\** ile.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Punctuation",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Punctuation\\ guides the reader's breathing.",
+            tr: "Noktalama okuyucunun nefesini yönetir.",
+            note: "Punctuation",
           },
           {
-            en: "Style",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Wrong \\punctuation\\ can change legal meaning.",
+            tr: "Yanlış noktalama hukuki anlamı değiştirebilir.",
+            note: "Punctuation",
           },
           {
-            en: "Typography",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Style\\ is choice, not accident.",
+            tr: "Üslup kaza değil seçimdir.",
+            note: "Style",
+          },
+          {
+            en: "Match \\style\\ to genre and audience.",
+            tr: "Üslubu tür ve kitleye uydur.",
+            note: "Style",
+          },
+          {
+            en: "\\Typography\\ affects how formal a page feels.",
+            tr: "Tipografi sayfanın ne kadar resmî hissettirdiğini etkiler.",
+            note: "Typography",
+          },
+          {
+            en: "Consistent \\typography\\ improves readability.",
+            tr: "Tutarlı tipografi okunabilirliği artırır.",
+            note: "Typography",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent207: TopicContent = {
       id: "207-ex-207-1-1",
       subtopicId: "207-1",
       type: "multiple_choice",
-      prompt: "\"İleri Noktalama ve Üslup\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Noktalama ve Üslup" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Noktalama ve Üslup",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent207: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Noktalama ve Üslup\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Noktalama ve Üslup" başlığı altındadır.',
     },
     {
       id: "207-ex-207-1-2",
       subtopicId: "207-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Noktalama ve Üslup\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Noktalama ve Üslup" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,18 @@ export const topicContent207: TopicContent = {
       id: "207-tf-207-1-1",
       subtopicId: "207-1",
       type: "true_false",
-      prompt: "\"İleri Noktalama ve Üslup\" başlığı \"İleri Noktalama ve Üslup\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Noktalama ve Üslup" başlığı "İleri Noktalama ve Üslup" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Noktalama ve Üslup\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Noktalama ve Üslup" konusu altında işlenir.',
     },
     {
       id: "207-fb-207-1-1",
       subtopicId: "207-1",
       type: "fill_blank",
-      prompt: "\"İleri Noktalama ve Üslup\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Noktalama ve Üslup" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -169,7 +193,7 @@ export const topicContent207: TopicContent = {
       id: "quiz-207-207-1-1",
       subtopicId: "207-1",
       type: "multiple_choice",
-      prompt: "\"İleri Noktalama ve Üslup\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Noktalama ve Üslup" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -177,13 +201,14 @@ export const topicContent207: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"İleri Noktalama ve Üslup\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Noktalama ve Üslup" başlığı altındadır.',
     },
     {
       id: "quiz-207-207-1-2",
       subtopicId: "207-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Noktalama ve Üslup\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Noktalama ve Üslup" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +222,7 @@ export const topicContent207: TopicContent = {
       id: "quiz-207-207-1-3",
       subtopicId: "207-1",
       type: "multiple_choice",
-      prompt: "\"İleri Noktalama ve Üslup\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Noktalama ve Üslup" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -211,13 +236,8 @@ export const topicContent207: TopicContent = {
       id: "quiz-207-level",
       subtopicId: "207-1",
       type: "multiple_choice",
-      prompt: "\"İleri Noktalama ve Üslup\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "C2",
-        "Yanlış seviye",
-      ],
+      prompt: '"İleri Noktalama ve Üslup" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "C2", "Yanlış seviye"],
       correctIndex: 2,
       explanation: "Bu konu C2 seviyesindedir.",
     },

@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent173: TopicContent = {
   topicId: "173",
+  level: "C1",
+  title: "İleri Taviz Yapıları",
+  titleEng: "Advanced Concessive Structures",
+  titleEx: "Much As, However + Adj, Concession",
+  intro:
+    "Bu bölümde **İleri Taviz Yapıları** konusunda **\\Much As\\**, **\\However + Adj\\**, **\\Concession\\** kullanarak taviz ve zıtlık bildiren kalıpları öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent173: TopicContent = {
         title: "İleri Taviz Yapıları",
         titleEn: "Advanced Concessive Structures",
         paragraphs: [
-          "**İleri Taviz Yapıları** konusu C1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Much As\\**, **\\However + Adj\\**, **\\Concession\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Taviz Yapıları** ****\\Much As\\**, **\\However + Adj\\**, **\\Concession\\**** beklenen sonuca rağmen zıt sonucu bağlar.",
+          "**\\Much As\\** kibar taviz verir. **\\However + Adj\\** sıfatı vurgular. **\\Concession\\** bağlaçları zıtlık taşır.",
+          "Taviz cümleleri «yine de» tonu taşır; ana cümledeki sonuç sürpriz olmamalıdır.",
+          "İki zıt gerçek yaz; aralarında **\\Much As\\** ve **\\Concession\\** kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Much As",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Much as\\ I admire her, I cannot support this plan.",
+            tr: "Ona hayranlık duysam da bu planı destekleyemem.",
+            note: "Much As",
           },
           {
-            en: "However + Adj",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Much as\\ we tried, the error persisted.",
+            tr: "Ne kadar denesek de hata sürdü.",
+            note: "Much As",
           },
           {
-            en: "Concession",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\However + Adj\\ — However difficult the task, we must try.",
+            tr: "Görev ne kadar zor olursa olsun denemeliyiz.",
+            note: "However + Adj",
+          },
+          {
+            en: "\\However + Adj\\ — However late it is, call me.",
+            tr: "Saat ne kadar geç olursa olsun ara.",
+            note: "However + Adj",
+          },
+          {
+            en: "\\Concession\\ — Although tired, she finished the shift.",
+            tr: "Yorgun olmasına rağmen vardiyasını bitirdi.",
+            note: "Concession",
+          },
+          {
+            en: "\\Concession\\ — While I respect him, I disagree.",
+            tr: "Ona saygım var ama katılmıyorum.",
+            note: "Concession",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent173: TopicContent = {
       id: "173-ex-173-1-1",
       subtopicId: "173-1",
       type: "multiple_choice",
-      prompt: "\"İleri Taviz Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Taviz Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Taviz Yapıları",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent173: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Taviz Yapıları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Taviz Yapıları" başlığı altındadır.',
     },
     {
       id: "173-ex-173-1-2",
       subtopicId: "173-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Taviz Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Taviz Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,18 @@ export const topicContent173: TopicContent = {
       id: "173-tf-173-1-1",
       subtopicId: "173-1",
       type: "true_false",
-      prompt: "\"İleri Taviz Yapıları\" başlığı \"İleri Taviz Yapıları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Taviz Yapıları" başlığı "İleri Taviz Yapıları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Taviz Yapıları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Taviz Yapıları" konusu altında işlenir.',
     },
     {
       id: "173-fb-173-1-1",
       subtopicId: "173-1",
       type: "fill_blank",
-      prompt: "\"İleri Taviz Yapıları\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Taviz Yapıları" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -169,7 +193,7 @@ export const topicContent173: TopicContent = {
       id: "quiz-173-173-1-1",
       subtopicId: "173-1",
       type: "multiple_choice",
-      prompt: "\"İleri Taviz Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Taviz Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Sadece kelime listesi",
@@ -177,13 +201,14 @@ export const topicContent173: TopicContent = {
         "İleri Taviz Yapıları",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"İleri Taviz Yapıları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Taviz Yapıları" başlığı altındadır.',
     },
     {
       id: "quiz-173-173-1-2",
       subtopicId: "173-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Taviz Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Taviz Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -197,7 +222,7 @@ export const topicContent173: TopicContent = {
       id: "quiz-173-173-1-3",
       subtopicId: "173-1",
       type: "multiple_choice",
-      prompt: "\"İleri Taviz Yapıları\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Taviz Yapıları" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -211,13 +236,8 @@ export const topicContent173: TopicContent = {
       id: "quiz-173-level",
       subtopicId: "173-1",
       type: "multiple_choice",
-      prompt: "\"İleri Taviz Yapıları\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-        "C1",
-      ],
+      prompt: '"İleri Taviz Yapıları" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "Yanlış seviye", "C1"],
       correctIndex: 3,
       explanation: "Bu konu C1 seviyesindedir.",
     },

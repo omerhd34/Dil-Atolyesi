@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent88: TopicContent = {
   topicId: "88",
+  level: "B1",
+  title: "İlgi Zamirleri",
+  titleEng: "Relative Pronouns",
+  titleEx: "Who, Whom, Whose, Which, That",
+  intro:
+    "Bu bölümde **\\who\\**, **\\whom\\**, **\\whose\\**, **\\which\\**, **\\that\\** ilgi zamirlerinin rollerini ayırt etmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,41 +15,49 @@ export const topicContent88: TopicContent = {
         title: "İlgi Zamirleri",
         titleEn: "Relative Pronouns",
         paragraphs: [
-          "Zamirler özne, nesne veya dönüşlü görevde kelimenin yerini tutar. Kartta gördüğün kalıplar arasında **\\Who\\**, **\\Whom\\**, **\\Whose\\**, **\\Which\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Who\\** özne; **\\whom\\** nesne (resmi); **\\whose\\** sahiplik: **\\The student whose project won…\\**",
+          "**\\Which\\** nesneler ve hayvanlar; **\\that\\** tanımlayıcıda her ikisi için.",
+          "Edilgen veya nesne konumunda **\\whom\\** nadiren konuşmada **\\who\\** ile değiştirilir; yazıda nesne için **\\whom\\** doğru seçenektir.",
+          "Her zamir türü için birer örnek cümle topla.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "İlgi zamirleri",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Who",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The woman \\who\\ \\answered\\ is the manager.",
+            tr: "Cevap veren kadın müdür.",
+            note: "who (özne)",
           },
           {
-            en: "Whom",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The person \\whom\\ I \\met\\ was friendly.",
+            tr: "Tanıştığım kişi samimiydi.",
+            note: "whom (nesne)",
           },
           {
-            en: "Whose",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The boy \\whose\\ bike \\was stolen\\ cried.",
+            tr: "Bisikleti çalınan çocuk ağladı.",
+            note: "whose",
           },
           {
-            en: "Which",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The dog \\which\\ \\barked\\ all night annoyed us.",
+            tr: "Bütün gece havlayan köpek bizi rahatsız etti.",
+            note: "which",
           },
           {
-            en: "That",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "That's the reason \\that\\ \\matters\\ most.",
+            tr: "En çok önem taşıyan sebep bu.",
+            note: "that",
           },
+          {
+            en: "The company \\whose\\ logo is blue is hiring.",
+            tr: "Logosu mavi olan şirket işe alıyor.",
+            note: "whose + şirket",
+          }
         ],
       },
     ],
@@ -53,7 +67,7 @@ export const topicContent88: TopicContent = {
       id: "88-ex-88-1-1",
       subtopicId: "88-1",
       type: "multiple_choice",
-      prompt: "\"İlgi Zamirleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İlgi Zamirleri" alt konusu hangi ana konuya aittir?',
       options: [
         "İlgi Zamirleri",
         "Tamamen farklı bir konu",
@@ -61,13 +75,14 @@ export const topicContent88: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İlgi Zamirleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İlgi Zamirleri" başlığı altındadır.',
     },
     {
       id: "88-ex-88-1-2",
       subtopicId: "88-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"İlgi Zamirleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "İlgi Zamirleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -81,19 +96,17 @@ export const topicContent88: TopicContent = {
       id: "88-tf-88-1-1",
       subtopicId: "88-1",
       type: "true_false",
-      prompt: "\"İlgi Zamirleri\" başlığı \"İlgi Zamirleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İlgi Zamirleri" başlığı "İlgi Zamirleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İlgi Zamirleri\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "İlgi Zamirleri" konusu altında işlenir.',
     },
     {
       id: "88-fb-88-1-1",
       subtopicId: "88-1",
       type: "fill_blank",
-      prompt: "\"İlgi Zamirleri\" konusu _____ seviyesine uygundur.",
+      prompt: '"İlgi Zamirleri" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -179,7 +192,7 @@ export const topicContent88: TopicContent = {
       id: "quiz-88-88-1-1",
       subtopicId: "88-1",
       type: "multiple_choice",
-      prompt: "\"İlgi Zamirleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İlgi Zamirleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "İlgi Zamirleri",
@@ -187,13 +200,14 @@ export const topicContent88: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: "Bu alt konu \"İlgi Zamirleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İlgi Zamirleri" başlığı altındadır.',
     },
     {
       id: "quiz-88-88-1-2",
       subtopicId: "88-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"İlgi Zamirleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "İlgi Zamirleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -207,7 +221,7 @@ export const topicContent88: TopicContent = {
       id: "quiz-88-88-1-3",
       subtopicId: "88-1",
       type: "multiple_choice",
-      prompt: "\"İlgi Zamirleri\" çalışırken hangisi doğrudur?",
+      prompt: '"İlgi Zamirleri" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Hiç örnek okumamak",
@@ -221,13 +235,8 @@ export const topicContent88: TopicContent = {
       id: "quiz-88-level",
       subtopicId: "88-1",
       type: "multiple_choice",
-      prompt: "\"İlgi Zamirleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Belirsiz",
-        "Seviye yok",
-        "B1",
-      ],
+      prompt: '"İlgi Zamirleri" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Belirsiz", "Seviye yok", "B1"],
       correctIndex: 3,
       explanation: "Bu konu B1 seviyesindedir.",
     },

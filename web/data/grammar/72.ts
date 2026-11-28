@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent72: TopicContent = {
   topicId: "72",
+  level: "B1",
+  title: "İleri Gelecek Zaman Yapıları",
+  titleEng: "Advanced Future Forms",
+  titleEx: "Will Be Doing, Will Have Done, By",
+  intro:
+    "Bu bölümde **\\will be doing\\** ve **\\will have done\\** gibi **ileri gelecek zaman** yapılarını **\\by\\** ile öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent72: TopicContent = {
         title: "İleri Gelecek Zaman Yapıları",
         titleEn: "Advanced Future Forms",
         paragraphs: [
-          "Gelecek zamanı tahmin, plan veya programla eşleştirirsin. Kartta gördüğün kalıplar arasında **\\Will Be Doing\\**, **\\Will Have Done\\**, **\\By\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Future Continuous\\** gelecekte süren eylemi; **\\Future Perfect\\** (**\\will have + V3\\**) gelecekteki bir ana kadar tamamlanmış eylemi anlatır: **\\By June, I will have finished the course.\\**",
+          "**\\By\\** + zaman ifadesi **\\Future Perfect\\** ile eşleşir: **\\By then, they will have left.\\**",
+          "**\\Will be doing\\** plan veya tahminde yumuşak anlatım sağlar; kesin randevu yerine süreç vurgulanır.",
+          "Üç aylık hedefini yaz: bir cümle **\\Future Perfect\\**, bir cümle **\\Future Continuous\\** kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "İleri gelecek zaman",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Will Be Doing",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\By 2030\\, they \\will have built\\ a new bridge.",
+            tr: "2030'a kadar yeni bir köprü inşa etmiş olacaklar.",
+            note: "Future Perfect",
           },
           {
-            en: "Will Have Done",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\will be working\\ all day tomorrow.",
+            tr: "Yarın bütün gün çalışıyor olacağım.",
+            note: "Future Continuous",
           },
           {
-            en: "By",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\will have graduated\\ \\by next year\\.",
+            tr: "Gelecek yıla kadar mezun olmuş olacak.",
+            note: "by + Perfect",
           },
+          {
+            en: "\\By the time\\ you \\read\\ this, I \\will have left\\.",
+            tr: "Bunu okuduğunda çoktan gitmiş olacağım.",
+            note: "by the time",
+          },
+          {
+            en: "We \\will be celebrating\\ at midnight.",
+            tr: "Gece yarısı kutluyor olacağız.",
+            note: "süreç",
+          },
+          {
+            en: "He \\won't have finished\\ \\by Friday\\.",
+            tr: "Cumaya kadar bitirmiş olmayacak.",
+            note: "olumsuz Perfect",
+          }
         ],
       },
     ],
@@ -43,7 +67,8 @@ export const topicContent72: TopicContent = {
       id: "72-ex-72-1-1",
       subtopicId: "72-1",
       type: "multiple_choice",
-      prompt: "\"İleri Gelecek Zaman Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Gelecek Zaman Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Gelecek Zaman Yapıları",
         "Tamamen farklı bir konu",
@@ -51,13 +76,15 @@ export const topicContent72: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Gelecek Zaman Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Gelecek Zaman Yapıları" başlığı altındadır.',
     },
     {
       id: "72-ex-72-1-2",
       subtopicId: "72-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"İleri Gelecek Zaman Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "İleri Gelecek Zaman Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +98,19 @@ export const topicContent72: TopicContent = {
       id: "72-tf-72-1-1",
       subtopicId: "72-1",
       type: "true_false",
-      prompt: "\"İleri Gelecek Zaman Yapıları\" başlığı \"İleri Gelecek Zaman Yapıları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Gelecek Zaman Yapıları" başlığı "İleri Gelecek Zaman Yapıları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Gelecek Zaman Yapıları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Gelecek Zaman Yapıları" konusu altında işlenir.',
     },
     {
       id: "72-fb-72-1-1",
       subtopicId: "72-1",
       type: "fill_blank",
-      prompt: "\"İleri Gelecek Zaman Yapıları\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"İleri Gelecek Zaman Yapıları" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -169,7 +196,8 @@ export const topicContent72: TopicContent = {
       id: "quiz-72-72-1-1",
       subtopicId: "72-1",
       type: "multiple_choice",
-      prompt: "\"İleri Gelecek Zaman Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Gelecek Zaman Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Gelecek Zaman Yapıları",
         "Sadece kelime listesi",
@@ -177,13 +205,15 @@ export const topicContent72: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Gelecek Zaman Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Gelecek Zaman Yapıları" başlığı altındadır.',
     },
     {
       id: "quiz-72-72-1-2",
       subtopicId: "72-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"İleri Gelecek Zaman Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "İleri Gelecek Zaman Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +227,7 @@ export const topicContent72: TopicContent = {
       id: "quiz-72-72-1-3",
       subtopicId: "72-1",
       type: "multiple_choice",
-      prompt: "\"İleri Gelecek Zaman Yapıları\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Gelecek Zaman Yapıları" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -211,17 +241,13 @@ export const topicContent72: TopicContent = {
       id: "quiz-72-level",
       subtopicId: "72-1",
       type: "multiple_choice",
-      prompt: "\"İleri Gelecek Zaman Yapıları\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "B1",
-        "Yanlış seviye",
-      ],
+      prompt: '"İleri Gelecek Zaman Yapıları" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "B1", "Yanlış seviye"],
       correctIndex: 2,
       explanation: "Bu konu B1 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "İleri Gelecek Zaman Yapıları konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "İleri Gelecek Zaman Yapıları konusunu pekiştiren quiz. Başarılar.",
 };

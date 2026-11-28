@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent34: TopicContent = {
   topicId: "34",
+  level: "A2",
+  title: "Will ile Gelecek Zaman",
+  titleEng: "Future with Will",
+  titleEx: "Will, Won't, I'll, Predictions, Promises",
+  intro:
+    "Bu bölümde **\\will\\** ile **spontan karar**, **tahmin** ve **söz** bildiren gelecek zaman cümlelerini; **\\won't\\** olumsuzu ve **\\Will you…?\\** sorularını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,40 +15,43 @@ export const topicContent34: TopicContent = {
         title: "Will ile Gelecek Zaman",
         titleEn: "Future with Will",
         paragraphs: [
-          "Gelecek zamanı tahmin, plan veya programla eşleştirirsin. Kartta gördüğün kalıplar arasında **\\Will\\**, **\\Won't\\**, **\\I'll\\**, **\\Predictions\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Olumlu: **özne + will + V1**. **\\I'll call you later.\\** — **\\I'll\\** = **\\I will\\** kısaltmasıdır. **\\He will help\\** / **\\She'll help\\** aynı yapıdadır.",
+          "Olumsuz **\\will not\\** → **\\won't\\**: **\\It won't rain tomorrow.\\** Soruda **\\will\\** başa gelir: **\\Will they arrive on time?\\** — **\\Yes, they will.\\**",
+          "**\\Will\\** çoğu zaman **henüz kesinleşmemiş tahmin** veya konuşma anında verilen **karar / söz** için kullanılır; önceden düşünülmüş planlar için çoğu zaman **\\be going to\\** tercih edilir (sonraki konular).",
+          "Hava, spor veya günlük hayattan üç **tahmin** ve bir **söz** cümlesi kur; her birinde **\\will\\** veya **\\won't\\** olsun.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Will ile gelecek",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Will",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I think it \\will\\ be sunny.",
+            tr: "Sanırım güneşli olacak.",
+            note: "tahmin",
           },
           {
-            en: "Won't",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\I'll\\ help you.",
+            tr: "Sana yardım edeceğim.",
+            note: "spontan söz",
           },
           {
-            en: "I'll",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\won't\\ be late.",
+            tr: "Geç kalmayacak.",
+            note: "won't",
           },
           {
-            en: "Predictions",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Will\\ you come?",
+            tr: "Gelecek misin?",
+            note: "Will … ?",
           },
           {
-            en: "Promises",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Don't worry — I \\will\\ call the doctor.",
+            tr: "Merak etme — doktoru arayacağım.",
+            note: "anlık karar",
           },
         ],
       },
@@ -53,7 +62,7 @@ export const topicContent34: TopicContent = {
       id: "34-ex-34-1-1",
       subtopicId: "34-1",
       type: "multiple_choice",
-      prompt: "\"Will ile Gelecek Zaman\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Will ile Gelecek Zaman" alt konusu hangi ana konuya aittir?',
       options: [
         "Will ile Gelecek Zaman",
         "Tamamen farklı bir konu",
@@ -61,13 +70,14 @@ export const topicContent34: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Will ile Gelecek Zaman\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Will ile Gelecek Zaman" başlığı altındadır.',
     },
     {
       id: "34-ex-34-1-2",
       subtopicId: "34-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Will ile Gelecek Zaman\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Will ile Gelecek Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -81,19 +91,18 @@ export const topicContent34: TopicContent = {
       id: "34-tf-34-1-1",
       subtopicId: "34-1",
       type: "true_false",
-      prompt: "\"Will ile Gelecek Zaman\" başlığı \"Will ile Gelecek Zaman\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Will ile Gelecek Zaman" başlığı "Will ile Gelecek Zaman" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Will ile Gelecek Zaman\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Will ile Gelecek Zaman" konusu altında işlenir.',
     },
     {
       id: "34-fb-34-1-1",
       subtopicId: "34-1",
       type: "fill_blank",
-      prompt: "\"Will ile Gelecek Zaman\" konusu _____ seviyesine uygundur.",
+      prompt: '"Will ile Gelecek Zaman" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -179,7 +188,7 @@ export const topicContent34: TopicContent = {
       id: "quiz-34-34-1-1",
       subtopicId: "34-1",
       type: "multiple_choice",
-      prompt: "\"Will ile Gelecek Zaman\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Will ile Gelecek Zaman" alt konusu hangi ana konuya aittir?',
       options: [
         "Hiçbiri",
         "Will ile Gelecek Zaman",
@@ -187,13 +196,14 @@ export const topicContent34: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: "Bu alt konu \"Will ile Gelecek Zaman\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Will ile Gelecek Zaman" başlığı altındadır.',
     },
     {
       id: "quiz-34-34-1-2",
       subtopicId: "34-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Will ile Gelecek Zaman\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Will ile Gelecek Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -207,7 +217,7 @@ export const topicContent34: TopicContent = {
       id: "quiz-34-34-1-3",
       subtopicId: "34-1",
       type: "multiple_choice",
-      prompt: "\"Will ile Gelecek Zaman\" çalışırken hangisi doğrudur?",
+      prompt: '"Will ile Gelecek Zaman" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -221,13 +231,8 @@ export const topicContent34: TopicContent = {
       id: "quiz-34-level",
       subtopicId: "34-1",
       type: "multiple_choice",
-      prompt: "\"Will ile Gelecek Zaman\" konusu hangi seviyeye aittir?",
-      options: [
-        "A2",
-        "Seviye yok",
-        "Belirsiz",
-        "Yanlış seviye",
-      ],
+      prompt: '"Will ile Gelecek Zaman" konusu hangi seviyeye aittir?',
+      options: ["A2", "Seviye yok", "Belirsiz", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu A2 seviyesindedir.",
     },

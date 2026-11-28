@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent182: TopicContent = {
   topicId: "182",
+  level: "C2",
+  title: "Kapsamlı Gramer Hâkimiyeti",
+  titleEng: "Comprehensive Grammar Mastery",
+  titleEx: "Mastery, Integration, Accuracy",
+  intro:
+    "Bu bölümde **Kapsamlı Gramer Hâkimiyeti** konusunda **\\Mastery\\**, **\\Integration\\**, **\\Accuracy\\** kullanarak B2–C2 yapılarını tek bir akışta birleştirmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent182: TopicContent = {
         title: "Kapsamlı Gramer Hâkimiyeti",
         titleEn: "Comprehensive Grammar Mastery",
         paragraphs: [
-          "İleri düzeyde anlamı milimetrik seçer, karmaşık metinleri güvenle kurarsın. Kartta gördüğün kalıplar arasında **\\Mastery\\**, **\\Integration\\**, **\\Accuracy\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**Kapsamlı Gramer Hâkimiyeti** ****\\Mastery\\**, **\\Integration\\**, **\\Accuracy\\**** B2–C2 yapılarının birlikte doğru kullanımını hedefler.",
+          "**\\Mastery\\** yalnız kuralları değil seçim anını kapsar: hangi yapı hangi üslupta uygun? **\\Integration\\** farklı konuları aynı metinde birleştirir.",
+          "**\\Accuracy\\** hızdan önce gelir; karmaşık cümlede özne–yüklem ve zaman zincirini kontrol et.",
+          "Bir paragraf yaz: en az üç farklı ileri yapı (**\\Mastery\\** teması etrafında) kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Mastery",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Mastery\\ comes from deliberate practice, not speed.",
+            tr: "Ustalık hızdan değil bilinçli pratikten gelir.",
+            note: "Mastery",
           },
           {
-            en: "Integration",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "True \\mastery\\ shows in accurate choices under pressure.",
+            tr: "Gerçek ustalık baskı altında doğru seçimlerde görülür.",
+            note: "Mastery",
           },
           {
-            en: "Accuracy",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Integration\\ of skills makes advanced speech natural.",
+            tr: "Becerilerin bütünleşmesi ileri konuşmayı doğal kılar.",
+            note: "Integration",
+          },
+          {
+            en: "Essay \\integration\\ links grammar with clear ideas.",
+            tr: "Kompozisyonda bütünleştirme dilbilgisini net fikirlerle bağlar.",
+            note: "Integration",
+          },
+          {
+            en: "\\Accuracy\\ matters more than flashy vocabulary.",
+            tr: "Gösterişli kelimeden çok doğruluk önemlidir.",
+            note: "Accuracy",
+          },
+          {
+            en: "Proofread once for \\accuracy\\, once for flow.",
+            tr: "Bir kez doğruluk, bir kez akış için gözden geçir.",
+            note: "Accuracy",
           },
         ],
       },
@@ -43,7 +67,8 @@ export const topicContent182: TopicContent = {
       id: "182-ex-182-1-1",
       subtopicId: "182-1",
       type: "multiple_choice",
-      prompt: "\"Kapsamlı Gramer Hâkimiyeti\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Kapsamlı Gramer Hâkimiyeti" alt konusu hangi ana konuya aittir?',
       options: [
         "Kapsamlı Gramer Hâkimiyeti",
         "Tamamen farklı bir konu",
@@ -51,13 +76,15 @@ export const topicContent182: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Kapsamlı Gramer Hâkimiyeti\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Kapsamlı Gramer Hâkimiyeti" başlığı altındadır.',
     },
     {
       id: "182-ex-182-1-2",
       subtopicId: "182-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"Kapsamlı Gramer Hâkimiyeti\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "Kapsamlı Gramer Hâkimiyeti" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +98,18 @@ export const topicContent182: TopicContent = {
       id: "182-tf-182-1-1",
       subtopicId: "182-1",
       type: "true_false",
-      prompt: "\"Kapsamlı Gramer Hâkimiyeti\" başlığı \"Kapsamlı Gramer Hâkimiyeti\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Kapsamlı Gramer Hâkimiyeti" başlığı "Kapsamlı Gramer Hâkimiyeti" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Kapsamlı Gramer Hâkimiyeti\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Kapsamlı Gramer Hâkimiyeti" konusu altında işlenir.',
     },
     {
       id: "182-fb-182-1-1",
       subtopicId: "182-1",
       type: "fill_blank",
-      prompt: "\"Kapsamlı Gramer Hâkimiyeti\" konusu _____ seviyesine uygundur.",
+      prompt: '"Kapsamlı Gramer Hâkimiyeti" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -169,7 +195,8 @@ export const topicContent182: TopicContent = {
       id: "quiz-182-182-1-1",
       subtopicId: "182-1",
       type: "multiple_choice",
-      prompt: "\"Kapsamlı Gramer Hâkimiyeti\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Kapsamlı Gramer Hâkimiyeti" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Sadece kelime listesi",
@@ -177,13 +204,15 @@ export const topicContent182: TopicContent = {
         "Kapsamlı Gramer Hâkimiyeti",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Kapsamlı Gramer Hâkimiyeti\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Kapsamlı Gramer Hâkimiyeti" başlığı altındadır.',
     },
     {
       id: "quiz-182-182-1-2",
       subtopicId: "182-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"Kapsamlı Gramer Hâkimiyeti\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "Kapsamlı Gramer Hâkimiyeti" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +226,7 @@ export const topicContent182: TopicContent = {
       id: "quiz-182-182-1-3",
       subtopicId: "182-1",
       type: "multiple_choice",
-      prompt: "\"Kapsamlı Gramer Hâkimiyeti\" çalışırken hangisi doğrudur?",
+      prompt: '"Kapsamlı Gramer Hâkimiyeti" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -211,13 +240,8 @@ export const topicContent182: TopicContent = {
       id: "quiz-182-level",
       subtopicId: "182-1",
       type: "multiple_choice",
-      prompt: "\"Kapsamlı Gramer Hâkimiyeti\" konusu hangi seviyeye aittir?",
-      options: [
-        "C2",
-        "Yanlış seviye",
-        "Belirsiz",
-        "Seviye yok",
-      ],
+      prompt: '"Kapsamlı Gramer Hâkimiyeti" konusu hangi seviyeye aittir?',
+      options: ["C2", "Yanlış seviye", "Belirsiz", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu C2 seviyesindedir.",
     },

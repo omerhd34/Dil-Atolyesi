@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent179: TopicContent = {
   topicId: "179",
+  level: "C1",
+  title: "İleri Cümle Yapıları",
+  titleEng: "Advanced Sentence Structures",
+  titleEx: "Sentence Structure, Complexity, Embedding",
+  intro:
+    "Bu bölümde **İleri Cümle Yapıları** konusunda **\\Sentence Structure\\**, **\\Complexity\\**, **\\Embedding\\** kullanarak uzun isim öbeklerini doğru sırayla kurmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent179: TopicContent = {
         title: "İleri Cümle Yapıları",
         titleEn: "Advanced Sentence Structures",
         paragraphs: [
-          "**İleri Cümle Yapıları** konusu C1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Sentence Structure\\**, **\\Complexity\\**, **\\Embedding\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Cümle Yapıları** ****\\Sentence Structure\\**, **\\Complexity\\**, **\\Embedding\\**** ile isim öbeğini ön ve arka eklerle genişletir; C1 metinlerde yoğun bilgi taşır.",
+          "**\\Pre-Modifiers\\** sıfat ve belirteç sırasını sabitler (opinion–size–age–shape…). **\\Post-Modifiers\\** participle veya relative clause ile ismi genişletir.",
+          "**\\Noun Phrase\\** tek başına özne veya nesne olabilir; çekirdek ismi bulmak için önce post-modifier'ı ayır.",
+          "Uzun bir **\\Embedding\\** öznesi seç; Türkçeye çevirirken parçalara bölerek anlamı koru.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Sentence Structure",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Clear \\sentence structure\\ helps examiners follow your argument.",
+            tr: "Net cümle yapısı sınavı değerlendirenin argümanı izlemesine yardım eder.",
+            note: "Sentence Structure",
           },
           {
-            en: "Complexity",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Vary \\sentence structure\\ without breaking parallelism.",
+            tr: "Paralelliği bozmadan cümle yapısını çeşitlendir.",
+            note: "Sentence Structure",
           },
           {
-            en: "Embedding",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Controlled \\complexity\\ shows mastery, not confusion.",
+            tr: "Kontrollü karmaşıklık ustalık gösterir, kafa karışıklığı değil.",
+            note: "Complexity",
+          },
+          {
+            en: "Reduce \\complexity\\ when the audience is new to the topic.",
+            tr: "Konuya yeni kitlede karmaşıklığı azalt.",
+            note: "Complexity",
+          },
+          {
+            en: "\\Embedding\\ several clauses demands clear punctuation.",
+            tr: "Birden çok cümleciği gömmek net noktalama ister.",
+            note: "Embedding",
+          },
+          {
+            en: "Limit \\embedding\\ so the main verb stays visible.",
+            tr: "Ana fiili görünür tutmak için gömmeyi sınırla.",
+            note: "Embedding",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent179: TopicContent = {
       id: "179-ex-179-1-1",
       subtopicId: "179-1",
       type: "multiple_choice",
-      prompt: "\"İleri Cümle Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Cümle Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Cümle Yapıları",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent179: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Cümle Yapıları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Cümle Yapıları" başlığı altındadır.',
     },
     {
       id: "179-ex-179-1-2",
       subtopicId: "179-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Cümle Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Cümle Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,18 @@ export const topicContent179: TopicContent = {
       id: "179-tf-179-1-1",
       subtopicId: "179-1",
       type: "true_false",
-      prompt: "\"İleri Cümle Yapıları\" başlığı \"İleri Cümle Yapıları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Cümle Yapıları" başlığı "İleri Cümle Yapıları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Cümle Yapıları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Cümle Yapıları" konusu altında işlenir.',
     },
     {
       id: "179-fb-179-1-1",
       subtopicId: "179-1",
       type: "fill_blank",
-      prompt: "\"İleri Cümle Yapıları\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Cümle Yapıları" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -169,7 +193,7 @@ export const topicContent179: TopicContent = {
       id: "quiz-179-179-1-1",
       subtopicId: "179-1",
       type: "multiple_choice",
-      prompt: "\"İleri Cümle Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Cümle Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Cümle Yapıları",
         "Sadece kelime listesi",
@@ -177,13 +201,14 @@ export const topicContent179: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Cümle Yapıları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Cümle Yapıları" başlığı altındadır.',
     },
     {
       id: "quiz-179-179-1-2",
       subtopicId: "179-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Cümle Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Cümle Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +222,7 @@ export const topicContent179: TopicContent = {
       id: "quiz-179-179-1-3",
       subtopicId: "179-1",
       type: "multiple_choice",
-      prompt: "\"İleri Cümle Yapıları\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Cümle Yapıları" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -211,13 +236,8 @@ export const topicContent179: TopicContent = {
       id: "quiz-179-level",
       subtopicId: "179-1",
       type: "multiple_choice",
-      prompt: "\"İleri Cümle Yapıları\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Seviye yok",
-        "C1",
-        "Belirsiz",
-      ],
+      prompt: '"İleri Cümle Yapıları" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Seviye yok", "C1", "Belirsiz"],
       correctIndex: 2,
       explanation: "Bu konu C1 seviyesindedir.",
     },

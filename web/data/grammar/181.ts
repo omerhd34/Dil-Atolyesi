@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent181: TopicContent = {
   topicId: "181",
+  level: "C1",
+  title: "İleri Noktalama",
+  titleEng: "Advanced Punctuation",
+  titleEx: "Semicolon, Colon, Dash, Parentheses",
+  intro:
+    "Bu bölümde **İleri Noktalama** konusunda **\\Semicolon\\**, **\\Colon\\**, **\\Dash\\** ve **\\Parentheses\\** yapılarını kullanarak noktalama ile anlam ve ritmi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,48 @@ export const topicContent181: TopicContent = {
         title: "İleri Noktalama",
         titleEn: "Advanced Punctuation",
         paragraphs: [
-          "**İleri Noktalama** konusu C1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Semicolon\\**, **\\Colon\\**, **\\Dash\\**, **\\Parentheses\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Noktalama** ****\\Semicolon\\**, **\\Colon\\**, **\\Dash\\**, **\\Parentheses\\**** anlamı netleştiren işaretlerle cümle ritmini kurar.",
+          "**\\Semicolon\\** yakın cümleleri bağlar. **\\Colon\\** liste ve açıklama açar. **\\Dash\\** ara düşünce ekler.",
+          "**\\Parentheses\\** yan bilgi verir. **\\Typography\\** ve **\\Style\\** yazı tipi ile birlikte okunabilirliği etkiler.",
+          "Aynı paragrafı üç kez düzenle: biri **\\Semicolon\\**, biri **\\colon\\**, biri **\\dash\\** ile.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Semicolon",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Semicolon\\ — The results were mixed; however, we proceeded.",
+            tr: "Sonuçlar karışıktı; yine de devam ettik.",
+            note: "Semicolon",
           },
           {
-            en: "Colon",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Semicolon\\ — Bring apples; she will bring bread.",
+            tr: "Sen elma getir; o ekmek getirecek.",
+            note: "Semicolon",
           },
           {
-            en: "Dash",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Colon\\ — One goal remains: finish on time.",
+            tr: "Tek hedef kaldı: zamanında bitirmek.",
+            note: "Colon",
           },
           {
-            en: "Parentheses",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Colon\\ — She bought three items: milk, rice, and tea.",
+            tr: "Üç şey aldı: süt, pirinç ve çay.",
+            note: "Colon",
+          },
+          {
+            en: "\\Dash\\ — The answer—if you can call it that—was vague.",
+            tr: "Cevap—buna cevap denebilirse—belirsizdi.",
+            note: "Dash",
+          },
+          {
+            en: "\\Dash\\ — We need one thing—honesty.",
+            tr: "Bir şeye ihtiyacımız var—dürüstlük.",
+            note: "Dash",
           },
         ],
       },
@@ -48,7 +67,7 @@ export const topicContent181: TopicContent = {
       id: "181-ex-181-1-1",
       subtopicId: "181-1",
       type: "multiple_choice",
-      prompt: "\"İleri Noktalama\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Noktalama" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Noktalama",
         "Tamamen farklı bir konu",
@@ -56,13 +75,14 @@ export const topicContent181: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Noktalama\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Noktalama" başlığı altındadır.',
     },
     {
       id: "181-ex-181-1-2",
       subtopicId: "181-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Noktalama\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Noktalama" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +96,17 @@ export const topicContent181: TopicContent = {
       id: "181-tf-181-1-1",
       subtopicId: "181-1",
       type: "true_false",
-      prompt: "\"İleri Noktalama\" başlığı \"İleri Noktalama\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Noktalama" başlığı "İleri Noktalama" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Noktalama\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "İleri Noktalama" konusu altında işlenir.',
     },
     {
       id: "181-fb-181-1-1",
       subtopicId: "181-1",
       type: "fill_blank",
-      prompt: "\"İleri Noktalama\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Noktalama" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -174,7 +192,7 @@ export const topicContent181: TopicContent = {
       id: "quiz-181-181-1-1",
       subtopicId: "181-1",
       type: "multiple_choice",
-      prompt: "\"İleri Noktalama\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Noktalama" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Noktalama",
         "Sadece kelime listesi",
@@ -182,13 +200,14 @@ export const topicContent181: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Noktalama\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Noktalama" başlığı altındadır.',
     },
     {
       id: "quiz-181-181-1-2",
       subtopicId: "181-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Noktalama\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Noktalama" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -202,7 +221,7 @@ export const topicContent181: TopicContent = {
       id: "quiz-181-181-1-3",
       subtopicId: "181-1",
       type: "multiple_choice",
-      prompt: "\"İleri Noktalama\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Noktalama" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -216,13 +235,8 @@ export const topicContent181: TopicContent = {
       id: "quiz-181-level",
       subtopicId: "181-1",
       type: "multiple_choice",
-      prompt: "\"İleri Noktalama\" konusu hangi seviyeye aittir?",
-      options: [
-        "C1",
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-      ],
+      prompt: '"İleri Noktalama" konusu hangi seviyeye aittir?',
+      options: ["C1", "Belirsiz", "Seviye yok", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu C1 seviyesindedir.",
     },

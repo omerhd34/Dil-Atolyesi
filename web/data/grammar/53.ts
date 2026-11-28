@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent53: TopicContent = {
   topicId: "53",
+  level: "A2",
+  title: "Sıfırıncı Koşul",
+  titleEng: "Zero Conditional",
+  titleEx: "If + Present, Present, Zero Conditional, General Truths",
+  intro:
+    "Bu bölümde **\\if\\** ile kurulan **sıfırıncı koşul** cümlelerinde **genel doğruları** ve **her zaman geçerli sonuçları** (**\\if + present, present\\**) ifade etmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,33 @@ export const topicContent53: TopicContent = {
         title: "Sıfırıncı Koşul",
         titleEn: "Zero Conditional",
         paragraphs: [
-          "Koşul cümlelerinde şart ve sonuç ilişkisini net kurarsın. Kartta gördüğün kalıplar arasında **\\If + Present\\**, **\\Present\\**, **\\Zero Conditional\\**, **\\General Truths\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Yapı: **\\If + present simple\\**, **\\present simple\\**. **\\If you heat water to 100°C, it boils.\\**",
+          "Gelecek veya **\\will\\** kullanılmaz; her iki yan da genel şimdiki zaman.",
+          "**\\When\\** bazen **\\if\\** ile değiştirilebilir: **\\When I wake up, I drink coffee.\\**",
+          "Günlük rutininden üç **if/when + present** cümlesi yaz.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Zero conditional",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "If + Present",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\If\\ you mix red and blue, you get purple.",
+            tr: "Kırmızı ve maviyi karıştırırsan mor olur.",
+            note: "if + present",
           },
           {
-            en: "Present",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Water freezes \\if\\ it is cold enough.",
+            tr: "Yeterince soğuksa su donar.",
+            note: "genel doğru",
           },
           {
-            en: "Zero Conditional",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "General Truths",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\If\\ I \\feel\\ tired, I \\go\\ to bed early.",
+            tr: "Yorgun hissediyorsam erken yatarım.",
+            note: "rutin",
           },
         ],
       },
@@ -48,7 +52,7 @@ export const topicContent53: TopicContent = {
       id: "53-ex-53-1-1",
       subtopicId: "53-1",
       type: "multiple_choice",
-      prompt: "\"Sıfırıncı Koşul\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Sıfırıncı Koşul" alt konusu hangi ana konuya aittir?',
       options: [
         "Sıfırıncı Koşul",
         "Tamamen farklı bir konu",
@@ -56,13 +60,14 @@ export const topicContent53: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Sıfırıncı Koşul\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Sıfırıncı Koşul" başlığı altındadır.',
     },
     {
       id: "53-ex-53-1-2",
       subtopicId: "53-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Sıfırıncı Koşul\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Sıfırıncı Koşul" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +81,17 @@ export const topicContent53: TopicContent = {
       id: "53-tf-53-1-1",
       subtopicId: "53-1",
       type: "true_false",
-      prompt: "\"Sıfırıncı Koşul\" başlığı \"Sıfırıncı Koşul\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Sıfırıncı Koşul" başlığı "Sıfırıncı Koşul" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Sıfırıncı Koşul\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Sıfırıncı Koşul" konusu altında işlenir.',
     },
     {
       id: "53-fb-53-1-1",
       subtopicId: "53-1",
       type: "fill_blank",
-      prompt: "\"Sıfırıncı Koşul\" konusu _____ seviyesine uygundur.",
+      prompt: '"Sıfırıncı Koşul" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -174,7 +177,7 @@ export const topicContent53: TopicContent = {
       id: "quiz-53-53-1-1",
       subtopicId: "53-1",
       type: "multiple_choice",
-      prompt: "\"Sıfırıncı Koşul\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Sıfırıncı Koşul" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Hiçbiri",
@@ -182,13 +185,14 @@ export const topicContent53: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Sıfırıncı Koşul\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Sıfırıncı Koşul" başlığı altındadır.',
     },
     {
       id: "quiz-53-53-1-2",
       subtopicId: "53-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Sıfırıncı Koşul\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Sıfırıncı Koşul" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -202,7 +206,7 @@ export const topicContent53: TopicContent = {
       id: "quiz-53-53-1-3",
       subtopicId: "53-1",
       type: "multiple_choice",
-      prompt: "\"Sıfırıncı Koşul\" çalışırken hangisi doğrudur?",
+      prompt: '"Sıfırıncı Koşul" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -216,13 +220,8 @@ export const topicContent53: TopicContent = {
       id: "quiz-53-level",
       subtopicId: "53-1",
       type: "multiple_choice",
-      prompt: "\"Sıfırıncı Koşul\" konusu hangi seviyeye aittir?",
-      options: [
-        "Seviye yok",
-        "A2",
-        "Yanlış seviye",
-        "Belirsiz",
-      ],
+      prompt: '"Sıfırıncı Koşul" konusu hangi seviyeye aittir?',
+      options: ["Seviye yok", "A2", "Yanlış seviye", "Belirsiz"],
       correctIndex: 1,
       explanation: "Bu konu A2 seviyesindedir.",
     },

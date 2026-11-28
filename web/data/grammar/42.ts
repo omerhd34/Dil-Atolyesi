@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent42: TopicContent = {
   topicId: "42",
+  level: "A2",
+  title: "Karşılaştırma Sıfatları",
+  titleEng: "Comparatives",
+  titleEx: "Bigger, Smaller, More, Less, -er Than, -ier Than",
+  intro:
+    "Bu bölümde **\\-er than\\**, **\\more … than\\** ve düzensiz karşılaştırma biçimleriyle **iki şeyi kıyaslamayı** öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,45 +15,38 @@ export const topicContent42: TopicContent = {
         title: "Karşılaştırma Sıfatları",
         titleEn: "Comparatives",
         paragraphs: [
-          "Karşılaştırma yapıları iki veya daha fazla şeyi derecelendirir. Kartta gördüğün kalıplar arasında **\\Bigger\\**, **\\Smaller\\**, **\\More\\**, **\\Less\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Kısa sıfatlar **\\-er\\** alır: **\\tall → taller\\**. **\\Than\\** ikinci öğeyi tanıtır: **\\Tom is taller than Anna.\\**",
+          "Uzun sıfatlar **\\more + sıfat + than\\**: **\\more expensive than\\**. **\\Good → better\\**, **\\bad → worse\\** düzensizdir.",
+          "**\\Less … than\\** daha az: **\\This book is less interesting than that one.\\** Sıfat çoğu zaman **tekil** isimden önce gelir.",
+          "Aile üyelerini veya iki şehri **\\than\\** ile kıyaslayan dört cümle yaz.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Comparatives",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Bigger",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "My car is \\faster than\\ yours.",
+            tr: "Arabam seninkinden hızlı.",
+            note: "-er than",
           },
           {
-            en: "Smaller",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "This test is \\more difficult than\\ the last one.",
+            tr: "Bu sınav son sınavdan zor.",
+            note: "more … than",
           },
           {
-            en: "More",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Today is \\better\\ \\than\\ yesterday.",
+            tr: "Bugün dünden iyi.",
+            note: "better than",
           },
           {
-            en: "Less",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "-er Than",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "-ier Than",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Rome is \\bigger\\ \\than\\ Venice.",
+            tr: "Roma Venedik'ten büyük.",
+            note: "comparative",
           },
         ],
       },

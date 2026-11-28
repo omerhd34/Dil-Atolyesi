@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent113: TopicContent = {
   topicId: "113",
+  level: "B2",
+  title: "İleri Modal Fiiller",
+  titleEng: "Advanced Modal Verbs",
+  titleEx: "Might, Could, Ought To, Need, Dare",
+  intro:
+    "Bu bölümde **\\might\\**, **\\could\\**, **\\ought to\\**, **\\need\\**, **\\dare\\** gibi ileri düzey **modal** kullanımlarını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,41 +15,49 @@ export const topicContent113: TopicContent = {
         title: "İleri Modal Fiiller",
         titleEn: "Advanced Modal Verbs",
         paragraphs: [
-          "Modal fiiller zorunluluk, olasılık, izin ve çıkarım gibi anlamları taşır. Kartta gördüğün kalıplar arasında **\\Might\\**, **\\Could\\**, **\\Ought To\\**, **\\Need\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Ought to\\** zayıf zorunluluk / tavsiye: **\\You ought to see a doctor.\\**",
+          "**\\Need\\** modal (olumsuz/soru): **\\Need you go?\\** / **\\You needn't worry.\\**",
+          "**\\Dare\\** cesaret: **\\How dare you!\\** **\\Dare not\\** eski/kurgu tonu.",
+          "Her modalden bir örnek cümle topla.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "İleri modallar",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Might",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "You \\ought to\\ be more polite.",
+            tr: "Daha kibar olmalısın.",
+            note: "ought to",
           },
           {
-            en: "Could",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "You \\needn't\\ bring a gift.",
+            tr: "Hediye getirmek zorunda değilsin.",
+            note: "needn't",
           },
           {
-            en: "Ought To",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\How dare\\ you \\say\\ that!",
+            tr: "Bunu söylemeye nasıl cüret edersin!",
+            note: "dare",
           },
           {
-            en: "Need",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "It \\might\\ rain later.",
+            tr: "Daha sonra yağmur yağabilir.",
+            note: "might",
           },
           {
-            en: "Dare",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Could\\ you \\pass\\ the salt?",
+            tr: "Tuzu uzatabilir misiniz?",
+            note: "could (rica)",
           },
+          {
+            en: "He \\dare not\\ tell the truth.",
+            tr: "Gerçeği söylemeye cesaret edemiyor.",
+            note: "dare not",
+          }
         ],
       },
     ],
@@ -53,7 +67,7 @@ export const topicContent113: TopicContent = {
       id: "113-ex-113-1-1",
       subtopicId: "113-1",
       type: "multiple_choice",
-      prompt: "\"İleri Modal Fiiller\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Modal Fiiller" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Modal Fiiller",
         "Tamamen farklı bir konu",
@@ -61,13 +75,14 @@ export const topicContent113: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Modal Fiiller\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Modal Fiiller" başlığı altındadır.',
     },
     {
       id: "113-ex-113-1-2",
       subtopicId: "113-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"İleri Modal Fiiller\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "İleri Modal Fiiller" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -81,19 +96,18 @@ export const topicContent113: TopicContent = {
       id: "113-tf-113-1-1",
       subtopicId: "113-1",
       type: "true_false",
-      prompt: "\"İleri Modal Fiiller\" başlığı \"İleri Modal Fiiller\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Modal Fiiller" başlığı "İleri Modal Fiiller" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Modal Fiiller\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Modal Fiiller" konusu altında işlenir.',
     },
     {
       id: "113-fb-113-1-1",
       subtopicId: "113-1",
       type: "fill_blank",
-      prompt: "\"İleri Modal Fiiller\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Modal Fiiller" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -179,7 +193,7 @@ export const topicContent113: TopicContent = {
       id: "quiz-113-113-1-1",
       subtopicId: "113-1",
       type: "multiple_choice",
-      prompt: "\"İleri Modal Fiiller\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Modal Fiiller" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Modal Fiiller",
         "Sadece kelime listesi",
@@ -187,13 +201,14 @@ export const topicContent113: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Modal Fiiller\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Modal Fiiller" başlığı altındadır.',
     },
     {
       id: "quiz-113-113-1-2",
       subtopicId: "113-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"İleri Modal Fiiller\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "İleri Modal Fiiller" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -207,7 +222,7 @@ export const topicContent113: TopicContent = {
       id: "quiz-113-113-1-3",
       subtopicId: "113-1",
       type: "multiple_choice",
-      prompt: "\"İleri Modal Fiiller\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Modal Fiiller" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -221,13 +236,8 @@ export const topicContent113: TopicContent = {
       id: "quiz-113-level",
       subtopicId: "113-1",
       type: "multiple_choice",
-      prompt: "\"İleri Modal Fiiller\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "B2",
-        "Seviye yok",
-        "Belirsiz",
-      ],
+      prompt: '"İleri Modal Fiiller" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "B2", "Seviye yok", "Belirsiz"],
       correctIndex: 1,
       explanation: "Bu konu B2 seviyesindedir.",
     },

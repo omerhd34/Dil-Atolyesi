@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent129: TopicContent = {
   topicId: "129",
+  level: "B2",
+  title: "Öne Taşıma",
+  titleEng: "Fronting",
+  titleEx: "Fronting, Topicalisation, Here Comes",
+  intro:
+    "Bu bölümde **Öne Taşıma** konusunda **\\Fronting\\**, **\\Topicalisation\\**, **\\Here Comes\\** kullanarak ögeyi öne taşıyarak vurgu ve devrik düzen kurmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent129: TopicContent = {
         title: "Öne Taşıma",
         titleEn: "Fronting",
         paragraphs: [
-          "**Öne Taşıma** konusu B2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Fronting\\**, **\\Topicalisation\\**, **\\Here Comes\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**Öne Taşıma** (Fronting) B2 düzeyinde ****\\Fronting\\**, **\\Topicalisation\\**, **\\Here Comes\\**** ile cümlenin başına taşınan ögeye vurgu kazandırır; dinleyici önce konuyu, sonra yorumu duyar.",
+          "**\\Fronting\\** yer zarfı, nesne veya tamamlayıcıyı öne alır; fiil bazen özneden önce gelir (**\\Down the road came a car.\\**). **\\Topicalisation\\** konuyu konuşmanın merkezine çeker.",
+          "**\\Here Comes\\** / **\\There Goes\\** kalıpları sahne anlatımında yaygındır; fiil özneden önce gelir ve dikkati olaya çeker.",
+          "Yazılı metinde aşırı devrik yapıdan kaçın; konuşmada kısa bir **\\Fronting\\** cümlesi doğal vurgu verir. Örnekleri taklit ederek ritmi yakala.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Fronting",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Down the hill\\ came the children.",
+            tr: "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
+            note: "yer zarfı devriği",
           },
           {
-            en: "Topicalisation",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\This problem\\ I cannot solve alone.",
+            tr: "Bu sorunu tek başıma çözemem. (nesne önde)",
+            note: "nesne öne alma",
           },
           {
-            en: "Here Comes",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Fresh bread\\, that is what I need.",
+            tr: "Taze ekmek — ihtiyacım olan tam olarak bu.",
+            note: "konu öne çıkarılır",
+          },
+          {
+            en: "\\Topicalisation\\ — This policy, nobody supports.",
+            tr: "Bu politikayı kimse desteklemiyor.",
+            note: "Topicalisation",
+          },
+          {
+            en: "\\Topicalisation\\ — That idea, we rejected long ago.",
+            tr: "O fikri çoktan reddettik.",
+            note: "Topicalisation",
+          },
+          {
+            en: "\\Here comes\\ the train!",
+            tr: "İşte tren geliyor!",
+            note: "here/there + fiil + özne",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent129: TopicContent = {
       id: "129-ex-129-1-1",
       subtopicId: "129-1",
       type: "multiple_choice",
-      prompt: "\"Öne Taşıma\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Öne Taşıma" alt konusu hangi ana konuya aittir?',
       options: [
         "Öne Taşıma",
         "Tamamen farklı bir konu",
@@ -51,13 +75,13 @@ export const topicContent129: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Öne Taşıma\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Öne Taşıma" başlığı altındadır.',
     },
     {
       id: "129-ex-129-1-2",
       subtopicId: "129-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Öne Taşıma\" için doğru yaklaşım hangisidir?",
+      prompt: 'B2 seviyesindeki "Öne Taşıma" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +95,16 @@ export const topicContent129: TopicContent = {
       id: "129-tf-129-1-1",
       subtopicId: "129-1",
       type: "true_false",
-      prompt: "\"Öne Taşıma\" başlığı \"Öne Taşıma\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt: '"Öne Taşıma" başlığı "Öne Taşıma" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Öne Taşıma\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Öne Taşıma" konusu altında işlenir.',
     },
     {
       id: "129-fb-129-1-1",
       subtopicId: "129-1",
       type: "fill_blank",
-      prompt: "\"Öne Taşıma\" konusu _____ seviyesine uygundur.",
+      prompt: '"Öne Taşıma" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -169,7 +190,7 @@ export const topicContent129: TopicContent = {
       id: "quiz-129-129-1-1",
       subtopicId: "129-1",
       type: "multiple_choice",
-      prompt: "\"Öne Taşıma\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Öne Taşıma" alt konusu hangi ana konuya aittir?',
       options: [
         "Öne Taşıma",
         "Sadece kelime listesi",
@@ -177,13 +198,13 @@ export const topicContent129: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Öne Taşıma\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Öne Taşıma" başlığı altındadır.',
     },
     {
       id: "quiz-129-129-1-2",
       subtopicId: "129-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Öne Taşıma\" için doğru yaklaşım hangisidir?",
+      prompt: 'B2 seviyesindeki "Öne Taşıma" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -197,7 +218,7 @@ export const topicContent129: TopicContent = {
       id: "quiz-129-129-1-3",
       subtopicId: "129-1",
       type: "multiple_choice",
-      prompt: "\"Öne Taşıma\" çalışırken hangisi doğrudur?",
+      prompt: '"Öne Taşıma" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -211,13 +232,8 @@ export const topicContent129: TopicContent = {
       id: "quiz-129-level",
       subtopicId: "129-1",
       type: "multiple_choice",
-      prompt: "\"Öne Taşıma\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Yanlış seviye",
-        "B2",
-        "Seviye yok",
-      ],
+      prompt: '"Öne Taşıma" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Yanlış seviye", "B2", "Seviye yok"],
       correctIndex: 2,
       explanation: "Bu konu B2 seviyesindedir.",
     },

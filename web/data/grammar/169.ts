@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent169: TopicContent = {
   topicId: "169",
+  level: "C1",
+  title: "İleri Fronting",
+  titleEng: "Advanced Fronting",
+  titleEx: "Fronting, Focus, Theme",
+  intro:
+    "Bu bölümde **İleri Fronting** konusunda **\\Fronting\\**, **\\Focus\\**, **\\Theme\\** kullanarak ögeyi öne taşıyarak vurgu ve devrik düzen kurmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent169: TopicContent = {
         title: "İleri Fronting",
         titleEn: "Advanced Fronting",
         paragraphs: [
-          "**İleri Fronting** konusu C1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Fronting\\**, **\\Focus\\**, **\\Theme\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Fronting** (Advanced Fronting) C1 düzeyinde ****\\Fronting\\**, **\\Focus\\**, **\\Theme\\**** ile cümlenin başına taşınan ögeye vurgu kazandırır; dinleyici önce konuyu, sonra yorumu duyar.",
+          "**\\Fronting\\** yer zarfı, nesne veya tamamlayıcıyı öne alır; fiil bazen özneden önce gelir (**\\Down the road came a car.\\**). **\\Topicalisation\\** konuyu konuşmanın merkezine çeker.",
+          "**\\Here Comes\\** / **\\There Goes\\** kalıpları sahne anlatımında yaygındır; fiil özneden önce gelir ve dikkati olaya çeker.",
+          "Yazılı metinde aşırı devrik yapıdan kaçın; konuşmada kısa bir **\\Fronting\\** cümlesi doğal vurgu verir. Örnekleri taklit ederek ritmi yakala.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Fronting",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Down the hill\\ came the children.",
+            tr: "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
+            note: "yer zarfı devriği",
           },
           {
-            en: "Focus",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\This problem\\ I cannot solve alone.",
+            tr: "Bu sorunu tek başıma çözemem. (nesne önde)",
+            note: "nesne öne alma",
           },
           {
-            en: "Theme",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The \\focus\\ of the meeting was safety.",
+            tr: "Toplantının odağı güvenlikti.",
+            note: "Focus",
+          },
+          {
+            en: "Place \\focus\\ on verbs, not only nouns.",
+            tr: "Yalnızca isimlere değil fiillere odaklan.",
+            note: "Focus",
+          },
+          {
+            en: "The \\theme\\ of the novel is forgiveness.",
+            tr: "Romanın teması bağışlama.",
+            note: "Theme",
+          },
+          {
+            en: "Each paragraph should develop one clear \\theme\\.",
+            tr: "Her paragraf tek bir net temayı geliştirmeli.",
+            note: "Theme",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent169: TopicContent = {
       id: "169-ex-169-1-1",
       subtopicId: "169-1",
       type: "multiple_choice",
-      prompt: "\"İleri Fronting\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Fronting" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Fronting",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent169: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Fronting\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Fronting" başlığı altındadır.',
     },
     {
       id: "169-ex-169-1-2",
       subtopicId: "169-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Fronting\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Fronting" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,17 @@ export const topicContent169: TopicContent = {
       id: "169-tf-169-1-1",
       subtopicId: "169-1",
       type: "true_false",
-      prompt: "\"İleri Fronting\" başlığı \"İleri Fronting\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Fronting" başlığı "İleri Fronting" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Fronting\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "İleri Fronting" konusu altında işlenir.',
     },
     {
       id: "169-fb-169-1-1",
       subtopicId: "169-1",
       type: "fill_blank",
-      prompt: "\"İleri Fronting\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Fronting" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -169,7 +192,7 @@ export const topicContent169: TopicContent = {
       id: "quiz-169-169-1-1",
       subtopicId: "169-1",
       type: "multiple_choice",
-      prompt: "\"İleri Fronting\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Fronting" alt konusu hangi ana konuya aittir?',
       options: [
         "Hiçbiri",
         "İleri Fronting",
@@ -177,13 +200,14 @@ export const topicContent169: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: "Bu alt konu \"İleri Fronting\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Fronting" başlığı altındadır.',
     },
     {
       id: "quiz-169-169-1-2",
       subtopicId: "169-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Fronting\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Fronting" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -197,7 +221,7 @@ export const topicContent169: TopicContent = {
       id: "quiz-169-169-1-3",
       subtopicId: "169-1",
       type: "multiple_choice",
-      prompt: "\"İleri Fronting\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Fronting" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -211,13 +235,8 @@ export const topicContent169: TopicContent = {
       id: "quiz-169-level",
       subtopicId: "169-1",
       type: "multiple_choice",
-      prompt: "\"İleri Fronting\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Yanlış seviye",
-        "C1",
-        "Seviye yok",
-      ],
+      prompt: '"İleri Fronting" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Yanlış seviye", "C1", "Seviye yok"],
       correctIndex: 2,
       explanation: "Bu konu C1 seviyesindedir.",
     },

@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent95: TopicContent = {
   topicId: "95",
+  level: "B1",
+  title: "Ayrılabilen ve Ayrılamayan Phrasal Verbs",
+  titleEng: "Separable and Inseparable Phrasal Verbs",
+  titleEx: "Separable, Inseparable, Put On, Look Up",
+  intro:
+    "Bu bölümde **ayrılabilen** ve **ayrılamayan phrasal verb** farkını nesne konumuna göre öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,36 +15,49 @@ export const topicContent95: TopicContent = {
         title: "Ayrılabilen ve Ayrılamayan Phrasal Verbs",
         titleEn: "Separable and Inseparable Phrasal Verbs",
         paragraphs: [
-          "Öbek fiiller edatla birleşen günlük kalıplardır; anlamı bağlamla öğrenilir. Kartta gördüğün kalıplar arasında **\\Separable\\**, **\\Inseparable\\**, **\\Put On\\**, **\\Look Up\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Ayrılabilen: nesne edat ile fiilin arasına girebilir: **\\Turn the TV off\\** / **\\Turn off the TV\\**. Zamir nesne ortaya gelir: **\\Turn it off\\** (\\*Turn off it).",
+          "Ayrılamayan: nesne sonda: **\\look after the baby\\** (\\*look the baby after).",
+          "Sözlükte **\\separable\\** / **\\inseparable\\** notuna bak.",
+          "Bir ayrılabilen ve bir ayrılamayan fiille zamirli örnek yaz.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Separable / inseparable",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Separable",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Pick up\\ your books. / \\Pick\\ them \\up\\.",
+            tr: "Kitaplarını al. / Onları al.",
+            note: "separable",
           },
           {
-            en: "Inseparable",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Turn on\\ the radio. / \\Turn\\ it \\on\\.",
+            tr: "Radyoyu aç. / Onu aç.",
+            note: "zamir ortada",
           },
           {
-            en: "Put On",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\look after\\ my niece.",
+            tr: "Yeğenime bakıyorum.",
+            note: "inseparable",
           },
           {
-            en: "Look Up",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\looks forward to\\ the holiday.",
+            tr: "Tatile dört gözle bakıyor.",
+            note: "inseparable",
           },
+          {
+            en: "He \\wrote\\ the number \\down\\.",
+            tr: "Numarayı yazdı (not etti).",
+            note: "write down",
+          },
+          {
+            en: "We \\ran out of\\ milk.",
+            tr: "Sütümüz bitti.",
+            note: "inseparable",
+          }
         ],
       },
     ],
@@ -48,7 +67,8 @@ export const topicContent95: TopicContent = {
       id: "95-ex-95-1-1",
       subtopicId: "95-1",
       type: "multiple_choice",
-      prompt: "\"Ayrılabilen ve Ayrılamayan Phrasal Verbs\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Ayrılabilen ve Ayrılamayan Phrasal Verbs" alt konusu hangi ana konuya aittir?',
       options: [
         "Ayrılabilen ve Ayrılamayan Phrasal Verbs",
         "Tamamen farklı bir konu",
@@ -56,13 +76,15 @@ export const topicContent95: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Ayrılabilen ve Ayrılamayan Phrasal Verbs\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Ayrılabilen ve Ayrılamayan Phrasal Verbs" başlığı altındadır.',
     },
     {
       id: "95-ex-95-1-2",
       subtopicId: "95-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Ayrılabilen ve Ayrılamayan Phrasal Verbs\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Ayrılabilen ve Ayrılamayan Phrasal Verbs" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +98,19 @@ export const topicContent95: TopicContent = {
       id: "95-tf-95-1-1",
       subtopicId: "95-1",
       type: "true_false",
-      prompt: "\"Ayrılabilen ve Ayrılamayan Phrasal Verbs\" başlığı \"Ayrılabilen ve Ayrılamayan Phrasal Verbs\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Ayrılabilen ve Ayrılamayan Phrasal Verbs" başlığı "Ayrılabilen ve Ayrılamayan Phrasal Verbs" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Ayrılabilen ve Ayrılamayan Phrasal Verbs\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Ayrılabilen ve Ayrılamayan Phrasal Verbs" konusu altında işlenir.',
     },
     {
       id: "95-fb-95-1-1",
       subtopicId: "95-1",
       type: "fill_blank",
-      prompt: "\"Ayrılabilen ve Ayrılamayan Phrasal Verbs\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"Ayrılabilen ve Ayrılamayan Phrasal Verbs" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -174,7 +196,8 @@ export const topicContent95: TopicContent = {
       id: "quiz-95-95-1-1",
       subtopicId: "95-1",
       type: "multiple_choice",
-      prompt: "\"Ayrılabilen ve Ayrılamayan Phrasal Verbs\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Ayrılabilen ve Ayrılamayan Phrasal Verbs" alt konusu hangi ana konuya aittir?',
       options: [
         "Ayrılabilen ve Ayrılamayan Phrasal Verbs",
         "Tamamen farklı bir konu",
@@ -182,13 +205,15 @@ export const topicContent95: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Ayrılabilen ve Ayrılamayan Phrasal Verbs\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Ayrılabilen ve Ayrılamayan Phrasal Verbs" başlığı altındadır.',
     },
     {
       id: "quiz-95-95-1-2",
       subtopicId: "95-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Ayrılabilen ve Ayrılamayan Phrasal Verbs\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Ayrılabilen ve Ayrılamayan Phrasal Verbs" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -202,7 +227,8 @@ export const topicContent95: TopicContent = {
       id: "quiz-95-95-1-3",
       subtopicId: "95-1",
       type: "multiple_choice",
-      prompt: "\"Ayrılabilen ve Ayrılamayan Phrasal Verbs\" çalışırken hangisi doğrudur?",
+      prompt:
+        '"Ayrılabilen ve Ayrılamayan Phrasal Verbs" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Hiç örnek okumamak",
@@ -216,17 +242,14 @@ export const topicContent95: TopicContent = {
       id: "quiz-95-level",
       subtopicId: "95-1",
       type: "multiple_choice",
-      prompt: "\"Ayrılabilen ve Ayrılamayan Phrasal Verbs\" konusu hangi seviyeye aittir?",
-      options: [
-        "Seviye yok",
-        "B1",
-        "Yanlış seviye",
-        "Belirsiz",
-      ],
+      prompt:
+        '"Ayrılabilen ve Ayrılamayan Phrasal Verbs" konusu hangi seviyeye aittir?',
+      options: ["Seviye yok", "B1", "Yanlış seviye", "Belirsiz"],
       correctIndex: 1,
       explanation: "Bu konu B1 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Ayrılabilen ve Ayrılamayan Phrasal Verbs konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "Ayrılabilen ve Ayrılamayan Phrasal Verbs konusunu pekiştiren quiz. Başarılar.",
 };

@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent105: TopicContent = {
   topicId: "105",
+  level: "B2",
+  title: "Geçmişten Bakılan Gelecek",
+  titleEng: "Future in the Past",
+  titleEx: "Was / Were To, Was Going To, Would, Was About To",
+  intro:
+    "Bu bölümde geçmişte geleceğe yönelik planları anlatan **geçmişten bakılan gelecek** (**\\was going to\\**, **\\would\\**, **\\was to\\**) yapılarını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,36 +15,49 @@ export const topicContent105: TopicContent = {
         title: "Geçmişten Bakılan Gelecek",
         titleEn: "Future in the Past",
         paragraphs: [
-          "Gelecek zamanı tahmin, plan veya programla eşleştirirsin. Kartta gördüğün kalıplar arasında **\\Was / Were To\\**, **\\Was Going To\\**, **\\Would\\**, **\\Was About To\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Geçmişteki gelecek plan: **\\I was going to call you.\\** (aramayı planlamıştım)",
+          "Dolaylı anlatımda **\\will\\** → **\\would\\**: **\\He said he would help.\\**",
+          "**\\Was/were to\\** resmi plan: **\\The president was to visit next week.\\**",
+          "Bir iptal olmuş planı **\\was going to\\** ile anlat.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Gelecek geçmişte",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Was / Were To",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\was going to\\ buy milk, but the shop \\was closed\\.",
+            tr: "Süt alacaktım ama dükkan kapalıydı.",
+            note: "was going to",
           },
           {
-            en: "Was Going To",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\said\\ she \\would\\ arrive at six.",
+            tr: "Saat altıda varacağını söyledi.",
+            note: "would",
           },
           {
-            en: "Would",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The meeting \\was to\\ start at nine.",
+            tr: "Toplantı dokuzda başlayacaktı (plan).",
+            note: "was to",
           },
           {
-            en: "Was About To",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They \\were about to\\ leave when it \\rained\\.",
+            tr: "Tam ayrılacaklardı ki yağmur yağdı.",
+            note: "was about to",
           },
+          {
+            en: "He \\was going to\\ tell the truth.",
+            tr: "Gerçeği söyleyecekti.",
+            note: "niyet",
+          },
+          {
+            en: "We knew the price \\would\\ rise.",
+            tr: "Fiyatın artacağını biliyorduk.",
+            note: "would (tahmin)",
+          }
         ],
       },
     ],
@@ -48,7 +67,7 @@ export const topicContent105: TopicContent = {
       id: "105-ex-105-1-1",
       subtopicId: "105-1",
       type: "multiple_choice",
-      prompt: "\"Geçmişten Bakılan Gelecek\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Geçmişten Bakılan Gelecek" alt konusu hangi ana konuya aittir?',
       options: [
         "Geçmişten Bakılan Gelecek",
         "Tamamen farklı bir konu",
@@ -56,13 +75,15 @@ export const topicContent105: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Geçmişten Bakılan Gelecek\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Geçmişten Bakılan Gelecek" başlığı altındadır.',
     },
     {
       id: "105-ex-105-1-2",
       subtopicId: "105-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Geçmişten Bakılan Gelecek\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Geçmişten Bakılan Gelecek" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +97,18 @@ export const topicContent105: TopicContent = {
       id: "105-tf-105-1-1",
       subtopicId: "105-1",
       type: "true_false",
-      prompt: "\"Geçmişten Bakılan Gelecek\" başlığı \"Geçmişten Bakılan Gelecek\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Geçmişten Bakılan Gelecek" başlığı "Geçmişten Bakılan Gelecek" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Geçmişten Bakılan Gelecek\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Geçmişten Bakılan Gelecek" konusu altında işlenir.',
     },
     {
       id: "105-fb-105-1-1",
       subtopicId: "105-1",
       type: "fill_blank",
-      prompt: "\"Geçmişten Bakılan Gelecek\" konusu _____ seviyesine uygundur.",
+      prompt: '"Geçmişten Bakılan Gelecek" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -174,7 +194,7 @@ export const topicContent105: TopicContent = {
       id: "quiz-105-105-1-1",
       subtopicId: "105-1",
       type: "multiple_choice",
-      prompt: "\"Geçmişten Bakılan Gelecek\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Geçmişten Bakılan Gelecek" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Geçmişten Bakılan Gelecek",
@@ -182,13 +202,15 @@ export const topicContent105: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: "Bu alt konu \"Geçmişten Bakılan Gelecek\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Geçmişten Bakılan Gelecek" başlığı altındadır.',
     },
     {
       id: "quiz-105-105-1-2",
       subtopicId: "105-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Geçmişten Bakılan Gelecek\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Geçmişten Bakılan Gelecek" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -202,7 +224,7 @@ export const topicContent105: TopicContent = {
       id: "quiz-105-105-1-3",
       subtopicId: "105-1",
       type: "multiple_choice",
-      prompt: "\"Geçmişten Bakılan Gelecek\" çalışırken hangisi doğrudur?",
+      prompt: '"Geçmişten Bakılan Gelecek" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -216,13 +238,8 @@ export const topicContent105: TopicContent = {
       id: "quiz-105-level",
       subtopicId: "105-1",
       type: "multiple_choice",
-      prompt: "\"Geçmişten Bakılan Gelecek\" konusu hangi seviyeye aittir?",
-      options: [
-        "B2",
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-      ],
+      prompt: '"Geçmişten Bakılan Gelecek" konusu hangi seviyeye aittir?',
+      options: ["B2", "Belirsiz", "Seviye yok", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu B2 seviyesindedir.",
     },

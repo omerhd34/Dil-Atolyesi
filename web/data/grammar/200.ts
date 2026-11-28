@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent200: TopicContent = {
   topicId: "200",
+  level: "C2",
+  title: "İleri Söylem Yapıları",
+  titleEng: "Advanced Discourse Structures",
+  titleEx: "Discourse, Cohesion, Turn-Taking",
+  intro:
+    "Bu bölümde **İleri Söylem Yapıları** konusunda **\\Discourse\\**, **\\Cohesion\\**, **\\Turn-Taking\\** kullanarak paragraf ve konuşma akışında bağlayıcı ifadeleri öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent200: TopicContent = {
         title: "İleri Söylem Yapıları",
         titleEn: "Advanced Discourse Structures",
         paragraphs: [
-          "Bu bölüm metnin akışını, üslubunu ve bağlama uygun dil seçimini güçlendirir. Kartta gördüğün kalıplar arasında **\\Discourse\\**, **\\Cohesion\\**, **\\Turn-Taking\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Söylem Yapıları** ****\\Discourse\\**, **\\Cohesion\\**, **\\Turn-Taking\\**** paragraf ve konuşma geçişlerini yönetir; dinleyiciyi yeni bilgiye taşır.",
+          "**\\Anyway\\** ve **\\Besides\\** konu değiştirir veya ekler. **\\In Conclusion\\** yazılı kapanış sağlar. **\\Mind You\\** uyarı ekler.",
+          "**\\Nevertheless\\** / **\\Moreover\\** / **\\Conversely\\** / **\\Hence\\** argüman akışını netleştirir. **\\Cohesion\\** ve **\\Coherence\\** zamir ve tekrar zinciriyle sağlanır.",
+          "İki paragraf yaz: girişte **\\Discourse\\**, sonuçta **\\Turn-Taking\\** kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Discourse",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Discourse\\ markers guide turns in conversation.",
+            tr: "Söylem belirteçleri konuşmada sırayı yönetir.",
+            note: "Discourse",
           },
           {
-            en: "Cohesion",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Academic \\discourse\\ prefers explicit links.",
+            tr: "Akademik söylem açık bağlantıları tercih eder.",
+            note: "Discourse",
           },
           {
-            en: "Turn-Taking",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Cohesion\\ links sentences with pronouns and connectors.",
+            tr: "Bağdaşıklık zamirler ve bağlayıcılarla cümleleri bağlar.",
+            note: "Cohesion",
+          },
+          {
+            en: "Without \\cohesion\\, paragraphs feel like lists.",
+            tr: "Bağdaşıklık olmadan paragraflar liste gibi durur.",
+            note: "Cohesion",
+          },
+          {
+            en: "\\Turn-taking\\ rules differ in formal debates.",
+            tr: "Söz hakkı kuralları resmî tartışmalarda farklıdır.",
+            note: "Turn-Taking",
+          },
+          {
+            en: "Overlap signals enthusiasm or rudeness in \\turn-taking\\.",
+            tr: "Üst üste binme söz hakkında heves veya kabalık gösterebilir.",
+            note: "Turn-Taking",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent200: TopicContent = {
       id: "200-ex-200-1-1",
       subtopicId: "200-1",
       type: "multiple_choice",
-      prompt: "\"İleri Söylem Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Söylem Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Söylem Yapıları",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent200: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Söylem Yapıları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Söylem Yapıları" başlığı altındadır.',
     },
     {
       id: "200-ex-200-1-2",
       subtopicId: "200-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Söylem Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Söylem Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,18 @@ export const topicContent200: TopicContent = {
       id: "200-tf-200-1-1",
       subtopicId: "200-1",
       type: "true_false",
-      prompt: "\"İleri Söylem Yapıları\" başlığı \"İleri Söylem Yapıları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Söylem Yapıları" başlığı "İleri Söylem Yapıları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Söylem Yapıları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Söylem Yapıları" konusu altında işlenir.',
     },
     {
       id: "200-fb-200-1-1",
       subtopicId: "200-1",
       type: "fill_blank",
-      prompt: "\"İleri Söylem Yapıları\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Söylem Yapıları" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -169,7 +193,7 @@ export const topicContent200: TopicContent = {
       id: "quiz-200-200-1-1",
       subtopicId: "200-1",
       type: "multiple_choice",
-      prompt: "\"İleri Söylem Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Söylem Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "İleri Söylem Yapıları",
@@ -177,13 +201,14 @@ export const topicContent200: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: "Bu alt konu \"İleri Söylem Yapıları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Söylem Yapıları" başlığı altındadır.',
     },
     {
       id: "quiz-200-200-1-2",
       subtopicId: "200-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Söylem Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Söylem Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +222,7 @@ export const topicContent200: TopicContent = {
       id: "quiz-200-200-1-3",
       subtopicId: "200-1",
       type: "multiple_choice",
-      prompt: "\"İleri Söylem Yapıları\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Söylem Yapıları" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -211,13 +236,8 @@ export const topicContent200: TopicContent = {
       id: "quiz-200-level",
       subtopicId: "200-1",
       type: "multiple_choice",
-      prompt: "\"İleri Söylem Yapıları\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-        "C2",
-      ],
+      prompt: '"İleri Söylem Yapıları" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "Yanlış seviye", "C2"],
       correctIndex: 3,
       explanation: "Bu konu C2 seviyesindedir.",
     },

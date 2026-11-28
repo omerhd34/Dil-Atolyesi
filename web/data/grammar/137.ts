@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent137: TopicContent = {
   topicId: "137",
+  level: "B2",
+  title: "İleri Edat Kullanımları",
+  titleEng: "Advanced Prepositions",
+  titleEx: "Despite, Owing To, Due To, Regarding",
+  intro:
+    "Bu bölümde **İleri Edat Kullanımları** konusunda **\\Despite\\**, **\\Owing To\\**, **\\Due To\\** ve **\\Regarding\\** yapılarını kullanarak edat ve edat öbeklerini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,38 @@ export const topicContent137: TopicContent = {
         title: "İleri Edat Kullanımları",
         titleEn: "Advanced Prepositions",
         paragraphs: [
-          "Edatlar yer, zaman veya hareket ilişkisini isimle bağlar. Kartta gördüğün kalıplar arasında **\\Despite\\**, **\\Owing To\\**, **\\Due To\\**, **\\Regarding\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Edat Kullanımları** ****\\Despite\\**, **\\Owing To\\**, **\\Due To\\**, **\\Regarding\\**** resmî ve akademik metinlerde neden, konu ve tutum bildirir.",
+          "**\\Despite\\** isim öbeği alır; zıtlık kurar. **\\Owing To\\** / **\\Due To\\** neden bildirir. **\\Regarding\\** konu açar.",
+          "**\\In Terms Of\\** / **\\With Regard To\\** yazılı üslupta yaygındır. Bağımlı fiiller (**\\Depend On\\**, **\\Apologise For\\**, **\\Good At\\**) sabit kalıplar gerektirir.",
+          "Kısa paragraf yaz: en az iki **\\Despite\\** ve bir **\\Regarding\\** kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Despite",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Despite\\ the rain, we went out.",
+            tr: "Yağmura rağmen dışarı çıktık.",
+            note: "despite + isim",
           },
           {
-            en: "Owing To",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Owing to\\ bad weather, the flight was delayed.",
+            tr: "Kötü hava nedeniyle uçuş gecikti.",
+            note: "resmî neden bildirimi",
           },
           {
-            en: "Due To",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The delay was \\due to\\ technical problems.",
+            tr: "Gecikme teknik sorunlardan kaynaklandı.",
+            note: "due to (+ isim)",
           },
           {
-            en: "Regarding",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Regarding\\ your request, we will reply soon.",
+            tr: "Talebinizle ilgili yakında yanıt vereceğiz.",
+            note: "konu hakkında",
           },
         ],
       },
@@ -48,7 +57,7 @@ export const topicContent137: TopicContent = {
       id: "137-ex-137-1-1",
       subtopicId: "137-1",
       type: "multiple_choice",
-      prompt: "\"İleri Edat Kullanımları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Edat Kullanımları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Edat Kullanımları",
         "Tamamen farklı bir konu",
@@ -56,13 +65,14 @@ export const topicContent137: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Edat Kullanımları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Edat Kullanımları" başlığı altındadır.',
     },
     {
       id: "137-ex-137-1-2",
       subtopicId: "137-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"İleri Edat Kullanımları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "İleri Edat Kullanımları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +86,18 @@ export const topicContent137: TopicContent = {
       id: "137-tf-137-1-1",
       subtopicId: "137-1",
       type: "true_false",
-      prompt: "\"İleri Edat Kullanımları\" başlığı \"İleri Edat Kullanımları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Edat Kullanımları" başlığı "İleri Edat Kullanımları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Edat Kullanımları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Edat Kullanımları" konusu altında işlenir.',
     },
     {
       id: "137-fb-137-1-1",
       subtopicId: "137-1",
       type: "fill_blank",
-      prompt: "\"İleri Edat Kullanımları\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Edat Kullanımları" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -174,7 +183,7 @@ export const topicContent137: TopicContent = {
       id: "quiz-137-137-1-1",
       subtopicId: "137-1",
       type: "multiple_choice",
-      prompt: "\"İleri Edat Kullanımları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Edat Kullanımları" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Hiçbiri",
@@ -182,13 +191,14 @@ export const topicContent137: TopicContent = {
         "İleri Edat Kullanımları",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"İleri Edat Kullanımları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Edat Kullanımları" başlığı altındadır.',
     },
     {
       id: "quiz-137-137-1-2",
       subtopicId: "137-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"İleri Edat Kullanımları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "İleri Edat Kullanımları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -202,7 +212,7 @@ export const topicContent137: TopicContent = {
       id: "quiz-137-137-1-3",
       subtopicId: "137-1",
       type: "multiple_choice",
-      prompt: "\"İleri Edat Kullanımları\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Edat Kullanımları" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -216,13 +226,8 @@ export const topicContent137: TopicContent = {
       id: "quiz-137-level",
       subtopicId: "137-1",
       type: "multiple_choice",
-      prompt: "\"İleri Edat Kullanımları\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Seviye yok",
-        "Belirsiz",
-        "B2",
-      ],
+      prompt: '"İleri Edat Kullanımları" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Seviye yok", "Belirsiz", "B2"],
       correctIndex: 3,
       explanation: "Bu konu B2 seviyesindedir.",
     },

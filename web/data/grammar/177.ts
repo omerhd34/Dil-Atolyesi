@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent177: TopicContent = {
   topicId: "177",
+  level: "C1",
+  title: "İleri Belirleyiciler ve Miktar Belirteçleri",
+  titleEng: "Advanced Determiners and Quantifiers",
+  titleEx: "Determiners, Quantifiers, Half Of",
+  intro:
+    "Bu bölümde **İleri Belirleyiciler ve Miktar Belirteçleri** konusunda **\\Determiners\\**, **\\Quantifiers\\**, **\\Half Of\\** kullanarak belirleyici ve miktar ifadelerini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent177: TopicContent = {
         title: "İleri Belirleyiciler ve Miktar Belirteçleri",
         titleEn: "Advanced Determiners and Quantifiers",
         paragraphs: [
-          "Miktar belirteçleri sayılabilen ve sayılamayan isimlerle eşleşir. Kartta gördüğün kalıplar arasında **\\Determiners\\**, **\\Quantifiers\\**, **\\Half Of\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Belirleyiciler ve Miktar Belirteçleri** ****\\Determiners\\**, **\\Quantifiers\\**, **\\Half Of\\**** miktar ve kapsam belirtir; tekil/çoğul isim seçimiyle birlikte düşünülür.",
+          "**\\All\\** / **\\Every\\** / **\\Each\\** farklı kapsam verir: all toplam, every tekil dağılım, each tekil vurgu. **\\Both\\** ve **\\Either\\** ikili seçimde kullanılır.",
+          "**\\All Of\\**, **\\None Of\\**, **\\Most Of\\** belirli grubu işaret eder; **\\Few\\** ve **\\Little\\** olumsuz ton taşıyabilir.",
+          "Aynı isimle dört cümle kur; her birinde farklı **\\Determiners\\** türevi kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Determiners",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Determiners\\ narrow what a noun refers to.",
+            tr: "Belirleyiciler ismin neye işaret ettiğini daraltır.",
+            note: "Determiners",
           },
           {
-            en: "Quantifiers",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Choose \\determiners\\ carefully in academic lists.",
+            tr: "Akademik listelerde belirleyicileri dikkatle seç.",
+            note: "Determiners",
           },
           {
-            en: "Half Of",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Quantifiers\\ express how much or how many.",
+            tr: "Miktar belirteçleri ne kadar veya kaç tane olduğunu verir.",
+            note: "Quantifiers",
+          },
+          {
+            en: "Some \\quantifiers\\ collocate only with plural nouns.",
+            tr: "Bazı miktar belirteçleri yalnızca çoğul isimle kullanılır.",
+            note: "Quantifiers",
+          },
+          {
+            en: "\\Half of\\ the team voted yes.",
+            tr: "Ekibin yarısı evet oyu verdi.",
+            note: "Half Of",
+          },
+          {
+            en: "He ate \\half of\\ the pizza.",
+            tr: "Pizzanın yarısını yedi.",
+            note: "Half Of",
           },
         ],
       },
@@ -43,7 +67,8 @@ export const topicContent177: TopicContent = {
       id: "177-ex-177-1-1",
       subtopicId: "177-1",
       type: "multiple_choice",
-      prompt: "\"İleri Belirleyiciler ve Miktar Belirteçleri\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Belirleyiciler ve Miktar Belirteçleri" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Belirleyiciler ve Miktar Belirteçleri",
         "Tamamen farklı bir konu",
@@ -51,13 +76,15 @@ export const topicContent177: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Belirleyiciler ve Miktar Belirteçleri\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Belirleyiciler ve Miktar Belirteçleri" başlığı altındadır.',
     },
     {
       id: "177-ex-177-1-2",
       subtopicId: "177-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Belirleyiciler ve Miktar Belirteçleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Belirleyiciler ve Miktar Belirteçleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +98,19 @@ export const topicContent177: TopicContent = {
       id: "177-tf-177-1-1",
       subtopicId: "177-1",
       type: "true_false",
-      prompt: "\"İleri Belirleyiciler ve Miktar Belirteçleri\" başlığı \"İleri Belirleyiciler ve Miktar Belirteçleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Belirleyiciler ve Miktar Belirteçleri" başlığı "İleri Belirleyiciler ve Miktar Belirteçleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Belirleyiciler ve Miktar Belirteçleri\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Belirleyiciler ve Miktar Belirteçleri" konusu altında işlenir.',
     },
     {
       id: "177-fb-177-1-1",
       subtopicId: "177-1",
       type: "fill_blank",
-      prompt: "\"İleri Belirleyiciler ve Miktar Belirteçleri\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"İleri Belirleyiciler ve Miktar Belirteçleri" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -169,7 +196,8 @@ export const topicContent177: TopicContent = {
       id: "quiz-177-177-1-1",
       subtopicId: "177-1",
       type: "multiple_choice",
-      prompt: "\"İleri Belirleyiciler ve Miktar Belirteçleri\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Belirleyiciler ve Miktar Belirteçleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Hiçbiri",
         "İleri Belirleyiciler ve Miktar Belirteçleri",
@@ -177,13 +205,15 @@ export const topicContent177: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: "Bu alt konu \"İleri Belirleyiciler ve Miktar Belirteçleri\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Belirleyiciler ve Miktar Belirteçleri" başlığı altındadır.',
     },
     {
       id: "quiz-177-177-1-2",
       subtopicId: "177-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Belirleyiciler ve Miktar Belirteçleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Belirleyiciler ve Miktar Belirteçleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -197,7 +227,8 @@ export const topicContent177: TopicContent = {
       id: "quiz-177-177-1-3",
       subtopicId: "177-1",
       type: "multiple_choice",
-      prompt: "\"İleri Belirleyiciler ve Miktar Belirteçleri\" çalışırken hangisi doğrudur?",
+      prompt:
+        '"İleri Belirleyiciler ve Miktar Belirteçleri" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -211,17 +242,14 @@ export const topicContent177: TopicContent = {
       id: "quiz-177-level",
       subtopicId: "177-1",
       type: "multiple_choice",
-      prompt: "\"İleri Belirleyiciler ve Miktar Belirteçleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Seviye yok",
-        "Belirsiz",
-        "C1",
-      ],
+      prompt:
+        '"İleri Belirleyiciler ve Miktar Belirteçleri" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Seviye yok", "Belirsiz", "C1"],
       correctIndex: 3,
       explanation: "Bu konu C1 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "İleri Belirleyiciler ve Miktar Belirteçleri konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "İleri Belirleyiciler ve Miktar Belirteçleri konusunu pekiştiren quiz. Başarılar.",
 };

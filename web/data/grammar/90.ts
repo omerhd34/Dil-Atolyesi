@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent90: TopicContent = {
   topicId: "90",
+  level: "B1",
+  title: "Yaptırma ve İzin Yapıları",
+  titleEng: "Make / Let / Allow",
+  titleEx: "Make, Let, Allow, Be Allowed To",
+  intro:
+    "Bu bölümde **\\make\\**, **\\let\\**, **\\allow\\**, **\\be allowed to\\** ile zorlama, izin ve yaptırma ifade etmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,36 +15,49 @@ export const topicContent90: TopicContent = {
         title: "Yaptırma ve İzin Yapıları",
         titleEn: "Make / Let / Allow",
         paragraphs: [
-          "**Yaptırma ve İzin Yapıları** konusu B1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Make\\**, **\\Let\\**, **\\Allow\\**, **\\Be Allowed To\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Make\\** + nesne + **\\V1\\** (yargı olmadan zorla): **\\They made him apologise.\\** **\\Let\\** + nesne + **\\V1\\** (izin): **\\Let me help.\\**",
+          "**\\Allow\\** + nesne + **\\to\\**: **\\She allowed him to go.\\** Pasif: **\\He is allowed to drive.\\**",
+          "**\\Make\\** / **\\let\\** sonrası **\\to\\** yok; **\\allow\\** sonrası **\\to\\** zorunludur.",
+          "Okul veya iş kurallarını üç cümlede **\\allow\\** ve **\\be allowed to\\** ile anlat.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Yaptırma ve izin",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Make",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The boss \\made\\ us \\work\\ late.",
+            tr: "Patron geç saate çalışmaya zorladı.",
+            note: "make + V1",
           },
           {
-            en: "Let",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Let\\ me \\explain\\.",
+            tr: "Açıklamama izin ver.",
+            note: "let + V1",
           },
           {
-            en: "Allow",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They \\don't allow\\ smoking here.",
+            tr: "Burada sigara içmeye izin vermiyorlar.",
+            note: "allow + -ing",
           },
           {
-            en: "Be Allowed To",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Teenagers \\are not allowed to\\ drive alone.",
+            tr: "Gençlere tek başına araba kullanma izni yok.",
+            note: "be allowed to",
           },
+          {
+            en: "She \\let\\ the children \\stay\\ up.",
+            tr: "Çocukların geç yatmasına izin verdi.",
+            note: "let",
+          },
+          {
+            en: "Rain \\made\\ us \\cancel\\ the trip.",
+            tr: "Yağmur geziyi iptal etmeye zorladı.",
+            note: "make",
+          }
         ],
       },
     ],
@@ -48,7 +67,7 @@ export const topicContent90: TopicContent = {
       id: "90-ex-90-1-1",
       subtopicId: "90-1",
       type: "multiple_choice",
-      prompt: "\"Yaptırma ve İzin Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Yaptırma ve İzin Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "Yaptırma ve İzin Yapıları",
         "Tamamen farklı bir konu",
@@ -56,13 +75,15 @@ export const topicContent90: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Yaptırma ve İzin Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Yaptırma ve İzin Yapıları" başlığı altındadır.',
     },
     {
       id: "90-ex-90-1-2",
       subtopicId: "90-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Yaptırma ve İzin Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Yaptırma ve İzin Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +97,18 @@ export const topicContent90: TopicContent = {
       id: "90-tf-90-1-1",
       subtopicId: "90-1",
       type: "true_false",
-      prompt: "\"Yaptırma ve İzin Yapıları\" başlığı \"Yaptırma ve İzin Yapıları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Yaptırma ve İzin Yapıları" başlığı "Yaptırma ve İzin Yapıları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Yaptırma ve İzin Yapıları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Yaptırma ve İzin Yapıları" konusu altında işlenir.',
     },
     {
       id: "90-fb-90-1-1",
       subtopicId: "90-1",
       type: "fill_blank",
-      prompt: "\"Yaptırma ve İzin Yapıları\" konusu _____ seviyesine uygundur.",
+      prompt: '"Yaptırma ve İzin Yapıları" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -174,7 +194,7 @@ export const topicContent90: TopicContent = {
       id: "quiz-90-90-1-1",
       subtopicId: "90-1",
       type: "multiple_choice",
-      prompt: "\"Yaptırma ve İzin Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Yaptırma ve İzin Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "Yaptırma ve İzin Yapıları",
         "Tamamen farklı bir konu",
@@ -182,13 +202,15 @@ export const topicContent90: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Yaptırma ve İzin Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Yaptırma ve İzin Yapıları" başlığı altındadır.',
     },
     {
       id: "quiz-90-90-1-2",
       subtopicId: "90-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Yaptırma ve İzin Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Yaptırma ve İzin Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -202,7 +224,7 @@ export const topicContent90: TopicContent = {
       id: "quiz-90-90-1-3",
       subtopicId: "90-1",
       type: "multiple_choice",
-      prompt: "\"Yaptırma ve İzin Yapıları\" çalışırken hangisi doğrudur?",
+      prompt: '"Yaptırma ve İzin Yapıları" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -216,13 +238,8 @@ export const topicContent90: TopicContent = {
       id: "quiz-90-level",
       subtopicId: "90-1",
       type: "multiple_choice",
-      prompt: "\"Yaptırma ve İzin Yapıları\" konusu hangi seviyeye aittir?",
-      options: [
-        "B1",
-        "Seviye yok",
-        "Belirsiz",
-        "Yanlış seviye",
-      ],
+      prompt: '"Yaptırma ve İzin Yapıları" konusu hangi seviyeye aittir?',
+      options: ["B1", "Seviye yok", "Belirsiz", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu B1 seviyesindedir.",
     },

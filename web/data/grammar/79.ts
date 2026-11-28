@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent79: TopicContent = {
   topicId: "79",
+  level: "B1",
+  title: "Geçmişte Tavsiye ve Pişmanlık",
+  titleEng: "Should Have / Shouldn't Have",
+  titleEx: "Should Have, Shouldn't Have, Regret",
+  intro:
+    "Bu bölümde **\\should have\\** ve **\\shouldn't have\\** ile geçmişe dönük **tavsiye, eleştiri ve pişmanlık** ifade etmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent79: TopicContent = {
         title: "Geçmişte Tavsiye ve Pişmanlık",
         titleEn: "Should Have / Shouldn't Have",
         paragraphs: [
-          "**Geçmişte Tavsiye ve Pişmanlık** konusu B1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Should Have\\**, **\\Shouldn't Have\\**, **\\Regret\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Should have + V3\\** «yapmalıydım (yapmadım)»: **\\I should have studied harder.\\** **\\Shouldn't have\\** «yapmamalıydım (yaptım)»: **\\You shouldn't have eaten so much.\\**",
+          "Başkasına yumuşak eleştiri: **\\You should have called me.\\** Pişmanlık ve «keşke» tonu taşır.",
+          "**\\Ought to have\\** aynı ailede daha resmi bir alternatiftir; konuşmada **\\should have\\** daha yaygındır.",
+          "Geçmiş haftandan bir pişmanlık ve bir doğru karar seç; her biri için **\\should have\\** veya **\\shouldn't have\\** kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Should have / pişmanlık",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Should Have",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\should have saved\\ more money.",
+            tr: "Daha çok para biriktirmeliydim.",
+            note: "pişmanlık",
           },
           {
-            en: "Shouldn't Have",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "You \\shouldn't have told\\ him the secret.",
+            tr: "Ona sırrı anlatmamalıydın.",
+            note: "eleştiri",
           },
           {
-            en: "Regret",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "We \\should have left\\ earlier.",
+            tr: "Daha erken çıkmalıydık.",
+            note: "zaman",
           },
+          {
+            en: "She \\should have worn\\ a coat.",
+            tr: "Palto giymeliydi.",
+            note: "tavsiye (geçmiş)",
+          },
+          {
+            en: "I \\shouldn't have shouted\\ at you.",
+            tr: "Sana bağırmamalıydım.",
+            note: "özür",
+          },
+          {
+            en: "\\Should I have called\\ first?",
+            tr: "Önce aramalı mıydım?",
+            note: "soru",
+          }
         ],
       },
     ],
@@ -43,7 +67,8 @@ export const topicContent79: TopicContent = {
       id: "79-ex-79-1-1",
       subtopicId: "79-1",
       type: "multiple_choice",
-      prompt: "\"Geçmişte Tavsiye ve Pişmanlık\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Geçmişte Tavsiye ve Pişmanlık" alt konusu hangi ana konuya aittir?',
       options: [
         "Geçmişte Tavsiye ve Pişmanlık",
         "Tamamen farklı bir konu",
@@ -51,13 +76,15 @@ export const topicContent79: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Geçmişte Tavsiye ve Pişmanlık\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Geçmişte Tavsiye ve Pişmanlık" başlığı altındadır.',
     },
     {
       id: "79-ex-79-1-2",
       subtopicId: "79-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Geçmişte Tavsiye ve Pişmanlık\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Geçmişte Tavsiye ve Pişmanlık" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +98,19 @@ export const topicContent79: TopicContent = {
       id: "79-tf-79-1-1",
       subtopicId: "79-1",
       type: "true_false",
-      prompt: "\"Geçmişte Tavsiye ve Pişmanlık\" başlığı \"Geçmişte Tavsiye ve Pişmanlık\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Geçmişte Tavsiye ve Pişmanlık" başlığı "Geçmişte Tavsiye ve Pişmanlık" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Geçmişte Tavsiye ve Pişmanlık\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Geçmişte Tavsiye ve Pişmanlık" konusu altında işlenir.',
     },
     {
       id: "79-fb-79-1-1",
       subtopicId: "79-1",
       type: "fill_blank",
-      prompt: "\"Geçmişte Tavsiye ve Pişmanlık\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"Geçmişte Tavsiye ve Pişmanlık" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -169,7 +196,8 @@ export const topicContent79: TopicContent = {
       id: "quiz-79-79-1-1",
       subtopicId: "79-1",
       type: "multiple_choice",
-      prompt: "\"Geçmişte Tavsiye ve Pişmanlık\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Geçmişte Tavsiye ve Pişmanlık" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Hiçbiri",
@@ -177,13 +205,15 @@ export const topicContent79: TopicContent = {
         "Geçmişte Tavsiye ve Pişmanlık",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Geçmişte Tavsiye ve Pişmanlık\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Geçmişte Tavsiye ve Pişmanlık" başlığı altındadır.',
     },
     {
       id: "quiz-79-79-1-2",
       subtopicId: "79-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Geçmişte Tavsiye ve Pişmanlık\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Geçmişte Tavsiye ve Pişmanlık" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Konuyu tamamen atlamak",
@@ -197,7 +227,7 @@ export const topicContent79: TopicContent = {
       id: "quiz-79-79-1-3",
       subtopicId: "79-1",
       type: "multiple_choice",
-      prompt: "\"Geçmişte Tavsiye ve Pişmanlık\" çalışırken hangisi doğrudur?",
+      prompt: '"Geçmişte Tavsiye ve Pişmanlık" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -211,17 +241,13 @@ export const topicContent79: TopicContent = {
       id: "quiz-79-level",
       subtopicId: "79-1",
       type: "multiple_choice",
-      prompt: "\"Geçmişte Tavsiye ve Pişmanlık\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-        "B1",
-      ],
+      prompt: '"Geçmişte Tavsiye ve Pişmanlık" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "Yanlış seviye", "B1"],
       correctIndex: 3,
       explanation: "Bu konu B1 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Geçmişte Tavsiye ve Pişmanlık konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "Geçmişte Tavsiye ve Pişmanlık konusunu pekiştiren quiz. Başarılar.",
 };

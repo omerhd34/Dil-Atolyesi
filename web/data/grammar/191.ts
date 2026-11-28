@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent191: TopicContent = {
   topicId: "191",
+  level: "C2",
+  title: "İleri Cümlecik Kısaltmaları",
+  titleEng: "Advanced Clause Reduction",
+  titleEx: "Clause Reduction, Ellipsis in Clauses",
+  intro:
+    "Bu bölümde **İleri Cümlecik Kısaltmaları** konusunda **\\Clause Reduction\\**, **\\Ellipsis in Clauses\\** kullanarak bağlamda anlaşılan kısımları atlayarak doğal akış oluşturmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,25 +15,38 @@ export const topicContent191: TopicContent = {
         title: "İleri Cümlecik Kısaltmaları",
         titleEn: "Advanced Clause Reduction",
         paragraphs: [
-          "İleri düzeyde anlamı milimetrik seçer, karmaşık metinleri güvenle kurarsın. Kartta gördüğün kalıplar arasında **\\Clause Reduction\\**, **\\Ellipsis in Clauses\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Cümlecik Kısaltmaları** (Advanced Clause Reduction) bağlamda anlaşılan sözcükleri bilinçli atar; ****\\Clause Reduction\\**, **\\Ellipsis in Clauses\\**** tekrarı azaltır.",
+          "**\\Omission\\** cevaplarda tam fiil öbeğini değil yalnızca yardımcıyı bırakır: **\\— Are you ready? — I am.\\** **\\So Do I\\** önceki cümleye katılımı kısaltır.",
+          "**\\Auxiliary Ellipsis\\** koordinasyonda tekrar eden yardımcıyı düşürür: **\\She can swim and he can too.\\** Anlam kaybı olmamalıdır.",
+          "Kısa diyalog yaz: üç cümlede **\\Clause Reduction\\** kullan; atlanan parçayı Türkçe çeviride parantezle göster.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Clause Reduction",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Clause reduction\\ trims redundant words.",
+            tr: "Cümlecik kısaltma gereksiz sözcükleri atar.",
+            note: "Clause Reduction",
           },
           {
-            en: "Ellipsis in Clauses",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "After \\clause reduction\\, check the subject.",
+            tr: "Kısaltmadan sonra özneyi kontrol et.",
+            note: "Clause Reduction",
+          },
+          {
+            en: "\\Ellipsis in clauses\\ is fine when the verb is obvious.",
+            tr: "Fiil açıksa cümlecikte ellipsis uygundur.",
+            note: "Ellipsis in Clauses",
+          },
+          {
+            en: "Coordinate clauses often allow \\ellipsis in clauses\\.",
+            tr: "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
+            note: "Ellipsis in Clauses",
           },
         ],
       },
@@ -38,7 +57,8 @@ export const topicContent191: TopicContent = {
       id: "191-ex-191-1-1",
       subtopicId: "191-1",
       type: "multiple_choice",
-      prompt: "\"İleri Cümlecik Kısaltmaları\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Cümlecik Kısaltmaları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Cümlecik Kısaltmaları",
         "Tamamen farklı bir konu",
@@ -46,13 +66,15 @@ export const topicContent191: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Cümlecik Kısaltmaları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Cümlecik Kısaltmaları" başlığı altındadır.',
     },
     {
       id: "191-ex-191-1-2",
       subtopicId: "191-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Cümlecik Kısaltmaları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Cümlecik Kısaltmaları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +88,18 @@ export const topicContent191: TopicContent = {
       id: "191-tf-191-1-1",
       subtopicId: "191-1",
       type: "true_false",
-      prompt: "\"İleri Cümlecik Kısaltmaları\" başlığı \"İleri Cümlecik Kısaltmaları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Cümlecik Kısaltmaları" başlığı "İleri Cümlecik Kısaltmaları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Cümlecik Kısaltmaları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Cümlecik Kısaltmaları" konusu altında işlenir.',
     },
     {
       id: "191-fb-191-1-1",
       subtopicId: "191-1",
       type: "fill_blank",
-      prompt: "\"İleri Cümlecik Kısaltmaları\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Cümlecik Kısaltmaları" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -164,7 +185,8 @@ export const topicContent191: TopicContent = {
       id: "quiz-191-191-1-1",
       subtopicId: "191-1",
       type: "multiple_choice",
-      prompt: "\"İleri Cümlecik Kısaltmaları\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Cümlecik Kısaltmaları" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Tamamen farklı bir konu",
@@ -172,13 +194,15 @@ export const topicContent191: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"İleri Cümlecik Kısaltmaları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Cümlecik Kısaltmaları" başlığı altındadır.',
     },
     {
       id: "quiz-191-191-1-2",
       subtopicId: "191-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Cümlecik Kısaltmaları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Cümlecik Kısaltmaları" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -192,7 +216,7 @@ export const topicContent191: TopicContent = {
       id: "quiz-191-191-1-3",
       subtopicId: "191-1",
       type: "multiple_choice",
-      prompt: "\"İleri Cümlecik Kısaltmaları\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Cümlecik Kısaltmaları" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -206,13 +230,8 @@ export const topicContent191: TopicContent = {
       id: "quiz-191-level",
       subtopicId: "191-1",
       type: "multiple_choice",
-      prompt: "\"İleri Cümlecik Kısaltmaları\" konusu hangi seviyeye aittir?",
-      options: [
-        "C2",
-        "Belirsiz",
-        "Yanlış seviye",
-        "Seviye yok",
-      ],
+      prompt: '"İleri Cümlecik Kısaltmaları" konusu hangi seviyeye aittir?',
+      options: ["C2", "Belirsiz", "Yanlış seviye", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu C2 seviyesindedir.",
     },

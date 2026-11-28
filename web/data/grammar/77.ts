@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent77: TopicContent = {
   topicId: "77",
+  level: "B1",
+  title: "Çıkarım Bildiren Modallar",
+  titleEng: "Modals Expressing Deduction",
+  titleEx: "Must, Can't, May, Might, Could",
+  intro:
+    "Bu bölümde **\\must\\**, **\\can't\\**, **\\may\\**, **\\might\\**, **\\could\\** ile **çıkarım ve tahmin** bildiren modal kullanımlarını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,41 +15,49 @@ export const topicContent77: TopicContent = {
         title: "Çıkarım Bildiren Modallar",
         titleEn: "Modals Expressing Deduction",
         paragraphs: [
-          "Modal fiiller zorunluluk, olasılık, izin ve çıkarım gibi anlamları taşır. Kartta gördüğün kalıplar arasında **\\Must\\**, **\\Can't\\**, **\\May\\**, **\\Might\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Kanıta dayalı güçlü çıkarım: **\\must\\** (kesinlikle): **\\He must be tired.\\** Olumsuz güçlü red: **\\can't\\** / **\\cannot\\**: **\\She can't be at home; the lights are off.\\**",
+          "Zayıf olasılık: **\\may\\**, **\\might\\**, **\\could\\**: **\\It might rain later.\\** Hepsi şimdiki tahmin için kullanılır.",
+          "Anlam kayması: **\\must\\** zorunluluk değil, **kanıt → sonuç** bağı kurar. Bağlamdan hangi anlamın geçerli olduğunu seç.",
+          "Kapıdaki ayakkabılara bakıp üç tahmin cümlesi yaz: biri **\\must\\**, biri **\\can't\\**, biri **\\might\\**.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Çıkarım modalları",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Must",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He \\must be\\ the manager — everyone listens to him.",
+            tr: "Kesin müdür — herkes onu dinliyor.",
+            note: "must (çıkarım)",
           },
           {
-            en: "Can't",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\can't be\\ asleep; I hear her typing.",
+            tr: "Uyuyor olamaz; yazı yazdığını duyuyorum.",
+            note: "can't",
           },
           {
-            en: "May",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They \\might be\\ stuck in traffic.",
+            tr: "Trafikte sıkışmış olabilirler.",
+            note: "might",
           },
           {
-            en: "Might",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "It \\could rain\\ this evening.",
+            tr: "Bu akşam yağmur yağabilir.",
+            note: "could",
           },
           {
-            en: "Could",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He \\may know\\ the answer.",
+            tr: "Cevabı biliyor olabilir.",
+            note: "may",
           },
+          {
+            en: "You \\must be\\ joking!",
+            tr: "Şaka yapıyor olmalısın!",
+            note: "must + şaşkınlık",
+          }
         ],
       },
     ],
@@ -53,7 +67,7 @@ export const topicContent77: TopicContent = {
       id: "77-ex-77-1-1",
       subtopicId: "77-1",
       type: "multiple_choice",
-      prompt: "\"Çıkarım Bildiren Modallar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Çıkarım Bildiren Modallar" alt konusu hangi ana konuya aittir?',
       options: [
         "Çıkarım Bildiren Modallar",
         "Tamamen farklı bir konu",
@@ -61,13 +75,15 @@ export const topicContent77: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Çıkarım Bildiren Modallar\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Çıkarım Bildiren Modallar" başlığı altındadır.',
     },
     {
       id: "77-ex-77-1-2",
       subtopicId: "77-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Çıkarım Bildiren Modallar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Çıkarım Bildiren Modallar" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -81,19 +97,18 @@ export const topicContent77: TopicContent = {
       id: "77-tf-77-1-1",
       subtopicId: "77-1",
       type: "true_false",
-      prompt: "\"Çıkarım Bildiren Modallar\" başlığı \"Çıkarım Bildiren Modallar\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Çıkarım Bildiren Modallar" başlığı "Çıkarım Bildiren Modallar" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Çıkarım Bildiren Modallar\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Çıkarım Bildiren Modallar" konusu altında işlenir.',
     },
     {
       id: "77-fb-77-1-1",
       subtopicId: "77-1",
       type: "fill_blank",
-      prompt: "\"Çıkarım Bildiren Modallar\" konusu _____ seviyesine uygundur.",
+      prompt: '"Çıkarım Bildiren Modallar" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -179,7 +194,7 @@ export const topicContent77: TopicContent = {
       id: "quiz-77-77-1-1",
       subtopicId: "77-1",
       type: "multiple_choice",
-      prompt: "\"Çıkarım Bildiren Modallar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Çıkarım Bildiren Modallar" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -187,13 +202,15 @@ export const topicContent77: TopicContent = {
         "Çıkarım Bildiren Modallar",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Çıkarım Bildiren Modallar\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Çıkarım Bildiren Modallar" başlığı altındadır.',
     },
     {
       id: "quiz-77-77-1-2",
       subtopicId: "77-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Çıkarım Bildiren Modallar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Çıkarım Bildiren Modallar" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -207,7 +224,7 @@ export const topicContent77: TopicContent = {
       id: "quiz-77-77-1-3",
       subtopicId: "77-1",
       type: "multiple_choice",
-      prompt: "\"Çıkarım Bildiren Modallar\" çalışırken hangisi doğrudur?",
+      prompt: '"Çıkarım Bildiren Modallar" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Hiç örnek okumamak",
@@ -221,13 +238,8 @@ export const topicContent77: TopicContent = {
       id: "quiz-77-level",
       subtopicId: "77-1",
       type: "multiple_choice",
-      prompt: "\"Çıkarım Bildiren Modallar\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Seviye yok",
-        "B1",
-        "Belirsiz",
-      ],
+      prompt: '"Çıkarım Bildiren Modallar" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Seviye yok", "B1", "Belirsiz"],
       correctIndex: 2,
       explanation: "Bu konu B1 seviyesindedir.",
     },

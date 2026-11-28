@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent135: TopicContent = {
   topicId: "135",
+  level: "B2",
+  title: "Belirleyiciler",
+  titleEng: "Determiners",
+  titleEx: "All, Every, Each, Both, Either",
+  intro:
+    "Bu bölümde **Belirleyiciler** konusunda **\\All\\**, **\\Every\\**, **\\Each\\** ve **\\Both\\**, **\\Either\\** yapılarını kullanarak belirleyici ve miktar ifadelerini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,40 +15,43 @@ export const topicContent135: TopicContent = {
         title: "Belirleyiciler",
         titleEn: "Determiners",
         paragraphs: [
-          "**Belirleyiciler** konusu B2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\All\\**, **\\Every\\**, **\\Each\\**, **\\Both\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**Belirleyiciler** ****\\All\\**, **\\Every\\**, **\\Each\\**, **\\Both\\**** miktar ve kapsam belirtir; tekil/çoğul isim seçimiyle birlikte düşünülür.",
+          "**\\All\\** / **\\Every\\** / **\\Each\\** farklı kapsam verir: all toplam, every tekil dağılım, each tekil vurgu. **\\Both\\** ve **\\Either\\** ikili seçimde kullanılır.",
+          "**\\All Of\\**, **\\None Of\\**, **\\Most Of\\** belirli grubu işaret eder; **\\Few\\** ve **\\Little\\** olumsuz ton taşıyabilir.",
+          "Aynı isimle dört cümle kur; her birinde farklı **\\All\\** türevi kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "All",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\All\\ the students passed.",
+            tr: "Tüm öğrenciler geçti.",
+            note: "all + the + isim",
           },
           {
-            en: "Every",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Every\\ child deserves education.",
+            tr: "Her çocuk eğimi hak eder.",
+            note: "every + tekil isim",
           },
           {
-            en: "Each",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They \\each\\ received a prize.",
+            tr: "Her biri bir ödül aldı.",
+            note: "each özne/nesne",
           },
           {
-            en: "Both",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Both\\ candidates were qualified.",
+            tr: "Her iki aday da nitelikliydi.",
+            note: "ikisi de",
           },
           {
-            en: "Either",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "You can take \\either\\ road.",
+            tr: "İki yoldan birini alabilirsin.",
+            note: "ikiden biri",
           },
         ],
       },
@@ -53,7 +62,7 @@ export const topicContent135: TopicContent = {
       id: "135-ex-135-1-1",
       subtopicId: "135-1",
       type: "multiple_choice",
-      prompt: "\"Belirleyiciler\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Belirleyiciler" alt konusu hangi ana konuya aittir?',
       options: [
         "Belirleyiciler",
         "Tamamen farklı bir konu",
@@ -61,13 +70,14 @@ export const topicContent135: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Belirleyiciler\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Belirleyiciler" başlığı altındadır.',
     },
     {
       id: "135-ex-135-1-2",
       subtopicId: "135-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Belirleyiciler\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Belirleyiciler" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -81,19 +91,17 @@ export const topicContent135: TopicContent = {
       id: "135-tf-135-1-1",
       subtopicId: "135-1",
       type: "true_false",
-      prompt: "\"Belirleyiciler\" başlığı \"Belirleyiciler\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Belirleyiciler" başlığı "Belirleyiciler" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Belirleyiciler\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Belirleyiciler" konusu altında işlenir.',
     },
     {
       id: "135-fb-135-1-1",
       subtopicId: "135-1",
       type: "fill_blank",
-      prompt: "\"Belirleyiciler\" konusu _____ seviyesine uygundur.",
+      prompt: '"Belirleyiciler" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -179,7 +187,7 @@ export const topicContent135: TopicContent = {
       id: "quiz-135-135-1-1",
       subtopicId: "135-1",
       type: "multiple_choice",
-      prompt: "\"Belirleyiciler\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Belirleyiciler" alt konusu hangi ana konuya aittir?',
       options: [
         "Belirleyiciler",
         "Tamamen farklı bir konu",
@@ -187,13 +195,14 @@ export const topicContent135: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Belirleyiciler\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Belirleyiciler" başlığı altındadır.',
     },
     {
       id: "quiz-135-135-1-2",
       subtopicId: "135-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Belirleyiciler\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Belirleyiciler" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -207,7 +216,7 @@ export const topicContent135: TopicContent = {
       id: "quiz-135-135-1-3",
       subtopicId: "135-1",
       type: "multiple_choice",
-      prompt: "\"Belirleyiciler\" çalışırken hangisi doğrudur?",
+      prompt: '"Belirleyiciler" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -221,13 +230,8 @@ export const topicContent135: TopicContent = {
       id: "quiz-135-level",
       subtopicId: "135-1",
       type: "multiple_choice",
-      prompt: "\"Belirleyiciler\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Seviye yok",
-        "B2",
-        "Belirsiz",
-      ],
+      prompt: '"Belirleyiciler" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Seviye yok", "B2", "Belirsiz"],
       correctIndex: 2,
       explanation: "Bu konu B2 seviyesindedir.",
     },

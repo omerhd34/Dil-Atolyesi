@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent8: TopicContent = {
   topicId: "8",
+  level: "A1",
+  title: "Sahiplik Bildirme",
+  titleEng: "Possession",
+  titleEx: "Have got / Has got",
+  intro:
+    "Bu bölümde **\\Have got\\**, **\\Has got\\** yapılarını kullanarak sahip olduğun eşyaları, aile üyelerini ve fiziksel özellikleri ifade etmeyi; olumlu, olumsuz ve soru cümleleri kurmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,7 +15,10 @@ export const topicContent8: TopicContent = {
         title: "Sahiplik Bildirme",
         titleEn: "Possession",
         paragraphs: [
-          "**\\have got\\** ve **\\has got\\** İngiliz İngilizcesinde sık duyulan sahiplik kalıplarıdır; Türkçedeki **\\… var / …ım var\\** karşılığına yakın düşün. **\\I, we, they\\** ile **\\have got\\**; **\\he, she, it\\** ile **\\has got\\** kullanırsın. Kalıp: **özne + have/has got + isim**. Olumsuzda **\\haven't got\\** / **\\hasn't got\\**, soruda fiil başa gelir: **\\Have\\** you got…? Kısa cevapta **\\Yes, I have.\\** / **\\No, I haven't.\\** yeterlidir; tamamlayıcıyı tekrar etmezsin.",
+          "**\\Have got\\** ve **\\has got\\** yapısı özellikle **İngiliz İngilizcesinde** sahiplik ve **yanında bir şeyin bulunması** anlamını verir. Türkçedeki **…ım var / …ları var** veya **bir … var** ifadelerine yakındır. Amerikan İngilizcesinde aynı anlam çoğu zaman yalnızca **\\have\\** ile de kurulur; bu derste **\\got\\** dahil kalıbı işliyoruz.",
+          "Olumlu cümle: **özne + have/has got + isim**. **\\I\\**, **\\we\\**, **\\they\\** ile **\\have got\\**; **\\he\\**, **\\she\\**, **\\it\\** ile **\\has got\\**. **\\I have got a dog.\\** = Bir köpeğim var. **\\She has got long hair.\\** = Uzun saçları var. Burada **\\got\\** fiilin parçasıdır; ayrı «almak» anlamına gelmez.",
+          "Olumsuzda **\\not\\** **\\have\\** / **\\has\\** ile birleşir: **\\haven't got\\**, **\\hasn't got\\**. **\\I haven't got a car.\\** — Arabam yok. Soruda **\\have\\** veya **\\has\\** öznenin önüne gelir: **\\Have you got a sister?\\**, **\\Has he got a brother?\\**",
+          "Kısa cevaplarda tamamlayıcıyı tekrar etmezsin. **\\Have they got a garden? — Yes, they have. / No, they haven't.\\** Olumlu kısa cevapta **\\got\\** kullanılmaz; yalnızca **\\have\\** veya **\\has\\** yeterlidir. Karttaki olumlu, olumsuz ve soru satırlarını tek bir mini diyalogda birleştirerek çalış.",
         ],
         examplesTitle: "Olumlu, olumsuz ve soru",
         examplesLayout: "columns",

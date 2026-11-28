@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent15: TopicContent = {
   topicId: "15",
+  level: "A1",
+  title: "Kipler: Yapabilmek & İzin",
+  titleEng: "Modals: To be able to & Permission",
+  titleEx: "Can / Can't",
+  intro:
+    "Bu bölümde **\\Can\\** ve **\\Can't\\** kiplerini kullanarak bir şeyi **yapabilmeyi**, **yapamamayı**, **izin istemeyi** ve **izin vermeyi**; soru ve kısa cevap formlarını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,20 +15,48 @@ export const topicContent15: TopicContent = {
         title: "Kipler: Yapabilmek & İzin",
         titleEn: "Modals: To be able to & Permission",
         paragraphs: [
-          "**\\Can\\** yetenek ve izin sorar; **\\can't\\** yasak veya imkânsızlık bildirir. **\\Can I ...?\\** ile izin iste, **\\I can swim\\** ile yeteneğini anlat. Kısa cevaplarda **\\Yes, you can\\** veya **\\No, you can't\\** yeterlidir.",
+          "**\\Can\\** ve **\\can't\\** yardımcı fiil gibi çekimlenir: tüm öznelerle **\\can\\** aynı kalır; olumsuz **\\cannot\\** / **\\can't\\**, soruda **\\Can\\** başa gelir. Arkasından **mastar (V1)** gelir: **\\I can swim.\\** — Yüzebilirim.",
+          "**\\Can\\** iki ana anlam taşır: **yetenek** (şu an yapabilmek) ve **izin** (yapmana izin var). **\\She can speak English.\\** yetenek; **\\You can leave now.\\** izin. **\\Can't\\** karşıtı: **\\I can't drive.\\** — Araba kullanamam.",
+          "İzin istemek için **\\Can I…?\\** kullanılır: **\\Can I open the window?\\** Kibar cevap: **\\Yes, you can.\\** / **\\No, you can't.\\** veya **\\Of course.\\** **\\Could I…?\\** daha kibar (ileri seviye); A1’de **\\Can I…?\\** yeterlidir.",
+          "**\\Can\\** geçmiş zaman değildir; geçmiş yetenek için ileride **\\could\\** görürsün. Bu derste yalnızca şimdiki yetenek ve izin odaklı kal. Karttaki cümleleri kendi becerilerinle değiştir.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Can / Can't",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Can / Can't",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\can\\ swim.",
+            tr: "Yüzebilirim.",
+            note: "yetenek",
+          },
+          {
+            en: "He \\can't\\ drive.",
+            tr: "Araba kullanamaz.",
+            note: "can't",
+          },
+          {
+            en: "\\Can\\ I sit here?",
+            tr: "Buraya oturabilir miyim?",
+            note: "izin sorusu",
+          },
+          {
+            en: "Yes, you \\can\\.",
+            tr: "Evet, oturabilirsin.",
+            note: "kısa cevap",
+          },
+          {
+            en: "We \\can\\ help you.",
+            tr: "Sana yardım edebiliriz.",
+            note: "can + all subjects",
+          },
+          {
+            en: "\\Can\\ she play the guitar?",
+            tr: "Gitar çalabilir mi?",
+            note: "soru",
           },
         ],
       },
@@ -33,7 +67,7 @@ export const topicContent15: TopicContent = {
       id: "15-ex-15-1-1",
       subtopicId: "15-1",
       type: "multiple_choice",
-      prompt: "\"Kipler: Yapabilmek & İzin\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Kipler: Yapabilmek & İzin" alt konusu hangi ana konuya aittir?',
       options: [
         "Kipler: Yapabilmek & İzin",
         "Tamamen farklı bir konu",
@@ -41,13 +75,15 @@ export const topicContent15: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Kipler: Yapabilmek & İzin\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Kipler: Yapabilmek & İzin" başlığı altındadır.',
     },
     {
       id: "15-ex-15-1-2",
       subtopicId: "15-1",
       type: "multiple_choice",
-      prompt: "A1 seviyesindeki \"Kipler: Yapabilmek & İzin\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A1 seviyesindeki "Kipler: Yapabilmek & İzin" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -61,19 +97,18 @@ export const topicContent15: TopicContent = {
       id: "15-tf-15-1-1",
       subtopicId: "15-1",
       type: "true_false",
-      prompt: "\"Kipler: Yapabilmek & İzin\" başlığı \"Kipler: Yapabilmek & İzin\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Kipler: Yapabilmek & İzin" başlığı "Kipler: Yapabilmek & İzin" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Kipler: Yapabilmek & İzin\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Kipler: Yapabilmek & İzin" konusu altında işlenir.',
     },
     {
       id: "15-fb-15-1-1",
       subtopicId: "15-1",
       type: "fill_blank",
-      prompt: "\"Kipler: Yapabilmek & İzin\" konusu _____ seviyesine uygundur.",
+      prompt: '"Kipler: Yapabilmek & İzin" konusu _____ seviyesine uygundur.',
       answer: "A1",
       explanation: "Bu konu A1 seviyesindedir.",
     },
@@ -159,7 +194,7 @@ export const topicContent15: TopicContent = {
       id: "quiz-15-15-1-1",
       subtopicId: "15-1",
       type: "multiple_choice",
-      prompt: "\"Kipler: Yapabilmek & İzin\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Kipler: Yapabilmek & İzin" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -167,13 +202,15 @@ export const topicContent15: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Kipler: Yapabilmek & İzin\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Kipler: Yapabilmek & İzin" başlığı altındadır.',
     },
     {
       id: "quiz-15-15-1-2",
       subtopicId: "15-1",
       type: "multiple_choice",
-      prompt: "A1 seviyesindeki \"Kipler: Yapabilmek & İzin\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A1 seviyesindeki "Kipler: Yapabilmek & İzin" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -187,7 +224,7 @@ export const topicContent15: TopicContent = {
       id: "quiz-15-15-1-3",
       subtopicId: "15-1",
       type: "multiple_choice",
-      prompt: "\"Kipler: Yapabilmek & İzin\" çalışırken hangisi doğrudur?",
+      prompt: '"Kipler: Yapabilmek & İzin" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Hiç örnek okumamak",
@@ -201,13 +238,8 @@ export const topicContent15: TopicContent = {
       id: "quiz-15-level",
       subtopicId: "15-1",
       type: "multiple_choice",
-      prompt: "\"Kipler: Yapabilmek & İzin\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Yanlış seviye",
-        "A1",
-        "Seviye yok",
-      ],
+      prompt: '"Kipler: Yapabilmek & İzin" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Yanlış seviye", "A1", "Seviye yok"],
       correctIndex: 2,
       explanation: "Bu konu A1 seviyesindedir.",
     },

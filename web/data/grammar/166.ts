@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent166: TopicContent = {
   topicId: "166",
+  level: "C1",
+  title: "İleri Cleft ve Pseudo-Cleft Cümleleri",
+  titleEng: "Advanced Cleft and Pseudo-Cleft Sentences",
+  titleEx: "It-Cleft, Wh-Cleft, What I Need Is",
+  intro:
+    "Bu bölümde **İleri Cleft ve Pseudo-Cleft Cümleleri** konusunda **\\It-Cleft\\**, **\\Wh-Cleft\\**, **\\What I Need Is\\** kullanarak cleft ve pseudo-cleft ile odak vurgusunu öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent166: TopicContent = {
         title: "İleri Cleft ve Pseudo-Cleft Cümleleri",
         titleEn: "Advanced Cleft and Pseudo-Cleft Sentences",
         paragraphs: [
-          "Vurgu ve üslup için kelime sırasını bilinçli değiştirirsin. Kartta gördüğün kalıplar arasında **\\It-Cleft\\**, **\\Wh-Cleft\\**, **\\What I Need Is\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Cleft ve Pseudo-Cleft Cümleleri** ****\\It-Cleft\\**, **\\Wh-Cleft\\**, **\\What I Need Is\\**** cümlede vurgulanacak ögeyi ayırır.",
+          "**\\It-Cleft\\**: **\\It was John who called.\\** **\\Wh-Cleft\\** / **\\What I Need Is\\** konuşmada vurguludur.",
+          "**\\Pseudo-Cleft\\** «ne … o» yapısına yakındır. **\\Emphasis\\** için ton ve odak birlikte kullanılır.",
+          "Olayı anlat, ardından aynı bilgiyi **\\It-Cleft\\** ile yeniden vurgula.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "It-Cleft",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\It-Cleft\\ — It was Maria who solved the problem.",
+            tr: "Sorunu çözen Mariaydı.",
+            note: "It-Cleft",
           },
           {
-            en: "Wh-Cleft",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\It-Cleft\\ — It is honesty that I value most.",
+            tr: "En çok değer verdiğim şey dürüstlüktür.",
+            note: "It-Cleft",
           },
           {
-            en: "What I Need Is",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Wh-Cleft\\ — What I need is a clear deadline.",
+            tr: "İhtiyacım olan şey net bir son tarih.",
+            note: "Wh-Cleft",
+          },
+          {
+            en: "\\Wh-Cleft\\ — What surprised me was their silence.",
+            tr: "Beni şaşırtan onların sessizliğiydi.",
+            note: "Wh-Cleft",
+          },
+          {
+            en: "\\What I need is\\ more time, not more rules.",
+            tr: "İhtiyacım olan daha fazla kural değil, daha fazla zaman.",
+            note: "What I Need Is",
+          },
+          {
+            en: "\\What I need is\\ someone I can trust.",
+            tr: "İhtiyacım olan güvenebileceğim biri.",
+            note: "What I Need Is",
           },
         ],
       },
@@ -43,7 +67,8 @@ export const topicContent166: TopicContent = {
       id: "166-ex-166-1-1",
       subtopicId: "166-1",
       type: "multiple_choice",
-      prompt: "\"İleri Cleft ve Pseudo-Cleft Cümleleri\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Cleft ve Pseudo-Cleft Cümleleri" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Cleft ve Pseudo-Cleft Cümleleri",
         "Tamamen farklı bir konu",
@@ -51,13 +76,15 @@ export const topicContent166: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Cleft ve Pseudo-Cleft Cümleleri\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Cleft ve Pseudo-Cleft Cümleleri" başlığı altındadır.',
     },
     {
       id: "166-ex-166-1-2",
       subtopicId: "166-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Cleft ve Pseudo-Cleft Cümleleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Cleft ve Pseudo-Cleft Cümleleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +98,19 @@ export const topicContent166: TopicContent = {
       id: "166-tf-166-1-1",
       subtopicId: "166-1",
       type: "true_false",
-      prompt: "\"İleri Cleft ve Pseudo-Cleft Cümleleri\" başlığı \"İleri Cleft ve Pseudo-Cleft Cümleleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Cleft ve Pseudo-Cleft Cümleleri" başlığı "İleri Cleft ve Pseudo-Cleft Cümleleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Cleft ve Pseudo-Cleft Cümleleri\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Cleft ve Pseudo-Cleft Cümleleri" konusu altında işlenir.',
     },
     {
       id: "166-fb-166-1-1",
       subtopicId: "166-1",
       type: "fill_blank",
-      prompt: "\"İleri Cleft ve Pseudo-Cleft Cümleleri\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"İleri Cleft ve Pseudo-Cleft Cümleleri" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -169,7 +196,8 @@ export const topicContent166: TopicContent = {
       id: "quiz-166-166-1-1",
       subtopicId: "166-1",
       type: "multiple_choice",
-      prompt: "\"İleri Cleft ve Pseudo-Cleft Cümleleri\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Cleft ve Pseudo-Cleft Cümleleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Hiçbiri",
@@ -177,13 +205,15 @@ export const topicContent166: TopicContent = {
         "İleri Cleft ve Pseudo-Cleft Cümleleri",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"İleri Cleft ve Pseudo-Cleft Cümleleri\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Cleft ve Pseudo-Cleft Cümleleri" başlığı altındadır.',
     },
     {
       id: "quiz-166-166-1-2",
       subtopicId: "166-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Cleft ve Pseudo-Cleft Cümleleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Cleft ve Pseudo-Cleft Cümleleri" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -197,7 +227,8 @@ export const topicContent166: TopicContent = {
       id: "quiz-166-166-1-3",
       subtopicId: "166-1",
       type: "multiple_choice",
-      prompt: "\"İleri Cleft ve Pseudo-Cleft Cümleleri\" çalışırken hangisi doğrudur?",
+      prompt:
+        '"İleri Cleft ve Pseudo-Cleft Cümleleri" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -211,17 +242,14 @@ export const topicContent166: TopicContent = {
       id: "quiz-166-level",
       subtopicId: "166-1",
       type: "multiple_choice",
-      prompt: "\"İleri Cleft ve Pseudo-Cleft Cümleleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Seviye yok",
-        "C1",
-        "Belirsiz",
-      ],
+      prompt:
+        '"İleri Cleft ve Pseudo-Cleft Cümleleri" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Seviye yok", "C1", "Belirsiz"],
       correctIndex: 2,
       explanation: "Bu konu C1 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "İleri Cleft ve Pseudo-Cleft Cümleleri konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "İleri Cleft ve Pseudo-Cleft Cümleleri konusunu pekiştiren quiz. Başarılar.",
 };

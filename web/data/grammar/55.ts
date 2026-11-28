@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent55: TopicContent = {
   topicId: "55",
+  level: "A2",
+  title: "Temel İlgi Cümlecikleri",
+  titleEng: "Basic Relative Clauses",
+  titleEx: "Who, Which, That, Where, Basic Relative Clauses",
+  intro:
+    "Bu bölümde **\\who\\**, **\\which\\**, **\\that\\** ve **\\where\\** ile isimleri tanımlayan **temel ilgi cümleciklerini** öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,40 +15,38 @@ export const topicContent55: TopicContent = {
         title: "Temel İlgi Cümlecikleri",
         titleEn: "Basic Relative Clauses",
         paragraphs: [
-          "İlgi cümlecikleri iki cümleyi sıfat gibi birleştirir. Kartta gördüğün kalıplar arasında **\\Who\\**, **\\Which\\**, **\\That\\**, **\\Where\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Who\\** kişiler için: **\\The woman who called is my teacher.\\** **\\Which\\** hayvan ve eşya için; **\\that\\** ikisi için de kullanılır.",
+          "**\\Where\\** yer bildirir: **\\the town where I was born\\**.",
+          "İlgi zamiri cümleyi **sıfat cümlesi** gibi tamamlar; iki cümleyi birleştirir.",
+          "Aynı kişi veya nesne hakkında iki cümleyi **who / which / where** ile birleştir.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Relative clauses",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Who",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The man \\who\\ lives next door is friendly.",
+            tr: "Yan dairede oturan adam sempatik.",
+            note: "who",
           },
           {
-            en: "Which",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "This is the book \\which\\ I bought.",
+            tr: "Bu satın aldığım kitap.",
+            note: "which",
           },
           {
-            en: "That",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I know a place \\where\\ we can sit.",
+            tr: "Oturabileceğimiz bir yer biliyorum.",
+            note: "where",
           },
           {
-            en: "Where",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "Basic Relative Clauses",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The cake \\that\\ she made was delicious.",
+            tr: "Yaptığı kek lezzetliydi.",
+            note: "that",
           },
         ],
       },
@@ -53,7 +57,7 @@ export const topicContent55: TopicContent = {
       id: "55-ex-55-1-1",
       subtopicId: "55-1",
       type: "multiple_choice",
-      prompt: "\"Temel İlgi Cümlecikleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Temel İlgi Cümlecikleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Temel İlgi Cümlecikleri",
         "Tamamen farklı bir konu",
@@ -61,13 +65,14 @@ export const topicContent55: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Temel İlgi Cümlecikleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Temel İlgi Cümlecikleri" başlığı altındadır.',
     },
     {
       id: "55-ex-55-1-2",
       subtopicId: "55-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Temel İlgi Cümlecikleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Temel İlgi Cümlecikleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -81,19 +86,18 @@ export const topicContent55: TopicContent = {
       id: "55-tf-55-1-1",
       subtopicId: "55-1",
       type: "true_false",
-      prompt: "\"Temel İlgi Cümlecikleri\" başlığı \"Temel İlgi Cümlecikleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Temel İlgi Cümlecikleri" başlığı "Temel İlgi Cümlecikleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Temel İlgi Cümlecikleri\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Temel İlgi Cümlecikleri" konusu altında işlenir.',
     },
     {
       id: "55-fb-55-1-1",
       subtopicId: "55-1",
       type: "fill_blank",
-      prompt: "\"Temel İlgi Cümlecikleri\" konusu _____ seviyesine uygundur.",
+      prompt: '"Temel İlgi Cümlecikleri" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -179,7 +183,7 @@ export const topicContent55: TopicContent = {
       id: "quiz-55-55-1-1",
       subtopicId: "55-1",
       type: "multiple_choice",
-      prompt: "\"Temel İlgi Cümlecikleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Temel İlgi Cümlecikleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -187,13 +191,14 @@ export const topicContent55: TopicContent = {
         "Temel İlgi Cümlecikleri",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Temel İlgi Cümlecikleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Temel İlgi Cümlecikleri" başlığı altındadır.',
     },
     {
       id: "quiz-55-55-1-2",
       subtopicId: "55-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Temel İlgi Cümlecikleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Temel İlgi Cümlecikleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -207,7 +212,7 @@ export const topicContent55: TopicContent = {
       id: "quiz-55-55-1-3",
       subtopicId: "55-1",
       type: "multiple_choice",
-      prompt: "\"Temel İlgi Cümlecikleri\" çalışırken hangisi doğrudur?",
+      prompt: '"Temel İlgi Cümlecikleri" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Hiç örnek okumamak",
@@ -221,13 +226,8 @@ export const topicContent55: TopicContent = {
       id: "quiz-55-level",
       subtopicId: "55-1",
       type: "multiple_choice",
-      prompt: "\"Temel İlgi Cümlecikleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-        "A2",
-      ],
+      prompt: '"Temel İlgi Cümlecikleri" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "Yanlış seviye", "A2"],
       correctIndex: 3,
       explanation: "Bu konu A2 seviyesindedir.",
     },

@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent56: TopicContent = {
   topicId: "56",
+  level: "A2",
+  title: "Dönüşlü Zamirler",
+  titleEng: "Reflexive Pronouns",
+  titleEx: "Myself, Yourself, Himself, Herself, Itself, Ourselves",
+  intro:
+    "Bu bölümde **\\myself\\**, **\\yourself\\** vb. **dönüşlü zamirleri** özne ile nesnenin aynı kişi olduğu cümlelerde kullanmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,45 +15,38 @@ export const topicContent56: TopicContent = {
         title: "Dönüşlü Zamirler",
         titleEn: "Reflexive Pronouns",
         paragraphs: [
-          "Zamirler özne, nesne veya dönüşlü görevde kelimenin yerini tutar. Kartta gördüğün kalıplar arasında **\\Myself\\**, **\\Yourself\\**, **\\Himself\\**, **\\Herself\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Özne + fiil + **dönüşlü zamir**: **\\I hurt myself.\\** = Kendimi incittim. **\\-self\\** tekil, **\\-selves\\** çoğul.",
+          "**\\By myself\\** = yalnız başına: **\\She did it by herself.\\**",
+          "**\\Enjoy yourself\\!\\** gibi kalıplar yaygındır.",
+          "Dört özne için (**I, you, we, they**) birer dönüşlü cümle yaz.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Reflexive pronouns",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Myself",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I cut \\myself\\ while cooking.",
+            tr: "Yemek yaparken kendimi kestim.",
+            note: "myself",
           },
           {
-            en: "Yourself",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Did you hurt \\yourself\\?",
+            tr: "Kendini incittin mi?",
+            note: "yourself",
           },
           {
-            en: "Himself",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They enjoyed \\themselves\\ at the concert.",
+            tr: "Konserde eğlendiler.",
+            note: "themselves",
           },
           {
-            en: "Herself",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "Itself",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "Ourselves",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She lives \\by herself\\.",
+            tr: "Kendi başına yaşıyor.",
+            note: "by herself",
           },
         ],
       },
@@ -58,7 +57,7 @@ export const topicContent56: TopicContent = {
       id: "56-ex-56-1-1",
       subtopicId: "56-1",
       type: "multiple_choice",
-      prompt: "\"Dönüşlü Zamirler\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Dönüşlü Zamirler" alt konusu hangi ana konuya aittir?',
       options: [
         "Dönüşlü Zamirler",
         "Tamamen farklı bir konu",
@@ -66,13 +65,14 @@ export const topicContent56: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Dönüşlü Zamirler\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Dönüşlü Zamirler" başlığı altındadır.',
     },
     {
       id: "56-ex-56-1-2",
       subtopicId: "56-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Dönüşlü Zamirler\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Dönüşlü Zamirler" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -86,19 +86,17 @@ export const topicContent56: TopicContent = {
       id: "56-tf-56-1-1",
       subtopicId: "56-1",
       type: "true_false",
-      prompt: "\"Dönüşlü Zamirler\" başlığı \"Dönüşlü Zamirler\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Dönüşlü Zamirler" başlığı "Dönüşlü Zamirler" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Dönüşlü Zamirler\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Dönüşlü Zamirler" konusu altında işlenir.',
     },
     {
       id: "56-fb-56-1-1",
       subtopicId: "56-1",
       type: "fill_blank",
-      prompt: "\"Dönüşlü Zamirler\" konusu _____ seviyesine uygundur.",
+      prompt: '"Dönüşlü Zamirler" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -184,7 +182,7 @@ export const topicContent56: TopicContent = {
       id: "quiz-56-56-1-1",
       subtopicId: "56-1",
       type: "multiple_choice",
-      prompt: "\"Dönüşlü Zamirler\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Dönüşlü Zamirler" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -192,13 +190,14 @@ export const topicContent56: TopicContent = {
         "Dönüşlü Zamirler",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Dönüşlü Zamirler\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Dönüşlü Zamirler" başlığı altındadır.',
     },
     {
       id: "quiz-56-56-1-2",
       subtopicId: "56-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Dönüşlü Zamirler\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Dönüşlü Zamirler" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -212,7 +211,7 @@ export const topicContent56: TopicContent = {
       id: "quiz-56-56-1-3",
       subtopicId: "56-1",
       type: "multiple_choice",
-      prompt: "\"Dönüşlü Zamirler\" çalışırken hangisi doğrudur?",
+      prompt: '"Dönüşlü Zamirler" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -226,13 +225,8 @@ export const topicContent56: TopicContent = {
       id: "quiz-56-level",
       subtopicId: "56-1",
       type: "multiple_choice",
-      prompt: "\"Dönüşlü Zamirler\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "A2",
-        "Yanlış seviye",
-      ],
+      prompt: '"Dönüşlü Zamirler" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "A2", "Yanlış seviye"],
       correctIndex: 2,
       explanation: "Bu konu A2 seviyesindedir.",
     },

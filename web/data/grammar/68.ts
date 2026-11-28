@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent68: TopicContent = {
   topicId: "68",
+  level: "B1",
+  title: "Past Simple vs Past Continuous",
+  titleEng: "Past Simple vs Past Continuous",
+  titleEx: "Past Simple, Past Continuous, When, While",
+  intro:
+    "Bu bölümde **\\Past Simple\\** ile **\\Past Continuous\\** zamanlarını **\\when\\** ve **\\while\\** bağlamlarında doğru eşleştirmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,36 +15,49 @@ export const topicContent68: TopicContent = {
         title: "Past Simple vs Past Continuous",
         titleEn: "Past Simple vs Past Continuous",
         paragraphs: [
-          "Geçmişte süren veya kesilen eylemleri zaman çizgisinde ayırmayı öğrenirsin. Kartta gördüğün kalıplar arasında **\\Past Simple\\**, **\\Past Continuous\\**, **\\When\\**, **\\While\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Past Simple\\** tek seferlik tamamlanmış geçmiş: **\\I met her last year.\\** **\\Past Continuous\\** o anda süren geçmiş: **\\I was meeting clients all day.\\** (gün boyu süren faaliyet)",
+          "Klasik kalıp: **\\Past Continuous\\** + **\\when\\** + **\\Past Simple\\**. Uzun eylem kesilir: **\\We were talking when the boss arrived.\\**",
+          "**\\While\\** + **\\Past Continuous\\** iki eşzamanlı süreci anlatır. Özne değişince her iki yan cümle de **\\Continuous\\** olabilir.",
+          "Kısa bir hikâye yaz (3–4 cümle): en az bir **\\when\\** ve bir **\\while\\** cümlesi içersin.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Past Simple vs Continuous",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Past Simple",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\walked\\ to work yesterday.",
+            tr: "Dün işe yürüdüm.",
+            note: "Past Simple",
           },
           {
-            en: "Past Continuous",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\was walking\\ when it \\started\\ to snow.",
+            tr: "Kar yağmaya başladığında yürüyordum.",
+            note: "when",
           },
           {
-            en: "When",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\While\\ she \\was cooking\\, he \\set\\ the table.",
+            tr: "O yemek yaparken o masayı kurdu.",
+            note: "while + Simple",
           },
           {
-            en: "While",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They \\were laughing\\ \\while\\ we \\were waiting\\.",
+            tr: "Biz beklerken onlar gülüyordu.",
+            note: "iki Continuous",
           },
+          {
+            en: "He \\broke\\ his arm \\while\\ he \\was skiing\\.",
+            tr: "Kayak yaparken kolunu kırdı.",
+            note: "kısa + uzun",
+          },
+          {
+            en: "What \\were you doing\\ when the alarm \\went off\\?",
+            tr: "Alarm çaldığında ne yapıyordun?",
+            note: "soru",
+          }
         ],
       },
     ],

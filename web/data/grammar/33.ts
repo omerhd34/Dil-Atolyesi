@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent33: TopicContent = {
   topicId: "33",
+  level: "A2",
+  title: "Geçmiş Zaman İfadeleri",
+  titleEng: "Past Time Expressions",
+  titleEx: "Yesterday, Last Week, Ago, In 2020, When I Was",
+  intro:
+    "Bu bölümde **Past Simple** ve **\\was / were\\** cümlelerini tamamlayan **geçmiş zaman ifadelerini** (**\\yesterday\\**, **\\last week\\**, **\\ago\\**, **\\in 2020\\**) doğru yere yerleştirmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,40 +15,43 @@ export const topicContent33: TopicContent = {
         title: "Geçmiş Zaman İfadeleri",
         titleEn: "Past Time Expressions",
         paragraphs: [
-          "**Geçmiş Zaman İfadeleri** konusu A2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Yesterday\\**, **\\Last Week\\**, **\\Ago\\**, **\\In 2020\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Yesterday\\**, **\\the day before yesterday\\** ve **\\last night\\** tek bir geçmiş günü veya geceyi işaret eder; fiilden önce veya cümlenin sonunda durabilir. **\\I called you yesterday.\\**",
+          "**\\Last\\** + zaman birimi (**\\last week\\**, **\\last year\\**, **\\last Monday\\**) takvimde **bir önceki** dönemi gösterir. **\\ago\\** sayıdan **sonra** gelir ve geriye sayar: **\\two hours ago\\**, **\\three years ago\\**.",
+          "**\\In + yıl\\** (**\\in 2020\\**) belirli bir geçmiş yılı anlatırken kullanılır. **\\When I was 10\\** gibi yapılar çocukluk veya eski bir dönemi çerçevelemek için **\\was\\** ile birlikte sık görülür.",
+          "Geçmişte yaptığın beş şeyi yaz; her cümlede farklı bir zaman ifadesi kullan (**\\yesterday\\**, **\\ago\\**, **\\last…\\**).",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Zaman ifadeleri",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Yesterday",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I met him \\yesterday\\.",
+            tr: "Onunla dün tanıştım.",
+            note: "yesterday",
           },
           {
-            en: "Last Week",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She moved \\last year\\.",
+            tr: "Geçen yıl taşındı.",
+            note: "last year",
           },
           {
-            en: "Ago",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "We talked \\two days ago\\.",
+            tr: "İki gün önce konuştuk.",
+            note: "… ago",
           },
           {
-            en: "In 2020",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He was born \\in 2010\\.",
+            tr: "2010'da doğdu.",
+            note: "in + year",
           },
           {
-            en: "When I Was",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\When I was\\ young, I played football.",
+            tr: "Küçükken futbol oynardım.",
+            note: "when I was …",
           },
         ],
       },
@@ -53,7 +62,7 @@ export const topicContent33: TopicContent = {
       id: "33-ex-33-1-1",
       subtopicId: "33-1",
       type: "multiple_choice",
-      prompt: "\"Geçmiş Zaman İfadeleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Geçmiş Zaman İfadeleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Geçmiş Zaman İfadeleri",
         "Tamamen farklı bir konu",
@@ -61,13 +70,14 @@ export const topicContent33: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Geçmiş Zaman İfadeleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Geçmiş Zaman İfadeleri" başlığı altındadır.',
     },
     {
       id: "33-ex-33-1-2",
       subtopicId: "33-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Geçmiş Zaman İfadeleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Geçmiş Zaman İfadeleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -81,19 +91,18 @@ export const topicContent33: TopicContent = {
       id: "33-tf-33-1-1",
       subtopicId: "33-1",
       type: "true_false",
-      prompt: "\"Geçmiş Zaman İfadeleri\" başlığı \"Geçmiş Zaman İfadeleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Geçmiş Zaman İfadeleri" başlığı "Geçmiş Zaman İfadeleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Geçmiş Zaman İfadeleri\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Geçmiş Zaman İfadeleri" konusu altında işlenir.',
     },
     {
       id: "33-fb-33-1-1",
       subtopicId: "33-1",
       type: "fill_blank",
-      prompt: "\"Geçmiş Zaman İfadeleri\" konusu _____ seviyesine uygundur.",
+      prompt: '"Geçmiş Zaman İfadeleri" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -179,7 +188,7 @@ export const topicContent33: TopicContent = {
       id: "quiz-33-33-1-1",
       subtopicId: "33-1",
       type: "multiple_choice",
-      prompt: "\"Geçmiş Zaman İfadeleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Geçmiş Zaman İfadeleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Hiçbiri",
@@ -187,13 +196,14 @@ export const topicContent33: TopicContent = {
         "Geçmiş Zaman İfadeleri",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Geçmiş Zaman İfadeleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Geçmiş Zaman İfadeleri" başlığı altındadır.',
     },
     {
       id: "quiz-33-33-1-2",
       subtopicId: "33-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Geçmiş Zaman İfadeleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Geçmiş Zaman İfadeleri" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Konuyu tamamen atlamak",
@@ -207,7 +217,7 @@ export const topicContent33: TopicContent = {
       id: "quiz-33-33-1-3",
       subtopicId: "33-1",
       type: "multiple_choice",
-      prompt: "\"Geçmiş Zaman İfadeleri\" çalışırken hangisi doğrudur?",
+      prompt: '"Geçmiş Zaman İfadeleri" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -221,13 +231,8 @@ export const topicContent33: TopicContent = {
       id: "quiz-33-level",
       subtopicId: "33-1",
       type: "multiple_choice",
-      prompt: "\"Geçmiş Zaman İfadeleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Seviye yok",
-        "Belirsiz",
-        "A2",
-      ],
+      prompt: '"Geçmiş Zaman İfadeleri" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Seviye yok", "Belirsiz", "A2"],
       correctIndex: 3,
       explanation: "Bu konu A2 seviyesindedir.",
     },

@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent76: TopicContent = {
   topicId: "76",
+  level: "B1",
+  title: "Koşul Bağlaçları",
+  titleEng: "Conditional Conjunctions",
+  titleEx: "Unless, As Long As, Provided That",
+  intro:
+    "Bu bölümde **\\unless\\**, **\\as long as\\**, **\\provided that\\** gibi **koşul bağlaçlarını** öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent76: TopicContent = {
         title: "Koşul Bağlaçları",
         titleEn: "Conditional Conjunctions",
         paragraphs: [
-          "Koşul cümlelerinde şart ve sonuç ilişkisini net kurarsın. Kartta gördüğün kalıplar arasında **\\Unless\\**, **\\As Long As\\**, **\\Provided That\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Unless\\** = **\\if not\\**: **\\Unless you study, you won't pass.\\** = **\\If you don't study…\\**",
+          "**\\As long as\\** / **\\so long as\\** «şu koşulla»: **\\You can stay as long as you are quiet.\\**",
+          "**\\Provided (that)\\** / **\\providing (that)\\** «şartıyla, tabii ki»: **\\I'll help, provided that you try first.\\**",
+          "Aynı koşulu **\\if\\** ve **\\unless\\** ile iki farklı cümlede ifade et.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Koşul bağlaçları",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Unless",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Unless\\ it \\rains\\, we'll go hiking.",
+            tr: "Yağmur yağmazsa yürüyüşe gideceğiz.",
+            note: "unless",
           },
           {
-            en: "As Long As",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "You \\can borrow\\ my book \\as long as\\ you \\return\\ it.",
+            tr: "Geri verdiğin sürece kitabımı ödünç alabilirsin.",
+            note: "as long as",
           },
           {
-            en: "Provided That",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I'll come \\provided that\\ I \\finish\\ work early.",
+            tr: "İşi erken bitirirsem gelirim.",
+            note: "provided that",
           },
+          {
+            en: "\\As long as\\ you \\try\\, I'll support you.",
+            tr: "Denediğin sürece seni desteklerim.",
+            note: "destek",
+          },
+          {
+            en: "She won't leave \\unless\\ you \\apologise\\.",
+            tr: "Özür dilemezsen gitmeyecek.",
+            note: "unless + olumsuz",
+          },
+          {
+            en: "We can stay here \\so long as\\ the weather \\is\\ fine.",
+            tr: "Hava güzel olduğu sürece burada kalabiliriz.",
+            note: "so long as",
+          }
         ],
       },
     ],
@@ -43,7 +67,7 @@ export const topicContent76: TopicContent = {
       id: "76-ex-76-1-1",
       subtopicId: "76-1",
       type: "multiple_choice",
-      prompt: "\"Koşul Bağlaçları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Koşul Bağlaçları" alt konusu hangi ana konuya aittir?',
       options: [
         "Koşul Bağlaçları",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent76: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Koşul Bağlaçları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Koşul Bağlaçları" başlığı altındadır.',
     },
     {
       id: "76-ex-76-1-2",
       subtopicId: "76-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Koşul Bağlaçları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Koşul Bağlaçları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,17 @@ export const topicContent76: TopicContent = {
       id: "76-tf-76-1-1",
       subtopicId: "76-1",
       type: "true_false",
-      prompt: "\"Koşul Bağlaçları\" başlığı \"Koşul Bağlaçları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Koşul Bağlaçları" başlığı "Koşul Bağlaçları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Koşul Bağlaçları\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Koşul Bağlaçları" konusu altında işlenir.',
     },
     {
       id: "76-fb-76-1-1",
       subtopicId: "76-1",
       type: "fill_blank",
-      prompt: "\"Koşul Bağlaçları\" konusu _____ seviyesine uygundur.",
+      prompt: '"Koşul Bağlaçları" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -169,7 +192,7 @@ export const topicContent76: TopicContent = {
       id: "quiz-76-76-1-1",
       subtopicId: "76-1",
       type: "multiple_choice",
-      prompt: "\"Koşul Bağlaçları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Koşul Bağlaçları" alt konusu hangi ana konuya aittir?',
       options: [
         "Koşul Bağlaçları",
         "Sadece kelime listesi",
@@ -177,13 +200,14 @@ export const topicContent76: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Koşul Bağlaçları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Koşul Bağlaçları" başlığı altındadır.',
     },
     {
       id: "quiz-76-76-1-2",
       subtopicId: "76-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Koşul Bağlaçları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Koşul Bağlaçları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +221,7 @@ export const topicContent76: TopicContent = {
       id: "quiz-76-76-1-3",
       subtopicId: "76-1",
       type: "multiple_choice",
-      prompt: "\"Koşul Bağlaçları\" çalışırken hangisi doğrudur?",
+      prompt: '"Koşul Bağlaçları" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -211,13 +235,8 @@ export const topicContent76: TopicContent = {
       id: "quiz-76-level",
       subtopicId: "76-1",
       type: "multiple_choice",
-      prompt: "\"Koşul Bağlaçları\" konusu hangi seviyeye aittir?",
-      options: [
-        "B1",
-        "Seviye yok",
-        "Belirsiz",
-        "Yanlış seviye",
-      ],
+      prompt: '"Koşul Bağlaçları" konusu hangi seviyeye aittir?',
+      options: ["B1", "Seviye yok", "Belirsiz", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu B1 seviyesindedir.",
     },

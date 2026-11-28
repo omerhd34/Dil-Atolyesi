@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent66: TopicContent = {
   topicId: "66",
+  level: "B1",
+  title: "Present Perfect Simple vs Continuous",
+  titleEng: "Present Perfect Simple vs Continuous",
+  titleEx: "Have Done, Have Been Doing, How Long",
+  intro:
+    "Bu bölümde **\\Present Perfect Simple\\** ile **\\Present Perfect Continuous\\** arasındaki anlam farkını ve **\\how long\\** sorularında doğru seçimi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent66: TopicContent = {
         title: "Present Perfect Simple vs Continuous",
         titleEn: "Present Perfect Simple vs Continuous",
         paragraphs: [
-          "Present perfect geçmişteki olayı bugünle bağlar; sonuç veya deneyim vurgusu taşır. Kartta gördüğün kalıplar arasında **\\Have Done\\**, **\\Have Been Doing\\**, **\\How Long\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Simple\\** (*have done*) tamamlanan iş veya sayılabilir sonuç: **\\I have written five emails.\\** **\\Continuous\\** (*have been doing*) süreci veya geçen süreyi vurgular: **\\I have been writing emails all morning.\\**",
+          "**\\How long\\** çoğu zaman **\\Continuous\\** ile gelir: **\\How long have you been living here?\\** Tekrarlanan veya kalıcı durumda bazen **\\Simple\\** de mümkündür: **\\I have lived here for ten years.\\**",
+          "Aynı fiille iki zamanı karşılaştır: bitmiş iş → **\\Simple\\**; devam eden veya yorucu süreç → **\\Continuous\\**.",
+          "«Ne kadar süredir…?» anlamında iki soru kur: biri **\\Simple\\**, biri **\\Continuous\\**; cevaplarını yaz.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Simple vs Continuous",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Have Done",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\have read\\ the whole book.",
+            tr: "Kitabın tamamını okudum.",
+            note: "tamamlanan iş",
           },
           {
-            en: "Have Been Doing",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\have been reading\\ all day.",
+            tr: "Bütün gün okuyorum.",
+            note: "süren süreç",
           },
           {
-            en: "How Long",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\has painted\\ three rooms.",
+            tr: "Üç odayı boyadı.",
+            note: "sayılabilir sonuç",
           },
+          {
+            en: "She \\has been painting\\ the kitchen.",
+            tr: "Mutfağı boyuyor (bir süredir).",
+            note: "devam eden iş",
+          },
+          {
+            en: "\\How long have you known\\ Tom?",
+            tr: "Tom'u ne kadar zamandır tanıyorsun?",
+            note: "Simple + know",
+          },
+          {
+            en: "\\How long have you been studying\\?",
+            tr: "Ne kadar süredir ders çalışıyorsun?",
+            note: "Continuous",
+          }
         ],
       },
     ],

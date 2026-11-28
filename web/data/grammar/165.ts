@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent165: TopicContent = {
   topicId: "165",
+  level: "C1",
+  title: "Olumsuz Zarflardan Sonra Devrik Yapı",
+  titleEng: "Inversion After Negative Adverbials",
+  titleEx: "Never, Seldom, Hardly, Scarcely",
+  intro:
+    "Bu bölümde **Olumsuz Zarflardan Sonra Devrik Yapı** konusunda **\\Never\\**, **\\Seldom\\**, **\\Hardly\\** ve **\\Scarcely\\** yapılarını kullanarak ögeyi öne taşıyarak vurgu ve devrik düzen kurmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,48 @@ export const topicContent165: TopicContent = {
         title: "Olumsuz Zarflardan Sonra Devrik Yapı",
         titleEn: "Inversion After Negative Adverbials",
         paragraphs: [
-          "Vurgu ve üslup için kelime sırasını bilinçli değiştirirsin. Kartta gördüğün kalıplar arasında **\\Never\\**, **\\Seldom\\**, **\\Hardly\\**, **\\Scarcely\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**Olumsuz Zarflardan Sonra Devrik Yapı** (Inversion After Negative Adverbials) C1 düzeyinde ****\\Never\\**, **\\Seldom\\**, **\\Hardly\\**, **\\Scarcely\\**** ile cümlenin başına taşınan ögeye vurgu kazandırır; dinleyici önce konuyu, sonra yorumu duyar.",
+          "**\\Fronting\\** yer zarfı, nesne veya tamamlayıcıyı öne alır; fiil bazen özneden önce gelir (**\\Down the road came a car.\\**). **\\Topicalisation\\** konuyu konuşmanın merkezine çeker.",
+          "**\\Here Comes\\** / **\\There Goes\\** kalıpları sahne anlatımında yaygındır; fiil özneden önce gelir ve dikkati olaya çeker.",
+          "Yazılı metinde aşırı devrik yapıdan kaçın; konuşmada kısa bir **\\Never\\** cümlesi doğal vurgu verir. Örnekleri taklit ederek ritmi yakala.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Never",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Never\\ have I felt so welcome.",
+            tr: "Hiç bu kadar hoş karşılandığımı hissetmedim.",
+            note: "Never",
           },
           {
-            en: "Seldom",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Never\\ will I trust that shortcut again.",
+            tr: "Bir daha o kısayola güvenmem.",
+            note: "Never",
           },
           {
-            en: "Hardly",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Seldom\\ does the committee meet on Fridays.",
+            tr: "Komite nadiren Cuma günleri toplanır.",
+            note: "Seldom",
           },
           {
-            en: "Scarcely",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Seldom\\ have we seen such steady growth.",
+            tr: "Bu kadar istikrarlı büyüme nadiren görülür.",
+            note: "Seldom",
+          },
+          {
+            en: "\\Hardly\\ had we sat down when the phone rang.",
+            tr: "Tam oturduk telefon çaldı.",
+            note: "Hardly",
+          },
+          {
+            en: "I \\hardly\\ knew anyone at the party.",
+            tr: "Partide kimseyi zar zor tanıyordum.",
+            note: "Hardly",
           },
         ],
       },
@@ -48,7 +67,8 @@ export const topicContent165: TopicContent = {
       id: "165-ex-165-1-1",
       subtopicId: "165-1",
       type: "multiple_choice",
-      prompt: "\"Olumsuz Zarflardan Sonra Devrik Yapı\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Olumsuz Zarflardan Sonra Devrik Yapı" alt konusu hangi ana konuya aittir?',
       options: [
         "Olumsuz Zarflardan Sonra Devrik Yapı",
         "Tamamen farklı bir konu",
@@ -56,13 +76,15 @@ export const topicContent165: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Olumsuz Zarflardan Sonra Devrik Yapı\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Olumsuz Zarflardan Sonra Devrik Yapı" başlığı altındadır.',
     },
     {
       id: "165-ex-165-1-2",
       subtopicId: "165-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"Olumsuz Zarflardan Sonra Devrik Yapı\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "Olumsuz Zarflardan Sonra Devrik Yapı" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +98,19 @@ export const topicContent165: TopicContent = {
       id: "165-tf-165-1-1",
       subtopicId: "165-1",
       type: "true_false",
-      prompt: "\"Olumsuz Zarflardan Sonra Devrik Yapı\" başlığı \"Olumsuz Zarflardan Sonra Devrik Yapı\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Olumsuz Zarflardan Sonra Devrik Yapı" başlığı "Olumsuz Zarflardan Sonra Devrik Yapı" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Olumsuz Zarflardan Sonra Devrik Yapı\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Olumsuz Zarflardan Sonra Devrik Yapı" konusu altında işlenir.',
     },
     {
       id: "165-fb-165-1-1",
       subtopicId: "165-1",
       type: "fill_blank",
-      prompt: "\"Olumsuz Zarflardan Sonra Devrik Yapı\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"Olumsuz Zarflardan Sonra Devrik Yapı" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -174,7 +196,8 @@ export const topicContent165: TopicContent = {
       id: "quiz-165-165-1-1",
       subtopicId: "165-1",
       type: "multiple_choice",
-      prompt: "\"Olumsuz Zarflardan Sonra Devrik Yapı\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Olumsuz Zarflardan Sonra Devrik Yapı" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -182,13 +205,15 @@ export const topicContent165: TopicContent = {
         "Olumsuz Zarflardan Sonra Devrik Yapı",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Olumsuz Zarflardan Sonra Devrik Yapı\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Olumsuz Zarflardan Sonra Devrik Yapı" başlığı altındadır.',
     },
     {
       id: "quiz-165-165-1-2",
       subtopicId: "165-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"Olumsuz Zarflardan Sonra Devrik Yapı\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "Olumsuz Zarflardan Sonra Devrik Yapı" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -202,7 +227,8 @@ export const topicContent165: TopicContent = {
       id: "quiz-165-165-1-3",
       subtopicId: "165-1",
       type: "multiple_choice",
-      prompt: "\"Olumsuz Zarflardan Sonra Devrik Yapı\" çalışırken hangisi doğrudur?",
+      prompt:
+        '"Olumsuz Zarflardan Sonra Devrik Yapı" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -216,17 +242,14 @@ export const topicContent165: TopicContent = {
       id: "quiz-165-level",
       subtopicId: "165-1",
       type: "multiple_choice",
-      prompt: "\"Olumsuz Zarflardan Sonra Devrik Yapı\" konusu hangi seviyeye aittir?",
-      options: [
-        "C1",
-        "Yanlış seviye",
-        "Belirsiz",
-        "Seviye yok",
-      ],
+      prompt:
+        '"Olumsuz Zarflardan Sonra Devrik Yapı" konusu hangi seviyeye aittir?',
+      options: ["C1", "Yanlış seviye", "Belirsiz", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu C1 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Olumsuz Zarflardan Sonra Devrik Yapı konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "Olumsuz Zarflardan Sonra Devrik Yapı konusunu pekiştiren quiz. Başarılar.",
 };

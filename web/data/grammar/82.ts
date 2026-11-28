@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent82: TopicContent = {
   topicId: "82",
+  level: "B1",
+  title: "Dolaylı Anlatım",
+  titleEng: "Reported Speech",
+  titleEx: "Say, Tell, Backshift, That-Clause",
+  intro:
+    "Bu bölümde **dolaylı anlatım** (**\\reported speech\\**) ile başkasının sözünü **zaman kaydırması** ve **\\that\\** cümleleriyle aktarmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,36 +15,49 @@ export const topicContent82: TopicContent = {
         title: "Dolaylı Anlatım",
         titleEn: "Reported Speech",
         paragraphs: [
-          "Dolaylı anlatımda zaman ve zamir kaymasıyla başkasının sözünü aktarırsın. Kartta gördüğün kalıplar arasında **\\Say\\**, **\\Tell\\**, **\\Backshift\\**, **\\That-Clause\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Doğrudan: **\\She said, \"I am tired.\"\\** Dolaylı: **\\She said (that) she was tired.\\** Fiil genelde bir zaman geri kayar (**\\backshift\\**).",
+          "**\\Say\\** + **\\that\\** cümlesi; nesne kişi yok. **\\Tell\\** + kişi + **\\that\\**: **\\He told me that…\\**",
+          "Genel gerçeklerde zaman kayması yapılmayabilir: **\\She said that the earth is round.\\**",
+          "Üç doğrudan alıntıyı dolaylı anlatıma çevir; zamir ve zaman değişimini işaretle.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Dolaylı anlatım",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Say",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He \\said\\ (that) he \\was\\ busy.",
+            tr: "Meşgul olduğunu söyledi.",
+            note: "say + that",
           },
           {
-            en: "Tell",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\told\\ me (that) she \\would\\ call.",
+            tr: "Bana arayacağını söyledi.",
+            note: "tell + object",
           },
           {
-            en: "Backshift",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They \\said\\ they \\had finished\\.",
+            tr: "Bitirdiklerini söylediler.",
+            note: "Perfect → backshift",
           },
           {
-            en: "That-Clause",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\said\\ I \\didn't know\\.",
+            tr: "Bilmediğimi söyledim.",
+            note: "olumsuz",
           },
+          {
+            en: "She \\told\\ us the truth \\yesterday\\.",
+            tr: "Bize dün gerçeği anlattı.",
+            note: "tell + truth",
+          },
+          {
+            en: "He \\said\\ (that) he \\lived\\ in Ankara.",
+            tr: "Ankara'da yaşadığını söyledi.",
+            note: "am → was",
+          }
         ],
       },
     ],
@@ -48,7 +67,7 @@ export const topicContent82: TopicContent = {
       id: "82-ex-82-1-1",
       subtopicId: "82-1",
       type: "multiple_choice",
-      prompt: "\"Dolaylı Anlatım\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Dolaylı Anlatım" alt konusu hangi ana konuya aittir?',
       options: [
         "Dolaylı Anlatım",
         "Tamamen farklı bir konu",
@@ -56,13 +75,14 @@ export const topicContent82: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Dolaylı Anlatım\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Dolaylı Anlatım" başlığı altındadır.',
     },
     {
       id: "82-ex-82-1-2",
       subtopicId: "82-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Dolaylı Anlatım\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Dolaylı Anlatım" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +96,17 @@ export const topicContent82: TopicContent = {
       id: "82-tf-82-1-1",
       subtopicId: "82-1",
       type: "true_false",
-      prompt: "\"Dolaylı Anlatım\" başlığı \"Dolaylı Anlatım\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Dolaylı Anlatım" başlığı "Dolaylı Anlatım" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Dolaylı Anlatım\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Dolaylı Anlatım" konusu altında işlenir.',
     },
     {
       id: "82-fb-82-1-1",
       subtopicId: "82-1",
       type: "fill_blank",
-      prompt: "\"Dolaylı Anlatım\" konusu _____ seviyesine uygundur.",
+      prompt: '"Dolaylı Anlatım" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -174,7 +192,7 @@ export const topicContent82: TopicContent = {
       id: "quiz-82-82-1-1",
       subtopicId: "82-1",
       type: "multiple_choice",
-      prompt: "\"Dolaylı Anlatım\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Dolaylı Anlatım" alt konusu hangi ana konuya aittir?',
       options: [
         "Dolaylı Anlatım",
         "Sadece kelime listesi",
@@ -182,13 +200,14 @@ export const topicContent82: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Dolaylı Anlatım\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Dolaylı Anlatım" başlığı altındadır.',
     },
     {
       id: "quiz-82-82-1-2",
       subtopicId: "82-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Dolaylı Anlatım\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Dolaylı Anlatım" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -202,7 +221,7 @@ export const topicContent82: TopicContent = {
       id: "quiz-82-82-1-3",
       subtopicId: "82-1",
       type: "multiple_choice",
-      prompt: "\"Dolaylı Anlatım\" çalışırken hangisi doğrudur?",
+      prompt: '"Dolaylı Anlatım" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -216,13 +235,8 @@ export const topicContent82: TopicContent = {
       id: "quiz-82-level",
       subtopicId: "82-1",
       type: "multiple_choice",
-      prompt: "\"Dolaylı Anlatım\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "B1",
-        "Seviye yok",
-        "Belirsiz",
-      ],
+      prompt: '"Dolaylı Anlatım" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "B1", "Seviye yok", "Belirsiz"],
       correctIndex: 1,
       explanation: "Bu konu B1 seviyesindedir.",
     },

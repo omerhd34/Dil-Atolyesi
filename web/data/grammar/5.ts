@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent5: TopicContent = {
   topicId: "5",
+  level: "A1",
+  title: "İyelik Zamirleri",
+  titleEng: "Possessive Pronouns",
+  titleEx: "Mine, Yours, His, Hers, Ours, Theirs",
+  intro:
+    "Bu bölümde **\\Mine\\**, **\\Yours\\**, **\\His\\**, **\\Hers\\**, **\\Ours\\**, **\\Theirs\\** iyelik zamirlerini, Türkçe karşılıklarını ve bir şeyin kime ait olduğunu isim tekrarına gerek kalmadan nasıl ifade edeceğini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,7 +15,10 @@ export const topicContent5: TopicContent = {
         title: "İyelik Zamirleri",
         titleEn: "Possessive Pronouns",
         paragraphs: [
-          "Zamirler özne, nesne veya dönüşlü görevde kelimenin yerini tutar. Kartta gördüğün kalıplar arasında **\\Mine\\**, **\\Yours\\**, **\\His\\**, **\\Hers\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "İyelik **zamirleri** ismin yerine geçer; cümlede **tek başına** veya **\\be\\** fiilinden sonra kullanılır. **\\mine\\** = benimki, **\\yours\\** = seninki / sizinki, **\\theirs\\** = onlarınki. Yanında bir isim gelmez: **\\This book is mine.\\** (**\\mine book\\** denmez.)",
+          "İyelik **sıfatı** ile **zamir** karıştırılmamalıdır. **\\my\\** + isim (**\\my phone\\**) bir arada; **\\mine\\** zaten ismin yerini tutar (**\\The phone is mine.\\**). Aynı ayrım **\\your\\** / **\\yours\\**, **\\our\\** / **\\ours\\**, **\\their\\** / **\\theirs\\** için de geçerlidir.",
+          "**\\His\\** ve **\\hers\\** yalnızca kişilere özgüdür; **\\its\\** iyelik zamiri günlük İngilizcede neredeyse hiç kullanılmaz. Çoğu zaman **\\his\\** erkek, **\\hers\\** kadın için **onunki** anlamına gelir: **\\His is blue, hers is red.\\**",
+          "Kısa cevaplarda iyelik zamiri çok iş görür. **\\Whose bag is this? — It's mine.\\** / **\\Is this yours? — No, it's theirs.\\** gibi diyaloglarda ismi tekrar etmeden cevap verirsin. Karttaki her satırı bir soru–cevap çiftiyle eşleştirmeyi dene.",
         ],
         examplesTitle: "İşlenecek kalıplar",
         examplesLayout: "columns",

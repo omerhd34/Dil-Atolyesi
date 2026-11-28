@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent35: TopicContent = {
   topicId: "35",
+  level: "A2",
+  title: "Be Going To – Gelecek Planları ve Niyetleri",
+  titleEng: "Be Going To – Future Plans and Intentions",
+  titleEx: "Be Going To, Plans, Intentions, Evidence",
+  intro:
+    "Bu bölümde **\\be going to\\** ile **önceden düşünülmüş planları**, **niyetleri** ve **elinde kanıt olan tahminleri** ifade etmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,38 @@ export const topicContent35: TopicContent = {
         title: "Be Going To – Gelecek Planları ve Niyetleri",
         titleEn: "Be Going To – Future Plans and Intentions",
         paragraphs: [
-          "Gelecek zamanı tahmin, plan veya programla eşleştirirsin. Kartta gördüğün kalıplar arasında **\\Be Going To\\**, **\\Plans\\**, **\\Intentions\\**, **\\Evidence\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Kalıp: **\\am / is / are + going to + V1\\**. **\\I'm going to study medicine.\\** = Tıp okumayı planlıyorum. **\\She is going to visit her grandma.\\** önceden düşünülmüş bir niyet bildirir.",
+          "Olumsuz **\\isn't / aren't going to\\**; soru **\\Are you going to…?\\** şeklindedir. Asıl fiil her zaman **V1** kalır; **\\going\\** değişmez.",
+          "Elinde **gözle görülür kanıt** varsa tahmin için de kullanılır: **\\Look at those clouds — it's going to rain.\\** Burada **\\will\\** ile ince ayrım sonraki derste karşılaştırılır.",
+          "Hafta sonu planlarını üç cümleyle yaz: iki plan (**\\going to\\**), biri kanıta dayalı tahmin olsun.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Be going to",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Be Going To",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "We \\are going to\\ travel \\next month\\.",
+            tr: "Gelecek ay seyahat edeceğiz.",
+            note: "plan",
           },
           {
-            en: "Plans",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He \\isn't going to\\ work today.",
+            tr: "Bugün çalışmayacak.",
+            note: "olumsuz",
           },
           {
-            en: "Intentions",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Are you going to\\ join us?",
+            tr: "Bize katılacak mısın?",
+            note: "soru",
           },
           {
-            en: "Evidence",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Look — it \\is going to\\ snow.",
+            tr: "Bak — kar yağacak.",
+            note: "kanıtlı tahmin",
           },
         ],
       },
@@ -48,7 +57,8 @@ export const topicContent35: TopicContent = {
       id: "35-ex-35-1-1",
       subtopicId: "35-1",
       type: "multiple_choice",
-      prompt: "\"Be Going To – Gelecek Planları ve Niyetleri\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Be Going To – Gelecek Planları ve Niyetleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Be Going To – Gelecek Planları ve Niyetleri",
         "Tamamen farklı bir konu",
@@ -56,13 +66,15 @@ export const topicContent35: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Be Going To – Gelecek Planları ve Niyetleri\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Be Going To – Gelecek Planları ve Niyetleri" başlığı altındadır.',
     },
     {
       id: "35-ex-35-1-2",
       subtopicId: "35-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Be Going To – Gelecek Planları ve Niyetleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Be Going To – Gelecek Planları ve Niyetleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +88,19 @@ export const topicContent35: TopicContent = {
       id: "35-tf-35-1-1",
       subtopicId: "35-1",
       type: "true_false",
-      prompt: "\"Be Going To – Gelecek Planları ve Niyetleri\" başlığı \"Be Going To – Gelecek Planları ve Niyetleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Be Going To – Gelecek Planları ve Niyetleri" başlığı "Be Going To – Gelecek Planları ve Niyetleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Be Going To – Gelecek Planları ve Niyetleri\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Be Going To – Gelecek Planları ve Niyetleri" konusu altında işlenir.',
     },
     {
       id: "35-fb-35-1-1",
       subtopicId: "35-1",
       type: "fill_blank",
-      prompt: "\"Be Going To – Gelecek Planları ve Niyetleri\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"Be Going To – Gelecek Planları ve Niyetleri" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -174,7 +186,8 @@ export const topicContent35: TopicContent = {
       id: "quiz-35-35-1-1",
       subtopicId: "35-1",
       type: "multiple_choice",
-      prompt: "\"Be Going To – Gelecek Planları ve Niyetleri\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Be Going To – Gelecek Planları ve Niyetleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Be Going To – Gelecek Planları ve Niyetleri",
         "Hiçbiri",
@@ -182,13 +195,15 @@ export const topicContent35: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Be Going To – Gelecek Planları ve Niyetleri\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Be Going To – Gelecek Planları ve Niyetleri" başlığı altındadır.',
     },
     {
       id: "quiz-35-35-1-2",
       subtopicId: "35-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Be Going To – Gelecek Planları ve Niyetleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Be Going To – Gelecek Planları ve Niyetleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -202,7 +217,8 @@ export const topicContent35: TopicContent = {
       id: "quiz-35-35-1-3",
       subtopicId: "35-1",
       type: "multiple_choice",
-      prompt: "\"Be Going To – Gelecek Planları ve Niyetleri\" çalışırken hangisi doğrudur?",
+      prompt:
+        '"Be Going To – Gelecek Planları ve Niyetleri" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Hiç örnek okumamak",
@@ -216,17 +232,14 @@ export const topicContent35: TopicContent = {
       id: "quiz-35-level",
       subtopicId: "35-1",
       type: "multiple_choice",
-      prompt: "\"Be Going To – Gelecek Planları ve Niyetleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Seviye yok",
-        "A2",
-        "Belirsiz",
-      ],
+      prompt:
+        '"Be Going To – Gelecek Planları ve Niyetleri" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Seviye yok", "A2", "Belirsiz"],
       correctIndex: 2,
       explanation: "Bu konu A2 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Be Going To – Gelecek Planları ve Niyetleri konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "Be Going To – Gelecek Planları ve Niyetleri konusunu pekiştiren quiz. Başarılar.",
 };

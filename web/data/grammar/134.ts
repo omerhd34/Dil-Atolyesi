@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent134: TopicContent = {
   topicId: "134",
+  level: "B2",
+  title: "İleri Artikel Kullanımı",
+  titleEng: "Advanced Articles",
+  titleEx: "Zero Article, The, Generic, Geographical Names",
+  intro:
+    "Bu bölümde **İleri Artikel Kullanımı** konusunda **\\Zero Article\\**, **\\The\\**, **\\Generic\\** ve **\\Geographical Names\\** yapılarını kullanarak belirlilik ve artikel seçimini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,38 @@ export const topicContent134: TopicContent = {
         title: "İleri Artikel Kullanımı",
         titleEn: "Advanced Articles",
         paragraphs: [
-          "Artikeller ismin tanımlı veya genel olduğunu gösterir. Kartta gördüğün kalıplar arasında **\\Zero Article\\**, **\\The\\**, **\\Generic\\**, **\\Geographical Names\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Artikel Kullanımı** ****\\Zero Article\\**, **\\The\\**, **\\Generic\\**, **\\Geographical Names\\**** ile belirlilik, genellik ve özgüllük ayrımını yapar.",
+          "**\\Zero Article\\** soyut ve genel kavramlarda sık görülür. **\\The\\** dinleyicinin bildiği nesneyi işaret eder. **\\Generic\\** tür anlatır.",
+          "**\\Geographical Names\\** / **\\Unique Reference\\** kuralları istisna listesi ister; atlas örnekleriyle pekiştir.",
+          "Beş isim seç: bazılarına **\\the\\**, bazılarına sıfır artikel uygula; **\\Zero Article\\** gerekçesini not et.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Zero Article",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Life\\ is unpredictable.",
+            tr: "Hayat öngörülemezdir.",
+            note: "soyut/genel → artikel yok",
           },
           {
-            en: "The",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\The\\ sun rises in the east.",
+            tr: "Güneş doğudan doğar.",
+            note: "tekil/tekil tür → the",
           },
           {
-            en: "Generic",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\A tiger\\ is a dangerous animal.",
+            tr: "Kaplan tehlikeli bir hayvandır.",
+            note: "türü temsil",
           },
           {
-            en: "Geographical Names",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Mount Everest\\ is in Nepal.",
+            tr: "Everest Dağı Nepal'dedir.",
+            note: "dağ/lake → çoğu zaman artikel yok",
           },
         ],
       },
@@ -48,7 +57,7 @@ export const topicContent134: TopicContent = {
       id: "134-ex-134-1-1",
       subtopicId: "134-1",
       type: "multiple_choice",
-      prompt: "\"İleri Artikel Kullanımı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Artikel Kullanımı" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Artikel Kullanımı",
         "Tamamen farklı bir konu",
@@ -56,13 +65,14 @@ export const topicContent134: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Artikel Kullanımı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Artikel Kullanımı" başlığı altındadır.',
     },
     {
       id: "134-ex-134-1-2",
       subtopicId: "134-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"İleri Artikel Kullanımı\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "İleri Artikel Kullanımı" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +86,18 @@ export const topicContent134: TopicContent = {
       id: "134-tf-134-1-1",
       subtopicId: "134-1",
       type: "true_false",
-      prompt: "\"İleri Artikel Kullanımı\" başlığı \"İleri Artikel Kullanımı\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Artikel Kullanımı" başlığı "İleri Artikel Kullanımı" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Artikel Kullanımı\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Artikel Kullanımı" konusu altında işlenir.',
     },
     {
       id: "134-fb-134-1-1",
       subtopicId: "134-1",
       type: "fill_blank",
-      prompt: "\"İleri Artikel Kullanımı\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Artikel Kullanımı" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -174,7 +183,7 @@ export const topicContent134: TopicContent = {
       id: "quiz-134-134-1-1",
       subtopicId: "134-1",
       type: "multiple_choice",
-      prompt: "\"İleri Artikel Kullanımı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Artikel Kullanımı" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Hiçbiri",
@@ -182,13 +191,14 @@ export const topicContent134: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"İleri Artikel Kullanımı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Artikel Kullanımı" başlığı altındadır.',
     },
     {
       id: "quiz-134-134-1-2",
       subtopicId: "134-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"İleri Artikel Kullanımı\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "İleri Artikel Kullanımı" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -202,7 +212,7 @@ export const topicContent134: TopicContent = {
       id: "quiz-134-134-1-3",
       subtopicId: "134-1",
       type: "multiple_choice",
-      prompt: "\"İleri Artikel Kullanımı\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Artikel Kullanımı" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -216,13 +226,8 @@ export const topicContent134: TopicContent = {
       id: "quiz-134-level",
       subtopicId: "134-1",
       type: "multiple_choice",
-      prompt: "\"İleri Artikel Kullanımı\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "B2",
-        "Yanlış seviye",
-      ],
+      prompt: '"İleri Artikel Kullanımı" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "B2", "Yanlış seviye"],
       correctIndex: 2,
       explanation: "Bu konu B2 seviyesindedir.",
     },

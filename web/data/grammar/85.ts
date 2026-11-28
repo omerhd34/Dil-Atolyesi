@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent85: TopicContent = {
   topicId: "85",
+  level: "B1",
+  title: "Aktarım Fiilleri",
+  titleEng: "Reporting Verbs",
+  titleEx: "Deny, Admit, Suggest, Advise, Warn, Insist",
+  intro:
+    "Bu bölümde **\\deny\\**, **\\admit\\**, **\\suggest\\**, **\\warn\\** gibi **aktarım fiillerini** **\\that\\** veya **\\‑ing\\** ile kullanmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,46 +15,49 @@ export const topicContent85: TopicContent = {
         title: "Aktarım Fiilleri",
         titleEn: "Reporting Verbs",
         paragraphs: [
-          "**Aktarım Fiilleri** konusu B1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Deny\\**, **\\Admit\\**, **\\Suggest\\**, **\\Advise\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Aktarım fiilleri dolaylı anlatımı çeşitlendirir: **\\He denied that he had taken the money.\\** **\\She admitted stealing the pen.\\** (= **\\admitted that she had stolen\\**)",
+          "**\\Suggest\\** + **\\‑ing\\** veya **\\that\\** + should: **\\He suggested going home.\\** **\\Warn\\** + object + **\\not to\\**: **\\They warned us not to swim.\\**",
+          "Fiil seçimi anlamı netleştirir: inkâr, kabul, öneri, uyarı.",
+          "Bir tartışma özetinde **\\deny\\**, **\\admit\\**, **\\suggest\\** içeren üç cümle kur.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Aktarım fiilleri",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Deny",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He \\denied\\ (that) he \\had lied\\.",
+            tr: "Yalan söylediğini inkâr etti.",
+            note: "deny + that",
           },
           {
-            en: "Admit",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\admitted\\ \\making\\ a mistake.",
+            tr: "Hata yaptığını kabul etti.",
+            note: "admit + -ing",
           },
           {
-            en: "Suggest",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They \\suggested\\ \\leaving\\ early.",
+            tr: "Erken ayrılmayı önerdiler.",
+            note: "suggest + -ing",
           },
           {
-            en: "Advise",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The guide \\warned\\ us \\not to feed\\ the animals.",
+            tr: "Rehber hayvanları beslemememiz konusunda uyardı.",
+            note: "warn + not to",
           },
           {
-            en: "Warn",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He \\insisted\\ (that) we \\should stay\\.",
+            tr: "Kalışmamızda ısrar etti.",
+            note: "insist + should",
           },
           {
-            en: "Insist",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
+            en: "She \\advised\\ me \\to see\\ a doctor.",
+            tr: "Doktora gitmemi tavsiye etti.",
+            note: "advise + to",
+          }
         ],
       },
     ],
@@ -58,7 +67,7 @@ export const topicContent85: TopicContent = {
       id: "85-ex-85-1-1",
       subtopicId: "85-1",
       type: "multiple_choice",
-      prompt: "\"Aktarım Fiilleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Aktarım Fiilleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Aktarım Fiilleri",
         "Tamamen farklı bir konu",
@@ -66,13 +75,14 @@ export const topicContent85: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Aktarım Fiilleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Aktarım Fiilleri" başlığı altındadır.',
     },
     {
       id: "85-ex-85-1-2",
       subtopicId: "85-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Aktarım Fiilleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Aktarım Fiilleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -86,19 +96,17 @@ export const topicContent85: TopicContent = {
       id: "85-tf-85-1-1",
       subtopicId: "85-1",
       type: "true_false",
-      prompt: "\"Aktarım Fiilleri\" başlığı \"Aktarım Fiilleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Aktarım Fiilleri" başlığı "Aktarım Fiilleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Aktarım Fiilleri\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Aktarım Fiilleri" konusu altında işlenir.',
     },
     {
       id: "85-fb-85-1-1",
       subtopicId: "85-1",
       type: "fill_blank",
-      prompt: "\"Aktarım Fiilleri\" konusu _____ seviyesine uygundur.",
+      prompt: '"Aktarım Fiilleri" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -184,7 +192,7 @@ export const topicContent85: TopicContent = {
       id: "quiz-85-85-1-1",
       subtopicId: "85-1",
       type: "multiple_choice",
-      prompt: "\"Aktarım Fiilleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Aktarım Fiilleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -192,13 +200,14 @@ export const topicContent85: TopicContent = {
         "Aktarım Fiilleri",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Aktarım Fiilleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Aktarım Fiilleri" başlığı altındadır.',
     },
     {
       id: "quiz-85-85-1-2",
       subtopicId: "85-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Aktarım Fiilleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Aktarım Fiilleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -212,7 +221,7 @@ export const topicContent85: TopicContent = {
       id: "quiz-85-85-1-3",
       subtopicId: "85-1",
       type: "multiple_choice",
-      prompt: "\"Aktarım Fiilleri\" çalışırken hangisi doğrudur?",
+      prompt: '"Aktarım Fiilleri" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -226,13 +235,8 @@ export const topicContent85: TopicContent = {
       id: "quiz-85-level",
       subtopicId: "85-1",
       type: "multiple_choice",
-      prompt: "\"Aktarım Fiilleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "B1",
-        "Belirsiz",
-        "Yanlış seviye",
-        "Seviye yok",
-      ],
+      prompt: '"Aktarım Fiilleri" konusu hangi seviyeye aittir?',
+      options: ["B1", "Belirsiz", "Yanlış seviye", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu B1 seviyesindedir.",
     },

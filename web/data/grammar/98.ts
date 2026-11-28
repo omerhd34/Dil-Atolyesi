@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent98: TopicContent = {
   topicId: "98",
+  level: "B1",
+  title: "Derece ve Vurgu",
+  titleEng: "Degree and Emphasis",
+  titleEx: "So, Such, So That, Such That",
+  intro:
+    "Bu bölümde **\\so\\**, **\\such\\**, **\\so that\\** ve **\\such that\\** ile derece ve vurgu ifade etmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,36 +15,49 @@ export const topicContent98: TopicContent = {
         title: "Derece ve Vurgu",
         titleEn: "Degree and Emphasis",
         paragraphs: [
-          "**Derece ve Vurgu** konusu B1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\So\\**, **\\Such\\**, **\\So That\\**, **\\Such That\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\So\\** + sıfat/zarf: **\\so tired\\**, **\\so quickly\\**. **\\Such\\** + (sıfat) + isim: **\\such a mess\\**, **\\such good weather\\**.",
+          "**\\So that\\** amaç: **\\I left early so that I wouldn't be late.\\**",
+          "**\\So … that\\** / **\\such … that\\** sonuç: **\\It was so hot that we stayed inside.\\**",
+          "Bir **\\so\\** ve bir **\\such\\** cümlesi kur.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "So / such",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "So",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She was \\so tired\\ that she fell asleep.",
+            tr: "O kadar yorgundu ki uyudu.",
+            note: "so + adj + that",
           },
           {
-            en: "Such",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "It was \\such a\\ beautiful day.",
+            tr: "Öyle güzel bir gündü.",
+            note: "such a + noun",
           },
           {
-            en: "So That",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He spoke \\so quickly\\ I couldn't follow.",
+            tr: "O kadar hızlı konuştu ki takip edemedim.",
+            note: "so + adverb",
           },
           {
-            en: "Such That",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They had \\such good luck\\.",
+            tr: "Öyle iyi şansları vardı.",
+            note: "such + uncountable",
           },
+          {
+            en: "I brought a map \\so that\\ we \\wouldn't get lost\\.",
+            tr: "Kaybolmamak için harita getirdim.",
+            note: "so that",
+          },
+          {
+            en: "It was \\such\\ an expensive \\car\\ that nobody bought it.",
+            tr: "Araba o kadar pahalıydı ki kimse almadı.",
+            note: "such … that",
+          }
         ],
       },
     ],
@@ -48,7 +67,7 @@ export const topicContent98: TopicContent = {
       id: "98-ex-98-1-1",
       subtopicId: "98-1",
       type: "multiple_choice",
-      prompt: "\"Derece ve Vurgu\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Derece ve Vurgu" alt konusu hangi ana konuya aittir?',
       options: [
         "Derece ve Vurgu",
         "Tamamen farklı bir konu",
@@ -56,13 +75,14 @@ export const topicContent98: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Derece ve Vurgu\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Derece ve Vurgu" başlığı altındadır.',
     },
     {
       id: "98-ex-98-1-2",
       subtopicId: "98-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Derece ve Vurgu\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Derece ve Vurgu" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +96,17 @@ export const topicContent98: TopicContent = {
       id: "98-tf-98-1-1",
       subtopicId: "98-1",
       type: "true_false",
-      prompt: "\"Derece ve Vurgu\" başlığı \"Derece ve Vurgu\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Derece ve Vurgu" başlığı "Derece ve Vurgu" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Derece ve Vurgu\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Derece ve Vurgu" konusu altında işlenir.',
     },
     {
       id: "98-fb-98-1-1",
       subtopicId: "98-1",
       type: "fill_blank",
-      prompt: "\"Derece ve Vurgu\" konusu _____ seviyesine uygundur.",
+      prompt: '"Derece ve Vurgu" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -174,7 +192,7 @@ export const topicContent98: TopicContent = {
       id: "quiz-98-98-1-1",
       subtopicId: "98-1",
       type: "multiple_choice",
-      prompt: "\"Derece ve Vurgu\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Derece ve Vurgu" alt konusu hangi ana konuya aittir?',
       options: [
         "Derece ve Vurgu",
         "Sadece kelime listesi",
@@ -182,13 +200,14 @@ export const topicContent98: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Derece ve Vurgu\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Derece ve Vurgu" başlığı altındadır.',
     },
     {
       id: "quiz-98-98-1-2",
       subtopicId: "98-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Derece ve Vurgu\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Derece ve Vurgu" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -202,7 +221,7 @@ export const topicContent98: TopicContent = {
       id: "quiz-98-98-1-3",
       subtopicId: "98-1",
       type: "multiple_choice",
-      prompt: "\"Derece ve Vurgu\" çalışırken hangisi doğrudur?",
+      prompt: '"Derece ve Vurgu" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -216,13 +235,8 @@ export const topicContent98: TopicContent = {
       id: "quiz-98-level",
       subtopicId: "98-1",
       type: "multiple_choice",
-      prompt: "\"Derece ve Vurgu\" konusu hangi seviyeye aittir?",
-      options: [
-        "B1",
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-      ],
+      prompt: '"Derece ve Vurgu" konusu hangi seviyeye aittir?',
+      options: ["B1", "Belirsiz", "Seviye yok", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu B1 seviyesindedir.",
     },

@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent100: TopicContent = {
   topicId: "100",
+  level: "B1",
+  title: "Soru Kelimesi + Infinitive",
+  titleEng: "Question Word + Infinitive",
+  titleEx: "What To Do, How To Use, Where To Go",
+  intro:
+    "Bu bölümde **\\what\\**, **\\how\\**, **\\where\\** + **\\to\\** + fiil ile kısa soru ve niyet cümleleri kurmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent100: TopicContent = {
         title: "Soru Kelimesi + Infinitive",
         titleEn: "Question Word + Infinitive",
         paragraphs: [
-          "Fiilden türeyen **\\-ing\\** ve **\\to\\** kalıpları fiil yan yana getirir. Kartta gördüğün kalıplar arasında **\\What To Do\\**, **\\How To Use\\**, **\\Where To Go\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Yapı: **\\wh-word + to + V1\\**. **\\I don't know what to do.\\** **\\She showed me how to use it.\\**",
+          "Karşılığı bazen **\\‑ing\\** veya **\\that\\** cümlesi: **\\where to go\\** ≈ **\\where I should go\\**.",
+          "Soru kelimesi cümlenin içinde kalır; yardımcı fiil gelmez.",
+          "Dört farklı **\\wh-\\** + **\\to\\** cümlesi yaz.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Wh- + infinitive",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "What To Do",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I don't know \\what to say\\.",
+            tr: "Ne söyleyeceğimi bilmiyorum.",
+            note: "what to",
           },
           {
-            en: "How To Use",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Can you tell me \\how to get\\ there?",
+            tr: "Oraya nasıl gideceğimi söyler misin?",
+            note: "how to",
           },
           {
-            en: "Where To Go",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "We need \\to decide where to eat\\.",
+            tr: "Nerede yiyeceğimize karar vermeliyiz.",
+            note: "where to",
           },
+          {
+            en: "She explained \\when to arrive\\.",
+            tr: "Ne zaman varılacağını açıkladı.",
+            note: "when to",
+          },
+          {
+            en: "I'm not sure \\who to ask\\.",
+            tr: "Kime soracağımdan emin değilim.",
+            note: "who to",
+          },
+          {
+            en: "He learned \\which button to press\\.",
+            tr: "Hangi düğmeye basılacağını öğrendi.",
+            note: "which to",
+          }
         ],
       },
     ],
@@ -43,7 +67,8 @@ export const topicContent100: TopicContent = {
       id: "100-ex-100-1-1",
       subtopicId: "100-1",
       type: "multiple_choice",
-      prompt: "\"Soru Kelimesi + Infinitive\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Soru Kelimesi + Infinitive" alt konusu hangi ana konuya aittir?',
       options: [
         "Soru Kelimesi + Infinitive",
         "Tamamen farklı bir konu",
@@ -51,13 +76,15 @@ export const topicContent100: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Soru Kelimesi + Infinitive\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Soru Kelimesi + Infinitive" başlığı altındadır.',
     },
     {
       id: "100-ex-100-1-2",
       subtopicId: "100-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Soru Kelimesi + Infinitive\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Soru Kelimesi + Infinitive" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +98,18 @@ export const topicContent100: TopicContent = {
       id: "100-tf-100-1-1",
       subtopicId: "100-1",
       type: "true_false",
-      prompt: "\"Soru Kelimesi + Infinitive\" başlığı \"Soru Kelimesi + Infinitive\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Soru Kelimesi + Infinitive" başlığı "Soru Kelimesi + Infinitive" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Soru Kelimesi + Infinitive\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Soru Kelimesi + Infinitive" konusu altında işlenir.',
     },
     {
       id: "100-fb-100-1-1",
       subtopicId: "100-1",
       type: "fill_blank",
-      prompt: "\"Soru Kelimesi + Infinitive\" konusu _____ seviyesine uygundur.",
+      prompt: '"Soru Kelimesi + Infinitive" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -169,7 +195,8 @@ export const topicContent100: TopicContent = {
       id: "quiz-100-100-1-1",
       subtopicId: "100-1",
       type: "multiple_choice",
-      prompt: "\"Soru Kelimesi + Infinitive\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Soru Kelimesi + Infinitive" alt konusu hangi ana konuya aittir?',
       options: [
         "Soru Kelimesi + Infinitive",
         "Hiçbiri",
@@ -177,13 +204,15 @@ export const topicContent100: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Soru Kelimesi + Infinitive\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Soru Kelimesi + Infinitive" başlığı altındadır.',
     },
     {
       id: "quiz-100-100-1-2",
       subtopicId: "100-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Soru Kelimesi + Infinitive\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Soru Kelimesi + Infinitive" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -197,7 +226,7 @@ export const topicContent100: TopicContent = {
       id: "quiz-100-100-1-3",
       subtopicId: "100-1",
       type: "multiple_choice",
-      prompt: "\"Soru Kelimesi + Infinitive\" çalışırken hangisi doğrudur?",
+      prompt: '"Soru Kelimesi + Infinitive" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -211,13 +240,8 @@ export const topicContent100: TopicContent = {
       id: "quiz-100-level",
       subtopicId: "100-1",
       type: "multiple_choice",
-      prompt: "\"Soru Kelimesi + Infinitive\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "B1",
-        "Yanlış seviye",
-      ],
+      prompt: '"Soru Kelimesi + Infinitive" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "B1", "Yanlış seviye"],
       correctIndex: 2,
       explanation: "Bu konu B1 seviyesindedir.",
     },

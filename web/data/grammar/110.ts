@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent110: TopicContent = {
   topicId: "110",
+  level: "B2",
+  title: "Keşke Yapısı",
+  titleEng: "If Only",
+  titleEx: "If Only, Wish, Regret",
+  intro:
+    "Bu bölümde **\\If only\\** ile güçlü dilek ve pişmanlık ifade etmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent110: TopicContent = {
         title: "Keşke Yapısı",
         titleEn: "If Only",
         paragraphs: [
-          "**Keşke Yapısı** konusu B2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\If Only\\**, **\\Wish\\**, **\\Regret\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\If only\\** = güçlü **\\wish\\**: **\\If only I had more time!\\**",
+          "Geçmiş: **\\If only I had listened!\\** Ünlem tonu yaygındır.",
+          "Olumsuz geçmiş pişmanlık: **\\If only I hadn't spent so much.\\**",
+          "İki **\\If only\\** cümlesi: biri şimdiki, biri geçmiş.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "If only",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "If Only",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\If only\\ I \\had\\ more money!",
+            tr: "Keşke daha fazla param olsa!",
+            note: "şimdi",
           },
           {
-            en: "Wish",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\If only\\ she \\were\\ here!",
+            tr: "Keşke burada olsa!",
+            note: "were",
           },
           {
-            en: "Regret",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\If only\\ I \\had studied\\ harder!",
+            tr: "Keşke daha çok çalışsaydım!",
+            note: "geçmiş",
           },
+          {
+            en: "\\If only\\ we \\hadn't missed\\ the flight!",
+            tr: "Keşke uçağı kaçırmasaydık!",
+            note: "olumsuz geçmiş",
+          },
+          {
+            en: "\\If only\\ it \\would\\ get warmer!",
+            tr: "Keşke hava biraz ısınsa!",
+            note: "if only + would",
+          },
+          {
+            en: "\\If only\\ you \\had told\\ me!",
+            tr: "Keşke bana söyleseydin!",
+            note: "şikâyet",
+          }
         ],
       },
     ],
@@ -43,7 +67,7 @@ export const topicContent110: TopicContent = {
       id: "110-ex-110-1-1",
       subtopicId: "110-1",
       type: "multiple_choice",
-      prompt: "\"Keşke Yapısı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Keşke Yapısı" alt konusu hangi ana konuya aittir?',
       options: [
         "Keşke Yapısı",
         "Tamamen farklı bir konu",
@@ -51,13 +75,13 @@ export const topicContent110: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Keşke Yapısı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Keşke Yapısı" başlığı altındadır.',
     },
     {
       id: "110-ex-110-1-2",
       subtopicId: "110-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Keşke Yapısı\" için doğru yaklaşım hangisidir?",
+      prompt: 'B2 seviyesindeki "Keşke Yapısı" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +95,16 @@ export const topicContent110: TopicContent = {
       id: "110-tf-110-1-1",
       subtopicId: "110-1",
       type: "true_false",
-      prompt: "\"Keşke Yapısı\" başlığı \"Keşke Yapısı\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt: '"Keşke Yapısı" başlığı "Keşke Yapısı" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Keşke Yapısı\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Keşke Yapısı" konusu altında işlenir.',
     },
     {
       id: "110-fb-110-1-1",
       subtopicId: "110-1",
       type: "fill_blank",
-      prompt: "\"Keşke Yapısı\" konusu _____ seviyesine uygundur.",
+      prompt: '"Keşke Yapısı" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -169,7 +190,7 @@ export const topicContent110: TopicContent = {
       id: "quiz-110-110-1-1",
       subtopicId: "110-1",
       type: "multiple_choice",
-      prompt: "\"Keşke Yapısı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Keşke Yapısı" alt konusu hangi ana konuya aittir?',
       options: [
         "Keşke Yapısı",
         "Hiçbiri",
@@ -177,13 +198,13 @@ export const topicContent110: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Keşke Yapısı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Keşke Yapısı" başlığı altındadır.',
     },
     {
       id: "quiz-110-110-1-2",
       subtopicId: "110-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Keşke Yapısı\" için doğru yaklaşım hangisidir?",
+      prompt: 'B2 seviyesindeki "Keşke Yapısı" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -197,7 +218,7 @@ export const topicContent110: TopicContent = {
       id: "quiz-110-110-1-3",
       subtopicId: "110-1",
       type: "multiple_choice",
-      prompt: "\"Keşke Yapısı\" çalışırken hangisi doğrudur?",
+      prompt: '"Keşke Yapısı" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -211,13 +232,8 @@ export const topicContent110: TopicContent = {
       id: "quiz-110-level",
       subtopicId: "110-1",
       type: "multiple_choice",
-      prompt: "\"Keşke Yapısı\" konusu hangi seviyeye aittir?",
-      options: [
-        "B2",
-        "Belirsiz",
-        "Yanlış seviye",
-        "Seviye yok",
-      ],
+      prompt: '"Keşke Yapısı" konusu hangi seviyeye aittir?',
+      options: ["B2", "Belirsiz", "Yanlış seviye", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu B2 seviyesindedir.",
     },

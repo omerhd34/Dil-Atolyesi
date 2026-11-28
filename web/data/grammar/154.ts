@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent154: TopicContent = {
   topicId: "154",
+  level: "C1",
+  title: "Perfect Edilgen Yapılar",
+  titleEng: "Perfect Passive Structures",
+  titleEx: "Has Been Done, Had Been Built",
+  intro:
+    "Bu bölümde **Perfect Edilgen Yapılar** konusunda **\\Has Been Done\\**, **\\Had Been Built\\** kullanarak edilgen ve ettirgen yapıları öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,25 +15,38 @@ export const topicContent154: TopicContent = {
         title: "Perfect Edilgen Yapılar",
         titleEn: "Perfect Passive Structures",
         paragraphs: [
-          "Edilgen yapıda özne eylemi yapan değil, eylemden etkilenendir. Kartta gördüğün kalıplar arasında **\\Has Been Done\\**, **\\Had Been Built\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**Perfect Edilgen Yapılar** ****\\Has Been Done\\**, **\\Had Been Built\\**** özneyi eylemden çok sürece taşır.",
+          "**\\Advanced Passive\\** / **\\Impersonal Passive\\** (ör. **\\It is said that…\\**) raporlarda sıktır. **\\To Be Done\\**, **\\Being Done\\**, **\\Passive -ing\\** tamamlama kalıplarıdır.",
+          "**\\Has Been Done\\** / **\\Had Been Built\\** perfect pasif zinciri kurar. **\\Have Done\\** / **\\Get Done\\** ettirgen varyantlardır.",
+          "Haber cümlesi: aktifi pasife çevir; **\\Has Been Done\\** ile özne bilinmiyorsa impersonel kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Has Been Done",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Most of the preparation \\has been done\\ already.",
+            tr: "Hazırlığın çoğu çoktan yapıldı.",
+            note: "Has Been Done",
           },
           {
-            en: "Had Been Built",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "All that could have been done \\has been done\\.",
+            tr: "Yapılabilecek her şey yapıldı.",
+            note: "Has Been Done",
+          },
+          {
+            en: "The bridge \\had been built\\ before the war.",
+            tr: "Köprü savaştan önce inşa edilmişti.",
+            note: "Had Been Built",
+          },
+          {
+            en: "Houses \\had been built\\ too close to the river.",
+            tr: "Evler nehre fazla yakın inşa edilmişti.",
+            note: "Had Been Built",
           },
         ],
       },
@@ -38,7 +57,7 @@ export const topicContent154: TopicContent = {
       id: "154-ex-154-1-1",
       subtopicId: "154-1",
       type: "multiple_choice",
-      prompt: "\"Perfect Edilgen Yapılar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Perfect Edilgen Yapılar" alt konusu hangi ana konuya aittir?',
       options: [
         "Perfect Edilgen Yapılar",
         "Tamamen farklı bir konu",
@@ -46,13 +65,14 @@ export const topicContent154: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Perfect Edilgen Yapılar\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Perfect Edilgen Yapılar" başlığı altındadır.',
     },
     {
       id: "154-ex-154-1-2",
       subtopicId: "154-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"Perfect Edilgen Yapılar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "Perfect Edilgen Yapılar" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +86,18 @@ export const topicContent154: TopicContent = {
       id: "154-tf-154-1-1",
       subtopicId: "154-1",
       type: "true_false",
-      prompt: "\"Perfect Edilgen Yapılar\" başlığı \"Perfect Edilgen Yapılar\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Perfect Edilgen Yapılar" başlığı "Perfect Edilgen Yapılar" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Perfect Edilgen Yapılar\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Perfect Edilgen Yapılar" konusu altında işlenir.',
     },
     {
       id: "154-fb-154-1-1",
       subtopicId: "154-1",
       type: "fill_blank",
-      prompt: "\"Perfect Edilgen Yapılar\" konusu _____ seviyesine uygundur.",
+      prompt: '"Perfect Edilgen Yapılar" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -164,7 +183,7 @@ export const topicContent154: TopicContent = {
       id: "quiz-154-154-1-1",
       subtopicId: "154-1",
       type: "multiple_choice",
-      prompt: "\"Perfect Edilgen Yapılar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Perfect Edilgen Yapılar" alt konusu hangi ana konuya aittir?',
       options: [
         "Hiçbiri",
         "Perfect Edilgen Yapılar",
@@ -172,13 +191,14 @@ export const topicContent154: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: "Bu alt konu \"Perfect Edilgen Yapılar\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Perfect Edilgen Yapılar" başlığı altındadır.',
     },
     {
       id: "quiz-154-154-1-2",
       subtopicId: "154-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"Perfect Edilgen Yapılar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "Perfect Edilgen Yapılar" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -192,7 +212,7 @@ export const topicContent154: TopicContent = {
       id: "quiz-154-154-1-3",
       subtopicId: "154-1",
       type: "multiple_choice",
-      prompt: "\"Perfect Edilgen Yapılar\" çalışırken hangisi doğrudur?",
+      prompt: '"Perfect Edilgen Yapılar" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -206,13 +226,8 @@ export const topicContent154: TopicContent = {
       id: "quiz-154-level",
       subtopicId: "154-1",
       type: "multiple_choice",
-      prompt: "\"Perfect Edilgen Yapılar\" konusu hangi seviyeye aittir?",
-      options: [
-        "C1",
-        "Yanlış seviye",
-        "Belirsiz",
-        "Seviye yok",
-      ],
+      prompt: '"Perfect Edilgen Yapılar" konusu hangi seviyeye aittir?',
+      options: ["C1", "Yanlış seviye", "Belirsiz", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu C1 seviyesindedir.",
     },

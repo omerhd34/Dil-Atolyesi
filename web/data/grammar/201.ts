@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent201: TopicContent = {
   topicId: "201",
+  level: "C2",
+  title: "İleri Dil Düzeyi ve Üslup",
+  titleEng: "Advanced Register and Style",
+  titleEx: "Register, Style, Formal, Informal",
+  intro:
+    "Bu bölümde **İleri Dil Düzeyi ve Üslup** konusunda **\\Register\\**, **\\Style\\**, **\\Formal\\** ve **\\Informal\\** yapılarını kullanarak bağlama göre anlam ve üslup seçimini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,48 @@ export const topicContent201: TopicContent = {
         title: "İleri Dil Düzeyi ve Üslup",
         titleEn: "Advanced Register and Style",
         paragraphs: [
-          "Bu bölüm metnin akışını, üslubunu ve bağlama uygun dil seçimini güçlendirir. Kartta gördüğün kalıplar arasında **\\Register\\**, **\\Style\\**, **\\Formal\\**, **\\Informal\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Dil Düzeyi ve Üslup** ****\\Register\\**, **\\Style\\**, **\\Formal\\**, **\\Informal\\**** sözcüğün bağlamdaki gerçek işlevini inceler; sözlük anlamı yetmez.",
+          "**\\Pragmatics\\** ve **\\Context\\** konuşmacı niyetini belirler. **\\Speaker Meaning\\** bazen kelime kelime çeviriden farklıdır.",
+          "**\\Implicature\\**, **\\Presupposition\\**, **\\Grice\\** ima teorisiyle ilişkilidir. **\\Register\\**, **\\Irony\\**, **\\Collocations\\** üslup seçimini etkiler.",
+          "Kısa diyalog yaz: bir cümlede **\\Register\\**, birinde **\\Informal\\** farkını hissettir.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Register",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Choose \\register\\ that matches your audience.",
+            tr: "Kitlenle uyumlu register seç.",
+            note: "Register",
           },
           {
-            en: "Style",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Legal \\register\\ avoids casual idioms.",
+            tr: "Hukuk register'ı gündelik deyimlerden kaçınır.",
+            note: "Register",
           },
           {
-            en: "Formal",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Style\\ is choice, not accident.",
+            tr: "Üslup kaza değil seçimdir.",
+            note: "Style",
           },
           {
-            en: "Informal",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Match \\style\\ to genre and audience.",
+            tr: "Üslubu tür ve kitleye uydur.",
+            note: "Style",
+          },
+          {
+            en: "\\Formal\\ emails avoid contractions.",
+            tr: "Resmî e-postalar kısaltmalardan kaçınır.",
+            note: "Formal",
+          },
+          {
+            en: "\\Formal\\ style uses complete clauses.",
+            tr: "Resmî üslup tam cümlecikler kullanır.",
+            note: "Formal",
           },
         ],
       },
@@ -48,7 +67,7 @@ export const topicContent201: TopicContent = {
       id: "201-ex-201-1-1",
       subtopicId: "201-1",
       type: "multiple_choice",
-      prompt: "\"İleri Dil Düzeyi ve Üslup\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Dil Düzeyi ve Üslup" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Dil Düzeyi ve Üslup",
         "Tamamen farklı bir konu",
@@ -56,13 +75,15 @@ export const topicContent201: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Dil Düzeyi ve Üslup\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Dil Düzeyi ve Üslup" başlığı altındadır.',
     },
     {
       id: "201-ex-201-1-2",
       subtopicId: "201-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Dil Düzeyi ve Üslup\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Dil Düzeyi ve Üslup" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +97,18 @@ export const topicContent201: TopicContent = {
       id: "201-tf-201-1-1",
       subtopicId: "201-1",
       type: "true_false",
-      prompt: "\"İleri Dil Düzeyi ve Üslup\" başlığı \"İleri Dil Düzeyi ve Üslup\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Dil Düzeyi ve Üslup" başlığı "İleri Dil Düzeyi ve Üslup" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Dil Düzeyi ve Üslup\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Dil Düzeyi ve Üslup" konusu altında işlenir.',
     },
     {
       id: "201-fb-201-1-1",
       subtopicId: "201-1",
       type: "fill_blank",
-      prompt: "\"İleri Dil Düzeyi ve Üslup\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Dil Düzeyi ve Üslup" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -174,7 +194,7 @@ export const topicContent201: TopicContent = {
       id: "quiz-201-201-1-1",
       subtopicId: "201-1",
       type: "multiple_choice",
-      prompt: "\"İleri Dil Düzeyi ve Üslup\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Dil Düzeyi ve Üslup" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Sadece kelime listesi",
@@ -182,13 +202,15 @@ export const topicContent201: TopicContent = {
         "İleri Dil Düzeyi ve Üslup",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"İleri Dil Düzeyi ve Üslup\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Dil Düzeyi ve Üslup" başlığı altındadır.',
     },
     {
       id: "quiz-201-201-1-2",
       subtopicId: "201-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Dil Düzeyi ve Üslup\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Dil Düzeyi ve Üslup" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -202,7 +224,7 @@ export const topicContent201: TopicContent = {
       id: "quiz-201-201-1-3",
       subtopicId: "201-1",
       type: "multiple_choice",
-      prompt: "\"İleri Dil Düzeyi ve Üslup\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Dil Düzeyi ve Üslup" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -216,13 +238,8 @@ export const topicContent201: TopicContent = {
       id: "quiz-201-level",
       subtopicId: "201-1",
       type: "multiple_choice",
-      prompt: "\"İleri Dil Düzeyi ve Üslup\" konusu hangi seviyeye aittir?",
-      options: [
-        "C2",
-        "Yanlış seviye",
-        "Belirsiz",
-        "Seviye yok",
-      ],
+      prompt: '"İleri Dil Düzeyi ve Üslup" konusu hangi seviyeye aittir?',
+      options: ["C2", "Yanlış seviye", "Belirsiz", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu C2 seviyesindedir.",
     },

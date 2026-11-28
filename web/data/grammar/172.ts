@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent172: TopicContent = {
   topicId: "172",
+  level: "C1",
+  title: "İleri Zarf Cümlecikleri",
+  titleEng: "Advanced Adverbial Clauses",
+  titleEx: "Concession, Purpose, Result Clauses",
+  intro:
+    "Bu bölümde **İleri Zarf Cümlecikleri** konusunda **\\Concession\\**, **\\Purpose\\**, **\\Result Clauses\\** kullanarak zarf cümlecikleriyle neden–sonuç ve zamanı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent172: TopicContent = {
         title: "İleri Zarf Cümlecikleri",
         titleEn: "Advanced Adverbial Clauses",
         paragraphs: [
-          "**İleri Zarf Cümlecikleri** konusu C1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Concession\\**, **\\Purpose\\**, **\\Result Clauses\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Zarf Cümlecikleri** ****\\Concession\\**, **\\Purpose\\**, **\\Result Clauses\\**** zaman, neden, sonuç ve taviz ilişkisini yan cümlede gösterir.",
+          "**\\While Walking\\** / **\\If Asked\\** kısaltılmış zarf cümlecikleridir. **\\Reduced Adverbials\\** bağlaç düşürür.",
+          "**\\Concession\\**, **\\Purpose\\**, **\\Result Clauses\\** farklı bağlaçlarla gelir; anlam kayması için biçime dikkat et.",
+          "Ana cümleye iki zarf cümleciği ekle: biri **\\Concession\\**, biri **\\Purpose\\**.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Concession",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Concession\\ — Although tired, she finished the shift.",
+            tr: "Yorgun olmasına rağmen vardiyasını bitirdi.",
+            note: "Concession",
           },
           {
-            en: "Purpose",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Concession\\ — While I respect him, I disagree.",
+            tr: "Ona saygım var ama katılmıyorum.",
+            note: "Concession",
           },
           {
-            en: "Result Clauses",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Purpose\\ — She left early in order to catch the train.",
+            tr: "Treni yakalamak için erken ayrıldı.",
+            note: "Purpose",
+          },
+          {
+            en: "\\Purpose\\ — We met so that everyone could ask questions.",
+            tr: "Herkesin soru sorabilmesi için toplandık.",
+            note: "Purpose",
+          },
+          {
+            en: "\\Result Clauses\\ — It was so cold that the pipes froze.",
+            tr: "Boruların donduğu kadar soğuktu.",
+            note: "Result Clauses",
+          },
+          {
+            en: "\\Result Clauses\\ — He spoke loudly enough that everyone heard.",
+            tr: "Herkesin duyduğu kadar yüksek konuştu.",
+            note: "Result Clauses",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent172: TopicContent = {
       id: "172-ex-172-1-1",
       subtopicId: "172-1",
       type: "multiple_choice",
-      prompt: "\"İleri Zarf Cümlecikleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Zarf Cümlecikleri" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Zarf Cümlecikleri",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent172: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Zarf Cümlecikleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Zarf Cümlecikleri" başlığı altındadır.',
     },
     {
       id: "172-ex-172-1-2",
       subtopicId: "172-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Zarf Cümlecikleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Zarf Cümlecikleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,18 @@ export const topicContent172: TopicContent = {
       id: "172-tf-172-1-1",
       subtopicId: "172-1",
       type: "true_false",
-      prompt: "\"İleri Zarf Cümlecikleri\" başlığı \"İleri Zarf Cümlecikleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Zarf Cümlecikleri" başlığı "İleri Zarf Cümlecikleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Zarf Cümlecikleri\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Zarf Cümlecikleri" konusu altında işlenir.',
     },
     {
       id: "172-fb-172-1-1",
       subtopicId: "172-1",
       type: "fill_blank",
-      prompt: "\"İleri Zarf Cümlecikleri\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Zarf Cümlecikleri" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -169,7 +193,7 @@ export const topicContent172: TopicContent = {
       id: "quiz-172-172-1-1",
       subtopicId: "172-1",
       type: "multiple_choice",
-      prompt: "\"İleri Zarf Cümlecikleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Zarf Cümlecikleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Hiçbiri",
@@ -177,13 +201,14 @@ export const topicContent172: TopicContent = {
         "İleri Zarf Cümlecikleri",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"İleri Zarf Cümlecikleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Zarf Cümlecikleri" başlığı altındadır.',
     },
     {
       id: "quiz-172-172-1-2",
       subtopicId: "172-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Zarf Cümlecikleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Zarf Cümlecikleri" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -197,7 +222,7 @@ export const topicContent172: TopicContent = {
       id: "quiz-172-172-1-3",
       subtopicId: "172-1",
       type: "multiple_choice",
-      prompt: "\"İleri Zarf Cümlecikleri\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Zarf Cümlecikleri" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -211,13 +236,8 @@ export const topicContent172: TopicContent = {
       id: "quiz-172-level",
       subtopicId: "172-1",
       type: "multiple_choice",
-      prompt: "\"İleri Zarf Cümlecikleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Yanlış seviye",
-        "C1",
-        "Seviye yok",
-      ],
+      prompt: '"İleri Zarf Cümlecikleri" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Yanlış seviye", "C1", "Seviye yok"],
       correctIndex: 2,
       explanation: "Bu konu C1 seviyesindedir.",
     },

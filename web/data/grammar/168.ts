@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent168: TopicContent = {
   topicId: "168",
+  level: "C1",
+  title: "Dislocation",
+  titleEng: "Dislocation",
+  titleEx: "Left Dislocation, Right Dislocation, Topic",
+  intro:
+    "Bu bölümde **Dislocation** konusunda **\\Left Dislocation\\**, **\\Right Dislocation\\**, **\\Topic\\** kullanarak konuyu cümle dışına taşıyan dislocation yapılarını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent168: TopicContent = {
         title: "Dislocation",
         titleEn: "Dislocation",
         paragraphs: [
-          "**Dislocation** konusu C1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Left Dislocation\\**, **\\Right Dislocation\\**, **\\Topic\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**Dislocation** ****\\Left Dislocation\\**, **\\Right Dislocation\\**, **\\Topic\\**** konuyu cümle dışına taşıyarak akıcı konuşma sağlar.",
+          "**\\Left Dislocation\\** konuyu başa, **\\Right Dislocation\\** sona koyar; çekirdek cümlede zamir izi kalır.",
+          "**\\Topic\\** ile **\\Focus\\** ayrımı: dislocation konuyu hatırlatır, yüklem yeni bilgi taşır.",
+          "Konuşma diyalogu: bir **\\Left Dislocation\\**, bir **\\Right Dislocation\\** cümle kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Left Dislocation",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Left Dislocation\\ — That book, I really enjoyed it.",
+            tr: "O kitabı gerçekten beğendim.",
+            note: "Left Dislocation",
           },
           {
-            en: "Right Dislocation",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Left Dislocation\\ — My brother, he always arrives late.",
+            tr: "Kardeşim her zaman geç gelir.",
+            note: "Left Dislocation",
           },
           {
-            en: "Topic",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Right Dislocation\\ — She is brilliant, your sister.",
+            tr: "Kız kardeşin çok zeki.",
+            note: "Right Dislocation",
+          },
+          {
+            en: "\\Right Dislocation\\ — It was a tough match, that game.",
+            tr: "O maç zordu.",
+            note: "Right Dislocation",
+          },
+          {
+            en: "As for the \\topic\\ of fees, we will decide later.",
+            tr: "Ücret konusuna gelince sonra karar vereceğiz.",
+            note: "Topic",
+          },
+          {
+            en: "The main \\topic\\ kept shifting during the debate.",
+            tr: "Ana konu tartışma boyunca sürekli değişti.",
+            note: "Topic",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent168: TopicContent = {
       id: "168-ex-168-1-1",
       subtopicId: "168-1",
       type: "multiple_choice",
-      prompt: "\"Dislocation\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Dislocation" alt konusu hangi ana konuya aittir?',
       options: [
         "Dislocation",
         "Tamamen farklı bir konu",
@@ -51,13 +75,13 @@ export const topicContent168: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Dislocation\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Dislocation" başlığı altındadır.',
     },
     {
       id: "168-ex-168-1-2",
       subtopicId: "168-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"Dislocation\" için doğru yaklaşım hangisidir?",
+      prompt: 'C1 seviyesindeki "Dislocation" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +95,16 @@ export const topicContent168: TopicContent = {
       id: "168-tf-168-1-1",
       subtopicId: "168-1",
       type: "true_false",
-      prompt: "\"Dislocation\" başlığı \"Dislocation\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt: '"Dislocation" başlığı "Dislocation" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Dislocation\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Dislocation" konusu altında işlenir.',
     },
     {
       id: "168-fb-168-1-1",
       subtopicId: "168-1",
       type: "fill_blank",
-      prompt: "\"Dislocation\" konusu _____ seviyesine uygundur.",
+      prompt: '"Dislocation" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -169,7 +190,7 @@ export const topicContent168: TopicContent = {
       id: "quiz-168-168-1-1",
       subtopicId: "168-1",
       type: "multiple_choice",
-      prompt: "\"Dislocation\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Dislocation" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -177,13 +198,13 @@ export const topicContent168: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Dislocation\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Dislocation" başlığı altındadır.',
     },
     {
       id: "quiz-168-168-1-2",
       subtopicId: "168-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"Dislocation\" için doğru yaklaşım hangisidir?",
+      prompt: 'C1 seviyesindeki "Dislocation" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +218,7 @@ export const topicContent168: TopicContent = {
       id: "quiz-168-168-1-3",
       subtopicId: "168-1",
       type: "multiple_choice",
-      prompt: "\"Dislocation\" çalışırken hangisi doğrudur?",
+      prompt: '"Dislocation" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -211,13 +232,8 @@ export const topicContent168: TopicContent = {
       id: "quiz-168-level",
       subtopicId: "168-1",
       type: "multiple_choice",
-      prompt: "\"Dislocation\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-        "C1",
-      ],
+      prompt: '"Dislocation" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "Yanlış seviye", "C1"],
       correctIndex: 3,
       explanation: "Bu konu C1 seviyesindedir.",
     },

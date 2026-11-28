@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent192: TopicContent = {
   topicId: "192",
+  level: "C2",
+  title: "Karmaşık Participle Yapıları",
+  titleEng: "Complex Participle Constructions",
+  titleEx: "Complex Participle, Stacked Modifiers",
+  intro:
+    "Bu bölümde **Karmaşık Participle Yapıları** konusunda **\\Complex Participle\\**, **\\Stacked Modifiers\\** kullanarak yan cümlecikleri kısaltmayı ve zaman–özne ilişkisini netleştirmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,25 +15,38 @@ export const topicContent192: TopicContent = {
         title: "Karmaşık Participle Yapıları",
         titleEn: "Complex Participle Constructions",
         paragraphs: [
-          "Participle yapıları yan cümleleri kısaltır ve metni sıkılaştırır. Kartta gördüğün kalıplar arasında **\\Complex Participle\\**, **\\Stacked Modifiers\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**Karmaşık Participle Yapıları** (Complex Participle Constructions) C2 düzeyinde ana cümleyi kısaltmak için **zarf-fiil** ve **participle** cümlecikleri kullanır; kartta **\\Complex Participle\\**, **\\Stacked Modifiers\\** kalıpları bir arada görülür.",
+          "**\\-ing\\** ve **\\V3\\** biçimlerinde öznenin aynı kalması gerekir: **\\Walking home, she called her mother.\\** doğruyken farklı özne hatalıdır. **\\While Doing\\** ile eşzamanlı eylem netleşir.",
+          "Perfect participle (**\\Complex Participle\\**, **\\Stacked Modifiers\\**) önce tamamlanan eylemi ana cümleden önce gösterir; sırada önce–sonra ilişkisini Türkçe «-dıktan sonra» ile karşılaştır.",
+          "Önce iki örneği sesli oku; ardından aynı **\\Complex Participle\\** yapısıyla kendi cümleni kur ve alıştırmada özne uyumunu kontrol et.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Complex Participle",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Complex participle\\ strings modify one noun.",
+            tr: "Karmaşık participle dizileri tek bir ismi niteler.",
+            note: "Complex Participle",
           },
           {
-            en: "Stacked Modifiers",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Avoid \\complex participle\\ piles without commas.",
+            tr: "Virgülsüz karmaşık participle yığınından kaçın.",
+            note: "Complex Participle",
+          },
+          {
+            en: "\\Stacked modifiers\\ before a noun need fixed order.",
+            tr: "İsimden önceki üst üste niteleyiciler sabit sıra ister.",
+            note: "Stacked Modifiers",
+          },
+          {
+            en: "Read \\stacked modifiers\\ aloud to test rhythm.",
+            tr: "Ritmi denemek için üst üste niteleyicileri sesli oku.",
+            note: "Stacked Modifiers",
           },
         ],
       },
@@ -38,7 +57,8 @@ export const topicContent192: TopicContent = {
       id: "192-ex-192-1-1",
       subtopicId: "192-1",
       type: "multiple_choice",
-      prompt: "\"Karmaşık Participle Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Karmaşık Participle Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "Karmaşık Participle Yapıları",
         "Tamamen farklı bir konu",
@@ -46,13 +66,15 @@ export const topicContent192: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Karmaşık Participle Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Karmaşık Participle Yapıları" başlığı altındadır.',
     },
     {
       id: "192-ex-192-1-2",
       subtopicId: "192-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"Karmaşık Participle Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "Karmaşık Participle Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +88,19 @@ export const topicContent192: TopicContent = {
       id: "192-tf-192-1-1",
       subtopicId: "192-1",
       type: "true_false",
-      prompt: "\"Karmaşık Participle Yapıları\" başlığı \"Karmaşık Participle Yapıları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Karmaşık Participle Yapıları" başlığı "Karmaşık Participle Yapıları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Karmaşık Participle Yapıları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Karmaşık Participle Yapıları" konusu altında işlenir.',
     },
     {
       id: "192-fb-192-1-1",
       subtopicId: "192-1",
       type: "fill_blank",
-      prompt: "\"Karmaşık Participle Yapıları\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"Karmaşık Participle Yapıları" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -164,7 +186,8 @@ export const topicContent192: TopicContent = {
       id: "quiz-192-192-1-1",
       subtopicId: "192-1",
       type: "multiple_choice",
-      prompt: "\"Karmaşık Participle Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Karmaşık Participle Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -172,13 +195,15 @@ export const topicContent192: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Karmaşık Participle Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Karmaşık Participle Yapıları" başlığı altındadır.',
     },
     {
       id: "quiz-192-192-1-2",
       subtopicId: "192-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"Karmaşık Participle Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "Karmaşık Participle Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -192,7 +217,7 @@ export const topicContent192: TopicContent = {
       id: "quiz-192-192-1-3",
       subtopicId: "192-1",
       type: "multiple_choice",
-      prompt: "\"Karmaşık Participle Yapıları\" çalışırken hangisi doğrudur?",
+      prompt: '"Karmaşık Participle Yapıları" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -206,17 +231,13 @@ export const topicContent192: TopicContent = {
       id: "quiz-192-level",
       subtopicId: "192-1",
       type: "multiple_choice",
-      prompt: "\"Karmaşık Participle Yapıları\" konusu hangi seviyeye aittir?",
-      options: [
-        "Seviye yok",
-        "C2",
-        "Yanlış seviye",
-        "Belirsiz",
-      ],
+      prompt: '"Karmaşık Participle Yapıları" konusu hangi seviyeye aittir?',
+      options: ["Seviye yok", "C2", "Yanlış seviye", "Belirsiz"],
       correctIndex: 1,
       explanation: "Bu konu C2 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Karmaşık Participle Yapıları konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "Karmaşık Participle Yapıları konusunu pekiştiren quiz. Başarılar.",
 };

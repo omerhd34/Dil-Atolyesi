@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent170: TopicContent = {
   topicId: "170",
+  level: "C1",
+  title: "İleri İsimleştirme",
+  titleEng: "Advanced Nominalisation",
+  titleEx: "Nominalisation, Abstract Nouns, Density",
+  intro:
+    "Bu bölümde **İleri İsimleştirme** konusunda **\\Nominalisation\\**, **\\Abstract Nouns\\**, **\\Density\\** kullanarak fiilleri isimleştirerek akademik yoğunluk oluşturmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent170: TopicContent = {
         title: "İleri İsimleştirme",
         titleEn: "Advanced Nominalisation",
         paragraphs: [
-          "**İleri İsimleştirme** konusu C1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Nominalisation\\**, **\\Abstract Nouns\\**, **\\Density\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri İsimleştirme** ****\\Nominalisation\\**, **\\Abstract Nouns\\**, **\\Density\\**** fiil köklerini isim yaparak cümleyi yoğunlaştırır.",
+          "**\\-tion\\**, **\\-ment\\**, **\\-ness\\** yaygın eklerdir. **\\Verb To Noun\\** akademik özetlerde fiil sayısını düşürür.",
+          "**\\Nominalisation\\** ve **\\Abstract Nouns\\** metni daha nesnel gösterir; özne–yüklem dengesini izle.",
+          "Bir fiil cümlesini **\\Nominalisation\\** ile isim ağırlıklı cümleye dönüştür.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Nominalisation",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Nominalisation\\ makes paragraphs denser but more formal.",
+            tr: "İsimleştirme paragrafları yoğunlaştırır ama daha resmî yapar.",
+            note: "Nominalisation",
           },
           {
-            en: "Abstract Nouns",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Prefer \\nominalisation\\ in abstracts, not in dialogue.",
+            tr: "Özetlerde isimleştirmeyi tercih et, diyalogda değil.",
+            note: "Nominalisation",
           },
           {
-            en: "Density",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Abstract nouns\\ like freedom resist easy pictures.",
+            tr: "Özgürlük gibi soyut isimler kolay resmedilmez.",
+            note: "Abstract Nouns",
+          },
+          {
+            en: "Too many \\abstract nouns\\ can hide the real agent.",
+            tr: "Fazla soyut isim gerçek özneyi gizleyebilir.",
+            note: "Abstract Nouns",
+          },
+          {
+            en: "Lexical \\density\\ rises when verbs become nouns.",
+            tr: "Fiiller isimleşince sözcük yoğunluğu artar.",
+            note: "Density",
+          },
+          {
+            en: "Edit for \\density\\: keep one idea per sentence.",
+            tr: "Yoğunluk için düzenle: cümle başına tek fikir.",
+            note: "Density",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent170: TopicContent = {
       id: "170-ex-170-1-1",
       subtopicId: "170-1",
       type: "multiple_choice",
-      prompt: "\"İleri İsimleştirme\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri İsimleştirme" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri İsimleştirme",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent170: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri İsimleştirme\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri İsimleştirme" başlığı altındadır.',
     },
     {
       id: "170-ex-170-1-2",
       subtopicId: "170-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri İsimleştirme\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri İsimleştirme" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,17 @@ export const topicContent170: TopicContent = {
       id: "170-tf-170-1-1",
       subtopicId: "170-1",
       type: "true_false",
-      prompt: "\"İleri İsimleştirme\" başlığı \"İleri İsimleştirme\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri İsimleştirme" başlığı "İleri İsimleştirme" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri İsimleştirme\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "İleri İsimleştirme" konusu altında işlenir.',
     },
     {
       id: "170-fb-170-1-1",
       subtopicId: "170-1",
       type: "fill_blank",
-      prompt: "\"İleri İsimleştirme\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri İsimleştirme" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -169,7 +192,7 @@ export const topicContent170: TopicContent = {
       id: "quiz-170-170-1-1",
       subtopicId: "170-1",
       type: "multiple_choice",
-      prompt: "\"İleri İsimleştirme\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri İsimleştirme" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Tamamen farklı bir konu",
@@ -177,13 +200,14 @@ export const topicContent170: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"İleri İsimleştirme\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri İsimleştirme" başlığı altındadır.',
     },
     {
       id: "quiz-170-170-1-2",
       subtopicId: "170-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri İsimleştirme\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri İsimleştirme" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -197,7 +221,7 @@ export const topicContent170: TopicContent = {
       id: "quiz-170-170-1-3",
       subtopicId: "170-1",
       type: "multiple_choice",
-      prompt: "\"İleri İsimleştirme\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri İsimleştirme" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -211,13 +235,8 @@ export const topicContent170: TopicContent = {
       id: "quiz-170-level",
       subtopicId: "170-1",
       type: "multiple_choice",
-      prompt: "\"İleri İsimleştirme\" konusu hangi seviyeye aittir?",
-      options: [
-        "C1",
-        "Seviye yok",
-        "Belirsiz",
-        "Yanlış seviye",
-      ],
+      prompt: '"İleri İsimleştirme" konusu hangi seviyeye aittir?',
+      options: ["C1", "Seviye yok", "Belirsiz", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu C1 seviyesindedir.",
     },

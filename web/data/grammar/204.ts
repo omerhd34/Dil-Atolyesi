@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent204: TopicContent = {
   topicId: "204",
+  level: "C2",
+  title: "İleri Deyimsel Dil Yapıları",
+  titleEng: "Advanced Idiomatic Language Structures",
+  titleEx: "Idioms, Fixed Expressions",
+  intro:
+    "Bu bölümde **İleri Deyimsel Dil Yapıları** konusunda **\\Idioms\\**, **\\Fixed Expressions\\** kullanarak bağlama göre anlam ve üslup seçimini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,25 +15,38 @@ export const topicContent204: TopicContent = {
         title: "İleri Deyimsel Dil Yapıları",
         titleEn: "Advanced Idiomatic Language Structures",
         paragraphs: [
-          "İleri düzeyde anlamı milimetrik seçer, karmaşık metinleri güvenle kurarsın. Kartta gördüğün kalıplar arasında **\\Idioms\\**, **\\Fixed Expressions\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Deyimsel Dil Yapıları** ****\\Idioms\\**, **\\Fixed Expressions\\**** sözcüğün bağlamdaki gerçek işlevini inceler; sözlük anlamı yetmez.",
+          "**\\Pragmatics\\** ve **\\Context\\** konuşmacı niyetini belirler. **\\Speaker Meaning\\** bazen kelime kelime çeviriden farklıdır.",
+          "**\\Implicature\\**, **\\Presupposition\\**, **\\Grice\\** ima teorisiyle ilişkilidir. **\\Register\\**, **\\Irony\\**, **\\Collocations\\** üslup seçimini etkiler.",
+          "Kısa diyalog yaz: bir cümlede **\\Idioms\\**, birinde **\\Fixed Expressions\\** farkını hissettir.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Idioms",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Idioms\\ rarely translate word for word.",
+            tr: "Deyimler nadiren kelime kelime çevrilir.",
+            note: "Idioms",
           },
           {
-            en: "Fixed Expressions",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Learn \\idioms\\ in whole phrases.",
+            tr: "Deyimleri bütün ifade olarak öğren.",
+            note: "Idioms",
+          },
+          {
+            en: "\\Fixed expressions\\ behave like single words.",
+            tr: "Sabit ifadeler tek sözcük gibi davranır.",
+            note: "Fixed Expressions",
+          },
+          {
+            en: "\\Fixed Expressions\\ — By and large is a fixed expression.",
+            tr: "By and large sabit bir ifadedir.",
+            note: "Fixed Expressions",
           },
         ],
       },
@@ -38,7 +57,8 @@ export const topicContent204: TopicContent = {
       id: "204-ex-204-1-1",
       subtopicId: "204-1",
       type: "multiple_choice",
-      prompt: "\"İleri Deyimsel Dil Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Deyimsel Dil Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Deyimsel Dil Yapıları",
         "Tamamen farklı bir konu",
@@ -46,13 +66,15 @@ export const topicContent204: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Deyimsel Dil Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Deyimsel Dil Yapıları" başlığı altındadır.',
     },
     {
       id: "204-ex-204-1-2",
       subtopicId: "204-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Deyimsel Dil Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Deyimsel Dil Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +88,18 @@ export const topicContent204: TopicContent = {
       id: "204-tf-204-1-1",
       subtopicId: "204-1",
       type: "true_false",
-      prompt: "\"İleri Deyimsel Dil Yapıları\" başlığı \"İleri Deyimsel Dil Yapıları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Deyimsel Dil Yapıları" başlığı "İleri Deyimsel Dil Yapıları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Deyimsel Dil Yapıları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Deyimsel Dil Yapıları" konusu altında işlenir.',
     },
     {
       id: "204-fb-204-1-1",
       subtopicId: "204-1",
       type: "fill_blank",
-      prompt: "\"İleri Deyimsel Dil Yapıları\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Deyimsel Dil Yapıları" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -164,7 +185,8 @@ export const topicContent204: TopicContent = {
       id: "quiz-204-204-1-1",
       subtopicId: "204-1",
       type: "multiple_choice",
-      prompt: "\"İleri Deyimsel Dil Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Deyimsel Dil Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Deyimsel Dil Yapıları",
         "Sadece kelime listesi",
@@ -172,13 +194,15 @@ export const topicContent204: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Deyimsel Dil Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Deyimsel Dil Yapıları" başlığı altındadır.',
     },
     {
       id: "quiz-204-204-1-2",
       subtopicId: "204-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Deyimsel Dil Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Deyimsel Dil Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -192,7 +216,7 @@ export const topicContent204: TopicContent = {
       id: "quiz-204-204-1-3",
       subtopicId: "204-1",
       type: "multiple_choice",
-      prompt: "\"İleri Deyimsel Dil Yapıları\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Deyimsel Dil Yapıları" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -206,13 +230,8 @@ export const topicContent204: TopicContent = {
       id: "quiz-204-level",
       subtopicId: "204-1",
       type: "multiple_choice",
-      prompt: "\"İleri Deyimsel Dil Yapıları\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Belirsiz",
-        "Seviye yok",
-        "C2",
-      ],
+      prompt: '"İleri Deyimsel Dil Yapıları" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Belirsiz", "Seviye yok", "C2"],
       correctIndex: 3,
       explanation: "Bu konu C2 seviyesindedir.",
     },

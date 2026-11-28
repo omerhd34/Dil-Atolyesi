@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent96: TopicContent = {
   topicId: "96",
+  level: "B1",
+  title: "Bağlayıcı İfadeler",
+  titleEng: "Linking Words",
+  titleEx: "However, Therefore, Moreover, Furthermore",
+  intro:
+    "Bu bölümde cümle ve paragraf bağını güçlendiren **\\however\\**, **\\therefore\\**, **\\moreover\\** gibi bağlayıcıları öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,36 +15,49 @@ export const topicContent96: TopicContent = {
         title: "Bağlayıcı İfadeler",
         titleEn: "Linking Words",
         paragraphs: [
-          "**Bağlayıcı İfadeler** konusu B1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\However\\**, **\\Therefore\\**, **\\Moreover\\**, **\\Furthermore\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\However\\** zıtlık (ama): **\\It was raining. However, we went out.\\**",
+          "**\\Therefore\\** sonuç: **\\He was ill. Therefore, he stayed home.\\**",
+          "**\\Moreover\\** / **\\furthermore\\** ek bilgi: **\\The plan is cheap. Moreover, it is effective.\\**",
+          "Kısa paragrafta üç farklı bağlayıcı kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Bağlayıcı ifadeler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "However",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "It was late; \\however\\, we kept working.",
+            tr: "Geç olmuştu; yine de çalışmaya devam ettik.",
+            note: "however",
           },
           {
-            en: "Therefore",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She studied hard. \\Therefore\\, she passed.",
+            tr: "Çok çalıştı. Bu yüzden geçti.",
+            note: "therefore",
           },
           {
-            en: "Moreover",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The food was tasty. \\Moreover\\, it was cheap.",
+            tr: "Yemek lezzetliydi. Üstelik ucuzdu.",
+            note: "moreover",
           },
           {
-            en: "Furthermore",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He is busy. \\Furthermore\\, he is travelling.",
+            tr: "Meşgul. Dahası, seyahatte.",
+            note: "furthermore",
           },
+          {
+            en: "I wanted to go. \\However\\, I was tired.",
+            tr: "Gitmek istedim. Ancak yorgundum.",
+            note: "virgüllü however",
+          },
+          {
+            en: "Sales dropped; \\therefore\\, prices were cut.",
+            tr: "Satışlar düştü; bu nedenle fiyatlar indirildi.",
+            note: "sonuç",
+          }
         ],
       },
     ],
@@ -48,7 +67,7 @@ export const topicContent96: TopicContent = {
       id: "96-ex-96-1-1",
       subtopicId: "96-1",
       type: "multiple_choice",
-      prompt: "\"Bağlayıcı İfadeler\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Bağlayıcı İfadeler" alt konusu hangi ana konuya aittir?',
       options: [
         "Bağlayıcı İfadeler",
         "Tamamen farklı bir konu",
@@ -56,13 +75,14 @@ export const topicContent96: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Bağlayıcı İfadeler\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Bağlayıcı İfadeler" başlığı altındadır.',
     },
     {
       id: "96-ex-96-1-2",
       subtopicId: "96-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Bağlayıcı İfadeler\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Bağlayıcı İfadeler" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +96,17 @@ export const topicContent96: TopicContent = {
       id: "96-tf-96-1-1",
       subtopicId: "96-1",
       type: "true_false",
-      prompt: "\"Bağlayıcı İfadeler\" başlığı \"Bağlayıcı İfadeler\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Bağlayıcı İfadeler" başlığı "Bağlayıcı İfadeler" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Bağlayıcı İfadeler\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Bağlayıcı İfadeler" konusu altında işlenir.',
     },
     {
       id: "96-fb-96-1-1",
       subtopicId: "96-1",
       type: "fill_blank",
-      prompt: "\"Bağlayıcı İfadeler\" konusu _____ seviyesine uygundur.",
+      prompt: '"Bağlayıcı İfadeler" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -174,7 +192,7 @@ export const topicContent96: TopicContent = {
       id: "quiz-96-96-1-1",
       subtopicId: "96-1",
       type: "multiple_choice",
-      prompt: "\"Bağlayıcı İfadeler\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Bağlayıcı İfadeler" alt konusu hangi ana konuya aittir?',
       options: [
         "Bağlayıcı İfadeler",
         "Tamamen farklı bir konu",
@@ -182,13 +200,14 @@ export const topicContent96: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Bağlayıcı İfadeler\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Bağlayıcı İfadeler" başlığı altındadır.',
     },
     {
       id: "quiz-96-96-1-2",
       subtopicId: "96-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Bağlayıcı İfadeler\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Bağlayıcı İfadeler" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -202,7 +221,7 @@ export const topicContent96: TopicContent = {
       id: "quiz-96-96-1-3",
       subtopicId: "96-1",
       type: "multiple_choice",
-      prompt: "\"Bağlayıcı İfadeler\" çalışırken hangisi doğrudur?",
+      prompt: '"Bağlayıcı İfadeler" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -216,13 +235,8 @@ export const topicContent96: TopicContent = {
       id: "quiz-96-level",
       subtopicId: "96-1",
       type: "multiple_choice",
-      prompt: "\"Bağlayıcı İfadeler\" konusu hangi seviyeye aittir?",
-      options: [
-        "B1",
-        "Belirsiz",
-        "Yanlış seviye",
-        "Seviye yok",
-      ],
+      prompt: '"Bağlayıcı İfadeler" konusu hangi seviyeye aittir?',
+      options: ["B1", "Belirsiz", "Yanlış seviye", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu B1 seviyesindedir.",
     },

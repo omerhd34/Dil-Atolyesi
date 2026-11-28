@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent114: TopicContent = {
   topicId: "114",
+  level: "B2",
+  title: "Needn't Have ve Didn't Need To",
+  titleEng: "Needn't Have vs Didn't Need To",
+  titleEx: "Needn't Have, Didn't Need To",
+  intro:
+    "Bu bölümde **\\needn't have\\** ve **\\didn't need to\\** arasındaki ince anlam farkını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,26 +15,49 @@ export const topicContent114: TopicContent = {
         title: "Needn't Have ve Didn't Need To",
         titleEn: "Needn't Have vs Didn't Need To",
         paragraphs: [
-          "**Needn't Have ve Didn't Need To** konusu B2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Needn't Have\\**, **\\Didn't Need To\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Didn't need to\\** yapmak zorunda değildim (yapmadım veya yaptım, önemli değil): **\\I didn't need to cook — we ordered pizza.\\**",
+          "**\\Needn't have\\** yaptım ama gereksizdi (pişmanlık): **\\I needn't have bought so much food.\\** (çok aldım, gerek yoktu)",
+          "İkisi de «gerek yoktu» ama ikincisi gereksiz yapılmış eylemi vurgular.",
+          "Aynı durumu iki yapıyla yorumla.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Needn't have / didn't need to",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Needn't Have",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\didn't need to\\ wake up early.",
+            tr: "Erken kalkmak zorunda değildim.",
+            note: "gerek yoktu",
           },
           {
-            en: "Didn't Need To",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\needn't have\\ woken up early.",
+            tr: "Erken kalkmama gerek yoktu (yine de kalktım).",
+            note: "gereksiz yaptım",
           },
+          {
+            en: "She \\didn't need to\\ pay; it \\was free\\.",
+            tr: "Ödemek zorunda değildi; ücretsizdi.",
+            note: "didn't need",
+          },
+          {
+            en: "We \\needn't have\\ taken\\ a taxi.",
+            tr: "Taksi almamıza gerek yoktu.",
+            note: "gereksiz harcama",
+          },
+          {
+            en: "He \\didn't need to\\ ask permission.",
+            tr: "İzin istemek zorunda değildi.",
+            note: "zorunluluk yok",
+          },
+          {
+            en: "You \\needn't have\\ apologised\\.",
+            tr: "Özür dilemene gerek yoktu.",
+            note: "fazladan özür",
+          }
         ],
       },
     ],
@@ -38,7 +67,8 @@ export const topicContent114: TopicContent = {
       id: "114-ex-114-1-1",
       subtopicId: "114-1",
       type: "multiple_choice",
-      prompt: "\"Needn't Have ve Didn't Need To\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        "\"Needn't Have ve Didn't Need To\" alt konusu hangi ana konuya aittir?",
       options: [
         "Needn't Have ve Didn't Need To",
         "Tamamen farklı bir konu",
@@ -46,13 +76,15 @@ export const topicContent114: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Needn't Have ve Didn't Need To\" başlığı altındadır.",
+      explanation:
+        "Bu alt konu \"Needn't Have ve Didn't Need To\" başlığı altındadır.",
     },
     {
       id: "114-ex-114-1-2",
       subtopicId: "114-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Needn't Have ve Didn't Need To\" için doğru yaklaşım hangisidir?",
+      prompt:
+        "B2 seviyesindeki \"Needn't Have ve Didn't Need To\" için doğru yaklaşım hangisidir?",
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +98,19 @@ export const topicContent114: TopicContent = {
       id: "114-tf-114-1-1",
       subtopicId: "114-1",
       type: "true_false",
-      prompt: "\"Needn't Have ve Didn't Need To\" başlığı \"Needn't Have ve Didn't Need To\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        "\"Needn't Have ve Didn't Need To\" başlığı \"Needn't Have ve Didn't Need To\" konusunun bir parçasıdır.",
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Needn't Have ve Didn't Need To\" konusu altında işlenir.",
+      explanation:
+        "Bu alt başlık \"Needn't Have ve Didn't Need To\" konusu altında işlenir.",
     },
     {
       id: "114-fb-114-1-1",
       subtopicId: "114-1",
       type: "fill_blank",
-      prompt: "\"Needn't Have ve Didn't Need To\" konusu _____ seviyesine uygundur.",
+      prompt:
+        "\"Needn't Have ve Didn't Need To\" konusu _____ seviyesine uygundur.",
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -164,7 +196,8 @@ export const topicContent114: TopicContent = {
       id: "quiz-114-114-1-1",
       subtopicId: "114-1",
       type: "multiple_choice",
-      prompt: "\"Needn't Have ve Didn't Need To\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        "\"Needn't Have ve Didn't Need To\" alt konusu hangi ana konuya aittir?",
       options: [
         "Tamamen farklı bir konu",
         "Sadece kelime listesi",
@@ -172,13 +205,15 @@ export const topicContent114: TopicContent = {
         "Needn't Have ve Didn't Need To",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Needn't Have ve Didn't Need To\" başlığı altındadır.",
+      explanation:
+        "Bu alt konu \"Needn't Have ve Didn't Need To\" başlığı altındadır.",
     },
     {
       id: "quiz-114-114-1-2",
       subtopicId: "114-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Needn't Have ve Didn't Need To\" için doğru yaklaşım hangisidir?",
+      prompt:
+        "B2 seviyesindeki \"Needn't Have ve Didn't Need To\" için doğru yaklaşım hangisidir?",
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -206,17 +241,14 @@ export const topicContent114: TopicContent = {
       id: "quiz-114-level",
       subtopicId: "114-1",
       type: "multiple_choice",
-      prompt: "\"Needn't Have ve Didn't Need To\" konusu hangi seviyeye aittir?",
-      options: [
-        "B2",
-        "Yanlış seviye",
-        "Belirsiz",
-        "Seviye yok",
-      ],
+      prompt:
+        "\"Needn't Have ve Didn't Need To\" konusu hangi seviyeye aittir?",
+      options: ["B2", "Yanlış seviye", "Belirsiz", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu B2 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Needn't Have ve Didn't Need To konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "Needn't Have ve Didn't Need To konusunu pekiştiren quiz. Başarılar.",
 };

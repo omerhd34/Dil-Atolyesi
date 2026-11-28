@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent69: TopicContent = {
   topicId: "69",
+  level: "B1",
+  title: "Geçmişin Geçmişi",
+  titleEng: "Past Perfect",
+  titleEx: "Had + Past Participle, Before, After",
+  intro:
+    "Bu bölümde **\\had\\** + üçüncü hâl ile geçmişteki bir olaydan **daha önce** gerçekleşeni anlatan **\\Past Perfect\\** (geçmişin geçmişi) yapısını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent69: TopicContent = {
         title: "Geçmişin Geçmişi",
         titleEn: "Past Perfect",
         paragraphs: [
-          "Past perfect iki geçmiş olayı sıraya koyar; önce tamamlanan eylemi işaret eder. Kartta gördüğün kalıplar arasında **\\Had + Past Participle\\**, **\\Before\\**, **\\After\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Past Perfect\\**: **\\had + V3\\**. Referans noktası geçmişteyken ondan önce olan eylem: **\\When I arrived, the train had already left.\\**",
+          "**\\Already\\**, **\\before\\**, **\\after\\**, **\\by the time\\** bu yapıyla sık kullanılır: **\\By the time we got there, they had eaten everything.\\**",
+          "İki geçmiş olayı sıralarken önce olan **\\Past Perfect\\**, sonra olan **\\Past Simple\\** ile ifade edilir.",
+          "İki cümlelik mini öykü yaz: önce olan olay **\\Past Perfect\\**, sonra olan **\\Past Simple\\** olsun.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Past Perfect örnekleri",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Had + Past Participle",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\had finished\\ before she \\arrived\\.",
+            tr: "O gelmeden önce bitirmiştim.",
+            note: "before",
           },
           {
-            en: "Before",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\had never seen\\ snow before that day.",
+            tr: "O güne kadar hiç kar görmemişti.",
+            note: "deneyim",
           },
           {
-            en: "After",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\By the time\\ we \\left\\, they \\had cleaned\\ the house.",
+            tr: "Ayrıldığımızda evi temizlemişlerdi.",
+            note: "by the time",
           },
+          {
+            en: "He \\had already eaten\\ when I \\called\\.",
+            tr: "Aradığımda çoktan yemek yemişti.",
+            note: "already",
+          },
+          {
+            en: "After I \\had locked\\ the door, I \\went\\ to bed.",
+            tr: "Kapıyı kilitledikten sonra yattım.",
+            note: "after",
+          },
+          {
+            en: "They \\had lived\\ there for years before they \\moved\\.",
+            tr: "Taşınmadan önce yıllarca orada yaşamışlardı.",
+            note: "for + Perfect",
+          }
         ],
       },
     ],
@@ -43,7 +67,7 @@ export const topicContent69: TopicContent = {
       id: "69-ex-69-1-1",
       subtopicId: "69-1",
       type: "multiple_choice",
-      prompt: "\"Geçmişin Geçmişi\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Geçmişin Geçmişi" alt konusu hangi ana konuya aittir?',
       options: [
         "Geçmişin Geçmişi",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent69: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Geçmişin Geçmişi\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Geçmişin Geçmişi" başlığı altındadır.',
     },
     {
       id: "69-ex-69-1-2",
       subtopicId: "69-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Geçmişin Geçmişi\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Geçmişin Geçmişi" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,17 @@ export const topicContent69: TopicContent = {
       id: "69-tf-69-1-1",
       subtopicId: "69-1",
       type: "true_false",
-      prompt: "\"Geçmişin Geçmişi\" başlığı \"Geçmişin Geçmişi\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Geçmişin Geçmişi" başlığı "Geçmişin Geçmişi" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Geçmişin Geçmişi\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Geçmişin Geçmişi" konusu altında işlenir.',
     },
     {
       id: "69-fb-69-1-1",
       subtopicId: "69-1",
       type: "fill_blank",
-      prompt: "\"Geçmişin Geçmişi\" konusu _____ seviyesine uygundur.",
+      prompt: '"Geçmişin Geçmişi" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -169,7 +192,7 @@ export const topicContent69: TopicContent = {
       id: "quiz-69-69-1-1",
       subtopicId: "69-1",
       type: "multiple_choice",
-      prompt: "\"Geçmişin Geçmişi\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Geçmişin Geçmişi" alt konusu hangi ana konuya aittir?',
       options: [
         "Geçmişin Geçmişi",
         "Sadece kelime listesi",
@@ -177,13 +200,14 @@ export const topicContent69: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Geçmişin Geçmişi\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Geçmişin Geçmişi" başlığı altındadır.',
     },
     {
       id: "quiz-69-69-1-2",
       subtopicId: "69-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Geçmişin Geçmişi\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Geçmişin Geçmişi" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -197,7 +221,7 @@ export const topicContent69: TopicContent = {
       id: "quiz-69-69-1-3",
       subtopicId: "69-1",
       type: "multiple_choice",
-      prompt: "\"Geçmişin Geçmişi\" çalışırken hangisi doğrudur?",
+      prompt: '"Geçmişin Geçmişi" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -211,13 +235,8 @@ export const topicContent69: TopicContent = {
       id: "quiz-69-level",
       subtopicId: "69-1",
       type: "multiple_choice",
-      prompt: "\"Geçmişin Geçmişi\" konusu hangi seviyeye aittir?",
-      options: [
-        "B1",
-        "Seviye yok",
-        "Belirsiz",
-        "Yanlış seviye",
-      ],
+      prompt: '"Geçmişin Geçmişi" konusu hangi seviyeye aittir?',
+      options: ["B1", "Seviye yok", "Belirsiz", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu B1 seviyesindedir.",
     },

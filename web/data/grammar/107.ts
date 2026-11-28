@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent107: TopicContent = {
   topicId: "107",
+  level: "B2",
+  title: "İleri Koşul Yapıları",
+  titleEng: "Advanced Conditional Structures",
+  titleEx: "Unless, Provided That, Supposing, Otherwise",
+  intro:
+    "Bu bölümde **\\unless\\**, **\\provided that\\**, **\\supposing\\**, **\\otherwise\\** ile ileri düzey koşul anlatımını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,36 +15,49 @@ export const topicContent107: TopicContent = {
         title: "İleri Koşul Yapıları",
         titleEn: "Advanced Conditional Structures",
         paragraphs: [
-          "Koşul cümlelerinde şart ve sonuç ilişkisini net kurarsın. Kartta gördüğün kalıplar arasında **\\Unless\\**, **\\Provided That\\**, **\\Supposing\\**, **\\Otherwise\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Supposing (that)\\** «diyelim ki»: **\\Supposing you won, what would you do?\\**",
+          "**\\Otherwise\\** «aksi hâlde»: **\\Hurry, otherwise you'll be late.\\**",
+          "**\\Provided that\\** şartı netleştirir; resmi sözleşme dilinde yaygındır.",
+          "Aynı uyarıyı **\\unless\\** ve **\\otherwise\\** ile iki biçimde yaz.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "İleri koşul yapıları",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Unless",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Supposing\\ you \\lost\\ your passport, what \\would you do\\?",
+            tr: "Diyelim ki pasaportunu kaybettin, ne yapardın?",
+            note: "supposing",
           },
           {
-            en: "Provided That",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Leave now, \\otherwise\\ you \\will miss\\ the train.",
+            tr: "Hemen çık, yoksa treni kaçırırsın.",
+            note: "otherwise",
           },
           {
-            en: "Supposing",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I'll sign \\provided that\\ the terms \\are\\ fair.",
+            tr: "Şartlar adilse imzalarım.",
+            note: "provided that",
           },
           {
-            en: "Otherwise",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "You \\can't enter\\ \\unless\\ you \\have\\ a ticket.",
+            tr: "Biletin yoksa giremezsin.",
+            note: "unless",
           },
+          {
+            en: "\\Suppose\\ it \\rains\\ — \\shall we cancel\\?",
+            tr: "Yağmur yağarsa iptal edelim mi?",
+            note: "suppose",
+          },
+          {
+            en: "Save your work; \\otherwise\\ you \\might lose\\ it.",
+            tr: "İşini kaydet; yoksa kaybedebilirsin.",
+            note: "otherwise + might",
+          }
         ],
       },
     ],
@@ -48,7 +67,7 @@ export const topicContent107: TopicContent = {
       id: "107-ex-107-1-1",
       subtopicId: "107-1",
       type: "multiple_choice",
-      prompt: "\"İleri Koşul Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Koşul Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Koşul Yapıları",
         "Tamamen farklı bir konu",
@@ -56,13 +75,14 @@ export const topicContent107: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Koşul Yapıları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Koşul Yapıları" başlığı altındadır.',
     },
     {
       id: "107-ex-107-1-2",
       subtopicId: "107-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"İleri Koşul Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "İleri Koşul Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +96,18 @@ export const topicContent107: TopicContent = {
       id: "107-tf-107-1-1",
       subtopicId: "107-1",
       type: "true_false",
-      prompt: "\"İleri Koşul Yapıları\" başlığı \"İleri Koşul Yapıları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Koşul Yapıları" başlığı "İleri Koşul Yapıları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Koşul Yapıları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Koşul Yapıları" konusu altında işlenir.',
     },
     {
       id: "107-fb-107-1-1",
       subtopicId: "107-1",
       type: "fill_blank",
-      prompt: "\"İleri Koşul Yapıları\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Koşul Yapıları" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -174,7 +193,7 @@ export const topicContent107: TopicContent = {
       id: "quiz-107-107-1-1",
       subtopicId: "107-1",
       type: "multiple_choice",
-      prompt: "\"İleri Koşul Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Koşul Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "İleri Koşul Yapıları",
@@ -182,13 +201,14 @@ export const topicContent107: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: "Bu alt konu \"İleri Koşul Yapıları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Koşul Yapıları" başlığı altındadır.',
     },
     {
       id: "quiz-107-107-1-2",
       subtopicId: "107-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"İleri Koşul Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "İleri Koşul Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -202,7 +222,7 @@ export const topicContent107: TopicContent = {
       id: "quiz-107-107-1-3",
       subtopicId: "107-1",
       type: "multiple_choice",
-      prompt: "\"İleri Koşul Yapıları\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Koşul Yapıları" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -216,13 +236,8 @@ export const topicContent107: TopicContent = {
       id: "quiz-107-level",
       subtopicId: "107-1",
       type: "multiple_choice",
-      prompt: "\"İleri Koşul Yapıları\" konusu hangi seviyeye aittir?",
-      options: [
-        "B2",
-        "Belirsiz",
-        "Yanlış seviye",
-        "Seviye yok",
-      ],
+      prompt: '"İleri Koşul Yapıları" konusu hangi seviyeye aittir?',
+      options: ["B2", "Belirsiz", "Yanlış seviye", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu B2 seviyesindedir.",
     },

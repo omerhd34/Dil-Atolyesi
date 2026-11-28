@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent23: TopicContent = {
   topicId: "23",
+  level: "A1",
+  title: "Temel Bağlaçlar",
+  titleEng: "Basic Conjunctions",
+  titleEx: "And, But, Or, Because",
+  intro:
+    "Bu bölümde **\\And\\**, **\\But\\**, **\\Or\\** ve **\\Because\\** bağlaçlarını kullanarak iki fikri **birleştirmeyi**, **karşıtlaştırmayı**, **seçenek sunmayı** ve **sebep belirtmeyi** öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,38 @@ export const topicContent23: TopicContent = {
         title: "Temel Bağlaçlar",
         titleEn: "Basic Conjunctions",
         paragraphs: [
-          "**Temel Bağlaçlar** konusu A1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\And\\**, **\\But\\**, **\\Or\\**, **\\Because\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Bağlaçlar kelime, öbek veya cümleleri birbirine bağlar. **\\And\\** ekler veya sıralar: **\\I have a brother and a sister.\\** **\\But\\** zıtlık getirir: **\\I am tired but happy.\\**",
+          "**\\Or\\** seçenek veya alternatif sunar: **\\Tea or coffee?\\** **\\Because\\** sebep açıklar ve genelde **cevap cümlesi** rolünde kullanılır: **\\I stayed home because I was ill.\\**",
+          "A1 düzeyinde bağlaçlar çoğu zaman **iki yüklem** veya **iki özne** arasında durur; virgül kullanımı ileri seviyede ayrıntılanır. **\\Because\\** ile başlayan cümle tek başına soru cevabı olabilir.",
+          "İki kısa cümleyi bir **\\and\\** veya **\\but\\** ile birleştirerek pratik yap. Neden sorusuna **\\because\\** ile yanıt ver.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Bağlaçlar",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "And",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Bread \\and\\ butter",
+            tr: "Ekmek ve tereyağı",
+            note: "and — ekleme",
           },
           {
-            en: "But",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Small \\but\\ cosy",
+            tr: "Küçük ama rahat",
+            note: "but — zıtlık",
           },
           {
-            en: "Or",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Walk \\or\\ take the bus?",
+            tr: "Yürüyelim mi otobüs mü?",
+            note: "or — seçenek",
           },
           {
-            en: "Because",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I'm late \\because\\ traffic was bad.",
+            tr: "Trafik kötüydü diye geç kaldım.",
+            note: "because — sebep",
           },
         ],
       },
@@ -48,7 +57,7 @@ export const topicContent23: TopicContent = {
       id: "23-ex-23-1-1",
       subtopicId: "23-1",
       type: "multiple_choice",
-      prompt: "\"Temel Bağlaçlar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Temel Bağlaçlar" alt konusu hangi ana konuya aittir?',
       options: [
         "Temel Bağlaçlar",
         "Tamamen farklı bir konu",
@@ -56,13 +65,14 @@ export const topicContent23: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Temel Bağlaçlar\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Temel Bağlaçlar" başlığı altındadır.',
     },
     {
       id: "23-ex-23-1-2",
       subtopicId: "23-1",
       type: "multiple_choice",
-      prompt: "A1 seviyesindeki \"Temel Bağlaçlar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A1 seviyesindeki "Temel Bağlaçlar" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +86,17 @@ export const topicContent23: TopicContent = {
       id: "23-tf-23-1-1",
       subtopicId: "23-1",
       type: "true_false",
-      prompt: "\"Temel Bağlaçlar\" başlığı \"Temel Bağlaçlar\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Temel Bağlaçlar" başlığı "Temel Bağlaçlar" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Temel Bağlaçlar\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Temel Bağlaçlar" konusu altında işlenir.',
     },
     {
       id: "23-fb-23-1-1",
       subtopicId: "23-1",
       type: "fill_blank",
-      prompt: "\"Temel Bağlaçlar\" konusu _____ seviyesine uygundur.",
+      prompt: '"Temel Bağlaçlar" konusu _____ seviyesine uygundur.',
       answer: "A1",
       explanation: "Bu konu A1 seviyesindedir.",
     },
@@ -174,7 +182,7 @@ export const topicContent23: TopicContent = {
       id: "quiz-23-23-1-1",
       subtopicId: "23-1",
       type: "multiple_choice",
-      prompt: "\"Temel Bağlaçlar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Temel Bağlaçlar" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Hiçbiri",
@@ -182,13 +190,14 @@ export const topicContent23: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Temel Bağlaçlar\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Temel Bağlaçlar" başlığı altındadır.',
     },
     {
       id: "quiz-23-23-1-2",
       subtopicId: "23-1",
       type: "multiple_choice",
-      prompt: "A1 seviyesindeki \"Temel Bağlaçlar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A1 seviyesindeki "Temel Bağlaçlar" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -202,7 +211,7 @@ export const topicContent23: TopicContent = {
       id: "quiz-23-23-1-3",
       subtopicId: "23-1",
       type: "multiple_choice",
-      prompt: "\"Temel Bağlaçlar\" çalışırken hangisi doğrudur?",
+      prompt: '"Temel Bağlaçlar" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -216,13 +225,8 @@ export const topicContent23: TopicContent = {
       id: "quiz-23-level",
       subtopicId: "23-1",
       type: "multiple_choice",
-      prompt: "\"Temel Bağlaçlar\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "A1",
-        "Seviye yok",
-        "Belirsiz",
-      ],
+      prompt: '"Temel Bağlaçlar" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "A1", "Seviye yok", "Belirsiz"],
       correctIndex: 1,
       explanation: "Bu konu A1 seviyesindedir.",
     },

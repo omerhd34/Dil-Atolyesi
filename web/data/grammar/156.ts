@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent156: TopicContent = {
   topicId: "156",
+  level: "C1",
+  title: "İleri Ettirgen Yapılar",
+  titleEng: "Advanced Causative Structures",
+  titleEx: "Have Done, Get Done, Causative Patterns",
+  intro:
+    "Bu bölümde **İleri Ettirgen Yapılar** konusunda **\\Have Done\\**, **\\Get Done\\**, **\\Causative Patterns\\** kullanarak edilgen ve ettirgen yapıları öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent156: TopicContent = {
         title: "İleri Ettirgen Yapılar",
         titleEn: "Advanced Causative Structures",
         paragraphs: [
-          "**İleri Ettirgen Yapılar** konusu C1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Have Done\\**, **\\Get Done\\**, **\\Causative Patterns\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Ettirgen Yapılar** ****\\Have Done\\**, **\\Get Done\\**, **\\Causative Patterns\\**** özneyi eylemden çok sürece taşır.",
+          "**\\Advanced Passive\\** / **\\Impersonal Passive\\** (ör. **\\It is said that…\\**) raporlarda sıktır. **\\To Be Done\\**, **\\Being Done\\**, **\\Passive -ing\\** tamamlama kalıplarıdır.",
+          "**\\Has Been Done\\** / **\\Had Been Built\\** perfect pasif zinciri kurar. **\\Have Done\\** / **\\Get Done\\** ettirgen varyantlardır.",
+          "Haber cümlesi: aktifi pasife çevir; **\\Have Done\\** ile özne bilinmiyorsa impersonel kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Have Done",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Have Done\\ — I had the mechanic check the brakes.",
+            tr: "Frenleri kontrol ettirmek için tamirciye verdim.",
+            note: "causative",
           },
           {
-            en: "Get Done",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Have Done\\ — We will have the documents translated by Friday.",
+            tr: "Belgeleri Cuma'ya kadar çevirtiriz.",
+            note: "Have Done",
           },
           {
-            en: "Causative Patterns",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Get Done\\ — I need to get my hair done before the interview.",
+            tr: "Görüşmeden önce saçımı yaptırmam lazım.",
+            note: "Get Done",
+          },
+          {
+            en: "\\Get Done\\ — They got the roof repaired after the hail.",
+            tr: "Dolu sonrası çatıyı onarttılar.",
+            note: "Get Done",
+          },
+          {
+            en: "\\Causative Patterns\\ — She made him rewrite the whole paragraph.",
+            tr: "Tüm paragrafı yeniden yazmasını sağladı.",
+            note: "Causative Patterns",
+          },
+          {
+            en: "\\Causative Patterns\\ — Let me have them send the invoice again.",
+            tr: "Faturayı yeniden göndermelerini sağlayayım.",
+            note: "Causative Patterns",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent156: TopicContent = {
       id: "156-ex-156-1-1",
       subtopicId: "156-1",
       type: "multiple_choice",
-      prompt: "\"İleri Ettirgen Yapılar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Ettirgen Yapılar" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Ettirgen Yapılar",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent156: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Ettirgen Yapılar\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Ettirgen Yapılar" başlığı altındadır.',
     },
     {
       id: "156-ex-156-1-2",
       subtopicId: "156-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Ettirgen Yapılar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Ettirgen Yapılar" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,18 @@ export const topicContent156: TopicContent = {
       id: "156-tf-156-1-1",
       subtopicId: "156-1",
       type: "true_false",
-      prompt: "\"İleri Ettirgen Yapılar\" başlığı \"İleri Ettirgen Yapılar\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Ettirgen Yapılar" başlığı "İleri Ettirgen Yapılar" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Ettirgen Yapılar\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Ettirgen Yapılar" konusu altında işlenir.',
     },
     {
       id: "156-fb-156-1-1",
       subtopicId: "156-1",
       type: "fill_blank",
-      prompt: "\"İleri Ettirgen Yapılar\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Ettirgen Yapılar" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -169,7 +193,7 @@ export const topicContent156: TopicContent = {
       id: "quiz-156-156-1-1",
       subtopicId: "156-1",
       type: "multiple_choice",
-      prompt: "\"İleri Ettirgen Yapılar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Ettirgen Yapılar" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Tamamen farklı bir konu",
@@ -177,13 +201,14 @@ export const topicContent156: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"İleri Ettirgen Yapılar\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Ettirgen Yapılar" başlığı altındadır.',
     },
     {
       id: "quiz-156-156-1-2",
       subtopicId: "156-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Ettirgen Yapılar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Ettirgen Yapılar" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -197,7 +222,7 @@ export const topicContent156: TopicContent = {
       id: "quiz-156-156-1-3",
       subtopicId: "156-1",
       type: "multiple_choice",
-      prompt: "\"İleri Ettirgen Yapılar\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Ettirgen Yapılar" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -211,13 +236,8 @@ export const topicContent156: TopicContent = {
       id: "quiz-156-level",
       subtopicId: "156-1",
       type: "multiple_choice",
-      prompt: "\"İleri Ettirgen Yapılar\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "C1",
-        "Yanlış seviye",
-      ],
+      prompt: '"İleri Ettirgen Yapılar" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "C1", "Yanlış seviye"],
       correctIndex: 2,
       explanation: "Bu konu C1 seviyesindedir.",
     },

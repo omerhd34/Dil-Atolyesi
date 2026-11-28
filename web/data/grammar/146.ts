@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent146: TopicContent = {
   topicId: "146",
+  level: "C1",
+  title: "İleri Modal Perfect Yapıları",
+  titleEng: "Advanced Modal Perfect Structures",
+  titleEx: "Could Have Been, Might Have Been",
+  intro:
+    "Bu bölümde **İleri Modal Perfect Yapıları** konusunda **\\Could Have Been\\**, **\\Might Have Been\\** kullanarak modal perfect ile geçmişe yönelik çıkarımı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,25 +15,38 @@ export const topicContent146: TopicContent = {
         title: "İleri Modal Perfect Yapıları",
         titleEn: "Advanced Modal Perfect Structures",
         paragraphs: [
-          "Modal fiiller zorunluluk, olasılık, izin ve çıkarım gibi anlamları taşır. Kartta gördüğün kalıplar arasında **\\Could Have Been\\**, **\\Might Have Been\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Modal Perfect Yapıları** ****\\Could Have Been\\**, **\\Might Have Been\\**** geçmişe dönük olasılık ve çıkarım kurar.",
+          "**\\Could Have Been\\** / **\\Might Have Been\\** düşük kesinlikli geçmiş olasılık verir.",
+          "**\\Must Have\\** güçlü çıkarım, **\\Can't Have\\** imkânsızlık bildirir. **\\Deduction\\** bağlam kanıtıyla güçlenir.",
+          "Olay anlat: izlerden **\\Could Have Been\\** ile kesin, **\\Might Have Been\\** ile elenen yorum yap.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Could Have Been",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The mistake \\could have been\\ avoided with better planning.",
+            tr: "Hata daha iyi planlamayla önlenebilirdi.",
+            note: "Could Have Been",
           },
           {
-            en: "Might Have Been",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "It \\could have been\\ worse, honestly.",
+            tr: "Dürüst olmak gerekirse daha kötü olabilirdi.",
+            note: "Could Have Been",
+          },
+          {
+            en: "He \\might have been\\ joking, but nobody laughed.",
+            tr: "Şaka yapıyor olabilir ama kimse gülmedi.",
+            note: "Might Have Been",
+          },
+          {
+            en: "The signal \\might have been\\ lost in the tunnel.",
+            tr: "Sinyal tünelde kaybolmuş olabilir.",
+            note: "Might Have Been",
           },
         ],
       },
@@ -38,7 +57,8 @@ export const topicContent146: TopicContent = {
       id: "146-ex-146-1-1",
       subtopicId: "146-1",
       type: "multiple_choice",
-      prompt: "\"İleri Modal Perfect Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Modal Perfect Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Modal Perfect Yapıları",
         "Tamamen farklı bir konu",
@@ -46,13 +66,15 @@ export const topicContent146: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Modal Perfect Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Modal Perfect Yapıları" başlığı altındadır.',
     },
     {
       id: "146-ex-146-1-2",
       subtopicId: "146-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Modal Perfect Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Modal Perfect Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +88,19 @@ export const topicContent146: TopicContent = {
       id: "146-tf-146-1-1",
       subtopicId: "146-1",
       type: "true_false",
-      prompt: "\"İleri Modal Perfect Yapıları\" başlığı \"İleri Modal Perfect Yapıları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Modal Perfect Yapıları" başlığı "İleri Modal Perfect Yapıları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Modal Perfect Yapıları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Modal Perfect Yapıları" konusu altında işlenir.',
     },
     {
       id: "146-fb-146-1-1",
       subtopicId: "146-1",
       type: "fill_blank",
-      prompt: "\"İleri Modal Perfect Yapıları\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"İleri Modal Perfect Yapıları" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -164,7 +186,8 @@ export const topicContent146: TopicContent = {
       id: "quiz-146-146-1-1",
       subtopicId: "146-1",
       type: "multiple_choice",
-      prompt: "\"İleri Modal Perfect Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Modal Perfect Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Hiçbiri",
@@ -172,13 +195,15 @@ export const topicContent146: TopicContent = {
         "İleri Modal Perfect Yapıları",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"İleri Modal Perfect Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Modal Perfect Yapıları" başlığı altındadır.',
     },
     {
       id: "quiz-146-146-1-2",
       subtopicId: "146-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Modal Perfect Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Modal Perfect Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -192,7 +217,7 @@ export const topicContent146: TopicContent = {
       id: "quiz-146-146-1-3",
       subtopicId: "146-1",
       type: "multiple_choice",
-      prompt: "\"İleri Modal Perfect Yapıları\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Modal Perfect Yapıları" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -206,17 +231,13 @@ export const topicContent146: TopicContent = {
       id: "quiz-146-level",
       subtopicId: "146-1",
       type: "multiple_choice",
-      prompt: "\"İleri Modal Perfect Yapıları\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Belirsiz",
-        "Seviye yok",
-        "C1",
-      ],
+      prompt: '"İleri Modal Perfect Yapıları" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Belirsiz", "Seviye yok", "C1"],
       correctIndex: 3,
       explanation: "Bu konu C1 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "İleri Modal Perfect Yapıları konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "İleri Modal Perfect Yapıları konusunu pekiştiren quiz. Başarılar.",
 };

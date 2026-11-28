@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent205: TopicContent = {
   topicId: "205",
+  level: "C2",
+  title: "İleri Eşdizim Kalıpları",
+  titleEng: "Advanced Collocational Patterns",
+  titleEx: "Collocations, Strong, Weak",
+  intro:
+    "Bu bölümde **İleri Eşdizim Kalıpları** konusunda **\\Collocations\\**, **\\Strong\\**, **\\Weak\\** kullanarak bağlama göre anlam ve üslup seçimini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent205: TopicContent = {
         title: "İleri Eşdizim Kalıpları",
         titleEn: "Advanced Collocational Patterns",
         paragraphs: [
-          "İleri düzeyde anlamı milimetrik seçer, karmaşık metinleri güvenle kurarsın. Kartta gördüğün kalıplar arasında **\\Collocations\\**, **\\Strong\\**, **\\Weak\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Eşdizim Kalıpları** ****\\Collocations\\**, **\\Strong\\**, **\\Weak\\**** sözcüğün bağlamdaki gerçek işlevini inceler; sözlük anlamı yetmez.",
+          "**\\Pragmatics\\** ve **\\Context\\** konuşmacı niyetini belirler. **\\Speaker Meaning\\** bazen kelime kelime çeviriden farklıdır.",
+          "**\\Implicature\\**, **\\Presupposition\\**, **\\Grice\\** ima teorisiyle ilişkilidir. **\\Register\\**, **\\Irony\\**, **\\Collocations\\** üslup seçimini etkiler.",
+          "Kısa diyalog yaz: bir cümlede **\\Collocations\\**, birinde **\\Weak\\** farkını hissettir.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Collocations",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Strong \\collocations\\ sound native immediately.",
+            tr: "Güçlü eşdizimler hemen ana dil gibi duyulur.",
+            note: "Collocations",
           },
           {
-            en: "Strong",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Weak \\collocations\\ still communicate but feel off.",
+            tr: "Zayıf eşdizimler anlaşılır ama yapay durur.",
+            note: "Collocations",
           },
           {
-            en: "Weak",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Strong\\ collocations pair common verbs with nouns.",
+            tr: "Güçlü eşdizimler yaygın fiilleri isimlerle eşleştirir.",
+            note: "Strong",
+          },
+          {
+            en: "She has a \\strong\\ grasp of idioms.",
+            tr: "Deyimlere güçlü bir hâkimiyeti var.",
+            note: "Strong",
+          },
+          {
+            en: "\\Weak\\ tea pairs naturally in English collocations.",
+            tr: "Weak tea İngilizcede doğal bir eşdizimdir.",
+            note: "Weak",
+          },
+          {
+            en: "Avoid \\weak\\ verb–noun pairs in formal drafts.",
+            tr: "Resmî taslaklarda zayıf fiil–isim çiftlerinden kaçın.",
+            note: "Weak",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent205: TopicContent = {
       id: "205-ex-205-1-1",
       subtopicId: "205-1",
       type: "multiple_choice",
-      prompt: "\"İleri Eşdizim Kalıpları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Eşdizim Kalıpları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Eşdizim Kalıpları",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent205: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Eşdizim Kalıpları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Eşdizim Kalıpları" başlığı altındadır.',
     },
     {
       id: "205-ex-205-1-2",
       subtopicId: "205-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Eşdizim Kalıpları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Eşdizim Kalıpları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,18 @@ export const topicContent205: TopicContent = {
       id: "205-tf-205-1-1",
       subtopicId: "205-1",
       type: "true_false",
-      prompt: "\"İleri Eşdizim Kalıpları\" başlığı \"İleri Eşdizim Kalıpları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Eşdizim Kalıpları" başlığı "İleri Eşdizim Kalıpları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Eşdizim Kalıpları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Eşdizim Kalıpları" konusu altında işlenir.',
     },
     {
       id: "205-fb-205-1-1",
       subtopicId: "205-1",
       type: "fill_blank",
-      prompt: "\"İleri Eşdizim Kalıpları\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Eşdizim Kalıpları" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -169,7 +193,7 @@ export const topicContent205: TopicContent = {
       id: "quiz-205-205-1-1",
       subtopicId: "205-1",
       type: "multiple_choice",
-      prompt: "\"İleri Eşdizim Kalıpları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Eşdizim Kalıpları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Eşdizim Kalıpları",
         "Sadece kelime listesi",
@@ -177,13 +201,14 @@ export const topicContent205: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Eşdizim Kalıpları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Eşdizim Kalıpları" başlığı altındadır.',
     },
     {
       id: "quiz-205-205-1-2",
       subtopicId: "205-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Eşdizim Kalıpları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Eşdizim Kalıpları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +222,7 @@ export const topicContent205: TopicContent = {
       id: "quiz-205-205-1-3",
       subtopicId: "205-1",
       type: "multiple_choice",
-      prompt: "\"İleri Eşdizim Kalıpları\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Eşdizim Kalıpları" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -211,13 +236,8 @@ export const topicContent205: TopicContent = {
       id: "quiz-205-level",
       subtopicId: "205-1",
       type: "multiple_choice",
-      prompt: "\"İleri Eşdizim Kalıpları\" konusu hangi seviyeye aittir?",
-      options: [
-        "C2",
-        "Belirsiz",
-        "Yanlış seviye",
-        "Seviye yok",
-      ],
+      prompt: '"İleri Eşdizim Kalıpları" konusu hangi seviyeye aittir?',
+      options: ["C2", "Belirsiz", "Yanlış seviye", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu C2 seviyesindedir.",
     },

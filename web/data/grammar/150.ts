@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent150: TopicContent = {
   topicId: "150",
+  level: "C1",
+  title: "İleri Subjunctive",
+  titleEng: "Advanced Subjunctive Mood",
+  titleEx: "Subjunctive, Were, Be, Mandative",
+  intro:
+    "Bu bölümde **İleri Subjunctive** konusunda **\\Subjunctive\\**, **\\Were\\**, **\\Be\\** ve **\\Mandative\\** yapılarını kullanarak subjunctive ile öneri, istek ve resmî ifadeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,48 @@ export const topicContent150: TopicContent = {
         title: "İleri Subjunctive",
         titleEn: "Advanced Subjunctive Mood",
         paragraphs: [
-          "**İleri Subjunctive** konusu C1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Subjunctive\\**, **\\Were\\**, **\\Be\\**, **\\Mandative\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Subjunctive** ****\\Subjunctive\\**, **\\Were\\**, **\\Be\\**, **\\Mandative\\**** resmî istek, öneri ve sabit kalıplarda kullanılır.",
+          "**\\Subjunctive\\** özellikle **\\that\\** yan cümlesinde **yalın fiil** ister. **\\Were\\** ve **\\Be\\** hayali durumlarda görülür.",
+          "**\\Suggest That He Be\\** / **\\Insist That She Go\\** mandative örnekleridir. **\\Fixed Subjunctive\\** deyimsel kalıplarda kalır.",
+          "Toplantı notu yaz: bir **\\Subjunctive\\** önerisi ve bir **\\were\\** hayali cümle ekle.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Subjunctive",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Subjunctive\\ — It is vital that every student be present.",
+            tr: "Her öğrencinin hazır bulunması şarttır.",
+            note: "Subjunctive",
           },
           {
-            en: "Were",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Subjunctive\\ — They requested that the fee be reduced.",
+            tr: "Ücretin düşürülmesini talep ettiler.",
+            note: "Subjunctive",
           },
           {
-            en: "Be",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Were\\ I in your place, I would decline.",
+            tr: "Senin yerinde olsam reddederdim.",
+            note: "Were",
           },
           {
-            en: "Mandative",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "If she \\were\\ here, she would agree.",
+            tr: "Burada olsaydı kabul ederdi.",
+            note: "Were",
+          },
+          {
+            en: "It is essential that he \\be\\ informed immediately.",
+            tr: "Derhal bilgilendirilmesi şarttır.",
+            note: "Be",
+          },
+          {
+            en: "The rules require that all guests \\be\\ escorted.",
+            tr: "Kurallar tüm konukların refakat edilmesini gerektirir.",
+            note: "Be",
           },
         ],
       },
@@ -48,7 +67,7 @@ export const topicContent150: TopicContent = {
       id: "150-ex-150-1-1",
       subtopicId: "150-1",
       type: "multiple_choice",
-      prompt: "\"İleri Subjunctive\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Subjunctive" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Subjunctive",
         "Tamamen farklı bir konu",
@@ -56,13 +75,14 @@ export const topicContent150: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Subjunctive\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Subjunctive" başlığı altındadır.',
     },
     {
       id: "150-ex-150-1-2",
       subtopicId: "150-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Subjunctive\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Subjunctive" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +96,17 @@ export const topicContent150: TopicContent = {
       id: "150-tf-150-1-1",
       subtopicId: "150-1",
       type: "true_false",
-      prompt: "\"İleri Subjunctive\" başlığı \"İleri Subjunctive\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Subjunctive" başlığı "İleri Subjunctive" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Subjunctive\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "İleri Subjunctive" konusu altında işlenir.',
     },
     {
       id: "150-fb-150-1-1",
       subtopicId: "150-1",
       type: "fill_blank",
-      prompt: "\"İleri Subjunctive\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Subjunctive" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -174,7 +192,7 @@ export const topicContent150: TopicContent = {
       id: "quiz-150-150-1-1",
       subtopicId: "150-1",
       type: "multiple_choice",
-      prompt: "\"İleri Subjunctive\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Subjunctive" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Tamamen farklı bir konu",
@@ -182,13 +200,14 @@ export const topicContent150: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"İleri Subjunctive\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Subjunctive" başlığı altındadır.',
     },
     {
       id: "quiz-150-150-1-2",
       subtopicId: "150-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Subjunctive\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Subjunctive" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -202,7 +221,7 @@ export const topicContent150: TopicContent = {
       id: "quiz-150-150-1-3",
       subtopicId: "150-1",
       type: "multiple_choice",
-      prompt: "\"İleri Subjunctive\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Subjunctive" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -216,13 +235,8 @@ export const topicContent150: TopicContent = {
       id: "quiz-150-level",
       subtopicId: "150-1",
       type: "multiple_choice",
-      prompt: "\"İleri Subjunctive\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Yanlış seviye",
-        "C1",
-        "Seviye yok",
-      ],
+      prompt: '"İleri Subjunctive" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Yanlış seviye", "C1", "Seviye yok"],
       correctIndex: 2,
       explanation: "Bu konu C1 seviyesindedir.",
     },

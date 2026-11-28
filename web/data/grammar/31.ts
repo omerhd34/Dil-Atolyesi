@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent31: TopicContent = {
   topicId: "31",
+  level: "A2",
+  title: "To Be Fiilinin Geçmiş Hâli",
+  titleEng: "The Past Tense of the Verb 'To Be'",
+  titleEx: "Was / Were",
+  intro:
+    "Bu bölümde **to be** fiilinin geçmiş biçimlerini **\\was\\** ve **\\were\\** ile öğrenir; geçmişteki **durum, yer ve kimlik** cümlelerini olumlu, olumsuz ve soru olarak kurmayı pekiştirirsin.",
   lesson: {
     parts: [
       {
@@ -9,20 +15,43 @@ export const topicContent31: TopicContent = {
         title: "To Be Fiilinin Geçmiş Hâli",
         titleEn: "The Past Tense of the Verb 'To Be'",
         paragraphs: [
-          "**To Be Fiilinin Geçmiş Hâli** konusu A2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Was / Were\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Şimdiki zamanda **\\am / is / are\\** kullanırken geçmişte **\\was\\** ve **\\were\\** devreye girer. **\\I\\**, **\\he\\**, **\\she\\**, **\\it\\** ile **\\was\\**; **\\you\\**, **\\we\\**, **\\they\\** ile **\\were\\** kullanılır. **\\I was tired yesterday.\\** = Dün yorgundum.",
+          "Olumsuzda **\\not\\** **\\was\\** / **\\were\\** ile birleşir: **\\wasn't\\**, **\\weren't\\**. **\\She wasn't at home.\\** Soruda **\\was\\** veya **\\were\\** cümlenin başına gelir: **\\Were you busy?\\** — **\\Yes, I was.\\** / **\\No, I wasn't.\\**",
+          "Geçmiş **to be**, **Past Simple**daki eylem fiillerinden (**\\went\\**, **\\saw\\**) ayrılır: yalnızca durum, yer veya kimlik bildirir. **\\We were in London last summer.\\** eylem değil, konum anlatır.",
+          "Bir hafta sonunu üç cümleyle anlat: biri **\\was\\**, biri **\\were\\**, biri soru veya olumsuz olsun; her cümleye **\\yesterday\\** veya **\\last week\\** ekle.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Was / were örnekleri",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Was / Were",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\was\\ at school \\yesterday\\.",
+            tr: "Dün okuldaydım.",
+            note: "I → was",
+          },
+          {
+            en: "They \\were\\ happy.",
+            tr: "Mutlulardı.",
+            note: "they → were",
+          },
+          {
+            en: "He \\wasn't\\ ready.",
+            tr: "Hazır değildi.",
+            note: "wasn't",
+          },
+          {
+            en: "\\Were\\ you tired?",
+            tr: "Yorgun muydun?",
+            note: "Were … ?",
+          },
+          {
+            en: "It \\was\\ cold \\last night\\.",
+            tr: "Dün gece soğuktu.",
+            note: "it → was",
           },
         ],
       },
@@ -33,7 +62,8 @@ export const topicContent31: TopicContent = {
       id: "31-ex-31-1-1",
       subtopicId: "31-1",
       type: "multiple_choice",
-      prompt: "\"To Be Fiilinin Geçmiş Hâli\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"To Be Fiilinin Geçmiş Hâli" alt konusu hangi ana konuya aittir?',
       options: [
         "To Be Fiilinin Geçmiş Hâli",
         "Tamamen farklı bir konu",
@@ -41,13 +71,15 @@ export const topicContent31: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"To Be Fiilinin Geçmiş Hâli\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "To Be Fiilinin Geçmiş Hâli" başlığı altındadır.',
     },
     {
       id: "31-ex-31-1-2",
       subtopicId: "31-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"To Be Fiilinin Geçmiş Hâli\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "To Be Fiilinin Geçmiş Hâli" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -61,19 +93,18 @@ export const topicContent31: TopicContent = {
       id: "31-tf-31-1-1",
       subtopicId: "31-1",
       type: "true_false",
-      prompt: "\"To Be Fiilinin Geçmiş Hâli\" başlığı \"To Be Fiilinin Geçmiş Hâli\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"To Be Fiilinin Geçmiş Hâli" başlığı "To Be Fiilinin Geçmiş Hâli" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"To Be Fiilinin Geçmiş Hâli\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "To Be Fiilinin Geçmiş Hâli" konusu altında işlenir.',
     },
     {
       id: "31-fb-31-1-1",
       subtopicId: "31-1",
       type: "fill_blank",
-      prompt: "\"To Be Fiilinin Geçmiş Hâli\" konusu _____ seviyesine uygundur.",
+      prompt: '"To Be Fiilinin Geçmiş Hâli" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -159,7 +190,8 @@ export const topicContent31: TopicContent = {
       id: "quiz-31-31-1-1",
       subtopicId: "31-1",
       type: "multiple_choice",
-      prompt: "\"To Be Fiilinin Geçmiş Hâli\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"To Be Fiilinin Geçmiş Hâli" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Sadece kelime listesi",
@@ -167,13 +199,15 @@ export const topicContent31: TopicContent = {
         "To Be Fiilinin Geçmiş Hâli",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"To Be Fiilinin Geçmiş Hâli\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "To Be Fiilinin Geçmiş Hâli" başlığı altındadır.',
     },
     {
       id: "quiz-31-31-1-2",
       subtopicId: "31-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"To Be Fiilinin Geçmiş Hâli\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "To Be Fiilinin Geçmiş Hâli" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Konuyu tamamen atlamak",
@@ -187,7 +221,7 @@ export const topicContent31: TopicContent = {
       id: "quiz-31-31-1-3",
       subtopicId: "31-1",
       type: "multiple_choice",
-      prompt: "\"To Be Fiilinin Geçmiş Hâli\" çalışırken hangisi doğrudur?",
+      prompt: '"To Be Fiilinin Geçmiş Hâli" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -201,13 +235,8 @@ export const topicContent31: TopicContent = {
       id: "quiz-31-level",
       subtopicId: "31-1",
       type: "multiple_choice",
-      prompt: "\"To Be Fiilinin Geçmiş Hâli\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "A2",
-        "Seviye yok",
-        "Belirsiz",
-      ],
+      prompt: '"To Be Fiilinin Geçmiş Hâli" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "A2", "Seviye yok", "Belirsiz"],
       correctIndex: 1,
       explanation: "Bu konu A2 seviyesindedir.",
     },

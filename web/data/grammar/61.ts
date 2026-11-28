@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent61: TopicContent = {
   topicId: "61",
+  level: "A2",
+  title: "Dolaylı Sorular",
+  titleEng: "Indirect Questions",
+  titleEx: "Could You Tell Me, What Time Is It, Indirect Questions",
+  intro:
+    "Bu bölümde doğrudan soru yerine **dolaylı soru** kalıplarını (**\\Could you tell me\\**, **\\Do you know\\**) kullanarak daha kibar sorular kurmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent61: TopicContent = {
         title: "Dolaylı Sorular",
         titleEn: "Indirect Questions",
         paragraphs: [
-          "Dolaylı anlatımda zaman ve zamir kaymasıyla başkasının sözünü aktarırsın. Kartta gördüğün kalıplar arasında **\\Could You Tell Me\\**, **\\What Time Is It\\**, **\\Indirect Questions\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Doğrudan soruda yardımcı fiil öznenin önündedir: **\\Where is the station?\\** Dolaylı soruda önce giriş ifadesi gelir, ardından **düz cümle düzeni** korunur: **\\Could you tell me where the station is?\\**",
+          "**\\Could you tell me\\**, **\\Do you know\\**, **\\I wonder\\** gibi kalıplar konuşmayı yumuşatır. **\\Yes\\** / **\\No\\** sorularında **\\if\\** veya **\\whether\\** kullanılır: **\\Do you know if she is at home?\\**",
+          "Wh- sorularında soru kelimesi cümle içinde kalır; **\\do\\** / **\\does\\** eklenmez: **\\Can you explain what this means?\\** Zaman ve kişi uyumuna dikkat et.",
+          "Bir turist senaryosunda en az üç **dolaylı soru** kur; doğrudan karşılıklarını da yazarak farkı gör.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Dolaylı soru örnekleri",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Could You Tell Me",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Could you tell me \\where the post office is\\?",
+            tr: "Postanenin nerede olduğunu söyler misiniz?",
+            note: "wh + düz düzen",
           },
           {
-            en: "What Time Is It",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Do you know \\if the shop is open\\?",
+            tr: "Dükkanın açık olup olmadığını biliyor musun?",
+            note: "if / whether",
           },
           {
-            en: "Indirect Questions",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Can you tell me \\what time the train leaves\\?",
+            tr: "Trenin saat kaçta kalktığını söyleyebilir misin?",
+            note: "dolaylı wh",
           },
+          {
+            en: "I wonder \\why he didn't call\\.",
+            tr: "Neden aramadığını merak ediyorum.",
+            note: "I wonder",
+          },
+          {
+            en: "Do you know \\how much this costs\\?",
+            tr: "Bunun ne kadar tuttuğunu biliyor musun?",
+            note: "how much",
+          },
+          {
+            en: "Could you show me \\how to get there\\?",
+            tr: "Oraya nasıl gideceğimi gösterebilir misiniz?",
+            note: "how to",
+          }
         ],
       },
     ],
@@ -43,7 +67,7 @@ export const topicContent61: TopicContent = {
       id: "61-ex-61-1-1",
       subtopicId: "61-1",
       type: "multiple_choice",
-      prompt: "\"Dolaylı Sorular\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Dolaylı Sorular" alt konusu hangi ana konuya aittir?',
       options: [
         "Dolaylı Sorular",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent61: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Dolaylı Sorular\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Dolaylı Sorular" başlığı altındadır.',
     },
     {
       id: "61-ex-61-1-2",
       subtopicId: "61-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Dolaylı Sorular\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Dolaylı Sorular" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,17 @@ export const topicContent61: TopicContent = {
       id: "61-tf-61-1-1",
       subtopicId: "61-1",
       type: "true_false",
-      prompt: "\"Dolaylı Sorular\" başlığı \"Dolaylı Sorular\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Dolaylı Sorular" başlığı "Dolaylı Sorular" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Dolaylı Sorular\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Dolaylı Sorular" konusu altında işlenir.',
     },
     {
       id: "61-fb-61-1-1",
       subtopicId: "61-1",
       type: "fill_blank",
-      prompt: "\"Dolaylı Sorular\" konusu _____ seviyesine uygundur.",
+      prompt: '"Dolaylı Sorular" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -169,7 +192,7 @@ export const topicContent61: TopicContent = {
       id: "quiz-61-61-1-1",
       subtopicId: "61-1",
       type: "multiple_choice",
-      prompt: "\"Dolaylı Sorular\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Dolaylı Sorular" alt konusu hangi ana konuya aittir?',
       options: [
         "Dolaylı Sorular",
         "Sadece kelime listesi",
@@ -177,13 +200,14 @@ export const topicContent61: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Dolaylı Sorular\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Dolaylı Sorular" başlığı altındadır.',
     },
     {
       id: "quiz-61-61-1-2",
       subtopicId: "61-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Dolaylı Sorular\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Dolaylı Sorular" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -197,7 +221,7 @@ export const topicContent61: TopicContent = {
       id: "quiz-61-61-1-3",
       subtopicId: "61-1",
       type: "multiple_choice",
-      prompt: "\"Dolaylı Sorular\" çalışırken hangisi doğrudur?",
+      prompt: '"Dolaylı Sorular" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -211,13 +235,8 @@ export const topicContent61: TopicContent = {
       id: "quiz-61-level",
       subtopicId: "61-1",
       type: "multiple_choice",
-      prompt: "\"Dolaylı Sorular\" konusu hangi seviyeye aittir?",
-      options: [
-        "A2",
-        "Belirsiz",
-        "Yanlış seviye",
-        "Seviye yok",
-      ],
+      prompt: '"Dolaylı Sorular" konusu hangi seviyeye aittir?',
+      options: ["A2", "Belirsiz", "Yanlış seviye", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu A2 seviyesindedir.",
     },

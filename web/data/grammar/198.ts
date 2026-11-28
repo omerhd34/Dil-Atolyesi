@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent198: TopicContent = {
   topicId: "198",
+  level: "C2",
+  title: "İma ve Önvarsayım",
+  titleEng: "Implicature and Presupposition",
+  titleEx: "Implicature, Presupposition, Grice",
+  intro:
+    "Bu bölümde **İma ve Önvarsayım** konusunda **\\Implicature\\**, **\\Presupposition\\**, **\\Grice\\** kullanarak bağlama göre anlam ve üslup seçimini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent198: TopicContent = {
         title: "İma ve Önvarsayım",
         titleEn: "Implicature and Presupposition",
         paragraphs: [
-          "İleri düzeyde anlamı milimetrik seçer, karmaşık metinleri güvenle kurarsın. Kartta gördüğün kalıplar arasında **\\Implicature\\**, **\\Presupposition\\**, **\\Grice\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İma ve Önvarsayım** ****\\Implicature\\**, **\\Presupposition\\**, **\\Grice\\**** sözcüğün bağlamdaki gerçek işlevini inceler; sözlük anlamı yetmez.",
+          "**\\Pragmatics\\** ve **\\Context\\** konuşmacı niyetini belirler. **\\Speaker Meaning\\** bazen kelime kelime çeviriden farklıdır.",
+          "**\\Implicature\\**, **\\Presupposition\\**, **\\Grice\\** ima teorisiyle ilişkilidir. **\\Register\\**, **\\Irony\\**, **\\Collocations\\** üslup seçimini etkiler.",
+          "Kısa diyalog yaz: bir cümlede **\\Implicature\\**, birinde **\\Grice\\** farkını hissettir.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Implicature",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Implicature\\ — Saying 'Some students passed' implicates not all did.",
+            tr: "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
+            note: "Implicature",
           },
           {
-            en: "Presupposition",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Conversational \\implicature\\ fills gaps politely.",
+            tr: "Söylem içi implicature boşlukları kibarca doldurur.",
+            note: "Implicature",
           },
           {
-            en: "Grice",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Presupposition\\ — Again presupposes something happened before.",
+            tr: "Again bir şeyin daha önce olduğunu varsayar.",
+            note: "Presupposition",
+          },
+          {
+            en: "Questions can smuggle \\presupposition\\ in.",
+            tr: "Sorular varsayımı içeri sızdırabilir.",
+            note: "Presupposition",
+          },
+          {
+            en: "\\Grice\\'s maxims explain cooperative conversation.",
+            tr: "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
+            note: "Grice",
+          },
+          {
+            en: "Flouting a \\Grice\\ maxim can create humour.",
+            tr: "Grice ilkesini ihlal etmek mizah yaratabilir.",
+            note: "Grice",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent198: TopicContent = {
       id: "198-ex-198-1-1",
       subtopicId: "198-1",
       type: "multiple_choice",
-      prompt: "\"İma ve Önvarsayım\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İma ve Önvarsayım" alt konusu hangi ana konuya aittir?',
       options: [
         "İma ve Önvarsayım",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent198: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İma ve Önvarsayım\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İma ve Önvarsayım" başlığı altındadır.',
     },
     {
       id: "198-ex-198-1-2",
       subtopicId: "198-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İma ve Önvarsayım\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İma ve Önvarsayım" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,17 @@ export const topicContent198: TopicContent = {
       id: "198-tf-198-1-1",
       subtopicId: "198-1",
       type: "true_false",
-      prompt: "\"İma ve Önvarsayım\" başlığı \"İma ve Önvarsayım\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İma ve Önvarsayım" başlığı "İma ve Önvarsayım" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İma ve Önvarsayım\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "İma ve Önvarsayım" konusu altında işlenir.',
     },
     {
       id: "198-fb-198-1-1",
       subtopicId: "198-1",
       type: "fill_blank",
-      prompt: "\"İma ve Önvarsayım\" konusu _____ seviyesine uygundur.",
+      prompt: '"İma ve Önvarsayım" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -169,7 +192,7 @@ export const topicContent198: TopicContent = {
       id: "quiz-198-198-1-1",
       subtopicId: "198-1",
       type: "multiple_choice",
-      prompt: "\"İma ve Önvarsayım\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İma ve Önvarsayım" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -177,13 +200,14 @@ export const topicContent198: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"İma ve Önvarsayım\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İma ve Önvarsayım" başlığı altındadır.',
     },
     {
       id: "quiz-198-198-1-2",
       subtopicId: "198-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İma ve Önvarsayım\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İma ve Önvarsayım" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +221,7 @@ export const topicContent198: TopicContent = {
       id: "quiz-198-198-1-3",
       subtopicId: "198-1",
       type: "multiple_choice",
-      prompt: "\"İma ve Önvarsayım\" çalışırken hangisi doğrudur?",
+      prompt: '"İma ve Önvarsayım" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -211,13 +235,8 @@ export const topicContent198: TopicContent = {
       id: "quiz-198-level",
       subtopicId: "198-1",
       type: "multiple_choice",
-      prompt: "\"İma ve Önvarsayım\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Seviye yok",
-        "Belirsiz",
-        "C2",
-      ],
+      prompt: '"İma ve Önvarsayım" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Seviye yok", "Belirsiz", "C2"],
       correctIndex: 3,
       explanation: "Bu konu C2 seviyesindedir.",
     },

@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent44: TopicContent = {
   topicId: "44",
+  level: "A2",
+  title: "Eşitlik Karşılaştırmaları",
+  titleEng: "Comparisons of Equality",
+  titleEx: "As ... As / Not As ... As",
+  intro:
+    "Bu bölümde **\\as … as\\** ve **\\not as … as\\** ile **eşitlik ve eşitsizlik** karşılaştırmalarını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,9 +15,12 @@ export const topicContent44: TopicContent = {
         title: "Eşitlik Karşılaştırmaları",
         titleEn: "Comparisons of Equality",
         paragraphs: [
-          "**Eşitlik Karşılaştırmaları** konusu A2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\As ... As / Not As ... As\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\As + sıfat + as\\** eşitlik: **\\She is as tall as her brother.\\** İkinci **\\as\\**dan sonra isim veya özne gelir.",
+          "Olumsuz **\\not as … as\\** (veya **\\not so … as\\**): **\\He is not as fast as me.\\** = Benden kadar hızlı değil.",
+          "Karşılaştırma sıfatı **\\than\\** almaz; yapı **simetrik** iki **\\as\\** ile kurulur.",
+          "İki nesneyi eşit, iki nesneyi **not as … as** ile kıyaslayan cümleler yaz.",
         ],
-        examplesTitle: "Örnek cümleler",
+        examplesTitle: "As … as",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
@@ -20,24 +29,24 @@ export const topicContent44: TopicContent = {
         },
         examples: [
           {
-            en: "As ..",
-            tr: "Bağlamda incele.",
-            note: "grammarHeading",
+            en: "This bag is \\as heavy as\\ that one.",
+            tr: "Bu çanta o kadar ağır.",
+            note: "as … as",
           },
           {
-            en: "As.",
-            tr: "Bağlamda incele.",
-            note: "grammarHeading",
+            en: "He isn't \\as tall as\\ his dad.",
+            tr: "Babası kadar uzun değil.",
+            note: "not as … as",
           },
           {
-            en: "Not As ..",
-            tr: "Bağlamda incele.",
-            note: "grammarHeading",
+            en: "Your room is \\as clean as\\ mine.",
+            tr: "Odan benimki kadar temiz.",
+            note: "eşitlik",
           },
           {
-            en: "As.",
-            tr: "Bağlamda incele.",
-            note: "grammarHeading",
+            en: "Today isn't \\as cold as\\ yesterday.",
+            tr: "Bugün dün kadar soğuk değil.",
+            note: "eşitsizlik",
           },
         ],
       },
@@ -48,7 +57,7 @@ export const topicContent44: TopicContent = {
       id: "44-ex-44-1-1",
       subtopicId: "44-1",
       type: "multiple_choice",
-      prompt: "\"Eşitlik Karşılaştırmaları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Eşitlik Karşılaştırmaları" alt konusu hangi ana konuya aittir?',
       options: [
         "Eşitlik Karşılaştırmaları",
         "Tamamen farklı bir konu",
@@ -56,13 +65,15 @@ export const topicContent44: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Eşitlik Karşılaştırmaları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Eşitlik Karşılaştırmaları" başlığı altındadır.',
     },
     {
       id: "44-ex-44-1-2",
       subtopicId: "44-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Eşitlik Karşılaştırmaları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Eşitlik Karşılaştırmaları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +87,18 @@ export const topicContent44: TopicContent = {
       id: "44-tf-44-1-1",
       subtopicId: "44-1",
       type: "true_false",
-      prompt: "\"Eşitlik Karşılaştırmaları\" başlığı \"Eşitlik Karşılaştırmaları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Eşitlik Karşılaştırmaları" başlığı "Eşitlik Karşılaştırmaları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Eşitlik Karşılaştırmaları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Eşitlik Karşılaştırmaları" konusu altında işlenir.',
     },
     {
       id: "44-fb-44-1-1",
       subtopicId: "44-1",
       type: "fill_blank",
-      prompt: "\"Eşitlik Karşılaştırmaları\" konusu _____ seviyesine uygundur.",
+      prompt: '"Eşitlik Karşılaştırmaları" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -174,7 +184,7 @@ export const topicContent44: TopicContent = {
       id: "quiz-44-44-1-1",
       subtopicId: "44-1",
       type: "multiple_choice",
-      prompt: "\"Eşitlik Karşılaştırmaları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Eşitlik Karşılaştırmaları" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Tamamen farklı bir konu",
@@ -182,13 +192,15 @@ export const topicContent44: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Eşitlik Karşılaştırmaları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Eşitlik Karşılaştırmaları" başlığı altındadır.',
     },
     {
       id: "quiz-44-44-1-2",
       subtopicId: "44-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Eşitlik Karşılaştırmaları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Eşitlik Karşılaştırmaları" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Konuyu tamamen atlamak",
@@ -202,7 +214,7 @@ export const topicContent44: TopicContent = {
       id: "quiz-44-44-1-3",
       subtopicId: "44-1",
       type: "multiple_choice",
-      prompt: "\"Eşitlik Karşılaştırmaları\" çalışırken hangisi doğrudur?",
+      prompt: '"Eşitlik Karşılaştırmaları" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Hiç örnek okumamak",
@@ -216,13 +228,8 @@ export const topicContent44: TopicContent = {
       id: "quiz-44-level",
       subtopicId: "44-1",
       type: "multiple_choice",
-      prompt: "\"Eşitlik Karşılaştırmaları\" konusu hangi seviyeye aittir?",
-      options: [
-        "Seviye yok",
-        "A2",
-        "Yanlış seviye",
-        "Belirsiz",
-      ],
+      prompt: '"Eşitlik Karşılaştırmaları" konusu hangi seviyeye aittir?',
+      options: ["Seviye yok", "A2", "Yanlış seviye", "Belirsiz"],
       correctIndex: 1,
       explanation: "Bu konu A2 seviyesindedir.",
     },

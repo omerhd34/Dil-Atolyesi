@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent178: TopicContent = {
   topicId: "178",
+  level: "C1",
+  title: "İleri Artikel Kullanımı",
+  titleEng: "Advanced Article Usage",
+  titleEx: "The, Zero Article, Generic, Unique Reference",
+  intro:
+    "Bu bölümde **İleri Artikel Kullanımı** konusunda **\\The\\**, **\\Zero Article\\**, **\\Generic\\** ve **\\Unique Reference\\** yapılarını kullanarak belirlilik ve artikel seçimini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,43 @@ export const topicContent178: TopicContent = {
         title: "İleri Artikel Kullanımı",
         titleEn: "Advanced Article Usage",
         paragraphs: [
-          "Artikeller ismin tanımlı veya genel olduğunu gösterir. Kartta gördüğün kalıplar arasında **\\The\\**, **\\Zero Article\\**, **\\Generic\\**, **\\Unique Reference\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Artikel Kullanımı** ****\\The\\**, **\\Zero Article\\**, **\\Generic\\**, **\\Unique Reference\\**** ile belirlilik, genellik ve özgüllük ayrımını yapar.",
+          "**\\Zero Article\\** soyut ve genel kavramlarda sık görülür. **\\The\\** dinleyicinin bildiği nesneyi işaret eder. **\\Generic\\** tür anlatır.",
+          "**\\Geographical Names\\** / **\\Unique Reference\\** kuralları istisna listesi ister; atlas örnekleriyle pekiştir.",
+          "Beş isim seç: bazılarına **\\the\\**, bazılarına sıfır artikel uygula; **\\The\\** gerekçesini not et.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "The",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\The\\ sun rises in the east.",
+            tr: "Güneş doğudan doğar.",
+            note: "tekil/tekil tür → the",
           },
           {
-            en: "Zero Article",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Life\\ is unpredictable.",
+            tr: "Hayat öngörülemezdir.",
+            note: "soyut/genel → artikel yok",
           },
           {
-            en: "Generic",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\A tiger\\ is a dangerous animal.",
+            tr: "Kaplan tehlikeli bir hayvandır.",
+            note: "türü temsil",
           },
           {
-            en: "Unique Reference",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The sun has \\unique reference\\ in our solar system.",
+            tr: "Güneşin güneş sistemimizde tek bir referansı vardır.",
+            note: "Unique Reference",
+          },
+          {
+            en: "Use the for \\unique reference\\, like the president.",
+            tr: "Başkan gibi tek referans için the kullan.",
+            note: "Unique Reference",
           },
         ],
       },
@@ -48,7 +62,7 @@ export const topicContent178: TopicContent = {
       id: "178-ex-178-1-1",
       subtopicId: "178-1",
       type: "multiple_choice",
-      prompt: "\"İleri Artikel Kullanımı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Artikel Kullanımı" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Artikel Kullanımı",
         "Tamamen farklı bir konu",
@@ -56,13 +70,14 @@ export const topicContent178: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Artikel Kullanımı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Artikel Kullanımı" başlığı altındadır.',
     },
     {
       id: "178-ex-178-1-2",
       subtopicId: "178-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Artikel Kullanımı\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Artikel Kullanımı" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +91,18 @@ export const topicContent178: TopicContent = {
       id: "178-tf-178-1-1",
       subtopicId: "178-1",
       type: "true_false",
-      prompt: "\"İleri Artikel Kullanımı\" başlığı \"İleri Artikel Kullanımı\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Artikel Kullanımı" başlığı "İleri Artikel Kullanımı" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Artikel Kullanımı\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Artikel Kullanımı" konusu altında işlenir.',
     },
     {
       id: "178-fb-178-1-1",
       subtopicId: "178-1",
       type: "fill_blank",
-      prompt: "\"İleri Artikel Kullanımı\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Artikel Kullanımı" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -174,7 +188,7 @@ export const topicContent178: TopicContent = {
       id: "quiz-178-178-1-1",
       subtopicId: "178-1",
       type: "multiple_choice",
-      prompt: "\"İleri Artikel Kullanımı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Artikel Kullanımı" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Artikel Kullanımı",
         "Sadece kelime listesi",
@@ -182,13 +196,14 @@ export const topicContent178: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Artikel Kullanımı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Artikel Kullanımı" başlığı altındadır.',
     },
     {
       id: "quiz-178-178-1-2",
       subtopicId: "178-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Artikel Kullanımı\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Artikel Kullanımı" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -202,7 +217,7 @@ export const topicContent178: TopicContent = {
       id: "quiz-178-178-1-3",
       subtopicId: "178-1",
       type: "multiple_choice",
-      prompt: "\"İleri Artikel Kullanımı\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Artikel Kullanımı" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -216,13 +231,8 @@ export const topicContent178: TopicContent = {
       id: "quiz-178-level",
       subtopicId: "178-1",
       type: "multiple_choice",
-      prompt: "\"İleri Artikel Kullanımı\" konusu hangi seviyeye aittir?",
-      options: [
-        "C1",
-        "Seviye yok",
-        "Belirsiz",
-        "Yanlış seviye",
-      ],
+      prompt: '"İleri Artikel Kullanımı" konusu hangi seviyeye aittir?',
+      options: ["C1", "Seviye yok", "Belirsiz", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu C1 seviyesindedir.",
     },

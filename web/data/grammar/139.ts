@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent139: TopicContent = {
   topicId: "139",
+  level: "B2",
+  title: "Söylem Belirteçleri",
+  titleEng: "Discourse Markers",
+  titleEx: "Anyway, Besides, In Conclusion, Mind You",
+  intro:
+    "Bu bölümde **Söylem Belirteçleri** konusunda **\\Anyway\\**, **\\Besides\\**, **\\In Conclusion\\** ve **\\Mind You\\** yapılarını kullanarak paragraf ve konuşma akışında bağlayıcı ifadeleri öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,38 @@ export const topicContent139: TopicContent = {
         title: "Söylem Belirteçleri",
         titleEn: "Discourse Markers",
         paragraphs: [
-          "Bu bölüm metnin akışını, üslubunu ve bağlama uygun dil seçimini güçlendirir. Kartta gördüğün kalıplar arasında **\\Anyway\\**, **\\Besides\\**, **\\In Conclusion\\**, **\\Mind You\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**Söylem Belirteçleri** ****\\Anyway\\**, **\\Besides\\**, **\\In Conclusion\\**, **\\Mind You\\**** paragraf ve konuşma geçişlerini yönetir; dinleyiciyi yeni bilgiye taşır.",
+          "**\\Anyway\\** ve **\\Besides\\** konu değiştirir veya ekler. **\\In Conclusion\\** yazılı kapanış sağlar. **\\Mind You\\** uyarı ekler.",
+          "**\\Nevertheless\\** / **\\Moreover\\** / **\\Conversely\\** / **\\Hence\\** argüman akışını netleştirir. **\\Cohesion\\** ve **\\Coherence\\** zamir ve tekrar zinciriyle sağlanır.",
+          "İki paragraf yaz: girişte **\\Anyway\\**, sonuçta **\\Mind You\\** kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Anyway",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "It was raining. \\Anyway\\, we decided to go.",
+            tr: "Yağmur yağıyordu. Yine de gitmeye karar verdik.",
+            note: "konu değiştirme / rağmen",
           },
           {
-            en: "Besides",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Besides\\ being cheap, it is reliable.",
+            tr: "Ucuz olmasının yanı sıra güvenilir.",
+            note: "ek bilgi",
           },
           {
-            en: "In Conclusion",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\In conclusion\\, the plan is feasible.",
+            tr: "Sonuç olarak plan uygulanabilir.",
+            note: "yazılı sonuç",
           },
           {
-            en: "Mind You",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He's friendly. \\Mind you\\, he can be strict.",
+            tr: "Samimi. Ama unutma, sert de olabilir.",
+            note: "dikkat çekme",
           },
         ],
       },
@@ -48,7 +57,7 @@ export const topicContent139: TopicContent = {
       id: "139-ex-139-1-1",
       subtopicId: "139-1",
       type: "multiple_choice",
-      prompt: "\"Söylem Belirteçleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Söylem Belirteçleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Söylem Belirteçleri",
         "Tamamen farklı bir konu",
@@ -56,13 +65,14 @@ export const topicContent139: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Söylem Belirteçleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Söylem Belirteçleri" başlığı altındadır.',
     },
     {
       id: "139-ex-139-1-2",
       subtopicId: "139-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Söylem Belirteçleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Söylem Belirteçleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +86,18 @@ export const topicContent139: TopicContent = {
       id: "139-tf-139-1-1",
       subtopicId: "139-1",
       type: "true_false",
-      prompt: "\"Söylem Belirteçleri\" başlığı \"Söylem Belirteçleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Söylem Belirteçleri" başlığı "Söylem Belirteçleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Söylem Belirteçleri\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Söylem Belirteçleri" konusu altında işlenir.',
     },
     {
       id: "139-fb-139-1-1",
       subtopicId: "139-1",
       type: "fill_blank",
-      prompt: "\"Söylem Belirteçleri\" konusu _____ seviyesine uygundur.",
+      prompt: '"Söylem Belirteçleri" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -174,7 +183,7 @@ export const topicContent139: TopicContent = {
       id: "quiz-139-139-1-1",
       subtopicId: "139-1",
       type: "multiple_choice",
-      prompt: "\"Söylem Belirteçleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Söylem Belirteçleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Söylem Belirteçleri",
         "Tamamen farklı bir konu",
@@ -182,13 +191,14 @@ export const topicContent139: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Söylem Belirteçleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Söylem Belirteçleri" başlığı altındadır.',
     },
     {
       id: "quiz-139-139-1-2",
       subtopicId: "139-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Söylem Belirteçleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Söylem Belirteçleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -202,7 +212,7 @@ export const topicContent139: TopicContent = {
       id: "quiz-139-139-1-3",
       subtopicId: "139-1",
       type: "multiple_choice",
-      prompt: "\"Söylem Belirteçleri\" çalışırken hangisi doğrudur?",
+      prompt: '"Söylem Belirteçleri" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -216,13 +226,8 @@ export const topicContent139: TopicContent = {
       id: "quiz-139-level",
       subtopicId: "139-1",
       type: "multiple_choice",
-      prompt: "\"Söylem Belirteçleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Seviye yok",
-        "B2",
-        "Belirsiz",
-      ],
+      prompt: '"Söylem Belirteçleri" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Seviye yok", "B2", "Belirsiz"],
       correctIndex: 2,
       explanation: "Bu konu B2 seviyesindedir.",
     },

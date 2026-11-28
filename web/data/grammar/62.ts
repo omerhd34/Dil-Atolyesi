@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent62: TopicContent = {
   topicId: "62",
+  level: "B1",
+  title: "Yakın Geçmiş Zaman",
+  titleEng: "Present Perfect",
+  titleEx: "Have / Has + Past Participle, Ever, Never, Just",
+  intro:
+    "Bu bölümde **\\have\\** / **\\has\\** + **üçüncü hâl** ile **yakın geçmiş zaman** (**\\Present Perfect\\**) kurmayı; deneyim ve **\\just\\**, **\\ever\\**, **\\never\\** gibi zarflarla kullanmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,36 +15,49 @@ export const topicContent62: TopicContent = {
         title: "Yakın Geçmiş Zaman",
         titleEn: "Present Perfect",
         paragraphs: [
-          "Present perfect geçmişteki olayı bugünle bağlar; sonuç veya deneyim vurgusu taşır. Kartta gördüğün kalıplar arasında **\\Have / Has + Past Participle\\**, **\\Ever\\**, **\\Never\\**, **\\Just\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Present Perfect\\** geçmişteki olayı bugünle ilişkilendirir: **\\I have finished my homework.\\** Ödev bitti ve sonuç şimdi geçerli. Zamanı belirtilmiş geçmiş için **\\Past Simple\\** tercih edilir.",
+          "Olumlu: **özne + have/has + V3**. **\\I\\**, **\\we\\**, **\\they\\** → **\\have\\**; **\\he\\**, **\\she\\**, **\\it\\** → **\\has\\**. **\\She has lived here for five years.\\**",
+          "**\\Ever\\** ve **\\never\\** deneyim sorar veya vurgular: **\\Have you ever been to London?\\** **\\Just\\** «az önce»: **\\He has just arrived.\\**",
+          "Günlük rutininden üç cümle yaz; biri **\\ever\\**, biri **\\never\\**, biri **\\just\\** içersin.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Present Perfect örnekleri",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Have / Has + Past Participle",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\have finished\\ my lunch.",
+            tr: "Öğle yemeğimi bitirdim.",
+            note: "have + V3",
           },
           {
-            en: "Ever",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\has never tried\\ sushi.",
+            tr: "Hiç suşi denemedi.",
+            note: "never",
           },
           {
-            en: "Never",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Have you ever\\ been to Turkey?",
+            tr: "Hiç Türkiye'ye gittin mi?",
+            note: "ever (soru)",
           },
           {
-            en: "Just",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They \\have just\\ left.",
+            tr: "Az önce ayrıldılar.",
+            note: "just",
           },
+          {
+            en: "He \\has broken\\ his phone.",
+            tr: "Telefonunu kırdı.",
+            note: "sonuç şimdi",
+          },
+          {
+            en: "We \\have known\\ each other since 2020.",
+            tr: "2020'den beri birbirimizi tanıyoruz.",
+            note: "since",
+          }
         ],
       },
     ],
@@ -48,7 +67,7 @@ export const topicContent62: TopicContent = {
       id: "62-ex-62-1-1",
       subtopicId: "62-1",
       type: "multiple_choice",
-      prompt: "\"Yakın Geçmiş Zaman\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Yakın Geçmiş Zaman" alt konusu hangi ana konuya aittir?',
       options: [
         "Yakın Geçmiş Zaman",
         "Tamamen farklı bir konu",
@@ -56,13 +75,14 @@ export const topicContent62: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Yakın Geçmiş Zaman\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Yakın Geçmiş Zaman" başlığı altındadır.',
     },
     {
       id: "62-ex-62-1-2",
       subtopicId: "62-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Yakın Geçmiş Zaman\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Yakın Geçmiş Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +96,17 @@ export const topicContent62: TopicContent = {
       id: "62-tf-62-1-1",
       subtopicId: "62-1",
       type: "true_false",
-      prompt: "\"Yakın Geçmiş Zaman\" başlığı \"Yakın Geçmiş Zaman\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Yakın Geçmiş Zaman" başlığı "Yakın Geçmiş Zaman" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Yakın Geçmiş Zaman\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Yakın Geçmiş Zaman" konusu altında işlenir.',
     },
     {
       id: "62-fb-62-1-1",
       subtopicId: "62-1",
       type: "fill_blank",
-      prompt: "\"Yakın Geçmiş Zaman\" konusu _____ seviyesine uygundur.",
+      prompt: '"Yakın Geçmiş Zaman" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -166,7 +184,10 @@ export const topicContent62: TopicContent = {
       prompt: "Dinlediğini İngilizce olarak yaz.",
       speakText: "Have / Has + Past Participle",
       answer: "Have / Has + Past Participle",
-      acceptedAnswers: ["Have / Has + Past Participle", "have / has + past participle"],
+      acceptedAnswers: [
+        "Have / Has + Past Participle",
+        "have / has + past participle",
+      ],
     },
   ],
   quiz: [
@@ -174,7 +195,7 @@ export const topicContent62: TopicContent = {
       id: "quiz-62-62-1-1",
       subtopicId: "62-1",
       type: "multiple_choice",
-      prompt: "\"Yakın Geçmiş Zaman\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Yakın Geçmiş Zaman" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Sadece kelime listesi",
@@ -182,13 +203,14 @@ export const topicContent62: TopicContent = {
         "Yakın Geçmiş Zaman",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Yakın Geçmiş Zaman\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Yakın Geçmiş Zaman" başlığı altındadır.',
     },
     {
       id: "quiz-62-62-1-2",
       subtopicId: "62-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Yakın Geçmiş Zaman\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Yakın Geçmiş Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -202,7 +224,7 @@ export const topicContent62: TopicContent = {
       id: "quiz-62-62-1-3",
       subtopicId: "62-1",
       type: "multiple_choice",
-      prompt: "\"Yakın Geçmiş Zaman\" çalışırken hangisi doğrudur?",
+      prompt: '"Yakın Geçmiş Zaman" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Hiç örnek okumamak",
@@ -216,13 +238,8 @@ export const topicContent62: TopicContent = {
       id: "quiz-62-level",
       subtopicId: "62-1",
       type: "multiple_choice",
-      prompt: "\"Yakın Geçmiş Zaman\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Seviye yok",
-        "Belirsiz",
-        "B1",
-      ],
+      prompt: '"Yakın Geçmiş Zaman" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Seviye yok", "Belirsiz", "B1"],
       correctIndex: 3,
       explanation: "Bu konu B1 seviyesindedir.",
     },

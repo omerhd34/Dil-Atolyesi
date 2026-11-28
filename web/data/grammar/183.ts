@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent183: TopicContent = {
   topicId: "183",
+  level: "C2",
+  title: "Zaman ve Görünüş İncelikleri",
+  titleEng: "Advanced Tense and Aspect Nuances",
+  titleEx: "Aspect Nuances, Narrative Time",
+  intro:
+    "Bu bölümde **Zaman ve Görünüş İncelikleri** konusunda **\\Aspect Nuances\\**, **\\Narrative Time\\** kullanarak zaman ve görünüş ince ayrımlarını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,25 +15,38 @@ export const topicContent183: TopicContent = {
         title: "Zaman ve Görünüş İncelikleri",
         titleEn: "Advanced Tense and Aspect Nuances",
         paragraphs: [
-          "İleri düzeyde anlamı milimetrik seçer, karmaşık metinleri güvenle kurarsın. Kartta gördüğün kalıplar arasında **\\Aspect Nuances\\**, **\\Narrative Time\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**Zaman ve Görünüş İncelikleri** ****\\Aspect Nuances\\**, **\\Narrative Time\\**** eylemin sürekliliği, tamamlanması ve alışkanlığı arasındaki ince farkları işler.",
+          "**\\Aspect\\** biçimle «devam eden / bitmiş» anlamı birleştirir. **\\Ongoing\\** ve **\\Completed\\** anlatıda farklı his verir.",
+          "**\\Complex Perfect\\** / **\\Layered Tenses\\** geçmişteki geçmişi katmanlar. **\\Habitual\\** düzenli eylemi gösterir.",
+          "Aynı olayı iki cümleyle anlat: biri **\\Aspect Nuances\\** sürekliliğinde, diğeri tamamlanmış.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Aspect Nuances",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Aspect nuances\\ separate a quick glance from a long stare.",
+            tr: "Görünüş incelikleri kısa bakışla uzun bakışı ayırır.",
+            note: "Aspect Nuances",
           },
           {
-            en: "Narrative Time",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Narrators exploit \\aspect nuances\\ to control pace.",
+            tr: "Anlatıcılar tempoyu kontrol etmek için görünüş inceliklerinden yararlanır.",
+            note: "Aspect Nuances",
+          },
+          {
+            en: "\\Narrative time\\ can jump while story time stays linear.",
+            tr: "Anlatı zamanı atlarken olay zamanı doğrusal kalabilir.",
+            note: "Narrative Time",
+          },
+          {
+            en: "Shift \\narrative time\\ with perfect and progressive forms.",
+            tr: "Anlatı zamanını perfect ve progressive formlarla kaydır.",
+            note: "Narrative Time",
           },
         ],
       },
@@ -38,7 +57,8 @@ export const topicContent183: TopicContent = {
       id: "183-ex-183-1-1",
       subtopicId: "183-1",
       type: "multiple_choice",
-      prompt: "\"Zaman ve Görünüş İncelikleri\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Zaman ve Görünüş İncelikleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Zaman ve Görünüş İncelikleri",
         "Tamamen farklı bir konu",
@@ -46,13 +66,15 @@ export const topicContent183: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Zaman ve Görünüş İncelikleri\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Zaman ve Görünüş İncelikleri" başlığı altındadır.',
     },
     {
       id: "183-ex-183-1-2",
       subtopicId: "183-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"Zaman ve Görünüş İncelikleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "Zaman ve Görünüş İncelikleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +88,19 @@ export const topicContent183: TopicContent = {
       id: "183-tf-183-1-1",
       subtopicId: "183-1",
       type: "true_false",
-      prompt: "\"Zaman ve Görünüş İncelikleri\" başlığı \"Zaman ve Görünüş İncelikleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Zaman ve Görünüş İncelikleri" başlığı "Zaman ve Görünüş İncelikleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Zaman ve Görünüş İncelikleri\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Zaman ve Görünüş İncelikleri" konusu altında işlenir.',
     },
     {
       id: "183-fb-183-1-1",
       subtopicId: "183-1",
       type: "fill_blank",
-      prompt: "\"Zaman ve Görünüş İncelikleri\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"Zaman ve Görünüş İncelikleri" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -164,7 +186,8 @@ export const topicContent183: TopicContent = {
       id: "quiz-183-183-1-1",
       subtopicId: "183-1",
       type: "multiple_choice",
-      prompt: "\"Zaman ve Görünüş İncelikleri\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Zaman ve Görünüş İncelikleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Hiçbiri",
@@ -172,13 +195,15 @@ export const topicContent183: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Zaman ve Görünüş İncelikleri\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Zaman ve Görünüş İncelikleri" başlığı altındadır.',
     },
     {
       id: "quiz-183-183-1-2",
       subtopicId: "183-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"Zaman ve Görünüş İncelikleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "Zaman ve Görünüş İncelikleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -192,7 +217,7 @@ export const topicContent183: TopicContent = {
       id: "quiz-183-183-1-3",
       subtopicId: "183-1",
       type: "multiple_choice",
-      prompt: "\"Zaman ve Görünüş İncelikleri\" çalışırken hangisi doğrudur?",
+      prompt: '"Zaman ve Görünüş İncelikleri" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -206,17 +231,13 @@ export const topicContent183: TopicContent = {
       id: "quiz-183-level",
       subtopicId: "183-1",
       type: "multiple_choice",
-      prompt: "\"Zaman ve Görünüş İncelikleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Belirsiz",
-        "Seviye yok",
-        "C2",
-      ],
+      prompt: '"Zaman ve Görünüş İncelikleri" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Belirsiz", "Seviye yok", "C2"],
       correctIndex: 3,
       explanation: "Bu konu C2 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Zaman ve Görünüş İncelikleri konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "Zaman ve Görünüş İncelikleri konusunu pekiştiren quiz. Başarılar.",
 };

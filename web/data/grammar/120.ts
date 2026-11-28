@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent120: TopicContent = {
   topicId: "120",
+  level: "B2",
+  title: "Kısaltılmış İlgi Cümlecikleri",
+  titleEng: "Reduced Relative Clauses",
+  titleEx: "V-ing, V3, Standing, Written",
+  intro:
+    "Bu bölümde **\\-ing\\** ve **\\V3\\** ile kısaltılmış **ilgi cümleciklerini** (**\\reduced relative clauses\\**) öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,48 @@ export const topicContent120: TopicContent = {
         title: "Kısaltılmış İlgi Cümlecikleri",
         titleEn: "Reduced Relative Clauses",
         paragraphs: [
-          "İlgi cümlecikleri iki cümleyi sıfat gibi birleştirir. Kartta gördüğün kalıplar arasında **\\V-ing\\**, **\\V3\\**, **\\Standing\\**, **\\Written\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Tam ilgi: **\\The man who is standing there…\\** Kısaltma: **\\The man standing there…\\** (= **\\who is\\** atılır)",
+          "Pasif: **\\The letter written in French…\\** (= **\\which was written\\**)",
+          "**\\Having finished\\** önce tamamlanan eylem: **\\Having finished dinner, we left.\\**",
+          "Tam ve kısaltılmış ilgi cümlecik çifti yaz.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Kısaltılmış ilgi cümlecikleri",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "V-ing",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The woman \\standing\\ by the door is my aunt.",
+            tr: "Kapıda duran kadın teyzem.",
+            note: "V-ing (aktif)",
           },
           {
-            en: "V3",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The documents \\written\\ in 1990 are lost.",
+            tr: "1990'da yazılan belgeler kayıp.",
+            note: "V3 (pasif)",
           },
           {
-            en: "Standing",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Anyone \\wanting\\ more information should call.",
+            tr: "Daha fazla bilgi isteyen aramalı.",
+            note: "wanting",
           },
           {
-            en: "Written",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Having signed\\ the contract, they celebrated.",
+            tr: "Sözleşmeyi imzaladıktan sonra kutladılar.",
+            note: "Having + V3",
+          },
+          {
+            en: "The cake \\made\\ yesterday was delicious.",
+            tr: "Dün yapılan kek lezzetliydi.",
+            note: "pasif kısaltma",
+          },
+          {
+            en: "Students \\studying\\ abroad need visas.",
+            tr: "Yurtdışında okuyan öğrencilerin vizesi gerekir.",
+            note: "studying",
           },
         ],
       },
@@ -48,7 +67,8 @@ export const topicContent120: TopicContent = {
       id: "120-ex-120-1-1",
       subtopicId: "120-1",
       type: "multiple_choice",
-      prompt: "\"Kısaltılmış İlgi Cümlecikleri\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Kısaltılmış İlgi Cümlecikleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Kısaltılmış İlgi Cümlecikleri",
         "Tamamen farklı bir konu",
@@ -56,13 +76,15 @@ export const topicContent120: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Kısaltılmış İlgi Cümlecikleri\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Kısaltılmış İlgi Cümlecikleri" başlığı altındadır.',
     },
     {
       id: "120-ex-120-1-2",
       subtopicId: "120-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Kısaltılmış İlgi Cümlecikleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Kısaltılmış İlgi Cümlecikleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +98,19 @@ export const topicContent120: TopicContent = {
       id: "120-tf-120-1-1",
       subtopicId: "120-1",
       type: "true_false",
-      prompt: "\"Kısaltılmış İlgi Cümlecikleri\" başlığı \"Kısaltılmış İlgi Cümlecikleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Kısaltılmış İlgi Cümlecikleri" başlığı "Kısaltılmış İlgi Cümlecikleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Kısaltılmış İlgi Cümlecikleri\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Kısaltılmış İlgi Cümlecikleri" konusu altında işlenir.',
     },
     {
       id: "120-fb-120-1-1",
       subtopicId: "120-1",
       type: "fill_blank",
-      prompt: "\"Kısaltılmış İlgi Cümlecikleri\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"Kısaltılmış İlgi Cümlecikleri" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -174,7 +196,8 @@ export const topicContent120: TopicContent = {
       id: "quiz-120-120-1-1",
       subtopicId: "120-1",
       type: "multiple_choice",
-      prompt: "\"Kısaltılmış İlgi Cümlecikleri\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"Kısaltılmış İlgi Cümlecikleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Tamamen farklı bir konu",
@@ -182,13 +205,15 @@ export const topicContent120: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Kısaltılmış İlgi Cümlecikleri\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Kısaltılmış İlgi Cümlecikleri" başlığı altındadır.',
     },
     {
       id: "quiz-120-120-1-2",
       subtopicId: "120-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Kısaltılmış İlgi Cümlecikleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Kısaltılmış İlgi Cümlecikleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -202,7 +227,7 @@ export const topicContent120: TopicContent = {
       id: "quiz-120-120-1-3",
       subtopicId: "120-1",
       type: "multiple_choice",
-      prompt: "\"Kısaltılmış İlgi Cümlecikleri\" çalışırken hangisi doğrudur?",
+      prompt: '"Kısaltılmış İlgi Cümlecikleri" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -216,17 +241,13 @@ export const topicContent120: TopicContent = {
       id: "quiz-120-level",
       subtopicId: "120-1",
       type: "multiple_choice",
-      prompt: "\"Kısaltılmış İlgi Cümlecikleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-        "B2",
-      ],
+      prompt: '"Kısaltılmış İlgi Cümlecikleri" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "Yanlış seviye", "B2"],
       correctIndex: 3,
       explanation: "Bu konu B2 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Kısaltılmış İlgi Cümlecikleri konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "Kısaltılmış İlgi Cümlecikleri konusunu pekiştiren quiz. Başarılar.",
 };

@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent175: TopicContent = {
   topicId: "175",
+  level: "C1",
+  title: "İleri Edat Öbekleri",
+  titleEng: "Advanced Prepositional Phrases",
+  titleEx: "In Terms Of, With Regard To, Prepositional Phrase",
+  intro:
+    "Bu bölümde **İleri Edat Öbekleri** konusunda **\\In Terms Of\\**, **\\With Regard To\\**, **\\Prepositional Phrase\\** kullanarak edat ve edat öbeklerini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent175: TopicContent = {
         title: "İleri Edat Öbekleri",
         titleEn: "Advanced Prepositional Phrases",
         paragraphs: [
-          "Edatlar yer, zaman veya hareket ilişkisini isimle bağlar. Kartta gördüğün kalıplar arasında **\\In Terms Of\\**, **\\With Regard To\\**, **\\Prepositional Phrase\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Edat Öbekleri** ****\\In Terms Of\\**, **\\With Regard To\\**, **\\Prepositional Phrase\\**** resmî ve akademik metinlerde neden, konu ve tutum bildirir.",
+          "**\\Despite\\** isim öbeği alır; zıtlık kurar. **\\Owing To\\** / **\\Due To\\** neden bildirir. **\\Regarding\\** konu açar.",
+          "**\\In Terms Of\\** / **\\With Regard To\\** yazılı üslupta yaygındır. Bağımlı fiiller (**\\Depend On\\**, **\\Apologise For\\**, **\\Good At\\**) sabit kalıplar gerektirir.",
+          "Kısa paragraf yaz: en az iki **\\In Terms Of\\** ve bir **\\Prepositional Phrase\\** kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "In Terms Of",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\In terms of\\ cost, the second option wins.",
+            tr: "Maliyet açısından ikinci seçenek önde.",
+            note: "In Terms Of",
           },
           {
-            en: "With Regard To",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\In terms of\\ quality, both samples match.",
+            tr: "Kalite bakımından iki numune de aynı.",
+            note: "In Terms Of",
           },
           {
-            en: "Prepositional Phrase",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\With regard to\\ your invoice, we need clarification.",
+            tr: "Faturanızla ilgili açıklamaya ihtiyacımız var.",
+            note: "With Regard To",
+          },
+          {
+            en: "\\With regard to\\ safety, no shortcuts are allowed.",
+            tr: "Güvenlikle ilgili kısayol yoktur.",
+            note: "With Regard To",
+          },
+          {
+            en: "A long \\prepositional phrase\\ can bury the main verb.",
+            tr: "Uzun edat öbeği ana fiili gizleyebilir.",
+            note: "Prepositional Phrase",
+          },
+          {
+            en: "Place the \\prepositional phrase\\ after the verb for clarity.",
+            tr: "Netlik için edat öbeğini fiilden sonra koy.",
+            note: "Prepositional Phrase",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent175: TopicContent = {
       id: "175-ex-175-1-1",
       subtopicId: "175-1",
       type: "multiple_choice",
-      prompt: "\"İleri Edat Öbekleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Edat Öbekleri" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Edat Öbekleri",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent175: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Edat Öbekleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Edat Öbekleri" başlığı altındadır.',
     },
     {
       id: "175-ex-175-1-2",
       subtopicId: "175-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Edat Öbekleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Edat Öbekleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,18 @@ export const topicContent175: TopicContent = {
       id: "175-tf-175-1-1",
       subtopicId: "175-1",
       type: "true_false",
-      prompt: "\"İleri Edat Öbekleri\" başlığı \"İleri Edat Öbekleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Edat Öbekleri" başlığı "İleri Edat Öbekleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Edat Öbekleri\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Edat Öbekleri" konusu altında işlenir.',
     },
     {
       id: "175-fb-175-1-1",
       subtopicId: "175-1",
       type: "fill_blank",
-      prompt: "\"İleri Edat Öbekleri\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Edat Öbekleri" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -169,7 +193,7 @@ export const topicContent175: TopicContent = {
       id: "quiz-175-175-1-1",
       subtopicId: "175-1",
       type: "multiple_choice",
-      prompt: "\"İleri Edat Öbekleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Edat Öbekleri" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Edat Öbekleri",
         "Sadece kelime listesi",
@@ -177,13 +201,14 @@ export const topicContent175: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Edat Öbekleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Edat Öbekleri" başlığı altındadır.',
     },
     {
       id: "quiz-175-175-1-2",
       subtopicId: "175-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Edat Öbekleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Edat Öbekleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +222,7 @@ export const topicContent175: TopicContent = {
       id: "quiz-175-175-1-3",
       subtopicId: "175-1",
       type: "multiple_choice",
-      prompt: "\"İleri Edat Öbekleri\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Edat Öbekleri" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -211,13 +236,8 @@ export const topicContent175: TopicContent = {
       id: "quiz-175-level",
       subtopicId: "175-1",
       type: "multiple_choice",
-      prompt: "\"İleri Edat Öbekleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "Seviye yok",
-        "C1",
-        "Yanlış seviye",
-        "Belirsiz",
-      ],
+      prompt: '"İleri Edat Öbekleri" konusu hangi seviyeye aittir?',
+      options: ["Seviye yok", "C1", "Yanlış seviye", "Belirsiz"],
       correctIndex: 1,
       explanation: "Bu konu C1 seviyesindedir.",
     },

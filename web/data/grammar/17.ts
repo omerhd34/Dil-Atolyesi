@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent17: TopicContent = {
   topicId: "17",
+  level: "A1",
+  title: "Sıklık Zarfları",
+  titleEng: "Adverbs of Frequency",
+  titleEx: "Always, Usually, Often, Sometimes, Rarely, Never",
+  intro:
+    "Bu bölümde **\\Always\\**, **\\Usually\\**, **\\Often\\**, **\\Sometimes\\**, **\\Hardly ever\\** ve **\\Never\\** sıklık zarflarını; bir eylemin ne sıklıkla yapıldığını cümle içinde nasıl belirteceğini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,7 +15,10 @@ export const topicContent17: TopicContent = {
         title: "Sıklık Zarfları",
         titleEn: "Adverbs of Frequency",
         paragraphs: [
-          "**Sıklık Zarfları** konusu A1 müfredatında temel taşlardan biridir. Aşağıdaki piramit **\\Always\\** ile **\\Never\\** arasındaki sırayı yüzdeyle özetler; üstteki katmanlar daha yüksek sıklığı anlatır. Kartta gördüğün kalıplar arasında **\\Always\\**, **\\Usually\\**, **\\Often\\**, **\\Sometimes\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Sıklık zarfları bir eylemin **ne kadar sık** yapıldığını gösterir. Aşağıdaki piramit **\\always\\** (her zaman) ile **\\never\\** (hiç) arasındaki yaklaşık sırayı özetler; üst katmanlar daha yüksek sıklık demektir.",
+          "Geniş zaman cümlelerinde **\\be\\** dışındaki fiillerle zarf çoğu zaman **özne ile fiil arasında** durur: **\\I often read books.\\** **\\She usually cooks dinner.\\** **\\Be\\** fiiliyle zarf **be'den sonra** gelir: **\\He is always late.\\**",
+          "**\\Always\\** %100'e yakın, **\\usually\\** çoğu zaman, **\\often\\** sık sık, **\\sometimes\\** bazen, **\\hardly ever\\** neredeyse hiç, **\\never\\** asla anlamına gelir. **\\Never\\** olumsuz anlam taşır; çifte olumsuz yapma: **\\I never smoke.\\** ( **\\I don't never…\\** yanlış).",
+          "Kendi alışkanlıklarını bu zarflarla sırala; en sıktan en nadire. Piramitteki yüzdeler rehberdir — günlük dilde kesin matematik bekleme.",
         ],
         visual: "adverbsOfFrequency",
         examplesTitle: "İşlenecek kalıplar",
@@ -21,34 +30,34 @@ export const topicContent17: TopicContent = {
         },
         examples: [
           {
-            en: "Always",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\always\\ brush my teeth.",
+            tr: "Dişlerimi her zaman fırçalarım.",
+            note: "always — %100",
           },
           {
-            en: "Usually",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "We \\usually\\ have breakfast at eight.",
+            tr: "Genelde sekizde kahvaltı ederiz.",
+            note: "usually",
           },
           {
-            en: "Often",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\often\\ goes jogging.",
+            tr: "Sık sık koşuya çıkar.",
+            note: "often",
           },
           {
-            en: "Sometimes",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They \\sometimes\\ watch films.",
+            tr: "Bazen film izlerler.",
+            note: "sometimes",
           },
           {
-            en: "Hardly ever",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He \\hardly ever\\ eats fast food.",
+            tr: "Neredeyse hiç fast food yemez.",
+            note: "hardly ever",
           },
           {
-            en: "Never",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\never\\ drink coffee.",
+            tr: "Asla kahve içmem.",
+            note: "never",
           },
         ],
       },

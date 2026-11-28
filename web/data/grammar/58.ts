@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent58: TopicContent = {
   topicId: "58",
+  level: "A2",
+  title: "Temel Edilgen Yapı",
+  titleEng: "Basic Passive Voice",
+  titleEx: "Be + V3, Present Passive, Past Passive, By",
+  intro:
+    "Bu bölümde **\\be + V3\\** ile kurulan **edilgen yapıyı** özneyi eylemi yapan değil, eyleme maruz kalan olarak ifade etmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,38 @@ export const topicContent58: TopicContent = {
         title: "Temel Edilgen Yapı",
         titleEn: "Basic Passive Voice",
         paragraphs: [
-          "Edilgen yapıda özne eylemi yapan değil, eylemden etkilenendir. Kartta gördüğün kalıplar arasında **\\Be + V3\\**, **\\Present Passive\\**, **\\Past Passive\\**, **\\By\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Aktif: **\\They built the bridge.\\** Edilgen: **\\The bridge was built (by them).\\**",
+          "Şimdiki edilgen **\\am/is/are + V3\\**; geçmiş **\\was/were + V3\\**. **\\By\\** faili belirtir.",
+          "Edilgende nesne özne yerine geçer; fiil üçüncü halde kalır.",
+          "Haber başlığı tarzında iki aktif cümleyi edilgene çevir.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Passive voice",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Be + V3",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "English \\is spoken\\ here.",
+            tr: "Burada İngilizce konuşulur.",
+            note: "present passive",
           },
           {
-            en: "Present Passive",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The window \\was broken\\.",
+            tr: "Pencere kırıldı.",
+            note: "past passive",
           },
           {
-            en: "Past Passive",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "The letter \\was sent\\ \\by email\\.",
+            tr: "Mektup e-postayla gönderildi.",
+            note: "by",
           },
           {
-            en: "By",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "These cars \\are made\\ in Turkey.",
+            tr: "Bu arabalar Türkiye'de üretiliyor.",
+            note: "are + V3",
           },
         ],
       },
@@ -48,7 +57,7 @@ export const topicContent58: TopicContent = {
       id: "58-ex-58-1-1",
       subtopicId: "58-1",
       type: "multiple_choice",
-      prompt: "\"Temel Edilgen Yapı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Temel Edilgen Yapı" alt konusu hangi ana konuya aittir?',
       options: [
         "Temel Edilgen Yapı",
         "Tamamen farklı bir konu",
@@ -56,13 +65,14 @@ export const topicContent58: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Temel Edilgen Yapı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Temel Edilgen Yapı" başlığı altındadır.',
     },
     {
       id: "58-ex-58-1-2",
       subtopicId: "58-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Temel Edilgen Yapı\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Temel Edilgen Yapı" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +86,17 @@ export const topicContent58: TopicContent = {
       id: "58-tf-58-1-1",
       subtopicId: "58-1",
       type: "true_false",
-      prompt: "\"Temel Edilgen Yapı\" başlığı \"Temel Edilgen Yapı\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Temel Edilgen Yapı" başlığı "Temel Edilgen Yapı" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Temel Edilgen Yapı\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Temel Edilgen Yapı" konusu altında işlenir.',
     },
     {
       id: "58-fb-58-1-1",
       subtopicId: "58-1",
       type: "fill_blank",
-      prompt: "\"Temel Edilgen Yapı\" konusu _____ seviyesine uygundur.",
+      prompt: '"Temel Edilgen Yapı" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -174,7 +182,7 @@ export const topicContent58: TopicContent = {
       id: "quiz-58-58-1-1",
       subtopicId: "58-1",
       type: "multiple_choice",
-      prompt: "\"Temel Edilgen Yapı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Temel Edilgen Yapı" alt konusu hangi ana konuya aittir?',
       options: [
         "Temel Edilgen Yapı",
         "Sadece kelime listesi",
@@ -182,13 +190,14 @@ export const topicContent58: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Temel Edilgen Yapı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Temel Edilgen Yapı" başlığı altındadır.',
     },
     {
       id: "quiz-58-58-1-2",
       subtopicId: "58-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Temel Edilgen Yapı\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Temel Edilgen Yapı" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -202,7 +211,7 @@ export const topicContent58: TopicContent = {
       id: "quiz-58-58-1-3",
       subtopicId: "58-1",
       type: "multiple_choice",
-      prompt: "\"Temel Edilgen Yapı\" çalışırken hangisi doğrudur?",
+      prompt: '"Temel Edilgen Yapı" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -216,13 +225,8 @@ export const topicContent58: TopicContent = {
       id: "quiz-58-level",
       subtopicId: "58-1",
       type: "multiple_choice",
-      prompt: "\"Temel Edilgen Yapı\" konusu hangi seviyeye aittir?",
-      options: [
-        "A2",
-        "Belirsiz",
-        "Yanlış seviye",
-        "Seviye yok",
-      ],
+      prompt: '"Temel Edilgen Yapı" konusu hangi seviyeye aittir?',
+      options: ["A2", "Belirsiz", "Yanlış seviye", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu A2 seviyesindedir.",
     },

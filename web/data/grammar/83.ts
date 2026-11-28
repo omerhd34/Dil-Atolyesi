@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent83: TopicContent = {
   topicId: "83",
+  level: "B1",
+  title: "Dolaylı Sorular",
+  titleEng: "Reported Questions",
+  titleEx: "Ask, If, Whether, Wh- Words",
+  intro:
+    "Bu bölümde **\\ask\\**, **\\if\\** / **\\whether\\** ve **wh-** kelimeleriyle **dolaylı soru** aktarımını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,36 +15,49 @@ export const topicContent83: TopicContent = {
         title: "Dolaylı Sorular",
         titleEn: "Reported Questions",
         paragraphs: [
-          "Dolaylı anlatımda zaman ve zamir kaymasıyla başkasının sözünü aktarırsın. Kartta gördüğün kalıplar arasında **\\Ask\\**, **\\If\\**, **\\Whether\\**, **\\Wh- Words\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Dolaylı soru aktarımı: **\\He asked if I was ready.\\** Doğrudan **\\Are you ready?\\** → dolaylı düz cümle düzeni.",
+          "**\\Ask\\** + kişi (opsiyonel) + **\\if/whether\\** veya wh-: **\\She asked me where I lived.\\**",
+          "Zaman kayması: **\\do/does\\** kalkar, **\\did\\** → **\\had\\** veya geçmiş zaman: **\\Did you see him?\\** → **\\She asked if I had seen him.\\**",
+          "İki doğrudan soruyu **\\asked\\** ile dolaylı biçime dönüştür.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Dolaylı sorular (B1)",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Ask",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\asked\\ if I \\was\\ coming.",
+            tr: "Gelip gelmeyeceğimi sordu.",
+            note: "if",
           },
           {
-            en: "If",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He \\asked\\ me \\where\\ I \\had parked\\.",
+            tr: "Nereye park ettiğimi sordu.",
+            note: "wh- + backshift",
           },
           {
-            en: "Whether",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They \\asked\\ \\whether\\ we \\wanted\\ tea.",
+            tr: "Çay isteyip istemediğimizi sordular.",
+            note: "whether",
           },
           {
-            en: "Wh- Words",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\asked\\ what time the shop \\opened\\.",
+            tr: "Dükkanın saat kaçta açıldığını sordum.",
+            note: "what time",
           },
+          {
+            en: "She \\asked\\ him \\why\\ he \\was\\ late.",
+            tr: "Neden geç kaldığını sordu.",
+            note: "why",
+          },
+          {
+            en: "He \\asked\\ if I \\could\\ help.",
+            tr: "Yardım edip edemeyeceğimi sordu.",
+            note: "modal",
+          }
         ],
       },
     ],
@@ -48,7 +67,7 @@ export const topicContent83: TopicContent = {
       id: "83-ex-83-1-1",
       subtopicId: "83-1",
       type: "multiple_choice",
-      prompt: "\"Dolaylı Sorular\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Dolaylı Sorular" alt konusu hangi ana konuya aittir?',
       options: [
         "Dolaylı Sorular",
         "Tamamen farklı bir konu",
@@ -56,13 +75,14 @@ export const topicContent83: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Dolaylı Sorular\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Dolaylı Sorular" başlığı altındadır.',
     },
     {
       id: "83-ex-83-1-2",
       subtopicId: "83-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Dolaylı Sorular\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Dolaylı Sorular" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +96,17 @@ export const topicContent83: TopicContent = {
       id: "83-tf-83-1-1",
       subtopicId: "83-1",
       type: "true_false",
-      prompt: "\"Dolaylı Sorular\" başlığı \"Dolaylı Sorular\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Dolaylı Sorular" başlığı "Dolaylı Sorular" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Dolaylı Sorular\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Dolaylı Sorular" konusu altında işlenir.',
     },
     {
       id: "83-fb-83-1-1",
       subtopicId: "83-1",
       type: "fill_blank",
-      prompt: "\"Dolaylı Sorular\" konusu _____ seviyesine uygundur.",
+      prompt: '"Dolaylı Sorular" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -174,7 +192,7 @@ export const topicContent83: TopicContent = {
       id: "quiz-83-83-1-1",
       subtopicId: "83-1",
       type: "multiple_choice",
-      prompt: "\"Dolaylı Sorular\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Dolaylı Sorular" alt konusu hangi ana konuya aittir?',
       options: [
         "Dolaylı Sorular",
         "Tamamen farklı bir konu",
@@ -182,13 +200,14 @@ export const topicContent83: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Dolaylı Sorular\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Dolaylı Sorular" başlığı altındadır.',
     },
     {
       id: "quiz-83-83-1-2",
       subtopicId: "83-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Dolaylı Sorular\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Dolaylı Sorular" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -202,7 +221,7 @@ export const topicContent83: TopicContent = {
       id: "quiz-83-83-1-3",
       subtopicId: "83-1",
       type: "multiple_choice",
-      prompt: "\"Dolaylı Sorular\" çalışırken hangisi doğrudur?",
+      prompt: '"Dolaylı Sorular" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -216,13 +235,8 @@ export const topicContent83: TopicContent = {
       id: "quiz-83-level",
       subtopicId: "83-1",
       type: "multiple_choice",
-      prompt: "\"Dolaylı Sorular\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "B1",
-        "Yanlış seviye",
-      ],
+      prompt: '"Dolaylı Sorular" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "B1", "Yanlış seviye"],
       correctIndex: 2,
       explanation: "Bu konu B1 seviyesindedir.",
     },

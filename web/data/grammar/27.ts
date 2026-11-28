@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent27: TopicContent = {
   topicId: "27",
+  level: "A2",
+  title: "Şimdiki Zaman",
+  titleEng: "Present Continuous",
+  titleEx: "Am, Is, Are + V-ing, Now, At The Moment, Right Now",
+  intro:
+    "Bu bölümde **şimdiki zaman (Present Continuous)** yapısını; **\\am / is / are + V-ing\\** ile konuşma anında veya geçici süreçte devam eden eylemleri **\\now\\**, **\\at the moment\\** gibi ifadelerle anlatmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,45 +15,48 @@ export const topicContent27: TopicContent = {
         title: "Şimdiki Zaman",
         titleEn: "Present Continuous",
         paragraphs: [
-          "**\\Present Continuous\\** konuştuğun anda veya geçici süreçte devam eden işleri anlatır. Kalıp **\\am, is, are\\** artı **\\-ing\\** fiilidir. **\\Now, right now, at the moment\\** gibi zaman ifadeleri ve geniş zamanla farkı bu derste netleşir.",
+          "**Present Continuous** «şu anda oluyor» veya «geçici bir dönemde devam ediyor» anlatır. Yapı: **özne + am/is/are + fiil-ing**: **\\I am reading.\\** **\\She is cooking.\\**",
+          "**\\-ing\\** ekinde kısa kurallar: sessizle biten tek heceli fiillerde son harf çoğalır (**\\run → running\\**); **\\-e\\** düşer (**\\write → writing\\**); **\\-ie\\** → **\\-ying\\** (**\\die → dying\\**).",
+          "Zaman ipuçları: **\\now\\**, **\\right now\\**, **\\at the moment\\**, **\\today\\** (bu gün boyunca). Olumsuz: **\\am not / isn't / aren't + V-ing\\**. Soru: **\\Am I…?\\** **\\Is she…?\\**",
+          "Şu an ne yaptığını İngilizce söyle: **\\I'm studying English now.\\** Geniş zaman alışkanlık, şimdiki zaman «şu an» — ikisini karıştırma.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Şimdiki zaman",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Am",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\am\\ \\working\\ now.",
+            tr: "Şu an çalışıyorum.",
+            note: "am + V-ing",
           },
           {
-            en: "Is",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He \\is\\ \\watching\\ TV.",
+            tr: "Televizyon izliyor.",
+            note: "is + V-ing",
           },
           {
-            en: "Are + V-ing",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They \\are\\ \\playing\\ football.",
+            tr: "Futbol oynuyorlar.",
+            note: "are + V-ing",
           },
           {
-            en: "Now",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Are you\\ listening?",
+            tr: "Dinliyor musun?",
+            note: "soru",
           },
           {
-            en: "At The Moment",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\isn't\\ sleeping.",
+            tr: "Uyumuyor.",
+            note: "olumsuz",
           },
           {
-            en: "Right Now",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\At the moment\\, we are waiting.",
+            tr: "Şu an bekliyoruz.",
+            note: "zaman ifadesi",
           },
         ],
       },
@@ -58,7 +67,7 @@ export const topicContent27: TopicContent = {
       id: "27-ex-27-1-1",
       subtopicId: "27-1",
       type: "multiple_choice",
-      prompt: "\"Şimdiki Zaman\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Şimdiki Zaman" alt konusu hangi ana konuya aittir?',
       options: [
         "Şimdiki Zaman",
         "Tamamen farklı bir konu",
@@ -66,13 +75,14 @@ export const topicContent27: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Şimdiki Zaman\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Şimdiki Zaman" başlığı altındadır.',
     },
     {
       id: "27-ex-27-1-2",
       subtopicId: "27-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Şimdiki Zaman\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Şimdiki Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -86,19 +96,17 @@ export const topicContent27: TopicContent = {
       id: "27-tf-27-1-1",
       subtopicId: "27-1",
       type: "true_false",
-      prompt: "\"Şimdiki Zaman\" başlığı \"Şimdiki Zaman\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Şimdiki Zaman" başlığı "Şimdiki Zaman" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Şimdiki Zaman\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Şimdiki Zaman" konusu altında işlenir.',
     },
     {
       id: "27-fb-27-1-1",
       subtopicId: "27-1",
       type: "fill_blank",
-      prompt: "\"Şimdiki Zaman\" konusu _____ seviyesine uygundur.",
+      prompt: '"Şimdiki Zaman" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -184,7 +192,7 @@ export const topicContent27: TopicContent = {
       id: "quiz-27-27-1-1",
       subtopicId: "27-1",
       type: "multiple_choice",
-      prompt: "\"Şimdiki Zaman\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Şimdiki Zaman" alt konusu hangi ana konuya aittir?',
       options: [
         "Şimdiki Zaman",
         "Tamamen farklı bir konu",
@@ -192,13 +200,14 @@ export const topicContent27: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Şimdiki Zaman\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Şimdiki Zaman" başlığı altındadır.',
     },
     {
       id: "quiz-27-27-1-2",
       subtopicId: "27-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Şimdiki Zaman\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Şimdiki Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -212,7 +221,7 @@ export const topicContent27: TopicContent = {
       id: "quiz-27-27-1-3",
       subtopicId: "27-1",
       type: "multiple_choice",
-      prompt: "\"Şimdiki Zaman\" çalışırken hangisi doğrudur?",
+      prompt: '"Şimdiki Zaman" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -226,13 +235,8 @@ export const topicContent27: TopicContent = {
       id: "quiz-27-level",
       subtopicId: "27-1",
       type: "multiple_choice",
-      prompt: "\"Şimdiki Zaman\" konusu hangi seviyeye aittir?",
-      options: [
-        "A2",
-        "Seviye yok",
-        "Belirsiz",
-        "Yanlış seviye",
-      ],
+      prompt: '"Şimdiki Zaman" konusu hangi seviyeye aittir?',
+      options: ["A2", "Seviye yok", "Belirsiz", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu A2 seviyesindedir.",
     },

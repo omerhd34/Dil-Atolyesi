@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent65: TopicContent = {
   topicId: "65",
+  level: "B1",
+  title: "Yakın Geçmişte Süreklilik",
+  titleEng: "Present Perfect Continuous",
+  titleEx: "Have / Has Been + V-ing, For, Since",
+  intro:
+    "Bu bölümde **\\have been\\** + **\\-ing\\** ile **yakın geçmişte süreklilik** bildiren **\\Present Perfect Continuous\\** yapısını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent65: TopicContent = {
         title: "Yakın Geçmişte Süreklilik",
         titleEn: "Present Perfect Continuous",
         paragraphs: [
-          "Present perfect geçmişteki olayı bugünle bağlar; sonuç veya deneyim vurgusu taşır. Kartta gördüğün kalıplar arasında **\\Have / Has Been + V-ing\\**, **\\For\\**, **\\Since\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Present Perfect Continuous\\**: **\\have/has been + V-ing\\**. Geçmişte başlayıp şimdiye kadar süren veya sonucu belli eylemi vurgular: **\\I have been waiting for an hour.\\**",
+          "**\\For\\** ve **\\since\\** ile sık kullanılır: **\\She has been studying since morning.\\** Yorulma, ıslanma gibi görünür sonuçlar bu zamanla doğal gelir.",
+          "**\\Present Perfect Simple\\** tamamlanmış sonuca; **\\Continuous\\** süreç ve devam eden faaliyete odaklanır: **\\I have read the book.\\** (bitti) / **\\I have been reading the book.\\** (hâlâ okuyor olabilir).",
+          "Kendi aktiviteni anlat: **\\for\\** veya **\\since\\** ile en az iki **\\Present Perfect Continuous\\** cümlesi kur.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Present Perfect Continuous",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Have / Has Been + V-ing",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\have been waiting\\ for twenty minutes.",
+            tr: "Yirmi dakikadır bekliyorum.",
+            note: "süren eylem",
           },
           {
-            en: "For",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\has been working\\ here since May.",
+            tr: "Mayıs'tan beri burada çalışıyor.",
+            note: "since",
           },
           {
-            en: "Since",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They \\have been playing\\ football all afternoon.",
+            tr: "Bütün öğleden sonra futbol oynuyorlar.",
+            note: "all afternoon",
           },
+          {
+            en: "It \\has been raining\\.",
+            tr: "Yağmur yağıyor (bir süredir).",
+            note: "hava",
+          },
+          {
+            en: "How long \\have you been learning\\ English?",
+            tr: "Ne kadar süredir İngilizce öğreniyorsun?",
+            note: "how long",
+          },
+          {
+            en: "He looks tired. He \\has been running\\.",
+            tr: "Yorgun görünüyor. Koşuyordu / koşmuştur.",
+            note: "görünür sonuç",
+          }
         ],
       },
     ],
@@ -43,7 +67,7 @@ export const topicContent65: TopicContent = {
       id: "65-ex-65-1-1",
       subtopicId: "65-1",
       type: "multiple_choice",
-      prompt: "\"Yakın Geçmişte Süreklilik\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Yakın Geçmişte Süreklilik" alt konusu hangi ana konuya aittir?',
       options: [
         "Yakın Geçmişte Süreklilik",
         "Tamamen farklı bir konu",
@@ -51,13 +75,15 @@ export const topicContent65: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Yakın Geçmişte Süreklilik\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Yakın Geçmişte Süreklilik" başlığı altındadır.',
     },
     {
       id: "65-ex-65-1-2",
       subtopicId: "65-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Yakın Geçmişte Süreklilik\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Yakın Geçmişte Süreklilik" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +97,18 @@ export const topicContent65: TopicContent = {
       id: "65-tf-65-1-1",
       subtopicId: "65-1",
       type: "true_false",
-      prompt: "\"Yakın Geçmişte Süreklilik\" başlığı \"Yakın Geçmişte Süreklilik\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Yakın Geçmişte Süreklilik" başlığı "Yakın Geçmişte Süreklilik" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Yakın Geçmişte Süreklilik\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Yakın Geçmişte Süreklilik" konusu altında işlenir.',
     },
     {
       id: "65-fb-65-1-1",
       subtopicId: "65-1",
       type: "fill_blank",
-      prompt: "\"Yakın Geçmişte Süreklilik\" konusu _____ seviyesine uygundur.",
+      prompt: '"Yakın Geçmişte Süreklilik" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -169,7 +194,7 @@ export const topicContent65: TopicContent = {
       id: "quiz-65-65-1-1",
       subtopicId: "65-1",
       type: "multiple_choice",
-      prompt: "\"Yakın Geçmişte Süreklilik\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Yakın Geçmişte Süreklilik" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -177,13 +202,15 @@ export const topicContent65: TopicContent = {
         "Yakın Geçmişte Süreklilik",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"Yakın Geçmişte Süreklilik\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "Yakın Geçmişte Süreklilik" başlığı altındadır.',
     },
     {
       id: "quiz-65-65-1-2",
       subtopicId: "65-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Yakın Geçmişte Süreklilik\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Yakın Geçmişte Süreklilik" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -197,7 +224,7 @@ export const topicContent65: TopicContent = {
       id: "quiz-65-65-1-3",
       subtopicId: "65-1",
       type: "multiple_choice",
-      prompt: "\"Yakın Geçmişte Süreklilik\" çalışırken hangisi doğrudur?",
+      prompt: '"Yakın Geçmişte Süreklilik" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -211,13 +238,8 @@ export const topicContent65: TopicContent = {
       id: "quiz-65-level",
       subtopicId: "65-1",
       type: "multiple_choice",
-      prompt: "\"Yakın Geçmişte Süreklilik\" konusu hangi seviyeye aittir?",
-      options: [
-        "B1",
-        "Seviye yok",
-        "Belirsiz",
-        "Yanlış seviye",
-      ],
+      prompt: '"Yakın Geçmişte Süreklilik" konusu hangi seviyeye aittir?',
+      options: ["B1", "Seviye yok", "Belirsiz", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu B1 seviyesindedir.",
     },

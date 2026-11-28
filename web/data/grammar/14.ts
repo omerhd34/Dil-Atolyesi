@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent14: TopicContent = {
   topicId: "14",
+  level: "A1",
+  title: "Emir Cümleleri",
+  titleEng: "Imperatives",
+  titleEx: "Open The Door, Don't Run, Let's Go, Please",
+  intro:
+    "Bu bölümde **olumlu emir**, **\\Don't\\** ile olumsuz emir, **\\Let's\\** önerisi ve **\\Please\\** ile kibar istek kurmayı; özne kullanmadan yönerge ve ricayı nasıl ifade edeceğini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,48 @@ export const topicContent14: TopicContent = {
         title: "Emir Cümleleri",
         titleEn: "Imperatives",
         paragraphs: [
-          "**Emir Cümleleri** konusu A1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Open The Door\\**, **\\Don't Run\\**, **\\Let's Go\\**, **\\Please\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Emir cümlelerinde **özne yazılmaz**; dinleyiciye doğrudan **yap** veya **yapma** denir. Fiil **mastar (V1)** biçiminde başlar: **\\Open the door.\\** **\\Sit down.\\** Bu yapı talimat, uyarı veya kibar rica için kullanılır.",
+          "Olumsuz emirde **\\Don't\\** (veya **\\Do not\\**) fiilden önce gelir: **\\Don't run.\\** **\\Don't be late.\\** **\\Be\\** ile kurulan emirlerde de aynı kural geçerlidir: **\\Don't be sad.\\**",
+          "**\\Let's\\** (+ mastar) konuşanı da kapsayan öneri verir: **\\Let's go.\\** = Hadi gidelim. **\\Let's not argue.\\** ile olumsuz öneri kurulur. **\\Please\\** cümlenin başına veya sonuna eklenerek tonu yumuşatır: **\\Please help me.\\** / **\\Help me, please.\\**",
+          "Emir tonu sert duyulabilir; günlük dilde **\\please\\**, **\\could you\\** (ileri seviye) veya gülümsemeyle yumuşatılır. Sınıf veya mutfak talimatlarını İngilizce emirlerle prova etmek bu kalıbı hızlı oturtur.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Emir kalıpları",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Open The Door",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Open\\ the door.",
+            tr: "Kapıyı aç.",
+            note: "Olumlu emir",
           },
           {
-            en: "Don't Run",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Don't\\ run!",
+            tr: "Koşma!",
+            note: "Olumsuz emir",
           },
           {
-            en: "Let's Go",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Let's\\ go home.",
+            tr: "Hadi eve gidelim.",
+            note: "Let's — öneri",
           },
           {
-            en: "Please",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Please\\ be quiet.",
+            tr: "Lütfen sessiz ol.",
+            note: "Please",
+          },
+          {
+            en: "\\Listen\\ carefully.",
+            tr: "Dikkatle dinle.",
+            note: "V1 başta",
+          },
+          {
+            en: "\\Don't\\ forget your keys.",
+            tr: "Anahtarlarını unutma.",
+            note: "Don't + V1",
           },
         ],
       },
@@ -48,7 +67,7 @@ export const topicContent14: TopicContent = {
       id: "14-ex-14-1-1",
       subtopicId: "14-1",
       type: "multiple_choice",
-      prompt: "\"Emir Cümleleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Emir Cümleleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Emir Cümleleri",
         "Tamamen farklı bir konu",
@@ -56,13 +75,14 @@ export const topicContent14: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Emir Cümleleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Emir Cümleleri" başlığı altındadır.',
     },
     {
       id: "14-ex-14-1-2",
       subtopicId: "14-1",
       type: "multiple_choice",
-      prompt: "A1 seviyesindeki \"Emir Cümleleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A1 seviyesindeki "Emir Cümleleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +96,17 @@ export const topicContent14: TopicContent = {
       id: "14-tf-14-1-1",
       subtopicId: "14-1",
       type: "true_false",
-      prompt: "\"Emir Cümleleri\" başlığı \"Emir Cümleleri\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Emir Cümleleri" başlığı "Emir Cümleleri" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Emir Cümleleri\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Emir Cümleleri" konusu altında işlenir.',
     },
     {
       id: "14-fb-14-1-1",
       subtopicId: "14-1",
       type: "fill_blank",
-      prompt: "\"Emir Cümleleri\" konusu _____ seviyesine uygundur.",
+      prompt: '"Emir Cümleleri" konusu _____ seviyesine uygundur.',
       answer: "A1",
       explanation: "Bu konu A1 seviyesindedir.",
     },
@@ -174,7 +192,7 @@ export const topicContent14: TopicContent = {
       id: "quiz-14-14-1-1",
       subtopicId: "14-1",
       type: "multiple_choice",
-      prompt: "\"Emir Cümleleri\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Emir Cümleleri" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Hiçbiri",
@@ -182,13 +200,14 @@ export const topicContent14: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Emir Cümleleri\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Emir Cümleleri" başlığı altındadır.',
     },
     {
       id: "quiz-14-14-1-2",
       subtopicId: "14-1",
       type: "multiple_choice",
-      prompt: "A1 seviyesindeki \"Emir Cümleleri\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A1 seviyesindeki "Emir Cümleleri" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -202,7 +221,7 @@ export const topicContent14: TopicContent = {
       id: "quiz-14-14-1-3",
       subtopicId: "14-1",
       type: "multiple_choice",
-      prompt: "\"Emir Cümleleri\" çalışırken hangisi doğrudur?",
+      prompt: '"Emir Cümleleri" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -216,13 +235,8 @@ export const topicContent14: TopicContent = {
       id: "quiz-14-level",
       subtopicId: "14-1",
       type: "multiple_choice",
-      prompt: "\"Emir Cümleleri\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-        "A1",
-      ],
+      prompt: '"Emir Cümleleri" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "Yanlış seviye", "A1"],
       correctIndex: 3,
       explanation: "Bu konu A1 seviyesindedir.",
     },

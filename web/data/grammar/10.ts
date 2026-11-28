@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent10: TopicContent = {
   topicId: "10",
+  level: "A1",
+  title: "Sayılabilen & Sayılamayan İsimler",
+  titleEng: "Countable & Uncountable Nouns",
+  titleEx: "A, An, Some, Much, Many, A Lot Of, Lots Of",
+  intro:
+    "Bu bölümde **sayılabilen ve sayılamayan isimlerin** farklarını, **\\A\\**, **\\An\\** tanımlıklarının ve **\\Some\\**, **\\Any\\**, **\\Much\\**, **\\Many\\**, **\\A Lot Of\\**, **\\Lots Of\\** miktar belirteçlerinin hangi isimlerle nasıl kullanıldığını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,39 +15,48 @@ export const topicContent10: TopicContent = {
         title: "Sayılabilen & Sayılamayan İsimler",
         titleEn: "Countable & Uncountable Nouns",
         paragraphs: [
-          "**Sayılabilen/Sayılamayan İsimler** konusu A1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Countable Nouns\\**, **\\Uncountable Nouns\\**, **\\A\\**, **\\An\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "İsimler **sayılabilir** veya **sayılamaz** olabilir. **Sayılabilen** isimler tekil ve çoğul sayılır: **\\one apple\\**, **\\two apples\\**, **\\an egg\\**, **\\five eggs\\**. **Sayılamayan** isimler kütlenin veya soyutun tamamı gibi düşünülür; **\\water\\**, **\\rice\\**, **\\money\\**, **\\information\\** çoğu zaman sayı ile doğrudan gelmez (**\\two waters\\** değil, **\\two bottles of water\\** gibi ölçü birimi gerekir).",
+          "Sayılabilen tekil isimlerden önce **\\a\\** veya **\\an\\** «bir» anlamına gelir; ünsüz sesle başlayanda **\\a\\**, ünlü sesle başlayanda **\\an\\**: **\\a book\\**, **\\an orange\\**. Sayılamayan isimlerde bu tanımlıklar kullanılmaz; yerine miktar veya belirsizlik başka kelimelerle kurulur (**\\some water\\**, **\\a lot of milk\\** — miktar belirteçleri ayrı derste).",
+          "**\\Much\\** sayılamayan isimlerle **çok** ifade eder: **\\much sugar\\**, **\\much time\\**. **\\Many\\** sayılabilen çoğullarla gelir: **\\many books\\**, **\\many students\\**. Olumsuz ve soruda **\\much\\** / **\\many\\** sık görülür; olumlu günlük konuşmada çoğu zaman **\\a lot of\\** daha doğaldır.",
+          "Bir isim hakkında konuşurken önce **sayılabilir mi?** diye sor. Sayılabilirse çoğul, **\\a/an\\** ve **\\many\\** seçenekleri açılır; sayılamazsa **\\much\\** ve ölçü birimlerini düşün. Karttaki örnekleri kendi mutfağından veya sınıfından uyarlayarak tekrarla.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Tür ve miktar",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe / açıklama",
         },
         examples: [
           {
-            en: "Countable Nouns",
-            tr: "Sayılabilir İsimler",
+            en: "\\An\\ egg",
+            tr: "Bir yumurta (sayılabilen tekil)",
+            note: "Countable",
           },
           {
-            en: "Uncountable Nouns",
-            tr: "Sayılamayan İsimler",
+            en: "\\Three\\ eggs",
+            tr: "Üç yumurta",
+            note: "Countable plural",
           },
           {
-            en: "A",
-            tr: "Bir (Ünsüz ses öncesi)",
+            en: "\\Some\\ rice",
+            tr: "Biraz pirinç (sayılamayan)",
+            note: "Uncountable",
           },
           {
-            en: "An",
-            tr: "Bir (Ünlü ses öncesi)",
+            en: "\\Much\\ water",
+            tr: "Çok su",
+            note: "Much + uncountable",
           },
           {
-            en: "Much",
-            tr: "Çok (Sayılamayan isimler için)",
+            en: "\\Many\\ chairs",
+            tr: "Çok sandalye",
+            note: "Many + countable plural",
           },
           {
-            en: "Many",
-            tr: "Çok / Birçok (Sayılabilir isimler için)",
+            en: "How \\many\\ books?",
+            tr: "Kaç kitap?",
+            note: "many + soru",
           },
         ],
       },

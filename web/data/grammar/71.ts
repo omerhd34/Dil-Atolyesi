@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent71: TopicContent = {
   topicId: "71",
+  level: "B1",
+  title: "Gelecekte Süreklilik",
+  titleEng: "Future Continuous",
+  titleEx: "Will Be + V-ing, This Time Tomorrow",
+  intro:
+    "Bu bölümde **\\will be\\** + **\\-ing\\** ile gelecekte **belirli bir anda sürmekte olacağını** anlatan **\\Future Continuous\\** yapısını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,26 +15,49 @@ export const topicContent71: TopicContent = {
         title: "Gelecekte Süreklilik",
         titleEn: "Future Continuous",
         paragraphs: [
-          "Gelecek zamanı tahmin, plan veya programla eşleştirirsin. Kartta gördüğün kalıplar arasında **\\Will Be + V-ing\\**, **\\This Time Tomorrow\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Future Continuous\\**: **\\will be + V-ing\\**. Gelecekte bir zaman diliminde devam eden eylem: **\\This time tomorrow I will be flying to Paris.\\**",
+          "Planlanmış randevular ve «o sırada ne yapıyor olacağım» sorularında kullanılır: **\\Will you be working at six?\\**",
+          "**\\Will\\** + yüklemin kökü ile basit gelecek karşılaştır: **\\I will call you\\** (tek eylem) / **\\I will be calling you\\** (süreç veya kesintisiz faaliyet).",
+          "Yarın aynı saatte kendini hayal et; üç cümle **\\Future Continuous\\** ile yaz.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Future Continuous",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Will Be + V-ing",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\This time next week\\ I \\will be lying\\ on the beach.",
+            tr: "Gelecek hafta bu saatte plajda uzanıyor olacağım.",
+            note: "this time",
           },
           {
-            en: "This Time Tomorrow",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\will be studying\\ at eight.",
+            tr: "Saat sekizde ders çalışıyor olacak.",
+            note: "belirli saat",
           },
+          {
+            en: "\\Will you be using\\ the car tonight?",
+            tr: "Bu gece arabayı kullanıyor olacak mısın?",
+            note: "soru",
+          },
+          {
+            en: "They \\will be waiting\\ when we \\arrive\\.",
+            tr: "Biz vardığımızda bekliyor olacaklar.",
+            note: "bekleyen süreç",
+          },
+          {
+            en: "I \\won't be working\\ on Friday afternoon.",
+            tr: "Cuma öğleden sonra çalışıyor olmayacağım.",
+            note: "olumsuz",
+          },
+          {
+            en: "While you \\are travelling\\, I \\will be working\\.",
+            tr: "Sen seyahat ederken ben çalışıyor olacağım.",
+            note: "while",
+          }
         ],
       },
     ],
@@ -38,7 +67,7 @@ export const topicContent71: TopicContent = {
       id: "71-ex-71-1-1",
       subtopicId: "71-1",
       type: "multiple_choice",
-      prompt: "\"Gelecekte Süreklilik\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Gelecekte Süreklilik" alt konusu hangi ana konuya aittir?',
       options: [
         "Gelecekte Süreklilik",
         "Tamamen farklı bir konu",
@@ -46,13 +75,14 @@ export const topicContent71: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Gelecekte Süreklilik\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Gelecekte Süreklilik" başlığı altındadır.',
     },
     {
       id: "71-ex-71-1-2",
       subtopicId: "71-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Gelecekte Süreklilik\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Gelecekte Süreklilik" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +96,18 @@ export const topicContent71: TopicContent = {
       id: "71-tf-71-1-1",
       subtopicId: "71-1",
       type: "true_false",
-      prompt: "\"Gelecekte Süreklilik\" başlığı \"Gelecekte Süreklilik\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Gelecekte Süreklilik" başlığı "Gelecekte Süreklilik" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Gelecekte Süreklilik\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Gelecekte Süreklilik" konusu altında işlenir.',
     },
     {
       id: "71-fb-71-1-1",
       subtopicId: "71-1",
       type: "fill_blank",
-      prompt: "\"Gelecekte Süreklilik\" konusu _____ seviyesine uygundur.",
+      prompt: '"Gelecekte Süreklilik" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -164,7 +193,7 @@ export const topicContent71: TopicContent = {
       id: "quiz-71-71-1-1",
       subtopicId: "71-1",
       type: "multiple_choice",
-      prompt: "\"Gelecekte Süreklilik\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Gelecekte Süreklilik" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Gelecekte Süreklilik",
@@ -172,13 +201,14 @@ export const topicContent71: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: "Bu alt konu \"Gelecekte Süreklilik\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Gelecekte Süreklilik" başlığı altındadır.',
     },
     {
       id: "quiz-71-71-1-2",
       subtopicId: "71-1",
       type: "multiple_choice",
-      prompt: "B1 seviyesindeki \"Gelecekte Süreklilik\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B1 seviyesindeki "Gelecekte Süreklilik" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -192,7 +222,7 @@ export const topicContent71: TopicContent = {
       id: "quiz-71-71-1-3",
       subtopicId: "71-1",
       type: "multiple_choice",
-      prompt: "\"Gelecekte Süreklilik\" çalışırken hangisi doğrudur?",
+      prompt: '"Gelecekte Süreklilik" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -206,13 +236,8 @@ export const topicContent71: TopicContent = {
       id: "quiz-71-level",
       subtopicId: "71-1",
       type: "multiple_choice",
-      prompt: "\"Gelecekte Süreklilik\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Belirsiz",
-        "Seviye yok",
-        "B1",
-      ],
+      prompt: '"Gelecekte Süreklilik" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Belirsiz", "Seviye yok", "B1"],
       correctIndex: 3,
       explanation: "Bu konu B1 seviyesindedir.",
     },

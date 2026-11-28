@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent185: TopicContent = {
   topicId: "185",
+  level: "C2",
+  title: "İleri Subjunctive Yapıları",
+  titleEng: "Advanced Subjunctive Constructions",
+  titleEx: "Fixed Subjunctive, Be That As It May",
+  intro:
+    "Bu bölümde **İleri Subjunctive Yapıları** konusunda **\\Fixed Subjunctive\\**, **\\Be That As It May\\** kullanarak subjunctive ile öneri, istek ve resmî ifadeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,25 +15,38 @@ export const topicContent185: TopicContent = {
         title: "İleri Subjunctive Yapıları",
         titleEn: "Advanced Subjunctive Constructions",
         paragraphs: [
-          "İleri düzeyde anlamı milimetrik seçer, karmaşık metinleri güvenle kurarsın. Kartta gördüğün kalıplar arasında **\\Fixed Subjunctive\\**, **\\Be That As It May\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Subjunctive Yapıları** ****\\Fixed Subjunctive\\**, **\\Be That As It May\\**** resmî istek, öneri ve sabit kalıplarda kullanılır.",
+          "**\\Subjunctive\\** özellikle **\\that\\** yan cümlesinde **yalın fiil** ister. **\\Were\\** ve **\\Be\\** hayali durumlarda görülür.",
+          "**\\Suggest That He Be\\** / **\\Insist That She Go\\** mandative örnekleridir. **\\Fixed Subjunctive\\** deyimsel kalıplarda kalır.",
+          "Toplantı notu yaz: bir **\\Fixed Subjunctive\\** önerisi ve bir **\\were\\** hayali cümle ekle.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Fixed Subjunctive",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Fixed Subjunctive\\ — Be that as it may, we must proceed.",
+            tr: "Öyle olsa bile devam etmeliyiz.",
+            note: "Fixed Subjunctive",
           },
           {
-            en: "Be That As It May",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Fixed Subjunctive\\ — Far be it from me to criticise.",
+            tr: "Benim nazarımda eleştirmek olmasın.",
+            note: "fixed phrase",
+          },
+          {
+            en: "\\Be that as it may\\, the deadline stands.",
+            tr: "Öyle olsa bile son tarih geçerli.",
+            note: "Be That As It May",
+          },
+          {
+            en: "\\Be that as it may\\, I still disagree.",
+            tr: "Ne olursa olsun hâlâ katılmıyorum.",
+            note: "Be That As It May",
           },
         ],
       },
@@ -38,7 +57,8 @@ export const topicContent185: TopicContent = {
       id: "185-ex-185-1-1",
       subtopicId: "185-1",
       type: "multiple_choice",
-      prompt: "\"İleri Subjunctive Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Subjunctive Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Subjunctive Yapıları",
         "Tamamen farklı bir konu",
@@ -46,13 +66,15 @@ export const topicContent185: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Subjunctive Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Subjunctive Yapıları" başlığı altındadır.',
     },
     {
       id: "185-ex-185-1-2",
       subtopicId: "185-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Subjunctive Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Subjunctive Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +88,18 @@ export const topicContent185: TopicContent = {
       id: "185-tf-185-1-1",
       subtopicId: "185-1",
       type: "true_false",
-      prompt: "\"İleri Subjunctive Yapıları\" başlığı \"İleri Subjunctive Yapıları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Subjunctive Yapıları" başlığı "İleri Subjunctive Yapıları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Subjunctive Yapıları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Subjunctive Yapıları" konusu altında işlenir.',
     },
     {
       id: "185-fb-185-1-1",
       subtopicId: "185-1",
       type: "fill_blank",
-      prompt: "\"İleri Subjunctive Yapıları\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Subjunctive Yapıları" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -164,7 +185,8 @@ export const topicContent185: TopicContent = {
       id: "quiz-185-185-1-1",
       subtopicId: "185-1",
       type: "multiple_choice",
-      prompt: "\"İleri Subjunctive Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Subjunctive Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "Hiçbiri",
         "İleri Subjunctive Yapıları",
@@ -172,13 +194,15 @@ export const topicContent185: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: "Bu alt konu \"İleri Subjunctive Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Subjunctive Yapıları" başlığı altındadır.',
     },
     {
       id: "quiz-185-185-1-2",
       subtopicId: "185-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Subjunctive Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Subjunctive Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -192,7 +216,7 @@ export const topicContent185: TopicContent = {
       id: "quiz-185-185-1-3",
       subtopicId: "185-1",
       type: "multiple_choice",
-      prompt: "\"İleri Subjunctive Yapıları\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Subjunctive Yapıları" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -206,13 +230,8 @@ export const topicContent185: TopicContent = {
       id: "quiz-185-level",
       subtopicId: "185-1",
       type: "multiple_choice",
-      prompt: "\"İleri Subjunctive Yapıları\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Seviye yok",
-        "C2",
-        "Belirsiz",
-      ],
+      prompt: '"İleri Subjunctive Yapıları" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Seviye yok", "C2", "Belirsiz"],
       correctIndex: 2,
       explanation: "Bu konu C2 seviyesindedir.",
     },

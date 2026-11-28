@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent54: TopicContent = {
   topicId: "54",
+  level: "A2",
+  title: "Birinci Koşul",
+  titleEng: "First Conditional",
+  titleEx: "If + Present, Will, First Conditional, Real Future",
+  intro:
+    "Bu bölümde **birinci koşul** yapısını (**\\if + present\\**, **\\will\\**) gerçek ve olası **gelecek** durumlar için kullanmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,33 @@ export const topicContent54: TopicContent = {
         title: "Birinci Koşul",
         titleEn: "First Conditional",
         paragraphs: [
-          "Koşul cümlelerinde şart ve sonuç ilişkisini net kurarsın. Kartta gördüğün kalıplar arasında **\\If + Present\\**, **\\Will\\**, **\\First Conditional\\**, **\\Real Future\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\If + present simple\\**, **\\will + V1\\**: **\\If it rains, I will stay home.\\** **\\If\\** yan cümlesi gelecek zaman almaz.",
+          "Olumsuz: **\\If you don't hurry, you will miss the bus.\\** **\\If\\** ve **\\when\\** birinci koşulda yakın anlam taşıyabilir.",
+          "Zarflar **\\if\\** cümlesinin başında veya ortasında olabilir; virgül kullanımına dikkat et.",
+          "Üç gerçekçi plan veya uyarı cümlesi kur.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "First conditional",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "If + Present",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\If\\ it \\rains\\, we \\will cancel\\ the picnic.",
+            tr: "Yağmur yağarsa pikniği iptal ederiz.",
+            note: "if + present, will",
           },
           {
-            en: "Will",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\will be\\ late \\if\\ she \\doesn't\\ leave now.",
+            tr: "Şimdi çıkmazsa geç kalır.",
+            note: "will + if",
           },
           {
-            en: "First Conditional",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "Real Future",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\If\\ you \\help\\ me, I \\will cook\\ dinner.",
+            tr: "Yardım edersen yemeği ben yaparım.",
+            note: "koşul — sonuç",
           },
         ],
       },
@@ -48,7 +52,7 @@ export const topicContent54: TopicContent = {
       id: "54-ex-54-1-1",
       subtopicId: "54-1",
       type: "multiple_choice",
-      prompt: "\"Birinci Koşul\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Birinci Koşul" alt konusu hangi ana konuya aittir?',
       options: [
         "Birinci Koşul",
         "Tamamen farklı bir konu",
@@ -56,13 +60,14 @@ export const topicContent54: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Birinci Koşul\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Birinci Koşul" başlığı altındadır.',
     },
     {
       id: "54-ex-54-1-2",
       subtopicId: "54-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Birinci Koşul\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Birinci Koşul" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +81,17 @@ export const topicContent54: TopicContent = {
       id: "54-tf-54-1-1",
       subtopicId: "54-1",
       type: "true_false",
-      prompt: "\"Birinci Koşul\" başlığı \"Birinci Koşul\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Birinci Koşul" başlığı "Birinci Koşul" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Birinci Koşul\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Birinci Koşul" konusu altında işlenir.',
     },
     {
       id: "54-fb-54-1-1",
       subtopicId: "54-1",
       type: "fill_blank",
-      prompt: "\"Birinci Koşul\" konusu _____ seviyesine uygundur.",
+      prompt: '"Birinci Koşul" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -174,7 +177,7 @@ export const topicContent54: TopicContent = {
       id: "quiz-54-54-1-1",
       subtopicId: "54-1",
       type: "multiple_choice",
-      prompt: "\"Birinci Koşul\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Birinci Koşul" alt konusu hangi ana konuya aittir?',
       options: [
         "Birinci Koşul",
         "Sadece kelime listesi",
@@ -182,13 +185,14 @@ export const topicContent54: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Birinci Koşul\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Birinci Koşul" başlığı altındadır.',
     },
     {
       id: "quiz-54-54-1-2",
       subtopicId: "54-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Birinci Koşul\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Birinci Koşul" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -202,7 +206,7 @@ export const topicContent54: TopicContent = {
       id: "quiz-54-54-1-3",
       subtopicId: "54-1",
       type: "multiple_choice",
-      prompt: "\"Birinci Koşul\" çalışırken hangisi doğrudur?",
+      prompt: '"Birinci Koşul" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -216,13 +220,8 @@ export const topicContent54: TopicContent = {
       id: "quiz-54-level",
       subtopicId: "54-1",
       type: "multiple_choice",
-      prompt: "\"Birinci Koşul\" konusu hangi seviyeye aittir?",
-      options: [
-        "A2",
-        "Yanlış seviye",
-        "Belirsiz",
-        "Seviye yok",
-      ],
+      prompt: '"Birinci Koşul" konusu hangi seviyeye aittir?',
+      options: ["A2", "Yanlış seviye", "Belirsiz", "Seviye yok"],
       correctIndex: 0,
       explanation: "Bu konu A2 seviyesindedir.",
     },

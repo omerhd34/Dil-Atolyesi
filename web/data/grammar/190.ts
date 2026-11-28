@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent190: TopicContent = {
   topicId: "190",
+  level: "C2",
+  title: "İç İçe Geçmiş Cümlecikler",
+  titleEng: "Complex Embedded Clauses",
+  titleEx: "Embedded, Nested Clauses",
+  intro:
+    "Bu bölümde **İç İçe Geçmiş Cümlecikler** konusunda **\\Embedded\\**, **\\Nested Clauses\\** kullanarak iç içe cümlecikleri katmanlı biçimde öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,25 +15,38 @@ export const topicContent190: TopicContent = {
         title: "İç İçe Geçmiş Cümlecikler",
         titleEn: "Complex Embedded Clauses",
         paragraphs: [
-          "İleri düzeyde anlamı milimetrik seçer, karmaşık metinleri güvenle kurarsın. Kartta gördüğün kalıplar arasında **\\Embedded\\**, **\\Nested Clauses\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İç İçe Geçmiş Cümlecikler** ****\\Embedded\\**, **\\Nested Clauses\\**** cümle içine birden fazla yan bilgi katmanı ekler.",
+          "**\\Embedded\\** / **\\Nested Clauses\\** okuma yükünü artırır. **\\Sentence Structure\\** ve **\\Complexity\\** denge ister.",
+          "**\\Syntax\\** ve **\\Density\\** metnin hedef kitlesine göre ayarlanır.",
+          "Basit cümleyi iki kez genişlet: her seferinde bir **\\Embedded\\** katman ekle.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Embedded",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Embedded\\ clauses nest inside noun phrases.",
+            tr: "Gömülü cümlecikler isim öbeklerinin içine yerleşir.",
+            note: "Embedded",
           },
           {
-            en: "Nested Clauses",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Too many \\embedded\\ layers confuse readers.",
+            tr: "Fazla gömme okuyucuyu şaşırtır.",
+            note: "Embedded",
+          },
+          {
+            en: "\\Nested clauses\\ require careful comma use.",
+            tr: "İç içe cümlecikler dikkatli virgül kullanımı ister.",
+            note: "Nested Clauses",
+          },
+          {
+            en: "\\Nested Clauses\\ — Unnest clauses when clarity drops.",
+            tr: "Netlik düşünce cümlecikleri sadeleştir.",
+            note: "Nested Clauses",
           },
         ],
       },
@@ -38,7 +57,7 @@ export const topicContent190: TopicContent = {
       id: "190-ex-190-1-1",
       subtopicId: "190-1",
       type: "multiple_choice",
-      prompt: "\"İç İçe Geçmiş Cümlecikler\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İç İçe Geçmiş Cümlecikler" alt konusu hangi ana konuya aittir?',
       options: [
         "İç İçe Geçmiş Cümlecikler",
         "Tamamen farklı bir konu",
@@ -46,13 +65,15 @@ export const topicContent190: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İç İçe Geçmiş Cümlecikler\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İç İçe Geçmiş Cümlecikler" başlığı altındadır.',
     },
     {
       id: "190-ex-190-1-2",
       subtopicId: "190-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İç İçe Geçmiş Cümlecikler\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İç İçe Geçmiş Cümlecikler" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +87,18 @@ export const topicContent190: TopicContent = {
       id: "190-tf-190-1-1",
       subtopicId: "190-1",
       type: "true_false",
-      prompt: "\"İç İçe Geçmiş Cümlecikler\" başlığı \"İç İçe Geçmiş Cümlecikler\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İç İçe Geçmiş Cümlecikler" başlığı "İç İçe Geçmiş Cümlecikler" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İç İçe Geçmiş Cümlecikler\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İç İçe Geçmiş Cümlecikler" konusu altında işlenir.',
     },
     {
       id: "190-fb-190-1-1",
       subtopicId: "190-1",
       type: "fill_blank",
-      prompt: "\"İç İçe Geçmiş Cümlecikler\" konusu _____ seviyesine uygundur.",
+      prompt: '"İç İçe Geçmiş Cümlecikler" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -164,7 +184,7 @@ export const topicContent190: TopicContent = {
       id: "quiz-190-190-1-1",
       subtopicId: "190-1",
       type: "multiple_choice",
-      prompt: "\"İç İçe Geçmiş Cümlecikler\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İç İçe Geçmiş Cümlecikler" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Hiçbiri",
@@ -172,13 +192,15 @@ export const topicContent190: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"İç İçe Geçmiş Cümlecikler\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İç İçe Geçmiş Cümlecikler" başlığı altındadır.',
     },
     {
       id: "quiz-190-190-1-2",
       subtopicId: "190-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İç İçe Geçmiş Cümlecikler\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İç İçe Geçmiş Cümlecikler" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -192,7 +214,7 @@ export const topicContent190: TopicContent = {
       id: "quiz-190-190-1-3",
       subtopicId: "190-1",
       type: "multiple_choice",
-      prompt: "\"İç İçe Geçmiş Cümlecikler\" çalışırken hangisi doğrudur?",
+      prompt: '"İç İçe Geçmiş Cümlecikler" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -206,13 +228,8 @@ export const topicContent190: TopicContent = {
       id: "quiz-190-level",
       subtopicId: "190-1",
       type: "multiple_choice",
-      prompt: "\"İç İçe Geçmiş Cümlecikler\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Belirsiz",
-        "Seviye yok",
-        "C2",
-      ],
+      prompt: '"İç İçe Geçmiş Cümlecikler" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Belirsiz", "Seviye yok", "C2"],
       correctIndex: 3,
       explanation: "Bu konu C2 seviyesindedir.",
     },

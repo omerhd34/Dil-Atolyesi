@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent28: TopicContent = {
   topicId: "28",
+  level: "A2",
+  title: "Geniş Zaman & Şimdiki Zaman",
+  titleEng: "Present Simple vs. Present Continuous",
+  titleEx: "Present Simple, Present Continuous, Always, Now",
+  intro:
+    "Bu bölümde **geniş zaman** ile **şimdiki zaman** arasındaki farkı; alışkanlık ve genel gerçek için **Present Simple**, «şu an» ve geçici durum için **Present Continuous** seçimini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,38 @@ export const topicContent28: TopicContent = {
         title: "Geniş Zaman & Şimdiki Zaman",
         titleEn: "Present Simple vs. Present Continuous",
         paragraphs: [
-          "**Geniş Zaman ve Şimdiki Zaman** konusu A2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Present Simple\\**, **\\Present Continuous\\**, **\\Always\\**, **\\Now\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**Present Simple** düzenli tekrar, alışkanlık ve genel doğrular: **\\I drink tea every morning.\\** **Present Continuous** konuşma anındaki eylem: **\\I'm drinking tea now.\\**",
+          "**\\Always\\** çoğu zaman geniş zamanla gelir; şimdiki zamanla birleşince «sürekli oluyor, can sıkıcı» nuansı verebilir (**\\He's always complaining.\\** — ileri nüans). A1–A2’de önce temel ayrımı öğren.",
+          "Zaman ipuçları: **\\every day\\**, **\\usually\\** → geniş zaman; **\\now\\**, **\\at the moment\\** → şimdiki zaman. «Bugün» bağlama göre her iki zaman da olabilir; cümledeki diğer kelimelere bak.",
+          "Aynı fiille iki cümle yaz: biri alışkanlık, biri şu an. Sesli okuyup farkı hisset.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Karşılaştırma",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Present Simple",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\work\\ in a bank. (habit)",
+            tr: "Bir bankada çalışırım.",
+            note: "Present Simple",
           },
           {
-            en: "Present Continuous",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\am working\\ on a report \\now\\.",
+            tr: "Şu an bir rapor üzerinde çalışıyorum.",
+            note: "Present Continuous",
           },
           {
-            en: "Always",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\usually\\ \\walks\\ to school.",
+            tr: "Genelde okula yürüyerek gider.",
+            note: "always / usually + Simple",
           },
           {
-            en: "Now",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Look! It \\is raining\\.",
+            tr: "Bak! Yağmur yağıyor.",
+            note: "şu an + Continuous",
           },
         ],
       },

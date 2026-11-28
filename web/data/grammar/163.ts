@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent163: TopicContent = {
   topicId: "163",
+  level: "C1",
+  title: "İleri Fiil Tamamlama Yapıları",
+  titleEng: "Advanced Verb Complementation",
+  titleEx: "Verb Complementation, Patterns",
+  intro:
+    "Bu bölümde **İleri Fiil Tamamlama Yapıları** konusunda **\\Verb Complementation\\**, **\\Patterns\\** kullanarak infinitive ve gerund tamamlamalarını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,25 +15,38 @@ export const topicContent163: TopicContent = {
         title: "İleri Fiil Tamamlama Yapıları",
         titleEn: "Advanced Verb Complementation",
         paragraphs: [
-          "**İleri Fiil Tamamlama Yapıları** konusu C1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Verb Complementation\\**, **\\Patterns\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Fiil Tamamlama Yapıları** ****\\Verb Complementation\\**, **\\Patterns\\**** fiilden sonra hangi tamamlayıcının geleceğini belirler.",
+          "**\\For Her To Leave\\** / **\\Infinitive Clause\\** özne farkı olan infinitive öbekleri kurar.",
+          "**\\Having Done\\** / **\\To Have Done\\** perfect gerund ve infinitive geçmişi öne çeker.",
+          "**\\Verb Complementation\\** sözlük notlarıyla öğrenilir; **\\Patterns\\** listene her fiili kaydet.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Verb Complementation",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Verb complementation\\ depends on meaning, not translation.",
+            tr: "Fiil tamamlaması çeviriden değil anlamdan belirlenir.",
+            note: "Verb Complementation",
           },
           {
-            en: "Patterns",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Verb Complementation\\ — Some verbs allow only gerund complementation.",
+            tr: "Bazı fiiller yalnızca gerund tamamlaması kabul eder.",
+            note: "Verb Complementation",
+          },
+          {
+            en: "\\Patterns\\ — This verb pattern takes a gerund, not an infinitive.",
+            tr: "Bu fiil kalıbı infinitive değil gerund alır.",
+            note: "Patterns",
+          },
+          {
+            en: "Memorise common \\patterns\\ to avoid careless mistakes.",
+            tr: "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
+            note: "Patterns",
           },
         ],
       },
@@ -38,7 +57,8 @@ export const topicContent163: TopicContent = {
       id: "163-ex-163-1-1",
       subtopicId: "163-1",
       type: "multiple_choice",
-      prompt: "\"İleri Fiil Tamamlama Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Fiil Tamamlama Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Fiil Tamamlama Yapıları",
         "Tamamen farklı bir konu",
@@ -46,13 +66,15 @@ export const topicContent163: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Fiil Tamamlama Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Fiil Tamamlama Yapıları" başlığı altındadır.',
     },
     {
       id: "163-ex-163-1-2",
       subtopicId: "163-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Fiil Tamamlama Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Fiil Tamamlama Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -66,19 +88,19 @@ export const topicContent163: TopicContent = {
       id: "163-tf-163-1-1",
       subtopicId: "163-1",
       type: "true_false",
-      prompt: "\"İleri Fiil Tamamlama Yapıları\" başlığı \"İleri Fiil Tamamlama Yapıları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Fiil Tamamlama Yapıları" başlığı "İleri Fiil Tamamlama Yapıları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Fiil Tamamlama Yapıları\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Fiil Tamamlama Yapıları" konusu altında işlenir.',
     },
     {
       id: "163-fb-163-1-1",
       subtopicId: "163-1",
       type: "fill_blank",
-      prompt: "\"İleri Fiil Tamamlama Yapıları\" konusu _____ seviyesine uygundur.",
+      prompt:
+        '"İleri Fiil Tamamlama Yapıları" konusu _____ seviyesine uygundur.',
       answer: "C1",
       explanation: "Bu konu C1 seviyesindedir.",
     },
@@ -164,7 +186,8 @@ export const topicContent163: TopicContent = {
       id: "quiz-163-163-1-1",
       subtopicId: "163-1",
       type: "multiple_choice",
-      prompt: "\"İleri Fiil Tamamlama Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt:
+        '"İleri Fiil Tamamlama Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Fiil Tamamlama Yapıları",
         "Sadece kelime listesi",
@@ -172,13 +195,15 @@ export const topicContent163: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Fiil Tamamlama Yapıları\" başlığı altındadır.",
+      explanation:
+        'Bu alt konu "İleri Fiil Tamamlama Yapıları" başlığı altındadır.',
     },
     {
       id: "quiz-163-163-1-2",
       subtopicId: "163-1",
       type: "multiple_choice",
-      prompt: "C1 seviyesindeki \"İleri Fiil Tamamlama Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C1 seviyesindeki "İleri Fiil Tamamlama Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -192,7 +217,7 @@ export const topicContent163: TopicContent = {
       id: "quiz-163-163-1-3",
       subtopicId: "163-1",
       type: "multiple_choice",
-      prompt: "\"İleri Fiil Tamamlama Yapıları\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Fiil Tamamlama Yapıları" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -206,17 +231,13 @@ export const topicContent163: TopicContent = {
       id: "quiz-163-level",
       subtopicId: "163-1",
       type: "multiple_choice",
-      prompt: "\"İleri Fiil Tamamlama Yapıları\" konusu hangi seviyeye aittir?",
-      options: [
-        "C1",
-        "Seviye yok",
-        "Belirsiz",
-        "Yanlış seviye",
-      ],
+      prompt: '"İleri Fiil Tamamlama Yapıları" konusu hangi seviyeye aittir?',
+      options: ["C1", "Seviye yok", "Belirsiz", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu C1 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "İleri Fiil Tamamlama Yapıları konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "İleri Fiil Tamamlama Yapıları konusunu pekiştiren quiz. Başarılar.",
 };

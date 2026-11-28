@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent25: TopicContent = {
   topicId: "25",
+  level: "A1",
+  title: "Temel Cümle Yapısı",
+  titleEng: "Basic Sentence Structure",
+  titleEx: "Subject, Verb, Object, SVO, Word Order",
+  intro:
+    "Bu bölümde İngilizcede **özne (S) – fiil (V) – nesne (O)** dizilişini ve **kelime sırası** kurallarını; basit olumlu cümleyi nasıl okuyup kuracağını öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,40 +15,43 @@ export const topicContent25: TopicContent = {
         title: "Temel Cümle Yapısı",
         titleEn: "Basic Sentence Structure",
         paragraphs: [
-          "**Temel Cümle Yapısı** konusu A1 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Subject\\**, **\\Verb\\**, **\\Object\\**, **\\SVO\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "İngilizce çoğu cümlede **özne → fiil → nesne** (SVO) sırasını izler. **\\The cat (S) eats (V) fish (O).\\** Özne kimdir, fiil ne yapılır, nesne kime/neye yöneliktir — bu üç parçayı ayırt etmeyi öğren.",
+          "Özne genelde **isim veya zamir**; fiil **eylemi** taşır; nesne **fiilin aldığı** öğedir. **\\To be\\** cümlelerinde tamamlayıcı nesne gibi davranır: **\\She is a teacher.\\**",
+          "Soru cümlelerinde sıra değişir (**\\Do you like\\**…), olumsuzda yardımcı fiil gelir; ancak olumlu bildirim cümlesinin omurgası **SVO** kalır. Türkçede serbest olan kelime sırası İngilizcede daha katıdır.",
+          "Basit cümleleri renklere göre işaretle: özne mavi, fiil kırmızı, nesne yeşil (kâğıtta). On cümleyi SVO olarak parçala.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "SVO",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "S / V / O",
         },
         examples: [
           {
-            en: "Subject",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I love music.",
+            tr: "I / love / music",
+            note: "özne – fiil – nesne",
           },
           {
-            en: "Verb",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She reads books.",
+            tr: "She / reads / books",
+            note: "SVO",
           },
           {
-            en: "Object",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They watch TV.",
+            tr: "They / watch / TV",
+            note: "SVO",
           },
           {
-            en: "SVO",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "We eat lunch.",
+            tr: "We / eat / lunch",
+            note: "SVO",
           },
           {
-            en: "Word Order",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He drives a bus.",
+            tr: "He / drives / a bus",
+            note: "tanımlık + nesne",
           },
         ],
       },
@@ -53,7 +62,7 @@ export const topicContent25: TopicContent = {
       id: "25-ex-25-1-1",
       subtopicId: "25-1",
       type: "multiple_choice",
-      prompt: "\"Temel Cümle Yapısı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Temel Cümle Yapısı" alt konusu hangi ana konuya aittir?',
       options: [
         "Temel Cümle Yapısı",
         "Tamamen farklı bir konu",
@@ -61,13 +70,14 @@ export const topicContent25: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Temel Cümle Yapısı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Temel Cümle Yapısı" başlığı altındadır.',
     },
     {
       id: "25-ex-25-1-2",
       subtopicId: "25-1",
       type: "multiple_choice",
-      prompt: "A1 seviyesindeki \"Temel Cümle Yapısı\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A1 seviyesindeki "Temel Cümle Yapısı" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -81,19 +91,17 @@ export const topicContent25: TopicContent = {
       id: "25-tf-25-1-1",
       subtopicId: "25-1",
       type: "true_false",
-      prompt: "\"Temel Cümle Yapısı\" başlığı \"Temel Cümle Yapısı\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Temel Cümle Yapısı" başlığı "Temel Cümle Yapısı" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Temel Cümle Yapısı\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Temel Cümle Yapısı" konusu altında işlenir.',
     },
     {
       id: "25-fb-25-1-1",
       subtopicId: "25-1",
       type: "fill_blank",
-      prompt: "\"Temel Cümle Yapısı\" konusu _____ seviyesine uygundur.",
+      prompt: '"Temel Cümle Yapısı" konusu _____ seviyesine uygundur.',
       answer: "A1",
       explanation: "Bu konu A1 seviyesindedir.",
     },
@@ -179,7 +187,7 @@ export const topicContent25: TopicContent = {
       id: "quiz-25-25-1-1",
       subtopicId: "25-1",
       type: "multiple_choice",
-      prompt: "\"Temel Cümle Yapısı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Temel Cümle Yapısı" alt konusu hangi ana konuya aittir?',
       options: [
         "Hiçbiri",
         "Temel Cümle Yapısı",
@@ -187,13 +195,14 @@ export const topicContent25: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: "Bu alt konu \"Temel Cümle Yapısı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Temel Cümle Yapısı" başlığı altındadır.',
     },
     {
       id: "quiz-25-25-1-2",
       subtopicId: "25-1",
       type: "multiple_choice",
-      prompt: "A1 seviyesindeki \"Temel Cümle Yapısı\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A1 seviyesindeki "Temel Cümle Yapısı" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -207,7 +216,7 @@ export const topicContent25: TopicContent = {
       id: "quiz-25-25-1-3",
       subtopicId: "25-1",
       type: "multiple_choice",
-      prompt: "\"Temel Cümle Yapısı\" çalışırken hangisi doğrudur?",
+      prompt: '"Temel Cümle Yapısı" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Sadece dinleyip bırakmak",
@@ -221,13 +230,8 @@ export const topicContent25: TopicContent = {
       id: "quiz-25-level",
       subtopicId: "25-1",
       type: "multiple_choice",
-      prompt: "\"Temel Cümle Yapısı\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-        "A1",
-      ],
+      prompt: '"Temel Cümle Yapısı" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "Yanlış seviye", "A1"],
       correctIndex: 3,
       explanation: "Bu konu A1 seviyesindedir.",
     },

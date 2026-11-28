@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent64: TopicContent = {
   topicId: "64",
+  level: "B1",
+  title: "Present Perfect vs Past Simple",
+  titleEng: "Present Perfect vs Past Simple",
+  titleEx: "Have / Has + V3, Past Simple, For, Since",
+  intro:
+    "Bu bölümde **\\Present Perfect\\** ile **\\Past Simple\\** arasındaki farkı; **\\for\\** / **\\since\\** ve belirli zaman ifadeleriyle doğru zaman seçimini öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,41 +15,54 @@ export const topicContent64: TopicContent = {
         title: "Present Perfect vs Past Simple",
         titleEn: "Present Perfect vs Past Simple",
         paragraphs: [
-          "Present perfect geçmişteki olayı bugünle bağlar; sonuç veya deneyim vurgusu taşır. Kartta gördüğün kalıplar arasında **\\Have / Has + V3\\**, **\\Past Simple\\**, **\\For\\**, **\\Since\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B1 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Past Simple\\** tamamlanmış, zamanı belli geçmişi anlatır: **\\I saw him yesterday.\\** **\\Present Perfect\\** sonucu veya deneyimi bugüne bağlar: **\\I have seen that film.\\**",
+          "**\\Yesterday\\**, **\\last week\\**, **\\in 2020\\** gibi ifadeler genelde **\\Past Simple\\** ister. **\\For\\**, **\\since\\**, **\\so far\\**, **\\ever\\** çoğu zaman **\\Present Perfect\\** ile gider.",
+          "Türkçede aynı kalıp kullanılsa bile İngilizcede zaman seçimi farklıdır: «Dün gittim» → **\\Past Simple\\**; «Bugüne kadar üç kez gittim» → **\\Present Perfect\\**.",
+          "Aynı olayı iki cümleyle yaz: biri **\\Past Simple\\** (dün), biri **\\Present Perfect\\** (deneyim veya sonuç şimdi).",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Present Perfect vs Past Simple",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Have / Has + V3",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\saw\\ her yesterday.",
+            tr: "Onu dün gördüm.",
+            note: "Past Simple + yesterday",
           },
           {
-            en: "Past Simple",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\have seen\\ her three times.",
+            tr: "Onu üç kez gördüm.",
+            note: "Present Perfect (sayı)",
           },
           {
-            en: "For",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\lived\\ in Rome in 2018.",
+            tr: "2018'de Roma'da yaşadı.",
+            note: "belirli yıl → Past",
           },
           {
-            en: "Since",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She \\has lived\\ in Rome for two years.",
+            tr: "İki yıldır Roma'da yaşıyor.",
+            note: "for → Perfect",
           },
+          {
+            en: "Did you \\finish\\ the report?",
+            tr: "Raporu bitirdin mi?",
+            note: "geçmiş an",
+          },
+          {
+            en: "Have you \\finished\\ the report \\yet\\?",
+            tr: "Raporu henüz bitirdin mi?",
+            note: "yet → Perfect",
+          }
         ],
       },
     ],
   },
-  exercises: [ 
+  exercises: [
     {
       id: "64-ex-64-1-1",
       subtopicId: "64-1",

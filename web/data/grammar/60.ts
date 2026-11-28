@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent60: TopicContent = {
   topicId: "60",
+  level: "A2",
+  title: "Katılma & Benzerlik Bildirme",
+  titleEng: "Expressing Agreement and Similarity",
+  titleEx: "So / Neither",
+  intro:
+    "Bu bölümde **\\so\\** ve **\\neither\\** ile başkasının cümlesine **aynı şekilde katılmayı** (olumlu ve olumsuz) öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,20 +15,38 @@ export const topicContent60: TopicContent = {
         title: "Katılma & Benzerlik Bildirme",
         titleEn: "Expressing Agreement and Similarity",
         paragraphs: [
-          "**Katılma ve Benzerlik Bildirme** konusu A2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\So / Neither\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Olumlu katılma: **\\So + yardımcı + özne\\**: **\\I like jazz. — So do I.\\**",
+          "Olumsuz katılma: **\\Neither + yardımcı + özne\\**: **\\I don't drink coffee. — Neither do I.\\**",
+          "Yardımcı fiil önceki cümleyle aynı türden olmalı (**\\do\\**, **\\can\\**, **\\will\\**, **\\have\\**).",
+          "Arkadaşınla diyalog kur: dört cümle, iki **so**, iki **neither**.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "So / neither",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "So / Neither",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I \\love\\ this song. — \\So do\\ I.",
+            tr: "Bu şarkıyı seviyorum. — Ben de.",
+            note: "so do I",
+          },
+          {
+            en: "She \\can\\ swim. — \\So can\\ he.",
+            tr: "O yüzebilir. — O da.",
+            note: "so can he",
+          },
+          {
+            en: "I \\don't\\ eat meat. — \\Neither do\\ I.",
+            tr: "Et yemem. — Ben de yemem.",
+            note: "neither do I",
+          },
+          {
+            en: "He \\wasn't\\ happy. — \\Neither was\\ she.",
+            tr: "Mutlu değildi. — O da değildi.",
+            note: "neither was",
           },
         ],
       },

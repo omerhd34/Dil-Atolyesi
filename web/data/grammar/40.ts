@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent40: TopicContent = {
   topicId: "40",
+  level: "A2",
+  title: "Tavsiye",
+  titleEng: "Advice",
+  titleEx: "Should / Shouldn't",
+  intro:
+    "Bu bölümde **\\should\\** ve **\\shouldn't\\** ile **tavsiye**, **uyarı** ve **«en iyisi»** önerilerini ifade etmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,20 +15,38 @@ export const topicContent40: TopicContent = {
         title: "Tavsiye",
         titleEn: "Advice",
         paragraphs: [
-          "**Tavsiye** konusu A2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Should / Shouldn't\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\Should\\** + **V1**: **\\You should see a doctor.\\** = Doktora gitmelisin (tavsiye). **\\Shouldn't\\** olumsuz öneri: **\\You shouldn't eat so much sugar.\\**",
+          "Soru **\\Should I…?\\** karar ararken kullanılır: **\\Should I call him?\\** Kısa cevap: **\\Yes, you should.\\**",
+          "**\\Must\\** zorunluluktan daha yumuşaktır; **\\should\\** «iyi olur» anlamı taşır.",
+          "Sağlık, çalışma veya arkadaşlık konusunda dört **\\should / shouldn't\\** cümlesi kur.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Should",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Should / Shouldn't",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "You \\should\\ drink more water.",
+            tr: "Daha çok su içmelisin.",
+            note: "should",
+          },
+          {
+            en: "He \\shouldn't\\ drive so fast.",
+            tr: "Bu kadar hızlı sürmemeli.",
+            note: "shouldn't",
+          },
+          {
+            en: "\\Should\\ we wait?",
+            tr: "Beklemeli miyiz?",
+            note: "soru",
+          },
+          {
+            en: "They \\should\\ be more polite.",
+            tr: "Daha kibar olmalılar.",
+            note: "tavsiye",
           },
         ],
       },
@@ -33,7 +57,7 @@ export const topicContent40: TopicContent = {
       id: "40-ex-40-1-1",
       subtopicId: "40-1",
       type: "multiple_choice",
-      prompt: "\"Tavsiye\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Tavsiye" alt konusu hangi ana konuya aittir?',
       options: [
         "Tavsiye",
         "Tamamen farklı bir konu",
@@ -41,13 +65,13 @@ export const topicContent40: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Tavsiye\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Tavsiye" başlığı altındadır.',
     },
     {
       id: "40-ex-40-1-2",
       subtopicId: "40-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Tavsiye\" için doğru yaklaşım hangisidir?",
+      prompt: 'A2 seviyesindeki "Tavsiye" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -61,19 +85,16 @@ export const topicContent40: TopicContent = {
       id: "40-tf-40-1-1",
       subtopicId: "40-1",
       type: "true_false",
-      prompt: "\"Tavsiye\" başlığı \"Tavsiye\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt: '"Tavsiye" başlığı "Tavsiye" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Tavsiye\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Tavsiye" konusu altında işlenir.',
     },
     {
       id: "40-fb-40-1-1",
       subtopicId: "40-1",
       type: "fill_blank",
-      prompt: "\"Tavsiye\" konusu _____ seviyesine uygundur.",
+      prompt: '"Tavsiye" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -159,7 +180,7 @@ export const topicContent40: TopicContent = {
       id: "quiz-40-40-1-1",
       subtopicId: "40-1",
       type: "multiple_choice",
-      prompt: "\"Tavsiye\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Tavsiye" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -167,13 +188,13 @@ export const topicContent40: TopicContent = {
         "Sadece kelime listesi",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Tavsiye\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Tavsiye" başlığı altındadır.',
     },
     {
       id: "quiz-40-40-1-2",
       subtopicId: "40-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Tavsiye\" için doğru yaklaşım hangisidir?",
+      prompt: 'A2 seviyesindeki "Tavsiye" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -187,7 +208,7 @@ export const topicContent40: TopicContent = {
       id: "quiz-40-40-1-3",
       subtopicId: "40-1",
       type: "multiple_choice",
-      prompt: "\"Tavsiye\" çalışırken hangisi doğrudur?",
+      prompt: '"Tavsiye" çalışırken hangisi doğrudur?',
       options: [
         "Konuyu tamamen atlamak",
         "Hiç örnek okumamak",
@@ -201,13 +222,8 @@ export const topicContent40: TopicContent = {
       id: "quiz-40-level",
       subtopicId: "40-1",
       type: "multiple_choice",
-      prompt: "\"Tavsiye\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "A2",
-        "Seviye yok",
-        "Belirsiz",
-      ],
+      prompt: '"Tavsiye" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "A2", "Seviye yok", "Belirsiz"],
       correctIndex: 1,
       explanation: "Bu konu A2 seviyesindedir.",
     },

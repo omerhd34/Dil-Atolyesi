@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent112: TopicContent = {
   topicId: "112",
+  level: "B2",
+  title: "Zamanı Geldi Yapısı",
+  titleEng: "It's (High) Time",
+  titleEx: "It's Time, It's High Time, Past Simple",
+  intro:
+    "Bu bölümde **\\It's time\\** ve **\\It's high time\\** ile yapılması gerekeni vurgulayan kalıpları öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,31 +15,49 @@ export const topicContent112: TopicContent = {
         title: "Zamanı Geldi Yapısı",
         titleEn: "It's (High) Time",
         paragraphs: [
-          "**Zamanı Geldi Yapısı** konusu B2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\It's Time\\**, **\\It's High Time\\**, **\\Past Simple\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**\\It's time to\\** + fiil: **\\It's time to leave.\\**",
+          "**\\It's time\\** + özne + **\\Past Simple\\**: **\\It's time we went.\\** (gitme zamanı geldi — henüz gitmedik)",
+          "**\\It's high time\\** daha güçlü uyarı: **\\It's high time you studied.\\**",
+          "Ertelediğin bir iş için **\\It's high time\\** cümlesi kur.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "It's time",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "It's Time",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\It's time\\ to \\go\\.",
+            tr: "Gitme zamanı.",
+            note: "to + V1",
           },
           {
-            en: "It's High Time",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\It's time\\ we \\left\\.",
+            tr: "Artık gitme zamanımız geldi.",
+            note: "Past Simple",
           },
           {
-            en: "Past Simple",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\It's high time\\ you \\found\\ a job.",
+            tr: "İş bulmanın çoktan zamanı geldi.",
+            note: "high time",
           },
+          {
+            en: "\\It's about time\\ they \\apologised\\.",
+            tr: "Özür dilemelerinin zamanı geldi.",
+            note: "about time",
+          },
+          {
+            en: "\\Isn't it time\\ we \\tried\\ something new?",
+            tr: "Yeni bir şey denemenin zamanı değil mi?",
+            note: "soru",
+          },
+          {
+            en: "\\It's time\\ for \\lunch\\.",
+            tr: "Öğle yemeği zamanı.",
+            note: "time for + noun",
+          }
         ],
       },
     ],
@@ -43,7 +67,7 @@ export const topicContent112: TopicContent = {
       id: "112-ex-112-1-1",
       subtopicId: "112-1",
       type: "multiple_choice",
-      prompt: "\"Zamanı Geldi Yapısı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Zamanı Geldi Yapısı" alt konusu hangi ana konuya aittir?',
       options: [
         "Zamanı Geldi Yapısı",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent112: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Zamanı Geldi Yapısı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Zamanı Geldi Yapısı" başlığı altındadır.',
     },
     {
       id: "112-ex-112-1-2",
       subtopicId: "112-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Zamanı Geldi Yapısı\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Zamanı Geldi Yapısı" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,18 @@ export const topicContent112: TopicContent = {
       id: "112-tf-112-1-1",
       subtopicId: "112-1",
       type: "true_false",
-      prompt: "\"Zamanı Geldi Yapısı\" başlığı \"Zamanı Geldi Yapısı\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Zamanı Geldi Yapısı" başlığı "Zamanı Geldi Yapısı" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Zamanı Geldi Yapısı\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "Zamanı Geldi Yapısı" konusu altında işlenir.',
     },
     {
       id: "112-fb-112-1-1",
       subtopicId: "112-1",
       type: "fill_blank",
-      prompt: "\"Zamanı Geldi Yapısı\" konusu _____ seviyesine uygundur.",
+      prompt: '"Zamanı Geldi Yapısı" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -169,7 +193,7 @@ export const topicContent112: TopicContent = {
       id: "quiz-112-112-1-1",
       subtopicId: "112-1",
       type: "multiple_choice",
-      prompt: "\"Zamanı Geldi Yapısı\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Zamanı Geldi Yapısı" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Hiçbiri",
@@ -177,13 +201,14 @@ export const topicContent112: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 2,
-      explanation: "Bu alt konu \"Zamanı Geldi Yapısı\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Zamanı Geldi Yapısı" başlığı altındadır.',
     },
     {
       id: "quiz-112-112-1-2",
       subtopicId: "112-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"Zamanı Geldi Yapısı\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "Zamanı Geldi Yapısı" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -197,7 +222,7 @@ export const topicContent112: TopicContent = {
       id: "quiz-112-112-1-3",
       subtopicId: "112-1",
       type: "multiple_choice",
-      prompt: "\"Zamanı Geldi Yapısı\" çalışırken hangisi doğrudur?",
+      prompt: '"Zamanı Geldi Yapısı" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -211,13 +236,8 @@ export const topicContent112: TopicContent = {
       id: "quiz-112-level",
       subtopicId: "112-1",
       type: "multiple_choice",
-      prompt: "\"Zamanı Geldi Yapısı\" konusu hangi seviyeye aittir?",
-      options: [
-        "B2",
-        "Seviye yok",
-        "Belirsiz",
-        "Yanlış seviye",
-      ],
+      prompt: '"Zamanı Geldi Yapısı" konusu hangi seviyeye aittir?',
+      options: ["B2", "Seviye yok", "Belirsiz", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu B2 seviyesindedir.",
     },

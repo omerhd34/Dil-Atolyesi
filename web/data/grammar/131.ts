@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent131: TopicContent = {
   topicId: "131",
+  level: "B2",
+  title: "İkame Yapıları",
+  titleEng: "Substitution",
+  titleEx: "Do So, One / Ones, Such, Substitution",
+  intro:
+    "Bu bölümde **İkame Yapıları** konusunda **\\Do So\\**, **\\One / Ones\\**, **\\Such\\** ve **\\Substitution\\** yapılarını kullanarak tekrarları ikame sözcüklerle yer değiştirmeyi öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,35 +15,43 @@ export const topicContent131: TopicContent = {
         title: "İkame Yapıları",
         titleEn: "Substitution",
         paragraphs: [
-          "**İkame Yapıları** konusu B2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Do So\\**, **\\One / Ones\\**, **\\Such\\**, **\\Substitution\\** öne çıkar. Olumlu, olumsuz ve soru formlarını B2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İkame Yapıları** B2 düzeyinde ****\\Do So\\**, **\\One / Ones\\**, **\\Such\\**, **\\Substitution\\**** ile isim ve fiil tekrarını ikame eder.",
+          "**\\Do So\\** önceki eylemi yerine koyar; **\\One / Ones\\** tekil/çoğul isimleri ikame eder. **\\Such\\** güçlü vurgu taşır.",
+          "**\\Substitution\\** yardımcı fiille kısa yanıt verir: **\\He passed and she did too.\\** Türkçede fiil tekrarı sık olduğu için İngilizce kısalığı özellikle fark et.",
+          "Bir olumlu, bir olumsuz cümle kur; ikincide **\\Substitution\\** ile ilkini tekrar etmeden anlat.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Do So",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I'll call her, and you should \\do so\\ too.",
+            tr: "Onu arayacağım; sen de öyle yapmalısın.",
+            note: "do so = önceki fiili yerine koyar",
           },
           {
-            en: "One / Ones",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I need a pen. Do you have \\one\\?",
+            tr: "Kaleme ihtiyacım var. Sende var mı?",
+            note: "one = tekil isim yerine",
           },
           {
-            en: "Such",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "These shoes are nicer than the \\ones\\ I bought.",
+            tr: "Bu ayakkabılar aldığımlardan daha güzel.",
+            note: "ones = çoğul isim yerine",
           },
           {
-            en: "Substitution",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "I've never seen \\such\\ a beautiful sunset.",
+            tr: "Hiç bu kadar güzel bir gün batımı görmedim.",
+            note: "such + a + sıfat + isim",
+          },
+          {
+            en: "He didn't pass, but she \\did\\.",
+            tr: "O geçemedi ama o (geçti).",
+            note: "did = passed yerine",
           },
         ],
       },
@@ -48,7 +62,7 @@ export const topicContent131: TopicContent = {
       id: "131-ex-131-1-1",
       subtopicId: "131-1",
       type: "multiple_choice",
-      prompt: "\"İkame Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İkame Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "İkame Yapıları",
         "Tamamen farklı bir konu",
@@ -56,13 +70,14 @@ export const topicContent131: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İkame Yapıları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İkame Yapıları" başlığı altındadır.',
     },
     {
       id: "131-ex-131-1-2",
       subtopicId: "131-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"İkame Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "İkame Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -76,19 +91,17 @@ export const topicContent131: TopicContent = {
       id: "131-tf-131-1-1",
       subtopicId: "131-1",
       type: "true_false",
-      prompt: "\"İkame Yapıları\" başlığı \"İkame Yapıları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İkame Yapıları" başlığı "İkame Yapıları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İkame Yapıları\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "İkame Yapıları" konusu altında işlenir.',
     },
     {
       id: "131-fb-131-1-1",
       subtopicId: "131-1",
       type: "fill_blank",
-      prompt: "\"İkame Yapıları\" konusu _____ seviyesine uygundur.",
+      prompt: '"İkame Yapıları" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -174,7 +187,7 @@ export const topicContent131: TopicContent = {
       id: "quiz-131-131-1-1",
       subtopicId: "131-1",
       type: "multiple_choice",
-      prompt: "\"İkame Yapıları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İkame Yapıları" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
@@ -182,13 +195,14 @@ export const topicContent131: TopicContent = {
         "İkame Yapıları",
       ],
       correctIndex: 3,
-      explanation: "Bu alt konu \"İkame Yapıları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İkame Yapıları" başlığı altındadır.',
     },
     {
       id: "quiz-131-131-1-2",
       subtopicId: "131-1",
       type: "multiple_choice",
-      prompt: "B2 seviyesindeki \"İkame Yapıları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'B2 seviyesindeki "İkame Yapıları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -202,7 +216,7 @@ export const topicContent131: TopicContent = {
       id: "quiz-131-131-1-3",
       subtopicId: "131-1",
       type: "multiple_choice",
-      prompt: "\"İkame Yapıları\" çalışırken hangisi doğrudur?",
+      prompt: '"İkame Yapıları" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -216,13 +230,8 @@ export const topicContent131: TopicContent = {
       id: "quiz-131-level",
       subtopicId: "131-1",
       type: "multiple_choice",
-      prompt: "\"İkame Yapıları\" konusu hangi seviyeye aittir?",
-      options: [
-        "Seviye yok",
-        "B2",
-        "Yanlış seviye",
-        "Belirsiz",
-      ],
+      prompt: '"İkame Yapıları" konusu hangi seviyeye aittir?',
+      options: ["Seviye yok", "B2", "Yanlış seviye", "Belirsiz"],
       correctIndex: 1,
       explanation: "Bu konu B2 seviyesindedir.",
     },

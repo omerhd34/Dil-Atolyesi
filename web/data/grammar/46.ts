@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent46: TopicContent = {
   topicId: "46",
+  level: "A2",
+  title: "Durum Zarfları",
+  titleEng: "Adverbs of Manner",
+  titleEx: "Quickly, Slowly, Carefully, -ly, Adverbs Of Manner",
+  intro:
+    "Bu bölümde **\\-ly\\** ile türetilen ve düzensiz biçimli **durum zarflarını** fiillerin nasıl gerçekleştiğini anlatmak için kullanmayı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,40 +15,38 @@ export const topicContent46: TopicContent = {
         title: "Durum Zarfları",
         titleEn: "Adverbs of Manner",
         paragraphs: [
-          "**Durum Zarfları** konusu A2 müfredatında temel taşlardan biridir. Kartta gördüğün kalıplar arasında **\\Quickly\\**, **\\Slowly\\**, **\\Carefully\\**, **\\-ly\\** öne çıkar. Olumlu, olumsuz ve soru formlarını A2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "Çoğu sıfatta **\\-ly\\** eklenir: **\\quick → quickly\\**, **\\careful → carefully\\**. Zarf genelde fiilden hemen sonra veya cümlenin sonunda durur.",
+          "**\\Good\\** sıfat, **\\well\\** zarf: **\\She speaks English well.\\** **\\Fast\\** hem sıfat hem zarf olabilir.",
+          "Düzensizler: **\\hard → hard\\** (fiziksel güç), **\\late → late\\**. **\\Hardly\\** «neredeyse hiç» demektir; **\\hard\\** ile karıştırma.",
+          "Aynı fiili **slowly / carefully / well** ile üç cümlede kullan.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Adverbs of manner",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Quickly",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Drive \\slowly\\.",
+            tr: "Yavaş sür.",
+            note: "-ly",
           },
           {
-            en: "Slowly",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "He answered \\politely\\.",
+            tr: "Kibarca cevapladı.",
+            note: "manner",
           },
           {
-            en: "Carefully",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "She sings \\well\\.",
+            tr: "İyi şarkı söyler.",
+            note: "well",
           },
           {
-            en: "-ly",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
-          },
-          {
-            en: "Adverbs Of Manner",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "They worked \\hard\\.",
+            tr: "Çok çalıştılar.",
+            note: "hard",
           },
         ],
       },
@@ -53,7 +57,7 @@ export const topicContent46: TopicContent = {
       id: "46-ex-46-1-1",
       subtopicId: "46-1",
       type: "multiple_choice",
-      prompt: "\"Durum Zarfları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Durum Zarfları" alt konusu hangi ana konuya aittir?',
       options: [
         "Durum Zarfları",
         "Tamamen farklı bir konu",
@@ -61,13 +65,14 @@ export const topicContent46: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Durum Zarfları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Durum Zarfları" başlığı altındadır.',
     },
     {
       id: "46-ex-46-1-2",
       subtopicId: "46-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Durum Zarfları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Durum Zarfları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -81,19 +86,17 @@ export const topicContent46: TopicContent = {
       id: "46-tf-46-1-1",
       subtopicId: "46-1",
       type: "true_false",
-      prompt: "\"Durum Zarfları\" başlığı \"Durum Zarfları\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"Durum Zarfları" başlığı "Durum Zarfları" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"Durum Zarfları\" konusu altında işlenir.",
+      explanation: 'Bu alt başlık "Durum Zarfları" konusu altında işlenir.',
     },
     {
       id: "46-fb-46-1-1",
       subtopicId: "46-1",
       type: "fill_blank",
-      prompt: "\"Durum Zarfları\" konusu _____ seviyesine uygundur.",
+      prompt: '"Durum Zarfları" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -179,7 +182,7 @@ export const topicContent46: TopicContent = {
       id: "quiz-46-46-1-1",
       subtopicId: "46-1",
       type: "multiple_choice",
-      prompt: "\"Durum Zarfları\" alt konusu hangi ana konuya aittir?",
+      prompt: '"Durum Zarfları" alt konusu hangi ana konuya aittir?',
       options: [
         "Durum Zarfları",
         "Sadece kelime listesi",
@@ -187,13 +190,14 @@ export const topicContent46: TopicContent = {
         "Tamamen farklı bir konu",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"Durum Zarfları\" başlığı altındadır.",
+      explanation: 'Bu alt konu "Durum Zarfları" başlığı altındadır.',
     },
     {
       id: "quiz-46-46-1-2",
       subtopicId: "46-1",
       type: "multiple_choice",
-      prompt: "A2 seviyesindeki \"Durum Zarfları\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'A2 seviyesindeki "Durum Zarfları" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -207,7 +211,7 @@ export const topicContent46: TopicContent = {
       id: "quiz-46-46-1-3",
       subtopicId: "46-1",
       type: "multiple_choice",
-      prompt: "\"Durum Zarfları\" çalışırken hangisi doğrudur?",
+      prompt: '"Durum Zarfları" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Hiç örnek okumamak",
@@ -221,13 +225,8 @@ export const topicContent46: TopicContent = {
       id: "quiz-46-level",
       subtopicId: "46-1",
       type: "multiple_choice",
-      prompt: "\"Durum Zarfları\" konusu hangi seviyeye aittir?",
-      options: [
-        "Belirsiz",
-        "Seviye yok",
-        "Yanlış seviye",
-        "A2",
-      ],
+      prompt: '"Durum Zarfları" konusu hangi seviyeye aittir?',
+      options: ["Belirsiz", "Seviye yok", "Yanlış seviye", "A2"],
       correctIndex: 3,
       explanation: "Bu konu A2 seviyesindedir.",
     },

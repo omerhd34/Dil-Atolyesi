@@ -2,6 +2,13 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent1: TopicContent = {
   topicId: "1",
+  level: "A1",
+  title: "Alfabe & Ses Bilgisi",
+  titleEng: "Alphabet & Phonetics",
+  titleEx:
+    "A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z",
+  intro:
+    "Bu bölümde İngiliz alfabesinin **26 harfini**, harflerin **Türkçe okunuşlarını**, kelime içindeki temel **ses değişimlerini** ve **SH**, **CH**, **TH**, **PH** gibi ikili harflerin telaffuz kurallarını öğrenirsin.",
   viewMinutes: 10,
   practiceMixed: false,
   quizQuestionCount: 30,
@@ -15,9 +22,10 @@ export const topicContent1: TopicContent = {
         title: "Alfabe & Temel Ses Bilgisi",
         titleEn: "Alphabet & Basic Phonics",
         paragraphs: [
-          "İngiliz alfabesi toplam **26** harften oluşur ve her harfin kendine ait bir adı ile okunuşu vardır. Bu harfler iki gruba ayrılır: **ünlüler** ve **ünsüzler**. **A**, **E**, **I**, **O** ve **U** beş temel ünlü harftir. Kelimelerin ve hecelerin oluşmasında en önemli rolü bu harfler oynar. Geriye kalan **21** harf ise ünsüzdür.",
-          "Bazı harflerin adı Türkçedeki karşılıklarından oldukça farklı okunur. Özellikle **C**, **G**, **J**, **Q**, **W** ve **X** harflerine dikkat etmelisin.",
-          "**Y** harfi ünsüz sayılır, ancak kelimenin içinde ya da sonunda ünlü gibi de davranabilir. **\\yellow\\** kelimesinin başında ünsüz görevi yapar; **\\happy\\** kelimesinin sonunda ise ünlü gibi okunur. Bu değişkenliği bir sonraki bölümde harf–ses kurallarıyla birlikte netleştireceğiz.",
+          "Bu bölümde her harfi **adıyla** okumayı öğrenirsin. Tabloda solda **İngilizce harf**, yanında **Türkçe okunuş** ve küçük bir **örnek kelime** vardır. Önce harf adını söyle, ardından örnek kelimenin ilk sesinin o harfle uyumlu olup olmadığına kulak ver.",
+          "Büyük harf (**A, B, C…**) ile küçük harf (**a, b, c…**) aynı harftir; okunuş değişmez. **\\I\\** harfi cümlede **her zaman büyük** yazılır; alfabede ise diğer harfler gibi **\\ay\\** diye adlandırılır. Seslendirme düğmesiyle paragrafları ve örnekleri dinleyerek telaffuzu pekiştirebilirsin.",
+          "Örnek kelimeler ( **\\apple\\**, **\\book\\**, **\\cat\\** gibi) henüz harfin **kelime içindeki** tüm ses değişimlerini göstermez; sadece başlangıç sesi için hatırlatma görevi görür. **\\W\\** (**\\dablyu\\**) ve **\\Z\\** (**\\zed\\** / **\\zi\\**) gibi harflerde İngiliz ve Amerikan telaffuzu farklı olabilir — ikisini de duymak faydalıdır.",
+          "Aşağıdaki kartlarda harfleri sırayla çalış. Önce okunuşu yüksek sesle tekrarla, sonra örnek kelimeyi dene. Sonraki alt başlıkta **\\C\\**, **\\G\\** ve **\\Y\\** harflerinin kelime içinde nasıl değiştiğini; ondan sonra da **\\sh\\**, **\\ch\\**, **\\th\\** ikililerini işleyeceğiz.",
         ],
         examplesTitle: "Harfler",
         examplesLayout: "columns",

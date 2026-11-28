@@ -2,6 +2,12 @@ import type { TopicContent } from "@/data/grammar/types";
 
 export const topicContent202: TopicContent = {
   topicId: "202",
+  level: "C2",
+  title: "İleri Retorik Yapılar",
+  titleEng: "Advanced Rhetorical Structures",
+  titleEx: "Rhetoric, Antithesis, Parallelism",
+  intro:
+    "Bu bölümde **İleri Retorik Yapılar** konusunda **\\Rhetoric\\**, **\\Antithesis\\**, **\\Parallelism\\** kullanarak paralel dilbilgisel yapılarla net anlatımı öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -9,30 +15,48 @@ export const topicContent202: TopicContent = {
         title: "İleri Retorik Yapılar",
         titleEn: "Advanced Rhetorical Structures",
         paragraphs: [
-          "İleri düzeyde anlamı milimetrik seçer, karmaşık metinleri güvenle kurarsın. Kartta gördüğün kalıplar arasında **\\Rhetoric\\**, **\\Antithesis\\**, **\\Parallelism\\** öne çıkar. Olumlu, olumsuz ve soru formlarını C2 düzeyinde kısa alıştırmalarla pekiştirmeyi hedefle. Günlük konuşma ve okuma metinlerinde bu kalıpları tanıyıp doğru kullanmaya odaklan.",
+          "**İleri Retorik Yapılar** ****\\Rhetoric\\**, **\\Antithesis\\**, **\\Parallelism\\**** liste ve bağlı cümlelerde aynı dilbilgisel biçimi tekrarlar.",
+          "**\\Parallelism\\** öğeleri aynı türde tutar (-ing, to-inf, noun). **\\Not Only But Also\\** devrik başlayabilir.",
+          "**\\Either Or\\** zorunlu seçim sunar; paralel yapı bozulursa anlam belirsizleşir.",
+          "Üç maddelik slogan yaz: **\\Rhetoric\\** kuralına uyarak aynı formu sürdür.",
         ],
-        examplesTitle: "İşlenecek kalıplar",
+        examplesTitle: "Örnek cümleler",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {
           en: "İngilizce",
-          tr: "Açıklama",
+          tr: "Türkçe",
         },
         examples: [
           {
-            en: "Rhetoric",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Rhetoric\\ arranges ideas for persuasion.",
+            tr: "Retorik fikirleri ikna için düzenler.",
+            note: "Rhetoric",
           },
           {
-            en: "Antithesis",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "Strong \\rhetoric\\ still needs facts.",
+            tr: "Güçlü retorik yine de veriye ihtiyaç duyar.",
+            note: "Rhetoric",
           },
           {
-            en: "Parallelism",
-            tr: "Bu derste işlenir.",
-            note: "grammarHeading",
+            en: "\\Antithesis\\ pairs opposite ideas for contrast.",
+            tr: "Antitez zıt fikirleri karşıtlık için eşleştirir.",
+            note: "Antithesis",
+          },
+          {
+            en: "It was the best of times, the worst of times—classic \\antithesis\\.",
+            tr: "En iyi zamanlardı, en kötü zamanlardı—klasik antitez.",
+            note: "Antithesis",
+          },
+          {
+            en: "She likes \\reading, swimming, and cycling\\.",
+            tr: "Okumayı, yüzmeyi ve bisiklete binmeyi sever.",
+            note: "paralel -ing listesi",
+          },
+          {
+            en: "\\Parallelism\\ — The job requires planning, organising, and leading.",
+            tr: "İş planlama, organize etme ve yönetme gerektirir.",
+            note: "Parallelism",
           },
         ],
       },
@@ -43,7 +67,7 @@ export const topicContent202: TopicContent = {
       id: "202-ex-202-1-1",
       subtopicId: "202-1",
       type: "multiple_choice",
-      prompt: "\"İleri Retorik Yapılar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Retorik Yapılar" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Retorik Yapılar",
         "Tamamen farklı bir konu",
@@ -51,13 +75,14 @@ export const topicContent202: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Retorik Yapılar\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Retorik Yapılar" başlığı altındadır.',
     },
     {
       id: "202-ex-202-1-2",
       subtopicId: "202-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Retorik Yapılar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Retorik Yapılar" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -71,19 +96,18 @@ export const topicContent202: TopicContent = {
       id: "202-tf-202-1-1",
       subtopicId: "202-1",
       type: "true_false",
-      prompt: "\"İleri Retorik Yapılar\" başlığı \"İleri Retorik Yapılar\" konusunun bir parçasıdır.",
-      options: [
-        "Doğru",
-        "Yanlış",
-      ],
+      prompt:
+        '"İleri Retorik Yapılar" başlığı "İleri Retorik Yapılar" konusunun bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu alt başlık \"İleri Retorik Yapılar\" konusu altında işlenir.",
+      explanation:
+        'Bu alt başlık "İleri Retorik Yapılar" konusu altında işlenir.',
     },
     {
       id: "202-fb-202-1-1",
       subtopicId: "202-1",
       type: "fill_blank",
-      prompt: "\"İleri Retorik Yapılar\" konusu _____ seviyesine uygundur.",
+      prompt: '"İleri Retorik Yapılar" konusu _____ seviyesine uygundur.',
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
@@ -169,7 +193,7 @@ export const topicContent202: TopicContent = {
       id: "quiz-202-202-1-1",
       subtopicId: "202-1",
       type: "multiple_choice",
-      prompt: "\"İleri Retorik Yapılar\" alt konusu hangi ana konuya aittir?",
+      prompt: '"İleri Retorik Yapılar" alt konusu hangi ana konuya aittir?',
       options: [
         "İleri Retorik Yapılar",
         "Tamamen farklı bir konu",
@@ -177,13 +201,14 @@ export const topicContent202: TopicContent = {
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: "Bu alt konu \"İleri Retorik Yapılar\" başlığı altındadır.",
+      explanation: 'Bu alt konu "İleri Retorik Yapılar" başlığı altındadır.',
     },
     {
       id: "quiz-202-202-1-2",
       subtopicId: "202-1",
       type: "multiple_choice",
-      prompt: "C2 seviyesindeki \"İleri Retorik Yapılar\" için doğru yaklaşım hangisidir?",
+      prompt:
+        'C2 seviyesindeki "İleri Retorik Yapılar" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -197,7 +222,7 @@ export const topicContent202: TopicContent = {
       id: "quiz-202-202-1-3",
       subtopicId: "202-1",
       type: "multiple_choice",
-      prompt: "\"İleri Retorik Yapılar\" çalışırken hangisi doğrudur?",
+      prompt: '"İleri Retorik Yapılar" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -211,13 +236,8 @@ export const topicContent202: TopicContent = {
       id: "quiz-202-level",
       subtopicId: "202-1",
       type: "multiple_choice",
-      prompt: "\"İleri Retorik Yapılar\" konusu hangi seviyeye aittir?",
-      options: [
-        "Yanlış seviye",
-        "Seviye yok",
-        "C2",
-        "Belirsiz",
-      ],
+      prompt: '"İleri Retorik Yapılar" konusu hangi seviyeye aittir?',
+      options: ["Yanlış seviye", "Seviye yok", "C2", "Belirsiz"],
       correctIndex: 2,
       explanation: "Bu konu C2 seviyesindedir.",
     },
