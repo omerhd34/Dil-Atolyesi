@@ -2,12 +2,12 @@
 
 import { useTranslations } from "next-intl";
 import { DashboardWelcomeHeader } from "@/components/features/dashboard/DashboardWelcomeHeader";
-import { DashboardQuickActionChips } from "@/components/features/dashboard/DashboardQuickActionChips";
 import { DashboardHomeKpiStrip } from "@/components/features/dashboard/DashboardHomeKpiStrip";
 import { DashboardContinueHero } from "@/components/features/dashboard/DashboardContinueHero";
-import { LevelStatusCard } from "@/components/features/dashboard/LevelStatusCard";
-import { DashboardWordTimerCard } from "@/components/features/dashboard/DashboardWordTimerCard";
+import { ProgressHeroCard } from "@/components/features/dashboard/progress/ProgressHeroCard";
+import { ProgressSkillGrid } from "@/components/features/dashboard/progress/ProgressSkillGrid";
 import { ProgressFocusCard } from "@/components/features/dashboard/progress/ProgressFocusCard";
+import { MyPointsSection } from "@/components/features/dashboard/MyPointsSection";
 import { WorkshopLegacyHashRedirect } from "@/components/features/dashboard/WorkshopLegacyHashRedirect";
 
 export function DashboardHome() {
@@ -18,7 +18,6 @@ export function DashboardHome() {
       <WorkshopLegacyHashRedirect />
 
       <DashboardWelcomeHeader />
-      <DashboardQuickActionChips />
       <DashboardHomeKpiStrip />
 
       <section
@@ -26,15 +25,14 @@ export function DashboardHome() {
         className="grid items-stretch gap-3 lg:grid-cols-12"
       >
         <DashboardContinueHero className="lg:col-span-7" />
-        <div className="flex flex-col gap-3 lg:col-span-5">
-          <LevelStatusCard className="h-auto flex-1" showSkillBreakdown />
-          <DashboardWordTimerCard />
-        </div>
+        <ProgressFocusCard className="lg:col-span-5" />
       </section>
 
-      <section aria-label={t("progressFocusTitle")}>
-        <ProgressFocusCard />
-      </section>
+      <ProgressHeroCard />
+
+      <ProgressSkillGrid />
+
+      <MyPointsSection />
     </div>
   );
 }

@@ -1,140 +1,127 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { BookMarked, Flame } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { useLevelStatus } from "@/hooks/useLevelStatus";
-import { usePointsQuery } from "@/hooks/usePointsQuery";
 import { useStreakQuery } from "@/hooks/useStreakQuery";
 import { useKnownVocabularyWordsQuery } from "@/store/api";
-import {
-  getCefrLevelBadgeClass,
-  getNextLevel,
-  type CefrLevel,
-} from "@/lib/topicAccess";
 import { Skeleton } from "@/components/ui/skeleton";
+import { DashboardStatHeader } from "@/components/features/dashboard/DashboardStatHeader";
+import { DashboardWordTimerCard } from "@/components/features/dashboard/DashboardWordTimerCard";
+import { DashboardMetricInfoTooltip } from "@/components/features/dashboard/DashboardMetricInfoTooltip";
 import { cn } from "@/lib/utils";
 
 type DashboardKpiCardProps = {
+  titleIcon: React.ReactNode;
   title: string;
+  titleInfo?: string;
   value: string;
   hint: string;
-  badge?: CefrLevel;
   href?: string;
   loading?: boolean;
 };
 
 function DashboardKpiCard({
+  titleIcon,
   title,
+  titleInfo,
   value,
   hint,
-  badge,
   href,
   loading,
 }: DashboardKpiCardProps) {
   const inner = (
     <>
-      <div className="flex items-start justify-between gap-2">
-        <p className="dashboard-text-dim text-xs font-bold tracking-[0.06em] uppercase">
+      <DashboardStatHeader>
+        <p className="workshop-card__label text-base">
+          {titleIcon}
           {title}
+          {titleInfo ? (
+            <DashboardMetricInfoTooltip
+              description={titleInfo}
+              isolateFromParentClick={Boolean(href)}
+            />
+          ) : null}
         </p>
-        {badge ? (
-          <span
-            className={cn(
-              "shrink-0 rounded-md px-1.5 py-0.5 text-[0.65rem] font-bold",
-              getCefrLevelBadgeClass(badge),
-            )}
-          >
-            {badge}
-          </span>
-        ) : null}
-      </div>
+      </DashboardStatHeader>
       {loading ? (
-        <Skeleton className="mt-3 h-9 w-24 rounded-lg" />
+        <Skeleton className="mt-3 h-9 w-full rounded-lg" />
       ) : (
-        <p className="dashboard-text-title mt-2.5 font-display text-3xl font-semibold tracking-tight tabular-nums">
+        <p className="mt-3 font-display text-3xl font-semibold tracking-tight text-brand-950 tabular-nums dark:text-brand-50">
           {value}
         </p>
       )}
-      <p className="dashboard-text-dim mt-1.5 text-xs font-medium leading-relaxed">
+      <p className="mt-1.5 text-xs leading-relaxed text-brand-600 dark:text-brand-400">
         {hint}
       </p>
     </>
   );
 
-  const className = cn(
-    "workshop-card workshop-card--stat min-h-[7.5rem] !pt-4",
-    href &&
-      "transition-colors hover:bg-(--glass-btn) focus-visible:outline-none focus-visible:ring-3 focus-visible:ring-ring/50",
-  );
-
   if (href) {
     return (
-      <Link href={href} className={className}>
+      <Link
+        href={href}
+        className={cn(
+          "workshop-card progress-focus-card flex min-h-30 flex-col p-4 sm:p-5 transition-[filter] hover:brightness-[1.03] focus-visible:outline-none focus-visible:ring-3 focus-visible:ring-ring/50",
+        )}
+      >
         {inner}
       </Link>
     );
   }
 
-  return <article className={className}>{inner}</article>;
+  return (
+    <article className="workshop-card progress-focus-card flex min-h-30 flex-col p-4 sm:p-5">
+      {inner}
+    </article>
+  );
 }
 
 export function DashboardHomeKpiStrip() {
   const t = useTranslations("Dashboard");
-  const { level, percent, complete } = useLevelStatus();
-  const nextLevel = getNextLevel(level);
-  const { data: points, isLoading: pointsLoading } = usePointsQuery();
   const { data: streak, isLoading: streakLoading } = useStreakQuery();
   const { data: knownWords, isLoading: wordsLoading } =
     useKnownVocabularyWordsQuery();
 
-  const levelHint = complete
-    ? t("levelStatusComplete", { level })
-    : nextLevel
-      ? t("progressHeroNextLevel", { level: nextLevel })
-      : t("progressHeroAllComplete");
-
   return (
     <section
       aria-label={t("homeKpiAria")}
-      className="grid gap-3 xs:grid-cols-2 xl:grid-cols-4"
+      className="grid items-stretch gap-3 md:grid-cols-3"
     >
-      <DashboardKpiCard
-        title={t("homeKpiLevelTitle")}
-        value={`%${percent}`}
-        hint={levelHint}
-        badge={level}
-        href="/progress"
-      />
+      {streakLoading && !streak ? (
+        <Skeleton className="min-h-30 rounded-2xl" />
+      ) : (
+        <DashboardKpiCard
+          titleIcon={
+            <Flame className="size-5" strokeWidth={1.75} aria-hidden />
+          }
+          title={t("progressStreakTitle")}
+          titleInfo={t("progressStreakInfo")}
+          value={t("progressStreakCurrent", {
+            count: streak?.currentStreak ?? 0,
+          })}
+          hint={t("progressStreakLongest", {
+            count: streak?.longestStreak ?? 0,
+          })}
+        />
+      )}
 
-      <DashboardKpiCard
-        title={t("daily")}
-        value={String(points?.daily ?? 0)}
-        hint={t("myPointsDailyHint")}
-        loading={pointsLoading}
-      />
+      <DashboardWordTimerCard variant="kpi" className="h-full" />
 
-      <DashboardKpiCard
-        title={t("progressKnownWordsKpi")}
-        value={String(knownWords?.count ?? 0)}
-        hint={t("progressKnownWordsHint")}
-        href="/vocabulary/known-words"
-        loading={wordsLoading && !knownWords}
-      />
-
-      <DashboardKpiCard
-        title={t("progressStreakTitle")}
-        value={t("progressStreakCurrent", {
-          count: streak?.currentStreak ?? 0,
-        })}
-        hint={
-          streak?.activeToday
-            ? t("progressStreakActiveToday")
-            : t("progressStreakLongest", {
-                count: streak?.longestStreak ?? 0,
-              })
-        }
-        loading={streakLoading}
-      />
+      {wordsLoading && !knownWords ? (
+        <Skeleton className="min-h-30 rounded-2xl" />
+      ) : (
+        <DashboardKpiCard
+          href="/vocabulary/known-words"
+          titleIcon={
+            <BookMarked className="size-5" strokeWidth={1.75} aria-hidden />
+          }
+          title={t("progressKnownWordsKpi")}
+          titleInfo={t("progressKnownWordsKpiInfo")}
+          value={String(knownWords?.count ?? 0)}
+          hint={t("progressKnownWordsHint")}
+        />
+      )}
     </section>
   );
 }

@@ -4,6 +4,8 @@ import { useTranslations } from "next-intl";
 import { Award, CalendarDays, CalendarRange, Sun } from "lucide-react";
 import { usePointsQuery } from "@/hooks/usePointsQuery";
 import { Skeleton } from "@/components/ui/skeleton";
+import { DashboardMetricInfoTooltip } from "@/components/features/dashboard/DashboardMetricInfoTooltip";
+import { cn } from "@/lib/utils";
 
 const PERIOD_KEYS = [
   {
@@ -11,6 +13,8 @@ const PERIOD_KEYS = [
     labelKey: "daily",
     hintKey: "myPointsDailyHint",
     Icon: Sun,
+    iconWrapClass:
+      "bg-amber-500/15 text-amber-700 dark:bg-amber-400/15 dark:text-amber-200",
     valueKey: "daily" as const,
   },
   {
@@ -18,6 +22,8 @@ const PERIOD_KEYS = [
     labelKey: "weekly",
     hintKey: "myPointsWeeklyHint",
     Icon: CalendarDays,
+    iconWrapClass:
+      "bg-sky-500/15 text-sky-700 dark:bg-sky-400/15 dark:text-sky-200",
     valueKey: "weekly" as const,
   },
   {
@@ -25,6 +31,8 @@ const PERIOD_KEYS = [
     labelKey: "monthly",
     hintKey: "myPointsMonthlyHint",
     Icon: CalendarRange,
+    iconWrapClass:
+      "bg-violet-500/15 text-violet-700 dark:bg-violet-400/15 dark:text-violet-200",
     valueKey: "monthly" as const,
   },
 ] as const;
@@ -36,65 +44,65 @@ export function MyPointsSection() {
   return (
     <section
       aria-labelledby="my-points-heading"
-      className="workshop-card workshop-card--stat space-y-5 p-5 sm:p-6"
+      className="workshop-card h-auto space-y-3 p-4 sm:p-5"
     >
-      <div className="flex items-start gap-3">
-        <span
-          className="inline-flex size-11 shrink-0 items-center justify-center rounded-2xl bg-amber-500/15 text-amber-700 dark:bg-amber-400/10 dark:text-amber-200"
-          aria-hidden
+      <div className="flex items-center justify-between gap-3">
+        <h2
+          id="my-points-heading"
+          className="workshop-card__label min-w-0 text-base"
         >
-          <Award className="size-5" strokeWidth={1.75} />
-        </span>
-        <div className="min-w-0">
-          <h2 id="my-points-heading" className="section-title">
-            {t("myPoints")}
-          </h2>
-          <p className="page-subtitle">{t("myPointsSubtitle")}</p>
-          <p className="mt-1 text-xs text-brand-500 dark:text-brand-400">
-            {t("myPointsRulesHint")}
+          <Award className="size-5" strokeWidth={1.75} aria-hidden />
+          {t("myPoints")}
+          <DashboardMetricInfoTooltip description={t("myPointsInfo")} />
+        </h2>
+        {data ? (
+          <p className="shrink-0 text-xs font-medium text-brand-600 dark:text-brand-400">
+            {t("myPointsTotalHint", { count: data.total })}
           </p>
-          {data ? (
-            <p className="mt-1 text-xs font-medium text-brand-600 dark:text-brand-400">
-              {t("myPointsTotalHint", { count: data.total })}
-            </p>
-          ) : null}
-        </div>
+        ) : null}
       </div>
 
       {isError ? (
         <p className="text-sm text-destructive">{t("myPointsError")}</p>
       ) : null}
 
-      <dl className="grid gap-3 sm:grid-cols-3">
-        {PERIOD_KEYS.map(({ key, labelKey, hintKey, Icon, valueKey }) => {
-          const value = data?.[valueKey] ?? 0;
-          return (
-            <div
-              key={key}
-              className="flex flex-col rounded-2xl border border-border/70 bg-surface-muted/70 px-4 py-4 transition-colors hover:border-amber-500/25 dark:border-white/10 dark:bg-white/5 dark:hover:border-amber-400/20"
-            >
-              <div className="flex items-center justify-between gap-2">
-                <dt className="text-xs font-semibold tracking-[0.08em] text-brand-600 uppercase dark:text-brand-400">
-                  {t(labelKey)}
-                </dt>
-                <Icon
-                  className="size-4 text-brand-500 dark:text-brand-400"
-                  aria-hidden
-                />
+      <dl className="grid grid-cols-3 gap-2 sm:gap-3">
+        {PERIOD_KEYS.map(
+          ({ key, labelKey, hintKey, Icon, iconWrapClass, valueKey }) => {
+            const value = data?.[valueKey] ?? 0;
+            return (
+              <div
+                key={key}
+                className="flex flex-col rounded-xl border border-border/60 bg-surface-muted/60 px-3 py-3 dark:border-white/10 dark:bg-white/4"
+              >
+                <div className="flex items-start justify-between gap-1.5">
+                  <dt className="text-[0.65rem] font-semibold tracking-[0.06em] text-brand-600 uppercase dark:text-brand-400">
+                    {t(labelKey)}
+                  </dt>
+                  <span
+                    className={cn(
+                      "inline-flex size-7 shrink-0 items-center justify-center rounded-full",
+                      iconWrapClass,
+                    )}
+                    aria-hidden
+                  >
+                    <Icon className="size-3.5" strokeWidth={1.75} />
+                  </span>
+                </div>
+                {isLoading && !data ? (
+                  <Skeleton className="mt-2 h-7 w-10 rounded-md" />
+                ) : (
+                  <dd
+                    className="mt-2 font-display text-2xl font-semibold tracking-tight text-brand-950 tabular-nums dark:text-brand-50"
+                    title={t(hintKey)}
+                  >
+                    {value}
+                  </dd>
+                )}
               </div>
-              {isLoading && !data ? (
-                <Skeleton className="mt-3 h-10 w-16" />
-              ) : (
-                <dd className="mt-3 font-display text-4xl font-semibold tracking-tight text-brand-950 tabular-nums dark:text-brand-50">
-                  {value}
-                </dd>
-              )}
-              <p className="mt-2 text-xs text-brand-500 dark:text-brand-400">
-                {t(hintKey)}
-              </p>
-            </div>
-          );
-        })}
+            );
+          },
+        )}
       </dl>
     </section>
   );

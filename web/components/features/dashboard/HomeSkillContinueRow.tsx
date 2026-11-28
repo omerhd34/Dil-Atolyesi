@@ -25,7 +25,7 @@ export function HomeSkillContinueRow({
   size?: HomeSkillContinueRowSize;
 }) {
   return (
-    <li className="notification-list-item flex min-h-9 flex-1 items-center">
+    <li className="notification-list-item flex min-h-9 min-w-0 items-center">
       <Link
         href={href}
         className={cn(
@@ -72,7 +72,7 @@ export function HomeSkillContinueRow({
         </span>
         <ChevronRight
           className={cn(
-            "quick-continue-chevron shrink-0 text-brand-400 group-hover:text-brand-800 dark:text-brand-400 dark:group-hover:text-brand-100",
+            "quick-continue-chevron shrink-0 text-brand-400 opacity-0 transition-opacity group-hover:opacity-100 group-hover:text-brand-800 group-focus-visible:opacity-100 dark:text-brand-400 dark:group-hover:text-brand-100",
             size === "lg" ? "size-5" : "size-4",
           )}
           aria-hidden

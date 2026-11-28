@@ -7,6 +7,7 @@ import { ProgressRing } from "@/components/features/dashboard/progress/ProgressR
 import { DashboardStatProgressBar } from "@/components/features/dashboard/DashboardStatProgressBar";
 import { useLevelStatus } from "@/hooks/useLevelStatus";
 import { getCefrLevelBadgeClass, getNextLevel } from "@/lib/topicAccess";
+import { DashboardMetricInfoTooltip } from "@/components/features/dashboard/DashboardMetricInfoTooltip";
 import { cn } from "@/lib/utils";
 
 type ProgressHeroCardProps = {
@@ -50,9 +51,12 @@ export function ProgressHeroCard({ className }: ProgressHeroCardProps = {}) {
         </div>
 
         <div className="min-w-0 flex-1">
-          <p className="workshop-card__label text-sm">
-            <TrendingUp className="size-4" aria-hidden />
+          <p className="workshop-card__label text-base">
+            <TrendingUp className="size-5" aria-hidden />
             {t("progressHeroActiveLevel")}
+            <DashboardMetricInfoTooltip
+              description={t("progressHeroActiveLevelInfo")}
+            />
           </p>
 
           <DashboardStatProgressBar

@@ -12,6 +12,8 @@ import type { LevelSkillKey } from "@/lib/levelStatus";
 import { progressSkillMetaByKey } from "@/lib/progressSkillMeta";
 import { resolveContinueActivityDisplay } from "@/lib/resolveContinueActivity";
 import { resolveLegacyWorkshopHref } from "@/lib/workshopSectionRoutes";
+import { DashboardStatHeader } from "@/components/features/dashboard/DashboardStatHeader";
+import { DashboardMetricInfoTooltip } from "@/components/features/dashboard/DashboardMetricInfoTooltip";
 import { cn } from "@/lib/utils";
 
 function levelSkillKeyForContinue(skill: ContinueActivitySkill): LevelSkillKey {
@@ -31,16 +33,19 @@ export function DashboardContinueHero({ className }: { className?: string }) {
   return (
     <article
       className={cn(
-        "workshop-card workshop-card--stat dashboard-text-title flex h-full flex-col p-4 sm:p-5",
+        "workshop-card workshop-card--stat dashboard-text-title h-auto",
         className,
       )}
     >
-      <p className="workshop-card__label text-sm">
-        <Play className="size-4" aria-hidden />
-        {t("homeContinueHeroTitle")}
-      </p>
+      <DashboardStatHeader>
+        <p className="workshop-card__label text-base">
+          <Play className="size-5" aria-hidden />
+          {t("homeContinueHeroTitle")}
+          <DashboardMetricInfoTooltip description={t("homeContinueHeroInfo")} />
+        </p>
+      </DashboardStatHeader>
 
-      <ul className="mt-2 flex min-h-0 flex-1 flex-col gap-2 sm:gap-2.5">
+      <ul className="mt-2 grid grid-cols-1 gap-2 2xs:grid-cols-2 sm:gap-2.5">
         {slots.map(({ skill, activity }) => {
           const meta = progressSkillMetaByKey(levelSkillKeyForContinue(skill));
           if (!meta) {

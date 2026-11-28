@@ -7,6 +7,7 @@ import { getCefrLevelBadgeClass } from "@/lib/topicAccess";
 import { DashboardStatHeader } from "@/components/features/dashboard/DashboardStatHeader";
 import { DashboardStatProgressBar } from "@/components/features/dashboard/DashboardStatProgressBar";
 import { LevelStatusSkillBreakdown } from "@/components/features/dashboard/LevelStatusSkillBreakdown";
+import { DashboardMetricInfoTooltip } from "@/components/features/dashboard/DashboardMetricInfoTooltip";
 import { cn } from "@/lib/utils";
 
 type LevelStatusCardProps = {
@@ -38,6 +39,7 @@ export function LevelStatusCard({
         <p className="workshop-card__label text-base">
           <GraduationCap className="size-5" aria-hidden />
           {t("levelStatus")}
+          <DashboardMetricInfoTooltip description={t("levelStatusInfo")} />
         </p>
       </DashboardStatHeader>
 

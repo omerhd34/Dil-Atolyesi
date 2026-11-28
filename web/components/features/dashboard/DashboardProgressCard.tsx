@@ -8,6 +8,8 @@ type DashboardProgressCardProps = {
   progress: number;
   locked?: boolean;
   progressAriaLabel: string;
+  progressRingColor?: string;
+  contentClassName?: string;
   children: ReactNode;
 };
 
@@ -15,6 +17,8 @@ export function DashboardProgressCard({
   progress,
   locked = false,
   progressAriaLabel,
+  progressRingColor = PROGRESS_RING_COLOR,
+  contentClassName,
   children,
 }: DashboardProgressCardProps) {
   const clamped = Math.min(100, Math.max(0, progress));
@@ -24,7 +28,7 @@ export function DashboardProgressCard({
       className={cn(
         "relative h-full rounded-2xl",
         "[--progress-track:#dce3ef] dark:[--progress-track:#303d59]",
-        locked && "opacity-70",
+        locked && "opacity-75 saturate-[0.85]",
       )}
       role="progressbar"
       aria-valuemin={0}
@@ -41,14 +45,16 @@ export function DashboardProgressCard({
         className="pointer-events-none absolute inset-0 rounded-2xl transition-[background] duration-500 ease-out"
         style={{
           padding: 3,
-          background: `conic-gradient(from -90deg, ${PROGRESS_RING_COLOR} ${clamped}%, transparent 0)`,
+          background: `conic-gradient(from -90deg, ${progressRingColor} ${clamped}%, transparent 0)`,
           WebkitMask:
             "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)",
           WebkitMaskComposite: "xor",
           maskComposite: "exclude",
         }}
       />
-      <Card className="relative h-full">{children}</Card>
+      <Card className={cn("relative h-full", contentClassName)}>
+        {children}
+      </Card>
     </div>
   );
 }

@@ -9,6 +9,7 @@ import {
 } from "@/components/features/dashboard/ContinueActivityRows";
 import { useContinueActivities } from "@/hooks/useContinueActivity";
 import { quickContinueActivitiesForDisplay } from "@/lib/quickContinueActivities";
+import { DashboardMetricInfoTooltip } from "@/components/features/dashboard/DashboardMetricInfoTooltip";
 import { cn } from "@/lib/utils";
 
 type QuickContinueCardProps = {
@@ -27,6 +28,7 @@ export function QuickContinueCard({ className }: QuickContinueCardProps = {}) {
         <p className="workshop-card__label text-base">
           <Play className="size-5" aria-hidden />
           {t("quickContinue")}
+          <DashboardMetricInfoTooltip description={t("quickContinueInfo")} />
         </p>
       </DashboardStatHeader>
 

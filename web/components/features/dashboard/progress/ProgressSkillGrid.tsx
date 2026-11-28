@@ -6,6 +6,7 @@ import { Link } from "@/i18n/navigation";
 import { useLevelStatus } from "@/hooks/useLevelStatus";
 import { progressSkillMetaByKey } from "@/lib/progressSkillMeta";
 import type { LevelSkillProgress } from "@/lib/levelStatus";
+import { DashboardMetricInfoTooltip } from "@/components/features/dashboard/DashboardMetricInfoTooltip";
 import { cn } from "@/lib/utils";
 
 function SkillTile({ skill }: { skill: LevelSkillProgress }) {
@@ -77,8 +78,12 @@ export function ProgressSkillGrid() {
       className="workshop-card space-y-4 p-5 sm:p-6"
     >
       <div className="min-w-0">
-        <h2 id="progress-skills-heading" className="section-title">
+        <h2
+          id="progress-skills-heading"
+          className="workshop-card__label text-base"
+        >
           {t("progressSkillsTitle")}
+          <DashboardMetricInfoTooltip description={t("progressSkillsInfo")} />
         </h2>
         <p className="page-subtitle">{t("progressSkillsSubtitle")}</p>
       </div>

@@ -82,21 +82,8 @@
   color: var(--brand-50);
 }
 
-.dashboard-home .workshop-card__label {
-  color: var(--brand-800);
-  font-weight: 600;
-}
-
-.dark .dashboard-home .workshop-card__label {
-  color: var(--brand-100);
-}
-
-.dashboard-home .workshop-card__label svg {
-  color: var(--brand-800);
-}
-
-.dark .dashboard-home .workshop-card__label svg {
-  color: var(--brand-100);
+.dashboard-home .workshop-card .section-title {
+  color: var(--account-text-dim, var(--brand-600));
 }
 
 .dashboard-home .dashboard-text-dim {
@@ -116,10 +103,10 @@
 }
 
 .dashboard-quick-action-chip {
-  @apply inline-flex h-9 items-center gap-1.5 rounded-full px-3.5 text-xs font-semibold outline-none;
+  @apply inline-flex h-9 items-center gap-1.5 rounded-full px-3.5 text-xs font-semibold outline-none backdrop-blur-[20px] backdrop-saturate-200;
   text-decoration: none;
   color: var(--brand-950);
-  background: var(--glass-3);
+  background: var(--glass-btn);
   box-shadow: var(--glass-btn-shadow);
   transition-property: background-color, color, box-shadow, filter;
   transition-duration: 0.35s;
@@ -128,7 +115,7 @@
 
 .dark .dashboard-quick-action-chip {
   color: var(--brand-50);
-  background: var(--glass-2);
+  background: var(--glass-btn);
 }
 
 .dashboard-quick-action-chip svg {

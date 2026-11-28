@@ -7,6 +7,7 @@ import { ButtonLink } from "@/components/ui/ButtonLink";
 import { useLevelStatus } from "@/hooks/useLevelStatus";
 import { progressSkillMetaByKey } from "@/lib/progressSkillMeta";
 import type { LevelSkillProgress } from "@/lib/levelStatus";
+import { DashboardMetricInfoTooltip } from "@/components/features/dashboard/DashboardMetricInfoTooltip";
 import { cn } from "@/lib/utils";
 
 function pickFocusSkill(
@@ -24,7 +25,11 @@ function pickFocusSkill(
   );
 }
 
-export function ProgressFocusCard() {
+type ProgressFocusCardProps = {
+  className?: string;
+};
+
+export function ProgressFocusCard({ className }: ProgressFocusCardProps = {}) {
   const t = useTranslations("Dashboard");
   const tNav = useTranslations("AppNav");
   const { skills } = useLevelStatus();
@@ -35,10 +40,16 @@ export function ProgressFocusCard() {
   const Icon = meta?.Icon;
 
   return (
-    <article className="workshop-card progress-focus-card flex h-full flex-col p-4 sm:p-5">
-      <p className="workshop-card__label text-sm">
-        <Target className="size-4" aria-hidden />
+    <article
+      className={cn(
+        "workshop-card progress-focus-card flex h-full flex-col p-4 sm:p-5",
+        className,
+      )}
+    >
+      <p className="workshop-card__label text-base">
+        <Target className="size-5" aria-hidden />
         {t("progressFocusTitle")}
+        <DashboardMetricInfoTooltip description={t("progressFocusInfo")} />
       </p>
       <p className="dashboard-text-dim mt-1 text-xs font-medium leading-relaxed">
         {t("progressFocusSubtitle")}

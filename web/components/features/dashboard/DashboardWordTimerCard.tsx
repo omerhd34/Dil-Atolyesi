@@ -7,6 +7,7 @@ import {
   useVocabularyQuizQuery,
 } from "@/store/api";
 import { DashboardStatHeader } from "@/components/features/dashboard/DashboardStatHeader";
+import { DashboardMetricInfoTooltip } from "@/components/features/dashboard/DashboardMetricInfoTooltip";
 import { getCefrLevelBadgeClass } from "@/lib/topicAccess";
 import { cn } from "@/lib/utils";
 import { useVocabularyUiStore } from "@/store/vocabularyUiStore";
@@ -25,10 +26,12 @@ import {
 
 type DashboardWordTimerCardProps = {
   className?: string;
+  variant?: "workshop" | "kpi";
 };
 
 export function DashboardWordTimerCard({
   className,
+  variant = "workshop",
 }: DashboardWordTimerCardProps) {
   const t = useTranslations("Dashboard");
   const router = useRouter();
@@ -49,7 +52,12 @@ export function DashboardWordTimerCard({
 
   return (
     <article
-      className={cn("workshop-card workshop-card--stat h-auto", className)}
+      className={cn(
+        variant === "kpi"
+          ? "workshop-card progress-focus-card flex min-h-30 flex-col p-4 sm:p-5"
+          : "workshop-card workshop-card--stat h-auto",
+        className,
+      )}
     >
       <DashboardStatHeader
         trailing={
@@ -66,6 +74,7 @@ export function DashboardWordTimerCard({
         <p className="workshop-card__label text-base">
           <Timer className="size-5" aria-hidden />
           {t("wordTimer")}
+          <DashboardMetricInfoTooltip description={t("wordTimerInfo")} />
         </p>
       </DashboardStatHeader>
       <DashboardStatProgressBar
