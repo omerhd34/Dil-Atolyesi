@@ -23,7 +23,7 @@ export function VerifyEmailClient({ token }: VerifyEmailClientProps) {
 
   useEffect(() => {
     if (existingUser) {
-      router.replace("/atolye");
+      router.replace("/dashboard");
     }
   }, [existingUser, router]);
 
@@ -42,7 +42,7 @@ export function VerifyEmailClient({ token }: VerifyEmailClientProps) {
       try {
         await verifyEmail({ token });
         setDone(true);
-        router.replace("/atolye");
+        router.replace("/dashboard");
       } catch {
         startedTokens.delete(token);
         setError(t("verifyInvalid"));

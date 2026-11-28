@@ -14,6 +14,7 @@ import {
   PenLine,
   SpellCheck2,
 } from "lucide-react";
+import { WORKSHOP_PATH } from "@/lib/appPaths";
 import {
   WORKSHOP_GRAMMER_PATH,
   WORKSHOP_HELP_PATH,
@@ -55,22 +56,22 @@ export type AppNavLink = {
 
 export const vocabularySubNav = [
   {
-    href: "/atolye/vocabulary/today-worked",
+    href: "/vocabulary/today-worked",
     labelKey: "vocabularyStudiedToday",
     Icon: CalendarDays,
   },
   {
-    href: "/atolye/vocabulary/known-words",
+    href: "/vocabulary/known-words",
     labelKey: "vocabularyKnown",
     Icon: CircleCheck,
   },
   {
-    href: "/atolye/vocabulary/verbs",
+    href: "/vocabulary/verbs",
     labelKey: "vocabularyVerbs",
     Icon: ListOrdered,
   },
   {
-    href: "/atolye/vocabulary/false-friends",
+    href: "/vocabulary/false-friends",
     labelKey: "vocabularyFalseFriends",
     Icon: Languages,
   },
@@ -81,7 +82,7 @@ export const vocabularySubNav = [
 }[];
 
 export const appNavLinks: AppNavLink[] = [
-  { href: "/atolye", labelKey: "home", Icon: Home },
+  { href: WORKSHOP_PATH, labelKey: "home", Icon: Home },
   {
     href: WORKSHOP_GRAMMER_PATH,
     labelKey: "topics",

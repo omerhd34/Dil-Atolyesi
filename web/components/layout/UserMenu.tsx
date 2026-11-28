@@ -62,13 +62,13 @@ export function UserMenu({ user, isLoggingOut, onLogout }: UserMenuProps) {
   const menuLinks: MenuLink[] = [
     {
       key: "myProfile",
-      href: "/atolye",
+      href: "/dashboard",
       icon: UserRound,
       shortcut: ["⌘", "⇧", "P"],
     },
     {
       key: "accountSettings",
-      href: "/atolye/ayarlar",
+      href: "/settings",
       icon: Settings,
       shortcut: ["⌘", ","],
     },

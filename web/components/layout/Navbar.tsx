@@ -79,7 +79,7 @@ export function Navbar() {
           <ThemeToggle />
           {user ? (
             <>
-              <ButtonLink href="/atolye" size="sm">
+              <ButtonLink href="/dashboard" size="sm">
                 <Layers className="size-4" strokeWidth={1.75} aria-hidden />
                 {t("myWorkshop")}
               </ButtonLink>
@@ -152,7 +152,7 @@ export function Navbar() {
             {user ? (
               <>
                 <ButtonLink
-                  href="/atolye"
+                  href="/dashboard"
                   size="lg"
                   className="w-full"
                   onClick={() => setOpen(false)}

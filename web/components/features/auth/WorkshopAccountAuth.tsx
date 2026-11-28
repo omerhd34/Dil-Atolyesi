@@ -85,7 +85,7 @@ export function WorkshopAccountAuth({
 
   useEffect(() => {
     if (authStatus === "authenticated" && authUser) {
-      router.replace("/atolye");
+      router.replace("/dashboard");
       return;
     }
 
@@ -172,7 +172,7 @@ export function WorkshopAccountAuth({
       }
 
       await login(parsed.data);
-      router.push("/atolye");
+      router.push("/dashboard");
     } catch (error) {
       const code = getApiErrorCode(error);
       if (code === "EMAIL_NOT_VERIFIED") {

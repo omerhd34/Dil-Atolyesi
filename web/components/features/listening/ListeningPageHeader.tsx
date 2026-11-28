@@ -30,7 +30,7 @@ export function ListeningPageHeader({
 
   return (
     <header className="space-y-4">
-      <ButtonLink href="/atolye/listening" variant="outline" size="sm">
+      <ButtonLink href="/listening" variant="outline" size="sm">
         <ArrowLeft className="size-4" aria-hidden />
         {t("backToListening")}
       </ButtonLink>

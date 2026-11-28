@@ -115,7 +115,7 @@ export function AppSidebar({ user, isLoggingOut, onLogout }: AppSidebarProps) {
   }
 
   const settingsActive =
-    pathname === "/atolye/ayarlar" || pathname.startsWith("/atolye/ayarlar/");
+    pathname === "/settings" || pathname.startsWith("/settings/");
 
   return (
     <Sidebar collapsible="icon" variant="floating">
@@ -177,7 +177,7 @@ export function AppSidebar({ user, isLoggingOut, onLogout }: AppSidebarProps) {
               isActive={settingsActive}
               tooltip={t("settingsTooltip")}
               className={sidebarNavButtonClassName}
-              render={<Link href="/atolye/ayarlar" />}
+              render={<Link href="/settings" />}
               onClick={() => setOpenMobile(false)}
             >
               <Settings className="size-4" strokeWidth={1.75} aria-hidden />

@@ -46,8 +46,8 @@ export function VocabularyCategoryView({
 
     router.replace(
       next === "exercises"
-        ? `/atolye/vocabulary/${categoryId}?tab=exercises`
-        : `/atolye/vocabulary/${categoryId}`,
+        ? `/vocabulary/${categoryId}?tab=exercises`
+        : `/vocabulary/${categoryId}`,
       { scroll: false },
     );
   }

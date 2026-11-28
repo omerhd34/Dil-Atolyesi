@@ -161,11 +161,11 @@ export function VocabularyQuizView() {
         </p>
         <p className="page-subtitle mt-0">{t("quizFinishedHint")}</p>
         <div className="flex flex-wrap justify-center gap-2">
-          <ButtonLink href="/atolye/vocabulary/today-worked" variant="outline">
+          <ButtonLink href="/vocabulary/today-worked" variant="outline">
             {t("quizBackToStudied")}
           </ButtonLink>
           <ButtonLink
-            href="/atolye/progress"
+            href="/progress"
             onClick={() => {
               void refetch();
             }}
@@ -201,7 +201,7 @@ export function VocabularyQuizView() {
             {t("quizNextDue", { time: formatDurationHms(remainingMs) })}
           </p>
         ) : null}
-        <ButtonLink href="/atolye/progress" variant="outline">
+        <ButtonLink href="/progress" variant="outline">
           <ArrowLeft className="size-4" aria-hidden />
           {t("backToProgress")}
         </ButtonLink>
@@ -222,7 +222,7 @@ export function VocabularyQuizView() {
     <div className="mx-auto max-w-2xl space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <ButtonLink
-          href="/atolye/vocabulary/today-worked"
+          href="/vocabulary/today-worked"
           variant="outline"
           size="sm"
         >
