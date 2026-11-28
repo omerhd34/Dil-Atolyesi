@@ -27,10 +27,17 @@ function stopCardToggle(event: { stopPropagation: () => void }) {
 }
 
 const PLACEHOLDER_NOTE = "grammarHeading";
-const LESSON_EN_MARKER = /\\[^\\]+\\/;
+const LESSON_MARKER = /\\[^\\]+\\/;
+
+function exampleMarkedTextDisplay(text: string) {
+  if (LESSON_MARKER.test(text)) {
+    return <LessonBoldText text={text} />;
+  }
+  return text;
+}
 
 function exampleEnDisplay(en: string, note?: string) {
-  if (LESSON_EN_MARKER.test(en)) {
+  if (LESSON_MARKER.test(en)) {
     return <LessonBoldText text={en} />;
   }
 
@@ -173,7 +180,7 @@ function LessonFlipCard({ example }: { example: TopicLessonExample }) {
             </p>
             {reading ? (
               <p className="text-sm leading-snug font-medium text-sky-600 dark:text-sky-400">
-                {reading}
+                {exampleMarkedTextDisplay(reading)}
               </p>
             ) : null}
             {noteText ? (
@@ -199,7 +206,7 @@ function LessonFlipCard({ example }: { example: TopicLessonExample }) {
             <LessonSpeakButton text={spoken} size="icon-sm" />
           </span>
           <p className="font-display text-2xl leading-none font-semibold text-brand-950 dark:text-brand-50">
-            {hero}
+            {exampleMarkedTextDisplay(hero)}
           </p>
           {note2Text ? (
             <p className="text-sm leading-snug font-medium text-brand-600 dark:text-brand-300">

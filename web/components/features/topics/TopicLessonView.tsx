@@ -8,11 +8,16 @@ import { LessonParagraph } from "@/components/features/topics/LessonParagraph";
 import { LessonSectionHeader } from "@/components/features/topics/LessonSectionHeader";
 import { LessonSoundParts } from "@/components/features/topics/LessonSoundParts";
 import { LessonVisual } from "@/components/features/topics/LessonVisual";
+import type { GrammarIntro } from "@/lib/grammar/grammarIntro";
 import type { TopicLesson, TopicLessonPart } from "@/data/grammar/types";
+import {
+  grammarIntroParagraphs,
+  hasGrammarIntro,
+} from "@/lib/grammar/grammarIntro";
 
 type TopicLessonViewProps = {
   lesson: TopicLesson;
-  intro: string;
+  intro?: GrammarIntro;
 };
 
 function LessonBlock({
@@ -85,6 +90,7 @@ function LessonBlock({
 export async function TopicLessonView({ lesson, intro }: TopicLessonViewProps) {
   const t = await getTranslations("Topic");
   const examplesLabel = t("examples");
+  const introParagraphs = intro ? grammarIntroParagraphs(intro) : [];
   const hasRootContent = Boolean(
     lesson.title ||
     (lesson.paragraphs && lesson.paragraphs.length > 0) ||
@@ -93,7 +99,9 @@ export async function TopicLessonView({ lesson, intro }: TopicLessonViewProps) {
 
   return (
     <div className="space-y-8">
-      {intro ? <LessonIntroBlock text={intro} /> : null}
+      {intro && hasGrammarIntro(intro) ? (
+        <LessonIntroBlock paragraphs={introParagraphs} />
+      ) : null}
 
       {hasRootContent ? (
         <LessonBlock

@@ -117,7 +117,7 @@ export default async function TopicLessonPage({ params }: PageProps) {
           displayIndex={index}
         >
           <TopicLessonProgressTracker topicId={topic.id} />
-          <TopicLessonView lesson={content.lesson} intro={topic.intro} />
+          <TopicLessonView lesson={content.lesson} intro={content.intro} />
         </TopicGrammarAccessGate>
       ) : (
         <TopicContentMissing />

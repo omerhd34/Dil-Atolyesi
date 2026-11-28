@@ -39,10 +39,31 @@ type TopicPageHeaderProps = {
   isExam?: boolean;
 };
 
+function distinctTitleEx(
+  title: string,
+  titleEng: string | undefined,
+  titleEx: string | undefined,
+): string | undefined {
+  const trimmed = titleEx?.trim();
+  if (!trimmed) {
+    return undefined;
+  }
+  const normalize = (value: string) =>
+    value.trim().replace(/\s+/g, " ").toLocaleLowerCase("en");
+  if (normalize(trimmed) === normalize(title)) {
+    return undefined;
+  }
+  if (titleEng && normalize(trimmed) === normalize(titleEng)) {
+    return undefined;
+  }
+  return trimmed;
+}
+
 export function TopicPageHeader({
   topicId,
   title,
   titleEng,
+  titleEx,
   level,
   index,
   activeTab,
@@ -51,6 +72,7 @@ export function TopicPageHeader({
 }: TopicPageHeaderProps) {
   const t = useTranslations("Topic");
   const englishTitle = getDistinctSecondaryTitle(title, titleEng);
+  const patternSummary = distinctTitleEx(title, titleEng, titleEx);
 
   const lessonHref = `/grammer/${topicId}/lesson`;
   const exercisesHref = `/grammer/${topicId}/exercises`;
@@ -105,6 +127,11 @@ export function TopicPageHeader({
         {englishTitle ? (
           <p className="text-base font-medium tracking-wide text-brand-500 italic dark:text-brand-400">
             {englishTitle}
+          </p>
+        ) : null}
+        {patternSummary ? (
+          <p className="text-sm leading-snug text-brand-600 dark:text-brand-300">
+            {patternSummary}
           </p>
         ) : null}
       </div>
