@@ -1,10 +1,10 @@
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
+import { dashboardTopics } from "@/data/grammar/dashboardTopics";
 import {
-  createTopicContentFromHeading,
+  createTopicContentFromSeed,
   formatTopicContentModule,
 } from "@/data/grammar/createTopicContent";
-import { allGrammarHeadings } from "@/data/grammar/grammarHeading";
 import {
   levelExamContentExportName,
   levelExamContentFileName,
@@ -16,14 +16,6 @@ const GRAMMAR_DIR = path.join(process.cwd(), "data", "grammar");
 const TOPIC_ID_MIN = 1;
 const TOPIC_ID_MAX = 207;
 
-function headingById(): Map<string, (typeof allGrammarHeadings)[number]> {
-  const map = new Map<string, (typeof allGrammarHeadings)[number]>();
-  for (const heading of allGrammarHeadings) {
-    map.set(heading.id, heading);
-  }
-  return map;
-}
-
 function generateTopicFiles(options: {
   overwrite: boolean;
   preserveRich: boolean;
@@ -31,8 +23,11 @@ function generateTopicFiles(options: {
   let written = 0;
   let skipped = 0;
 
-  for (const heading of allGrammarHeadings) {
-    const id = heading.id;
+  for (const topic of dashboardTopics) {
+    if (topic.isExam) {
+      continue;
+    }
+    const id = topic.id;
 
     const filePath = path.join(GRAMMAR_DIR, `${id}.ts`);
     if (!options.overwrite && exists(filePath)) {
@@ -45,7 +40,13 @@ function generateTopicFiles(options: {
       continue;
     }
 
-    const content = createTopicContentFromHeading(heading);
+    const content = createTopicContentFromSeed({
+      topicId: topic.id,
+      level: topic.level,
+      title: topic.title,
+      titleEng: topic.titleEng,
+      titleEx: topic.titleEx,
+    });
     const moduleSource = formatTopicContentModule(id, content);
     writeFileSync(filePath, moduleSource, "utf8");
     written += 1;
