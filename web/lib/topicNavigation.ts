@@ -53,10 +53,10 @@ export function getGrammarTopicWorkshopHref(
   activeTab: "lesson" | "exercises" | "exam",
 ): string {
   if (topic.isExam) {
-    return `/atolye/grammer/${topic.id}/exercises`;
+    return `/grammer/${topic.id}/exercises`;
   }
   if (activeTab === "exam") {
-    return `/atolye/grammer/${topic.id}/exam`;
+    return `/grammer/${topic.id}/exam`;
   }
-  return `/atolye/grammer/${topic.id}/${activeTab}`;
+  return `/grammer/${topic.id}/${activeTab}`;
 }

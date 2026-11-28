@@ -1,6 +1,6 @@
 export const AUTH_ACCOUNT_PATH = "/dilAtolyesi/hesap";
 
-export const WORKSHOP_PATH = "/atolye";
+export const WORKSHOP_PATH = "/dashboard";
 
 const LEGACY_DASHBOARD_SEGMENT = "pan" + "el";
 
@@ -21,8 +21,8 @@ export function normalizeLegacyWorkshopPath(pathname: string): string {
   if (!isLegacyWorkshopPath(pathname)) {
     return pathname;
   }
-  return pathname.replace(
-    new RegExp(`^${LEGACY_WORKSHOP_REDIRECT_PREFIX}`),
-    WORKSHOP_PATH,
-  );
+  if (pathname === LEGACY_WORKSHOP_REDIRECT_PREFIX) {
+    return WORKSHOP_PATH;
+  }
+  return pathname.replace(LEGACY_WORKSHOP_REDIRECT_PREFIX, "");
 }

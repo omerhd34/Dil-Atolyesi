@@ -72,7 +72,7 @@ export default async function TopicLessonPage({ params }: PageProps) {
 
   if (topic.isExam) {
     redirect({
-      href: `/atolye/grammer/${topicId}/exercises`,
+      href: `/grammer/${topicId}/exercises`,
       locale,
     });
   }

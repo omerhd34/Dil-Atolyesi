@@ -16,14 +16,14 @@ export function readWorkshopHash(): string {
   return window.location.hash;
 }
 
-/** @deprecated Hub bölümleri artık `/atolye/<bölüm>` rotalarında. */
+/** @deprecated Hub bölümleri artık `/<bölüm>` rotalarında. */
 export function navigateWorkshopSection(section: string): void {
   if (typeof window === "undefined") {
     return;
   }
 
   const segment = LEGACY_WORKSHOP_HASH_TO_SEGMENT[section];
-  const target = segment ? `${WORKSHOP_PATH}/${segment}` : WORKSHOP_PATH;
+  const target = segment ? `/${segment}` : WORKSHOP_PATH;
 
   window.location.assign(target);
 }

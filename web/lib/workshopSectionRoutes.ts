@@ -1,15 +1,16 @@
 import { WORKSHOP_PATH } from "@/lib/appPaths";
 import type { ContinueActivitySkill } from "@/lib/continueActivityStorage";
 
-export const WORKSHOP_GRAMMER_PATH = `${WORKSHOP_PATH}/grammer`;
-export const WORKSHOP_VOCABULARY_PATH = `${WORKSHOP_PATH}/vocabulary`;
-export const WORKSHOP_READING_PATH = `${WORKSHOP_PATH}/reading`;
-export const WORKSHOP_LISTENING_PATH = `${WORKSHOP_PATH}/listening`;
-export const WORKSHOP_WRITING_PATH = `${WORKSHOP_PATH}/writing`;
-export const WORKSHOP_SPEAKING_PATH = `${WORKSHOP_PATH}/speaking`;
-export const WORKSHOP_PROGRESS_PATH = `${WORKSHOP_PATH}/progress`;
-export const WORKSHOP_HELP_PATH = `${WORKSHOP_PATH}/help`;
-export const WORKSHOP_NOTIFICATIONS_PATH = `${WORKSHOP_PATH}/notifications`;
+export const WORKSHOP_GRAMMER_PATH = "/grammer";
+export const WORKSHOP_VOCABULARY_PATH = "/vocabulary";
+export const WORKSHOP_READING_PATH = "/reading";
+export const WORKSHOP_LISTENING_PATH = "/listening";
+export const WORKSHOP_WRITING_PATH = "/writing";
+export const WORKSHOP_SPEAKING_PATH = "/speaking";
+export const WORKSHOP_PROGRESS_PATH = "/progress";
+export const WORKSHOP_HELP_PATH = "/help";
+export const WORKSHOP_NOTIFICATIONS_PATH = "/notifications";
+export const WORKSHOP_SETTINGS_PATH = "/settings";
 
 export const LEGACY_WORKSHOP_HASH_TO_SEGMENT: Record<string, string> = {
   grammer: "grammer",
@@ -47,11 +48,15 @@ export function workshopSkillHubPath(skill: ContinueActivitySkill): string {
 export function parseWorkshopSkillHubSegment(
   pathname: string,
 ): ContinueActivitySkill | null {
-  const match = pathname.match(/^\/atolye\/([^/]+)$/);
+  const match = pathname.match(/^\/([^/]+)$/);
   if (!match) {
     return null;
   }
-  return SEGMENT_TO_SKILL[match[1]] ?? null;
+  const segment = match[1];
+  if (segment === "dashboard") {
+    return null;
+  }
+  return SEGMENT_TO_SKILL[segment] ?? null;
 }
 
 export function resolveLegacyWorkshopHref(href: string): string {
@@ -65,7 +70,7 @@ export function resolveLegacyWorkshopHref(href: string): string {
   const segment = LEGACY_WORKSHOP_HASH_TO_SEGMENT[section];
 
   if ((path === WORKSHOP_PATH || path === "/") && segment) {
-    return `${WORKSHOP_PATH}/${segment}`;
+    return `/${segment}`;
   }
 
   return href;

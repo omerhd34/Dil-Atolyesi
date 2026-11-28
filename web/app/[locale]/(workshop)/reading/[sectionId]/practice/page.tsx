@@ -11,7 +11,7 @@ export default async function ReadingPracticeRedirectPage({
 }: PageProps) {
   const { locale, sectionId } = await params;
   redirect({
-    href: `/atolye/reading/${sectionId}#reading-exercise`,
+    href: `/reading/${sectionId}#reading-exercise`,
     locale,
   });
 }

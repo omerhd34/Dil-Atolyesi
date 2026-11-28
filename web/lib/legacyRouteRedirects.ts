@@ -14,7 +14,7 @@ export function getLegacyRouteRedirects() {
     },
     {
       source: `${LEGACY_WORKSHOP_REDIRECT_PREFIX}/:path*`,
-      destination: `${WORKSHOP_PATH}/:path*`,
+      destination: "/:path*",
       permanent: true,
     },
     {
