@@ -6,7 +6,8 @@ import {
   type TopicItemLockedKind,
 } from "@/components/features/topics/TopicItemLocked";
 import { useTopicItemAccessVersion } from "@/hooks/useTopicItemAccessVersion";
-import { isTenseTopicId, canAccessTenseTopic } from "@/lib/grammar/tenseAccess";
+import { canAccessTenseInGroupSequence } from "@/lib/grammar/tenseSequenceAccess";
+import { isTenseTopicId } from "@/lib/grammar/tenseAccess";
 import {
   canAccessCombinedExercise,
   canAccessGrammarTopicOrExam,
@@ -43,12 +44,13 @@ export function TopicGrammarAccessGate({
   if (!allowed) {
     const index =
       displayIndex ?? (topicId ? getTopicDisplayIndex(topicId) : undefined);
-    const resolvedKind =
-      topicId && isTenseTopicId(topicId) && !canAccessTenseTopic(topicId)
+    const kind =
+      topicId &&
+      isTenseTopicId(topicId) &&
+      !canAccessTenseInGroupSequence(topicId)
         ? "tense"
         : lockedKind;
-
-    return <TopicItemLocked kind={resolvedKind} index={index} />;
+    return <TopicItemLocked kind={kind} index={index} />;
   }
 
   return children;
