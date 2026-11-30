@@ -7,6 +7,7 @@ import { cn } from "@/lib/utils";
 
 type BrandHomeLinkProps = {
   label: string;
+  href?: string;
   className?: string;
   iconClassName?: string;
   labelClassName?: string;
@@ -15,6 +16,7 @@ type BrandHomeLinkProps = {
 
 export function BrandHomeLink({
   label,
+  href = "/",
   className,
   iconClassName,
   labelClassName,
@@ -23,7 +25,7 @@ export function BrandHomeLink({
   const pathname = usePathname();
 
   function handleClick(event: MouseEvent<HTMLAnchorElement>) {
-    if (pathname !== "/") {
+    if (pathname !== href) {
       return;
     }
 
@@ -33,7 +35,7 @@ export function BrandHomeLink({
 
   return (
     <Link
-      href="/"
+      href={href}
       aria-label={label}
       onClick={handleClick}
       className={cn(

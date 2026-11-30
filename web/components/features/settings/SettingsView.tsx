@@ -7,7 +7,6 @@ import { NotificationSettingsSection } from "@/components/features/settings/Noti
 import { ProfileSetting } from "@/components/features/settings/ProfileSetting";
 import { ProgressResetSection } from "@/components/features/settings/ProgressResetSection";
 import { SettingsSection } from "@/components/features/settings/SettingsSection";
-import { LocaleSetting } from "@/components/features/settings/LocaleSetting";
 import { ThemeSetting } from "@/components/features/settings/ThemeSetting";
 import { DeleteAccountSection } from "@/components/features/settings/DeleteAccountSection";
 import { SpeechAccentControl } from "@/components/features/settings/SpeechAccentControl";
@@ -33,10 +32,7 @@ export function SettingsView() {
           description={t("appearanceHint")}
           icon={<Palette className="size-5" aria-hidden />}
         >
-          <div className="space-y-5">
-            <ThemeSetting />
-            <LocaleSetting />
-          </div>
+          <ThemeSetting />
         </SettingsSection>
       </div>
 

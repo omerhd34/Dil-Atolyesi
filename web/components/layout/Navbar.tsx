@@ -9,7 +9,6 @@ import { ProfileAvatar } from "@/components/features/profile/ProfileAvatar";
 import { Button } from "@/components/ui/Button";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Container } from "@/components/ui/Container";
-import { LanguageToggle } from "@/components/layout/LanguageToggle";
 import { ThemeToggle } from "@/components/layout/ThemeToggle";
 import { UserMenu } from "@/components/layout/UserMenu";
 import { MarketingNavLink } from "@/components/layout/MarketingNavLink";
@@ -75,7 +74,6 @@ export function Navbar() {
         </nav>
 
         <nav className="hidden items-center justify-self-end gap-3 lg:flex">
-          <LanguageToggle />
           <ThemeToggle />
           {user ? (
             <>
@@ -98,7 +96,6 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center justify-self-end gap-2 lg:hidden">
-          <LanguageToggle />
           <ThemeToggle />
           {user ? (
             <UserMenu
