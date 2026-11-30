@@ -1,6 +1,14 @@
 import { migrateLocalStorageKey } from "@/lib/clientStorageKeys";
+import {
+  formatLocalDateKey,
+  getLocalTimeSlotMs,
+  resolveLocalTimeZone,
+} from "@/lib/localDateTime";
 import { readNotifications } from "@/lib/notificationsStorage";
 import { LEARN_WORD_LOCK_MS } from "@/lib/vocabularyLimits";
+
+export const LEARN_MISSED_NOTIFY_HOUR = 10;
+export const LEARN_MISSED_NOTIFY_MINUTE = 0;
 
 export type LearnMissedDayInput = {
   nowMs: number;
@@ -8,11 +16,13 @@ export type LearnMissedDayInput = {
   learnUnlockedAt: string | null;
   lockedUntil: string | null;
   accountCreatedAt: string | null;
+  timeZone?: string;
 };
 
 export type LearnMissedDayNotice = {
   id: string;
   anchorMs: number;
+  notifyAtMs: number;
 };
 
 const LAST_NOTIFIED_SUFFIX = "learn-missed-last-notified-at";
@@ -59,7 +69,10 @@ export function markLearnMissedNotified(atMs: number): void {
   );
 }
 
-export function wasLearnMissedNotifiedRecently(nowMs: number): boolean {
+export function wasLearnMissedNotifiedToday(
+  nowMs: number,
+  timeZone: string = resolveLocalTimeZone(),
+): boolean {
   let last = getLastLearnMissedNotifiedAt();
 
   if (last == null) {
@@ -83,13 +96,28 @@ export function wasLearnMissedNotifiedRecently(nowMs: number): boolean {
   if (last == null) {
     return false;
   }
-  return nowMs - last < LEARN_WORD_LOCK_MS;
+
+  const todayKey = formatLocalDateKey(new Date(nowMs), timeZone);
+  const lastKey = formatLocalDateKey(new Date(last), timeZone);
+  return todayKey === lastKey;
 }
 
 export function getLearnMissedDayNotice(
   input: LearnMissedDayInput,
 ): LearnMissedDayNotice | null {
   if (input.lockedUntil) {
+    return null;
+  }
+
+  const timeZone = input.timeZone ?? resolveLocalTimeZone();
+
+  const notifyAtMs = getLocalTimeSlotMs(
+    input.nowMs,
+    LEARN_MISSED_NOTIFY_HOUR,
+    LEARN_MISSED_NOTIFY_MINUTE,
+    timeZone,
+  );
+  if (notifyAtMs == null) {
     return null;
   }
 
@@ -113,14 +141,15 @@ export function getLearnMissedDayNotice(
     return null;
   }
 
-  const elapsed = input.nowMs - anchor;
+  const elapsed = notifyAtMs - anchor;
   if (elapsed < LEARN_WORD_LOCK_MS) {
     return null;
   }
 
-  const bucket = Math.floor(elapsed / LEARN_WORD_LOCK_MS);
+  const dateKey = formatLocalDateKey(new Date(notifyAtMs), timeZone);
   return {
-    id: `learn-missed-${anchor}-${bucket}`,
+    id: `learn-missed-${dateKey}`,
     anchorMs: anchor,
+    notifyAtMs,
   };
 }

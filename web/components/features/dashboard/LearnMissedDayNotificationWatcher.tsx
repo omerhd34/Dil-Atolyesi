@@ -8,7 +8,7 @@ import { showBrowserNotification } from "@/lib/browserNotification";
 import {
   getLearnMissedDayNotice,
   markLearnMissedNotified,
-  wasLearnMissedNotifiedRecently,
+  wasLearnMissedNotifiedToday,
 } from "@/lib/learnMissedDay";
 import { ensureNotification } from "@/lib/notificationsStorage";
 import { useVocabularyLearnQuotaQuery } from "@/store/api";
@@ -50,7 +50,7 @@ export function LearnMissedDayNotificationWatcher() {
 
     const publish = () => {
       const nowMs = Date.now();
-      if (wasLearnMissedNotifiedRecently(nowMs)) {
+      if (wasLearnMissedNotifiedToday(nowMs)) {
         return;
       }
 
@@ -72,12 +72,12 @@ export function LearnMissedDayNotificationWatcher() {
         title: t("learnMissedNotificationTitle"),
         body: t("learnMissedNotificationBody"),
         href: "/vocabulary",
-        createdAt: new Date(nowMs).toISOString(),
+        createdAt: new Date(notice.notifyAtMs).toISOString(),
         read: false,
       };
       const { created } = ensureNotification(notification);
       if (created) {
-        markLearnMissedNotified(nowMs);
+        markLearnMissedNotified(notice.notifyAtMs);
         showBrowserNotification(notification);
       }
     };
