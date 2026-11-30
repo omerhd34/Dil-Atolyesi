@@ -193,11 +193,11 @@ Hata durumunda `success: false` ve `error` mesajı döner. Korunan uçlar geçer
 
 ## Mimari notlar
 
-**i18n** — UI metinleri `messages/tr.json` ve `messages/en.json`. Vurgu: `**kalın**` (gramer dersleriyle aynı); render: `<BoldMessageText text={t("key")} />` veya `<RichText messageKey="..." />`.
+**i18n** — UI metinleri `messages/tr.json` ve `messages/en.json`. Vurgu: `**kalın**` (Grammer dersleriyle aynı); render: `<BoldMessageText text={t("key")} />` veya `<RichText messageKey="..." />`.
 
 **İçerik vs. veritabanı** — Ders konuları, okuma metinleri ve benzeri statik içerik `web/data/` altında versiyonlanır. Prisma modelleri (`User`, `UserVocabularyWord`, `Streak`, `UserProgress`, `Course`, …) kullanıcıya özel durumu ve genişleme için kurs yapısını tutar.
 
-**İstemci ilerlemesi** — Birçok beceri (gramer sınavı, okuma, dinleme vb.) tarayıcıda `localStorage` taslakları ve yardımcı modüllerle (`lib/*ProgressStorage.ts`, `lib/topicExamDraftStorage.ts`) yönetilir; sunucu tarafında kelime ve seri senkronize edilir.
+**İstemci ilerlemesi** — Birçok beceri (Grammer sınavı, okuma, dinleme vb.) tarayıcıda `localStorage` taslakları ve yardımcı modüllerle (`lib/*ProgressStorage.ts`, `lib/topicExamDraftStorage.ts`) yönetilir; sunucu tarafında kelime ve seri senkronize edilir.
 
 **Güvenlik** — Sunucuya özel kod yalnız `lib/server/` altında import edilmelidir. JWT sırları ve veritabanı bilgisi yalnız ortam değişkenlerinden okunur.
 

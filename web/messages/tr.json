@@ -40,7 +40,12 @@
     "menu": "Uygulama menüsü",
     "home": "Dashboard",
     "topics": "Grammer",
-    "grammarTenses": "Tenses",
+    "grammarTenses": "Time Map",
+    "grammarModals": "Modal Spectrum",
+    "grammarPrepositions": "Preposition Atlas",
+    "grammarConditionals": "Conditional Map",
+    "grammarRelativeClauses": "Relative Clause Network",
+    "grammarConjunctions": "Conjunctions",
     "vocabulary": "Vocabulary",
     "vocabularyStudiedToday": "Words studied today",
     "vocabularyKnown": "Known words",
@@ -49,13 +54,24 @@
     "listening": "Listening",
     "writing": "Writing",
     "speaking": "Speaking",
+    "games": "Games",
     "reading": "Reading",
     "exercises": "Exercises",
     "help": "Help",
     "settings": "Settings",
+    "appearance": "Appearance",
     "homeTooltip": "Gösterge Paneli",
     "topicsTooltip": "Dil bilgisi",
-    "grammarTensesTooltip": "Zamanlar",
+    "grammarTensesTooltip": "Zaman Haritası",
+    "grammarModalsTooltip": "Modal Spektrum",
+    "grammarPrepositionsTooltip": "Edat Atlası",
+    "grammarConditionalsTooltip": "Koşul Haritası",
+    "grammarRelativeClausesTooltip": "İlgi Cümlesi Ağı",
+    "grammarConjunctionsTooltip": "Bağlaçlar",
+    "grammarSubNavExpand": "Grammer alt menüsünü aç",
+    "grammarSubNavCollapse": "Grammer alt menüsünü kapat",
+    "vocabularySubNavExpand": "Vocabulary alt menüsünü aç",
+    "vocabularySubNavCollapse": "Vocabulary alt menüsünü kapat",
     "vocabularyTooltip": "Kelime bilgisi",
     "vocabularyStudiedTodayTooltip": "Bugün çalışılan kelimeler",
     "vocabularyKnownTooltip": "Bilinen kelimeler",
@@ -64,10 +80,13 @@
     "listeningTooltip": "Dinleme",
     "writingTooltip": "Yazma",
     "speakingTooltip": "Konuşma",
+    "gamesTooltip": "Oyunlar",
     "readingTooltip": "Okuma",
     "exercisesTooltip": "Alıştırmalar",
     "helpTooltip": "Yardım",
     "settingsTooltip": "Ayarlar",
+    "logout": "Logout",
+    "logoutTooltip": "Çıkış yap",
     "collapseSidebar": "Kenar çubuğunu daralt",
     "expandSidebar": "Kenar çubuğunu genişlet"
   },
@@ -169,13 +188,13 @@
     "notificationsQuizReady": "Sınav hazır",
     "notificationsQuizReadyHint": "Kelime çalışma süresi bitince panoda bildir.",
     "notificationsLearnMissed": "Kelime seçilmedi",
-    "notificationsLearnMissedHint": "Bir gündür kelime seçilmezse hatırlat.",
+    "notificationsLearnMissedHint": "Bir gündür kelime seçilmezse her gün saat 10:00'da hatırlat.",
     "notificationsBrowserPush": "Tarayıcı bildirimi",
     "notificationsBrowserPushHint": "Uygulama açıkken sistem bildirimi de göster.",
     "notificationsBrowserPushUnsupported": "Bu tarayıcı sistem bildirimini desteklemiyor.",
     "notificationsBrowserPushDenied": "Bildirim izni tarayıcıda kapalı. Ayarlardan açabilirsin.",
-    "themeLight": "Açık",
-    "themeDark": "Koyu",
+    "themeLight": "Light",
+    "themeDark": "Dark",
     "speechSettingsTitle": "Seslendirme",
     "speechSettingsHint": "Seslendiren kişi, telaffuz ve okuma hızı.",
     "speechAccentLabel": "Telaffuz",
@@ -375,6 +394,9 @@
     "topicsTitle": "Grammer",
     "topicsSubtitle": "Seviyene uygun konular; sınavı geçince üst seviye açılır.",
     "topicLabel": "{index}. KONU",
+    "tensesHubLabel": "ZAMANLAR",
+    "tenseTopicLabel": "{index}. Zaman",
+    "tenseTopicProgressAria": "Zaman ilerlemesi %{progress}",
     "speakEnglishTitle": "{title} başlığını dinle",
     "topicProgressAria": "Konu ilerlemesi %{progress}",
     "lesson": "Subject",
@@ -529,6 +551,7 @@
     "skillListeningTitle": "Listening",
     "skillWritingTitle": "Writing",
     "skillSpeakingTitle": "Speaking",
+    "skillGamesTitle": "Oyunlar",
     "skillReadingTitle": "Reading",
     "skillSectionSubtitle": "Bu bölüm henüz hazır değil."
   },
@@ -696,6 +719,49 @@
     "practiceMissedTitle": "Bazı yanıtlar yanlış",
     "continue": "Tamam"
   },
+  "Games": {
+    "dashboardSubtitle": "İngilizceni eğlenceli mini oyunlarla pekiştir.",
+    "catalogAria": "Oyun listesi",
+    "playSoon": "Yakında",
+    "items": {
+      "sentenceBuild": {
+        "title": "Cümle Kur",
+        "description": "Verilen kelimeleri doğru sırayla birleştirerek İngilizce cümle oluştur."
+      },
+      "sentenceRepair": {
+        "title": "Cümle Tamiri",
+        "description": "Eksik veya hatalı cümleleri düzelt; doğru dil bilgisi ve kelime kullanımını uygula."
+      },
+      "tenseFinder": {
+        "title": "Zaman Bulucu",
+        "description": "Cümlede kullanılan zamanı (tense) tanı ve seç."
+      },
+      "tenseChanger": {
+        "title": "Zaman Değiştirici",
+        "description": "Cümleyi hedef zamana çevir; anlamı koruyarak doğru yapıyı kur."
+      },
+      "meaningChoice": {
+        "title": "Anlam Seçimi",
+        "description": "Cümle veya kelime için doğru Türkçe anlamı ya da eş anlamlı seçeneği bul."
+      },
+      "translationTraps": {
+        "title": "Çeviri Tuzakları",
+        "description": "Türkçe’ye benzeyen ama farklı anlama gelen kelimelerde doğru İngilizce karşılığı seç."
+      },
+      "errorHunt": {
+        "title": "Hata Avı",
+        "description": "Cümledeki tek dil bilgisi veya kelime hatasını bul ve işaretle."
+      },
+      "hangman": {
+        "title": "Adam Asmaca",
+        "description": "Tanım veya harf ipuçlarından kelimeyi tahmin et; az denemeyle doğru yazılışı bul."
+      },
+      "sixtySecondSprint": {
+        "title": "60 Saniye Sprint",
+        "description": "60 saniye içinde karışık sorulara mümkün olduğunca çok doğru cevap ver; skorunu yükselt."
+      }
+    }
+  },
   "Speaking": {
     "title": "Konuşma",
     "documentTitle": "Dil Atölyesi - {title}",
@@ -824,16 +890,67 @@
       "writingWordOrder": "Örnek mesajdaki cümle sırasını hatırla."
     }
   },
+  "GrammarHubs": {
+    "comingSoon": "Bu harita yakında açılacak; konular ve görseller üzerinde çalışıyoruz.",
+    "modals": {
+      "title": "Modal Spektrum",
+      "subtitle": "**can**, **must**, **should**, **might** ve diğer **modal fiilleri**; **yetenek**, **izin**, **zorunluluk**, **tahmin** ve **çıkarım** eksenlerinde tek ekranda karşılaştır. Müfredattaki modal konularına buradan geçebilirsin."
+    },
+    "prepositions": {
+      "title": "Edat Atlası",
+      "subtitle": "**Yer**, **zaman** ve **hareket** edatlarını (**in**, **on**, **at** ve türevleri) atlas görünümünde topla; **bağımlı edatlar** ve yaygın öbekler için konu anlatımlarına bağlan."
+    },
+    "conditionals": {
+      "title": "Koşul Haritası",
+      "subtitle": "**Sıfır**, **birinci**, **ikinci**, **üçüncü** ve **karma koşul** yapılarını gerçeklik ve zaman ekseninde sırayla gör; her türün tipik **if** kalıbını ve kullanımını karşılaştır."
+    },
+    "relativeClauses": {
+      "title": "İlgi Cümlesi Ağı",
+      "subtitle": "**Tanımlayıcı** ve **tanımlayıcı olmayan** ilgi cümlelerini, **who / which / that** seçimini ve kısaltılmış yapıları bağlantı ağı üzerinde incele."
+    },
+    "conjunctions": {
+      "title": "Bağlaçlar",
+      "subtitle": "**and**, **but**, **or**, **so**, **because**, **although** ve ilgili **bağlaçları**; birleştirdikleri cümle türleri ve anlam farklarıyla karşılaştır."
+    }
+  },
   "GrammarTenses": {
-    "title": "Zamanlar",
+    "title": "Zaman Haritası",
     "backToList": "Zamanlara dön",
+    "backToGrammar": "Grammer konularına dön",
+    "openLessonAria": "{title} — derse git",
+    "selectTenseForTimelineAria": "{title} — zaman haritasında göster",
     "subtitle": "İngilizcedeki 12 zamanı **Geniş & Şimdiki**, **Geçmiş** ve **Gelecek** olmak üzere üç grupta, kolaydan zora doğru sırayla öğreneceksin. Her zaman; konu anlatımı, alıştırmalar ve quizden oluşur. Bu üç adımı tamamlayıp **%100**'e ulaştığında sıradaki zamanın kilidi açılır. Böylece her konuyu sağlam oturtmadan ilerlemezsin ve bilgilerin üst üste güçlenir.",
+    "timeline": {
+      "title": "Zaman Haritası",
+      "past": "Geçmiş",
+      "now": "Şimdi",
+      "future": "Gelecek",
+      "pickerAria": "Karşılaştırmak için zaman seç",
+      "chartAria": "Seçili zamanın zaman haritası: {description}",
+      "presentsimpleDescription": "Belirli bir ana bağlı değil — geçmişte de, şimdi de, gelecekte de tekrar tekrar geçerli.",
+      "presentcontinuousDescription": "Tam şu an, konuşma anında devam eden eylem — başı ve sonu belirsiz, ama şimdi sürüyor.",
+      "presentperfectDescription": "Geçmişte başlayıp şimdiye bağlanan sonuç veya deneyim — geçmişten «şimdi»ye uzanan köprü.",
+      "presentperfectcontinuousDescription": "Geçmişte başlayıp hâlâ süren eylem — geçmişten şimdiye kadar devam eden süreç.",
+      "pastsimpleDescription": "Geçmişte belirli bir anda bitmiş eylem — zaman çizgisinde geçmişteki net bir nokta.",
+      "pastcontinuousDescription": "Geçmişteki bir anda devam eden eylem — geçmişte açılmış, o an için süren süreç.",
+      "pastperfectDescription": "Bir başka geçmiş olaydan önce tamamlanmış eylem — daha gerideki geçmişe işaret eder.",
+      "pastperfectcontinuousDescription": "Geçmişteki bir noktadan önce başlayıp yine o ana kadar sürmüş eylem.",
+      "futuresimpleDescription": "Gelecekte olacak eylem veya karar — zaman çizgisinin ilerisindeki nokta.",
+      "futurecontinuousDescription": "Gelecekte belirli bir anda devam edecek eylem — gelecekte açılacak süreç.",
+      "futureperfectDescription": "Gelecekteki bir ana kadar tamamlanmış olacak eylem — geleceğe uzanan tamamlanma.",
+      "futureperfectcontinuousDescription": "Gelecekte bir noktadan önce başlayıp o ana kadar sürecek eylem."
+    },
     "progressLabel": "İlerleme",
     "progressAria": "Zaman ilerlemesi %{progress}",
     "group": {
-      "present": "Geniş & Şimdiki Zaman (Present)",
-      "past": "Geçmiş Zaman (Past)",
-      "future": "Gelecek Zaman (Future)"
+      "present": "Şimdiki ve Geniş Zamanlar (Present)",
+      "past": "Geçmiş Zamanlar (Past)",
+      "future": "Gelecek Zamanlar (Future)"
+    },
+    "groupShort": {
+      "present": "Present (Geniş & Şimdiki Zaman)",
+      "past": "Past (Geçmiş Zaman)",
+      "future": "Future (Gelecek Zaman)"
     },
     "aspect": {
       "simple": "Simple",
@@ -841,29 +958,35 @@
       "perfect": "Perfect",
       "perfectContinuous": "Perfect Continuous"
     },
+    "aspectCurriculum": {
+      "simple": "A1",
+      "continuous": "A2",
+      "perfect": "B1",
+      "perfectContinuous": "B2"
+    },
     "presentSimpleTitle": "Geniş Zaman",
     "presentSimpleSubtitle": "Present Simple",
     "presentContinuousTitle": "Şimdiki Zaman",
     "presentContinuousSubtitle": "Present Continuous",
-    "presentPerfectTitle": "Şimdiki Zamanın Hikâyesi",
+    "presentPerfectTitle": "Yakın Geçmiş Zaman",
     "presentPerfectSubtitle": "Present Perfect",
-    "presentPerfectContinuousTitle": "Devam Eden Şimdiki Zamanın Hikâyesi",
+    "presentPerfectContinuousTitle": "Yakın Geçmişten Günümüze Süregelen Zaman",
     "presentPerfectContinuousSubtitle": "Present Perfect Continuous",
-    "pastSimpleTitle": "Geçmiş Zaman Di'li",
+    "pastSimpleTitle": "Di'li Geçmiş Zaman",
     "pastSimpleSubtitle": "Past Simple",
-    "pastContinuousTitle": "Geçmiş Zamanın Hikâyesi",
+    "pastContinuousTitle": "Geçmişte Devam Eden Zaman",
     "pastContinuousSubtitle": "Past Continuous",
-    "pastPerfectTitle": "Geçmiş Zamanın Hikâyesi Miş'li",
+    "pastPerfectTitle": "Geçmişte Tamamlanmış Zaman",
     "pastPerfectSubtitle": "Past Perfect",
-    "pastPerfectContinuousTitle": "Devam Eden Geçmiş Zamanın Hikâyesi",
+    "pastPerfectContinuousTitle": "Geçmişte Süreklilik Bildiren Zaman",
     "pastPerfectContinuousSubtitle": "Past Perfect Continuous",
     "futureSimpleTitle": "Gelecek Zaman",
     "futureSimpleSubtitle": "Future Simple",
-    "futureContinuousTitle": "Gelecek Zamanın Hikâyesi",
+    "futureContinuousTitle": "Gelecekte Devam Eden Zaman",
     "futureContinuousSubtitle": "Future Continuous",
-    "futurePerfectTitle": "Tamamlanmış Gelecek Zamanın Hikâyesi",
+    "futurePerfectTitle": "Gelecekte Tamamlanmış Zaman",
     "futurePerfectSubtitle": "Future Perfect",
-    "futurePerfectContinuousTitle": "Devam Eden Gelecek Zamanın Hikâyesi",
+    "futurePerfectContinuousTitle": "Gelecekte Süreklilik Bildiren Zaman",
     "futurePerfectContinuousSubtitle": "Future Perfect Continuous"
   },
   "Vocabulary": {
