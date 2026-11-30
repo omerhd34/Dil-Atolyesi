@@ -9,7 +9,8 @@ import {
   TOPIC_BATCH_INTERVAL,
 } from "@/data/combinedExercises";
 import { isCombinedExerciseComplete } from "@/lib/combinedExerciseProgress";
-import { canAccessTenseTopic } from "@/lib/grammar/tenseAccess";
+import { canAccessTenseInGroupSequence } from "@/lib/grammar/tenseSequenceAccess";
+import { isTenseTopicId } from "@/lib/grammar/tenseAccess";
 import { computeDisplayedTopicProgress } from "@/lib/topicCardProgress";
 
 export { TOPIC_BATCH_INTERVAL };
@@ -154,7 +155,7 @@ export function canAccessGrammarTopicOrExam(topicId: string): boolean {
     return canAccessLevelProficiencyExam(topic.level);
   }
 
-  if (!canAccessTenseTopic(topicId)) {
+  if (isTenseTopicId(topicId) && !canAccessTenseInGroupSequence(topicId)) {
     return false;
   }
 
