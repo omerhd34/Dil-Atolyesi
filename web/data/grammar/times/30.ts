@@ -3,7 +3,7 @@ import type { TopicContent } from "@/data/grammar/types";
 export const topicContent30: TopicContent = {
   topicId: "30",
   level: "A2",
-  title: "Geçmiş Zaman",
+  title: "Di'li Geçmiş Zaman",
   titleEng: "Past Simple",
   titleEx: "Past Simple, Did, V2, Yesterday, Last Year",
   intro:
@@ -12,7 +12,7 @@ export const topicContent30: TopicContent = {
     parts: [
       {
         id: "30-1",
-        title: "Geçmiş Zaman",
+        title: "Di'li Geçmiş Zaman",
         titleEn: "Past Simple",
         paragraphs: [
           "**Past Simple** geçmişte **bitmiş** eylemleri anlatır. Olumlu: **özne + V2**: **\\I visited Paris last year.\\** Düzenli fiillerde **\\-ed\\**; düzensizde V2 ezberlenir.",
@@ -62,21 +62,22 @@ export const topicContent30: TopicContent = {
       id: "30-ex-30-1-1",
       subtopicId: "30-1",
       type: "multiple_choice",
-      prompt: '"Geçmiş Zaman" alt konusu hangi ana konuya aittir?',
+      prompt: "'Di'li Geçmiş Zaman' alt konusu hangi ana konuya aittir?",
       options: [
-        "Geçmiş Zaman",
+        "Di'li Geçmiş Zaman",
         "Tamamen farklı bir konu",
         "Sadece kelime listesi",
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: 'Bu alt konu "Geçmiş Zaman" başlığı altındadır.',
+      explanation: 'Bu alt konu "Di\'li Geçmiş Zaman" başlığı altındadır.',
     },
     {
       id: "30-ex-30-1-2",
       subtopicId: "30-1",
       type: "multiple_choice",
-      prompt: 'A2 seviyesindeki "Geçmiş Zaman" için doğru yaklaşım hangisidir?',
+      prompt:
+        'A2 seviyesindeki "Di\'li Geçmiş Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -90,16 +91,18 @@ export const topicContent30: TopicContent = {
       id: "30-tf-30-1-1",
       subtopicId: "30-1",
       type: "true_false",
-      prompt: '"Geçmiş Zaman" başlığı "Geçmiş Zaman" konusunun bir parçasıdır.',
+      prompt:
+        '"Di\'li Geçmiş Zaman" başlığı "Di\'li Geçmiş Zaman" konusunun bir parçasıdır.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: 'Bu alt başlık "Geçmiş Zaman" konusu altında işlenir.',
+      explanation:
+        'Bu alt başlık "Di\'li Geçmiş Zaman" konusu altında işlenir.',
     },
     {
       id: "30-fb-30-1-1",
       subtopicId: "30-1",
       type: "fill_blank",
-      prompt: '"Geçmiş Zaman" konusu _____ seviyesine uygundur.',
+      prompt: '"Di\'li Geçmiş Zaman" konusu _____ seviyesine uygundur.',
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
@@ -111,7 +114,7 @@ export const topicContent30: TopicContent = {
       pairs: [
         {
           left: "Past Simple",
-          right: "Geçmiş Zaman",
+          right: "Di'li Geçmiş Zaman",
         },
         {
           left: "A2 level",
@@ -185,21 +188,22 @@ export const topicContent30: TopicContent = {
       id: "quiz-30-30-1-1",
       subtopicId: "30-1",
       type: "multiple_choice",
-      prompt: '"Geçmiş Zaman" alt konusu hangi ana konuya aittir?',
+      prompt: '"Di\'li Geçmiş Zaman" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
-        "Geçmiş Zaman",
+        "Di'li Geçmiş Zaman",
         "Hiçbiri",
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: 'Bu alt konu "Geçmiş Zaman" başlığı altındadır.',
+      explanation: 'Bu alt konu "Di\'li Geçmiş Zaman" başlığı altındadır.',
     },
     {
       id: "quiz-30-30-1-2",
       subtopicId: "30-1",
       type: "multiple_choice",
-      prompt: 'A2 seviyesindeki "Geçmiş Zaman" için doğru yaklaşım hangisidir?',
+      prompt:
+        'A2 seviyesindeki "Di\'li Geçmiş Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -213,7 +217,7 @@ export const topicContent30: TopicContent = {
       id: "quiz-30-30-1-3",
       subtopicId: "30-1",
       type: "multiple_choice",
-      prompt: '"Geçmiş Zaman" çalışırken hangisi doğrudur?',
+      prompt: '"Di\'li Geçmiş Zaman" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -227,12 +231,12 @@ export const topicContent30: TopicContent = {
       id: "quiz-30-level",
       subtopicId: "30-1",
       type: "multiple_choice",
-      prompt: '"Geçmiş Zaman" konusu hangi seviyeye aittir?',
+      prompt: '"Di\'li Geçmiş Zaman" konusu hangi seviyeye aittir?',
       options: ["A2", "Belirsiz", "Seviye yok", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu A2 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Geçmiş Zaman konusunu pekiştiren quiz. Başarılar.",
+  quizIntro: "Di'li Geçmiş Zaman konusunu pekiştiren quiz. Başarılar.",
 };

@@ -1,5 +1,3 @@
-import { WORKSHOP_GRAMMER_TENSES_PATH } from "@/lib/workshopSectionRoutes";
-
 export type TenseGroupId = "present" | "past" | "future";
 
 export type TenseAspectId =
@@ -117,43 +115,6 @@ export const ENGLISH_TENSES: EnglishTenseDefinition[] = [
 ];
 
 export const TENSE_GROUP_ORDER: TenseGroupId[] = ["present", "past", "future"];
-
-const TENSE_SLUG_ALIASES: Record<string, string> = {
-  "present-simple": "presentsimple",
-  "present-continuous": "presentcontinuous",
-  "present-perfect": "presentperfect",
-  "present-perfect-continuous": "presentperfectcontinuous",
-  "past-simple": "pastsimple",
-  "past-continuous": "pastcontinuous",
-  "past-perfect": "pastperfect",
-  "past-perfect-continuous": "pastperfectcontinuous",
-  "future-simple": "futuresimple",
-  "future-continuous": "futurecontinuous",
-  "future-perfect": "futureperfect",
-  "future-perfect-continuous": "futureperfectcontinuous",
-};
-
-export function resolveTenseSlug(param: string): string | undefined {
-  const normalized = param.trim().toLowerCase();
-  if (ENGLISH_TENSES.some((tense) => tense.slug === normalized)) {
-    return normalized;
-  }
-  return TENSE_SLUG_ALIASES[normalized];
-}
-
-export function getTenseBySlug(
-  slug: string,
-): EnglishTenseDefinition | undefined {
-  const resolved = resolveTenseSlug(slug);
-  if (!resolved) {
-    return undefined;
-  }
-  return ENGLISH_TENSES.find((tense) => tense.slug === resolved);
-}
-
-export function grammarTensePagePath(slug: string): string {
-  return `${WORKSHOP_GRAMMER_TENSES_PATH}/${slug}`;
-}
 
 export function tensesByGroup(group: TenseGroupId): EnglishTenseDefinition[] {
   return ENGLISH_TENSES.filter((tense) => tense.group === group);

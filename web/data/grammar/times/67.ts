@@ -3,7 +3,7 @@ import type { TopicContent } from "@/data/grammar/types";
 export const topicContent67: TopicContent = {
   topicId: "67",
   level: "B1",
-  title: "Geçmişte Süreklilik",
+  title: "Geçmişte Devam Eden Zaman",
   titleEng: "Past Continuous",
   titleEx: "Was / Were + V-ing, While, When",
   intro:
@@ -12,7 +12,7 @@ export const topicContent67: TopicContent = {
     parts: [
       {
         id: "67-1",
-        title: "Geçmişte Süreklilik",
+        title: "Geçmişte Devam Eden Zaman",
         titleEn: "Past Continuous",
         paragraphs: [
           "**\\Past Continuous\\**: **\\was/were + V-ing\\**. Geçmişte bir an veya süre içinde «o sırada oluyordu»: **\\I was cooking at seven.\\**",
@@ -57,7 +57,7 @@ export const topicContent67: TopicContent = {
             en: "What \\were you doing\\ at midnight?",
             tr: "Gece yarısı ne yapıyordun?",
             note: "soru",
-          }
+          },
         ],
       },
     ],
@@ -67,22 +67,23 @@ export const topicContent67: TopicContent = {
       id: "67-ex-67-1-1",
       subtopicId: "67-1",
       type: "multiple_choice",
-      prompt: '"Geçmişte Süreklilik" alt konusu hangi ana konuya aittir?',
+      prompt: '"Geçmişte Devam Eden Zaman" alt konusu hangi ana konuya aittir?',
       options: [
-        "Geçmişte Süreklilik",
+        "Geçmişte Devam Eden Zaman",
         "Tamamen farklı bir konu",
         "Sadece kelime listesi",
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: 'Bu alt konu "Geçmişte Süreklilik" başlığı altındadır.',
+      explanation:
+        'Bu alt konu "Geçmişte Devam Eden Zaman" başlığı altındadır.',
     },
     {
       id: "67-ex-67-1-2",
       subtopicId: "67-1",
       type: "multiple_choice",
       prompt:
-        'B1 seviyesindeki "Geçmişte Süreklilik" için doğru yaklaşım hangisidir?',
+        'B1 seviyesindeki "Geçmişte Devam Eden Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -97,17 +98,17 @@ export const topicContent67: TopicContent = {
       subtopicId: "67-1",
       type: "true_false",
       prompt:
-        '"Geçmişte Süreklilik" başlığı "Geçmişte Süreklilik" konusunun bir parçasıdır.',
+        '"Geçmişte Devam Eden Zaman" başlığı "Geçmişte Devam Eden Zaman" konusunun bir parçasıdır.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        'Bu alt başlık "Geçmişte Süreklilik" konusu altında işlenir.',
+        'Bu alt başlık "Geçmişte Devam Eden Zaman" konusu altında işlenir.',
     },
     {
       id: "67-fb-67-1-1",
       subtopicId: "67-1",
       type: "fill_blank",
-      prompt: '"Geçmişte Süreklilik" konusu _____ seviyesine uygundur.',
+      prompt: '"Geçmişte Devam Eden Zaman" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -119,7 +120,7 @@ export const topicContent67: TopicContent = {
       pairs: [
         {
           left: "Past Continuous",
-          right: "Geçmişte Süreklilik",
+          right: "Geçmişte Devam Eden Zaman",
         },
         {
           left: "B1 level",
@@ -193,22 +194,23 @@ export const topicContent67: TopicContent = {
       id: "quiz-67-67-1-1",
       subtopicId: "67-1",
       type: "multiple_choice",
-      prompt: '"Geçmişte Süreklilik" alt konusu hangi ana konuya aittir?',
+      prompt: '"Geçmişte Devam Eden Zaman" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
         "Sadece kelime listesi",
-        "Geçmişte Süreklilik",
+        "Geçmişte Devam Eden Zaman",
       ],
       correctIndex: 3,
-      explanation: 'Bu alt konu "Geçmişte Süreklilik" başlığı altındadır.',
+      explanation:
+        'Bu alt konu "Geçmişte Devam Eden Zaman" başlığı altındadır.',
     },
     {
       id: "quiz-67-67-1-2",
       subtopicId: "67-1",
       type: "multiple_choice",
       prompt:
-        'B1 seviyesindeki "Geçmişte Süreklilik" için doğru yaklaşım hangisidir?',
+        'B1 seviyesindeki "Geçmişte Devam Eden Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -222,7 +224,7 @@ export const topicContent67: TopicContent = {
       id: "quiz-67-67-1-3",
       subtopicId: "67-1",
       type: "multiple_choice",
-      prompt: '"Geçmişte Süreklilik" çalışırken hangisi doğrudur?',
+      prompt: '"Geçmişte Devam Eden Zaman" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -236,12 +238,12 @@ export const topicContent67: TopicContent = {
       id: "quiz-67-level",
       subtopicId: "67-1",
       type: "multiple_choice",
-      prompt: '"Geçmişte Süreklilik" konusu hangi seviyeye aittir?',
+      prompt: '"Geçmişte Devam Eden Zaman" konusu hangi seviyeye aittir?',
       options: ["Belirsiz", "Yanlış seviye", "B1", "Seviye yok"],
       correctIndex: 2,
       explanation: "Bu konu B1 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Geçmişte Süreklilik konusunu pekiştiren quiz. Başarılar.",
+  quizIntro: "Geçmişte Devam Eden Zaman konusunu pekiştiren quiz. Başarılar.",
 };

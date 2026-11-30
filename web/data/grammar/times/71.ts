@@ -3,7 +3,7 @@ import type { TopicContent } from "@/data/grammar/types";
 export const topicContent71: TopicContent = {
   topicId: "71",
   level: "B1",
-  title: "Gelecekte Süreklilik",
+  title: "Gelecekte Devam Eden Zaman",
   titleEng: "Future Continuous",
   titleEx: "Will Be + V-ing, This Time Tomorrow",
   intro:
@@ -12,7 +12,7 @@ export const topicContent71: TopicContent = {
     parts: [
       {
         id: "71-1",
-        title: "Gelecekte Süreklilik",
+        title: "Gelecekte Devam Eden Zaman",
         titleEn: "Future Continuous",
         paragraphs: [
           "**\\Future Continuous\\**: **\\will be + V-ing\\**. Gelecekte bir zaman diliminde devam eden eylem: **\\This time tomorrow I will be flying to Paris.\\**",
@@ -57,7 +57,7 @@ export const topicContent71: TopicContent = {
             en: "While you \\are travelling\\, I \\will be working\\.",
             tr: "Sen seyahat ederken ben çalışıyor olacağım.",
             note: "while",
-          }
+          },
         ],
       },
     ],
@@ -67,22 +67,24 @@ export const topicContent71: TopicContent = {
       id: "71-ex-71-1-1",
       subtopicId: "71-1",
       type: "multiple_choice",
-      prompt: '"Gelecekte Süreklilik" alt konusu hangi ana konuya aittir?',
+      prompt:
+        '"Gelecekte Devam Eden Zaman" alt konusu hangi ana konuya aittir?',
       options: [
-        "Gelecekte Süreklilik",
+        "Gelecekte Devam Eden Zaman",
         "Tamamen farklı bir konu",
         "Sadece kelime listesi",
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: 'Bu alt konu "Gelecekte Süreklilik" başlığı altındadır.',
+      explanation:
+        'Bu alt konu "Gelecekte Devam Eden Zaman" başlığı altındadır.',
     },
     {
       id: "71-ex-71-1-2",
       subtopicId: "71-1",
       type: "multiple_choice",
       prompt:
-        'B1 seviyesindeki "Gelecekte Süreklilik" için doğru yaklaşım hangisidir?',
+        'B1 seviyesindeki "Gelecekte Devam Eden Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -97,17 +99,17 @@ export const topicContent71: TopicContent = {
       subtopicId: "71-1",
       type: "true_false",
       prompt:
-        '"Gelecekte Süreklilik" başlığı "Gelecekte Süreklilik" konusunun bir parçasıdır.',
+        '"Gelecekte Devam Eden Zaman" başlığı "Gelecekte Devam Eden Zaman" konusunun bir parçasıdır.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        'Bu alt başlık "Gelecekte Süreklilik" konusu altında işlenir.',
+        'Bu alt başlık "Gelecekte Devam Eden Zaman" konusu altında işlenir.',
     },
     {
       id: "71-fb-71-1-1",
       subtopicId: "71-1",
       type: "fill_blank",
-      prompt: '"Gelecekte Süreklilik" konusu _____ seviyesine uygundur.',
+      prompt: '"Gelecekte Devam Eden Zaman" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -119,7 +121,7 @@ export const topicContent71: TopicContent = {
       pairs: [
         {
           left: "Future Continuous",
-          right: "Gelecekte Süreklilik",
+          right: "Gelecekte Devam Eden Zaman",
         },
         {
           left: "B1 level",
@@ -193,22 +195,24 @@ export const topicContent71: TopicContent = {
       id: "quiz-71-71-1-1",
       subtopicId: "71-1",
       type: "multiple_choice",
-      prompt: '"Gelecekte Süreklilik" alt konusu hangi ana konuya aittir?',
+      prompt:
+        '"Gelecekte Devam Eden Zaman" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
-        "Gelecekte Süreklilik",
+        "Gelecekte Devam Eden Zaman",
         "Hiçbiri",
         "Sadece kelime listesi",
       ],
       correctIndex: 1,
-      explanation: 'Bu alt konu "Gelecekte Süreklilik" başlığı altındadır.',
+      explanation:
+        'Bu alt konu "Gelecekte Devam Eden Zaman" başlığı altındadır.',
     },
     {
       id: "quiz-71-71-1-2",
       subtopicId: "71-1",
       type: "multiple_choice",
       prompt:
-        'B1 seviyesindeki "Gelecekte Süreklilik" için doğru yaklaşım hangisidir?',
+        'B1 seviyesindeki "Gelecekte Devam Eden Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Sadece çeviri yapmadan ezberlemek",
@@ -222,7 +226,7 @@ export const topicContent71: TopicContent = {
       id: "quiz-71-71-1-3",
       subtopicId: "71-1",
       type: "multiple_choice",
-      prompt: '"Gelecekte Süreklilik" çalışırken hangisi doğrudur?',
+      prompt: '"Gelecekte Devam Eden Zaman" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -236,12 +240,12 @@ export const topicContent71: TopicContent = {
       id: "quiz-71-level",
       subtopicId: "71-1",
       type: "multiple_choice",
-      prompt: '"Gelecekte Süreklilik" konusu hangi seviyeye aittir?',
+      prompt: '"Gelecekte Devam Eden Zaman" konusu hangi seviyeye aittir?',
       options: ["Yanlış seviye", "Belirsiz", "Seviye yok", "B1"],
       correctIndex: 3,
       explanation: "Bu konu B1 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Gelecekte Süreklilik konusunu pekiştiren quiz. Başarılar.",
+  quizIntro: "Gelecekte Devam Eden Zaman konusunu pekiştiren quiz. Başarılar.",
 };

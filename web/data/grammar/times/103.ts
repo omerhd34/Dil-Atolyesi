@@ -3,7 +3,7 @@ import type { TopicContent } from "@/data/grammar/types";
 export const topicContent103: TopicContent = {
   topicId: "103",
   level: "B2",
-  title: "Gelecekte Tamamlanmış Eylemler",
+  title: "Gelecekte Tamamlanmış Zaman",
   titleEng: "Future Perfect",
   titleEx: "Will Have + V3, By June, By Then",
   intro:
@@ -12,7 +12,7 @@ export const topicContent103: TopicContent = {
     parts: [
       {
         id: "103-1",
-        title: "Gelecekte Tamamlanmış Eylemler",
+        title: "Gelecekte Tamamlanmış Zaman",
         titleEn: "Future Perfect",
         paragraphs: [
           "**\\Will have + V3\\** + **\\by\\** zaman: **\\By June, I will have finished university.\\**",
@@ -57,7 +57,7 @@ export const topicContent103: TopicContent = {
             en: "He \\will have read\\ the book \\by tomorrow\\.",
             tr: "Yarına kadar kitabı okumuş olacak.",
             note: "tamamlanmış iş",
-          }
+          },
         ],
       },
     ],
@@ -68,23 +68,23 @@ export const topicContent103: TopicContent = {
       subtopicId: "103-1",
       type: "multiple_choice",
       prompt:
-        '"Gelecekte Tamamlanmış Eylemler" alt konusu hangi ana konuya aittir?',
+        '"Gelecekte Tamamlanmış Zaman" alt konusu hangi ana konuya aittir?',
       options: [
-        "Gelecekte Tamamlanmış Eylemler",
+        "Gelecekte Tamamlanmış Zaman",
         "Tamamen farklı bir konu",
         "Sadece kelime listesi",
         "Hiçbiri",
       ],
       correctIndex: 0,
       explanation:
-        'Bu alt konu "Gelecekte Tamamlanmış Eylemler" başlığı altındadır.',
+        'Bu alt konu "Gelecekte Tamamlanmış Zaman" başlığı altındadır.',
     },
     {
       id: "103-ex-103-1-2",
       subtopicId: "103-1",
       type: "multiple_choice",
       prompt:
-        'B2 seviyesindeki "Gelecekte Tamamlanmış Eylemler" için doğru yaklaşım hangisidir?',
+        'B2 seviyesindeki "Gelecekte Tamamlanmış Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -99,18 +99,17 @@ export const topicContent103: TopicContent = {
       subtopicId: "103-1",
       type: "true_false",
       prompt:
-        '"Gelecekte Tamamlanmış Eylemler" başlığı "Gelecekte Tamamlanmış Eylemler" konusunun bir parçasıdır.',
+        '"Gelecekte Tamamlanmış Zaman" başlığı "Gelecekte Tamamlanmış Zaman" konusunun bir parçasıdır.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        'Bu alt başlık "Gelecekte Tamamlanmış Eylemler" konusu altında işlenir.',
+        'Bu alt başlık "Gelecekte Tamamlanmış Zaman" konusu altında işlenir.',
     },
     {
       id: "103-fb-103-1-1",
       subtopicId: "103-1",
       type: "fill_blank",
-      prompt:
-        '"Gelecekte Tamamlanmış Eylemler" konusu _____ seviyesine uygundur.',
+      prompt: '"Gelecekte Tamamlanmış Zaman" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -122,7 +121,7 @@ export const topicContent103: TopicContent = {
       pairs: [
         {
           left: "Future Perfect",
-          right: "Gelecekte Tamamlanmış Eylemler",
+          right: "Gelecekte Tamamlanmış Zaman",
         },
         {
           left: "B2 level",
@@ -197,23 +196,23 @@ export const topicContent103: TopicContent = {
       subtopicId: "103-1",
       type: "multiple_choice",
       prompt:
-        '"Gelecekte Tamamlanmış Eylemler" alt konusu hangi ana konuya aittir?',
+        '"Gelecekte Tamamlanmış Zaman" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Tamamen farklı bir konu",
-        "Gelecekte Tamamlanmış Eylemler",
+        "Gelecekte Tamamlanmış Zaman",
         "Hiçbiri",
       ],
       correctIndex: 2,
       explanation:
-        'Bu alt konu "Gelecekte Tamamlanmış Eylemler" başlığı altındadır.',
+        'Bu alt konu "Gelecekte Tamamlanmış Zaman" başlığı altındadır.',
     },
     {
       id: "quiz-103-103-1-2",
       subtopicId: "103-1",
       type: "multiple_choice",
       prompt:
-        'B2 seviyesindeki "Gelecekte Tamamlanmış Eylemler" için doğru yaklaşım hangisidir?',
+        'B2 seviyesindeki "Gelecekte Tamamlanmış Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -227,7 +226,7 @@ export const topicContent103: TopicContent = {
       id: "quiz-103-103-1-3",
       subtopicId: "103-1",
       type: "multiple_choice",
-      prompt: '"Gelecekte Tamamlanmış Eylemler" çalışırken hangisi doğrudur?',
+      prompt: '"Gelecekte Tamamlanmış Zaman" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Sadece dinleyip bırakmak",
@@ -241,13 +240,12 @@ export const topicContent103: TopicContent = {
       id: "quiz-103-level",
       subtopicId: "103-1",
       type: "multiple_choice",
-      prompt: '"Gelecekte Tamamlanmış Eylemler" konusu hangi seviyeye aittir?',
+      prompt: '"Gelecekte Tamamlanmış Zaman" konusu hangi seviyeye aittir?',
       options: ["Belirsiz", "Yanlış seviye", "B2", "Seviye yok"],
       correctIndex: 2,
       explanation: "Bu konu B2 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro:
-    "Gelecekte Tamamlanmış Eylemler konusunu pekiştiren quiz. Başarılar.",
+  quizIntro: "Gelecekte Tamamlanmış Zaman konusunu pekiştiren quiz. Başarılar.",
 };

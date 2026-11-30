@@ -3,7 +3,7 @@ import type { TopicContent } from "@/data/grammar/types";
 export const topicContent69: TopicContent = {
   topicId: "69",
   level: "B1",
-  title: "Geçmişin Geçmişi",
+  title: "Geçmişte Tamamlanmış Zaman",
   titleEng: "Past Perfect",
   titleEx: "Had + Past Participle, Before, After",
   intro:
@@ -12,7 +12,7 @@ export const topicContent69: TopicContent = {
     parts: [
       {
         id: "69-1",
-        title: "Geçmişin Geçmişi",
+        title: "Geçmişte Tamamlanmış Zaman",
         titleEn: "Past Perfect",
         paragraphs: [
           "**\\Past Perfect\\**: **\\had + V3\\**. Referans noktası geçmişteyken ondan önce olan eylem: **\\When I arrived, the train had already left.\\**",
@@ -57,7 +57,7 @@ export const topicContent69: TopicContent = {
             en: "They \\had lived\\ there for years before they \\moved\\.",
             tr: "Taşınmadan önce yıllarca orada yaşamışlardı.",
             note: "for + Perfect",
-          }
+          },
         ],
       },
     ],
@@ -67,22 +67,24 @@ export const topicContent69: TopicContent = {
       id: "69-ex-69-1-1",
       subtopicId: "69-1",
       type: "multiple_choice",
-      prompt: '"Geçmişin Geçmişi" alt konusu hangi ana konuya aittir?',
+      prompt:
+        '"Geçmişte Tamamlanmış Zaman" alt konusu hangi ana konuya aittir?',
       options: [
-        "Geçmişin Geçmişi",
+        "Geçmişte Tamamlanmış Zaman",
         "Tamamen farklı bir konu",
         "Sadece kelime listesi",
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: 'Bu alt konu "Geçmişin Geçmişi" başlığı altındadır.',
+      explanation:
+        'Bu alt konu "Geçmişte Tamamlanmış Zaman" başlığı altındadır.',
     },
     {
       id: "69-ex-69-1-2",
       subtopicId: "69-1",
       type: "multiple_choice",
       prompt:
-        'B1 seviyesindeki "Geçmişin Geçmişi" için doğru yaklaşım hangisidir?',
+        'B1 seviyesindeki "Geçmişte Tamamlanmış Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -97,16 +99,17 @@ export const topicContent69: TopicContent = {
       subtopicId: "69-1",
       type: "true_false",
       prompt:
-        '"Geçmişin Geçmişi" başlığı "Geçmişin Geçmişi" konusunun bir parçasıdır.',
+        '"Geçmişte Tamamlanmış Zaman" başlığı "Geçmişte Tamamlanmış Zaman" konusunun bir parçasıdır.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: 'Bu alt başlık "Geçmişin Geçmişi" konusu altında işlenir.',
+      explanation:
+        'Bu alt başlık "Geçmişte Tamamlanmış Zaman" konusu altında işlenir.',
     },
     {
       id: "69-fb-69-1-1",
       subtopicId: "69-1",
       type: "fill_blank",
-      prompt: '"Geçmişin Geçmişi" konusu _____ seviyesine uygundur.',
+      prompt: '"Geçmişte Tamamlanmış Zaman" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -118,7 +121,7 @@ export const topicContent69: TopicContent = {
       pairs: [
         {
           left: "Past Perfect",
-          right: "Geçmişin Geçmişi",
+          right: "Geçmişte Tamamlanmış Zaman",
         },
         {
           left: "B1 level",
@@ -192,22 +195,24 @@ export const topicContent69: TopicContent = {
       id: "quiz-69-69-1-1",
       subtopicId: "69-1",
       type: "multiple_choice",
-      prompt: '"Geçmişin Geçmişi" alt konusu hangi ana konuya aittir?',
+      prompt:
+        '"Geçmişte Tamamlanmış Zaman" alt konusu hangi ana konuya aittir?',
       options: [
-        "Geçmişin Geçmişi",
+        "Geçmişte Tamamlanmış Zaman",
         "Sadece kelime listesi",
         "Tamamen farklı bir konu",
         "Hiçbiri",
       ],
       correctIndex: 0,
-      explanation: 'Bu alt konu "Geçmişin Geçmişi" başlığı altındadır.',
+      explanation:
+        'Bu alt konu "Geçmişte Tamamlanmış Zaman" başlığı altındadır.',
     },
     {
       id: "quiz-69-69-1-2",
       subtopicId: "69-1",
       type: "multiple_choice",
       prompt:
-        'B1 seviyesindeki "Geçmişin Geçmişi" için doğru yaklaşım hangisidir?',
+        'B1 seviyesindeki "Geçmişte Tamamlanmış Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Sadece çeviri yapmadan ezberlemek",
         "Hiç alıştırma çözmemek",
@@ -221,7 +226,7 @@ export const topicContent69: TopicContent = {
       id: "quiz-69-69-1-3",
       subtopicId: "69-1",
       type: "multiple_choice",
-      prompt: '"Geçmişin Geçmişi" çalışırken hangisi doğrudur?',
+      prompt: '"Geçmişte Tamamlanmış Zaman" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -235,12 +240,12 @@ export const topicContent69: TopicContent = {
       id: "quiz-69-level",
       subtopicId: "69-1",
       type: "multiple_choice",
-      prompt: '"Geçmişin Geçmişi" konusu hangi seviyeye aittir?',
+      prompt: '"Geçmişte Tamamlanmış Zaman" konusu hangi seviyeye aittir?',
       options: ["B1", "Seviye yok", "Belirsiz", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu B1 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Geçmişin Geçmişi konusunu pekiştiren quiz. Başarılar.",
+  quizIntro: "Geçmişte Tamamlanmış Zaman konusunu pekiştiren quiz. Başarılar.",
 };

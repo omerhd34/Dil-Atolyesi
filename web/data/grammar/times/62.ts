@@ -57,7 +57,7 @@ export const topicContent62: TopicContent = {
             en: "We \\have known\\ each other since 2020.",
             tr: "2020'den beri birbirimizi tanıyoruz.",
             note: "since",
-          }
+          },
         ],
       },
     ],

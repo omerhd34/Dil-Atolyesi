@@ -3,7 +3,7 @@ import type { TopicContent } from "@/data/grammar/types";
 export const topicContent104: TopicContent = {
   topicId: "104",
   level: "B2",
-  title: "Süregenen Bitmiş Gelecek Zaman",
+  title: "Gelecekte Süreklilik Bildiren Zaman",
   titleEng: "Future Perfect Continuous",
   titleEx: "Will Have Been + V-ing, For Ten Years",
   intro:
@@ -12,7 +12,7 @@ export const topicContent104: TopicContent = {
     parts: [
       {
         id: "104-1",
-        title: "Süregenen Bitmiş Gelecek Zaman",
+        title: "Gelecekte Süreklilik Bildiren Zaman",
         titleEn: "Future Perfect Continuous",
         paragraphs: [
           "**\\Will have been + V-ing\\**: **\\By next year, I will have been working here for five years.\\**",
@@ -57,7 +57,7 @@ export const topicContent104: TopicContent = {
             en: "\\How long\\ will you \\have been working\\ \\by\\ retirement?",
             tr: "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
             note: "soru",
-          }
+          },
         ],
       },
     ],
@@ -68,23 +68,23 @@ export const topicContent104: TopicContent = {
       subtopicId: "104-1",
       type: "multiple_choice",
       prompt:
-        '"Süregenen Bitmiş Gelecek Zaman" alt konusu hangi ana konuya aittir?',
+        '"Gelecekte Süreklilik Bildiren Zaman" alt konusu hangi ana konuya aittir?',
       options: [
-        "Süregenen Bitmiş Gelecek Zaman",
+        "Gelecekte Süreklilik Bildiren Zaman",
         "Tamamen farklı bir konu",
         "Sadece kelime listesi",
         "Hiçbiri",
       ],
       correctIndex: 0,
       explanation:
-        'Bu alt konu "Süregenen Bitmiş Gelecek Zaman" başlığı altındadır.',
+        'Bu alt konu "Gelecekte Süreklilik Bildiren Zaman" başlığı altındadır.',
     },
     {
       id: "104-ex-104-1-2",
       subtopicId: "104-1",
       type: "multiple_choice",
       prompt:
-        'B2 seviyesindeki "Süregenen Bitmiş Gelecek Zaman" için doğru yaklaşım hangisidir?',
+        'B2 seviyesindeki "Gelecekte Süreklilik Bildiren Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -99,18 +99,18 @@ export const topicContent104: TopicContent = {
       subtopicId: "104-1",
       type: "true_false",
       prompt:
-        '"Süregenen Bitmiş Gelecek Zaman" başlığı "Süregenen Bitmiş Gelecek Zaman" konusunun bir parçasıdır.',
+        '"Gelecekte Süreklilik Bildiren Zaman" başlığı "Gelecekte Süreklilik Bildiren Zaman" konusunun bir parçasıdır.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        'Bu alt başlık "Süregenen Bitmiş Gelecek Zaman" konusu altında işlenir.',
+        'Bu alt başlık "Gelecekte Süreklilik Bildiren Zaman" konusu altında işlenir.',
     },
     {
       id: "104-fb-104-1-1",
       subtopicId: "104-1",
       type: "fill_blank",
       prompt:
-        '"Süregenen Bitmiş Gelecek Zaman" konusu _____ seviyesine uygundur.',
+        '"Gelecekte Süreklilik Bildiren Zaman" konusu _____ seviyesine uygundur.',
       answer: "B2",
       explanation: "Bu konu B2 seviyesindedir.",
     },
@@ -122,7 +122,7 @@ export const topicContent104: TopicContent = {
       pairs: [
         {
           left: "Future Perfect Continuous",
-          right: "Süregenen Bitmiş Gelecek Zaman",
+          right: "Gelecekte Süreklilik Bildiren Zaman",
         },
         {
           left: "B2 level",
@@ -197,23 +197,23 @@ export const topicContent104: TopicContent = {
       subtopicId: "104-1",
       type: "multiple_choice",
       prompt:
-        '"Süregenen Bitmiş Gelecek Zaman" alt konusu hangi ana konuya aittir?',
+        '"Gelecekte Süreklilik Bildiren Zaman" alt konusu hangi ana konuya aittir?',
       options: [
         "Sadece kelime listesi",
         "Tamamen farklı bir konu",
-        "Süregenen Bitmiş Gelecek Zaman",
+        "Gelecekte Süreklilik Bildiren Zaman",
         "Hiçbiri",
       ],
       correctIndex: 2,
       explanation:
-        'Bu alt konu "Süregenen Bitmiş Gelecek Zaman" başlığı altındadır.',
+        'Bu alt konu "Gelecekte Süreklilik Bildiren Zaman" başlığı altındadır.',
     },
     {
       id: "quiz-104-104-1-2",
       subtopicId: "104-1",
       type: "multiple_choice",
       prompt:
-        'B2 seviyesindeki "Süregenen Bitmiş Gelecek Zaman" için doğru yaklaşım hangisidir?',
+        'B2 seviyesindeki "Gelecekte Süreklilik Bildiren Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -227,7 +227,8 @@ export const topicContent104: TopicContent = {
       id: "quiz-104-104-1-3",
       subtopicId: "104-1",
       type: "multiple_choice",
-      prompt: '"Süregenen Bitmiş Gelecek Zaman" çalışırken hangisi doğrudur?',
+      prompt:
+        '"Gelecekte Süreklilik Bildiren Zaman" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -241,7 +242,8 @@ export const topicContent104: TopicContent = {
       id: "quiz-104-level",
       subtopicId: "104-1",
       type: "multiple_choice",
-      prompt: '"Süregenen Bitmiş Gelecek Zaman" konusu hangi seviyeye aittir?',
+      prompt:
+        '"Gelecekte Süreklilik Bildiren Zaman" konusu hangi seviyeye aittir?',
       options: ["Yanlış seviye", "Seviye yok", "B2", "Belirsiz"],
       correctIndex: 2,
       explanation: "Bu konu B2 seviyesindedir.",
@@ -249,5 +251,5 @@ export const topicContent104: TopicContent = {
   ],
   viewMinutes: 10,
   quizIntro:
-    "Süregenen Bitmiş Gelecek Zaman konusunu pekiştiren quiz. Başarılar.",
+    "Gelecekte Süreklilik Bildiren Zaman konusunu pekiştiren quiz. Başarılar.",
 };

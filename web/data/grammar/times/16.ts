@@ -5,7 +5,7 @@ export const topicContent16: TopicContent = {
   level: "A1",
   title: "Geniş Zaman",
   titleEng: "Present Simple",
-  titleEx: "Present Simple, Do, Does, V1, Always, Usually",
+  titleEx: "Do, Does, V1, Always, Usually",
   intro:
     "Bu bölümde **geniş zaman (Present Simple)** yapısını; alışkanlık, genel gerçek ve düzenli tekrarlar için **\\do\\**, **\\does\\**, fiilin **V1** biçimi ve **\\always\\**, **\\usually\\** gibi sıklık zarflarını öğrenirsin.",
   lesson: {

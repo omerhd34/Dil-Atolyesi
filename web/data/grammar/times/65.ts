@@ -3,7 +3,7 @@ import type { TopicContent } from "@/data/grammar/types";
 export const topicContent65: TopicContent = {
   topicId: "65",
   level: "B1",
-  title: "Yakın Geçmişte Süreklilik",
+  title: "Yakın Geçmişten Günümüze Süregelen Zaman",
   titleEng: "Present Perfect Continuous",
   titleEx: "Have / Has Been + V-ing, For, Since",
   intro:
@@ -12,7 +12,7 @@ export const topicContent65: TopicContent = {
     parts: [
       {
         id: "65-1",
-        title: "Yakın Geçmişte Süreklilik",
+        title: "Yakın Geçmişten Günümüze Süregelen Zaman",
         titleEn: "Present Perfect Continuous",
         paragraphs: [
           "**\\Present Perfect Continuous\\**: **\\have/has been + V-ing\\**. Geçmişte başlayıp şimdiye kadar süren veya sonucu belli eylemi vurgular: **\\I have been waiting for an hour.\\**",
@@ -57,7 +57,7 @@ export const topicContent65: TopicContent = {
             en: "He looks tired. He \\has been running\\.",
             tr: "Yorgun görünüyor. Koşuyordu / koşmuştur.",
             note: "görünür sonuç",
-          }
+          },
         ],
       },
     ],
@@ -67,23 +67,24 @@ export const topicContent65: TopicContent = {
       id: "65-ex-65-1-1",
       subtopicId: "65-1",
       type: "multiple_choice",
-      prompt: '"Yakın Geçmişte Süreklilik" alt konusu hangi ana konuya aittir?',
+      prompt:
+        '"Yakın Geçmişten Günümüze Süregelen Zaman" alt konusu hangi ana konuya aittir?',
       options: [
-        "Yakın Geçmişte Süreklilik",
+        "Yakın Geçmişten Günümüze Süregelen Zaman",
         "Tamamen farklı bir konu",
         "Sadece kelime listesi",
         "Hiçbiri",
       ],
       correctIndex: 0,
       explanation:
-        'Bu alt konu "Yakın Geçmişte Süreklilik" başlığı altındadır.',
+        'Bu alt konu "Yakın Geçmişten Günümüze Süregelen Zaman" başlığı altındadır.',
     },
     {
       id: "65-ex-65-1-2",
       subtopicId: "65-1",
       type: "multiple_choice",
       prompt:
-        'B1 seviyesindeki "Yakın Geçmişte Süreklilik" için doğru yaklaşım hangisidir?',
+        'B1 seviyesindeki "Yakın Geçmişten Günümüze Süregelen Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Konuyu tamamen atlamak",
@@ -98,17 +99,18 @@ export const topicContent65: TopicContent = {
       subtopicId: "65-1",
       type: "true_false",
       prompt:
-        '"Yakın Geçmişte Süreklilik" başlığı "Yakın Geçmişte Süreklilik" konusunun bir parçasıdır.',
+        '"Yakın Geçmişten Günümüze Süregelen Zaman" başlığı "Yakın Geçmişten Günümüze Süregelen Zaman" konusunun bir parçasıdır.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        'Bu alt başlık "Yakın Geçmişte Süreklilik" konusu altında işlenir.',
+        'Bu alt başlık "Yakın Geçmişten Günümüze Süregelen Zaman" konusu altında işlenir.',
     },
     {
       id: "65-fb-65-1-1",
       subtopicId: "65-1",
       type: "fill_blank",
-      prompt: '"Yakın Geçmişte Süreklilik" konusu _____ seviyesine uygundur.',
+      prompt:
+        '"Yakın Geçmişten Günümüze Süregelen Zaman" konusu _____ seviyesine uygundur.',
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
@@ -120,7 +122,7 @@ export const topicContent65: TopicContent = {
       pairs: [
         {
           left: "Present Perfect Continuous",
-          right: "Yakın Geçmişte Süreklilik",
+          right: "Yakın Geçmişten Günümüze Süregelen Zaman",
         },
         {
           left: "B1 level",
@@ -194,23 +196,24 @@ export const topicContent65: TopicContent = {
       id: "quiz-65-65-1-1",
       subtopicId: "65-1",
       type: "multiple_choice",
-      prompt: '"Yakın Geçmişte Süreklilik" alt konusu hangi ana konuya aittir?',
+      prompt:
+        '"Yakın Geçmişten Günümüze Süregelen Zaman" alt konusu hangi ana konuya aittir?',
       options: [
         "Tamamen farklı bir konu",
         "Hiçbiri",
         "Sadece kelime listesi",
-        "Yakın Geçmişte Süreklilik",
+        "Yakın Geçmişten Günümüze Süregelen Zaman",
       ],
       correctIndex: 3,
       explanation:
-        'Bu alt konu "Yakın Geçmişte Süreklilik" başlığı altındadır.',
+        'Bu alt konu "Yakın Geçmişten Günümüze Süregelen Zaman" başlığı altındadır.',
     },
     {
       id: "quiz-65-65-1-2",
       subtopicId: "65-1",
       type: "multiple_choice",
       prompt:
-        'B1 seviyesindeki "Yakın Geçmişte Süreklilik" için doğru yaklaşım hangisidir?',
+        'B1 seviyesindeki "Yakın Geçmişten Günümüze Süregelen Zaman" için doğru yaklaşım hangisidir?',
       options: [
         "Örnekleri okuyup kısa pratik yapmak",
         "Hiç alıştırma çözmemek",
@@ -224,7 +227,8 @@ export const topicContent65: TopicContent = {
       id: "quiz-65-65-1-3",
       subtopicId: "65-1",
       type: "multiple_choice",
-      prompt: '"Yakın Geçmişte Süreklilik" çalışırken hangisi doğrudur?',
+      prompt:
+        '"Yakın Geçmişten Günümüze Süregelen Zaman" çalışırken hangisi doğrudur?',
       options: [
         "Anlamadığın örneği işaretleyip tekrar etmek",
         "Konuyu tamamen atlamak",
@@ -238,12 +242,14 @@ export const topicContent65: TopicContent = {
       id: "quiz-65-level",
       subtopicId: "65-1",
       type: "multiple_choice",
-      prompt: '"Yakın Geçmişte Süreklilik" konusu hangi seviyeye aittir?',
+      prompt:
+        '"Yakın Geçmişten Günümüze Süregelen Zaman" konusu hangi seviyeye aittir?',
       options: ["B1", "Seviye yok", "Belirsiz", "Yanlış seviye"],
       correctIndex: 0,
       explanation: "Bu konu B1 seviyesindedir.",
     },
   ],
   viewMinutes: 10,
-  quizIntro: "Yakın Geçmişte Süreklilik konusunu pekiştiren quiz. Başarılar.",
+  quizIntro:
+    "Yakın Geçmişten Günümüze Süregelen Zaman konusunu pekiştiren quiz. Başarılar.",
 };
