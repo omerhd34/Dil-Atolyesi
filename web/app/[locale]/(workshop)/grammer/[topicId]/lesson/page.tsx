@@ -22,8 +22,10 @@ import {
   PASSED_LEVEL_EXAMS_COOKIE,
   readPassedLevelExamsFromCookieValues,
 } from "@/lib/levelExamStorage";
+import { TenseLessonTimeline } from "@/components/features/grammar/TenseLessonTimeline";
 import { buildTopicPageMetadata } from "@/lib/server/topicPageMetadata";
 import { canAccessLevel, getRequiredLevelToUnlock } from "@/lib/topicAccess";
+import { isTenseTopicId } from "@/lib/grammar/tenseAccess";
 
 type PageProps = {
   params: Promise<{ locale: string; topicId: string }>;
@@ -117,6 +119,9 @@ export default async function TopicLessonPage({ params }: PageProps) {
           displayIndex={index}
         >
           <TopicLessonProgressTracker topicId={topic.id} />
+          {isTenseTopicId(topic.id) ? (
+            <TenseLessonTimeline topicId={topic.id} />
+          ) : null}
           <TopicLessonView lesson={content.lesson} intro={content.intro} />
         </TopicGrammarAccessGate>
       ) : (
