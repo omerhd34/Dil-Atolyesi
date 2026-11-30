@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { BookOpen, ClipboardCheck, PencilLine } from "lucide-react";
+import { BookOpen, ClipboardCheck, Clock3, PencilLine } from "lucide-react";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { ButtonLink } from "@/components/ui/ButtonLink";
@@ -19,7 +19,13 @@ import {
   DashboardProgressCard,
   dashboardItemCardFooterClass,
 } from "@/components/features/dashboard/DashboardProgressCard";
-
+import { getTenseByTopicId } from "@/lib/grammar/tenseAccess";
+import {
+  TENSE_CARD_SURFACE_CLASS,
+  TENSE_PROGRESS_RING_COLOR,
+  TENSES_HUB_BADGE_CLASS,
+} from "@/lib/grammar/tenseTopicPresentation";
+import { isTensesHubTopic } from "@/lib/grammar/tensesHubTopics";
 type TopicCardProps = {
   topic: DashboardTopic;
   index: number;
@@ -31,16 +37,35 @@ export function TopicCard({ topic, index, locked = false }: TopicCardProps) {
   const progress = Math.min(100, Math.max(0, useTopicProgress(topic.id)));
   const titleEng = getDistinctSecondaryTitle(topic.title, topic.titleEng);
   const titleEx = getDistinctSecondaryTitle(topic.titleEng, topic.titleEx);
+  const tense = getTenseByTopicId(topic.id);
+  const showTensesHubBadge = Boolean(tense) || isTensesHubTopic(topic.id);
 
   return (
     <DashboardProgressCard
       progress={progress}
       locked={locked}
-      progressAriaLabel={t("topicProgressAria", { progress })}
+      progressRingColor={
+        showTensesHubBadge ? TENSE_PROGRESS_RING_COLOR : undefined
+      }
+      progressAriaLabel={
+        showTensesHubBadge
+          ? t("tenseTopicProgressAria", { progress })
+          : t("topicProgressAria", { progress })
+      }
+      contentClassName={
+        showTensesHubBadge ? TENSE_CARD_SURFACE_CLASS : undefined
+      }
     >
       <DashboardItemCardHeader
         indexBadge={
-          <Badge variant="secondary">{t("topicLabel", { index })}</Badge>
+          showTensesHubBadge ? (
+            <Badge variant="outline" className={TENSES_HUB_BADGE_CLASS}>
+              <Clock3 className="size-3 shrink-0" strokeWidth={2} aria-hidden />
+              {t("tensesHubLabel")}
+            </Badge>
+          ) : index > 0 ? (
+            <Badge variant="secondary">{t("topicLabel", { index })}</Badge>
+          ) : null
         }
         progressLabel={`%${progress}`}
         locked={locked}

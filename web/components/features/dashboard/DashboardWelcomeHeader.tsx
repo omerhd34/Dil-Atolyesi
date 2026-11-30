@@ -28,7 +28,7 @@ export function DashboardWelcomeHeader() {
   return (
     <header className="dashboard-welcome-header flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
       <div className="min-w-0">
-        <h1 className="page-title text-2xl sm:text-[1.65rem]">
+        <h1 className="page-title sm:text-[1.65rem]">
           {displayName
             ? t("homeWelcome", { name: displayName })
             : t("homeWelcomeGuest")}

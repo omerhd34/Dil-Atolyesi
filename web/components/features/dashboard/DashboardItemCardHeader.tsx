@@ -14,7 +14,22 @@ type DashboardItemCardHeaderProps = {
   title: ReactNode;
   titleSecondary?: ReactNode;
   description?: ReactNode;
+  progressWithTitle?: boolean;
 };
+
+function LockedBadge() {
+  const t = useTranslations("Dashboard");
+
+  return (
+    <Badge
+      variant="outline"
+      className="gap-1 border-amber-500/40 text-amber-700 dark:text-amber-300"
+    >
+      <Lock className="size-3" aria-hidden />
+      {t("locked")}
+    </Badge>
+  );
+}
 
 export function DashboardItemCardHeader({
   indexBadge,
@@ -23,22 +38,33 @@ export function DashboardItemCardHeader({
   title,
   titleSecondary,
   description,
+  progressWithTitle = false,
 }: DashboardItemCardHeaderProps) {
-  const t = useTranslations("Dashboard");
+  const useTitleProgressRow = progressWithTitle && !indexBadge;
+
+  if (useTitleProgressRow) {
+    return (
+      <CardHeader>
+        <div className="flex items-start justify-between gap-3">
+          <div className="min-w-0 flex-1 space-y-1">
+            {locked ? <LockedBadge /> : null}
+            <CardTitle>{title}</CardTitle>
+            {titleSecondary}
+            {description}
+          </div>
+          <Badge variant="outline" className="shrink-0 tabular-nums">
+            {progressLabel}
+          </Badge>
+        </div>
+      </CardHeader>
+    );
+  }
 
   return (
     <CardHeader>
       <div className="flex flex-wrap items-center gap-2">
         {indexBadge}
-        {locked ? (
-          <Badge
-            variant="outline"
-            className="gap-1 border-amber-500/40 text-amber-700 dark:text-amber-300"
-          >
-            <Lock className="size-3" aria-hidden />
-            {t("locked")}
-          </Badge>
-        ) : null}
+        {locked ? <LockedBadge /> : null}
         <Badge variant="outline" className="ml-auto tabular-nums">
           {progressLabel}
         </Badge>
@@ -55,23 +81,39 @@ export function DashboardItemCardHeader({
 
 type DashboardItemTitleSecondaryProps = {
   text: string;
+  speakText?: string;
+  speakButtonClassName?: string;
 };
 
 export function DashboardItemTitleSecondary({
   text,
+  speakText,
+  speakButtonClassName,
 }: DashboardItemTitleSecondaryProps) {
   return (
     <div className="flex min-w-0 items-center gap-0.5">
       <CardDescription className="min-w-0 font-medium tracking-wide text-brand-500 italic dark:text-brand-400">
         {text}
       </CardDescription>
-      <SpeakEnglishTitleButton text={text} />
+      <SpeakEnglishTitleButton
+        text={speakText ?? text}
+        className={speakButtonClassName}
+      />
     </div>
   );
 }
 
-export function dashboardItemTitleSecondary(text: string) {
-  return <DashboardItemTitleSecondary text={text} />;
+export function dashboardItemTitleSecondary(
+  text: string,
+  options?: { speakText?: string; speakButtonClassName?: string },
+) {
+  return (
+    <DashboardItemTitleSecondary
+      text={text}
+      speakText={options?.speakText}
+      speakButtonClassName={options?.speakButtonClassName}
+    />
+  );
 }
 
 export function dashboardItemDescription(text: string) {

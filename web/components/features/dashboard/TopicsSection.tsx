@@ -20,10 +20,13 @@ import {
 } from "@/lib/topicAccess";
 import {
   canAccessCombinedExercise,
-  canAccessGrammarTopic,
+  canAccessGrammarTopicOrExam,
   canAccessLevelProficiencyExam,
 } from "@/lib/topicItemAccess";
 import { useTopicItemAccessVersion } from "@/hooks/useTopicItemAccessVersion";
+import { getGrammarTopicLabelIndex } from "@/lib/grammar/topicLabelIndex";
+import { isTenseTopicId } from "@/lib/grammar/tenseAccess";
+import { isTensesHubTopic } from "@/lib/grammar/tensesHubTopics";
 
 export function TopicsSection() {
   const t = useTranslations("Dashboard");
@@ -107,18 +110,19 @@ export function TopicsSection() {
             );
           }
 
-          const levelTopics = dashboardTopics.filter(
-            (topic) => topic.level === selectedLevel && !topic.isExam,
-          );
           const index =
-            levelTopics.findIndex((topic) => topic.id === item.topic.id) + 1;
+            isTenseTopicId(item.topic.id) || isTensesHubTopic(item.topic.id)
+              ? -1
+              : getGrammarTopicLabelIndex(item.topic.id, selectedLevel);
 
           return (
             <TopicCard
               key={itemKey}
               topic={item.topic}
               index={index}
-              locked={!levelUnlocked || !canAccessGrammarTopic(item.topic.id)}
+              locked={
+                !levelUnlocked || !canAccessGrammarTopicOrExam(item.topic.id)
+              }
             />
           );
         })}
