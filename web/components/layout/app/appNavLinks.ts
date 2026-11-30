@@ -5,18 +5,25 @@ import {
   CalendarDays,
   CircleCheck,
   CircleHelp,
+  Clock3,
+  Gamepad2,
+  GitBranch,
   Headphones,
   Home,
   Languages,
+  Link2,
   ListOrdered,
+  MapPin,
+  Network,
+  SlidersHorizontal,
   Mic,
   PenLine,
   SpellCheck2,
 } from "lucide-react";
 import { WORKSHOP_PATH } from "@/lib/appPaths";
 import {
+  WORKSHOP_GAMES_PATH,
   WORKSHOP_GRAMMER_PATH,
-  WORKSHOP_GRAMMER_TENSES_PATH,
   WORKSHOP_HELP_PATH,
   WORKSHOP_LISTENING_PATH,
   WORKSHOP_READING_PATH,
@@ -35,6 +42,11 @@ export type AppNavLabelKey =
   | "home"
   | "topics"
   | "grammarTenses"
+  | "grammarModals"
+  | "grammarPrepositions"
+  | "grammarConditionals"
+  | "grammarRelativeClauses"
+  | "grammarConjunctions"
   | "vocabulary"
   | "vocabularyStudiedToday"
   | "vocabularyKnown"
@@ -43,6 +55,7 @@ export type AppNavLabelKey =
   | "listening"
   | "writing"
   | "speaking"
+  | "games"
   | "reading"
   | "exercises"
   | "help";
@@ -55,12 +68,39 @@ export type AppNavLink = {
 
 export const grammarSubNav = [
   {
-    href: WORKSHOP_GRAMMER_TENSES_PATH,
+    href: "/grammer/times",
     labelKey: "grammarTenses",
+    Icon: Clock3,
+  },
+  {
+    href: "/grammer/modals",
+    labelKey: "grammarModals",
+    Icon: SlidersHorizontal,
+  },
+  {
+    href: "/grammer/prepositions",
+    labelKey: "grammarPrepositions",
+    Icon: MapPin,
+  },
+  {
+    href: "/grammer/conditionals",
+    labelKey: "grammarConditionals",
+    Icon: GitBranch,
+  },
+  {
+    href: "/grammer/relative-clauses",
+    labelKey: "grammarRelativeClauses",
+    Icon: Network,
+  },
+  {
+    href: "/grammer/conjunctions",
+    labelKey: "grammarConjunctions",
+    Icon: Link2,
   },
 ] as const satisfies readonly {
   href: string;
   labelKey: AppNavLabelKey;
+  Icon: LucideIcon;
 }[];
 
 export const vocabularySubNav = [
@@ -89,6 +129,29 @@ export const vocabularySubNav = [
   labelKey: AppNavLabelKey;
   Icon: LucideIcon;
 }[];
+
+export const appNavLearningSkillLabelKeys = [
+  "topics",
+  "vocabulary",
+  "reading",
+  "listening",
+  "writing",
+  "speaking",
+  "games",
+] as const satisfies readonly AppNavLabelKey[];
+
+export type AppNavLearningSkillLabelKey =
+  (typeof appNavLearningSkillLabelKeys)[number];
+
+const appNavLearningSkillLabelKeySet = new Set<AppNavLabelKey>(
+  appNavLearningSkillLabelKeys,
+);
+
+export function isAppNavLearningSkillLabelKey(
+  key: AppNavLabelKey,
+): key is AppNavLearningSkillLabelKey {
+  return appNavLearningSkillLabelKeySet.has(key);
+}
 
 export const appNavLinks: AppNavLink[] = [
   { href: WORKSHOP_PATH, labelKey: "home", Icon: Home },
@@ -121,6 +184,11 @@ export const appNavLinks: AppNavLink[] = [
     href: WORKSHOP_SPEAKING_PATH,
     labelKey: "speaking",
     Icon: Mic,
+  },
+  {
+    href: WORKSHOP_GAMES_PATH,
+    labelKey: "games",
+    Icon: Gamepad2,
   },
   {
     href: WORKSHOP_HELP_PATH,

@@ -64,14 +64,14 @@ export function AppShell({ user, sidebarOpen, children }: AppShellProps) {
     <TooltipProvider>
       <SidebarProvider
         defaultOpen={sidebarOpen}
-        className="min-h-svh bg-transparent"
+        className="min-h-svh w-full min-w-0 overflow-x-clip bg-transparent"
       >
         <AppSidebar
           user={user}
           isLoggingOut={isLoggingOut}
           onLogout={() => void handleLogout()}
         />
-        <SidebarInset>
+        <SidebarInset className="min-w-0 overflow-x-clip">
           <AppSidebarMobileBar />
           <Suspense fallback={null}>
             <ContinueActivityTracker />

@@ -45,25 +45,28 @@ export function isGrammarNavSectionActive(pathname: string): boolean {
   return isGrammarRoutePath(pathname);
 }
 
-export function isGrammarTenseSubNavItemActive(
-  pathname: string,
-  href: string,
-): boolean {
-  const path = hrefPath(href);
-  return pathname === path || pathname.startsWith(`${path}/`);
-}
-
 function hrefPath(href: string): string {
   const hashIndex = href.indexOf("#");
   return hashIndex >= 0 ? href.slice(0, hashIndex) : href;
+}
+
+function isWorkshopSubNavItemActive(pathname: string, href: string): boolean {
+  const path = hrefPath(href);
+  return pathname === path || pathname.startsWith(`${path}/`);
 }
 
 export function isVocabularySubNavItemActive(
   pathname: string,
   href: string,
 ): boolean {
-  const path = hrefPath(href);
-  return pathname === path || pathname.startsWith(`${path}/`);
+  return isWorkshopSubNavItemActive(pathname, href);
+}
+
+export function isGrammarSubNavItemActive(
+  pathname: string,
+  href: string,
+): boolean {
+  return isWorkshopSubNavItemActive(pathname, href);
 }
 
 export function isWorkshopNavLinkActive(

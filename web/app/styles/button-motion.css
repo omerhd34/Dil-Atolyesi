@@ -93,14 +93,36 @@
     transition-timing-function: cubic-bezier(0.33, 0, 0.2, 1);
   }
 
+  :is(
+    .tense-hub-subject-button[data-slot="button"],
+    button.tense-hub-subject-button
+  ) {
+    transform-origin: center;
+  }
+
   @media (prefers-reduced-motion: no-preference) {
+    :is(
+        .tense-hub-subject-button[data-slot="button"],
+        button.tense-hub-subject-button
+      ):not(:disabled):not([aria-disabled="true"]):hover {
+      transform: scale(1.06);
+    }
+
+    :is(
+        .tense-hub-subject-button[data-slot="button"],
+        button.tense-hub-subject-button
+      ):not(:disabled):not([aria-disabled="true"]):active {
+      transform: scale(1.02);
+      transition-duration: 0.45s;
+    }
+
     :is(button, [data-slot="button"], [data-slot="sidebar-menu-button"]):not(
         :disabled
       ):not([aria-disabled="true"]):not([data-btn-motion="off"]):not(
         .nav-icon-button
       ):not(.sidebar-nav-button):not(.speak-icon-button):not(
         .settings-tile-button
-      ):hover {
+      ):not(.tense-hub-subject-button):hover {
       transform: translateY(-4px);
     }
 
@@ -122,7 +144,7 @@
         .nav-icon-button
       ):not(.sidebar-nav-button):not(.speak-icon-button):not(
         .settings-tile-button
-      ):active {
+      ):not(.tense-hub-subject-button):active {
       transform: translateY(1px);
       transition-duration: 0.45s;
     }

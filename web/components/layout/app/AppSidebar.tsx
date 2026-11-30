@@ -2,8 +2,7 @@
 
 import type { MouseEvent } from "react";
 import { useTranslations } from "next-intl";
-import { LogOut, Settings } from "lucide-react";
-import { Button } from "@/components/ui/Button";
+import { CircleHelp, LogOut, Settings } from "lucide-react";
 import {
   appNavLinks,
   appNavTooltipKey,
@@ -14,11 +13,13 @@ import { BrandHomeLink } from "@/components/brand/BrandHomeLink";
 import { GrammarNavItem } from "@/components/layout/app/GrammarNavItem";
 import { VocabularyNavItem } from "@/components/layout/app/VocabularyNavItem";
 import { NotificationsMenu } from "@/components/features/dashboard/NotificationsMenu";
+import { SidebarThemeSetting } from "@/components/layout/app/SidebarThemeSetting";
 import { ProfileAvatar } from "@/components/features/profile/ProfileAvatar";
 import { Link, usePathname } from "@/i18n/navigation";
 import { useProfileAvatarUpload } from "@/hooks/useProfileAvatarUpload";
 import { isWorkshopNavLinkActive } from "@/lib/workshopNav";
 import { WORKSHOP_PATH } from "@/lib/appPaths";
+import { WORKSHOP_HELP_PATH } from "@/lib/workshopSectionRoutes";
 import { cn } from "@/lib/utils";
 import type { AuthUser } from "@/store/api";
 import { useAuthStore } from "@/store/authStore";
@@ -56,16 +57,23 @@ export function AppSidebarMobileBar() {
   const { openMobile } = useSidebar();
 
   return (
-    <div className="glass-surface sticky top-0 z-30 mx-3 mt-3 flex h-14 items-center justify-between rounded-2xl px-4 text-sidebar-foreground lg:hidden">
-      <BrandHomeLink
-        label={tNav("brand")}
-        className="max-w-fit self-start overflow-visible text-sidebar-foreground"
-        iconClassName="size-9"
-        labelClassName={sidebarBrandLabelClassName}
-      />
-      <SidebarTrigger
-        aria-label={openMobile ? tNav("closeMenu") : tNav("openMenu")}
-      />
+    <div className="sticky top-0 z-30 mx-auto w-full min-w-0 max-w-7xl px-3 pt-3 2xs:px-4 sm:px-6 lg:hidden">
+      <div className="glass-surface flex h-14 min-w-0 items-center justify-between gap-2 rounded-2xl px-3 text-sidebar-foreground 2xs:px-4">
+        <BrandHomeLink
+          href={WORKSHOP_PATH}
+          label={tNav("brand")}
+          className="min-w-0 flex-1 self-center text-sidebar-foreground"
+          iconClassName="size-8 shrink-0 2xs:size-9"
+          labelClassName={cn(
+            sidebarBrandLabelClassName,
+            "truncate text-lg 2xs:text-xl",
+          )}
+        />
+        <SidebarTrigger
+          className="shrink-0"
+          aria-label={openMobile ? tNav("closeMenu") : tNav("openMenu")}
+        />
+      </div>
     </div>
   );
 }
@@ -115,6 +123,25 @@ export function AppSidebar({ user, isLoggingOut, onLogout }: AppSidebarProps) {
     );
   }
 
+  function renderNavEntry(item: AppNavLink) {
+    if (item.labelKey === "topics") {
+      return <GrammarNavItem key={item.labelKey} onNavigate={handleNavClick} />;
+    }
+    if (item.labelKey === "vocabulary") {
+      return (
+        <VocabularyNavItem key={item.labelKey} onNavigate={handleNavClick} />
+      );
+    }
+    return renderLink(item);
+  }
+
+  const primaryNavLinks = appNavLinks.filter(
+    (item) => item.labelKey !== "help",
+  );
+
+  const helpActive =
+    pathname === WORKSHOP_HELP_PATH ||
+    pathname.startsWith(`${WORKSHOP_HELP_PATH}/`);
   const settingsActive =
     pathname === "/settings" || pathname.startsWith("/settings/");
 
@@ -123,6 +150,7 @@ export function AppSidebar({ user, isLoggingOut, onLogout }: AppSidebarProps) {
       <SidebarHeader className="p-4 group-data-[collapsible=icon]:items-center group-data-[collapsible=icon]:px-0 group-data-[collapsible=icon]:pt-4.5 group-data-[collapsible=icon]:pb-2.5">
         <div className="flex items-center justify-between gap-3 group-data-[collapsible=icon]:flex-col group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:gap-2">
           <BrandHomeLink
+            href={WORKSHOP_PATH}
             label={tNav("brand")}
             className="max-w-fit min-w-0 self-start overflow-visible text-sidebar-foreground"
             iconClassName="size-9 group-data-[collapsible=icon]:size-10"
@@ -147,21 +175,7 @@ export function AppSidebar({ user, isLoggingOut, onLogout }: AppSidebarProps) {
           <SidebarGroupContent>
             <nav aria-label={t("menu")}>
               <SidebarMenu className="gap-1 group-data-[collapsible=icon]:gap-1">
-                {appNavLinks.map((item) =>
-                  item.labelKey === "topics" ? (
-                    <GrammarNavItem
-                      key={item.labelKey}
-                      onNavigate={handleNavClick}
-                    />
-                  ) : item.labelKey === "vocabulary" ? (
-                    <VocabularyNavItem
-                      key={item.labelKey}
-                      onNavigate={handleNavClick}
-                    />
-                  ) : (
-                    renderLink(item)
-                  ),
-                )}
+                {primaryNavLinks.map((item) => renderNavEntry(item))}
               </SidebarMenu>
             </nav>
           </SidebarGroupContent>
@@ -175,6 +189,21 @@ export function AppSidebar({ user, isLoggingOut, onLogout }: AppSidebarProps) {
       >
         <SidebarSeparator className="mx-0 mb-1 bg-(--glass-line) group-data-[collapsible=icon]:mx-1" />
         <SidebarMenu className="gap-1 group-data-[collapsible=icon]:gap-1">
+          <SidebarMenuItem>
+            <SidebarThemeSetting />
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton
+              isActive={helpActive}
+              tooltip={t("helpTooltip")}
+              className={sidebarNavButtonClassName}
+              render={<Link href={WORKSHOP_HELP_PATH} />}
+              onClick={() => setOpenMobile(false)}
+            >
+              <CircleHelp className="size-4" strokeWidth={1.75} aria-hidden />
+              <span>{t("help")}</span>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
           <SidebarMenuItem>
             <NotificationsMenu variant="sidebar" />
           </SidebarMenuItem>
@@ -212,25 +241,28 @@ export function AppSidebar({ user, isLoggingOut, onLogout }: AppSidebarProps) {
             </div>
           </div>
         </div>
-        <Button
-          type="button"
-          variant="outline"
-          className={cn(
-            "h-9 w-full text-base text-sidebar-foreground/80",
-            "hover:text-destructive focus-visible:text-destructive dark:hover:text-red-300 dark:focus-visible:text-red-300",
-            "[&_svg]:text-current",
-            railIconButtonClassName,
-          )}
-          disabled={isLoggingOut}
-          aria-label={tNav("logout")}
-          title={tNav("logout")}
-          onClick={onLogout}
-        >
-          <LogOut className="size-4 text-current" aria-hidden />
-          <span className="group-data-[collapsible=icon]:hidden">
-            {tNav("logout")}
-          </span>
-        </Button>
+        <SidebarMenu className="gap-1 group-data-[collapsible=icon]:gap-1">
+          <SidebarMenuItem>
+            <SidebarMenuButton
+              tooltip={t("logoutTooltip")}
+              className={cn(
+                sidebarNavButtonClassName,
+                "hover:text-destructive focus-visible:text-destructive dark:hover:text-red-300 dark:focus-visible:text-red-300",
+                railIconButtonClassName,
+              )}
+              disabled={isLoggingOut}
+              aria-label={t("logout")}
+              onClick={onLogout}
+            >
+              <LogOut
+                className="size-4 text-current"
+                strokeWidth={1.75}
+                aria-hidden
+              />
+              <span>{t("logout")}</span>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+        </SidebarMenu>
       </SidebarFooter>
     </Sidebar>
   );

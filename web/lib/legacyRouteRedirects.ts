@@ -5,6 +5,8 @@ import {
   WORKSHOP_PATH,
 } from "./appPaths";
 
+const WORKSHOP_GRAMMER_PATH = "/grammer";
+
 export function getLegacyRouteRedirects() {
   return [
     {
@@ -30,6 +32,26 @@ export function getLegacyRouteRedirects() {
     {
       source: LEGACY_ACCOUNT_LOGIN_PATH,
       destination: AUTH_ACCOUNT_PATH,
+      permanent: true,
+    },
+    {
+      source: `${WORKSHOP_GRAMMER_PATH}/tenses`,
+      destination: `${WORKSHOP_GRAMMER_PATH}/times`,
+      permanent: true,
+    },
+    {
+      source: `${WORKSHOP_GRAMMER_PATH}/tenses/:path*`,
+      destination: `${WORKSHOP_GRAMMER_PATH}/times`,
+      permanent: true,
+    },
+    {
+      source: `/:locale${WORKSHOP_GRAMMER_PATH}/tenses`,
+      destination: `/:locale${WORKSHOP_GRAMMER_PATH}/times`,
+      permanent: true,
+    },
+    {
+      source: `/:locale${WORKSHOP_GRAMMER_PATH}/tenses/:path*`,
+      destination: `/:locale${WORKSHOP_GRAMMER_PATH}/times`,
       permanent: true,
     },
   ];
