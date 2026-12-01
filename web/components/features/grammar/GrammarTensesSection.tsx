@@ -2,11 +2,9 @@
 
 import { useTranslations } from "next-intl";
 import { useState } from "react";
-import { ArrowLeft } from "lucide-react";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { TenseHubCard } from "@/components/features/grammar/TenseHubCard";
 import { TenseTimelineExplorer } from "@/components/features/grammar/TenseTimelineExplorer";
-import { ButtonLink } from "@/components/ui/ButtonLink";
 import {
   TENSE_GROUP_ORDER,
   tensesByGroup,
@@ -49,7 +47,6 @@ export function GrammarTensesSection() {
                 key={tense.slug}
                 tense={tense}
                 timelineSelected={selectedSlug === tense.slug}
-                onTimelineSelect={setSelectedSlug}
               />
             ))}
           </div>

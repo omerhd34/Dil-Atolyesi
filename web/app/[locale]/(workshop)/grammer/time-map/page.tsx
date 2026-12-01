@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: PageProps) {
   };
 }
 
-export default async function GrammarTimesPage({ params }: PageProps) {
+export default async function GrammarTimesMapPage({ params }: PageProps) {
   const { locale } = await params;
   setRequestLocale(locale);
 

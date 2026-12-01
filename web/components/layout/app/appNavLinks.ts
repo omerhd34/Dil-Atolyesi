@@ -7,15 +7,10 @@ import {
   CircleHelp,
   Clock3,
   Gamepad2,
-  GitBranch,
   Headphones,
   Home,
   Languages,
-  Link2,
   ListOrdered,
-  MapPin,
-  Network,
-  SlidersHorizontal,
   Mic,
   PenLine,
   SpellCheck2,
@@ -42,11 +37,6 @@ export type AppNavLabelKey =
   | "home"
   | "topics"
   | "grammarTenses"
-  | "grammarModals"
-  | "grammarPrepositions"
-  | "grammarConditionals"
-  | "grammarRelativeClauses"
-  | "grammarConjunctions"
   | "vocabulary"
   | "vocabularyStudiedToday"
   | "vocabularyKnown"
@@ -68,34 +58,9 @@ export type AppNavLink = {
 
 export const grammarSubNav = [
   {
-    href: "/grammer/times",
+    href: "/grammer/time-map",
     labelKey: "grammarTenses",
     Icon: Clock3,
-  },
-  {
-    href: "/grammer/modals",
-    labelKey: "grammarModals",
-    Icon: SlidersHorizontal,
-  },
-  {
-    href: "/grammer/prepositions",
-    labelKey: "grammarPrepositions",
-    Icon: MapPin,
-  },
-  {
-    href: "/grammer/conditionals",
-    labelKey: "grammarConditionals",
-    Icon: GitBranch,
-  },
-  {
-    href: "/grammer/relative-clauses",
-    labelKey: "grammarRelativeClauses",
-    Icon: Network,
-  },
-  {
-    href: "/grammer/conjunctions",
-    labelKey: "grammarConjunctions",
-    Icon: Link2,
   },
 ] as const satisfies readonly {
   href: string;

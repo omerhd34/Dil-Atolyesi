@@ -118,7 +118,7 @@ export function resolveWorkshopDashboardUrl(section: string): string {
     localeMatch[1] !== legacySegment &&
     localeMatch[1] !== WORKSHOP_PATH.slice(1) &&
     localeMatch[1] !== LEGACY_ACCOUNT_LOGIN_SEGMENT &&
-    localeMatch[1] !== "dilAtolyesi"
+    localeMatch[1] !== "hesap"
       ? `/${localeMatch[1]}`
       : "";
   return `${localePrefix}${WORKSHOP_PATH}${search}${nextHash}`;
