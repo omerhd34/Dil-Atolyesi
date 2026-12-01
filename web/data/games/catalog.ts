@@ -65,3 +65,10 @@ export const gameCatalogItems = [
 
 export type GameCatalogItem = (typeof gameCatalogItems)[number];
 export type GameCatalogTranslationKey = GameCatalogItem["translationKey"];
+export type GameId = GameCatalogItem["id"];
+
+export function getGameCatalogItem(
+  gameId: string,
+): GameCatalogItem | undefined {
+  return gameCatalogItems.find((item) => item.id === gameId);
+}
