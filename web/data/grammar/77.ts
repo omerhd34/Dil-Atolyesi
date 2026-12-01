@@ -57,7 +57,7 @@ export const topicContent77: TopicContent = {
             en: "You \\must be\\ joking!",
             tr: "Şaka yapıyor olmalısın!",
             note: "must + şaşkınlık",
-          }
+          },
         ],
       },
     ],

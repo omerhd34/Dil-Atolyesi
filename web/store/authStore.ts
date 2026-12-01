@@ -2,6 +2,8 @@
 
 import { create } from "zustand";
 import { apiRequest } from "@/lib/apiClient";
+import { prefetchWorkshopDashboardData } from "@/lib/prefetchWorkshopDashboard";
+import { writeSessionHint } from "@/lib/sessionHint";
 import type {
   AuthPayload,
   AuthUser,
@@ -68,6 +70,12 @@ export const useAuthStore = create<AuthState>((set, get) => ({
       accessToken,
       status: "authenticated",
     });
+    writeSessionHint({
+      id: user.id,
+      email: user.email,
+      name: user.name,
+    });
+    prefetchWorkshopDashboardData();
   },
 
   clearCredentials: () => {

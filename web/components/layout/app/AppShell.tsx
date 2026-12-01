@@ -8,7 +8,6 @@ import {
 } from "@/components/layout/app/AppSidebar";
 import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { useRouter } from "@/i18n/navigation";
 import {
   SIDEBAR_COOKIE_MAX_AGE,
   SIDEBAR_COOKIE_NAME,
@@ -25,7 +24,6 @@ type AppShellProps = {
 };
 
 export function AppShell({ user, sidebarOpen, children }: AppShellProps) {
-  const router = useRouter();
   const logout = useAuthStore((state) => state.logout);
   const isLoggingOut = useAuthStore((state) => state.isLoggingOut);
 
@@ -57,7 +55,6 @@ export function AppShell({ user, sidebarOpen, children }: AppShellProps) {
     try {
       await logout();
     } catch {}
-    router.push("/");
   }
 
   return (

@@ -23,7 +23,7 @@ export default async function NotificationsPage({ params }: PageProps) {
   setRequestLocale(locale);
 
   return (
-    <div className="page-shell">
+    <div className="page-shell page-shell--stats-first">
       <DashboardStatsBar />
       <NotificationsPanel layout="page" showPageLink={false} />
     </div>

@@ -4,7 +4,7 @@ export const topicContent39: TopicContent = {
   topicId: "39",
   level: "A2",
   title: "Zorunda Olmama",
-  titleEng: "Don't Have To",
+  titleEng: "Don't Have To / Doesn't Have To",
   titleEx: "Don't Have To / Doesn't Have To",
   intro:
     "Bu bölümde **\\don't have to\\** ve **\\doesn't have to\\** ile **zorunlu olmayan** durumları, **\\mustn't\\** yasağından ayırmayı öğrenirsin.",
@@ -13,14 +13,14 @@ export const topicContent39: TopicContent = {
       {
         id: "39-1",
         title: "Zorunda Olmama",
-        titleEn: "Don't Have To",
+        titleEn: "Don't Have To / Doesn't Have To",
         paragraphs: [
           "**\\Don't have to\\** = zorunlu değil, gerek yok: **\\You don't have to come.\\** (Gelmen şart değil.) **\\Mustn't\\** ise yasaktır; aynı cümlede karıştırma.",
           "Olumlu zorunluluk için **\\have to\\**; opsiyonellik için olumsuz **\\don't / doesn't have to\\** kullanılır.",
           "Soru: **\\Do we have to wait?\\** — **\\No, we don't have to.\\** Kısa cevapta **\\have to\\** tekrarlanır.",
           "Okul / iş kurallarını listele: hangileri **\\must\\**, hangileri **\\don't have to\\** ile doğru anlatılır?",
         ],
-        examplesTitle: "Don't have to",
+        examplesTitle: "Don't Have To / Doesn't Have To",
         examplesLayout: "columns",
         examplesPerRow: 2,
         exampleHeaders: {

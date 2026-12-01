@@ -17,6 +17,7 @@ export function AuthSessionBootstrap({ children }: AuthSessionBootstrapProps) {
   const setAnonymous = useAuthStore((state) => state.setAnonymous);
   const clearVocabulary = useVocabularyStore((state) => state.clearAll);
   const started = useRef(false);
+  const vocabularySynced = useRef(false);
 
   useEffect(() => {
     if (status === "authenticated" && user) {
@@ -25,10 +26,17 @@ export function AuthSessionBootstrap({ children }: AuthSessionBootstrapProps) {
         email: user.email,
         name: user.name,
       });
+      if (!vocabularySynced.current) {
+        vocabularySynced.current = true;
+        const vocabulary = useVocabularyStore.getState();
+        vocabulary.invalidate(["known", "quota", "quiz", "studiedToday"]);
+        void vocabulary.refetchInvalidated();
+      }
       return;
     }
 
     if (status === "anonymous") {
+      vocabularySynced.current = false;
       clearSessionHint();
       clearVocabulary();
     }

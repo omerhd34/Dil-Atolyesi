@@ -3,6 +3,7 @@ import type {
   MultipleChoiceExercise,
   TrueFalseExercise,
 } from "@/data/grammar/types";
+import { parseTransformationPrompt } from "@/lib/games/parseTransformationPrompt";
 
 type ChoicePromptExercise = MultipleChoiceExercise | TrueFalseExercise;
 
@@ -43,6 +44,10 @@ export function multipleChoiceSpeakText(
   const explicit = exercise.speakText?.trim();
   if (explicit) {
     return explicit;
+  }
+  const transformation = parseTransformationPrompt(exercise.prompt);
+  if (transformation?.sourceText) {
+    return transformation.sourceText;
   }
   return speakTextFromPrompt(exercise.prompt);
 }
