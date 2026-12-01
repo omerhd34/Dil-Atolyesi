@@ -41,11 +41,6 @@
     "home": "Dashboard",
     "topics": "Grammer",
     "grammarTenses": "Time Map",
-    "grammarModals": "Modal Spectrum",
-    "grammarPrepositions": "Preposition Atlas",
-    "grammarConditionals": "Conditional Map",
-    "grammarRelativeClauses": "Relative Clause Network",
-    "grammarConjunctions": "Conjunctions",
     "vocabulary": "Vocabulary",
     "vocabularyStudiedToday": "Words studied today",
     "vocabularyKnown": "Known words",
@@ -56,18 +51,12 @@
     "speaking": "Speaking",
     "games": "Games",
     "reading": "Reading",
-    "exercises": "Exercises",
     "help": "Help",
     "settings": "Settings",
     "appearance": "Appearance",
     "homeTooltip": "Gösterge Paneli",
     "topicsTooltip": "Dil bilgisi",
-    "grammarTensesTooltip": "Zaman Haritası",
-    "grammarModalsTooltip": "Modal Spektrum",
-    "grammarPrepositionsTooltip": "Edat Atlası",
-    "grammarConditionalsTooltip": "Koşul Haritası",
-    "grammarRelativeClausesTooltip": "İlgi Cümlesi Ağı",
-    "grammarConjunctionsTooltip": "Bağlaçlar",
+    "grammarTensesTooltip": "Zaman haritası",
     "grammarSubNavExpand": "Grammer alt menüsünü aç",
     "grammarSubNavCollapse": "Grammer alt menüsünü kapat",
     "vocabularySubNavExpand": "Vocabulary alt menüsünü aç",
@@ -82,7 +71,6 @@
     "speakingTooltip": "Konuşma",
     "gamesTooltip": "Oyunlar",
     "readingTooltip": "Okuma",
-    "exercisesTooltip": "Alıştırmalar",
     "helpTooltip": "Yardım",
     "settingsTooltip": "Ayarlar",
     "logout": "Logout",
@@ -720,9 +708,67 @@
     "continue": "Tamam"
   },
   "Games": {
+    "pageTitleFallback": "Oyunlar",
     "dashboardSubtitle": "İngilizceni eğlenceli mini oyunlarla pekiştir.",
     "catalogAria": "Oyun listesi",
+    "play": "Oyna",
     "playSoon": "Yakında",
+    "backToGames": "Oyunlara dön",
+    "gameLockedTitle": "{title} kilitli",
+    "gameLockedBody": "Bu oyunu oynamak için önce **{requiredLevel}** seviyesini tamamlamalısın. **A1**'de yalnızca **Present Simple** işlenir; zaman tanıma ve dönüştürme için daha fazla zaman konusu gerekir.",
+    "gameLockedCta": "Grammer'e git",
+    "levelLockedTitle": "{level} seviyesi kilitli",
+    "levelLockedHint": "{level} oyun modunu açmak için önce {requiredLevel} seviyesinin sınavını geçmelisin.",
+    "levelEmpty": "Bu oyun için {level} seviyesinde henüz yeterli içerik yok.",
+    "wordOrderHintFallback": "Türkçe anlama göre kelimeleri İngilizce cümle sırasına diz.",
+    "wordOrderBuildPrompt": "Cümleyi İngilizce oluştur:",
+    "wordOrderSlotsPlaceholder": "Kelimeye bas veya sürükleyerek cümleyi buraya diz.",
+    "wordsRemaining": "{count} kelime kaldı",
+    "wordSlotsAria": "Cümle alanları",
+    "wordBankAria": "Kelime havuzu",
+    "wordBankEmpty": "Tüm kelimeler yerleştirildi.",
+    "checkAnswer": "Kontrol et",
+    "wordOrderCorrect": "Doğru cümle!",
+    "wordOrderWrong": "Sıra tam değil — tekrar dene veya sonrakine geç.",
+    "roundProgress": "{current} / {total}",
+    "hintFallback": {
+      "sentenceBuild": "Türkçe anlama göre kelimeleri İngilizce cümle sırasına diz.",
+      "sentenceRepair": "Hatalı kısmı düşün; seçeneklerden doğru tam cümleyi seç.",
+      "tenseFinder": "Fiil biçimi ve zaman ipuçlarına (every day, yesterday, now…) bak.",
+      "tenseChanger": "Kaynak cümleyi hedef zamana çevirmek için doğru yapıyı seç.",
+      "meaningChoice": "Türkçe anlam ile İngilizce kelime veya ifadeyi eşleştir.",
+      "translationTraps": "Türkçe ifadenin gerçek İngilizce karşılığını düşün; benzeyen kelimelere dikkat et.",
+      "errorHunt": "Cümleyi baştan sona oku; özne–fiil ve zaman uyumunu kontrol et.",
+      "hangman": "Tanımdan yola çıkarak İngilizce kelimenin harflerini tahmin et.",
+      "sprint": "Hızlı ama dikkatli oku; emin olmadığın soruda mantıklı seçeneğe yönel."
+    },
+    "nextRound": "Sonraki",
+    "tryAgain": "Tekrar dene",
+    "sentenceRepairIncorrectLabel": "**Hatalı cümleyi düzelt.**",
+    "sentenceRepairSelectPrompt": "**Doğru cümleyi seç:**",
+    "sentenceRepairCorrect": "Doğru cümle!",
+    "sentenceRepairWrong": "Doğru cevap: {answer}",
+    "tenseFinderStepPrompt": "Cümledeki zamanı seç:",
+    "tenseChangerStepPrompt": "Hedef zamana uygun cümleyi seç:",
+    "meaningChoiceStepPrompt": "Doğru seçeneği işaretle:",
+    "translationTrapsStepPrompt": "Doğru İngilizce karşılığı seç:",
+    "mcGameCorrect": "Doğru!",
+    "mcGameWrong": "Doğru cevap: {answer}",
+    "tenseFinderCorrect": "Doğru zaman!",
+    "tenseFinderWrong": "Doğru cevap: {answer}",
+    "errorHuntInstruction": "Cümledeki hatalı kelimeyi seç.",
+    "errorHuntCorrect": "Doğru! Olması gereken: {correction}",
+    "errorHuntWrong": "Doğru cevap: {correction}",
+    "hangmanInstruction": "İpucuna göre kelimeyi harf harf tahmin et.",
+    "hangmanMistakes": "Hata: {count} / {max}",
+    "hangmanWin": "Tebrikler! Kelime: {word}",
+    "hangmanLose": "Süre doldu. Kelime: {word}",
+    "sprintInstruction": "60 saniye içinde mümkün olduğunca çok doğru cevap ver.",
+    "sprintStart": "Başla",
+    "sprintTimeLeft": "{seconds} sn",
+    "sprintScore": "Skor: {score}",
+    "sprintFinished": "Sprint bitti!",
+    "sprintOptionsAria": "Cevap seçenekleri",
     "items": {
       "sentenceBuild": {
         "title": "Cümle Kur",
@@ -890,35 +936,9 @@
       "writingWordOrder": "Örnek mesajdaki cümle sırasını hatırla."
     }
   },
-  "GrammarHubs": {
-    "comingSoon": "Bu harita yakında açılacak; konular ve görseller üzerinde çalışıyoruz.",
-    "modals": {
-      "title": "Modal Spektrum",
-      "subtitle": "**can**, **must**, **should**, **might** ve diğer **modal fiilleri**; **yetenek**, **izin**, **zorunluluk**, **tahmin** ve **çıkarım** eksenlerinde tek ekranda karşılaştır. Müfredattaki modal konularına buradan geçebilirsin."
-    },
-    "prepositions": {
-      "title": "Edat Atlası",
-      "subtitle": "**Yer**, **zaman** ve **hareket** edatlarını (**in**, **on**, **at** ve türevleri) atlas görünümünde topla; **bağımlı edatlar** ve yaygın öbekler için konu anlatımlarına bağlan."
-    },
-    "conditionals": {
-      "title": "Koşul Haritası",
-      "subtitle": "**Sıfır**, **birinci**, **ikinci**, **üçüncü** ve **karma koşul** yapılarını gerçeklik ve zaman ekseninde sırayla gör; her türün tipik **if** kalıbını ve kullanımını karşılaştır."
-    },
-    "relativeClauses": {
-      "title": "İlgi Cümlesi Ağı",
-      "subtitle": "**Tanımlayıcı** ve **tanımlayıcı olmayan** ilgi cümlelerini, **who / which / that** seçimini ve kısaltılmış yapıları bağlantı ağı üzerinde incele."
-    },
-    "conjunctions": {
-      "title": "Bağlaçlar",
-      "subtitle": "**and**, **but**, **or**, **so**, **because**, **although** ve ilgili **bağlaçları**; birleştirdikleri cümle türleri ve anlam farklarıyla karşılaştır."
-    }
-  },
   "GrammarTenses": {
     "title": "Zaman Haritası",
-    "backToList": "Zamanlara dön",
-    "backToGrammar": "Grammer konularına dön",
     "openLessonAria": "{title} — derse git",
-    "selectTenseForTimelineAria": "{title} — zaman haritasında göster",
     "subtitle": "İngilizcedeki 12 zamanı **Geniş & Şimdiki**, **Geçmiş** ve **Gelecek** olmak üzere üç grupta, kolaydan zora doğru sırayla öğreneceksin. Her zaman; konu anlatımı, alıştırmalar ve quizden oluşur. Bu üç adımı tamamlayıp **%100**'e ulaştığında sıradaki zamanın kilidi açılır. Böylece her konuyu sağlam oturtmadan ilerlemezsin ve bilgilerin üst üste güçlenir.",
     "timeline": {
       "title": "Zaman Haritası",
@@ -940,7 +960,6 @@
       "futureperfectDescription": "Gelecekteki bir ana kadar tamamlanmış olacak eylem — geleceğe uzanan tamamlanma.",
       "futureperfectcontinuousDescription": "Gelecekte bir noktadan önce başlayıp o ana kadar sürecek eylem."
     },
-    "progressLabel": "İlerleme",
     "progressAria": "Zaman ilerlemesi %{progress}",
     "group": {
       "present": "Şimdiki ve Geniş Zamanlar (Present)",
@@ -1394,31 +1413,8 @@
       "responseNote": "Genelde bir iş günü içinde dönüş yaparız. Acil teknik sorunlarda mümkün olduğunca kısa sürede yanıtlamaya çalışırız."
     }
   },
-  "Announcements": {
-    "title": "Bilgilendirmeler",
-    "subtitle": "Platform güncellemeleri ve yaklaşan özellikler.",
-    "items": {
-      "beta": {
-        "date": "2026-03-20",
-        "dateLabel": "20 Mart 2026",
-        "title": "Erken erişim açıldı",
-        "body": "Hesap oluşturarak platforma şimdiden katılabilirsin. Ders içerikleri adım adım yayınlanacak."
-      },
-      "lessons": {
-        "date": "2026-03-15",
-        "dateLabel": "15 Mart 2026",
-        "title": "İlk ders seti hazırlanıyor",
-        "body": "Başlangıç seviyesine uygun İngilizce dersleri ve kelime çalışmaları üzerinde çalışıyoruz."
-      },
-      "progress": {
-        "date": "2026-03-10",
-        "dateLabel": "10 Mart 2026",
-        "title": "İlerleme takibi yakında",
-        "body": "Öğrenme sürecini takip edebileceğin günlük hedefler ve seviye göstergeleri eklenecek."
-      }
-    }
-  },
   "Auth": {
+    "accountLoading": "Hesap sayfası yükleniyor…",
     "enterWorkshop": "Atölyeye gir",
     "loginTitle": "Giriş Yap",
     "registerTitle": "Hesap Oluştur",
@@ -1441,24 +1437,12 @@
     "submitRegister": "Hesap Oluştur",
     "submitForgot": "Bağlantı Gönder",
     "goLogin": "Giriş yap",
-    "promoNoAccountTitle": "Henüz hesabınız yok mu?",
-    "promoNoAccountBody": "Ücretsiz hesap oluşturarak derslerini, kelime çalışmalarını ve ilerlemeni tek atölyeden yönetebilirsin.",
-    "promoHasAccountTitle": "Zaten hesabınız var mı?",
-    "promoHasAccountBody": "Hesabına giriş yaparak derslerini yönet, ilerlemeni görüntüle ve alıştırmalarına kaldığın yerden devam et.",
-    "promoHaveAccountTitle": "Hesabınız var mı?",
-    "promoHaveAccountBody": "Şifreni hatırlıyorsan giriş yap; henüz hesabın yoksa ücretsiz kayıt olarak öğrenmeye başla.",
-    "promoForgotTitle": "Şifrenizi mi unuttunuz?",
-    "promoForgotBody": "E-posta adresine göndereceğimiz bağlantı ile şifreni kolayca sıfırla; hesabına tekrar giriş yaparak öğrenmeye devam et.",
-    "promoLogin": "Giriş Yap",
     "promoRegister": "Kayıt Ol",
-    "promoForgot": "Şifremi Unuttum",
     "heroWelcomeBack": "Tekrar hoş geldin",
-    "heroSignInHint": "E-posta ve parolanla giriş yap; derslerine, alıştırmalarına ve kayıtlı ilerlemene atölyeden kaldığın yerden devam et.",
+    "heroSignInHint": "E-posta ve parolanla ya da Google ile giriş yap; derslerine, alıştırmalarına ve kayıtlı ilerlemene atölyede kaldığın yerden devam et.",
     "heroJoinToday": "Aramıza katıl",
-    "heroSignUpHint": "Kısa bir form ile ücretsiz hesap aç; kelime çalışmalarına, derslere ve ilerleme takibine tek atölyeden ulaş.",
+    "heroSignUpHint": "Kısa bir formla ya da Google ile ücretsiz hesap aç; kelime çalışmalarına, derslere ve ilerleme takibine tek atölyeden ulaş.",
     "heroForgotHint": "Hesabına kayıtlı e-posta adresini gir; güvenlik doğrulamasından sonra yeni şifreni belirlemen için adımları seninle paylaşacağız.",
-    "formNoAccount": "Henüz hesabın yok mu?",
-    "formHasAccount": "Zaten hesabın var mı?",
     "checkEmailTitle": "E-postanı kontrol et",
     "checkEmailBody": "{email} adresine bir doğrulama e-postası gönderdik. Hesabını etkinleştirmek için e-postadaki butona tıkla.",
     "verifyTitle": "E-posta doğrulanıyor",
