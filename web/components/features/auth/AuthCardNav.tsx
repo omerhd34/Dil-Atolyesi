@@ -24,17 +24,17 @@ export function AuthCardNav({
       <span className="auth-card-nav-active-bar" aria-hidden />
       <li
         className={cn(
-          "auth-card-nav-item password",
-          mode === "sifre" && "is-active",
+          "auth-card-nav-item signup",
+          mode === "kayit" && "is-active",
         )}
       >
         <button
           type="button"
           className="auth-card-nav-btn"
-          onClick={() => onSwitch("sifre")}
+          onClick={() => onSwitch("kayit")}
         >
-          <KeyRound className="size-5" aria-hidden />
-          <span>{passwordChangeLabel}</span>
+          <UserPlus className="size-5" aria-hidden />
+          <span>{registerLabel}</span>
         </button>
       </li>
       <li
@@ -54,17 +54,17 @@ export function AuthCardNav({
       </li>
       <li
         className={cn(
-          "auth-card-nav-item signup",
-          mode === "kayit" && "is-active",
+          "auth-card-nav-item password",
+          mode === "sifre" && "is-active",
         )}
       >
         <button
           type="button"
           className="auth-card-nav-btn"
-          onClick={() => onSwitch("kayit")}
+          onClick={() => onSwitch("sifre")}
         >
-          <UserPlus className="size-5" aria-hidden />
-          <span>{registerLabel}</span>
+          <KeyRound className="size-5" aria-hidden />
+          <span>{passwordChangeLabel}</span>
         </button>
       </li>
     </ul>

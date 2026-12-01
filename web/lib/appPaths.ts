@@ -1,6 +1,10 @@
-export const AUTH_ACCOUNT_PATH = "/dilAtolyesi/hesap";
+export const AUTH_ACCOUNT_PATH = "/hesap";
 
 export const WORKSHOP_PATH = "/dashboard";
+
+export function isAuthAccountPath(pathname: string): boolean {
+  return pathname === AUTH_ACCOUNT_PATH || pathname.endsWith(AUTH_ACCOUNT_PATH);
+}
 
 const LEGACY_DASHBOARD_SEGMENT = "pan" + "el";
 

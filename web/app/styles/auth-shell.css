@@ -87,11 +87,11 @@ main:has(> .auth-shell) {
 }
 
 .auth-split.is-reset .auth-card-nav-active-bar {
-  top: 0;
+  top: 66.66%;
 }
 
 .auth-split.is-register .auth-card-nav-active-bar {
-  top: 66.66%;
+  top: 0;
 }
 
 .auth-card-nav-active-bar::after {

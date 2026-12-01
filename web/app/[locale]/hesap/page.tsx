@@ -1,7 +1,11 @@
+import { cookies } from "next/headers";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { WorkshopAccountAuth } from "@/components/features/auth/WorkshopAccountAuth";
 import { WorkshopAccountShell } from "@/components/features/auth/WorkshopAccountShell";
+import { redirect } from "@/i18n/navigation";
+import { WORKSHOP_PATH } from "@/lib/appPaths";
 import { isGoogleAuthConfigured } from "@/lib/server/auth/googleEnv";
+import { parseSessionHintFromCookies } from "@/lib/sessionHint";
 
 export async function generateMetadata({
   params,
@@ -24,6 +28,15 @@ export default async function AuthAccountPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
+
+  const cookieStore = await cookies();
+  const sessionHint = parseSessionHintFromCookies(
+    (name) => cookieStore.get(name)?.value,
+  );
+  if (sessionHint) {
+    redirect({ href: WORKSHOP_PATH, locale });
+  }
+
   const googleAuthEnabled = isGoogleAuthConfigured();
 
   return (

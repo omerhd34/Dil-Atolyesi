@@ -1,7 +1,13 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { useEffect, useMemo, useState, type FormEvent } from "react";
+import {
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useState,
+  type FormEvent,
+} from "react";
 import { Link2, Lock, LogIn, Mail, User, UserPlus } from "lucide-react";
 import { AuthCardHero } from "@/components/features/auth/AuthCardHero";
 import { AuthCardNav } from "@/components/features/auth/AuthCardNav";
@@ -47,7 +53,6 @@ export function WorkshopAccountAuth({
   const t = useTranslations("Auth");
   const router = useRouter();
   const authStatus = useAuthStore((state) => state.status);
-  const authUser = useAuthStore((state) => state.user);
   const login = useAuthStore((state) => state.login);
   const register = useAuthStore((state) => state.register);
   const isLoggingIn = useAuthStore((state) => state.isLoggingIn);
@@ -55,7 +60,8 @@ export function WorkshopAccountAuth({
 
   const [mode, setMode] = useState<AuthMode>(initialMode);
   const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
+  const [loginEmail, setLoginEmail] = useState("");
+  const [registerEmail, setRegisterEmail] = useState("");
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
@@ -83,9 +89,14 @@ export function WorkshopAccountAuth({
     });
   }
 
-  useEffect(() => {
-    if (authStatus === "authenticated" && authUser) {
+  useLayoutEffect(() => {
+    if (authStatus === "authenticated") {
       router.replace("/dashboard");
+    }
+  }, [authStatus, router]);
+
+  useEffect(() => {
+    if (authStatus !== "anonymous") {
       return;
     }
 
@@ -93,7 +104,7 @@ export function WorkshopAccountAuth({
       migrateLocalStorageKey("remember-email"),
     );
     if (remembered) {
-      setEmail(remembered);
+      setLoginEmail(remembered);
       setRememberMe(true);
     }
 
@@ -111,7 +122,7 @@ export function WorkshopAccountAuth({
     if (window.location.search) {
       router.replace(AUTH_ACCOUNT_PATH);
     }
-  }, [authStatus, authUser, router, t]);
+  }, [authStatus, router, t]);
 
   const loginSchema = useMemo(
     () =>
@@ -151,7 +162,7 @@ export function WorkshopAccountAuth({
     pulseLoginButton();
     setFormError(null);
 
-    const parsed = loginSchema.safeParse({ email, password });
+    const parsed = loginSchema.safeParse({ email: loginEmail, password });
     if (!parsed.success) {
       const flat = parsed.error.flatten().fieldErrors;
       setFieldErrors({
@@ -172,7 +183,7 @@ export function WorkshopAccountAuth({
       }
 
       await login(parsed.data);
-      router.push("/dashboard");
+      router.replace("/dashboard");
     } catch (error) {
       const code = getApiErrorCode(error);
       if (code === "EMAIL_NOT_VERIFIED") {
@@ -201,7 +212,11 @@ export function WorkshopAccountAuth({
       return;
     }
 
-    const parsed = registerSchema.safeParse({ name, email, password });
+    const parsed = registerSchema.safeParse({
+      name,
+      email: registerEmail,
+      password,
+    });
     if (!parsed.success) {
       const flat = parsed.error.flatten().fieldErrors;
       const passwordMessage = flat.password?.[0];
@@ -242,7 +257,9 @@ export function WorkshopAccountAuth({
   function onForgotSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setForgotNotice(null);
-    const parsed = registerSchema.pick({ email: true }).safeParse({ email });
+    const parsed = registerSchema
+      .pick({ email: true })
+      .safeParse({ email: loginEmail });
     if (!parsed.success) {
       const flat = parsed.error.flatten().fieldErrors;
       setFieldErrors({ email: flat.email?.[0] });
@@ -250,6 +267,10 @@ export function WorkshopAccountAuth({
     }
     setFieldErrors({});
     setForgotNotice(t("forgotSoon"));
+  }
+
+  if (authStatus !== "anonymous" || isLoggingIn || isRegistering) {
+    return null;
   }
 
   return (
@@ -301,18 +322,11 @@ export function WorkshopAccountAuth({
                 <h1>{t("loginTitle")}</h1>
               </div>
 
-              {googleAuthEnabled ? (
-                <>
-                  <AuthGoogleButton label={t("continueWithGoogle")} />
-                  <AuthOAuthDivider label={t("googleOrContinue")} />
-                </>
-              ) : null}
-
               <AuthEmailField
                 name="email"
                 label={t("email")}
-                value={email}
-                onChange={setEmail}
+                value={loginEmail}
+                onChange={setLoginEmail}
                 error={fieldErrors.email}
                 autoFocus={mode === "giris"}
                 startIcon={<Mail className="size-4" aria-hidden />}
@@ -365,6 +379,13 @@ export function WorkshopAccountAuth({
                 <LogIn className="size-4" aria-hidden />
                 {t("submitLogin")}
               </AuthSubmitButton>
+
+              {googleAuthEnabled ? (
+                <>
+                  <AuthOAuthDivider label={t("googleOrContinue")} />
+                  <AuthGoogleButton label={t("continueWithGoogle")} />
+                </>
+              ) : null}
             </form>
 
             {submittedEmail ? (
@@ -410,8 +431,8 @@ export function WorkshopAccountAuth({
                 <AuthEmailField
                   name="email"
                   label={t("email")}
-                  value={email}
-                  onChange={setEmail}
+                  value={registerEmail}
+                  onChange={setRegisterEmail}
                   error={fieldErrors.email}
                   startIcon={<Mail className="size-4" aria-hidden />}
                 />
@@ -470,13 +491,6 @@ export function WorkshopAccountAuth({
                   ) : null}
                 </div>
 
-                {googleAuthEnabled ? (
-                  <>
-                    <AuthOAuthDivider label={t("googleOrContinue")} />
-                    <AuthGoogleButton label={t("continueWithGoogle")} />
-                  </>
-                ) : null}
-
                 {formError && mode === "kayit" ? (
                   <AuthFormMessage>{formError}</AuthFormMessage>
                 ) : null}
@@ -488,6 +502,13 @@ export function WorkshopAccountAuth({
                   <UserPlus className="size-4" aria-hidden />
                   {t("submitRegister")}
                 </AuthSubmitButton>
+
+                {googleAuthEnabled ? (
+                  <>
+                    <AuthOAuthDivider label={t("googleOrContinue")} />
+                    <AuthGoogleButton label={t("continueWithGoogle")} />
+                  </>
+                ) : null}
               </form>
             )}
 
@@ -504,8 +525,8 @@ export function WorkshopAccountAuth({
               <AuthEmailField
                 name="resetEmail"
                 label={t("email")}
-                value={email}
-                onChange={setEmail}
+                value={loginEmail}
+                onChange={setLoginEmail}
                 error={fieldErrors.email}
                 autoFocus={mode === "sifre"}
                 startIcon={<Mail className="size-4" aria-hidden />}
