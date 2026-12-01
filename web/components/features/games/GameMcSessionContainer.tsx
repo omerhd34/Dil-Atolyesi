@@ -1,0 +1,63 @@
+"use client";
+
+import { useTranslations } from "next-intl";
+import { GameMcSession } from "@/components/features/games/GameMcSession";
+import { GameTransformationPrompt } from "@/components/features/games/GameTransformationPrompt";
+import type { GameId } from "@/data/games/catalog";
+import type { MultipleChoiceExercise } from "@/data/grammar/types";
+import { mcGameHintFallbackKey } from "@/lib/games/gameHintFallbacks";
+
+const MC_GAME_COPY: Record<
+  string,
+  { stepPromptKey: string; correctKey: string }
+> = {
+  "tense-finder": {
+    stepPromptKey: "tenseFinderStepPrompt",
+    correctKey: "tenseFinderCorrect",
+  },
+  "tense-changer": {
+    stepPromptKey: "tenseChangerStepPrompt",
+    correctKey: "mcGameCorrect",
+  },
+  "meaning-choice": {
+    stepPromptKey: "meaningChoiceStepPrompt",
+    correctKey: "mcGameCorrect",
+  },
+  "translation-traps": {
+    stepPromptKey: "translationTrapsStepPrompt",
+    correctKey: "mcGameCorrect",
+  },
+};
+
+type GameMcSessionContainerProps = {
+  gameId: GameId;
+  rounds: MultipleChoiceExercise[];
+};
+
+export function GameMcSessionContainer({
+  gameId,
+  rounds,
+}: GameMcSessionContainerProps) {
+  const t = useTranslations("Games");
+  const keys = MC_GAME_COPY[gameId];
+  if (!keys) {
+    return null;
+  }
+
+  return (
+    <GameMcSession
+      rounds={rounds}
+      copy={{
+        stepPrompt: t(keys.stepPromptKey as "tenseFinderStepPrompt"),
+        correct: t(keys.correctKey as "tenseFinderCorrect"),
+        wrongKey: "mcGameWrong",
+      }}
+      hintFallbackKey={mcGameHintFallbackKey(gameId)}
+      renderPrompt={
+        gameId === "tense-changer"
+          ? (exercise) => <GameTransformationPrompt text={exercise.prompt} />
+          : undefined
+      }
+    />
+  );
+}
