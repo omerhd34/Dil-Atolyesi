@@ -1,5 +1,6 @@
 "use client";
 
+import type { ReactNode } from "react";
 import { Check, Lock } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import {
@@ -16,7 +17,7 @@ type LevelLockedDialogProps = {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   title: string;
-  description: string | null;
+  description: ReactNode;
   ctaLabel: string;
 };
 

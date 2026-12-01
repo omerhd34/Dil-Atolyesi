@@ -1,4 +1,5 @@
 import { DashboardStatsBar } from "@/components/features/dashboard/DashboardStatsBar";
+import { cn } from "@/lib/utils";
 
 type WorkshopSectionShellProps = {
   children: React.ReactNode;
@@ -10,7 +11,9 @@ export function WorkshopSectionShell({
   showStatsBar = true,
 }: WorkshopSectionShellProps) {
   return (
-    <div className="page-shell">
+    <div
+      className={cn("page-shell", showStatsBar && "page-shell--stats-first")}
+    >
       {showStatsBar ? <DashboardStatsBar /> : null}
       {children}
     </div>

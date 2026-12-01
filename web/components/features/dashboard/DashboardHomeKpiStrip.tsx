@@ -80,48 +80,38 @@ function DashboardKpiCard({
 export function DashboardHomeKpiStrip() {
   const t = useTranslations("Dashboard");
   const { data: streak, isLoading: streakLoading } = useStreakQuery();
-  const { data: knownWords, isLoading: wordsLoading } =
-    useKnownVocabularyWordsQuery();
+  const { data: knownWords } = useKnownVocabularyWordsQuery();
 
   return (
     <section
       aria-label={t("homeKpiAria")}
       className="grid items-stretch gap-3 md:grid-cols-3"
     >
-      {streakLoading && !streak ? (
-        <Skeleton className="min-h-30 rounded-2xl" />
-      ) : (
-        <DashboardKpiCard
-          titleIcon={
-            <Flame className="size-5" strokeWidth={1.75} aria-hidden />
-          }
-          title={t("progressStreakTitle")}
-          titleInfo={t("progressStreakInfo")}
-          value={t("progressStreakCurrent", {
-            count: streak?.currentStreak ?? 0,
-          })}
-          hint={t("progressStreakLongest", {
-            count: streak?.longestStreak ?? 0,
-          })}
-        />
-      )}
+      <DashboardKpiCard
+        titleIcon={<Flame className="size-5" strokeWidth={1.75} aria-hidden />}
+        title={t("progressStreakTitle")}
+        titleInfo={t("progressStreakInfo")}
+        value={t("progressStreakCurrent", {
+          count: streak?.currentStreak ?? 0,
+        })}
+        hint={t("progressStreakLongest", {
+          count: streak?.longestStreak ?? 0,
+        })}
+        loading={streakLoading && streak === undefined}
+      />
 
       <DashboardWordTimerCard variant="kpi" className="h-full" />
 
-      {wordsLoading && !knownWords ? (
-        <Skeleton className="min-h-30 rounded-2xl" />
-      ) : (
-        <DashboardKpiCard
-          href="/vocabulary/known-words"
-          titleIcon={
-            <BookMarked className="size-5" strokeWidth={1.75} aria-hidden />
-          }
-          title={t("progressKnownWordsKpi")}
-          titleInfo={t("progressKnownWordsKpiInfo")}
-          value={String(knownWords?.count ?? 0)}
-          hint={t("progressKnownWordsHint")}
-        />
-      )}
+      <DashboardKpiCard
+        href="/vocabulary/known-words"
+        titleIcon={
+          <BookMarked className="size-5" strokeWidth={1.75} aria-hidden />
+        }
+        title={t("progressKnownWordsKpi")}
+        titleInfo={t("progressKnownWordsKpiInfo")}
+        value={String(knownWords?.count ?? 0)}
+        hint={t("progressKnownWordsHint")}
+      />
     </section>
   );
 }

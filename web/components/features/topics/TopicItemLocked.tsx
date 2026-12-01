@@ -31,7 +31,7 @@ export function TopicItemLocked({ kind, index }: TopicItemLockedProps) {
         ? t("topicItemLockedBodyLevelExam")
         : t("topicItemLockedBody", { count: TOPIC_BATCH_INTERVAL });
 
-  const backHref = kind === "tense" ? "/grammer/times" : "/grammer";
+  const backHref = kind === "tense" ? "/grammer/time-map" : "/grammer";
   const backLabel = kind === "tense" ? t("backToTenses") : t("backToTopics");
 
   return (
