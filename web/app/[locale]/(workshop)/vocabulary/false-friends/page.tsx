@@ -24,7 +24,7 @@ export default async function FalseFriendsPage({ params }: PageProps) {
   const t = await getTranslations("Vocabulary");
 
   return (
-    <div className="page-shell">
+    <div className="page-shell page-shell--stats-first">
       <DashboardStatsBar />
       <Suspense
         fallback={<p className="page-subtitle mt-0">{t("statusLoading")}</p>}

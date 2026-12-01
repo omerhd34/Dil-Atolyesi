@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import {
   BookOpen,
@@ -78,10 +78,15 @@ function VocabularySpeakIconButton({
   );
 }
 
-function highlightWord(sentence: string, target: string) {
+const highlightStrongClassName =
+  "font-semibold text-brand-950 dark:text-brand-50";
+
+const BOLD_IN_SENTENCE = /\*\*([^*]+)\*\*/g;
+
+function highlightPlainPart(sentence: string, target: string): ReactNode[] {
   const trimmed = target.trim();
   if (!trimmed) {
-    return sentence;
+    return [sentence];
   }
 
   const escaped = trimmed.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -98,7 +103,7 @@ function highlightWord(sentence: string, target: string) {
       return (
         <strong
           key={`${part}-${partIndex}`}
-          className="font-semibold text-brand-950 dark:text-brand-50"
+          className={highlightStrongClassName}
         >
           {part}
         </strong>
@@ -106,6 +111,36 @@ function highlightWord(sentence: string, target: string) {
     }
     return <span key={`${part}-${partIndex}`}>{part}</span>;
   });
+}
+
+function highlightWord(sentence: string, target: string): ReactNode {
+  if (!sentence.includes("**")) {
+    return <>{highlightPlainPart(sentence, target)}</>;
+  }
+
+  const nodes: ReactNode[] = [];
+  let lastIndex = 0;
+
+  for (const match of sentence.matchAll(BOLD_IN_SENTENCE)) {
+    const index = match.index ?? 0;
+    if (index > lastIndex) {
+      nodes.push(
+        ...highlightPlainPart(sentence.slice(lastIndex, index), target),
+      );
+    }
+    nodes.push(
+      <strong key={`bold-${index}`} className={highlightStrongClassName}>
+        {match[1]}
+      </strong>,
+    );
+    lastIndex = index + match[0].length;
+  }
+
+  if (lastIndex < sentence.length) {
+    nodes.push(...highlightPlainPart(sentence.slice(lastIndex), target));
+  }
+
+  return <>{nodes}</>;
 }
 
 export function VocabularyWordCard({

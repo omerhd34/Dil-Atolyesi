@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { useAuthStore } from "@/store/authStore";
 import { useVocabularyStore, type QueryEntry } from "@/store/vocabularyStore";
 
 function queryFlags<T>(entry: QueryEntry<T> | undefined) {
@@ -39,13 +40,24 @@ export function useVocabularyStatusQuery(args: { categoryId: string }) {
   };
 }
 
+function useAuthenticatedVocabularyFetch(
+  fetch: (options?: { force?: boolean }) => Promise<void>,
+) {
+  const authStatus = useAuthStore((state) => state.status);
+
+  useEffect(() => {
+    if (authStatus !== "authenticated") {
+      return;
+    }
+    void fetch();
+  }, [authStatus, fetch]);
+}
+
 export function useVocabularyLearnQuotaQuery() {
   const entry = useVocabularyStore((state) => state.learnQuota);
   const fetchLearnQuota = useVocabularyStore((state) => state.fetchLearnQuota);
 
-  useEffect(() => {
-    void fetchLearnQuota();
-  }, [fetchLearnQuota]);
+  useAuthenticatedVocabularyFetch(fetchLearnQuota);
 
   return {
     ...queryFlags(entry),
@@ -57,9 +69,7 @@ export function useKnownVocabularyWordsQuery() {
   const entry = useVocabularyStore((state) => state.knownWords);
   const fetchKnownWords = useVocabularyStore((state) => state.fetchKnownWords);
 
-  useEffect(() => {
-    void fetchKnownWords();
-  }, [fetchKnownWords]);
+  useAuthenticatedVocabularyFetch(fetchKnownWords);
 
   return {
     ...queryFlags(entry),
@@ -73,9 +83,7 @@ export function useStudiedTodayVocabularyWordsQuery() {
     (state) => state.fetchStudiedToday,
   );
 
-  useEffect(() => {
-    void fetchStudiedToday();
-  }, [fetchStudiedToday]);
+  useAuthenticatedVocabularyFetch(fetchStudiedToday);
 
   return {
     ...queryFlags(entry),
@@ -87,9 +95,7 @@ export function useVocabularyQuizQuery() {
   const entry = useVocabularyStore((state) => state.quiz);
   const fetchQuiz = useVocabularyStore((state) => state.fetchQuiz);
 
-  useEffect(() => {
-    void fetchQuiz();
-  }, [fetchQuiz]);
+  useAuthenticatedVocabularyFetch(fetchQuiz);
 
   return {
     ...queryFlags(entry),

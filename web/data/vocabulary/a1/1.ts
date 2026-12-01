@@ -389,5 +389,42 @@ export const vocabularyCategory1: VocabularyCategory = {
         { en: "I am sorry if I hurt you.", tr: "Seni üzdüysem özür dilerim." },
       ],
     },
+    {
+      id: "1-19",
+      en: "What's up?",
+      tr: "Ne haber?",
+      similar: [
+        {
+          en: "how are you",
+          tr: "nasılsın",
+          example: {
+            en: "How are you doing today?",
+            tr: "Bugün **nasılsın?**",
+          },
+        },
+        {
+          en: "hey",
+          tr: "selam",
+          example: {
+            en: "Hey! Good to see you.",
+            tr: "Selam! Seni görmek güzel.",
+          },
+        },
+      ],
+      examples: [
+        {
+          en: "What's up? I have not seen you in weeks.",
+          tr: "Ne haber? Haftalardır görüşmedik.",
+        },
+        {
+          en: "Hey, what's up with you today?",
+          tr: "Selam, bugün sende **ne var?**",
+        },
+        {
+          en: "Not much. What's up?",
+          tr: "Pek bir şey yok. Senden ne haber?",
+        },
+      ],
+    },
   ],
 };

@@ -234,12 +234,19 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
   },
 
   fetchKnownWords: async (options) => {
-    const existing = get().knownWords;
-    if (
-      !options?.force &&
-      (existing.status === "loading" || existing.status === "success")
-    ) {
+    const token = authToken();
+    if (!token) {
       return;
+    }
+
+    const existing = get().knownWords;
+    if (!options?.force) {
+      if (existing.status === "loading") {
+        return;
+      }
+      if (existing.status === "success" && existing.data !== undefined) {
+        return;
+      }
     }
 
     set({
@@ -254,7 +261,7 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
     try {
       const data = await apiRequest<KnownVocabularyWordsPayload>(
         "/vocabulary/known",
-        { accessToken: authToken() },
+        { accessToken: token },
       );
       set({
         knownWords: {

@@ -22,7 +22,7 @@ export default async function StudiedTodayPage({ params }: PageProps) {
   setRequestLocale(locale);
 
   return (
-    <div className="page-shell">
+    <div className="page-shell page-shell--stats-first">
       <DashboardStatsBar />
       <StudiedTodaySection />
     </div>
