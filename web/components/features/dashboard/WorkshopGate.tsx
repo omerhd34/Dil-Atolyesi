@@ -3,6 +3,7 @@
 import { useLayoutEffect } from "react";
 import { WorkshopAccountLoading } from "@/components/features/auth/WorkshopAccountLoading";
 import { DashboardHomeLoading } from "@/components/features/dashboard/DashboardHomeLoading";
+import { VocabularySectionSkeleton } from "@/components/features/dashboard/VocabularySectionSkeleton";
 import { WorkshopLoading } from "@/components/features/dashboard/WorkshopLoading";
 import { LearnMissedDayNotificationWatcher } from "@/components/features/dashboard/LearnMissedDayNotificationWatcher";
 import { QuizReadyNotificationWatcher } from "@/components/features/dashboard/QuizReadyNotificationWatcher";
@@ -23,6 +24,8 @@ export function WorkshopGate({ children }: WorkshopGateProps) {
   const ready = status === "authenticated" && Boolean(user);
   const onDashboard =
     pathname === WORKSHOP_PATH || pathname.endsWith(WORKSHOP_PATH);
+  const onVocabularyHub =
+    pathname === "/vocabulary" || pathname.endsWith("/vocabulary");
 
   useLayoutEffect(() => {
     if (status === "anonymous") {
@@ -35,7 +38,13 @@ export function WorkshopGate({ children }: WorkshopGateProps) {
   }
 
   if (status === "unknown" || !ready) {
-    return onDashboard ? <DashboardHomeLoading /> : <WorkshopLoading />;
+    if (onDashboard) {
+      return <DashboardHomeLoading />;
+    }
+    if (onVocabularyHub) {
+      return <VocabularySectionSkeleton />;
+    }
+    return <WorkshopLoading />;
   }
 
   return (
