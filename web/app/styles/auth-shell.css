@@ -361,6 +361,53 @@ main:has(> .auth-shell) {
 }
 
 @media (width < theme(--breakpoint-lg)) {
+  .auth-split.auth-account-loading .auth-account-loading-nav,
+  .auth-split.auth-account-loading .auth-account-loading-hero {
+    display: none !important;
+  }
+
+  .auth-split.auth-account-loading .auth-split-card.auth-card {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    max-width: 560px;
+  }
+
+  .auth-split.auth-account-loading .auth-tabs {
+    flex: 0 0 auto;
+    width: calc(100% - 32px);
+    align-self: center;
+    box-sizing: border-box;
+  }
+
+  .auth-split.auth-account-loading .auth-card-form,
+  .auth-split.auth-account-loading .auth-card-forms {
+    position: relative;
+    inset: unset;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    min-height: 0;
+    padding: 0;
+    overflow: visible;
+    transform: none !important;
+  }
+
+  .auth-split.auth-account-loading .split-form.login-form.signin {
+    display: flex !important;
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+  }
+
+  .auth-split.auth-account-loading .split-form [data-slot="skeleton"] {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+@media (width < theme(--breakpoint-lg)) {
   .auth-shell {
     --auth-pad: 24px;
     background: transparent;

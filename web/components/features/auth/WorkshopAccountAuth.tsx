@@ -44,6 +44,7 @@ const GOOGLE_ERROR_KEYS = {
   redirect_mismatch: "googleRedirectMismatch",
   token_failed: "googleTokenFailed",
   account_mismatch: "googleAccountMismatch",
+  webview: "googleWebView",
   generic: "googleGeneric",
 } as const;
 
@@ -97,6 +98,27 @@ export function WorkshopAccountAuth({
   }, [authStatus, router]);
 
   useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    if (!params.toString()) {
+      return;
+    }
+
+    const googleError = params.get("google_error");
+    if (googleError) {
+      const errorKey =
+        GOOGLE_ERROR_KEYS[googleError as keyof typeof GOOGLE_ERROR_KEYS] ??
+        GOOGLE_ERROR_KEYS.generic;
+      setFormError(t(`errors.${errorKey}`));
+    }
+
+    if (authStatus === "anonymous" && params.get("mod") === "kayit") {
+      setMode("kayit");
+    }
+
+    router.replace(AUTH_ACCOUNT_PATH);
+  }, [authStatus, router, t]);
+
+  useEffect(() => {
     if (authStatus !== "anonymous") {
       return;
     }
@@ -108,22 +130,7 @@ export function WorkshopAccountAuth({
       setLoginEmail(remembered);
       setRememberMe(true);
     }
-
-    const params = new URLSearchParams(window.location.search);
-    if (params.get("mod") === "kayit") {
-      setMode("kayit");
-    }
-    const googleError = params.get("google_error");
-    if (googleError) {
-      const errorKey =
-        GOOGLE_ERROR_KEYS[googleError as keyof typeof GOOGLE_ERROR_KEYS] ??
-        GOOGLE_ERROR_KEYS.generic;
-      setFormError(t(`errors.${errorKey}`));
-    }
-    if (window.location.search) {
-      router.replace(AUTH_ACCOUNT_PATH);
-    }
-  }, [authStatus, router, t]);
+  }, [authStatus]);
 
   const loginSchema = useMemo(
     () =>
@@ -200,6 +207,18 @@ export function WorkshopAccountAuth({
         setFormError(t("errors.useGoogleLogin"));
         return;
       }
+      if (code === "NETWORK_ERROR") {
+        setFormError(t("errors.networkError"));
+        return;
+      }
+      if (code === "INTERNAL_ERROR") {
+        setFormError(t("errors.serverUnavailable"));
+        return;
+      }
+      if (code === "VALIDATION_ERROR") {
+        setFormError(t("errors.emailInvalid"));
+        return;
+      }
       setFormError(t("errors.generic"));
     }
   }
@@ -247,8 +266,17 @@ export function WorkshopAccountAuth({
       const result = await register(payload);
       setSubmittedEmail(result.email);
     } catch (error) {
-      if (getApiErrorCode(error) === "EMAIL_EXISTS") {
+      const code = getApiErrorCode(error);
+      if (code === "EMAIL_EXISTS") {
         setFormError(t("errors.emailExists"));
+        return;
+      }
+      if (code === "NETWORK_ERROR") {
+        setFormError(t("errors.networkError"));
+        return;
+      }
+      if (code === "INTERNAL_ERROR") {
+        setFormError(t("errors.serverUnavailable"));
         return;
       }
       setFormError(t("errors.generic"));
@@ -271,11 +299,21 @@ export function WorkshopAccountAuth({
   }
 
   if (authStatus === "authenticated") {
-    return <WorkshopAccountLoading withShell={false} />;
+    return (
+      <WorkshopAccountLoading
+        withShell={false}
+        googleAuthEnabled={googleAuthEnabled}
+      />
+    );
   }
 
   if (authStatus === "unknown" || isLoggingIn || isRegistering) {
-    return <WorkshopAccountLoading withShell={false} />;
+    return (
+      <WorkshopAccountLoading
+        withShell={false}
+        googleAuthEnabled={googleAuthEnabled}
+      />
+    );
   }
 
   return (
