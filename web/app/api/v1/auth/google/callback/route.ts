@@ -1,9 +1,7 @@
-import { cookies } from "next/headers";
 import { AppError } from "@/lib/server/AppError";
 import {
   exchangeGoogleAuthCode,
-  GOOGLE_OAUTH_LOCALE_COOKIE,
-  GOOGLE_OAUTH_STATE_COOKIE,
+  verifySignedGoogleOAuthState,
 } from "@/lib/server/auth/google";
 import {
   redirectAfterGoogleAuth,
@@ -15,74 +13,73 @@ import {
 } from "@/lib/server/auth/cookies";
 import { loginWithGoogle } from "@/lib/server/auth/service";
 import { withPrisma } from "@/lib/server/prisma";
+import { getPublicOrigin } from "@/lib/server/requestOrigin";
 import { routing, type AppLocale } from "@/i18n/routing";
 
-function resolveLocale(value: string | null | undefined): AppLocale {
-  if (value && routing.locales.includes(value as AppLocale)) {
-    return value as AppLocale;
+function mapGoogleAuthErrorParam(error: string): string {
+  if (error === "access_denied") {
+    return "denied";
   }
-  return routing.defaultLocale;
+  if (error === "disallowed_useragent") {
+    return "webview";
+  }
+  return "generic";
 }
 
 export async function GET(request: Request) {
-  const cookieStore = await cookies();
-  const locale = resolveLocale(
-    cookieStore.get(GOOGLE_OAUTH_LOCALE_COOKIE)?.value,
-  );
+  const origin = getPublicOrigin(request);
+  const defaultLocale = routing.defaultLocale;
   const { searchParams } = new URL(request.url);
   const error = searchParams.get("error");
 
   if (error) {
-    const code = error === "access_denied" ? "denied" : "generic";
-    return redirectToGoogleAuthError(locale, code);
+    return redirectToGoogleAuthError(
+      defaultLocale,
+      mapGoogleAuthErrorParam(error),
+      origin,
+    );
   }
 
   const returnedState = searchParams.get("state");
-  const savedState = cookieStore.get(GOOGLE_OAUTH_STATE_COOKIE)?.value;
   const code = searchParams.get("code");
+  const verified = returnedState
+    ? verifySignedGoogleOAuthState(returnedState)
+    : null;
 
-  if (!returnedState || !savedState || returnedState !== savedState || !code) {
-    return redirectToGoogleAuthError(locale, "state_invalid");
+  if (!verified || !code) {
+    return redirectToGoogleAuthError(defaultLocale, "state_invalid", origin);
   }
 
+  const locale: AppLocale = verified.locale;
+
   try {
-    const profile = await exchangeGoogleAuthCode(code);
+    const profile = await exchangeGoogleAuthCode(code, origin);
     const result = await withPrisma(() => loginWithGoogle(profile));
 
-    const response = redirectAfterGoogleAuth(locale);
-    setRefreshCookie(response, result.refreshToken);
-    setSessionHintCookie(response, result.user);
-
-    response.cookies.set(GOOGLE_OAUTH_STATE_COOKIE, "", {
-      httpOnly: true,
-      path: "/api/v1/auth",
-      maxAge: 0,
-    });
-    response.cookies.set(GOOGLE_OAUTH_LOCALE_COOKIE, "", {
-      httpOnly: true,
-      path: "/api/v1/auth",
-      maxAge: 0,
-    });
+    const response = redirectAfterGoogleAuth(locale, origin);
+    const cookieContext = { request };
+    setRefreshCookie(response, result.refreshToken, cookieContext);
+    setSessionHintCookie(response, result.user, cookieContext);
 
     return response;
-  } catch (error) {
-    console.error("Google OAuth callback failed:", error);
+  } catch (callbackError) {
+    console.error("Google OAuth callback failed:", callbackError);
 
-    if (error instanceof AppError) {
-      if (error.code === "GOOGLE_EMAIL_UNVERIFIED") {
-        return redirectToGoogleAuthError(locale, "email_unverified");
+    if (callbackError instanceof AppError) {
+      if (callbackError.code === "GOOGLE_EMAIL_UNVERIFIED") {
+        return redirectToGoogleAuthError(locale, "email_unverified", origin);
       }
-      if (error.code === "GOOGLE_REDIRECT_MISMATCH") {
-        return redirectToGoogleAuthError(locale, "redirect_mismatch");
+      if (callbackError.code === "GOOGLE_REDIRECT_MISMATCH") {
+        return redirectToGoogleAuthError(locale, "redirect_mismatch", origin);
       }
-      if (error.code === "GOOGLE_AUTH_FAILED") {
-        return redirectToGoogleAuthError(locale, "token_failed");
+      if (callbackError.code === "GOOGLE_AUTH_FAILED") {
+        return redirectToGoogleAuthError(locale, "token_failed", origin);
       }
-      if (error.code === "GOOGLE_ACCOUNT_MISMATCH") {
-        return redirectToGoogleAuthError(locale, "account_mismatch");
+      if (callbackError.code === "GOOGLE_ACCOUNT_MISMATCH") {
+        return redirectToGoogleAuthError(locale, "account_mismatch", origin);
       }
     }
 
-    return redirectToGoogleAuthError(locale, "generic");
+    return redirectToGoogleAuthError(locale, "generic", origin);
   }
 }

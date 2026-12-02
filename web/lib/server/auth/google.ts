@@ -1,4 +1,9 @@
-import { createHash, randomBytes } from "node:crypto";
+import {
+  createHmac,
+  randomBytes,
+  timingSafeEqual,
+} from "node:crypto";
+import { routing, type AppLocale } from "@/i18n/routing";
 import { AppError } from "@/lib/server/AppError";
 import { getServerEnv } from "@/lib/server/env";
 import { getGoogleOAuthEnv } from "@/lib/server/auth/googleEnv";
@@ -39,28 +44,61 @@ function requireGoogleOAuthEnv() {
   return env;
 }
 
-export function createGoogleOAuthState(): string {
-  return randomBytes(24).toString("hex");
+function signGoogleOAuthPayload(nonce: string, locale: string): string {
+  const secret = getServerEnv().JWT_ACCESS_SECRET;
+  return createHmac("sha256", secret).update(`${nonce}:${locale}`).digest("base64url");
 }
 
-export function hashGoogleOAuthState(state: string): string {
-  return createHash("sha256").update(state).digest("hex");
+/** Google `state` parametresi — mobilde çerez kaybına dayanıklı imzalı değer. */
+export function createSignedGoogleOAuthState(locale: AppLocale): string {
+  const nonce = randomBytes(16).toString("hex");
+  const sig = signGoogleOAuthPayload(nonce, locale);
+  return `${nonce}.${locale}.${sig}`;
+}
+
+export function verifySignedGoogleOAuthState(
+  state: string,
+): { locale: AppLocale } | null {
+  const parts = state.split(".");
+  if (parts.length !== 3) {
+    return null;
+  }
+
+  const [nonce, localePart, sig] = parts;
+  if (!routing.locales.includes(localePart as AppLocale)) {
+    return null;
+  }
+
+  const expected = signGoogleOAuthPayload(nonce, localePart);
+  const sigBuf = Buffer.from(sig, "base64url");
+  const expectedBuf = Buffer.from(expected, "base64url");
+  if (
+    sigBuf.length !== expectedBuf.length ||
+    !timingSafeEqual(sigBuf, expectedBuf)
+  ) {
+    return null;
+  }
+
+  return { locale: localePart as AppLocale };
 }
 
 export function getGoogleOAuthCookieMaxAge(): number {
   return OAUTH_COOKIE_MAX_AGE;
 }
 
-export function getGoogleRedirectUri(): string {
-  const { APP_URL } = getServerEnv();
-  return `${APP_URL.replace(/\/$/, "")}/api/v1/auth/google/callback`;
+export function getGoogleRedirectUri(origin: string): string {
+  const base = origin.replace(/\/$/, "");
+  return `${base}/api/v1/auth/google/callback`;
 }
 
-export function buildGoogleAuthorizationUrl(state: string): string {
+export function buildGoogleAuthorizationUrl(
+  state: string,
+  origin: string,
+): string {
   const { GOOGLE_CLIENT_ID } = requireGoogleOAuthEnv();
   const params = new URLSearchParams({
     client_id: GOOGLE_CLIENT_ID,
-    redirect_uri: getGoogleRedirectUri(),
+    redirect_uri: getGoogleRedirectUri(origin),
     response_type: "code",
     scope: "openid email profile",
     state,
@@ -72,6 +110,7 @@ export function buildGoogleAuthorizationUrl(state: string): string {
 
 export async function exchangeGoogleAuthCode(
   code: string,
+  origin: string,
 ): Promise<GoogleUserProfile> {
   const { GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET } = requireGoogleOAuthEnv();
 
@@ -79,7 +118,7 @@ export async function exchangeGoogleAuthCode(
     code,
     client_id: GOOGLE_CLIENT_ID,
     client_secret: GOOGLE_CLIENT_SECRET,
-    redirect_uri: getGoogleRedirectUri(),
+    redirect_uri: getGoogleRedirectUri(origin),
     grant_type: "authorization_code",
   });
 

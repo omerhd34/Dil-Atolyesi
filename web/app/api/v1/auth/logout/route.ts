@@ -19,14 +19,16 @@ export async function POST(request: Request) {
       console.error("Logout token revocation failed:", error);
     }
 
+    const cookieContext = { request };
     const response = jsonSuccess({ message: "Logged out" });
-    clearRefreshCookie(response);
-    clearSessionHintCookie(response);
+    clearRefreshCookie(response, cookieContext);
+    clearSessionHintCookie(response, cookieContext);
     return response;
   } catch (error) {
+    const cookieContext = { request };
     const response = handleRouteError(error);
-    clearRefreshCookie(response);
-    clearSessionHintCookie(response);
+    clearRefreshCookie(response, cookieContext);
+    clearSessionHintCookie(response, cookieContext);
     return response;
   }
 }

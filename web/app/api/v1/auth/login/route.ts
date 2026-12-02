@@ -19,8 +19,9 @@ export async function POST(request: Request) {
       refreshToken: result.refreshToken,
     });
 
-    setRefreshCookie(response, result.refreshToken);
-    setSessionHintCookie(response, result.user);
+    const cookieContext = { request };
+    setRefreshCookie(response, result.refreshToken, cookieContext);
+    setSessionHintCookie(response, result.user, cookieContext);
     return response;
   } catch (error) {
     return handleRouteError(error);
