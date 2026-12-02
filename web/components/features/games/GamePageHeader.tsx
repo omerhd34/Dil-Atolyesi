@@ -20,9 +20,11 @@ export function GamePageHeader({ translationKey }: GamePageHeaderProps) {
         <ArrowLeft className="size-4" aria-hidden />
         {t("backToGames")}
       </ButtonLink>
-      <div className="space-y-1">
+      <div className="space-y-2">
         <h1 className="page-title">{title}</h1>
-        <p className="page-subtitle mt-0 max-w-none">{description}</p>
+        <p className="page-subtitle mt-0 max-w-2xl text-pretty">
+          {description}
+        </p>
       </div>
     </header>
   );

@@ -78,9 +78,8 @@ export function GameHangmanSession({ rounds }: GameHangmanSessionProps) {
       <GameSessionHeader
         roundNumber={index + 1}
         totalRounds={rounds.length}
-        stepLabel={t("hangmanInstruction")}
+        stepLabel={t("hangmanStepPrompt")}
         hintText={extraHint}
-        hintFallbackKey="hangman"
         hintOpen={hintOpen}
         onHintToggle={() => setHintOpen((v) => !v)}
       />

@@ -10,7 +10,6 @@ import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseChe
 import { InstantMultipleChoiceOptions } from "@/components/features/exercises/InstantMultipleChoiceOptions";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import type { MultipleChoiceExercise } from "@/data/grammar/types";
-import type { GameHintFallbackKey } from "@/lib/games/gameHintFallbacks";
 import { multipleChoiceSpeakText } from "@/lib/exerciseSpeakText";
 import { cn } from "@/lib/utils";
 
@@ -24,7 +23,6 @@ type GameMcSessionProps = {
   rounds: MultipleChoiceExercise[];
   copy: GameMcSessionCopy;
   optionsClassName?: string;
-  hintFallbackKey: GameHintFallbackKey;
   renderPrompt?: (exercise: MultipleChoiceExercise) => ReactNode;
 };
 
@@ -32,7 +30,6 @@ export function GameMcSession({
   rounds,
   copy,
   optionsClassName,
-  hintFallbackKey,
   renderPrompt,
 }: GameMcSessionProps) {
   const t = useTranslations("Games");
@@ -56,6 +53,11 @@ export function GameMcSession({
   const listenWord = multipleChoiceSpeakText(exercise);
   const selectPromptId = `${exercise.id}-mc-prompt`;
   const hintText = exercise.hint?.trim() ?? "";
+  const promptNode = renderPrompt ? (
+    renderPrompt(exercise)
+  ) : (
+    <LessonBoldText text={exercise.prompt} />
+  );
 
   function goTo(nextIndex: number) {
     setIndex(nextIndex);
@@ -73,41 +75,38 @@ export function GameMcSession({
 
   return (
     <div className={GAME_SESSION_CARD_CLASS}>
-      <GameSessionHeader
-        roundNumber={index + 1}
-        totalRounds={rounds.length}
-        stepLabel={copy.stepPrompt}
-        prompt={
-          renderPrompt ? undefined : <LessonBoldText text={exercise.prompt} />
-        }
-        listenText={checked ? listenWord : null}
-        hintText={hintText}
-        hintFallbackKey={hintFallbackKey}
-        hintOpen={hintOpen}
-        onHintToggle={() => setHintOpen((value) => !value)}
-      />
-
-      {renderPrompt ? renderPrompt(exercise) : null}
-
       <p id={selectPromptId} className="sr-only">
         {copy.stepPrompt} {exercise.prompt}
       </p>
 
-      <InstantMultipleChoiceOptions
-        options={exercise.options}
-        correctIndex={exercise.correctIndex}
-        selected={selected}
-        revealed={checked}
-        onSelect={(optionIndex) => {
-          if (checked) {
-            return;
-          }
-          setSelected(optionIndex);
-        }}
-        labelledBy={selectPromptId}
-        optionsAriaLabel={tTopic("optionsAria")}
-        className={cn(optionsClassName)}
-      />
+      <div className="flex flex-col gap-3">
+        <GameSessionHeader
+          roundNumber={index + 1}
+          totalRounds={rounds.length}
+          stepLabel={copy.stepPrompt}
+          prompt={promptNode}
+          listenText={checked ? listenWord : null}
+          hintText={hintText}
+          hintOpen={hintOpen}
+          onHintToggle={() => setHintOpen((value) => !value)}
+        />
+
+        <InstantMultipleChoiceOptions
+          options={exercise.options}
+          correctIndex={exercise.correctIndex}
+          selected={selected}
+          revealed={checked}
+          onSelect={(optionIndex) => {
+            if (checked) {
+              return;
+            }
+            setSelected(optionIndex);
+          }}
+          labelledBy={selectPromptId}
+          optionsAriaLabel={tTopic("optionsAria")}
+          className={cn(optionsClassName)}
+        />
+      </div>
 
       {checked && !isCorrect ? (
         <p

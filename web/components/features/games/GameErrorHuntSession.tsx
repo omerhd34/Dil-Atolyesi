@@ -52,7 +52,6 @@ export function GameErrorHuntSession({ rounds }: GameErrorHuntSessionProps) {
         stepLabel={t("errorHuntInstruction")}
         listenText={revealed ? listenText : null}
         hintText={hintText}
-        hintFallbackKey="errorHunt"
         hintOpen={hintOpen}
         onHintToggle={() => setHintOpen((v) => !v)}
       />

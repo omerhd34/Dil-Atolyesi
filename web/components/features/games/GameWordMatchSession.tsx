@@ -52,7 +52,7 @@ export function GameWordMatchSession({ rounds }: GameWordMatchSessionProps) {
       <GameSessionHeader
         roundNumber={index + 1}
         totalRounds={rounds.length}
-        stepLabel={t("wordMatchInstruction")}
+        stepLabel={t("wordMatchStepPrompt")}
       />
 
       <ListeningMatchingBlock

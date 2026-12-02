@@ -61,7 +61,6 @@ export function GamePictureWordSession({
         totalRounds={rounds.length}
         stepLabel={t("pictureWordStepPrompt")}
         hintText={hintText}
-        hintFallbackKey="pictureWord"
         hintOpen={hintOpen}
         onHintToggle={() => setHintOpen((value) => !value)}
       />
@@ -98,15 +97,13 @@ export function GamePictureWordSession({
 
       {checked && !isCorrect ? (
         <p
-          className="rounded-xl border border-rose-500/50 bg-rose-500/10 px-4 py-3 text-sm font-medium text-rose-900 dark:text-rose-100"
+          className="text-sm font-medium text-muted-foreground"
           role="status"
           aria-live="polite"
         >
-          <span className="text-muted-foreground">
-            {t("mcGameWrong", {
-              answer: round.options[round.correctIndex] ?? "",
-            })}
-          </span>
+          {t("mcGameWrong", {
+            answer: round.options[round.correctIndex] ?? "",
+          })}
         </p>
       ) : null}
       {checked && isCorrect ? (

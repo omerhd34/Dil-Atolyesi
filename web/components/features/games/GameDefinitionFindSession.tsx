@@ -230,26 +230,23 @@ export function GameDefinitionFindSession({
       <GameSessionHeader
         roundNumber={index + 1}
         totalRounds={rounds.length}
-        stepLabel={
-          <span className="inline-flex flex-wrap items-center gap-2">
-            {t("definitionFindPrompt")}
-            <Badge
-              variant="outline"
-              className="border-teal-500/50 bg-teal-500/10 font-medium text-teal-800 dark:text-teal-200"
-            >
-              {round.posTr}
-            </Badge>
-          </span>
-        }
+        stepLabel={t("definitionFindPrompt")}
         hintText={round.hint ?? ""}
-        hintFallbackKey="definitionFind"
         hintOpen={hintOpen}
         onHintToggle={() => setHintOpen((value) => !value)}
       />
 
-      <p className="text-lg leading-snug font-semibold text-foreground">
-        {round.definitionEn}
-      </p>
+      <div className="flex flex-wrap items-start gap-2">
+        <Badge
+          variant="outline"
+          className="shrink-0 border-teal-500/50 bg-teal-500/10 font-medium text-teal-800 dark:text-teal-200"
+        >
+          {round.posTr}
+        </Badge>
+        <p className="min-w-0 flex-1 text-lg leading-snug font-semibold text-foreground">
+          {round.definitionEn}
+        </p>
+      </div>
 
       <div
         className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2"

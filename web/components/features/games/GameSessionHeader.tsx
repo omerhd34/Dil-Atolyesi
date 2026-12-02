@@ -7,23 +7,36 @@ import { ExerciseListenWordButton } from "@/components/features/exercises/Exerci
 import { LessonBoldText } from "@/components/features/topics/LessonBoldText";
 import { Button } from "@/components/ui/Button";
 import {
+  GAME_ROUND_BADGE_CLASS,
   GAME_ROUND_PILL_CLASS,
-  GAME_STEP_BADGE_CLASS,
+  GAME_STEP_PROMPT_CLASS,
 } from "@/components/features/games/gameSessionLayout";
-import type { GameHintFallbackKey } from "@/lib/games/gameHintFallbacks";
 
 type GameSessionHeaderProps = {
   roundNumber: number;
   totalRounds: number;
-  stepLabel: ReactNode;
+  stepLabel?: ReactNode;
   prompt?: ReactNode;
   listenText?: string | null;
   hintText?: string;
-  hintFallbackKey?: GameHintFallbackKey;
   hintOpen?: boolean;
   onHintToggle?: () => void;
   trailing?: ReactNode;
 };
+
+function renderStepLabel(stepLabel: ReactNode): ReactNode {
+  if (stepLabel == null) {
+    return null;
+  }
+  if (typeof stepLabel === "string") {
+    const trimmed = stepLabel.trim();
+    if (!trimmed) {
+      return null;
+    }
+    return <span className={GAME_STEP_PROMPT_CLASS}>{trimmed}</span>;
+  }
+  return stepLabel;
+}
 
 export function GameSessionHeader({
   roundNumber,
@@ -32,7 +45,6 @@ export function GameSessionHeader({
   prompt,
   listenText,
   hintText = "",
-  hintFallbackKey,
   hintOpen = false,
   onHintToggle,
   trailing,
@@ -40,47 +52,50 @@ export function GameSessionHeader({
   const t = useTranslations("Games");
   const tExercises = useTranslations("Exercises");
 
-  const resolvedHint =
-    hintText.trim() ||
-    (hintFallbackKey ? t(`hintFallback.${hintFallbackKey}`) : "");
+  const resolvedHint = hintText.trim();
+  const hasHint = resolvedHint.length > 0;
+  const stepPrompt = renderStepLabel(stepLabel);
+
+  const toolbar = (
+    <div className="flex shrink-0 flex-wrap items-center justify-end gap-2">
+      {trailing}
+      {listenText ? <ExerciseListenWordButton text={listenText} /> : null}
+      {hasHint && onHintToggle ? (
+        <Button
+          type="button"
+          size="sm"
+          variant={hintOpen ? "default" : "outline"}
+          className="border-sky-500/50 text-sky-700 dark:border-sky-400/40 dark:text-sky-300"
+          aria-expanded={hintOpen}
+          onClick={onHintToggle}
+        >
+          <Lightbulb className="size-4" aria-hidden />
+          {tExercises("hint")}
+        </Button>
+      ) : null}
+      <span className={GAME_ROUND_PILL_CLASS}>
+        {t("roundProgress", { current: roundNumber, total: totalRounds })}
+      </span>
+    </div>
+  );
 
   return (
-    <>
-      <div className="flex flex-wrap items-start justify-between gap-3">
-        <div className="min-w-0 flex-1 space-y-2">
-          <p className="text-sm text-muted-foreground">
-            <span className={GAME_STEP_BADGE_CLASS}>{roundNumber}</span>
-            {stepLabel}
-          </p>
-          {prompt ? (
-            <div className="text-lg font-semibold leading-snug text-foreground">
-              {prompt}
-            </div>
-          ) : null}
+    <div className="space-y-3">
+      <div className="flex items-start justify-between gap-3">
+        <div className="flex min-w-0 flex-1 flex-wrap items-center gap-2 sm:gap-3">
+          <span className={GAME_ROUND_BADGE_CLASS}>{roundNumber}</span>
+          {stepPrompt}
         </div>
-        <div className="flex shrink-0 flex-wrap items-center justify-end gap-2">
-          {trailing}
-          {listenText ? <ExerciseListenWordButton text={listenText} /> : null}
-          {onHintToggle ? (
-            <Button
-              type="button"
-              size="sm"
-              variant={hintOpen ? "default" : "outline"}
-              className="border-sky-500/50 text-sky-700 dark:border-sky-400/40 dark:text-sky-300"
-              aria-expanded={hintOpen}
-              onClick={onHintToggle}
-            >
-              <Lightbulb className="size-4" aria-hidden />
-              {tExercises("hint")}
-            </Button>
-          ) : null}
-          <span className={GAME_ROUND_PILL_CLASS}>
-            {t("roundProgress", { current: roundNumber, total: totalRounds })}
-          </span>
-        </div>
+        {toolbar}
       </div>
 
-      {hintOpen && resolvedHint ? (
+      {prompt ? (
+        <div className="text-base font-semibold leading-snug text-foreground">
+          {prompt}
+        </div>
+      ) : null}
+
+      {hasHint && hintOpen ? (
         <div
           role="note"
           className="flex gap-3 rounded-2xl border border-orange-300/60 bg-orange-100/95 px-4 py-3 text-sm leading-relaxed text-orange-950 dark:border-orange-700/45 dark:bg-orange-950/40 dark:text-orange-50"
@@ -94,6 +109,6 @@ export function GameSessionHeader({
           </div>
         </div>
       ) : null}
-    </>
+    </div>
   );
 }

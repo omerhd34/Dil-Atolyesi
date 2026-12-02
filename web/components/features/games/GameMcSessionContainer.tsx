@@ -2,11 +2,10 @@
 
 import { useTranslations } from "next-intl";
 import { GameMcSession } from "@/components/features/games/GameMcSession";
+import { GameReadingDetailPrompt } from "@/components/features/games/GameReadingDetailPrompt";
 import { GameTransformationPrompt } from "@/components/features/games/GameTransformationPrompt";
 import type { GameId } from "@/data/games/catalog";
 import type { MultipleChoiceExercise } from "@/data/grammar/types";
-import { mcGameHintFallbackKey } from "@/lib/games/gameHintFallbacks";
-
 const MC_GAME_COPY: Record<
   string,
   { stepPromptKey: string; correctKey: string }
@@ -25,6 +24,14 @@ const MC_GAME_COPY: Record<
   },
   "reading-headline": {
     stepPromptKey: "readingHeadlineStepPrompt",
+    correctKey: "mcGameCorrect",
+  },
+  "reading-detail": {
+    stepPromptKey: "readingDetailStepPrompt",
+    correctKey: "mcGameCorrect",
+  },
+  "reading-verify": {
+    stepPromptKey: "readingVerifyStepPrompt",
     correctKey: "mcGameCorrect",
   },
   "listening-catch": {
@@ -64,11 +71,12 @@ export function GameMcSessionContainer({
         correct: t(keys.correctKey as "tenseFinderCorrect"),
         wrongKey: "mcGameWrong",
       }}
-      hintFallbackKey={mcGameHintFallbackKey(gameId)}
       renderPrompt={
         gameId === "tense-changer"
           ? (exercise) => <GameTransformationPrompt text={exercise.prompt} />
-          : undefined
+          : gameId === "reading-detail"
+            ? (exercise) => <GameReadingDetailPrompt text={exercise.prompt} />
+            : undefined
       }
     />
   );

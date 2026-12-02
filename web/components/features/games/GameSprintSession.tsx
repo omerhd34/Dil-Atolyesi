@@ -81,20 +81,30 @@ export function GameSprintSession({ rounds }: GameSprintSessionProps) {
     return null;
   }
 
+  const timerPill = (
+    <span className={`${GAME_ROUND_PILL_CLASS} inline-flex items-center gap-1`}>
+      <Timer className="size-3.5" aria-hidden />
+      {t("sprintTimeLeft", { seconds: secondsLeft })}
+    </span>
+  );
+
   return (
     <div className={GAME_SESSION_CARD_CLASS}>
-      <div className="flex flex-wrap items-start justify-end gap-3">
-        <span
-          className={`${GAME_ROUND_PILL_CLASS} inline-flex items-center gap-1`}
-        >
-          <Timer className="size-3.5" aria-hidden />
-          {t("sprintTimeLeft", { seconds: secondsLeft })}
-        </span>
-      </div>
       {!started ? (
-        <Button type="button" onClick={handleStart}>
-          {t("sprintStart")}
-        </Button>
+        <>
+          <GameSessionHeader
+            roundNumber={1}
+            totalRounds={order.length}
+            stepLabel={t("sprintStepPrompt")}
+            trailing={timerPill}
+          />
+          <p className="text-sm text-muted-foreground">
+            {t("sprintInstruction")}
+          </p>
+          <Button type="button" onClick={handleStart}>
+            {t("sprintStart")}
+          </Button>
+        </>
       ) : (
         <>
           <p className="text-sm font-medium">{t("sprintScore", { score })}</p>
@@ -107,13 +117,13 @@ export function GameSprintSession({ rounds }: GameSprintSessionProps) {
               <GameSessionHeader
                 roundNumber={(index % order.length) + 1}
                 totalRounds={order.length}
-                stepLabel={t("sprintInstruction")}
+                stepLabel={t("sprintStepPrompt")}
                 prompt={current.prompt}
                 listenText={null}
                 hintText={current.hint?.trim() ?? ""}
-                hintFallbackKey="sprint"
                 hintOpen={hintOpen}
                 onHintToggle={() => setHintOpen((v) => !v)}
+                trailing={timerPill}
               />
               <InstantMultipleChoiceOptions
                 options={current.options}

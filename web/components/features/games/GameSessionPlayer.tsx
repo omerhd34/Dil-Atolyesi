@@ -23,6 +23,8 @@ const MC_GAME_IDS = new Set<GameId>([
   "tense-changer",
   "meaning-choice",
   "reading-headline",
+  "reading-detail",
+  "reading-verify",
   "listening-catch",
   "writing-bridge",
   "speaking-match",

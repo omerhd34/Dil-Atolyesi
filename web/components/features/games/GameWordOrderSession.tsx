@@ -250,7 +250,6 @@ export function GameWordOrderSession({ rounds }: GameWordOrderSessionProps) {
         prompt={<BoldMessageText text={round.promptTr} />}
         listenText={revealed ? listenText : null}
         hintText={hintText}
-        hintFallbackKey="sentenceBuild"
         hintOpen={hintOpen}
         onHintToggle={() => setHintOpen((v) => !v)}
       />

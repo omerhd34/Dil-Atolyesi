@@ -65,10 +65,9 @@ export function GameSentenceRepairSession({
       <GameSessionHeader
         roundNumber={index + 1}
         totalRounds={rounds.length}
-        stepLabel={<BoldMessageText text={t("sentenceRepairIncorrectLabel")} />}
+        stepLabel={t("sentenceRepairStepPrompt")}
         listenText={checked ? listenWord : null}
         hintText={hintText}
-        hintFallbackKey="sentenceRepair"
         hintOpen={hintOpen}
         onHintToggle={() => setHintOpen((v) => !v)}
       />
