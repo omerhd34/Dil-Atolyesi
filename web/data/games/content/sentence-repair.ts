@@ -153,7 +153,7 @@ export const sentenceRepairByLevel = buildMcByLevel({
       0,
       {
         speakText: "These are my keys.",
-        hint: "Kelime sırasını ve eksik/fazla öğeleri kontrol et.",
+        hint: "Çoğul **keys** ile **These are** kullanılır; **This** yalnızca tekil isimlerle (**This is**) gelir.",
       },
     ),
     mc(
@@ -163,7 +163,7 @@ export const sentenceRepairByLevel = buildMcByLevel({
       0,
       {
         speakText: "Those are my friends.",
-        hint: "Kelime sırasını ve eksik/fazla öğeleri kontrol et.",
+        hint: "Çoğul **friends** için **Those are** gerekir; **Those is** öznenin sayısıyla uyuşmaz.",
       },
     ),
     mc(

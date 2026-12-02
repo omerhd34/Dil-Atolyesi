@@ -22,7 +22,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["loud", "music", "I", "the", "cannot", "hear"],
       answer: ["I", "cannot", "hear", "the", "loud", "music"],
       promptTr: "Yüksek sesli müziği duyamıyorum.",
-      hint: "Türkçe «Yüksek sesli müziği duyamıyorum.» — İngilizce sıra **I cannot hear the…** ile başlar.",
+      hint: "**I cannot** ile başlar.",
     },
     {
       id: "sb-a1-3",
@@ -36,7 +36,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["my", "brother", "This", "is"],
       answer: ["This", "is", "my", "brother"],
       promptTr: "Bu benim erkek kardeşim.",
-      hint: "Türkçe «Bu benim erkek kardeşim.» — İngilizce sıra **This is my brother** ile başlar.",
+      hint: "**This is** ile başlar.",
     },
     {
       id: "sb-a1-5",
@@ -64,14 +64,14 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["under", "cat", "is", "the", "The", "table"],
       answer: ["The", "cat", "is", "under", "the", "table"],
       promptTr: "Kedi masanın altında.",
-      hint: "Türkçe «Kedi masanın altında.» — İngilizce sıra **The cat is under…** ile başlar.",
+      hint: "**The cat is** ile başlar.",
     },
     {
       id: "sb-a1-10",
       words: ["have", "two", "sisters", "I"],
       answer: ["I", "have", "two", "sisters"],
       promptTr: "İki kız kardeşim var.",
-      hint: "Türkçe «İki kız kardeşim var.» — İngilizce sıra **I have two sisters** ile başlar.",
+      hint: "**I have** ile başlar.",
     },
     {
       id: "sb-a1-11",
@@ -92,14 +92,14 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["My", "is", "Ali", "name"],
       answer: ["My", "name", "is", "Ali"],
       promptTr: "Benim adım Ali.",
-      hint: "Türkçe «Benim adım Ali.» — İngilizce sıra **My name is Ali** ile başlar.",
+      hint: "**My name** ile başlar.",
     },
     {
       id: "sb-a1-14",
       words: ["red", "like", "apples", "I"],
       answer: ["I", "like", "red", "apples"],
       promptTr: "Kırmızı elmaları severim.",
-      hint: "Türkçe «Kırmızı elmaları severim.» — İngilizce sıra **I like red apples** ile başlar.",
+      hint: "**I like** ile başlar.",
     },
     {
       id: "sb-a1-15",
@@ -169,7 +169,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["swim", "can", "I"],
       answer: ["I", "can", "swim"],
       promptTr: "Yüzebilirim.",
-      hint: "Türkçe «Yüzebilirim.» — İngilizce sıra **I can swim** ile başlar.",
+      hint: "**I can** ile başlar.",
     },
     {
       id: "sb-a1-25",
@@ -190,7 +190,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["He", "a", "car", "new", "has"],
       answer: ["He", "has", "a", "new", "car"],
       promptTr: "Onun yeni bir arabası var.",
-      hint: "Türkçe «Onun yeni bir arabası var.» — İngilizce sıra **He has a new…** ile başlar.",
+      hint: "**He has** ile başlar.",
     },
     {
       id: "sb-a1-28",
@@ -204,7 +204,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["the", "window", "please", "Open"],
       answer: ["Open", "the", "window", "please"],
       promptTr: "Lütfen pencereyi aç.",
-      hint: "Türkçe «Lütfen pencereyi aç.» — İngilizce sıra **Open the window please** ile başlar.",
+      hint: "**Open** ile başlar.",
     },
     {
       id: "sb-a1-30",
@@ -225,7 +225,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["The", "is", "today", "late", "bus"],
       answer: ["The", "bus", "is", "late", "today"],
       promptTr: "Otobüs bugün geç.",
-      hint: "Türkçe «Otobüs bugün geç.» — İngilizce sıra **The bus is late…** ile başlar.",
+      hint: "**The bus** ile başlar.",
     },
     {
       id: "sb-a1-33",
@@ -239,7 +239,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["want", "water", "I", "some"],
       answer: ["I", "want", "some", "water"],
       promptTr: "Biraz su istiyorum.",
-      hint: "Türkçe «Biraz su istiyorum.» — İngilizce sıra **I want some water** ile başlar.",
+      hint: "**I want** ile başlar.",
     },
     {
       id: "sb-a1-35",
@@ -253,7 +253,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["well", "My", "cooks", "very", "mother"],
       answer: ["My", "mother", "cooks", "very", "well"],
       promptTr: "Annem çok iyi yemek yapar.",
-      hint: "Türkçe «Annem çok iyi yemek yapar.» — İngilizce sıra **My mother cooks very…** ile başlar.",
+      hint: "**My mother** ile başlar.",
     },
     {
       id: "sb-a1-37",
@@ -281,14 +281,14 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["hot", "is", "sun", "The"],
       answer: ["The", "sun", "is", "hot"],
       promptTr: "Güneş sıcak.",
-      hint: "Türkçe «Güneş sıcak.» — İngilizce sıra **The sun is hot** ile başlar.",
+      hint: "**The sun** ile başlar.",
     },
     {
       id: "sb-a1-41",
       words: ["a", "garden", "We", "small", "have"],
       answer: ["We", "have", "a", "small", "garden"],
       promptTr: "Küçük bir bahçemiz var.",
-      hint: "Türkçe «Küçük bir bahçemiz var.» — İngilizce sıra **We have a small…** ile başlar.",
+      hint: "**We have** ile başlar.",
     },
     {
       id: "sb-a1-42",
@@ -309,7 +309,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["family", "I", "my", "love"],
       answer: ["I", "love", "my", "family"],
       promptTr: "Ailemi seviyorum.",
-      hint: "Türkçe «Ailemi seviyorum.» — İngilizce sıra **I love my family** ile başlar.",
+      hint: "**I love** ile başlar.",
     },
     {
       id: "sb-a1-45",
@@ -323,7 +323,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["black", "hair", "has", "long", "She"],
       answer: ["She", "has", "long", "black", "hair"],
       promptTr: "Onun uzun siyah saçları var.",
-      hint: "Türkçe «Onun uzun siyah saçları var.» — İngilizce sıra **She has long black…** ile başlar.",
+      hint: "**She has** ile başlar.",
     },
     {
       id: "sb-a1-47",
@@ -351,7 +351,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["These", "are", "very", "shoes", "cheap"],
       answer: ["These", "shoes", "are", "very", "cheap"],
       promptTr: "Bu ayakkabılar çok ucuz.",
-      hint: "Türkçe «Bu ayakkabılar çok ucuz.» — İngilizce sıra **These shoes are very…** ile başlar.",
+      hint: "**These shoes** ile başlar.",
     },
   ],
 
@@ -368,7 +368,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["been", "have", "I", "to", "London", "never"],
       answer: ["I", "have", "never", "been", "to", "London"],
       promptTr: "Hiç Londra'da bulunmadım.",
-      hint: "Türkçe «Hiç Londra'da bulunmadım.» — İngilizce sıra **I have never been…** ile başlar.",
+      hint: "**I have** ile başlar.",
     },
     {
       id: "sb-a2-3",
@@ -382,7 +382,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["than", "better", "is", "This", "that", "one"],
       answer: ["This", "one", "is", "better", "than", "that"],
       promptTr: "Bu, şundan daha iyi.",
-      hint: "Türkçe «Bu, şundan daha iyi.» — İngilizce sıra **This one is better…** ile başlar.",
+      hint: "**This one** ile başlar.",
     },
     {
       id: "sb-a2-5",
@@ -403,7 +403,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["watching", "TV", "when", "called", "I", "was", "She"],
       answer: ["She", "was", "watching", "TV", "when", "I", "called"],
       promptTr: "Ben aradığımda o televizyon izliyordu.",
-      hint: "Türkçe «Ben aradığımda o televizyon izliyordu.» — İngilizce sıra **She was watching TV…** ile başlar.",
+      hint: "**She was** ile başlar.",
     },
     {
       id: "sb-a2-8",
@@ -417,7 +417,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["should", "leave", "before", "it", "rains", "We"],
       answer: ["We", "should", "leave", "before", "it", "rains"],
       promptTr: "Yağmur yağmadan önce çıkmalıyız.",
-      hint: "Türkçe «Yağmur yağmadan önce çıkmalıyız.» — İngilizce sıra **We should leave before…** ile başlar.",
+      hint: "**We should** ile başlar.",
     },
     {
       id: "sb-a2-10",
@@ -431,7 +431,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["for", "I", "years", "have", "here", "five", "lived"],
       answer: ["I", "have", "lived", "here", "for", "five", "years"],
       promptTr: "Beş yıldır burada yaşıyorum.",
-      hint: "Türkçe «Beş yıldır burada yaşıyorum.» — İngilizce sıra **I have lived here…** ile başlar.",
+      hint: "**I have** ile başlar.",
     },
     {
       id: "sb-a2-12",
@@ -452,7 +452,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["is", "phone", "more", "expensive", "My", "than", "yours"],
       answer: ["My", "phone", "is", "more", "expensive", "than", "yours"],
       promptTr: "Benim telefonum seninkinden daha pahalı.",
-      hint: "Türkçe «Benim telefonum seninkinden daha pahalı.» — İngilizce sıra **My phone is more…** ile başlar.",
+      hint: "**My phone** ile başlar.",
     },
     {
       id: "sb-a2-15",
@@ -466,14 +466,14 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["play", "well", "She", "very", "can", "the", "piano"],
       answer: ["She", "can", "play", "the", "piano", "very", "well"],
       promptTr: "O piyanoyu çok iyi çalabilir.",
-      hint: "Türkçe «O piyanoyu çok iyi çalabilir.» — İngilizce sıra **She can play the…** ile başlar.",
+      hint: "**She can** ile başlar.",
     },
     {
       id: "sb-a2-17",
       words: ["finish", "today", "work", "We", "must", "this"],
       answer: ["We", "must", "finish", "this", "work", "today"],
       promptTr: "Bu işi bugün bitirmeliyiz.",
-      hint: "Türkçe «Bu işi bugün bitirmeliyiz.» — İngilizce sıra **We must finish this…** ile başlar.",
+      hint: "**We must** ile başlar.",
     },
     {
       id: "sb-a2-18",
@@ -494,14 +494,14 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["his", "just", "homework", "He", "finished", "has"],
       answer: ["He", "has", "just", "finished", "his", "homework"],
       promptTr: "O ödevini yeni bitirdi.",
-      hint: "Türkçe «O ödevini yeni bitirdi.» — İngilizce sıra **He has just finished…** ile başlar.",
+      hint: "**He has** ile başlar.",
     },
     {
       id: "sb-a2-21",
       words: ["I", "bought", "for", "my", "a", "present", "friend"],
       answer: ["I", "bought", "a", "present", "for", "my", "friend"],
       promptTr: "Arkadaşım için bir hediye aldım.",
-      hint: "Türkçe «Arkadaşım için bir hediye aldım.» — İngilizce sıra **I bought a present…** ile başlar.",
+      hint: "**I bought** ile başlar.",
     },
     {
       id: "sb-a2-22",
@@ -536,14 +536,14 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["swim", "to", "too", "was", "It", "cold"],
       answer: ["It", "was", "too", "cold", "to", "swim"],
       promptTr: "Yüzmek için çok soğuktu.",
-      hint: "Türkçe «Yüzmek için çok soğuktu.» — İngilizce sıra **It was too cold…** ile başlar.",
+      hint: "**It was** ile başlar.",
     },
     {
       id: "sb-a2-27",
       words: ["dinner", "will", "call", "you", "I", "after"],
       answer: ["I", "will", "call", "you", "after", "dinner"],
       promptTr: "Akşam yemeğinden sonra seni arayacağım.",
-      hint: "Türkçe «Akşam yemeğinden sonra seni arayacağım.» — İngilizce sıra **I will call you…** ile başlar.",
+      hint: "**I will** ile başlar.",
     },
     {
       id: "sb-a2-28",
@@ -564,7 +564,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["sister", "has", "eaten", "sushi", "never", "My"],
       answer: ["My", "sister", "has", "never", "eaten", "sushi"],
       promptTr: "Kız kardeşim hiç suşi yemedi.",
-      hint: "Türkçe «Kız kardeşim hiç suşi yemedi.» — İngilizce sıra **My sister has never…** ile başlar.",
+      hint: "**My sister has** ile başlar.",
     },
     {
       id: "sb-a2-31",
@@ -578,21 +578,21 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["I", "going", "is", "snow", "to", "it", "think"],
       answer: ["I", "think", "it", "is", "going", "to", "snow"],
       promptTr: "Sanırım kar yağacak.",
-      hint: "Türkçe «Sanırım kar yağacak.» — İngilizce sıra **I think it is…** ile başlar.",
+      hint: "**I think** ile başlar.",
     },
     {
       id: "sb-a2-33",
       words: ["a", "gave", "me", "She", "book", "nice", "very"],
       answer: ["She", "gave", "me", "a", "very", "nice", "book"],
       promptTr: "Bana çok güzel bir kitap verdi.",
-      hint: "Türkçe «Bana çok güzel bir kitap verdi.» — İngilizce sıra **She gave me a…** ile başlar.",
+      hint: "**She gave** ile başlar.",
     },
     {
       id: "sb-a2-34",
       words: ["beach", "the", "summer", "to", "went", "We", "last"],
       answer: ["We", "went", "to", "the", "beach", "last", "summer"],
       promptTr: "Geçen yaz plaja gittik.",
-      hint: "Türkçe «Geçen yaz plaja gittik.» — İngilizce sıra **We went to the…** ile başlar.",
+      hint: "**We went** ile başlar.",
     },
     {
       id: "sb-a2-35",
@@ -606,7 +606,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["He", "to", "exam", "the", "hard", "worked", "pass"],
       answer: ["He", "worked", "hard", "to", "pass", "the", "exam"],
       promptTr: "Sınavı geçmek için çok çalıştı.",
-      hint: "Türkçe «Sınavı geçmek için çok çalıştı.» — İngilizce sıra **He worked hard to…** ile başlar.",
+      hint: "**He worked** ile başlar.",
     },
     {
       id: "sb-a2-37",
@@ -627,7 +627,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["You", "more", "water", "should", "drink"],
       answer: ["You", "should", "drink", "more", "water"],
       promptTr: "Daha fazla su içmelisin.",
-      hint: "Türkçe «Daha fazla su içmelisin.» — İngilizce sıra **You should drink more…** ile başlar.",
+      hint: "**You should** ile başlar.",
     },
     {
       id: "sb-a2-40",
@@ -648,7 +648,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["me", "is", "than", "My", "brother", "older"],
       answer: ["My", "brother", "is", "older", "than", "me"],
       promptTr: "Erkek kardeşim benden büyük.",
-      hint: "Türkçe «Erkek kardeşim benden büyük.» — İngilizce sıra **My brother is older…** ile başlar.",
+      hint: "**My brother** ile başlar.",
     },
     {
       id: "sb-a2-43",
@@ -669,7 +669,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["taxi", "station", "Let", "take", "us", "a", "the", "to"],
       answer: ["Let", "us", "take", "a", "taxi", "to", "the", "station"],
       promptTr: "İstasyona taksiyle gidelim.",
-      hint: "Türkçe «İstasyona taksiyle gidelim.» — İngilizce sıra **Let us take a…** ile başlar.",
+      hint: "**Let us** ile başlar.",
     },
     {
       id: "sb-a2-46",
@@ -697,7 +697,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["umbrella", "forgot", "bring", "my", "to", "I"],
       answer: ["I", "forgot", "to", "bring", "my", "umbrella"],
       promptTr: "Şemsiyemi getirmeyi unuttum.",
-      hint: "Türkçe «Şemsiyemi getirmeyi unuttum.» — İngilizce sıra **I forgot to bring…** ile başlar.",
+      hint: "**I forgot** ile başlar.",
     },
     {
       id: "sb-a2-50",
@@ -714,7 +714,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["been", "has", "working", "She", "here", "since", "2020"],
       answer: ["She", "has", "been", "working", "here", "since", "2020"],
       promptTr: "2020'den beri burada çalışıyor.",
-      hint: "Türkçe «2020'den beri burada çalışıyor.» — İngilizce sıra **She has been working…** ile başlar.",
+      hint: "**She has been working** ile başlar.",
     },
     {
       id: "sb-b1-2",
@@ -731,14 +731,14 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
         "earlier",
       ],
       promptTr: "Daha önce bilseydim arardım.",
-      hint: "Türkçe «Daha önce bilseydim arardım.» — İngilizce sıra **I would have called…** ile başlar.",
+      hint: "**I would have** ile başlar.",
     },
     {
       id: "sb-b1-3",
       words: ["being", "built", "is", "A", "hospital", "new", "nearby"],
       answer: ["A", "new", "hospital", "is", "being", "built", "nearby"],
       promptTr: "Yakında yeni bir hastane inşa ediliyor.",
-      hint: "Türkçe «Yakında yeni bir hastane inşa ediliyor.» — İngilizce sıra **A new hospital is…** ile başlar.",
+      hint: "**A new hospital** ile başlar.",
     },
     {
       id: "sb-b1-4",
@@ -782,21 +782,21 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
         "Izmir",
       ],
       promptTr: "Bana İzmir'e taşındığını söyledi.",
-      hint: "Türkçe «Bana İzmir'e taşındığını söyledi.» — İngilizce sıra **He told me that…** ile başlar.",
+      hint: "**He told** ile başlar.",
     },
     {
       id: "sb-b1-6",
       words: ["Friday", "must", "be", "report", "by", "finished", "The"],
       answer: ["The", "report", "must", "be", "finished", "by", "Friday"],
       promptTr: "Rapor cumaya kadar bitirilmeli.",
-      hint: "Türkçe «Rapor cumaya kadar bitirilmeli.» — İngilizce sıra **The report must be…** ile başlar.",
+      hint: "**The report must** ile başlar.",
     },
     {
       id: "sb-b1-7",
       words: ["wish", "time", "had", "more", "I", "free", "I"],
       answer: ["I", "wish", "I", "had", "more", "free", "time"],
       promptTr: "Keşke daha çok boş zamanım olsaydı.",
-      hint: "Türkçe «Keşke daha çok boş zamanım olsaydı.» — İngilizce sıra **I wish I had…** ile başlar.",
+      hint: "**I wish** ile başlar.",
     },
     {
       id: "sb-b1-8",
@@ -823,7 +823,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
         "shoes",
       ],
       promptTr: "Bana ayakkabıları nereden aldığımı sordu.",
-      hint: "Türkçe «Bana ayakkabıları nereden aldığımı sordu.» — İngilizce sıra **She asked me where…** ile başlar.",
+      hint: "**She asked** ile başlar.",
     },
     {
       id: "sb-b1-9",
@@ -848,7 +848,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
         "fantastic",
       ],
       promptTr: "Dün gece izlediğimiz film harikaydı.",
-      hint: "Türkçe «Dün gece izlediğimiz film harikaydı.» — İngilizce sıra **The film we watched…** ile başlar.",
+      hint: "**The film** ile başlar.",
     },
     {
       id: "sb-b1-10",
@@ -902,7 +902,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
         "years",
       ],
       promptTr: "Üç yıldır İngilizce öğreniyorum.",
-      hint: "Türkçe «Üç yıldır İngilizce öğreniyorum.» — İngilizce sıra **I have been learning…** ile başlar.",
+      hint: "**I have** ile başlar.",
     },
     {
       id: "sb-b1-12",
@@ -929,7 +929,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
         "immediately",
       ],
       promptTr: "O kadar yorgundu ki hemen uyuyakaldı.",
-      hint: "Türkçe «O kadar yorgundu ki hemen uyuyakaldı.» — İngilizce sıra **He was so tired…** ile başlar.",
+      hint: "**He was** ile başlar.",
     },
     {
       id: "sb-b1-13",
@@ -956,7 +956,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
         "doctor",
       ],
       promptTr: "Yan dairede yaşayan adam bir doktor.",
-      hint: "Türkçe «Yan dairede yaşayan adam bir doktor.» — İngilizce sıra **The man who lives…** ile başlar.",
+      hint: "**The man who** ile başlar.",
     },
     {
       id: "sb-b1-14",
@@ -984,7 +984,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["going", "to", "new", "restaurant", "suggested", "the", "She"],
       answer: ["She", "suggested", "going", "to", "the", "new", "restaurant"],
       promptTr: "Yeni restorana gitmeyi önerdi.",
-      hint: "Türkçe «Yeni restorana gitmeyi önerdi.» — İngilizce sıra **She suggested going to…** ile başlar.",
+      hint: "**She suggested going** ile başlar.",
     },
     {
       id: "sb-b1-18",
@@ -1009,7 +1009,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
         "storm",
       ],
       promptTr: "Toplantı fırtına yüzünden ertelendi.",
-      hint: "Türkçe «Toplantı fırtına yüzünden ertelendi.» — İngilizce sıra **The meeting was postponed…** ile başlar.",
+      hint: "**The meeting was** ile başlar.",
     },
     {
       id: "sb-b1-19",
@@ -1026,14 +1026,14 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
         "offer",
       ],
       promptTr: "Senin yerinde olsam teklifi kabul ederdim.",
-      hint: "Türkçe «Senin yerinde olsam teklifi kabul ederdim.» — İngilizce sıra **If I were you…** ile başlar.",
+      hint: "**If I were** ile başlar.",
     },
     {
       id: "sb-b1-20",
       words: ["apologised", "He", "late", "being", "for", "again"],
       answer: ["He", "apologised", "for", "being", "late", "again"],
       promptTr: "Yine geç kaldığı için özür diledi.",
-      hint: "Türkçe «Yine geç kaldığı için özür diledi.» — İngilizce sıra **He apologised for being…** ile başlar.",
+      hint: "**He apologised** ile başlar.",
     },
     {
       id: "sb-b1-21",
@@ -1065,14 +1065,14 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
         "tonight",
       ],
       promptTr: "Bu akşam için zaten masa ayırttık.",
-      hint: "Türkçe «Bu akşam için zaten masa ayırttık.» — İngilizce sıra **We have already booked…** ile başlar.",
+      hint: "**We have** ile başlar.",
     },
     {
       id: "sb-b1-23",
       words: ["out", "hour", "an", "sold", "The", "tickets", "within", "were"],
       answer: ["The", "tickets", "were", "sold", "out", "within", "an", "hour"],
       promptTr: "Biletler bir saat içinde tükendi.",
-      hint: "Türkçe «Biletler bir saat içinde tükendi.» — İngilizce sıra **The tickets were sold…** ile başlar.",
+      hint: "**The tickets were** ile başlar.",
     },
     {
       id: "sb-b1-24",
@@ -1093,14 +1093,14 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["you", "The", "the", "more", "get", "practise", "you", "better"],
       answer: ["The", "more", "you", "practise", "the", "better", "you", "get"],
       promptTr: "Ne kadar çok pratik yaparsan o kadar iyi olursun.",
-      hint: "Türkçe «Ne kadar çok pratik yaparsan o kadar iyi olursun.» — İngilizce sıra **The more you practise…** ile başlar.",
+      hint: "**The more** ile başlar.",
     },
     {
       id: "sb-b1-27",
       words: ["himself", "to", "managed", "car", "He", "by", "fix", "the"],
       answer: ["He", "managed", "to", "fix", "the", "car", "by", "himself"],
       promptTr: "Arabayı tek başına tamir etmeyi başardı.",
-      hint: "Türkçe «Arabayı tek başına tamir etmeyi başardı.» — İngilizce sıra **He managed to fix…** ile başlar.",
+      hint: "**He managed** ile başlar.",
     },
     {
       id: "sb-b1-28",
@@ -1134,7 +1134,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
         "police",
       ],
       promptTr: "Çantası çalınan kadın polisi aradı.",
-      hint: "Türkçe «Çantası çalınan kadın polisi aradı.» — İngilizce sıra **The woman whose bag…** ile başlar.",
+      hint: "**The woman** ile başlar.",
     },
     {
       id: "sb-b1-30",
@@ -1203,14 +1203,14 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
         "cough",
       ],
       promptTr: "O öksürük için bir doktora görünsen iyi olur.",
-      hint: "Türkçe «O öksürük için bir doktora görünsen iyi olur.» — İngilizce sıra **You had better see…** ile başlar.",
+      hint: "**You had better** ile başlar.",
     },
     {
       id: "sb-b1-33",
       words: ["snow", "is", "to", "road", "due", "The", "heavy", "closed"],
       answer: ["The", "road", "is", "closed", "due", "to", "heavy", "snow"],
       promptTr: "Yol yoğun kar nedeniyle kapalı.",
-      hint: "Türkçe «Yol yoğun kar nedeniyle kapalı.» — İngilizce sıra **The road is closed…** ile başlar.",
+      hint: "**The road is** ile başlar.",
     },
     {
       id: "sb-b1-34",
@@ -1242,14 +1242,14 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["been", "an", "waiting", "She", "hour", "for", "has", "over"],
       answer: ["She", "has", "been", "waiting", "for", "over", "an", "hour"],
       promptTr: "Bir saatten fazladır bekliyor.",
-      hint: "Türkçe «Bir saatten fazladır bekliyor.» — İngilizce sıra **She has been waiting…** ile başlar.",
+      hint: "**She has been** ile başlar.",
     },
     {
       id: "sb-b1-36",
       words: ["the", "the", "we", "rain", "picnic", "enjoyed", "Despite"],
       answer: ["Despite", "the", "rain", "we", "enjoyed", "the", "picnic"],
       promptTr: "Yağmura rağmen pikniğin tadını çıkardık.",
-      hint: "Türkçe «Yağmura rağmen pikniğin tadını çıkardık.» — İngilizce sıra **Despite the rain we…** ile başlar.",
+      hint: "**Despite the** ile başlar.",
     },
     {
       id: "sb-b1-37",
@@ -1263,7 +1263,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["introduced", "year", "will", "law", "The", "be", "next", "new"],
       answer: ["The", "new", "law", "will", "be", "introduced", "next", "year"],
       promptTr: "Yeni yasa gelecek yıl getirilecek.",
-      hint: "Türkçe «Yeni yasa gelecek yıl getirilecek.» — İngilizce sıra **The new law will…** ile başlar.",
+      hint: "**The new** ile başlar.",
     },
     {
       id: "sb-b1-39",
@@ -1277,7 +1277,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["you", "the", "will", "miss", "hurry", "you", "Unless", "train"],
       answer: ["Unless", "you", "hurry", "you", "will", "miss", "the", "train"],
       promptTr: "Acele etmezsen treni kaçırırsın.",
-      hint: "Türkçe «Acele etmezsen treni kaçırırsın.» — İngilizce sıra **Unless you hurry you…** ile başlar.",
+      hint: "**Unless you** ile başlar.",
     },
     {
       id: "sb-b1-41",
@@ -1291,7 +1291,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["for", "We", "were", "made", "wait", "outside", "to", "hours"],
       answer: ["We", "were", "made", "to", "wait", "outside", "for", "hours"],
       promptTr: "Bizi saatlerce dışarıda beklettiler.",
-      hint: "Türkçe «Bizi saatlerce dışarıda beklettiler.» — İngilizce sıra **We were made to…** ile başlar.",
+      hint: "**We were** ile başlar.",
     },
     {
       id: "sb-b1-43",
@@ -1332,7 +1332,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
       words: ["It", "took", "two", "hours", "there", "us", "get", "to"],
       answer: ["It", "took", "us", "two", "hours", "to", "get", "there"],
       promptTr: "Oraya varmamız iki saat sürdü.",
-      hint: "Türkçe «Oraya varmamız iki saat sürdü.» — İngilizce sıra **It took us two…** ile başlar.",
+      hint: "**It took** ile başlar.",
     },
     {
       id: "sb-b1-46",
@@ -1364,14 +1364,14 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
         "finish",
       ],
       promptTr: "Öğrencilere bitirmeleri için ek süre verildi.",
-      hint: "Türkçe «Öğrencilere bitirmeleri için ek süre verildi.» — İngilizce sıra **The students were given…** ile başlar.",
+      hint: "**The students were** ile başlar.",
     },
     {
       id: "sb-b1-48",
       words: ["would", "said", "call", "she", "me", "She", "back", "later"],
       answer: ["She", "said", "she", "would", "call", "me", "back", "later"],
       promptTr: "Beni daha sonra geri arayacağını söyledi.",
-      hint: "Türkçe «Beni daha sonra geri arayacağını söyledi.» — İngilizce sıra **She said she would…** ile başlar.",
+      hint: "**She said** ile başlar.",
     },
     {
       id: "sb-b1-49",
@@ -1400,7 +1400,7 @@ export const sentenceBuildByLevel = fillGameLevels<GameWordOrderRound>({
         "dinner",
       ],
       promptTr: "Eve varır varmaz akşam yemeği yapacağım.",
-      hint: "Türkçe «Eve varır varmaz akşam yemeği yapacağım.» — İngilizce sıra **As soon as I…** ile başlar.",
+      hint: " **As soon** ile başlar.",
     },
     {
       id: "sb-b1-50",
