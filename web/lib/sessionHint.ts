@@ -53,14 +53,21 @@ export function parseSessionHint(
   }
 }
 
+function sessionHintCookieSuffix(): string {
+  if (typeof window !== "undefined" && window.location.protocol === "https:") {
+    return "; Secure";
+  }
+  return "";
+}
+
 export function writeSessionHint(user: SessionHint): void {
-  document.cookie = `${SESSION_HINT_COOKIE}=${encodeURIComponent(serializeSessionHint(user))}; Path=/; Max-Age=${SESSION_HINT_MAX_AGE}; SameSite=Lax`;
+  document.cookie = `${SESSION_HINT_COOKIE}=${encodeURIComponent(serializeSessionHint(user))}; Path=/; Max-Age=${SESSION_HINT_MAX_AGE}; SameSite=Lax${sessionHintCookieSuffix()}`;
 }
 
 export function clearSessionHint(): void {
   const names = [SESSION_HINT_COOKIE, ...LEGACY_SESSION_HINT_COOKIES];
   for (const name of names) {
-    document.cookie = `${name}=; Path=/; Max-Age=0; SameSite=Lax`;
+    document.cookie = `${name}=; Path=/; Max-Age=0; SameSite=Lax${sessionHintCookieSuffix()}`;
   }
 }
 

@@ -3,7 +3,7 @@
 import { create } from "zustand";
 import { apiRequest } from "@/lib/apiClient";
 import { prefetchWorkshopDashboardData } from "@/lib/prefetchWorkshopDashboard";
-import { writeSessionHint } from "@/lib/sessionHint";
+import { clearSessionHint, writeSessionHint } from "@/lib/sessionHint";
 import type {
   AuthPayload,
   AuthUser,
@@ -79,6 +79,7 @@ export const useAuthStore = create<AuthState>((set, get) => ({
   },
 
   clearCredentials: () => {
+    clearSessionHint();
     set({
       user: null,
       accessToken: null,
