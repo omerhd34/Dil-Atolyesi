@@ -6,6 +6,7 @@ import { ArrowLeft, Volume2 } from "lucide-react";
 import { useVocabularyQuizQuery } from "@/store/api";
 import { useVocabularyStore } from "@/store/vocabularyStore";
 import type { VocabularyQuizWord } from "@/types/api";
+import { VocabularyQuizViewSkeleton } from "@/components/features/vocabulary/skeletons/VocabularyLoadingSkeletons";
 import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
 import { Button } from "@/components/ui/Button";
 import { ButtonLink } from "@/components/ui/ButtonLink";
@@ -180,7 +181,7 @@ export function VocabularyQuizView() {
   const quizInProgress = totalQuestions > 0;
 
   if (!quizInProgress && isLoading && words.length === 0) {
-    return <p className="page-subtitle mt-0">{t("quizLoading")}</p>;
+    return <VocabularyQuizViewSkeleton label={t("quizLoading")} />;
   }
 
   if (!quizInProgress && isError && words.length === 0) {
@@ -210,7 +211,7 @@ export function VocabularyQuizView() {
   }
 
   if (!question) {
-    return <p className="page-subtitle mt-0">{t("quizLoading")}</p>;
+    return <VocabularyQuizViewSkeleton label={t("quizLoading")} />;
   }
 
   const canCheck =

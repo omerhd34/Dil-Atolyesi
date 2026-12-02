@@ -7,6 +7,7 @@ import { useVocabularyStatusQuery } from "@/store/api";
 import { useVocabularyStore } from "@/store/vocabularyStore";
 import type { VocabularyWordStatusValue } from "@/types/api";
 import { VocabularyWordCard } from "@/components/features/vocabulary/VocabularyWordCard";
+import { VocabularyWordListSkeleton } from "@/components/features/vocabulary/skeletons/VocabularyLoadingSkeletons";
 import {
   useVocabularyLearnLimitReached,
   VocabularyLearnQuotaBanner,
@@ -81,11 +82,7 @@ export function VocabularyWordList({
   }
 
   if (words.length === 0) {
-    return (
-      <p className="page-subtitle mt-0">
-        {t("emptyWords")}
-      </p>
-    );
+    return <p className="page-subtitle mt-0">{t("emptyWords")}</p>;
   }
 
   return (
@@ -93,37 +90,38 @@ export function VocabularyWordList({
       <VocabularyLearnQuotaBanner />
       <VocabularyWordJumpNav words={words} />
 
-      {isLoading ? (
-        <p className="page-subtitle mt-0">
-          {t("statusLoading")}
-        </p>
-      ) : null}
-
       {isError || errorMessage ? (
         <p className="text-sm text-destructive" role="alert">
           {errorMessage ?? t("statusError")}
         </p>
       ) : null}
 
-      <ul className="space-y-4" aria-label={t("listAria")}>
-        {words.map((word, index) => (
-          <li key={`${word.id}-${index}`}>
-            <VocabularyWordCard
-              word={word}
-              categoryId={categoryId}
-              categoryWords={words}
-              index={index + 1}
-              status={data?.statuses[word.id]}
-              timerPending={pendingWordIds.has(word.id)}
-              learnDisabled={learnLimitReached}
-              isUpdating={pendingWordId === word.id}
-              onSetStatus={(nextStatus, activity) => {
-                void handleSetStatus(word.id, nextStatus, activity);
-              }}
-            />
-          </li>
-        ))}
-      </ul>
+      {isLoading ? (
+        <VocabularyWordListSkeleton
+          label={t("statusLoading")}
+          count={Math.min(words.length, 4)}
+        />
+      ) : (
+        <ul className="space-y-4" aria-label={t("listAria")}>
+          {words.map((word, index) => (
+            <li key={`${word.id}-${index}`}>
+              <VocabularyWordCard
+                word={word}
+                categoryId={categoryId}
+                categoryWords={words}
+                index={index + 1}
+                status={data?.statuses[word.id]}
+                timerPending={pendingWordIds.has(word.id)}
+                learnDisabled={learnLimitReached}
+                isUpdating={pendingWordId === word.id}
+                onSetStatus={(nextStatus, activity) => {
+                  void handleSetStatus(word.id, nextStatus, activity);
+                }}
+              />
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   );
 }

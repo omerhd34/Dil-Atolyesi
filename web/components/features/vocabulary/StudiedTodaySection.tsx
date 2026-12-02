@@ -7,6 +7,7 @@ import {
   StudiedTodayWords,
   type StudiedTodayListWord,
 } from "@/components/features/dashboard/StudiedTodayWords";
+import { StudiedTodayLoadingSkeleton } from "@/components/features/dashboard/StudiedTodayLoadingSkeleton";
 import { ActiveStudyTimerNotice } from "@/components/features/vocabulary/CancelStudyTimerButton";
 import { StudyTimerPendingNotice } from "@/components/features/vocabulary/StartStudyTimerButton";
 import { ButtonLink } from "@/components/ui/ButtonLink";
@@ -170,7 +171,7 @@ export function StudiedTodaySection() {
       )}
 
       {isLoading ? (
-        <p className="page-subtitle mt-0">{t("studiedTodayLoading")}</p>
+        <StudiedTodayLoadingSkeleton label={t("studiedTodayLoading")} />
       ) : null}
 
       {isError ? (

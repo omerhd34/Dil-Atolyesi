@@ -4,6 +4,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { VocabularyCategoryHeader } from "@/components/features/vocabulary/VocabularyCategoryHeader";
 import { VocabularyCategoryView } from "@/components/features/vocabulary/VocabularyCategoryView";
+import { VocabularyCategoryViewSkeleton } from "@/components/features/vocabulary/skeletons/VocabularyLoadingSkeletons";
 import {
   getVocabularyCategoryById,
   vocabularyCategories,
@@ -54,11 +55,7 @@ export default async function VocabularyCategoryPage({ params }: PageProps) {
         wordCount={category.words.length}
       />
       <Suspense
-        fallback={
-          <p className="text-sm text-brand-600 dark:text-brand-400">
-            {t("statusLoading")}
-          </p>
-        }
+        fallback={<VocabularyCategoryViewSkeleton label={t("statusLoading")} />}
       >
         <VocabularyCategoryView
           categoryId={category.id}

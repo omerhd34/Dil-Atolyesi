@@ -3,6 +3,7 @@ export const instant = false;
 import { Suspense } from "react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { DashboardStatsBar } from "@/components/features/dashboard/DashboardStatsBar";
+import { VerbsSectionSkeleton } from "@/components/features/vocabulary/skeletons/VocabularyLoadingSkeletons";
 import { VerbsSection } from "@/components/features/vocabulary/VerbsSection";
 
 type PageProps = {
@@ -26,9 +27,7 @@ export default async function VerbsPage({ params }: PageProps) {
   return (
     <div className="page-shell page-shell--stats-first">
       <DashboardStatsBar />
-      <Suspense
-        fallback={<p className="page-subtitle mt-0">{t("statusLoading")}</p>}
-      >
+      <Suspense fallback={<VerbsSectionSkeleton label={t("statusLoading")} />}>
         <VerbsSection />
       </Suspense>
     </div>

@@ -10,6 +10,7 @@ import {
   type VocabularyCategoryTab,
 } from "@/components/features/vocabulary/VocabularyCategoryTabs";
 import { VocabularyCategoryLocked } from "@/components/features/vocabulary/VocabularyCategoryLocked";
+import { VocabularyCategoryViewSkeleton } from "@/components/features/vocabulary/skeletons/VocabularyLoadingSkeletons";
 import { VocabularyWordList } from "@/components/features/vocabulary/VocabularyWordList";
 import { TopicExercisesView } from "@/components/features/topics/TopicExercisesView";
 import {
@@ -85,7 +86,7 @@ export function VocabularyCategoryView({
   );
 
   if (isLoading && !knownWords) {
-    return <p className="page-subtitle mt-0">{t("statusLoading")}</p>;
+    return <VocabularyCategoryViewSkeleton label={t("statusLoading")} />;
   }
 
   if (isError && !knownWords) {
