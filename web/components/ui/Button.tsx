@@ -21,6 +21,8 @@ const buttonVariants = cva(buttonBase, {
       link: "bg-transparent text-[15px] text-primary shadow-none underline-offset-4 hover:bg-transparent hover:underline",
       check:
         "border border-sky-600/35 bg-sky-600 text-[15px] text-white shadow-md hover:bg-sky-700 active:bg-sky-800 disabled:border-sky-600/20 disabled:bg-sky-600/45 disabled:text-white/90 dark:border-sky-400/30 dark:bg-sky-500 dark:hover:bg-sky-400 dark:active:bg-sky-300",
+      unstyled:
+        "h-auto min-h-0 w-auto min-w-0 justify-start gap-0 rounded-none border-0 bg-transparent p-0 text-[length:inherit] leading-normal text-inherit shadow-none whitespace-normal font-normal hover:text-inherit",
     },
     size: {
       default:
@@ -33,6 +35,7 @@ const buttonVariants = cva(buttonBase, {
         "size-6 rounded-[10px] in-data-[slot=button-group]:rounded-lg [&_svg:not([class*='size-'])]:size-3",
       "icon-sm": "size-8 rounded-[12px] in-data-[slot=button-group]:rounded-lg",
       "icon-lg": "size-10",
+      fit: "h-auto w-auto gap-0 rounded-[inherit] px-0 py-0",
     },
   },
   defaultVariants: {
@@ -45,13 +48,18 @@ function Button({
   className,
   variant = "default",
   size = "default",
+  type = "button",
   ...props
 }: ButtonPrimitive.Props & VariantProps<typeof buttonVariants>) {
+  const resolvedSize =
+    variant === "unstyled" && size === "default" ? "fit" : size;
+
   return (
     <ButtonPrimitive
       data-slot="button"
+      type={type}
       data-btn-motion={variant === "link" ? "off" : undefined}
-      className={cn(buttonVariants({ variant, size }), className)}
+      className={cn(buttonVariants({ variant, size: resolvedSize }), className)}
       {...props}
     />
   );

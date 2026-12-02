@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import type { ButtonHTMLAttributes } from "react";
 import { cn } from "@/lib/utils";
 
@@ -26,7 +28,7 @@ function Switch({
   const isChecked = checked ?? Boolean(defaultChecked);
 
   return (
-    <button
+    <Button variant="unstyled"
       id={id}
       type="button"
       role="switch"
@@ -70,7 +72,7 @@ function Switch({
             : "translate-x-0",
         )}
       />
-    </button>
+    </Button>
   );
 }
 
