@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
 import { ChevronDown } from "lucide-react";
@@ -49,7 +51,7 @@ export function KnownWordsByCategory({ words }: KnownWordsByCategoryProps) {
         return (
           <li key={group.categoryId}>
             <div className="overflow-hidden rounded-2xl border border-brand-200/80 dark:border-brand-800/70">
-              <button
+              <Button variant="unstyled"
                 type="button"
                 aria-expanded={isOpen}
                 onClick={() => {
@@ -80,7 +82,7 @@ export function KnownWordsByCategory({ words }: KnownWordsByCategoryProps) {
                   )}
                   aria-hidden
                 />
-              </button>
+              </Button>
 
               {isOpen ? (
                 <ul className="space-y-2 border-t border-brand-200/70 bg-background/40 p-3 dark:border-brand-800/60">

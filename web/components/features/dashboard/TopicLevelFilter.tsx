@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { useTranslations } from "next-intl";
 import { Lock } from "lucide-react";
 import type { CefrLevel } from "@/data/grammar/dashboardTopics";
@@ -38,7 +40,7 @@ export function TopicLevelFilter({
         const selected = value === level;
 
         return (
-          <button
+          <Button variant="unstyled"
             key={level}
             type="button"
             role="tab"
@@ -55,7 +57,7 @@ export function TopicLevelFilter({
               <Lock className="size-3.5 shrink-0" aria-hidden />
             ) : null}
             {level}
-          </button>
+          </Button>
         );
       })}
     </div>

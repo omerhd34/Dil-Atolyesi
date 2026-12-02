@@ -222,7 +222,9 @@ export function MultipleChoiceExercises({
           showHint={showHint}
           headingId={promptId}
           actions={
-            listenWord ? <ExerciseListenWordButton text={listenWord} /> : null
+            current.checked && listenWord ? (
+              <ExerciseListenWordButton text={listenWord} />
+            ) : null
           }
         />
 

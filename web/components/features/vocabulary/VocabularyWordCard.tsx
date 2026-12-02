@@ -66,7 +66,7 @@ function VocabularySpeakIconButton({
   onClick,
 }: VocabularySpeakIconButtonProps) {
   return (
-    <button
+    <Button variant="unstyled"
       type="button"
       data-btn-motion="off"
       onClick={onClick}
@@ -74,7 +74,7 @@ function VocabularySpeakIconButton({
       className={cn(vocabSpeakButtonClassName, className)}
     >
       <Volume2 className={cn(iconClassName, "text-current")} aria-hidden />
-    </button>
+    </Button>
   );
 }
 
@@ -330,7 +330,7 @@ export function VocabularyWordCard({
                       className="inline-flex items-center gap-2"
                     >
                       {canNavigate ? (
-                        <button
+                        <Button variant="unstyled"
                           type="button"
                           onClick={() => {
                             if (similar.targetWordId) {
@@ -343,7 +343,7 @@ export function VocabularyWordCard({
                           })}
                         >
                           {label}
-                        </button>
+                        </Button>
                       ) : (
                         <span className="inline-flex items-center rounded-2xl border border-emerald-500/25 bg-emerald-500/10 px-4 py-2 text-sm font-medium text-emerald-800 dark:border-emerald-400/25 dark:bg-emerald-400/15 dark:text-emerald-200">
                           {label}
@@ -366,7 +366,7 @@ export function VocabularyWordCard({
             ) : null}
 
             <div className="rounded-[1.35rem] border border-sky-500/15 bg-sky-500/8 px-4 py-3 dark:border-sky-400/15 dark:bg-sky-400/10">
-              <button
+              <Button variant="unstyled"
                 type="button"
                 data-btn-motion="off"
                 onClick={() => setExamplesOpen((open) => !open)}
@@ -387,7 +387,7 @@ export function VocabularyWordCard({
                   )}
                   aria-hidden
                 />
-              </button>
+              </Button>
 
               {examplesOpen ? (
                 <ul id={examplesSectionId} className="mt-3 space-y-3">

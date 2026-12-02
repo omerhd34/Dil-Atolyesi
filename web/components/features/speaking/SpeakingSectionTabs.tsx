@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { useTranslations } from "next-intl";
 import type { SpeakingSectionTab } from "@/lib/speakingSectionTab";
 import { cn } from "@/lib/utils";
@@ -26,7 +28,7 @@ export function SpeakingSectionTabs({
           { id: "practice" as const, label: t("tabPractice") },
         ] as const
       ).map((tab) => (
-        <button
+        <Button variant="unstyled"
           key={tab.id}
           type="button"
           onClick={() => onChange(tab.id)}
@@ -39,7 +41,7 @@ export function SpeakingSectionTabs({
           aria-current={activeTab === tab.id ? "page" : undefined}
         >
           {tab.label}
-        </button>
+        </Button>
       ))}
     </nav>
   );

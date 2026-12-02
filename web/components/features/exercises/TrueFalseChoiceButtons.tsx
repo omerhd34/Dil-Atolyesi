@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { Check, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -44,7 +46,7 @@ export function TrueFalseChoiceButtons({
         const showWrong = revealed && isSelected && !isCorrect;
 
         return (
-          <button
+          <Button variant="unstyled"
             key={letter}
             type="button"
             disabled={revealed}
@@ -87,7 +89,7 @@ export function TrueFalseChoiceButtons({
               )}
             </span>
             <span className="min-w-0 flex-1 leading-snug">{caption}</span>
-          </button>
+          </Button>
         );
       })}
     </div>

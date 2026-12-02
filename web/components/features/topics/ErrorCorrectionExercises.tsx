@@ -229,7 +229,9 @@ export function ErrorCorrectionExercises({
           showHint={showHint}
           headingId={promptId}
           actions={
-            speakText ? <ExerciseListenWordButton text={speakText} /> : null
+            current.checked && speakText ? (
+              <ExerciseListenWordButton text={speakText} />
+            ) : null
           }
         />
 
@@ -248,7 +250,7 @@ export function ErrorCorrectionExercises({
                 current.checked && isSelected && !isErrorToken;
 
               return (
-                <button
+                <Button variant="unstyled"
                   key={`${exercise.id}-tok-${tokenIndex}`}
                   type="button"
                   disabled={current.checked}
@@ -273,7 +275,7 @@ export function ErrorCorrectionExercises({
                   )}
                 >
                   {token}
-                </button>
+                </Button>
               );
             })}
           </p>

@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import type { LucideIcon } from "lucide-react";
 import type { MouseEvent } from "react";
 import { useState } from "react";
@@ -82,7 +84,7 @@ export function WorkshopCollapsibleNavItem({
         </SidebarMenuButton>
 
         {sectionActive ? (
-          <button
+          <Button variant="unstyled"
             type="button"
             aria-expanded={subNavOpen}
             aria-controls={subNavListId}
@@ -99,7 +101,7 @@ export function WorkshopCollapsibleNavItem({
             ) : (
               <ChevronRight className="size-4 shrink-0" aria-hidden />
             )}
-          </button>
+          </Button>
         ) : null}
       </div>
 

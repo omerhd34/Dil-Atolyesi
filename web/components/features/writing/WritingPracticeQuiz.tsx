@@ -508,7 +508,7 @@ function WritingMcqRow({
           const showWrong = revealed && isSelected && !isCorrect;
 
           return (
-            <button
+            <Button variant="unstyled"
               key={`${question.id}-${optionIndex}`}
               type="button"
               role="radio"
@@ -552,7 +552,7 @@ function WritingMcqRow({
                 )}
               </span>
               <span className="min-w-0 flex-1 leading-snug">{option}</span>
-            </button>
+            </Button>
           );
         })}
       </div>

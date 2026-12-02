@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { useTranslations } from "next-intl";
 import {
   CheckCircle2,
@@ -92,7 +94,7 @@ export function SpeakingExerciseTypePicker({
 
           return (
             <li key={part}>
-              <button
+              <Button variant="unstyled"
                 type="button"
                 onClick={() => onSelect(part)}
                 className={cn(
@@ -144,7 +146,7 @@ export function SpeakingExerciseTypePicker({
                     {t("itemCount", { count })}
                   </span>
                 </span>
-              </button>
+              </Button>
             </li>
           );
         })}

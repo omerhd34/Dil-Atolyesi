@@ -38,6 +38,7 @@ type ListeningMatchingBlockProps = {
   headerActions?: ReactNode;
   navTrailing?: ReactNode;
   leftListen?: boolean;
+  showQuestionHeader?: boolean;
   showInQuestionRetry?: boolean;
   wrongMatchHint?: string;
   initialSession?: MatchingBlockSessionState;
@@ -58,6 +59,10 @@ export type MatchingBlockSessionState = {
   graded: boolean;
 };
 
+type PendingMatchSelection =
+  | { side: "left"; index: number }
+  | { side: "right"; index: number };
+
 export function ListeningMatchingBlock({
   question,
   number,
@@ -66,13 +71,14 @@ export function ListeningMatchingBlock({
   headerActions,
   navTrailing,
   leftListen = false,
+  showQuestionHeader = true,
   showInQuestionRetry = true,
   wrongMatchHint,
   initialSession,
   onSessionChange,
 }: ListeningMatchingBlockProps) {
   const t = useTranslations("Listening");
-  const [selectedLeft, setSelectedLeft] = useState<number | null>(null);
+  const [pending, setPending] = useState<PendingMatchSelection | null>(null);
   const [assignments, setAssignments] = useState<Record<number, number>>(
     () => initialSession?.assignments ?? {},
   );
@@ -181,20 +187,60 @@ export function ListeningMatchingBlock({
       observer.disconnect();
       window.removeEventListener("resize", updateConnectors);
     };
-  }, [updateConnectors, question.pairs.length, selectedLeft, revealed]);
+  }, [updateConnectors, question.pairs.length, pending, revealed]);
+
+  function assignPair(leftIndex: number, rightSlot: number) {
+    const takenBy = leftForRightSlot(rightSlot);
+    if (takenBy !== null && takenBy !== leftIndex) {
+      return;
+    }
+    setAssignments((prev) => {
+      const next = { ...prev };
+      for (const [left, slot] of Object.entries(next)) {
+        if (Number(left) !== leftIndex && slot === rightSlot) {
+          delete next[Number(left)];
+        }
+      }
+      if (next[leftIndex] === rightSlot) {
+        delete next[leftIndex];
+      } else {
+        next[leftIndex] = rightSlot;
+      }
+      return next;
+    });
+  }
 
   function handleLeftClick(index: number) {
     if (revealed) {
       return;
     }
-    setSelectedLeft((current) => (current === index ? null : index));
+
+    if (pending?.side === "right") {
+      assignPair(index, pending.index);
+      setPending(null);
+      return;
+    }
+
+    setPending((current) => {
+      if (current?.side === "left" && current.index === index) {
+        return null;
+      }
+      return { side: "left", index };
+    });
   }
 
   function handleRightClick(rightSlot: number) {
     if (revealed) {
       return;
     }
-    if (selectedLeft === null) {
+
+    if (pending?.side === "left") {
+      assignPair(pending.index, rightSlot);
+      setPending(null);
+      return;
+    }
+
+    if (pending === null) {
       const linkedLeft = leftForRightSlot(rightSlot);
       if (linkedLeft !== null) {
         setAssignments((prev) => {
@@ -202,30 +248,20 @@ export function ListeningMatchingBlock({
           delete next[linkedLeft];
           return next;
         });
+        return;
       }
+      setPending({ side: "right", index: rightSlot });
       return;
     }
 
-    const takenBy = leftForRightSlot(rightSlot);
-    if (takenBy !== null && takenBy !== selectedLeft) {
-      return;
-    }
-
-    setAssignments((prev) => {
-      const next = { ...prev };
-      for (const [left, slot] of Object.entries(next)) {
-        if (Number(left) !== selectedLeft && slot === rightSlot) {
-          delete next[Number(left)];
+    if (pending.side === "right") {
+      setPending((current) => {
+        if (current?.side === "right" && current.index === rightSlot) {
+          return null;
         }
-      }
-      if (next[selectedLeft] === rightSlot) {
-        delete next[selectedLeft];
-      } else {
-        next[selectedLeft] = rightSlot;
-      }
-      return next;
-    });
-    setSelectedLeft(null);
+        return { side: "right", index: rightSlot };
+      });
+    }
   }
 
   function handleCheck() {
@@ -244,44 +280,60 @@ export function ListeningMatchingBlock({
 
   function handleRetry() {
     setRevealed(false);
-    setSelectedLeft(null);
+    setPending(null);
     setAssignments({});
     setConnectors([]);
     setGraded(false);
   }
 
   const rowCount = question.pairs.length;
-  const pairingActive = selectedLeft !== null && !revealed;
+  const pairingActive = pending !== null && !revealed;
+
+  function isLeftSlotInteractive(leftIndex: number): boolean {
+    if (revealed) {
+      return false;
+    }
+    if (pending?.side === "right") {
+      const slot = pending.index;
+      const mapped = assignments[leftIndex];
+      if (mapped !== undefined && mapped !== slot) {
+        return false;
+      }
+      return true;
+    }
+    return true;
+  }
 
   function isRightSlotInteractive(rightSlot: number): boolean {
     if (revealed) {
       return false;
     }
     const linkedLeft = leftForRightSlot(rightSlot);
-    if (selectedLeft === null) {
-      return linkedLeft !== null;
+    if (pending === null) {
+      return true;
     }
-    if (linkedLeft !== null && linkedLeft !== selectedLeft) {
-      return false;
+    if (pending.side === "left") {
+      if (linkedLeft !== null && linkedLeft !== pending.index) {
+        return false;
+      }
+      return true;
     }
     return true;
   }
 
   return (
     <div className="space-y-4">
-      <ExerciseQuestionHeader
-        number={number}
-        title={question.prompt}
-        titleVariant={
-          titleVariant ?? (number !== undefined ? "prompt" : "section")
-        }
-        hint={question.hint}
-        actions={headerActions}
-      />
-
-      <p className="text-sm leading-relaxed text-brand-600 dark:text-brand-400">
-        {t("matchHowTo")}
-      </p>
+      {showQuestionHeader ? (
+        <ExerciseQuestionHeader
+          number={number}
+          title={question.prompt}
+          titleVariant={
+            titleVariant ?? (number !== undefined ? "prompt" : "section")
+          }
+          hint={question.hint}
+          actions={headerActions}
+        />
+      ) : null}
 
       <div ref={boardRef} className="relative">
         {!revealed && connectors.length > 0 ? (
@@ -313,7 +365,10 @@ export function ListeningMatchingBlock({
             const rightSlot = rowIndex;
             const rightLabel = shuffledRights[rightSlot]!;
 
-            const leftSelected = selectedLeft === leftIndex;
+            const leftPending =
+              pending?.side === "left" && pending.index === leftIndex;
+            const rightPending =
+              pending?.side === "right" && pending.index === rightSlot;
             const leftBadge = pairBadgeForLeft(leftIndex);
             const rightBadge = pairBadgeForRight(rightSlot);
             const linkedLeft = leftForRightSlot(rightSlot);
@@ -329,9 +384,16 @@ export function ListeningMatchingBlock({
             const rightWrong =
               revealed && linkedLeft !== null && !isPairCorrect(linkedLeft);
 
+            const leftTarget =
+              pairingActive &&
+              pending?.side === "right" &&
+              (assignments[leftIndex] === undefined ||
+                assignments[leftIndex] === pending.index);
+
             const rightTarget =
               pairingActive &&
-              (linkedLeft === null || linkedLeft === selectedLeft);
+              pending?.side === "left" &&
+              (linkedLeft === null || linkedLeft === pending.index);
 
             return (
               <Fragment key={`${question.id}-row-${rowIndex}`}>
@@ -341,15 +403,20 @@ export function ListeningMatchingBlock({
                   }}
                   side="left"
                   label={pair.left}
-                  listenText={leftListen ? pair.left : undefined}
+                  listenText={
+                    leftListen && revealed ? pair.left : undefined
+                  }
                   badge={revealed ? undefined : (leftBadge ?? undefined)}
                   disabled={revealed}
-                  selected={leftSelected}
+                  selected={leftPending}
+                  targetable={leftTarget && !leftPaired}
                   paired={leftPaired && !revealed}
                   correct={leftCorrect}
                   wrong={leftWrong}
-                  dimmed={pairingActive && !leftSelected && !leftPaired}
-                  clickable={!revealed}
+                  dimmed={
+                    pairingActive && !leftPending && !leftTarget && !leftPaired
+                  }
+                  clickable={isLeftSlotInteractive(leftIndex)}
                   onClick={() => handleLeftClick(leftIndex)}
                 />
                 <MatchPill
@@ -360,12 +427,17 @@ export function ListeningMatchingBlock({
                   label={rightLabel}
                   badge={revealed ? undefined : (rightBadge ?? undefined)}
                   disabled={revealed}
-                  selected={rightTarget && !rightPaired}
+                  selected={rightPending || (rightTarget && !rightPaired)}
                   paired={rightPaired && !revealed}
                   targetable={rightTarget && !rightPaired}
                   correct={rightCorrect}
                   wrong={rightWrong}
-                  dimmed={pairingActive && !rightTarget && !rightPaired}
+                  dimmed={
+                    pairingActive &&
+                    !rightPending &&
+                    !rightTarget &&
+                    !rightPaired
+                  }
                   clickable={isRightSlotInteractive(rightSlot)}
                   onClick={() => handleRightClick(rightSlot)}
                 />
@@ -486,7 +558,7 @@ function matchPillSurfaceClass(
     side === "left"
       ? "border-violet-200/90 bg-violet-100/80 text-violet-950 dark:border-violet-600/40 dark:bg-violet-950/50 dark:text-violet-50"
       : "border-orange-200/90 bg-orange-50/85 text-orange-950 dark:border-orange-600/40 dark:bg-orange-950/45 dark:text-orange-50",
-    selected &&
+    (selected || targetable) &&
       side === "left" &&
       "listening-match-select-left z-20 border-violet-400/80",
     (targetable || (selected && side === "right")) &&
@@ -581,7 +653,8 @@ const MatchPill = forwardRef<HTMLElement, MatchPillProps>(function MatchPill(
         className={matchPillSurfaceClass(surfaceProps, true)}
       >
         <MatchPillBadges badge={badge} correct={correct} wrong={wrong} />
-        <button
+        <Button
+          variant="unstyled"
           type="button"
           disabled={disabled}
           onClick={onClick}
@@ -591,22 +664,23 @@ const MatchPill = forwardRef<HTMLElement, MatchPillProps>(function MatchPill(
             clickable && !disabled ? "cursor-pointer" : "cursor-default",
           )}
         />
-        <div className="pointer-events-none relative z-10 inline-flex max-w-full items-center justify-center gap-0.5 sm:gap-1">
-          <span className="max-w-full px-0.5 text-pretty">{label}</span>
-          <div className="pointer-events-auto -mr-0.5 shrink-0">
-            <LessonSpeakButton
-              text={listenText}
-              size="icon-sm"
-              className="text-violet-700 hover:text-violet-950 dark:text-violet-200 dark:hover:text-violet-50"
-            />
-          </div>
+        <div className="pointer-events-none relative z-10 w-full px-3 pr-11">
+          <span className="block w-full text-center text-pretty">{label}</span>
+        </div>
+        <div className="pointer-events-auto absolute top-1/2 right-3 z-20 -translate-y-1/2">
+          <LessonSpeakButton
+            text={listenText}
+            size="icon-sm"
+            className="text-violet-700 hover:text-violet-950 dark:text-violet-200 dark:hover:text-violet-50"
+          />
         </div>
       </div>
     );
   }
 
   return (
-    <button
+    <Button
+      variant="unstyled"
       type="button"
       ref={ref as React.RefObject<HTMLButtonElement>}
       disabled={disabled}
@@ -615,6 +689,6 @@ const MatchPill = forwardRef<HTMLElement, MatchPillProps>(function MatchPill(
     >
       <MatchPillBadges badge={badge} correct={correct} wrong={wrong} />
       <span className="max-w-full px-1 text-pretty">{label}</span>
-    </button>
+    </Button>
   );
 });

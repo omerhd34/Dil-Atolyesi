@@ -287,7 +287,7 @@ export function VocabularyQuizView() {
 
               return (
                 <li key={option}>
-                  <button
+                  <Button variant="unstyled"
                     type="button"
                     role="option"
                     aria-selected={isSelected}
@@ -311,7 +311,7 @@ export function VocabularyQuizView() {
                     )}
                   >
                     {option}
-                  </button>
+                  </Button>
                 </li>
               );
             })}

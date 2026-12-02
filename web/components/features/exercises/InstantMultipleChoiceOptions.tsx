@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { Check, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -48,7 +50,7 @@ export function InstantMultipleChoiceOptions({
         const showWrong = revealed && isSelected && !isCorrect;
 
         return (
-          <button
+          <Button variant="unstyled"
             key={`${optionIndex}-${option}`}
             type="button"
             role="radio"
@@ -99,7 +101,7 @@ export function InstantMultipleChoiceOptions({
               )}
             </span>
             <span className="min-w-0 flex-1 leading-snug">{option}</span>
-          </button>
+          </Button>
         );
       })}
     </div>

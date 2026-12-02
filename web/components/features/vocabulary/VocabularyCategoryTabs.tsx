@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { useTranslations } from "next-intl";
 import { cn } from "@/lib/utils";
 
@@ -27,7 +29,7 @@ export function VocabularyCategoryTabs({
           { id: "exercises", label: t("tabExercises") },
         ] as const
       ).map((tab) => (
-        <button
+        <Button variant="unstyled"
           key={tab.id}
           type="button"
           onClick={() => onChange(tab.id)}
@@ -40,7 +42,7 @@ export function VocabularyCategoryTabs({
           aria-current={activeTab === tab.id ? "page" : undefined}
         >
           {tab.label}
-        </button>
+        </Button>
       ))}
     </nav>
   );

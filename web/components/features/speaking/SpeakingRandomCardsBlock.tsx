@@ -190,7 +190,7 @@ export function SpeakingRandomCardsBlock({
               aria-hidden
             />
           ) : null}
-          <button
+          <Button variant="unstyled"
             type="button"
             className={cn(
               "group relative h-48 w-36 cursor-pointer rounded-2xl border-0 p-0 outline-none focus-visible:ring-2 focus-visible:ring-sky-500/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:cursor-not-allowed disabled:opacity-45",
@@ -227,7 +227,7 @@ export function SpeakingRandomCardsBlock({
                 {t("cardsTapDeck")}
               </span>
             </div>
-          </button>
+          </Button>
         </div>
 
         <div className="w-full min-w-0 max-w-sm overflow-hidden sm:max-w-md">

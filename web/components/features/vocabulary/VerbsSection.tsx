@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
@@ -239,7 +241,7 @@ export function VerbsSection() {
               {filterOptions.map((option) => {
                 const active = listFilter === option.id;
                 return (
-                  <button
+                  <Button variant="unstyled"
                     key={option.id}
                     type="button"
                     role="tab"
@@ -253,7 +255,7 @@ export function VerbsSection() {
                     )}
                   >
                     {option.label}
-                  </button>
+                  </Button>
                 );
               })}
             </nav>

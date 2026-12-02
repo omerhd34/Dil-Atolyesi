@@ -215,7 +215,9 @@ export function FillBlankExercises({
           fallbackKey={showHint ? "topicFillBlank" : undefined}
           showHint={showHint}
           actions={
-            listenWord ? <ExerciseListenWordButton text={listenWord} /> : null
+            current.checked && listenWord ? (
+              <ExerciseListenWordButton text={listenWord} />
+            ) : null
           }
         />
 

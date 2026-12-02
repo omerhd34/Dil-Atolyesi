@@ -239,7 +239,7 @@ function OptionGroup({
               key={`${label}-${option}-${optionIndex}`}
               className={cn("flex items-stretch gap-2", showSpeak && "gap-2")}
             >
-              <button
+              <Button variant="unstyled"
                 type="button"
                 role="option"
                 aria-selected={isSelected}
@@ -267,7 +267,7 @@ function OptionGroup({
                 )}
               >
                 {option}
-              </button>
+              </Button>
               {showSpeak ? (
                 <VerbFormSpeakButton
                   form={option}
@@ -309,7 +309,7 @@ function VerbPoolWordButton({
 
   return (
     <div className="flex w-full min-w-0 items-stretch gap-1.5">
-      <button
+      <Button variant="unstyled"
         type="button"
         disabled={disabled}
         onClick={onClick}
@@ -343,7 +343,7 @@ function VerbPoolWordButton({
         )}
       >
         <span className="min-w-0 flex-1 truncate">{word}</span>
-      </button>
+      </Button>
       <VerbFormSpeakButton
         form={word}
         className="size-10 shrink-0 rounded-xl"
@@ -477,7 +477,7 @@ function VerbListeningBatchSection({
             <Fragment key={row?.verbId ?? `verb-row-${rowIndex}`}>
               {row ? (
                 <div className="flex w-full min-w-0 items-stretch gap-1.5">
-                  <button
+                  <Button variant="unstyled"
                     type="button"
                     disabled={checked || rowLocked}
                     onClick={() => setActiveRow(rowIndex)}
@@ -517,7 +517,7 @@ function VerbListeningBatchSection({
                         ? tVocabulary("verbsTypeRegular")
                         : tVocabulary("verbsTypeIrregular")}
                     </Badge>
-                  </button>
+                  </Button>
                   <VerbFormSpeakButton
                     form={row.v1}
                     className="size-10 shrink-0 rounded-xl"

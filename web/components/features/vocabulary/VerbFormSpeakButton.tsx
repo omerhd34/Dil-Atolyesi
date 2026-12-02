@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { Volume2 } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { speakText } from "@/lib/speakText";
@@ -26,7 +28,7 @@ export function VerbFormSpeakButton({
   const spoken = toSpokenForm(form);
 
   return (
-    <button
+    <Button variant="unstyled"
       type="button"
       data-btn-motion="off"
       onClick={() => speakText(spoken, lang)}
@@ -41,6 +43,6 @@ export function VerbFormSpeakButton({
       aria-label={t("verbsSpeakForm", { form: spoken })}
     >
       <Volume2 className="size-4 text-current" aria-hidden />
-    </button>
+    </Button>
   );
 }

@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { useTranslations } from "next-intl";
 import {
   useCallback,
@@ -229,7 +231,7 @@ export function UserMenu({ user, isLoggingOut, onLogout }: UserMenuProps) {
           <Bell className="size-4.5" strokeWidth={1.75} aria-hidden />
         </IconButton>
 
-        <button
+        <Button variant="unstyled"
           type="button"
           className="profile-trigger"
           id="profile-trigger"
@@ -247,7 +249,7 @@ export function UserMenu({ user, isLoggingOut, onLogout }: UserMenuProps) {
             className="size-8"
             fallbackClassName="text-[0.65rem]"
           />
-        </button>
+        </Button>
       </div>
 
       {open ? (
@@ -327,7 +329,7 @@ export function UserMenu({ user, isLoggingOut, onLogout }: UserMenuProps) {
 
             <div className="account-dropdown__divider" />
 
-            <button
+            <Button variant="unstyled"
               type="button"
               role="menuitem"
               className="sign-out-row"
@@ -343,7 +345,7 @@ export function UserMenu({ user, isLoggingOut, onLogout }: UserMenuProps) {
                 aria-hidden
               />
               <span className="menu-item__label">{t("logout")}</span>
-            </button>
+            </Button>
           </nav>
         </div>
       ) : null}
@@ -359,8 +361,8 @@ function IconButton({
   children: ReactNode;
 }) {
   return (
-    <button type="button" className="account-icon-btn" aria-label={label}>
+    <Button variant="unstyled" type="button" className="account-icon-btn" aria-label={label}>
       {children}
-    </button>
+    </Button>
   );
 }

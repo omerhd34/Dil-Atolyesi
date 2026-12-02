@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { ChevronLeft, ChevronRight } from "lucide-react";
@@ -77,7 +79,7 @@ export function VocabularyWordJumpNav({
       aria-label={t("wordJumpNavAria")}
     >
       <div className="relative flex items-center gap-1 px-2">
-        <button
+        <Button variant="unstyled"
           type="button"
           onClick={() => scrollByAmount(-1)}
           disabled={!canScrollLeft}
@@ -90,7 +92,7 @@ export function VocabularyWordJumpNav({
           )}
         >
           <ChevronLeft className="size-4 text-current" aria-hidden />
-        </button>
+        </Button>
 
         <div className="relative min-w-0 flex-1 overflow-hidden min-h-11">
           <div
@@ -114,7 +116,7 @@ export function VocabularyWordJumpNav({
           >
             {words.map((word, index) => (
               <li key={word.id} className="shrink-0 snap-start">
-                <button
+                <Button variant="unstyled"
                   type="button"
                   onClick={() => scrollToVocabularyWord(word.id)}
                   className="word-jump-nav-chip inline-flex cursor-pointer items-center gap-1.5 rounded-full bg-brand-100 px-2.5 py-2 text-xs font-medium whitespace-nowrap text-brand-800 hover:bg-sky-500/15 hover:text-sky-700 dark:bg-brand-900 dark:text-brand-200 dark:hover:bg-sky-400/20 dark:hover:text-sky-300"
@@ -124,13 +126,13 @@ export function VocabularyWordJumpNav({
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <span>{word.tr}</span>
-                </button>
+                </Button>
               </li>
             ))}
           </ul>
         </div>
 
-        <button
+        <Button variant="unstyled"
           type="button"
           onClick={() => scrollByAmount(1)}
           disabled={!canScrollRight}
@@ -143,7 +145,7 @@ export function VocabularyWordJumpNav({
           )}
         >
           <ChevronRight className="size-4 text-current" aria-hidden />
-        </button>
+        </Button>
       </div>
     </nav>
   );

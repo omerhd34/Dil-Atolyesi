@@ -633,7 +633,9 @@ export function TopicMixedQuizExercises({
           showHint={showHint}
           headingId={promptId}
           actions={
-            listenWord ? <ExerciseListenWordButton text={listenWord} /> : null
+            current.checked && listenWord ? (
+              <ExerciseListenWordButton text={listenWord} />
+            ) : null
           }
         />
 

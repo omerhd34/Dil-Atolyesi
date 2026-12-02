@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { useLocale, useTranslations } from "next-intl";
 import { TenseCurriculumLevelBadge } from "@/components/features/grammar/TenseCurriculumLevelBadge";
 import { TenseTimeline } from "@/components/features/grammar/TenseTimeline";
@@ -99,7 +101,7 @@ export function TenseTimelineExplorer({
                             : TENSE_PICKER_IDLE_CLASS,
                         )}
                       >
-                        <button
+                        <Button variant="unstyled"
                           type="button"
                           role="radio"
                           aria-checked={active}
@@ -119,7 +121,7 @@ export function TenseTimelineExplorer({
                           >
                             {optionTurkish}
                           </span>
-                        </button>
+                        </Button>
                         <SpeakEnglishTitleButton
                           text={optionEnglish}
                           className="absolute top-1/2 right-0.5 z-[2] -translate-y-1/2"

@@ -112,7 +112,7 @@ export function WritingWordOrderBlock({
           const showWrong = revealed && slot !== null && slot !== target;
 
           return (
-            <button
+            <Button variant="unstyled"
               key={`slot-${index}`}
               type="button"
               disabled={!slot || revealed}
@@ -131,7 +131,7 @@ export function WritingWordOrderBlock({
               )}
             >
               {slot ?? ""}
-            </button>
+            </Button>
           );
         })}
       </div>
@@ -142,7 +142,7 @@ export function WritingWordOrderBlock({
         aria-label={t("wordBankAria")}
       >
         {bank.map((word, index) => (
-          <button
+          <Button variant="unstyled"
             key={`${word}-${index}`}
             type="button"
             disabled={revealed}
@@ -150,7 +150,7 @@ export function WritingWordOrderBlock({
             className="cursor-pointer rounded-xl border border-border bg-card px-3 py-2 text-sm font-medium text-brand-900 hover:border-brand-400 disabled:cursor-not-allowed dark:text-brand-100"
           >
             {word}
-          </button>
+          </Button>
         ))}
       </div>
 

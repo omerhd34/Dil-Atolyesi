@@ -239,7 +239,7 @@ export function SpeakingAnagramBlock({
                   aria-label={t("anagramSlotsAria")}
                 >
                   {state.slots.map((slot, slotIndex) => (
-                    <button
+                    <Button variant="unstyled"
                       key={`slot-${wordIndex}-${slotIndex}`}
                       type="button"
                       disabled={!slot || revealed}
@@ -257,7 +257,7 @@ export function SpeakingAnagramBlock({
                       )}
                     >
                       {slot ? displayAnagramLetter(slot) : ""}
-                    </button>
+                    </Button>
                   ))}
                 </div>
                 <div
@@ -266,7 +266,7 @@ export function SpeakingAnagramBlock({
                   aria-label={t("anagramBankAria")}
                 >
                   {state.bank.map((letter, letterIndex) => (
-                    <button
+                    <Button variant="unstyled"
                       key={`bank-${wordIndex}-${letterIndex}-${letter}`}
                       type="button"
                       disabled={revealed}
@@ -274,7 +274,7 @@ export function SpeakingAnagramBlock({
                       className="flex size-9 cursor-pointer items-center justify-center rounded-lg border border-border/80 bg-background text-sm font-semibold shadow-sm transition-colors hover:border-sky-500/45 hover:bg-sky-500/5 disabled:cursor-not-allowed sm:size-10"
                     >
                       {displayAnagramLetter(letter)}
-                    </button>
+                    </Button>
                   ))}
                 </div>
               </div>

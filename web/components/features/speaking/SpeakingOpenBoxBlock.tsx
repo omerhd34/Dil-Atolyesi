@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Check } from "lucide-react";
@@ -41,7 +43,7 @@ export function SpeakingOpenBoxBlock({
           const done = completedIds.has(item.id);
           const isSelected = selectedId === item.id;
           return (
-            <button
+            <Button variant="unstyled"
               key={item.id}
               type="button"
               className={cn(
@@ -62,7 +64,7 @@ export function SpeakingOpenBoxBlock({
               ) : (
                 <span className="text-lg tabular-nums">{index + 1}</span>
               )}
-            </button>
+            </Button>
           );
         })}
       </div>

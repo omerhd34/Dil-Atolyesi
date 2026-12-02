@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { useTranslations } from "next-intl";
 import {
   CEFR_LEVEL_FILTER_ACTIVE_CLASS,
@@ -34,7 +36,7 @@ export function VerbsAlphabetFilter({
       aria-label={t("verbsLetterFilterAria")}
       className={cn("flex flex-wrap items-center gap-1", className)}
     >
-      <button
+      <Button variant="unstyled"
         type="button"
         role="tab"
         aria-selected={activeLetter === null}
@@ -47,13 +49,13 @@ export function VerbsAlphabetFilter({
         )}
       >
         {t("verbsFilterAll")}
-      </button>
+      </Button>
       {VERBS_ALPHABET_LETTERS.filter((letter) =>
         availableLetters.has(letter),
       ).map((letter) => {
         const active = activeLetter === letter;
         return (
-          <button
+          <Button variant="unstyled"
             key={letter}
             type="button"
             role="tab"
@@ -67,7 +69,7 @@ export function VerbsAlphabetFilter({
             )}
           >
             {letter}
-          </button>
+          </Button>
         );
       })}
     </nav>

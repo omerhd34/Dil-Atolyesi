@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { useTranslations } from "next-intl";
 import {
   CheckCircle2,
@@ -137,7 +139,7 @@ export function ExerciseTypePicker({
 
           return (
             <li key={type}>
-              <button
+              <Button variant="unstyled"
                 type="button"
                 onClick={() => onSelect(type)}
                 className={cn(
@@ -191,7 +193,7 @@ export function ExerciseTypePicker({
                     {countLabel}
                   </span>
                 </span>
-              </button>
+              </Button>
             </li>
           );
         })}

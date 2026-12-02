@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { useTranslations } from "next-intl";
 import {
   CircleHelp,
@@ -79,7 +81,7 @@ export function VocabularyQuizTypePicker({
 
           return (
             <li key={type}>
-              <button
+              <Button variant="unstyled"
                 type="button"
                 disabled={disabled}
                 onClick={() => onSelect(type)}
@@ -107,7 +109,7 @@ export function VocabularyQuizTypePicker({
                       : t("quizQuestionCount", { count })}
                   </span>
                 </span>
-              </button>
+              </Button>
             </li>
           );
         })}

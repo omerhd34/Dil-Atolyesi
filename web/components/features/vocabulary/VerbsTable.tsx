@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import {
   ArrowDownAZ,
   ArrowDownWideNarrow,
@@ -86,7 +88,7 @@ export function VerbsTable({
                   : "none"
               }
             >
-              <button
+              <Button variant="unstyled"
                 type="button"
                 className={headerButtonClassName}
                 onClick={onSortInfinitive}
@@ -117,7 +119,7 @@ export function VerbsTable({
                     aria-hidden
                   />
                 )}
-              </button>
+              </Button>
             </th>
             <th scope="col" className="px-4 py-3 font-semibold text-foreground">
               {t("verbsColPastSimple")}
@@ -131,7 +133,7 @@ export function VerbsTable({
               aria-sort={sortKey === "type" ? "other" : "none"}
             >
               {typeSortable ? (
-                <button
+                <Button variant="unstyled"
                   type="button"
                   className={cn(
                     headerButtonClassName,
@@ -153,7 +155,7 @@ export function VerbsTable({
                       aria-hidden
                     />
                   )}
-                </button>
+                </Button>
               ) : (
                 <span
                   className={cn(
