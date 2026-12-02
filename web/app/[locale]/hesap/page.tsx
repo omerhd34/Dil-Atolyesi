@@ -5,6 +5,7 @@ import { WorkshopAccountShell } from "@/components/features/auth/WorkshopAccount
 import { redirect } from "@/i18n/navigation";
 import { WORKSHOP_PATH } from "@/lib/appPaths";
 import { isGoogleAuthConfigured } from "@/lib/server/auth/googleEnv";
+import { REFRESH_COOKIE_NAME } from "@/lib/server/auth/cookies";
 import { parseSessionHintFromCookies } from "@/lib/sessionHint";
 
 export async function generateMetadata({
@@ -33,7 +34,8 @@ export default async function AuthAccountPage({
   const sessionHint = parseSessionHintFromCookies(
     (name) => cookieStore.get(name)?.value,
   );
-  if (sessionHint) {
+  const refreshToken = cookieStore.get(REFRESH_COOKIE_NAME)?.value;
+  if (sessionHint && refreshToken) {
     redirect({ href: WORKSHOP_PATH, locale });
   }
 

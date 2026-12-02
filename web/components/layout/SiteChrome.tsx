@@ -44,27 +44,17 @@ export function SiteChrome({
   const user = useAuthStore((state) => state.user);
   const status = useAuthStore((state) => state.status);
   const onAccountPage = isAuthAccountPath(pathname);
-  const hasSessionHint =
-    status === "authenticated" ||
-    (status === "unknown" && initialUser !== null);
 
   useLayoutEffect(() => {
-    if (onAccountPage && hasSessionHint) {
-      if (status === "authenticated") {
-        prefetchWorkshopDashboardData();
-      }
+    if (onAccountPage && status === "authenticated") {
+      prefetchWorkshopDashboardData();
       router.replace(WORKSHOP_PATH);
     }
-  }, [hasSessionHint, onAccountPage, router, status]);
+  }, [onAccountPage, router, status]);
 
-  if (onAccountPage && hasSessionHint) {
-    const redirectUser =
-      status === "authenticated" && user ? user : initialUser;
-    if (!redirectUser) {
-      return null;
-    }
+  if (onAccountPage && status === "authenticated" && user) {
     return (
-      <AppShell user={toAuthUser(redirectUser)} sidebarOpen={sidebarOpen}>
+      <AppShell user={toAuthUser(user)} sidebarOpen={sidebarOpen}>
         <DashboardHomeLoading />
       </AppShell>
     );

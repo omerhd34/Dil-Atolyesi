@@ -20,6 +20,7 @@ import { AuthGoogleButton } from "@/components/features/auth/AuthGoogleButton";
 import { AuthOAuthDivider } from "@/components/features/auth/AuthOAuthDivider";
 import { AuthSubmitButton } from "@/components/features/auth/AuthSubmitButton";
 import { AuthTabs } from "@/components/features/auth/AuthTabs";
+import { WorkshopAccountLoading } from "@/components/features/auth/WorkshopAccountLoading";
 import type { AuthMode } from "@/components/features/auth/auth-types";
 import { useRouter } from "@/i18n/navigation";
 import { getApiErrorCode } from "@/lib/apiClient";
@@ -269,8 +270,12 @@ export function WorkshopAccountAuth({
     setForgotNotice(t("forgotSoon"));
   }
 
-  if (authStatus !== "anonymous" || isLoggingIn || isRegistering) {
-    return null;
+  if (authStatus === "authenticated") {
+    return <WorkshopAccountLoading withShell={false} />;
+  }
+
+  if (authStatus === "unknown" || isLoggingIn || isRegistering) {
+    return <WorkshopAccountLoading withShell={false} />;
   }
 
   return (
