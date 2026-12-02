@@ -2,6 +2,7 @@ import { unstable_rethrow } from "next/navigation";
 import { NextResponse } from "next/server";
 import { ZodError } from "zod";
 import { AppError } from "@/lib/server/AppError";
+import { isDatabaseConnectionError } from "@/lib/server/databaseConnection";
 
 export type ApiSuccess<T> = {
   success: true;
@@ -48,6 +49,14 @@ export function jsonError(
 
 export function handleRouteError(error: unknown): NextResponse {
   unstable_rethrow(error);
+
+  if (isDatabaseConnectionError(error)) {
+    return jsonError(
+      503,
+      "Database connection is unavailable",
+      "DATABASE_UNAVAILABLE",
+    );
+  }
 
   if (error instanceof AppError) {
     return jsonError(
