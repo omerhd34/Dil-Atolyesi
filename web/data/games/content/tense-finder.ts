@@ -20,7 +20,7 @@ export const tenseFinderByLevel = buildMcByLevel({
     sentenceMc(
       mc,
       "tf-a1-1",
-      "She works in a hospital.",
+      "Nisa works in a hospital.",
       ["Present Simple", "Past Simple", "Present Continuous", "Future"],
       0,
       {
@@ -104,7 +104,7 @@ export const tenseFinderByLevel = buildMcByLevel({
     sentenceMc(
       mc,
       "tf-b1-2",
-      "He said he had forgotten his keys.",
+      "Omer said he had forgotten his keys.",
       ["Past Perfect", "Past Simple", "Present Perfect", "Future Perfect"],
       0,
       {
@@ -146,7 +146,7 @@ export const tenseFinderByLevel = buildMcByLevel({
     sentenceMc(
       mc,
       "tf-b2-2",
-      "She tends to interrupt people.",
+      "Nisa tends to interrupt people.",
       ["Present Simple + tend to", "Present Continuous", "Modal", "Passive"],
       0,
       {

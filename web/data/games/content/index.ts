@@ -13,6 +13,8 @@ import { definitionFindByLevel } from "@/data/games/content/definition-find";
 import { pictureWordByLevel } from "@/data/games/content/picture-word";
 import { wordWebByLevel } from "@/data/games/content/word-web";
 import { readingHeadlineByLevel } from "@/data/games/content/reading-headline";
+import { readingDetailByLevel } from "@/data/games/content/reading-detail";
+import { readingVerifyByLevel } from "@/data/games/content/reading-verify";
 import { listeningCatchByLevel } from "@/data/games/content/listening-catch";
 import { writingBridgeByLevel } from "@/data/games/content/writing-bridge";
 import { speakingMatchByLevel } from "@/data/games/content/speaking-match";
@@ -54,6 +56,16 @@ export function buildGamePack(gameId: GameId, level: CefrLevel): GamePack {
       return {
         kind: "multiple-choice",
         rounds: readingHeadlineByLevel[level],
+      };
+    case "reading-detail":
+      return {
+        kind: "multiple-choice",
+        rounds: readingDetailByLevel[level],
+      };
+    case "reading-verify":
+      return {
+        kind: "multiple-choice",
+        rounds: readingVerifyByLevel[level],
       };
     case "listening-catch":
       return {

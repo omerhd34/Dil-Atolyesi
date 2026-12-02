@@ -12,6 +12,7 @@ import {
   Mic,
   PenLine,
   ScanSearch,
+  BadgeCheck,
   Search,
   TextSearch,
   WholeWord,
@@ -107,6 +108,18 @@ export const gameCatalogItems = [
     translationKey: "readingHeadline",
     skillCategory: "reading",
     Icon: BookOpen,
+  },
+  {
+    id: "reading-detail",
+    translationKey: "readingDetail",
+    skillCategory: "reading",
+    Icon: TextSearch,
+  },
+  {
+    id: "reading-verify",
+    translationKey: "readingVerify",
+    skillCategory: "reading",
+    Icon: BadgeCheck,
   },
   {
     id: "listening-catch",
