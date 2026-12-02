@@ -57,18 +57,39 @@ export async function apiRequest<T>(
     headers.set("authorization", `Bearer ${accessToken}`);
   }
 
-  const response = await fetch(`${getApiBaseUrl()}${path}`, {
-    method,
-    credentials: "include",
-    headers,
-    body: body === undefined ? undefined : JSON.stringify(body),
-  });
+  const base = getApiBaseUrl();
+  const normalizedPath = path.startsWith("/") ? path : `/${path}`;
+  const url = `${base}${normalizedPath}`;
+
+  let response: Response;
+  try {
+    response = await fetch(url, {
+      method,
+      credentials: "include",
+      headers,
+      body: body === undefined ? undefined : JSON.stringify(body),
+    });
+  } catch {
+    throw new ApiClientError("Network request failed", {
+      code: "NETWORK_ERROR",
+      status: 0,
+    });
+  }
+
+  const raw = await response.text();
+  if (!raw.trim()) {
+    throw new ApiClientError("Empty API response", {
+      code: response.status >= 500 ? "INTERNAL_ERROR" : "NETWORK_ERROR",
+      status: response.status,
+    });
+  }
 
   let payload: ApiResponse<T> | null = null;
   try {
-    payload = (await response.json()) as ApiResponse<T>;
+    payload = JSON.parse(raw) as ApiResponse<T>;
   } catch {
     throw new ApiClientError("Invalid JSON response", {
+      code: response.status >= 500 ? "INTERNAL_ERROR" : "NETWORK_ERROR",
       status: response.status,
     });
   }

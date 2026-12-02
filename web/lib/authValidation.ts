@@ -8,7 +8,9 @@ export function createLoginSchema(messages: {
   return z.object({
     email: z
       .string()
+      .trim()
       .min(1, messages.emailRequired)
+      .toLowerCase()
       .pipe(z.email(messages.emailInvalid)),
     password: z.string().min(1, messages.passwordRequired),
   });
@@ -24,7 +26,9 @@ export function createRegisterSchema(messages: {
     name: z.string().trim().max(100).optional().or(z.literal("")),
     email: z
       .string()
+      .trim()
       .min(1, messages.emailRequired)
+      .toLowerCase()
       .pipe(z.email(messages.emailInvalid)),
     password: z
       .string()
