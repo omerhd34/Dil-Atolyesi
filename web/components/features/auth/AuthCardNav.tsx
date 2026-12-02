@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { KeyRound, LogIn, UserPlus } from "lucide-react";
 import type { AuthMode } from "@/components/features/auth/auth-types";
 import { cn } from "@/lib/utils";
@@ -28,14 +30,15 @@ export function AuthCardNav({
           mode === "kayit" && "is-active",
         )}
       >
-        <button
+        <Button
+          variant="unstyled"
           type="button"
           className="auth-card-nav-btn"
           onClick={() => onSwitch("kayit")}
         >
           <UserPlus className="size-5" aria-hidden />
           <span>{registerLabel}</span>
-        </button>
+        </Button>
       </li>
       <li
         className={cn(
@@ -43,14 +46,15 @@ export function AuthCardNav({
           mode === "giris" && "is-active",
         )}
       >
-        <button
+        <Button
+          variant="unstyled"
           type="button"
           className="auth-card-nav-btn"
           onClick={() => onSwitch("giris")}
         >
           <LogIn className="size-5" aria-hidden />
           <span>{loginLabel}</span>
-        </button>
+        </Button>
       </li>
       <li
         className={cn(
@@ -58,14 +62,15 @@ export function AuthCardNav({
           mode === "sifre" && "is-active",
         )}
       >
-        <button
+        <Button
+          variant="unstyled"
           type="button"
           className="auth-card-nav-btn"
           onClick={() => onSwitch("sifre")}
         >
           <KeyRound className="size-5" aria-hidden />
           <span>{passwordChangeLabel}</span>
-        </button>
+        </Button>
       </li>
     </ul>
   );

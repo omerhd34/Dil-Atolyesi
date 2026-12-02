@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { useTranslations } from "next-intl";
 import {
   useEffect,
@@ -45,6 +47,7 @@ const GOOGLE_ERROR_KEYS = {
   token_failed: "googleTokenFailed",
   account_mismatch: "googleAccountMismatch",
   webview: "googleWebView",
+  database_unavailable: "serverUnavailable",
   generic: "googleGeneric",
 } as const;
 
@@ -211,7 +214,7 @@ export function WorkshopAccountAuth({
         setFormError(t("errors.networkError"));
         return;
       }
-      if (code === "INTERNAL_ERROR") {
+      if (code === "INTERNAL_ERROR" || code === "DATABASE_UNAVAILABLE") {
         setFormError(t("errors.serverUnavailable"));
         return;
       }
@@ -275,7 +278,7 @@ export function WorkshopAccountAuth({
         setFormError(t("errors.networkError"));
         return;
       }
-      if (code === "INTERNAL_ERROR") {
+      if (code === "INTERNAL_ERROR" || code === "DATABASE_UNAVAILABLE") {
         setFormError(t("errors.serverUnavailable"));
         return;
       }
@@ -400,13 +403,14 @@ export function WorkshopAccountAuth({
                   label={t("rememberMe")}
                   onChange={setRememberMe}
                 />
-                <button
+                <Button
+                  variant="unstyled"
                   type="button"
                   className="auth-forgot-link auth-forgot-link-below-lg"
                   onClick={() => switchMode("sifre")}
                 >
                   {t("forgotPasswordLink")}
-                </button>
+                </Button>
               </div>
 
               {formError && mode === "giris" ? (

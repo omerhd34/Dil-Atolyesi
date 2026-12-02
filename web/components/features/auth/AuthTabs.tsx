@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { LogIn, UserPlus } from "lucide-react";
 import type { AuthMode } from "@/components/features/auth/auth-types";
 import { cn } from "@/lib/utils";
@@ -21,22 +23,22 @@ export function AuthTabs({
 }: AuthTabsProps) {
   return (
     <nav className="auth-tabs" aria-label={ariaLabel}>
-      <button
+      <Button variant="unstyled"
         type="button"
         className={cn("auth-tab", mode === "giris" && "is-active")}
         onClick={() => onSwitch("giris")}
       >
         <LogIn className="size-4" aria-hidden />
         {loginLabel}
-      </button>
-      <button
+      </Button>
+      <Button variant="unstyled"
         type="button"
         className={cn("auth-tab", mode === "kayit" && "is-active")}
         onClick={() => onSwitch("kayit")}
       >
         <UserPlus className="size-4" aria-hidden />
         {registerLabel}
-      </button>
+      </Button>
     </nav>
   );
 }

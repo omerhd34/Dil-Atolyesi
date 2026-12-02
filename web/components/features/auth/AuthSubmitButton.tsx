@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import type { ButtonHTMLAttributes, ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
@@ -18,7 +20,7 @@ export function AuthSubmitButton({
   ...props
 }: AuthSubmitButtonProps) {
   return (
-    <button
+    <Button variant="unstyled"
       type={type}
       className={cn("auth-submit", pressed && "is-pressed", className)}
       onAnimationEnd={(event) => {
@@ -29,6 +31,6 @@ export function AuthSubmitButton({
       {...props}
     >
       {children}
-    </button>
+    </Button>
   );
 }

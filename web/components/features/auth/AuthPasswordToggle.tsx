@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { Eye, EyeOff } from "lucide-react";
 
 type AuthPasswordToggleProps = {
@@ -16,7 +18,7 @@ export function AuthPasswordToggle({
   onToggle,
 }: AuthPasswordToggleProps) {
   return (
-    <button
+    <Button variant="unstyled"
       type="button"
       className="toggle-password"
       data-btn-motion="off"
@@ -29,6 +31,6 @@ export function AuthPasswordToggle({
       ) : (
         <Eye className="size-4" aria-hidden />
       )}
-    </button>
+    </Button>
   );
 }

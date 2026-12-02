@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import {
   useEffect,
   useId,
@@ -173,7 +175,7 @@ export function AuthEmailField({
             const isActive = index === activeIndex;
             return (
               <li key={suggestion.domain} role="presentation">
-                <button
+                <Button variant="unstyled"
                   id={`${listboxId}-option-${index}`}
                   type="button"
                   role="option"
@@ -196,7 +198,7 @@ export function AuthEmailField({
                   <span className="font-medium text-auth-accent-soft">
                     @{suggestion.domain}
                   </span>
-                </button>
+                </Button>
               </li>
             );
           })}

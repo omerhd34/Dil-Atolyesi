@@ -12,6 +12,7 @@ import {
   setSessionHintCookie,
 } from "@/lib/server/auth/cookies";
 import { loginWithGoogle } from "@/lib/server/auth/service";
+import { isDatabaseConnectionError } from "@/lib/server/databaseConnection";
 import { withPrisma } from "@/lib/server/prisma";
 import { getPublicOrigin } from "@/lib/server/requestOrigin";
 import { routing, type AppLocale } from "@/i18n/routing";
@@ -64,6 +65,10 @@ export async function GET(request: Request) {
     return response;
   } catch (callbackError) {
     console.error("Google OAuth callback failed:", callbackError);
+
+    if (isDatabaseConnectionError(callbackError)) {
+      return redirectToGoogleAuthError(locale, "database_unavailable", origin);
+    }
 
     if (callbackError instanceof AppError) {
       if (callbackError.code === "GOOGLE_EMAIL_UNVERIFIED") {
