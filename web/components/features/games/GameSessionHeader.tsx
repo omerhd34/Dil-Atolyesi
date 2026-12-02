@@ -74,9 +74,9 @@ export function GameSessionHeader({
               {tExercises("hint")}
             </Button>
           ) : null}
-          <p className={GAME_ROUND_PILL_CLASS}>
+          <span className={GAME_ROUND_PILL_CLASS}>
             {t("roundProgress", { current: roundNumber, total: totalRounds })}
-          </p>
+          </span>
         </div>
       </div>
 

@@ -1,8 +1,11 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { GameSessionHeader } from "@/components/features/games/GameSessionHeader";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/gameSessionLayout";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import type { GameErrorHuntRound } from "@/data/games/types";
@@ -47,7 +50,7 @@ export function GameErrorHuntSession({ rounds }: GameErrorHuntSessionProps) {
         roundNumber={index + 1}
         totalRounds={rounds.length}
         stepLabel={t("errorHuntInstruction")}
-        listenText={listenText}
+        listenText={revealed ? listenText : null}
         hintText={hintText}
         hintFallbackKey="errorHunt"
         hintOpen={hintOpen}
@@ -58,7 +61,8 @@ export function GameErrorHuntSession({ rounds }: GameErrorHuntSessionProps) {
           const isTarget = tokenIndex === round.errorTokenIndex;
           const isPicked = tokenIndex === pickedIndex;
           return (
-            <button
+            <Button
+              variant="unstyled"
               key={`${round.id}-${tokenIndex}`}
               type="button"
               onClick={() => handlePick(tokenIndex)}
@@ -73,15 +77,25 @@ export function GameErrorHuntSession({ rounds }: GameErrorHuntSessionProps) {
               )}
             >
               {token}
-            </button>
+            </Button>
           );
         })}
       </div>
-      {revealed ? (
-        <p className="text-sm text-muted-foreground">
-          {isCorrect
-            ? t("errorHuntCorrect", { correction: round.correction })
-            : t("errorHuntWrong", { correction: round.correction })}
+      {revealed && !isCorrect ? (
+        <p
+          className="rounded-xl border border-rose-500/50 bg-rose-500/10 px-4 py-3 text-sm font-medium text-rose-900 dark:text-rose-100"
+          role="status"
+          aria-live="polite"
+        >
+          <BoldMessageText
+            text={t("errorHuntWrong", { correction: round.correction })}
+            emphasisClassName="font-semibold text-rose-950 dark:text-rose-50"
+          />
+        </p>
+      ) : null}
+      {revealed && isCorrect ? (
+        <p className="sr-only" role="status" aria-live="polite">
+          {t("errorHuntCorrect", { correction: round.correction })}
         </p>
       ) : null}
       <ExerciseStepNav

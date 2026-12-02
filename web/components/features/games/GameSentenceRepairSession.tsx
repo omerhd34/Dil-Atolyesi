@@ -48,6 +48,10 @@ export function GameSentenceRepairSession({
   }
 
   const hintText = exercise?.hint?.trim() ?? "";
+  const wrongReason =
+    exercise.explanation?.trim() ||
+    exercise.hint?.trim() ||
+    t("sentenceRepairWrongFallback");
 
   function handleCheck() {
     if (selected === null || checked) {
@@ -62,7 +66,7 @@ export function GameSentenceRepairSession({
         roundNumber={index + 1}
         totalRounds={rounds.length}
         stepLabel={<BoldMessageText text={t("sentenceRepairIncorrectLabel")} />}
-        listenText={listenWord}
+        listenText={checked ? listenWord : null}
         hintText={hintText}
         hintFallbackKey="sentenceRepair"
         hintOpen={hintOpen}
@@ -81,7 +85,7 @@ export function GameSentenceRepairSession({
           className="pointer-events-none absolute -right-8 -top-8 size-28 rounded-full bg-red-500/10 blur-2xl dark:bg-red-500/20"
           aria-hidden
         />
-        <div className="flex gap-3 px-4 py-4 sm:px-5 sm:py-5">
+        <div className="flex items-center gap-3 px-4 py-4 sm:px-5 sm:py-5">
           <span
             className="inline-flex size-10 shrink-0 items-center justify-center rounded-xl border border-red-500/25 bg-red-500/15 text-red-700 dark:text-red-300"
             aria-hidden
@@ -117,19 +121,18 @@ export function GameSentenceRepairSession({
         className="grid-cols-1"
       />
 
-      {checked ? (
-        <p className="text-sm font-medium" role="status" aria-live="polite">
-          {isCorrect ? (
-            <span className="text-emerald-700 dark:text-emerald-300">
-              {t("sentenceRepairCorrect")}
-            </span>
-          ) : (
-            <span className="text-muted-foreground">
-              {t("sentenceRepairWrong", {
-                answer: exercise.options[exercise.correctIndex] ?? "",
-              })}
-            </span>
-          )}
+      {checked && !isCorrect ? (
+        <p
+          className="text-sm leading-relaxed text-muted-foreground"
+          role="status"
+          aria-live="polite"
+        >
+          <BoldMessageText text={wrongReason} />
+        </p>
+      ) : null}
+      {checked && isCorrect ? (
+        <p className="sr-only" role="status" aria-live="polite">
+          {t("sentenceRepairCorrect")}
         </p>
       ) : null}
 

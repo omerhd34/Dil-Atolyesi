@@ -248,7 +248,7 @@ export function GameWordOrderSession({ rounds }: GameWordOrderSessionProps) {
         totalRounds={rounds.length}
         stepLabel={t("wordOrderBuildPrompt")}
         prompt={<BoldMessageText text={round.promptTr} />}
-        listenText={listenText}
+        listenText={revealed ? listenText : null}
         hintText={hintText}
         hintFallbackKey="sentenceBuild"
         hintOpen={hintOpen}
@@ -414,19 +414,20 @@ export function GameWordOrderSession({ rounds }: GameWordOrderSessionProps) {
         )}
       </div>
 
-      {revealed ? (
-        <div className="space-y-1 rounded-xl border border-border/80 bg-muted/30 px-4 py-3 text-sm">
-          {isCorrect ? (
-            <p className="font-medium text-emerald-700 dark:text-emerald-300">
-              {t("wordOrderCorrect")}
-            </p>
-          ) : (
-            <p className="text-muted-foreground">{t("wordOrderWrong")}</p>
-          )}
-          <p className="font-medium text-brand-800 dark:text-brand-200">
-            {round.answer.join(" ")}
+      {revealed && !isCorrect ? (
+        <div className="space-y-1 rounded-xl border border-border/80 bg-muted/30 px-4 py-3 text-sm text-muted-foreground">
+          <p>{t("wordOrderWrong")}</p>
+          <p>
+            <BoldMessageText
+              text={`${t("wordOrderWrongAnswerPrefix")}**${round.answer.join(" ")}**`}
+            />
           </p>
         </div>
+      ) : null}
+      {revealed && isCorrect ? (
+        <p className="sr-only" role="status" aria-live="polite">
+          {t("wordOrderCorrect")}
+        </p>
       ) : null}
 
       <ExerciseStepNav

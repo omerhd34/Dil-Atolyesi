@@ -105,7 +105,11 @@ export function GamePlayView({ gameId }: GamePlayViewProps) {
           </AlertDescription>
         </Alert>
       ) : (
-        <GameSessionPlayer gameId={gameId} level={selectedLevel} />
+        <GameSessionPlayer
+          key={`${gameId}-${selectedLevel}`}
+          gameId={gameId}
+          level={selectedLevel}
+        />
       )}
 
       <LevelLockedDialog

@@ -23,8 +23,20 @@ const MC_GAME_COPY: Record<
     stepPromptKey: "meaningChoiceStepPrompt",
     correctKey: "mcGameCorrect",
   },
-  "translation-traps": {
-    stepPromptKey: "translationTrapsStepPrompt",
+  "reading-headline": {
+    stepPromptKey: "readingHeadlineStepPrompt",
+    correctKey: "mcGameCorrect",
+  },
+  "listening-catch": {
+    stepPromptKey: "listeningCatchStepPrompt",
+    correctKey: "mcGameCorrect",
+  },
+  "writing-bridge": {
+    stepPromptKey: "writingBridgeStepPrompt",
+    correctKey: "mcGameCorrect",
+  },
+  "speaking-match": {
+    stepPromptKey: "speakingMatchStepPrompt",
     correctKey: "mcGameCorrect",
   },
 };

@@ -11,7 +11,6 @@ import {
 } from "@/components/features/games/gameSessionLayout";
 import { Button } from "@/components/ui/Button";
 import type { MultipleChoiceExercise } from "@/data/grammar/types";
-import { multipleChoiceSpeakText } from "@/lib/exerciseSpeakText";
 import { shuffleRandom } from "@/lib/seededRandom";
 
 const SPRINT_SECONDS = 60;
@@ -110,7 +109,7 @@ export function GameSprintSession({ rounds }: GameSprintSessionProps) {
                 totalRounds={order.length}
                 stepLabel={t("sprintInstruction")}
                 prompt={current.prompt}
-                listenText={multipleChoiceSpeakText(current)}
+                listenText={null}
                 hintText={current.hint?.trim() ?? ""}
                 hintFallbackKey="sprint"
                 hintOpen={hintOpen}

@@ -3,6 +3,7 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { ListChecks } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { LessonBoldText } from "@/components/features/topics/LessonBoldText";
 import { GameSessionHeader } from "@/components/features/games/GameSessionHeader";
 import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/gameSessionLayout";
 import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
@@ -76,8 +77,10 @@ export function GameMcSession({
         roundNumber={index + 1}
         totalRounds={rounds.length}
         stepLabel={copy.stepPrompt}
-        prompt={renderPrompt ? undefined : exercise.prompt}
-        listenText={listenWord}
+        prompt={
+          renderPrompt ? undefined : <LessonBoldText text={exercise.prompt} />
+        }
+        listenText={checked ? listenWord : null}
         hintText={hintText}
         hintFallbackKey={hintFallbackKey}
         hintOpen={hintOpen}
@@ -106,19 +109,20 @@ export function GameMcSession({
         className={cn(optionsClassName)}
       />
 
-      {checked ? (
-        <p className="text-sm font-medium" role="status" aria-live="polite">
-          {isCorrect ? (
-            <span className="text-emerald-700 dark:text-emerald-300">
-              {copy.correct}
-            </span>
-          ) : (
-            <span className="text-muted-foreground">
-              {t(copy.wrongKey, {
-                answer: exercise.options[exercise.correctIndex] ?? "",
-              })}
-            </span>
-          )}
+      {checked && !isCorrect ? (
+        <p
+          className="text-sm font-medium text-muted-foreground"
+          role="status"
+          aria-live="polite"
+        >
+          {t(copy.wrongKey, {
+            answer: exercise.options[exercise.correctIndex] ?? "",
+          })}
+        </p>
+      ) : null}
+      {checked && isCorrect ? (
+        <p className="sr-only" role="status" aria-live="polite">
+          {copy.correct}
         </p>
       ) : null}
 
