@@ -1,5 +1,5 @@
 import type { MultipleChoiceExercise } from "@/data/grammar/types";
-import { fillGameLevels, gameMc } from "@/data/games/content/shared";
+import { fillGameLevels } from "@/data/games/content/shared";
 import { meaningChoiceByLevel } from "@/data/games/content/meaning-choice";
 import { sentenceRepairByLevel } from "@/data/games/content/sentence-repair";
 import { tenseFinderByLevel } from "@/data/games/content/tense-finder";
