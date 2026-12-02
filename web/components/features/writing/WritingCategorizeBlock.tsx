@@ -253,11 +253,8 @@ export function WritingCategorizeBlock({
 
   return (
     <div className="space-y-5">
-      {showHint ? (
-        <ExerciseQuestionHeader
-          hint={exercise.hint}
-          fallbackKey="writingCategorize"
-        />
+      {showHint && exercise.hint?.trim() ? (
+        <ExerciseQuestionHeader hint={exercise.hint} />
       ) : null}
       <div
         data-drop-target="pool"

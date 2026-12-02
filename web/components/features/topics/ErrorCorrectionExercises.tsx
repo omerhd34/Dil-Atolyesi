@@ -225,7 +225,6 @@ export function ErrorCorrectionExercises({
         <ExerciseQuestionHeader
           title={t("errorCorrectionInstruction")}
           hint={exercise.hint}
-          fallbackKey={showHint ? "topicErrorCorrection" : undefined}
           showHint={showHint}
           headingId={promptId}
           actions={

@@ -5,7 +5,6 @@ import { useMemo, type FormEvent } from "react";
 import { useTranslations } from "next-intl";
 import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
 import { ExerciseQuestionHeader } from "@/components/features/exercises/ExerciseQuestionHeader";
-import { readingExerciseHintKey } from "@/components/features/exercises/exerciseHintFallbacks";
 import { TrueFalseChoiceButtons } from "@/components/features/exercises/TrueFalseChoiceButtons";
 import { ExercisePercentBadge } from "@/components/features/topics/ExercisePercentBadge";
 import { ExerciseResultDialog } from "@/components/features/topics/ExerciseResultDialog";
@@ -274,7 +273,6 @@ function ExerciseQuestionBody({
               </>
             }
             hint={item.question.hint}
-            fallbackKey={readingExerciseHintKey("reference")}
           />
           <label className="flex w-full flex-col gap-1.5 text-sm">
             <input
@@ -296,7 +294,6 @@ function ExerciseQuestionBody({
           <ExerciseQuestionHeader
             title={item.question.prompt}
             hint={item.question.hint}
-            fallbackKey={readingExerciseHintKey("shortAnswer")}
           />
           <label className="flex w-full flex-col gap-1.5 text-sm">
             <textarea
@@ -320,7 +317,6 @@ function ExerciseQuestionBody({
           <ExerciseQuestionHeader
             title={item.question.statement}
             hint={item.question.hint}
-            fallbackKey={readingExerciseHintKey("trueFalse")}
           />
           <TrueFalseChoiceButtons
             trueLabel={tReading("trueLabel")}
@@ -340,7 +336,6 @@ function ExerciseQuestionBody({
           <ExerciseQuestionHeader
             title={tReading("sectionFillBlank")}
             hint={item.question.hint}
-            fallbackKey={readingExerciseHintKey("fillBlank")}
           />
           <p className="flex flex-wrap items-center gap-1 text-base leading-7 text-brand-800 dark:text-brand-200">
             <span>{item.question.before}</span>

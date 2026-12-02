@@ -212,7 +212,6 @@ export function FillBlankExercises({
         <ExerciseQuestionHeader
           title={exercise.prompt}
           hint={exercise.hint}
-          fallbackKey={showHint ? "topicFillBlank" : undefined}
           showHint={showHint}
           actions={
             current.checked && listenWord ? (

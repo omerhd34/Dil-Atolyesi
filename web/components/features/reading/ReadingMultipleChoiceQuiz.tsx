@@ -262,9 +262,6 @@ function ReadingChoiceQuestion({
         number={number}
         title={question.prompt}
         hint={question.hint}
-        fallbackKey={
-          messageNamespace === "Reading" ? "readingMultipleChoice" : undefined
-        }
         headingId={headingId}
       />
 

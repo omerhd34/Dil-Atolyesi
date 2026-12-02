@@ -95,11 +95,7 @@ export function WritingWordOrderBlock({
 
   return (
     <div className="space-y-4">
-      <ExerciseQuestionHeader
-        number={number}
-        hint={question.hint}
-        fallbackKey="writingWordOrder"
-      />
+      <ExerciseQuestionHeader number={number} hint={question.hint} />
 
       <div
         className="flex flex-wrap gap-2"
@@ -112,7 +108,8 @@ export function WritingWordOrderBlock({
           const showWrong = revealed && slot !== null && slot !== target;
 
           return (
-            <Button variant="unstyled"
+            <Button
+              variant="unstyled"
               key={`slot-${index}`}
               type="button"
               disabled={!slot || revealed}
@@ -142,7 +139,8 @@ export function WritingWordOrderBlock({
         aria-label={t("wordBankAria")}
       >
         {bank.map((word, index) => (
-          <Button variant="unstyled"
+          <Button
+            variant="unstyled"
             key={`${word}-${index}`}
             type="button"
             disabled={revealed}

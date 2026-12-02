@@ -562,9 +562,6 @@ export function TopicMixedQuizExercises({
   }
 
   const promptId = `${exercise.id}-prompt`;
-  const hintFallbackKey =
-    exercise.type === "fill_blank" ? "topicFillBlank" : "topicMultipleChoice";
-
   function handleOptionSelect(optionIndex: number) {
     if (current.checked || !isChoiceExercise(exercise)) {
       return;
@@ -629,7 +626,6 @@ export function TopicMixedQuizExercises({
         <ExerciseQuestionHeader
           title={exercise.prompt}
           hint={exercise.hint}
-          fallbackKey={showHint ? hintFallbackKey : undefined}
           showHint={showHint}
           headingId={promptId}
           actions={

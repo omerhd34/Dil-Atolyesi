@@ -10,7 +10,6 @@ import { VocabularyQuizViewSkeleton } from "@/components/features/vocabulary/ske
 import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
 import { Button } from "@/components/ui/Button";
 import { ButtonLink } from "@/components/ui/ButtonLink";
-import { vocabularyQuizHintKey } from "@/components/features/exercises/exerciseHintFallbacks";
 import { ExerciseQuestionHeader } from "@/components/features/exercises/ExerciseQuestionHeader";
 import { ExerciseResultDialog } from "@/components/features/topics/ExerciseResultDialog";
 import { useCountdown } from "@/hooks/useCountdown";
@@ -238,7 +237,6 @@ export function VocabularyQuizView() {
       <article className="workshop-card space-y-5">
         <ExerciseQuestionHeader
           title={question.prompt}
-          fallbackKey={vocabularyQuizHintKey(question.type)}
           actions={
             question.type === "listening" && question.speakText ? (
               <Button
@@ -287,7 +285,8 @@ export function VocabularyQuizView() {
 
               return (
                 <li key={option}>
-                  <Button variant="unstyled"
+                  <Button
+                    variant="unstyled"
                     type="button"
                     role="option"
                     aria-selected={isSelected}

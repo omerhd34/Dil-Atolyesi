@@ -4,7 +4,6 @@ import { useEffect, useState, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { Lightbulb } from "lucide-react";
 import { Button } from "@/components/ui/Button";
-import type { ExerciseHintFallbackKey } from "@/components/features/exercises/exerciseHintFallbacks";
 import { LessonBoldText } from "@/components/features/topics/LessonBoldText";
 import { cn } from "@/lib/utils";
 
@@ -12,7 +11,6 @@ type ExerciseQuestionHeaderProps = {
   number?: number;
   title?: ReactNode;
   hint?: string | null;
-  fallbackKey?: ExerciseHintFallbackKey;
   actions?: ReactNode;
   headingAddon?: ReactNode;
   compactTitle?: boolean;
@@ -26,7 +24,6 @@ export function ExerciseQuestionHeader({
   number,
   title,
   hint,
-  fallbackKey,
   actions,
   headingAddon,
   compactTitle = false,
@@ -41,10 +38,11 @@ export function ExerciseQuestionHeader({
 
   useEffect(() => {
     setOpen(false);
-  }, [hint, number, titleKey, fallbackKey]);
+  }, [hint, number, titleKey]);
 
-  const hintText =
-    hint?.trim() || (fallbackKey ? t(`hintFallback.${fallbackKey}`) : "");
+  const hintText = hint?.trim() ?? "";
+  const hasHint = hintText.length > 0;
+  const hintVisible = showHint && hasHint;
 
   const hasTitle = title != null && title !== "";
   const hasHeading = number !== undefined || hasTitle || headingAddon != null;
@@ -93,10 +91,10 @@ export function ExerciseQuestionHeader({
             ) : null}
           </div>
         ) : null}
-        {actions || showHint ? (
+        {actions || hintVisible ? (
           <div className="flex shrink-0 flex-wrap items-start justify-end gap-2">
             {actions}
-            {showHint ? (
+            {hintVisible ? (
               <Button
                 type="button"
                 size="sm"
@@ -115,7 +113,7 @@ export function ExerciseQuestionHeader({
           </div>
         ) : null}
       </div>
-      {showHint && open ? (
+      {hintVisible && open ? (
         <div
           role="note"
           className="flex gap-3 rounded-2xl border border-orange-300/60 bg-orange-100/95 px-4 py-3 text-sm leading-relaxed text-orange-950 dark:border-orange-700/45 dark:bg-orange-950/40 dark:text-orange-50"

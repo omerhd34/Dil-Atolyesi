@@ -238,7 +238,6 @@ export function SpeakingPracticeQuiz({
           compactTitle
           showHint={false}
           hint={block.wheel.hint}
-          fallbackKey="speakingWheel"
         />
       ),
       body: (

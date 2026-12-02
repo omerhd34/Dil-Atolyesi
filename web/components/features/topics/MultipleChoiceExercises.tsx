@@ -218,7 +218,6 @@ export function MultipleChoiceExercises({
         <ExerciseQuestionHeader
           title={exercise.prompt}
           hint={exercise.hint}
-          fallbackKey={showHint ? "topicMultipleChoice" : undefined}
           showHint={showHint}
           headingId={promptId}
           actions={

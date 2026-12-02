@@ -194,7 +194,6 @@ export function WritingPracticeQuiz({
           }
           compactTitle
           hint={block.categorize.hint}
-          fallbackKey="writingCategorize"
         />
       ),
       body: (
@@ -235,7 +234,6 @@ export function WritingPracticeQuiz({
                   question={question}
                   number={num}
                   slot={task1Slots[index]}
-                  fallbackKey="writingMultipleChoice"
                   onSelect={(optionIndex) => {
                     setTask1Slots((prev) =>
                       prev.map((slot, i) =>
@@ -276,7 +274,6 @@ export function WritingPracticeQuiz({
                   question={question}
                   number={num}
                   slot={task2Slots[index]}
-                  fallbackKey="writingResponse"
                   onSelect={(optionIndex) => {
                     setTask2Slots((prev) =>
                       prev.map((slot, i) =>
@@ -472,13 +469,11 @@ function WritingMcqRow({
   question,
   number,
   slot,
-  fallbackKey,
   onSelect,
 }: {
   question: WritingMultipleChoiceQuestion;
   number: number;
   slot: McqSlot | null;
-  fallbackKey: "writingMultipleChoice" | "writingResponse";
   onSelect: (optionIndex: number) => void;
 }) {
   const t = useTranslations("Writing");
@@ -490,7 +485,6 @@ function WritingMcqRow({
         number={number}
         title={question.prompt}
         hint={question.hint}
-        fallbackKey={fallbackKey}
         headingId={headingId}
       />
 
@@ -508,7 +502,8 @@ function WritingMcqRow({
           const showWrong = revealed && isSelected && !isCorrect;
 
           return (
-            <Button variant="unstyled"
+            <Button
+              variant="unstyled"
               key={`${question.id}-${optionIndex}`}
               type="button"
               role="radio"
