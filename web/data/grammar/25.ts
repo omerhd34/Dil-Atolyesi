@@ -34,8 +34,8 @@ export const topicContent25: TopicContent = {
             note: "özne – fiil – nesne",
           },
           {
-            en: "She reads books.",
-            tr: "She / reads / books",
+            en: "Nisa reads books.",
+            tr: "Nisa / reads / books",
             note: "SVO",
           },
           {
@@ -49,8 +49,8 @@ export const topicContent25: TopicContent = {
             note: "SVO",
           },
           {
-            en: "He drives a bus.",
-            tr: "He / drives / a bus",
+            en: "Sahin drives a bus.",
+            tr: "Sahin / drives / a bus",
             note: "tanımlık + nesne",
           },
         ],

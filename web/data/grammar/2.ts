@@ -771,7 +771,7 @@ export const topicContent2: TopicContent = {
       subtopicId: "2-1",
       type: "fill_blank",
       prompt:
-        "'Hello! _____ am Ömer.' cümlesindeki boşluğu uygun özne zamiriyle doldur.",
+        "'Hello! _____ am Omer.' cümlesindeki boşluğu uygun özne zamiriyle doldur.",
       answer: "I",
       explanation:
         "Kişi kendisinden bahsederken her zaman büyük harfle yazılan 'I' zamirini kullanır.",

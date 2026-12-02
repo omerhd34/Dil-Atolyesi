@@ -15,7 +15,7 @@ export const topicContent21: TopicContent = {
         title: "Zarflar",
         titleEn: "Adverbs",
         paragraphs: [
-          "Zarflar fiilleri, sıfatları veya başka zarfları **nitelendirir**. Sıfat isimden önce gelirken, durum zarfı çoğu zaman **fiilden hemen sonra** gelir: **\\She speaks slowly.\\** — Yavaş konuşur.",
+          "Zarflar fiilleri, sıfatları veya başka zarfları **nitelendirir**. Sıfat isimden önce gelirken, durum zarfı çoğu zaman **fiilden hemen sonra** gelir: **\\Nisa speaks slowly.\\** — Yavaş konuşur.",
           "Birçok zarf **sıfat + -ly** ile türetilir: **\\quick → quickly\\**, **\\slow → slowly\\**. **\\Good\\** ve **\\bad\\** sıfatlarından **\\goodly\\** değil **\\well\\** ve **\\badly\\** gelir; bunlar düzensiz çift olarak ezberlenir.",
           "Sıklık zarfları (**\\always\\**, **\\never\\**…) ayrı bir gruptur; bu derste **nasıl / ne kadar iyi** anlatan zarflara odaklan. Yer zarfları da vardır (**\\here\\**, **\\there\\**) — A1’de temel fiil zarflarıyla başla.",
           "Cümlede fiilden sonra **\\-ly\\** ekli kelime arıyor musun diye kontrol et. Kendi hobini tarif et: **\\I play football well.\\**",
@@ -39,13 +39,13 @@ export const topicContent21: TopicContent = {
             note: "quickly",
           },
           {
-            en: "She sings \\well\\.",
-            tr: "İyi şarkı söyler.",
+            en: "Nisa sings \\well\\.",
+            tr: "Nisa iyi şarkı söyler.",
             note: "well (düzensiz)",
           },
           {
-            en: "He played \\badly\\.",
-            tr: "Kötü oynadı.",
+            en: "Omer played \\badly\\.",
+            tr: "Omer kötü oynadı.",
             note: "badly",
           },
           {

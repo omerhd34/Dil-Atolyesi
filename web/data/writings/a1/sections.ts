@@ -52,7 +52,7 @@ export const a1WritingSections: WritingSection[] = [
       worry: "merak etmek, endişelenmek",
     },
     model: {
-      contactName: "Ömer Halis",
+      contactName: "Omer Halis",
       contactStatus: "online",
       messages: [
         {
@@ -237,7 +237,7 @@ export const a1WritingSections: WritingSection[] = [
             "The weather is nice",
           ],
           correctIndex: 1,
-          hint: "Örnek mesajda Ömer Halis ne yazıyor?",
+          hint: "Örnek mesajda Omer Halis ne yazıyor?",
         },
         {
           id: "t1-q6",
@@ -287,7 +287,7 @@ export const a1WritingSections: WritingSection[] = [
         {
           id: "t2-q5",
           prompt: "Thx for waiting",
-          options: ["OK!", "Goodbye forever", "Who is Ömer Halis?"],
+          options: ["OK!", "Goodbye forever", "Who is Omer Halis?"],
           correctIndex: 0,
           hint: "Teşekküre kısa bir karşılık yeterli.",
         },
@@ -315,7 +315,7 @@ export const a1WritingSections: WritingSection[] = [
           id: "t3-q4",
           words: ["my", "not", "day", "This", "is"],
           answer: ["This", "is", "not", "my", "day"],
-          hint: "Ömer Halis park yeri bulamazken ne diyor?",
+          hint: "Omer Halis park yeri bulamazken ne diyor?",
         },
         {
           id: "t3-q5",

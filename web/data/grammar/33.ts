@@ -34,7 +34,7 @@ export const topicContent33: TopicContent = {
             note: "yesterday",
           },
           {
-            en: "She moved \\last year\\.",
+            en: "Vildan moved \\last year\\.",
             tr: "Geçen yıl taşındı.",
             note: "last year",
           },
@@ -44,8 +44,8 @@ export const topicContent33: TopicContent = {
             note: "… ago",
           },
           {
-            en: "He was born \\in 2010\\.",
-            tr: "2010'da doğdu.",
+            en: "Omer was born \\in 1998\\.",
+            tr: "Omer 1998'de doğdu.",
             note: "in + year",
           },
           {
