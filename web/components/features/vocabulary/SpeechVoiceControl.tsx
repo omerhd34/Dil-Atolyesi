@@ -25,9 +25,13 @@ const GENDER_ICONS: Record<SpeechVoiceGender, LucideIcon> = {
 
 type SpeechVoiceControlProps = {
   className?: string;
+  variant?: "default" | "settings";
 };
 
-export function SpeechVoiceControl({ className }: SpeechVoiceControlProps) {
+export function SpeechVoiceControl({
+  className,
+  variant = "default",
+}: SpeechVoiceControlProps) {
   const t = useTranslations("Settings");
   const { gender, setGender } = useSpeechVoiceGender();
   const voices = useBrowserSpeechVoices();
@@ -38,15 +42,20 @@ export function SpeechVoiceControl({ className }: SpeechVoiceControlProps) {
     speakText(t("speechRatePreviewSample"), "en-US");
   }
 
+  const isSettings = variant === "settings";
+  const showBrowserHint = !isSettings && !turkishFemaleLocal;
+
   return (
-    <fieldset className={cn("border-0 p-0", className)}>
+    <fieldset
+      className={cn("flex h-full min-w-0 flex-col border-0 p-0", className)}
+    >
       <legend className="mb-3 text-sm font-medium text-brand-950 dark:text-brand-100">
         {t("speechVoiceGenderLabel")}
       </legend>
       <p className="mb-3 text-xs leading-relaxed text-brand-600 dark:text-brand-400">
         {t("speechVoiceGenderHint")}
       </p>
-      {!turkishFemaleLocal ? (
+      {showBrowserHint ? (
         <p
           className="mb-3 rounded-lg border border-amber-500/35 bg-amber-500/10 px-3 py-2 text-xs leading-relaxed text-amber-950 dark:text-amber-100"
           role="status"
@@ -55,7 +64,10 @@ export function SpeechVoiceControl({ className }: SpeechVoiceControlProps) {
         </p>
       ) : null}
       <ul
-        className="grid grid-cols-2 gap-2"
+        className={cn(
+          "mt-auto grid gap-2",
+          isSettings ? "grid-cols-1" : "grid-cols-2",
+        )}
         role="group"
         aria-label={t("speechVoiceGenderLabel")}
       >

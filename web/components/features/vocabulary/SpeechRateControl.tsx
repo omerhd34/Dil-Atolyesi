@@ -29,19 +29,34 @@ const RATE_OPTIONS = SPEECH_RATE_PRESETS.map((rate, index) => ({
 
 type SpeechRateControlProps = {
   className?: string;
+  variant?: "default" | "settings";
 };
 
-export function SpeechRateControl({ className }: SpeechRateControlProps) {
+export function SpeechRateControl({
+  className,
+  variant = "default",
+}: SpeechRateControlProps) {
   const t = useTranslations("Settings");
   const { rate, setRate } = useSpeechRate();
+  const isSettings = variant === "settings";
 
   return (
-    <fieldset className={cn("border-0 p-0", className)}>
+    <fieldset
+      className={cn("flex h-full min-w-0 flex-col border-0 p-0", className)}
+    >
       <legend className="mb-3 text-sm font-medium text-brand-950 dark:text-brand-100">
         {t("speechRateLabel")}
       </legend>
+      {isSettings ? (
+        <p className="mb-3 text-xs leading-relaxed text-brand-600 dark:text-brand-400">
+          {t("speechRateHint")}
+        </p>
+      ) : null}
       <ul
-        className="grid grid-cols-2 gap-2"
+        className={cn(
+          "grid gap-2",
+          isSettings ? "mt-auto grid-cols-3" : "grid-cols-2",
+        )}
         role="group"
         aria-label={t("speechRateLabel")}
       >

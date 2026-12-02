@@ -23,9 +23,13 @@ const ACCENT_LABEL_KEYS = {
 
 type SpeechAccentControlProps = {
   className?: string;
+  variant?: "default" | "settings";
 };
 
-export function SpeechAccentControl({ className }: SpeechAccentControlProps) {
+export function SpeechAccentControl({
+  className,
+  variant = "default",
+}: SpeechAccentControlProps) {
   const t = useTranslations("Settings");
   const { accent, setAccent } = useSpeechEnglishAccent();
 
@@ -34,7 +38,9 @@ export function SpeechAccentControl({ className }: SpeechAccentControlProps) {
   }
 
   return (
-    <fieldset className={cn("border-0 p-0", className)}>
+    <fieldset
+      className={cn("flex h-full min-w-0 flex-col border-0 p-0", className)}
+    >
       <legend className="mb-3 text-sm font-medium text-brand-950 dark:text-brand-100">
         <span className="inline-flex items-center gap-1.5">
           {t("speechAccentLabel")}
@@ -59,7 +65,10 @@ export function SpeechAccentControl({ className }: SpeechAccentControlProps) {
         {t("speechAccentHint")}
       </p>
       <ul
-        className="grid grid-cols-2 gap-2"
+        className={cn(
+          "grid gap-2",
+          variant === "settings" ? "mt-auto grid-cols-1" : "grid-cols-2",
+        )}
         role="group"
         aria-label={t("speechAccentLabel")}
       >

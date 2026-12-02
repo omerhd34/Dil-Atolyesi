@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { useTranslations } from "next-intl";
 import { useTheme } from "next-themes";
 import { Check, Moon, Sun } from "lucide-react";
@@ -49,7 +51,7 @@ export function ThemeSetting({ iconsOnly = false }: ThemeSettingProps) {
     >
       {options.map((option) => (
         <li key={option.id} className={cn("min-w-0", iconsOnly && "flex-1")}>
-          <button
+          <Button variant="unstyled"
             type="button"
             aria-pressed={option.selected}
             aria-label={option.title}
@@ -115,7 +117,7 @@ export function ThemeSetting({ iconsOnly = false }: ThemeSettingProps) {
                 </span>
               </>
             )}
-          </button>
+          </Button>
         </li>
       ))}
     </ul>

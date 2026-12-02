@@ -33,7 +33,7 @@ export function ChangePasswordSection() {
 
   function passwordToggle(show: boolean, onToggle: () => void) {
     return (
-      <button
+      <Button variant="unstyled"
         type="button"
         tabIndex={-1}
         disabled={isLoading}
@@ -47,7 +47,7 @@ export function ChangePasswordSection() {
         ) : (
           <Eye className="size-4" aria-hidden />
         )}
-      </button>
+      </Button>
     );
   }
 

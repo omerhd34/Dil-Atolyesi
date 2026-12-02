@@ -7,9 +7,10 @@ import { NotificationSettingsSection } from "@/components/features/settings/Noti
 import { ProfileSetting } from "@/components/features/settings/ProfileSetting";
 import { ProgressResetSection } from "@/components/features/settings/ProgressResetSection";
 import { SettingsSection } from "@/components/features/settings/SettingsSection";
-import { ThemeSetting } from "@/components/features/settings/ThemeSetting";
 import { DeleteAccountSection } from "@/components/features/settings/DeleteAccountSection";
 import { SpeechAccentControl } from "@/components/features/settings/SpeechAccentControl";
+import { SpeechBrowserVoiceHint } from "@/components/features/settings/SpeechBrowserVoiceHint";
+import { SpeechSettingsPanel } from "@/components/features/settings/SpeechSettingsPanel";
 import { SpeechRateControl } from "@/components/features/vocabulary/SpeechRateControl";
 import { SpeechVoiceControl } from "@/components/features/vocabulary/SpeechVoiceControl";
 
@@ -25,30 +26,29 @@ export function SettingsView() {
 
       <div className="grid gap-5 lg:grid-cols-2 lg:items-start lg:gap-6">
         <ProfileSetting />
-
-        <SettingsSection
-          titleId="settings-appearance"
-          title={t("appearance")}
-          description={t("appearanceHint")}
-          icon={<Palette className="size-5" aria-hidden />}
-        >
-          <ThemeSetting />
-        </SettingsSection>
+        <NotificationSettingsSection />
       </div>
 
-      <div className="grid gap-5 lg:grid-cols-2 lg:items-start lg:gap-6">
-        <NotificationSettingsSection />
-
+      <div className="grid gap-5 lg:grid-cols-1 lg:items-start lg:gap-6">
         <SettingsSection
           titleId="settings-speech"
           title={t("speechSettingsTitle")}
           description={t("speechSettingsHint")}
           icon={<Gauge className="size-5" aria-hidden />}
         >
-          <div className="space-y-6">
-            <SpeechVoiceControl />
-            <SpeechAccentControl />
-            <SpeechRateControl />
+          <div className="space-y-5">
+            <SpeechBrowserVoiceHint />
+            <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.5fr)] lg:items-stretch">
+              <SpeechSettingsPanel>
+                <SpeechVoiceControl variant="settings" />
+              </SpeechSettingsPanel>
+              <SpeechSettingsPanel>
+                <SpeechAccentControl variant="settings" />
+              </SpeechSettingsPanel>
+              <SpeechSettingsPanel>
+                <SpeechRateControl variant="settings" />
+              </SpeechSettingsPanel>
+            </div>
           </div>
         </SettingsSection>
       </div>

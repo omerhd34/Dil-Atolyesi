@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import {
   useEffect,
   useId,
@@ -224,7 +226,7 @@ export function PhoneField({
                         const isSelected = country.iso === selected.iso;
                         return (
                           <li key={country.iso}>
-                            <button
+                            <Button variant="unstyled"
                               type="button"
                               role="option"
                               aria-selected={isSelected}
@@ -252,7 +254,7 @@ export function PhoneField({
                                   aria-hidden
                                 />
                               ) : null}
-                            </button>
+                            </Button>
                           </li>
                         );
                       })}
@@ -286,7 +288,7 @@ export function PhoneField({
         data-disabled={disabled || undefined}
       >
         <div className="flex shrink-0 items-stretch border-r border-(--glass-line-2)">
-          <button
+          <Button variant="unstyled"
             ref={triggerRef}
             type="button"
             disabled={disabled}
@@ -312,7 +314,7 @@ export function PhoneField({
               )}
               aria-hidden
             />
-          </button>
+          </Button>
         </div>
 
         <input

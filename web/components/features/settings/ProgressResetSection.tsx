@@ -66,7 +66,7 @@ export function ProgressResetSection() {
             key={scope}
             className={scope === "all" ? "col-span-2" : undefined}
           >
-            <button
+            <Button variant="unstyled"
               type="button"
               disabled={isLoading}
               onClick={() => {
@@ -82,7 +82,7 @@ export function ProgressResetSection() {
               <span className="min-w-0 truncate text-sm font-medium text-brand-950 dark:text-brand-100">
                 {t(`progressResetScope.${scope}.title`)}
               </span>
-            </button>
+            </Button>
           </li>
         ))}
       </ul>
