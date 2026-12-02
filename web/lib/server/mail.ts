@@ -1,6 +1,16 @@
+import path from "node:path";
 import nodemailer from "nodemailer";
-import { BRAND_NAME } from "@/lib/brand";
+import { BRAND_ICON_SRC, BRAND_NAME } from "@/lib/brand";
+import {
+  BRAND_LOGO_CID,
+  buildTransactionalEmailHtml,
+} from "@/lib/server/mailLayout";
 import { getMailEnv } from "@/lib/server/env";
+
+function brandLogoAttachmentPath(): string {
+  const relative = BRAND_ICON_SRC.replace(/^\//, "");
+  return path.join(process.cwd(), "public", relative);
+}
 
 type SendMailInput = {
   to: string;
@@ -18,7 +28,7 @@ export async function sendMail(input: SendMailInput): Promise<void> {
     secure: env.SMTP_SECURE,
     auth: {
       user: env.SMTP_USER,
-      pass: env.SMTP_PASS,
+      pass: env.SMTP_PASS.replace(/\s/g, ""),
     },
   });
 
@@ -28,6 +38,13 @@ export async function sendMail(input: SendMailInput): Promise<void> {
     subject: input.subject,
     html: input.html,
     text: input.text,
+    attachments: [
+      {
+        filename: "dilatolyesi-icon.png",
+        path: brandLogoAttachmentPath(),
+        cid: BRAND_LOGO_CID,
+      },
+    ],
   });
 }
 
@@ -36,7 +53,7 @@ export function buildVerificationEmail(params: {
   verifyUrl: string;
 }): { subject: string; html: string; text: string } {
   const greeting = params.name ? `Merhaba ${params.name},` : "Merhaba,";
-  const subject = `${BRAND_NAME} hesabını doğrula`;
+  const subject = `${BRAND_NAME} — Hesabını doğrula`;
   const text = [
     greeting,
     "",
@@ -46,41 +63,84 @@ export function buildVerificationEmail(params: {
     "Bu bağlantı 24 saat geçerlidir. Sen kayıt olmadıysan bu e-postayı yok sayabilirsin.",
   ].join("\n");
 
-  const html = `<!DOCTYPE html>
-<html lang="tr">
-  <body style="margin:0;padding:0;background:#dce3ef;font-family:Arial,Helvetica,sans-serif;color:#111522;">
-    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#dce3ef;padding:32px 16px;">
-      <tr>
-        <td align="center">
-          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:480px;background:#eef2f8;border-radius:16px;padding:32px;">
-            <tr>
-              <td>
-                <p style="margin:0 0 8px;font-size:20px;font-weight:700;color:#303d59;">${BRAND_NAME}</p>
-                <h1 style="margin:0 0 16px;font-size:22px;line-height:1.3;">Hesabını doğrula</h1>
-                <p style="margin:0 0 12px;font-size:15px;line-height:1.5;">${greeting}</p>
-                <p style="margin:0 0 24px;font-size:15px;line-height:1.5;">
-                  Kayıt işlemini tamamlamak için aşağıdaki butona tıkla. Hesabın etkinleşecek ve otomatik olarak giriş yapacaksın.
-                </p>
-                <p style="margin:0 0 24px;text-align:center;">
-                  <a href="${params.verifyUrl}" style="display:inline-block;background:#303d59;color:#dce3ef;text-decoration:none;font-weight:600;font-size:15px;padding:12px 24px;border-radius:10px;">
-                    Hesabı etkinleştir
-                  </a>
-                </p>
-                <p style="margin:0;font-size:13px;line-height:1.5;color:#536684;">
-                  Buton çalışmazsa bu bağlantıyı tarayıcına yapıştır:<br />
-                  <a href="${params.verifyUrl}" style="color:#303d59;word-break:break-all;">${params.verifyUrl}</a>
-                </p>
-                <p style="margin:24px 0 0;font-size:12px;line-height:1.5;color:#98a9c4;">
-                  Bu bağlantı 24 saat geçerlidir. Sen kayıt olmadıysan bu e-postayı yok sayabilirsin.
-                </p>
-              </td>
-            </tr>
-          </table>
-        </td>
-      </tr>
-    </table>
-  </body>
-</html>`;
+  const html = buildTransactionalEmailHtml({
+    preheader: "Hesabını etkinleştirmek için doğrulama bağlantısına tıkla.",
+    eyebrow: "Hesap doğrulama",
+    heading: "Hesabını doğrula",
+    greeting,
+    paragraphs: [
+      "Kayıt işlemini tamamlamak için aşağıdaki butona tıkla. Hesabın etkinleşecek ve otomatik olarak giriş yapacaksın.",
+    ],
+    actionUrl: params.verifyUrl,
+    buttonLabel: "Hesabı etkinleştir",
+    linkFallback: true,
+    footerNotes: [
+      "Bu bağlantı 24 saat geçerlidir.",
+      "Sen kayıt olmadıysan bu e-postayı yok sayabilirsin.",
+    ],
+  });
+
+  return { subject, html, text };
+}
+
+export type ReminderEmailKind = "quiz_ready" | "learn_missed_day";
+
+export function buildReminderEmail(params: {
+  name: string | null;
+  kind: ReminderEmailKind;
+  actionUrl: string;
+  wordCount?: number;
+}): { subject: string; html: string; text: string } {
+  const greeting = params.name ? `Merhaba ${params.name},` : "Merhaba,";
+  const settingsHint = "Bildirim ayarlarını hesap ayarlarından kapatabilirsin.";
+
+  if (params.kind === "quiz_ready") {
+    const count = params.wordCount ?? 1;
+    const subject = `${BRAND_NAME} — Süre doldu, sınav hazır`;
+    const heading = "Süre doldu, sınav hazır";
+    const lead = `${count} kelimenin çalışma süresi bitti. Sınava girebilirsin.`;
+    const buttonLabel = "Sınava git";
+
+    const text = [greeting, "", lead, params.actionUrl, "", settingsHint].join(
+      "\n",
+    );
+
+    const html = buildTransactionalEmailHtml({
+      preheader: lead,
+      eyebrow: "Kelime sınavı",
+      heading,
+      greeting,
+      paragraphs: [lead],
+      actionUrl: params.actionUrl,
+      buttonLabel,
+      linkFallback: true,
+      footerNotes: [settingsHint],
+    });
+
+    return { subject, html, text };
+  }
+
+  const subject = `${BRAND_NAME} — Bir gündür kelime seçilmedi.`;
+  const heading = "Bir gündür kelime seçilmedi.";
+  const lead =
+    "Yeni kelime seçmeden bir gün geçti. Çalışmaya devam etmek için kelime seç.";
+  const buttonLabel = "Kelime seç";
+
+  const text = [greeting, "", lead, params.actionUrl, "", settingsHint].join(
+    "\n",
+  );
+
+  const html = buildTransactionalEmailHtml({
+    preheader: lead,
+    eyebrow: "Öğrenme hatırlatması",
+    heading,
+    greeting,
+    paragraphs: [lead],
+    actionUrl: params.actionUrl,
+    buttonLabel,
+    linkFallback: true,
+    footerNotes: [settingsHint],
+  });
 
   return { subject, html, text };
 }

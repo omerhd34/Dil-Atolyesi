@@ -6,6 +6,7 @@ import { useVocabularyQuizQuery } from "@/store/api";
 import { useCountdown } from "@/hooks/useCountdown";
 import { useNotificationPreferences } from "@/hooks/useNotificationPreferences";
 import { showBrowserNotification } from "@/lib/browserNotification";
+import { requestNotificationEmail } from "@/lib/notificationEmailClient";
 import {
   ensureNotification,
   readNotifications,
@@ -64,8 +65,21 @@ export function QuizReadyNotificationWatcher() {
     const { created } = ensureNotification(notification);
     if (created) {
       showBrowserNotification(notification);
+      if (preferences.emailNotify) {
+        void requestNotificationEmail({
+          notificationId: notification.id,
+          kind: "quiz_ready",
+          wordCount: unseen.length,
+        });
+      }
     }
-  }, [quiz?.dueCount, quiz?.words, t, preferences.quizReady]);
+  }, [
+    quiz?.dueCount,
+    quiz?.words,
+    t,
+    preferences.quizReady,
+    preferences.emailNotify,
+  ]);
 
   return null;
 }

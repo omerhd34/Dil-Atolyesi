@@ -1,7 +1,11 @@
 import { PrismaMariaDb } from "@prisma/adapter-mariadb";
 import { PrismaClient } from "@prisma/client";
 import mariadb, { type Pool } from "mariadb";
-import { getServerEnv } from "@/lib/server/env";
+import {
+  isDatabaseConnectionError,
+  resolveDatabaseConnection,
+  resolveDatabaseHost,
+} from "@/lib/server/databaseConnection";
 
 const globalForPrisma = globalThis as unknown as {
   prisma?: PrismaClient;
@@ -9,29 +13,25 @@ const globalForPrisma = globalThis as unknown as {
   prismaResetting?: Promise<void>;
 };
 
-function resolveDatabaseHost(host: string): string {
-  if (host === "localhost" || host === "::1") {
-    return "127.0.0.1";
-  }
-
-  return host;
-}
+const isProduction = process.env.NODE_ENV === "production";
 
 function createPool(): Pool {
-  const env = getServerEnv();
+  const connection = resolveDatabaseConnection();
+  const useSsl = process.env.DATABASE_SSL === "true";
 
   return mariadb.createPool({
-    host: resolveDatabaseHost(env.DATABASE_HOST),
-    port: env.DATABASE_PORT,
-    user: env.DATABASE_USER,
-    password: env.DATABASE_PASSWORD,
-    database: env.DATABASE_NAME,
-    connectionLimit: 10,
-    connectTimeout: 5_000,
-    acquireTimeout: 8_000,
-    idleTimeout: 30_000,
+    host: resolveDatabaseHost(connection.host),
+    port: connection.port,
+    user: connection.user,
+    password: connection.password,
+    database: connection.database,
+    connectionLimit: isProduction ? 1 : 10,
+    connectTimeout: 3_000,
+    acquireTimeout: 3_000,
+    idleTimeout: isProduction ? 10_000 : 30_000,
     resetAfterUse: true,
     allowPublicKeyRetrieval: true,
+    ...(useSsl ? { ssl: { rejectUnauthorized: true } } : {}),
   });
 }
 
@@ -85,6 +85,10 @@ function formatErrorCause(error: unknown): string {
 }
 
 export function isPrismaPoolError(error: unknown): boolean {
+  if (isDatabaseConnectionError(error)) {
+    return true;
+  }
+
   const text = formatErrorCause(error).toLowerCase();
 
   if (!text) {

@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { useMemo, useState, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { CheckCheck, ChevronRight, Trash2 } from "lucide-react";
@@ -175,7 +177,7 @@ export function NotificationsPanel({
         <div className="flex shrink-0 items-center justify-between gap-3 border-b border-border px-4 py-3">
           <div className="flex w-full items-center justify-between gap-3">
             {unreadCount > 0 ? (
-              <button
+              <Button variant="unstyled"
                 type="button"
                 className={cn(
                   notificationWorkshopButtonClassName,
@@ -185,9 +187,9 @@ export function NotificationsPanel({
               >
                 <CheckCheck className="size-3.5" aria-hidden />
                 {t("notificationsMarkAllRead")}
-              </button>
+              </Button>
             ) : null}
-            <button
+            <Button variant="unstyled"
               type="button"
               className={cn(
                 notificationWorkshopButtonClassName,
@@ -197,7 +199,7 @@ export function NotificationsPanel({
             >
               {t("notificationsDismissAll")}
               <Trash2 className="size-3.5" aria-hidden />
-            </button>
+            </Button>
           </div>
         </div>
       ) : null}
@@ -211,7 +213,7 @@ export function NotificationsPanel({
           {filters.map((item) => {
             const active = filter === item.id;
             return (
-              <button
+              <Button variant="unstyled"
                 key={item.id}
                 type="button"
                 role="tab"
@@ -236,7 +238,7 @@ export function NotificationsPanel({
                 >
                   {item.count}
                 </span>
-              </button>
+              </Button>
             );
           })}
         </div>

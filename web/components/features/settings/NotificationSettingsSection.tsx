@@ -1,5 +1,7 @@
 "use client";
 
+import { Button } from "@/components/ui/Button";
+
 import { useEffect, useState, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import {
@@ -7,12 +9,14 @@ import {
   BookOpen,
   Check,
   ClipboardCheck,
+  Mail,
   MonitorSmartphone,
 } from "lucide-react";
 import { SettingsSection } from "@/components/features/settings/SettingsSection";
 import { useNotificationPreferences } from "@/hooks/useNotificationPreferences";
 import { requestBrowserNotificationPermission } from "@/lib/browserNotification";
 import { cn } from "@/lib/utils";
+import { useAuthStore } from "@/store/authStore";
 
 function NotificationRow({
   title,
@@ -33,7 +37,8 @@ function NotificationRow({
 }) {
   return (
     <li>
-      <button
+      <Button
+        variant="unstyled"
         type="button"
         role="switch"
         aria-checked={checked}
@@ -69,17 +74,46 @@ function NotificationRow({
         >
           <Check className="size-3.5" strokeWidth={2.5} />
         </span>
-      </button>
+      </Button>
     </li>
+  );
+}
+
+function NotificationSubsection({
+  titleId,
+  title,
+  ariaLabel,
+  children,
+}: {
+  titleId: string;
+  title: string;
+  ariaLabel: string;
+  children: ReactNode;
+}) {
+  return (
+    <div className="space-y-2">
+      <h3
+        id={titleId}
+        className="text-sm font-medium text-brand-800 dark:text-brand-200"
+      >
+        {title}
+      </h3>
+      <ul className="space-y-2" role="group" aria-label={ariaLabel}>
+        {children}
+      </ul>
+    </div>
   );
 }
 
 export function NotificationSettingsSection() {
   const t = useTranslations("Settings");
+  const user = useAuthStore((state) => state.user);
   const { preferences, patchPreferences } = useNotificationPreferences();
   const [pushHint, setPushHint] = useState<
     "idle" | "unsupported" | "denied" | "granted"
   >("idle");
+
+  const hasVerifiedEmail = Boolean(user?.emailVerifiedAt);
 
   useEffect(() => {
     if (typeof window === "undefined" || !("Notification" in window)) {
@@ -115,6 +149,14 @@ export function NotificationSettingsSection() {
     patchPreferences({ browserPush: true });
   }
 
+  function handleEmailNotifyChange(checked: boolean) {
+    if (checked && !hasVerifiedEmail) {
+      patchPreferences({ emailNotify: false });
+      return;
+    }
+    patchPreferences({ emailNotify: checked });
+  }
+
   return (
     <SettingsSection
       id="bildirimler"
@@ -124,49 +166,77 @@ export function NotificationSettingsSection() {
       description={t("notificationsHint")}
       icon={<Bell className="size-5" aria-hidden />}
     >
-      <ul className="space-y-2" role="group" aria-label={t("notifications")}>
-        <NotificationRow
-          title={t("notificationsQuizReady")}
-          description={t("notificationsQuizReadyHint")}
-          icon={<ClipboardCheck className="size-3.5" aria-hidden />}
-          checked={preferences.quizReady}
-          onCheckedChange={(checked) =>
-            patchPreferences({ quizReady: checked })
-          }
-        />
+      <div className="space-y-5">
+        <NotificationSubsection
+          titleId="settings-notifications-reminders"
+          title={t("notificationsRemindersTitle")}
+          ariaLabel={t("notificationsRemindersTitle")}
+        >
+          <NotificationRow
+            title={t("notificationsQuizReady")}
+            description={t("notificationsQuizReadyHint")}
+            icon={<ClipboardCheck className="size-3.5" aria-hidden />}
+            checked={preferences.quizReady}
+            onCheckedChange={(checked) =>
+              patchPreferences({ quizReady: checked })
+            }
+          />
 
-        <NotificationRow
-          title={t("notificationsLearnMissed")}
-          description={t("notificationsLearnMissedHint")}
-          icon={<BookOpen className="size-3.5" aria-hidden />}
-          checked={preferences.learnMissedDay}
-          onCheckedChange={(checked) =>
-            patchPreferences({ learnMissedDay: checked })
-          }
-        />
+          <NotificationRow
+            title={t("notificationsLearnMissed")}
+            description={t("notificationsLearnMissedHint")}
+            icon={<BookOpen className="size-3.5" aria-hidden />}
+            checked={preferences.learnMissedDay}
+            onCheckedChange={(checked) =>
+              patchPreferences({ learnMissedDay: checked })
+            }
+          />
+        </NotificationSubsection>
 
-        <NotificationRow
-          title={t("notificationsBrowserPush")}
-          description={t("notificationsBrowserPushHint")}
-          icon={<MonitorSmartphone className="size-3.5" aria-hidden />}
-          checked={preferences.browserPush}
-          disabled={pushHint === "unsupported"}
-          onCheckedChange={(checked) => {
-            void handleBrowserPushChange(checked);
-          }}
-          extra={
-            pushHint === "unsupported" ? (
-              <span className="block text-xs text-amber-700 dark:text-amber-300">
-                {t("notificationsBrowserPushUnsupported")}
-              </span>
-            ) : pushHint === "denied" ? (
-              <span className="block text-xs text-amber-700 dark:text-amber-300">
-                {t("notificationsBrowserPushDenied")}
-              </span>
-            ) : null
-          }
-        />
-      </ul>
+        <NotificationSubsection
+          titleId="settings-notifications-channels"
+          title={t("notificationsChannelsTitle")}
+          ariaLabel={t("notificationsChannelsTitle")}
+        >
+          <NotificationRow
+            title={t("notificationsEmail")}
+            description={t("notificationsEmailHint")}
+            icon={<Mail className="size-3.5" aria-hidden />}
+            checked={preferences.emailNotify}
+            disabled={!hasVerifiedEmail && !preferences.emailNotify}
+            onCheckedChange={handleEmailNotifyChange}
+            extra={
+              !hasVerifiedEmail ? (
+                <span className="block text-xs text-amber-700 dark:text-amber-300">
+                  {t("notificationsEmailUnverified")}
+                </span>
+              ) : null
+            }
+          />
+
+          <NotificationRow
+            title={t("notificationsBrowserPush")}
+            description={t("notificationsBrowserPushHint")}
+            icon={<MonitorSmartphone className="size-3.5" aria-hidden />}
+            checked={preferences.browserPush}
+            disabled={pushHint === "unsupported"}
+            onCheckedChange={(checked) => {
+              void handleBrowserPushChange(checked);
+            }}
+            extra={
+              pushHint === "unsupported" ? (
+                <span className="block text-xs text-amber-700 dark:text-amber-300">
+                  {t("notificationsBrowserPushUnsupported")}
+                </span>
+              ) : pushHint === "denied" ? (
+                <span className="block text-xs text-amber-700 dark:text-amber-300">
+                  {t("notificationsBrowserPushDenied")}
+                </span>
+              ) : null
+            }
+          />
+        </NotificationSubsection>
+      </div>
     </SettingsSection>
   );
 }

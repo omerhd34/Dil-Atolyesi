@@ -1,6 +1,7 @@
 export type NotificationPreferences = {
   quizReady: boolean;
   learnMissedDay: boolean;
+  emailNotify: boolean;
   browserPush: boolean;
 };
 
@@ -17,6 +18,7 @@ export const NOTIFICATION_PREFERENCES_CHANGED_EVENT = clientStorageEvent(
 export const DEFAULT_NOTIFICATION_PREFERENCES: NotificationPreferences = {
   quizReady: true,
   learnMissedDay: true,
+  emailNotify: false,
   browserPush: false,
 };
 
@@ -35,6 +37,28 @@ function emitChanged(preferences: NotificationPreferences): void {
   );
 }
 
+function mergeNotificationPreferences(
+  partial: Record<string, unknown>,
+): NotificationPreferences | null {
+  if (
+    typeof partial.quizReady !== "boolean" ||
+    typeof partial.learnMissedDay !== "boolean" ||
+    typeof partial.browserPush !== "boolean"
+  ) {
+    return null;
+  }
+
+  return {
+    quizReady: partial.quizReady,
+    learnMissedDay: partial.learnMissedDay,
+    browserPush: partial.browserPush,
+    emailNotify:
+      typeof partial.emailNotify === "boolean"
+        ? partial.emailNotify
+        : DEFAULT_NOTIFICATION_PREFERENCES.emailNotify,
+  };
+}
+
 function isNotificationPreferences(
   value: unknown,
 ): value is NotificationPreferences {
@@ -45,6 +69,7 @@ function isNotificationPreferences(
   return (
     typeof item.quizReady === "boolean" &&
     typeof item.learnMissedDay === "boolean" &&
+    typeof item.emailNotify === "boolean" &&
     typeof item.browserPush === "boolean"
   );
 }
@@ -64,17 +89,11 @@ export function readNotificationPreferences(): NotificationPreferences {
     const parsed: unknown = JSON.parse(raw);
     if (!isNotificationPreferences(parsed)) {
       if (typeof parsed === "object" && parsed !== null) {
-        const legacy = parsed as Record<string, unknown>;
-        if (
-          typeof legacy.quizReady === "boolean" &&
-          typeof legacy.learnMissedDay === "boolean" &&
-          typeof legacy.browserPush === "boolean"
-        ) {
-          return {
-            quizReady: legacy.quizReady,
-            learnMissedDay: legacy.learnMissedDay,
-            browserPush: legacy.browserPush,
-          };
+        const merged = mergeNotificationPreferences(
+          parsed as Record<string, unknown>,
+        );
+        if (merged) {
+          return merged;
         }
       }
       return DEFAULT_NOTIFICATION_PREFERENCES;
