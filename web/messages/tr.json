@@ -65,7 +65,6 @@
     "vocabularyStudiedTodayTooltip": "Bugün çalışılan kelimeler",
     "vocabularyKnownTooltip": "Bilinen kelimeler",
     "vocabularyVerbsTooltip": "Düzenli ve düzensiz fiiller",
-    "vocabularyFalseFriendsTooltip": "Çeviri tuzakları",
     "listeningTooltip": "Dinleme",
     "writingTooltip": "Yazma",
     "speakingTooltip": "Konuşma",
@@ -172,11 +171,16 @@
     "localeEnglish": "English",
     "localeComingSoon": "Arayüzü İngilizce göster.",
     "notifications": "Bildirimler",
-    "notificationsHint": "Hangi hatırlatmaların gösterileceğini seç.",
+    "notificationsHint": "Hatırlatmaları ve bildirim kanallarını yönet.",
+    "notificationsRemindersTitle": "Hatırlatmalar",
+    "notificationsChannelsTitle": "Bildirim kanalları",
     "notificationsQuizReady": "Sınav hazır",
     "notificationsQuizReadyHint": "Kelime çalışma süresi bitince panoda bildir.",
     "notificationsLearnMissed": "Kelime seçilmedi",
     "notificationsLearnMissedHint": "Bir gündür kelime seçilmezse her gün saat 10:00'da hatırlat.",
+    "notificationsEmail": "E-posta bildirimi",
+    "notificationsEmailHint": "Seçtiğin hatırlatmaları e-posta adresine gönder.",
+    "notificationsEmailUnverified": "E-posta doğrulanmadan e-posta bildirimi açılamaz.",
     "notificationsBrowserPush": "Tarayıcı bildirimi",
     "notificationsBrowserPushHint": "Uygulama açıkken sistem bildirimi de göster.",
     "notificationsBrowserPushUnsupported": "Bu tarayıcı sistem bildirimini desteklemiyor.",
@@ -192,7 +196,7 @@
     "speechAccentBritish": "İngiliz",
     "speechAccentPreview": "{accent} aksanını dinle",
     "speechVoiceGenderLabel": "Seslendiren",
-    "speechVoiceGenderHint": "Seçtiğiniz cinsiyet hem Türkçe hem İngilizce bölümlerde kullanılır.",
+    "speechVoiceGenderHint": "Türkçe ve İngilizce için geçerlidir.",
     "speechTurkishFemaleMissingChrome": "**Chrome** yalnızca cihazınıza kurulu sesleri kullanır; **Edge**’deki çevrimiçi Türkçe kadın sesi burada yoktur. **Windows**’ta Türkçe dil seçeneklerinden **Emel** ses paketini yükleyin veya dersleri **Microsoft Edge** ya da **Yandex Browser** ile dinleyin.",
     "speechTurkishFemaleMissingEdge": "**Edge** genelde çevrimiçi Türkçe kadın sesini sunar; listede yoksa sayfayı yenileyin. Sorun sürerse **Windows**’ta Türkçe dil seçeneklerinden **Emel** ses paketini yükleyin.",
     "speechTurkishFemaleMissingFirefox": "**Firefox**, işletim sistemine kurulu sesleri kullanır. **Windows**’ta Türkçe dil seçeneklerinden **Emel** ses paketini yükleyin; **macOS**’ta Sistem Ayarları → Erişilebilirlik → Konuşulan İçerik → Sesler bölümünden Türkçe ses ekleyin.",
@@ -334,9 +338,9 @@
     "levelStatusSkillProgressAria": "{skill} %{percent}",
     "wordTimerIdleHint": "Kelime seçip süreyi başlat — sayaç burada işler.",
     "quickContinue": "Hızlı devam",
-    "quickContinueInfo": "En son bıraktığın ders, kelime sınavı veya bölüm burada listelenir. Git ile kaldığın yere tek dokunuşla dönersin.",
+    "quickContinueInfo": "En son bıraktığın ders, kelime sınavı, oyun veya bölüm burada listelenir. Git ile kaldığın yere tek dokunuşla dönersin.",
     "quickContinueGo": "Git",
-    "quickContinueEmpty": "Henüz kaldığın bir yer yok. Bir derse, kelime, Reading veya başka bir bölüme girince burada görünür.",
+    "quickContinueEmpty": "Henüz kaldığın bir yer yok. Bir derse, kelime, oyun, Reading veya başka bir bölüme girince burada görünür.",
     "quickContinueExplore": "Kelimelere git",
     "quickContinueFallback": "Son çalışman",
     "quickContinueKindQuiz": "Kelime sınavı",
@@ -640,7 +644,6 @@
     "falseCaption": "False",
     "trueFalseAria": "True veya False",
     "matchGroupAria": "Eşleştirme alanı",
-    "matchHowTo": "Önce soldan, sonra sağdan seç. Eşleşen çiftler çizgi ve numara ile gösterilir. Eşleşmeyi kaldırmak için turuncu kutuya tek başına tıkla.",
     "checkMatches": "Sonucu gör",
     "matchAllCorrect": "Tüm eşleştirmeler doğru",
     "matchAllCorrectHint": "Bu soru için tüm çiftler doğru eşleşti.",
@@ -709,8 +712,17 @@
   },
   "Games": {
     "pageTitleFallback": "Oyunlar",
-    "dashboardSubtitle": "İngilizceni eğlenceli mini oyunlarla pekiştir.",
+    "dashboardSubtitle": "Grammer, kelime ve diğer becerilerde oyunlarla pratik yap; seviyeni ilerlettikçe yeni modlar açılır.",
     "catalogAria": "Oyun listesi",
+    "categoryGamesAria": "{category} oyunları",
+    "categories": {
+      "grammar": "Grammer",
+      "vocabulary": "Vocabulary",
+      "reading": "Reading",
+      "listening": "Listening",
+      "writing": "Writing",
+      "speaking": "Speaking"
+    },
     "play": "Oyna",
     "playSoon": "Yakında",
     "backToGames": "Oyunlara dön",
@@ -729,7 +741,8 @@
     "wordBankEmpty": "Tüm kelimeler yerleştirildi.",
     "checkAnswer": "Kontrol et",
     "wordOrderCorrect": "Doğru cümle!",
-    "wordOrderWrong": "Sıra tam değil — tekrar dene veya sonrakine geç.",
+    "wordOrderWrong": "Sıra doğru değil — tekrar dene veya sonrakine geç.",
+    "wordOrderWrongAnswerPrefix": "Doğrusu: ",
     "roundProgress": "{current} / {total}",
     "hintFallback": {
       "sentenceBuild": "Türkçe anlama göre kelimeleri İngilizce cümle sırasına diz.",
@@ -737,32 +750,61 @@
       "tenseFinder": "Fiil biçimi ve zaman ipuçlarına (every day, yesterday, now…) bak.",
       "tenseChanger": "Kaynak cümleyi hedef zamana çevirmek için doğru yapıyı seç.",
       "meaningChoice": "Türkçe anlam ile İngilizce kelime veya ifadeyi eşleştir.",
-      "translationTraps": "Türkçe ifadenin gerçek İngilizce karşılığını düşün; benzeyen kelimelere dikkat et.",
       "errorHunt": "Cümleyi baştan sona oku; özne–fiil ve zaman uyumunu kontrol et.",
       "hangman": "Tanımdan yola çıkarak İngilizce kelimenin harflerini tahmin et.",
-      "sprint": "Hızlı ama dikkatli oku; emin olmadığın soruda mantıklı seçeneğe yönel."
+      "wordMatch": "İngilizce veya Türkçeden başlayarak çiftleri kur; tüm eşleşmeler doğru olmalı.",
+      "definitionFind": "İngilizce tanımdan kelimeyi harf harf yaz; gerekirse harf aç.",
+      "pictureWord": "Resme bak; İngilizce kelimeyi seçeneklerden işaretle.",
+      "synonymAntonym": "Rozet **eş** veya **zıt** anlamı söyler; verilen kelimeyle aynı türdeki doğru kelimeyi seç.",
+      "sprint": "Hızlı ama dikkatli oku; emin olmadığın soruda mantıklı seçeneğe yönel.",
+      "readingHeadline": "Metni oku; ana konu ve başlığa odaklan.",
+      "listeningCatch": "Önce dinle; sonra anlamı seçeneklerle karşılaştır.",
+      "writingBridge": "Önceki ve sonraki cümlelerle uyumlu seçeneği seç.",
+      "speakingMatch": "Duruma ve kalıba uygun doğal yanıtı seç."
     },
     "nextRound": "Sonraki",
     "tryAgain": "Tekrar dene",
     "sentenceRepairIncorrectLabel": "**Hatalı cümleyi düzelt.**",
     "sentenceRepairSelectPrompt": "**Doğru cümleyi seç:**",
     "sentenceRepairCorrect": "Doğru cümle!",
-    "sentenceRepairWrong": "Doğru cevap: {answer}",
+    "sentenceRepairWrongFallback": "Doğru seçenek yeşil ile gösteriliyor; kuralı tekrar gözden geçir.",
     "tenseFinderStepPrompt": "Cümledeki zamanı seç:",
     "tenseChangerStepPrompt": "Hedef zamana uygun cümleyi seç:",
     "meaningChoiceStepPrompt": "Doğru seçeneği işaretle:",
-    "translationTrapsStepPrompt": "Doğru İngilizce karşılığı seç:",
+    "readingHeadlineStepPrompt": "Metne en uygun başlığı seç:",
+    "listeningCatchStepPrompt": "Dinle ve doğru anlamı seç:",
+    "writingBridgeStepPrompt": "Metni tamamlayan doğru ifadeyi seç:",
+    "speakingMatchStepPrompt": "Duruma uygun yanıtı seç:",
     "mcGameCorrect": "Doğru!",
     "mcGameWrong": "Doğru cevap: {answer}",
     "tenseFinderCorrect": "Doğru zaman!",
     "tenseFinderWrong": "Doğru cevap: {answer}",
     "errorHuntInstruction": "Cümledeki hatalı kelimeyi seç.",
-    "errorHuntCorrect": "Doğru! Olması gereken: {correction}",
-    "errorHuntWrong": "Doğru cevap: {correction}",
-    "hangmanInstruction": "İpucuna göre kelimeyi harf harf tahmin et.",
-    "hangmanMistakes": "Hata: {count} / {max}",
-    "hangmanWin": "Tebrikler! Kelime: {word}",
-    "hangmanLose": "Süre doldu. Kelime: {word}",
+    "errorHuntCorrect": "Doğru! Olması gereken: **{correction}**",
+    "errorHuntWrong": "Doğru cevap: **{correction}**",
+    "wordMatchInstruction": "İngilizce kelimeleri Türkçe karşılıklarıyla eşleştir. Soldan veya sağdan bir öğe seçip karşı sütundan eşini seç. Eşleşen çiftler çizgi ve numara ile gösterilir. Eşleşmeyi kaldırmak için eşlenmiş turuncu kutuya tek başına tıkla.",
+    "wordMatchColumnEn": "İngilizce",
+    "wordMatchColumnTr": "Türkçe",
+    "definitionFindPrompt": "Bu tanım hangi kelimeyi anlatıyor?",
+    "definitionFindSlotsAria": "Kelime harf kutuları",
+    "definitionFindLetterAria": "{index}. harf",
+    "definitionFindRevealLetter": "Harf aç",
+    "definitionFindGiveUp": "Bilmiyorum",
+    "definitionFindCorrect": "Doğru!",
+    "definitionFindWrong": "Doğru cevap: **{word}**",
+    "definitionFindRevealAnswer": "Kelime: **{word}**",
+    "definitionFindHintUsed": "Harf açtığında ipucu kullandın; yine de devam edebilirsin.",
+    "pictureWordStepPrompt": "Bu resmin İngilizcesi hangisi?",
+    "wordWebStepPrompt": "Boşluğa hangi kelime gelir?",
+    "synonymAntonymStepPrompt": "Doğru kelimeyi seç:",
+    "synonymAntonymRelationSynonym": "Eş anlam",
+    "synonymAntonymRelationAntonym": "Zıt anlam",
+    "hangmanInstruction": "Tanıma göre kelimeyi harf harf tahmin et.",
+    "hangmanMistakes": "Hata: **{count}** / **{max}**",
+    "hangmanLivesAria": "Kalan haklar",
+    "hangmanKeyboardAria": "Harf klavyesi",
+    "hangmanWin": "Tebrikler! Kelime: **{word}**",
+    "hangmanLose": "Hakların bitti. Kelime: **{word}**",
     "sprintInstruction": "60 saniye içinde mümkün olduğunca çok doğru cevap ver.",
     "sprintStart": "Başla",
     "sprintTimeLeft": "{seconds} sn",
@@ -788,11 +830,7 @@
       },
       "meaningChoice": {
         "title": "Anlam Seçimi",
-        "description": "Cümle veya kelime için doğru Türkçe anlamı ya da eş anlamlı seçeneği bul."
-      },
-      "translationTraps": {
-        "title": "Çeviri Tuzakları",
-        "description": "Türkçe’ye benzeyen ama farklı anlama gelen kelimelerde doğru İngilizce karşılığı seç."
+        "description": "Türkçe soru veya yönergeye uygun doğru İngilizce cümleyi veya ifadeyi seç."
       },
       "errorHunt": {
         "title": "Hata Avı",
@@ -802,9 +840,41 @@
         "title": "Adam Asmaca",
         "description": "Tanım veya harf ipuçlarından kelimeyi tahmin et; az denemeyle doğru yazılışı bul."
       },
-      "sixtySecondSprint": {
-        "title": "60 Saniye Sprint",
-        "description": "60 saniye içinde karışık sorulara mümkün olduğunca çok doğru cevap ver; skorunu yükselt."
+      "wordMatch": {
+        "title": "Kelime Eşleştir",
+        "description": "İngilizce kelimeleri Türkçe anlamlarıyla eşleştir; dinleme ile telaffuzu da pekiştir."
+      },
+      "definitionFind": {
+        "title": "Tanımdan Bul",
+        "description": "İngilizce tanımdan hedef kelimeyi harf harf yaz; ipucuyla harf açabilirsin."
+      },
+      "pictureWord": {
+        "title": "Resimden Kelime",
+        "description": "Görseldeki nesne veya kavram için doğru İngilizce kelimeyi seç."
+      },
+      "wordWeb": {
+        "title": "Kelime Ağı",
+        "description": "Türkçe anlama uygun İngilizce kelimeyi kalıp boşluğuna yerleştir; kolokasyonları pekiştir."
+      },
+      "synonymAntonym": {
+        "title": "Eş mi, Zıt mı?",
+        "description": "Verilen kelimenin eş veya zıt anlamlısını seç; anlam ilişkilerini pekiştir."
+      },
+      "readingHeadline": {
+        "title": "Başlık Bul",
+        "description": "Kısa İngilizce metni oku ve ana fikre en uygun başlığı seç."
+      },
+      "listeningCatch": {
+        "title": "Dinle & Yakala",
+        "description": "İngilizce cümleyi dinle; doğru Türkçe anlamı veya karşılığı yakala."
+      },
+      "writingBridge": {
+        "title": "Yazım Köprüsü",
+        "description": "Paragraf veya e-posta boşluğunu tamamlayan doğru İngilizce ifadeyi seç."
+      },
+      "speakingMatch": {
+        "title": "Uygun Yanıt",
+        "description": "Sohbet durumuna en doğal ve uygun İngilizce yanıtı seç."
       }
     }
   },

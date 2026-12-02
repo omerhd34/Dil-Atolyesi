@@ -4,7 +4,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
   A1: (mc) => [
     mc(
       "rh-a1-1",
-      "**Tom has a small dog. The dog is brown. Tom walks with his dog every evening.**\n\nMetne en uygun başlık hangisi?",
+      "**Tom has a small dog. The dog is brown. Tom walks with his dog every evening.",
       [
         "Tom and his dog",
         "A day at school",
@@ -18,7 +18,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-2",
-      "**Sara likes apples. She eats an apple for breakfast. Her brother likes bananas.**\n\nMetne en uygun başlık hangisi?",
+      "**Sara likes apples. She eats an apple for breakfast. Her brother likes bananas.**",
       [
         "Fruit for breakfast",
         "A football match",
