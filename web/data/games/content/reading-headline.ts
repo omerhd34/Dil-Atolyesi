@@ -4,7 +4,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
   A1: (mc) => [
     mc(
       "rh-a1-1",
-      "**Tom has a small dog. The dog is brown. Tom walks with his dog every evening.",
+      "**Tom has a small dog. The dog is brown. Tom walks with his dog every evening.**",
       [
         "Tom and his dog",
         "A day at school",
@@ -31,7 +31,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
   A2: (mc) => [
     mc(
       "rh-a2-1",
-      "**Last weekend, we visited my grandparents in the countryside. We helped in the garden and ate homemade soup.**\n\nMetne en uygun başlık hangisi?",
+      "**Last weekend, we visited my grandparents in the countryside. We helped in the garden and ate homemade soup.**",
       [
         "A weekend in the countryside",
         "Buying a new phone",
@@ -44,7 +44,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
   B1: (mc) => [
     mc(
       "rh-b1-1",
-      "**Many cities are trying to reduce traffic by encouraging people to cycle. Safe bike lanes and rental schemes are becoming more common.**\n\nMetne en uygun başlık hangisi?",
+      "**Many cities are trying to reduce traffic by encouraging people to cycle. Safe bike lanes and rental schemes are becoming more common.**",
       [
         "Cities promote cycling",
         "History of the bicycle",
@@ -57,7 +57,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
   B2: (mc) => [
     mc(
       "rh-b2-1",
-      "**The museum's new exhibit blends traditional crafts with digital art, inviting visitors to touch screens that reveal stories behind each object.**\n\nMetne en uygun başlık hangisi?",
+      "**The museum's new exhibit blends traditional crafts with digital art, inviting visitors to touch screens that reveal stories behind each object.**",
       [
         "When heritage meets technology",
         "Ticket prices at the museum",
@@ -70,7 +70,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
   C1: (mc) => [
     mc(
       "rh-c1-1",
-      "**Researchers argue that short, frequent breaks during study improve retention more than marathon sessions, provided learners actively recall material rather than passively reread notes.**\n\nMetne en uygun başlık hangisi?",
+      "**Researchers argue that short, frequent breaks during study improve retention more than marathon sessions, provided learners actively recall material rather than passively reread notes.**",
       [
         "Smarter study breaks",
         "Why students dislike exams",
@@ -83,7 +83,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
   C2: (mc) => [
     mc(
       "rh-c2-1",
-      "**The memoir opens not with chronology but with a single overheard conversation on a train, a structural choice that signals how memory will fracture and recombine throughout the narrative.**\n\nMetne en uygun başlık hangisi?",
+      "**The memoir opens not with chronology but with a single overheard conversation on a train, a structural choice that signals how memory will fracture and recombine throughout the narrative.**",
       [
         "Memory shaped on the page",
         "How to buy train tickets",
