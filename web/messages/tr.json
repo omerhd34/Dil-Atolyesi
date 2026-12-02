@@ -1467,8 +1467,11 @@
       "googleRedirectMismatch": "Google yönlendirme adresi eşleşmiyor. Console’da redirect URI: http://localhost:3000/api/v1/auth/google/callback",
       "googleTokenFailed": "Google oturum kodu işlenemedi. Bir kez daha Google ile giriş yap.",
       "googleAccountMismatch": "Bu Google hesabı bu e-posta ile eşleşmiyor.",
-      "googleGeneric": "Google ile giriş tamamlanamadı. Lütfen tekrar dene.",
-      "generic": "Beklenmeyen bir hata oluştu. Lütfen tekrar dene."
+      "googleWebView": "Google girişi bu tarayıcıda desteklenmiyor. Sayfayı Chrome veya Safari'de açıp tekrar dene.",
+      "googleGeneric": "Google ile giriş tamamlanamadı. Lütfen tekrar deneyiniz.",
+      "networkError": "Sunucuya ulaşılamadı. İnternet bağlantını kontrol edip tekrar dene.",
+      "serverUnavailable": "Sunucu şu an yanıt vermiyor. Birkaç dakika sonra tekrar dene.",
+      "generic": "Beklenmeyen bir hata oluştu. Lütfen tekrar deneyiniz."
     }
   }
 }
