@@ -6,10 +6,17 @@ export type GameHintFallbackKey =
   | "tenseFinder"
   | "tenseChanger"
   | "meaningChoice"
-  | "translationTraps"
   | "errorHunt"
   | "hangman"
-  | "sprint";
+  | "wordMatch"
+  | "definitionFind"
+  | "pictureWord"
+  | "synonymAntonym"
+  | "sprint"
+  | "readingHeadline"
+  | "listeningCatch"
+  | "writingBridge"
+  | "speakingMatch";
 
 export function mcGameHintFallbackKey(gameId: GameId): GameHintFallbackKey {
   switch (gameId) {
@@ -19,8 +26,14 @@ export function mcGameHintFallbackKey(gameId: GameId): GameHintFallbackKey {
       return "tenseChanger";
     case "meaning-choice":
       return "meaningChoice";
-    case "translation-traps":
-      return "translationTraps";
+    case "reading-headline":
+      return "readingHeadline";
+    case "listening-catch":
+      return "listeningCatch";
+    case "writing-bridge":
+      return "writingBridge";
+    case "speaking-match":
+      return "speakingMatch";
     default:
       return "meaningChoice";
   }
