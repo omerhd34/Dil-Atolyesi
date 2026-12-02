@@ -17,6 +17,7 @@ const SUGGESTED_SKILL_ORDER: readonly ContinueActivitySkill[] = [
   "listening",
   "writing",
   "speaking",
+  "games",
 ];
 
 function skillHubSuggestion(skill: ContinueActivitySkill): ContinueActivity {

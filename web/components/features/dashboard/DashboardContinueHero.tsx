@@ -6,8 +6,10 @@ import { Play } from "lucide-react";
 import { useContinueActivityLabels } from "@/components/features/dashboard/ContinueActivityRows";
 import { HomeSkillContinueRow } from "@/components/features/dashboard/HomeSkillContinueRow";
 import { useContinueActivities } from "@/hooks/useContinueActivity";
-import { buildHomeSkillContinueSlots } from "@/lib/homeSkillContinue";
-import type { ContinueActivitySkill } from "@/lib/continueActivityStorage";
+import {
+  buildHomeSkillContinueSlots,
+  type HomeSkillContinueSkill,
+} from "@/lib/homeSkillContinue";
 import type { LevelSkillKey } from "@/lib/levelStatus";
 import { progressSkillMetaByKey } from "@/lib/progressSkillMeta";
 import { resolveContinueActivityDisplay } from "@/lib/resolveContinueActivity";
@@ -16,7 +18,9 @@ import { DashboardStatHeader } from "@/components/features/dashboard/DashboardSt
 import { DashboardMetricInfoTooltip } from "@/components/features/dashboard/DashboardMetricInfoTooltip";
 import { cn } from "@/lib/utils";
 
-function levelSkillKeyForContinue(skill: ContinueActivitySkill): LevelSkillKey {
+function levelSkillKeyForContinue(
+  skill: HomeSkillContinueSkill,
+): LevelSkillKey {
   return skill === "topics" ? "grammar" : skill;
 }
 

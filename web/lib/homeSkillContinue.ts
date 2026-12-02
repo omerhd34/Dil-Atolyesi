@@ -13,8 +13,10 @@ export const HOME_SKILL_CONTINUE_ORDER = [
   "speaking",
 ] as const satisfies readonly ContinueActivitySkill[];
 
+export type HomeSkillContinueSkill = (typeof HOME_SKILL_CONTINUE_ORDER)[number];
+
 export type HomeSkillContinueSlot = {
-  skill: ContinueActivitySkill;
+  skill: HomeSkillContinueSkill;
   activity: ContinueActivity | null;
 };
 

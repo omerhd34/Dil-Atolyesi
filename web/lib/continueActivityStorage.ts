@@ -22,6 +22,7 @@ export type ContinueActivityKind =
   | "writing_exercises"
   | "speaking_model"
   | "speaking_exercises"
+  | "game_play"
   | "skill_hub";
 
 export type ContinueActivitySkill =
@@ -30,7 +31,8 @@ export type ContinueActivitySkill =
   | "writing"
   | "speaking"
   | "topics"
-  | "vocabulary";
+  | "vocabulary"
+  | "games";
 
 export type ContinueActivity = {
   kind: ContinueActivityKind;
@@ -43,6 +45,7 @@ export type ContinueActivity = {
   listeningId?: string;
   writingId?: string;
   speakingId?: string;
+  gameId?: string;
   skill?: ContinueActivitySkill;
   updatedAt: string;
 };
@@ -71,6 +74,7 @@ const CONTINUE_ACTIVITY_KINDS: readonly ContinueActivityKind[] = [
   "writing_exercises",
   "speaking_model",
   "speaking_exercises",
+  "game_play",
   "skill_hub",
 ];
 
@@ -81,6 +85,7 @@ const CONTINUE_ACTIVITY_SKILLS: readonly ContinueActivitySkill[] = [
   "speaking",
   "topics",
   "vocabulary",
+  "games",
 ];
 
 function canUseStorage(): boolean {
@@ -141,6 +146,8 @@ export function activitySkill(
     case "speaking_model":
     case "speaking_exercises":
       return "speaking";
+    case "game_play":
+      return "games";
   }
 }
 
@@ -157,6 +164,7 @@ export function continueActivitySectionKey(
     | "listeningId"
     | "writingId"
     | "speakingId"
+    | "gameId"
     | "skill"
   >,
 ): string {
@@ -208,6 +216,9 @@ export function continueActivitySectionKey(
   }
   if (activity.combinedId) {
     return `combined:${activity.combinedId}`;
+  }
+  if (activity.gameId && activity.kind === "game_play") {
+    return `game:${activity.gameId}`;
   }
   return `${activity.kind}:${activity.href}`;
 }
@@ -278,6 +289,9 @@ function normalizeActivity(value: unknown): ContinueActivity | null {
   }
   if (typeof record.speakingId === "string" && record.speakingId.length > 0) {
     activity.speakingId = record.speakingId;
+  }
+  if (typeof record.gameId === "string" && record.gameId.length > 0) {
+    activity.gameId = record.gameId;
   }
   if (isContinueActivitySkill(record.skill)) {
     activity.skill = record.skill;

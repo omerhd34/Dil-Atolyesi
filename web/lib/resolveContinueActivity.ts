@@ -1,3 +1,4 @@
+import { getGameCatalogItem } from "@/data/games/catalog";
 import { getCombinedExerciseById } from "@/data/combinedExercises";
 import { getDashboardTopicById } from "@/data/grammar/dashboardTopics";
 import { getListeningSectionById } from "@/data/listenings";
@@ -227,6 +228,19 @@ export function parseContinueActivityFromPath(
     };
   }
 
+  const gameMatch = path.match(/^\/games\/([^/]+)$/);
+  if (gameMatch) {
+    const gameId = gameMatch[1];
+    if (!getGameCatalogItem(gameId)) {
+      return null;
+    }
+    return {
+      kind: "game_play",
+      href: `/games/${gameId}`,
+      gameId,
+    };
+  }
+
   const hubSkill = parseWorkshopSkillHubSegment(path);
   if (hubSkill) {
     return {
@@ -273,7 +287,9 @@ type ContinueActivityLabels = {
   skillSpeaking: string;
   skillTopics: string;
   skillVocabulary: string;
+  skillGames: string;
   skillHubHomeTitle: string;
+  gameTitle: (translationKey: string) => string;
   fallbackTitle: string;
 };
 
@@ -294,6 +310,8 @@ function mainSectionLabel(
       return labels.skillTopics;
     case "vocabulary":
       return labels.skillVocabulary;
+    case "games":
+      return labels.skillGames;
     default:
       return labels.fallbackTitle;
   }
@@ -394,6 +412,17 @@ export function resolveContinueActivityDisplay(
         : null;
       return {
         title: section?.title ?? labels.fallbackTitle,
+        kindLabel: sectionLabel,
+      };
+    }
+    case "game_play": {
+      const catalogItem = activity.gameId
+        ? getGameCatalogItem(activity.gameId)
+        : undefined;
+      return {
+        title: catalogItem
+          ? labels.gameTitle(catalogItem.translationKey)
+          : labels.fallbackTitle,
         kindLabel: sectionLabel,
       };
     }

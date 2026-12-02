@@ -12,7 +12,9 @@ import {
   PencilLine,
   PenLine,
   SpellCheck2,
+  Gamepad2,
 } from "lucide-react";
+import { getGameCatalogItem } from "@/data/games/catalog";
 import { Link } from "@/i18n/navigation";
 import { resolveLegacyWorkshopHref } from "@/lib/workshopSectionRoutes";
 import { resolveContinueActivityDisplay } from "@/lib/resolveContinueActivity";
@@ -22,6 +24,7 @@ import { cn } from "@/lib/utils";
 export function useContinueActivityLabels() {
   const t = useTranslations("Dashboard");
   const tNav = useTranslations("AppNav");
+  const tGameItems = useTranslations("Games.items");
 
   return {
     vocabularyQuiz: t("quickContinueKindQuiz"),
@@ -38,7 +41,10 @@ export function useContinueActivityLabels() {
     skillSpeaking: tNav("speaking"),
     skillTopics: tNav("topics"),
     skillVocabulary: tNav("vocabulary"),
+    skillGames: tNav("games"),
     skillHubHomeTitle: t("quickContinueSkillHubHome"),
+    gameTitle: (translationKey: string) =>
+      tGameItems(`${translationKey}.title`),
     fallbackTitle: t("quickContinueFallback"),
   } as const;
 }
@@ -72,6 +78,12 @@ function continueActivityIcon(activity: ContinueActivity): LucideIcon {
       return PenLine;
     case "speaking_model":
       return Mic;
+    case "game_play": {
+      const game = activity.gameId
+        ? getGameCatalogItem(activity.gameId)
+        : undefined;
+      return game?.Icon ?? Gamepad2;
+    }
     case "skill_hub":
       switch (activity.skill) {
         case "listening":
@@ -84,6 +96,8 @@ function continueActivityIcon(activity: ContinueActivity): LucideIcon {
           return SpellCheck2;
         case "vocabulary":
           return BookA;
+        case "games":
+          return Gamepad2;
         case "reading":
         default:
           return BookOpen;

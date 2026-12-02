@@ -19,6 +19,7 @@ export const LEGACY_WORKSHOP_HASH_TO_SEGMENT: Record<string, string> = {
   listening: "listening",
   writing: "writing",
   speaking: "speaking",
+  games: "games",
   progress: "dashboard",
   help: "help",
 };
@@ -30,6 +31,7 @@ const SEGMENT_TO_SKILL: Record<string, ContinueActivitySkill> = {
   listening: "listening",
   writing: "writing",
   speaking: "speaking",
+  games: "games",
 };
 
 const SKILL_TO_SECTION_PATH: Record<ContinueActivitySkill, string> = {
@@ -39,6 +41,7 @@ const SKILL_TO_SECTION_PATH: Record<ContinueActivitySkill, string> = {
   listening: WORKSHOP_LISTENING_PATH,
   writing: WORKSHOP_WRITING_PATH,
   speaking: WORKSHOP_SPEAKING_PATH,
+  games: WORKSHOP_GAMES_PATH,
 };
 
 export function workshopSkillHubPath(skill: ContinueActivitySkill): string {
