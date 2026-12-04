@@ -17,10 +17,14 @@ type SpeakingExercisesViewProps = {
 export function SpeakingExercisesView({ section }: SpeakingExercisesViewProps) {
   const { modelViewed } = useSpeakingSectionStatus(section.id);
 
-  function handleAllTasksComplete(passed: boolean, _percent: number) {
+  function handleAllTasksComplete(
+    passed: boolean,
+    _percent: number,
+    correctCount: number,
+  ) {
     markSpeakingPracticeAllDone(section.id);
     if (passed) {
-      markSpeakingPracticeDone(section.id);
+      markSpeakingPracticeDone(section.id, correctCount);
       tryMarkSpeakingLevelPassed(section.level);
     }
   }

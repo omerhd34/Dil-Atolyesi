@@ -12,6 +12,7 @@ import {
 import { VocabularyCategoryLocked } from "@/components/features/vocabulary/VocabularyCategoryLocked";
 import { VocabularyCategoryViewSkeleton } from "@/components/features/vocabulary/skeletons/VocabularyLoadingSkeletons";
 import { VocabularyWordList } from "@/components/features/vocabulary/VocabularyWordList";
+import { VocabularyWordsTimeTracker } from "@/components/features/vocabulary/VocabularyWordsTimeTracker";
 import { TopicExercisesView } from "@/components/features/topics/TopicExercisesView";
 import {
   canAccessVocabularyCategory,
@@ -113,7 +114,10 @@ export function VocabularyCategoryView({
       <VocabularyCategoryTabs activeTab={tab} onChange={handleTabChange} />
 
       {tab === "words" ? (
-        <VocabularyWordList categoryId={categoryId} words={words} />
+        <div className="space-y-4">
+          <VocabularyWordsTimeTracker categoryId={categoryId} />
+          <VocabularyWordList categoryId={categoryId} words={words} />
+        </div>
       ) : (
         <TopicExercisesView
           progressKey={vocabularyExerciseProgressKey(categoryId)}

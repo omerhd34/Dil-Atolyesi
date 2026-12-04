@@ -17,10 +17,14 @@ type WritingExercisesViewProps = {
 export function WritingExercisesView({ section }: WritingExercisesViewProps) {
   const { modelViewed } = useWritingSectionStatus(section.id);
 
-  function handleAllTasksComplete(passed: boolean, _percent: number) {
+  function handleAllTasksComplete(
+    passed: boolean,
+    _percent: number,
+    correctCount: number,
+  ) {
     markWritingPracticeAllDone(section.id);
     if (passed) {
-      markWritingPracticeDone(section.id);
+      markWritingPracticeDone(section.id, correctCount);
       tryMarkWritingLevelPassed(section.level);
     }
   }

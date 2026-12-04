@@ -19,11 +19,15 @@ export function ReadingExercisesView({ section }: ReadingExercisesViewProps) {
   const block = section.practice;
   const multipleChoice = block.multipleChoice ?? [];
 
-  function handleComplete(_passed: boolean, percent: number) {
+  function handleComplete(
+    _passed: boolean,
+    percent: number,
+    correctCount: number,
+  ) {
     if (percent < PRACTICE_PASS_PERCENT) {
       return;
     }
-    markReadingPracticeDone(section.id);
+    markReadingPracticeDone(section.id, correctCount);
     tryMarkReadingLevelPassed(section.level);
   }
 

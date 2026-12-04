@@ -39,7 +39,11 @@ const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
 type SpeakingPracticeQuizProps = {
   block: SpeakingExerciseBlock;
   modelViewed?: boolean;
-  onAllTasksComplete?: (passed: boolean, percent: number) => void;
+  onAllTasksComplete?: (
+    passed: boolean,
+    percent: number,
+    correctCount: number,
+  ) => void;
   onPracticeReset?: () => void;
 };
 
@@ -128,8 +132,8 @@ export function SpeakingPracticeQuiz({
       return;
     }
     completionSentRef.current = true;
-    onAllTasksComplete?.(passed, percent);
-  }, [allDone, onAllTasksComplete, passed, percent]);
+    onAllTasksComplete?.(passed, percent, correct);
+  }, [allDone, correct, onAllTasksComplete, passed, percent]);
 
   const availableParts = useMemo(() => {
     const parts: SpeakingExercisePart[] = [];

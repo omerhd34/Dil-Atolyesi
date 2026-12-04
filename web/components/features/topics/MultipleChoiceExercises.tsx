@@ -18,6 +18,10 @@ import {
   type ExerciseOnComplete,
 } from "@/hooks/useExerciseCompletionPoints";
 import { useExerciseNavigation } from "@/hooks/useExerciseNavigation";
+import {
+  useCorrectAnswerXpAward,
+  type ExercisePointsScope,
+} from "@/hooks/useCorrectAnswerXpAward";
 import { multipleChoiceSpeakText } from "@/lib/exerciseSpeakText";
 import { cn } from "@/lib/utils";
 
@@ -47,6 +51,7 @@ type MultipleChoiceExercisesProps = {
   showHint?: boolean;
   onBackToTypes?: () => void;
   liveProgressPercent?: boolean;
+  pointsScope?: ExercisePointsScope;
 };
 
 function createChoiceSlot(): ChoiceSlot {
@@ -77,11 +82,16 @@ export function MultipleChoiceExercises({
   showHint = true,
   onBackToTypes,
   liveProgressPercent = true,
+  pointsScope,
 }: MultipleChoiceExercisesProps) {
   const t = useTranslations("Topic");
   const skipSessionSave = useRef(true);
-  const { pointsEarned, pointsAlreadyCounted, runComplete } =
-    useExerciseCompletionPoints(onComplete);
+  const {
+    pointsEarned,
+    pointsAlreadyCounted,
+    pointsBelowPassThreshold,
+    runComplete,
+  } = useExerciseCompletionPoints(onComplete);
   const completionRecorded = useRef(false);
   const {
     index,
@@ -135,6 +145,19 @@ export function MultipleChoiceExercises({
     });
   }, [exercises, finished, runComplete, slots]);
 
+  const exercise = exercises[index];
+  const isCorrect =
+    Boolean(current?.checked) &&
+    exercise != null &&
+    current.selected === exercise.correctIndex;
+  const resultDialogOpen = resultOpen && Boolean(current?.checked);
+  const xpEarnedAmount = useCorrectAnswerXpAward({
+    scope: pointsScope,
+    exerciseId: exercise?.id ?? "",
+    isCorrect,
+    active: resultDialogOpen && isCorrect,
+  });
+
   function handleRetry() {
     completionRecorded.current = false;
     resetSession();
@@ -144,16 +167,12 @@ export function MultipleChoiceExercises({
     return <p className="page-subtitle mt-0">{t("noExercisesForType")}</p>;
   }
 
-  const exercise = exercises[index];
   if (!exercise) {
     return null;
   }
 
   const promptId = `${exercise.id}-prompt`;
   const listenWord = multipleChoiceSpeakText(exercise);
-
-  const isCorrect =
-    current.checked && current.selected === exercise.correctIndex;
   const canRestart = index > 0;
   const continueLabel = t(nextLabelKey);
   const answered = slots.filter((slot) => slot.checked).length;
@@ -172,6 +191,7 @@ export function MultipleChoiceExercises({
         onBackToTypes={onBackToTypes}
         pointsEarned={pointsEarned}
         pointsAlreadyCounted={pointsAlreadyCounted}
+        pointsBelowPassThreshold={pointsBelowPassThreshold}
       />
     );
   }
@@ -180,7 +200,8 @@ export function MultipleChoiceExercises({
     if (current.checked) {
       return;
     }
-    updateCurrent({ selected: optionIndex });
+    updateCurrent({ selected: optionIndex, checked: true });
+    setResultOpen(true);
   }
 
   function handleCheck(event?: FormEvent) {
@@ -276,12 +297,13 @@ export function MultipleChoiceExercises({
       </article>
 
       <ExerciseResultDialog
-        open={resultOpen && current.checked}
+        open={resultDialogOpen}
         variant={isCorrect ? "correct" : "incorrect"}
         explanation={exercise.explanation}
         onOpenChange={setResultOpen}
         onContinue={handleNext}
         continueLabel={continueLabel}
+        xpEarnedAmount={xpEarnedAmount}
       />
     </div>
   );

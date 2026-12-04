@@ -4,6 +4,9 @@ import { useTranslations } from "next-intl";
 import { Award } from "lucide-react";
 import { ExerciseFinishedActions } from "@/components/features/exercises/ExerciseFinishedActions";
 import { ExercisePercentBadge } from "@/components/features/topics/ExercisePercentBadge";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import { PointsOnceEarnedHint } from "@/components/features/points/PointsOnceEarnedHint";
+import { examPassCopy } from "@/lib/examPassThreshold";
 
 type ExerciseFinishedSectionProps = {
   correct: number;
@@ -12,6 +15,7 @@ type ExerciseFinishedSectionProps = {
   onBackToTypes?: () => void;
   pointsEarned?: number | null;
   pointsAlreadyCounted?: boolean;
+  pointsBelowPassThreshold?: boolean;
 };
 
 export function ExerciseFinishedSection({
@@ -21,6 +25,7 @@ export function ExerciseFinishedSection({
   onBackToTypes,
   pointsEarned,
   pointsAlreadyCounted = false,
+  pointsBelowPassThreshold = false,
 }: ExerciseFinishedSectionProps) {
   const t = useTranslations("Topic");
   const scorePercent = total === 0 ? 0 : Math.round((correct / total) * 100);
@@ -43,8 +48,12 @@ export function ExerciseFinishedSection({
           {t("finishedPointsEarned", { count: pointsEarned })}
         </p>
       ) : pointsAlreadyCounted ? (
+        <PointsOnceEarnedHint text={t("finishedPointsOnceEarned")} />
+      ) : pointsBelowPassThreshold ? (
         <p className="text-muted-foreground text-sm">
-          {t("finishedPointsAlreadyCounted")}
+          <BoldMessageText
+            text={t("finishedPointsBelowPassThreshold", examPassCopy)}
+          />
         </p>
       ) : null}
       <ExerciseFinishedActions

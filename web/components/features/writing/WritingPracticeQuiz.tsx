@@ -36,7 +36,11 @@ type McqSlot = { selected: number; revealed: boolean };
 type WritingPracticeQuizProps = {
   block: WritingExerciseBlock;
   modelViewed?: boolean;
-  onAllTasksComplete?: (passed: boolean, percent: number) => void;
+  onAllTasksComplete?: (
+    passed: boolean,
+    percent: number,
+    correctCount: number,
+  ) => void;
   onPracticeReset?: () => void;
 };
 
@@ -149,8 +153,8 @@ export function WritingPracticeQuiz({
       return;
     }
     completionSentRef.current = true;
-    onAllTasksComplete?.(passed, percent);
-  }, [allDone, onAllTasksComplete, passed, percent]);
+    onAllTasksComplete?.(passed, percent, correct);
+  }, [allDone, correct, onAllTasksComplete, passed, percent]);
 
   function handleReset() {
     completionSentRef.current = false;

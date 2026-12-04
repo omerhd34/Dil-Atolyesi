@@ -25,6 +25,10 @@ import {
   useExerciseCompletionPoints,
   type ExerciseOnComplete,
 } from "@/hooks/useExerciseCompletionPoints";
+import {
+  useCorrectAnswerXpAward,
+  type ExercisePointsScope,
+} from "@/hooks/useCorrectAnswerXpAward";
 import { useExerciseNavigation } from "@/hooks/useExerciseNavigation";
 import {
   SKY_OPTION_HOVER_CLASSES,
@@ -61,6 +65,7 @@ type ListeningExercisesProps = {
     slots: ListeningSlot[];
   }) => void;
   onBackToTypes?: () => void;
+  pointsScope?: ExercisePointsScope;
 };
 
 type VerbRowSlotSelection = {
@@ -239,7 +244,8 @@ function OptionGroup({
               key={`${label}-${option}-${optionIndex}`}
               className={cn("flex items-stretch gap-2", showSpeak && "gap-2")}
             >
-              <Button variant="unstyled"
+              <Button
+                variant="unstyled"
                 type="button"
                 role="option"
                 aria-selected={isSelected}
@@ -309,7 +315,8 @@ function VerbPoolWordButton({
 
   return (
     <div className="flex w-full min-w-0 items-stretch gap-1.5">
-      <Button variant="unstyled"
+      <Button
+        variant="unstyled"
         type="button"
         disabled={disabled}
         onClick={onClick}
@@ -477,7 +484,8 @@ function VerbListeningBatchSection({
             <Fragment key={row?.verbId ?? `verb-row-${rowIndex}`}>
               {row ? (
                 <div className="flex w-full min-w-0 items-stretch gap-1.5">
-                  <Button variant="unstyled"
+                  <Button
+                    variant="unstyled"
                     type="button"
                     disabled={checked || rowLocked}
                     onClick={() => setActiveRow(rowIndex)}
@@ -593,12 +601,17 @@ export function ListeningExercises({
   progressShare = 100,
   onSessionChange,
   onBackToTypes,
+  pointsScope,
 }: ListeningExercisesProps) {
   const t = useTranslations("Topic");
   const [batchSectionKey, setBatchSectionKey] = useState(0);
   const skipSessionSave = useRef(true);
-  const { pointsEarned, pointsAlreadyCounted, runComplete } =
-    useExerciseCompletionPoints(onComplete);
+  const {
+    pointsEarned,
+    pointsAlreadyCounted,
+    pointsBelowPassThreshold,
+    runComplete,
+  } = useExerciseCompletionPoints(onComplete);
   const completionRecorded = useRef(false);
   const seededSlots = useMemo(
     () => resolveListeningInitialSlots(exercises, initialSlots),
@@ -672,6 +685,17 @@ export function ListeningExercises({
     stopSpeaking();
   }, [exercise?.id, index]);
 
+  const isCorrectForAward =
+    Boolean(current?.checked) &&
+    exercise != null &&
+    isListeningCorrect(exercise, current);
+  const xpEarnedAmount = useCorrectAnswerXpAward({
+    scope: pointsScope,
+    exerciseId: exercise?.id ?? "",
+    isCorrect: isCorrectForAward,
+    active: isCorrectForAward,
+  });
+
   if (exercises.length === 0 || !current || !exercise) {
     return <p className="page-subtitle mt-0">{t("noExercisesForType")}</p>;
   }
@@ -715,6 +739,7 @@ export function ListeningExercises({
         onBackToTypes={onBackToTypes}
         pointsEarned={pointsEarned}
         pointsAlreadyCounted={pointsAlreadyCounted}
+        pointsBelowPassThreshold={pointsBelowPassThreshold}
       />
     );
   }
@@ -1025,6 +1050,7 @@ export function ListeningExercises({
         onOpenChange={setResultOpen}
         onContinue={handleNext}
         continueLabel={continueLabel}
+        xpEarnedAmount={xpEarnedAmount}
       />
     </div>
   );

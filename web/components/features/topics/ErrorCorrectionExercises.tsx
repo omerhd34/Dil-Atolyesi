@@ -17,6 +17,10 @@ import {
 } from "@/hooks/useExerciseCompletionPoints";
 import { useExerciseNavigation } from "@/hooks/useExerciseNavigation";
 import {
+  useCorrectAnswerXpAward,
+  type ExercisePointsScope,
+} from "@/hooks/useCorrectAnswerXpAward";
+import {
   correctedSentence,
   errorCorrectionTokens,
   isErrorCorrectionFullyCorrect,
@@ -50,6 +54,7 @@ type ErrorCorrectionExercisesProps = {
   showHint?: boolean;
   onBackToTypes?: () => void;
   liveProgressPercent?: boolean;
+  pointsScope?: ExercisePointsScope;
 };
 
 function createSlot(): ErrorCorrectionSlot {
@@ -83,11 +88,16 @@ export function ErrorCorrectionExercises({
   showHint = true,
   onBackToTypes,
   liveProgressPercent = true,
+  pointsScope,
 }: ErrorCorrectionExercisesProps) {
   const t = useTranslations("Topic");
   const skipSessionSave = useRef(true);
-  const { pointsEarned, pointsAlreadyCounted, runComplete } =
-    useExerciseCompletionPoints(onComplete);
+  const {
+    pointsEarned,
+    pointsAlreadyCounted,
+    pointsBelowPassThreshold,
+    runComplete,
+  } = useExerciseCompletionPoints(onComplete);
   const completionRecorded = useRef(false);
   const {
     index,
@@ -142,6 +152,23 @@ export function ErrorCorrectionExercises({
     });
   }, [exercises, finished, runComplete, slots]);
 
+  const exerciseForAward = exercises[index];
+  const isCorrectForAward =
+    Boolean(current?.checked) &&
+    exerciseForAward != null &&
+    isErrorCorrectionFullyCorrect(
+      exerciseForAward,
+      current?.selected ?? null,
+      current?.answer ?? "",
+    );
+  const resultDialogOpen = resultOpen && Boolean(current?.checked);
+  const xpEarnedAmount = useCorrectAnswerXpAward({
+    scope: pointsScope,
+    exerciseId: exerciseForAward?.id ?? "",
+    isCorrect: isCorrectForAward,
+    active: resultDialogOpen && isCorrectForAward,
+  });
+
   function handleRetry() {
     completionRecorded.current = false;
     resetSession();
@@ -184,6 +211,7 @@ export function ErrorCorrectionExercises({
         onBackToTypes={onBackToTypes}
         pointsEarned={pointsEarned}
         pointsAlreadyCounted={pointsAlreadyCounted}
+        pointsBelowPassThreshold={pointsBelowPassThreshold}
       />
     );
   }
@@ -249,7 +277,8 @@ export function ErrorCorrectionExercises({
                 current.checked && isSelected && !isErrorToken;
 
               return (
-                <Button variant="unstyled"
+                <Button
+                  variant="unstyled"
                   key={`${exercise.id}-tok-${tokenIndex}`}
                   type="button"
                   disabled={current.checked}
@@ -346,8 +375,9 @@ export function ErrorCorrectionExercises({
       </article>
 
       <ExerciseResultDialog
-        open={resultOpen && current.checked}
+        open={resultDialogOpen}
         variant={isCorrect ? "correct" : "incorrect"}
+        xpEarnedAmount={xpEarnedAmount}
         explanation={
           isCorrect
             ? (exercise.explanation ?? fixedSentence)

@@ -21,11 +21,15 @@ export function ListeningExercisesView({
 }: ListeningExercisesViewProps) {
   const { listened } = useListeningSectionStatus(section.id);
 
-  function handleComplete(_passed: boolean, percent: number) {
+  function handleComplete(
+    _passed: boolean,
+    percent: number,
+    correctCount: number,
+  ) {
     if (percent < PRACTICE_PASS_PERCENT) {
       return;
     }
-    markListeningPracticeDone(section.id);
+    markListeningPracticeDone(section.id, correctCount);
     tryMarkListeningLevelPassed(section.level);
   }
 

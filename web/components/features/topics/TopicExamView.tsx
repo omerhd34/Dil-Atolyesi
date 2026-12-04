@@ -3,7 +3,8 @@
 
 import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeft, CheckCircle2 } from "lucide-react";
+import { ArrowLeft, Award, CheckCircle2 } from "lucide-react";
+import { PointsOnceEarnedHint } from "@/components/features/points/PointsOnceEarnedHint";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/Button";
 import { ButtonLink } from "@/components/ui/ButtonLink";
@@ -18,11 +19,14 @@ import { TopicMixedQuizExercises } from "@/components/features/topics/TopicMixed
 import type {
   CrosswordExercise,
   ErrorCorrectionExercise,
+  ExerciseType,
   FillBlankExercise,
   ListeningExercise,
   MultipleChoiceExercise,
   TopicQuizExercise,
 } from "@/data/grammar/types";
+import { isLevelExamTopicId } from "@/data/grammar/levelExamTopicIds";
+import type { ExercisePointsScope } from "@/lib/points/exerciseAnswerAward";
 import { clearCrosswordDraft } from "@/lib/exerciseDraftStorage";
 import { totalCrosswordClueCount } from "@/lib/exerciseTypeProgress";
 import { examPassCopy } from "@/lib/examPassThreshold";
@@ -65,6 +69,23 @@ type PartSession = {
   total: number;
   slots: TopicExamPartDraft["slots"];
 };
+
+function topicQuizPartToExerciseType(part: TopicQuizPart): ExerciseType {
+  switch (part) {
+    case "error_correction":
+      return "fill_blank";
+    case "listening":
+      return "listening";
+    case "mixed":
+      return "mixed";
+    case "multiple_choice":
+    case "fill_blank":
+    case "crossword":
+      return part;
+    default:
+      return "multiple_choice";
+  }
+}
 
 function defaultQuizPart(
   multipleChoice: MultipleChoiceExercise[],
@@ -127,8 +148,40 @@ export function TopicExamView({
   ]);
   const [ready, setReady] = useState(false);
   const [draft, setDraft] = useState<TopicExamDraft>(emptyTopicExamDraft());
+  const [examPointsEarned, setExamPointsEarned] = useState<number | null>(null);
+  const [examPointsAlreadyCounted, setExamPointsAlreadyCounted] =
+    useState(false);
   const [selected, setSelected] = useState<TopicQuizPart | null>(null);
   const [partOutcome, setPartOutcome] = useState<PartOutcome | null>(null);
+
+  const resolvedActivePart = useMemo<TopicQuizPart>(() => {
+    if (isListeningQuiz) {
+      return "listening";
+    }
+    if (isErrorCorrectionQuiz) {
+      return "error_correction";
+    }
+    if (isMixedQuiz) {
+      return "mixed";
+    }
+    return selected ?? defaultQuizPart(multipleChoice, fillBlanks, crosswords);
+  }, [
+    crosswords,
+    fillBlanks,
+    isErrorCorrectionQuiz,
+    isListeningQuiz,
+    isMixedQuiz,
+    multipleChoice,
+    selected,
+  ]);
+
+  const quizPointsScope = useMemo((): ExercisePointsScope => {
+    return {
+      topicId,
+      exerciseType: topicQuizPartToExerciseType(resolvedActivePart),
+      topicQuizPart: resolvedActivePart,
+    };
+  }, [resolvedActivePart, topicId]);
   const freshMixedOrderRef = useRef<string[] | null>(null);
   const freshListeningOrderRef = useRef<string[] | null>(null);
   const freshErrorCorrectionOrderRef = useRef<string[] | null>(null);
@@ -639,19 +692,42 @@ export function TopicExamView({
       ? current.passedParts
       : [...current.passedParts, part];
     const partDraft = current.parts[part];
+    const nextPartDraft: TopicExamPartDraft | undefined = partDraft
+      ? {
+          ...partDraft,
+          active: false,
+          correct: result.correct,
+          total: result.total,
+        }
+      : {
+          active: false,
+          index: 0,
+          correct: result.correct,
+          total: result.total,
+          slots: [],
+        };
     const next: TopicExamDraft = {
       ...current,
       requiredParts,
       passedParts,
       parts: {
         ...current.parts,
-        [part]: partDraft ? { ...partDraft, active: false } : partDraft,
+        [part]: nextPartDraft,
       },
     };
     saveDraft(next);
 
     if (requiredParts.every((item) => passedParts.includes(item))) {
-      markTopicExamPassed(topicId);
+      void markTopicExamPassed(topicId).then((outcome) => {
+        if (!isLevelExamTopicId(topicId)) {
+          return;
+        }
+        if (outcome.pointsEarned && outcome.pointsEarned > 0) {
+          setExamPointsEarned(outcome.pointsEarned);
+        } else if (outcome.pointsAlreadyCounted) {
+          setExamPointsAlreadyCounted(true);
+        }
+      });
     }
     setPartOutcome("passed");
   }
@@ -668,7 +744,21 @@ export function TopicExamView({
           <Alert className="border-emerald-500/40 bg-emerald-500/10">
             <CheckCircle2 className="text-emerald-600 dark:text-emerald-400" />
             <AlertTitle>{t("topicExamPassedTitle")}</AlertTitle>
-            <AlertDescription>{t("topicExamPassedBody")}</AlertDescription>
+            <AlertDescription className="space-y-2">
+              <p>{t("topicExamPassedBody")}</p>
+              {isLevelExamTopicId(topicId) &&
+              examPointsEarned != null &&
+              examPointsEarned > 0 ? (
+                <p className="inline-flex items-center gap-2 text-sm font-medium text-amber-800 dark:text-amber-200">
+                  <Award className="size-4 shrink-0" aria-hidden />
+                  {t("finishedPointsEarned", { count: examPointsEarned })}
+                </p>
+              ) : isLevelExamTopicId(topicId) && examPointsAlreadyCounted ? (
+                <PointsOnceEarnedHint
+                  text={t("finishedExamPointsOnceEarned")}
+                />
+              ) : null}
+            </AlertDescription>
           </Alert>
         ) : null}
         <ExerciseTypePicker
@@ -722,13 +812,7 @@ export function TopicExamView({
     );
   }
 
-  const activePart: TopicQuizPart = isListeningQuiz
-    ? "listening"
-    : isErrorCorrectionQuiz
-      ? "error_correction"
-      : isMixedQuiz
-        ? "mixed"
-        : (selected ?? defaultQuizPart(multipleChoice, fillBlanks, crosswords));
+  const activePart = resolvedActivePart;
   const partDraft = draft.parts[activePart];
 
   return (
@@ -769,10 +853,25 @@ export function TopicExamView({
           <AlertTitle>
             {allPassed ? t("topicExamPassedTitle") : t("quizPartPassedTitle")}
           </AlertTitle>
-          <AlertDescription>
-            {allPassed
-              ? t("topicExamPassedBody")
-              : t("quizPartPassedBody", examPassCopy)}
+          <AlertDescription className="space-y-2">
+            <p>
+              {allPassed
+                ? t("topicExamPassedBody")
+                : t("quizPartPassedBody", examPassCopy)}
+            </p>
+            {allPassed &&
+            isLevelExamTopicId(topicId) &&
+            examPointsEarned != null &&
+            examPointsEarned > 0 ? (
+              <p className="inline-flex items-center gap-2 text-sm font-medium text-amber-800 dark:text-amber-200">
+                <Award className="size-4 shrink-0" aria-hidden />
+                {t("finishedPointsEarned", { count: examPointsEarned })}
+              </p>
+            ) : allPassed &&
+              isLevelExamTopicId(topicId) &&
+              examPointsAlreadyCounted ? (
+              <PointsOnceEarnedHint text={t("finishedExamPointsOnceEarned")} />
+            ) : null}
           </AlertDescription>
         </Alert>
       ) : null}
@@ -815,6 +914,7 @@ export function TopicExamView({
           onSessionChange={handleListeningSession}
           onRestart={() => clearPartPass("listening")}
           onComplete={(result) => handleComplete("listening", result)}
+          pointsScope={quizPointsScope}
         />
       ) : activePart === "error_correction" ? (
         <ErrorCorrectionExercises
@@ -843,6 +943,7 @@ export function TopicExamView({
           onSessionChange={handleErrorCorrectionSession}
           onRestart={() => clearPartPass("error_correction")}
           onComplete={(result) => handleComplete("error_correction", result)}
+          pointsScope={quizPointsScope}
         />
       ) : activePart === "mixed" ? (
         <TopicMixedQuizExercises
@@ -899,6 +1000,7 @@ export function TopicExamView({
           onSessionChange={handleMixedQuizSession}
           onRestart={() => clearPartPass("mixed")}
           onComplete={(result) => handleComplete("mixed", result)}
+          pointsScope={quizPointsScope}
         />
       ) : activePart === "crossword" ? (
         <CrosswordExerciseView
@@ -909,6 +1011,7 @@ export function TopicExamView({
           onProgress={handleCrosswordProgress}
           onRestart={() => clearPartPass("crossword")}
           onComplete={(result) => handleComplete("crossword", result)}
+          pointsScope={quizPointsScope}
         />
       ) : activePart === "fill_blank" ? (
         <FillBlankExercises
@@ -931,6 +1034,7 @@ export function TopicExamView({
           onSessionChange={handleFillBlankSession}
           onRestart={() => clearPartPass("fill_blank")}
           onComplete={(result) => handleComplete("fill_blank", result)}
+          pointsScope={quizPointsScope}
         />
       ) : (
         <MultipleChoiceExercises
@@ -953,6 +1057,7 @@ export function TopicExamView({
           onSessionChange={handleMultipleChoiceSession}
           onRestart={() => clearPartPass("multiple_choice")}
           onComplete={(result) => handleComplete("multiple_choice", result)}
+          pointsScope={quizPointsScope}
         />
       )}
     </div>

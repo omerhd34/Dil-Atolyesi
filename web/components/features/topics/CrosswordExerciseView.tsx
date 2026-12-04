@@ -1,4 +1,3 @@
-/* eslint-disable react-hooks/rules-of-hooks */
 "use client";
 
 import { useTranslations } from "next-intl";
@@ -11,6 +10,9 @@ import { ExerciseQuestionHeader } from "@/components/features/exercises/Exercise
 import { ExercisePercentBadge } from "@/components/features/topics/ExercisePercentBadge";
 import { ExerciseResultDialog } from "@/components/features/topics/ExerciseResultDialog";
 import { LessonBoldText } from "@/components/features/topics/LessonBoldText";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import { PointsOnceEarnedHint } from "@/components/features/points/PointsOnceEarnedHint";
+import { examPassCopy } from "@/lib/examPassThreshold";
 import type {
   CrosswordDirection,
   CrosswordExercise,
@@ -28,12 +30,11 @@ import {
   useExerciseCompletionPoints,
   type ExerciseOnComplete,
 } from "@/hooks/useExerciseCompletionPoints";
+import {
+  useCorrectAnswerXpAward,
+  type ExercisePointsScope,
+} from "@/hooks/useCorrectAnswerXpAward";
 import { cn } from "@/lib/utils";
-
-type ExerciseSessionResult = {
-  correct: number;
-  total: number;
-};
 
 type CrosswordExerciseViewProps = {
   exercises: CrosswordExercise[];
@@ -44,6 +45,7 @@ type CrosswordExerciseViewProps = {
   progressShare?: number;
   onBackToTypes?: () => void;
   liveProgressPercent?: boolean;
+  pointsScope?: ExercisePointsScope;
 };
 
 type CellStart = {
@@ -188,6 +190,7 @@ export function CrosswordExerciseView({
   progressShare = 100,
   onBackToTypes,
   liveProgressPercent = true,
+  pointsScope,
 }: CrosswordExerciseViewProps) {
   const t = useTranslations("Topic");
   const tExercises = useTranslations("Exercises");
@@ -212,9 +215,19 @@ export function CrosswordExerciseView({
   const [finished, setFinished] = useState(false);
   const [resultOpen, setResultOpen] = useState(false);
   const restoredKeyRef = useRef<string | null>(null);
-  const { pointsEarned, pointsAlreadyCounted, runComplete } =
-    useExerciseCompletionPoints(onComplete);
+  const {
+    pointsEarned,
+    pointsAlreadyCounted,
+    pointsBelowPassThreshold,
+    runComplete,
+  } = useExerciseCompletionPoints(onComplete);
   const completionRecorded = useRef(false);
+  const xpEarnedAmount = useCorrectAnswerXpAward({
+    scope: pointsScope,
+    exerciseId: exercise?.id ?? "",
+    isCorrect,
+    active: resultOpen && checked && isCorrect,
+  });
   const progressPercent = useMemo(() => {
     if (!exercise || finished) {
       return finished ? progressShare : 0;
@@ -307,6 +320,14 @@ export function CrosswordExerciseView({
     storageKey,
     values,
   ]);
+
+  useEffect(() => {
+    if (!finished || completionRecorded.current) {
+      return;
+    }
+    completionRecorded.current = true;
+    void runComplete({ correct: solvedCount, total: exercises.length });
+  }, [exercises.length, finished, runComplete, solvedCount]);
 
   const cluesByCell = useMemo(() => {
     const map = new Map<string, CrosswordExercise["clues"]>();
@@ -436,14 +457,6 @@ export function CrosswordExerciseView({
     setFinished(true);
   }
 
-  useEffect(() => {
-    if (!finished || completionRecorded.current) {
-      return;
-    }
-    completionRecorded.current = true;
-    void runComplete({ correct: solvedCount, total: exercises.length });
-  }, [exercises.length, finished, runComplete, solvedCount]);
-
   if (finished) {
     return (
       <div className="workshop-card mx-auto max-w-lg space-y-4 text-center">
@@ -454,8 +467,12 @@ export function CrosswordExerciseView({
             {t("finishedPointsEarned", { count: pointsEarned })}
           </p>
         ) : pointsAlreadyCounted ? (
+          <PointsOnceEarnedHint text={t("finishedPointsOnceEarned")} />
+        ) : pointsBelowPassThreshold ? (
           <p className="text-muted-foreground text-sm">
-            {t("finishedPointsAlreadyCounted")}
+            <BoldMessageText
+              text={t("finishedPointsBelowPassThreshold", examPassCopy)}
+            />
           </p>
         ) : null}
         <ExerciseFinishedActions
@@ -710,6 +727,7 @@ export function CrosswordExerciseView({
         onOpenChange={setResultOpen}
         onContinue={handleContinue}
         continueLabel={isCorrect ? continueLabel : t("dialogOk")}
+        xpEarnedAmount={xpEarnedAmount}
       />
     </div>
   );

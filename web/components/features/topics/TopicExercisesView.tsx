@@ -6,6 +6,7 @@ import { ArrowLeft, CheckCircle2, RotateCcw } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
+import { PointsOnceEarnedHint } from "@/components/features/points/PointsOnceEarnedHint";
 import { CrosswordExerciseView } from "@/components/features/topics/CrosswordExerciseView";
 import { ExerciseTypePicker } from "@/components/features/topics/ExerciseTypePicker";
 import { FillBlankExercises } from "@/components/features/topics/FillBlankExercises";
@@ -50,10 +51,10 @@ import {
   TOPIC_PROGRESS_CHANGED_EVENT,
   completeTopicExerciseTypeForPoints,
   getCompletedTopicExerciseTypes,
-  markTopicExerciseTypeCompleted,
   unmarkTopicExerciseTypeCompleted,
 } from "@/lib/topicProgressStorage";
 import type { ExerciseOnComplete } from "@/hooks/useExerciseCompletionPoints";
+import type { ExercisePointsScope } from "@/lib/points/exerciseAnswerAward";
 import {
   EXERCISE_DRAFT_EVENT,
   clearCrosswordDraft,
@@ -264,6 +265,11 @@ export function TopicExercisesView({
   const [levelPartOutcome, setLevelPartOutcome] =
     useState<LevelExamPartOutcome | null>(null);
   const [levelExamPassed, setLevelExamPassed] = useState(false);
+  const [levelExamPointsEarned, setLevelExamPointsEarned] = useState<
+    number | null
+  >(null);
+  const [levelExamPointsAlreadyCounted, setLevelExamPointsAlreadyCounted] =
+    useState(false);
   const [levelExamCrosswords, setLevelExamCrosswords] = useState<
     CrosswordExercise[] | null
   >(null);
@@ -692,7 +698,13 @@ export function TopicExercisesView({
       required.length > 0 &&
       required.every((part) => nextPassed.includes(part))
     ) {
-      markLevelExamPassed(level);
+      void markLevelExamPassed(level).then(({ points }) => {
+        if (points.pointsEarned && points.pointsEarned > 0) {
+          setLevelExamPointsEarned(points.pointsEarned);
+        } else if (points.pointsAlreadyCounted) {
+          setLevelExamPointsAlreadyCounted(true);
+        }
+      });
       setLevelExamPassed(true);
       setLevelExamSelected(null);
       setLevelPartOutcome(null);
@@ -748,20 +760,44 @@ export function TopicExercisesView({
     setLevelPartOutcome(null);
   }
 
-  const handleSessionComplete = useCallback<ExerciseOnComplete>(async () => {
-    if (!selectedType) {
+  const handleSessionComplete = useCallback<ExerciseOnComplete>(
+    async (result) => {
+      if (!selectedType) {
+        return {};
+      }
+      if (topicId) {
+        return completeTopicExerciseTypeForPoints(
+          topicId,
+          selectedType,
+          result,
+        );
+      }
+      if (vocabularyCategoryId) {
+        return markVocabularyExerciseTypeCompleted(
+          vocabularyCategoryId,
+          selectedType,
+          result,
+        );
+      }
       return {};
+    },
+    [selectedType, topicId, vocabularyCategoryId],
+  );
+
+  const exercisePointsScope = useMemo((): ExercisePointsScope | undefined => {
+    if (!selectedType) {
+      return undefined;
     }
     if (topicId) {
-      return completeTopicExerciseTypeForPoints(topicId, selectedType);
+      return { topicId, exerciseType: selectedType };
     }
     if (vocabularyCategoryId) {
-      return markVocabularyExerciseTypeCompleted(
+      return {
         vocabularyCategoryId,
-        selectedType,
-      );
+        exerciseType: selectedType,
+      };
     }
-    return {};
+    return undefined;
   }, [selectedType, topicId, vocabularyCategoryId]);
 
   const orderedMixedPractice = useMemo(() => {
@@ -798,12 +834,15 @@ export function TopicExercisesView({
     return matchingPracticeExercises;
   }, [draftVersion, matchingPracticeExercises, selectionKey, sessionNonce]);
 
-  function handleMixedPracticeComplete() {
-    if (!topicId) {
-      return;
-    }
-    markTopicExerciseTypeCompleted(topicId, "mixed");
-  }
+  const handleMixedPracticeComplete = useCallback<ExerciseOnComplete>(
+    async (result) => {
+      if (!topicId) {
+        return {};
+      }
+      return completeTopicExerciseTypeForPoints(topicId, "mixed", result);
+    },
+    [topicId],
+  );
 
   function handleMixedPracticeRestart() {
     if (!topicId) {
@@ -965,6 +1004,13 @@ export function TopicExercisesView({
               ? t("examPassedBody", { nextLevel })
               : t("examPassedBodyFinal")}
           </p>
+          {levelExamPointsEarned != null && levelExamPointsEarned > 0 ? (
+            <p className="inline-flex items-center justify-center gap-2 text-sm font-medium text-amber-800 dark:text-amber-200">
+              {t("finishedPointsEarned", { count: levelExamPointsEarned })}
+            </p>
+          ) : levelExamPointsAlreadyCounted ? (
+            <PointsOnceEarnedHint text={t("finishedExamPointsOnceEarned")} />
+          ) : null}
           <ButtonLink href="/grammer" size="sm">
             {t("examBackToTopics")}
           </ButtonLink>
@@ -1149,16 +1195,6 @@ export function TopicExercisesView({
 
         {selectedType === "mixed" && mixedPracticeExercises.length > 0 ? (
           <>
-            {isMixedPracticeSessionComplete() ? (
-              <Alert className="border-emerald-500/30 bg-emerald-500/10">
-                <CheckCircle2 aria-hidden />
-                <AlertTitle>{t("typeAlreadyCompletedTitle")}</AlertTitle>
-                <AlertDescription>
-                  {t("typeAlreadyCompletedBody")}
-                </AlertDescription>
-              </Alert>
-            ) : null}
-
             <TopicMixedQuizExercises
               key={`mixed-practice-${sessionNonce}-${orderedMixedPractice.map((item) => item.id).join("|")}`}
               exercises={orderedMixedPractice}
@@ -1176,26 +1212,18 @@ export function TopicExercisesView({
               onSessionChange={persistMixedPracticeSession}
               onComplete={handleMixedPracticeComplete}
               onRestart={handleMixedPracticeRestart}
+              pointsScope={exercisePointsScope}
             />
           </>
         ) : null}
 
         {selectedType === "matching" && matchingPracticeExercises.length > 0 ? (
           <>
-            {completedTypes.includes("matching") ? (
-              <Alert className="border-emerald-500/30 bg-emerald-500/10">
-                <CheckCircle2 aria-hidden />
-                <AlertTitle>{t("typeAlreadyCompletedTitle")}</AlertTitle>
-                <AlertDescription>
-                  {t("typeAlreadyCompletedBody")}
-                </AlertDescription>
-              </Alert>
-            ) : null}
-
             <MatchingExercises
               key={`match-practice-${sessionNonce}`}
               exercises={orderedMatchingPractice}
               showHint={showHints}
+              pointsScope={exercisePointsScope}
               initialIndex={matchingSaved?.index ?? 0}
               initialSlots={
                 matchingSaved &&
@@ -1206,10 +1234,15 @@ export function TopicExercisesView({
               onSessionChange={(session) =>
                 persistPracticeSession("matching", session)
               }
-              onComplete={() => {
-                if (topicId) {
-                  markTopicExerciseTypeCompleted(topicId, "matching");
+              onComplete={async (result) => {
+                if (!topicId) {
+                  return {};
                 }
+                return completeTopicExerciseTypeForPoints(
+                  topicId,
+                  "matching",
+                  result,
+                );
               }}
               onRestart={() => {
                 if (topicId) {
@@ -1266,14 +1299,6 @@ export function TopicExercisesView({
         {t("backToTypes")}
       </Button>
 
-      {alreadyCompleted ? (
-        <Alert className="border-emerald-500/30 bg-emerald-500/10">
-          <CheckCircle2 aria-hidden />
-          <AlertTitle>{t("typeAlreadyCompletedTitle")}</AlertTitle>
-          <AlertDescription>{t("typeAlreadyCompletedBody")}</AlertDescription>
-        </Alert>
-      ) : null}
-
       {selectedType === "multiple_choice" ? (
         <MultipleChoiceExercises
           key={`mc-${sessionNonce}`}
@@ -1290,6 +1315,7 @@ export function TopicExercisesView({
           onComplete={handleSessionComplete}
           onRestart={handleSessionRestart}
           onBackToTypes={backToExerciseTypePicker}
+          pointsScope={exercisePointsScope}
         />
       ) : null}
 
@@ -1309,6 +1335,7 @@ export function TopicExercisesView({
           onComplete={handleSessionComplete}
           onRestart={handleSessionRestart}
           onBackToTypes={backToExerciseTypePicker}
+          pointsScope={exercisePointsScope}
         />
       ) : null}
 
@@ -1328,6 +1355,7 @@ export function TopicExercisesView({
           onComplete={handleSessionComplete}
           onRestart={handleSessionRestart}
           onBackToTypes={backToExerciseTypePicker}
+          pointsScope={exercisePointsScope}
         />
       ) : null}
 
@@ -1365,6 +1393,7 @@ export function TopicExercisesView({
             onComplete={handleSessionComplete}
             onRestart={handleSessionRestart}
             onBackToTypes={backToExerciseTypePicker}
+            pointsScope={exercisePointsScope}
           />
         ) : (
           <MatchingExercises
@@ -1384,6 +1413,7 @@ export function TopicExercisesView({
             onComplete={handleSessionComplete}
             onRestart={handleSessionRestart}
             onBackToTypes={backToExerciseTypePicker}
+            pointsScope={exercisePointsScope}
           />
         )
       ) : null}
@@ -1409,6 +1439,7 @@ export function TopicExercisesView({
           onComplete={handleSessionComplete}
           onRestart={handleSessionRestart}
           onBackToTypes={backToExerciseTypePicker}
+          pointsScope={exercisePointsScope}
         />
       ) : null}
     </div>

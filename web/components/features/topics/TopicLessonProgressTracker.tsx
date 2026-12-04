@@ -4,6 +4,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Award, Clock } from "lucide-react";
+import { PointsOnceEarnedHint } from "@/components/features/points/PointsOnceEarnedHint";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import {
   TOPIC_PROGRESS_CHANGED_EVENT,
@@ -15,6 +16,7 @@ import {
   isLessonWaitWaivedByExam,
   markTopicLessonViewed,
 } from "@/lib/topicProgressStorage";
+import { useAuthStore } from "@/store/authStore";
 
 type TopicLessonProgressTrackerProps = {
   topicId: string;
@@ -82,23 +84,50 @@ export function TopicLessonProgressTracker({
   const [pointsAlreadyCounted, setPointsAlreadyCounted] = useState(false);
   const pointsRequestedRef = useRef(false);
   const completedThisSessionRef = useRef(false);
-  const remainingMs = Math.max(0, requiredMs - spentMs);
+  const accessToken = useAuthStore((state) => state.accessToken);
+  const remainingMs = earned
+    ? 0
+    : Math.max(0, getTopicLessonViewRemainingMs(topicId));
 
   const requestLessonTimePoints = useCallback(
     async (skipIfWaived = false) => {
-      if (pointsRequestedRef.current || skipIfWaived) {
+      if (skipIfWaived || pointsRequestedRef.current) {
+        return;
+      }
+      if (!useAuthStore.getState().accessToken) {
         return;
       }
       pointsRequestedRef.current = true;
       const outcome = await awardGrammarLessonTimePoints(topicId);
       if (outcome.pointsEarned && outcome.pointsEarned > 0) {
         setPointsEarned(outcome.pointsEarned);
-      } else if (outcome.pointsAlreadyCounted) {
-        setPointsAlreadyCounted(true);
+        return;
       }
+      if (outcome.pointsAlreadyCounted) {
+        setPointsAlreadyCounted(true);
+        return;
+      }
+      pointsRequestedRef.current = false;
     },
     [topicId],
   );
+
+  useEffect(() => {
+    if (!earned || waivedByExam) {
+      return;
+    }
+    if (pointsEarned != null || pointsAlreadyCounted) {
+      return;
+    }
+    void requestLessonTimePoints(false);
+  }, [
+    earned,
+    waivedByExam,
+    accessToken,
+    pointsEarned,
+    pointsAlreadyCounted,
+    requestLessonTimePoints,
+  ]);
 
   useEffect(() => {
     const snapshot = readLessonTrackerSnapshot(topicId);
@@ -220,9 +249,7 @@ export function TopicLessonProgressTracker({
               {t("lessonTimerPointsEarned", { count: pointsEarned })}
             </p>
           ) : pointsAlreadyCounted && !waivedByExam ? (
-            <p className="text-muted-foreground text-sm">
-              {t("finishedPointsAlreadyCounted")}
-            </p>
+            <PointsOnceEarnedHint text={t("lessonTimerPointsOnceEarned")} />
           ) : null}
         </AlertDescription>
       </Alert>

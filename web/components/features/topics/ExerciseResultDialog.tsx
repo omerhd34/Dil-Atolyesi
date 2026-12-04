@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
-import { CheckCircle2, ChevronRight, Eye, X } from "lucide-react";
+import { Award, CheckCircle2, ChevronRight, Eye, X } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import {
   Dialog,
@@ -23,6 +23,8 @@ type ExerciseResultDialogProps = {
   onOpenChange: (open: boolean) => void;
   onContinue: () => void;
   continueLabel: string;
+  /** Sunucudan verilen XP; yalnızca > 0 iken gösterilir. */
+  xpEarnedAmount?: number | null;
 };
 
 export function ExerciseResultDialog({
@@ -33,6 +35,7 @@ export function ExerciseResultDialog({
   onOpenChange,
   onContinue,
   continueLabel,
+  xpEarnedAmount = null,
 }: ExerciseResultDialogProps) {
   const t = useTranslations("Topic");
   const isCorrect = variant === "correct";
@@ -105,6 +108,12 @@ export function ExerciseResultDialog({
               description
             )}
           </DialogDescription>
+          {isCorrect && xpEarnedAmount != null && xpEarnedAmount > 0 ? (
+            <p className="inline-flex items-center justify-center gap-1.5 text-sm font-semibold text-amber-700 dark:text-amber-300">
+              <Award className="size-4 shrink-0" aria-hidden />
+              {t("correctDialogXpEarned", { count: xpEarnedAmount })}
+            </p>
+          ) : null}
         </DialogHeader>
         <DialogFooter
           className={

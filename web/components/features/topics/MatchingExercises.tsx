@@ -6,6 +6,7 @@ import {
   ListeningMatchingBlock,
   type MatchingBlockSessionState,
 } from "@/components/features/listening/ListeningMatchingBlock";
+import { ExerciseFinishedSection } from "@/components/features/exercises/ExerciseFinishedSection";
 import { ExercisePercentBadge } from "@/components/features/topics/ExercisePercentBadge";
 import { ExerciseResultDialog } from "@/components/features/topics/ExerciseResultDialog";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
@@ -18,6 +19,10 @@ import {
   type ExerciseOnComplete,
 } from "@/hooks/useExerciseCompletionPoints";
 import { useExerciseNavigation } from "@/hooks/useExerciseNavigation";
+import {
+  awardExerciseCorrectAnswer,
+  type ExercisePointsScope,
+} from "@/lib/points/exerciseAnswerAward";
 
 type ExerciseSessionResult = {
   correct: number;
@@ -47,6 +52,7 @@ type MatchingExercisesProps = {
   showHint?: boolean;
   onBackToTypes?: () => void;
   liveProgressPercent?: boolean;
+  pointsScope?: ExercisePointsScope;
 };
 
 function createMatchingSlot(): MatchingSlot {
@@ -108,11 +114,16 @@ export function MatchingExercises({
   showHint = true,
   onBackToTypes,
   liveProgressPercent = true,
+  pointsScope,
 }: MatchingExercisesProps) {
   const t = useTranslations("Topic");
   const skipSessionSave = useRef(true);
-  const { pointsEarned, pointsAlreadyCounted, runComplete } =
-    useExerciseCompletionPoints(onComplete);
+  const {
+    pointsEarned,
+    pointsAlreadyCounted,
+    pointsBelowPassThreshold,
+    runComplete,
+  } = useExerciseCompletionPoints(onComplete);
   const completionRecorded = useRef(false);
 
   const {
@@ -198,6 +209,25 @@ export function MatchingExercises({
     return null;
   }
 
+  if (finished) {
+    const correctCount = countCorrect(exercises, slots);
+    return (
+      <ExerciseFinishedSection
+        correct={correctCount}
+        total={exercises.length}
+        onRetry={() => {
+          completionRecorded.current = false;
+          onRestart?.();
+          resetSession();
+        }}
+        onBackToTypes={onBackToTypes}
+        pointsEarned={pointsEarned}
+        pointsAlreadyCounted={pointsAlreadyCounted}
+        pointsBelowPassThreshold={pointsBelowPassThreshold}
+      />
+    );
+  }
+
   const listeningQuestion = toListeningQuestion(exercise, showHint);
   const canRestart = Boolean(onRestart);
   const matchingInitialSession = matchingSessionFromSlot(current);
@@ -224,11 +254,15 @@ export function MatchingExercises({
           initialSession={matchingInitialSession}
           onSessionChange={syncMatchingState}
           onGraded={(correctPairs, totalPairs) => {
+            const fullyCorrect = correctPairs === totalPairs;
             updateCurrent({
               checked: true,
-              correct: correctPairs === totalPairs,
+              correct: fullyCorrect,
               graded: true,
             });
+            if (fullyCorrect && pointsScope) {
+              void awardExerciseCorrectAnswer(pointsScope, exercise.id);
+            }
           }}
           navTrailing={
             <ExerciseStepNav

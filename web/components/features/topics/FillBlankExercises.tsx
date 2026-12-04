@@ -17,6 +17,10 @@ import {
   type ExerciseOnComplete,
 } from "@/hooks/useExerciseCompletionPoints";
 import { useExerciseNavigation } from "@/hooks/useExerciseNavigation";
+import {
+  useCorrectAnswerXpAward,
+  type ExercisePointsScope,
+} from "@/hooks/useCorrectAnswerXpAward";
 import { fillBlankSpeakText } from "@/lib/exerciseSpeakText";
 import { cn } from "@/lib/utils";
 
@@ -41,6 +45,7 @@ type FillBlankExercisesProps = {
   showHint?: boolean;
   onBackToTypes?: () => void;
   liveProgressPercent?: boolean;
+  pointsScope?: ExercisePointsScope;
 };
 
 type BlankSlot = {
@@ -86,11 +91,16 @@ export function FillBlankExercises({
   showHint = true,
   onBackToTypes,
   liveProgressPercent = true,
+  pointsScope,
 }: FillBlankExercisesProps) {
   const t = useTranslations("Topic");
   const skipSessionSave = useRef(true);
-  const { pointsEarned, pointsAlreadyCounted, runComplete } =
-    useExerciseCompletionPoints(onComplete);
+  const {
+    pointsEarned,
+    pointsAlreadyCounted,
+    pointsBelowPassThreshold,
+    runComplete,
+  } = useExerciseCompletionPoints(onComplete);
   const completionRecorded = useRef(false);
   const {
     index,
@@ -144,6 +154,19 @@ export function FillBlankExercises({
     });
   }, [exercises, finished, runComplete, slots]);
 
+  const exerciseForAward = exercises[index];
+  const isCorrectForAward =
+    Boolean(current?.checked) &&
+    exerciseForAward != null &&
+    isAnswerCorrect(exerciseForAward, current?.answer ?? "");
+  const resultDialogOpen = resultOpen && Boolean(current?.checked);
+  const xpEarnedAmount = useCorrectAnswerXpAward({
+    scope: pointsScope,
+    exerciseId: exerciseForAward?.id ?? "",
+    isCorrect: isCorrectForAward,
+    active: resultDialogOpen && isCorrectForAward,
+  });
+
   function handleRetry() {
     completionRecorded.current = false;
     resetSession();
@@ -178,6 +201,7 @@ export function FillBlankExercises({
         onBackToTypes={onBackToTypes}
         pointsEarned={pointsEarned}
         pointsAlreadyCounted={pointsAlreadyCounted}
+        pointsBelowPassThreshold={pointsBelowPassThreshold}
       />
     );
   }
@@ -286,8 +310,9 @@ export function FillBlankExercises({
       </article>
 
       <ExerciseResultDialog
-        open={resultOpen && current.checked}
+        open={resultDialogOpen}
         variant={isCorrect ? "correct" : "incorrect"}
+        xpEarnedAmount={xpEarnedAmount}
         explanation={exercise.explanation}
         onOpenChange={setResultOpen}
         onContinue={handleNext}

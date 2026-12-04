@@ -24,7 +24,7 @@ const PASS_PERCENT = EXAM_PASS_PERCENT;
 
 type ReadingExerciseSectionProps = {
   block: ReadingExerciseBlock;
-  onComplete?: (passed: boolean, percent: number) => void;
+  onComplete?: (passed: boolean, percent: number, correctCount: number) => void;
 };
 
 type ReadingAnswerSlot = {
@@ -169,7 +169,7 @@ export function ReadingExerciseSection({
       const correct = countCorrect(items, answeredSlots);
       const total = items.length;
       const pct = total === 0 ? 0 : Math.round((correct / total) * 100);
-      onComplete?.(pct >= PASS_PERCENT, pct);
+      onComplete?.(pct >= PASS_PERCENT, pct, correct);
     });
   }
 

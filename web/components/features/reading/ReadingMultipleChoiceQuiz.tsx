@@ -39,7 +39,7 @@ type SkillQuizNamespace = "Reading" | "Listening";
 type ReadingMultipleChoiceQuizProps = {
   questions: ReadingMultipleChoiceQuestion[];
   listened?: boolean;
-  onComplete?: (passed: boolean, percent: number) => void;
+  onComplete?: (passed: boolean, percent: number, correctCount: number) => void;
   messageNamespace?: SkillQuizNamespace;
   scrollToAudio?: () => void;
 };
@@ -94,7 +94,11 @@ export function ReadingMultipleChoiceQuiz({
     }
     const result = scoreFromSlots(questions, slots);
     completionSentRef.current = true;
-    onComplete?.(result.percent >= PRACTICE_PASS_PERCENT, result.percent);
+    onComplete?.(
+      result.percent >= PRACTICE_PASS_PERCENT,
+      result.percent,
+      result.correct,
+    );
   }, [allRevealed, onComplete, questions, slots]);
 
   if (questions.length === 0) {

@@ -44,7 +44,7 @@ type ListeningPracticeQuizProps = {
   block: ListeningExerciseBlock;
   speak: ListeningSectionSpeak;
   listened?: boolean;
-  onComplete?: (passed: boolean, percent: number) => void;
+  onComplete?: (passed: boolean, percent: number, correctCount: number) => void;
 };
 
 function optionLetter(index: number): string {
@@ -189,8 +189,8 @@ export function ListeningPracticeQuiz({
       return;
     }
     completionSentRef.current = true;
-    onComplete?.(passed, percent);
-  }, [allDone, onComplete, passed, percent]);
+    onComplete?.(passed, percent, correct);
+  }, [allDone, correct, onComplete, passed, percent]);
 
   function handleReset() {
     completionSentRef.current = false;
@@ -446,7 +446,8 @@ function ListeningClipQuestion({
           const showWrong = revealed && isSelected && !isCorrect;
 
           return (
-            <Button variant="unstyled"
+            <Button
+              variant="unstyled"
               key={`${question.id}-${optionIndex}`}
               type="button"
               role="radio"

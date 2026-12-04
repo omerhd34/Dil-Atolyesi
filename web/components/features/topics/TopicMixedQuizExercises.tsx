@@ -29,6 +29,12 @@ import {
   useExerciseCompletionPoints,
   type ExerciseOnComplete,
 } from "@/hooks/useExerciseCompletionPoints";
+import {
+  scopeForExercise,
+  useCorrectAnswerXpAward,
+  type ExercisePointsScope,
+} from "@/hooks/useCorrectAnswerXpAward";
+import { awardExerciseCorrectAnswer } from "@/lib/points/exerciseAnswerAward";
 import { useExerciseNavigation } from "@/hooks/useExerciseNavigation";
 import {
   fillBlankSpeakText,
@@ -75,6 +81,7 @@ type TopicMixedQuizExercisesProps = {
   }) => void;
   showHint?: boolean;
   liveProgressPercent?: boolean;
+  pointsScope?: ExercisePointsScope;
 };
 
 function createMixedSlot(): MixedSlot {
@@ -191,11 +198,16 @@ export function TopicMixedQuizExercises({
   onSessionChange,
   showHint = false,
   liveProgressPercent = true,
+  pointsScope,
 }: TopicMixedQuizExercisesProps) {
   const t = useTranslations("Topic");
   const skipSessionSave = useRef(true);
-  const { pointsEarned, pointsAlreadyCounted, runComplete } =
-    useExerciseCompletionPoints(onComplete);
+  const {
+    pointsEarned,
+    pointsAlreadyCounted,
+    pointsBelowPassThreshold,
+    runComplete,
+  } = useExerciseCompletionPoints(onComplete);
   const completionRecorded = useRef(false);
   const {
     index,
@@ -270,6 +282,24 @@ export function TopicMixedQuizExercises({
     [updateCurrent],
   );
 
+  const exerciseAtIndex = exercises[index];
+  const slotIsCorrect =
+    current != null &&
+    exerciseAtIndex != null &&
+    isSlotCorrect(exerciseAtIndex, current);
+  const mixedDialogOpen = resultOpen && Boolean(current?.checked);
+  const mixedXpScope = scopeForExercise(
+    pointsScope,
+    exerciseAtIndex?.type ?? "mixed",
+  );
+  const mixedXpEarned = useCorrectAnswerXpAward({
+    scope: mixedXpScope,
+    exerciseId: exerciseAtIndex?.id ?? "",
+    isCorrect: slotIsCorrect,
+    active:
+      mixedDialogOpen && slotIsCorrect && exerciseAtIndex?.type !== "matching",
+  });
+
   if (exercises.length === 0 || !current) {
     return <p className="page-subtitle mt-0">{t("noExamQuestions")}</p>;
   }
@@ -297,6 +327,7 @@ export function TopicMixedQuizExercises({
         onRetry={handleRetry}
         pointsEarned={pointsEarned}
         pointsAlreadyCounted={pointsAlreadyCounted}
+        pointsBelowPassThreshold={pointsBelowPassThreshold}
       />
     );
   }
@@ -331,11 +362,15 @@ export function TopicMixedQuizExercises({
             initialSession={matchingInitialSession}
             onSessionChange={syncMatchingState}
             onGraded={(correctPairs, totalPairs) => {
+              const fullyCorrect = correctPairs === totalPairs;
               updateCurrent({
                 checked: true,
-                matchingCorrect: correctPairs === totalPairs,
+                matchingCorrect: fullyCorrect,
                 graded: true,
               });
+              if (fullyCorrect && mixedXpScope) {
+                void awardExerciseCorrectAnswer(mixedXpScope, exercise.id);
+              }
               setResultOpen(true);
             }}
             navTrailing={
@@ -374,6 +409,7 @@ export function TopicMixedQuizExercises({
           onOpenChange={setResultOpen}
           onContinue={handleNext}
           continueLabel={continueLabel}
+          xpEarnedAmount={mixedXpEarned}
         />
       </div>
     );
@@ -556,6 +592,7 @@ export function TopicMixedQuizExercises({
           onOpenChange={setResultOpen}
           onContinue={handleNext}
           continueLabel={continueLabel}
+          xpEarnedAmount={mixedXpEarned}
         />
       </div>
     );
@@ -566,7 +603,8 @@ export function TopicMixedQuizExercises({
     if (current.checked || !isChoiceExercise(exercise)) {
       return;
     }
-    updateCurrent({ selected: optionIndex });
+    updateCurrent({ selected: optionIndex, checked: true });
+    setResultOpen(true);
   }
 
   function handleCheck(event?: FormEvent) {
@@ -716,6 +754,7 @@ export function TopicMixedQuizExercises({
         onOpenChange={setResultOpen}
         onContinue={handleNext}
         continueLabel={continueLabel}
+        xpEarnedAmount={mixedXpEarned}
       />
     </div>
   );
