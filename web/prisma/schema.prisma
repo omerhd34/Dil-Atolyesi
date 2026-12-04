@@ -22,6 +22,7 @@ enum VocabularyWordStatus {
 
 enum PointsEventReason {
   VOCABULARY_LEARN
+  VOCABULARY_WORDS_TIME
   VOCABULARY_QUIZ_ANSWER
   VOCABULARY_QUIZ_COMPLETE
   VOCABULARY_CATEGORY_EXERCISE
@@ -42,6 +43,7 @@ model User {
   googleId                      String?                  @unique
   passwordHash                  String?
   name                          String?
+  username                      String?                  @unique @db.VarChar(18)
   phone                         String?                  @db.VarChar(32)
   avatarData                    Bytes?
   avatarMimeType                String?                  @db.VarChar(64)
