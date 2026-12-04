@@ -84,7 +84,8 @@ export function WorkshopCollapsibleNavItem({
         </SidebarMenuButton>
 
         {sectionActive ? (
-          <Button variant="unstyled"
+          <Button
+            variant="unstyled"
             type="button"
             aria-expanded={subNavOpen}
             aria-controls={subNavListId}

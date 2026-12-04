@@ -235,7 +235,7 @@ function Sidebar({
           data-sidebar="sidebar"
           data-slot="sidebar-inner"
           className={cn(
-            "flex size-full flex-col bg-sidebar text-sidebar-foreground",
+            "relative flex size-full flex-col bg-sidebar text-sidebar-foreground",
             "backdrop-blur-[20px] backdrop-saturate-200",
             "group-data-[variant=floating]:rounded-[26px]",
             "group-data-[variant=floating]:shadow-[inset_0_1px_0_var(--glass-edge),inset_0_0_0_1px_var(--glass-edge-2),0_0_0_1px_var(--glass-line),var(--glass-shadow)]",
@@ -298,7 +298,8 @@ function SidebarRail({ className, ...props }: React.ComponentProps<"button">) {
   const { toggleSidebar } = useSidebar();
 
   return (
-    <Button variant="unstyled"
+    <Button
+      variant="unstyled"
       data-sidebar="rail"
       data-slot="sidebar-rail"
       aria-label="Toggle Sidebar"

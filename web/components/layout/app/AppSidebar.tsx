@@ -20,9 +20,12 @@ import { useProfileAvatarUpload } from "@/hooks/useProfileAvatarUpload";
 import { isWorkshopNavLinkActive } from "@/lib/workshopNav";
 import { WORKSHOP_PATH } from "@/lib/appPaths";
 import { WORKSHOP_HELP_PATH } from "@/lib/workshopSectionRoutes";
+import { resolveUserDisplayName } from "@/lib/resolveUserDisplayName";
 import { cn } from "@/lib/utils";
 import type { AuthUser } from "@/store/api";
 import { useAuthStore } from "@/store/authStore";
+import { SidebarEdgeToggle } from "@/components/layout/app/SidebarEdgeToggle";
+import { SidebarProfilePointsPill } from "@/components/layout/app/SidebarProfilePointsPill";
 import {
   Sidebar,
   SidebarContent,
@@ -83,11 +86,10 @@ export function AppSidebar({ user, isLoggingOut, onLogout }: AppSidebarProps) {
   const tNav = useTranslations("Nav");
   const tSettings = useTranslations("Settings");
   const pathname = usePathname();
-  const { setOpenMobile, state } = useSidebar();
-  const collapsed = state === "collapsed";
+  const { setOpenMobile } = useSidebar();
   const storeUser = useAuthStore((state) => state.user);
   const resolvedUser = storeUser ?? user;
-  const displayName = resolvedUser.name?.trim() || resolvedUser.email;
+  const displayName = resolveUserDisplayName(resolvedUser);
   const { pickFile, isUpdatingAvatar } = useProfileAvatarUpload();
 
   function isActive(href: string): boolean {
@@ -148,21 +150,18 @@ export function AppSidebar({ user, isLoggingOut, onLogout }: AppSidebarProps) {
   return (
     <Sidebar collapsible="icon" variant="floating">
       <SidebarHeader className="p-4 group-data-[collapsible=icon]:items-center group-data-[collapsible=icon]:px-0 group-data-[collapsible=icon]:pt-4.5 group-data-[collapsible=icon]:pb-2.5">
-        <div className="flex items-center justify-between gap-3 group-data-[collapsible=icon]:flex-col group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:gap-2">
+        <div className="flex w-full min-w-0 items-center justify-between gap-2 group-data-[collapsible=icon]:w-auto group-data-[collapsible=icon]:flex-col group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:gap-2">
           <BrandHomeLink
             href={WORKSHOP_PATH}
             label={tNav("brand")}
-            className="max-w-fit min-w-0 self-start overflow-visible text-sidebar-foreground"
+            className="max-w-fit min-w-0 self-start overflow-visible text-sidebar-foreground group-data-[collapsible=icon]:self-center"
             iconClassName="size-9 group-data-[collapsible=icon]:size-10"
             labelClassName={cn(
               sidebarBrandLabelClassName,
               "group-data-[collapsible=icon]:hidden",
             )}
           />
-          <SidebarTrigger
-            aria-label={collapsed ? t("expandSidebar") : t("collapseSidebar")}
-            title={collapsed ? t("expandSidebar") : t("collapseSidebar")}
-          />
+          <SidebarEdgeToggle className="group-data-[collapsible=icon]:size-10" />
         </div>
       </SidebarHeader>
       <SidebarContent className="scroll-pt-1 pt-1 group-data-[collapsible=icon]:pt-1">
@@ -240,6 +239,7 @@ export function AppSidebar({ user, isLoggingOut, onLogout }: AppSidebarProps) {
               </p>
             </div>
           </div>
+          <SidebarProfilePointsPill className="group-data-[collapsible=icon]:hidden" />
         </div>
         <SidebarMenu className="gap-1 group-data-[collapsible=icon]:gap-1">
           <SidebarMenuItem>
