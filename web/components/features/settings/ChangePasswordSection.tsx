@@ -19,7 +19,11 @@ export function ChangePasswordSection() {
   const t = useTranslations("Settings");
   const tAuth = useTranslations("Auth");
   const changePassword = useAuthStore((state) => state.changePassword);
-  const isLoading = useAuthStore((state) => state.isChangingPassword);
+  const setPassword = useAuthStore((state) => state.setPassword);
+  const hasPassword = useAuthStore((state) => state.user?.hasPassword ?? true);
+  const isChanging = useAuthStore((state) => state.isChangingPassword);
+  const isSetting = useAuthStore((state) => state.isSettingPassword);
+  const isLoading = isChanging || isSetting;
 
   const [currentPassword, setCurrentPassword] = useState("");
   const [newPassword, setNewPassword] = useState("");
@@ -29,7 +33,7 @@ export function ChangePasswordSection() {
   const [showConfirmPassword, setShowConfirmPassword] = useState(false);
   const [fieldErrors, setFieldErrors] = useState<FieldErrors>({});
   const [formError, setFormError] = useState<string | null>(null);
-  const [success, setSuccess] = useState(false);
+  const [success, setSuccess] = useState<"change" | "set" | null>(null);
 
   function passwordToggle(show: boolean, onToggle: () => void) {
     return (
@@ -55,7 +59,7 @@ export function ChangePasswordSection() {
   function validate(): FieldErrors {
     const errors: FieldErrors = {};
 
-    if (!currentPassword) {
+    if (hasPassword && !currentPassword) {
       errors.currentPassword = t("passwordCurrentRequired");
     }
 
@@ -63,7 +67,11 @@ export function ChangePasswordSection() {
       errors.newPassword = t("passwordNewRequired");
     } else if (newPassword.length < 8) {
       errors.newPassword = t("passwordNewMin");
-    } else if (currentPassword && newPassword === currentPassword) {
+    } else if (
+      hasPassword &&
+      currentPassword &&
+      newPassword === currentPassword
+    ) {
       errors.newPassword = t("passwordSameAsCurrent");
     }
 
@@ -78,7 +86,7 @@ export function ChangePasswordSection() {
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    setSuccess(false);
+    setSuccess(null);
     setFormError(null);
 
     const errors = validate();
@@ -87,18 +95,30 @@ export function ChangePasswordSection() {
       return;
     }
 
+    const wasSettingPassword = !hasPassword;
+
     try {
-      await changePassword({
-        currentPassword,
-        newPassword,
-      });
+      if (wasSettingPassword) {
+        await setPassword({ newPassword });
+      } else {
+        await changePassword({
+          currentPassword,
+          newPassword,
+        });
+      }
       setCurrentPassword("");
       setNewPassword("");
       setConfirmPassword("");
       setFieldErrors({});
-      setSuccess(true);
+      setSuccess(wasSettingPassword ? "set" : "change");
     } catch (error) {
       const code = getApiErrorCode(error);
+
+      if (code === "PASSWORD_ALREADY_SET") {
+        setFormError(t("passwordAlreadySet"));
+        return;
+      }
+
       if (code === "INVALID_CURRENT_PASSWORD") {
         setFieldErrors({ currentPassword: t("passwordCurrentIncorrect") });
         return;
@@ -107,34 +127,40 @@ export function ChangePasswordSection() {
         setFieldErrors({ newPassword: t("passwordSameAsCurrent") });
         return;
       }
-      setFormError(t("passwordChangeError"));
+      setFormError(
+        wasSettingPassword ? t("passwordSetError") : t("passwordChangeError"),
+      );
     }
   }
 
   return (
     <SettingsSection
       titleId="settings-change-password"
-      title={t("passwordChangeTitle")}
-      description={t("passwordChangeSubtitle")}
+      title={hasPassword ? t("passwordChangeTitle") : t("passwordSetTitle")}
+      description={
+        hasPassword ? t("passwordChangeSubtitle") : t("passwordSetSubtitle")
+      }
       icon={<KeyRound className="size-5" aria-hidden />}
     >
       <form className="flex flex-col gap-4" onSubmit={handleSubmit} noValidate>
-        <Input
-          name="currentPassword"
-          type={showCurrentPassword ? "text" : "password"}
-          autoComplete="current-password"
-          label={t("passwordCurrent")}
-          value={currentPassword}
-          disabled={isLoading}
-          error={fieldErrors.currentPassword}
-          endIcon={passwordToggle(showCurrentPassword, () =>
-            setShowCurrentPassword((value) => !value),
-          )}
-          onChange={(event) => {
-            setCurrentPassword(event.target.value);
-            setSuccess(false);
-          }}
-        />
+        {hasPassword ? (
+          <Input
+            name="currentPassword"
+            type={showCurrentPassword ? "text" : "password"}
+            autoComplete="current-password"
+            label={t("passwordCurrent")}
+            value={currentPassword}
+            disabled={isLoading}
+            error={fieldErrors.currentPassword}
+            endIcon={passwordToggle(showCurrentPassword, () =>
+              setShowCurrentPassword((value) => !value),
+            )}
+            onChange={(event) => {
+              setCurrentPassword(event.target.value);
+              setSuccess(null);
+            }}
+          />
+        ) : null}
         <Input
           name="newPassword"
           type={showNewPassword ? "text" : "password"}
@@ -148,7 +174,7 @@ export function ChangePasswordSection() {
           )}
           onChange={(event) => {
             setNewPassword(event.target.value);
-            setSuccess(false);
+            setSuccess(null);
           }}
         />
         <Input
@@ -164,7 +190,7 @@ export function ChangePasswordSection() {
           )}
           onChange={(event) => {
             setConfirmPassword(event.target.value);
-            setSuccess(false);
+            setSuccess(null);
           }}
         />
 
@@ -179,7 +205,9 @@ export function ChangePasswordSection() {
             className="text-sm text-emerald-700 dark:text-emerald-300"
             role="status"
           >
-            {t("passwordChangeSuccess")}
+            {success === "set"
+              ? t("passwordSetSuccess")
+              : t("passwordChangeSuccess")}
           </p>
         ) : null}
 
@@ -191,7 +219,9 @@ export function ChangePasswordSection() {
           )}
           {isLoading
             ? t("passwordChangeSubmitting")
-            : t("passwordChangeSubmit")}
+            : hasPassword
+              ? t("passwordChangeSubmit")
+              : t("passwordSetSubmit")}
         </Button>
       </form>
     </SettingsSection>

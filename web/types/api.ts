@@ -7,6 +7,7 @@ export type AuthUser = {
   emailVerifiedAt: string | null;
   createdAt: string;
   avatarUrl: string | null;
+  hasPassword: boolean;
 };
 
 export type UpdateAvatarBody = {
@@ -59,6 +60,14 @@ export type ChangePasswordBody = {
 };
 
 export type ChangePasswordPayload = {
+  message: string;
+};
+
+export type SetPasswordBody = {
+  newPassword: string;
+};
+
+export type SetPasswordPayload = {
   message: string;
 };
 

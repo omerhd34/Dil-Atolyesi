@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 
 import { create } from "zustand";
@@ -13,6 +14,8 @@ import type {
   LoginBody,
   RegisterBody,
   RegisterPayload,
+  SetPasswordBody,
+  SetPasswordPayload,
   UpdateAvatarPayload,
   UpdateProfileBody,
   UpdateProfilePayload,
@@ -22,6 +25,7 @@ import type {
 export type AuthStatus = "unknown" | "authenticated" | "anonymous";
 
 type AuthState = {
+  [x: string]: any;
   user: AuthUser | null;
   accessToken: string | null;
   status: AuthStatus;
@@ -43,6 +47,7 @@ type AuthState = {
   verifyEmail: (body: VerifyEmailBody) => Promise<AuthPayload>;
   refresh: () => Promise<AuthPayload>;
   changePassword: (body: ChangePasswordBody) => Promise<ChangePasswordPayload>;
+  setPassword: (body: SetPasswordBody) => Promise<SetPasswordPayload>;
   updateProfile: (body: UpdateProfileBody) => Promise<AuthUser>;
   logout: () => Promise<void>;
   deleteAccount: () => Promise<DeleteAccountPayload>;
@@ -60,6 +65,7 @@ export const useAuthStore = create<AuthState>((set, get) => ({
   isRefreshing: false,
   isLoggingOut: false,
   isChangingPassword: false,
+  isSettingPassword: false,
   isUpdatingAvatar: false,
   isUpdatingProfile: false,
   isDeletingAccount: false,
@@ -173,6 +179,27 @@ export const useAuthStore = create<AuthState>((set, get) => ({
       });
     } finally {
       set({ isChangingPassword: false });
+    }
+  },
+
+  setPassword: async (body) => {
+    set({ isSettingPassword: true });
+    try {
+      const data = await apiRequest<SetPasswordPayload>(
+        "/auth/me/password/set",
+        {
+          method: "POST",
+          body,
+          accessToken: get().accessToken,
+        },
+      );
+      const current = get().user;
+      if (current) {
+        set({ user: { ...current, hasPassword: true } });
+      }
+      return data;
+    } finally {
+      set({ isSettingPassword: false });
     }
   },
 

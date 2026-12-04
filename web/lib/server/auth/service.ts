@@ -95,6 +95,14 @@ export async function registerUser(input: RegisterInput) {
     where: { email },
   });
 
+  if (existing?.googleId) {
+    throw new AppError(
+      "Bu hesap Google ile oluşturuldu. Giriş yapmak için Google'ı kullanın.",
+      409,
+      "USE_GOOGLE_LOGIN",
+    );
+  }
+
   if (existing?.emailVerifiedAt) {
     throw new AppError("Email is already registered", 409, "EMAIL_EXISTS");
   }
@@ -244,15 +252,31 @@ export async function loginWithGoogle(profile: GoogleUserProfile) {
       );
     }
 
+    const wasUnverified = !existing.emailVerifiedAt;
+
     const user = await prisma.user.update({
       where: { id: existing.id },
       data: {
         googleId: existing.googleId ?? profile.sub,
         name: existing.name ?? profile.name ?? null,
+        ...(existing.emailVerifiedAt ? {} : { passwordHash: null }),
         emailVerifiedAt: existing.emailVerifiedAt ?? new Date(),
+        ...(wasUnverified ? { passwordHash: null } : {}),
       },
       select: publicUserSelect,
     });
+
+    if (!existing.emailVerifiedAt) {
+      await prisma.emailVerificationToken.deleteMany({
+        where: { userId: existing.id },
+      });
+    }
+
+    if (wasUnverified) {
+      await prisma.emailVerificationToken.deleteMany({
+        where: { userId: existing.id },
+      });
+    }
 
     const tokens = await issueTokens(user.id, user.email);
     return {
@@ -446,6 +470,46 @@ export async function changePassword(
   });
 
   return { message: "Password updated" };
+}
+
+export async function setPassword(
+  userId: string,
+  input: { newPassword: string },
+) {
+  const prisma = getPrisma();
+  const user = await prisma.user.findUnique({
+    where: { id: userId },
+    select: { id: true, emailVerifiedAt: true, passwordHash: true },
+  });
+
+  if (!user || !user.emailVerifiedAt) {
+    throw new AppError("User not found", 404, "NOT_FOUND");
+  }
+
+  if (user.passwordHash) {
+    throw new AppError(
+      "Bu hesap için zaten bir parola belirlenmiş durumda.",
+      409,
+      "PASSWORD_ALREADY_SET",
+    );
+  }
+
+  const passwordHash = await hashPassword(input.newPassword);
+
+  const result = await prisma.user.updateMany({
+    where: { id: userId, passwordHash: null },
+    data: { passwordHash },
+  });
+
+  if (result.count === 0) {
+    throw new AppError(
+      "Bu hesap için zaten bir parola belirlenmiş durumda.",
+      409,
+      "PASSWORD_ALREADY_SET",
+    );
+  }
+
+  return { message: "Parola belirlendi" };
 }
 
 export async function deleteUserAccount(userId: string) {

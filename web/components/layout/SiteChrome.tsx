@@ -32,6 +32,7 @@ function toAuthUser(user: AuthUser | SessionHint): AuthUser {
     emailVerifiedAt: null,
     createdAt: "",
     avatarUrl: null,
+    hasPassword: true,
   };
 }
 

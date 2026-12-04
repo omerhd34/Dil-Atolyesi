@@ -8,6 +8,7 @@ export const publicUserSelect = {
   createdAt: true,
   updatedAt: true,
   avatarMimeType: true,
+  passwordHash: true,
 } as const;
 
 export type PublicAuthUser = {
@@ -19,6 +20,7 @@ export type PublicAuthUser = {
   emailVerifiedAt: string | null;
   createdAt: string;
   avatarUrl: string | null;
+  hasPassword: boolean;
 };
 
 export function toPublicUser(user: {
@@ -31,6 +33,7 @@ export function toPublicUser(user: {
   createdAt: Date;
   updatedAt: Date;
   avatarMimeType: string | null;
+  passwordHash: string | null;
 }): PublicAuthUser {
   return {
     id: user.id,
@@ -43,5 +46,6 @@ export function toPublicUser(user: {
     avatarUrl: user.avatarMimeType
       ? `/auth/me/avatar?v=${user.updatedAt.getTime()}`
       : null,
+    hasPassword: user.passwordHash !== null,
   };
 }

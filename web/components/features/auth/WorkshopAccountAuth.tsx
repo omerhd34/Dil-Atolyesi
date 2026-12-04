@@ -10,7 +10,15 @@ import {
   useState,
   type FormEvent,
 } from "react";
-import { Link2, Lock, LogIn, Mail, User, UserPlus } from "lucide-react";
+import {
+  Link2,
+  Loader2,
+  Lock,
+  LogIn,
+  Mail,
+  User,
+  UserPlus,
+} from "lucide-react";
 import { AuthCardHero } from "@/components/features/auth/AuthCardHero";
 import { AuthCardNav } from "@/components/features/auth/AuthCardNav";
 import { AuthEmailField } from "@/components/features/auth/AuthEmailField";
@@ -288,6 +296,14 @@ export function WorkshopAccountAuth({
         setFormError(t("errors.emailExists"));
         return;
       }
+      if (code === "USE_GOOGLE_LOGIN") {
+        setFormError(t("errors.useGoogleLogin"));
+        return;
+      }
+      if (code === "USE_GOOGLE_LOGIN") {
+        setFormError(t("errors.useGoogleLogin"));
+        return;
+      }
       if (code === "NETWORK_ERROR") {
         setFormError(t("errors.networkError"));
         return;
@@ -324,7 +340,7 @@ export function WorkshopAccountAuth({
     );
   }
 
-  if (authStatus === "unknown" || isLoggingIn || isRegistering) {
+  if (authStatus === "unknown") {
     return (
       <WorkshopAccountLoading
         withShell={false}
@@ -438,7 +454,11 @@ export function WorkshopAccountAuth({
                 disabled={isLoading}
                 onPressAnimationEnd={() => setLoginPressed(false)}
               >
-                <LogIn className="size-4" aria-hidden />
+                {isLoggingIn ? (
+                  <Loader2 className="size-4 animate-spin" aria-hidden />
+                ) : (
+                  <LogIn className="size-4" aria-hidden />
+                )}
                 {t("submitLogin")}
               </AuthSubmitButton>
 
@@ -561,7 +581,11 @@ export function WorkshopAccountAuth({
                   className="auth-submit-dark"
                   disabled={isLoading}
                 >
-                  <UserPlus className="size-4" aria-hidden />
+                  {isRegistering ? (
+                    <Loader2 className="size-4 animate-spin" aria-hidden />
+                  ) : (
+                    <UserPlus className="size-4" aria-hidden />
+                  )}
                   {t("submitRegister")}
                 </AuthSubmitButton>
 
