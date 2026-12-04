@@ -122,6 +122,9 @@ export function isDatabaseConnectionError(error: unknown): boolean {
     text.includes("pool failed to retrieve a connection") ||
     text.includes("connect timeout") ||
     text.includes("got packets out of order") ||
-    text.includes("access denied for user")
+    text.includes("access denied for user") ||
+    text.includes("database health check timed out") ||
+    text.includes("p1001") ||
+    text.includes("can't reach database server")
   );
 }

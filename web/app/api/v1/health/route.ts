@@ -1,5 +1,6 @@
 import { handleRouteError, jsonSuccess } from "@/lib/server/apiResponse";
-import { getPrisma, withPrisma } from "@/lib/server/prisma";
+import { isDatabaseConnectionError } from "@/lib/server/databaseConnection";
+import { getPrisma, isPrismaPoolError, withPrisma } from "@/lib/server/prisma";
 
 const DB_CHECK_TIMEOUT_MS = 4_000;
 
@@ -37,6 +38,9 @@ export async function GET() {
 
     return jsonSuccess({ status: "ok", db });
   } catch (error) {
+    if (isDatabaseConnectionError(error) || isPrismaPoolError(error)) {
+      return jsonSuccess({ status: "ok", db: false });
+    }
     return handleRouteError(error);
   }
 }
