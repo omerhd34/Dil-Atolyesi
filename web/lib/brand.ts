@@ -1,4 +1,6 @@
-export const BRAND_NAME = "Dil Atölyesi";
+import brand from "@/messages/tr.json";
+
+export const BRAND_NAME = brand.Meta.title;
 
 export const CLIENT_STORAGE_PREFIX = "dilAtolyesi";
 
