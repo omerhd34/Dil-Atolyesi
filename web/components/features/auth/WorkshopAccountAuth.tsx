@@ -353,9 +353,7 @@ export function WorkshopAccountAuth({
         return;
       }
 
-      setForgotNotice(
-        "Şifre sıfırlama bağlantısı e-posta adresinize gönderildi.",
-      );
+      setForgotNotice(t("errors.forgotSent"));
       setForgotEmail("");
     } catch {
       setFormError(t("errors.networkError"));

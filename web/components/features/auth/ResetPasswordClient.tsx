@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import { Loader2, Lock } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { AuthFloatingField } from "@/components/features/auth/AuthFloatingField";
 import { AuthFormMessage } from "@/components/features/auth/AuthFormMessage";
 import { AuthPasswordToggle } from "@/components/features/auth/AuthPasswordToggle";
@@ -14,6 +15,8 @@ type ResetPasswordClientProps = {
 };
 
 export function ResetPasswordClient({ token }: ResetPasswordClientProps) {
+  const t = useTranslations("Auth.resetPassword");
+  const tAuth = useTranslations("Auth");
   const [newPassword, setNewPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
@@ -26,14 +29,14 @@ export function ResetPasswordClient({ token }: ResetPasswordClientProps) {
     return (
       <div className="space-y-4">
         <p className="text-sm text-red-600 dark:text-red-400" role="alert">
-          Şifre sıfırlama bağlantısı geçersiz veya eksik.
+          {t("invalidLink")}
         </p>
         <p className="page-subtitle mt-0">
           <Link
             href={AUTH_ACCOUNT_PATH}
             className="font-medium text-brand-800 underline-offset-2 hover:underline dark:text-brand-400"
           >
-            Giriş ekranına dön
+            {t("backToLogin")}
           </Link>
         </p>
       </div>
@@ -44,14 +47,14 @@ export function ResetPasswordClient({ token }: ResetPasswordClientProps) {
     return (
       <div className="space-y-4">
         <p className="page-subtitle mt-0" aria-live="polite">
-          Şifren başarıyla güncellendi. Yeni şifrenle giriş yapabilirsin.
+          {t("success")}
         </p>
         <p className="page-subtitle mt-0">
           <Link
             href={AUTH_ACCOUNT_PATH}
             className="font-medium text-brand-800 underline-offset-2 hover:underline dark:text-brand-400"
           >
-            Giriş yap
+            {t("goLogin")}
           </Link>
         </p>
       </div>
@@ -63,12 +66,12 @@ export function ResetPasswordClient({ token }: ResetPasswordClientProps) {
     setError(null);
 
     if (newPassword.length < 8) {
-      setError("Yeni şifren en az 8 karakter olmalıdır.");
+      setError(t("errors.passwordMin"));
       return;
     }
 
     if (newPassword !== confirmPassword) {
-      setError("Girdiğin şifreler eşleşmiyor.");
+      setError(t("errors.passwordMismatch"));
       return;
     }
 
@@ -85,16 +88,14 @@ export function ResetPasswordClient({ token }: ResetPasswordClientProps) {
 
       if (!response.ok) {
         setError(
-          data?.message ||
-            data?.error?.message ||
-            "Şifre sıfırlama bağlantısı geçersiz veya süresi dolmuş.",
+          data?.message || data?.error?.message || t("errors.invalidOrExpired"),
         );
         return;
       }
 
       setDone(true);
     } catch {
-      setError("Sunucuya bağlanılamadı, lütfen tekrar dene.");
+      setError(t("errors.network"));
     } finally {
       setIsSubmitting(false);
     }
@@ -106,15 +107,15 @@ export function ResetPasswordClient({ token }: ResetPasswordClientProps) {
         name="newPassword"
         type={showPassword ? "text" : "password"}
         autoComplete="new-password"
-        label="Yeni Şifre"
+        label={t("newPassword")}
         value={newPassword}
         onChange={(event) => setNewPassword(event.target.value)}
         startIcon={<Lock className="size-4" aria-hidden />}
         endIcon={
           <AuthPasswordToggle
             show={showPassword}
-            hideLabel="Şifreyi gizle"
-            showLabel="Şifreyi göster"
+            hideLabel={tAuth("hidePassword")}
+            showLabel={tAuth("showPassword")}
             onToggle={() => setShowPassword((value) => !value)}
           />
         }
@@ -124,15 +125,15 @@ export function ResetPasswordClient({ token }: ResetPasswordClientProps) {
         name="confirmPassword"
         type={showConfirmPassword ? "text" : "password"}
         autoComplete="new-password"
-        label="Yeni Şifre (Tekrar)"
+        label={t("newPasswordRepeat")}
         value={confirmPassword}
         onChange={(event) => setConfirmPassword(event.target.value)}
         startIcon={<Lock className="size-4" aria-hidden />}
         endIcon={
           <AuthPasswordToggle
             show={showConfirmPassword}
-            hideLabel="Şifreyi gizle"
-            showLabel="Şifreyi göster"
+            hideLabel={tAuth("hidePassword")}
+            showLabel={tAuth("showPassword")}
             onToggle={() => setShowConfirmPassword((value) => !value)}
           />
         }
@@ -146,7 +147,7 @@ export function ResetPasswordClient({ token }: ResetPasswordClientProps) {
         ) : (
           <Lock className="size-4" aria-hidden />
         )}
-        Şifreyi Güncelle
+        {t("submit")}
       </AuthSubmitButton>
     </form>
   );
