@@ -25,6 +25,7 @@ export function AuthSessionBootstrap({ children }: AuthSessionBootstrapProps) {
         id: user.id,
         email: user.email,
         name: user.name,
+        username: user.username,
       });
       if (!vocabularySynced.current) {
         vocabularySynced.current = true;

@@ -22,7 +22,7 @@ const buttonVariants = cva(buttonBase, {
       check:
         "border border-sky-600/35 bg-sky-600 text-[15px] text-white shadow-md hover:bg-sky-700 active:bg-sky-800 disabled:border-sky-600/20 disabled:bg-sky-600/45 disabled:text-white/90 dark:border-sky-400/30 dark:bg-sky-500 dark:hover:bg-sky-400 dark:active:bg-sky-300",
       unstyled:
-        "h-auto min-h-0 w-auto min-w-0 justify-start gap-0 rounded-none border-0 bg-transparent p-0 text-[length:inherit] leading-normal text-inherit shadow-none whitespace-normal font-normal hover:text-inherit",
+        "h-auto min-h-0 w-auto min-w-0 items-start justify-start gap-0 rounded-none border-0 bg-transparent p-0 text-[length:inherit] leading-normal text-inherit shadow-none whitespace-normal font-normal hover:text-inherit",
     },
     size: {
       default:
