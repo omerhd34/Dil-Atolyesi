@@ -15,9 +15,9 @@ import { wordWebByLevel } from "@/data/games/content/word-web";
 import { readingHeadlineByLevel } from "@/data/games/content/reading-headline";
 import { readingDetailByLevel } from "@/data/games/content/reading-detail";
 import { readingVerifyByLevel } from "@/data/games/content/reading-verify";
-import { listeningCatchByLevel } from "@/data/games/content/listening-catch";
-import { writingBridgeByLevel } from "@/data/games/content/writing-bridge";
-import { speakingMatchByLevel } from "@/data/games/content/speaking-match";
+import { listeningCatchMixedRoundsFor } from "@/data/games/content/listening-catch";
+import { listeningScribeByLevel } from "@/data/games/content/listening-scribe";
+import { listeningVerifyByLevel } from "@/data/games/content/listening-verify";
 import { synonymAntonymByLevel } from "./synonym-antonym";
 
 export function buildGamePack(gameId: GameId, level: CefrLevel): GamePack {
@@ -70,17 +70,17 @@ export function buildGamePack(gameId: GameId, level: CefrLevel): GamePack {
     case "listening-catch":
       return {
         kind: "multiple-choice",
-        rounds: listeningCatchByLevel[level],
+        rounds: listeningCatchMixedRoundsFor(level),
       };
-    case "writing-bridge":
+    case "listening-scribe":
+      return {
+        kind: "listening-scribe",
+        rounds: listeningScribeByLevel[level],
+      };
+    case "listening-verify":
       return {
         kind: "multiple-choice",
-        rounds: writingBridgeByLevel[level],
-      };
-    case "speaking-match":
-      return {
-        kind: "multiple-choice",
-        rounds: speakingMatchByLevel[level],
+        rounds: listeningVerifyByLevel[level],
       };
     default: {
       const never: never = gameId;

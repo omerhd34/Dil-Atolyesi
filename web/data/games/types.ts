@@ -71,8 +71,17 @@ export type GameSynonymAntonymRound = {
   hint?: string;
 };
 
+export type GameListeningScribeRound = {
+  id: string;
+  speakText: string;
+  answer?: string;
+  acceptedAnswers?: string[];
+  hint?: string;
+};
+
 export type GamePack =
   | { kind: "word-order"; rounds: GameWordOrderRound[] }
+  | { kind: "listening-scribe"; rounds: GameListeningScribeRound[] }
   | { kind: "multiple-choice"; rounds: MultipleChoiceExercise[] }
   | { kind: "error-hunt"; rounds: GameErrorHuntRound[] }
   | { kind: "hangman"; rounds: GameHangmanRound[] }

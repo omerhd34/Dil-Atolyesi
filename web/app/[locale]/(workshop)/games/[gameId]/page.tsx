@@ -2,7 +2,7 @@ export const instant = false;
 
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
-import { GamePlayView } from "@/components/features/games/GamePlayView";
+import { GamePlayView } from "@/components/features/games/shared/GamePlayView";
 import { WorkshopSectionShell } from "@/components/features/dashboard/WorkshopSectionShell";
 import { gameCatalogItems, getGameCatalogItem } from "@/data/games/catalog";
 
@@ -38,7 +38,7 @@ export default async function GamePlayPage({ params }: PageProps) {
   }
 
   return (
-    <WorkshopSectionShell>
+    <WorkshopSectionShell showStatsBar={false} flushTop>
       <GamePlayView gameId={game.id} />
     </WorkshopSectionShell>
   );
