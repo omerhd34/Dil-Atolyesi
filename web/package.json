@@ -24,6 +24,7 @@
     "cn": "^0.5.1",
     "embla-carousel-react": "^8.6.0",
     "jsonwebtoken": "^9.0.3",
+    "lucide": "^1.87.0",
     "lucide-react": "^1.77.0",
     "mariadb": "^3.5.4",
     "next": "^16.4.6",

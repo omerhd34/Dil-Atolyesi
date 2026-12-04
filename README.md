@@ -61,7 +61,7 @@ eng_web/
 └── web/                          # Tek uygulama (frontend + backend)
     ├── app/
     │   ├── [locale]/             # Locale tabanlı sayfalar (/tr/...)
-    │   │   ├── (workshop)/        # Dashboard, grammer, vocabulary, skills (kök URL’ler)
+    │   │   ├── (workshop)/        # Dashboard, grammer, vocabulary, skills (kök URL'ler)
     │   │   ├── register → dilAtolyesi/hesap, verify-email, ...
     │   └── api/v1/                 # REST API
     ├── components/
@@ -76,7 +76,7 @@ eng_web/
     └── store/                      # Zustand mağazaları
 ```
 
-Backend ayrı bir sunucu değildir; tüm API `web/app/api/v1` altındaki Next.js Route Handler’larıdır.
+Backend ayrı bir sunucu değildir; tüm API `web/app/api/v1` altındaki Next.js Route Handler'larıdır.
 
 ---
 
@@ -106,7 +106,7 @@ npm run dev
 | `http://localhost:3000/tr`            | Varsayılan arayüz |
 | `http://localhost:3000/api/v1/health` | Sağlık kontrolü   |
 
-Veritabanı boşsa önce migration çalıştırın. Atölye ve kelime API’leri için kayıtlı ve **e-postası doğrulanmış** bir kullanıcı gerekir.
+Veritabanı boşsa önce migration çalıştırın. Atölye ve kelime API'leri için kayıtlı ve **e-postası doğrulanmış** bir kullanıcı gerekir.
 
 ---
 
@@ -170,18 +170,18 @@ Hata durumunda `success: false` ve `error` mesajı döner. Korunan uçlar geçer
 
 ### Kelime & ilerleme
 
-| Method            | Path                        | Açıklama                       |
-| ----------------- | --------------------------- | ------------------------------ |
-| `GET`             | `/vocabulary/status`        | Kelime durumları               |
-| `PUT`             | `/vocabulary/status`        | Kelime durumu güncelleme       |
-| `GET`             | `/vocabulary/known`         | Bilinen kelimeler              |
-| `GET`             | `/vocabulary/studied-today` | Bugün çalışılan kelimeler      |
-| `GET`             | `/vocabulary/quiz`          | Aktif kelime sınavı            |
-| `POST`            | `/vocabulary/quiz/answer`   | Sınav cevabı                   |
-| `POST`            | `/vocabulary/quiz/complete` | Sınavı tamamlama               |
-| `POST` / `DELETE` | `/vocabulary/study-timer`   | Çalışma zamanlayıcısı          |
-| `GET` / `POST`    | `/streak`                   | Günlük seri okuma / işaretleme |
-| `POST`            | `/progress/reset`           | Öğrenim ilerlemesini sıfırlama |
+| Method            | Path                        | Açıklama                                                                                   |
+| ----------------- | --------------------------- | ------------------------------------------------------------------------------------------ |
+| `GET`             | `/vocabulary/status`        | Kelime durumları                                                                           |
+| `PUT`             | `/vocabulary/status`        | Kelime durumu güncelleme                                                                   |
+| `GET`             | `/vocabulary/known`         | Bilinen kelimeler                                                                          |
+| `GET`             | `/vocabulary/studied-today` | Bugün çalışılan kelimeler                                                                  |
+| `GET`             | `/vocabulary/quiz`          | Aktif kelime sınavı                                                                        |
+| `POST`            | `/vocabulary/quiz/answer`   | Sınav cevabı                                                                               |
+| `POST`            | `/vocabulary/quiz/complete` | Sınavı tamamlama                                                                           |
+| `POST` / `DELETE` | `/vocabulary/study-timer`   | Çalışma zamanlayıcısı                                                                      |
+| `GET`             | `/streak`                   | Günlük seri okuma (kayıt sunucuda: çalışma puanları + kelime zamanlayıcısı; oyunlar hariç) |
+| `POST`            | `/progress/reset`           | Öğrenim ilerlemesini sıfırlama                                                             |
 
 ### Diğer
 
@@ -210,7 +210,7 @@ Hata durumunda `success: false` ve `error` mesajı döner. Korunan uçlar geçer
 1. Vercel (veya benzeri) projesinde kök dizin olarak `web` seçin.
 2. Ortam değişkenlerini ortamınızdan tanımlayın (`DATABASE_URL`, JWT, SMTP, `APP_URL`, `COOKIE_SECURE=true`).
 3. Build komutu: `npm run build` (package.json zaten `prisma generate` içerir).
-4. Migration’ları hedef veritabanında çalıştırın (`prisma migrate deploy`).
+4. Migration'ları hedef veritabanında çalıştırın (`prisma migrate deploy`).
 
 MySQL bağlantısının sunucudan erişilebilir olduğundan ve `APP_URL` değerinin kullanıcıya giden doğrulama linkleriyle eşleştiğinden emin olun.
 
@@ -218,6 +218,6 @@ MySQL bağlantısının sunucudan erişilebilir olduğundan ve `APP_URL` değeri
 
 ## Katkı
 
-Küçük, odaklı değişiklikler ve anlamlı commit mesajları tercih edilir. TypeScript strict, Zod ile API girdi doğrulama ve mevcut klasör convention’larına uyum beklenir.
+Küçük, odaklı değişiklikler ve anlamlı commit mesajları tercih edilir. TypeScript strict, Zod ile API girdi doğrulama ve mevcut klasör convention'larına uyum beklenir.
 
 Sorular veya hata bildirimi için depo sahibiyle iletişime geçin.
