@@ -11,10 +11,10 @@ import {
 import { CircleHelp, Lightbulb, ListChecks } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
-import { GameSessionHeader } from "@/components/features/games/GameSessionHeader";
+import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
-import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/gameSessionLayout";
+import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import type { GameDefinitionFindRound } from "@/data/games/types";

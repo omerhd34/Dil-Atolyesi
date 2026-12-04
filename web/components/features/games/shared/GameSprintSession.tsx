@@ -4,11 +4,11 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Timer } from "lucide-react";
 import { InstantMultipleChoiceOptions } from "@/components/features/exercises/InstantMultipleChoiceOptions";
-import { GameSessionHeader } from "@/components/features/games/GameSessionHeader";
+import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
 import {
   GAME_ROUND_PILL_CLASS,
   GAME_SESSION_CARD_CLASS,
-} from "@/components/features/games/gameSessionLayout";
+} from "@/components/features/games/shared/gameSessionLayout";
 import { Button } from "@/components/ui/Button";
 import type { MultipleChoiceExercise } from "@/data/grammar/types";
 import { shuffleRandom } from "@/lib/seededRandom";

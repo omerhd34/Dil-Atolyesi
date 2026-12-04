@@ -1,82 +1,51 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { ListChecks } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
-import { LessonBoldText } from "@/components/features/topics/LessonBoldText";
-import { GameSessionHeader } from "@/components/features/games/GameSessionHeader";
-import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/gameSessionLayout";
+import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
+import { VocabularyWordImage } from "@/components/features/vocabulary/VocabularyWordImage";
+import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
 import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
 import { InstantMultipleChoiceOptions } from "@/components/features/exercises/InstantMultipleChoiceOptions";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
-import type { GameWordWebRound } from "@/data/games/types";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import type { GamePictureWordRound } from "@/data/games/types";
 import { cn } from "@/lib/utils";
 
-const BLANK_TOKEN = "___";
-
-type GameWordWebSessionProps = {
-  rounds: GameWordWebRound[];
+type GamePictureWordSessionProps = {
+  rounds: GamePictureWordRound[];
 };
 
-function countAnswerLetters(answer: string): number {
-  const letters = [...answer].filter((ch) => /[a-zA-Z]/.test(ch)).length;
-  return Math.max(1, letters);
-}
-
-function blankGlyphsForAnswer(answer: string): string {
-  const count = countAnswerLetters(answer);
-  return Array.from({ length: count }, () => "_").join(" ");
-}
-
-function WordWebPrompt({
-  patternEn,
-  answerEn,
-}: {
-  patternEn: string;
-  answerEn: string;
-}) {
-  const parts = useMemo(() => patternEn.split(BLANK_TOKEN), [patternEn]);
-  const blankDisplay = useMemo(
-    () => blankGlyphsForAnswer(answerEn),
-    [answerEn],
-  );
-
-  return (
-    <div className="space-y-2 text-center">
-      <p className="text-xl font-semibold leading-snug text-foreground sm:text-2xl">
-        <span
-          className="mr-1 inline-block align-bottom tracking-widest"
-          aria-hidden
-        >
-          {blankDisplay}
-        </span>
-        {parts[1] ? <LessonBoldText text={parts[1].trim()} /> : null}
-      </p>
-    </div>
-  );
-}
-
-export function GameWordWebSession({ rounds }: GameWordWebSessionProps) {
+export function GamePictureWordSession({
+  rounds,
+}: GamePictureWordSessionProps) {
   const t = useTranslations("Games");
   const tTopic = useTranslations("Topic");
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
   const [checked, setChecked] = useState(false);
+  const [hintOpen, setHintOpen] = useState(false);
 
   const round = rounds[index];
+
+  useEffect(() => {
+    setHintOpen(false);
+  }, [round?.id]);
 
   if (!round) {
     return null;
   }
 
   const isCorrect = checked && selected === round.correctIndex;
-  const selectPromptId = `${round.id}-word-web-prompt`;
+  const selectPromptId = `${round.id}-picture-prompt`;
+  const hintText = round.hint?.trim() ?? "";
 
   function goTo(nextIndex: number) {
     setIndex(nextIndex);
     setSelected(null);
     setChecked(false);
+    setHintOpen(false);
   }
 
   function handleCheck() {
@@ -91,28 +60,24 @@ export function GameWordWebSession({ rounds }: GameWordWebSessionProps) {
       <GameSessionHeader
         roundNumber={index + 1}
         totalRounds={rounds.length}
-        stepLabel={t("wordWebStepPrompt")}
+        stepLabel={t("pictureWordStepPrompt")}
+        hintText={hintText}
+        hintOpen={hintOpen}
+        onHintToggle={() => setHintOpen((value) => !value)}
       />
 
-      <div className="overflow-hidden rounded-2xl border border-border/70 bg-background/40 shadow-sm">
-        <div className="px-4 py-4 sm:px-5 sm:py-5">
-          <WordWebPrompt
-            patternEn={round.patternEn}
-            answerEn={round.options[round.correctIndex] ?? ""}
-          />
-        </div>
-        <div
-          role="note"
-          className="border-t border-brand-300/40 bg-brand-50/95 px-4 py-3.5 text-center sm:px-5 sm:py-4 dark:border-brand-600/35 dark:bg-brand-950/45"
-        >
-          <p className="text-lg font-semibold leading-snug text-brand-950 sm:text-xl dark:text-brand-50">
-            <BoldMessageText text={round.meaningTr} />
-          </p>
-        </div>
+      <div className="mx-auto aspect-square w-full max-w-[220px] overflow-hidden rounded-2xl border border-border/80 shadow-sm sm:max-w-[260px]">
+        <VocabularyWordImage
+          wordId={round.id}
+          wordEn={round.wordEn}
+          image={round.image}
+          alt={round.wordEn}
+          className="size-full"
+        />
       </div>
 
       <p id={selectPromptId} className="sr-only">
-        {t("wordWebStepPrompt")} {round.meaningTr}
+        {t("pictureWordStepPrompt")} {round.wordEn}
       </p>
 
       <InstantMultipleChoiceOptions
@@ -137,9 +102,11 @@ export function GameWordWebSession({ rounds }: GameWordWebSessionProps) {
           role="status"
           aria-live="polite"
         >
-          {t("mcGameWrong", {
-            answer: round.options[round.correctIndex] ?? "",
-          })}
+          <BoldMessageText
+            text={t("mcGameWrong", {
+              answer: round.options[round.correctIndex] ?? "",
+            })}
+          />
         </p>
       ) : null}
       {checked && isCorrect ? (

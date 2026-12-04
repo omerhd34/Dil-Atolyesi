@@ -3,10 +3,10 @@
 import { useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
-import { GameSessionHeader } from "@/components/features/games/GameSessionHeader";
-import { HangmanFigure } from "@/components/features/games/HangmanFigure";
-import { HangmanLetterSlots } from "@/components/features/games/HangmanLetterSlots";
-import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/gameSessionLayout";
+import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
+import { HangmanFigure } from "@/components/features/games/vocabulary/HangmanFigure";
+import { HangmanLetterSlots } from "@/components/features/games/vocabulary/HangmanLetterSlots";
+import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
 import { LessonBoldText } from "@/components/features/topics/LessonBoldText";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import { Button } from "@/components/ui/Button";

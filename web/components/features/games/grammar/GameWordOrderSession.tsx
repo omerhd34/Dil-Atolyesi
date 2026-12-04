@@ -4,8 +4,8 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Check, GripVertical, RotateCcw } from "lucide-react";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
-import { GameSessionHeader } from "@/components/features/games/GameSessionHeader";
-import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/gameSessionLayout";
+import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
+import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
 import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import { Button } from "@/components/ui/Button";
@@ -14,6 +14,7 @@ import { cn } from "@/lib/utils";
 
 type GameWordOrderSessionProps = {
   rounds: GameWordOrderRound[];
+  stepPromptKey?: "wordOrderBuildPrompt";
 };
 
 type DropTarget = "sentence" | "bank";
@@ -58,7 +59,10 @@ function resolveDropTarget(
   return null;
 }
 
-export function GameWordOrderSession({ rounds }: GameWordOrderSessionProps) {
+export function GameWordOrderSession({
+  rounds,
+  stepPromptKey = "wordOrderBuildPrompt",
+}: GameWordOrderSessionProps) {
   const t = useTranslations("Games");
   const [index, setIndex] = useState(0);
   const [hintOpen, setHintOpen] = useState(false);
@@ -246,7 +250,7 @@ export function GameWordOrderSession({ rounds }: GameWordOrderSessionProps) {
       <GameSessionHeader
         roundNumber={index + 1}
         totalRounds={rounds.length}
-        stepLabel={t("wordOrderBuildPrompt")}
+        stepLabel={t(stepPromptKey)}
         prompt={<BoldMessageText text={round.promptTr} />}
         listenText={revealed ? listenText : null}
         hintText={hintText}

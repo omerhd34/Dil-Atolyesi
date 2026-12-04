@@ -1,11 +1,12 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { GameMcSession } from "@/components/features/games/GameMcSession";
-import { GameReadingDetailPrompt } from "@/components/features/games/GameReadingDetailPrompt";
-import { GameTransformationPrompt } from "@/components/features/games/GameTransformationPrompt";
+import { GameMcSession } from "@/components/features/games/shared/mc/GameMcSession";
+import { GameReadingDetailPrompt } from "@/components/features/games/reading/GameReadingDetailPrompt";
+import { GameTransformationPrompt } from "@/components/features/games/grammar/GameTransformationPrompt";
 import type { GameId } from "@/data/games/catalog";
 import type { MultipleChoiceExercise } from "@/data/grammar/types";
+
 const MC_GAME_COPY: Record<
   string,
   { stepPromptKey: string; correctKey: string }
@@ -38,15 +39,21 @@ const MC_GAME_COPY: Record<
     stepPromptKey: "listeningCatchStepPrompt",
     correctKey: "mcGameCorrect",
   },
-  "writing-bridge": {
-    stepPromptKey: "writingBridgeStepPrompt",
-    correctKey: "mcGameCorrect",
-  },
-  "speaking-match": {
-    stepPromptKey: "speakingMatchStepPrompt",
+  "listening-verify": {
+    stepPromptKey: "listeningVerifyStepPrompt",
     correctKey: "mcGameCorrect",
   },
 };
+
+const MC_GAME_LISTEN_BEFORE = new Set<GameId>([
+  "listening-catch",
+  "listening-verify",
+]);
+
+const MC_GAME_REVEAL_SPOKEN = new Set<GameId>([
+  "listening-catch",
+  "listening-verify",
+]);
 
 type GameMcSessionContainerProps = {
   gameId: GameId;
@@ -66,6 +73,8 @@ export function GameMcSessionContainer({
   return (
     <GameMcSession
       rounds={rounds}
+      listenBeforeAnswer={MC_GAME_LISTEN_BEFORE.has(gameId)}
+      revealSpokenTextAfterCheck={MC_GAME_REVEAL_SPOKEN.has(gameId)}
       copy={{
         stepPrompt: t(keys.stepPromptKey as "tenseFinderStepPrompt"),
         correct: t(keys.correctKey as "tenseFinderCorrect"),

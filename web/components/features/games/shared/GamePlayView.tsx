@@ -1,17 +1,15 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
 import { TopicLevelFilter } from "@/components/features/dashboard/TopicLevelFilter";
-import { GameCatalogLocked } from "@/components/features/games/GameCatalogLocked";
-import { GameLevelLocked } from "@/components/features/games/GameLevelLocked";
-import { GamePageHeader } from "@/components/features/games/GamePageHeader";
-import { GameSessionPlayer } from "@/components/features/games/GameSessionPlayer";
-import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
+import { GameCatalogLocked } from "@/components/features/games/shared/GameCatalogLocked";
+import { GameLevelLocked } from "@/components/features/games/shared/GameLevelLocked";
+import { GamePageHeader } from "@/components/features/games/shared/GamePageHeader";
+import { GameSessionPlayer } from "@/components/features/games/shared/GameSessionPlayer";
 import { getGameCatalogItem, type GameId } from "@/data/games/catalog";
 import type { CefrLevel } from "@/data/grammar/cefrLevel";
-import { buildGamePack } from "@/data/games/content";
 import {
   canAccessGame,
   canAccessGameLevel,
@@ -41,16 +39,6 @@ export function GamePlayView({ gameId }: GamePlayViewProps) {
   const isLevelUnlockedCheck = useGameLevelUnlockedCheck();
   const levelUnlocked = useCanAccessGameLevel(selectedLevel);
   const requiredLevel = getRequiredGameLevelToUnlock(selectedLevel);
-
-  const pack = useMemo(
-    () => buildGamePack(gameId, selectedLevel),
-    [gameId, selectedLevel],
-  );
-
-  const hasContent =
-    pack.kind === "multiple-choice" || pack.kind === "sprint"
-      ? pack.rounds.length > 0
-      : pack.rounds.length > 0;
 
   function handleLevelChange(level: CefrLevel) {
     setSelectedLevel(level);
@@ -95,15 +83,6 @@ export function GamePlayView({ gameId }: GamePlayViewProps) {
 
       {!levelUnlocked && requiredLevel ? (
         <GameLevelLocked level={selectedLevel} requiredLevel={requiredLevel} />
-      ) : !hasContent ? (
-        <Alert>
-          <AlertTitle>
-            {tDashboard("vocabularyLevelEmptyTitle", { level: selectedLevel })}
-          </AlertTitle>
-          <AlertDescription>
-            {t("levelEmpty", { level: selectedLevel })}
-          </AlertDescription>
-        </Alert>
       ) : (
         <GameSessionPlayer
           key={`${gameId}-${selectedLevel}`}

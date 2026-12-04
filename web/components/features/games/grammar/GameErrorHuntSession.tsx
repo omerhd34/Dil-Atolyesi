@@ -4,9 +4,9 @@ import { Button } from "@/components/ui/Button";
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
-import { GameSessionHeader } from "@/components/features/games/GameSessionHeader";
+import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
-import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/gameSessionLayout";
+import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import type { GameErrorHuntRound } from "@/data/games/types";
 import { cn } from "@/lib/utils";

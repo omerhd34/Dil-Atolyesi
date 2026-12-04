@@ -4,14 +4,20 @@ import { useEffect, useState, type ReactNode } from "react";
 import { ListChecks } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { LessonBoldText } from "@/components/features/topics/LessonBoldText";
-import { GameSessionHeader } from "@/components/features/games/GameSessionHeader";
-import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/gameSessionLayout";
+import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
+import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
 import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
 import { InstantMultipleChoiceOptions } from "@/components/features/exercises/InstantMultipleChoiceOptions";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import type { MultipleChoiceExercise } from "@/data/grammar/types";
 import { multipleChoiceSpeakText } from "@/lib/exerciseSpeakText";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { cn } from "@/lib/utils";
+
+const LISTENING_CATCH_FEEDBACK_LABEL_CLASS =
+  "text-sm font-medium text-muted-foreground";
+const LISTENING_CATCH_FEEDBACK_VALUE_CLASS =
+  "font-semibold text-sky-800 dark:text-sky-200";
 
 export type GameMcSessionCopy = {
   stepPrompt: string;
@@ -24,6 +30,8 @@ type GameMcSessionProps = {
   copy: GameMcSessionCopy;
   optionsClassName?: string;
   renderPrompt?: (exercise: MultipleChoiceExercise) => ReactNode;
+  listenBeforeAnswer?: boolean;
+  revealSpokenTextAfterCheck?: boolean;
 };
 
 export function GameMcSession({
@@ -31,6 +39,8 @@ export function GameMcSession({
   copy,
   optionsClassName,
   renderPrompt,
+  listenBeforeAnswer = false,
+  revealSpokenTextAfterCheck = false,
 }: GameMcSessionProps) {
   const t = useTranslations("Games");
   const tTopic = useTranslations("Topic");
@@ -51,13 +61,15 @@ export function GameMcSession({
 
   const isCorrect = checked && selected === exercise.correctIndex;
   const listenWord = multipleChoiceSpeakText(exercise);
+  const showListen = listenWord && (listenBeforeAnswer || checked);
   const selectPromptId = `${exercise.id}-mc-prompt`;
   const hintText = exercise.hint?.trim() ?? "";
+  const promptText = exercise.prompt.trim();
   const promptNode = renderPrompt ? (
     renderPrompt(exercise)
-  ) : (
+  ) : promptText ? (
     <LessonBoldText text={exercise.prompt} />
-  );
+  ) : null;
 
   function goTo(nextIndex: number) {
     setIndex(nextIndex);
@@ -76,7 +88,8 @@ export function GameMcSession({
   return (
     <div className={GAME_SESSION_CARD_CLASS}>
       <p id={selectPromptId} className="sr-only">
-        {copy.stepPrompt} {exercise.prompt}
+        {copy.stepPrompt}
+        {promptText ? ` ${promptText}` : null}
       </p>
 
       <div className="flex flex-col gap-3">
@@ -85,7 +98,7 @@ export function GameMcSession({
           totalRounds={rounds.length}
           stepLabel={copy.stepPrompt}
           prompt={promptNode}
-          listenText={checked ? listenWord : null}
+          listenText={showListen ? listenWord : null}
           hintText={hintText}
           hintOpen={hintOpen}
           onHintToggle={() => setHintOpen((value) => !value)}
@@ -108,15 +121,30 @@ export function GameMcSession({
         />
       </div>
 
-      {checked && !isCorrect ? (
+      {checked && revealSpokenTextAfterCheck && listenWord ? (
+        <p
+          className={LISTENING_CATCH_FEEDBACK_LABEL_CLASS}
+          role="status"
+          aria-live="polite"
+        >
+          <BoldMessageText
+            text={t("listeningCatchSpokenReveal", { text: listenWord })}
+            emphasisClassName={LISTENING_CATCH_FEEDBACK_VALUE_CLASS}
+          />
+        </p>
+      ) : null}
+
+      {checked && !isCorrect && !revealSpokenTextAfterCheck ? (
         <p
           className="text-sm font-medium text-muted-foreground"
           role="status"
           aria-live="polite"
         >
-          {t(copy.wrongKey, {
-            answer: exercise.options[exercise.correctIndex] ?? "",
-          })}
+          <BoldMessageText
+            text={t(copy.wrongKey, {
+              answer: exercise.options[exercise.correctIndex] ?? "",
+            })}
+          />
         </p>
       ) : null}
       {checked && isCorrect ? (

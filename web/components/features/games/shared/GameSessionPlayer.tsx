@@ -6,17 +6,18 @@ import type { CefrLevel } from "@/data/grammar/cefrLevel";
 import type { GamePack } from "@/data/games/types";
 import { buildGamePack } from "@/data/games/content";
 import { limitGamePackRounds } from "@/lib/games/limitGameSessionRounds";
-import { GameErrorHuntSession } from "@/components/features/games/GameErrorHuntSession";
-import { GameHangmanSession } from "@/components/features/games/GameHangmanSession";
-import { GameWordMatchSession } from "@/components/features/games/GameWordMatchSession";
-import { GameDefinitionFindSession } from "@/components/features/games/GameDefinitionFindSession";
-import { GamePictureWordSession } from "@/components/features/games/GamePictureWordSession";
-import { GameWordWebSession } from "@/components/features/games/GameWordWebSession";
-import { GameMcSessionContainer } from "@/components/features/games/GameMcSessionContainer";
-import { GameSentenceRepairSession } from "@/components/features/games/GameSentenceRepairSession";
-import { GameSprintSession } from "@/components/features/games/GameSprintSession";
-import { GameWordOrderSession } from "@/components/features/games/GameWordOrderSession";
-import { GameSynonymAntonymSession } from "./GameSynonymAntonymSession";
+import { GameErrorHuntSession } from "@/components/features/games/grammar/GameErrorHuntSession";
+import { GameHangmanSession } from "@/components/features/games/vocabulary/GameHangmanSession";
+import { GameWordMatchSession } from "@/components/features/games/vocabulary/GameWordMatchSession";
+import { GameDefinitionFindSession } from "@/components/features/games/vocabulary/GameDefinitionFindSession";
+import { GamePictureWordSession } from "@/components/features/games/vocabulary/GamePictureWordSession";
+import { GameWordWebSession } from "@/components/features/games/vocabulary/GameWordWebSession";
+import { GameMcSessionContainer } from "@/components/features/games/shared/mc/GameMcSessionContainer";
+import { GameSentenceRepairSession } from "@/components/features/games/grammar/GameSentenceRepairSession";
+import { GameSprintSession } from "@/components/features/games/shared/GameSprintSession";
+import { GameWordOrderSession } from "@/components/features/games/grammar/GameWordOrderSession";
+import { GameListeningScribeSession } from "@/components/features/games/listening/GameListeningScribeSession";
+import { GameSynonymAntonymSession } from "../vocabulary/GameSynonymAntonymSession";
 
 const MC_GAME_IDS = new Set<GameId>([
   "tense-finder",
@@ -26,8 +27,7 @@ const MC_GAME_IDS = new Set<GameId>([
   "reading-detail",
   "reading-verify",
   "listening-catch",
-  "writing-bridge",
-  "speaking-match",
+  "listening-verify",
 ]);
 
 type GameSessionPlayerProps = {
@@ -37,8 +37,15 @@ type GameSessionPlayerProps = {
 
 function renderPack(pack: GamePack, gameId: GameId) {
   switch (pack.kind) {
+    case "listening-scribe":
+      return <GameListeningScribeSession rounds={pack.rounds} />;
     case "word-order":
-      return <GameWordOrderSession rounds={pack.rounds} />;
+      return (
+        <GameWordOrderSession
+          rounds={pack.rounds}
+          stepPromptKey="wordOrderBuildPrompt"
+        />
+      );
     case "multiple-choice":
       if (gameId === "sentence-repair") {
         return <GameSentenceRepairSession rounds={pack.rounds} />;
@@ -80,7 +87,8 @@ export function GameSessionPlayer({ gameId, level }: GameSessionPlayerProps) {
   if (
     pack.rounds.length === 0 &&
     pack.kind !== "multiple-choice" &&
-    pack.kind !== "sprint"
+    pack.kind !== "sprint" &&
+    pack.kind !== "listening-scribe"
   ) {
     return null;
   }

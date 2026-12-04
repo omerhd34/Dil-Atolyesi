@@ -10,7 +10,7 @@ import {
   GAME_ROUND_BADGE_CLASS,
   GAME_ROUND_PILL_CLASS,
   GAME_STEP_PROMPT_CLASS,
-} from "@/components/features/games/gameSessionLayout";
+} from "@/components/features/games/shared/gameSessionLayout";
 
 type GameSessionHeaderProps = {
   roundNumber: number;

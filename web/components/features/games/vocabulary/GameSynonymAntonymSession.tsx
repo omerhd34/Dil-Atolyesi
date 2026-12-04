@@ -3,12 +3,13 @@
 import { useEffect, useState } from "react";
 import { ListChecks } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { GameSessionHeader } from "@/components/features/games/GameSessionHeader";
-import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/gameSessionLayout";
+import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
+import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
 import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
 import { InstantMultipleChoiceOptions } from "@/components/features/exercises/InstantMultipleChoiceOptions";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import { Badge } from "@/components/ui/Badge";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import type { GameSynonymAntonymRound } from "@/data/games/types";
 import { cn } from "@/lib/utils";
 
@@ -114,9 +115,11 @@ export function GameSynonymAntonymSession({
           role="status"
           aria-live="polite"
         >
-          {t("mcGameWrong", {
-            answer: round.options[round.correctIndex] ?? "",
-          })}
+          <BoldMessageText
+            text={t("mcGameWrong", {
+              answer: round.options[round.correctIndex] ?? "",
+            })}
+          />
         </p>
       ) : null}
       {checked && isCorrect ? (

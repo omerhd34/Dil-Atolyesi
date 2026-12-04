@@ -3,9 +3,9 @@
 import { useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
 import { ListeningMatchingBlock } from "@/components/features/listening/ListeningMatchingBlock";
-import { GameSessionHeader } from "@/components/features/games/GameSessionHeader";
+import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
-import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/gameSessionLayout";
+import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
 import type { GameWordMatchRound } from "@/data/games/types";
 
 type GameWordMatchSessionProps = {
