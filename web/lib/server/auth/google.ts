@@ -1,12 +1,9 @@
-import {
-  createHmac,
-  randomBytes,
-  timingSafeEqual,
-} from "node:crypto";
+import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 import { routing, type AppLocale } from "@/i18n/routing";
 import { AppError } from "@/lib/server/AppError";
 import { getServerEnv } from "@/lib/server/env";
 import { getGoogleOAuthEnv } from "@/lib/server/auth/googleEnv";
+import { serverT } from "@/lib/server/serverMessages";
 
 export const GOOGLE_OAUTH_STATE_COOKIE = "googleOAuthState";
 export const GOOGLE_OAUTH_LOCALE_COOKIE = "googleOAuthLocale";
@@ -35,21 +32,18 @@ type GoogleTokenResponse = {
 function requireGoogleOAuthEnv() {
   const env = getGoogleOAuthEnv();
   if (!env) {
-    throw new AppError(
-      "Google sign-in is not configured",
-      503,
-      "GOOGLE_AUTH_DISABLED",
-    );
+    throw new AppError(serverT("google.disabled"), 503, "GOOGLE_AUTH_DISABLED");
   }
   return env;
 }
 
 function signGoogleOAuthPayload(nonce: string, locale: string): string {
   const secret = getServerEnv().JWT_ACCESS_SECRET;
-  return createHmac("sha256", secret).update(`${nonce}:${locale}`).digest("base64url");
+  return createHmac("sha256", secret)
+    .update(`${nonce}:${locale}`)
+    .digest("base64url");
 }
 
-/** Google `state` parametresi — mobilde çerez kaybına dayanıklı imzalı değer. */
 export function createSignedGoogleOAuthState(locale: AppLocale): string {
   const nonce = randomBytes(16).toString("hex");
   const sig = signGoogleOAuthPayload(nonce, locale);
@@ -153,7 +147,7 @@ export async function exchangeGoogleAuthCode(
       }
     })();
 
-    throw new AppError("Google token exchange failed", 502, googleError);
+    throw new AppError(serverT("google.tokenExchangeFailed"), 502, googleError);
   }
 
   const tokenData = (await tokenResponse.json()) as GoogleTokenResponse;
@@ -166,7 +160,7 @@ export async function exchangeGoogleAuthCode(
 
   if (!profileResponse.ok) {
     throw new AppError(
-      "Google profile fetch failed",
+      serverT("google.profileFetchFailed"),
       502,
       "GOOGLE_AUTH_FAILED",
     );
@@ -176,12 +170,16 @@ export async function exchangeGoogleAuthCode(
 
   if (typeof profile.sub !== "string" || typeof profile.email !== "string") {
     console.error("Google userinfo missing fields:", profile);
-    throw new AppError("Google profile incomplete", 502, "GOOGLE_AUTH_FAILED");
+    throw new AppError(
+      serverT("google.profileIncomplete"),
+      502,
+      "GOOGLE_AUTH_FAILED",
+    );
   }
 
   if (profile.email_verified === false) {
     throw new AppError(
-      "Google account email is not verified",
+      serverT("google.emailUnverified"),
       403,
       "GOOGLE_EMAIL_UNVERIFIED",
     );

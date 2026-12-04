@@ -29,6 +29,7 @@ import type {
   UpdateProfileInput,
   VerifyEmailInput,
 } from "@/validators/auth.schema";
+import { serverT } from "@/lib/server/serverMessages";
 
 const VERIFICATION_TOKEN_TTL_MS = 24 * 60 * 60 * 1000;
 const PASSWORD_RESET_TOKEN_TTL_MS = 60 * 60 * 1000;
@@ -139,15 +140,11 @@ export async function registerUser(input: RegisterInput) {
   });
 
   if (existing?.googleId) {
-    throw new AppError(
-      "Bu hesap Google ile oluşturuldu. Giriş yapmak için Google'ı kullanın.",
-      409,
-      "USE_GOOGLE_LOGIN",
-    );
+    throw new AppError(serverT("auth.useGoogleLogin"), 409, "USE_GOOGLE_LOGIN");
   }
 
   if (existing?.emailVerifiedAt) {
-    throw new AppError("Email is already registered", 409, "EMAIL_EXISTS");
+    throw new AppError(serverT("auth.emailExists"), 409, "EMAIL_EXISTS");
   }
 
   const passwordHash = await hashPassword(input.password);
@@ -176,7 +173,7 @@ export async function registerUser(input: RegisterInput) {
   } catch (error) {
     console.error("Failed to send verification email:", error);
     throw new AppError(
-      "Failed to send verification email",
+      serverT("auth.verificationEmailFailed"),
       502,
       "EMAIL_SEND_FAILED",
     );
@@ -200,7 +197,7 @@ export async function verifyEmail(input: VerifyEmailInput) {
       await prisma.emailVerificationToken.delete({ where: { id: record.id } });
     }
     throw new AppError(
-      "Invalid or expired verification token",
+      serverT("auth.invalidVerificationToken"),
       400,
       "INVALID_VERIFICATION_TOKEN",
     );
@@ -251,11 +248,7 @@ export async function requestPasswordReset(input: ForgotPasswordInput) {
   }
 
   if (user.googleId && !user.passwordHash) {
-    throw new AppError(
-      "Bu hesap Google ile oluşturuldu. Giriş yapmak için Google'ı kullanın.",
-      409,
-      "USE_GOOGLE_LOGIN",
-    );
+    throw new AppError(serverT("auth.useGoogleLogin"), 409, "USE_GOOGLE_LOGIN");
   }
 
   try {
@@ -263,7 +256,7 @@ export async function requestPasswordReset(input: ForgotPasswordInput) {
   } catch (error) {
     console.error("Failed to send password reset email:", error);
     throw new AppError(
-      "Failed to send password reset email",
+      serverT("auth.resetEmailFailed"),
       502,
       "EMAIL_SEND_FAILED",
     );
@@ -286,7 +279,7 @@ export async function resetPasswordWithToken(input: ResetPasswordInput) {
       await prisma.passwordResetToken.delete({ where: { id: record.id } });
     }
     throw new AppError(
-      "Şifre sıfırlama bağlantısı geçersiz veya süresi dolmuş.",
+      serverT("auth.invalidResetToken"),
       400,
       "INVALID_RESET_TOKEN",
     );
@@ -309,7 +302,7 @@ export async function resetPasswordWithToken(input: ResetPasswordInput) {
     });
   });
 
-  return { message: "Şifreniz başarıyla güncellendi." };
+  return { message: serverT("auth.passwordResetSuccess") };
 }
 
 export async function loginUser(input: LoginInput) {
@@ -326,21 +319,33 @@ export async function loginUser(input: LoginInput) {
   });
 
   if (!user) {
-    throw new AppError("Invalid credentials", 401, "INVALID_CREDENTIALS");
+    throw new AppError(
+      serverT("auth.invalidCredentials"),
+      401,
+      "INVALID_CREDENTIALS",
+    );
   }
 
   if (!user.passwordHash) {
-    throw new AppError("Use Google to sign in", 401, "USE_GOOGLE_LOGIN");
+    throw new AppError(serverT("auth.useGoogleLogin"), 401, "USE_GOOGLE_LOGIN");
   }
 
   const valid = await verifyPassword(input.password, user.passwordHash);
 
   if (!valid) {
-    throw new AppError("Invalid credentials", 401, "INVALID_CREDENTIALS");
+    throw new AppError(
+      serverT("auth.invalidCredentials"),
+      401,
+      "INVALID_CREDENTIALS",
+    );
   }
 
   if (!user.emailVerifiedAt) {
-    throw new AppError("Email is not verified", 403, "EMAIL_NOT_VERIFIED");
+    throw new AppError(
+      serverT("auth.emailNotVerified"),
+      403,
+      "EMAIL_NOT_VERIFIED",
+    );
   }
 
   const tokens = await issueTokens(user.id, user.email);
@@ -371,7 +376,7 @@ export async function loginWithGoogle(profile: GoogleUserProfile) {
   if (existing) {
     if (existing.googleId && existing.googleId !== profile.sub) {
       throw new AppError(
-        "Google account does not match this user",
+        serverT("auth.googleAccountMismatch"),
         409,
         "GOOGLE_ACCOUNT_MISMATCH",
       );
@@ -433,7 +438,11 @@ export async function loginWithGoogle(profile: GoogleUserProfile) {
 
 export async function refreshSession(rawRefreshToken: string | undefined) {
   if (!rawRefreshToken) {
-    throw new AppError("Refresh token required", 401, "UNAUTHORIZED");
+    throw new AppError(
+      serverT("auth.refreshTokenRequired"),
+      401,
+      "UNAUTHORIZED",
+    );
   }
 
   let payload;
@@ -441,7 +450,11 @@ export async function refreshSession(rawRefreshToken: string | undefined) {
   try {
     payload = verifyRefreshToken(rawRefreshToken);
   } catch {
-    throw new AppError("Invalid or expired refresh token", 401, "UNAUTHORIZED");
+    throw new AppError(
+      serverT("auth.invalidRefreshToken"),
+      401,
+      "UNAUTHORIZED",
+    );
   }
 
   const prisma = getPrisma();
@@ -459,7 +472,11 @@ export async function refreshSession(rawRefreshToken: string | undefined) {
   });
 
   if (!stored) {
-    throw new AppError("Invalid or expired refresh token", 401, "UNAUTHORIZED");
+    throw new AppError(
+      serverT("auth.invalidRefreshToken"),
+      401,
+      "UNAUTHORIZED",
+    );
   }
 
   await prisma.refreshToken.delete({ where: { id: stored.id } });
@@ -470,7 +487,7 @@ export async function refreshSession(rawRefreshToken: string | undefined) {
   });
 
   if (!user || !user.emailVerifiedAt) {
-    throw new AppError("User not found", 401, "UNAUTHORIZED");
+    throw new AppError(serverT("common.userNotFound"), 401, "UNAUTHORIZED");
   }
 
   const tokens = await issueTokens(user.id, user.email);
@@ -510,7 +527,7 @@ export async function getCurrentUser(userId: string) {
   });
 
   if (!user || !user.emailVerifiedAt) {
-    throw new AppError("User not found", 404, "NOT_FOUND");
+    throw new AppError(serverT("common.userNotFound"), 404, "NOT_FOUND");
   }
 
   return toPublicUser(user);
@@ -524,7 +541,7 @@ export async function updateProfile(userId: string, input: UpdateProfileInput) {
   });
 
   if (!existing || !existing.emailVerifiedAt) {
-    throw new AppError("User not found", 404, "NOT_FOUND");
+    throw new AppError(serverT("common.userNotFound"), 404, "NOT_FOUND");
   }
 
   const name = `${input.firstName} ${input.lastName}`.trim();
@@ -549,7 +566,11 @@ export async function updateProfile(userId: string, input: UpdateProfileInput) {
         (Array.isArray(target) && target.includes("username")) ||
         target === "User_username_key"
       ) {
-        throw new AppError("Username is already taken", 409, "USERNAME_TAKEN");
+        throw new AppError(
+          serverT("auth.usernameTaken"),
+          409,
+          "USERNAME_TAKEN",
+        );
       }
     }
     throw error;
@@ -566,22 +587,18 @@ export async function changePassword(
   });
 
   if (!user || !user.emailVerifiedAt) {
-    throw new AppError("User not found", 404, "NOT_FOUND");
+    throw new AppError(serverT("common.userNotFound"), 404, "NOT_FOUND");
   }
 
   if (!user.passwordHash) {
-    throw new AppError(
-      "No password set for this account",
-      400,
-      "NO_PASSWORD_SET",
-    );
+    throw new AppError(serverT("auth.noPasswordSet"), 400, "NO_PASSWORD_SET");
   }
 
   const valid = await verifyPassword(input.currentPassword, user.passwordHash);
 
   if (!valid) {
     throw new AppError(
-      "Current password is incorrect",
+      serverT("auth.invalidCurrentPassword"),
       400,
       "INVALID_CURRENT_PASSWORD",
     );
@@ -594,7 +611,7 @@ export async function changePassword(
     data: { passwordHash },
   });
 
-  return { message: "Password updated" };
+  return { message: serverT("auth.passwordUpdated") };
 }
 
 export async function setPassword(
@@ -608,12 +625,12 @@ export async function setPassword(
   });
 
   if (!user || !user.emailVerifiedAt) {
-    throw new AppError("User not found", 404, "NOT_FOUND");
+    throw new AppError(serverT("common.userNotFound"), 404, "NOT_FOUND");
   }
 
   if (user.passwordHash) {
     throw new AppError(
-      "Bu hesap için zaten bir parola belirlenmiş durumda.",
+      serverT("auth.passwordAlreadySet"),
       409,
       "PASSWORD_ALREADY_SET",
     );
@@ -628,13 +645,12 @@ export async function setPassword(
 
   if (result.count === 0) {
     throw new AppError(
-      "Bu hesap için zaten bir parola belirlenmiş durumda.",
+      serverT("auth.passwordAlreadySet"),
       409,
       "PASSWORD_ALREADY_SET",
     );
   }
-
-  return { message: "Parola belirlendi" };
+  return { message: serverT("auth.passwordSet") };
 }
 
 export async function deleteUserAccount(userId: string) {
@@ -645,12 +661,12 @@ export async function deleteUserAccount(userId: string) {
   });
 
   if (!user || !user.emailVerifiedAt) {
-    throw new AppError("User not found", 404, "NOT_FOUND");
+    throw new AppError(serverT("common.userNotFound"), 404, "NOT_FOUND");
   }
 
   await prisma.user.delete({
     where: { id: userId },
   });
 
-  return { message: "Account deleted" };
+  return { message: serverT("auth.accountDeleted") };
 }

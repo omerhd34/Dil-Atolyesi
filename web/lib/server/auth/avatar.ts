@@ -1,6 +1,7 @@
 import { AppError } from "@/lib/server/AppError";
 import { publicUserSelect, toPublicUser } from "@/lib/server/auth/publicUser";
 import { getPrisma } from "@/lib/server/prisma";
+import { serverT } from "@/lib/server/serverMessages";
 
 const ALLOWED_MIME_TYPES = new Set(["image/jpeg", "image/png", "image/webp"]);
 
@@ -16,30 +17,18 @@ function parseAvatarDataUrl(dataUrl: string): {
   const match = DATA_URL_PATTERN.exec(dataUrl.trim());
 
   if (!match) {
-    throw new AppError(
-      "Invalid avatar image. Use JPEG, PNG, or WebP.",
-      400,
-      "INVALID_AVATAR",
-    );
+    throw new AppError(serverT("avatar.invalidImage"), 400, "INVALID_AVATAR");
   }
 
   const mimeType = match[1];
   const buffer = Buffer.from(match[2], "base64");
 
   if (!ALLOWED_MIME_TYPES.has(mimeType)) {
-    throw new AppError(
-      "Invalid avatar image. Use JPEG, PNG, or WebP.",
-      400,
-      "INVALID_AVATAR",
-    );
+    throw new AppError(serverT("avatar.invalidImage"), 400, "INVALID_AVATAR");
   }
 
   if (buffer.byteLength === 0 || buffer.byteLength > MAX_AVATAR_BYTES) {
-    throw new AppError(
-      "Avatar must be between 1 byte and 400 KB.",
-      400,
-      "AVATAR_TOO_LARGE",
-    );
+    throw new AppError(serverT("avatar.tooLarge"), 400, "AVATAR_TOO_LARGE");
   }
 
   return { mimeType, buffer };
@@ -58,11 +47,11 @@ export async function getUserAvatarBinary(userId: string) {
   });
 
   if (!user || !user.emailVerifiedAt) {
-    throw new AppError("User not found", 404, "NOT_FOUND");
+    throw new AppError(serverT("common.userNotFound"), 404, "NOT_FOUND");
   }
 
   if (!user.avatarData || !user.avatarMimeType) {
-    throw new AppError("Avatar not found", 404, "NOT_FOUND");
+    throw new AppError(serverT("avatar.notFound"), 404, "NOT_FOUND");
   }
 
   return {
@@ -82,7 +71,7 @@ export async function updateUserAvatar(userId: string, dataUrl: string) {
   });
 
   if (!existing || !existing.emailVerifiedAt) {
-    throw new AppError("User not found", 404, "NOT_FOUND");
+    throw new AppError(serverT("common.userNotFound"), 404, "NOT_FOUND");
   }
 
   const user = await prisma.user.update({
@@ -106,7 +95,7 @@ export async function deleteUserAvatar(userId: string) {
   });
 
   if (!existing || !existing.emailVerifiedAt) {
-    throw new AppError("User not found", 404, "NOT_FOUND");
+    throw new AppError(serverT("common.userNotFound"), 404, "NOT_FOUND");
   }
 
   const user = await prisma.user.update({

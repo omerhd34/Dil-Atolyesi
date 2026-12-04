@@ -5,6 +5,7 @@ import {
 } from "@/lib/server/auth/cookies";
 import { getRefreshTokenFromRequest } from "@/lib/server/auth/request";
 import { logoutUser } from "@/lib/server/auth/service";
+import { serverT } from "@/lib/server/serverMessages";
 import { refreshSchema } from "@/validators/auth.schema";
 
 export async function POST(request: Request) {
@@ -20,7 +21,7 @@ export async function POST(request: Request) {
     }
 
     const cookieContext = { request };
-    const response = jsonSuccess({ message: "Logged out" });
+    const response = jsonSuccess({ message: serverT("common.loggedOut") });
     clearRefreshCookie(response, cookieContext);
     clearSessionHintCookie(response, cookieContext);
     return response;

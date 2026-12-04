@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import { ZodError } from "zod";
 import { AppError } from "@/lib/server/AppError";
 import { isDatabaseConnectionError } from "@/lib/server/databaseConnection";
+import { serverT } from "@/lib/server/serverMessages";
 
 export type ApiSuccess<T> = {
   success: true;
@@ -53,7 +54,7 @@ export function handleRouteError(error: unknown): NextResponse {
   if (isDatabaseConnectionError(error)) {
     return jsonError(
       503,
-      "Database connection is unavailable",
+      serverT("common.databaseUnavailable"),
       "DATABASE_UNAVAILABLE",
     );
   }
@@ -70,7 +71,7 @@ export function handleRouteError(error: unknown): NextResponse {
   if (error instanceof ZodError) {
     return jsonError(
       400,
-      "Validation failed",
+      serverT("common.validationFailed"),
       "VALIDATION_ERROR",
       error.flatten(),
     );
@@ -88,5 +89,5 @@ export function handleRouteError(error: unknown): NextResponse {
   }
   console.error("Unhandled route error:", causeChain.join(" | ") || error);
 
-  return jsonError(500, "Internal server error", "INTERNAL_ERROR");
+  return jsonError(500, serverT("common.internalError"), "INTERNAL_ERROR");
 }

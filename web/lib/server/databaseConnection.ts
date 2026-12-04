@@ -1,5 +1,6 @@
 import { AppError } from "@/lib/server/AppError";
 import { getServerEnv } from "@/lib/server/env";
+import { serverT } from "@/lib/server/serverMessages";
 
 export type ResolvedDatabaseConnection = {
   host: string;
@@ -56,7 +57,7 @@ export function resolveDatabaseConnection(): ResolvedDatabaseConnection {
 
   if (process.env.NODE_ENV === "production" && isLocalHost) {
     throw new AppError(
-      "Database host must be reachable from production (not localhost)",
+      serverT("common.databaseHostUnreachable"),
       503,
       "DATABASE_UNAVAILABLE",
     );

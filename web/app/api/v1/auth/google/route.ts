@@ -9,6 +9,7 @@ import { redirectToGoogleAuthError } from "@/lib/server/auth/googleRedirect";
 import { getGoogleOAuthEnv } from "@/lib/server/auth/googleEnv";
 import { getPublicOrigin } from "@/lib/server/requestOrigin";
 import { routing, type AppLocale } from "@/i18n/routing";
+import { serverT } from "@/lib/server/serverMessages";
 
 function resolveLocale(value: string | null): AppLocale {
   if (value && routing.locales.includes(value as AppLocale)) {
@@ -16,17 +17,15 @@ function resolveLocale(value: string | null): AppLocale {
   }
   return routing.defaultLocale;
 }
-
 export async function GET(request: Request) {
   try {
     if (!getGoogleOAuthEnv()) {
       throw new AppError(
-        "Google sign-in is not configured",
+        serverT("google.disabled"),
         503,
         "GOOGLE_AUTH_DISABLED",
       );
     }
-
     const { searchParams } = new URL(request.url);
     const locale = resolveLocale(searchParams.get("locale"));
     const origin = getPublicOrigin(request);
