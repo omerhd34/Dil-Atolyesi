@@ -56,10 +56,22 @@ model User {
   vocabularyLearnLastUnlockedAt DateTime?
   refreshTokens                 RefreshToken[]
   emailVerificationTokens       EmailVerificationToken[]
+  passwordResetTokens           PasswordResetToken[]
   progress                      UserProgress[]
   vocabularyWords               UserVocabularyWord[]
   streak                        Streak?
   pointsEvents                  PointsEvent[]
+}
+
+model PasswordResetToken {
+  id        String   @id @default(cuid())
+  tokenHash String   @unique
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@index([userId])
 }
 
 model EmailVerificationToken {

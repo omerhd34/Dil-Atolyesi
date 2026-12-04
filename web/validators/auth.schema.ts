@@ -108,6 +108,15 @@ export const updateProfileSchema = z.object({
     .optional(),
 });
 
+export const forgotPasswordSchema = z.object({
+  email: normalizedEmailSchema,
+});
+
+export const resetPasswordSchema = z.object({
+  token: z.string().min(1),
+  newPassword: z.string().min(8).max(128),
+});
+
 export type RegisterInput = z.infer<typeof registerSchema>;
 export type LoginInput = z.infer<typeof loginSchema>;
 export type RefreshInput = z.infer<typeof refreshSchema>;
@@ -115,3 +124,5 @@ export type VerifyEmailInput = z.infer<typeof verifyEmailSchema>;
 export type UpdateAvatarInput = z.infer<typeof updateAvatarSchema>;
 export type ChangePasswordInput = z.infer<typeof changePasswordSchema>;
 export type UpdateProfileInput = z.infer<typeof updateProfileSchema>;
+export type ForgotPasswordInput = z.infer<typeof forgotPasswordSchema>;
+export type ResetPasswordInput = z.infer<typeof resetPasswordSchema>;
