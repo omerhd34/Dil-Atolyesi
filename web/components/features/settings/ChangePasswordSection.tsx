@@ -33,7 +33,8 @@ export function ChangePasswordSection() {
 
   function passwordToggle(show: boolean, onToggle: () => void) {
     return (
-      <Button variant="unstyled"
+      <Button
+        variant="unstyled"
         type="button"
         tabIndex={-1}
         disabled={isLoading}
@@ -117,7 +118,7 @@ export function ChangePasswordSection() {
       description={t("passwordChangeSubtitle")}
       icon={<KeyRound className="size-5" aria-hidden />}
     >
-      <form className="space-y-3" onSubmit={handleSubmit} noValidate>
+      <form className="flex flex-col gap-4" onSubmit={handleSubmit} noValidate>
         <Input
           name="currentPassword"
           type={showCurrentPassword ? "text" : "password"}

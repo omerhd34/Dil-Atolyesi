@@ -24,12 +24,12 @@ export function SettingsSection({
     <section
       id={id}
       className={cn(
-        "workshop-card workshop-card--stat space-y-2 p-5 sm:p-6",
+        "workshop-card flex h-full flex-col gap-4 p-5 sm:p-6",
         className,
       )}
       aria-labelledby={titleId}
     >
-      <header className="space-y-1">
+      <header className="flex flex-col gap-1">
         <h2
           id={titleId}
           className="section-title inline-flex items-center gap-2"

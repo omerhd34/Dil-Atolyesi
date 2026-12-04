@@ -91,14 +91,14 @@ function NotificationSubsection({
   children: ReactNode;
 }) {
   return (
-    <div className="space-y-2">
+    <div className="flex flex-col gap-3">
       <h3
         id={titleId}
         className="text-sm font-medium text-brand-800 dark:text-brand-200"
       >
         {title}
       </h3>
-      <ul className="space-y-2" role="group" aria-label={ariaLabel}>
+      <ul className="flex flex-col gap-3" role="group" aria-label={ariaLabel}>
         {children}
       </ul>
     </div>
@@ -166,7 +166,7 @@ export function NotificationSettingsSection() {
       description={t("notificationsHint")}
       icon={<Bell className="size-5" aria-hidden />}
     >
-      <div className="space-y-5">
+      <div className="flex flex-col gap-4">
         <NotificationSubsection
           titleId="settings-notifications-reminders"
           title={t("notificationsRemindersTitle")}

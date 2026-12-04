@@ -16,7 +16,11 @@ import {
 import { useAuthStore } from "@/store/authStore";
 import { cn } from "@/lib/utils";
 
-export function DeleteAccountSection() {
+type DeleteAccountSectionProps = {
+  className?: string;
+};
+
+export function DeleteAccountSection({ className }: DeleteAccountSectionProps) {
   const t = useTranslations("Settings");
   const router = useRouter();
   const deleteAccount = useAuthStore((state) => state.deleteAccount);
@@ -39,24 +43,25 @@ export function DeleteAccountSection() {
     <>
       <section
         className={cn(
-          "workshop-card space-y-3 p-5 sm:p-6",
+          "workshop-card flex flex-col gap-4 p-5 sm:p-6",
           "border-[color-mix(in_srgb,var(--account-accent)_35%,var(--glass-line))]",
+          className,
         )}
         aria-labelledby="settings-delete-account-title"
       >
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center">
           <div className="flex min-w-0 flex-1 items-start gap-3">
-            <span className="inline-flex size-10 shrink-0 items-center justify-center rounded-xl bg-[color-mix(in_srgb,var(--account-accent)_18%,transparent)] text-(--account-accent) shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--account-accent)_35%,transparent)]">
-              <Trash2 className="size-5" aria-hidden />
+            <span className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg bg-[color-mix(in_srgb,var(--account-accent)_18%,transparent)] text-(--account-accent) shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--account-accent)_35%,transparent)] [&_svg]:size-4">
+              <Trash2 aria-hidden />
             </span>
-            <div className="min-w-0 space-y-0.5">
+            <div className="min-w-0 flex flex-col gap-1">
               <h2
                 id="settings-delete-account-title"
-                className="text-sm font-semibold text-(--account-accent)"
+                className="section-title text-base font-semibold text-(--account-accent)"
               >
                 {t("accountDeleteTitle")}
               </h2>
-              <p className="text-xs leading-relaxed text-brand-600 dark:text-brand-400">
+              <p className="text-sm leading-relaxed text-brand-600 dark:text-brand-400">
                 {t("accountDeleteSubtitle")}
               </p>
             </div>

@@ -13,7 +13,7 @@ export function SpeechSettingsPanel({
   return (
     <div
       className={cn(
-        "flex h-full min-w-0 flex-col rounded-xl border border-border/80 bg-background/60 p-4 dark:bg-brand-950/30",
+        "flex min-w-0 flex-col gap-3 rounded-xl border border-border/80 bg-background/60 p-4 dark:bg-brand-950/30",
         className,
       )}
     >

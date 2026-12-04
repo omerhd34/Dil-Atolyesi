@@ -18,7 +18,7 @@ export function SpeechBrowserVoiceHint() {
 
   return (
     <p
-      className="rounded-lg border border-amber-500/35 bg-amber-500/10 px-3 py-2.5 text-xs leading-relaxed text-amber-950 dark:text-amber-100"
+      className="rounded-lg border border-amber-500/35 bg-amber-500/10 px-3.5 py-3 text-xs leading-relaxed text-amber-950 dark:text-amber-100"
       role="status"
     >
       <BoldMessageText text={t(getTurkishFemaleMissingMessageKey())} />
