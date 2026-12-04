@@ -1,3 +1,5 @@
+// TiDB Cloud Starter - tidbcloud.com
+
 import { config } from "dotenv";
 import { getPrisma } from "../lib/server/prisma";
 

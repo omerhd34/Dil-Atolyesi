@@ -7,6 +7,7 @@ import {
   isDatabaseConnectionError,
   resolveDatabaseConnection,
   resolveDatabaseHost,
+  shouldUseDatabaseSsl,
 } from "@/lib/server/databaseConnection";
 
 const isProduction = process.env.NODE_ENV === "production";
@@ -58,7 +59,9 @@ function invalidatePrismaClientIfSchemaChanged(): void {
 
 function createMariaDbPoolConfig(): PoolConfig {
   const connection = resolveDatabaseConnection();
-  const useSsl = process.env.DATABASE_SSL === "true";
+  const useSsl = shouldUseDatabaseSsl(connection);
+  const isCloud =
+    connection.host.toLowerCase().includes("tidbcloud.com") || useSsl;
 
   return {
     host: resolveDatabaseHost(connection.host),
@@ -66,12 +69,12 @@ function createMariaDbPoolConfig(): PoolConfig {
     user: connection.user,
     password: connection.password,
     database: connection.database,
-    connectionLimit: isProduction ? 1 : 10,
-    connectTimeout: 3_000,
-    acquireTimeout: 3_000,
+    connectionLimit: isProduction ? 3 : 10,
+    connectTimeout: isCloud ? 10_000 : 3_000,
+    acquireTimeout: isCloud ? 10_000 : 3_000,
     idleTimeout: isProduction ? 10_000 : 30_000,
     resetAfterUse: true,
-    allowPublicKeyRetrieval: true,
+    allowPublicKeyRetrieval: !useSsl,
     ...(useSsl ? { ssl: { rejectUnauthorized: true } } : {}),
   };
 }

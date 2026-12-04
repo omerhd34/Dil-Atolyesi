@@ -65,6 +65,33 @@ export function resolveDatabaseConnection(): ResolvedDatabaseConnection {
   return connection;
 }
 
+export function shouldUseDatabaseSsl(
+  connection: ResolvedDatabaseConnection,
+): boolean {
+  if (process.env.DATABASE_SSL === "true") {
+    return true;
+  }
+  if (process.env.DATABASE_SSL === "false") {
+    return false;
+  }
+
+  const host = connection.host.toLowerCase();
+  if (host.includes("tidbcloud.com")) {
+    return true;
+  }
+
+  const url = process.env.DATABASE_URL?.toLowerCase() ?? "";
+  if (
+    url.includes("sslaccept=strict") ||
+    url.includes("ssl=true") ||
+    url.includes("sslmode=require")
+  ) {
+    return true;
+  }
+
+  return false;
+}
+
 export function resolveDatabaseHost(host: string): string {
   const remoteOverride = process.env.DATABASE_REMOTE_HOST?.trim();
   if (remoteOverride) {
