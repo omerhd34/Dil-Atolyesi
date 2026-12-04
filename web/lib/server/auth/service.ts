@@ -8,7 +8,11 @@ import {
   signRefreshToken,
   verifyRefreshToken,
 } from "@/lib/server/jwt";
-import { buildVerificationEmail, sendMail } from "@/lib/server/mail";
+import {
+  buildPasswordResetEmail,
+  buildVerificationEmail,
+  sendMail,
+} from "@/lib/server/mail";
 import { getServerEnv } from "@/lib/server/env";
 import { hashPassword, verifyPassword } from "@/lib/server/password";
 import { Prisma } from "@prisma/client";
@@ -18,13 +22,16 @@ import type { GoogleUserProfile } from "@/lib/server/auth/google";
 import { isEmailLoginIdentifier } from "@/lib/loginIdentifier";
 import type {
   ChangePasswordInput,
+  ForgotPasswordInput,
   LoginInput,
   RegisterInput,
+  ResetPasswordInput,
   UpdateProfileInput,
   VerifyEmailInput,
 } from "@/validators/auth.schema";
 
 const VERIFICATION_TOKEN_TTL_MS = 24 * 60 * 60 * 1000;
+const PASSWORD_RESET_TOKEN_TTL_MS = 60 * 60 * 1000;
 
 function hashToken(token: string): string {
   return createHash("sha256").update(token).digest("hex");
@@ -78,6 +85,42 @@ async function createAndSendVerificationEmail(user: {
   const email = buildVerificationEmail({
     name: user.name,
     verifyUrl,
+  });
+
+  await sendMail({
+    to: user.email,
+    subject: email.subject,
+    html: email.html,
+    text: email.text,
+  });
+}
+
+async function createAndSendPasswordResetEmail(user: {
+  id: string;
+  email: string;
+  name: string | null;
+}) {
+  const prisma = getPrisma();
+  const env = getServerEnv();
+  const rawToken = randomBytes(32).toString("hex");
+  const tokenHash = hashToken(rawToken);
+
+  await prisma.passwordResetToken.deleteMany({
+    where: { userId: user.id },
+  });
+
+  await prisma.passwordResetToken.create({
+    data: {
+      tokenHash,
+      userId: user.id,
+      expiresAt: new Date(Date.now() + PASSWORD_RESET_TOKEN_TTL_MS),
+    },
+  });
+
+  const resetUrl = `${env.APP_URL}/${routing.defaultLocale}/reset-password?token=${rawToken}`;
+  const email = buildPasswordResetEmail({
+    name: user.name,
+    resetUrl,
   });
 
   await sendMail({
@@ -185,6 +228,88 @@ export async function verifyEmail(input: VerifyEmailInput) {
     user: toPublicUser(user),
     ...tokens,
   };
+}
+
+export async function requestPasswordReset(input: ForgotPasswordInput) {
+  const prisma = getPrisma();
+  const email = input.email.toLowerCase();
+
+  const user = await prisma.user.findUnique({
+    where: { email },
+    select: {
+      id: true,
+      email: true,
+      name: true,
+      googleId: true,
+      passwordHash: true,
+      emailVerifiedAt: true,
+    },
+  });
+
+  if (!user || !user.emailVerifiedAt) {
+    return { sent: true };
+  }
+
+  if (user.googleId && !user.passwordHash) {
+    throw new AppError(
+      "Bu hesap Google ile oluşturuldu. Giriş yapmak için Google'ı kullanın.",
+      409,
+      "USE_GOOGLE_LOGIN",
+    );
+  }
+
+  try {
+    await createAndSendPasswordResetEmail(user);
+  } catch (error) {
+    console.error("Failed to send password reset email:", error);
+    throw new AppError(
+      "Failed to send password reset email",
+      502,
+      "EMAIL_SEND_FAILED",
+    );
+  }
+
+  return { sent: true };
+}
+
+export async function resetPasswordWithToken(input: ResetPasswordInput) {
+  const prisma = getPrisma();
+  const tokenHash = hashToken(input.token);
+
+  const record = await prisma.passwordResetToken.findUnique({
+    where: { tokenHash },
+    include: { user: true },
+  });
+
+  if (!record || record.expiresAt.getTime() <= Date.now()) {
+    if (record) {
+      await prisma.passwordResetToken.delete({ where: { id: record.id } });
+    }
+    throw new AppError(
+      "Şifre sıfırlama bağlantısı geçersiz veya süresi dolmuş.",
+      400,
+      "INVALID_RESET_TOKEN",
+    );
+  }
+
+  const passwordHash = await hashPassword(input.newPassword);
+
+  await prisma.$transaction(async (tx) => {
+    await tx.user.update({
+      where: { id: record.userId },
+      data: { passwordHash },
+    });
+
+    await tx.passwordResetToken.deleteMany({
+      where: { userId: record.userId },
+    });
+
+    await tx.refreshToken.deleteMany({
+      where: { userId: record.userId },
+    });
+  });
+
+  return { message: "Şifreniz başarıyla güncellendi." };
 }
 
 export async function loginUser(input: LoginInput) {

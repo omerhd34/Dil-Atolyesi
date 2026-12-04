@@ -144,3 +144,38 @@ export function buildReminderEmail(params: {
 
   return { subject, html, text };
 }
+
+export function buildPasswordResetEmail(params: {
+  name: string | null;
+  resetUrl: string;
+}): { subject: string; html: string; text: string } {
+  const greeting = params.name ? `Merhaba ${params.name},` : "Merhaba,";
+  const subject = `${BRAND_NAME} — Şifre sıfırlama bağlantısı`;
+  const text = [
+    greeting,
+    "",
+    `${BRAND_NAME} hesabının şifresini sıfırlamak için aşağıdaki bağlantıya tıkla:`,
+    params.resetUrl,
+    "",
+    "Bu bağlantı 1 saat geçerlidir. Şifre sıfırlama talebinde bulunmadıysan bu e-postayı yok sayabilirsin.",
+  ].join("\n");
+
+  const html = buildTransactionalEmailHtml({
+    preheader: "Şifreni sıfırlamak için bağlantıya tıkla.",
+    eyebrow: "Güvenlik",
+    heading: "Şifreni sıfırla",
+    greeting,
+    paragraphs: [
+      "Hesabın için şifre sıfırlama talebi aldık. Yeni şifreni belirlemek için aşağıdaki butona tıkla.",
+    ],
+    actionUrl: params.resetUrl,
+    buttonLabel: "Şifremi sıfırla",
+    linkFallback: true,
+    footerNotes: [
+      "Bu bağlantı 1 saat geçerlidir.",
+      "Şifre sıfırlama talebinde bulunmadıysan bu e-postayı yok sayabilirsin.",
+    ],
+  });
+
+  return { subject, html, text };
+}
