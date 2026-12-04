@@ -5,16 +5,8 @@ import { Flame } from "lucide-react";
 import { useAuthStore } from "@/store/authStore";
 import { useStreakQuery } from "@/hooks/useStreakQuery";
 import { Skeleton } from "@/components/ui/skeleton";
+import { resolveUserDisplayName } from "@/lib/resolveUserDisplayName";
 import { cn } from "@/lib/utils";
-
-function resolveDisplayName(name: string | null, email: string): string {
-  const trimmed = name?.trim();
-  if (trimmed) {
-    return trimmed;
-  }
-  const local = email.split("@")[0];
-  return local || email;
-}
 
 export function DashboardWelcomeHeader() {
   const t = useTranslations("Dashboard");
@@ -23,7 +15,7 @@ export function DashboardWelcomeHeader() {
   const streakCount = streak?.currentStreak ?? 0;
   const showStreak = streakCount > 0;
 
-  const displayName = user ? resolveDisplayName(user.name, user.email) : null;
+  const displayName = user ? resolveUserDisplayName(user) : null;
 
   return (
     <header className="dashboard-welcome-header flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">

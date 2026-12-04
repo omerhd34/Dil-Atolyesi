@@ -7,7 +7,6 @@ import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDi
 import { TopicLevelFilter } from "@/components/features/dashboard/TopicLevelFilter";
 import { VocabularyCategoryCard } from "@/components/features/dashboard/VocabularyCategoryCard";
 import { VocabularyLearnQuotaBanner } from "@/components/features/vocabulary/VocabularyLearnQuotaBanner";
-import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import {
   VOCABULARY_LEVEL_ORDER,
   getVocabularyCategoriesByLevel,
@@ -66,31 +65,20 @@ export function VocabularySection() {
 
       <VocabularyLearnQuotaBanner />
 
-      {categories.length === 0 ? (
-        <Alert>
-          <AlertTitle>
-            {t("vocabularyLevelEmptyTitle", { level: selectedLevel })}
-          </AlertTitle>
-          <AlertDescription>
-            {t("vocabularyLevelEmpty", { level: selectedLevel })}
-          </AlertDescription>
-        </Alert>
-      ) : (
-        <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-          {categories.map((category, index) => (
-            <VocabularyCategoryCard
-              key={category.id}
-              category={category}
-              index={index + 1}
-              knownWordIds={knownWordIds}
-              locked={
-                !levelUnlocked ||
-                !canAccessVocabularyCategory(category.id, knownWordIds)
-              }
-            />
-          ))}
-        </div>
-      )}
+      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+        {categories.map((category, index) => (
+          <VocabularyCategoryCard
+            key={category.id}
+            category={category}
+            index={index + 1}
+            knownWordIds={knownWordIds}
+            locked={
+              !levelUnlocked ||
+              !canAccessVocabularyCategory(category.id, knownWordIds)
+            }
+          />
+        ))}
+      </div>
 
       <LevelLockedDialog
         open={lockDialogOpen}

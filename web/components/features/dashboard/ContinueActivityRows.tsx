@@ -14,7 +14,10 @@ import {
   SpellCheck2,
   Gamepad2,
 } from "lucide-react";
-import { getGameCatalogItem } from "@/data/games/catalog";
+import {
+  getGameCatalogItem,
+  type GameSkillCategory,
+} from "@/data/games/catalog";
 import { Link } from "@/i18n/navigation";
 import { resolveLegacyWorkshopHref } from "@/lib/workshopSectionRoutes";
 import { resolveContinueActivityDisplay } from "@/lib/resolveContinueActivity";
@@ -25,6 +28,7 @@ export function useContinueActivityLabels() {
   const t = useTranslations("Dashboard");
   const tNav = useTranslations("AppNav");
   const tGameItems = useTranslations("Games.items");
+  const tGames = useTranslations("Games");
 
   return {
     vocabularyQuiz: t("quickContinueKindQuiz"),
@@ -45,6 +49,8 @@ export function useContinueActivityLabels() {
     skillHubHomeTitle: t("quickContinueSkillHubHome"),
     gameTitle: (translationKey: string) =>
       tGameItems(`${translationKey}.title`),
+    gameCategory: (category: GameSkillCategory) =>
+      tGames(`categories.${category}`),
     fallbackTitle: t("quickContinueFallback"),
   } as const;
 }

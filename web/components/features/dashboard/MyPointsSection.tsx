@@ -35,6 +35,15 @@ const PERIOD_KEYS = [
       "bg-violet-500/15 text-violet-700 dark:bg-violet-400/15 dark:text-violet-200",
     valueKey: "monthly" as const,
   },
+  {
+    key: "total",
+    labelKey: "total",
+    hintKey: "myPointsTotalCardHint",
+    Icon: Award,
+    iconWrapClass:
+      "bg-emerald-500/15 text-emerald-700 dark:bg-emerald-400/15 dark:text-emerald-200",
+    valueKey: "total" as const,
+  },
 ] as const;
 
 export function MyPointsSection() {
@@ -46,27 +55,20 @@ export function MyPointsSection() {
       aria-labelledby="my-points-heading"
       className="workshop-card h-auto space-y-3 p-4 sm:p-5"
     >
-      <div className="flex items-center justify-between gap-3">
-        <h2
-          id="my-points-heading"
-          className="workshop-card__label min-w-0 text-base"
-        >
-          <Award className="size-5" strokeWidth={1.75} aria-hidden />
-          {t("myPoints")}
-          <DashboardMetricInfoTooltip description={t("myPointsInfo")} />
-        </h2>
-        {data ? (
-          <p className="shrink-0 text-xs font-medium text-brand-600 dark:text-brand-400">
-            {t("myPointsTotalHint", { count: data.total })}
-          </p>
-        ) : null}
-      </div>
+      <h2
+        id="my-points-heading"
+        className="workshop-card__label min-w-0 text-base"
+      >
+        <Award className="size-5" strokeWidth={1.75} aria-hidden />
+        {t("myPoints")}
+        <DashboardMetricInfoTooltip description={t("myPointsInfo")} />
+      </h2>
 
       {isError ? (
         <p className="text-sm text-destructive">{t("myPointsError")}</p>
       ) : null}
 
-      <dl className="grid grid-cols-3 gap-2 sm:gap-3">
+      <dl className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3">
         {PERIOD_KEYS.map(
           ({ key, labelKey, hintKey, Icon, iconWrapClass, valueKey }) => {
             const value = data?.[valueKey] ?? 0;

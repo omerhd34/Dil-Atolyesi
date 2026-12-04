@@ -1,7 +1,8 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { GameHubCard } from "@/components/features/games/GameHubCard";
+import { GameHubCard } from "@/components/features/games/shared/GameHubCard";
+import { GameSkillCategoryNav } from "@/components/features/games/shared/GameSkillCategoryNav";
 import { getGameCatalogSkillGroups } from "@/data/games/catalog";
 import { iconForGameSkillCategory } from "@/lib/gameSkillCategoryNav";
 
@@ -12,13 +13,14 @@ export function GamesSection() {
 
   return (
     <section id="games" aria-labelledby="games-heading" className="space-y-8">
-      <div>
+      <div className="space-y-4">
         <h1 id="games-heading" className="page-title">
           {t("skillGamesTitle")}
         </h1>
-        <p className="page-subtitle max-w-none">
+        <p className="page-subtitle mt-0 max-w-none">
           {tGames("dashboardSubtitle")}
         </p>
+        <GameSkillCategoryNav />
       </div>
 
       <div className="space-y-10">
@@ -34,7 +36,7 @@ export function GamesSection() {
             >
               <h2
                 id={`games-category-${group.category}`}
-                className="section-title inline-flex items-center gap-2.5"
+                className="section-title scroll-mt-8 inline-flex items-center gap-2.5"
               >
                 <span
                   className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg bg-(--glass-2) text-sky-700 shadow-[inset_0_0_0_1px_var(--glass-line)] dark:text-sky-300"

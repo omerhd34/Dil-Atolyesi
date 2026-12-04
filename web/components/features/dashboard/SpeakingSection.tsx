@@ -5,7 +5,6 @@ import { useTranslations } from "next-intl";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
 import { SpeakingSectionCard } from "@/components/features/dashboard/SpeakingSectionCard";
 import { TopicLevelFilter } from "@/components/features/dashboard/TopicLevelFilter";
-import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import {
   SPEAKING_LEVEL_ORDER,
   getSpeakingSectionsByLevel,
@@ -67,27 +66,16 @@ export function SpeakingSection() {
         isUnlocked={(level) => isSpeakingLevelUnlocked(level as SpeakingLevel)}
       />
 
-      {sections.length === 0 ? (
-        <Alert>
-          <AlertTitle>
-            {t("vocabularyLevelEmptyTitle", { level: selectedLevel })}
-          </AlertTitle>
-          <AlertDescription>
-            {tSpeaking("levelEmpty", { level: selectedLevel })}
-          </AlertDescription>
-        </Alert>
-      ) : (
-        <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-          {sections.map((section, index) => (
-            <SpeakingSectionCard
-              key={section.id}
-              section={section}
-              index={index + 1}
-              locked={!levelUnlocked}
-            />
-          ))}
-        </div>
-      )}
+      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+        {sections.map((section, index) => (
+          <SpeakingSectionCard
+            key={section.id}
+            section={section}
+            index={index + 1}
+            locked={!levelUnlocked}
+          />
+        ))}
+      </div>
 
       <LevelLockedDialog
         open={lockDialogOpen}

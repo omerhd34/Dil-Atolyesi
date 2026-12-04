@@ -5,7 +5,6 @@ import { useTranslations } from "next-intl";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
 import { WritingSectionCard } from "@/components/features/dashboard/WritingSectionCard";
 import { TopicLevelFilter } from "@/components/features/dashboard/TopicLevelFilter";
-import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import {
   WRITING_LEVEL_ORDER,
   getWritingSectionsByLevel,
@@ -67,27 +66,16 @@ export function WritingSection() {
         isUnlocked={(level) => isWritingLevelUnlocked(level as WritingLevel)}
       />
 
-      {sections.length === 0 ? (
-        <Alert>
-          <AlertTitle>
-            {t("vocabularyLevelEmptyTitle", { level: selectedLevel })}
-          </AlertTitle>
-          <AlertDescription>
-            {tWriting("levelEmpty", { level: selectedLevel })}
-          </AlertDescription>
-        </Alert>
-      ) : (
-        <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-          {sections.map((section, index) => (
-            <WritingSectionCard
-              key={section.id}
-              section={section}
-              index={index + 1}
-              locked={!levelUnlocked}
-            />
-          ))}
-        </div>
-      )}
+      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+        {sections.map((section, index) => (
+          <WritingSectionCard
+            key={section.id}
+            section={section}
+            index={index + 1}
+            locked={!levelUnlocked}
+          />
+        ))}
+      </div>
 
       <LevelLockedDialog
         open={lockDialogOpen}

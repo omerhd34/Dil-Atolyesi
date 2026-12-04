@@ -5,7 +5,6 @@ import { useTranslations } from "next-intl";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
 import { ReadingSectionCard } from "@/components/features/dashboard/ReadingSectionCard";
 import { TopicLevelFilter } from "@/components/features/dashboard/TopicLevelFilter";
-import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import {
   READING_LEVEL_ORDER,
   getReadingSectionsByLevel,
@@ -63,27 +62,16 @@ export function ReadingSection() {
         isUnlocked={(level) => isReadingLevelUnlocked(level as ReadingLevel)}
       />
 
-      {sections.length === 0 ? (
-        <Alert>
-          <AlertTitle>
-            {t("vocabularyLevelEmptyTitle", { level: selectedLevel })}
-          </AlertTitle>
-          <AlertDescription>
-            {tReading("levelEmpty", { level: selectedLevel })}
-          </AlertDescription>
-        </Alert>
-      ) : (
-        <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-          {sections.map((section, index) => (
-            <ReadingSectionCard
-              key={section.id}
-              section={section}
-              index={index + 1}
-              locked={!levelUnlocked}
-            />
-          ))}
-        </div>
-      )}
+      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+        {sections.map((section, index) => (
+          <ReadingSectionCard
+            key={section.id}
+            section={section}
+            index={index + 1}
+            locked={!levelUnlocked}
+          />
+        ))}
+      </div>
 
       <LevelLockedDialog
         open={lockDialogOpen}
