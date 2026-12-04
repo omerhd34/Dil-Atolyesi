@@ -93,9 +93,10 @@ export function WorkshopAccountAuth({
   const [formError, setFormError] = useState<string | null>(null);
   const [submittedEmail, setSubmittedEmail] = useState<string | null>(null);
   const [forgotNotice, setForgotNotice] = useState<string | null>(null);
+  const [isSendingForgot, setIsSendingForgot] = useState(false);
   const [loginPressed, setLoginPressed] = useState(false);
 
-  const isLoading = isLoggingIn || isRegistering;
+  const isLoading = isLoggingIn || isRegistering || isSendingForgot;
 
   function pulseLoginButton() {
     setLoginPressed(false);
@@ -300,10 +301,6 @@ export function WorkshopAccountAuth({
         setFormError(t("errors.useGoogleLogin"));
         return;
       }
-      if (code === "USE_GOOGLE_LOGIN") {
-        setFormError(t("errors.useGoogleLogin"));
-        return;
-      }
       if (code === "NETWORK_ERROR") {
         setFormError(t("errors.networkError"));
         return;
@@ -316,9 +313,11 @@ export function WorkshopAccountAuth({
     }
   }
 
-  function onForgotSubmit(event: FormEvent<HTMLFormElement>) {
+  async function onForgotSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setForgotNotice(null);
+    setFormError(null);
+
     const parsed = registerSchema
       .pick({ email: true })
       .safeParse({ email: forgotEmail });
@@ -327,8 +326,42 @@ export function WorkshopAccountAuth({
       setFieldErrors({ email: flat.email?.[0] });
       return;
     }
+
     setFieldErrors({});
-    setForgotNotice(t("forgotSoon"));
+    setIsSendingForgot(true);
+
+    try {
+      const response = await fetch("/api/v1/auth/forgot-password", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email: parsed.data.email }),
+      });
+
+      const data = await response.json().catch(() => ({}));
+
+      if (!response.ok) {
+        const code = data?.code || data?.error?.code;
+        if (code === "USE_GOOGLE_LOGIN") {
+          setFormError(t("errors.useGoogleLogin"));
+          return;
+        }
+        if (code === "INTERNAL_ERROR" || code === "DATABASE_UNAVAILABLE") {
+          setFormError(t("errors.serverUnavailable"));
+          return;
+        }
+        setFormError(data?.message || t("errors.generic"));
+        return;
+      }
+
+      setForgotNotice(
+        "Şifre sıfırlama bağlantısı e-posta adresinize gönderildi.",
+      );
+      setForgotEmail("");
+    } catch {
+      setFormError(t("errors.networkError"));
+    } finally {
+      setIsSendingForgot(false);
+    }
   }
 
   if (authStatus === "authenticated") {
@@ -618,12 +651,23 @@ export function WorkshopAccountAuth({
                 startIcon={<Mail className="size-4" aria-hidden />}
               />
 
+              {formError && mode === "sifre" ? (
+                <AuthFormMessage>{formError}</AuthFormMessage>
+              ) : null}
+
               {forgotNotice ? (
                 <AuthFormMessage tone="info">{forgotNotice}</AuthFormMessage>
               ) : null}
 
-              <AuthSubmitButton className="auth-submit-dark">
-                <Link2 className="size-4" aria-hidden />
+              <AuthSubmitButton
+                className="auth-submit-dark"
+                disabled={isLoading}
+              >
+                {isSendingForgot ? (
+                  <Loader2 className="size-4 animate-spin" aria-hidden />
+                ) : (
+                  <Link2 className="size-4" aria-hidden />
+                )}
                 {t("submitForgot")}
               </AuthSubmitButton>
             </form>
