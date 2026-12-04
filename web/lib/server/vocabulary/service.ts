@@ -14,6 +14,7 @@ import {
   LEARN_WORD_PERIOD_LIMIT,
   VOCABULARY_QUIZ_DUE_MS,
 } from "@/lib/vocabularyLimits";
+import { serverT } from "@/lib/server/serverMessages";
 
 export type VocabularyWordStatusValue = "KNOWN" | "LEARNING";
 
@@ -113,7 +114,7 @@ async function getLearnQuotaState(userId: string): Promise<LearnQuotaState> {
   });
 
   if (!user) {
-    throw new AppError("User not found", 404, "NOT_FOUND");
+    throw new AppError(serverT("common.userNotFound"), 404, "NOT_FOUND");
   }
 
   const activity: LearnActivityRow = {
@@ -221,7 +222,11 @@ export async function getVocabularyStatusForUser(
   if (categoryId) {
     const category = getVocabularyCategoryById(categoryId);
     if (!category) {
-      throw new AppError("Vocabulary category not found", 404, "NOT_FOUND");
+      throw new AppError(
+        serverT("vocabulary.categoryNotFound"),
+        404,
+        "NOT_FOUND",
+      );
     }
     wordIds = category.words.map((word) => word.id);
   }
@@ -374,7 +379,7 @@ export async function assertVocabularyCategoryAccess(
   const knownWordIds = new Set(rows.map((row) => row.wordId));
   if (!canAccessVocabularyCategory(categoryId, knownWordIds)) {
     throw new AppError(
-      "Vocabulary category is locked",
+      serverT("vocabulary.categoryLocked"),
       403,
       "CATEGORY_LOCKED",
       { categoryId },
@@ -389,7 +394,7 @@ export async function setVocabularyWordStatus(
 ): Promise<VocabularyStatusPayload> {
   const found = getVocabularyWordById(wordId);
   if (!found) {
-    throw new AppError("Vocabulary word not found", 404, "NOT_FOUND");
+    throw new AppError(serverT("vocabulary.wordNotFound"), 404, "NOT_FOUND");
   }
 
   await assertVocabularyCategoryAccess(userId, found.category.id);
@@ -407,18 +412,23 @@ export async function setVocabularyWordStatus(
 
   if (status === "KNOWN" && wasLearning) {
     throw new AppError(
-      "Learning words can only become known via quiz",
+      serverT("vocabulary.quizRequired"),
       400,
       "QUIZ_REQUIRED",
     );
   }
 
   if (periodLocked && (status === "KNOWN" || wasLearning)) {
-    throw new AppError("Learn word period locked", 400, "LEARN_PERIOD_LOCKED", {
-      limit: LEARN_WORD_PERIOD_LIMIT,
-      lockedUntil: quota.lockedUntil!.toISOString(),
-      selectedInPeriod: quota.selectedCount,
-    });
+    throw new AppError(
+      serverT("vocabulary.learnPeriodLocked"),
+      400,
+      "LEARN_PERIOD_LOCKED",
+      {
+        limit: LEARN_WORD_PERIOD_LIMIT,
+        lockedUntil: quota.lockedUntil!.toISOString(),
+        selectedInPeriod: quota.selectedCount,
+      },
+    );
   }
 
   if (status === null) {
@@ -509,7 +519,7 @@ export async function startVocabularyStudyTimer(
 
     if (openCycleCount > 0) {
       throw new AppError(
-        "The current study cycle must finish and be quizzed before a new timer",
+        serverT("vocabulary.studyCycleOpen"),
         400,
         "STUDY_CYCLE_OPEN",
       );
@@ -528,7 +538,7 @@ export async function startVocabularyStudyTimer(
 
     if (result.count === 0) {
       throw new AppError(
-        "No words are waiting for the study timer",
+        serverT("vocabulary.noPendingStudyWords"),
         400,
         "NO_PENDING_STUDY_WORDS",
       );
@@ -571,7 +581,7 @@ async function consumeLearnSelection(userId: string): Promise<void> {
 
   if (quota.selectedCount >= LEARN_WORD_PERIOD_LIMIT) {
     throw new AppError(
-      "Learn word period limit reached",
+      serverT("vocabulary.learnPeriodLimit"),
       400,
       "DAILY_LEARN_LIMIT",
       {
@@ -595,11 +605,16 @@ async function consumeLearnSelection(userId: string): Promise<void> {
   }
 
   if (quota.lockedUntil) {
-    throw new AppError("Learn word period locked", 400, "LEARN_PERIOD_LOCKED", {
-      limit: LEARN_WORD_PERIOD_LIMIT,
-      lockedUntil: quota.lockedUntil.toISOString(),
-      selectedInPeriod: quota.selectedCount,
-    });
+    throw new AppError(
+      serverT("vocabulary.learnPeriodLocked"),
+      400,
+      "LEARN_PERIOD_LOCKED",
+      {
+        limit: LEARN_WORD_PERIOD_LIMIT,
+        lockedUntil: quota.lockedUntil.toISOString(),
+        selectedInPeriod: quota.selectedCount,
+      },
+    );
   }
 
   const nextCount = quota.selectedCount + 1;

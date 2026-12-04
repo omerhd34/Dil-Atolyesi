@@ -10,6 +10,7 @@ import {
 } from "@/lib/vocabularyLimits";
 import type { VocabularyQuizType } from "@/lib/vocabulary/generateQuizQuestions";
 import { vocabularyQuizTrueFalseAnswer } from "@/lib/vocabulary/vocabularyQuizTrueFalse";
+import { serverT } from "@/lib/server/serverMessages";
 
 export type { VocabularyQuizType };
 
@@ -194,7 +195,7 @@ export async function getVocabularyQuizForUser(
 
     questions.push({
       wordId: found.word.id,
-      prompt: `"${found.word.tr}" kelimesinin İngilizcesi nedir?`,
+      prompt: serverT("vocabulary.quizPrompt", { word: found.word.tr }),
       options,
     });
   }
@@ -224,7 +225,7 @@ export async function answerVocabularyQuizQuestion(
 ): Promise<VocabularyQuizAnswerPayload> {
   const found = getVocabularyWordById(wordId);
   if (!found) {
-    throw new AppError("Vocabulary word not found", 404, "NOT_FOUND");
+    throw new AppError(serverT("vocabulary.wordNotFound"), 404, "NOT_FOUND");
   }
 
   const prisma = getPrisma();
@@ -244,7 +245,7 @@ export async function answerVocabularyQuizQuestion(
   });
 
   if (!existing || existing.status !== "LEARNING") {
-    throw new AppError("Word is not in learning quiz", 400, "NOT_IN_QUIZ");
+    throw new AppError(serverT("vocabulary.notInQuiz"), 400, "NOT_IN_QUIZ");
   }
 
   if (!ALLOW_EARLY_VOCABULARY_QUIZ) {
@@ -253,10 +254,10 @@ export async function answerVocabularyQuizQuestion(
       !existing.studyStartedAt ||
       existing.studyStartedAt.getTime() > threshold.getTime()
     ) {
-      throw new AppError("Word is not due for quiz yet", 400, "NOT_DUE");
+      throw new AppError(serverT("vocabulary.notDue"), 400, "NOT_DUE");
     }
   } else if (!existing.studyStartedAt) {
-    throw new AppError("Word is not due for quiz yet", 400, "NOT_DUE");
+    throw new AppError(serverT("vocabulary.notDue"), 400, "NOT_DUE");
   }
 
   const correct = isVocabularyQuizAnswerCorrect(found.word, answer, quizType);
