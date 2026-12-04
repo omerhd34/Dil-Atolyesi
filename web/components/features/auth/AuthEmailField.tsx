@@ -12,6 +12,7 @@ import {
 } from "react";
 import { useTranslations } from "next-intl";
 import { getEmailDomainSuggestions } from "@/lib/emailDomains";
+import { isEmailLoginIdentifier } from "@/lib/loginIdentifier";
 import { cn } from "@/lib/utils";
 
 type AuthEmailFieldProps = {
@@ -22,6 +23,7 @@ type AuthEmailFieldProps = {
   startIcon?: ReactNode;
   autoComplete?: string;
   autoFocus?: boolean;
+  allowUsername?: boolean;
   onChange: (value: string) => void;
 };
 
@@ -31,10 +33,13 @@ export function AuthEmailField({
   value,
   error,
   startIcon,
-  autoComplete = "email",
+  autoComplete,
   autoFocus,
+  allowUsername = false,
   onChange,
 }: AuthEmailFieldProps) {
+  const resolvedAutoComplete =
+    autoComplete ?? (allowUsername ? "username" : "email");
   const t = useTranslations("Auth");
   const reactId = useId();
   const inputId = `${name}-${reactId}`;
@@ -43,7 +48,10 @@ export function AuthEmailField({
   const [open, setOpen] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
 
-  const suggestions = getEmailDomainSuggestions(value);
+  const suggestions =
+    allowUsername && !isEmailLoginIdentifier(value)
+      ? []
+      : getEmailDomainSuggestions(value);
   const showSuggestions = open && suggestions.length > 0;
   const filled = value.trim().length > 0;
 
@@ -131,9 +139,9 @@ export function AuthEmailField({
           <input
             id={inputId}
             name={name}
-            type="email"
-            inputMode="email"
-            autoComplete={autoComplete}
+            type={allowUsername ? "text" : "email"}
+            inputMode={allowUsername ? "text" : "email"}
+            autoComplete={resolvedAutoComplete}
             autoCapitalize="none"
             autoCorrect="off"
             spellCheck={false}
@@ -175,7 +183,8 @@ export function AuthEmailField({
             const isActive = index === activeIndex;
             return (
               <li key={suggestion.domain} role="presentation">
-                <Button variant="unstyled"
+                <Button
+                  variant="unstyled"
                   id={`${listboxId}-option-${index}`}
                   type="button"
                   role="option"

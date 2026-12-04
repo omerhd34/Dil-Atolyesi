@@ -2,6 +2,7 @@ export const publicUserSelect = {
   id: true,
   email: true,
   name: true,
+  username: true,
   phone: true,
   emailVerifiedAt: true,
   createdAt: true,
@@ -13,6 +14,7 @@ export type PublicAuthUser = {
   id: string;
   email: string;
   name: string | null;
+  username: string | null;
   phone: string | null;
   emailVerifiedAt: string | null;
   createdAt: string;
@@ -23,6 +25,7 @@ export function toPublicUser(user: {
   id: string;
   email: string;
   name: string | null;
+  username: string | null;
   phone: string | null;
   emailVerifiedAt: Date | null;
   createdAt: Date;
@@ -33,6 +36,7 @@ export function toPublicUser(user: {
     id: user.id,
     email: user.email,
     name: user.name,
+    username: user.username,
     phone: user.phone,
     emailVerifiedAt: user.emailVerifiedAt?.toISOString() ?? null,
     createdAt: user.createdAt.toISOString(),

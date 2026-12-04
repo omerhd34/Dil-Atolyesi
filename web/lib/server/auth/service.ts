@@ -11,9 +11,11 @@ import {
 import { buildVerificationEmail, sendMail } from "@/lib/server/mail";
 import { getServerEnv } from "@/lib/server/env";
 import { hashPassword, verifyPassword } from "@/lib/server/password";
+import { Prisma } from "@prisma/client";
 import { getPrisma } from "@/lib/server/prisma";
 import { publicUserSelect, toPublicUser } from "@/lib/server/auth/publicUser";
 import type { GoogleUserProfile } from "@/lib/server/auth/google";
+import { isEmailLoginIdentifier } from "@/lib/loginIdentifier";
 import type {
   ChangePasswordInput,
   LoginInput,
@@ -179,8 +181,11 @@ export async function verifyEmail(input: VerifyEmailInput) {
 
 export async function loginUser(input: LoginInput) {
   const prisma = getPrisma();
-  const user = await prisma.user.findUnique({
-    where: { email: input.email.toLowerCase() },
+  const identifier = input.identifier;
+  const user = await prisma.user.findFirst({
+    where: isEmailLoginIdentifier(identifier)
+      ? { email: identifier }
+      : { username: identifier },
     select: {
       ...publicUserSelect,
       passwordHash: true,
@@ -188,7 +193,7 @@ export async function loginUser(input: LoginInput) {
   });
 
   if (!user) {
-    throw new AppError("Invalid email or password", 401, "INVALID_CREDENTIALS");
+    throw new AppError("Invalid credentials", 401, "INVALID_CREDENTIALS");
   }
 
   if (!user.passwordHash) {
@@ -198,7 +203,7 @@ export async function loginUser(input: LoginInput) {
   const valid = await verifyPassword(input.password, user.passwordHash);
 
   if (!valid) {
-    throw new AppError("Invalid email or password", 401, "INVALID_CREDENTIALS");
+    throw new AppError("Invalid credentials", 401, "INVALID_CREDENTIALS");
   }
 
   if (!user.emailVerifiedAt) {
@@ -375,14 +380,31 @@ export async function updateProfile(userId: string, input: UpdateProfileInput) {
 
   const name = `${input.firstName} ${input.lastName}`.trim();
   const phone = input.phone?.trim() ? input.phone.trim() : null;
+  const username = input.username;
 
-  const user = await prisma.user.update({
-    where: { id: userId },
-    data: { name, phone },
-    select: publicUserSelect,
-  });
+  try {
+    const user = await prisma.user.update({
+      where: { id: userId },
+      data: { name, phone, username },
+      select: publicUserSelect,
+    });
 
-  return toPublicUser(user);
+    return toPublicUser(user);
+  } catch (error) {
+    if (
+      error instanceof Prisma.PrismaClientKnownRequestError &&
+      error.code === "P2002"
+    ) {
+      const target = error.meta?.target;
+      if (
+        (Array.isArray(target) && target.includes("username")) ||
+        target === "User_username_key"
+      ) {
+        throw new AppError("Username is already taken", 409, "USERNAME_TAKEN");
+      }
+    }
+    throw error;
+  }
 }
 
 export async function changePassword(

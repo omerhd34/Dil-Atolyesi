@@ -17,3 +17,12 @@ export function splitDisplayName(name: string | null | undefined): {
     lastName: parts[parts.length - 1] ?? "",
   };
 }
+
+export function joinDisplayName(parts: {
+  firstName: string;
+  lastName: string;
+}): string {
+  return [parts.firstName.trim(), parts.lastName.trim()]
+    .filter(Boolean)
+    .join(" ");
+}

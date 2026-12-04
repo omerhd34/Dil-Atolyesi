@@ -2,6 +2,7 @@ export type AuthUser = {
   id: string;
   email: string;
   name: string | null;
+  username: string | null;
   phone: string | null;
   emailVerifiedAt: string | null;
   createdAt: string;
@@ -19,6 +20,7 @@ export type UpdateAvatarPayload = {
 export type UpdateProfileBody = {
   firstName: string;
   lastName: string;
+  username: string;
   phone?: string;
 };
 
@@ -43,7 +45,7 @@ export type RegisterBody = {
 };
 
 export type LoginBody = {
-  email: string;
+  identifier: string;
   password: string;
 };
 
@@ -77,6 +79,7 @@ export type VocabularyStatusPayload = {
   pendingStudyWordIds: string[];
   lastLearnSelectedAt: string | null;
   learnUnlockedAt: string | null;
+  xpAwarded?: number;
 };
 
 export type SetVocabularyWordStatusBody = {
@@ -164,6 +167,12 @@ export type VocabularyQuizAnswerPayload = {
   dueCount: number;
   newlyKnown: boolean;
   passed: VocabularyQuizTypeProgress;
+  xpAwarded?: number;
+};
+
+export type VocabularyQuizCompletePayload = {
+  knownCount: number;
+  xpAwarded?: number;
 };
 
 export type ProgressResetScope =

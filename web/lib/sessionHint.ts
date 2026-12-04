@@ -9,6 +9,7 @@ export type SessionHint = {
   id: string;
   email: string;
   name: string | null;
+  username?: string | null;
 };
 
 export function serializeSessionHint(user: SessionHint): string {
@@ -16,6 +17,7 @@ export function serializeSessionHint(user: SessionHint): string {
     id: user.id,
     email: user.email,
     name: user.name,
+    username: user.username ?? null,
   });
 }
 
@@ -47,6 +49,12 @@ export function parseSessionHint(
       id: record.id,
       email: record.email,
       name: typeof record.name === "string" ? record.name : null,
+      username:
+        typeof record.username === "string"
+          ? record.username
+          : record.username === null
+            ? null
+            : undefined,
     };
   } catch {
     return null;

@@ -15,13 +15,19 @@ import {
   joinPhoneNumber,
   splitPhoneNumber,
 } from "@/lib/phoneCountryCodes";
+import { ApiClientError } from "@/lib/apiClient";
 import { resizeImageFileToDataUrl } from "@/lib/resizeImageToDataUrl";
-import { splitDisplayName } from "@/lib/splitDisplayName";
+import { joinDisplayName, splitDisplayName } from "@/lib/splitDisplayName";
 import { useAuthStore } from "@/store/authStore";
 
+import {
+  LOGIN_USERNAME_PATTERN,
+  USERNAME_MAX_LENGTH,
+} from "@/lib/loginIdentifier";
+
 type FieldErrors = {
-  firstName?: string;
-  lastName?: string;
+  name?: string;
+  username?: string;
   phone?: string;
 };
 
@@ -39,10 +45,11 @@ export function ProfileSetting() {
   const isUpdatingProfile = useAuthStore((state) => state.isUpdatingProfile);
   const isUpdatingAvatar = useAuthStore((state) => state.isUpdatingAvatar);
 
-  const initialName = splitDisplayName(user?.name);
   const initialPhone = splitPhoneNumber(user?.phone);
-  const [firstName, setFirstName] = useState(initialName.firstName);
-  const [lastName, setLastName] = useState(initialName.lastName);
+  const [fullName, setFullName] = useState(
+    joinDisplayName(splitDisplayName(user?.name)),
+  );
+  const [username, setUsername] = useState(user?.username ?? "");
   const [phoneCountryIso, setPhoneCountryIso] = useState(initialPhone.iso);
   const [phoneNational, setPhoneNational] = useState(
     initialPhone.nationalNumber,
@@ -56,13 +63,12 @@ export function ProfileSetting() {
   const [isPreparingAvatar, setIsPreparingAvatar] = useState(false);
 
   useEffect(() => {
-    const next = splitDisplayName(user?.name);
     const nextPhone = splitPhoneNumber(user?.phone);
-    setFirstName(next.firstName);
-    setLastName(next.lastName);
+    setFullName(joinDisplayName(splitDisplayName(user?.name)));
+    setUsername(user?.username ?? "");
     setPhoneCountryIso(nextPhone.iso);
     setPhoneNational(nextPhone.nationalNumber);
-  }, [user?.name, user?.phone]);
+  }, [user?.name, user?.phone, user?.username]);
 
   if (!user) {
     return null;
@@ -81,18 +87,19 @@ export function ProfileSetting() {
 
   function validate(): FieldErrors {
     const errors: FieldErrors = {};
-    const trimmedFirstName = firstName.trim();
-    const trimmedLastName = lastName.trim();
+    const { firstName, lastName } = splitDisplayName(fullName.trim());
+    const trimmedUsername = username.trim();
     const trimmedNational = phoneNational.trim();
 
-    if (!trimmedFirstName) {
-      errors.firstName = t("profileFirstNameRequired");
+    if (!firstName || !lastName) {
+      errors.name = t("profileFullNameRequired");
     }
 
-    if (!trimmedLastName) {
-      errors.lastName = t("profileLastNameRequired");
-    } else if (/\s/.test(trimmedLastName)) {
-      errors.lastName = t("profileLastNameSingleWord");
+    if (
+      trimmedUsername.length > 0 &&
+      !LOGIN_USERNAME_PATTERN.test(trimmedUsername)
+    ) {
+      errors.username = t("profileUsernameInvalid");
     }
 
     if (trimmedNational && !isValidNationalNumber(trimmedNational)) {
@@ -130,28 +137,33 @@ export function ProfileSetting() {
       return;
     }
 
-    const nextFirstName = firstName.trim();
-    const nextLastName = lastName.trim();
+    const splitName = splitDisplayName(fullName.trim());
+    const nextFirstName = splitName.firstName;
+    const nextLastName = splitName.lastName;
+    const nextUsername = username.trim();
     const dialCode =
       getPhoneCountryByIso(phoneCountryIso)?.dialCode ?? initialPhone.dialCode;
     const nextPhone = joinPhoneNumber(dialCode, phoneNational) ?? "";
     const currentName = splitDisplayName(user.name);
+    const currentUsername = user.username?.trim() ?? "";
     const nameChanged =
       nextFirstName !== currentName.firstName ||
       nextLastName !== currentName.lastName;
+    const usernameChanged = nextUsername !== currentUsername;
     const phoneChanged = nextPhone !== (user.phone ?? "");
     const avatarChanged = pendingAvatar.type !== "unchanged";
 
-    if (!nameChanged && !phoneChanged && !avatarChanged) {
+    if (!nameChanged && !usernameChanged && !phoneChanged && !avatarChanged) {
       setFieldErrors({});
       return;
     }
 
     try {
-      if (nameChanged || phoneChanged) {
+      if (nameChanged || usernameChanged || phoneChanged) {
         await updateProfile({
           firstName: nextFirstName,
           lastName: nextLastName,
+          username: nextUsername,
           phone: nextPhone,
         });
       }
@@ -169,7 +181,14 @@ export function ProfileSetting() {
         type: "success",
         title: t("profileUpdateSuccess"),
       });
-    } catch {
+    } catch (error) {
+      if (error instanceof ApiClientError && error.code === "USERNAME_TAKEN") {
+        setFieldErrors((prev) => ({
+          ...prev,
+          username: t("profileUsernameTaken"),
+        }));
+        return;
+      }
       setProfileError(t("profileUpdateError"));
     }
   }
@@ -187,62 +206,65 @@ export function ProfileSetting() {
       }
       icon={<UserRound className="size-5" aria-hidden />}
     >
-      <form className="space-y-4" onSubmit={handleSubmit} noValidate>
-        <div className="grid items-start gap-3 sm:grid-cols-2">
-          <Input
-            name="firstName"
-            type="text"
-            autoComplete="given-name"
-            label={t("profileFirstName")}
-            value={firstName}
-            disabled={isSaving}
-            error={fieldErrors.firstName}
-            onChange={(event) => {
-              setFirstName(event.target.value);
-            }}
-          />
-          <Input
-            name="lastName"
-            type="text"
-            autoComplete="family-name"
-            label={t("profileLastName")}
-            value={lastName}
-            disabled={isSaving}
-            error={fieldErrors.lastName}
-            onChange={(event) => {
-              setLastName(event.target.value);
-            }}
-          />
-          <div className="flex flex-col gap-1.5">
+      <form
+        className="flex min-w-0 flex-col gap-4"
+        onSubmit={handleSubmit}
+        noValidate
+      >
+        <div className="flex flex-col gap-4">
+          <div className="grid min-w-0 items-start gap-4 sm:grid-cols-2">
+            <Input
+              name="fullName"
+              type="text"
+              autoComplete="name"
+              label={t("profileFullName")}
+              value={fullName}
+              disabled={isSaving}
+              error={fieldErrors.name}
+              onChange={(event) => {
+                setFullName(event.target.value);
+              }}
+            />
+            <Input
+              name="username"
+              type="text"
+              autoComplete="username"
+              spellCheck={false}
+              maxLength={USERNAME_MAX_LENGTH}
+              label={t("profileUsername")}
+              optionalLabel={t("profilePhoneOptional")}
+              value={username}
+              disabled={isSaving}
+              error={fieldErrors.username}
+              onChange={(event) => {
+                setUsername(event.target.value);
+              }}
+            />
+          </div>
+          <div className="grid min-w-0 items-start gap-4 sm:grid-cols-2">
             <Input
               name="email"
               type="email"
               autoComplete="email"
               label={t("profileEmail")}
+              labelHint={t("profileEmailReadonly")}
               value={user.email}
               readOnly
               disabled
-              aria-describedby="settings-profile-email-hint"
             />
-            <p
-              id="settings-profile-email-hint"
-              className="text-xs text-brand-600 dark:text-brand-400"
-            >
-              {t("profileEmailReadonly")}
-            </p>
+            <PhoneField
+              countryIso={phoneCountryIso}
+              nationalNumber={phoneNational}
+              disabled={isSaving}
+              error={fieldErrors.phone}
+              onCountryIsoChange={setPhoneCountryIso}
+              onNationalNumberChange={setPhoneNational}
+            />
           </div>
-          <PhoneField
-            countryIso={phoneCountryIso}
-            nationalNumber={phoneNational}
-            disabled={isSaving}
-            error={fieldErrors.phone}
-            onCountryIsoChange={setPhoneCountryIso}
-            onNationalNumberChange={setPhoneNational}
-          />
         </div>
 
-        <div className="rounded-2xl border border-brand-200/80 bg-surface-muted/60 p-3 sm:p-4 dark:border-brand-700/70 dark:bg-brand-950/40">
-          <div className="flex items-center gap-3 sm:gap-4">
+        <div className="rounded-2xl border border-brand-200/80 bg-surface-muted/60 p-4 dark:border-brand-700/70 dark:bg-brand-950/40">
+          <div className="flex items-center gap-4">
             <ProfileAvatar
               name={user.name}
               email={user.email}

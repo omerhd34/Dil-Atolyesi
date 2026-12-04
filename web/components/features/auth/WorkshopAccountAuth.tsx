@@ -65,7 +65,8 @@ export function WorkshopAccountAuth({
 
   const [mode, setMode] = useState<AuthMode>(initialMode);
   const [name, setName] = useState("");
-  const [loginEmail, setLoginEmail] = useState("");
+  const [loginIdentifier, setLoginIdentifier] = useState("");
+  const [forgotEmail, setForgotEmail] = useState("");
   const [registerEmail, setRegisterEmail] = useState("");
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
@@ -76,6 +77,7 @@ export function WorkshopAccountAuth({
   const [fieldErrors, setFieldErrors] = useState<{
     name?: string;
     email?: string;
+    identifier?: string;
     password?: string | boolean;
     confirmPassword?: string;
     terms?: string;
@@ -126,20 +128,26 @@ export function WorkshopAccountAuth({
       return;
     }
 
-    const remembered = window.localStorage.getItem(
+    const rememberKeys = [
+      migrateLocalStorageKey("remember-login"),
       migrateLocalStorageKey("remember-email"),
-    );
-    if (remembered) {
-      setLoginEmail(remembered);
-      setRememberMe(true);
+    ];
+    for (const key of rememberKeys) {
+      const remembered = window.localStorage.getItem(key);
+      if (remembered) {
+        setLoginIdentifier(remembered);
+        setRememberMe(true);
+        break;
+      }
     }
   }, [authStatus]);
 
   const loginSchema = useMemo(
     () =>
       createLoginSchema({
-        emailRequired: t("errors.emailRequired"),
+        identifierRequired: t("errors.identifierRequired"),
         emailInvalid: t("errors.emailInvalid"),
+        usernameInvalid: t("errors.usernameInvalid"),
         passwordRequired: t("errors.passwordRequired"),
       }),
     [t],
@@ -173,11 +181,14 @@ export function WorkshopAccountAuth({
     pulseLoginButton();
     setFormError(null);
 
-    const parsed = loginSchema.safeParse({ email: loginEmail, password });
+    const parsed = loginSchema.safeParse({
+      identifier: loginIdentifier,
+      password,
+    });
     if (!parsed.success) {
       const flat = parsed.error.flatten().fieldErrors;
       setFieldErrors({
-        email: flat.email?.[0],
+        identifier: flat.identifier?.[0],
         password: flat.password?.[0] ? true : undefined,
       });
       return;
@@ -186,11 +197,14 @@ export function WorkshopAccountAuth({
     setFieldErrors({});
 
     try {
-      const rememberKey = migrateLocalStorageKey("remember-email");
+      const rememberKey = migrateLocalStorageKey("remember-login");
+      const legacyRememberKey = migrateLocalStorageKey("remember-email");
       if (rememberMe) {
-        window.localStorage.setItem(rememberKey, parsed.data.email);
+        window.localStorage.setItem(rememberKey, parsed.data.identifier);
+        window.localStorage.removeItem(legacyRememberKey);
       } else {
         window.localStorage.removeItem(rememberKey);
+        window.localStorage.removeItem(legacyRememberKey);
       }
 
       await login(parsed.data);
@@ -291,7 +305,7 @@ export function WorkshopAccountAuth({
     setForgotNotice(null);
     const parsed = registerSchema
       .pick({ email: true })
-      .safeParse({ email: loginEmail });
+      .safeParse({ email: forgotEmail });
     if (!parsed.success) {
       const flat = parsed.error.flatten().fieldErrors;
       setFieldErrors({ email: flat.email?.[0] });
@@ -369,13 +383,14 @@ export function WorkshopAccountAuth({
               </div>
 
               <AuthEmailField
-                name="email"
-                label={t("email")}
-                value={loginEmail}
-                onChange={setLoginEmail}
-                error={fieldErrors.email}
+                name="identifier"
+                label={t("loginIdentifier")}
+                value={loginIdentifier}
+                onChange={setLoginIdentifier}
+                error={fieldErrors.identifier}
+                allowUsername
                 autoFocus={mode === "giris"}
-                startIcon={<Mail className="size-4" aria-hidden />}
+                startIcon={<User className="size-4" aria-hidden />}
               />
 
               <AuthFloatingField
@@ -572,8 +587,8 @@ export function WorkshopAccountAuth({
               <AuthEmailField
                 name="resetEmail"
                 label={t("email")}
-                value={loginEmail}
-                onChange={setLoginEmail}
+                value={forgotEmail}
+                onChange={setForgotEmail}
                 error={fieldErrors.email}
                 autoFocus={mode === "sifre"}
                 startIcon={<Mail className="size-4" aria-hidden />}

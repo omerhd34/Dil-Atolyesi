@@ -74,6 +74,7 @@ export const useAuthStore = create<AuthState>((set, get) => ({
       id: user.id,
       email: user.email,
       name: user.name,
+      username: user.username,
     });
     prefetchWorkshopDashboardData();
   },
@@ -184,6 +185,12 @@ export const useAuthStore = create<AuthState>((set, get) => ({
         accessToken: get().accessToken,
       });
       set({ user: data.user });
+      writeSessionHint({
+        id: data.user.id,
+        email: data.user.email,
+        name: data.user.name,
+        username: data.user.username,
+      });
       return data.user;
     } finally {
       set({ isUpdatingProfile: false });
