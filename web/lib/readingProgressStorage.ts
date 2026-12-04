@@ -90,7 +90,10 @@ export function markReadingListened(sectionId: string): void {
   writeRaw(next);
 }
 
-export function markReadingPracticeDone(sectionId: string): void {
+export function markReadingPracticeDone(
+  sectionId: string,
+  correctCount: number,
+): void {
   const id = normalizeSectionId(sectionId);
   if (isReadingPracticeDone(id)) {
     return;
@@ -98,10 +101,17 @@ export function markReadingPracticeDone(sectionId: string): void {
   const next = { ...readRaw() };
   next[id] = { ...next[id], practiceDone: true };
   writeRaw(next);
-  awardPointsActivity("READING_PRACTICE", `reading:practice:${id}`);
+  awardPointsActivity(
+    "READING_PRACTICE",
+    `reading:practice:${id}`,
+    correctCount,
+  );
 }
 
-export function markReadingExamPassed(sectionId: string): void {
+export function markReadingExamPassed(
+  sectionId: string,
+  correctCount: number,
+): void {
   const id = normalizeSectionId(sectionId);
   if (isReadingExamPassed(id)) {
     return;
@@ -113,7 +123,7 @@ export function markReadingExamPassed(sectionId: string): void {
     examPassed: true,
   };
   writeRaw(next);
-  awardPointsActivity("READING_EXAM", `reading:exam:${id}`);
+  awardPointsActivity("READING_EXAM", `reading:exam:${id}`, correctCount);
 }
 
 export function isReadingExamPassed(sectionId: string): boolean {

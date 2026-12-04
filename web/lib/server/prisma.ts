@@ -1,3 +1,5 @@
+import { readFileSync, statSync } from "node:fs";
+import { join } from "node:path";
 import { PrismaMariaDb } from "@prisma/adapter-mariadb";
 import { PrismaClient } from "@prisma/client";
 import mariadb, { type Pool } from "mariadb";
@@ -7,13 +9,53 @@ import {
   resolveDatabaseHost,
 } from "@/lib/server/databaseConnection";
 
+const isProduction = process.env.NODE_ENV === "production";
+
 const globalForPrisma = globalThis as unknown as {
   prisma?: PrismaClient;
   mariadbPool?: Pool;
   prismaResetting?: Promise<void>;
+  prismaSchemaFingerprint?: string;
 };
 
-const isProduction = process.env.NODE_ENV === "production";
+function devPrismaSchemaFingerprint(): string | null {
+  if (isProduction) {
+    return null;
+  }
+
+  const schemaPath = join(process.cwd(), "prisma", "schema.prisma");
+  try {
+    const generatedDir = join(
+      process.cwd(),
+      "node_modules",
+      ".prisma",
+      "client",
+    );
+    const schemaMtime = statSync(schemaPath).mtimeMs;
+    const generatedMtime = statSync(join(generatedDir, "index.js")).mtimeMs;
+    const schemaBytes = readFileSync(schemaPath);
+    return `${schemaMtime}:${generatedMtime}:${schemaBytes.length}`;
+  } catch {
+    return null;
+  }
+}
+
+function invalidatePrismaClientIfSchemaChanged(): void {
+  const fingerprint = devPrismaSchemaFingerprint();
+  if (fingerprint === null) {
+    return;
+  }
+
+  if (
+    globalForPrisma.prisma &&
+    globalForPrisma.prismaSchemaFingerprint !== fingerprint
+  ) {
+    void globalForPrisma.prisma.$disconnect();
+    globalForPrisma.prisma = undefined;
+  }
+
+  globalForPrisma.prismaSchemaFingerprint = fingerprint;
+}
 
 function createPool(): Pool {
   const connection = resolveDatabaseConnection();
@@ -44,6 +86,8 @@ function createPrismaClient(pool: Pool): PrismaClient {
 }
 
 function ensurePrismaClient(): PrismaClient {
+  invalidatePrismaClientIfSchemaChanged();
+
   if (!globalForPrisma.mariadbPool) {
     globalForPrisma.mariadbPool = createPool();
   }

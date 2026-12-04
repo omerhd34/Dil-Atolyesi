@@ -2,10 +2,9 @@ import { getTopicContent } from "@/data/grammar";
 import { isLevelExamTopicId } from "@/data/grammar/levelExamTopicIds";
 import type { ExerciseType } from "@/data/grammar/types";
 import type { ExerciseCompleteOutcome } from "@/lib/exerciseCompleteOutcome";
-import {
-  awardPointsActivity,
-  awardPointsActivityAsync,
-} from "@/lib/points/award";
+import { didPassExamScore } from "@/lib/examPassThreshold";
+import type { ExerciseSessionResult } from "@/hooks/useExerciseCompletionPoints";
+import { awardPointsActivityAsync } from "@/lib/points/award";
 import {
   clientStorageEvent,
   migrateLocalStorageKey,
@@ -189,14 +188,20 @@ export async function awardGrammarLessonTimePoints(
 export function markTopicExerciseTypeCompleted(
   topicId: string,
   type: ExerciseType,
+  session: ExerciseSessionResult,
 ): void {
-  void completeTopicExerciseTypeForPoints(topicId, type);
+  void completeTopicExerciseTypeForPoints(topicId, type, session);
 }
 
 export async function completeTopicExerciseTypeForPoints(
   topicId: string,
   type: ExerciseType,
+  session: ExerciseSessionResult,
 ): Promise<ExerciseCompleteOutcome> {
+  if (!didPassExamScore(session.correct, session.total)) {
+    return { pointsBelowPassThreshold: true };
+  }
+
   const all = readAll();
   const current = all[topicId] ?? {};
   const completed = new Set(current.completedTypes ?? []);
@@ -211,14 +216,7 @@ export async function completeTopicExerciseTypeForPoints(
       completedTypes: Array.from(completed),
     },
   });
-  const result = await awardPointsActivityAsync(
-    "GRAMMAR_EXERCISE",
-    `grammar:exercise:${topicId}:${type}`,
-  );
-  if (result?.awarded && result.amount > 0) {
-    return { pointsEarned: result.amount };
-  }
-  return { pointsAlreadyCounted: true };
+  return {};
 }
 
 export function unmarkTopicExerciseTypeCompleted(
@@ -255,11 +253,13 @@ export function getCompletedTopicExerciseTypes(
   return getTopicProgressRecord(topicId).completedTypes ?? [];
 }
 
-export function markTopicExamPassed(topicId: string): void {
+export async function markTopicExamPassed(
+  topicId: string,
+): Promise<ExerciseCompleteOutcome> {
   const all = readAll();
   const current = all[topicId] ?? {};
   if (current.examPassed) {
-    return;
+    return { pointsAlreadyCounted: true };
   }
   writeAll({
     ...all,
@@ -268,10 +268,19 @@ export function markTopicExamPassed(topicId: string): void {
       examPassed: true,
     },
   });
-  awardPointsActivity(
-    isLevelExamTopicId(topicId) ? "GRAMMAR_LEVEL_EXAM" : "GRAMMAR_TOPIC_EXAM",
-    `grammar:exam:${topicId}`,
-  );
+  if (isLevelExamTopicId(topicId)) {
+    const result = await awardPointsActivityAsync(
+      "GRAMMAR_LEVEL_EXAM",
+      `grammar:exam:${topicId}`,
+    );
+    if (result?.awarded && result.amount > 0) {
+      return { pointsEarned: result.amount };
+    }
+    if (result && !result.awarded) {
+      return { pointsAlreadyCounted: true };
+    }
+  }
+  return {};
 }
 
 export function isTopicExamPassed(topicId: string): boolean {

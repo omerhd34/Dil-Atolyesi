@@ -12,6 +12,7 @@ type PointsState = {
   status: QueryStatus;
   error: string | null;
   fetchPoints: (options?: { force?: boolean }) => Promise<void>;
+  applyXpDelta: (delta: number) => void;
   clear: () => void;
 };
 
@@ -44,9 +45,28 @@ export const usePointsStore = create<PointsState>((set, get) => ({
     } catch (error) {
       set({
         status: "error",
-        error: error instanceof Error ? error.message : "Puanlar yüklenemedi",
+        error: error instanceof Error ? error.message : "XP yüklenemedi",
       });
     }
+  },
+
+  applyXpDelta: (delta) => {
+    if (delta <= 0) {
+      return;
+    }
+    set((state) => {
+      if (!state.data) {
+        return state;
+      }
+      return {
+        data: {
+          daily: state.data.daily + delta,
+          weekly: state.data.weekly + delta,
+          monthly: state.data.monthly + delta,
+          total: state.data.total + delta,
+        },
+      };
+    });
   },
 
   clear: () => {

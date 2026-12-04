@@ -474,11 +474,23 @@ export async function setVocabularyWordStatus(
     },
   });
 
+  let xpAwarded: number | undefined;
   if (enteringLearning) {
-    await awardPoints(userId, "VOCABULARY_LEARN", `vocab:learn:${wordId}`);
+    const xpResult = await awardPoints(
+      userId,
+      "VOCABULARY_LEARN",
+      `vocab:learn:${wordId}`,
+    );
+    if (xpResult.awarded) {
+      xpAwarded = xpResult.amount;
+    }
   }
 
-  return getVocabularyStatusForUser(userId, found.category.id);
+  const payload = await getVocabularyStatusForUser(userId, found.category.id);
+  return {
+    ...payload,
+    ...(xpAwarded !== undefined ? { xpAwarded } : {}),
+  };
 }
 
 export async function startVocabularyStudyTimer(

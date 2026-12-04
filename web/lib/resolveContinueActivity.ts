@@ -1,4 +1,4 @@
-import { getGameCatalogItem } from "@/data/games/catalog";
+import { getGameCatalogItem, type GameCatalogItem } from "@/data/games/catalog";
 import { getCombinedExerciseById } from "@/data/combinedExercises";
 import { getDashboardTopicById } from "@/data/grammar/dashboardTopics";
 import { getListeningSectionById } from "@/data/listenings";
@@ -20,7 +20,7 @@ import {
 } from "@/lib/readingSectionTab";
 import { SPEAKING_SECTION_ANCHORS } from "@/lib/speakingSectionTab";
 import { WRITING_SECTION_ANCHORS } from "@/lib/writingSectionTab";
-import { normalizeLegacyWorkshopPath, WORKSHOP_PATH } from "@/lib/appPaths";
+import { normalizeLegacyWorkshopPath } from "@/lib/appPaths";
 import {
   LEGACY_WORKSHOP_HASH_TO_SEGMENT,
   parseWorkshopSkillHubSegment,
@@ -290,8 +290,19 @@ type ContinueActivityLabels = {
   skillGames: string;
   skillHubHomeTitle: string;
   gameTitle: (translationKey: string) => string;
+  gameCategory: (category: GameCatalogItem["skillCategory"]) => string;
   fallbackTitle: string;
 };
+
+function gamePlayKindLabel(
+  catalogItem: GameCatalogItem | undefined,
+  labels: ContinueActivityLabels,
+): string {
+  if (!catalogItem) {
+    return labels.skillGames;
+  }
+  return `${labels.skillGames}/${labels.gameCategory(catalogItem.skillCategory)}`;
+}
 
 function mainSectionLabel(
   skill: ContinueActivitySkill | null,
@@ -423,7 +434,7 @@ export function resolveContinueActivityDisplay(
         title: catalogItem
           ? labels.gameTitle(catalogItem.translationKey)
           : labels.fallbackTitle,
-        kindLabel: sectionLabel,
+        kindLabel: gamePlayKindLabel(catalogItem, labels),
       };
     }
     case "skill_hub":

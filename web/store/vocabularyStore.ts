@@ -13,6 +13,7 @@ import type {
   StudiedTodayVocabularyWordsPayload,
   VocabularyQuizAnswerBody,
   VocabularyQuizAnswerPayload,
+  VocabularyQuizCompletePayload,
   VocabularyQuizPayload,
   VocabularyStatusPayload,
   VocabularyWordStatusValue,
@@ -455,6 +456,14 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
       );
       get().invalidate(["all"]);
       void get().refetchInvalidated();
+      const { useStreakStore } = await import("@/store/streakStore");
+      void useStreakStore.getState().fetchStreak({ force: true });
+      if (data.xpAwarded) {
+        const { showXpReward } = await import("@/lib/points/showXpReward");
+        showXpReward(data.xpAwarded);
+        const { usePointsStore } = await import("@/store/pointsStore");
+        void usePointsStore.getState().fetchPoints({ force: true });
+      }
       return data;
     } finally {
       set({ isAnsweringQuiz: false });
@@ -464,7 +473,7 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
   completeQuiz: async (body) => {
     set({ isCompletingQuiz: true });
     try {
-      const data = await apiRequest<{ knownCount: number }>(
+      const data = await apiRequest<VocabularyQuizCompletePayload>(
         "/vocabulary/quiz/complete",
         {
           method: "POST",
@@ -474,6 +483,14 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
       );
       get().invalidate(["all"]);
       void get().refetchInvalidated();
+      const { useStreakStore } = await import("@/store/streakStore");
+      void useStreakStore.getState().fetchStreak({ force: true });
+      if (data.xpAwarded) {
+        const { showXpReward } = await import("@/lib/points/showXpReward");
+        showXpReward(data.xpAwarded);
+        const { usePointsStore } = await import("@/store/pointsStore");
+        void usePointsStore.getState().fetchPoints({ force: true });
+      }
       return data;
     } finally {
       set({ isCompletingQuiz: false });
@@ -527,6 +544,16 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
 
       get().invalidate(["known", "studiedToday", "quiz"]);
       void get().refetchInvalidated();
+      if (data.xpAwarded) {
+        const { showXpReward } = await import("@/lib/points/showXpReward");
+        showXpReward(data.xpAwarded);
+        const { usePointsStore } = await import("@/store/pointsStore");
+        void usePointsStore.getState().fetchPoints({ force: true });
+      }
+      if (status === "LEARNING") {
+        const { useStreakStore } = await import("@/store/streakStore");
+        void useStreakStore.getState().fetchStreak({ force: true });
+      }
       return data;
     } catch (error) {
       set((state) => ({
@@ -555,6 +582,8 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
       );
       get().invalidate(["status", "quota", "studiedToday", "quiz"]);
       void get().refetchInvalidated();
+      const { useStreakStore } = await import("@/store/streakStore");
+      void useStreakStore.getState().fetchStreak({ force: true });
       return data;
     } finally {
       set({ isStartingTimer: false });

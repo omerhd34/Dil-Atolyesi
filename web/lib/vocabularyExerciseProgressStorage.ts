@@ -4,8 +4,8 @@ import {
   migrateLocalStorageKey,
 } from "@/lib/clientStorageKeys";
 import type { ExerciseCompleteOutcome } from "@/lib/exerciseCompleteOutcome";
-import { awardPointsActivityAsync } from "@/lib/points/award";
-
+import { didPassExamScore } from "@/lib/examPassThreshold";
+import type { ExerciseSessionResult } from "@/hooks/useExerciseCompletionPoints";
 const STORAGE_SUFFIX = "vocabulary-exercise-progress";
 export const VOCABULARY_EXERCISE_PROGRESS_CHANGED_EVENT = clientStorageEvent(
   "vocabulary-exercise-progress-changed",
@@ -79,7 +79,12 @@ export function getCompletedVocabularyExerciseTypes(
 export async function markVocabularyExerciseTypeCompleted(
   categoryId: string,
   type: ExerciseType,
+  session: ExerciseSessionResult,
 ): Promise<ExerciseCompleteOutcome> {
+  if (!didPassExamScore(session.correct, session.total)) {
+    return { pointsBelowPassThreshold: true };
+  }
+
   const all = readAll();
   const current = all[categoryId] ?? [];
   if (current.includes(type)) {
@@ -91,15 +96,7 @@ export async function markVocabularyExerciseTypeCompleted(
     [categoryId]: [...current, type],
   });
 
-  const result = await awardPointsActivityAsync(
-    "VOCABULARY_CATEGORY_EXERCISE",
-    `vocab:category:${categoryId}:exercise:${type}`,
-  );
-
-  if (result?.awarded && result.amount > 0) {
-    return { pointsEarned: result.amount };
-  }
-  return { pointsAlreadyCounted: true };
+  return {};
 }
 
 export function unmarkVocabularyExerciseTypeCompleted(

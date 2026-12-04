@@ -1,5 +1,6 @@
 import type { CefrLevel } from "@/data/grammar/dashboardTopics";
-import { awardPointsActivity } from "@/lib/points/award";
+import { awardPointsActivityAsync } from "@/lib/points/award";
+import type { ExerciseCompleteOutcome } from "@/lib/exerciseCompleteOutcome";
 import {
   clientStorageEvent,
   clientStorageKey,
@@ -137,15 +138,26 @@ export function writePassedLevelExams(levels: readonly CefrLevel[]): void {
   emitChanged();
 }
 
-export function markLevelExamPassed(level: CefrLevel): CefrLevel[] {
+export async function markLevelExamPassed(
+  level: CefrLevel,
+): Promise<{ levels: CefrLevel[]; points: ExerciseCompleteOutcome }> {
   const current = readPassedLevelExams();
   if (current.includes(level)) {
-    return current;
+    return { levels: current, points: { pointsAlreadyCounted: true } };
   }
   const next = [...current, level];
   writePassedLevelExams(next);
-  awardPointsActivity("GRAMMAR_LEVEL_EXAM", `grammar:level:${level}`);
-  return next;
+  const result = await awardPointsActivityAsync(
+    "GRAMMAR_LEVEL_EXAM",
+    `grammar:level:${level}`,
+  );
+  const points: ExerciseCompleteOutcome =
+    result?.awarded && result.amount > 0
+      ? { pointsEarned: result.amount }
+      : result && !result.awarded
+        ? { pointsAlreadyCounted: true }
+        : {};
+  return { levels: next, points };
 }
 
 export function clearPassedLevelExams(): void {

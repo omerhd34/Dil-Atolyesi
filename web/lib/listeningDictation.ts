@@ -2,8 +2,11 @@ import type { ListeningExercise } from "@/data/grammar/types";
 
 export const LISTENING_DICTATION_MAX_ATTEMPTS = 3;
 
-function normalizeAnswer(value: string): string {
-  return value.trim().toLocaleLowerCase("en-US");
+export function normalizeListeningWriteAnswer(value: string): string {
+  return value
+    .trim()
+    .toLocaleLowerCase("en-US")
+    .replace(/[.!?]+$/u, "");
 }
 
 export function isListeningDictationExercise(
@@ -21,14 +24,18 @@ export function listeningDictationAccepted(
 ): string[] {
   const base = listeningDictationAnswer(exercise);
   const extras = exercise.acceptedAnswers ?? [];
-  return [...new Set([base, ...extras].map((item) => normalizeAnswer(item)))];
+  return [
+    ...new Set(
+      [base, ...extras].map((item) => normalizeListeningWriteAnswer(item)),
+    ),
+  ];
 }
 
 export function isListeningDictationCorrect(
   exercise: ListeningExercise,
   value: string,
 ): boolean {
-  const normalized = normalizeAnswer(value);
+  const normalized = normalizeListeningWriteAnswer(value);
   if (!normalized) {
     return false;
   }

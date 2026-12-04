@@ -52,14 +52,21 @@ export function markListeningListened(sectionId: string): void {
   writeRaw(next);
 }
 
-export function markListeningPracticeDone(sectionId: string): void {
+export function markListeningPracticeDone(
+  sectionId: string,
+  correctCount: number,
+): void {
   if (isListeningPracticeDone(sectionId)) {
     return;
   }
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], practiceDone: true };
   writeRaw(next);
-  awardPointsActivity("LISTENING_PRACTICE", `listening:practice:${sectionId}`);
+  awardPointsActivity(
+    "LISTENING_PRACTICE",
+    `listening:practice:${sectionId}`,
+    correctCount,
+  );
 }
 
 export function isListeningListened(sectionId: string): boolean {

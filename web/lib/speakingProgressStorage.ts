@@ -77,7 +77,10 @@ export function markSpeakingPracticeAllDone(sectionId: string): void {
   writeRaw(next);
 }
 
-export function markSpeakingPracticeDone(sectionId: string): void {
+export function markSpeakingPracticeDone(
+  sectionId: string,
+  correctCount: number,
+): void {
   if (readRaw()[sectionId]?.practiceDone === true) {
     return;
   }
@@ -88,7 +91,11 @@ export function markSpeakingPracticeDone(sectionId: string): void {
     practiceDone: true,
   };
   writeRaw(next);
-  awardPointsActivity("SPEAKING_PRACTICE", `speaking:practice:${sectionId}`);
+  awardPointsActivity(
+    "SPEAKING_PRACTICE",
+    `speaking:practice:${sectionId}`,
+    correctCount,
+  );
 }
 
 export function clearSpeakingPracticeProgress(sectionId: string): void {

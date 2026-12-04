@@ -3,7 +3,6 @@ import { getVocabularyWordById, vocabularyCategories } from "@/data/vocabulary";
 import { AppError } from "@/lib/server/AppError";
 import { getPrisma } from "@/lib/server/prisma";
 import { awardPoints } from "@/lib/server/points/service";
-import { recordStreakActivity } from "@/lib/server/streak/service";
 import { releaseLearnSelections } from "@/lib/server/vocabulary/service";
 import {
   ALLOW_EARLY_VOCABULARY_QUIZ,
@@ -50,6 +49,7 @@ export type VocabularyQuizAnswerPayload = {
   dueCount: number;
   newlyKnown: boolean;
   passed: VocabularyQuizTypeProgress;
+  xpAwarded?: number;
 };
 
 function shuffle<T>(items: T[]): T[] {
@@ -263,6 +263,7 @@ export async function answerVocabularyQuizQuestion(
   let passed = toPassed(existing);
   let newlyKnown = false;
   let status: "KNOWN" | "LEARNING" = "LEARNING";
+  let xpAwarded: number | undefined;
 
   if (correct) {
     const newlyPassedType = !passed[quizType];
@@ -275,11 +276,15 @@ export async function answerVocabularyQuizQuestion(
     status = "LEARNING";
 
     if (newlyPassedType) {
-      await awardPoints(
+      const xpResult = await awardPoints(
         userId,
         "VOCABULARY_QUIZ_ANSWER",
         `vocab:quiz:${wordId}:${quizType}`,
+        1,
       );
+      if (xpResult.awarded) {
+        xpAwarded = xpResult.amount;
+      }
     }
 
     await prisma.userVocabularyWord.update({
@@ -306,13 +311,14 @@ export async function answerVocabularyQuizQuestion(
     dueCount: quiz.dueCount,
     newlyKnown,
     passed,
+    ...(xpAwarded !== undefined ? { xpAwarded } : {}),
   };
 }
 
 export async function completeVocabularyQuiz(
   userId: string,
   wordIds: string[],
-): Promise<{ knownCount: number }> {
+): Promise<{ knownCount: number; xpAwarded?: number }> {
   const uniqueIds = [...new Set(wordIds)];
   if (uniqueIds.length === 0) {
     return { knownCount: 0 };
@@ -345,10 +351,8 @@ export async function completeVocabularyQuiz(
     },
   });
   await releaseLearnSelections(userId, rows.length);
-  await recordStreakActivity(userId);
 
-  const sourceKey = `vocab:quiz-complete:${uniqueIds.slice().sort().join(",")}`;
-  await awardPoints(userId, "VOCABULARY_QUIZ_COMPLETE", sourceKey);
-
-  return { knownCount: rows.length };
+  return {
+    knownCount: rows.length,
+  };
 }
