@@ -17,7 +17,7 @@ export const topicContent24: TopicContent = {
         paragraphs: [
           "**\\Would like\\** «… istiyorum / … isterim» anlamında **kibar** bir istek kurar; doğrudan **\\I want\\** yerine sosyal ortamlarda daha yaygındır. Yapı: **özne + would like + isim** veya **özne + would like + to + V1**: **\\I'd like a coffee.\\** **\\She'd like to travel.\\**",
           "Kısaltmalar konuşmada sık: **\\I'd\\**, **\\you'd\\**, **\\he'd\\**. Olumsuz **\\wouldn't like\\**, soru **\\Would you like…?\\** — teklif ve davet için ideal: **\\Would you like some tea?\\**",
-          "**\\Want\\** daha doğrudan ve gündelik; **\\would like\\** aynı bağlamda yumuşatır. A1’de ikisini de tanı; restoran diyaloglarında **\\would like\\** tercih et.",
+          "**\\Want\\** daha doğrudan ve gündelik; **\\would like\\** aynı bağlamda yumuşatır. A1'de ikisini de tanı; restoran diyaloglarında **\\would like\\** tercih et.",
           "Kendi sipariş listeni İngilizce kur: **\\I'd like the soup and a glass of water, please.\\**",
         ],
         examplesTitle: "Would like",

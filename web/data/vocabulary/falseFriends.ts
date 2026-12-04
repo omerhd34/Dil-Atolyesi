@@ -146,7 +146,7 @@ export const falseFriends: FalseFriendEntry[] = [
     confusedSpeak: "atama",
     confusedSpeakLang: "tr-TR",
     trapNoteTr: "İşe atama için position / hiring.",
-    exampleEn: "I have a doctor’s appointment at ten.",
+    exampleEn: "I have a doctor's appointment at ten.",
     exampleTr: "Saat onda doktor randevum var.",
   },
   {

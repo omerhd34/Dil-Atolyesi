@@ -17,7 +17,7 @@ export const topicContent29: TopicContent = {
         paragraphs: [
           "Durum fiilleri **süregelen durum** anlatır; fiziksel hareket değil zihinsel veya duygusal hâl vurgular. **\\Know\\**, **\\like\\**, **\\believe\\**, **\\understand\\**, **\\want\\**, **\\need\\** bu grupta sık görülür.",
           "Bu fiiller genelde **şimdiki zamanda \\-ing\\ almaz**: **\\I know the answer.\\** ( **\\I am knowing\\** yanlış). Durum geçici değilse **Present Simple** kullan: **\\I like chocolate.\\**",
-          "Konuşmada bazı fiiller geçici davranış için **\\-ing\\** alabilir (**\\I'm having\\** lunch = yemek yiyor); A2’de kuralı basit tut: duygu/düşünce listesinde **\\-ing\\** kullanma.",
+          "Konuşmada bazı fiiller geçici davranış için **\\-ing\\** alabilir (**\\I'm having\\** lunch = yemek yiyor); A2'de kuralı basit tut: duygu/düşünce listesinde **\\-ing\\** kullanma.",
           "Cümle kurarken fiilin «hareket mi durum mu?» diye sor. Durumsa **V1 / Simple**, hareketse **Continuous** düşün.",
         ],
         examplesTitle: "Durum fiilleri",

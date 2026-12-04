@@ -16,7 +16,7 @@ export const topicContent13: TopicContent = {
         titleEn: "Prepositions of Time",
         paragraphs: [
           "Zaman edatları bir olayın **ne zaman** veya **ne kadar süreyle** olduğunu isim veya zaman ifadesine bağlar. Yer edatlarına benzer şekilde İngilizcede **\\in\\**, **\\on\\**, **\\at\\** üçlüsü zaman için de farklı ölçekler seçer.",
-          "**\\In\\** ay, yıl, mevsim ve günün bir bölümü için: **\\in May\\**, **\\in 2024\\**, **\\in the morning\\**. **\\On\\** belirli gün ve tarihler için: **\\on Monday\\**, **\\on 12 June\\**. **\\At\\** saat ve kısa zaman dilimleri için: **\\at 9 o'clock\\**, **\\at night\\**, **\\at the weekend\\** (BrE; AmE’de **\\on the weekend\\** da yaygındır).",
+          "**\\In\\** ay, yıl, mevsim ve günün bir bölümü için: **\\in May\\**, **\\in 2024\\**, **\\in the morning\\**. **\\On\\** belirli gün ve tarihler için: **\\on Monday\\**, **\\on 12 June\\**. **\\At\\** saat ve kısa zaman dilimleri için: **\\at 9 o'clock\\**, **\\at night\\**, **\\at the weekend\\** (BrE; AmE'de **\\on the weekend\\** da yaygındır).",
           "**\\For\\** süre boyunca anlatır: **\\for two hours\\**, **\\for a week\\**. **\\Since\\** belirli bir başlangıç noktasından bu yana: **\\since 2020\\**, **\\since Monday\\**. **\\Until\\** «…-e kadar»: **\\until Friday\\**. **\\From … to …\\** başlangıç ve bitişi birlikte verir: **\\from 9 to 5\\**.",
           "Takvimine bakarak kendi haftanı anlatmayı dene: hangi gün **\\on\\**, hangi saat **\\at\\**, hangi ay **\\in\\** ile gider? Karttaki örnekleri günlük planına uyarlamak hatırlamayı kolaylaştırır.",
         ],

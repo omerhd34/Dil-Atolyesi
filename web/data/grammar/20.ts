@@ -17,7 +17,7 @@ export const topicContent20: TopicContent = {
         paragraphs: [
           "Sıfatlar isimleri **nitelendirir**; boyut, duygu, yaş, renk gibi özellikler verir. İngilizcede sıfat çoğu zaman isimden **hemen önce** gelir: **\\a big house\\**, **\\happy children\\**. **\\To be\\** ile de kullanılır: **\\The house is big.\\**",
           "Temel karşıt çiftler: **\\big\\** / **\\small\\**, **\\old\\** / **\\new\\**, **\\happy\\** / **\\sad\\**. Sıfat tekil ve çoğul isimle **aynı** kalır; çoğul eki sıfata eklenmez: **\\big cars\\** ( **\\bigs car\\** değil).",
-          "Birden fazla sıfat bir arada kullanıldığında İngilizcede **belirli bir sıra** vardır; A1’de yaygın düzen: **boyut → yaş / görünüm → renk → isim**: **\\a small old red car\\**. Türkçe sırası farklı olabilir; İngilizceyi ezber kalıp olarak dinle.",
+          "Birden fazla sıfat bir arada kullanıldığında İngilizcede **belirli bir sıra** vardır; A1'de yaygın düzen: **boyut → yaş / görünüm → renk → isim**: **\\a small old red car\\**. Türkçe sırası farklı olabilir; İngilizceyi ezber kalıp olarak dinle.",
           "Önce ismi düşün, sonra onu tanımlayan bir veya iki sıfat ekle. Çevrendeki nesneleri (**\\my new phone\\**, **\\an old book\\**) tarif ederek pekiştir.",
         ],
         examplesTitle: "Sıfatlar",

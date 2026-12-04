@@ -17,7 +17,7 @@ export const topicContent15: TopicContent = {
         paragraphs: [
           "**\\Can\\** ve **\\can't\\** yardımcı fiil gibi çekimlenir: tüm öznelerle **\\can\\** aynı kalır; olumsuz **\\cannot\\** / **\\can't\\**, soruda **\\Can\\** başa gelir. Arkasından **mastar (V1)** gelir: **\\I can swim.\\** — Yüzebilirim.",
           "**\\Can\\** iki ana anlam taşır: **yetenek** (şu an yapabilmek) ve **izin** (yapmana izin var). **\\Nisa can speak English.\\** yetenek; **\\You can leave now.\\** izin. **\\Can't\\** karşıtı: **\\I can't drive.\\** — Araba kullanamam.",
-          "İzin istemek için **\\Can I…?\\** kullanılır: **\\Can I open the window?\\** Kibar cevap: **\\Yes, you can.\\** / **\\No, you can't.\\** veya **\\Of course.\\** **\\Could I…?\\** daha kibar (ileri seviye); A1’de **\\Can I…?\\** yeterlidir.",
+          "İzin istemek için **\\Can I…?\\** kullanılır: **\\Can I open the window?\\** Kibar cevap: **\\Yes, you can.\\** / **\\No, you can't.\\** veya **\\Of course.\\** **\\Could I…?\\** daha kibar (ileri seviye); A1'de **\\Can I…?\\** yeterlidir.",
           "**\\Can\\** geçmiş zaman değildir; geçmiş yetenek için ileride **\\could\\** görürsün. Bu derste yalnızca şimdiki yetenek ve izin odaklı kal. Karttaki cümleleri kendi becerilerinle değiştir.",
         ],
         examplesTitle: "Can / Can't",

@@ -82,7 +82,7 @@ export const A1_ANAGRAM_QUESTIONS: SpeakingAnagramQuestion[] = [
     id: "anagram-6",
     hint: "Gitmek istediğin bir ülkeyi anlat.",
     speakWhenDone: "I want to visit Japan someday",
-    speakWhenDoneTr: "Bir gün Japonya’yı ziyaret etmek istiyorum.",
+    speakWhenDoneTr: "Bir gün Japonya'yı ziyaret etmek istiyorum.",
     words: [
       { answer: "i", letters: ["i"] },
       { answer: "want", letters: ["t", "n", "a", "w"] },

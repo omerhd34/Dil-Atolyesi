@@ -17,7 +17,7 @@ export const topicContent21: TopicContent = {
         paragraphs: [
           "Zarflar fiilleri, sıfatları veya başka zarfları **nitelendirir**. Sıfat isimden önce gelirken, durum zarfı çoğu zaman **fiilden hemen sonra** gelir: **\\Nisa speaks slowly.\\** — Yavaş konuşur.",
           "Birçok zarf **sıfat + -ly** ile türetilir: **\\quick → quickly\\**, **\\slow → slowly\\**. **\\Good\\** ve **\\bad\\** sıfatlarından **\\goodly\\** değil **\\well\\** ve **\\badly\\** gelir; bunlar düzensiz çift olarak ezberlenir.",
-          "Sıklık zarfları (**\\always\\**, **\\never\\**…) ayrı bir gruptur; bu derste **nasıl / ne kadar iyi** anlatan zarflara odaklan. Yer zarfları da vardır (**\\here\\**, **\\there\\**) — A1’de temel fiil zarflarıyla başla.",
+          "Sıklık zarfları (**\\always\\**, **\\never\\**…) ayrı bir gruptur; bu derste **nasıl / ne kadar iyi** anlatan zarflara odaklan. Yer zarfları da vardır (**\\here\\**, **\\there\\**) — A1'de temel fiil zarflarıyla başla.",
           "Cümlede fiilden sonra **\\-ly\\** ekli kelime arıyor musun diye kontrol et. Kendi hobini tarif et: **\\I play football well.\\**",
         ],
         examplesTitle: "Zarflar",

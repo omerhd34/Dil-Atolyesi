@@ -16,7 +16,7 @@ export const topicContent28: TopicContent = {
         titleEn: "Present Simple vs. Present Continuous",
         paragraphs: [
           "**Present Simple** düzenli tekrar, alışkanlık ve genel doğrular: **\\I drink tea every morning.\\** **Present Continuous** konuşma anındaki eylem: **\\I'm drinking tea now.\\**",
-          "**\\Always\\** çoğu zaman geniş zamanla gelir; şimdiki zamanla birleşince «sürekli oluyor, can sıkıcı» nuansı verebilir (**\\He's always complaining.\\** — ileri nüans). A1–A2’de önce temel ayrımı öğren.",
+          "**\\Always\\** çoğu zaman geniş zamanla gelir; şimdiki zamanla birleşince «sürekli oluyor, can sıkıcı» nuansı verebilir (**\\He's always complaining.\\** — ileri nüans). A1–A2'de önce temel ayrımı öğren.",
           "Zaman ipuçları: **\\every day\\**, **\\usually\\** → geniş zaman; **\\now\\**, **\\at the moment\\** → şimdiki zaman. «Bugün» bağlama göre her iki zaman da olabilir; cümledeki diğer kelimelere bak.",
           "Aynı fiille iki cümle yaz: biri alışkanlık, biri şu an. Sesli okuyup farkı hisset.",
         ],

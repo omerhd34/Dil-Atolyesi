@@ -15,7 +15,7 @@ export const topicContent26: TopicContent = {
         title: "Fiillerin Temel Biçimleri",
         titleEn: "Basic Verb Forms",
         paragraphs: [
-          "Çoğu İngilizce fiil üç ana yüzey taşır: **\\V1\\** (mastar / geniş zaman çekimi), **\\V2\\** (geçmiş zaman), **\\V3\\** (past participle — perfect ve pasif için; A1’de tanı). Örnek: **\\work – worked – worked\\**.",
+          "Çoğu İngilizce fiil üç ana yüzey taşır: **\\V1\\** (mastar / geniş zaman çekimi), **\\V2\\** (geçmiş zaman), **\\V3\\** (past participle — perfect ve pasif için; A1'de tanı). Örnek: **\\work – worked – worked\\**.",
           "Düzenli fiillerde **\\V2\\** ve **\\V3\\** aynıdır ve **\\-ed\\** ile oluşur: **\\play → played\\**. Düzensizlerde üçüncü sütun ezberlenir: **\\go → went → gone\\**, **\\see → saw → seen\\**. Sözlük ve kartlarda bu üçlü birlikte verilir.",
           "**\\Base form\\** = V1 = mastar. **\\Past simple\\** formu geçmiş anlatır (**\\I worked yesterday.\\**). **\\Past participle\\** şimdilik şekil olarak tanınır; anlamı ileri zamanlarda açılır.",
           "Günlük beş fiil seç; üç sütunlu tablo yap. Düzenli ve düzensiz karışık olsun. Seslendirerek **\\V2\\** biçimini oturt.",
