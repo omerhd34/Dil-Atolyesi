@@ -94,46 +94,45 @@ export function SpeakingExerciseTypePicker({
 
           return (
             <li key={part}>
-              <Button variant="unstyled"
+              <Button
+                variant="unstyled"
                 type="button"
                 onClick={() => onSelect(part)}
                 className={cn(
-                  "flex h-full w-full cursor-pointer flex-col gap-3 rounded-xl border p-4 text-left transition-colors",
+                  "relative flex h-full w-full cursor-pointer flex-col items-stretch justify-start gap-3 rounded-xl border p-4 text-left transition-colors",
                   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500/40",
                   done
                     ? "border-emerald-500/50 bg-emerald-500/10 hover:border-emerald-500/70 hover:bg-emerald-500/15 dark:bg-emerald-950/30"
                     : "border-border bg-background/50 hover:border-sky-500/70 hover:bg-sky-500/5 dark:bg-brand-950/40",
                 )}
               >
-                <span className="flex items-start justify-between gap-2">
-                  <span
-                    className={cn(
-                      "inline-flex size-10 items-center justify-center rounded-lg",
-                      done
-                        ? "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300"
-                        : "bg-sky-500/10 text-sky-700 dark:text-sky-300",
-                    )}
-                  >
-                    {done ? (
-                      <CheckCircle2 className="size-5" aria-hidden />
-                    ) : (
-                      <Icon className="size-5" aria-hidden />
-                    )}
-                  </span>
-                  <Badge
-                    variant="outline"
-                    aria-label={t("typeProgressAria", { percent })}
-                    className={cn(
-                      "tabular-nums",
-                      done
-                        ? "border-emerald-500/40 text-emerald-700 dark:text-emerald-300"
-                        : percent > 0
-                          ? "border-sky-500/40 text-sky-700 dark:text-sky-300"
-                          : "text-brand-500 dark:text-brand-400",
-                    )}
-                  >
-                    {t("typeProgressBadge", { percent })}
-                  </Badge>
+                <Badge
+                  variant="outline"
+                  aria-label={t("typeProgressAria", { percent })}
+                  className={cn(
+                    "absolute top-4 right-4 z-[1] tabular-nums",
+                    done
+                      ? "border-emerald-500/40 text-emerald-700 dark:text-emerald-300"
+                      : percent > 0
+                        ? "border-sky-500/40 text-sky-700 dark:text-sky-300"
+                        : "text-brand-500 dark:text-brand-400",
+                  )}
+                >
+                  {t("typeProgressBadge", { percent })}
+                </Badge>
+                <span
+                  className={cn(
+                    "inline-flex size-10 items-center justify-center rounded-lg",
+                    done
+                      ? "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300"
+                      : "bg-sky-500/10 text-sky-700 dark:text-sky-300",
+                  )}
+                >
+                  {done ? (
+                    <CheckCircle2 className="size-5" aria-hidden />
+                  ) : (
+                    <Icon className="size-5" aria-hidden />
+                  )}
                 </span>
                 <span className="space-y-1">
                   <span className="block font-display text-base font-semibold text-brand-950 dark:text-brand-100">

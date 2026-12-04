@@ -101,11 +101,12 @@ export function TenseTimelineExplorer({
                             : TENSE_PICKER_IDLE_CLASS,
                         )}
                       >
-                        <Button variant="unstyled"
+                        <Button
+                          variant="unstyled"
                           type="button"
                           role="radio"
                           aria-checked={active}
-                          className="w-full cursor-pointer px-2.5 pt-2 pb-2 text-left focus-visible:outline-none"
+                          className="flex w-full cursor-pointer flex-col items-stretch px-2.5 pt-2 pb-2 text-left focus-visible:outline-none"
                           onClick={() => onSelectSlug(tense.slug)}
                         >
                           <span className="block text-xs leading-snug font-medium text-foreground">
@@ -124,7 +125,7 @@ export function TenseTimelineExplorer({
                         </Button>
                         <SpeakEnglishTitleButton
                           text={optionEnglish}
-                          className="absolute top-1/2 right-0.5 z-[2] -translate-y-1/2"
+                          className="absolute top-2 right-0.5 z-[2]"
                           iconClassName="size-3.5"
                         />
                       </div>

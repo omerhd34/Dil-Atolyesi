@@ -81,12 +81,13 @@ export function VocabularyQuizTypePicker({
 
           return (
             <li key={type}>
-              <Button variant="unstyled"
+              <Button
+                variant="unstyled"
                 type="button"
                 disabled={disabled}
                 onClick={() => onSelect(type)}
                 className={cn(
-                  "flex h-full w-full flex-col gap-3 rounded-xl border p-4 text-left transition-colors",
+                  "flex h-full w-full flex-col items-stretch justify-start gap-3 rounded-xl border p-4 text-left transition-colors",
                   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500/40",
                   disabled
                     ? "cursor-not-allowed border-border/60 bg-brand-100/50 opacity-60 dark:bg-brand-900/30"
