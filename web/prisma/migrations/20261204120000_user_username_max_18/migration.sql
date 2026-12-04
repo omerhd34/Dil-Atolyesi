@@ -1,0 +1,2 @@
+-- AlterTable
+ALTER TABLE `User` MODIFY COLUMN `username` VARCHAR(18) NULL;
