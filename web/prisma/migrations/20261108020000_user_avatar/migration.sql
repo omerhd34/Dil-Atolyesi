@@ -1,3 +1,3 @@
-ALTER TABLE `user`
+ALTER TABLE `User`
     ADD COLUMN `avatarData` LONGBLOB NULL,
     ADD COLUMN `avatarMimeType` VARCHAR(64) NULL;

@@ -1,8 +1,8 @@
-ALTER TABLE `user`
+ALTER TABLE `User`
     ADD COLUMN `vocabularyLearnLastSelectedAt` DATETIME(3) NULL,
     ADD COLUMN `vocabularyLearnLastUnlockedAt` DATETIME(3) NULL;
 
-UPDATE `user` AS u
+UPDATE `User` AS u
 SET `vocabularyLearnLastSelectedAt` = (
     SELECT MAX(w.`statusSetAt`)
     FROM `UserVocabularyWord` AS w
