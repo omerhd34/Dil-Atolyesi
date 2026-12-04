@@ -2,7 +2,7 @@ import { readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { PrismaMariaDb } from "@prisma/adapter-mariadb";
 import { PrismaClient } from "@prisma/client";
-import mariadb, { type Pool } from "mariadb";
+import type { PoolConfig } from "mariadb";
 import {
   isDatabaseConnectionError,
   resolveDatabaseConnection,
@@ -13,7 +13,6 @@ const isProduction = process.env.NODE_ENV === "production";
 
 const globalForPrisma = globalThis as unknown as {
   prisma?: PrismaClient;
-  mariadbPool?: Pool;
   prismaResetting?: Promise<void>;
   prismaSchemaFingerprint?: string;
 };
@@ -57,11 +56,11 @@ function invalidatePrismaClientIfSchemaChanged(): void {
   globalForPrisma.prismaSchemaFingerprint = fingerprint;
 }
 
-function createPool(): Pool {
+function createMariaDbPoolConfig(): PoolConfig {
   const connection = resolveDatabaseConnection();
   const useSsl = process.env.DATABASE_SSL === "true";
 
-  return mariadb.createPool({
+  return {
     host: resolveDatabaseHost(connection.host),
     port: connection.port,
     user: connection.user,
@@ -74,26 +73,20 @@ function createPool(): Pool {
     resetAfterUse: true,
     allowPublicKeyRetrieval: true,
     ...(useSsl ? { ssl: { rejectUnauthorized: true } } : {}),
-  });
+  };
 }
 
-function createPrismaClient(pool: Pool): PrismaClient {
+function createPrismaClient(): PrismaClient {
   return new PrismaClient({
-    adapter: new PrismaMariaDb(pool, {
-      disposeExternalPool: false,
-    }),
+    adapter: new PrismaMariaDb(createMariaDbPoolConfig()),
   });
 }
 
 function ensurePrismaClient(): PrismaClient {
   invalidatePrismaClientIfSchemaChanged();
 
-  if (!globalForPrisma.mariadbPool) {
-    globalForPrisma.mariadbPool = createPool();
-  }
-
   if (!globalForPrisma.prisma) {
-    globalForPrisma.prisma = createPrismaClient(globalForPrisma.mariadbPool);
+    globalForPrisma.prisma = createPrismaClient();
   }
 
   return globalForPrisma.prisma;
@@ -156,16 +149,10 @@ export async function resetPrisma(): Promise<void> {
 
   globalForPrisma.prismaResetting = (async () => {
     const client = globalForPrisma.prisma;
-    const pool = globalForPrisma.mariadbPool;
     globalForPrisma.prisma = undefined;
-    globalForPrisma.mariadbPool = undefined;
 
     try {
       await client?.$disconnect();
-    } catch {}
-
-    try {
-      await pool?.end();
     } catch {}
   })();
 

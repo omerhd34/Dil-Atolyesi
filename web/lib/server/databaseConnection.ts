@@ -66,6 +66,11 @@ export function resolveDatabaseConnection(): ResolvedDatabaseConnection {
 }
 
 export function resolveDatabaseHost(host: string): string {
+  const remoteOverride = process.env.DATABASE_REMOTE_HOST?.trim();
+  if (remoteOverride) {
+    return remoteOverride;
+  }
+
   if (host === "localhost" || host === "::1") {
     return "127.0.0.1";
   }
