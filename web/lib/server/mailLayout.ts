@@ -1,4 +1,5 @@
 import { BRAND_NAME } from "@/lib/brand";
+import { serverT } from "@/lib/server/serverMessages";
 
 export const BRAND_LOGO_CID = "brand-logo";
 
@@ -69,7 +70,7 @@ export function buildTransactionalEmailHtml(
     ? `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 8px;background:${COLORS.linkBoxBg};border:1px solid ${COLORS.cardBorder};border-radius:12px;">
         <tr>
           <td style="padding:14px 16px;">
-            <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:${COLORS.muted};">Buton çalışmazsa bu bağlantıyı tarayıcına yapıştır:</p>
+            <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:${COLORS.muted};">${serverT("mail.layout.linkFallback")}</p>
             <p style="margin:0;font-size:12px;line-height:1.5;word-break:break-all;"><a href="${actionUrl}" style="color:${COLORS.brand};text-decoration:underline;">${actionUrl}</a></p>
           </td>
         </tr>
@@ -102,7 +103,7 @@ export function buildTransactionalEmailHtml(
                           </td>
                           <td style="padding-left:12px;vertical-align:middle;">
                             <p style="margin:0;font-size:18px;font-weight:700;color:#f8fafc;letter-spacing:-0.02em;">${BRAND_NAME}</p>
-                            <p style="margin:4px 0 0;font-size:12px;color:#c7d4ea;">İngilizce öğrenme atölyesi</p>
+                            <p style="margin:4px 0 0;font-size:12px;color:#c7d4ea;">${serverT("mail.layout.tagline")}</p>
                           </td>
                         </tr>
                       </table>

@@ -6,10 +6,17 @@ import {
   buildTransactionalEmailHtml,
 } from "@/lib/server/mailLayout";
 import { getMailEnv } from "@/lib/server/env";
+import { serverT } from "@/lib/server/serverMessages";
 
 function brandLogoAttachmentPath(): string {
   const relative = BRAND_ICON_SRC.replace(/^\//, "");
   return path.join(process.cwd(), "public", relative);
+}
+
+function mailGreeting(name: string | null): string {
+  return name
+    ? serverT("mail.greetingNamed", { name })
+    : serverT("mail.greeting");
 }
 
 type SendMailInput = {
@@ -52,31 +59,29 @@ export function buildVerificationEmail(params: {
   name: string | null;
   verifyUrl: string;
 }): { subject: string; html: string; text: string } {
-  const greeting = params.name ? `Merhaba ${params.name},` : "Merhaba,";
-  const subject = `${BRAND_NAME} — Hesabını doğrula`;
+  const greeting = mailGreeting(params.name);
+  const subject = serverT("mail.verification.subject", { brand: BRAND_NAME });
   const text = [
     greeting,
     "",
-    `${BRAND_NAME} hesabını etkinleştirmek için aşağıdaki bağlantıya tıkla. Hesabın açılacak ve otomatik giriş yapılacak:`,
+    serverT("mail.verification.textIntro", { brand: BRAND_NAME }),
     params.verifyUrl,
     "",
-    "Bu bağlantı 24 saat geçerlidir. Sen kayıt olmadıysan bu e-postayı yok sayabilirsin.",
+    serverT("mail.verification.textNote"),
   ].join("\n");
 
   const html = buildTransactionalEmailHtml({
-    preheader: "Hesabını etkinleştirmek için doğrulama bağlantısına tıkla.",
-    eyebrow: "Hesap doğrulama",
-    heading: "Hesabını doğrula",
+    preheader: serverT("mail.verification.preheader"),
+    eyebrow: serverT("mail.verification.eyebrow"),
+    heading: serverT("mail.verification.heading"),
     greeting,
-    paragraphs: [
-      "Kayıt işlemini tamamlamak için aşağıdaki butona tıkla. Hesabın etkinleşecek ve otomatik olarak giriş yapacaksın.",
-    ],
+    paragraphs: [serverT("mail.verification.paragraph")],
     actionUrl: params.verifyUrl,
-    buttonLabel: "Hesabı etkinleştir",
+    buttonLabel: serverT("mail.verification.button"),
     linkFallback: true,
     footerNotes: [
-      "Bu bağlantı 24 saat geçerlidir.",
-      "Sen kayıt olmadıysan bu e-postayı yok sayabilirsin.",
+      serverT("mail.verification.footerExpiry"),
+      serverT("mail.verification.footerIgnore"),
     ],
   });
 
@@ -91,40 +96,20 @@ export function buildReminderEmail(params: {
   actionUrl: string;
   wordCount?: number;
 }): { subject: string; html: string; text: string } {
-  const greeting = params.name ? `Merhaba ${params.name},` : "Merhaba,";
-  const settingsHint = "Bildirim ayarlarını hesap ayarlarından kapatabilirsin.";
+  const greeting = mailGreeting(params.name);
+  const settingsHint = serverT("mail.reminder.settingsHint");
 
-  if (params.kind === "quiz_ready") {
-    const count = params.wordCount ?? 1;
-    const subject = `${BRAND_NAME} — Süre doldu, sınav hazır`;
-    const heading = "Süre doldu, sınav hazır";
-    const lead = `${count} kelimenin çalışma süresi bitti. Sınava girebilirsin.`;
-    const buttonLabel = "Sınava git";
+  const isQuizReady = params.kind === "quiz_ready";
+  const key = isQuizReady
+    ? "mail.reminder.quizReady"
+    : "mail.reminder.learnMissedDay";
 
-    const text = [greeting, "", lead, params.actionUrl, "", settingsHint].join(
-      "\n",
-    );
-
-    const html = buildTransactionalEmailHtml({
-      preheader: lead,
-      eyebrow: "Kelime sınavı",
-      heading,
-      greeting,
-      paragraphs: [lead],
-      actionUrl: params.actionUrl,
-      buttonLabel,
-      linkFallback: true,
-      footerNotes: [settingsHint],
-    });
-
-    return { subject, html, text };
-  }
-
-  const subject = `${BRAND_NAME} — Bir gündür kelime seçilmedi.`;
-  const heading = "Bir gündür kelime seçilmedi.";
-  const lead =
-    "Yeni kelime seçmeden bir gün geçti. Çalışmaya devam etmek için kelime seç.";
-  const buttonLabel = "Kelime seç";
+  const subject = serverT(`${key}.subject`, { brand: BRAND_NAME });
+  const heading = serverT(`${key}.heading`);
+  const lead = isQuizReady
+    ? serverT(`${key}.lead`, { count: params.wordCount ?? 1 })
+    : serverT(`${key}.lead`);
+  const buttonLabel = serverT(`${key}.button`);
 
   const text = [greeting, "", lead, params.actionUrl, "", settingsHint].join(
     "\n",
@@ -132,7 +117,7 @@ export function buildReminderEmail(params: {
 
   const html = buildTransactionalEmailHtml({
     preheader: lead,
-    eyebrow: "Öğrenme hatırlatması",
+    eyebrow: serverT(`${key}.eyebrow`),
     heading,
     greeting,
     paragraphs: [lead],
@@ -149,31 +134,29 @@ export function buildPasswordResetEmail(params: {
   name: string | null;
   resetUrl: string;
 }): { subject: string; html: string; text: string } {
-  const greeting = params.name ? `Merhaba ${params.name},` : "Merhaba,";
-  const subject = `${BRAND_NAME} — Şifre sıfırlama bağlantısı`;
+  const greeting = mailGreeting(params.name);
+  const subject = serverT("mail.passwordReset.subject", { brand: BRAND_NAME });
   const text = [
     greeting,
     "",
-    `${BRAND_NAME} hesabının şifresini sıfırlamak için aşağıdaki bağlantıya tıkla:`,
+    serverT("mail.passwordReset.textIntro", { brand: BRAND_NAME }),
     params.resetUrl,
     "",
-    "Bu bağlantı 1 saat geçerlidir. Şifre sıfırlama talebinde bulunmadıysan bu e-postayı yok sayabilirsin.",
+    serverT("mail.passwordReset.textNote"),
   ].join("\n");
 
   const html = buildTransactionalEmailHtml({
-    preheader: "Şifreni sıfırlamak için bağlantıya tıkla.",
-    eyebrow: "Güvenlik",
-    heading: "Şifreni sıfırla",
+    preheader: serverT("mail.passwordReset.preheader"),
+    eyebrow: serverT("mail.passwordReset.eyebrow"),
+    heading: serverT("mail.passwordReset.heading"),
     greeting,
-    paragraphs: [
-      "Hesabın için şifre sıfırlama talebi aldık. Yeni şifreni belirlemek için aşağıdaki butona tıkla.",
-    ],
+    paragraphs: [serverT("mail.passwordReset.paragraph")],
     actionUrl: params.resetUrl,
-    buttonLabel: "Şifremi sıfırla",
+    buttonLabel: serverT("mail.passwordReset.button"),
     linkFallback: true,
     footerNotes: [
-      "Bu bağlantı 1 saat geçerlidir.",
-      "Şifre sıfırlama talebinde bulunmadıysan bu e-postayı yok sayabilirsin.",
+      serverT("mail.passwordReset.footerExpiry"),
+      serverT("mail.passwordReset.footerIgnore"),
     ],
   });
 
