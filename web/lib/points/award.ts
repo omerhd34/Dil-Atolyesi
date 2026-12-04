@@ -1,3 +1,4 @@
+import { showXpReward } from "@/lib/points/showXpReward";
 import type { PointsEventReason } from "@/lib/points/reasons";
 
 export type AwardPointsActivityResult = {
@@ -7,9 +8,16 @@ export type AwardPointsActivityResult = {
 
 let awardChain: Promise<void> = Promise.resolve();
 
+export type AwardPointsActivityOptions = {
+  showXpOverlay?: boolean;
+};
+
 export async function awardPointsActivityAsync(
   reason: PointsEventReason,
   sourceKey: string,
+  correctCount?: number,
+  exerciseType?: string,
+  options?: AwardPointsActivityOptions,
 ): Promise<AwardPointsActivityResult | null> {
   if (typeof window === "undefined") {
     return null;
@@ -29,12 +37,23 @@ export async function awardPointsActivityAsync(
         {
           method: "POST",
           accessToken: token,
-          body: { reason, sourceKey },
+          body: {
+            reason,
+            sourceKey,
+            ...(correctCount !== undefined ? { correctCount } : {}),
+            ...(exerciseType ? { exerciseType } : {}),
+          },
         },
       );
       const { usePointsStore } = await import("@/store/pointsStore");
       if (data.awarded) {
+        if (options?.showXpOverlay !== false) {
+          showXpReward(data.amount);
+        }
+        usePointsStore.getState().applyXpDelta(data.amount);
         void usePointsStore.getState().fetchPoints({ force: true });
+        const { useStreakStore } = await import("@/store/streakStore");
+        void useStreakStore.getState().fetchStreak({ force: true });
       }
       return data;
     } catch {
@@ -50,6 +69,15 @@ export async function awardPointsActivityAsync(
 export function awardPointsActivity(
   reason: PointsEventReason,
   sourceKey: string,
+  correctCount?: number,
+  exerciseType?: string,
+  options?: AwardPointsActivityOptions,
 ): void {
-  void awardPointsActivityAsync(reason, sourceKey);
+  void awardPointsActivityAsync(
+    reason,
+    sourceKey,
+    correctCount,
+    exerciseType,
+    options,
+  );
 }

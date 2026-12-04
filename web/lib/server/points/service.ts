@@ -1,6 +1,11 @@
 import { Prisma } from "@prisma/client";
-import { POINTS_AMOUNTS, type PointsEventReason } from "@/lib/points/reasons";
+import {
+  isPointsReasonEligibleForStreak,
+  type PointsEventReason,
+} from "@/lib/points/reasons";
+import { resolvePointsAmount } from "@/lib/points/xpAmounts";
 import { getPrisma } from "@/lib/server/prisma";
+import { recordStreakActivity } from "@/lib/server/streak/service";
 import {
   getStartOfDayForPoints,
   getStartOfMonthInTimeZone,
@@ -23,8 +28,10 @@ export async function awardPoints(
   userId: string,
   reason: PointsEventReason,
   sourceKey: string,
+  correctCount?: number,
+  exerciseType?: string,
 ): Promise<AwardPointsResult> {
-  const amount = POINTS_AMOUNTS[reason];
+  const amount = resolvePointsAmount(reason, correctCount, exerciseType);
   if (amount <= 0) {
     return { awarded: false, amount: 0 };
   }
@@ -39,6 +46,9 @@ export async function awardPoints(
         sourceKey,
       },
     });
+    if (isPointsReasonEligibleForStreak(reason)) {
+      await recordStreakActivity(userId);
+    }
     return { awarded: true, amount };
   } catch (error) {
     if (

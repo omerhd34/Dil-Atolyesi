@@ -15,20 +15,30 @@ export type ExerciseOnComplete = (
 export function useExerciseCompletionPoints(onComplete?: ExerciseOnComplete) {
   const [pointsEarned, setPointsEarned] = useState<number | null>(null);
   const [pointsAlreadyCounted, setPointsAlreadyCounted] = useState(false);
+  const [pointsBelowPassThreshold, setPointsBelowPassThreshold] =
+    useState(false);
 
   const runComplete = useCallback(
     async (result: ExerciseSessionResult) => {
       setPointsEarned(null);
       setPointsAlreadyCounted(false);
+      setPointsBelowPassThreshold(false);
       const outcome = await onComplete?.(result);
       if (outcome?.pointsEarned && outcome.pointsEarned > 0) {
         setPointsEarned(outcome.pointsEarned);
       } else if (outcome?.pointsAlreadyCounted) {
         setPointsAlreadyCounted(true);
+      } else if (outcome?.pointsBelowPassThreshold) {
+        setPointsBelowPassThreshold(true);
       }
     },
     [onComplete],
   );
 
-  return { pointsEarned, pointsAlreadyCounted, runComplete };
+  return {
+    pointsEarned,
+    pointsAlreadyCounted,
+    pointsBelowPassThreshold,
+    runComplete,
+  };
 }

@@ -8,7 +8,13 @@ export async function POST(request: Request) {
     const payload = getAccessTokenPayload(request);
     const body: unknown = await request.json();
     const input = recordPointsSchema.parse(body);
-    const data = await awardPoints(payload.sub, input.reason, input.sourceKey);
+    const data = await awardPoints(
+      payload.sub,
+      input.reason,
+      input.sourceKey,
+      input.correctCount,
+      input.exerciseType,
+    );
     return jsonSuccess(data);
   } catch (error) {
     return handleRouteError(error);

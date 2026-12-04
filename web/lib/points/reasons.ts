@@ -1,5 +1,6 @@
 export const POINTS_EVENT_REASONS = [
   "VOCABULARY_LEARN",
+  "VOCABULARY_WORDS_TIME",
   "VOCABULARY_QUIZ_ANSWER",
   "VOCABULARY_QUIZ_COMPLETE",
   "VOCABULARY_CATEGORY_EXERCISE",
@@ -16,18 +17,11 @@ export const POINTS_EVENT_REASONS = [
 
 export type PointsEventReason = (typeof POINTS_EVENT_REASONS)[number];
 
-export const POINTS_AMOUNTS: Record<PointsEventReason, number> = {
-  VOCABULARY_LEARN: 5,
-  VOCABULARY_QUIZ_ANSWER: 3,
-  VOCABULARY_QUIZ_COMPLETE: 15,
-  VOCABULARY_CATEGORY_EXERCISE: 12,
-  GRAMMAR_LESSON_TIME: 8,
-  GRAMMAR_EXERCISE: 12,
-  GRAMMAR_TOPIC_EXAM: 25,
-  GRAMMAR_LEVEL_EXAM: 50,
-  READING_PRACTICE: 10,
-  READING_EXAM: 20,
-  LISTENING_PRACTICE: 10,
-  WRITING_PRACTICE: 10,
-  SPEAKING_PRACTICE: 10,
-};
+export const POINTS_REASONS_EXCLUDED_FROM_STREAK: readonly PointsEventReason[] =
+  [];
+
+export function isPointsReasonEligibleForStreak(
+  reason: PointsEventReason,
+): boolean {
+  return !POINTS_REASONS_EXCLUDED_FROM_STREAK.includes(reason);
+}
