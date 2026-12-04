@@ -18,8 +18,8 @@ export const NOTIFICATION_PREFERENCES_CHANGED_EVENT = clientStorageEvent(
 export const DEFAULT_NOTIFICATION_PREFERENCES: NotificationPreferences = {
   quizReady: true,
   learnMissedDay: true,
-  emailNotify: false,
-  browserPush: false,
+  emailNotify: true,
+  browserPush: true,
 };
 
 function canUseStorage(): boolean {
