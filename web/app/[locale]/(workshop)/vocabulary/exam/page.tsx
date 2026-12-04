@@ -22,7 +22,7 @@ export default async function VocabularyQuizPage({ params }: PageProps) {
   const t = await getTranslations("Vocabulary");
 
   return (
-    <div className="mx-auto w-full max-w-7xl space-y-8 p-4 sm:p-6 lg:p-8">
+    <div className="mx-auto w-full max-w-7xl space-y-8 px-4 pt-0 pb-4 sm:px-6 sm:pb-6 lg:px-8 lg:pb-8">
       <div className="space-y-1">
         <h1 className="font-display text-2xl font-semibold tracking-tight text-brand-950 sm:text-3xl dark:text-brand-100">
           {t("quizTitle")}

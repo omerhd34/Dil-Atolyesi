@@ -1,0 +1,8 @@
+export const workshopDetailPageClassName =
+  "mx-auto w-full max-w-7xl space-y-4 px-4 pt-0 pb-4 sm:px-6 sm:pb-6 lg:px-8 lg:pb-8";
+
+export const workshopDetailPageClassNameWide =
+  "mx-auto w-full max-w-7xl space-y-8 px-4 pt-0 pb-4 sm:px-6 sm:pb-6 lg:px-8 lg:pb-8";
+
+export const workshopStickyToolbarRowClassName =
+  "sticky z-20 flex items-center justify-between gap-3 max-lg:top-[calc(theme(spacing.3)+3.5rem)] lg:top-4";

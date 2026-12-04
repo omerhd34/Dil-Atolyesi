@@ -5,6 +5,7 @@ import { ArrowLeft } from "lucide-react";
 import { Badge } from "@/components/ui/Badge";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
+import { workshopStickyToolbarRowClassName } from "@/lib/workshopPageLayout";
 
 type VocabularyCategoryHeaderProps = {
   title: string;
@@ -24,13 +25,15 @@ export function VocabularyCategoryHeader({
 
   return (
     <header className="flex flex-col gap-4">
-      <div className="flex flex-wrap items-center gap-3">
+      <div className={workshopStickyToolbarRowClassName}>
         <ButtonLink href="/vocabulary" variant="outline" size="sm">
           <ArrowLeft className="size-4" aria-hidden />
           {t("backToVocabulary")}
         </ButtonLink>
 
-        <Badge variant="secondary">{t("categoryLabel", { index })}</Badge>
+        <Badge variant="secondary" className="shrink-0">
+          {t("categoryLabel", { index })}
+        </Badge>
       </div>
 
       <div className="space-y-1">

@@ -7,7 +7,6 @@ import { TopicContentMissing } from "@/components/features/topics/TopicContentMi
 import { TopicExercisesView } from "@/components/features/topics/TopicExercisesView";
 import { TopicGrammarAccessGate } from "@/components/features/topics/TopicGrammarAccessGate";
 import { TopicLevelLocked } from "@/components/features/topics/TopicLevelLocked";
-import { TopicAdjacentNav } from "@/components/features/topics/TopicAdjacentNav";
 import { TopicPageHeader } from "@/components/features/topics/TopicPageHeader";
 import {
   dashboardTopics,
@@ -71,7 +70,7 @@ export default async function TopicExercisesPage({ params }: PageProps) {
   const requiredLevel = getRequiredLevelToUnlock(topic.level);
 
   return (
-    <div className="mx-auto w-full max-w-7xl space-y-8 p-4 sm:p-6 lg:p-8">
+    <div className="mx-auto w-full max-w-7xl space-y-8 px-4 pt-0 pb-4 sm:px-6 sm:pb-6 lg:px-8 lg:pb-8">
       <TopicPageHeader
         topicId={topic.id}
         title={topic.title}
@@ -100,7 +99,6 @@ export default async function TopicExercisesPage({ params }: PageProps) {
       ) : (
         <TopicContentMissing />
       )}
-      <TopicAdjacentNav topicId={topic.id} activeTab="exercises" />
     </div>
   );
 }

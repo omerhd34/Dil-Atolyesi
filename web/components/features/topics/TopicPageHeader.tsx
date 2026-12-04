@@ -17,6 +17,7 @@ import { getCefrLevelBadgeClass } from "@/lib/topicAccess";
 import { TopicProgressBadge } from "@/components/features/topics/TopicProgressBadge";
 import { EnglishUiHint } from "@/components/ui/EnglishUiHint";
 import { cn } from "@/lib/utils";
+import { workshopStickyToolbarRowClassName } from "@/lib/workshopPageLayout";
 import {
   getAdjacentGrammarTopics,
   getGrammarTopicWorkshopHref,
@@ -86,7 +87,7 @@ export function TopicPageHeader({
 
   return (
     <header className="space-y-4">
-      <div className="flex items-center justify-between gap-3">
+      <div className={cn(workshopStickyToolbarRowClassName)}>
         <div className="flex min-w-0 flex-wrap items-center gap-2">
           <ButtonLink href="/grammer" variant="outline" size="sm">
             <ArrowLeft className="size-4" aria-hidden />

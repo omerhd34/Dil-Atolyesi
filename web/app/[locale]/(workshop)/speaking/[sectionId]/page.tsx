@@ -15,6 +15,7 @@ import {
   getRequiredSpeakingLevelToUnlock,
 } from "@/lib/speakingAccess";
 import { parseSpeakingSectionTab } from "@/lib/speakingSectionTab";
+import { workshopDetailPageClassName } from "@/lib/workshopPageLayout";
 
 type PageProps = {
   params: Promise<{ locale: string; sectionId: string }>;
@@ -65,7 +66,7 @@ export default async function SpeakingSectionPage({
   const requiredLevel = getRequiredSpeakingLevelToUnlock(section.level);
 
   return (
-    <div className="mx-auto w-full max-w-7xl space-y-4 p-4 sm:p-6 lg:p-8">
+    <div className={workshopDetailPageClassName}>
       <SpeakingPageHeader
         title={section.title}
         titleEn={section.titleEn}

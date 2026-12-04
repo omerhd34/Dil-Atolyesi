@@ -59,7 +59,7 @@ export default async function CombinedExercisePage({ params }: PageProps) {
   const requiredLevel = getRequiredLevelToUnlock(combined.level);
 
   return (
-    <div className="mx-auto w-full max-w-7xl space-y-8 p-4 sm:p-6 lg:p-8">
+    <div className="mx-auto w-full max-w-7xl space-y-8 px-4 pt-0 pb-4 sm:px-6 sm:pb-6 lg:px-8 lg:pb-8">
       <CombinedExerciseHeader combined={combined} />
       {!unlocked && requiredLevel ? (
         <TopicLevelLocked

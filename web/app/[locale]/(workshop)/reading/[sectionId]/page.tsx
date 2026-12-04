@@ -15,6 +15,7 @@ import {
   getRequiredReadingLevelToUnlock,
 } from "@/lib/readingAccess";
 import { parseReadingSectionTab } from "@/lib/readingSectionTab";
+import { workshopDetailPageClassName } from "@/lib/workshopPageLayout";
 
 type PageProps = {
   params: Promise<{ locale: string; sectionId: string }>;
@@ -63,7 +64,7 @@ export default async function ReadingSectionPage({
   const requiredLevel = getRequiredReadingLevelToUnlock(section.level);
 
   return (
-    <div className="mx-auto w-full max-w-7xl space-y-4 p-4 sm:p-6 lg:p-8">
+    <div className={workshopDetailPageClassName}>
       <ReadingPageHeader
         title={section.title}
         titleEn={section.titleEn}

@@ -9,6 +9,7 @@ import { SpeakEnglishTitleButton } from "@/components/ui/SpeakEnglishTitleButton
 import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
 import { getCefrLevelBadgeClass } from "@/lib/topicAccess";
 import { cn } from "@/lib/utils";
+import { workshopStickyToolbarRowClassName } from "@/lib/workshopPageLayout";
 
 type ListeningPageHeaderProps = {
   title: string;
@@ -30,23 +31,25 @@ export function ListeningPageHeader({
 
   return (
     <header className="space-y-4">
-      <ButtonLink href="/listening" variant="outline" size="sm">
-        <ArrowLeft className="size-4" aria-hidden />
-        {t("backToListening")}
-      </ButtonLink>
+      <div className={workshopStickyToolbarRowClassName}>
+        <ButtonLink href="/listening" variant="outline" size="sm">
+          <ArrowLeft className="size-4" aria-hidden />
+          {t("backToListening")}
+        </ButtonLink>
 
-      <div className="flex flex-wrap items-center gap-2">
-        <p className="inline-flex w-fit rounded-md bg-zinc-500/15 px-2 py-1 text-[11px] font-semibold tracking-wide text-zinc-700 uppercase dark:bg-zinc-400/15 dark:text-zinc-300">
-          {t("sectionLabel", { index })}
-        </p>
-        <p
-          className={cn(
-            "inline-flex w-fit rounded-md px-2 py-1 text-[11px] font-semibold tracking-wide uppercase",
-            getCefrLevelBadgeClass(level),
-          )}
-        >
-          {level}
-        </p>
+        <div className="flex shrink-0 flex-wrap items-center justify-end gap-2">
+          <p className="inline-flex w-fit rounded-md bg-zinc-500/15 px-2 py-1 text-[11px] font-semibold tracking-wide text-zinc-700 uppercase dark:bg-zinc-400/15 dark:text-zinc-300">
+            {t("sectionLabel", { index })}
+          </p>
+          <p
+            className={cn(
+              "inline-flex w-fit rounded-md px-2 py-1 text-[11px] font-semibold tracking-wide uppercase",
+              getCefrLevelBadgeClass(level),
+            )}
+          >
+            {level}
+          </p>
+        </div>
       </div>
 
       <div className="space-y-2">

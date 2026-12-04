@@ -6,6 +6,7 @@ import { ButtonLink } from "@/components/ui/ButtonLink";
 import type { CombinedExercise } from "@/data/combinedExercises";
 import { getCefrLevelBadgeClass } from "@/lib/topicAccess";
 import { cn } from "@/lib/utils";
+import { workshopStickyToolbarRowClassName } from "@/lib/workshopPageLayout";
 
 type CombinedExerciseHeaderProps = {
   combined: CombinedExercise;
@@ -18,24 +19,26 @@ export function CombinedExerciseHeader({
 
   return (
     <header className="space-y-4">
-      <ButtonLink href="/grammer" variant="outline" size="sm">
-        <ArrowLeft className="size-4" aria-hidden />
-        {t("backToTopics")}
-      </ButtonLink>
+      <div className={workshopStickyToolbarRowClassName}>
+        <ButtonLink href="/grammer" variant="outline" size="sm">
+          <ArrowLeft className="size-4" aria-hidden />
+          {t("backToTopics")}
+        </ButtonLink>
 
-      <div className="flex flex-wrap items-center gap-2">
-        <p className="inline-flex w-fit items-center gap-1 rounded-md bg-sky-500/15 px-2 py-1 text-[11px] font-semibold tracking-wide text-sky-800 uppercase dark:bg-sky-400/20 dark:text-sky-200">
-          <Layers className="size-3" aria-hidden />
-          {t("combinedExerciseLabel", { index: combined.index })}
-        </p>
-        <p
-          className={cn(
-            "inline-flex w-fit rounded-md px-2 py-1 text-[11px] font-semibold tracking-wide uppercase",
-            getCefrLevelBadgeClass(combined.level),
-          )}
-        >
-          {combined.level}
-        </p>
+        <div className="flex shrink-0 flex-wrap items-center justify-end gap-2">
+          <p className="inline-flex w-fit items-center gap-1 rounded-md bg-sky-500/15 px-2 py-1 text-[11px] font-semibold tracking-wide text-sky-800 uppercase dark:bg-sky-400/20 dark:text-sky-200">
+            <Layers className="size-3" aria-hidden />
+            {t("combinedExerciseLabel", { index: combined.index })}
+          </p>
+          <p
+            className={cn(
+              "inline-flex w-fit rounded-md px-2 py-1 text-[11px] font-semibold tracking-wide uppercase",
+              getCefrLevelBadgeClass(combined.level),
+            )}
+          >
+            {combined.level}
+          </p>
+        </div>
       </div>
 
       <div className="space-y-2">
