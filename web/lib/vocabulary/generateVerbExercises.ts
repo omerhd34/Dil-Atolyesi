@@ -10,6 +10,7 @@ import type {
   VerbFormMatchingExercise,
   VerbListeningRow,
 } from "@/data/grammar/types";
+import { createStaticTranslator } from "@/lib/i18n/staticTranslator";
 import {
   generateCrosswordExercise,
   type CrosswordGenerateOptions,
@@ -23,6 +24,8 @@ export const VERB_CROSSWORD_CLUE_COUNT = 12;
 export const VERB_LISTENING_BATCH_SIZE = 8;
 
 export const VERB_LISTENING_EXERCISE_LIMIT = 5;
+
+const quizT = createStaticTranslator("Quiz");
 
 export type VerbExerciseSessionSeeds = {
   multiple_choice: string;
@@ -411,7 +414,7 @@ function generateVerbTripleListeningExercises(
     id: `verb-listen-${categoryId}-${verb.id}`,
     subtopicId: categoryId,
     type: "listening",
-    prompt: "Dinlediğin fiili İngilizce olarak yaz (V1).",
+    prompt: quizT("listenVerb"),
     speakText: verb.infinitive,
     answer: verb.infinitive,
     acceptedAnswers: acceptedForms(verb.infinitive),
@@ -430,8 +433,8 @@ function generateVerbTrueFalseExercises(
       id: `verb-tf-${categoryId}-${verb.id}`,
       subtopicId: categoryId,
       type: "true_false",
-      prompt: `"${verb.infinitive}" fiili düzenli (regular) bir fiildir.`,
-      options: ["Doğru", "Yanlış"],
+      prompt: quizT("regularVerbStatement", { verb: verb.infinitive }),
+      options: [quizT("true"), quizT("false")],
       correctIndex: statedRegular === verb.regular ? 0 : 1,
     };
   });

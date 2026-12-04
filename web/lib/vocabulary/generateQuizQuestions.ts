@@ -2,6 +2,9 @@ import {
   vocabularyQuizTrueFalseAnswer,
   vocabularyQuizTrueFalseUsesCorrectMeaning,
 } from "@/lib/vocabulary/vocabularyQuizTrueFalse";
+import { createStaticTranslator } from "@/lib/i18n/staticTranslator";
+
+const quizT = createStaticTranslator("Quiz");
 
 export type VocabularyQuizWordInput = {
   id: string;
@@ -55,7 +58,7 @@ function distractors(
   );
   const picked = pool.slice(0, count);
   while (picked.length < count) {
-    picked.push(`Seçenek ${picked.length + 1}`);
+    picked.push(quizT("optionN", { n: picked.length + 1 }));
   }
   return picked;
 }
@@ -95,7 +98,7 @@ export function generateQuizItemsByType(
         id: `mc-${word.id}`,
         type,
         wordId: word.id,
-        prompt: `"${word.tr}" kelimesinin İngilizcesi nedir?`,
+        prompt: quizT("translateWord", { word: word.tr }),
         options,
         inputMode: "choice" as const,
         answerValue: word.en,
@@ -109,7 +112,7 @@ export function generateQuizItemsByType(
       id: `fb-${word.id}`,
       type,
       wordId: word.id,
-      prompt: `"${word.tr}" kelimesinin İngilizcesi nedir?`,
+      prompt: quizT("translateWord", { word: word.tr }),
       inputMode: "text" as const,
       answerValue: word.en,
       expectedDisplay: word.en,
@@ -119,7 +122,8 @@ export function generateQuizItemsByType(
   if (type === "true_false") {
     return words.map((word) => {
       const wrongTr =
-        distractors(words, word.id, "tr", 1)[0] ?? `${word.tr} (değil)`;
+        distractors(words, word.id, "tr", 1)[0] ??
+        quizT("notMeaning", { word: word.tr });
       const statementCorrect = vocabularyQuizTrueFalseUsesCorrectMeaning(
         word.id,
       );
@@ -130,8 +134,8 @@ export function generateQuizItemsByType(
         id: `tf-${word.id}`,
         type,
         wordId: word.id,
-        prompt: `"${word.en}" kelimesi "${displayedTr}" anlamına gelir.`,
-        options: ["Doğru", "Yanlış"],
+        prompt: quizT("meaningStatement", { en: word.en, tr: displayedTr }),
+        options: [quizT("true"), quizT("false")],
         inputMode: "choice" as const,
         answerValue,
         expectedDisplay: answerValue,
@@ -143,7 +147,7 @@ export function generateQuizItemsByType(
     id: `listen-${word.id}`,
     type,
     wordId: word.id,
-    prompt: "Dinlediğin kelimeyi İngilizce olarak yaz.",
+    prompt: quizT("listenWord"),
     speakText: word.en,
     inputMode: "text" as const,
     answerValue: word.en,

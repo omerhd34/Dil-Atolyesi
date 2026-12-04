@@ -24,6 +24,9 @@ import {
 } from "@/lib/crosswordBuilder";
 import { shuffleSeeded } from "@/lib/seededRandom";
 import { isVerbFormMatchingExercise } from "@/lib/verbFormMatchingExercise";
+import { createStaticTranslator } from "@/lib/i18n/staticTranslator";
+
+const quizT = createStaticTranslator("Quiz");
 
 const LEVEL_EXAM_CLUES: Record<CefrLevel, CrosswordCandidate[]> = {
   A1: examA1Clues,
@@ -62,18 +65,22 @@ export const LEVEL_EXAM_CROSSWORD_COUNT = 1;
 export const LEVEL_EXAM_CLUE_COUNT = 20;
 export const LEVEL_EXAM_FILL_BLANK_COUNT = 20;
 
-const FALLBACK_DISTRACTORS = [
-  "Hiçbiri",
-  "Hepsi doğru",
-  "Belirsiz",
-  "Konu dışı",
-  "Yanlış kalıp",
-  "Eş anlamlı değil",
-  "Atlanır",
-  "Örnek yok",
-  "Tamamen farklı",
-  "Sadece ezber",
-];
+const FALLBACK_DISTRACTOR_KEYS = [
+  "none",
+  "allCorrect",
+  "unclear",
+  "offTopic",
+  "wrongPattern",
+  "notSynonym",
+  "skipped",
+  "noExample",
+  "completelyDifferent",
+  "memorizeOnly",
+] as const;
+
+const FALLBACK_DISTRACTORS = FALLBACK_DISTRACTOR_KEYS.map((key) =>
+  quizT(`distractors.${key}`),
+);
 
 function hashString(value: string): number {
   let hash = 2166136261;
@@ -149,7 +156,7 @@ export function ensureExamOptionCount(
 
   let filler = 1;
   while (options.length < targetCount) {
-    uniquePush(options, `Seçenek ${filler}`);
+    uniquePush(options, quizT("optionN", { n: filler }));
     filler += 1;
   }
 
@@ -590,7 +597,7 @@ function createLevelExamCrossword(level: CefrLevel): CrosswordExercise {
     return best;
   }
 
-  throw new Error(`Yeterlilik bulmacası üretilemedi: ${level}`);
+  throw new Error(quizT("crosswordFailed", { level }));
 }
 
 export type LevelExamPart = "crossword" | "fill_blank";
@@ -636,7 +643,7 @@ function createLevelExamFillBlanks(level: CefrLevel): FillBlankExercise[] {
       id: `level-exam-fb-${level}-${index + 1}`,
       subtopicId: `level-exam-${level}`,
       type: "fill_blank" as const,
-      prompt: `"${item.text}" İngilizcede _____ olarak yazılır.`,
+      prompt: quizT("writtenInEnglish", { text: item.text }),
       answer: displayAnswer,
       acceptedAnswers: [
         item.answer,

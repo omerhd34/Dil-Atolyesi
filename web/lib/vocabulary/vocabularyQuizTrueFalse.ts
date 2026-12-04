@@ -1,8 +1,10 @@
-export function vocabularyQuizTrueFalseAnswer(
-  wordId: string,
-): "Doğru" | "Yanlış" {
+import { createStaticTranslator } from "@/lib/i18n/staticTranslator";
+
+const quizT = createStaticTranslator("Quiz");
+
+export function vocabularyQuizTrueFalseAnswer(wordId: string): string {
   const statementUsesCorrectMeaning = wordId.length % 2 === 0;
-  return statementUsesCorrectMeaning ? "Doğru" : "Yanlış";
+  return statementUsesCorrectMeaning ? quizT("true") : quizT("false");
 }
 
 export function vocabularyQuizTrueFalseUsesCorrectMeaning(
