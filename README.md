@@ -181,6 +181,9 @@ Hata durumunda `success: false` ve `error` mesajı döner. Korunan uçlar geçer
 | `POST`            | `/vocabulary/quiz/complete` | Sınavı tamamlama                                                                           |
 | `POST` / `DELETE` | `/vocabulary/study-timer`   | Çalışma zamanlayıcısı                                                                      |
 | `GET`             | `/streak`                   | Günlük seri okuma (kayıt sunucuda: çalışma puanları + kelime zamanlayıcısı; oyunlar hariç) |
+| `GET`             | `/energy`                   | Enerji, Token ve günlük cevap sayısı                                                       |
+| `POST`            | `/energy/spend`             | Cevap başına 1 enerji harcama                                                              |
+| `POST`            | `/energy/refill`            | Token ile enerjiyi doldurma                                                                |
 | `POST`            | `/progress/reset`           | Öğrenim ilerlemesini sıfırlama                                                             |
 
 ### Diğer
