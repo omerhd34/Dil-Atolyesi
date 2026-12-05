@@ -11,6 +11,7 @@ import {
   getStartOfMonthInTimeZone,
   getStartOfWeekInTimeZone,
 } from "@/lib/server/points/periods";
+import { grantStreakTokens } from "@/lib/server/energy/service";
 
 export type PointsSummaryPayload = {
   daily: number;
@@ -47,7 +48,8 @@ export async function awardPoints(
       },
     });
     if (isPointsReasonEligibleForStreak(reason)) {
-      await recordStreakActivity(userId);
+      const streak = await recordStreakActivity(userId);
+      await grantStreakTokens(userId, streak.currentStreak);
     }
     return { awarded: true, amount };
   } catch (error) {
