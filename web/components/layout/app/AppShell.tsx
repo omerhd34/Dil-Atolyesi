@@ -61,10 +61,7 @@ export function AppShell({ user, sidebarOpen, children }: AppShellProps) {
         defaultOpen={sidebarOpen}
         className="min-h-svh w-full min-w-0 overflow-x-clip bg-transparent"
       >
-        <AppSidebar
-          isLoggingOut={isLoggingOut}
-          onLogout={() => void handleLogout()}
-        />
+        <AppSidebar />
         <SidebarInset className="min-w-0 overflow-x-clip">
           <AppHeader
             user={user}
