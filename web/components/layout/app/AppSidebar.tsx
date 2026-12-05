@@ -2,7 +2,6 @@
 
 import type { MouseEvent } from "react";
 import { useTranslations } from "next-intl";
-import { LogOut, Settings } from "lucide-react";
 import {
   appNavLinks,
   appNavTooltipKey,
@@ -21,7 +20,6 @@ import { SidebarEdgeToggle } from "@/components/layout/app/SidebarEdgeToggle";
 import {
   Sidebar,
   SidebarContent,
-  SidebarFooter,
   SidebarGroup,
   SidebarGroupContent,
   SidebarHeader,
@@ -32,14 +30,6 @@ import {
   useSidebar,
 } from "@/components/ui/sidebar";
 
-type AppSidebarProps = {
-  isLoggingOut: boolean;
-  onLogout: () => void;
-};
-
-const railIconButtonClassName =
-  "group-data-[collapsible=icon]:h-[42px] group-data-[collapsible=icon]:w-full group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:rounded-[13px] group-data-[collapsible=icon]:px-0";
-
 const sidebarBrandLabelClassName =
   "font-display text-xl font-semibold tracking-tight transition-colors duration-[950ms] ease-[cubic-bezier(0.33,0,0.2,1)] group-hover/brand:text-sky-700 dark:group-hover/brand:text-sky-300";
 
@@ -48,7 +38,7 @@ const sidebarInsetXClassName = "px-4 group-data-[collapsible=icon]:px-3.5";
 const groupLabelClassName =
   "px-3 pt-1 pb-1.5 text-[0.65rem] font-semibold tracking-[0.12em] text-sidebar-foreground/90 group-data-[collapsible=icon]:hidden";
 
-export function AppSidebar({ isLoggingOut, onLogout }: AppSidebarProps) {
+export function AppSidebar() {
   const t = useTranslations("AppNav");
   const tNav = useTranslations("Nav");
   const pathname = usePathname();
@@ -111,9 +101,6 @@ export function AppSidebar({ isLoggingOut, onLogout }: AppSidebarProps) {
     (item) => item.labelKey !== "home" && item.labelKey !== "games",
   );
 
-  const settingsActive =
-    pathname === "/settings" || pathname.startsWith("/settings/");
-
   return (
     <Sidebar collapsible="icon" variant="floating">
       <SidebarHeader className="p-4 group-data-[collapsible=icon]:items-center group-data-[collapsible=icon]:px-0 group-data-[collapsible=icon]:pt-4.5 group-data-[collapsible=icon]:pb-2.5">
@@ -159,50 +146,6 @@ export function AppSidebar({ isLoggingOut, onLogout }: AppSidebarProps) {
           </SidebarGroupContent>
         </SidebarGroup>
       </SidebarContent>
-      <SidebarFooter
-        className={cn(
-          "gap-1 py-4 group-data-[collapsible=icon]:items-stretch group-data-[collapsible=icon]:pt-2 group-data-[collapsible=icon]:pb-3.5",
-          sidebarInsetXClassName,
-        )}
-      >
-        <SidebarSeparator className="mx-0 mt-1 mb-2 bg-sidebar-foreground/20 group-data-[collapsible=icon]:mx-1" />{" "}
-        <SidebarMenu className="gap-1 group-data-[collapsible=icon]:gap-1">
-          <SidebarMenuItem>
-            <SidebarMenuButton
-              isActive={settingsActive}
-              tooltip={t("settingsTooltip")}
-              className={sidebarNavButtonClassName}
-              render={<Link href="/settings" />}
-              onClick={() => setOpenMobile(false)}
-            >
-              <Settings className="size-4" strokeWidth={1.75} aria-hidden />
-              <span>{t("settings")}</span>
-            </SidebarMenuButton>
-          </SidebarMenuItem>
-        </SidebarMenu>
-        <SidebarMenu className="gap-1 group-data-[collapsible=icon]:gap-1">
-          <SidebarMenuItem>
-            <SidebarMenuButton
-              tooltip={t("logoutTooltip")}
-              className={cn(
-                sidebarNavButtonClassName,
-                "hover:text-destructive focus-visible:text-destructive dark:hover:text-red-300 dark:focus-visible:text-red-300",
-                railIconButtonClassName,
-              )}
-              disabled={isLoggingOut}
-              aria-label={t("logout")}
-              onClick={onLogout}
-            >
-              <LogOut
-                className="size-4 text-current"
-                strokeWidth={1.75}
-                aria-hidden
-              />
-              <span>{t("logout")}</span>
-            </SidebarMenuButton>
-          </SidebarMenuItem>
-        </SidebarMenu>
-      </SidebarFooter>
     </Sidebar>
   );
 }
