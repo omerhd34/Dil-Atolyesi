@@ -1,6 +1,6 @@
 export const TZ = "Europe/Istanbul";
 
-export const ENERGY = {
+export const NRG = {
   MAX: 1000,
   COLLECT_AMOUNT: 100,
   COLLECT_INTERVAL_SEC: 15 * 60,

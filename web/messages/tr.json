@@ -917,20 +917,20 @@
     "practiceMissedTitle": "Bazı görevler eksik veya yanlış",
     "continue": "Tamam"
   },
-  "Energy": {
-    "title": "Enerji ve Token",
-    "emptyTitle": "Enerjin bitti",
-    "description": "Her cevap {cost} enerji harcar. Enerji zamanla kendiliğinden dolar.",
-    "energy": "Enerji",
-    "tokens": "Token",
-    "energyAria": "Enerji: {energy} / {max}",
-    "tokenAria": "Token: {tokens}",
-    "full": "Enerjin dolu.",
-    "nextIn": "Sonraki enerji: {time} (her {minutes} dakikada 1)",
-    "earnDaily": "Günde {goal} cevap ver: +{tokens} Token (bugün {done}/{goal})",
+  "NRG": {
+    "title": "NRG ve Coin",
+    "emptyTitle": "NRG bitti",
+    "description": "Her cevap {cost} NRG harcar. NRG zamanla kendiliğinden dolar.",
+    "nrg": "NRG",
+    "coins": "Coin",
+    "nrgAria": "NRG: {nrg} / {max}",
+    "coinAria": "Coin: {coins}",
+    "full": "NRG dolu.",
+    "nextIn": "Sonraki NRG: {time} (her {minutes} dakikada 1)",
+    "earnDaily": "Günde {goal} cevap ver: +{coins} Coin (bugün {done}/{goal})",
     "earnStreak": "Seri ödülleri: 7 ve 14 gün +5, 30 ve 50 gün +10, 100 gün ve sonraki her 50 günde +20",
-    "refill": "Enerjiyi doldur ({cost} Token)",
-    "refillFailed": "Enerji doldurulamadı"
+    "refill": "NRG doldur ({cost} Coin)",
+    "refillFailed": "NRG doldurulamadı"
   },
   "Exercises": {
     "listen": "Dinle",
@@ -1225,7 +1225,7 @@
     "errorCorrectionInstruction": "Hatalı kelimeyi tıkla, ardından doğrusunu yaz.",
     "errorCorrectionFixLabel": "Doğrusu",
     "errorCorrectionFixPlaceholder": "Doğru kelimeyi yaz",
-    "errorCorrectionTokensAria": "Cümledeki kelimeler",
+    "errorCorrectionCoinsAria": "Cümledeki kelimeler",
     "check": "Sonucu gör",
     "previous": "Önceki",
     "next": "Sonraki",
@@ -1452,7 +1452,7 @@
       "googleStateInvalid": "Google oturumu doğrulanamadı. Sayfayı yenileyip tekrar dene.",
       "googleEmailUnverified": "Google hesabının e-postası doğrulanmamış.",
       "googleRedirectMismatch": "Google yönlendirme adresi eşleşmiyor. Console'da redirect URI: http://localhost:3000/api/v1/auth/google/callback",
-      "googleTokenFailed": "Google oturum kodu işlenemedi. Bir kez daha Google ile giriş yap.",
+      "googleCoinFailed": "Google oturum kodu işlenemedi. Bir kez daha Google ile giriş yap.",
       "googleAccountMismatch": "Bu Google hesabı bu e-posta ile eşleşmiyor.",
       "googleWebView": "Google girişi bu tarayıcıda desteklenmiyor. Sayfayı Chrome veya Safari'de açıp tekrar dene.",
       "googleGeneric": "Google ile giriş tamamlanamadı. Lütfen tekrar deneyiniz.",
@@ -1510,15 +1510,15 @@
     "streakLoadFailed": "Streak yüklenemedi"
   },
   "Server": {
-    "energy": {
-      "notEnoughTokens": "Yeterli Token yok.",
-      "alreadyFull": "Enerjin zaten dolu.",
+    "nrg": {
+      "notEnoughCoins": "Yeterli Coin yok.",
+      "alreadyFull": "NRG zaten dolu.",
       "busy": "İşlem tamamlanamadı, tekrar dene."
     },
     "common": {
       "userNotFound": "Kullanıcı bulunamadı.",
       "authRequired": "Oturum açmak gerekiyor.",
-      "invalidAccessToken": "Erişim belirteci geçersiz veya süresi dolmuş.",
+      "invalidAccessCoin": "Erişim belirteci geçersiz veya süresi dolmuş.",
       "validationFailed": "Doğrulama başarısız.",
       "internalError": "Sunucuda beklenmeyen bir hata oluştu.",
       "databaseUnavailable": "Veritabanı bağlantısı şu an kullanılamıyor.",
@@ -1529,15 +1529,15 @@
       "useGoogleLogin": "Bu hesap Google ile oluşturuldu. Giriş yapmak için Google'ı kullanın.",
       "emailExists": "Bu e-posta adresi zaten kayıtlı.",
       "verificationEmailFailed": "Doğrulama e-postası gönderilemedi.",
-      "invalidVerificationToken": "Doğrulama bağlantısı geçersiz veya süresi dolmuş.",
+      "invalidVerificationCoin": "Doğrulama bağlantısı geçersiz veya süresi dolmuş.",
       "resetEmailFailed": "Şifre sıfırlama e-postası gönderilemedi.",
-      "invalidResetToken": "Şifre sıfırlama bağlantısı geçersiz veya süresi dolmuş.",
+      "invalidResetCoin": "Şifre sıfırlama bağlantısı geçersiz veya süresi dolmuş.",
       "passwordResetSuccess": "Şifreniz başarıyla güncellendi.",
       "invalidCredentials": "E-posta, kullanıcı adı veya şifre hatalı.",
       "emailNotVerified": "E-posta adresi doğrulanmamış.",
       "googleAccountMismatch": "Bu Google hesabı bu kullanıcıyla eşleşmiyor.",
-      "refreshTokenRequired": "Yenileme belirteci gerekli.",
-      "invalidRefreshToken": "Yenileme belirteci geçersiz veya süresi dolmuş.",
+      "refreshCoinRequired": "Yenileme belirteci gerekli.",
+      "invalidRefreshCoin": "Yenileme belirteci geçersiz veya süresi dolmuş.",
       "usernameTaken": "Bu kullanıcı adı zaten alınmış.",
       "noPasswordSet": "Bu hesap için henüz bir şifre belirlenmemiş.",
       "invalidCurrentPassword": "Mevcut şifre hatalı.",
@@ -1548,7 +1548,7 @@
     },
     "google": {
       "disabled": "Google ile giriş yapılandırılmamış.",
-      "tokenExchangeFailed": "Google oturum kodu doğrulanamadı.",
+      "coinExchangeFailed": "Google oturum kodu doğrulanamadı.",
       "profileFetchFailed": "Google profil bilgileri alınamadı.",
       "profileIncomplete": "Google profil bilgileri eksik.",
       "emailUnverified": "Google hesabının e-postası doğrulanmamış."
@@ -1632,11 +1632,11 @@
     }
   },
   "gamification": {
-    "energy": {
-      "title": "Enerji Sistemi",
-      "subtitle": "Enerji topla, Token kazan!",
-      "label": "Enerji",
-      "currentToken": "Mevcut Token",
+    "nrg": {
+      "title": "NRG Sistemi",
+      "subtitle": "NRG topla, Coin kazan!",
+      "label": "NRG",
+      "currentCoin": "Mevcut Coin",
       "activity": "Aktivite Durumu",
       "activityHint": "Quiz çöz, oyun oyna veya hikaye oku!",
       "dailyCollect": "Günlük Toplama",
@@ -1644,32 +1644,32 @@
       "interval": "Süre:",
       "intervalValue": "15 dk",
       "conversion": "Dönüşüm:",
-      "conversionValue": "1000 = 1 Token",
+      "conversionValue": "1000 = 1 Coin",
       "collectButton": "Topla",
-      "getToken": "Token Al",
-      "waitHint": "Enerji toplamak için uygulamada aktif ol ve bekle!",
+      "getCoin": "Coin Al",
+      "waitHint": "NRG toplamak için uygulamada aktif ol ve bekle!",
       "close": "Kapat",
       "nextCollect": "Sonraki toplama: {time}",
       "errorGeneric": "İşlem başarısız, tekrar dene."
     },
-    "tokenHelp": {
-      "title": "Token'ı başka nasıl kazanırım?",
+    "coinHelp": {
+      "title": "Coin'i başka nasıl kazanırım?",
       "daily": "Günlük 4 görevin hepsi",
       "streakA": "7 ve 14 günlük seri",
       "streakB": "30 ve 50 günlük seri",
       "streakC": "100 gün ve sonraki her seri basamağı",
       "weeklyTop": "Haftalık 1. / 2. / 3.",
       "weeklyRank": "Haftalık 4–20. sıra",
-      "energy": "1.000 enerji",
-      "note": "Token yalnız avatar alır; XP'ye ve sıralamaya etkisi yoktur.",
+      "nrg": "1.000 NRG",
+      "note": "Coin yalnız avatar alır; XP'ye ve sıralamaya etkisi yoktur.",
       "details": "Ayrıntılar",
-      "detailTitle": "Token ne işe yarar, nasıl kazanırım?",
-      "detailIntro": "Token'larla Dükkân'dan avatar ve Seri penceresinden **Seri Koruma** alırsın. XP'ye ve sıralamaya etkisi yoktur. Token'ı çalışarak kazanırsın:",
+      "detailTitle": "Coin ne işe yarar, nasıl kazanırım?",
+      "detailIntro": "Coin'lerle Dükkân'dan avatar ve Seri penceresinden **Seri Koruma** alırsın. XP'ye ve sıralamaya etkisi yoktur. Coin'i çalışarak kazanırsın:",
       "perDay": "/ gün"
     },
     "xpHelp": {
       "title": "XP nasıl kazanırım?",
-      "body": "Kelime bölümleri, Akademi dersleri, zaman alıştırmaları, oyunlar, TenselyTV bölümleri, Günün Kelimesi/Cümlesi ve yazma-konuşma pratiğinden XP kazanırsın. Aynı içeriği tekrar yapmak XP vermez (ilk tamamlamada verilir); amaç tekrar değil, ilerlemedir. Paneldeki **4 günlük görevin** hepsini bitirdiğin gün ayrıca **+200 XP** ve **+1 token** kazanırsın (günde bir kez). Gün içinde bazen **2× XP** dönemi açılır; o sırada kazandığın puan ikiye katlanır."
+      "body": "Kelime bölümleri, Akademi dersleri, zaman alıştırmaları, oyunlar, TenselyTV bölümleri, Günün Kelimesi/Cümlesi ve yazma-konuşma pratiğinden XP kazanırsın. Aynı içeriği tekrar yapmak XP vermez (ilk tamamlamada verilir); amaç tekrar değil, ilerlemedir. Paneldeki **4 günlük görevin** hepsini bitirdiğin gün ayrıca **+200 XP** ve **+1 coin** kazanırsın (günde bir kez). Gün içinde bazen **2× XP** dönemi açılır; o sırada kazandığın puan ikiye katlanır."
     }
   }
 }

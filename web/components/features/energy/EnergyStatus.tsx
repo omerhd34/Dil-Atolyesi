@@ -21,7 +21,7 @@ const HEARTBEAT_MS = 30_000;
 const IDLE_LIMIT_MS = 120_000;
 
 const pillClassName =
-  "inline-flex h-10 shrink-0 cursor-pointer items-center gap-1.5 rounded-full border px-3 font-display text-base font-bold tabular-nums shadow-sm outline-none backdrop-blur-sm focus-visible:ring-2 focus-visible:ring-ring/50";
+  "inline-flex h-10 shrink-0 cursor-pointer items-center gap-1.5 rounded-full border px-3 font-display text-base font-bold tabular-nums shadow-sm outline-none backdrop-blur-sm transition-all duration-500 ease-out hover:-translate-y-1 hover:shadow-md focus-visible:ring-2 focus-visible:ring-ring/50 active:translate-y-0";
 
 function Bold({ text }: { text: string }) {
   return (
@@ -88,7 +88,7 @@ export function EnergyStatus() {
     data.nextCollectInSec * 1000 - Math.max(0, now - receivedAt),
   );
   const canCollect = data.pendingCollects > 0 && data.energy < data.energyMax;
-  const canConvert = data.energy >= ENERGY.PER_TOKEN;
+  const canConvert = data.energy >= NRG.PER_TOKEN;
 
   async function run(action: "collect" | "convert") {
     try {
@@ -96,8 +96,7 @@ export function EnergyStatus() {
     } catch (error) {
       toast.add({
         type: "error",
-        title:
-          error instanceof Error ? error.message : g("energy.errorGeneric"),
+        title: error instanceof Error ? error.message : g("NRG.errorGeneric"),
       });
     }
   }
@@ -116,7 +115,7 @@ export function EnergyStatus() {
     <>
       <button
         type="button"
-        className={`${pillClassName} border-sky-500/25 bg-sky-400/12 text-sky-700 dark:text-sky-300`}
+        className={`${pillClassName} border-sky-500/25 bg-sky-400/12 text-sky-700 hover:bg-sky-400/20 dark:text-sky-300 dark:hover:bg-sky-400/15`}
         aria-label={t("energyAria", {
           energy: data.energy,
           max: data.energyMax,
@@ -129,7 +128,7 @@ export function EnergyStatus() {
       </button>
       <button
         type="button"
-        className={`${pillClassName} border-amber-500/25 bg-amber-400/12 text-amber-700 dark:text-amber-300`}
+        className={`${pillClassName} border-amber-500/25 bg-amber-400/12 text-amber-700 hover:bg-amber-400/20 dark:text-amber-300 dark:hover:bg-amber-400/15`}
         aria-label={t("tokenAria", { tokens: data.tokens })}
         title={t("tokens")}
         onClick={() => setDialogOpen(true)}
@@ -141,13 +140,13 @@ export function EnergyStatus() {
       <Dialog open={dialogOpen} onOpenChange={setDialogOpen}>
         <DialogContent>
           <DialogHeader>
-            <DialogTitle>{g("energy.title")}</DialogTitle>
-            <DialogDescription>{g("energy.subtitle")}</DialogDescription>
+            <DialogTitle>{g("NRG.title")}</DialogTitle>
+            <DialogDescription>{g("NRG.subtitle")}</DialogDescription>
           </DialogHeader>
 
           <div className="space-y-3 rounded-xl border p-4">
             <div className="flex items-center justify-between font-semibold">
-              <span>{g("energy.label")}</span>
+              <span>{g("NRG.label")}</span>
               <span className="inline-flex items-center gap-1 tabular-nums text-sky-600 dark:text-sky-300">
                 <Zap className="size-4" aria-hidden />
                 {data.energy} / {data.energyMax}
@@ -156,7 +155,7 @@ export function EnergyStatus() {
             <div
               className="h-2.5 overflow-hidden rounded-full bg-brand-950/10 dark:bg-white/10"
               role="progressbar"
-              aria-label={g("energy.label")}
+              aria-label={g("NRG.label")}
               aria-valuenow={data.energy}
               aria-valuemin={0}
               aria-valuemax={data.energyMax}
@@ -167,7 +166,7 @@ export function EnergyStatus() {
               />
             </div>
             <div className="flex items-center justify-between font-semibold">
-              <span>{g("energy.currentToken")}</span>
+              <span>{g("NRG.currentToken")}</span>
               <span className="inline-flex items-center gap-1 tabular-nums text-amber-600 dark:text-amber-300">
                 <Coins className="size-4" aria-hidden />
                 {data.tokens}
@@ -177,17 +176,17 @@ export function EnergyStatus() {
 
           <div className="space-y-2 rounded-xl border p-4">
             <div className="flex items-center justify-between font-semibold">
-              <span>{g("energy.activity")}</span>
+              <span>{g("NRG.activity")}</span>
               <span className="tabular-nums">
                 {Math.min(data.activities, data.activityGoal)}/
                 {data.activityGoal}
               </span>
             </div>
             <p className="text-sm text-muted-foreground">
-              {g("energy.activityHint")}
+              {g("NRG.activityHint")}
             </p>
             <div className="flex items-center justify-between border-t pt-2 text-sm text-muted-foreground">
-              <span>{g("energy.dailyCollect")}</span>
+              <span>{g("NRG.dailyCollect")}</span>
               <span className="tabular-nums">
                 {data.collectsToday}/{data.collectCap}
               </span>
@@ -197,21 +196,21 @@ export function EnergyStatus() {
           <div className="grid grid-cols-2 gap-3 text-sm">
             <div className="space-y-1 rounded-xl border border-sky-500/30 p-3">
               <div className="flex justify-between">
-                <span>{g("energy.collect")}</span>
+                <span>{g("NRG.collect")}</span>
                 <span className="font-bold tabular-nums text-sky-600 dark:text-sky-300">
-                  +{ENERGY.COLLECT_AMOUNT}
+                  +{NRG.COLLECT_AMOUNT}
                 </span>
               </div>
               <div className="flex justify-between">
-                <span>{g("energy.interval")}</span>
-                <span className="font-bold">{g("energy.intervalValue")}</span>
+                <span>{g("NRG.interval")}</span>
+                <span className="font-bold">{g("NRG.intervalValue")}</span>
               </div>
             </div>
             <div className="flex flex-col justify-center rounded-xl border border-amber-500/30 p-3">
               <div className="flex justify-between">
-                <span>{g("energy.conversion")}</span>
+                <span>{g("NRG.conversion")}</span>
                 <span className="font-bold text-amber-600 dark:text-amber-300">
-                  {g("energy.conversionValue")}
+                  {g("NRG.conversionValue")}
                 </span>
               </div>
             </div>
@@ -279,9 +278,9 @@ export function EnergyStatus() {
               disabled={busy || !canCollect}
               onClick={() => void run("collect")}
             >
-              {g("energy.collectButton")}
+              {g("NRG.collectButton")}
               {data.pendingCollects > 0
-                ? ` +${data.pendingCollects * ENERGY.COLLECT_AMOUNT}`
+                ? ` +${data.pendingCollects * NRG.COLLECT_AMOUNT}`
                 : ""}
             </Button>
             <Button
@@ -289,17 +288,17 @@ export function EnergyStatus() {
               disabled={busy || !canConvert}
               onClick={() => void run("convert")}
             >
-              {g("energy.getToken")}
+              {g("NRG.getToken")}
             </Button>
           </div>
 
           <p className="text-center text-sm text-muted-foreground">
             {data.pendingCollects === 0 && data.energy < data.energyMax
-              ? `${g("energy.waitHint")} ${g("energy.nextCollect", { time: formatDurationMmSs(msLeft) })}`
-              : g("energy.waitHint")}
+              ? `${g("NRG.waitHint")} ${g("NRG.nextCollect", { time: formatDurationMmSs(msLeft) })}`
+              : g("NRG.waitHint")}
           </p>
           <Button type="button" onClick={() => setDialogOpen(false)}>
-            {g("energy.close")}
+            {g("NRG.close")}
           </Button>
         </DialogContent>
       </Dialog>
