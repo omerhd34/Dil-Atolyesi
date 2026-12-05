@@ -133,8 +133,19 @@ export function combinedExerciseStorageId(combinedId: string): string {
 export function getCombinedExerciseQuestions(
   combined: CombinedExercise,
 ): TopicExercise[] {
-  return combined.topicIds.flatMap((topicId) => {
+  return combined.topicIds.flatMap((topicId): TopicExercise[] => {
     const content = getTopicContent(topicId);
-    return content?.exercises ?? [];
+    if (!content) {
+      return [];
+    }
+    return [
+      ...(content.exercises ?? []),
+      ...(content.exercisesMultipleChoice ?? []),
+      ...(content.exercisesTrueFalse ?? []),
+      ...(content.exercisesFillBlank ?? []),
+      ...(content.exercisesMatching ?? []),
+      ...(content.exercisesCrossword ?? []),
+      ...(content.exercisesListening ?? []),
+    ];
   });
 }
