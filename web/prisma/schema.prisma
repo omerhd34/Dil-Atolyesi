@@ -64,6 +64,12 @@ model User {
   notifyLearnMissedDay          Boolean                  @default(true)
   notifyEmail                   Boolean                  @default(true)
   learnMissedEmailLastSentAt    DateTime?
+  tokenEvents                   TokenEvent[]
+  energy                        Int                      @default(50)
+  energyUpdatedAt               DateTime                 @default(now())
+  energyVersion                 Int                      @default(0)
+  energyDayKey                  String?                  @db.VarChar(10)
+  energyDayAnswers              Int                      @default(0)
 }
 
 model PasswordResetToken {
@@ -221,6 +227,17 @@ model PointsEvent {
 
   @@unique([userId, sourceKey])
   @@index([userId, createdAt])
+}
+
+model TokenEvent {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  amount    Int
+  sourceKey String   @db.VarChar(191)
+  createdAt DateTime @default(now())
+
+  @@unique([userId, sourceKey])
 }
 
 model UserVocabularyWord {

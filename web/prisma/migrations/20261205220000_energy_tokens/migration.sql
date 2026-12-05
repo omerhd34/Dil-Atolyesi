@@ -1,0 +1,18 @@
+ALTER TABLE `User` ADD COLUMN `energy` INTEGER NOT NULL DEFAULT 50,
+    ADD COLUMN `energyUpdatedAt` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+    ADD COLUMN `energyVersion` INTEGER NOT NULL DEFAULT 0,
+    ADD COLUMN `energyDayKey` VARCHAR(10) NULL,
+    ADD COLUMN `energyDayAnswers` INTEGER NOT NULL DEFAULT 0;
+
+CREATE TABLE `TokenEvent` (
+    `id` VARCHAR(191) NOT NULL,
+    `userId` VARCHAR(191) NOT NULL,
+    `amount` INTEGER NOT NULL,
+    `sourceKey` VARCHAR(191) NOT NULL,
+    `createdAt` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+
+    UNIQUE INDEX `TokenEvent_userId_sourceKey_key`(`userId`, `sourceKey`),
+    PRIMARY KEY (`id`)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
+ALTER TABLE `TokenEvent` ADD CONSTRAINT `TokenEvent_userId_fkey` FOREIGN KEY (`userId`) REFERENCES `User`(`id`) ON DELETE CASCADE ON UPDATE CASCADE;

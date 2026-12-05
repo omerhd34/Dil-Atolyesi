@@ -69,6 +69,7 @@ export async function resetUserProgress(
   let topicProgressDeleted = 0;
   let streakReset = false;
   let pointsDeleted = 0;
+  const prisma = getPrisma();
 
   if (scope === "vocabulary" || scope === "all") {
     vocabularyDeleted = await resetVocabulary(userId);
@@ -82,6 +83,7 @@ export async function resetUserProgress(
 
   if (scope === "all") {
     pointsDeleted = await deletePointsForUser(userId);
+    await prisma.tokenEvent.deleteMany({ where: { userId } });
   }
 
   return {

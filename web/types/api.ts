@@ -223,3 +223,15 @@ export type AwardPointsPayload = {
   awarded: boolean;
   amount: number;
 };
+
+export type EnergyPayload = {
+  energy: number;
+  maxEnergy: number;
+  msUntilNext: number;
+  tokens: number;
+  dailyAnswers: number;
+};
+
+export type SpendEnergyPayload = EnergyPayload & {
+  spent: boolean;
+};
