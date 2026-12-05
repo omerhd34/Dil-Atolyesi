@@ -23,8 +23,7 @@ export function SidebarTotalPoints() {
   const isDashboardHome =
     pathname === WORKSHOP_PATH || pathname === `${WORKSHOP_PATH}/`;
 
-  if (isDashboardHome || isError) {git add -A -- '*NotificationsMenu.tsx' '*NotificationsPanel.tsx'
-
+  if (isDashboardHome || isError) {
     return null;
   }
 
