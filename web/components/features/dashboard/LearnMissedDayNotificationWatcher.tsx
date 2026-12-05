@@ -80,12 +80,6 @@ export function LearnMissedDayNotificationWatcher() {
       if (created) {
         markLearnMissedNotified(notice.notifyAtMs);
         showBrowserNotification(notification);
-        if (preferences.emailNotify) {
-          void requestNotificationEmail({
-            notificationId: notification.id,
-            kind: "learn_missed_day",
-          });
-        }
       }
     };
 
