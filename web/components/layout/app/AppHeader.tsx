@@ -16,6 +16,7 @@ import { WORKSHOP_PATH } from "@/lib/appPaths";
 import { cn } from "@/lib/utils";
 import { WORKSHOP_HELP_PATH } from "@/lib/workshopSectionRoutes";
 import type { AuthUser } from "@/types/api";
+import { EnergyStatus } from "@/components/features/energy/EnergyStatus";
 
 const iconButtonClassName =
   "nav-icon-button inline-flex size-9 shrink-0 cursor-pointer items-center justify-center rounded-xl text-sidebar-foreground/80 outline-none hover:bg-sidebar-accent hover:text-sky-700 focus-visible:ring-2 focus-visible:ring-ring/50 disabled:cursor-not-allowed disabled:opacity-60 dark:hover:text-sky-300";
@@ -42,32 +43,15 @@ function HeaderTotalPoints() {
   }
 
   const total = data?.total ?? 0;
-  const title = t("workshopTotalPointsTitle");
 
   return (
     <div
-      className="inline-flex h-10 min-w-0 items-center gap-2 rounded-full border border-amber-500/25 bg-linear-to-r from-amber-400/15 via-amber-300/10 to-transparent p-1 shadow-sm backdrop-blur-sm sm:gap-2.5 dark:border-amber-400/25 dark:from-amber-400/15"
-      title={t("myPointsTotalCardHint")}
-      aria-label={`${title}: ${total}`}
+      className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-full border border-orange-500/25 bg-orange-400/12 px-3 font-display text-base font-bold text-orange-700 tabular-nums shadow-sm backdrop-blur-sm dark:text-orange-300"
+      title="XP"
+      aria-label={`${t("workshopTotalPointsTitle")}: ${total}`}
     >
-      <span
-        className="flex size-8 shrink-0 items-center justify-center rounded-full bg-linear-to-br from-amber-400 to-orange-500 text-white shadow-[0_3px_10px_-3px_rgb(249_115_22/0.65)]"
-        aria-hidden
-      >
-        <Award className="size-4" strokeWidth={2} />
-      </span>
-      <span className="sr-only text-sm font-semibold text-sidebar-foreground sm:not-sr-only sm:whitespace-nowrap">
-        {title}
-      </span>
-      <span className="flex h-8 min-w-9 shrink-0 items-center justify-center rounded-full bg-background/70 px-3 shadow-[inset_0_0_0_1px_var(--glass-line)] dark:bg-white/10">
-        {isLoading && !data ? (
-          <Skeleton className="h-4 w-6 rounded-sm" />
-        ) : (
-          <span className="font-display text-base leading-none font-bold tracking-tight text-amber-700 tabular-nums dark:text-amber-300">
-            {total}
-          </span>
-        )}
-      </span>
+      <Award className="size-4" aria-hidden />
+      {isLoading && !data ? <Skeleton className="h-4 w-6 rounded-sm" /> : total}
     </div>
   );
 }
@@ -126,6 +110,7 @@ export function AppHeader({ user, isLoggingOut, onLogout }: AppHeaderProps) {
             showLabel={false}
           />
           <HeaderTotalPoints />
+          <EnergyStatus />
         </div>
         <div className="flex shrink-0 items-center gap-0.5 sm:gap-1.5">
           <NotificationsMenu triggerClassName={iconButtonClassName} />
