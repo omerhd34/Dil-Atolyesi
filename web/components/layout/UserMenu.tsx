@@ -231,7 +231,8 @@ export function UserMenu({ user, isLoggingOut, onLogout }: UserMenuProps) {
           <Bell className="size-4.5" strokeWidth={1.75} aria-hidden />
         </IconButton>
 
-        <Button variant="unstyled"
+        <Button
+          variant="unstyled"
           type="button"
           className="profile-trigger"
           id="profile-trigger"
@@ -329,7 +330,8 @@ export function UserMenu({ user, isLoggingOut, onLogout }: UserMenuProps) {
 
             <div className="account-dropdown__divider" />
 
-            <Button variant="unstyled"
+            <Button
+              variant="unstyled"
               type="button"
               role="menuitem"
               className="sign-out-row"
@@ -361,7 +363,12 @@ function IconButton({
   children: ReactNode;
 }) {
   return (
-    <Button variant="unstyled" type="button" className="account-icon-btn" aria-label={label}>
+    <Button
+      variant="unstyled"
+      type="button"
+      className="account-icon-btn"
+      aria-label={label}
+    >
       {children}
     </Button>
   );
