@@ -2,10 +2,8 @@
 
 import { Suspense, useEffect } from "react";
 import { ContinueActivityTracker } from "@/components/features/dashboard/ContinueActivityTracker";
-import {
-  AppSidebar,
-  AppSidebarMobileBar,
-} from "@/components/layout/app/AppSidebar";
+import { AppHeader } from "@/components/layout/app/AppHeader";
+import { AppSidebar } from "@/components/layout/app/AppSidebar";
 import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import {
@@ -64,12 +62,15 @@ export function AppShell({ user, sidebarOpen, children }: AppShellProps) {
         className="min-h-svh w-full min-w-0 overflow-x-clip bg-transparent"
       >
         <AppSidebar
-          user={user}
           isLoggingOut={isLoggingOut}
           onLogout={() => void handleLogout()}
         />
         <SidebarInset className="min-w-0 overflow-x-clip">
-          <AppSidebarMobileBar />
+          <AppHeader
+            user={user}
+            isLoggingOut={isLoggingOut}
+            onLogout={() => void handleLogout()}
+          />
           <Suspense fallback={null}>
             <ContinueActivityTracker />
           </Suspense>

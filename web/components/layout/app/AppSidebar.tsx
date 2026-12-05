@@ -2,7 +2,7 @@
 
 import type { MouseEvent } from "react";
 import { useTranslations } from "next-intl";
-import { CircleHelp, LogOut, Settings } from "lucide-react";
+import { LogOut, Settings } from "lucide-react";
 import {
   appNavLinks,
   appNavTooltipKey,
@@ -12,20 +12,12 @@ import { sidebarNavButtonClassName } from "@/components/layout/app/sidebarNavBut
 import { BrandHomeLink } from "@/components/brand/BrandHomeLink";
 import { GrammarNavItem } from "@/components/layout/app/GrammarNavItem";
 import { VocabularyNavItem } from "@/components/layout/app/VocabularyNavItem";
-import { NotificationsMenu } from "@/components/features/dashboard/NotificationsMenu";
-import { SidebarThemeSetting } from "@/components/layout/app/SidebarThemeSetting";
-import { ProfileAvatar } from "@/components/features/profile/ProfileAvatar";
 import { Link, usePathname } from "@/i18n/navigation";
-import { useProfileAvatarUpload } from "@/hooks/useProfileAvatarUpload";
 import { isWorkshopNavLinkActive } from "@/lib/workshopNav";
 import { WORKSHOP_PATH } from "@/lib/appPaths";
-import { WORKSHOP_HELP_PATH } from "@/lib/workshopSectionRoutes";
 import { resolveUserDisplayName } from "@/lib/resolveUserDisplayName";
 import { cn } from "@/lib/utils";
-import type { AuthUser } from "@/store/api";
-import { useAuthStore } from "@/store/authStore";
 import { SidebarEdgeToggle } from "@/components/layout/app/SidebarEdgeToggle";
-import { SidebarProfilePointsPill } from "@/components/layout/app/SidebarProfilePointsPill";
 import {
   Sidebar,
   SidebarContent,
@@ -37,12 +29,10 @@ import {
   SidebarMenuButton,
   SidebarMenuItem,
   SidebarSeparator,
-  SidebarTrigger,
   useSidebar,
 } from "@/components/ui/sidebar";
 
 type AppSidebarProps = {
-  user: AuthUser;
   isLoggingOut: boolean;
   onLogout: () => void;
 };
@@ -55,42 +45,11 @@ const sidebarBrandLabelClassName =
 
 const sidebarInsetXClassName = "px-4 group-data-[collapsible=icon]:px-3.5";
 
-export function AppSidebarMobileBar() {
-  const tNav = useTranslations("Nav");
-  const { openMobile } = useSidebar();
-
-  return (
-    <div className="sticky top-0 z-30 mx-auto w-full min-w-0 max-w-7xl px-3 pt-3 2xs:px-4 sm:px-6 lg:hidden">
-      <div className="glass-surface flex h-14 min-w-0 items-center justify-between gap-2 rounded-2xl px-3 text-sidebar-foreground 2xs:px-4">
-        <BrandHomeLink
-          href={WORKSHOP_PATH}
-          label={tNav("brand")}
-          className="min-w-0 flex-1 self-center text-sidebar-foreground"
-          iconClassName="size-8 shrink-0 2xs:size-9"
-          labelClassName={cn(
-            sidebarBrandLabelClassName,
-            "truncate text-lg 2xs:text-xl",
-          )}
-        />
-        <SidebarTrigger
-          className="shrink-0"
-          aria-label={openMobile ? tNav("closeMenu") : tNav("openMenu")}
-        />
-      </div>
-    </div>
-  );
-}
-
-export function AppSidebar({ user, isLoggingOut, onLogout }: AppSidebarProps) {
+export function AppSidebar({ isLoggingOut, onLogout }: AppSidebarProps) {
   const t = useTranslations("AppNav");
   const tNav = useTranslations("Nav");
-  const tSettings = useTranslations("Settings");
   const pathname = usePathname();
   const { setOpenMobile } = useSidebar();
-  const storeUser = useAuthStore((state) => state.user);
-  const resolvedUser = storeUser ?? user;
-  const displayName = resolveUserDisplayName(resolvedUser);
-  const { pickFile, isUpdatingAvatar } = useProfileAvatarUpload();
 
   function isActive(href: string): boolean {
     return isWorkshopNavLinkActive(pathname, href);
@@ -141,9 +100,6 @@ export function AppSidebar({ user, isLoggingOut, onLogout }: AppSidebarProps) {
     (item) => item.labelKey !== "help",
   );
 
-  const helpActive =
-    pathname === WORKSHOP_HELP_PATH ||
-    pathname.startsWith(`${WORKSHOP_HELP_PATH}/`);
   const settingsActive =
     pathname === "/settings" || pathname.startsWith("/settings/");
 
@@ -189,24 +145,6 @@ export function AppSidebar({ user, isLoggingOut, onLogout }: AppSidebarProps) {
         <SidebarSeparator className="mx-0 mb-1 bg-(--glass-line) group-data-[collapsible=icon]:mx-1" />
         <SidebarMenu className="gap-1 group-data-[collapsible=icon]:gap-1">
           <SidebarMenuItem>
-            <SidebarThemeSetting />
-          </SidebarMenuItem>
-          <SidebarMenuItem>
-            <SidebarMenuButton
-              isActive={helpActive}
-              tooltip={t("helpTooltip")}
-              className={sidebarNavButtonClassName}
-              render={<Link href={WORKSHOP_HELP_PATH} />}
-              onClick={() => setOpenMobile(false)}
-            >
-              <CircleHelp className="size-4" strokeWidth={1.75} aria-hidden />
-              <span>{t("help")}</span>
-            </SidebarMenuButton>
-          </SidebarMenuItem>
-          <SidebarMenuItem>
-            <NotificationsMenu variant="sidebar" />
-          </SidebarMenuItem>
-          <SidebarMenuItem>
             <SidebarMenuButton
               isActive={settingsActive}
               tooltip={t("settingsTooltip")}
@@ -219,28 +157,6 @@ export function AppSidebar({ user, isLoggingOut, onLogout }: AppSidebarProps) {
             </SidebarMenuButton>
           </SidebarMenuItem>
         </SidebarMenu>
-        <div className="mb-1 rounded-[18px] bg-(--glass-2) p-2 shadow-[inset_0_0_0_1px_var(--glass-line)] group-data-[collapsible=icon]:mb-0 group-data-[collapsible=icon]:bg-transparent group-data-[collapsible=icon]:p-0 group-data-[collapsible=icon]:shadow-none">
-          <div className="group-data-[collapsible=icon]:flex group-data-[collapsible=icon]:h-10.5 group-data-[collapsible=icon]:items-center group-data-[collapsible=icon]:justify-center">
-            <div className="flex min-w-0 flex-1 items-center gap-3 rounded-lg px-2 py-1.5 group-data-[collapsible=icon]:flex-none group-data-[collapsible=icon]:p-0">
-              <ProfileAvatar
-                name={resolvedUser.name}
-                email={resolvedUser.email}
-                avatarUrl={resolvedUser.avatarUrl}
-                shape="rounded"
-                className="size-9 group-data-[collapsible=icon]:size-8"
-                fallbackClassName="text-[0.65rem]"
-                editable
-                uploading={isUpdatingAvatar}
-                onPickFile={pickFile}
-                label={tSettings("profilePhotoChange")}
-              />
-              <p className="min-w-0 flex-1 truncate text-base font-medium text-sidebar-foreground group-data-[collapsible=icon]:hidden">
-                {displayName}
-              </p>
-            </div>
-          </div>
-          <SidebarProfilePointsPill className="group-data-[collapsible=icon]:hidden" />
-        </div>
         <SidebarMenu className="gap-1 group-data-[collapsible=icon]:gap-1">
           <SidebarMenuItem>
             <SidebarMenuButton
