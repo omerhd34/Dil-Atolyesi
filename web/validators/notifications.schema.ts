@@ -24,3 +24,8 @@ export const sendNotificationEmailSchema = z
 export type SendNotificationEmailBody = z.infer<
   typeof sendNotificationEmailSchema
 >;
+
+export const updateNotificationPreferencesSchema = z.object({
+  learnMissedDay: z.boolean().optional(),
+  emailNotify: z.boolean().optional(),
+});
