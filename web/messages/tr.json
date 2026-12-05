@@ -326,7 +326,7 @@
     "levelStatusSkillProgressAria": "{skill} %{percent}",
     "wordTimerIdleHint": "Kelime seçip süreyi başlat — sayaç burada işler.",
     "quickContinue": "Hızlı devam",
-    "quickContinueInfo": "En son bıraktığın ders, kelime sınavı, oyun veya bölüm burada listelenir. Git ile kaldığın yere tek dokunuşla dönersin.",
+    "quickContinueInfo": "En son bıraktığın ders, kelime sınavı, oyun veya bölüm burada listelenir. Kaldığın yere tek dokunuşla dönersin.",
     "quickContinueGo": "Git",
     "quickContinueFallback": "Son çalışman",
     "quickContinueKindQuiz": "Kelime sınavı",
@@ -917,6 +917,21 @@
     "practiceMissedTitle": "Bazı görevler eksik veya yanlış",
     "continue": "Tamam"
   },
+  "Energy": {
+    "title": "Enerji ve Token",
+    "emptyTitle": "Enerjin bitti",
+    "description": "Her cevap {cost} enerji harcar. Enerji zamanla kendiliğinden dolar.",
+    "energy": "Enerji",
+    "tokens": "Token",
+    "energyAria": "Enerji: {energy} / {max}",
+    "tokenAria": "Token: {tokens}",
+    "full": "Enerjin dolu.",
+    "nextIn": "Sonraki enerji: {time} (her {minutes} dakikada 1)",
+    "earnDaily": "Günde {goal} cevap ver: +{tokens} Token (bugün {done}/{goal})",
+    "earnStreak": "Seri ödülleri: 7 ve 14 gün +5, 30 ve 50 gün +10, 100 gün ve sonraki her 50 günde +20",
+    "refill": "Enerjiyi doldur ({cost} Token)",
+    "refillFailed": "Enerji doldurulamadı"
+  },
   "Exercises": {
     "listen": "Dinle",
     "listenWord": "{word} kelimesini dinle",
@@ -1495,6 +1510,11 @@
     "streakLoadFailed": "Streak yüklenemedi"
   },
   "Server": {
+    "energy": {
+      "notEnoughTokens": "Yeterli Token yok.",
+      "alreadyFull": "Enerjin zaten dolu.",
+      "busy": "İşlem tamamlanamadı, tekrar dene."
+    },
     "common": {
       "userNotFound": "Kullanıcı bulunamadı.",
       "authRequired": "Oturum açmak gerekiyor.",
