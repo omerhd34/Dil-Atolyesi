@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import {
   DEFAULT_NOTIFICATION_PREFERENCES,
   NOTIFICATION_PREFERENCES_CHANGED_EVENT,
@@ -11,9 +11,10 @@ import {
 import { savePreferencesToServer } from "@/lib/notificationPreferencesClient";
 import { useAuthStore } from "@/store/authStore";
 
+let initialSyncDone = false;
+
 export function useNotificationPreferences() {
   const accessToken = useAuthStore((state) => state.accessToken);
-  const initialSyncDone = useRef(false);
   const [preferences, setPreferences] = useState<NotificationPreferences>(
     DEFAULT_NOTIFICATION_PREFERENCES,
   );
@@ -35,10 +36,10 @@ export function useNotificationPreferences() {
   }, []);
 
   useEffect(() => {
-    if (!accessToken || initialSyncDone.current) {
+    if (!accessToken || initialSyncDone) {
       return;
     }
-    initialSyncDone.current = true;
+    initialSyncDone = true;
     const current = readNotificationPreferences();
     void savePreferencesToServer({
       learnMissedDay: current.learnMissedDay,
