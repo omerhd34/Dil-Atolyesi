@@ -22,7 +22,7 @@ import {
 } from "@/lib/vocabulary/generateQuizQuestions";
 import { writeLastVocabularyQuizResult } from "@/lib/vocabularyQuizResultStorage";
 import { cn } from "@/lib/utils";
-import { trySpendEnergy } from "@/store/energyStore";
+import { trySpendNrg } from "@/store/nrgStore";
 
 export function VocabularyQuizView() {
   const t = useTranslations("Vocabulary");
@@ -79,7 +79,7 @@ export function VocabularyQuizView() {
     }
 
     const answer = question.inputMode === "text" ? textAnswer.trim() : selected;
-    if (!answer || !trySpendEnergy()) {
+    if (!answer || !trySpendNrg()) {
       return;
     }
 

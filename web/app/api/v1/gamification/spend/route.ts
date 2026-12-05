@@ -1,5 +1,5 @@
 import { withUser } from "@/lib/server/gamification-http";
-import { spendEnergyForAnswer } from "@/lib/server/gamification";
+import { spendNrgForAnswer } from "@/lib/server/gamification";
 
 export const POST = (request: Request) =>
-  withUser(request, spendEnergyForAnswer);
+  withUser(request, spendNrgForAnswer);

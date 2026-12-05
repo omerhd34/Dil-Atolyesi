@@ -64,15 +64,15 @@ model User {
   notifyLearnMissedDay          Boolean                  @default(true)
   notifyEmail                   Boolean                  @default(true)
   learnMissedEmailLastSentAt    DateTime?
-  tokenEvents                   TokenEvent[]
-  energy                        Int                      @default(50)
-  energyUpdatedAt               DateTime                 @default(now())
-  energyVersion                 Int                      @default(0)
-  energyDayKey                  String?                  @db.VarChar(10)
-  energyDayAnswers              Int                      @default(0)
-  gamification                  GamificationProfile?
+  nrg                           Int                      @default(50) @map("energy")
+  nrgUpdatedAt                  DateTime                 @default(now()) @map("energyUpdatedAt")
+  nrgVersion                    Int                      @default(0) @map("energyVersion")
+  nrgDayKey                     String?                  @map("energyDayKey") @db.VarChar(10)
+  nrgDayAnswers                 Int                      @default(0) @map("energyDayAnswers")
+  coinEvents                    CoinEvent[]
+  coinTx                        CoinTransaction[]
+  gamificationProfiles          GamificationProfile[]
   xpEvents                      XpEvent[]
-  tokenTx                       TokenTransaction[]
 }
 
 model PasswordResetToken {
@@ -232,7 +232,7 @@ model PointsEvent {
   @@index([userId, createdAt])
 }
 
-model TokenEvent {
+model CoinEvent {
   id        String   @id @default(cuid())
   userId    String
   user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
@@ -241,6 +241,7 @@ model TokenEvent {
   createdAt DateTime @default(now())
 
   @@unique([userId, sourceKey])
+  @@map("TokenEvent")
 }
 
 model UserVocabularyWord {
@@ -265,21 +266,21 @@ model UserVocabularyWord {
 }
 
 model GamificationProfile {
-  userId          String   @id
-  xp              Int      @default(0)
-  energy          Int      @default(0)
-  tokens          Int      @default(0)
-  activeSeconds   Int      @default(0)   
-  pendingCollects Int      @default(0)   
-  collectsToday   Int      @default(0)
-  dayKey          String   @default("")
-  dailyTasks      String   @default("")  
-  activityTypes   String   @default("") 
+  userId          String    @id
+  xp              Int       @default(0)
+  nrg             Int       @default(0) @map("energy")
+  coins           Int       @default(0) @map("tokens")
+  activeSeconds   Int       @default(0)
+  pendingCollects Int       @default(0)
+  collectsToday   Int       @default(0)
+  dayKey          String    @default("")
+  dailyTasks      String    @default("")
+  activityTypes   String    @default("")
   lastBeatAt      DateTime?
-  updatedAt       DateTime @updatedAt
-  user            User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  updatedAt       DateTime  @updatedAt
+  user            User      @relation(fields: [userId], references: [id], onDelete: Cascade)
 }
- 
+
 model XpEvent {
   id         Int      @id @default(autoincrement())
   userId     String
@@ -290,12 +291,12 @@ model XpEvent {
   weekKey    String   @db.VarChar(10)
   createdAt  DateTime @default(now())
   user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
- 
-  @@unique([userId, contentKey])   
+
+  @@unique([userId, contentKey])
   @@index([weekKey, xp])
 }
- 
-model TokenTransaction {
+
+model CoinTransaction {
   id        Int      @id @default(autoincrement())
   userId    String
   amount    Int
@@ -303,6 +304,7 @@ model TokenTransaction {
   refKey    String   @db.VarChar(191)
   createdAt DateTime @default(now())
   user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
- 
-  @@unique([userId, refKey])       
+
+  @@unique([userId, refKey])
+  @@map("TokenTransaction")
 }

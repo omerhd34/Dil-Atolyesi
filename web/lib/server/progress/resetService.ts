@@ -83,7 +83,7 @@ export async function resetUserProgress(
 
   if (scope === "all") {
     pointsDeleted = await deletePointsForUser(userId);
-    await prisma.tokenEvent.deleteMany({ where: { userId } });
+    await prisma.coinEvent.deleteMany({ where: { userId } });
   }
 
   return {

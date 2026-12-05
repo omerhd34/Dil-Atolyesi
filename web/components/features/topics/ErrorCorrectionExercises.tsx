@@ -26,7 +26,7 @@ import {
   isErrorCorrectionFullyCorrect,
 } from "@/lib/errorCorrection";
 import { cn } from "@/lib/utils";
-import { trySpendEnergy } from "@/store/energyStore";
+import { trySpendNrg } from "@/store/nrgStore";
 
 type ExerciseSessionResult = {
   correct: number;
@@ -222,7 +222,7 @@ export function ErrorCorrectionExercises({
     if (!canCheck) {
       return;
     }
-    if (!trySpendEnergy()) {
+    if (!trySpendNrg()) {
       return;
     }
     updateCurrent({ checked: true });

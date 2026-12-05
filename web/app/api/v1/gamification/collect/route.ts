@@ -1,4 +1,4 @@
 import { withUser } from "@/lib/server/gamification-http";
-import { collectEnergy } from "@/lib/server/gamification";
+import { collectNrg } from "@/lib/server/gamification";
 
-export const POST = (request: Request) => withUser(request, collectEnergy);
+export const POST = (request: Request) => withUser(request, collectNrg);

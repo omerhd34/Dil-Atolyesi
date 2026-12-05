@@ -23,7 +23,7 @@ import {
 } from "@/hooks/useCorrectAnswerXpAward";
 import { fillBlankSpeakText } from "@/lib/exerciseSpeakText";
 import { cn } from "@/lib/utils";
-import { trySpendEnergy } from "@/store/energyStore";
+import { trySpendNrg } from "@/store/nrgStore";
 
 type ExerciseSessionResult = {
   correct: number;
@@ -212,7 +212,7 @@ export function FillBlankExercises({
     if (!current || !current.answer.trim() || current.checked) {
       return;
     }
-    if (!trySpendEnergy()) {
+    if (!trySpendNrg()) {
       return;
     }
     updateCurrent({ checked: true });

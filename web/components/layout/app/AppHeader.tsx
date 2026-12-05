@@ -16,7 +16,7 @@ import { WORKSHOP_PATH } from "@/lib/appPaths";
 import { cn } from "@/lib/utils";
 import { WORKSHOP_HELP_PATH } from "@/lib/workshopSectionRoutes";
 import type { AuthUser } from "@/types/api";
-import { EnergyStatus } from "@/components/features/energy/EnergyStatus";
+import { NrgStatus } from "@/components/features/nrg/NrgStatus";
 
 const iconButtonClassName =
   "nav-icon-button inline-flex size-9 shrink-0 cursor-pointer items-center justify-center rounded-xl text-sidebar-foreground/80 outline-none hover:bg-sidebar-accent hover:text-sky-700 focus-visible:ring-2 focus-visible:ring-ring/50 disabled:cursor-not-allowed disabled:opacity-60 dark:hover:text-sky-300";
@@ -111,7 +111,7 @@ export function AppHeader({ user, isLoggingOut, onLogout }: AppHeaderProps) {
             showLabel={false}
           />
           <HeaderTotalPoints />
-          <EnergyStatus />
+          <NrgStatus />
         </div>
         <div className="flex shrink-0 items-center gap-0.5 sm:gap-1.5">
           <NotificationsMenu triggerClassName={iconButtonClassName} />

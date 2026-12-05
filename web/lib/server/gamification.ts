@@ -7,11 +7,11 @@ import {
   ACTIVITY_TYPES,
   DAILY_TASKS,
   DAILY_TASK_BONUS,
-  ENERGY,
+  NRG,
   istanbulParts,
   shiftDay,
   weekKeyOf,
-  weeklyRankTokenReward,
+  weeklyRankCoinReward,
   xpMultiplier,
 } from "@/lib/gamification/rules";
 
@@ -22,7 +22,7 @@ async function loadProfile(tx: Tx, userId: string) {
   const { dayKey } = istanbulParts(new Date());
   let p = await tx.gamificationProfile.upsert({
     where: { userId },
-    create: { userId, dayKey, energy: ENERGY.START },
+    create: { userId, dayKey, nrg: NRG.START },
     update: {},
   });
   if (p.dayKey !== dayKey) {
@@ -35,20 +35,20 @@ async function loadProfile(tx: Tx, userId: string) {
 }
 
 async function tokenBalance(tx: Tx, userId: string) {
-  const s = await tx.tokenEvent.aggregate({
+  const s = await tx.coinEvent.aggregate({
     where: { userId },
     _sum: { amount: true },
   });
   return s._sum.amount ?? 0;
 }
 
-async function grantTokens(
+async function grantCoins(
   tx: Tx,
   userId: string,
   amount: number,
   sourceKey: string,
 ) {
-  const r = await tx.tokenEvent.createMany({
+  const r = await tx.coinEvent.createMany({
     data: [{ userId, amount, sourceKey }],
     skipDuplicates: true,
   });
@@ -90,16 +90,13 @@ export async function getState(userId: string) {
     const p = await loadProfile(tx, userId);
     return {
       xp: p.xp,
-      energy: p.energy,
-      energyMax: ENERGY.MAX,
-      tokens: await tokenBalance(tx, userId),
+      nrg: p.nrg,
+      nrgMax: NRG.MAX,
+      coins: await tokenBalance(tx, userId),
       pendingCollects: p.pendingCollects,
       collectsToday: p.collectsToday,
-      collectCap: ENERGY.DAILY_COLLECT_CAP,
-      nextCollectInSec: Math.max(
-        ENERGY.COLLECT_INTERVAL_SEC - p.activeSeconds,
-        0,
-      ),
+      collectCap: NRG.DAILY_COLLECT_CAP,
+      nextCollectInSec: Math.max(NRG.COLLECT_INTERVAL_SEC - p.activeSeconds, 0),
       activities: csv(p.activityTypes).length,
       activityGoal: ACTIVITY_GOAL,
       dailyTasks: csv(p.dailyTasks),
@@ -116,14 +113,14 @@ export async function heartbeat(userId: string) {
     const gap = p.lastBeatAt
       ? Math.min(
           (now.getTime() - p.lastBeatAt.getTime()) / 1000,
-          ENERGY.HEARTBEAT_MAX_GAP_SEC,
+          NRG.HEARTBEAT_MAX_GAP_SEC,
         )
       : 0;
     let sec = p.activeSeconds + gap;
-    let earned = Math.floor(sec / ENERGY.COLLECT_INTERVAL_SEC);
-    sec -= earned * ENERGY.COLLECT_INTERVAL_SEC;
+    let earned = Math.floor(sec / NRG.COLLECT_INTERVAL_SEC);
+    sec -= earned * NRG.COLLECT_INTERVAL_SEC;
     const room = Math.max(
-      ENERGY.DAILY_COLLECT_CAP - p.collectsToday - p.pendingCollects,
+      NRG.DAILY_COLLECT_CAP - p.collectsToday - p.pendingCollects,
       0,
     );
     earned = Math.min(earned, room);
@@ -140,44 +137,44 @@ export async function heartbeat(userId: string) {
   });
 }
 
-export async function collectEnergy(userId: string) {
+export async function collectNrg(userId: string) {
   return (await getPrisma()).$transaction(async (tx) => {
     const p = await loadProfile(tx, userId);
-    const space = Math.floor((ENERGY.MAX - p.energy) / ENERGY.COLLECT_AMOUNT);
+    const space = Math.floor((NRG.MAX - p.nrg) / NRG.COLLECT_AMOUNT);
     const n = Math.min(p.pendingCollects, space);
     if (n <= 0) return { collected: 0 };
     await tx.gamificationProfile.update({
       where: { userId },
       data: {
-        energy: { increment: n * ENERGY.COLLECT_AMOUNT },
+        nrg: { increment: n * NRG.COLLECT_AMOUNT },
         pendingCollects: { decrement: n },
         collectsToday: { increment: n },
       },
     });
-    return { collected: n * ENERGY.COLLECT_AMOUNT };
+    return { collected: n * NRG.COLLECT_AMOUNT };
   });
 }
 
-export async function spendEnergyForAnswer(userId: string) {
+export async function spendNrgForAnswer(userId: string) {
   return (await getPrisma()).$transaction(async (tx) => {
     await loadProfile(tx, userId);
     const r = await tx.gamificationProfile.updateMany({
-      where: { userId, energy: { gte: ENERGY.PER_ANSWER } },
-      data: { energy: { decrement: ENERGY.PER_ANSWER } },
+      where: { userId, nrg: { gte: NRG.PER_ANSWER } },
+      data: { nrg: { decrement: NRG.PER_ANSWER } },
     });
     return { spent: r.count > 0 };
   });
 }
 
-export async function convertEnergy(userId: string) {
+export async function convertNrg(userId: string) {
   return (await getPrisma()).$transaction(async (tx) => {
     const p = await loadProfile(tx, userId);
-    if (p.energy < ENERGY.PER_TOKEN) return { converted: false };
+    if (p.nrg < NRG.PER_COIN) return { converted: false };
     await tx.gamificationProfile.update({
       where: { userId },
-      data: { energy: { decrement: ENERGY.PER_TOKEN } },
+      data: { nrg: { decrement: NRG.PER_COIN } },
     });
-    await grantTokens(tx, userId, 1, `energy:${randomUUID()}`);
+    await grantCoins(tx, userId, 1, `nrg:${randomUUID()}`);
     return { converted: true };
   });
 }
@@ -212,10 +209,10 @@ export async function awardXp(
       const done = [...new Set([...csv(p.dailyTasks), input.dailyTask])];
       data.dailyTasks = done.join(",");
       if (done.length === DAILY_TASKS.length) {
-        const got = await grantTokens(
+        const got = await grantCoins(
           tx,
           userId,
-          DAILY_TASK_BONUS.tokens,
+          DAILY_TASK_BONUS.coins,
           `dailytasks:${p.dayKey}`,
         );
         if (got) {
@@ -248,10 +245,10 @@ export async function settleWeeklyRanking() {
   });
   let rewarded = 0;
   for (const [i, r] of rows.entries()) {
-    const amount = weeklyRankTokenReward(i + 1);
+    const amount = weeklyRankCoinReward(i + 1);
     await prisma.$transaction(async (tx) => {
       await loadProfile(tx, r.userId);
-      if (await grantTokens(tx, r.userId, amount, `weekly:${week}`)) rewarded++;
+      if (await grantCoins(tx, r.userId, amount, `weekly:${week}`)) rewarded++;
     });
   }
   return { week, rewarded };

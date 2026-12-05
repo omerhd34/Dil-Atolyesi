@@ -224,14 +224,14 @@ export type AwardPointsPayload = {
   amount: number;
 };
 
-export type EnergyPayload = {
-  energy: number;
-  maxEnergy: number;
+export type NrgPayload = {
+  nrg: number;
+  maxNrg: number;
   msUntilNext: number;
-  tokens: number;
+  coins: number;
   dailyAnswers: number;
 };
 
-export type SpendEnergyPayload = EnergyPayload & {
+export type SpendNrgPayload = NrgPayload & {
   spent: boolean;
 };

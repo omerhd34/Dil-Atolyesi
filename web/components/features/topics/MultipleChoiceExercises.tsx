@@ -24,7 +24,7 @@ import {
 } from "@/hooks/useCorrectAnswerXpAward";
 import { multipleChoiceSpeakText } from "@/lib/exerciseSpeakText";
 import { cn } from "@/lib/utils";
-import { trySpendEnergy } from "@/store/energyStore";
+import { trySpendNrg } from "@/store/nrgStore";
 
 export type ExerciseSessionResult = {
   correct: number;
@@ -201,7 +201,7 @@ export function MultipleChoiceExercises({
     if (current.checked) {
       return;
     }
-    if (!trySpendEnergy()) {
+    if (!trySpendNrg()) {
       return;
     }
     updateCurrent({ selected: optionIndex, checked: true });
@@ -213,7 +213,7 @@ export function MultipleChoiceExercises({
     if (current.selected === null || current.checked) {
       return;
     }
-    if (!trySpendEnergy()) {
+    if (!trySpendNrg()) {
       return;
     }
     updateCurrent({ checked: true });

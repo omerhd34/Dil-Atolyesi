@@ -2,14 +2,14 @@
 
 import { create } from "zustand";
 import { apiRequest } from "@/lib/apiClient";
-import { ENERGY } from "@/lib/gamification/rules";
+import { NRG } from "@/lib/gamification/rules";
 import { useAuthStore } from "@/store/authStore";
 
 export type GamificationState = {
   xp: number;
-  energy: number;
-  energyMax: number;
-  tokens: number;
+  nrg: number;
+  nrgMax: number;
+  coins: number;
   pendingCollects: number;
   collectsToday: number;
   collectCap: number;
@@ -21,14 +21,14 @@ export type GamificationState = {
   doubleXp: boolean;
 };
 
-type EnergyStoreState = {
+type NrgStoreState = {
   data: GamificationState | undefined;
   receivedAt: number;
   dialogOpen: boolean;
   busy: boolean;
   setDialogOpen: (open: boolean) => void;
   fetchState: () => Promise<void>;
-  fetchEnergy: () => Promise<void>;
+  fetchNrg: () => Promise<void>;
   beat: () => Promise<void>;
   collect: () => Promise<void>;
   convert: () => Promise<void>;
@@ -43,7 +43,7 @@ function authToken(): string | null {
   return useAuthStore.getState().accessToken;
 }
 
-export const useEnergyStore = create<EnergyStoreState>((set, get) => ({
+export const useNrgStore = create<NrgStoreState>((set, get) => ({
   data: undefined,
   receivedAt: 0,
   dialogOpen: false,
@@ -60,7 +60,7 @@ export const useEnergyStore = create<EnergyStoreState>((set, get) => ({
       if (pendingSpends === 0) set({ data, receivedAt: Date.now() });
     } catch {}
   },
-  fetchEnergy: () => get().fetchState(),
+  fetchNrg: () => get().fetchState(),
 
   beat: async () => {
     const token = authToken();
@@ -116,11 +116,11 @@ export const useEnergyStore = create<EnergyStoreState>((set, get) => ({
 
     const { data } = get();
     if (data) {
-      if (data.energy < ENERGY.PER_ANSWER) {
+      if (data.nrg < NRG.PER_ANSWER) {
         set({ dialogOpen: true });
         return false;
       }
-      set({ data: { ...data, energy: data.energy - ENERGY.PER_ANSWER } });
+      set({ data: { ...data, nrg: data.nrg - NRG.PER_ANSWER } });
     }
 
     pendingSpends += 1;
@@ -141,6 +141,6 @@ export const useEnergyStore = create<EnergyStoreState>((set, get) => ({
     set({ data: undefined, receivedAt: 0, dialogOpen: false, busy: false }),
 }));
 
-export function trySpendEnergy(options?: { game?: boolean }): boolean {
-  return useEnergyStore.getState().trySpend(options);
+export function trySpendNrg(options?: { game?: boolean }): boolean {
+  return useNrgStore.getState().trySpend(options);
 }

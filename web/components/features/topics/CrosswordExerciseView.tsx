@@ -35,7 +35,7 @@ import {
   type ExercisePointsScope,
 } from "@/hooks/useCorrectAnswerXpAward";
 import { cn } from "@/lib/utils";
-import { trySpendEnergy } from "@/store/energyStore";
+import { trySpendNrg } from "@/store/nrgStore";
 
 type CrosswordExerciseViewProps = {
   exercises: CrosswordExercise[];
@@ -435,7 +435,7 @@ export function CrosswordExerciseView({
 
     const allCorrect = isGridCorrect(exercise, solution, values);
 
-    if (!trySpendEnergy()) {
+    if (!trySpendNrg()) {
       return;
     }
 

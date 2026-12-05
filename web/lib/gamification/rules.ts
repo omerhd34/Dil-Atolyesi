@@ -5,26 +5,26 @@ export const NRG = {
   COLLECT_AMOUNT: 100,
   COLLECT_INTERVAL_SEC: 15 * 60,
   DAILY_COLLECT_CAP: 50,
-  PER_TOKEN: 1000,
+  PER_COIN: 1000,
   HEARTBEAT_MAX_GAP_SEC: 90,
   PER_ANSWER: 1,
   START: 50,
 } as const;
 
 export const DAILY_TASKS = ["vocabulary", "grammar", "skills", "game"] as const;
-export const DAILY_TASK_BONUS = { xp: 200, tokens: 1 } as const;
+export const DAILY_TASK_BONUS = { xp: 200, coins: 1 } as const;
 export const ACTIVITY_TYPES = ["quiz", "game", "story"] as const;
 export const ACTIVITY_GOAL = 3;
 
 export const STREAK_STEP_AFTER_100 = 50;
-export function streakTokenReward(days: number): number {
+export function streakCoinReward(days: number): number {
   if (days === 7 || days === 14) return 5;
   if (days === 30 || days === 50) return 10;
   if (days >= 100 && (days - 100) % STREAK_STEP_AFTER_100 === 0) return 20;
   return 0;
 }
 
-export function weeklyRankTokenReward(rank: number): number {
+export function weeklyRankCoinReward(rank: number): number {
   if (rank === 1) return 15;
   if (rank === 2) return 10;
   if (rank === 3) return 5;

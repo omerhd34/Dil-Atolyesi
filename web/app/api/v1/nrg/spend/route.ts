@@ -1,11 +1,11 @@
 import { handleRouteError, jsonSuccess } from "@/lib/server/apiResponse";
 import { getAccessTokenPayload } from "@/lib/server/auth/request";
-import { getEnergyForUser } from "@/lib/server/energy/service";
+import { spendNrg } from "@/lib/server/nrg/service";
 
-export async function GET(request: Request) {
+export async function POST(request: Request) {
   try {
     const payload = getAccessTokenPayload(request);
-    const data = await getEnergyForUser(payload.sub);
+    const data = await spendNrg(payload.sub);
     return jsonSuccess(data);
   } catch (error) {
     return handleRouteError(error);

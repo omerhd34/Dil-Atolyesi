@@ -32,7 +32,7 @@ import { Separator } from "@/components/ui/separator";
 import type { SpeakingExerciseBlock } from "@/data/speakings/types";
 import { cn } from "@/lib/utils";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
-import { trySpendEnergy } from "@/store/energyStore";
+import { trySpendNrg } from "@/store/nrgStore";
 
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
 
@@ -249,7 +249,7 @@ export function SpeakingPracticeQuiz({
           exercise={block.wheel}
           completedIds={wheelDone}
           onMarkComplete={(id) => {
-            if (wheelDone.has(id) || !trySpendEnergy()) {
+            if (wheelDone.has(id) || !trySpendNrg()) {
               return;
             }
             setWheelDone((prev) => new Set([...prev, id]));
@@ -277,7 +277,7 @@ export function SpeakingPracticeQuiz({
             setBoxOpened((prev) => new Set([...prev, id]));
           }}
           onMarkComplete={(id) => {
-            if (boxDone.has(id) || !trySpendEnergy()) {
+            if (boxDone.has(id) || !trySpendNrg()) {
               return;
             }
             setBoxDone((prev) => new Set([...prev, id]));
@@ -303,7 +303,7 @@ export function SpeakingPracticeQuiz({
           exercise={block.randomCards}
           completedIds={cardsDone}
           onMarkComplete={(id) => {
-            if (cardsDone.has(id) || !trySpendEnergy()) {
+            if (cardsDone.has(id) || !trySpendNrg()) {
               return;
             }
             setCardsDone((prev) => new Set([...prev, id]));
@@ -331,7 +331,7 @@ export function SpeakingPracticeQuiz({
                 question={question}
                 number={index + 1}
                 onGraded={(isCorrect) => {
-                  if (!trySpendEnergy()) {
+                  if (!trySpendNrg()) {
                     return;
                   }
                   setAnagramScores((prev) =>

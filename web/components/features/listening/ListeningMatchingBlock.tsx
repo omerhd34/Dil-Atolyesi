@@ -29,10 +29,10 @@ import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/Button";
 import { shuffleIndicesSeeded } from "@/lib/shuffleIndices";
 import { cn } from "@/lib/utils";
-import { trySpendEnergy } from "@/store/energyStore";
+import { trySpendNrg } from "@/store/nrgStore";
 
 type ListeningMatchingBlockProps = {
-  usesEnergy?: boolean;
+  usesNrg?: boolean;
   question: ListeningMatchingQuestion;
   number?: number;
   titleVariant?: "section" | "prompt";
@@ -66,7 +66,7 @@ type PendingMatchSelection =
   | { side: "right"; index: number };
 
 export function ListeningMatchingBlock({
-  usesEnergy = true,
+  usesNrg = true,
   question,
   number,
   titleVariant,
@@ -271,7 +271,7 @@ export function ListeningMatchingBlock({
     if (!allAssigned || revealed) {
       return;
     }
-    if (usesEnergy && !trySpendEnergy()) {
+    if (usesNrg && !trySpendNrg()) {
       return;
     }
     setRevealed(true);
