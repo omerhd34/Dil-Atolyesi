@@ -55,7 +55,7 @@ export function WritingSectionView({ section }: WritingSectionViewProps) {
       >
         <h2
           id={writingSectionHeadingId("practice")}
-          className="section-title mb-2 scroll-mt-6"
+          className="section-title mb-2 scroll-mt-24"
         >
           {t("tabPractice")}
         </h2>

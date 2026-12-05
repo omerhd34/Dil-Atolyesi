@@ -20,7 +20,10 @@ export function WritingTipsSection({ tips }: WritingTipsSectionProps) {
       className="border-t border-border pt-10"
     >
       <div className="workshop-card space-y-3 p-4 sm:p-6">
-        <h2 id="writing-ipuclari-heading" className="section-title scroll-mt-6">
+        <h2
+          id="writing-ipuclari-heading"
+          className="section-title scroll-mt-24"
+        >
           {t("tipsTitle")}
         </h2>
         <ol className="list-decimal space-y-3 ps-5 leading-relaxed text-brand-800 dark:text-brand-200">

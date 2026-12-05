@@ -79,7 +79,7 @@ export function HelpSection() {
     <section
       id="help"
       aria-labelledby="help-heading"
-      className="space-y-6 scroll-mt-6"
+      className="space-y-6 scroll-mt-24"
     >
       <div>
         <h1 id="help-heading" className="page-title">

@@ -36,7 +36,7 @@ export function GamesSection() {
             >
               <h2
                 id={`games-category-${group.category}`}
-                className="section-title scroll-mt-8 inline-flex items-center gap-2.5"
+                className="section-title scroll-mt-24 inline-flex items-center gap-2.5"
               >
                 <span
                   className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg bg-(--glass-2) text-sky-700 shadow-[inset_0_0_0_1px_var(--glass-line)] dark:text-sky-300"

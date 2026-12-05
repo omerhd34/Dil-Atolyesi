@@ -60,7 +60,7 @@ export function ListeningSectionView({ section }: ListeningSectionViewProps) {
       >
         <h2
           id={listeningSectionHeadingId("practice")}
-          className="section-title mb-2 scroll-mt-6"
+          className="section-title mb-2 scroll-mt-24"
         >
           {t("tabPractice")}
         </h2>
