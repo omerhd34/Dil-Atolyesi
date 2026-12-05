@@ -65,7 +65,7 @@ export const topicContent2: TopicContent = {
       subtopicId: "2-1",
       type: "multiple_choice",
       prompt:
-        "İki veya daha fazla nesneden (örneğin 'the books' - kitaplar) bahsederken hangi zamir kullanılır?",
+        "İki veya daha fazla nesneden bahsederken hangi zamir kullanılır?",
       options: ["it", "we", "they", "you"],
       correctIndex: 2,
       explanation:
