@@ -10,35 +10,31 @@ import {
 } from "react";
 import { createPortal } from "react-dom";
 import { useTranslations } from "next-intl";
-import { Bell } from "lucide-react";
+import { Bell, X } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { NotificationsPanel } from "@/components/features/dashboard/NotificationsPanel";
 import { useAppNotifications } from "@/hooks/useAppNotifications";
-import { sidebarNavButtonClassName } from "@/components/layout/app/sidebarNavButton";
-import { SidebarMenuButton, useSidebar } from "@/components/ui/sidebar";
 import { cn } from "@/lib/utils";
 
 const NOTIFICATIONS_POPOVER_WIDTH = 352;
-const NOTIFICATIONS_POPOVER_GAP = 25;
 const VIEWPORT_MARGIN = 16;
 
 type NotificationsMenuProps = {
-  variant?: "inline" | "sidebar";
   triggerClassName?: string;
 };
 
 export function NotificationsMenu({
-  variant = "inline",
   triggerClassName,
 }: NotificationsMenuProps) {
   const t = useTranslations("Dashboard");
-  const { unreadCount, open, toggleMenu, closeMenu } = useAppNotifications();
+  const tNav = useTranslations("Nav");
+  const { notifications, unreadCount, open, toggleMenu, closeMenu } =
+    useAppNotifications();
   const rootRef = useRef<HTMLDivElement>(null);
   const workshopPopoverRef = useRef<HTMLDivElement>(null);
   const [workshopPopoverStyle, setWorkshopPopoverStyle] =
     useState<CSSProperties>({});
-  const isSidebar = variant === "sidebar";
-  const { isMobile } = useSidebar();
+  const isEmpty = notifications.length === 0;
 
   const updatePosition = useCallback(() => {
     const root = rootRef.current;
@@ -54,28 +50,17 @@ export function NotificationsMenu({
       vw - VIEWPORT_MARGIN * 2,
     );
 
-    if (isSidebar) {
-      const left = Math.min(
-        rect.right + NOTIFICATIONS_POPOVER_GAP,
-        vw - width - VIEWPORT_MARGIN,
-      );
-      setWorkshopPopoverStyle({
-        left: Math.max(VIEWPORT_MARGIN, left),
-        bottom: Math.max(VIEWPORT_MARGIN, vh - rect.bottom),
-        width,
-        maxHeight: vh - VIEWPORT_MARGIN * 2,
-      });
-      return;
-    }
-
     const top = rect.bottom + 8;
     setWorkshopPopoverStyle({
       top,
-      right: Math.max(VIEWPORT_MARGIN, vw - rect.right),
+      right: Math.max(
+        VIEWPORT_MARGIN,
+        Math.min(vw - rect.right, vw - width - VIEWPORT_MARGIN),
+      ),
       width,
       maxHeight: vh - top - VIEWPORT_MARGIN,
     });
-  }, [isSidebar]);
+  }, []);
 
   useLayoutEffect(() => {
     if (!open) {
@@ -120,6 +105,22 @@ export function NotificationsMenu({
     };
   }, [open, closeMenu]);
 
+  const closeButton = (
+    <Button
+      variant="unstyled"
+      type="button"
+      data-btn-motion="off"
+      className={cn(
+        "inline-flex size-8 cursor-pointer items-center justify-center rounded-lg text-muted-foreground outline-none hover:bg-accent hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring/50",
+        isEmpty && "absolute top-2 right-2 z-10",
+      )}
+      aria-label={tNav("closeMenu")}
+      onClick={closeMenu}
+    >
+      <X className="size-4" aria-hidden />
+    </Button>
+  );
+
   const workshopPopover = (
     <div
       ref={workshopPopoverRef}
@@ -132,55 +133,30 @@ export function NotificationsMenu({
       }}
       className="fixed z-1000 flex flex-col overflow-hidden rounded-2xl border border-border text-foreground shadow-2xl"
     >
+      {isEmpty ? (
+        closeButton
+      ) : (
+        <div className="flex shrink-0 justify-end px-2 pt-2">{closeButton}</div>
+      )}
       <NotificationsPanel layout="popover" onItemOpen={closeMenu} />
     </div>
   );
 
-  const notificationTrigger = isSidebar ? (
-    <SidebarMenuButton
-      type="button"
-      isActive={open}
-      tooltip={isMobile ? undefined : t("notificationsTooltip")}
-      className={cn(sidebarNavButtonClassName, triggerClassName)}
-      aria-label={t("notifications")}
-      aria-expanded={open}
-      aria-haspopup="dialog"
-      onClick={toggleMenu}
-    >
-      <Bell className="size-4" strokeWidth={1.75} aria-hidden />
-      <span>{t("notifications")}</span>
-    </SidebarMenuButton>
-  ) : (
-    <Button
-      type="button"
-      variant="ghost"
-      size="icon"
-      className="size-11 text-brand-800 shadow-none hover:bg-transparent hover:text-brand-950 dark:text-brand-400 dark:hover:bg-transparent dark:hover:text-brand-100 [&_svg:not([class*='size-'])]:size-5"
-      aria-label={t("notifications")}
-      aria-expanded={open}
-      aria-haspopup="dialog"
-      title={t("notifications")}
-      onClick={toggleMenu}
-    >
-      <Bell className="size-5" strokeWidth={1.75} aria-hidden />
-    </Button>
-  );
-
   return (
-    <div
-      ref={rootRef}
-      className={cn(
-        "relative",
-        isSidebar
-          ? "w-full"
-          : "flex h-full flex-col items-center justify-center",
-      )}
-    >
-      <span
-        className={cn("bar-badged", isSidebar && "is-nav flex w-full")}
-        {...(isSidebar ? { "data-nav-lift": "" } : {})}
-      >
-        {notificationTrigger}
+    <div ref={rootRef} className="relative flex shrink-0">
+      <span className="bar-badged">
+        <Button
+          variant="unstyled"
+          type="button"
+          className={cn(triggerClassName, open && "bg-sidebar-accent")}
+          aria-label={t("notifications")}
+          aria-expanded={open}
+          aria-haspopup="dialog"
+          title={t("notifications")}
+          onClick={toggleMenu}
+        >
+          <Bell className="size-4.5" strokeWidth={1.75} aria-hidden />
+        </Button>
         {unreadCount > 0 ? (
           <>
             <span

@@ -177,7 +177,8 @@ export function NotificationsPanel({
         <div className="flex shrink-0 items-center justify-between gap-3 border-b border-border px-4 py-3">
           <div className="flex w-full items-center justify-between gap-3">
             {unreadCount > 0 ? (
-              <Button variant="unstyled"
+              <Button
+                variant="unstyled"
                 type="button"
                 className={cn(
                   notificationWorkshopButtonClassName,
@@ -189,7 +190,8 @@ export function NotificationsPanel({
                 {t("notificationsMarkAllRead")}
               </Button>
             ) : null}
-            <Button variant="unstyled"
+            <Button
+              variant="unstyled"
               type="button"
               className={cn(
                 notificationWorkshopButtonClassName,
@@ -213,7 +215,8 @@ export function NotificationsPanel({
           {filters.map((item) => {
             const active = filter === item.id;
             return (
-              <Button variant="unstyled"
+              <Button
+                variant="unstyled"
                 key={item.id}
                 type="button"
                 role="tab"
@@ -246,7 +249,7 @@ export function NotificationsPanel({
 
       <div
         className={cn(
-          "min-h-0 overflow-y-auto p-2",
+          "min-h-0 overflow-y-auto",
           isCompletelyEmpty ? "space-y-0" : "space-y-3",
           isPage ? "max-h-none flex-1" : "max-h-80",
         )}
