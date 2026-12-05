@@ -1630,5 +1630,46 @@
       "lastNameSingleWord": "Soyisim tek kelime olmalıdır.",
       "invalidPhone": "Geçersiz telefon numarası."
     }
+  },
+  "gamification": {
+    "energy": {
+      "title": "Enerji Sistemi",
+      "subtitle": "Enerji topla, Token kazan!",
+      "label": "Enerji",
+      "currentToken": "Mevcut Token",
+      "activity": "Aktivite Durumu",
+      "activityHint": "Quiz çöz, oyun oyna veya hikaye oku!",
+      "dailyCollect": "Günlük Toplama",
+      "collect": "Toplama:",
+      "interval": "Süre:",
+      "intervalValue": "15 dk",
+      "conversion": "Dönüşüm:",
+      "conversionValue": "1000 = 1 Token",
+      "collectButton": "Topla",
+      "getToken": "Token Al",
+      "waitHint": "Enerji toplamak için uygulamada aktif ol ve bekle!",
+      "close": "Kapat",
+      "nextCollect": "Sonraki toplama: {time}",
+      "errorGeneric": "İşlem başarısız, tekrar dene."
+    },
+    "tokenHelp": {
+      "title": "Token'ı başka nasıl kazanırım?",
+      "daily": "Günlük 4 görevin hepsi",
+      "streakA": "7 ve 14 günlük seri",
+      "streakB": "30 ve 50 günlük seri",
+      "streakC": "100 gün ve sonraki her seri basamağı",
+      "weeklyTop": "Haftalık 1. / 2. / 3.",
+      "weeklyRank": "Haftalık 4–20. sıra",
+      "energy": "1.000 enerji",
+      "note": "Token yalnız avatar alır; XP'ye ve sıralamaya etkisi yoktur.",
+      "details": "Ayrıntılar",
+      "detailTitle": "Token ne işe yarar, nasıl kazanırım?",
+      "detailIntro": "Token'larla Dükkân'dan avatar ve Seri penceresinden **Seri Koruma** alırsın. XP'ye ve sıralamaya etkisi yoktur. Token'ı çalışarak kazanırsın:",
+      "perDay": "/ gün"
+    },
+    "xpHelp": {
+      "title": "XP nasıl kazanırım?",
+      "body": "Kelime bölümleri, Akademi dersleri, zaman alıştırmaları, oyunlar, TenselyTV bölümleri, Günün Kelimesi/Cümlesi ve yazma-konuşma pratiğinden XP kazanırsın. Aynı içeriği tekrar yapmak XP vermez (ilk tamamlamada verilir); amaç tekrar değil, ilerlemedir. Paneldeki **4 günlük görevin** hepsini bitirdiğin gün ayrıca **+200 XP** ve **+1 token** kazanırsın (günde bir kez). Gün içinde bazen **2× XP** dönemi açılır; o sırada kazandığın puan ikiye katlanır."
+    }
   }
 }

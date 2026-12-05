@@ -70,6 +70,9 @@ model User {
   energyVersion                 Int                      @default(0)
   energyDayKey                  String?                  @db.VarChar(10)
   energyDayAnswers              Int                      @default(0)
+  gamification                  GamificationProfile?
+  xpEvents                      XpEvent[]
+  tokenTx                       TokenTransaction[]
 }
 
 model PasswordResetToken {
@@ -259,4 +262,47 @@ model UserVocabularyWord {
   @@index([userId])
   @@index([userId, status, statusSetAt])
   @@index([userId, status, studyStartedAt])
+}
+
+model GamificationProfile {
+  userId          String   @id
+  xp              Int      @default(0)
+  energy          Int      @default(0)
+  tokens          Int      @default(0)
+  activeSeconds   Int      @default(0)   
+  pendingCollects Int      @default(0)   
+  collectsToday   Int      @default(0)
+  dayKey          String   @default("")
+  dailyTasks      String   @default("")  
+  activityTypes   String   @default("") 
+  lastBeatAt      DateTime?
+  updatedAt       DateTime @updatedAt
+  user            User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+ 
+model XpEvent {
+  id         Int      @id @default(autoincrement())
+  userId     String
+  contentKey String   @db.VarChar(191)
+  xp         Int
+  doubled    Boolean  @default(false)
+  dayKey     String   @db.VarChar(10)
+  weekKey    String   @db.VarChar(10)
+  createdAt  DateTime @default(now())
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+ 
+  @@unique([userId, contentKey])   
+  @@index([weekKey, xp])
+}
+ 
+model TokenTransaction {
+  id        Int      @id @default(autoincrement())
+  userId    String
+  amount    Int
+  reason    String   @db.VarChar(64)
+  refKey    String   @db.VarChar(191)
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+ 
+  @@unique([userId, refKey])       
 }
