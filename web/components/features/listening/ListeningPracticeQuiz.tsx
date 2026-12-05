@@ -33,6 +33,7 @@ import type { ListeningSectionSpeak } from "@/hooks/useListeningSectionSpeak";
 import { scrollToListeningSection } from "@/lib/listeningSectionTab";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { cn } from "@/lib/utils";
+import { trySpendEnergy } from "@/store/energyStore";
 
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
 const OPTION_LETTERS = ["A", "B", "C", "D", "E", "F"] as const;
@@ -229,6 +230,9 @@ export function ListeningPracticeQuiz({
                     activePlayId={activePlayId}
                     onPlay={handlePlayToggle}
                     onSelect={(optionIndex) => {
+                      if (!trySpendEnergy()) {
+                        return;
+                      }
                       setClipSlots((prev) =>
                         prev.map((s, i) =>
                           i === index
@@ -261,6 +265,9 @@ export function ListeningPracticeQuiz({
                     activePlayId={activePlayId}
                     onPlay={handlePlayToggle}
                     onSelect={(answer) => {
+                      if (!trySpendEnergy()) {
+                        return;
+                      }
                       setTfSlots((prev) =>
                         prev.map((s, i) =>
                           i === index ? { answer, revealed: true } : s,

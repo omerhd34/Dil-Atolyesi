@@ -45,6 +45,7 @@ import {
 import { speakIconButtonClasses } from "@/lib/speakIconButton";
 import { speakText, stopSpeaking } from "@/lib/speakText";
 import { cn } from "@/lib/utils";
+import { trySpendEnergy } from "@/store/energyStore";
 
 type ExerciseSessionResult = {
   correct: number;
@@ -784,6 +785,10 @@ export function ListeningExercises({
 
     const complete = isVerbBatchComplete(exercise.verbListeningRows, nextRows);
 
+    if (complete && !trySpendEnergy()) {
+      return;
+    }
+
     updateCurrent({
       verbRows: nextRows,
       ...(complete ? { checked: true } : {}),
@@ -811,6 +816,11 @@ export function ListeningExercises({
     if (!current.writtenAnswer.trim()) {
       return;
     }
+
+    if (!trySpendEnergy()) {
+      return;
+    }
+
     const nextAttempts = current.dictationAttempts + 1;
     updateCurrent({ checked: true, dictationAttempts: nextAttempts });
     if (exercise.explanation) {

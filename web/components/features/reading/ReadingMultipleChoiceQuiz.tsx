@@ -26,6 +26,7 @@ import { scrollToReadingSection } from "@/lib/readingSectionTab";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { InstantMultipleChoiceOptions } from "@/components/features/exercises/InstantMultipleChoiceOptions";
 import { cn } from "@/lib/utils";
+import { trySpendEnergy } from "@/store/energyStore";
 
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
 
@@ -107,7 +108,7 @@ export function ReadingMultipleChoiceQuiz({
 
   function handleSelect(questionIndex: number, optionIndex: number) {
     const current = slots[questionIndex];
-    if (current?.revealed) {
+    if (current?.revealed || !trySpendEnergy()) {
       return;
     }
     setSlots((prev) =>

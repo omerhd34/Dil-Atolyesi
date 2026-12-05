@@ -19,6 +19,7 @@ import {
 } from "@/lib/reading/flattenReadingExercises";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { cn } from "@/lib/utils";
+import { trySpendEnergy } from "@/store/energyStore";
 
 const PASS_PERCENT = EXAM_PASS_PERCENT;
 
@@ -158,6 +159,9 @@ export function ReadingExerciseSection({
   function handleCheck(event?: FormEvent) {
     event?.preventDefault();
     if (!canCheckItem(item, current) || current.checked) {
+      return;
+    }
+    if (!trySpendEnergy()) {
       return;
     }
     updateCurrent({ checked: true });

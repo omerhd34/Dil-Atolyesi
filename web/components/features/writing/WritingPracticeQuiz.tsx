@@ -25,8 +25,8 @@ import type {
 import { Fragment, type ReactNode } from "react";
 import { scrollToWritingSection } from "@/lib/writingSectionTab";
 import { cn } from "@/lib/utils";
-
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
+import { trySpendEnergy } from "@/store/energyStore";
 
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
 const OPTION_LETTERS = ["A", "B", "C", "D", "E", "F"] as const;
@@ -239,6 +239,9 @@ export function WritingPracticeQuiz({
                   number={num}
                   slot={task1Slots[index]}
                   onSelect={(optionIndex) => {
+                    if (!trySpendEnergy()) {
+                      return;
+                    }
                     setTask1Slots((prev) =>
                       prev.map((slot, i) =>
                         i === index
@@ -279,6 +282,9 @@ export function WritingPracticeQuiz({
                   number={num}
                   slot={task2Slots[index]}
                   onSelect={(optionIndex) => {
+                    if (!trySpendEnergy()) {
+                      return;
+                    }
                     setTask2Slots((prev) =>
                       prev.map((slot, i) =>
                         i === index

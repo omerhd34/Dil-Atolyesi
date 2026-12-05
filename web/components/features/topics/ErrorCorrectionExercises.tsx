@@ -26,6 +26,7 @@ import {
   isErrorCorrectionFullyCorrect,
 } from "@/lib/errorCorrection";
 import { cn } from "@/lib/utils";
+import { trySpendEnergy } from "@/store/energyStore";
 
 type ExerciseSessionResult = {
   correct: number;
@@ -219,6 +220,9 @@ export function ErrorCorrectionExercises({
   function handleCheck(event?: FormEvent) {
     event?.preventDefault();
     if (!canCheck) {
+      return;
+    }
+    if (!trySpendEnergy()) {
       return;
     }
     updateCurrent({ checked: true });

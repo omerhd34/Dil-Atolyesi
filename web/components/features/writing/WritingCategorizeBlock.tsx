@@ -8,6 +8,7 @@ import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseChe
 import { Button } from "@/components/ui/Button";
 import type { WritingCategorizeExercise } from "@/data/writings/types";
 import { cn } from "@/lib/utils";
+import { trySpendEnergy } from "@/store/energyStore";
 
 type WritingCategorizeBlockProps = {
   exercise: WritingCategorizeExercise;
@@ -232,7 +233,7 @@ export function WritingCategorizeBlock({
   }
 
   function handleCheck() {
-    if (!allAssigned) {
+    if (!allAssigned || !trySpendEnergy()) {
       return;
     }
     setRevealed(true);

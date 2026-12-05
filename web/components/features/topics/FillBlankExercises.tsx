@@ -23,6 +23,7 @@ import {
 } from "@/hooks/useCorrectAnswerXpAward";
 import { fillBlankSpeakText } from "@/lib/exerciseSpeakText";
 import { cn } from "@/lib/utils";
+import { trySpendEnergy } from "@/store/energyStore";
 
 type ExerciseSessionResult = {
   correct: number;
@@ -209,6 +210,9 @@ export function FillBlankExercises({
   function handleCheck(event?: FormEvent) {
     event?.preventDefault();
     if (!current || !current.answer.trim() || current.checked) {
+      return;
+    }
+    if (!trySpendEnergy()) {
       return;
     }
     updateCurrent({ checked: true });

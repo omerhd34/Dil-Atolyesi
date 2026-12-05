@@ -56,6 +56,7 @@ export function GameWordMatchSession({ rounds }: GameWordMatchSessionProps) {
       />
 
       <ListeningMatchingBlock
+        usesEnergy={false}
         key={`${round.id}-${roundKey}`}
         question={question}
         showQuestionHeader={false}

@@ -8,6 +8,7 @@ import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseChe
 import { Button } from "@/components/ui/Button";
 import type { WritingWordOrderQuestion } from "@/data/writings/types";
 import { cn } from "@/lib/utils";
+import { trySpendEnergy } from "@/store/energyStore";
 
 type WritingWordOrderBlockProps = {
   question: WritingWordOrderQuestion;
@@ -77,7 +78,7 @@ export function WritingWordOrderBlock({
 
   function handleCheck() {
     const filled = slots.every((slot) => slot !== null);
-    if (!filled) {
+    if (!filled || !trySpendEnergy()) {
       return;
     }
     setRevealed(true);

@@ -48,6 +48,7 @@ import {
   LISTENING_DICTATION_MAX_ATTEMPTS,
 } from "@/lib/listeningDictation";
 import { cn } from "@/lib/utils";
+import { trySpendEnergy } from "@/store/energyStore";
 
 export type ExerciseSessionResult = {
   correct: number;
@@ -273,6 +274,9 @@ export function TopicMixedQuizExercises({
 
   const syncMatchingState = useCallback(
     (state: MatchingBlockSessionState) => {
+      if (!trySpendEnergy()) {
+        return;
+      }
       updateCurrent({
         assignments: state.assignments,
         revealed: state.revealed,
@@ -603,6 +607,9 @@ export function TopicMixedQuizExercises({
     if (current.checked || !isChoiceExercise(exercise)) {
       return;
     }
+    if (!trySpendEnergy()) {
+      return;
+    }
     updateCurrent({ selected: optionIndex, checked: true });
     setResultOpen(true);
   }
@@ -617,6 +624,9 @@ export function TopicMixedQuizExercises({
         return;
       }
     } else if (current.selected === null) {
+      return;
+    }
+    if (!trySpendEnergy()) {
       return;
     }
     updateCurrent({ checked: true });

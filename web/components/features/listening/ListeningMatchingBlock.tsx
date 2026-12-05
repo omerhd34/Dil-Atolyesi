@@ -29,8 +29,10 @@ import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/Button";
 import { shuffleIndicesSeeded } from "@/lib/shuffleIndices";
 import { cn } from "@/lib/utils";
+import { trySpendEnergy } from "@/store/energyStore";
 
 type ListeningMatchingBlockProps = {
+  usesEnergy?: boolean;
   question: ListeningMatchingQuestion;
   number?: number;
   titleVariant?: "section" | "prompt";
@@ -64,6 +66,7 @@ type PendingMatchSelection =
   | { side: "right"; index: number };
 
 export function ListeningMatchingBlock({
+  usesEnergy = true,
   question,
   number,
   titleVariant,
@@ -268,6 +271,9 @@ export function ListeningMatchingBlock({
     if (!allAssigned || revealed) {
       return;
     }
+    if (usesEnergy && !trySpendEnergy()) {
+      return;
+    }
     setRevealed(true);
     const correctPairs = question.pairs.filter((_, i) =>
       isPairCorrect(i),
@@ -403,9 +409,7 @@ export function ListeningMatchingBlock({
                   }}
                   side="left"
                   label={pair.left}
-                  listenText={
-                    leftListen && revealed ? pair.left : undefined
-                  }
+                  listenText={leftListen && revealed ? pair.left : undefined}
                   badge={revealed ? undefined : (leftBadge ?? undefined)}
                   disabled={revealed}
                   selected={leftPending}
