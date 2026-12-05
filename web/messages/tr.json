@@ -74,7 +74,9 @@
     "logout": "Logout",
     "logoutTooltip": "Çıkış yap",
     "collapseSidebar": "Kenar çubuğunu daralt",
-    "expandSidebar": "Kenar çubuğunu genişlet"
+    "expandSidebar": "Kenar çubuğunu genişlet",
+    "groupLearning": "ÖĞRENME",
+    "groupPractice": "PRATİK"
   },
   "Settings": {
     "title": "Ayarlar",

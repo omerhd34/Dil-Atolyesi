@@ -45,6 +45,9 @@ const sidebarBrandLabelClassName =
 
 const sidebarInsetXClassName = "px-4 group-data-[collapsible=icon]:px-3.5";
 
+const groupLabelClassName =
+  "px-3 pt-1 pb-1.5 text-[0.65rem] font-semibold tracking-[0.12em] text-sidebar-foreground/90 group-data-[collapsible=icon]:hidden";
+
 export function AppSidebar({ isLoggingOut, onLogout }: AppSidebarProps) {
   const t = useTranslations("AppNav");
   const tNav = useTranslations("Nav");
@@ -100,6 +103,14 @@ export function AppSidebar({ isLoggingOut, onLogout }: AppSidebarProps) {
     (item) => item.labelKey !== "help",
   );
 
+  const homeLinks = primaryNavLinks.filter((item) => item.labelKey === "home");
+  const gamesLinks = primaryNavLinks.filter(
+    (item) => item.labelKey === "games",
+  );
+  const skillLinks = primaryNavLinks.filter(
+    (item) => item.labelKey !== "home" && item.labelKey !== "games",
+  );
+
   const settingsActive =
     pathname === "/settings" || pathname.startsWith("/settings/");
 
@@ -129,10 +140,22 @@ export function AppSidebar({ isLoggingOut, onLogout }: AppSidebarProps) {
         >
           <SidebarGroupContent>
             <nav aria-label={t("menu")}>
-              <SidebarMenu className="gap-1 group-data-[collapsible=icon]:gap-1">
-                {primaryNavLinks.map((item) => renderNavEntry(item))}
+              <SidebarMenu className="gap-1">
+                {homeLinks.map((item) => renderNavEntry(item))}
               </SidebarMenu>
-            </nav>
+
+              <SidebarSeparator className="mx-0 my-2 bg-(--glass-line) group-data-[collapsible=icon]:mx-1" />
+              <p className={groupLabelClassName}>{t("groupLearning")}</p>
+              <SidebarMenu className="gap-1">
+                {skillLinks.map((item) => renderNavEntry(item))}
+              </SidebarMenu>
+
+              <SidebarSeparator className="mx-0 my-2 bg-(--glass-line) group-data-[collapsible=icon]:mx-1" />
+              <p className={groupLabelClassName}>{t("groupPractice")}</p>
+              <SidebarMenu className="gap-1">
+                {gamesLinks.map((item) => renderNavEntry(item))}
+              </SidebarMenu>
+            </nav>{" "}
           </SidebarGroupContent>
         </SidebarGroup>
       </SidebarContent>
@@ -142,7 +165,7 @@ export function AppSidebar({ isLoggingOut, onLogout }: AppSidebarProps) {
           sidebarInsetXClassName,
         )}
       >
-        <SidebarSeparator className="mx-0 mb-1 bg-(--glass-line) group-data-[collapsible=icon]:mx-1" />
+        <SidebarSeparator className="mx-0 mt-1 mb-2 bg-sidebar-foreground/20 group-data-[collapsible=icon]:mx-1" />{" "}
         <SidebarMenu className="gap-1 group-data-[collapsible=icon]:gap-1">
           <SidebarMenuItem>
             <SidebarMenuButton
