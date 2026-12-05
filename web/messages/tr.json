@@ -37,7 +37,7 @@
   "AppNav": {
     "menu": "Uygulama menüsü",
     "home": "Dashboard",
-    "topics": "Grammer",
+    "topics": "Grammar",
     "grammarTenses": "Time Map",
     "vocabulary": "Vocabulary",
     "vocabularyStudiedToday": "Words studied today",
@@ -55,8 +55,8 @@
     "homeTooltip": "Gösterge Paneli",
     "topicsTooltip": "Dil bilgisi",
     "grammarTensesTooltip": "Zaman haritası",
-    "grammarSubNavExpand": "Grammer alt menüsünü aç",
-    "grammarSubNavCollapse": "Grammer alt menüsünü kapat",
+    "grammarSubNavExpand": "Grammar alt menüsünü aç",
+    "grammarSubNavCollapse": "Grammar alt menüsünü kapat",
     "vocabularySubNavExpand": "Vocabulary alt menüsünü aç",
     "vocabularySubNavCollapse": "Vocabulary alt menüsünü kapat",
     "vocabularyTooltip": "Kelime bilgisi",
@@ -245,9 +245,9 @@
     "progressResetSuccessClose": "Tamam",
     "progressResetScope": {
       "grammar": {
-        "title": "Grammer",
-        "confirm": "Grammer öğrenim kayıtların silinecek.",
-        "success": "Grammer öğrenimi sıfırlandı."
+        "title": "Grammar",
+        "confirm": "Grammar öğrenim kayıtların silinecek.",
+        "success": "Grammar öğrenimi sıfırlandı."
       },
       "vocabulary": {
         "title": "Vocabulary",
@@ -303,7 +303,7 @@
     "homeContinueHeroInfo": "Her beceri alanında kaldığın son konu veya başlangıç noktası. Satıra dokunarak doğrudan o bölüme gidersin.",
     "homeContinueSkillNotStarted": "Başlanmadı",
     "myPoints": "XP",
-    "myPointsInfo": "Grammer'da konu süresi, alıştırma, quiz ve yeterlilik sınavı; Genel Tekrar; Vocabulary'de kelime sekmesi süresi ve alıştırma; kelime sınavı; Reading, Listening, Writing ve Speaking alıştırmalarından kazandığın XP burada toplanır. Aynı etkinliği tekrarlamak ek XP getirmez.",
+    "myPointsInfo": "Grammar'da konu süresi, alıştırma, quiz ve yeterlilik sınavı; Genel Tekrar; Vocabulary'de kelime sekmesi süresi ve alıştırma; kelime sınavı; Reading, Listening, Writing ve Speaking alıştırmalarından kazandığın XP burada toplanır. Aynı etkinliği tekrarlamak ek XP getirmez.",
     "myPointsDailyHint": "Bugün kazandığın XP",
     "myPointsWeeklyHint": "Bu hafta kazandığın XP",
     "myPointsMonthlyHint": "Bu ay kazandığın XP",
@@ -315,8 +315,8 @@
     "myPointsTotalCardHint": "Toplam XP",
     "workshopTotalPointsTitle": "Toplam XP",
     "levelStatus": "Seviye durumu",
-    "levelStatusInfo": "Aktif CEFR seviyendeki birleşik ilerleme. Yüzde, Grammer, Vocabulary, Reading, Listening, Writing ve Speaking tamamlanmalarının ortak özetidir.",
-    "levelStatusHint": "Grammer, Vocabulary, Reading, Listening, Writing ve Speaking için ayrı yüzdeler.",
+    "levelStatusInfo": "Aktif CEFR seviyendeki birleşik ilerleme. Yüzde, Grammar, Vocabulary, Reading, Listening, Writing ve Speaking tamamlanmalarının ortak özetidir.",
+    "levelStatusHint": "Grammar, Vocabulary, Reading, Listening, Writing ve Speaking için ayrı yüzdeler.",
     "levelStatusOverviewHint": "Tüm çalışma alanlarının birleşik ilerlemesi.",
     "levelStatusComplete": "{level} seviyesi tamamlandı.",
     "levelStatusProgressAria": "{level} — tüm çalışma alanlarında birleşik ilerleme %{percent}",
@@ -366,7 +366,7 @@
     "quizReadyNotificationBody": "{count} kelimenin çalışma süresi bitti. Sınava girebilirsin.",
     "learnMissedNotificationTitle": "Bir gündür kelime seçilmedi.",
     "learnMissedNotificationBody": "Yeni kelime seçmeden bir gün geçti. Çalışmaya devam etmek için kelime seç.",
-    "topicsTitle": "Grammer",
+    "topicsTitle": "Grammar",
     "topicsSubtitle": "Seviyene uygun konular; sınavı geçince üst seviye açılır.",
     "topicLabel": "{index}. KONU",
     "tensesHubLabel": "ZAMANLAR",
@@ -473,7 +473,7 @@
     "helpRulesSubtitle": "Seviye kilidi, dil bilgisi sırası ve kelime çalışma döngüsünün temel kuralları.",
     "helpRules": {
       "levelProgression": "Bir üst CEFR seviyesini ancak alt seviyenin yeterlilik sınavını geçerek açarsın; kilitli seviyedeki içeriklere giremezsin.",
-      "grammarSequence": "Grammer'da her konu için önce konu anlatımı, sonra alıştırma ve konu sınavı vardır; sıradaki konu ancak öncekileri tamamlayınca açılır.",
+      "grammarSequence": "Grammar'da her konu için önce konu anlatımı, sonra alıştırma ve konu sınavı vardır; sıradaki konu ancak öncekileri tamamlayınca açılır.",
       "vocabularyWindow": "Kelimelerde aynı seviyede aynı anda en fazla {window} bölüm açıktır; açık bölümlerden birini bitirince sıradaki bölüm açılır.",
       "studyTimer": "Öğrenmek istediğin kelimeleri seçip süreyi başlatırsın; süre bitince (yaklaşık 30 saniye) o kelimeler sınava hazır hâle gelir.",
       "wordQuota": "Her öğrenme döngüsünde en fazla {limit} kelime seçebilirsin; önceki döngünün süresi bitip sınava girmeden yeni süre başlatamazsın.",
@@ -487,7 +487,7 @@
         "body": "Üstteki kartlardan seviye ilerlemeni, hızlı devam bağlantılarını ve kelime sınav sayacını gözden geçir; kaldığın yere oradan dönebilirsin."
       },
       "grammar": {
-        "title": "Grammer ile devam et",
+        "title": "Grammar ile devam et",
         "body": "Seviyene uygun konuya gir; konu anlatımını oku, alıştırmayı bitir ve konu sınavını geç. Gerekirse birleşik alıştırmalarla pekiştir."
       },
       "vocabulary": {
@@ -667,11 +667,11 @@
   },
   "Games": {
     "pageTitleFallback": "Oyunlar",
-    "dashboardSubtitle": "Grammer, kelime ve diğer becerilerde oyunlarla pratik yap; seviyeni ilerlettikçe yeni modlar açılır.",
+    "dashboardSubtitle": "Grammar, kelime ve diğer becerilerde oyunlarla pratik yap; seviyeni ilerlettikçe yeni modlar açılır.",
     "skillCategoryNavAria": "Oyun bölümleri",
     "categoryGamesAria": "{category} oyunları",
     "categories": {
-      "grammar": "Grammer",
+      "grammar": "Grammar",
       "vocabulary": "Vocabulary",
       "reading": "Reading",
       "listening": "Listening",
@@ -682,7 +682,7 @@
     "backToGames": "Oyunlara dön",
     "gameLockedTitle": "{title} kilitli",
     "gameLockedBody": "Bu oyunu oynamak için önce **{requiredLevel}** seviyesini tamamlamalısın. **A1**'de yalnızca **Present Simple** işlenir; zaman tanıma ve dönüştürme için daha fazla zaman konusu gerekir.",
-    "gameLockedCta": "Grammer'e git",
+    "gameLockedCta": "Grammar'e git",
     "levelLockedTitle": "{level} seviyesi kilitli",
     "levelLockedHint": "{level} oyun modunu açmak için önce {requiredLevel} seviyesinin sınavını geçmelisin.",
     "wordOrderBuildPrompt": "Cümleyi İngilizce oluştur.",

@@ -61,7 +61,7 @@ eng_web/
 └── web/                          # Tek uygulama (frontend + backend)
     ├── app/
     │   ├── [locale]/             # Locale tabanlı sayfalar (/tr/...)
-    │   │   ├── (workshop)/        # Dashboard, grammer, vocabulary, skills (kök URL'ler)
+    │   │   ├── (workshop)/        # Dashboard, grammar, vocabulary, skills (kök URL'ler)
     │   │   ├── register → dilAtolyesi/hesap, verify-email, ...
     │   └── api/v1/                 # REST API
     ├── components/
@@ -193,11 +193,11 @@ Hata durumunda `success: false` ve `error` mesajı döner. Korunan uçlar geçer
 
 ## Mimari notlar
 
-**i18n** — UI metinleri `messages/tr.json` ve `messages/en.json`. Vurgu: `**kalın**` (Grammer dersleriyle aynı); render: `<BoldMessageText text={t("key")} />` veya `<RichText messageKey="..." />`.
+**i18n** — UI metinleri `messages/tr.json` ve `messages/en.json`. Vurgu: `**kalın**` (Grammar dersleriyle aynı); render: `<BoldMessageText text={t("key")} />` veya `<RichText messageKey="..." />`.
 
 **İçerik vs. veritabanı** — Ders konuları, okuma metinleri ve benzeri statik içerik `web/data/` altında versiyonlanır. Prisma modelleri (`User`, `UserVocabularyWord`, `Streak`, `UserProgress`, `Course`, …) kullanıcıya özel durumu ve genişleme için kurs yapısını tutar.
 
-**İstemci ilerlemesi** — Birçok beceri (Grammer sınavı, okuma, dinleme vb.) tarayıcıda `localStorage` taslakları ve yardımcı modüllerle (`lib/*ProgressStorage.ts`, `lib/topicExamDraftStorage.ts`) yönetilir; sunucu tarafında kelime ve seri senkronize edilir.
+**İstemci ilerlemesi** — Birçok beceri (Grammar sınavı, okuma, dinleme vb.) tarayıcıda `localStorage` taslakları ve yardımcı modüllerle (`lib/*ProgressStorage.ts`, `lib/topicExamDraftStorage.ts`) yönetilir; sunucu tarafında kelime ve seri senkronize edilir.
 
 **Güvenlik** — Sunucuya özel kod yalnız `lib/server/` altında import edilmelidir. JWT sırları ve veritabanı bilgisi yalnız ortam değişkenlerinden okunur.
 

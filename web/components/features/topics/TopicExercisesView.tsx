@@ -1011,7 +1011,7 @@ export function TopicExercisesView({
           ) : levelExamPointsAlreadyCounted ? (
             <PointsOnceEarnedHint text={t("finishedExamPointsOnceEarned")} />
           ) : null}
-          <ButtonLink href="/grammer" size="sm">
+          <ButtonLink href="/grammar" size="sm">
             {t("examBackToTopics")}
           </ButtonLink>
         </div>

@@ -1,7 +1,7 @@
 import { WORKSHOP_PATH } from "@/lib/appPaths";
 import type { ContinueActivitySkill } from "@/lib/continueActivityStorage";
 
-export const WORKSHOP_GRAMMER_PATH = "/grammer";
+export const WORKSHOP_GRAMMAR_PATH = "/grammar";
 export const WORKSHOP_VOCABULARY_PATH = "/vocabulary";
 export const WORKSHOP_READING_PATH = "/reading";
 export const WORKSHOP_LISTENING_PATH = "/listening";
@@ -13,7 +13,7 @@ export const WORKSHOP_NOTIFICATIONS_PATH = "/notifications";
 export const WORKSHOP_SETTINGS_PATH = "/settings";
 
 export const LEGACY_WORKSHOP_HASH_TO_SEGMENT: Record<string, string> = {
-  grammer: "grammer",
+  grammar: "grammar",
   vocabulary: "vocabulary",
   reading: "reading",
   listening: "listening",
@@ -25,7 +25,7 @@ export const LEGACY_WORKSHOP_HASH_TO_SEGMENT: Record<string, string> = {
 };
 
 const SEGMENT_TO_SKILL: Record<string, ContinueActivitySkill> = {
-  grammer: "topics",
+  grammar: "topics",
   vocabulary: "vocabulary",
   reading: "reading",
   listening: "listening",
@@ -35,7 +35,7 @@ const SEGMENT_TO_SKILL: Record<string, ContinueActivitySkill> = {
 };
 
 const SKILL_TO_SECTION_PATH: Record<ContinueActivitySkill, string> = {
-  topics: WORKSHOP_GRAMMER_PATH,
+  topics: WORKSHOP_GRAMMAR_PATH,
   vocabulary: WORKSHOP_VOCABULARY_PATH,
   reading: WORKSHOP_READING_PATH,
   listening: WORKSHOP_LISTENING_PATH,

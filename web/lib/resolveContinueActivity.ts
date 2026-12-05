@@ -127,17 +127,17 @@ export function parseContinueActivityFromPath(
     };
   }
 
-  const combinedMatch = path.match(/^\/grammer\/combined\/([^/]+)$/);
+  const combinedMatch = path.match(/^\/grammar\/combined\/([^/]+)$/);
   if (combinedMatch) {
     return {
       kind: "combined_exercise",
-      href: `/grammer/combined/${combinedMatch[1]}`,
+      href: `/grammar/combined/${combinedMatch[1]}`,
       combinedId: combinedMatch[1],
     };
   }
 
   const topicMatch = path.match(
-    /^\/grammer\/([^/]+)\/(lesson|exercises|exam)$/,
+    /^\/grammar\/([^/]+)\/(lesson|exercises|exam)$/,
   );
   if (topicMatch) {
     const topicId = topicMatch[1];
@@ -151,7 +151,7 @@ export function parseContinueActivityFromPath(
 
     return {
       kind,
-      href: `/grammer/${topicId}/${section}`,
+      href: `/grammar/${topicId}/${section}`,
       topicId,
     };
   }

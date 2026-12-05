@@ -58,7 +58,7 @@ export function TopicsSection() {
 
   return (
     <section
-      id="grammer"
+      id="grammar"
       aria-labelledby="topics-heading"
       className="space-y-4"
     >

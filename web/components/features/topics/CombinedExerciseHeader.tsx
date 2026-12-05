@@ -20,7 +20,7 @@ export function CombinedExerciseHeader({
   return (
     <header className="space-y-4">
       <div className={workshopStickyToolbarRowClassName}>
-        <ButtonLink href="/grammer" variant="outline" size="sm">
+        <ButtonLink href="/grammar" variant="outline" size="sm">
           <ArrowLeft className="size-4" aria-hidden />
           {t("backToTopics")}
         </ButtonLink>

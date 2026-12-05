@@ -100,7 +100,7 @@ export function TopicCard({ topic, index, locked = false }: TopicCardProps) {
           <>
             <EnglishUiHint hint={t("lessonHint")} wrapperClassName="w-full">
               <ButtonLink
-                href={`/grammer/${topic.id}/lesson`}
+                href={`/grammar/${topic.id}/lesson`}
                 variant="outline"
                 size="sm"
               >
@@ -110,7 +110,7 @@ export function TopicCard({ topic, index, locked = false }: TopicCardProps) {
             </EnglishUiHint>
             <EnglishUiHint hint={t("exercisesHint")} wrapperClassName="w-full">
               <ButtonLink
-                href={`/grammer/${topic.id}/exercises`}
+                href={`/grammar/${topic.id}/exercises`}
                 variant="outline"
                 size="sm"
               >
@@ -119,7 +119,7 @@ export function TopicCard({ topic, index, locked = false }: TopicCardProps) {
               </ButtonLink>
             </EnglishUiHint>
             <EnglishUiHint hint={t("topicExamHint")} wrapperClassName="w-full">
-              <ButtonLink href={`/grammer/${topic.id}/exam`} size="sm">
+              <ButtonLink href={`/grammar/${topic.id}/exam`} size="sm">
                 <ClipboardCheck className="text-current" aria-hidden />
                 {t("topicExam")}
               </ButtonLink>

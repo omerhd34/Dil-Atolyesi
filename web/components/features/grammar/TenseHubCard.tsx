@@ -46,7 +46,7 @@ export function TenseHubCard({
     locale,
     t,
   );
-  const lessonHref = `/grammer/${tense.topicId}/lesson`;
+  const lessonHref = `/grammar/${tense.topicId}/lesson`;
   const subjectButtonClassName = cn(
     "tense-hub-subject-button pointer-events-auto w-full",
   );

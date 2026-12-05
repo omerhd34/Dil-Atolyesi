@@ -75,9 +75,9 @@ export function TopicPageHeader({
   const englishTitle = getDistinctSecondaryTitle(title, titleEng);
   const patternSummary = distinctTitleEx(title, titleEng, titleEx);
 
-  const lessonHref = `/grammer/${topicId}/lesson`;
-  const exercisesHref = `/grammer/${topicId}/exercises`;
-  const examHref = `/grammer/${topicId}/exam`;
+  const lessonHref = `/grammar/${topicId}/lesson`;
+  const exercisesHref = `/grammar/${topicId}/exercises`;
+  const examHref = `/grammar/${topicId}/exam`;
   const showSectionNav = activeTab === "lesson" && sections.length > 1;
   const showTopicExamTab = !isExam;
   const { previous: previousTopic } = getAdjacentGrammarTopics(topicId);
@@ -89,7 +89,7 @@ export function TopicPageHeader({
     <header className="space-y-4">
       <div className={cn(workshopStickyToolbarRowClassName)}>
         <div className="flex min-w-0 flex-wrap items-center gap-2">
-          <ButtonLink href="/grammer" variant="outline" size="sm">
+          <ButtonLink href="/grammar" variant="outline" size="sm">
             <ArrowLeft className="size-4" aria-hidden />
             {t("backToTopics")}
           </ButtonLink>

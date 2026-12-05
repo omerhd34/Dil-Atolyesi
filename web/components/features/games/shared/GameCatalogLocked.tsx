@@ -28,7 +28,7 @@ export function GameCatalogLocked({
       <p className="page-subtitle mt-0">
         <BoldMessageText text={t("gameLockedBody", { requiredLevel })} />
       </p>
-      <ButtonLink href="/grammer" variant="default" size="sm">
+      <ButtonLink href="/grammar" variant="default" size="sm">
         {t("gameLockedCta")}
       </ButtonLink>
       <ButtonLink href="/games" variant="outline">

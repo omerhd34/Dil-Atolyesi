@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: PageProps) {
   };
 }
 
-export default async function GrammerHubPage({ params }: PageProps) {
+export default async function GrammarHubPage({ params }: PageProps) {
   const { locale } = await params;
   setRequestLocale(locale);
 

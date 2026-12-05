@@ -8,7 +8,7 @@ import {
   isGrammarNavSectionActive,
   isGrammarSubNavItemActive,
 } from "@/lib/workshopNav";
-import { WORKSHOP_GRAMMER_PATH } from "@/lib/workshopSectionRoutes";
+import { WORKSHOP_GRAMMAR_PATH } from "@/lib/workshopSectionRoutes";
 import { usePathname } from "@/i18n/navigation";
 
 type GrammarNavItemProps = {
@@ -21,7 +21,7 @@ export function GrammarNavItem({ onNavigate }: GrammarNavItemProps) {
 
   return (
     <WorkshopCollapsibleNavItem
-      parentHref={WORKSHOP_GRAMMER_PATH}
+      parentHref={WORKSHOP_GRAMMAR_PATH}
       parentLabelKey="topics"
       sectionActive={sectionActive}
       isSubItemActive={isGrammarSubNavItemActive}

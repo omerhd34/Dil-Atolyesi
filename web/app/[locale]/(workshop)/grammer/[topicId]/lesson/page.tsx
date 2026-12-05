@@ -74,7 +74,7 @@ export default async function TopicLessonPage({ params }: PageProps) {
 
   if (topic.isExam) {
     redirect({
-      href: `/grammer/${topicId}/exercises`,
+      href: `/grammar/${topicId}/exercises`,
       locale,
     });
   }

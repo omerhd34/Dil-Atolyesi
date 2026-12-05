@@ -878,7 +878,7 @@ export function TopicExamView({
 
       {partOutcome === "passed" ? (
         showPicker ? null : (
-          <ButtonLink href="/grammer" size="sm">
+          <ButtonLink href="/grammar" size="sm">
             {t("examBackToTopics")}
           </ButtonLink>
         )

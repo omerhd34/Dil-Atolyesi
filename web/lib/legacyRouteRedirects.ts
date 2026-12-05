@@ -5,7 +5,7 @@ import {
   WORKSHOP_PATH,
 } from "./appPaths";
 
-const WORKSHOP_GRAMMER_PATH = "/grammer";
+const WORKSHOP_GRAMMAR_PATH = "/grammar";
 
 export function getLegacyRouteRedirects() {
   return [
@@ -35,33 +35,33 @@ export function getLegacyRouteRedirects() {
       permanent: true,
     },
     {
-      source: `${WORKSHOP_GRAMMER_PATH}/tenses`,
-      destination: `${WORKSHOP_GRAMMER_PATH}/time-map`,
+      source: `${WORKSHOP_GRAMMAR_PATH}/tenses`,
+      destination: `${WORKSHOP_GRAMMAR_PATH}/time-map`,
       permanent: true,
     },
     {
-      source: `${WORKSHOP_GRAMMER_PATH}/tenses/:path*`,
-      destination: `${WORKSHOP_GRAMMER_PATH}/time-map`,
+      source: `${WORKSHOP_GRAMMAR_PATH}/tenses/:path*`,
+      destination: `${WORKSHOP_GRAMMAR_PATH}/time-map`,
       permanent: true,
     },
     {
-      source: `/:locale${WORKSHOP_GRAMMER_PATH}/tenses`,
-      destination: `/:locale${WORKSHOP_GRAMMER_PATH}/time-map`,
+      source: `/:locale${WORKSHOP_GRAMMAR_PATH}/tenses`,
+      destination: `/:locale${WORKSHOP_GRAMMAR_PATH}/time-map`,
       permanent: true,
     },
     {
-      source: `/:locale${WORKSHOP_GRAMMER_PATH}/tenses/:path*`,
-      destination: `/:locale${WORKSHOP_GRAMMER_PATH}/time-map`,
+      source: `/:locale${WORKSHOP_GRAMMAR_PATH}/tenses/:path*`,
+      destination: `/:locale${WORKSHOP_GRAMMAR_PATH}/time-map`,
       permanent: true,
     },
     {
-      source: `${WORKSHOP_GRAMMER_PATH}/times`,
-      destination: `${WORKSHOP_GRAMMER_PATH}/time-map`,
+      source: `${WORKSHOP_GRAMMAR_PATH}/times`,
+      destination: `${WORKSHOP_GRAMMAR_PATH}/time-map`,
       permanent: true,
     },
     {
-      source: `/:locale${WORKSHOP_GRAMMER_PATH}/times`,
-      destination: `/:locale${WORKSHOP_GRAMMER_PATH}/time-map`,
+      source: `/:locale${WORKSHOP_GRAMMAR_PATH}/times`,
+      destination: `/:locale${WORKSHOP_GRAMMAR_PATH}/time-map`,
       permanent: true,
     },
   ];

@@ -18,7 +18,7 @@ import {
 import { WORKSHOP_PATH } from "@/lib/appPaths";
 import {
   WORKSHOP_GAMES_PATH,
-  WORKSHOP_GRAMMER_PATH,
+  WORKSHOP_GRAMMAR_PATH,
   WORKSHOP_HELP_PATH,
   WORKSHOP_LISTENING_PATH,
   WORKSHOP_READING_PATH,
@@ -58,7 +58,7 @@ export type AppNavLink = {
 
 export const grammarSubNav = [
   {
-    href: "/grammer/time-map",
+    href: "/grammar/time-map",
     labelKey: "grammarTenses",
     Icon: Clock3,
   },
@@ -121,7 +121,7 @@ export function isAppNavLearningSkillLabelKey(
 export const appNavLinks: AppNavLink[] = [
   { href: WORKSHOP_PATH, labelKey: "home", Icon: Home },
   {
-    href: WORKSHOP_GRAMMER_PATH,
+    href: WORKSHOP_GRAMMAR_PATH,
     labelKey: "topics",
     Icon: SpellCheck2,
   },

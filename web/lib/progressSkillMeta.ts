@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 import type { LevelSkillKey } from "@/lib/levelStatus";
 import {
-  WORKSHOP_GRAMMER_PATH,
+  WORKSHOP_GRAMMAR_PATH,
   WORKSHOP_LISTENING_PATH,
   WORKSHOP_READING_PATH,
   WORKSHOP_SPEAKING_PATH,
@@ -38,7 +38,7 @@ export const PROGRESS_SKILL_META: ProgressSkillMeta[] = [
   {
     key: "grammar",
     navKey: "topics",
-    href: WORKSHOP_GRAMMER_PATH,
+    href: WORKSHOP_GRAMMAR_PATH,
     Icon: SpellCheck2,
     tileClass:
       "bg-sky-500/12 text-sky-800 dark:bg-sky-400/15 dark:text-sky-100",
