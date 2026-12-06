@@ -1,19 +1,19 @@
 import {
-  Bot,
-  Clock,
-  GraduationCap,
+  Award,
+  Coins,
   HelpCircle,
+  KeyRound,
   Mail,
-  Sparkles,
+  Zap,
   type LucideIcon,
 } from "lucide-react";
 import type { FaqKey } from "@/components/features/faq/faqKeys";
 
 export const FAQ_ICONS: Record<FaqKey, LucideIcon> = {
   what: HelpCircle,
-  level: GraduationCap,
-  ai: Bot,
-  free: Sparkles,
-  pace: Clock,
+  xp: Award,
+  nrg: Zap,
+  coin: Coins,
   contact: Mail,
+  google: KeyRound,
 };
