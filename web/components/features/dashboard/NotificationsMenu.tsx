@@ -133,12 +133,12 @@ export function NotificationsMenu({
       }}
       className="fixed z-1000 flex flex-col overflow-hidden rounded-2xl border border-border text-foreground shadow-2xl"
     >
-      {isEmpty ? (
-        closeButton
-      ) : (
-        <div className="flex shrink-0 justify-end px-2 pt-2">{closeButton}</div>
-      )}
-      <NotificationsPanel layout="popover" onItemOpen={closeMenu} />
+      {isEmpty ? closeButton : null}
+      <NotificationsPanel
+        layout="popover"
+        onItemOpen={closeMenu}
+        headerAction={closeButton}
+      />
     </div>
   );
 

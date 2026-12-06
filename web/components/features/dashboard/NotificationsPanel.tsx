@@ -31,12 +31,14 @@ type NotificationsPanelProps = {
   layout: "popover" | "page";
   onItemOpen?: () => void;
   showPageLink?: boolean;
+  headerAction?: ReactNode;
 };
 
 export function NotificationsPanel({
   layout,
   onItemOpen,
   showPageLink = layout === "popover",
+  headerAction,
 }: NotificationsPanelProps) {
   const t = useTranslations("Dashboard");
   const {
@@ -174,7 +176,7 @@ export function NotificationsPanel({
       ) : null}
 
       {!isCompletelyEmpty ? (
-        <div className="flex shrink-0 items-center justify-between gap-3 border-b border-border px-4 py-3">
+        <div className="flex shrink-0 items-center justify-between gap-3 border-b border-border py-2 pr-2 pl-4">
           <div className="flex w-full items-center justify-between gap-3">
             {unreadCount > 0 ? (
               <Button
@@ -202,6 +204,7 @@ export function NotificationsPanel({
               {t("notificationsDismissAll")}
               <Trash2 className="size-3.5" aria-hidden />
             </Button>
+            {headerAction}
           </div>
         </div>
       ) : null}
