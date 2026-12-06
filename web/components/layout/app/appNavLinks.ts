@@ -14,6 +14,7 @@ import {
   Mic,
   PenLine,
   SpellCheck2,
+  MessageCircleQuestion,
 } from "lucide-react";
 import { WORKSHOP_PATH } from "@/lib/appPaths";
 import {
@@ -25,6 +26,7 @@ import {
   WORKSHOP_SPEAKING_PATH,
   WORKSHOP_VOCABULARY_PATH,
   WORKSHOP_WRITING_PATH,
+  WORKSHOP_FAQ_PATH,
 } from "@/lib/workshopSectionRoutes";
 
 export type AppNavTooltipKey = `${AppNavLabelKey}Tooltip`;
@@ -48,7 +50,8 @@ export type AppNavLabelKey =
   | "games"
   | "reading"
   | "exercises"
-  | "help";
+  | "help"
+  | "faq";
 
 export type AppNavLink = {
   href: string;
@@ -159,5 +162,10 @@ export const appNavLinks: AppNavLink[] = [
     href: WORKSHOP_HELP_PATH,
     labelKey: "help",
     Icon: CircleHelp,
+  },
+  {
+    href: WORKSHOP_FAQ_PATH,
+    labelKey: "faq",
+    Icon: MessageCircleQuestion,
   },
 ];

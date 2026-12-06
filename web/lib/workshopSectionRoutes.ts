@@ -11,6 +11,7 @@ export const WORKSHOP_GAMES_PATH = "/games";
 export const WORKSHOP_HELP_PATH = "/help";
 export const WORKSHOP_NOTIFICATIONS_PATH = "/notifications";
 export const WORKSHOP_SETTINGS_PATH = "/settings";
+export const WORKSHOP_FAQ_PATH = "/faq";
 
 export const LEGACY_WORKSHOP_HASH_TO_SEGMENT: Record<string, string> = {
   grammar: "grammar",

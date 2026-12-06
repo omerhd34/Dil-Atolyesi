@@ -16,12 +16,10 @@ import { NRG } from "@/lib/gamification/rules";
 import { formatDurationMmSs } from "@/lib/formatDuration";
 import { useAuthStore } from "@/store/authStore";
 import { useNrgStore } from "@/store/nrgStore";
+import { NrgPills } from "@/components/features/nrg/NrgPills";
 
 const HEARTBEAT_MS = 30_000;
 const IDLE_LIMIT_MS = 120_000;
-
-const pillClassName =
-  "inline-flex h-10 shrink-0 cursor-pointer items-center gap-1.5 rounded-full border px-3 font-display text-base font-bold tabular-nums shadow-sm outline-none backdrop-blur-sm transition-all duration-500 ease-out hover:-translate-y-1 hover:shadow-md focus-visible:ring-2 focus-visible:ring-ring/50 active:translate-y-0";
 
 function Bold({ text }: { text: string }) {
   return (
@@ -34,7 +32,6 @@ function Bold({ text }: { text: string }) {
 }
 
 export function NrgStatus() {
-  const t = useTranslations("NRG");
   const g = useTranslations("gamification");
   const authStatus = useAuthStore((s) => s.status);
   const data = useNrgStore((s) => s.data);
@@ -113,29 +110,7 @@ export function NrgStatus() {
 
   return (
     <>
-      <button
-        type="button"
-        className={`${pillClassName} border-sky-500/25 bg-sky-400/12 text-sky-700 hover:bg-sky-400/20 dark:text-sky-300 dark:hover:bg-sky-400/15`}
-        aria-label={t("nrgAria", {
-          nrg: data.nrg,
-          max: data.nrgMax,
-        })}
-        title={t("nrg")}
-        onClick={() => setDialogOpen(true)}
-      >
-        <Zap className="size-4" aria-hidden />
-        {data.nrg}
-      </button>
-      <button
-        type="button"
-        className={`${pillClassName} border-amber-500/25 bg-amber-400/12 text-amber-700 hover:bg-amber-400/20 dark:text-amber-300 dark:hover:bg-amber-400/15`}
-        aria-label={t("coinAria", { coins: data.coins })}
-        title={t("coins")}
-        onClick={() => setDialogOpen(true)}
-      >
-        <Coins className="size-4" aria-hidden />
-        {data.coins}
-      </button>
+      <NrgPills className="max-md:hidden" onClick={() => setDialogOpen(true)} />
 
       <Dialog open={dialogOpen} onOpenChange={setDialogOpen}>
         <DialogContent>

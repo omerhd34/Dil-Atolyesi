@@ -3,14 +3,13 @@
 import { useSyncExternalStore } from "react";
 import { useTranslations } from "next-intl";
 import { useTheme } from "next-themes";
-import { Award, CircleHelp, Moon, Sun } from "lucide-react";
+import { CircleHelp, Moon, Sun } from "lucide-react";
 import { BrandHomeLink } from "@/components/brand/BrandHomeLink";
 import { NotificationsMenu } from "@/components/features/dashboard/NotificationsMenu";
+import { TotalPointsPill } from "@/components/features/points/TotalPointsPill";
 import { ProfileMenu } from "@/components/layout/app/ProfileMenu";
 import { Button } from "@/components/ui/Button";
 import { SidebarTrigger, useSidebar } from "@/components/ui/sidebar";
-import { Skeleton } from "@/components/ui/skeleton";
-import { usePointsQuery } from "@/hooks/usePointsQuery";
 import { Link, usePathname } from "@/i18n/navigation";
 import { WORKSHOP_PATH } from "@/lib/appPaths";
 import { cn } from "@/lib/utils";
@@ -31,29 +30,6 @@ function useIsMounted() {
     subscribe,
     () => true,
     () => false,
-  );
-}
-
-function HeaderTotalPoints() {
-  const t = useTranslations("Dashboard");
-  const { data, isLoading, isError } = usePointsQuery();
-
-  if (isError) {
-    return null;
-  }
-
-  const total = data?.total ?? 0;
-
-  return (
-    <button
-      type="button"
-      className="inline-flex h-10 shrink-0 cursor-pointer items-center gap-1.5 rounded-full border border-orange-500/25 bg-orange-400/12 px-3 font-display text-base font-bold text-orange-700 tabular-nums shadow-sm outline-none backdrop-blur-sm transition-all duration-500 ease-out hover:-translate-y-1 hover:bg-orange-400/20 hover:shadow-md focus-visible:ring-2 focus-visible:ring-ring/50 active:translate-y-0 dark:text-orange-300 dark:hover:bg-orange-400/15"
-      title="XP"
-      aria-label={`${t("workshopTotalPointsTitle")}: ${total}`}
-    >
-      <Award className="size-4" aria-hidden />
-      {isLoading && !data ? <Skeleton className="h-4 w-6 rounded-sm" /> : total}
-    </button>
   );
 }
 
@@ -106,11 +82,11 @@ export function AppHeader({ user, isLoggingOut, onLogout }: AppHeaderProps) {
           <BrandHomeLink
             href={WORKSHOP_PATH}
             label={tNav("brand")}
-            className="hidden shrink-0 self-center text-sidebar-foreground sm:flex lg:hidden"
-            iconClassName="size-8 shrink-0"
+            className="flex shrink-0 self-center text-sidebar-foreground lg:hidden"
+            iconClassName="size-10 shrink-0"
             showLabel={false}
           />
-          <HeaderTotalPoints />
+          <TotalPointsPill className="max-md:hidden" />
           <NrgStatus />
         </div>
         <div className="flex shrink-0 items-center gap-0.5 sm:gap-1.5">

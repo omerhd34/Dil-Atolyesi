@@ -29,6 +29,9 @@ import {
   SidebarSeparator,
   useSidebar,
 } from "@/components/ui/sidebar";
+import { NrgPills } from "@/components/features/nrg/NrgPills";
+import { TotalPointsPill } from "@/components/features/points/TotalPointsPill";
+import { useNrgStore } from "@/store/nrgStore";
 
 const sidebarBrandLabelClassName =
   "font-display text-xl font-semibold tracking-tight transition-colors duration-[950ms] ease-[cubic-bezier(0.33,0,0.2,1)] group-hover/brand:text-sky-700 dark:group-hover/brand:text-sky-300";
@@ -43,6 +46,13 @@ export function AppSidebar() {
   const tNav = useTranslations("Nav");
   const pathname = usePathname();
   const { setOpenMobile } = useSidebar();
+
+  const setNrgDialogOpen = useNrgStore((s) => s.setDialogOpen);
+
+  function openNrgDialog() {
+    setOpenMobile(false);
+    setNrgDialogOpen(true);
+  }
 
   function isActive(href: string): boolean {
     return isWorkshopNavLinkActive(pathname, href);
@@ -98,8 +108,9 @@ export function AppSidebar() {
     (item) => item.labelKey === "games",
   );
   const skillLinks = primaryNavLinks.filter(
-    (item) => item.labelKey !== "home" && item.labelKey !== "games",
+    (item) => !["home", "games", "faq"].includes(item.labelKey),
   );
+  const faqLinks = primaryNavLinks.filter((item) => item.labelKey === "faq");
 
   return (
     <Sidebar collapsible="icon" variant="floating">
@@ -142,6 +153,19 @@ export function AppSidebar() {
               <SidebarMenu className="gap-1">
                 {gamesLinks.map((item) => renderNavEntry(item))}
               </SidebarMenu>
+
+              <SidebarSeparator className="mx-0 my-2 bg-(--glass-line) group-data-[collapsible=icon]:mx-1" />
+              <SidebarMenu className="gap-1">
+                {faqLinks.map((item) => renderNavEntry(item))}
+              </SidebarMenu>
+
+              <div className="md:hidden">
+                <SidebarSeparator className="mx-0 my-2 bg-(--glass-line)" />
+                <div className="flex flex-wrap items-center gap-2 px-1 py-2">
+                  <TotalPointsPill />
+                  <NrgPills onClick={openNrgDialog} />
+                </div>
+              </div>
             </nav>{" "}
           </SidebarGroupContent>
         </SidebarGroup>
