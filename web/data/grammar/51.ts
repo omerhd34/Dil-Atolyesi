@@ -4,7 +4,7 @@ export const topicContent51: TopicContent = {
   topicId: "51",
   level: "A2",
   title: "Gerund ve Mastar – Verb + -  ing / To + Verb",
-  titleEng: "Gerund ve Infinitive – Verb + -  ing / To + Verb",
+  titleEng: "Gerund and Infinitive – Verb + -  ing / To + Verb",
   titleEx: "Verb + -ing, Verb + To Infinitive, Like Doing, Want To",
   intro:
     "Bu bölümde **\\verb + -ing\\** (gerund) ve **\\verb + to\\** (mastar) kalıplarının temel anlam farkını ve yaygın fiilleri öğrenirsin.",

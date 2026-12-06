@@ -78,20 +78,6 @@ export const topicContent16: TopicContent = {
       explanation: 'Bu alt konu "Geniş Zaman" başlığı altındadır.',
     },
     {
-      id: "16-ex-16-1-2",
-      subtopicId: "16-1",
-      type: "multiple_choice",
-      prompt: 'A1 seviyesindeki "Geniş Zaman" için doğru yaklaşım hangisidir?',
-      options: [
-        "Örnekleri okuyup kısa pratik yapmak",
-        "Konuyu tamamen atlamak",
-        "Sadece çeviri yapmadan ezberlemek",
-        "Hiç alıştırma çözmemek",
-      ],
-      correctIndex: 0,
-      explanation: "Örnek + kısa pratik, kalıcı öğrenmeye yardımcı olur.",
-    },
-    {
       id: "16-tf-16-1-1",
       subtopicId: "16-1",
       type: "true_false",
