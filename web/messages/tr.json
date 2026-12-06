@@ -76,7 +76,9 @@
     "collapseSidebar": "Kenar çubuğunu daralt",
     "expandSidebar": "Kenar çubuğunu genişlet",
     "groupLearning": "ÖĞRENME",
-    "groupPractice": "PRATİK"
+    "groupPractice": "PRATİK",
+    "faq": "FAQ",
+    "faqTooltip": "Sık Sorulan Sorular"
   },
   "Settings": {
     "title": "Ayarlar",
@@ -514,7 +516,9 @@
     "skillSpeakingTitle": "Speaking",
     "skillGamesTitle": "Oyunlar",
     "skillReadingTitle": "Reading",
-    "skillSectionSubtitle": "Bu bölüm henüz hazır değil."
+    "skillSectionSubtitle": "Bu bölüm henüz hazır değil.",
+    "myNrgInfo": "Her cevap 1 NRG harcar. Uygulamada aktif kaldığın her 15 dakikada 100 NRG'lik bir toplama hakkı kazanırsın; Topla ile alırsın. Günde en fazla 50 toplama yapılır ve en fazla 1.000 NRG biriktirebilirsin.",
+    "myCoinInfo": "Coin; 1.000 NRG'yi 1 Coin'e çevirerek veya seri ödülleriyle kazanılır."
   },
   "Reading": {
     "title": "Reading",
@@ -921,7 +925,7 @@
     "title": "NRG ve Coin",
     "emptyTitle": "NRG bitti",
     "description": "Her cevap {cost} NRG harcar. NRG zamanla kendiliğinden dolar.",
-    "nrg": "NRG",
+    "nrg": "NRG(Enerji)",
     "coins": "Coin",
     "nrgAria": "NRG: {nrg} / {max}",
     "coinAria": "Coin: {coins}",
@@ -1323,21 +1327,25 @@
         "question": "Dil Atölyesi nedir?",
         "answer": "**Dil Atölyesi**, İngilizceyi kendi hızında öğrenmen için adım adım dersler, kelime çalışması, yapay zeka destekli alıştırmalar ve ilerleme takibi sunan bir dil öğrenme platformudur."
       },
+      "xp": {
+        "question": "XP nedir ve nasıl kazanırım?",
+        "answer": "**XP**, çalışmalarından kazandığın ilerleme puanıdır. Grammar'da konu süresi, alıştırma, quiz ve yeterlilik sınavından; Genel Tekrar'dan; Vocabulary'de kelime süresi, alıştırma ve kelime sınavından; Reading, Listening, Writing ve Speaking alıştırmalarından kazanırsın. Aynı etkinliği tekrarlamak ek XP getirmez."
+      },
+      "nrg": {
+        "question": "NRG nedir ve nasıl kazanırım?",
+        "answer": "**NRG (Enerji)**, soru cevaplarken harcadığın enerjidir; her cevap 1 NRG harcar. Uygulamada aktif kaldığın her 15 dakikada 100 NRG'lik bir toplama hakkı kazanırsın ve **Topla** butonuyla alırsın. Günde en fazla 50 toplama yapılır, en fazla 1.000 NRG biriktirebilirsin."
+      },
+      "coin": {
+        "question": "Coin nedir ve nasıl kazanırım?",
+        "answer": "**Coin**, uygulama içi ödül birimidir. 1.000 NRG'yi **Coin Al** butonuyla 1 Coin'e çevirebilirsin. Seri ödülleri de Coin verir: 7 ve 14 günde 5, 30 ve 50 günde 10, 100 günde ve sonraki her 50 günde 20 Coin."
+      },
       "level": {
         "question": "Hangi seviyeye uygun?",
         "answer": "Üye olduktan sonra girdiğin seviye sınavıyla **A1**, **A2**, **B1**, **B2**, **C1** veya **C2**'ye yerleştirilirsin. İstersen daha alt bir seviyeden de başlayabilirsin; **A2** veya üzeri çıksan bile temelini güçlendirmek için **A1**'den ilerlemek senin tercihin. Aynı esneklik tüm seviyeler için geçerlidir."
       },
-      "ai": {
-        "question": "Yapay zeka destekli alıştırmalar nasıl çalışır?",
-        "answer": "Derslerden sonra seviyene göre **çoktan seçmeli**, **boşluk doldurma**, **doğru/yanlış**, **dinleyip yazma**, **bulmaca** ve **eşleştirme** gibi türlerden oluşan kişiselleştirilmiş setler sunulur. Zayıf kaldığın konulara daha fazla yüklenir; kelime ve dil bilgisi pratiğini bağlam içinde yaparsın."
-      },
-      "free": {
-        "question": "Ücretsiz kullanabilir miyim?",
-        "answer": "Evet. Hesap oluşturarak ücretsiz başlayabilirsin. Gelişmiş paket seçenekleri yakında eklenecek."
-      },
-      "pace": {
-        "question": "Ne kadar süre ayırmam gerekir?",
-        "answer": "Kendi hızında ilerlersin. Günde kısa, düzenli pratikler kalıcı öğrenme için yeterlidir."
+      "google": {
+        "question": "Google ile kaydoldum, neden şifremle giriş yapamıyorum?",
+        "answer": "**Google** ile açılan hesaplarda başlangıçta bir Dil Atölyesi şifresi bulunmaz; Google hesabının şifresi burada geçerli değildir. **Google ile giriş yap** butonunu kullanabilirsin. E-posta ve şifreyle de girmek istersen, Google ile giriş yaptıktan sonra **Ayarlar** sayfasındaki **Şifre belirle** bölümünden bir şifre oluştur. Henüz şifre belirlemediysen **Şifremi Unuttum** seçeneği bu hesap için çalışmaz."
       },
       "contact": {
         "question": "Yardım için kime yazabilirim?",
