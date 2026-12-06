@@ -1,23 +1,19 @@
 import * as React from "react";
 
-import { BELOW_LG_PX } from "@/lib/breakpoints";
+import { mediaQueryMin } from "@/lib/breakpoints";
 
-const MOBILE_BREAKPOINT = BELOW_LG_PX;
+const DESKTOP_QUERY = mediaQueryMin("lg");
+
+function subscribe(onChange: () => void) {
+  const mql = window.matchMedia(DESKTOP_QUERY);
+  mql.addEventListener("change", onChange);
+  return () => mql.removeEventListener("change", onChange);
+}
 
 export function useIsMobile() {
-  const [isMobile, setIsMobile] = React.useState<boolean | undefined>(
-    undefined,
+  return React.useSyncExternalStore(
+    subscribe,
+    () => !window.matchMedia(DESKTOP_QUERY).matches,
+    () => false,
   );
-
-  React.useEffect(() => {
-    const mql = window.matchMedia(`(max-width: ${MOBILE_BREAKPOINT - 1}px)`);
-    const onChange = () => {
-      setIsMobile(window.innerWidth < MOBILE_BREAKPOINT);
-    };
-    mql.addEventListener("change", onChange);
-    setIsMobile(window.innerWidth < MOBILE_BREAKPOINT);
-    return () => mql.removeEventListener("change", onChange);
-  }, []);
-
-  return !!isMobile;
 }
