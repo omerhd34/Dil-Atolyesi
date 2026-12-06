@@ -9,6 +9,7 @@ import { ProgressSkillGrid } from "@/components/features/dashboard/progress/Prog
 import { ProgressFocusCard } from "@/components/features/dashboard/progress/ProgressFocusCard";
 import { MyPointsSection } from "@/components/features/dashboard/MyPointsSection";
 import { WorkshopLegacyHashRedirect } from "@/components/features/dashboard/WorkshopLegacyHashRedirect";
+import { MyNrgSection } from "@/components/features/dashboard/MyNrgSection";
 
 export function DashboardHome() {
   const t = useTranslations("Dashboard");
@@ -29,10 +30,9 @@ export function DashboardHome() {
       </section>
 
       <ProgressHeroCard />
-
       <ProgressSkillGrid />
-
       <MyPointsSection />
+      <MyNrgSection />
     </div>
   );
 }
