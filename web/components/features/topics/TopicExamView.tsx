@@ -26,7 +26,7 @@ import type {
   TopicQuizExercise,
 } from "@/data/grammar/types";
 import { isLevelExamTopicId } from "@/data/grammar/levelExamTopicIds";
-import type { ExercisePointsScope } from "@/lib/points/exerciseAnswerAward";
+import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
 import { clearCrosswordDraft } from "@/lib/exerciseDraftStorage";
 import { totalCrosswordClueCount } from "@/lib/exerciseTypeProgress";
 import { examPassCopy } from "@/lib/examPassThreshold";
@@ -718,10 +718,18 @@ export function TopicExamView({
     saveDraft(next);
 
     if (requiredParts.every((item) => passedParts.includes(item))) {
-      void markTopicExamPassed(topicId).then((outcome) => {
-        if (!isLevelExamTopicId(topicId)) {
-          return;
-        }
+      const correctTotal = passedParts.reduce((sum, partKey) => {
+        const partResult = next.parts[partKey];
+        return sum + (partResult?.correct ?? 0);
+      }, 0);
+      const totalQuestions = passedParts.reduce((sum, partKey) => {
+        const partResult = next.parts[partKey];
+        return sum + (partResult?.total ?? 0);
+      }, 0);
+      void markTopicExamPassed(topicId, {
+        correct: correctTotal,
+        total: totalQuestions,
+      }).then((outcome) => {
         if (outcome.pointsEarned && outcome.pointsEarned > 0) {
           setExamPointsEarned(outcome.pointsEarned);
         } else if (outcome.pointsAlreadyCounted) {
@@ -746,14 +754,12 @@ export function TopicExamView({
             <AlertTitle>{t("topicExamPassedTitle")}</AlertTitle>
             <AlertDescription className="space-y-2">
               <p>{t("topicExamPassedBody")}</p>
-              {isLevelExamTopicId(topicId) &&
-              examPointsEarned != null &&
-              examPointsEarned > 0 ? (
+              {examPointsEarned != null && examPointsEarned > 0 ? (
                 <p className="inline-flex items-center gap-2 text-sm font-medium text-amber-800 dark:text-amber-200">
                   <Award className="size-4 shrink-0" aria-hidden />
                   {t("finishedPointsEarned", { count: examPointsEarned })}
                 </p>
-              ) : isLevelExamTopicId(topicId) && examPointsAlreadyCounted ? (
+              ) : examPointsAlreadyCounted ? (
                 <PointsOnceEarnedHint
                   text={t("finishedExamPointsOnceEarned")}
                 />

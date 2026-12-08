@@ -33,6 +33,7 @@ import type { ListeningSectionSpeak } from "@/hooks/useListeningSectionSpeak";
 import { scrollToListeningSection } from "@/lib/listeningSectionTab";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { cn } from "@/lib/utils";
+import { recordListeningCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
 import { trySpendNrg } from "@/store/nrgStore";
 
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
@@ -42,6 +43,7 @@ type ClipSlot = { selected: number; revealed: boolean };
 type TrueFalseSlot = { answer: boolean | null; revealed: boolean };
 
 type ListeningPracticeQuizProps = {
+  sectionId: string;
   block: ListeningExerciseBlock;
   speak: ListeningSectionSpeak;
   listened?: boolean;
@@ -68,6 +70,7 @@ function totalGradableItems(block: ListeningExerciseBlock): number {
 }
 
 export function ListeningPracticeQuiz({
+  sectionId,
   block,
   speak,
   listened = false,
@@ -233,6 +236,7 @@ export function ListeningPracticeQuiz({
                       if (!trySpendNrg()) {
                         return;
                       }
+                      const isCorrect = optionIndex === question.correctIndex;
                       setClipSlots((prev) =>
                         prev.map((s, i) =>
                           i === index
@@ -240,6 +244,12 @@ export function ListeningPracticeQuiz({
                             : s,
                         ),
                       );
+                      if (isCorrect) {
+                        void recordListeningCorrectAnswer(
+                          sectionId,
+                          question.id,
+                        );
+                      }
                     }}
                   />
                 </div>
@@ -268,11 +278,18 @@ export function ListeningPracticeQuiz({
                       if (!trySpendNrg()) {
                         return;
                       }
+                      const isCorrect = answer === question.answer;
                       setTfSlots((prev) =>
                         prev.map((s, i) =>
                           i === index ? { answer, revealed: true } : s,
                         ),
                       );
+                      if (isCorrect) {
+                        void recordListeningCorrectAnswer(
+                          sectionId,
+                          question.id,
+                        );
+                      }
                     }}
                   />
                 </div>
@@ -302,7 +319,11 @@ export function ListeningPracticeQuiz({
                         onPlay={handlePlayToggle}
                       />
                     }
-                    onGraded={(correctPairs, totalPairs) => {
+                    onGraded={(
+                      correctPairs,
+                      totalPairs,
+                      correctLeftIndices,
+                    ) => {
                       setMatchScores((prev) =>
                         prev.map((v, i) =>
                           i === index
@@ -310,6 +331,12 @@ export function ListeningPracticeQuiz({
                             : v,
                         ),
                       );
+                      for (const leftIndex of correctLeftIndices ?? []) {
+                        void recordListeningCorrectAnswer(
+                          sectionId,
+                          `${question.id}:pair:${leftIndex}`,
+                        );
+                      }
                     }}
                   />
                 </div>

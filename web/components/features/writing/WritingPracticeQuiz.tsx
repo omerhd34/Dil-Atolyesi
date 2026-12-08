@@ -26,6 +26,7 @@ import { Fragment, type ReactNode } from "react";
 import { scrollToWritingSection } from "@/lib/writingSectionTab";
 import { cn } from "@/lib/utils";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
+import { recordWritingCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
 import { trySpendNrg } from "@/store/nrgStore";
 
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
@@ -34,6 +35,7 @@ const OPTION_LETTERS = ["A", "B", "C", "D", "E", "F"] as const;
 type McqSlot = { selected: number; revealed: boolean };
 
 type WritingPracticeQuizProps = {
+  sectionId: string;
   block: WritingExerciseBlock;
   modelViewed?: boolean;
   onAllTasksComplete?: (
@@ -57,6 +59,7 @@ function totalGradableItems(block: WritingExerciseBlock): number {
 }
 
 export function WritingPracticeQuiz({
+  sectionId,
   block,
   modelViewed = false,
   onAllTasksComplete,
@@ -204,11 +207,20 @@ export function WritingPracticeQuiz({
         <WritingCategorizeBlock
           exercise={block.categorize}
           showHint={false}
-          onGraded={(correctPairs, totalPairs) => {
+          onGraded={(correctPairs, totalPairs, correctPhraseIds) => {
             setCategorizeScore({
               correct: correctPairs,
               total: totalPairs,
             });
+            const categorize = block.categorize;
+            if (categorize) {
+              for (const phraseId of correctPhraseIds ?? []) {
+                void recordWritingCorrectAnswer(
+                  sectionId,
+                  `${categorize.id}:phrase:${phraseId}`,
+                );
+              }
+            }
           }}
           onReset={() => setCategorizeScore(null)}
         />
@@ -242,6 +254,7 @@ export function WritingPracticeQuiz({
                     if (!trySpendNrg()) {
                       return;
                     }
+                    const isCorrect = optionIndex === question.correctIndex;
                     setTask1Slots((prev) =>
                       prev.map((slot, i) =>
                         i === index
@@ -249,6 +262,12 @@ export function WritingPracticeQuiz({
                           : slot,
                       ),
                     );
+                    if (isCorrect) {
+                      void recordWritingCorrectAnswer(
+                        sectionId,
+                        question.id,
+                      );
+                    }
                   }}
                 />
               </div>
@@ -285,6 +304,7 @@ export function WritingPracticeQuiz({
                     if (!trySpendNrg()) {
                       return;
                     }
+                    const isCorrect = optionIndex === question.correctIndex;
                     setTask2Slots((prev) =>
                       prev.map((slot, i) =>
                         i === index
@@ -292,6 +312,12 @@ export function WritingPracticeQuiz({
                           : slot,
                       ),
                     );
+                    if (isCorrect) {
+                      void recordWritingCorrectAnswer(
+                        sectionId,
+                        question.id,
+                      );
+                    }
                   }}
                 />
               </div>
@@ -326,6 +352,12 @@ export function WritingPracticeQuiz({
                     setWordOrderScores((prev) =>
                       prev.map((score, i) => (i === index ? isCorrect : score)),
                     );
+                    if (isCorrect) {
+                      void recordWritingCorrectAnswer(
+                        sectionId,
+                        question.id,
+                      );
+                    }
                   }}
                   onReset={() => {
                     setWordOrderScores((prev) =>

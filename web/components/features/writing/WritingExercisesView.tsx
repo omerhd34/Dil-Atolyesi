@@ -35,6 +35,7 @@ export function WritingExercisesView({ section }: WritingExercisesViewProps) {
 
   return (
     <WritingPracticeQuiz
+      sectionId={section.id}
       block={section.practice}
       modelViewed={modelViewed}
       onAllTasksComplete={handleAllTasksComplete}

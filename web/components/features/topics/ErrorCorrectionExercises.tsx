@@ -16,10 +16,8 @@ import {
   type ExerciseOnComplete,
 } from "@/hooks/useExerciseCompletionPoints";
 import { useExerciseNavigation } from "@/hooks/useExerciseNavigation";
-import {
-  useCorrectAnswerXpAward,
-  type ExercisePointsScope,
-} from "@/hooks/useCorrectAnswerXpAward";
+import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
+import { useCorrectAnswerMetricAward } from "@/hooks/useCorrectAnswerMetricAward";
 import {
   correctedSentence,
   errorCorrectionTokens,
@@ -153,21 +151,21 @@ export function ErrorCorrectionExercises({
     });
   }, [exercises, finished, runComplete, slots]);
 
-  const exerciseForAward = exercises[index];
-  const isCorrectForAward =
+  const exerciseForMetric = exercises[index];
+  const isCorrectForMetric =
     Boolean(current?.checked) &&
-    exerciseForAward != null &&
+    exerciseForMetric != null &&
     isErrorCorrectionFullyCorrect(
-      exerciseForAward,
+      exerciseForMetric,
       current?.selected ?? null,
       current?.answer ?? "",
     );
   const resultDialogOpen = resultOpen && Boolean(current?.checked);
-  const xpEarnedAmount = useCorrectAnswerXpAward({
+  useCorrectAnswerMetricAward({
     scope: pointsScope,
-    exerciseId: exerciseForAward?.id ?? "",
-    isCorrect: isCorrectForAward,
-    active: resultDialogOpen && isCorrectForAward,
+    exerciseId: exerciseForMetric?.id ?? "",
+    isCorrect: isCorrectForMetric,
+    active: resultDialogOpen && isCorrectForMetric,
   });
 
   function handleRetry() {
@@ -379,9 +377,8 @@ export function ErrorCorrectionExercises({
       </article>
 
       <ExerciseResultDialog
-        open={resultDialogOpen}
+        open={resultOpen && Boolean(current?.checked)}
         variant={isCorrect ? "correct" : "incorrect"}
-        xpEarnedAmount={xpEarnedAmount}
         explanation={
           isCorrect
             ? (exercise.explanation ?? fixedSentence)

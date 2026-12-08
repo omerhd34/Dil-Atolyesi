@@ -32,11 +32,13 @@ import { Separator } from "@/components/ui/separator";
 import type { SpeakingExerciseBlock } from "@/data/speakings/types";
 import { cn } from "@/lib/utils";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
+import { recordSpeakingCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
 import { trySpendNrg } from "@/store/nrgStore";
 
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
 
 type SpeakingPracticeQuizProps = {
+  sectionId: string;
   block: SpeakingExerciseBlock;
   modelViewed?: boolean;
   onAllTasksComplete?: (
@@ -56,6 +58,7 @@ function totalGradableItems(block: SpeakingExerciseBlock): number {
 }
 
 export function SpeakingPracticeQuiz({
+  sectionId,
   block,
   modelViewed = false,
   onAllTasksComplete,
@@ -253,6 +256,7 @@ export function SpeakingPracticeQuiz({
               return;
             }
             setWheelDone((prev) => new Set([...prev, id]));
+            void recordSpeakingCorrectAnswer(sectionId, `wheel:${id}`);
           }}
         />
       ),
@@ -281,6 +285,7 @@ export function SpeakingPracticeQuiz({
               return;
             }
             setBoxDone((prev) => new Set([...prev, id]));
+            void recordSpeakingCorrectAnswer(sectionId, `openBox:${id}`);
           }}
         />
       ),
@@ -307,6 +312,7 @@ export function SpeakingPracticeQuiz({
               return;
             }
             setCardsDone((prev) => new Set([...prev, id]));
+            void recordSpeakingCorrectAnswer(sectionId, `randomCards:${id}`);
           }}
         />
       ),
@@ -337,6 +343,12 @@ export function SpeakingPracticeQuiz({
                   setAnagramScores((prev) =>
                     prev.map((score, i) => (i === index ? isCorrect : score)),
                   );
+                  if (isCorrect) {
+                    void recordSpeakingCorrectAnswer(
+                      sectionId,
+                      question.id,
+                    );
+                  }
                 }}
                 onReset={() => {
                   setAnagramScores((prev) =>

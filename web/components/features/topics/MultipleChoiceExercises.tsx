@@ -18,10 +18,8 @@ import {
   type ExerciseOnComplete,
 } from "@/hooks/useExerciseCompletionPoints";
 import { useExerciseNavigation } from "@/hooks/useExerciseNavigation";
-import {
-  useCorrectAnswerXpAward,
-  type ExercisePointsScope,
-} from "@/hooks/useCorrectAnswerXpAward";
+import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
+import { useCorrectAnswerMetricAward } from "@/hooks/useCorrectAnswerMetricAward";
 import { multipleChoiceSpeakText } from "@/lib/exerciseSpeakText";
 import { cn } from "@/lib/utils";
 import { trySpendNrg } from "@/store/nrgStore";
@@ -152,13 +150,12 @@ export function MultipleChoiceExercises({
     exercise != null &&
     current.selected === exercise.correctIndex;
   const resultDialogOpen = resultOpen && Boolean(current?.checked);
-  const xpEarnedAmount = useCorrectAnswerXpAward({
+  useCorrectAnswerMetricAward({
     scope: pointsScope,
     exerciseId: exercise?.id ?? "",
     isCorrect,
     active: resultDialogOpen && isCorrect,
   });
-
   function handleRetry() {
     completionRecorded.current = false;
     resetSession();
@@ -304,13 +301,12 @@ export function MultipleChoiceExercises({
       </article>
 
       <ExerciseResultDialog
-        open={resultDialogOpen}
+        open={resultOpen && Boolean(current?.checked)}
         variant={isCorrect ? "correct" : "incorrect"}
         explanation={exercise.explanation}
         onOpenChange={setResultOpen}
         onContinue={handleNext}
         continueLabel={continueLabel}
-        xpEarnedAmount={xpEarnedAmount}
       />
     </div>
   );

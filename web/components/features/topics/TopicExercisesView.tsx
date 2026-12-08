@@ -54,7 +54,7 @@ import {
   unmarkTopicExerciseTypeCompleted,
 } from "@/lib/topicProgressStorage";
 import type { ExerciseOnComplete } from "@/hooks/useExerciseCompletionPoints";
-import type { ExercisePointsScope } from "@/lib/points/exerciseAnswerAward";
+import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
 import {
   EXERCISE_DRAFT_EVENT,
   clearCrosswordDraft,

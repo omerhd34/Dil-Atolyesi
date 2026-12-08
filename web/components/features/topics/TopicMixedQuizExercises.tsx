@@ -29,12 +29,9 @@ import {
   useExerciseCompletionPoints,
   type ExerciseOnComplete,
 } from "@/hooks/useExerciseCompletionPoints";
-import {
-  scopeForExercise,
-  useCorrectAnswerXpAward,
-  type ExercisePointsScope,
-} from "@/hooks/useCorrectAnswerXpAward";
-import { awardExerciseCorrectAnswer } from "@/lib/points/exerciseAnswerAward";
+import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
+import { useCorrectAnswerMetricAward } from "@/hooks/useCorrectAnswerMetricAward";
+import { recordGrammarScopeCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
 import { useExerciseNavigation } from "@/hooks/useExerciseNavigation";
 import {
   fillBlankSpeakText,
@@ -292,11 +289,13 @@ export function TopicMixedQuizExercises({
     exerciseAtIndex != null &&
     isSlotCorrect(exerciseAtIndex, current);
   const mixedDialogOpen = resultOpen && Boolean(current?.checked);
-  const mixedXpScope = scopeForExercise(
-    pointsScope,
-    exerciseAtIndex?.type ?? "mixed",
-  );
-  const mixedXpEarned = useCorrectAnswerXpAward({
+  const mixedXpScope = pointsScope
+    ? {
+        ...pointsScope,
+        exerciseType: exerciseAtIndex?.type ?? pointsScope.exerciseType,
+      }
+    : undefined;
+  useCorrectAnswerMetricAward({
     scope: mixedXpScope,
     exerciseId: exerciseAtIndex?.id ?? "",
     isCorrect: slotIsCorrect,
@@ -373,7 +372,7 @@ export function TopicMixedQuizExercises({
                 graded: true,
               });
               if (fullyCorrect && mixedXpScope) {
-                void awardExerciseCorrectAnswer(mixedXpScope, exercise.id);
+                void recordGrammarScopeCorrectAnswer(mixedXpScope, exercise.id);
               }
               setResultOpen(true);
             }}
@@ -413,7 +412,6 @@ export function TopicMixedQuizExercises({
           onOpenChange={setResultOpen}
           onContinue={handleNext}
           continueLabel={continueLabel}
-          xpEarnedAmount={mixedXpEarned}
         />
       </div>
     );
@@ -596,7 +594,6 @@ export function TopicMixedQuizExercises({
           onOpenChange={setResultOpen}
           onContinue={handleNext}
           continueLabel={continueLabel}
-          xpEarnedAmount={mixedXpEarned}
         />
       </div>
     );
@@ -764,7 +761,6 @@ export function TopicMixedQuizExercises({
         onOpenChange={setResultOpen}
         onContinue={handleNext}
         continueLabel={continueLabel}
-        xpEarnedAmount={mixedXpEarned}
       />
     </div>
   );

@@ -30,10 +30,8 @@ import {
   useExerciseCompletionPoints,
   type ExerciseOnComplete,
 } from "@/hooks/useExerciseCompletionPoints";
-import {
-  useCorrectAnswerXpAward,
-  type ExercisePointsScope,
-} from "@/hooks/useCorrectAnswerXpAward";
+import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
+import { useCorrectAnswerMetricAward } from "@/hooks/useCorrectAnswerMetricAward";
 import { cn } from "@/lib/utils";
 import { trySpendNrg } from "@/store/nrgStore";
 
@@ -223,7 +221,7 @@ export function CrosswordExerciseView({
     runComplete,
   } = useExerciseCompletionPoints(onComplete);
   const completionRecorded = useRef(false);
-  const xpEarnedAmount = useCorrectAnswerXpAward({
+  useCorrectAnswerMetricAward({
     scope: pointsScope,
     exerciseId: exercise?.id ?? "",
     isCorrect,
@@ -732,7 +730,6 @@ export function CrosswordExerciseView({
         onOpenChange={setResultOpen}
         onContinue={handleContinue}
         continueLabel={isCorrect ? continueLabel : t("dialogOk")}
-        xpEarnedAmount={xpEarnedAmount}
       />
     </div>
   );

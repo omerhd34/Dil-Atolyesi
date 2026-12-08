@@ -12,7 +12,11 @@ import { trySpendNrg } from "@/store/nrgStore";
 
 type WritingCategorizeBlockProps = {
   exercise: WritingCategorizeExercise;
-  onGraded: (correct: number, total: number) => void;
+  onGraded: (
+    correct: number,
+    total: number,
+    correctPhraseIds?: readonly string[],
+  ) => void;
   onReset?: () => void;
   showHint?: boolean;
 };
@@ -237,7 +241,10 @@ export function WritingCategorizeBlock({
       return;
     }
     setRevealed(true);
-    onGraded(correct, total);
+    const correctPhraseIds = exercise.phrases
+      .filter((phrase, index) => assignments[index] === phrase.groupIndex)
+      .map((phrase) => phrase.id);
+    onGraded(correct, total, correctPhraseIds);
   }
 
   function handleReset() {

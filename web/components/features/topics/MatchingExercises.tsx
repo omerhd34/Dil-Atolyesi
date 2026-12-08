@@ -19,10 +19,8 @@ import {
   type ExerciseOnComplete,
 } from "@/hooks/useExerciseCompletionPoints";
 import { useExerciseNavigation } from "@/hooks/useExerciseNavigation";
-import {
-  awardExerciseCorrectAnswer,
-  type ExercisePointsScope,
-} from "@/lib/points/exerciseAnswerAward";
+import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
+import { recordGrammarScopeCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
 
 type ExerciseSessionResult = {
   correct: number;
@@ -261,7 +259,7 @@ export function MatchingExercises({
               graded: true,
             });
             if (fullyCorrect && pointsScope) {
-              void awardExerciseCorrectAnswer(pointsScope, exercise.id);
+              void recordGrammarScopeCorrectAnswer(pointsScope, exercise.id);
             }
           }}
           navTrailing={

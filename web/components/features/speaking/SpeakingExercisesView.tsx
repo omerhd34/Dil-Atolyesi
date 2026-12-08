@@ -35,6 +35,7 @@ export function SpeakingExercisesView({ section }: SpeakingExercisesViewProps) {
 
   return (
     <SpeakingPracticeQuiz
+      sectionId={section.id}
       block={section.practice}
       modelViewed={modelViewed}
       onAllTasksComplete={handleAllTasksComplete}

@@ -26,6 +26,7 @@ import { scrollToReadingSection } from "@/lib/readingSectionTab";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { InstantMultipleChoiceOptions } from "@/components/features/exercises/InstantMultipleChoiceOptions";
 import { cn } from "@/lib/utils";
+import { recordReadingCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
 import { trySpendNrg } from "@/store/nrgStore";
 
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
@@ -38,6 +39,7 @@ type QuestionSlot = {
 type SkillQuizNamespace = "Reading" | "Listening";
 
 type ReadingMultipleChoiceQuizProps = {
+  sectionId: string;
   questions: ReadingMultipleChoiceQuestion[];
   listened?: boolean;
   onComplete?: (passed: boolean, percent: number, correctCount: number) => void;
@@ -63,6 +65,7 @@ function scoreFromSlots(
 }
 
 export function ReadingMultipleChoiceQuiz({
+  sectionId,
   questions,
   listened = false,
   onComplete,
@@ -111,6 +114,8 @@ export function ReadingMultipleChoiceQuiz({
     if (current?.revealed || !trySpendNrg()) {
       return;
     }
+    const question = questions[questionIndex];
+    const isCorrect = optionIndex === question.correctIndex;
     setSlots((prev) =>
       prev.map((slot, index) =>
         index === questionIndex
@@ -118,6 +123,9 @@ export function ReadingMultipleChoiceQuiz({
           : slot,
       ),
     );
+    if (isCorrect) {
+      void recordReadingCorrectAnswer(sectionId, question.id);
+    }
   }
 
   function handleReset() {

@@ -34,6 +34,7 @@ export function ReadingExercisesView({ section }: ReadingExercisesViewProps) {
   if (multipleChoice.length > 0) {
     return (
       <ReadingMultipleChoiceQuiz
+        sectionId={section.id}
         questions={multipleChoice}
         listened={listened}
         onComplete={handleComplete}
@@ -41,5 +42,11 @@ export function ReadingExercisesView({ section }: ReadingExercisesViewProps) {
     );
   }
 
-  return <ReadingExerciseSection block={block} onComplete={handleComplete} />;
+  return (
+    <ReadingExerciseSection
+      sectionId={section.id}
+      block={block}
+      onComplete={handleComplete}
+    />
+  );
 }

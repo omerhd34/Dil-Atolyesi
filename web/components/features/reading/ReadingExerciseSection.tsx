@@ -1,7 +1,7 @@
 "use client";
 
 import { ListChecks, RotateCcw } from "lucide-react";
-import { useMemo, type FormEvent } from "react";
+import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import { useTranslations } from "next-intl";
 import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
 import { ExerciseQuestionHeader } from "@/components/features/exercises/ExerciseQuestionHeader";
@@ -19,14 +19,20 @@ import {
 } from "@/lib/reading/flattenReadingExercises";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { cn } from "@/lib/utils";
+import { recordReadingCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
 import { trySpendNrg } from "@/store/nrgStore";
 
 const PASS_PERCENT = EXAM_PASS_PERCENT;
 
 type ReadingExerciseSectionProps = {
+  sectionId: string;
   block: ReadingExerciseBlock;
   onComplete?: (passed: boolean, percent: number, correctCount: number) => void;
 };
+
+function readingQuestionId(item: FlatReadingExercise): string {
+  return item.question.id;
+}
 
 type ReadingAnswerSlot = {
   answer: string;
@@ -91,6 +97,7 @@ function canCheckItem(
 }
 
 export function ReadingExerciseSection({
+  sectionId,
   block,
   onComplete,
 }: ReadingExerciseSectionProps) {
@@ -118,16 +125,39 @@ export function ReadingExerciseSection({
     createSlot: createAnswerSlot,
   });
 
+  const item = items.length > 0 ? items[index] : undefined;
+  const isCorrect =
+    item != null &&
+    current != null &&
+    current.checked &&
+    isSlotCorrect(item, current);
+  const questionId = item != null ? readingQuestionId(item) : "";
+
+  const metricInflightRef = useRef<string | null>(null);
+  useEffect(() => {
+    metricInflightRef.current = null;
+  }, [questionId]);
+
+  useEffect(() => {
+    if (!item || !resultOpen || !isCorrect) {
+      return;
+    }
+    const inflightKey = `${sectionId}:${readingQuestionId(item)}`;
+    if (metricInflightRef.current === inflightKey) {
+      return;
+    }
+    metricInflightRef.current = inflightKey;
+    void recordReadingCorrectAnswer(sectionId, readingQuestionId(item));
+  }, [isCorrect, item, resultOpen, sectionId]);
+
   if (items.length === 0) {
     return <p className="page-subtitle mt-0">{tReading("noExercises")}</p>;
   }
 
-  const item = items[index];
   if (!item || !current) {
     return null;
   }
 
-  const isCorrect = current.checked && isSlotCorrect(item, current);
   const canRestart = index > 0;
   const continueLabel = tTopic(nextLabelKey);
   const answered = slots.filter((slot) => slot.checked).length;
@@ -158,7 +188,7 @@ export function ReadingExerciseSection({
 
   function handleCheck(event?: FormEvent) {
     event?.preventDefault();
-    if (!canCheckItem(item, current) || current.checked) {
+    if (!item || !current || !canCheckItem(item, current) || current.checked) {
       return;
     }
     if (!trySpendNrg()) {

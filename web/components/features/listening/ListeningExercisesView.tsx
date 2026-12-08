@@ -35,6 +35,7 @@ export function ListeningExercisesView({
 
   return (
     <ListeningPracticeQuiz
+      sectionId={section.id}
       block={section.practice}
       listened={listened}
       speak={speak}

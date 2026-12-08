@@ -36,7 +36,11 @@ type ListeningMatchingBlockProps = {
   question: ListeningMatchingQuestion;
   number?: number;
   titleVariant?: "section" | "prompt";
-  onGraded: (correctPairs: number, totalPairs: number) => void;
+  onGraded: (
+    correctPairs: number,
+    totalPairs: number,
+    correctLeftIndices?: readonly number[],
+  ) => void;
   headerActions?: ReactNode;
   navTrailing?: ReactNode;
   leftListen?: boolean;
@@ -275,12 +279,13 @@ export function ListeningMatchingBlock({
       return;
     }
     setRevealed(true);
-    const correctPairs = question.pairs.filter((_, i) =>
-      isPairCorrect(i),
-    ).length;
+    const correctLeftIndices = question.pairs
+      .map((_, i) => i)
+      .filter((i) => isPairCorrect(i));
+    const correctPairs = correctLeftIndices.length;
     if (!graded) {
       setGraded(true);
-      onGraded(correctPairs, question.pairs.length);
+      onGraded(correctPairs, question.pairs.length, correctLeftIndices);
     }
   }
 

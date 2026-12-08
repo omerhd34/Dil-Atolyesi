@@ -25,10 +25,8 @@ import {
   useExerciseCompletionPoints,
   type ExerciseOnComplete,
 } from "@/hooks/useExerciseCompletionPoints";
-import {
-  useCorrectAnswerXpAward,
-  type ExercisePointsScope,
-} from "@/hooks/useCorrectAnswerXpAward";
+import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
+import { useCorrectAnswerMetricAward } from "@/hooks/useCorrectAnswerMetricAward";
 import { useExerciseNavigation } from "@/hooks/useExerciseNavigation";
 import {
   SKY_OPTION_HOVER_CLASSES,
@@ -686,15 +684,15 @@ export function ListeningExercises({
     stopSpeaking();
   }, [exercise?.id, index]);
 
-  const isCorrectForAward =
+  const isCorrectForMetric =
     Boolean(current?.checked) &&
     exercise != null &&
     isListeningCorrect(exercise, current);
-  const xpEarnedAmount = useCorrectAnswerXpAward({
+  useCorrectAnswerMetricAward({
     scope: pointsScope,
     exerciseId: exercise?.id ?? "",
-    isCorrect: isCorrectForAward,
-    active: isCorrectForAward,
+    isCorrect: isCorrectForMetric,
+    active: isCorrectForMetric,
   });
 
   if (exercises.length === 0 || !current || !exercise) {
@@ -1060,7 +1058,6 @@ export function ListeningExercises({
         onOpenChange={setResultOpen}
         onContinue={handleNext}
         continueLabel={continueLabel}
-        xpEarnedAmount={xpEarnedAmount}
       />
     </div>
   );
