@@ -18,7 +18,7 @@ export const recordPointsSchema = z.object({
     .trim()
     .min(1)
     .max(191)
-    .regex(/^[a-z0-9:_/-]+$/i, "Invalid source key"),
+    .regex(/^[a-z0-9:_~/-]+$/i, "Invalid source key"),
   correctCount: z.number().int().min(0).max(10_000).optional(),
   exerciseType: grammarExerciseTypeSchema.optional(),
 });

@@ -241,3 +241,8 @@ export type {
   RankingsMeSummary,
   RankingsPayload,
 } from "@/lib/rankings/types";
+
+export type {
+  AchievementItemPayload,
+  AchievementsPayload,
+} from "@/lib/achievements/types";

@@ -1,50 +1,59 @@
 import type { PointsEventReason } from "@/lib/points/reasons";
 
-export const XP_PER_CORRECT_ANSWER = 5;
-export const XP_PER_MATCHING_EXERCISE = 15;
-export const VOCABULARY_LEARN_XP = 10;
-export const VOCABULARY_WORDS_TIME_XP = 15;
-export const GRAMMAR_LESSON_TIME_XP = 25;
+/** Subject / lesson / kelime öğrenme tamamlama */
+export const STUDY_LESSON_XP = 15;
+export const VOCABULARY_LEARN_XP = STUDY_LESSON_XP;
+export const GRAMMAR_LESSON_TIME_XP = STUDY_LESSON_XP;
+export const READING_LESSON_TIME_XP = STUDY_LESSON_XP;
+export const LISTENING_LESSON_TIME_XP = STUDY_LESSON_XP;
+export const WRITING_LESSON_TIME_XP = STUDY_LESSON_XP;
+export const SPEAKING_LESSON_TIME_XP = STUDY_LESSON_XP;
+
+/** Words süresi + egzersiz türü / set tamamlama */
+export const EXERCISE_SET_COMPLETE_XP = 20;
+export const VOCABULARY_WORDS_TIME_XP = EXERCISE_SET_COMPLETE_XP;
+export const GRAMMAR_EXERCISE_TYPE_COMPLETE_XP = EXERCISE_SET_COMPLETE_XP;
+export const READING_PRACTICE_COMPLETE_XP = EXERCISE_SET_COMPLETE_XP;
+export const LISTENING_PRACTICE_COMPLETE_XP = EXERCISE_SET_COMPLETE_XP;
+export const WRITING_PRACTICE_COMPLETE_XP = EXERCISE_SET_COMPLETE_XP;
+export const SPEAKING_PRACTICE_COMPLETE_XP = EXERCISE_SET_COMPLETE_XP;
+export const VOCABULARY_CATEGORY_EXERCISE_COMPLETE_XP =
+  EXERCISE_SET_COMPLETE_XP;
+
+/** Quiz / kelime sınavı döngüsü tamamlama */
+export const QUIZ_COMPLETE_XP = 30;
+export const VOCABULARY_QUIZ_COMPLETE_XP = QUIZ_COMPLETE_XP;
+
+/** Konu (topic) quiz / sınavı tamamlama */
+export const TOPIC_EXAM_COMPLETE_XP = 50;
+export const GRAMMAR_TOPIC_EXAM_COMPLETE_XP = TOPIC_EXAM_COMPLETE_XP;
+
+/** Grammar Seviye sınavı tamamlama */
 export const GRAMMAR_LEVEL_EXAM_XP = 100;
 
-const MATCHING_XP_REASONS: ReadonlySet<PointsEventReason> = new Set([
-  "GRAMMAR_EXERCISE",
-  "VOCABULARY_CATEGORY_EXERCISE",
-]);
+/** Reading bölüm sınavı tamamlama */
+export const READING_EXAM_COMPLETE_XP = 40;
 
-const PER_CORRECT_ANSWER_REASONS: ReadonlySet<PointsEventReason> = new Set([
-  "GRAMMAR_EXERCISE",
-  "VOCABULARY_CATEGORY_EXERCISE",
-  "GRAMMAR_TOPIC_EXAM",
-  "READING_PRACTICE",
-  "READING_EXAM",
-  "LISTENING_PRACTICE",
-  "WRITING_PRACTICE",
-  "SPEAKING_PRACTICE",
-  "VOCABULARY_QUIZ_ANSWER",
-]);
-
-export function usesXpPerCorrectAnswer(reason: PointsEventReason): boolean {
-  return PER_CORRECT_ANSWER_REASONS.has(reason);
-}
-
-export function xpPerCorrectUnit(
-  reason: PointsEventReason,
-  exerciseType?: string,
-): number {
-  if (exerciseType === "matching" && MATCHING_XP_REASONS.has(reason)) {
-    return XP_PER_MATCHING_EXERCISE;
-  }
-  if (usesXpPerCorrectAnswer(reason)) {
-    return XP_PER_CORRECT_ANSWER;
-  }
-  return 0;
-}
+const COMPLETION_XP_BY_REASON: Partial<Record<PointsEventReason, number>> = {
+  VOCABULARY_QUIZ_COMPLETE: VOCABULARY_QUIZ_COMPLETE_XP,
+  VOCABULARY_CATEGORY_EXERCISE: VOCABULARY_CATEGORY_EXERCISE_COMPLETE_XP,
+  GRAMMAR_EXERCISE: GRAMMAR_EXERCISE_TYPE_COMPLETE_XP,
+  GRAMMAR_TOPIC_EXAM: GRAMMAR_TOPIC_EXAM_COMPLETE_XP,
+  READING_LESSON_TIME: READING_LESSON_TIME_XP,
+  READING_PRACTICE: READING_PRACTICE_COMPLETE_XP,
+  READING_EXAM: READING_EXAM_COMPLETE_XP,
+  LISTENING_LESSON_TIME: LISTENING_LESSON_TIME_XP,
+  LISTENING_PRACTICE: LISTENING_PRACTICE_COMPLETE_XP,
+  WRITING_LESSON_TIME: WRITING_LESSON_TIME_XP,
+  WRITING_PRACTICE: WRITING_PRACTICE_COMPLETE_XP,
+  SPEAKING_LESSON_TIME: SPEAKING_LESSON_TIME_XP,
+  SPEAKING_PRACTICE: SPEAKING_PRACTICE_COMPLETE_XP,
+};
 
 export function resolvePointsAmount(
   reason: PointsEventReason,
-  correctCount?: number,
-  exerciseType?: string,
+  _correctCount?: number,
+  _exerciseType?: string,
 ): number {
   if (reason === "VOCABULARY_LEARN") {
     return VOCABULARY_LEARN_XP;
@@ -58,12 +67,9 @@ export function resolvePointsAmount(
   if (reason === "GRAMMAR_LEVEL_EXAM") {
     return GRAMMAR_LEVEL_EXAM_XP;
   }
-  if (usesXpPerCorrectAnswer(reason)) {
-    const count =
-      correctCount === undefined || !Number.isFinite(correctCount)
-        ? 0
-        : Math.max(0, Math.floor(correctCount));
-    return count * xpPerCorrectUnit(reason, exerciseType);
+  const completionXp = COMPLETION_XP_BY_REASON[reason];
+  if (completionXp !== undefined) {
+    return completionXp;
   }
   return 0;
 }

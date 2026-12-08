@@ -30,6 +30,10 @@ const SKILLS_REASONS = new Set<PointsEventReason>([
   "LISTENING_PRACTICE",
   "WRITING_PRACTICE",
   "SPEAKING_PRACTICE",
+  "READING_LESSON_TIME",
+  "LISTENING_LESSON_TIME",
+  "WRITING_LESSON_TIME",
+  "SPEAKING_LESSON_TIME",
 ]);
 
 export function gamificationMetaForReason(

@@ -1,3 +1,5 @@
+import { ACHIEVEMENT_METRIC_REASONS } from "@/lib/points/achievementMetricReasons";
+
 export const POINTS_EVENT_REASONS = [
   "VOCABULARY_LEARN",
   "VOCABULARY_WORDS_TIME",
@@ -13,12 +15,24 @@ export const POINTS_EVENT_REASONS = [
   "LISTENING_PRACTICE",
   "WRITING_PRACTICE",
   "SPEAKING_PRACTICE",
+  "SECTION_STUDY_COMPLETE",
+  "READING_LESSON_TIME",
+  "LISTENING_LESSON_TIME",
+  "WRITING_LESSON_TIME",
+  "SPEAKING_LESSON_TIME",
+  "GRAMMAR_CORRECT_ANSWER",
+  "VOCABULARY_CORRECT_ANSWER",
+  "READING_CORRECT_ANSWER",
+  "LISTENING_CORRECT_ANSWER",
+  "WRITING_CORRECT_ANSWER",
+  "SPEAKING_CORRECT_ANSWER",
+  "ACHIEVEMENT_MILESTONE",
 ] as const;
 
 export type PointsEventReason = (typeof POINTS_EVENT_REASONS)[number];
 
 export const POINTS_REASONS_EXCLUDED_FROM_STREAK: readonly PointsEventReason[] =
-  [];
+  [...ACHIEVEMENT_METRIC_REASONS];
 
 export function isPointsReasonEligibleForStreak(
   reason: PointsEventReason,

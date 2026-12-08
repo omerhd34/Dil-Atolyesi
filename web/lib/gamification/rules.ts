@@ -11,6 +11,22 @@ export const NRG = {
   START: 50,
 } as const;
 
+export function previewNrgCollectAmount(
+  nrg: number,
+  pendingCollects: number,
+): number {
+  let room = Math.max(NRG.MAX - nrg, 0);
+  let pending = pendingCollects;
+  let total = 0;
+  while (pending > 0 && room > 0) {
+    const chunk = Math.min(NRG.COLLECT_AMOUNT, room);
+    total += chunk;
+    room -= chunk;
+    pending -= 1;
+  }
+  return total;
+}
+
 export const DAILY_TASKS = ["vocabulary", "grammar", "skills", "game"] as const;
 export const DAILY_TASK_BONUS = { xp: 200 } as const;
 export const ACTIVITY_TYPES = ["quiz", "game", "story"] as const;

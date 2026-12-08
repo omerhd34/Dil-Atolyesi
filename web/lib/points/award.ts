@@ -10,6 +10,7 @@ let awardChain: Promise<void> = Promise.resolve();
 
 export type AwardPointsActivityOptions = {
   showXpOverlay?: boolean;
+  refreshAchievements?: boolean;
 };
 
 export async function awardPointsActivityAsync(
@@ -45,17 +46,22 @@ export async function awardPointsActivityAsync(
           },
         },
       );
-      const { usePointsStore } = await import("@/store/pointsStore");
       if (data.awarded) {
-        if (options?.showXpOverlay !== false) {
-          showXpReward(data.amount);
+        if (data.amount > 0) {
+          const { usePointsStore } = await import("@/store/pointsStore");
+          if (options?.showXpOverlay !== false) {
+            showXpReward(data.amount);
+          }
+          usePointsStore.getState().applyXpDelta(data.amount);
+          void usePointsStore.getState().fetchPoints({ force: true });
+          const { useStreakStore } = await import("@/store/streakStore");
+          void useStreakStore.getState().fetchStreak({ force: true });
+          const { useNrgStore } = await import("@/store/nrgStore");
+          void useNrgStore.getState().fetchState();
         }
-        usePointsStore.getState().applyXpDelta(data.amount);
-        void usePointsStore.getState().fetchPoints({ force: true });
-        const { useStreakStore } = await import("@/store/streakStore");
-        void useStreakStore.getState().fetchStreak({ force: true });
-        const { useNrgStore } = await import("@/store/nrgStore");
-        void useNrgStore.getState().fetchState();
+        if (options?.refreshAchievements) {
+          window.dispatchEvent(new CustomEvent("achievements-progress-changed"));
+        }
       }
       return data;
     } catch {

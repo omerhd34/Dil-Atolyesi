@@ -3,6 +3,7 @@ import {
   isPointsReasonEligibleForStreak,
   type PointsEventReason,
 } from "@/lib/points/reasons";
+import { isAchievementMetricReason } from "@/lib/points/achievementMetricReasons";
 import { resolvePointsAmount } from "@/lib/points/xpAmounts";
 import { getPrisma } from "@/lib/server/prisma";
 import { recordStreakActivity } from "@/lib/server/streak/service";
@@ -14,6 +15,7 @@ import {
 import { grantStreakCoins } from "@/lib/server/nrg/service";
 import { awardXp } from "@/lib/server/gamification";
 import { gamificationMetaForReason } from "@/lib/points/gamificationMeta";
+import { syncAchievementMilestoneRewards } from "@/lib/server/achievements/milestoneRewards";
 
 export type PointsSummaryPayload = {
   daily: number;
@@ -27,17 +29,18 @@ export type AwardPointsResult = {
   amount: number;
 };
 
-export async function awardPoints(
+async function persistPointsEvent(
   userId: string,
   reason: PointsEventReason,
   sourceKey: string,
-  correctCount?: number,
-  exerciseType?: string,
+  xpAmount: number,
 ): Promise<AwardPointsResult> {
-  const amount = resolvePointsAmount(reason, correctCount, exerciseType);
-  if (amount <= 0) {
+  const metricOnly = isAchievementMetricReason(reason);
+  if (!metricOnly && xpAmount <= 0) {
     return { awarded: false, amount: 0 };
   }
+
+  const storedAmount = metricOnly ? 0 : xpAmount;
 
   const prisma = getPrisma();
   try {
@@ -45,21 +48,23 @@ export async function awardPoints(
       data: {
         userId,
         reason,
-        amount,
+        amount: storedAmount,
         sourceKey,
       },
     });
-    if (isPointsReasonEligibleForStreak(reason)) {
+    if (xpAmount > 0 && isPointsReasonEligibleForStreak(reason)) {
       const streak = await recordStreakActivity(userId);
       await grantStreakCoins(userId, streak.currentStreak);
     }
-    const meta = gamificationMetaForReason(reason);
-    await awardXp(userId, {
-      contentKey: sourceKey,
-      baseXp: amount,
-      ...meta,
-    });
-    return { awarded: true, amount };
+    if (xpAmount > 0) {
+      const meta = gamificationMetaForReason(reason);
+      await awardXp(userId, {
+        contentKey: sourceKey,
+        baseXp: xpAmount,
+        ...meta,
+      });
+    }
+    return { awarded: true, amount: xpAmount };
   } catch (error) {
     if (
       error instanceof Prisma.PrismaClientKnownRequestError &&
@@ -69,6 +74,30 @@ export async function awardPoints(
     }
     throw error;
   }
+}
+
+export async function awardPointsWithFixedAmount(
+  userId: string,
+  reason: PointsEventReason,
+  sourceKey: string,
+  amount: number,
+): Promise<AwardPointsResult> {
+  return persistPointsEvent(userId, reason, sourceKey, amount);
+}
+
+export async function awardPoints(
+  userId: string,
+  reason: PointsEventReason,
+  sourceKey: string,
+  correctCount?: number,
+  exerciseType?: string,
+): Promise<AwardPointsResult> {
+  const xpAmount = resolvePointsAmount(reason, correctCount, exerciseType);
+  const result = await persistPointsEvent(userId, reason, sourceKey, xpAmount);
+  if (result.awarded) {
+    await syncAchievementMilestoneRewards(userId);
+  }
+  return result;
 }
 
 async function sumSince(userId: string, since: Date): Promise<number> {

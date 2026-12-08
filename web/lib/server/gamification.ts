@@ -136,15 +136,29 @@ export async function collectNrg(userId: string) {
     await getPrisma()
   ).$transaction(async (tx) => {
     const p = await loadProfile(tx, userId);
-    const space = Math.floor((NRG.MAX - p.nrg) / NRG.COLLECT_AMOUNT);
-    const n = Math.min(p.pendingCollects, space);
-    if (n <= 0) return;
+    if (p.pendingCollects <= 0 || p.nrg >= NRG.MAX) return;
+
+    let room = NRG.MAX - p.nrg;
+    let pending = p.pendingCollects;
+    let nrgToAdd = 0;
+    let collectsUsed = 0;
+
+    while (pending > 0 && room > 0) {
+      const chunk = Math.min(NRG.COLLECT_AMOUNT, room);
+      nrgToAdd += chunk;
+      room -= chunk;
+      pending -= 1;
+      collectsUsed += 1;
+    }
+
+    if (nrgToAdd <= 0) return;
+
     await tx.gamificationProfile.update({
       where: { userId },
       data: {
-        nrg: { increment: n * NRG.COLLECT_AMOUNT },
-        pendingCollects: { decrement: n },
-        collectsToday: { increment: n },
+        nrg: { increment: nrgToAdd },
+        pendingCollects: { decrement: collectsUsed },
+        collectsToday: { increment: collectsUsed },
       },
     });
   });
