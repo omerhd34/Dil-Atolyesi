@@ -20,7 +20,7 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
-import { NRG } from "@/lib/gamification/rules";
+import { NRG, previewNrgCollectAmount } from "@/lib/gamification/rules";
 import { cn } from "@/lib/utils";
 import type { GamificationState } from "@/store/nrgStore";
 
@@ -53,6 +53,10 @@ export function NrgSystemDialog({
 }: NrgSystemDialogProps) {
   const nrgPct = (data.nrg / data.nrgMax) * 100;
   const activityDone = Math.min(data.activities, data.activityGoal);
+  const collectPreview = previewNrgCollectAmount(
+    data.nrg,
+    data.pendingCollects,
+  );
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="gap-0 overflow-hidden p-0 sm:max-w-xl md:max-w-2xl lg:max-w-3xl">
@@ -186,9 +190,7 @@ export function NrgSystemDialog({
                 <Download data-icon="inline-start" aria-hidden />
                 <span className="truncate text-xs sm:text-sm">
                   {g("nrg.collectButton")}
-                  {data.pendingCollects > 0
-                    ? ` +${data.pendingCollects * NRG.COLLECT_AMOUNT}`
-                    : ""}
+                  {collectPreview > 0 ? ` +${collectPreview}` : ""}
                 </span>
               </Button>
               <Button

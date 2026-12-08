@@ -23,7 +23,7 @@ export function TotalPointsPill({ className }: { className?: string }) {
         "inline-flex h-10 shrink-0 cursor-pointer items-center gap-1.5 rounded-full border border-orange-500/25 bg-orange-400/12 px-3 font-display text-base font-bold text-orange-700 tabular-nums shadow-sm outline-none backdrop-blur-sm transition-all duration-500 ease-out hover:-translate-y-0.25 hover:bg-orange-400/20 hover:shadow-md focus-visible:ring-2 focus-visible:ring-ring/50 active:translate-y-0 dark:text-orange-300 dark:hover:bg-orange-400/15",
         className,
       )}
-      title="XP"
+      title="XP (Experience Points)"
       aria-label={`${t("workshopTotalPointsTitle")}: ${total}`}
     >
       <Award className="size-4" aria-hidden />
