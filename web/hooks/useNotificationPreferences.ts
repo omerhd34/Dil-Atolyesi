@@ -43,6 +43,7 @@ export function useNotificationPreferences() {
     const current = readNotificationPreferences();
     void savePreferencesToServer({
       learnMissedDay: current.learnMissedDay,
+      quizReady: current.quizReady,
       emailNotify: current.emailNotify,
     });
   }, [accessToken]);
@@ -52,6 +53,7 @@ export function useNotificationPreferences() {
     setPreferences(next);
     void savePreferencesToServer({
       learnMissedDay: next.learnMissedDay,
+      quizReady: next.quizReady,
       emailNotify: next.emailNotify,
     });
     return next;

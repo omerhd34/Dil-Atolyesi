@@ -2,7 +2,7 @@ import type { NotificationPreferences } from "@/lib/notificationPreferencesStora
 
 export type ServerNotificationPreferences = Pick<
   NotificationPreferences,
-  "learnMissedDay" | "emailNotify"
+  "learnMissedDay" | "quizReady" | "emailNotify"
 >;
 
 export async function savePreferencesToServer(

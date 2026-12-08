@@ -5,7 +5,6 @@ import { useTranslations } from "next-intl";
 import { useCountdown } from "@/hooks/useCountdown";
 import { useNotificationPreferences } from "@/hooks/useNotificationPreferences";
 import { showBrowserNotification } from "@/lib/browserNotification";
-import { requestNotificationEmail } from "@/lib/notificationEmailClient";
 import {
   getLearnMissedDayNotice,
   markLearnMissedNotified,
@@ -80,19 +79,13 @@ export function LearnMissedDayNotificationWatcher() {
       if (created) {
         markLearnMissedNotified(notice.notifyAtMs);
         showBrowserNotification(notification);
-        if (preferences.emailNotify) {
-          void requestNotificationEmail({
-            notificationId: notification.id,
-            kind: "learn_missed_day",
-          });
-        }
       }
     };
 
     publish();
     const id = window.setInterval(publish, 30_000);
     return () => window.clearInterval(id);
-  }, [quota, user, t, preferences.learnMissedDay, preferences.emailNotify]);
+  }, [quota, user, t, preferences.learnMissedDay]);
 
   return null;
 }

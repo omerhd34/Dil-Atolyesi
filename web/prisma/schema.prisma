@@ -62,8 +62,9 @@ model User {
   streak                        Streak?
   pointsEvents                  PointsEvent[]
   notifyLearnMissedDay          Boolean                  @default(true)
+  notifyQuizReady               Boolean                  @default(true)
   notifyEmail                   Boolean                  @default(true)
-  learnMissedEmailLastSentAt    DateTime?
+  reminderEmailDeliveries       ReminderEmailDelivery[]
   nrg                           Int                      @default(50) @map("energy")
   nrgUpdatedAt                  DateTime                 @default(now()) @map("energyUpdatedAt")
   nrgVersion                    Int                      @default(0) @map("energyVersion")
@@ -73,6 +74,19 @@ model User {
   coinTx                        CoinTransaction[]
   gamificationProfiles          GamificationProfile[]
   xpEvents                      XpEvent[]
+}
+
+model ReminderEmailDelivery {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  kind      String   @db.VarChar(32)
+  dateKey   String   @db.VarChar(10)
+  slot      String   @db.VarChar(16)
+  createdAt DateTime @default(now())
+
+  @@unique([userId, kind, dateKey, slot])
+  @@index([userId])
 }
 
 model PasswordResetToken {

@@ -1,22 +1,30 @@
-import { formatLocalDateKey } from "@/lib/localDateTime";
 import { AppError } from "@/lib/server/AppError";
 import { buildReminderEmail, sendMail } from "@/lib/server/mail";
+import {
+  recordReminderEmailDelivery,
+  wasReminderEmailDelivered,
+} from "@/lib/server/notifications/reminderEmailDelivery";
 import { getPrisma } from "@/lib/server/prisma";
+import type { ReminderEmailSlotId } from "@/lib/reminderEmailSchedule";
 import type { SendNotificationEmailBody } from "@/validators/notifications.schema";
 import { serverT } from "@/lib/server/serverMessages";
-
-const REMINDER_TIME_ZONE = "Europe/Istanbul";
 
 const REMINDER_PATHS: Record<SendNotificationEmailBody["kind"], string> = {
   quiz_ready: "/vocabulary/today-worked",
   learn_missed_day: "/vocabulary",
 };
 
+export type ReminderEmailDispatch = {
+  dateKey: string;
+  slot: ReminderEmailSlotId;
+};
+
 export async function sendUserReminderEmail(
   userId: string,
   input: SendNotificationEmailBody,
   origin: string,
-): Promise<{ sent: true }> {
+  dispatch: ReminderEmailDispatch,
+): Promise<{ sent: true; delivered: boolean }> {
   const prisma = getPrisma();
   const user = await prisma.user.findUnique({
     where: { id: userId },
@@ -26,7 +34,7 @@ export async function sendUserReminderEmail(
       emailVerifiedAt: true,
       notifyEmail: true,
       notifyLearnMissedDay: true,
-      learnMissedEmailLastSentAt: true,
+      notifyQuizReady: true,
     },
   });
 
@@ -42,25 +50,39 @@ export async function sendUserReminderEmail(
     );
   }
 
-  if (input.kind === "learn_missed_day") {
-    if (!user.notifyEmail || !user.notifyLearnMissedDay) {
-      throw new AppError(
-        serverT("notifications.emailDisabled"),
-        403,
-        "EMAIL_DISABLED",
-      );
-    }
+  if (!user.notifyEmail) {
+    throw new AppError(
+      serverT("notifications.emailDisabled"),
+      403,
+      "EMAIL_DISABLED",
+    );
+  }
 
-    const todayKey = formatLocalDateKey(new Date(), REMINDER_TIME_ZONE);
-    if (
-      user.learnMissedEmailLastSentAt &&
-      formatLocalDateKey(
-        user.learnMissedEmailLastSentAt,
-        REMINDER_TIME_ZONE,
-      ) === todayKey
-    ) {
-      return { sent: true };
-    }
+  if (input.kind === "learn_missed_day" && !user.notifyLearnMissedDay) {
+    throw new AppError(
+      serverT("notifications.emailDisabled"),
+      403,
+      "EMAIL_DISABLED",
+    );
+  }
+
+  if (input.kind === "quiz_ready" && !user.notifyQuizReady) {
+    throw new AppError(
+      serverT("notifications.emailDisabled"),
+      403,
+      "EMAIL_DISABLED",
+    );
+  }
+
+  if (
+    await wasReminderEmailDelivered(
+      userId,
+      input.kind,
+      dispatch.dateKey,
+      dispatch.slot,
+    )
+  ) {
+    return { sent: true, delivered: false };
   }
 
   const actionUrl = `${origin.replace(/\/$/, "")}${REMINDER_PATHS[input.kind]}`;
@@ -76,12 +98,12 @@ export async function sendUserReminderEmail(
     ...content,
   });
 
-  if (input.kind === "learn_missed_day") {
-    await prisma.user.update({
-      where: { id: userId },
-      data: { learnMissedEmailLastSentAt: new Date() },
-    });
-  }
+  await recordReminderEmailDelivery(
+    userId,
+    input.kind,
+    dispatch.dateKey,
+    dispatch.slot,
+  );
 
-  return { sent: true };
+  return { sent: true, delivered: true };
 }

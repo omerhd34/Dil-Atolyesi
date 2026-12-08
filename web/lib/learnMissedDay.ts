@@ -102,8 +102,11 @@ export function wasLearnMissedNotifiedToday(
   return todayKey === lastKey;
 }
 
-export function getLearnMissedDayNotice(
+export function getLearnMissedDayNoticeAtSlot(
   input: LearnMissedDayInput,
+  slotHour: number,
+  slotMinute: number,
+  slotId?: string,
 ): LearnMissedDayNotice | null {
   if (input.lockedUntil) {
     return null;
@@ -113,8 +116,8 @@ export function getLearnMissedDayNotice(
 
   const notifyAtMs = getLocalTimeSlotMs(
     input.nowMs,
-    LEARN_MISSED_NOTIFY_HOUR,
-    LEARN_MISSED_NOTIFY_MINUTE,
+    slotHour,
+    slotMinute,
     timeZone,
   );
   if (notifyAtMs == null) {
@@ -147,9 +150,20 @@ export function getLearnMissedDayNotice(
   }
 
   const dateKey = formatLocalDateKey(new Date(notifyAtMs), timeZone);
+  const suffix = slotId ? `-${slotId}` : "";
   return {
-    id: `learn-missed-${dateKey}`,
+    id: `learn-missed-${dateKey}${suffix}`,
     anchorMs: anchor,
     notifyAtMs,
   };
+}
+
+export function getLearnMissedDayNotice(
+  input: LearnMissedDayInput,
+): LearnMissedDayNotice | null {
+  return getLearnMissedDayNoticeAtSlot(
+    input,
+    LEARN_MISSED_NOTIFY_HOUR,
+    LEARN_MISSED_NOTIFY_MINUTE,
+  );
 }

@@ -173,11 +173,11 @@
     "notificationsRemindersTitle": "Hatırlatmalar",
     "notificationsChannelsTitle": "Bildirim kanalları",
     "notificationsQuizReady": "Sınav hazır",
-    "notificationsQuizReadyHint": "Kelime çalışma süresi bitince panoda bildir.",
+    "notificationsQuizReadyHint": "Kelime çalışma süresi bitince panoda bildir; e-posta 10:00 ve 22:00'de gider.",
     "notificationsLearnMissed": "Kelime seçilmedi",
-    "notificationsLearnMissedHint": "Bir gündür kelime seçilmezse her gün saat 10:00'da hatırlat.",
+    "notificationsLearnMissedHint": "Bir gündür kelime seçilmezse her gün 10:00 ve 22:00'de e-posta hatırlatması gider.",
     "notificationsEmail": "E-posta bildirimi",
-    "notificationsEmailHint": "Seçtiğin hatırlatmaları e-posta adresine gönder.",
+    "notificationsEmailHint": "Seçtiğin hatırlatmaları her gün 10:00 ve 22:00'de e-posta ile gönder.",
     "notificationsEmailUnverified": "E-posta doğrulanmadan e-posta bildirimi açılamaz.",
     "notificationsBrowserPush": "Tarayıcı bildirimi",
     "notificationsBrowserPushHint": "Uygulama açıkken sistem bildirimi de göster.",
@@ -1568,7 +1568,8 @@
     },
     "notifications": {
       "emailNotVerified": "E-posta adresi doğrulanmamış.",
-      "emailDisabled": "E-posta bildirimi kapalı."
+      "emailDisabled": "E-posta bildirimi kapalı.",
+      "emailScheduledOnly": "Hatırlatma e-postaları yalnızca 10:00 ve 22:00'de gönderilir."
     },
     "vocabulary": {
       "categoryNotFound": "Kelime kategorisi bulunamadı.",
