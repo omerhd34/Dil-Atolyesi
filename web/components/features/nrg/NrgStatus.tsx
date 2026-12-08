@@ -1,47 +1,24 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import { useTranslations } from "next-intl";
-import { ChevronDown, Coins, Zap } from "lucide-react";
-import { Button } from "@/components/ui/Button";
-import {
-  Dialog,
-  DialogContent,
-  DialogDescription,
-  DialogHeader,
-  DialogTitle,
-} from "@/components/ui/dialog";
 import { toast } from "@/components/ui/toast";
 import { NRG } from "@/lib/gamification/rules";
-import { formatDurationMmSs } from "@/lib/formatDuration";
 import { useAuthStore } from "@/store/authStore";
 import { useNrgStore } from "@/store/nrgStore";
 import { NrgPills } from "@/components/features/nrg/NrgPills";
+import { NrgSystemDialog } from "@/components/features/nrg/NrgSystemDialog";
 
-const HEARTBEAT_MS = 30_000;
+const HEARTBEAT_MS = NRG.HEARTBEAT_TICK_SEC * 1000;
 const IDLE_LIMIT_MS = 120_000;
-
-function Bold({ text }: { text: string }) {
-  return (
-    <>
-      {text
-        .split("**")
-        .map((part, i) => (i % 2 ? <strong key={i}>{part}</strong> : part))}
-    </>
-  );
-}
 
 export function NrgStatus() {
   const g = useTranslations("gamification");
   const authStatus = useAuthStore((s) => s.status);
   const data = useNrgStore((s) => s.data);
-  const receivedAt = useNrgStore((s) => s.receivedAt);
   const dialogOpen = useNrgStore((s) => s.dialogOpen);
   const busy = useNrgStore((s) => s.busy);
   const setDialogOpen = useNrgStore((s) => s.setDialogOpen);
-  const [now, setNow] = useState(() => Date.now());
-  const [helpOpen, setHelpOpen] = useState(false);
-  const [detailOpen, setDetailOpen] = useState(false);
   const lastInput = useRef(Date.now());
 
   useEffect(() => {
@@ -54,38 +31,37 @@ export function NrgStatus() {
   }, []);
 
   useEffect(() => {
-    if (authStatus !== "authenticated") {
+    if (authStatus === "anonymous") {
       useNrgStore.getState().clear();
       return;
     }
-    const refresh = () => void useNrgStore.getState().fetchState();
+    if (authStatus !== "authenticated") {
+      return;
+    }
+    const store = useNrgStore.getState;
+    const refresh = () => void store().fetchState();
+    const onVisible = () => {
+      if (document.visibilityState !== "visible") return;
+      void refresh();
+    };
     refresh();
+    document.addEventListener("visibilitychange", onVisible);
     window.addEventListener("focus", refresh);
     const timer = window.setInterval(() => {
       if (document.visibilityState !== "visible") return;
       if (Date.now() - lastInput.current > IDLE_LIMIT_MS) return;
-      void useNrgStore.getState().beat();
+      void store().beat();
     }, HEARTBEAT_MS);
     return () => {
+      document.removeEventListener("visibilitychange", onVisible);
       window.removeEventListener("focus", refresh);
       window.clearInterval(timer);
     };
   }, [authStatus]);
 
-  useEffect(() => {
-    if (!dialogOpen) return;
-    const timer = window.setInterval(() => setNow(Date.now()), 1000);
-    return () => window.clearInterval(timer);
-  }, [dialogOpen]);
-
-  if (!data) return null;
-
-  const msLeft = Math.max(
-    0,
-    data.nextCollectInSec * 1000 - Math.max(0, now - receivedAt),
-  );
-  const canCollect = data.pendingCollects > 0 && data.nrg < data.nrgMax;
-  const canConvert = data.nrg >= NRG.PER_COIN;
+  if (authStatus === "anonymous" && !data) {
+    return null;
+  }
 
   async function run(action: "collect" | "convert") {
     try {
@@ -98,183 +74,23 @@ export function NrgStatus() {
     }
   }
 
-  const rows: Array<[string, string]> = [
-    [g("coinHelp.daily"), `+1 ${g("coinHelp.perDay")}`],
-    [g("coinHelp.streakA"), "+5"],
-    [g("coinHelp.streakB"), "+10"],
-    [g("coinHelp.streakC"), "+20"],
-    [g("coinHelp.weeklyTop"), "+15 / +10 / +5"],
-    [g("coinHelp.weeklyRank"), "+2"],
-    [g("coinHelp.nrg"), "+1"],
-  ];
-
   return (
     <>
       <NrgPills className="max-md:hidden" onClick={() => setDialogOpen(true)} />
 
-      <Dialog open={dialogOpen} onOpenChange={setDialogOpen}>
-        <DialogContent>
-          <DialogHeader>
-            <DialogTitle>{g("nrg.title")}</DialogTitle>
-            <DialogDescription>{g("nrg.subtitle")}</DialogDescription>
-          </DialogHeader>
-
-          <div className="space-y-3 rounded-xl border p-4">
-            <div className="flex items-center justify-between font-semibold">
-              <span>{g("nrg.label")}</span>
-              <span className="inline-flex items-center gap-1 tabular-nums text-sky-600 dark:text-sky-300">
-                <Zap className="size-4" aria-hidden />
-                {data.nrg} / {data.nrgMax}
-              </span>
-            </div>
-            <div
-              className="h-2.5 overflow-hidden rounded-full bg-brand-950/10 dark:bg-white/10"
-              role="progressbar"
-              aria-label={g("nrg.label")}
-              aria-valuenow={data.nrg}
-              aria-valuemin={0}
-              aria-valuemax={data.nrgMax}
-            >
-              <div
-                className="h-full rounded-full bg-sky-500 transition-[width]"
-                style={{ width: `${(data.nrg / data.nrgMax) * 100}%` }}
-              />
-            </div>
-            <div className="flex items-center justify-between font-semibold">
-              <span>{g("nrg.currentCoin")}</span>
-              <span className="inline-flex items-center gap-1 tabular-nums text-amber-600 dark:text-amber-300">
-                <Coins className="size-4" aria-hidden />
-                {data.coins}
-              </span>
-            </div>
-          </div>
-
-          <div className="space-y-2 rounded-xl border p-4">
-            <div className="flex items-center justify-between font-semibold">
-              <span>{g("nrg.activity")}</span>
-              <span className="tabular-nums">
-                {Math.min(data.activities, data.activityGoal)}/
-                {data.activityGoal}
-              </span>
-            </div>
-            <p className="text-sm text-muted-foreground">
-              {g("nrg.activityHint")}
-            </p>
-            <div className="flex items-center justify-between border-t pt-2 text-sm text-muted-foreground">
-              <span>{g("nrg.dailyCollect")}</span>
-              <span className="tabular-nums">
-                {data.collectsToday}/{data.collectCap}
-              </span>
-            </div>
-          </div>
-
-          <div className="grid grid-cols-2 gap-3 text-sm">
-            <div className="space-y-1 rounded-xl border border-sky-500/30 p-3">
-              <div className="flex justify-between">
-                <span>{g("nrg.collect")}</span>
-                <span className="font-bold tabular-nums text-sky-600 dark:text-sky-300">
-                  +{NRG.COLLECT_AMOUNT}
-                </span>
-              </div>
-              <div className="flex justify-between">
-                <span>{g("nrg.interval")}</span>
-                <span className="font-bold">{g("nrg.intervalValue")}</span>
-              </div>
-            </div>
-            <div className="flex flex-col justify-center rounded-xl border border-amber-500/30 p-3">
-              <div className="flex justify-between">
-                <span>{g("nrg.conversion")}</span>
-                <span className="font-bold text-amber-600 dark:text-amber-300">
-                  {g("nrg.conversionValue")}
-                </span>
-              </div>
-            </div>
-          </div>
-
-          <div className="rounded-xl border">
-            <button
-              type="button"
-              className="flex w-full items-center justify-between p-3 font-semibold text-amber-700 dark:text-amber-300"
-              aria-expanded={helpOpen}
-              onClick={() => setHelpOpen((v) => !v)}
-            >
-              <span className="inline-flex items-center gap-2">
-                <Coins className="size-4" aria-hidden />
-                {g("coinHelp.title")}
-              </span>
-              <ChevronDown
-                className={`size-4 transition-transform ${helpOpen ? "rotate-180" : ""}`}
-                aria-hidden
-              />
-            </button>
-            {helpOpen ? (
-              <div className="space-y-2 border-t p-3 text-sm">
-                <ul className="divide-y">
-                  {rows.map(([label, value]) => (
-                    <li key={label} className="flex justify-between py-1.5">
-                      <span>{label}</span>
-                      <span className="font-bold text-amber-600 dark:text-amber-300">
-                        {value}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-                <p className="text-muted-foreground">
-                  {g("coinHelp.note")}{" "}
-                  <button
-                    type="button"
-                    className="font-semibold text-amber-600 underline dark:text-amber-300"
-                    onClick={() => setDetailOpen((v) => !v)}
-                  >
-                    {g("coinHelp.details")}
-                  </button>
-                </p>
-                {detailOpen ? (
-                  <div className="space-y-2 rounded-lg bg-brand-950/5 p-3 dark:bg-white/5">
-                    <p className="font-semibold">{g("coinHelp.detailTitle")}</p>
-                    <p>
-                      <Bold text={g("coinHelp.detailIntro")} />
-                    </p>
-                    <p className="font-semibold">{g("xpHelp.title")}</p>
-                    <p>
-                      <Bold text={g("xpHelp.body")} />
-                    </p>
-                  </div>
-                ) : null}
-              </div>
-            ) : null}
-          </div>
-
-          <div className="grid grid-cols-2 gap-3">
-            <Button
-              type="button"
-              disabled={busy || !canCollect}
-              onClick={() => void run("collect")}
-            >
-              {g("nrg.collectButton")}
-              {data.pendingCollects > 0
-                ? ` +${data.pendingCollects * NRG.COLLECT_AMOUNT}`
-                : ""}
-            </Button>
-            <Button
-              type="button"
-              disabled={busy || !canConvert}
-              onClick={() => void run("convert")}
-            >
-              {g("nrg.getCoin")}
-            </Button>
-          </div>
-
-          <p className="text-center text-sm text-muted-foreground">
-            {data.pendingCollects === 0 && data.nrg < data.nrgMax
-              ? `${g("nrg.waitHint")} ${g("nrg.nextCollect", { time: formatDurationMmSs(msLeft) })}`
-              : g("nrg.waitHint")}
-          </p>
-          <Button type="button" onClick={() => setDialogOpen(false)}>
-            {g("nrg.close")}
-          </Button>
-        </DialogContent>
-      </Dialog>
+      {data ? (
+        <NrgSystemDialog
+          open={dialogOpen}
+          onOpenChange={setDialogOpen}
+          g={g}
+          data={data}
+          canCollect={data.pendingCollects > 0 && data.nrg < data.nrgMax}
+          canConvert={data.nrg >= NRG.PER_COIN}
+          busy={busy}
+          onCollect={() => void run("collect")}
+          onConvert={() => void run("convert")}
+        />
+      ) : null}
     </>
   );
 }

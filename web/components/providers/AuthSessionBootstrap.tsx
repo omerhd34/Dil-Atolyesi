@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import { clearSessionHint, writeSessionHint } from "@/lib/sessionHint";
 import { useAuthStore } from "@/store/authStore";
+import { useNrgStore } from "@/store/nrgStore";
 import { useVocabularyStore } from "@/store/vocabularyStore";
 
 type AuthSessionBootstrapProps = {
@@ -32,6 +33,7 @@ export function AuthSessionBootstrap({ children }: AuthSessionBootstrapProps) {
         const vocabulary = useVocabularyStore.getState();
         vocabulary.invalidate(["known", "quota", "quiz", "studiedToday"]);
         void vocabulary.refetchInvalidated();
+        void useNrgStore.getState().fetchState();
       }
       return;
     }
