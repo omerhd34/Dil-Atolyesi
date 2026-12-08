@@ -241,7 +241,7 @@ export const a1WritingSections: WritingSection[] = [
         },
         {
           id: "t1-q6",
-          prompt: "'Sorry again!!' suggests the person…",
+          prompt: "'Sorry again!' suggests the person…",
           options: ["is happy", "is apologising again", "is angry with you"],
           correctIndex: 1,
           hint: "Trafik yüzünden tekrar gecikince ne yazıyor?",
