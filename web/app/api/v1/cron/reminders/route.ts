@@ -69,10 +69,6 @@ export async function GET(request: Request) {
         { kind: "learn_missed_day", notificationId: notice.id },
         origin,
       );
-      await prisma.user.update({
-        where: { id: u.id },
-        data: { learnMissedEmailLastSentAt: new Date(nowMs) },
-      });
       sent++;
     } catch (error) {
       console.error("reminder failed", u.id, error);

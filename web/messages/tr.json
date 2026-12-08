@@ -1567,7 +1567,8 @@
       "notFound": "Profil fotoğrafı bulunamadı."
     },
     "notifications": {
-      "emailNotVerified": "E-posta adresi doğrulanmamış."
+      "emailNotVerified": "E-posta adresi doğrulanmamış.",
+      "emailDisabled": "E-posta bildirimi kapalı."
     },
     "vocabulary": {
       "categoryNotFound": "Kelime kategorisi bulunamadı.",
