@@ -432,6 +432,13 @@
     transition: none;
   }
 
+  [data-slot="select-trigger"],
+  [data-slot="select-trigger"]:hover,
+  [data-slot="select-trigger"]:active,
+  [data-slot="select-trigger"] svg {
+    transform: none;
+  }
+
   .phone-country-chevron {
     transition: transform 0.95s cubic-bezier(0.33, 0, 0.2, 1);
   }

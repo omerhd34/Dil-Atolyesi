@@ -8,6 +8,7 @@ export const WORKSHOP_LISTENING_PATH = "/listening";
 export const WORKSHOP_WRITING_PATH = "/writing";
 export const WORKSHOP_SPEAKING_PATH = "/speaking";
 export const WORKSHOP_GAMES_PATH = "/games";
+export const WORKSHOP_RANKINGS_PATH = "/rankings";
 export const WORKSHOP_HELP_PATH = "/help";
 export const WORKSHOP_NOTIFICATIONS_PATH = "/notifications";
 export const WORKSHOP_SETTINGS_PATH = "/settings";

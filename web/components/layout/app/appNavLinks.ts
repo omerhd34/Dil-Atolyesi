@@ -15,10 +15,12 @@ import {
   PenLine,
   SpellCheck2,
   MessageCircleQuestion,
+  Trophy,
 } from "lucide-react";
 import { WORKSHOP_PATH } from "@/lib/appPaths";
 import {
   WORKSHOP_GAMES_PATH,
+  WORKSHOP_RANKINGS_PATH,
   WORKSHOP_GRAMMAR_PATH,
   WORKSHOP_HELP_PATH,
   WORKSHOP_LISTENING_PATH,
@@ -48,6 +50,7 @@ export type AppNavLabelKey =
   | "writing"
   | "speaking"
   | "games"
+  | "rankings"
   | "reading"
   | "exercises"
   | "help"
@@ -157,6 +160,11 @@ export const appNavLinks: AppNavLink[] = [
     href: WORKSHOP_GAMES_PATH,
     labelKey: "games",
     Icon: Gamepad2,
+  },
+  {
+    href: WORKSHOP_RANKINGS_PATH,
+    labelKey: "rankings",
+    Icon: Trophy,
   },
   {
     href: WORKSHOP_HELP_PATH,
