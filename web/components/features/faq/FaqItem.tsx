@@ -8,6 +8,8 @@ import {
 } from "@/lib/landing/landingMotionCard";
 import { cn } from "@/lib/utils";
 
+export const FAQ_ACCORDION_NAME = "dil-atolyesi-faq";
+
 type FaqItemProps = {
   question: string;
   answer: string;
@@ -17,6 +19,7 @@ type FaqItemProps = {
 export function FaqItem({ question, answer, icon: Icon }: FaqItemProps) {
   return (
     <details
+      name={FAQ_ACCORDION_NAME}
       className={cn(
         "group overflow-hidden rounded-3xl border border-border/80 bg-surface/40 shadow-sm",
         landingMotionCardClass,

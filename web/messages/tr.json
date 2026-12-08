@@ -1325,11 +1325,11 @@
     "items": {
       "what": {
         "question": "Dil Atölyesi nedir?",
-        "answer": "**Dil Atölyesi**, İngilizceyi kendi hızında öğrenmen için adım adım dersler, kelime çalışması, yapay zeka destekli alıştırmalar ve ilerleme takibi sunan bir dil öğrenme platformudur."
+        "answer": "**Dil Atölyesi**, İngilizceyi kendi hızında öğrenmen için grammar dersleri, kelime çalışması, okuma–dinleme–yazma–konuşma alıştırmaları, oyunlar ve ilerleme takibi sunan bir dil öğrenme platformudur."
       },
       "xp": {
         "question": "XP nedir ve nasıl kazanırım?",
-        "answer": "**XP**, çalışmalarından kazandığın ilerleme puanıdır. Grammar'da konu süresi, alıştırma, quiz ve yeterlilik sınavından; Genel Tekrar'dan; Vocabulary'de kelime süresi, alıştırma ve kelime sınavından; Reading, Listening, Writing ve Speaking alıştırmalarından kazanırsın. Aynı etkinliği tekrarlamak ek XP getirmez."
+        "answer": "**XP**, çalışmalarından kazandığın ilerleme puanıdır. Grammar'da konu süresi, alıştırma, konu sınavı ve yeterlilik sınavından; **Karma Alıştırmalar**'dan; Vocabulary'de kelime süresi, alıştırma ve kelime sınavından; Reading, Listening, Writing ve Speaking alıştırmalarından kazanırsın. Aynı etkinliği tekrarlamak ek XP getirmez. Paneldeki **4 günlük görevin** tamamını bitirdiğin günde **+200 XP** bonusu alırsın; gün içinde bazen **2× XP** dönemleri açılır."
       },
       "nrg": {
         "question": "NRG nedir ve nasıl kazanırım?",
@@ -1337,11 +1337,11 @@
       },
       "coin": {
         "question": "Coin nedir ve nasıl kazanırım?",
-        "answer": "**Coin**, uygulama içi ödül birimidir. 1000 NRG'yi **Coin Al** butonuyla 1 Coin'e çevirebilirsin. Çalışma serisi ödülleri: 7. günde 5 ve 14. günde 10, 21. günde 12 ve 42. günde 18; 90. günden itibaren her 30 günde 25 Coin."
+        "answer": "**Coin**, uygulama içi ödül birimidir. **1000 NRG**'yi **Coin Al** butonuyla 1 Coin'e çevirebilirsin. Çalışma serisi ödülleri: 7. günde 5, 14. günde 10, 21. günde 12, 42. günde 18 Coin; 90. günden itibaren her 30 günde 25 Coin. Haftalık XP sıralamasında 1–4. sıra 15/10/5/4, 5–10. sıra 2 Coin kazanır."
       },
       "level": {
         "question": "Hangi seviyeye uygun?",
-        "answer": "Üye olduktan sonra girdiğin seviye sınavıyla **A1**, **A2**, **B1**, **B2**, **C1** veya **C2**'ye yerleştirilirsin. İstersen daha alt bir seviyeden de başlayabilirsin; **A2** veya üzeri çıksan bile temelini güçlendirmek için **A1**'den ilerlemek senin tercihin. Aynı esneklik tüm seviyeler için geçerlidir."
+        "answer": "Panelin varsayılan olarak **A1** ile açılır; Grammar ve diğer bölümlerde **A1**–**C2** arasında gezebilirsin. Bir üst seviyeyi kalıcı olarak açmak için alt seviyedeki içerikleri tamamlayıp o seviyenin **yeterlilik sınavını** geçmen gerekir. İstersen daha düşük bir seviyeden — örneğin temelini güçlendirmek için **A1**'den — de ilerleyebilirsin."
       },
       "google": {
         "question": "Google ile kaydoldum, neden şifremle giriş yapamıyorum?",

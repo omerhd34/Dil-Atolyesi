@@ -26,11 +26,11 @@ function FaqContent() {
 
   return (
     <section aria-labelledby="faq-heading" className="space-y-6">
-      <div>
-        <h1 id="faq-heading" className="page-title">
+      <div className="min-w-0">
+        <h1 id="faq-heading" className="page-title sm:text-[1.65rem]">
           {t("title")}
         </h1>
-        <p className="page-subtitle">
+        <p className="page-subtitle mt-1.5">
           <BoldMessageText text={t("description")} />
         </p>
       </div>
@@ -55,7 +55,7 @@ export default async function FaqPage({ params }: PageProps) {
   setRequestLocale(locale);
 
   return (
-    <WorkshopSectionShell showStatsBar={false} flushTop>
+    <WorkshopSectionShell showStatsBar={false}>
       <FaqContent />
     </WorkshopSectionShell>
   );
