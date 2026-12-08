@@ -1,0 +1,52 @@
+import { ACTIVITY_TYPES, DAILY_TASKS } from "@/lib/gamification/rules";
+import type { PointsEventReason } from "@/lib/points/reasons";
+
+type DailyTask = (typeof DAILY_TASKS)[number];
+type ActivityType = (typeof ACTIVITY_TYPES)[number];
+
+export type PointsGamificationMeta = {
+  dailyTask?: DailyTask;
+  activity?: ActivityType;
+};
+
+const VOCABULARY_REASONS = new Set<PointsEventReason>([
+  "VOCABULARY_LEARN",
+  "VOCABULARY_WORDS_TIME",
+  "VOCABULARY_QUIZ_ANSWER",
+  "VOCABULARY_QUIZ_COMPLETE",
+  "VOCABULARY_CATEGORY_EXERCISE",
+]);
+
+const GRAMMAR_REASONS = new Set<PointsEventReason>([
+  "GRAMMAR_LESSON_TIME",
+  "GRAMMAR_EXERCISE",
+  "GRAMMAR_TOPIC_EXAM",
+  "GRAMMAR_LEVEL_EXAM",
+]);
+
+const SKILLS_REASONS = new Set<PointsEventReason>([
+  "READING_PRACTICE",
+  "READING_EXAM",
+  "LISTENING_PRACTICE",
+  "WRITING_PRACTICE",
+  "SPEAKING_PRACTICE",
+]);
+
+export function gamificationMetaForReason(
+  reason: PointsEventReason,
+): PointsGamificationMeta {
+  if (VOCABULARY_REASONS.has(reason)) {
+    return { dailyTask: "vocabulary", activity: "quiz" };
+  }
+  if (GRAMMAR_REASONS.has(reason)) {
+    return { dailyTask: "grammar", activity: "quiz" };
+  }
+  if (SKILLS_REASONS.has(reason)) {
+    const activity: ActivityType =
+      reason === "READING_PRACTICE" || reason === "READING_EXAM"
+        ? "story"
+        : "quiz";
+    return { dailyTask: "skills", activity };
+  }
+  return {};
+}

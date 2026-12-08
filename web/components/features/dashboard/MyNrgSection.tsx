@@ -55,7 +55,7 @@ export function MyNrgSection() {
         },
         {
           key: "dailyTasks",
-          label: g("coinHelp.daily"),
+          label: g("dailyTasks.label"),
           Icon: CircleCheckBig,
           iconWrapClass:
             "bg-violet-500/15 text-violet-700 dark:bg-violet-400/15 dark:text-violet-200",

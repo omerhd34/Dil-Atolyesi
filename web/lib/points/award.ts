@@ -54,6 +54,8 @@ export async function awardPointsActivityAsync(
         void usePointsStore.getState().fetchPoints({ force: true });
         const { useStreakStore } = await import("@/store/streakStore");
         void useStreakStore.getState().fetchStreak({ force: true });
+        const { useNrgStore } = await import("@/store/nrgStore");
+        void useNrgStore.getState().fetchState();
       }
       return data;
     } catch {

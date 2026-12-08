@@ -517,8 +517,8 @@
     "skillGamesTitle": "Oyunlar",
     "skillReadingTitle": "Reading",
     "skillSectionSubtitle": "Bu bölüm henüz hazır değil.",
-    "myNrgInfo": "Her cevap 1 NRG harcar. Uygulamada aktif kaldığın her 15 dakikada 100 NRG'lik bir toplama hakkı kazanırsın; Topla ile alırsın. Günde en fazla 50 toplama yapılır ve en fazla 1.000 NRG biriktirebilirsin.",
-    "myCoinInfo": "Coin; 1.000 NRG'yi 1 Coin'e çevirerek veya seri ödülleriyle kazanılır."
+    "myNrgInfo": "Her cevap 1 NRG harcar. Uygulamada aktif kaldığın her 10 dakikada 100 NRG'lik bir toplama hakkı kazanırsın; Topla ile alırsın. Günde en fazla 100 toplama yapılır ve en fazla 1000 NRG biriktirebilirsin.",
+    "myCoinInfo": "Coin; 1000 NRG'yi 1 Coin'e çevirerek veya seri ödülleriyle kazanılır."
   },
   "Reading": {
     "title": "Reading",
@@ -924,7 +924,7 @@
   "NRG": {
     "title": "NRG ve Coin",
     "emptyTitle": "NRG bitti",
-    "description": "Her cevap {cost} NRG harcar. NRG zamanla kendiliğinden dolar.",
+    "description": "Her cevap {cost} NRG harcar. Uygulamada aktifken 10 dakikada bir toplama hakkı kazanırsın; NRG & Coin Sistemi penceresinden Topla ile alırsın.",
     "nrg": "NRG(Enerji)",
     "coins": "Coin",
     "nrgAria": "NRG: {nrg} / {max}",
@@ -932,7 +932,7 @@
     "full": "NRG dolu.",
     "nextIn": "Sonraki NRG: {time} (her {minutes} dakikada 1)",
     "earnDaily": "Günde {goal} cevap ver: +{coins} Coin (bugün {done}/{goal})",
-    "earnStreak": "Seri ödülleri: 7 ve 14 gün +5, 30 ve 50 gün +10, 100 gün ve sonraki her 50 günde +20",
+    "earnStreak": "Seri ödülleri: 7. / 14. gün +5 / +10, 21. / 42. gün +12 / +18, 90. günden sonra her 30 günde +25",
     "refill": "NRG doldur ({cost} Coin)",
     "refillFailed": "NRG doldurulamadı"
   },
@@ -1333,11 +1333,11 @@
       },
       "nrg": {
         "question": "NRG nedir ve nasıl kazanırım?",
-        "answer": "**NRG (Enerji)**, soru cevaplarken harcadığın enerjidir; her cevap 1 NRG harcar. Uygulamada aktif kaldığın her 15 dakikada 100 NRG'lik bir toplama hakkı kazanırsın ve **Topla** butonuyla alırsın. Günde en fazla 50 toplama yapılır, en fazla 1.000 NRG biriktirebilirsin."
+        "answer": "**NRG (Enerji)**, soru cevaplarken harcadığın enerjidir; her cevap 1 NRG harcar. Uygulamada aktif kaldığın her 10 dakikada 100 NRG'lik bir toplama hakkı kazanırsın ve **Topla** butonuyla alırsın. Günde en fazla 100 toplama yapılır, en fazla 1000 NRG biriktirebilirsin."
       },
       "coin": {
         "question": "Coin nedir ve nasıl kazanırım?",
-        "answer": "**Coin**, uygulama içi ödül birimidir. 1.000 NRG'yi **Coin Al** butonuyla 1 Coin'e çevirebilirsin. Seri ödülleri de Coin verir: 7 ve 14 günde 5, 30 ve 50 günde 10, 100 günde ve sonraki her 50 günde 20 Coin."
+        "answer": "**Coin**, uygulama içi ödül birimidir. 1000 NRG'yi **Coin Al** butonuyla 1 Coin'e çevirebilirsin. Çalışma serisi ödülleri: 7. günde 5 ve 14. günde 10, 21. günde 12 ve 42. günde 18; 90. günden itibaren her 30 günde 25 Coin."
       },
       "level": {
         "question": "Hangi seviyeye uygun?",
@@ -1643,8 +1643,8 @@
   },
   "gamification": {
     "nrg": {
-      "title": "NRG Sistemi",
-      "subtitle": "NRG topla, Coin kazan!",
+      "title": "NRG & Coin Sistemi",
+      "subtitle": "Aktifken NRG biriktir, Topla ile al; 1000 NRG'yi Coin'e çevir.",
       "label": "NRG",
       "currentCoin": "Mevcut Coin",
       "activity": "Aktivite Durumu",
@@ -1652,34 +1652,34 @@
       "dailyCollect": "Günlük Toplama",
       "collect": "Toplama:",
       "interval": "Süre:",
-      "intervalValue": "15 dk",
+      "intervalValue": "10 dk",
       "conversion": "Dönüşüm:",
-      "conversionValue": "1000 = 1 Coin",
+      "conversionValue": "1000 NRG = 1 Coin",
       "collectButton": "Topla",
       "getCoin": "Coin Al",
       "waitHint": "NRG toplamak için uygulamada aktif ol ve bekle!",
       "close": "Kapat",
-      "nextCollect": "Sonraki toplama: {time}",
       "errorGeneric": "İşlem başarısız, tekrar dene."
     },
     "coinHelp": {
       "title": "Coin'i başka nasıl kazanırım?",
-      "daily": "Günlük 4 görevin hepsi",
-      "streakA": "7 ve 14 günlük seri",
-      "streakB": "30 ve 50 günlük seri",
-      "streakC": "100 gün ve sonraki her seri basamağı",
-      "weeklyTop": "Haftalık 1. / 2. / 3.",
-      "weeklyRank": "Haftalık 4–20. sıra",
-      "nrg": "1.000 NRG",
+      "streakA": "İlk seri hedefleri — 7. ve 14. gün",
+      "streakB": "Uzun soluklu seri — 21. ve 42. gün",
+      "streakC": "90. günden itibaren her +30 gün",
+      "weeklyTop": "Haftalık ilk 5 sıralama",
+      "weeklyRank": "Haftalık 5–10. sıralama",
+      "nrg": "1000 NRG",
       "note": "Coin yalnız avatar alır; XP'ye ve sıralamaya etkisi yoktur.",
       "details": "Ayrıntılar",
       "detailTitle": "Coin ne işe yarar, nasıl kazanırım?",
-      "detailIntro": "Coin'lerle Dükkân'dan avatar ve Seri penceresinden **Seri Koruma** alırsın. XP'ye ve sıralamaya etkisi yoktur. Coin'i çalışarak kazanırsın:",
-      "perDay": "/ gün"
+      "detailIntro": "Coin'lerle Dükkân'dan avatar ve Seri penceresinden **Seri Koruma** alırsın. XP'ye ve sıralamaya etkisi yoktur. Coin'i çalışarak kazanırsın:"
+    },
+    "dailyTasks": {
+      "label": "Günlük görevler"
     },
     "xpHelp": {
       "title": "XP nasıl kazanırım?",
-      "body": "Kelime bölümleri, Akademi dersleri, zaman alıştırmaları, oyunlar, TenselyTV bölümleri, Günün Kelimesi/Cümlesi ve yazma-konuşma pratiğinden XP kazanırsın. Aynı içeriği tekrar yapmak XP vermez (ilk tamamlamada verilir); amaç tekrar değil, ilerlemedir. Paneldeki **4 günlük görevin** hepsini bitirdiğin gün ayrıca **+200 XP** ve **+1 coin** kazanırsın (günde bir kez). Gün içinde bazen **2× XP** dönemi açılır; o sırada kazandığın puan ikiye katlanır."
+      "body": "Kelime bölümleri, Akademi dersleri, zaman alıştırmaları, oyunlar, TenselyTV bölümleri, Günün Kelimesi/Cümlesi ve yazma-konuşma pratiğinden XP kazanırsın. Aynı içeriği tekrar yapmak XP vermez (ilk tamamlamada verilir); amaç tekrar değil, ilerlemedir. Paneldeki **4 günlük görevin** hepsini bitirdiğin gün ayrıca **+200 XP** kazanırsın (günde bir kez). Gün içinde bazen **2× XP** dönemi açılır; o sırada kazandığın puan ikiye katlanır."
     }
   }
 }

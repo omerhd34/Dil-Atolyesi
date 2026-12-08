@@ -1,6 +1,6 @@
 export const NRG_MAX = 1000;
 export const NRG_PER_ANSWER = 1;
-export const NRG_REGEN_INTERVAL_MS = 15 * 60 * 1000;
+export const NRG_REGEN_INTERVAL_MS = 10 * 60 * 1000;
 export const NRG_REGEN_AMOUNT = 100;
 export const NRG_REFILL_COIN_COST = 10;
 export const DAILY_ANSWER_GOAL = 20;
@@ -38,23 +38,4 @@ export function msUntilNextNrg(state: NrgState, now: Date): number {
   );
 }
 
-const FIXED_STREAK_REWARDS: ReadonlyArray<readonly [number, number]> = [
-  [7, 5],
-  [14, 5],
-  [30, 10],
-  [50, 10],
-];
-
-export function reachedStreakRewards(
-  currentStreak: number,
-): Array<{ days: number; coins: number }> {
-  const rewards = FIXED_STREAK_REWARDS.filter(
-    ([days]) => currentStreak >= days,
-  ).map(([days, coins]) => ({ days, coins }));
-
-  for (let days = 100; days <= currentStreak; days += 50) {
-    rewards.push({ days, coins: 20 });
-  }
-
-  return rewards;
-}
+export { reachedStreakRewards } from "@/lib/gamification/rules";

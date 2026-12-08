@@ -37,7 +37,7 @@ function FaqContent() {
 
       <ul className="grid list-none gap-4 lg:grid-cols-2 lg:items-start">
         {FAQ_KEYS.map((key) => (
-          <li key={key}>
+          <li key={key} id={`faq-${key}`} className="scroll-mt-24">
             <FaqItem
               icon={FAQ_ICONS[key]}
               question={tFaq(`items.${key}.question`)}

@@ -3,32 +3,93 @@ export const TZ = "Europe/Istanbul";
 export const NRG = {
   MAX: 1000,
   COLLECT_AMOUNT: 100,
-  COLLECT_INTERVAL_SEC: 15 * 60,
-  DAILY_COLLECT_CAP: 50,
+  COLLECT_INTERVAL_SEC: 10 * 60,
+  DAILY_COLLECT_CAP: 100,
   PER_COIN: 1000,
-  HEARTBEAT_MAX_GAP_SEC: 90,
+  HEARTBEAT_TICK_SEC: 30,
   PER_ANSWER: 1,
   START: 50,
 } as const;
 
 export const DAILY_TASKS = ["vocabulary", "grammar", "skills", "game"] as const;
-export const DAILY_TASK_BONUS = { xp: 200, coins: 1 } as const;
+export const DAILY_TASK_BONUS = { xp: 200 } as const;
 export const ACTIVITY_TYPES = ["quiz", "game", "story"] as const;
 export const ACTIVITY_GOAL = 3;
 
-export const STREAK_STEP_AFTER_100 = 50;
+export const STREAK_MILESTONE_REWARDS = [
+  { days: 7, coins: 5 },
+  { days: 14, coins: 10 },
+  { days: 21, coins: 12 },
+  { days: 42, coins: 18 },
+] as const;
+
+export const STREAK_LEGEND_START_DAYS = 90;
+export const STREAK_LEGEND_STEP_DAYS = 30;
+export const STREAK_LEGEND_COINS = 25;
+
+export const STREAK_COIN_HELP_GROUPS = [
+  {
+    milestones: [STREAK_MILESTONE_REWARDS[0], STREAK_MILESTONE_REWARDS[1]],
+  },
+  {
+    milestones: [STREAK_MILESTONE_REWARDS[2], STREAK_MILESTONE_REWARDS[3]],
+  },
+] as const;
+
 export function streakCoinReward(days: number): number {
-  if (days === 7 || days === 14) return 5;
-  if (days === 30 || days === 50) return 10;
-  if (days >= 100 && (days - 100) % STREAK_STEP_AFTER_100 === 0) return 20;
+  const fixed = STREAK_MILESTONE_REWARDS.find((m) => m.days === days);
+  if (fixed) return fixed.coins;
+  if (
+    days >= STREAK_LEGEND_START_DAYS &&
+    (days - STREAK_LEGEND_START_DAYS) % STREAK_LEGEND_STEP_DAYS === 0
+  ) {
+    return STREAK_LEGEND_COINS;
+  }
   return 0;
 }
 
+export function reachedStreakRewards(
+  currentStreak: number,
+): Array<{ days: number; coins: number }> {
+  const rewards: Array<{ days: number; coins: number }> =
+    STREAK_MILESTONE_REWARDS.filter(({ days }) => currentStreak >= days).map(
+      ({ days, coins }) => ({ days, coins }),
+    );
+
+  for (
+    let days = STREAK_LEGEND_START_DAYS;
+    days <= currentStreak;
+    days += STREAK_LEGEND_STEP_DAYS
+  ) {
+    rewards.push({ days, coins: STREAK_LEGEND_COINS });
+  }
+
+  return rewards;
+}
+
+export function formatStreakCoinAmounts(
+  milestones: ReadonlyArray<{ coins: number }>,
+): string {
+  return milestones.map((m) => `+${m.coins}`).join(" / ");
+}
+
+export const WEEKLY_TOP_RANK_REWARDS = [
+  { rank: 1, coins: 15 },
+  { rank: 2, coins: 10 },
+  { rank: 3, coins: 5 },
+  { rank: 4, coins: 4 },
+] as const;
+
+export const WEEKLY_RANK_MID_MIN = 5;
+export const WEEKLY_RANK_MID_MAX = 10;
+export const WEEKLY_RANK_PARTICIPANT_COINS = 2;
+
 export function weeklyRankCoinReward(rank: number): number {
-  if (rank === 1) return 15;
-  if (rank === 2) return 10;
-  if (rank === 3) return 5;
-  if (rank >= 4 && rank <= 20) return 2;
+  const top = WEEKLY_TOP_RANK_REWARDS.find((entry) => entry.rank === rank);
+  if (top) return top.coins;
+  if (rank >= WEEKLY_RANK_MID_MIN && rank <= WEEKLY_RANK_MID_MAX) {
+    return WEEKLY_RANK_PARTICIPANT_COINS;
+  }
   return 0;
 }
 

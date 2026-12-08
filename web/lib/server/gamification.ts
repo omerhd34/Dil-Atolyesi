@@ -110,13 +110,7 @@ export async function heartbeat(userId: string) {
   return (await getPrisma()).$transaction(async (tx) => {
     const p = await loadProfile(tx, userId);
     const now = new Date();
-    const gap = p.lastBeatAt
-      ? Math.min(
-          (now.getTime() - p.lastBeatAt.getTime()) / 1000,
-          NRG.HEARTBEAT_MAX_GAP_SEC,
-        )
-      : 0;
-    let sec = p.activeSeconds + gap;
+    let sec = p.activeSeconds + NRG.HEARTBEAT_TICK_SEC;
     let earned = Math.floor(sec / NRG.COLLECT_INTERVAL_SEC);
     sec -= earned * NRG.COLLECT_INTERVAL_SEC;
     const room = Math.max(
@@ -138,11 +132,13 @@ export async function heartbeat(userId: string) {
 }
 
 export async function collectNrg(userId: string) {
-  return (await getPrisma()).$transaction(async (tx) => {
+  await (
+    await getPrisma()
+  ).$transaction(async (tx) => {
     const p = await loadProfile(tx, userId);
     const space = Math.floor((NRG.MAX - p.nrg) / NRG.COLLECT_AMOUNT);
     const n = Math.min(p.pendingCollects, space);
-    if (n <= 0) return { collected: 0 };
+    if (n <= 0) return;
     await tx.gamificationProfile.update({
       where: { userId },
       data: {
@@ -151,7 +147,6 @@ export async function collectNrg(userId: string) {
         collectsToday: { increment: n },
       },
     });
-    return { collected: n * NRG.COLLECT_AMOUNT };
   });
 }
 
@@ -209,22 +204,14 @@ export async function awardXp(
       const done = [...new Set([...csv(p.dailyTasks), input.dailyTask])];
       data.dailyTasks = done.join(",");
       if (done.length === DAILY_TASKS.length) {
-        const got = await grantCoins(
+        const xpAdded = await addXp(
           tx,
           userId,
-          DAILY_TASK_BONUS.coins,
-          `dailytasks:${p.dayKey}`,
+          `daily-bonus:${p.dayKey}`,
+          DAILY_TASK_BONUS.xp,
+          1,
         );
-        if (got) {
-          await addXp(
-            tx,
-            userId,
-            `daily-bonus:${p.dayKey}`,
-            DAILY_TASK_BONUS.xp,
-            1,
-          );
-          bonus = true;
-        }
+        if (xpAdded > 0) bonus = true;
       }
     }
     if (Object.keys(data).length)
@@ -241,7 +228,7 @@ export async function settleWeeklyRanking() {
     where: { weekKey: week },
     _sum: { xp: true },
     orderBy: { _sum: { xp: "desc" } },
-    take: 20,
+    take: 10,
   });
   let rewarded = 0;
   for (const [i, r] of rows.entries()) {

@@ -65,15 +65,18 @@ export const useNrgStore = create<NrgStoreState>((set, get) => ({
   beat: async () => {
     const token = authToken();
     if (!token) return;
+    if (
+      typeof document !== "undefined" &&
+      document.visibilityState !== "visible"
+    ) {
+      return;
+    }
     try {
-      const res = await apiRequest<{ earned: number }>(
-        "/gamification/heartbeat",
-        {
-          method: "POST",
-          accessToken: token,
-        },
-      );
-      if (res.earned > 0) await get().fetchState();
+      await apiRequest<{ earned: number }>("/gamification/heartbeat", {
+        method: "POST",
+        accessToken: token,
+      });
+      await get().fetchState();
     } catch {}
   },
 

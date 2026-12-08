@@ -12,6 +12,8 @@ import {
   getStartOfWeekInTimeZone,
 } from "@/lib/server/points/periods";
 import { grantStreakCoins } from "@/lib/server/nrg/service";
+import { awardXp } from "@/lib/server/gamification";
+import { gamificationMetaForReason } from "@/lib/points/gamificationMeta";
 
 export type PointsSummaryPayload = {
   daily: number;
@@ -51,6 +53,12 @@ export async function awardPoints(
       const streak = await recordStreakActivity(userId);
       await grantStreakCoins(userId, streak.currentStreak);
     }
+    const meta = gamificationMetaForReason(reason);
+    await awardXp(userId, {
+      contentKey: sourceKey,
+      baseXp: amount,
+      ...meta,
+    });
     return { awarded: true, amount };
   } catch (error) {
     if (
