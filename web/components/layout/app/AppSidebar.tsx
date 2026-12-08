@@ -104,14 +104,17 @@ export function AppSidebar() {
   );
 
   const homeLinks = primaryNavLinks.filter((item) => item.labelKey === "home");
-  const practiceNavOrder = ["games", "rankings"] as const;
+  const practiceNavOrder = ["games", "rankings", "achievements"] as const;
   const practiceLinks = practiceNavOrder
     .map((labelKey) =>
       primaryNavLinks.find((item) => item.labelKey === labelKey),
     )
     .filter((item): item is AppNavLink => item != null);
   const skillLinks = primaryNavLinks.filter(
-    (item) => !["home", "games", "rankings", "faq"].includes(item.labelKey),
+    (item) =>
+      !["home", "games", "rankings", "achievements", "faq"].includes(
+        item.labelKey,
+      ),
   );
   const faqLinks = primaryNavLinks.filter((item) => item.labelKey === "faq");
 
