@@ -80,7 +80,9 @@
     "groupLearning": "ÖĞRENME",
     "groupPractice": "PRATİK",
     "faq": "FAQ",
-    "faqTooltip": "Sık Sorulan Sorular"
+    "faqTooltip": "Sık Sorulan Sorular",
+    "achievements": "Achievements",
+    "achievementsTooltip": "Başarılar"
   },
   "Settings": {
     "title": "Ayarlar",
@@ -520,8 +522,8 @@
     "skillRankingsTitle": "Liderlik Tablosu",
     "skillReadingTitle": "Reading",
     "skillSectionSubtitle": "Bu bölüm henüz hazır değil.",
-    "myNrgInfo": "Her cevap 1 NRG harcar. Uygulamada aktif kaldığın her 10 dakikada 100 NRG'lik bir toplama hakkı kazanırsın; Topla ile alırsın. Günde en fazla 100 toplama yapılır ve en fazla 1000 NRG biriktirebilirsin.",
-    "myCoinInfo": "Coin; 1000 NRG'yi 1 Coin'e çevirerek veya seri ödülleriyle kazanılır."
+    "myNrgInfo": "Her cevap 1 güç harcar. Uygulamada aktif kaldığın her 10 dakikada 100 güçlük bir toplama hakkı kazanırsın; Topla ile alırsın. Günde en fazla 100 toplama yapılır ve en fazla 1000 güç biriktirebilirsin.",
+    "myCoinInfo": "Coin; 1000 gücü 1 Coin'e çevirerek veya seri ödülleriyle kazanılır."
   },
   "Rankings": {
     "subtitle": "En çok XP kazanan öğrenciler burada! Sıralamayı yükselt ve zirveye oyna.",
@@ -537,12 +539,12 @@
     },
     "listTitle": "Tüm Sıralama",
     "listHints": {
-      "generalWeek": "Bu haftanın puanları · her Pazartesi sıfırlanır — toplam puanın için **Tüm Zamanlar**'ı seç.",
       "generalToday": "Bugünkü XP",
+      "generalWeek": "Bu haftada XP",
       "generalMonth": "Bu ayki XP",
-      "generalThreeMonths": "Son **3 takvim ayındaki** XP",
-      "generalSixMonths": "Son **6 takvim ayındaki** XP",
-      "generalYear": "Son **12 takvim ayındaki** XP",
+      "generalThreeMonths": "Son **3 aydaki** XP",
+      "generalSixMonths": "Son **6 aydaki** XP",
+      "generalYear": "Son **12 aydaki** XP",
       "generalAll": "Toplam birikmiş XP"
     },
     "playerCount": "{count} oyuncu",
@@ -553,6 +555,8 @@
     "meStripAria": "Senin sıralama özeti",
     "meRankCaption": "Sıra",
     "meNoRank": "Bu dönemde listede değilsin",
+    "meRankNeedsMorePlayers": "Sıra için listede en az 2 oyuncu olmalı",
+    "rankHiddenAria": "Sıra henüz gösterilmiyor",
     "meGap": "{name}'i geçmek için {gap} {unit}",
     "meGapXp": "XP",
     "loadError": "Sıralama şu an yüklenemedi.",
@@ -967,19 +971,19 @@
     "continue": "Tamam"
   },
   "NRG": {
-    "title": "NRG ve Coin",
-    "emptyTitle": "NRG bitti",
-    "description": "Her cevap {cost} NRG harcar. Uygulamada aktifken 10 dakikada bir toplama hakkı kazanırsın; NRG & Coin Sistemi penceresinden Topla ile alırsın.",
-    "nrg": "NRG(Enerji)",
+    "title": "Güç ve Coin",
+    "emptyTitle": "Güç bitti",
+    "description": "Her cevap {cost} güç harcar. Uygulamada aktifken 10 dakikada bir toplama hakkı kazanırsın; Güç & Coin Sistemi penceresinden Topla ile alırsın.",
+    "nrg": "Güç (Power)",
     "coins": "Coin",
-    "nrgAria": "NRG: {nrg} / {max}",
+    "nrgAria": "Güç: {nrg} / {max}",
     "coinAria": "Coin: {coins}",
-    "full": "NRG dolu.",
-    "nextIn": "Sonraki NRG: {time} (her {minutes} dakikada 1)",
+    "full": "Güç dolu.",
+    "nextIn": "Sonraki güç: {time} (her {minutes} dakikada 1)",
     "earnDaily": "Günde {goal} cevap ver: +{coins} Coin (bugün {done}/{goal})",
     "earnStreak": "Seri ödülleri: 7. / 14. gün +5 / +10, 21. / 42. gün +12 / +18, 90. günden sonra her 30 günde +25",
-    "refill": "NRG doldur ({cost} Coin)",
-    "refillFailed": "NRG doldurulamadı"
+    "refill": "Güç doldur ({cost} Coin)",
+    "refillFailed": "Güç doldurulamadı"
   },
   "Exercises": {
     "listen": "Dinle",
@@ -1377,12 +1381,12 @@
         "answer": "**XP**, çalışmalarından kazandığın ilerleme puanıdır. Grammar'da konu süresi, alıştırma, konu sınavı ve yeterlilik sınavından; **Karma Alıştırmalar**'dan; Vocabulary'de kelime süresi, alıştırma ve kelime sınavından; Reading, Listening, Writing ve Speaking alıştırmalarından kazanırsın. Aynı etkinliği tekrarlamak ek XP getirmez. Paneldeki **4 günlük görevin** tamamını bitirdiğin günde **+200 XP** bonusu alırsın; gün içinde bazen **2× XP** dönemleri açılır."
       },
       "nrg": {
-        "question": "NRG nedir ve nasıl kazanırım?",
-        "answer": "**NRG (Enerji)**, soru cevaplarken harcadığın enerjidir; her cevap 1 NRG harcar. Uygulamada aktif kaldığın her 10 dakikada 100 NRG'lik bir toplama hakkı kazanırsın ve **Topla** butonuyla alırsın. Günde en fazla 100 toplama yapılır, en fazla 1000 NRG biriktirebilirsin."
+        "question": "Güç (Power) nedir ve nasıl kazanırım?",
+        "answer": "**Güç (Power)**, soru cevaplarken harcadığın kaynaktır; her cevap 1 güç harcar. Uygulamada aktif kaldığın her 10 dakikada 100 güçlük bir toplama hakkı kazanırsın ve **Topla** butonuyla alırsın. Günde en fazla 100 toplama yapılır, en fazla 1000 güç biriktirebilirsin."
       },
       "coin": {
         "question": "Coin nedir ve nasıl kazanırım?",
-        "answer": "**Coin**, uygulama içi ödül birimidir. **1000 NRG**'yi **Coin Al** butonuyla 1 Coin'e çevirebilirsin. Çalışma serisi ödülleri: 7. günde 5, 14. günde 10, 21. günde 12, 42. günde 18 Coin; 90. günden itibaren her 30 günde 25 Coin. Haftalık XP sıralamasında 1–4. sıra 15/10/5/4, 5–10. sıra 2 Coin kazanır."
+        "answer": "**Coin**, uygulama içi ödül birimidir. **1000 gücü** **Coin Al** butonuyla 1 Coin'e çevirebilirsin. Çalışma serisi ödülleri: 7. günde 5, 14. günde 10, 21. günde 12, 42. günde 18 Coin; 90. günden itibaren her 30 günde 25 Coin. Haftalık XP sıralamasında 1–4. sıra 15/10/5/4, 5–10. sıra 2 Coin kazanır."
       },
       "level": {
         "question": "Hangi seviyeye uygun?",
@@ -1565,7 +1569,7 @@
   "Server": {
     "nrg": {
       "notEnoughCoins": "Yeterli Coin yok.",
-      "alreadyFull": "NRG zaten dolu.",
+      "alreadyFull": "Güç zaten dolu.",
       "busy": "İşlem tamamlanamadı, tekrar dene."
     },
     "common": {
@@ -1688,9 +1692,9 @@
   },
   "gamification": {
     "nrg": {
-      "title": "NRG & Coin Sistemi",
-      "subtitle": "Aktifken NRG biriktir, Topla ile al; 1000 NRG'yi Coin'e çevir.",
-      "label": "NRG",
+      "title": "Güç & Coin Sistemi",
+      "subtitle": "Aktifken güç biriktir, Topla ile al; 1000 gücü Coin'e çevir.",
+      "label": "Güç",
       "currentCoin": "Mevcut Coin",
       "activity": "Aktivite Durumu",
       "activityHint": "Quiz çöz, oyun oyna veya hikaye oku!",
@@ -1699,10 +1703,10 @@
       "interval": "Süre:",
       "intervalValue": "10 dk",
       "conversion": "Dönüşüm:",
-      "conversionValue": "1000 NRG = 1 Coin",
+      "conversionValue": "1000 Güç = 1 Coin",
       "collectButton": "Topla",
       "getCoin": "Coin Al",
-      "waitHint": "NRG toplamak için uygulamada aktif ol ve bekle!",
+      "waitHint": "Güç toplamak için uygulamada aktif ol ve bekle!",
       "close": "Kapat",
       "errorGeneric": "İşlem başarısız, tekrar dene."
     },
@@ -1713,7 +1717,7 @@
       "streakC": "90. günden itibaren her +30 gün",
       "weeklyTop": "Haftalık ilk 5 sıralama",
       "weeklyRank": "Haftalık 5–10. sıralama",
-      "nrg": "1000 NRG",
+      "nrg": "1000 Güç",
       "note": "Coin yalnız avatar alır; XP'ye ve sıralamaya etkisi yoktur.",
       "details": "Ayrıntılar",
       "detailTitle": "Coin ne işe yarar, nasıl kazanırım?",
@@ -1725,6 +1729,318 @@
     "xpHelp": {
       "title": "XP nasıl kazanırım?",
       "body": "Kelime bölümleri, Akademi dersleri, zaman alıştırmaları, oyunlar, TenselyTV bölümleri, Günün Kelimesi/Cümlesi ve yazma-konuşma pratiğinden XP kazanırsın. Aynı içeriği tekrar yapmak XP vermez (ilk tamamlamada verilir); amaç tekrar değil, ilerlemedir. Paneldeki **4 günlük görevin** hepsini bitirdiğin gün ayrıca **+200 XP** kazanırsın (günde bir kez). Gün içinde bazen **2× XP** dönemi açılır; o sırada kazandığın puan ikiye katlanır."
+    }
+  },
+  "Achievements": {
+    "title": "Başarılar",
+    "subtitle": "Öğrenme yolculuğunda kazandığın başarıları keşfet!",
+    "categoryNavAria": "Başarı kategorisi",
+    "categories": {
+      "all": "Tümü",
+      "learning": "Öğrenme",
+      "tenses": "Zamanlar",
+      "vocabulary": "Kelime",
+      "games": "Oyunlar",
+      "streak": "Seri",
+      "energy": "Güç",
+      "economy": "Ekonomi",
+      "competition": "Rekabet"
+    },
+    "summaryCount": "{completed} / {total} başarı",
+    "rewardXp": "+{xp} XP",
+    "gameMilestoneAria": "{wins} başarı: +{xp} XP",
+    "streakMilestoneAria": "{days} gün üst üste giriş: +{xp} XP",
+    "energyMilestoneAria": "{count} kez güç toplama: +{xp} XP",
+    "stylistMilestoneAria": "{count} farklı avatar stili: +{xp} XP",
+    "vocabWordsMilestoneAria": "{count} kelime öğrenme: +{xp} XP",
+    "wordOfDayMilestoneAria": "Günün Kelimesi ×{count}: +{xp} XP",
+    "questionsMilestoneAria": "{count} doğru cevap: +{xp} XP",
+    "dailySentenceMilestoneAria": "Günün Cümlesi ×{count}: +{xp} XP",
+    "completedBadge": "Tamamlandı",
+    "dialogProgress": "İlerleme: {progress}/{target}",
+    "dialogClose": "Kapat",
+    "loadError": "Başarılar şu an yüklenemedi.",
+    "competitionLeaderboardLockedHint": "Bu başarı, ilgili liderlik tablosunda en az **10** oyuncu olduğunda açılır.",
+    "retry": "Yeniden dene",
+    "goToLesson": "Derse git",
+    "goToTenseMap": "Zaman Haritası",
+    "definitions": {
+      "correct_grammar_questions": {
+        "title": "Doğru Cevaplanan Grammar Soruları",
+        "description": "Grammar alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
+      },
+      "correct_vocabulary_questions": {
+        "title": "Doğru Cevaplanan Vocabulary Soruları",
+        "description": "Vocabulary alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
+      },
+      "correct_reading_questions": {
+        "title": "Doğru Cevaplanan Reading Soruları",
+        "description": "Reading alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
+      },
+      "correct_listening_questions": {
+        "title": "Doğru Cevaplanan Listening Soruları",
+        "description": "Listening alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
+      },
+      "correct_writing_questions": {
+        "title": "Doğru Cevaplanan Writing Soruları",
+        "description": "Writing alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
+      },
+      "correct_speaking_questions": {
+        "title": "Doğru Cevaplanan Speaking Soruları",
+        "description": "Speaking alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
+      },
+      "perfectionist": {
+        "title": "Mükemmeliyetçi",
+        "description": "Bir quizi %100 doğrulukla bitir."
+      },
+      "sharpshooter": {
+        "title": "Keskin Nişancı",
+        "description": "Art arda 20 doğru cevap ver."
+      },
+      "hundred_percent": {
+        "title": "Yüzde Yüz",
+        "description": "50 quizi tam puanla bitir."
+      },
+      "a1_master": {
+        "title": "A1 Ustası",
+        "description": "A1 kursunun tüm derslerini tamamla."
+      },
+      "a2_master": {
+        "title": "A2 Ustası",
+        "description": "A2 kursunun tüm derslerini tamamla."
+      },
+      "b1_master": {
+        "title": "B1 Ustası",
+        "description": "B1 kursunun tüm derslerini ve yazma görevlerini tamamla."
+      },
+      "b2_master": {
+        "title": "B2 Ustası",
+        "description": "B2 kursunun tüm derslerini tamamla."
+      },
+      "c1_master": {
+        "title": "C1 Ustası",
+        "description": "C1 kursunun tüm derslerini tamamla."
+      },
+      "c2_master": {
+        "title": "C2 Ustası",
+        "description": "C2 kursunun tüm derslerini tamamla."
+      },
+      "daily_sentence": {
+        "title": "Günün Cümlesi",
+        "description": "Günün Cümlesini **1**, **10** ve **50** kez tamamla; her aşamada **XP** kazanırsın."
+      },
+      "vocab_words_learned": {
+        "title": "Öğrenilen Kelimeler",
+        "description": "Sözlükte **100**, **500**, **1000** ve **2500** kelime öğren; her aşamada **XP** kazanırsın."
+      },
+      "vocab_a1_done": {
+        "title": "A1 Kelimeleri",
+        "description": "A1 kelime seviyesini tamamla."
+      },
+      "vocab_a2_done": {
+        "title": "A2 Kelimeleri",
+        "description": "A2 kelime seviyesini tamamla."
+      },
+      "vocab_b1_done": {
+        "title": "B1 Kelimeleri",
+        "description": "B1 kelime seviyesini tamamla."
+      },
+      "vocab_b2_done": {
+        "title": "B2 Kelimeleri",
+        "description": "B2 kelime seviyesini tamamla."
+      },
+      "vocab_c1_done": {
+        "title": "C1 Kelimeleri",
+        "description": "C1 kelime seviyesini tamamla."
+      },
+      "vocab_c2_done": {
+        "title": "C2 Kelimeleri",
+        "description": "C2 kelime seviyesini tamamla."
+      },
+      "word_of_day": {
+        "title": "Günün Kelimeleri",
+        "description": "Günün Kelimesini **10**, **50**, **100** ve **250** kez çöz; her aşamada **XP** kazanırsın."
+      },
+      "login_streak": {
+        "title": "Giriş Serisi",
+        "description": "**3**, **7**, **15**, **30**, **90** ve **180** gün üst üste giriş yap; her aşamada **XP** kazanırsın."
+      },
+      "energy_collector": {
+        "title": "Güç Koleksiyoncusu",
+        "description": "**50**, **250** ve **500** kez güç topla; her aşamada **XP** kazanırsın."
+      },
+      "shopper": {
+        "title": "İlk Alışveriş",
+        "description": "Dükkândan ilk alışverişini yap."
+      },
+      "stylist": {
+        "title": "Stil Koleksiyoncusu",
+        "description": "**3** ve **10** farklı avatar stili satın al; her aşamada **XP** kazanırsın."
+      },
+      "rocket": {
+        "title": "Roketçi",
+        "description": "Bir günde 500+ XP kazan."
+      },
+      "leader": {
+        "title": "Lider",
+        "description": "Tüm Zamanlarda Liderlik tablosunda İlk 10'a gir."
+      },
+      "champion_daily": {
+        "title": "Günlük Şampiyon",
+        "description": "Günlük liderlik tablosunda birinci ol."
+      },
+      "champion": {
+        "title": "Haftalık Şampiyon",
+        "description": "Haftalık liderlik tablosunda birinci ol."
+      },
+      "champion_monthly": {
+        "title": "Aylık Şampiyon",
+        "description": "Aylık liderlik tablosunda birinci ol."
+      },
+      "champion_six_months": {
+        "title": "Altı Aylık Şampiyon",
+        "description": "Altı aylık tablosunda birinci ol."
+      },
+      "champion_yearly": {
+        "title": "Yıllık Şampiyon",
+        "description": "Yıllık liderlik tablosunda birinci ol."
+      },
+      "tense_presentsimple": {
+        "title": "Geniş Zaman Ustası (Present Simple)",
+        "description": "Konuyu **%100** tamamla."
+      },
+      "tense_presentcontinuous": {
+        "title": "Şimdiki Zaman Ustası (Present Continuous)",
+        "description": "Konuyu **%100** tamamla."
+      },
+      "tense_presentperfect": {
+        "title": "Yakın Geçmiş Zaman Ustası (Present Perfect)",
+        "description": "Konuyu **%100** tamamla."
+      },
+      "tense_presentperfectcontinuous": {
+        "title": "Yakın Geçmişten Günümüze Süregelen Zaman Ustası (Present Perfect Continuous)",
+        "description": "Konuyu **%100** tamamla."
+      },
+      "tense_pastsimple": {
+        "title": "Di'li Geçmiş Zaman Ustası (Past Simple)",
+        "description": "Konuyu **%100** tamamla."
+      },
+      "tense_pastcontinuous": {
+        "title": "Geçmişte Devam Eden Zaman Ustası (Past Continuous)",
+        "description": "Konuyu **%100** tamamla."
+      },
+      "tense_pastperfect": {
+        "title": "Geçmişte Tamamlanmış Zaman Ustası (Past Perfect)",
+        "description": "Konuyu **%100** tamamla."
+      },
+      "tense_pastperfectcontinuous": {
+        "title": "Geçmişte Süreklilik Bildiren Zaman Ustası (Past Perfect Continuous)",
+        "description": "Konuyu **%100** tamamla."
+      },
+      "tense_futuresimple": {
+        "title": "Gelecek Zaman Ustası (Future Simple)",
+        "description": "Konuyu **%100** tamamla."
+      },
+      "tense_futurecontinuous": {
+        "title": "Gelecekte Devam Eden Zaman Ustası (Future Continuous)",
+        "description": "Konuyu **%100** tamamla."
+      },
+      "tense_futureperfect": {
+        "title": "Gelecekte Tamamlanmış Zaman Ustası (Future Perfect)",
+        "description": "Konuyu **%100** tamamla."
+      },
+      "tense_futureperfectcontinuous": {
+        "title": "Gelecekte Süreklilik Bildiren Zaman Ustası (Future Perfect Continuous)",
+        "description": "Konuyu **%100** tamamla."
+      },
+      "present_tenses_master": {
+        "title": "Present Ustası",
+        "description": "Present'teki **4 zaman** ile **Geniş Zaman & Şimdiki Zaman** konusunu **%100** tamamla."
+      },
+      "past_tenses_master": {
+        "title": "Past Ustası",
+        "description": "Past grubundaki 4 zamanı **%100** tamamla."
+      },
+      "future_tenses_master": {
+        "title": "Future Ustası",
+        "description": "Future grubundaki 4 zamanı **%100** tamamla."
+      },
+      "all_tenses_master": {
+        "title": "Zaman Haritası Ustası",
+        "description": "İngilizcedeki **12 zamanı** ve **Geniş Zaman & Şimdiki Zaman** konusunu **%100** tamamla."
+      },
+      "game_sentence-build": {
+        "title": "Cümle Kur Oyunu",
+        "description": "**Cümle Kur** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      },
+      "game_sentence-repair": {
+        "title": "Cümle Tamiri Oyunu",
+        "description": "**Cümle Tamiri** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      },
+      "game_tense-finder": {
+        "title": "Zaman Bulucu Oyunu",
+        "description": "**Zaman Bulucu** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      },
+      "game_tense-changer": {
+        "title": "Zaman Değiştirici Oyunu",
+        "description": "**Zaman Değiştirici** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      },
+      "game_error-hunt": {
+        "title": "Hata Avı Oyunu",
+        "description": "**Hata Avı** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      },
+      "game_meaning-choice": {
+        "title": "Anlam Seçimi Oyunu",
+        "description": "**Anlam Seçimi** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      },
+      "game_hangman": {
+        "title": "Adam Asmaca Oyunu",
+        "description": "**Adam Asmaca** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      },
+      "game_word-match": {
+        "title": "Kelime Eşleştir Oyunu",
+        "description": "**Kelime Eşleştir** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      },
+      "game_definition-find": {
+        "title": "Tanımdan Bul Oyunu",
+        "description": "**Tanımdan Bul** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      },
+      "game_picture-word": {
+        "title": "Resimden Kelime Oyunu",
+        "description": "**Resimden Kelime** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      },
+      "game_word-web": {
+        "title": "Kelime Ağı Oyunu",
+        "description": "**Kelime Ağı** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      },
+      "game_synonym-antonym": {
+        "title": "Eş mi, Zıt mı? Oyunu",
+        "description": "**Eş mi, Zıt mı?** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      },
+      "game_reading-headline": {
+        "title": "Başlık Bul Oyunu",
+        "description": "**Başlık Bul** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      },
+      "game_reading-detail": {
+        "title": "Metinden Bul Oyunu",
+        "description": "**Metinden Bul** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      },
+      "game_reading-verify": {
+        "title": "Doğru İfade Oyunu",
+        "description": "**Doğru İfade** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      },
+      "game_listening-catch": {
+        "title": "Dinle & Yakala Oyunu",
+        "description": "**Dinle & Yakala** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      },
+      "game_listening-scribe": {
+        "title": "Dinle & Yaz Oyunu",
+        "description": "**Dinle & Yaz** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      },
+      "game_listening-verify": {
+        "title": "Dinle & Doğrula Oyunu",
+        "description": "**Dinle & Doğrula** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      }
     }
   }
 }
