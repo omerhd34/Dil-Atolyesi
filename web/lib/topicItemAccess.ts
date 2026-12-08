@@ -15,7 +15,7 @@ import { computeDisplayedTopicProgress } from "@/lib/topicCardProgress";
 
 export { TOPIC_BATCH_INTERVAL };
 
-export const BYPASS_TOPIC_BATCH_LOCK = true;
+export const BYPASS_TOPIC_BATCH_LOCK = false;
 
 function getRegularTopicsForLevel(level: CefrLevel) {
   return dashboardTopics.filter(

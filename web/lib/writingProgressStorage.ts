@@ -1,5 +1,7 @@
 import type { WritingLevel } from "@/data/writings/types";
-import { awardPointsActivity } from "@/lib/points/award";
+import { awardPointsActivityAsync } from "@/lib/points/award";
+import { withMetricCorrectCount } from "@/lib/points/completionSourceKey";
+import { awardWritingLessonTime } from "@/lib/points/sectionStudyAward";
 
 const STORAGE_KEY = "eng_writing_progress_v1";
 const PASSED_EVENT = "writing-progress-changed";
@@ -49,16 +51,25 @@ export function readWritingProgress(): WritingProgressMap {
   return readRaw();
 }
 
+function tryAwardWritingChatComplete(sectionId: string): void {
+  if (!isWritingModelViewed(sectionId)) {
+    return;
+  }
+  awardWritingLessonTime(sectionId);
+}
+
 export function markWritingModelTranslationShown(sectionId: string): void {
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], modelTranslationShown: true };
   writeRaw(next);
+  tryAwardWritingChatComplete(sectionId);
 }
 
 export function markWritingModelListened(sectionId: string): void {
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], modelListened: true };
   writeRaw(next);
+  tryAwardWritingChatComplete(sectionId);
 }
 
 export function markWritingPracticeAllDone(sectionId: string): void {
@@ -81,10 +92,9 @@ export function markWritingPracticeDone(
     practiceDone: true,
   };
   writeRaw(next);
-  awardPointsActivity(
+  void awardPointsActivityAsync(
     "WRITING_PRACTICE",
-    `writing:practice:${sectionId}`,
-    correctCount,
+    withMetricCorrectCount(`writing:practice:${sectionId}`, correctCount),
   );
 }
 

@@ -1,5 +1,7 @@
 import type { ReadingLevel } from "@/data/readings/types";
-import { awardPointsActivity } from "@/lib/points/award";
+import { awardPointsActivityAsync } from "@/lib/points/award";
+import { withMetricCorrectCount } from "@/lib/points/completionSourceKey";
+import { awardReadingLessonTime } from "@/lib/points/sectionStudyAward";
 
 const STORAGE_KEY = "eng_reading_progress_v1";
 const PASSED_EVENT = "reading-progress-changed";
@@ -85,9 +87,13 @@ export function readReadingProgress(): ReadingProgressMap {
 
 export function markReadingListened(sectionId: string): void {
   const id = normalizeSectionId(sectionId);
+  if (isReadingListened(id)) {
+    return;
+  }
   const next = { ...readRaw() };
   next[id] = { ...next[id], listened: true };
   writeRaw(next);
+  awardReadingLessonTime(id);
 }
 
 export function markReadingPracticeDone(
@@ -101,10 +107,9 @@ export function markReadingPracticeDone(
   const next = { ...readRaw() };
   next[id] = { ...next[id], practiceDone: true };
   writeRaw(next);
-  awardPointsActivity(
+  void awardPointsActivityAsync(
     "READING_PRACTICE",
-    `reading:practice:${id}`,
-    correctCount,
+    withMetricCorrectCount(`reading:practice:${id}`, correctCount),
   );
 }
 
@@ -123,7 +128,10 @@ export function markReadingExamPassed(
     examPassed: true,
   };
   writeRaw(next);
-  awardPointsActivity("READING_EXAM", `reading:exam:${id}`, correctCount);
+  void awardPointsActivityAsync(
+    "READING_EXAM",
+    withMetricCorrectCount(`reading:exam:${id}`, correctCount),
+  );
 }
 
 export function isReadingExamPassed(sectionId: string): boolean {

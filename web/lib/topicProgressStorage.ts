@@ -5,6 +5,7 @@ import type { ExerciseCompleteOutcome } from "@/lib/exerciseCompleteOutcome";
 import { didPassExamScore } from "@/lib/examPassThreshold";
 import type { ExerciseSessionResult } from "@/hooks/useExerciseCompletionPoints";
 import { awardPointsActivityAsync } from "@/lib/points/award";
+import { withMetricCorrectCount } from "@/lib/points/completionSourceKey";
 import {
   clientStorageEvent,
   migrateLocalStorageKey,
@@ -216,6 +217,24 @@ export async function completeTopicExerciseTypeForPoints(
       completedTypes: Array.from(completed),
     },
   });
+
+  const sourceKey = withMetricCorrectCount(
+    `grammar:exercise-type:${topicId}:${type}`,
+    session.correct,
+  );
+  const result = await awardPointsActivityAsync(
+    "GRAMMAR_EXERCISE",
+    sourceKey,
+    undefined,
+    type,
+    { showXpOverlay: true },
+  );
+  if (result?.awarded && result.amount > 0) {
+    return { pointsEarned: result.amount };
+  }
+  if (result && !result.awarded) {
+    return { pointsAlreadyCounted: true };
+  }
   return {};
 }
 
@@ -255,23 +274,27 @@ export function getCompletedTopicExerciseTypes(
 
 export async function markTopicExamPassed(
   topicId: string,
+  examResult?: { correct: number; total: number },
 ): Promise<ExerciseCompleteOutcome> {
   const all = readAll();
   const current = all[topicId] ?? {};
-  if (current.examPassed) {
-    return { pointsAlreadyCounted: true };
+  const alreadyPassed = current.examPassed === true;
+  if (!alreadyPassed) {
+    writeAll({
+      ...all,
+      [topicId]: {
+        ...current,
+        examPassed: true,
+      },
+    });
   }
-  writeAll({
-    ...all,
-    [topicId]: {
-      ...current,
-      examPassed: true,
-    },
-  });
+
+  const correct = examResult?.correct ?? 0;
+
   if (isLevelExamTopicId(topicId)) {
     const result = await awardPointsActivityAsync(
       "GRAMMAR_LEVEL_EXAM",
-      `grammar:exam:${topicId}`,
+      withMetricCorrectCount(`grammar:level-exam:${topicId}`, correct),
     );
     if (result?.awarded && result.amount > 0) {
       return { pointsEarned: result.amount };
@@ -279,6 +302,18 @@ export async function markTopicExamPassed(
     if (result && !result.awarded) {
       return { pointsAlreadyCounted: true };
     }
+    return {};
+  }
+
+  const result = await awardPointsActivityAsync(
+    "GRAMMAR_TOPIC_EXAM",
+    withMetricCorrectCount(`grammar:topic-exam:${topicId}`, correct),
+  );
+  if (result?.awarded && result.amount > 0) {
+    return { pointsEarned: result.amount };
+  }
+  if (result && !result.awarded) {
+    return { pointsAlreadyCounted: true };
   }
   return {};
 }

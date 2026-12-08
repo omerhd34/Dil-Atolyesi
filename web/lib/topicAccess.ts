@@ -13,7 +13,7 @@ export const CEFR_LEVEL_ORDER: CefrLevel[] = [
   "C2",
 ];
 
-export const BYPASS_LEVEL_LOCK = true;
+export const BYPASS_LEVEL_LOCK = false;
 
 export const CEFR_LEVEL_BADGE_CLASS: Record<CefrLevel, string> = {
   A1: "bg-sky-500/15 text-sky-700 dark:bg-sky-400/30 dark:text-sky-200",

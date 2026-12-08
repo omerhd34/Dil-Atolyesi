@@ -6,7 +6,7 @@ import {
 import { isTenseTopicId } from "@/lib/grammar/tenseAccess";
 import { computeDisplayedTopicProgress } from "@/lib/topicCardProgress";
 
-export const BYPASS_TENSE_SEQUENCE_LOCK = true;
+export const BYPASS_TENSE_SEQUENCE_LOCK = false;
 
 export function getTenseDefinitionByTopicId(
   topicId: string,

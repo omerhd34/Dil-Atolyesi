@@ -1,5 +1,7 @@
 import type { ListeningLevel } from "@/data/listenings/types";
-import { awardPointsActivity } from "@/lib/points/award";
+import { awardPointsActivityAsync } from "@/lib/points/award";
+import { withMetricCorrectCount } from "@/lib/points/completionSourceKey";
+import { awardListeningLessonTime } from "@/lib/points/sectionStudyAward";
 
 const STORAGE_KEY = "eng_listening_progress_v1";
 const PASSED_EVENT = "listening-progress-changed";
@@ -47,9 +49,13 @@ export function readListeningProgress(): ListeningProgressMap {
 }
 
 export function markListeningListened(sectionId: string): void {
+  if (isListeningListened(sectionId)) {
+    return;
+  }
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], listened: true };
   writeRaw(next);
+  awardListeningLessonTime(sectionId);
 }
 
 export function markListeningPracticeDone(
@@ -62,10 +68,9 @@ export function markListeningPracticeDone(
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], practiceDone: true };
   writeRaw(next);
-  awardPointsActivity(
+  void awardPointsActivityAsync(
     "LISTENING_PRACTICE",
-    `listening:practice:${sectionId}`,
-    correctCount,
+    withMetricCorrectCount(`listening:practice:${sectionId}`, correctCount),
   );
 }
 

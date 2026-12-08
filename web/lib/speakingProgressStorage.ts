@@ -1,6 +1,8 @@
 import type { SpeakingLevel } from "@/data/speakings/types";
 import { getSpeakingSectionById } from "@/lib/speakingContent";
-import { awardPointsActivity } from "@/lib/points/award";
+import { awardPointsActivityAsync } from "@/lib/points/award";
+import { withMetricCorrectCount } from "@/lib/points/completionSourceKey";
+import { awardSpeakingLessonTime } from "@/lib/points/sectionStudyAward";
 
 const STORAGE_KEY = "eng_speaking_progress_v1";
 const PASSED_EVENT = "speaking-progress-changed";
@@ -59,16 +61,25 @@ export function readSpeakingProgress(): SpeakingProgressMap {
   return readRaw();
 }
 
+function tryAwardSpeakingChatComplete(sectionId: string): void {
+  if (!isSpeakingModelViewed(sectionId)) {
+    return;
+  }
+  awardSpeakingLessonTime(sectionId);
+}
+
 export function markSpeakingModelTranslationShown(sectionId: string): void {
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], modelTranslationShown: true };
   writeRaw(next);
+  tryAwardSpeakingChatComplete(sectionId);
 }
 
 export function markSpeakingModelListened(sectionId: string): void {
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], modelListened: true };
   writeRaw(next);
+  tryAwardSpeakingChatComplete(sectionId);
 }
 
 export function markSpeakingPracticeAllDone(sectionId: string): void {
@@ -91,10 +102,9 @@ export function markSpeakingPracticeDone(
     practiceDone: true,
   };
   writeRaw(next);
-  awardPointsActivity(
+  void awardPointsActivityAsync(
     "SPEAKING_PRACTICE",
-    `speaking:practice:${sectionId}`,
-    correctCount,
+    withMetricCorrectCount(`speaking:practice:${sectionId}`, correctCount),
   );
 }
 
@@ -191,6 +201,7 @@ export function markSpeakingLinePassed(
     ...(allSpoken ? { modelListened: true } : {}),
   };
   writeRaw(next);
+  tryAwardSpeakingChatComplete(sectionId);
 }
 
 /** @deprecated use markSpeakingLinePassed */

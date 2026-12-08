@@ -6,6 +6,8 @@ import {
 import type { ExerciseCompleteOutcome } from "@/lib/exerciseCompleteOutcome";
 import { didPassExamScore } from "@/lib/examPassThreshold";
 import type { ExerciseSessionResult } from "@/hooks/useExerciseCompletionPoints";
+import { awardPointsActivityAsync } from "@/lib/points/award";
+import { withMetricCorrectCount } from "@/lib/points/completionSourceKey";
 const STORAGE_SUFFIX = "vocabulary-exercise-progress";
 export const VOCABULARY_EXERCISE_PROGRESS_CHANGED_EVENT = clientStorageEvent(
   "vocabulary-exercise-progress-changed",
@@ -96,6 +98,23 @@ export async function markVocabularyExerciseTypeCompleted(
     [categoryId]: [...current, type],
   });
 
+  const sourceKey = withMetricCorrectCount(
+    `vocab:exercise-type:${categoryId}:${type}`,
+    session.correct,
+  );
+  const result = await awardPointsActivityAsync(
+    "VOCABULARY_CATEGORY_EXERCISE",
+    sourceKey,
+    undefined,
+    type,
+    { showXpOverlay: true },
+  );
+  if (result?.awarded && result.amount > 0) {
+    return { pointsEarned: result.amount };
+  }
+  if (result && !result.awarded) {
+    return { pointsAlreadyCounted: true };
+  }
   return {};
 }
 
