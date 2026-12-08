@@ -10,10 +10,15 @@ import { cn } from "@/lib/utils";
 
 type RankingsMeStripProps = {
   me: RankingsMeSummary;
+  totalPlayers: number;
   className?: string;
 };
 
-export function RankingsMeStrip({ me, className }: RankingsMeStripProps) {
+export function RankingsMeStrip({
+  me,
+  totalPlayers,
+  className,
+}: RankingsMeStripProps) {
   const t = useTranslations("Rankings");
   const userId = useAuthStore((state) => state.user?.id);
 
@@ -63,6 +68,7 @@ export function RankingsMeStrip({ me, className }: RankingsMeStripProps) {
             <RankingAvatar
               userId={userId}
               displayName={me.displayName}
+              avatarUrl={me.avatarUrl}
               className="size-12 ring-2 ring-amber-500/25 sm:size-14"
             />
           ) : null}
@@ -79,7 +85,9 @@ export function RankingsMeStrip({ me, className }: RankingsMeStripProps) {
             </p>
             {me.rank == null ? (
               <p className="mt-1 text-xs text-muted-foreground">
-                {t("meNoRank")}
+                {totalPlayers === 1 && me.score > 0
+                  ? t("meRankNeedsMorePlayers")
+                  : t("meNoRank")}
               </p>
             ) : null}
           </div>

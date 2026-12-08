@@ -1,6 +1,7 @@
 "use client";
 
-import { Avatar, AvatarFallback } from "@/components/ui/Avatar";
+import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/Avatar";
+import { useAuthAvatarSrc } from "@/hooks/useAuthAvatarSrc";
 import { cn } from "@/lib/utils";
 
 const AVATAR_PALETTES = [
@@ -30,21 +31,32 @@ function initials(displayName: string): string {
 type RankingAvatarProps = {
   userId: string;
   displayName: string;
+  avatarUrl?: string | null;
   className?: string;
 };
 
 export function RankingAvatar({
   userId,
   displayName,
+  avatarUrl = null,
   className,
 }: RankingAvatarProps) {
+  const src = useAuthAvatarSrc(avatarUrl);
+
   return (
     <Avatar
       className={cn(
-        "rounded-xl border border-(--glass-line) font-display text-sm font-bold",
+        "overflow-hidden rounded-xl border border-(--glass-line) font-display text-sm font-bold",
         className,
       )}
     >
+      {src ? (
+        <AvatarImage
+          src={src}
+          alt=""
+          className="size-full rounded-xl object-cover"
+        />
+      ) : null}
       <AvatarFallback
         className={cn("rounded-xl font-display", paletteClass(userId))}
       >

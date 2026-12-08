@@ -110,7 +110,9 @@ export function RankingsSection() {
             </div>
           </div>
 
-          {data?.me ? <RankingsMeStrip me={data.me} /> : null}
+          {data?.me && data.totalPlayers > 1 ? (
+            <RankingsMeStrip me={data.me} totalPlayers={data.totalPlayers} />
+          ) : null}
         </>
       )}
     </section>

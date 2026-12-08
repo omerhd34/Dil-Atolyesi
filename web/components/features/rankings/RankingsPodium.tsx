@@ -28,6 +28,10 @@ const PODIUM_SURFACE: Record<1 | 2 | 3, string> = {
 function PodiumCard({ entry, place }: PodiumSlotProps) {
   const t = useTranslations("Rankings");
 
+  if (entry.rank == null) {
+    return null;
+  }
+
   return (
     <article
       className={cn(
@@ -46,6 +50,7 @@ function PodiumCard({ entry, place }: PodiumSlotProps) {
       <RankingAvatar
         userId={entry.userId}
         displayName={entry.displayName}
+        avatarUrl={entry.avatarUrl}
         className="mb-3 size-14 sm:size-16"
       />
       <p className="w-full truncate font-display text-lg font-bold">

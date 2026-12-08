@@ -1,18 +1,15 @@
 import "server-only";
 import {
+  MIN_PLAYERS_FOR_LEADERBOARD_RANK,
   RANKING_LIST_LIMIT,
   type RankingPeriodId,
 } from "@/lib/rankings/constants";
 import { playerLevelFromTotalXp } from "@/lib/rankings/playerLevel";
-import { istanbulParts } from "@/lib/gamification/rules";
 import { resolveUserDisplayName } from "@/lib/resolveUserDisplayName";
-import { getStartOfDayInTimeZone } from "@/lib/server/date";
+import { buildPublicAvatarUrl } from "@/lib/server/auth/publicUser";
 import { getPrisma } from "@/lib/server/prisma";
-import {
-  getStartOfDayForPoints,
-  getStartOfMonthInTimeZone,
-  getStartOfWeekInTimeZone,
-} from "@/lib/server/points/periods";
+import { periodPointsSince } from "@/lib/server/rankings/periodSince";
+import { getStartOfDayForPoints } from "@/lib/server/points/periods";
 
 import type {
   RankingListEntry,
@@ -27,7 +24,22 @@ const userPublicSelect = {
   email: true,
   name: true,
   username: true,
+  avatarMimeType: true,
+  updatedAt: true,
 } as const;
+
+type RankingUserRow = {
+  id: string;
+  email: string;
+  name: string | null;
+  username: string | null;
+  avatarMimeType: string | null;
+  updatedAt: Date;
+};
+
+function avatarUrlForUser(user: RankingUserRow): string | null {
+  return buildPublicAvatarUrl(user.id, user.updatedAt, user.avatarMimeType);
+}
 
 async function loadTotalPointsByUser(
   userIds: string[],
@@ -40,40 +52,6 @@ async function loadTotalPointsByUser(
     _sum: { amount: true },
   });
   return new Map(grouped.map((row) => [row.userId, row._sum.amount ?? 0]));
-}
-
-function periodPointsSince(period: RankingPeriodId): Date | undefined {
-  const now = new Date();
-  if (period === "today") {
-    return getStartOfDayForPoints(now);
-  }
-  if (period === "week") {
-    return getStartOfWeekInTimeZone(now);
-  }
-  if (period === "month") {
-    return getStartOfMonthInTimeZone(now);
-  }
-  if (period === "threeMonths") {
-    return monthWindowStartFromDayKey(istanbulParts(now).dayKey, 3);
-  }
-  if (period === "sixMonths") {
-    return monthWindowStartFromDayKey(istanbulParts(now).dayKey, 6);
-  }
-  if (period === "year") {
-    return monthWindowStartFromDayKey(istanbulParts(now).dayKey, 12);
-  }
-  return undefined;
-}
-
-function monthWindowStartFromDayKey(dayKey: string, monthCount: number): Date {
-  const startKey = calendarMonthWindowStartDayKey(dayKey, monthCount);
-  const [yearStr, monthStr, dayStr] = startKey.split("-");
-  const year = Number(yearStr);
-  const month = Number(monthStr);
-  const day = Number(dayStr);
-  return getStartOfDayInTimeZone(
-    new Date(Date.UTC(year, month - 1, day, 12, 0, 0)),
-  );
 }
 
 async function scoreMapGeneral(
@@ -112,21 +90,6 @@ async function viewerPointsForPeriod(
   return result._sum.amount ?? 0;
 }
 
-function calendarMonthWindowStartDayKey(
-  dayKey: string,
-  monthCount: number,
-): string {
-  const [yearStr, monthStr] = dayKey.split("-");
-  let year = Number(yearStr);
-  let month = Number(monthStr);
-  month -= monthCount - 1;
-  while (month < 1) {
-    month += 12;
-    year -= 1;
-  }
-  return `${year}-${String(month).padStart(2, "0")}-01`;
-}
-
 function sortScores(scores: Map<string, number>): Array<[string, number]> {
   return [...scores.entries()]
     .filter(([, score]) => score > 0)
@@ -137,8 +100,9 @@ function resolveMeRank(
   sorted: Array<[string, number]>,
   index: number,
   viewerPeriodScore: number,
+  ranksVisible: boolean,
 ): number | null {
-  if (sorted.length === 0) {
+  if (!ranksVisible || sorted.length === 0) {
     return null;
   }
   if (index >= 0) {
@@ -154,19 +118,22 @@ function buildMeSummary(
   sorted: Array<[string, number]>,
   viewerId: string,
   displayName: string,
+  avatarUrl: string | null,
   level: number,
   totalXp: number,
   viewerPeriodScore: number,
+  ranksVisible: boolean,
 ): RankingsMeSummary {
   const index = sorted.findIndex(([id]) => id === viewerId);
   const score = index >= 0 ? sorted[index][1] : viewerPeriodScore;
-  const rank = resolveMeRank(sorted, index, viewerPeriodScore);
+  const rank = resolveMeRank(sorted, index, viewerPeriodScore, ranksVisible);
 
   if (index <= 0) {
     return {
       rank,
       score,
       displayName,
+      avatarUrl,
       level,
       totalXp,
       gapToPass:
@@ -183,6 +150,7 @@ function buildMeSummary(
     rank,
     score,
     displayName,
+    avatarUrl,
     level,
     totalXp,
     gapToPass: gap,
@@ -200,6 +168,7 @@ export async function getRankingsForUser(
 
   const sorted = sortScores(scores);
   const totalPlayers = sorted.length;
+  const ranksVisible = totalPlayers >= MIN_PLAYERS_FOR_LEADERBOARD_RANK;
   const topPairs = sorted.slice(0, RANKING_LIST_LIMIT);
   const topUserIds = topPairs.map(([id]) => id);
 
@@ -214,9 +183,10 @@ export async function getRankingsForUser(
     const user = userById.get(userId);
     const totalXp = pointsByUser.get(userId) ?? 0;
     return {
-      rank: index + 1,
+      rank: ranksVisible ? index + 1 : null,
       userId,
       displayName: user ? resolveUserDisplayName(user) : userId.slice(0, 8),
+      avatarUrl: user ? avatarUrlForUser(user) : null,
       level: playerLevelFromTotalXp(totalXp),
       totalXp,
       score,
@@ -238,9 +208,11 @@ export async function getRankingsForUser(
       sorted,
       viewerId,
       displayName,
+      avatarUrlForUser(viewer),
       level,
       viewerTotalPoints,
       viewerPeriodScore,
+      ranksVisible,
     );
 
     const viewerIndex = sorted.findIndex(([id]) => id === viewerId);

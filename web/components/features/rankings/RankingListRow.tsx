@@ -21,13 +21,14 @@ type RankingListRowProps = {
 export function RankingListRow({ entry }: RankingListRowProps) {
   const t = useTranslations("Rankings");
   const titleKey = rankingTitleKey(entry.level);
-  const topThree = entry.rank <= 3;
+  const rank = entry.rank;
+  const topThree = rank != null && rank <= 3;
 
   return (
     <li
       className={cn(
         "flex items-center gap-3 rounded-2xl border border-(--glass-line) bg-(--glass-2)/35 px-3 py-3 sm:gap-4 sm:px-4",
-        topThree && RANK_RING[entry.rank],
+        topThree && rank != null && RANK_RING[rank],
       )}
     >
       <div
@@ -37,14 +38,23 @@ export function RankingListRow({ entry }: RankingListRowProps) {
             ? "border-amber-500/40 bg-amber-500/10 text-amber-900 dark:text-amber-100"
             : "border-border/70 bg-muted/30 text-muted-foreground",
         )}
-        aria-label={t("rankLabel", { rank: entry.rank })}
+        aria-label={
+          rank != null ? t("rankLabel", { rank }) : t("rankHiddenAria")
+        }
       >
-        {topThree ? <Crown className="size-4" aria-hidden /> : entry.rank}
+        {topThree ? (
+          <Crown className="size-4" aria-hidden />
+        ) : rank != null ? (
+          rank
+        ) : (
+          <span aria-hidden>—</span>
+        )}
       </div>
 
       <RankingAvatar
         userId={entry.userId}
         displayName={entry.displayName}
+        avatarUrl={entry.avatarUrl}
         className="size-11 sm:size-12"
       />
 
