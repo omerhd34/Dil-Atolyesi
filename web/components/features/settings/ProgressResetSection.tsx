@@ -88,38 +88,49 @@ export function ProgressResetSection() {
         ))}
       </ul>
 
-      {pendingScope ? (
-        <div
-          role="alertdialog"
-          aria-labelledby="progress-reset-confirm-title"
-          aria-describedby="progress-reset-confirm-body"
-          className="rounded-2xl border border-amber-500/35 bg-amber-500/10 px-4 py-4"
-        >
-          <p
-            id="progress-reset-confirm-title"
-            className="text-sm font-medium text-amber-950 dark:text-amber-100"
-          >
-            {t("progressResetConfirmTitle")}
-          </p>
-          <p
-            id="progress-reset-confirm-body"
-            className="mt-1 text-xs text-amber-900/90 dark:text-amber-200/90"
-          >
-            {t(`progressResetScope.${pendingScope}.confirm`)}
-          </p>
-          <div className="mt-3 flex flex-wrap gap-2">
+      {error && !pendingScope ? (
+        <p className="text-sm text-destructive" role="alert">
+          {t("progressResetError")}
+        </p>
+      ) : null}
+
+      <Dialog
+        open={pendingScope !== null}
+        onOpenChange={(open) => {
+          if (!open) {
+            setPendingScope(null);
+            setError(false);
+          }
+        }}
+      >
+        <DialogContent className="sm:max-w-md">
+          <DialogHeader>
+            <DialogTitle>{t("progressResetConfirmTitle")}</DialogTitle>
+            <DialogDescription>
+              {pendingScope
+                ? t(`progressResetScope.${pendingScope}.confirm`)
+                : null}
+            </DialogDescription>
+          </DialogHeader>
+          {error ? (
+            <p className="text-sm text-destructive" role="alert">
+              {t("progressResetError")}
+            </p>
+          ) : null}
+          <DialogFooter className="gap-2 sm:gap-2">
             <Button
               type="button"
-              size="sm"
               variant="outline"
               disabled={isLoading}
-              onClick={() => setPendingScope(null)}
+              onClick={() => {
+                setPendingScope(null);
+                setError(false);
+              }}
             >
               {t("progressResetCancel")}
             </Button>
             <Button
               type="button"
-              size="sm"
               disabled={isLoading}
               onClick={() => {
                 void handleConfirm();
@@ -127,15 +138,9 @@ export function ProgressResetSection() {
             >
               {t("progressResetConfirm")}
             </Button>
-          </div>
-        </div>
-      ) : null}
-
-      {error ? (
-        <p className="text-sm text-destructive" role="alert">
-          {t("progressResetError")}
-        </p>
-      ) : null}
+          </DialogFooter>
+        </DialogContent>
+      </Dialog>
 
       <Dialog
         open={doneScope !== null}

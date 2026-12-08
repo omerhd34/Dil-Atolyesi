@@ -622,10 +622,10 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
         const { useStreakStore } = await import("@/store/streakStore");
         void useStreakStore.getState().fetchStreak({ force: true });
       }
-      if (data.pointsDeleted > 0) {
-        const { usePointsStore } = await import("@/store/pointsStore");
-        void usePointsStore.getState().fetchPoints({ force: true });
-      }
+      const { usePointsStore } = await import("@/store/pointsStore");
+      void usePointsStore.getState().fetchPoints({ force: true });
+      const { useNrgStore } = await import("@/store/nrgStore");
+      void useNrgStore.getState().fetchState();
       return data;
     } finally {
       set({ isResettingProgress: false });

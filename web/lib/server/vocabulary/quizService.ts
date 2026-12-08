@@ -2,6 +2,7 @@ import type { VocabularyWord } from "@/data/vocabulary";
 import { getVocabularyWordById, vocabularyCategories } from "@/data/vocabulary";
 import { AppError } from "@/lib/server/AppError";
 import { getPrisma } from "@/lib/server/prisma";
+import { withMetricCorrectCount } from "@/lib/points/completionSourceKey";
 import { awardPoints } from "@/lib/server/points/service";
 import { releaseLearnSelections } from "@/lib/server/vocabulary/service";
 import {
@@ -276,17 +277,11 @@ export async function answerVocabularyQuizQuestion(
     newlyKnown = false;
     status = "LEARNING";
 
-    if (newlyPassedType) {
-      const xpResult = await awardPoints(
-        userId,
-        "VOCABULARY_QUIZ_ANSWER",
-        `vocab:quiz:${wordId}:${quizType}`,
-        1,
-      );
-      if (xpResult.awarded) {
-        xpAwarded = xpResult.amount;
-      }
-    }
+    await awardPoints(
+      userId,
+      "VOCABULARY_CORRECT_ANSWER",
+      `vocab:answer:${wordId}:${quizType}`,
+    );
 
     await prisma.userVocabularyWord.update({
       where: { id: existing.id },
@@ -301,6 +296,25 @@ export async function answerVocabularyQuizQuestion(
   }
 
   const quiz = await getVocabularyQuizForUser(userId);
+
+  if (quiz.dueCount === 0 && quiz.words.length > 0) {
+    const batchKey = `vocab:quiz-complete:${quiz.words
+      .map((word) => word.id)
+      .sort()
+      .join(",")}`.slice(0, 191);
+    const totalCorrectTypes = quiz.words.reduce((sum, word) => {
+      const passedTypes = Object.values(word.passed).filter(Boolean).length;
+      return sum + passedTypes;
+    }, 0);
+    const xpResult = await awardPoints(
+      userId,
+      "VOCABULARY_QUIZ_COMPLETE",
+      withMetricCorrectCount(batchKey, totalCorrectTypes),
+    );
+    if (xpResult.awarded) {
+      xpAwarded = xpResult.amount;
+    }
+  }
 
   return {
     correct,
@@ -353,7 +367,18 @@ export async function completeVocabularyQuiz(
   });
   await releaseLearnSelections(userId, rows.length);
 
+  const batchKey = `vocab:quiz-complete:${uniqueIds.sort().join(",")}`.slice(
+    0,
+    191,
+  );
+  const xpResult = await awardPoints(
+    userId,
+    "VOCABULARY_QUIZ_COMPLETE",
+    withMetricCorrectCount(batchKey, uniqueIds.length * 4),
+  );
+
   return {
     knownCount: rows.length,
+    ...(xpResult.awarded ? { xpAwarded: xpResult.amount } : {}),
   };
 }

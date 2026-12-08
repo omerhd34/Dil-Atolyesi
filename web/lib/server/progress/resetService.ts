@@ -1,3 +1,4 @@
+import { NRG, istanbulParts } from "@/lib/gamification/rules";
 import { deletePointsForUser } from "@/lib/server/points/service";
 import { getPrisma } from "@/lib/server/prisma";
 import type { ProgressResetScope } from "@/validators/progress.schema";
@@ -61,6 +62,41 @@ async function resetTopics(userId: string): Promise<{
   };
 }
 
+async function resetGamificationEconomy(userId: string): Promise<void> {
+  const prisma = getPrisma();
+  const { dayKey } = istanbulParts(new Date());
+
+  await prisma.xpEvent.deleteMany({ where: { userId } });
+  await prisma.coinEvent.deleteMany({ where: { userId } });
+
+  await prisma.gamificationProfile.upsert({
+    where: { userId },
+    create: {
+      userId,
+      dayKey,
+      nrg: NRG.MAX,
+      xp: 0,
+      coins: 0,
+      pendingCollects: 0,
+      activeSeconds: 0,
+      collectsToday: 0,
+      dailyTasks: "",
+      activityTypes: "",
+    },
+    update: {
+      dayKey,
+      nrg: NRG.MAX,
+      xp: 0,
+      coins: 0,
+      pendingCollects: 0,
+      activeSeconds: 0,
+      collectsToday: 0,
+      dailyTasks: "",
+      activityTypes: "",
+    },
+  });
+}
+
 export async function resetUserProgress(
   userId: string,
   scope: ProgressResetScope,
@@ -69,7 +105,6 @@ export async function resetUserProgress(
   let topicProgressDeleted = 0;
   let streakReset = false;
   let pointsDeleted = 0;
-  const prisma = getPrisma();
 
   if (scope === "vocabulary" || scope === "all") {
     vocabularyDeleted = await resetVocabulary(userId);
@@ -81,10 +116,8 @@ export async function resetUserProgress(
     streakReset = topics.streakReset;
   }
 
-  if (scope === "all") {
-    pointsDeleted = await deletePointsForUser(userId);
-    await prisma.coinEvent.deleteMany({ where: { userId } });
-  }
+  pointsDeleted = await deletePointsForUser(userId);
+  await resetGamificationEconomy(userId);
 
   return {
     scope,

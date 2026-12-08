@@ -11,6 +11,17 @@ export const publicUserSelect = {
   passwordHash: true,
 } as const;
 
+export function buildPublicAvatarUrl(
+  userId: string,
+  updatedAt: Date,
+  avatarMimeType: string | null,
+): string | null {
+  if (!avatarMimeType) {
+    return null;
+  }
+  return `/users/${userId}/avatar?v=${updatedAt.getTime()}`;
+}
+
 export type PublicAuthUser = {
   id: string;
   email: string;
@@ -43,9 +54,11 @@ export function toPublicUser(user: {
     phone: user.phone,
     emailVerifiedAt: user.emailVerifiedAt?.toISOString() ?? null,
     createdAt: user.createdAt.toISOString(),
-    avatarUrl: user.avatarMimeType
-      ? `/auth/me/avatar?v=${user.updatedAt.getTime()}`
-      : null,
+    avatarUrl: buildPublicAvatarUrl(
+      user.id,
+      user.updatedAt,
+      user.avatarMimeType,
+    ),
     hasPassword: user.passwordHash !== null,
   };
 }
