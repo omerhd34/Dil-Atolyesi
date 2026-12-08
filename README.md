@@ -181,9 +181,9 @@ Hata durumunda `success: false` ve `error` mesajı döner. Korunan uçlar geçer
 | `POST`            | `/vocabulary/quiz/complete` | Sınavı tamamlama                                                                           |
 | `POST` / `DELETE` | `/vocabulary/study-timer`   | Çalışma zamanlayıcısı                                                                      |
 | `GET`             | `/streak`                   | Günlük seri okuma (kayıt sunucuda: çalışma puanları + kelime zamanlayıcısı; oyunlar hariç) |
-| `GET`             | `/energy`                   | NRG(enerji), Coin ve günlük cevap sayısı                                                   |
-| `POST`            | `/energy/spend`             | Cevap başına 1 NRG(enerji) harcama                                                         |
-| `POST`            | `/energy/refill`            | Coin ile NRG(enerji)'yi doldurma                                                           |
+| `GET`             | `/energy`                   | Güç (Power), Coin ve günlük cevap sayısı                                                   |
+| `POST`            | `/energy/spend`             | Cevap başına 1 güç harcama                                                                 |
+| `POST`            | `/energy/refill`            | Coin ile gücü doldurma                                                                     |
 | `POST`            | `/progress/reset`           | Öğrenim ilerlemesini sıfırlama                                                             |
 
 ### Diğer
