@@ -2,13 +2,12 @@
 
 import { useTranslations } from "next-intl";
 import { Award } from "lucide-react";
-import { Skeleton } from "@/components/ui/skeleton";
 import { usePointsQuery } from "@/hooks/usePointsQuery";
 import { cn } from "@/lib/utils";
 
 export function TotalPointsPill({ className }: { className?: string }) {
   const t = useTranslations("Dashboard");
-  const { data, isLoading, isError } = usePointsQuery();
+  const { data, isError } = usePointsQuery();
 
   if (isError) {
     return null;
@@ -27,7 +26,7 @@ export function TotalPointsPill({ className }: { className?: string }) {
       aria-label={`${t("workshopTotalPointsTitle")}: ${total}`}
     >
       <Award className="size-4" aria-hidden />
-      {isLoading && !data ? <Skeleton className="h-4 w-6 rounded-sm" /> : total}
+      {total}
     </button>
   );
 }

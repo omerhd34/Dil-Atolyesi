@@ -2,7 +2,6 @@
 
 import { useTranslations } from "next-intl";
 import { Coins, Zap } from "lucide-react";
-import { Skeleton } from "@/components/ui/skeleton";
 import { cn } from "@/lib/utils";
 import { useAuthStore } from "@/store/authStore";
 import { useNrgStore } from "@/store/nrgStore";
@@ -57,7 +56,7 @@ export function NrgPills({ className, onClick }: NrgPillsProps) {
         onClick={loading ? undefined : onClick}
       >
         <Zap className="size-4" aria-hidden />
-        {loading ? <Skeleton className="h-4 w-6 rounded-sm" /> : data.nrg}
+        {data?.nrg ?? 0}
       </button>
       <button
         type="button"
@@ -78,7 +77,7 @@ export function NrgPills({ className, onClick }: NrgPillsProps) {
         onClick={loading ? undefined : onClick}
       >
         <Coins className="size-4" aria-hidden />
-        {loading ? <Skeleton className="h-4 w-6 rounded-sm" /> : data.coins}
+        {data?.coins ?? 0}
       </button>
     </>
   );
