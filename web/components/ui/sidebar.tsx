@@ -28,7 +28,7 @@ import {
   SIDEBAR_COOKIE_MAX_AGE,
   SIDEBAR_COOKIE_NAME,
 } from "@/lib/sidebarPreference";
-const SIDEBAR_WIDTH = "17rem";
+const SIDEBAR_WIDTH = "18rem";
 const SIDEBAR_WIDTH_MOBILE = "18rem";
 const SIDEBAR_WIDTH_ICON = "5.25rem";
 const SIDEBAR_KEYBOARD_SHORTCUT = "b";

@@ -104,8 +104,11 @@ export function AppSidebar() {
   );
 
   const homeLinks = primaryNavLinks.filter((item) => item.labelKey === "home");
-  const practiceNavOrder = ["games", "rankings", "achievements"] as const;
-  const practiceLinks = practiceNavOrder
+  const practiceLinks = primaryNavLinks.filter(
+    (item) => item.labelKey === "games",
+  );
+  const progressNavOrder = ["rankings", "achievements"] as const;
+  const progressLinks = progressNavOrder
     .map((labelKey) =>
       primaryNavLinks.find((item) => item.labelKey === labelKey),
     )
@@ -158,6 +161,12 @@ export function AppSidebar() {
               <p className={groupLabelClassName}>{t("groupPractice")}</p>
               <SidebarMenu className="gap-1">
                 {practiceLinks.map((item) => renderNavEntry(item))}
+              </SidebarMenu>
+
+              <SidebarSeparator className="mx-0 my-2 bg-(--glass-line) group-data-[collapsible=icon]:mx-1" />
+              <p className={groupLabelClassName}>{t("groupProgress")}</p>
+              <SidebarMenu className="gap-1">
+                {progressLinks.map((item) => renderNavEntry(item))}
               </SidebarMenu>
 
               <SidebarSeparator className="mx-0 my-2 bg-(--glass-line) group-data-[collapsible=icon]:mx-1" />
