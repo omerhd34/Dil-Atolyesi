@@ -1,12 +1,10 @@
 import { handleRouteError, jsonSuccess } from "@/lib/server/apiResponse";
 import { getAccessTokenPayload } from "@/lib/server/auth/request";
-import { ensureAppSchema } from "@/lib/server/ensureAppSchema";
 import { getPrisma } from "@/lib/server/prisma";
 import { updateNotificationPreferencesSchema } from "@/validators/notifications.schema";
 
 export async function GET(request: Request) {
   try {
-    await ensureAppSchema();
     const payload = getAccessTokenPayload(request);
     const user = await getPrisma().user.findUnique({
       where: { id: payload.sub },
@@ -28,7 +26,6 @@ export async function GET(request: Request) {
 
 export async function PUT(request: Request) {
   try {
-    await ensureAppSchema();
     const payload = getAccessTokenPayload(request);
     const input = updateNotificationPreferencesSchema.parse(
       await request.json(),
