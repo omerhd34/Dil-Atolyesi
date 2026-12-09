@@ -3,7 +3,7 @@
 
 import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeft, Award, CheckCircle2 } from "lucide-react";
+import { ArrowLeft, Award, CheckCircle2, Play, RotateCcw } from "lucide-react";
 import { PointsOnceEarnedHint } from "@/components/features/points/PointsOnceEarnedHint";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/Button";
@@ -147,6 +147,7 @@ export function TopicExamView({
     multipleChoice.length,
   ]);
   const [ready, setReady] = useState(false);
+  const [quizStarted, setQuizStarted] = useState(false);
   const [draft, setDraft] = useState<TopicExamDraft>(emptyTopicExamDraft());
   const [examPointsEarned, setExamPointsEarned] = useState<number | null>(null);
   const [examPointsAlreadyCounted, setExamPointsAlreadyCounted] =
@@ -374,6 +375,7 @@ export function TopicExamView({
     freshListeningOrderRef.current = null;
     freshErrorCorrectionOrderRef.current = null;
     freshMultipleChoiceOrderRef.current = null;
+    setQuizStarted(false);
   }, [topicId]);
 
   useEffect(() => {
@@ -820,6 +822,66 @@ export function TopicExamView({
 
   const activePart = resolvedActivePart;
   const partDraft = draft.parts[activePart];
+  const sessionInProgress = quizPartSessionStarted(activePart, partDraft);
+  const quizQuestionTotal = isListeningQuiz
+    ? listeningQuiz.length
+    : isErrorCorrectionQuiz
+      ? errorCorrectionQuiz.length
+      : isMixedQuiz
+        ? mixedQuiz.length
+        : activePart === "fill_blank"
+          ? fillBlanks.length
+          : activePart === "crossword"
+            ? totalCrosswordClueCount(crosswords)
+            : multipleChoice.length;
+
+  if (!showPicker && !quizStarted) {
+    return (
+      <div className="workshop-card mx-auto max-w-lg space-y-4 text-center">
+        <span className="mx-auto inline-flex size-12 items-center justify-center rounded-full bg-sky-500/15 text-sky-700 dark:bg-sky-400/15 dark:text-sky-300">
+          <Play className="size-5" aria-hidden />
+        </span>
+        <h2 className="section-title">{t("quizStartTitle")}</h2>
+        <p className="page-subtitle mt-0">
+          <LessonBoldText
+            text={quizIntro ?? t("quizSingleIntro", examPassCopy)}
+          />
+        </p>
+        <p className="text-sm font-medium text-muted-foreground">
+          {t("questionCount", { count: quizQuestionTotal })}
+        </p>
+        {allPassed && !sessionInProgress ? (
+          <p className="text-sm text-emerald-700 dark:text-emerald-300">
+            {t("typeCompletedDesc")}
+          </p>
+        ) : null}
+        <div className="flex flex-wrap items-center justify-center gap-2">
+          <Button type="button" onClick={() => setQuizStarted(true)}>
+            <Play className="size-4" aria-hidden />
+            {sessionInProgress
+              ? t("quizResume")
+              : allPassed
+                ? t("retry")
+                : t("quizStart")}
+          </Button>
+          {sessionInProgress ? (
+            <Button
+              type="button"
+              variant="outline"
+              onClick={() => {
+                clearPartPass(activePart);
+                setPartOutcome(null);
+                setQuizStarted(true);
+              }}
+            >
+              <RotateCcw className="size-4" aria-hidden />
+              {t("restart")}
+            </Button>
+          ) : null}
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="space-y-4">
