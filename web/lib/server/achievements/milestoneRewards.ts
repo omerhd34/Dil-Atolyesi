@@ -32,12 +32,7 @@ export async function syncAchievementMilestoneRewards(
         }
 
         const sourceKey = `achievement:milestone:${def.id}:${milestone.target}`;
-        await awardPointsWithFixedAmount(
-          userId,
-          "ACHIEVEMENT_MILESTONE",
-          sourceKey,
-          milestone.rewardXp,
-        );
+        await awardMilestone(userId, sourceKey, milestone.rewardXp);
       }
       continue;
     }
@@ -51,11 +46,24 @@ export async function syncAchievementMilestoneRewards(
     }
 
     const sourceKey = `achievement:complete:${def.id}`;
+    await awardMilestone(userId, sourceKey, def.rewardXp);
+  }
+}
+
+async function awardMilestone(
+  userId: string,
+  sourceKey: string,
+  rewardXp: number,
+): Promise<void> {
+  try {
     await awardPointsWithFixedAmount(
       userId,
       "ACHIEVEMENT_MILESTONE",
       sourceKey,
-      def.rewardXp,
+      rewardXp,
     );
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    console.error("Achievement reward sync failed:", sourceKey, message);
   }
 }

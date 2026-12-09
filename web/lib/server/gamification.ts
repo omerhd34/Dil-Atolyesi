@@ -20,18 +20,25 @@ const csv = (s: string) => (s ? s.split(",") : []);
 
 async function loadProfile(tx: Tx, userId: string) {
   const { dayKey } = istanbulParts(new Date());
-  let p = await tx.gamificationProfile.upsert({
+  const existing = await tx.gamificationProfile.findUnique({
     where: { userId },
-    create: { userId, dayKey, nrg: NRG.START },
-    update: {},
   });
-  if (p.dayKey !== dayKey) {
-    p = await tx.gamificationProfile.update({
+  if (!existing) {
+    const user = await tx.user.findUnique({
+      where: { id: userId },
+      select: { nrg: true },
+    });
+    return tx.gamificationProfile.create({
+      data: { userId, dayKey, nrg: user?.nrg ?? NRG.START },
+    });
+  }
+  if (existing.dayKey !== dayKey) {
+    return tx.gamificationProfile.update({
       where: { userId },
       data: { dayKey, collectsToday: 0, dailyTasks: "", activityTypes: "" },
     });
   }
-  return p;
+  return existing;
 }
 
 async function tokenBalance(tx: Tx, userId: string) {
