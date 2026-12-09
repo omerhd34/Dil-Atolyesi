@@ -16,11 +16,14 @@ import { Button } from "@/components/ui/Button";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { CardFooter } from "@/components/ui/Card";
 import { EnglishUiHint } from "@/components/ui/EnglishUiHint";
+import { getDashboardTopicById } from "@/data/grammar/dashboardTopics";
+import { usePassedLevelExams } from "@/hooks/usePassedLevelExams";
 import { useTopicItemAccessVersion } from "@/hooks/useTopicItemAccessVersion";
 import { useTopicProgress } from "@/hooks/useTopicProgress";
 import { tenseEnglishSpeakText } from "@/lib/grammar/tenseBilingualLabels";
-import { canAccessTenseInGroupSequence } from "@/lib/grammar/tenseSequenceAccess";
 import { TENSE_PROGRESS_RING_COLOR } from "@/lib/grammar/tenseTopicPresentation";
+import { canAccessLevel } from "@/lib/topicAccess";
+import { canAccessGrammarTopicOrExam } from "@/lib/topicItemAccess";
 import { cn } from "@/lib/utils";
 
 type TenseHubCardProps = {
@@ -36,7 +39,12 @@ export function TenseHubCard({
   const t = useTranslations("GrammarTenses");
   const tDashboard = useTranslations("Dashboard");
   useTopicItemAccessVersion();
-  const locked = !canAccessTenseInGroupSequence(tense.topicId);
+  const passedExams = usePassedLevelExams();
+  const curriculumTopic = getDashboardTopicById(tense.topicId);
+  const levelUnlocked = curriculumTopic
+    ? canAccessLevel(curriculumTopic.level, passedExams)
+    : false;
+  const locked = !levelUnlocked || !canAccessGrammarTopicOrExam(tense.topicId);
   const progress = Math.min(100, Math.max(0, useTopicProgress(tense.topicId)));
   const title = t(tense.titleKey);
   const subtitle = t(tense.subtitleKey);
