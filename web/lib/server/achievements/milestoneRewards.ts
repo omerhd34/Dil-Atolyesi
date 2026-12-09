@@ -5,6 +5,7 @@ import { isCompetitionLeaderboardActive } from "@/lib/achievements/competitionEl
 import type { AchievementMetricKind } from "@/lib/achievements/types";
 import { loadAchievementMetrics } from "@/lib/server/achievements/metrics";
 import { progressForMetric } from "@/lib/server/achievements/progressForMetric";
+import { ensureAppSchema } from "@/lib/server/ensureAppSchema";
 import { awardPointsWithFixedAmount } from "@/lib/server/points/service";
 
 function isServerTrackedMetric(metric: AchievementMetricKind): boolean {
@@ -14,6 +15,7 @@ function isServerTrackedMetric(metric: AchievementMetricKind): boolean {
 export async function syncAchievementMilestoneRewards(
   userId: string,
 ): Promise<void> {
+  await ensureAppSchema();
   const metrics = await loadAchievementMetrics(userId);
 
   for (const def of ACHIEVEMENT_DEFINITIONS) {

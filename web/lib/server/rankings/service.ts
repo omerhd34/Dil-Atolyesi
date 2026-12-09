@@ -7,6 +7,7 @@ import {
 import { playerLevelFromTotalXp } from "@/lib/rankings/playerLevel";
 import { resolveUserDisplayName } from "@/lib/resolveUserDisplayName";
 import { buildPublicAvatarUrl } from "@/lib/server/auth/publicUser";
+import { ensureAppSchema } from "@/lib/server/ensureAppSchema";
 import { getPrisma } from "@/lib/server/prisma";
 import { periodPointsSince } from "@/lib/server/rankings/periodSince";
 import { getStartOfDayForPoints } from "@/lib/server/points/periods";
@@ -162,6 +163,7 @@ export async function getRankingsForUser(
   viewerId: string,
   period: RankingPeriodId,
 ): Promise<RankingsPayload> {
+  await ensureAppSchema();
   const prisma = await getPrisma();
 
   const scores = await scoreMapGeneral(period);

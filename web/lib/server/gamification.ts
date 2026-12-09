@@ -1,6 +1,7 @@
 import "server-only";
 import { randomUUID } from "node:crypto";
 import type { Prisma } from "@prisma/client";
+import { ensureAppSchema } from "@/lib/server/ensureAppSchema";
 import { getPrisma } from "@/lib/server/prisma";
 import {
   ACTIVITY_GOAL,
@@ -93,6 +94,7 @@ async function addXp(
 }
 
 export async function getState(userId: string) {
+  await ensureAppSchema();
   return (await getPrisma()).$transaction(async (tx) => {
     const p = await loadProfile(tx, userId);
     return {
@@ -114,6 +116,7 @@ export async function getState(userId: string) {
 }
 
 export async function heartbeat(userId: string) {
+  await ensureAppSchema();
   return (await getPrisma()).$transaction(async (tx) => {
     const p = await loadProfile(tx, userId);
     const now = new Date();
@@ -139,6 +142,7 @@ export async function heartbeat(userId: string) {
 }
 
 export async function collectNrg(userId: string) {
+  await ensureAppSchema();
   await (
     await getPrisma()
   ).$transaction(async (tx) => {
@@ -172,6 +176,7 @@ export async function collectNrg(userId: string) {
 }
 
 export async function spendNrgForAnswer(userId: string) {
+  await ensureAppSchema();
   return (await getPrisma()).$transaction(async (tx) => {
     await loadProfile(tx, userId);
     const r = await tx.gamificationProfile.updateMany({
@@ -183,6 +188,7 @@ export async function spendNrgForAnswer(userId: string) {
 }
 
 export async function convertNrg(userId: string) {
+  await ensureAppSchema();
   return (await getPrisma()).$transaction(async (tx) => {
     const p = await loadProfile(tx, userId);
     if (p.nrg < NRG.PER_COIN) return { converted: false };
@@ -204,6 +210,7 @@ export async function awardXp(
     activity?: string;
   },
 ) {
+  await ensureAppSchema();
   return (await getPrisma()).$transaction(async (tx) => {
     const p = await loadProfile(tx, userId);
     const xp = await addXp(tx, userId, input.contentKey, input.baseXp);
@@ -242,6 +249,7 @@ export async function awardXp(
 }
 
 export async function settleWeeklyRanking() {
+  await ensureAppSchema();
   const week = weekKeyOf(shiftDay(istanbulParts(new Date()).dayKey, -7));
   const prisma = await getPrisma();
   const rows = await prisma.xpEvent.groupBy({
