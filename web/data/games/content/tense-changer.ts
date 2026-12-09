@@ -48,10 +48,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-a1-4",
       "Present Simple: He goes to school. → Present Continuous:",
       [
-        "Omer is going to school.",
-        "Omer went to school.",
-        "Omer has gone to school.",
-        "Omer goes to school.",
+        "Ömer is going to school.",
+        "Ömer went to school.",
+        "Ömer has gone to school.",
+        "Ömer goes to school.",
       ],
       0,
       {
@@ -118,10 +118,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-a1-9",
       "Present Simple: He writes a letter. → Past Simple:",
       [
-        "Omer wrote a letter.",
-        "Omer is writing a letter.",
-        "Omer has written a letter.",
-        "Omer will write a letter.",
+        "Ömer wrote a letter.",
+        "Ömer is writing a letter.",
+        "Ömer has written a letter.",
+        "Ömer will write a letter.",
       ],
       0,
       {
@@ -216,10 +216,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-a1-16",
       "Present Simple: He listens to music. → Present Continuous:",
       [
-        "Omer is listening to music.",
-        "Omer listened to music.",
-        "Omer has listened to music.",
-        "Omer listens to music.",
+        "Ömer is listening to music.",
+        "Ömer listened to music.",
+        "Ömer has listened to music.",
+        "Ömer listens to music.",
       ],
       0,
       {
@@ -286,10 +286,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-a1-21",
       "Present Simple: He drinks tea. → Past Simple:",
       [
-        "Omer drank tea.",
-        "Omer is drinking tea.",
-        "Omer has drunk tea.",
-        "Omer will drink tea.",
+        "Ömer drank tea.",
+        "Ömer is drinking tea.",
+        "Ömer has drunk tea.",
+        "Ömer will drink tea.",
       ],
       0,
       {
@@ -356,10 +356,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-a1-26",
       "Present Simple: He paints a picture. → Present Continuous:",
       [
-        "Omer is painting a picture.",
-        "Omer painted a picture.",
-        "Omer has painted a picture.",
-        "Omer paints a picture.",
+        "Ömer is painting a picture.",
+        "Ömer painted a picture.",
+        "Ömer has painted a picture.",
+        "Ömer paints a picture.",
       ],
       0,
       {
@@ -426,10 +426,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-a1-31",
       "Present Simple: He meets his friend. → Past Simple:",
       [
-        "Omer met his friend.",
-        "Omer is meeting his friend.",
-        "Omer has met his friend.",
-        "Omer will meet his friend.",
+        "Ömer met his friend.",
+        "Ömer is meeting his friend.",
+        "Ömer has met his friend.",
+        "Ömer will meet his friend.",
       ],
       0,
       {
@@ -496,10 +496,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-a1-36",
       "Present Simple: He draws a house. → Present Continuous:",
       [
-        "Omer is drawing a house.",
-        "Omer drew a house.",
-        "Omer has drawn a house.",
-        "Omer draws a house.",
+        "Ömer is drawing a house.",
+        "Ömer drew a house.",
+        "Ömer has drawn a house.",
+        "Ömer draws a house.",
       ],
       0,
       {
@@ -566,10 +566,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-a1-41",
       "Present Simple: He loses his key. → Past Simple:",
       [
-        "Omer lost his key.",
-        "Omer is losing his key.",
-        "Omer has lost his key.",
-        "Omer will lose his key.",
+        "Ömer lost his key.",
+        "Ömer is losing his key.",
+        "Ömer has lost his key.",
+        "Ömer will lose his key.",
       ],
       0,
       {
@@ -636,10 +636,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-a1-46",
       "Present Simple: He asks a question. → Present Continuous:",
       [
-        "Omer is asking a question.",
-        "Omer asked a question.",
-        "Omer has asked a question.",
-        "Omer asks a question.",
+        "Ömer is asking a question.",
+        "Ömer asked a question.",
+        "Ömer has asked a question.",
+        "Ömer asks a question.",
       ],
       0,
       {
@@ -745,10 +745,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-a2-4",
       "Present Simple: He plays football. → Present Perfect:",
       [
-        "Omer has played football.",
-        "Omer played football.",
-        "Omer is playing football.",
-        "Omer had played football.",
+        "Ömer has played football.",
+        "Ömer played football.",
+        "Ömer is playing football.",
+        "Ömer had played football.",
       ],
       0,
       {
@@ -829,10 +829,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-a2-10",
       "Present Simple: He writes a letter. → Present Perfect:",
       [
-        "Omer has written a letter.",
-        "Omer wrote a letter.",
-        "Omer is writing a letter.",
-        "Omer writes a letter.",
+        "Ömer has written a letter.",
+        "Ömer wrote a letter.",
+        "Ömer is writing a letter.",
+        "Ömer writes a letter.",
       ],
       0,
       {
@@ -894,10 +894,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-a2-15",
       "Present Simple: He meets his boss. → Future Simple:",
       [
-        "Omer will meet his boss.",
-        "Omer met his boss.",
-        "Omer has met his boss.",
-        "Omer meets his boss.",
+        "Ömer will meet his boss.",
+        "Ömer met his boss.",
+        "Ömer has met his boss.",
+        "Ömer meets his boss.",
       ],
       0,
       {
@@ -964,10 +964,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-a2-20",
       "Present Simple: He runs in the park. → Past Continuous:",
       [
-        "Omer was running in the park.",
-        "Omer ran in the park.",
-        "Omer has run in the park.",
-        "Omer is running in the park.",
+        "Ömer was running in the park.",
+        "Ömer ran in the park.",
+        "Ömer has run in the park.",
+        "Ömer is running in the park.",
       ],
       0,
       {
@@ -1034,10 +1034,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-a2-25",
       "Present Simple: He finds his key. → Present Perfect:",
       [
-        "Omer has found his key.",
-        "Omer found his key.",
-        "Omer is finding his key.",
-        "Omer finds his key.",
+        "Ömer has found his key.",
+        "Ömer found his key.",
+        "Ömer is finding his key.",
+        "Ömer finds his key.",
       ],
       0,
       {
@@ -1104,10 +1104,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-a2-30",
       "Present Simple: He visits his grandparents. → Future Simple:",
       [
-        "Omer will visit his grandparents.",
-        "Omer visited his grandparents.",
-        "Omer has visited his grandparents.",
-        "Omer visits his grandparents.",
+        "Ömer will visit his grandparents.",
+        "Ömer visited his grandparents.",
+        "Ömer has visited his grandparents.",
+        "Ömer visits his grandparents.",
       ],
       0,
       {
@@ -1188,10 +1188,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-a2-36",
       "Present Simple: He paints his house. → Future Simple:",
       [
-        "Omer will paint his house.",
-        "Omer painted his house.",
-        "Omer has painted his house.",
-        "Omer paints his house.",
+        "Ömer will paint his house.",
+        "Ömer painted his house.",
+        "Ömer has painted his house.",
+        "Ömer paints his house.",
       ],
       0,
       {
@@ -1286,10 +1286,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-a2-43",
       "Present Simple: He sees a lion. → Present Perfect:",
       [
-        "Omer has seen a lion.",
-        "Omer saw a lion.",
-        "Omer is seeing a lion.",
-        "Omer sees a lion.",
+        "Ömer has seen a lion.",
+        "Ömer saw a lion.",
+        "Ömer is seeing a lion.",
+        "Ömer sees a lion.",
       ],
       0,
       {
@@ -1351,10 +1351,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-a2-48",
       "Present Simple: He opens a bank account. → Future Simple:",
       [
-        "Omer will open a bank account.",
-        "Omer opened a bank account.",
-        "Omer has opened a bank account.",
-        "Omer opens a bank account.",
+        "Ömer will open a bank account.",
+        "Ömer opened a bank account.",
+        "Ömer has opened a bank account.",
+        "Ömer opens a bank account.",
       ],
       0,
       {
@@ -1437,10 +1437,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-b1-4",
       "Present Perfect: He has observed the experiment. → Present Perfect Continuous:",
       [
-        "Omer has been observing the experiment.",
-        "Omer observes the experiment.",
-        "Omer is observing the experiment.",
-        "Omer observed the experiment.",
+        "Ömer has been observing the experiment.",
+        "Ömer observes the experiment.",
+        "Ömer is observing the experiment.",
+        "Ömer observed the experiment.",
       ],
       0,
       {
@@ -1787,10 +1787,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-b1-29",
       "Future Simple: He will monitor the network. → Future Continuous:",
       [
-        "Omer will be monitoring the network.",
-        "Omer monitors the network.",
-        "Omer is monitoring the network.",
-        "Omer monitored the network.",
+        "Ömer will be monitoring the network.",
+        "Ömer monitors the network.",
+        "Ömer is monitoring the network.",
+        "Ömer monitored the network.",
       ],
       0,
       {
@@ -2265,10 +2265,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-b2-13",
       "Future Simple: He will measure the temperature. → Future Continuous:",
       [
-        "Omer will be measuring the temperature.",
-        "Omer measures the temperature.",
-        "Omer is measuring the temperature.",
-        "Omer measured the temperature.",
+        "Ömer will be measuring the temperature.",
+        "Ömer measures the temperature.",
+        "Ömer is measuring the temperature.",
+        "Ömer measured the temperature.",
       ],
       0,
       {
@@ -2615,10 +2615,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-b2-38",
       "Past Perfect: He had recovered from the injury. → Past Simple:",
       [
-        "Omer recovered from the injury.",
-        "Omer recovers from the injury.",
-        "Omer is recovering from the injury.",
-        "Omer has recovered from the injury.",
+        "Ömer recovered from the injury.",
+        "Ömer recovers from the injury.",
+        "Ömer is recovering from the injury.",
+        "Ömer has recovered from the injury.",
       ],
       0,
       {
@@ -2827,10 +2827,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-c1-3",
       "Past Simple: He recovered from the injury. → Present Perfect:",
       [
-        "Omer has recovered from the injury.",
-        "Omer recovers from the injury.",
-        "Omer is recovering from the injury.",
-        "Omer recovered from the injury.",
+        "Ömer has recovered from the injury.",
+        "Ömer recovers from the injury.",
+        "Ömer is recovering from the injury.",
+        "Ömer recovered from the injury.",
       ],
       0,
       {
@@ -3177,10 +3177,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-c1-28",
       "Present Continuous: He is expanding the business. → Past Continuous:",
       [
-        "Omer was expanding the business.",
-        "Omer expands the business.",
-        "Omer is expanding the business.",
-        "Omer expanded the business.",
+        "Ömer was expanding the business.",
+        "Ömer expands the business.",
+        "Ömer is expanding the business.",
+        "Ömer expanded the business.",
       ],
       0,
       {
@@ -3655,10 +3655,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-c2-12",
       "Present Continuous: He is improving the design. → Past Continuous:",
       [
-        "Omer was improving the design.",
-        "Omer improves the design.",
-        "Omer is improving the design.",
-        "Omer improved the design.",
+        "Ömer was improving the design.",
+        "Ömer improves the design.",
+        "Ömer is improving the design.",
+        "Ömer improved the design.",
       ],
       0,
       {
@@ -4005,10 +4005,10 @@ export const tenseChangerByLevel = buildMcByLevel({
       "tc-c2-37",
       "Present Perfect: He has analyzed the data. → Present Perfect Continuous:",
       [
-        "Omer has been analyzing the data.",
-        "Omer analyzes the data.",
-        "Omer is analyzing the data.",
-        "Omer analyzed the data.",
+        "Ömer has been analyzing the data.",
+        "Ömer analyzes the data.",
+        "Ömer is analyzing the data.",
+        "Ömer analyzed the data.",
       ],
       0,
       {

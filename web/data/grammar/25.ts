@@ -49,8 +49,8 @@ export const topicContent25: TopicContent = {
             note: "SVO",
           },
           {
-            en: "Sahin drives a bus.",
-            tr: "Sahin / drives / a bus",
+            en: "Şahin drives a bus.",
+            tr: "Şahin / drives / a bus",
             note: "tanımlık + nesne",
           },
         ],

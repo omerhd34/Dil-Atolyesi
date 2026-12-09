@@ -44,8 +44,8 @@ export const topicContent33: TopicContent = {
             note: "… ago",
           },
           {
-            en: "Omer was born \\in 1998\\.",
-            tr: "Omer 1998'de doğdu.",
+            en: "Ömer was born \\in 1998\\.",
+            tr: "Ömer 1998'de doğdu.",
             note: "in + year",
           },
           {

@@ -44,8 +44,8 @@ export const topicContent21: TopicContent = {
             note: "well (düzensiz)",
           },
           {
-            en: "Omer played \\badly\\.",
-            tr: "Omer kötü oynadı.",
+            en: "Ömer played \\badly\\.",
+            tr: "Ömer kötü oynadı.",
             note: "badly",
           },
           {

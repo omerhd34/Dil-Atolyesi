@@ -5,9 +5,9 @@ export const topicContent22: TopicContent = {
   level: "A1",
   title: "İyelik Eki",
   titleEng: "Possessive's",
-  titleEx: "Omer's Car, Nisa's Book",
+  titleEx: "Ömer's Car, Nisa's Book",
   intro:
-    "Bu bölümde isimlere **\\'s\\** iyelik ekini ekleyerek **\\Omer'in arabası\\** gibi **kime ait** olduğunu; kişi ve şey isimleriyle nasıl kurulduğunu öğrenirsin.",
+    "Bu bölümde isimlere **\\'s\\** iyelik ekini ekleyerek **\\Ömer'in arabası\\** gibi **kime ait** olduğunu; kişi ve şey isimleriyle nasıl kurulduğunu öğrenirsin.",
   lesson: {
     parts: [
       {
@@ -15,9 +15,9 @@ export const topicContent22: TopicContent = {
         title: "İyelik Eki",
         titleEn: "Possessive's",
         paragraphs: [
-          "İngilizcede kişi veya hayvan ismine **\\'s\\** eklenerek sahiplik kurulur: **\\Omer's car\\** = Omer'in arabası. Ek, **sahibin ismine** gelir; sahip olunan isim çoğu zaman hemen sonra gelir ve tanımlık seçimi ayrı kurallara tabidir.",
+          "İngilizcede kişi veya hayvan ismine **\\'s\\** eklenerek sahiplik kurulur: **\\Ömer's car\\** = Ömer'in arabası. Ek, **sahibin ismine** gelir; sahip olunan isim çoğu zaman hemen sonra gelir ve tanımlık seçimi ayrı kurallara tabidir.",
           "Tekil isim **\\-s\\** ile bitiyorsa yazım çoğu zaman **\\'s\\** kalır: **\\James's book\\** veya **\\James' book\\** (her iki biçim görülür). Çoğul **\\-s\\** ile biten isimlerde yalnızca **kesme** yeterli olabilir: **\\the students' room\\** — öğrencilerin odası.",
-          "Bu yapı **\\my / your\\** iyelik zamirlerinden farklıdır; isimle birlikte **sahibin adını** vurgular. **\\Whose\\** sorusuyla eşleştir: **\\Whose car is this? — It's Omer's.\\**",
+          "Bu yapı **\\my / your\\** iyelik zamirlerinden farklıdır; isimle birlikte **sahibin adını** vurgular. **\\Whose\\** sorusuyla eşleştir: **\\Whose car is this? — It's Ömer's.\\**",
           "Kendi adınla veya aile üyeleriyle üç örnek yaz; **\\'s\\** ekini sesli okuyarak **\\z\\** veya **\\s\\** sessiz ekini alış.",
         ],
         examplesTitle: "Possessive 's",
@@ -29,8 +29,8 @@ export const topicContent22: TopicContent = {
         },
         examples: [
           {
-            en: "\\Omer's\\ car",
-            tr: "Omer'in arabası",
+            en: "\\Ömer's\\ car",
+            tr: "Ömer'in arabası",
             note: "isim + 's",
           },
           {

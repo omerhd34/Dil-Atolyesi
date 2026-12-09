@@ -4,7 +4,7 @@ export const readingDetailByLevel = buildMcByLevel({
   A1: (mc) => [
     mc(
       "rd-a1-1",
-      "**Omer has a small brown cat named Grape. Every evening, Omer and Grape go for a long walk in the park near their house.**\n\nOmer kedisi Üzüm ile ne zaman parkta yürür?",
+      "**Ömer has a small brown cat named Grape. Every evening, Ömer and Grape go for a long walk in the park near their house.**\n\nÖmer kedisi Üzüm ile ne zaman parkta yürür?",
       ["Every evening", "Every morning", "On Monday only", "At night"],
       0,
       { hint: "Metindeki **Every evening** ifadesine bak." },
@@ -17,7 +17,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-3",
-      "**Sahin lives in a small white house with a green garden. Sahin waters the flowers every morning before work.**\n\nSahin çiçekleri ne zaman sular?",
+      "**Şahin lives in a small white house with a green garden. Şahin waters the flowers every morning before work.**\n\nŞahin çiçekleri ne zaman sular?",
       ["Every morning", "Every evening", "On weekends only", "Never"],
       0,
     ),
@@ -29,7 +29,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-5",
-      "**Omer works in a small bookshop in the city centre. Omer loves reading books about history in his free time.**\n\nOmer nerede çalışır?",
+      "**Ömer works in a small bookshop in the city centre. Ömer loves reading books about history in his free time.**\n\nÖmer nerede çalışır?",
       ["In a bookshop", "In a hospital", "At a school", "On a farm"],
       0,
     ),
@@ -41,7 +41,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-7",
-      "**Omer and his sister Nisa take the yellow bus to school at eight o'clock every weekday morning.**\n\nOmer ve Nisa okula nasıl gider?",
+      "**Ömer and his sister Nisa take the yellow bus to school at eight o'clock every weekday morning.**\n\nÖmer ve Nisa okula nasıl gider?",
       ["By bus", "By car", "On foot", "By train"],
       0,
     ),
@@ -58,7 +58,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-9",
-      "**Sahin has two sisters. They live with their parents in a flat on the third floor of an old building downtown.**\n\nSahin'in kaç kız kardeşi var?",
+      "**Şahin has two sisters. They live with their parents in a flat on the third floor of an old building downtown.**\n\nŞahin'in kaç kız kardeşi var?",
       ["Two", "One", "Three", "None"],
       0,
     ),
@@ -70,7 +70,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-11",
-      "**Sahin opens the small café at seven in the morning. Sahin makes fresh coffee and sells sandwiches to hungry customers.**\n\nSahin kafeyi saat kaçta açar?",
+      "**Şahin opens the small café at seven in the morning. Şahin makes fresh coffee and sells sandwiches to hungry customers.**\n\nŞahin kafeyi saat kaçta açar?",
       ["At seven", "At nine", "At noon", "At six"],
       0,
     ),
@@ -87,7 +87,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-13",
-      "**Omer loves playing football with Sahin in the school yard every Wednesday afternoon.**\n\nOmer ve Sahin ne zaman futbol oynar?",
+      "**Ömer loves playing football with Şahin in the school yard every Wednesday afternoon.**\n\nÖmer ve Şahin ne zaman futbol oynar?",
       ["Every Wednesday afternoon", "Every morning", "On Sundays", "At night"],
       0,
     ),
@@ -99,7 +99,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-15",
-      "**Sahin drinks tea with lemon every evening while reading his favourite newspaper.**\n\nSahin akşamları ne içer?",
+      "**Şahin drinks tea with lemon every evening while reading his favourite newspaper.**\n\nŞahin akşamları ne içer?",
       ["Tea with lemon", "Cold milk", "Coffee", "Orange juice"],
       0,
     ),
@@ -111,7 +111,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-17",
-      "**Omer has a red guitar. He plays songs for Nisa and Sahin on his birthday every year.**\n\nOmer ne çalar?",
+      "**Ömer has a red guitar. He plays songs for Nisa and Şahin on his birthday every year.**\n\nÖmer ne çalar?",
       ["Guitar", "Piano", "Flute", "Violin"],
       0,
     ),
@@ -123,7 +123,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-19",
-      "**Sahin wakes up at six o'clock every morning to go jogging in the park.**\n\nSahin saat kaçta uyanır?",
+      "**Şahin wakes up at six o'clock every morning to go jogging in the park.**\n\nŞahin saat kaçta uyanır?",
       [
         "At six o'clock",
         "At eight o'clock",
@@ -140,7 +140,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-21",
-      "**Omer likes wearing yellow T-shirts and blue jeans during the summer months.**\n\nOmer yazın ne giymeyi sever?",
+      "**Ömer likes wearing yellow T-shirts and blue jeans during the summer months.**\n\nÖmer yazın ne giymeyi sever?",
       ["Yellow T-shirts and blue jeans", "Suits", "Warm coats", "Pyjamas"],
       0,
     ),
@@ -152,7 +152,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-23",
-      "**Sahin has a fast computer. He plays puzzle games and watches video tutorials after work.**\n\nSahin işten sonra ne yapar?",
+      "**Şahin has a fast computer. He plays puzzle games and watches video tutorials after work.**\n\nŞahin işten sonra ne yapar?",
       [
         "Plays puzzle games and watches tutorials",
         "Sleeps",
@@ -169,7 +169,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-25",
-      "**Omer feeds his grandfather's sheep on the farm every Sunday afternoon.**\n\nOmer neyi besler?",
+      "**Ömer feeds his grandfather's sheep on the farm every Sunday afternoon.**\n\nÖmer neyi besler?",
       ["Sheep", "Cats", "Dogs", "Birds"],
       0,
     ),
@@ -181,7 +181,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-27",
-      "**Sahin likes eating hot vegetable soup on cold winter nights.**\n\nSahin kış geceleri ne yer?",
+      "**Şahin likes eating hot vegetable soup on cold winter nights.**\n\nŞahin kış geceleri ne yer?",
       ["Hot vegetable soup", "Ice cream", "Cold salad", "Fruit"],
       0,
     ),
@@ -193,7 +193,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-29",
-      "**Omer has a collection of old stamps from different countries around the world.**\n\nOmer'in ne koleksiyonu var?",
+      "**Ömer has a collection of old stamps from different countries around the world.**\n\nÖmer'in ne koleksiyonu var?",
       ["Stamps", "Coins", "Books", "Cards"],
       0,
     ),
@@ -205,7 +205,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-31",
-      "**Sahin grows red roses and green grass in his front garden.**\n\nSahin bahçesinde ne yetiştirir?",
+      "**Şahin grows red roses and green grass in his front garden.**\n\nŞahin bahçesinde ne yetiştirir?",
       ["Red roses", "Apples", "Oranges", "Potatoes"],
       0,
     ),
@@ -217,7 +217,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-33",
-      "**Omer helps his mother clean the kitchen windows every weekend.**\n\nOmer annesine ne konuda yardım eder?",
+      "**Ömer helps his mother clean the kitchen windows every weekend.**\n\nÖmer annesine ne konuda yardım eder?",
       [
         "Cleaning kitchen windows",
         "Cooking dinner",
@@ -234,7 +234,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-35",
-      "**Sahin has a brown leather wallet where he keeps his pocket money.**\n\nSahin parasını nerede saklar?",
+      "**Şahin has a brown leather wallet where he keeps his pocket money.**\n\nŞahin parasını nerede saklar?",
       [
         "In a brown leather wallet",
         "In a box",
@@ -251,7 +251,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-37",
-      "**Omer drinks a large glass of orange juice before going out to play football.**\n\nOmer maçtan önce ne içer?",
+      "**Ömer drinks a large glass of orange juice before going out to play football.**\n\nÖmer maçtan önce ne içer?",
       ["Orange juice", "Milk", "Tea", "Water"],
       0,
     ),
@@ -263,7 +263,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-39",
-      "**Sahin washes his father's grey car on sunny Sunday afternoons.**\n\nSahin neyi yıkar?",
+      "**Şahin washes his father's grey car on sunny Sunday afternoons.**\n\nŞahin neyi yıkar?",
       ["His father's grey car", "His bike", "The windows", "The dog"],
       0,
     ),
@@ -275,7 +275,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-41",
-      "**Omer buys a fresh loaf of white bread from the bakery every morning.**\n\nOmer fırından ne alır?",
+      "**Ömer buys a fresh loaf of white bread from the bakery every morning.**\n\nÖmer fırından ne alır?",
       ["White bread", "Cake", "Cookies", "Pastries"],
       0,
     ),
@@ -287,7 +287,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-43",
-      "**Sahin keeps his soccer shoes clean by wiping them after every match.**\n\nSahin neyi temizler?",
+      "**Şahin keeps his soccer shoes clean by wiping them after every match.**\n\nŞahin neyi temizler?",
       ["Soccer shoes", "His jacket", "His bike", "The floor"],
       0,
     ),
@@ -299,7 +299,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-45",
-      "**Omer counts the stars in the night sky with his small telescope.**\n\nOmer neyle bakar?",
+      "**Ömer counts the stars in the night sky with his small telescope.**\n\nÖmer neyle bakar?",
       ["Telescope", "Glasses", "Magnifying glass", "Camera"],
       0,
     ),
@@ -311,7 +311,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-47",
-      "**Sahin watches funny cartoons on television before going to sleep.**\n\nSahin yatamadan önce ne izler?",
+      "**Şahin watches funny cartoons on television before going to sleep.**\n\nŞahin yatamadan önce ne izler?",
       ["Cartoons", "News", "Documentaries", "Movies"],
       0,
     ),
@@ -323,7 +323,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-49",
-      "**Omer writes his name clearly on the first page of his science notebook.**\n\nOmer adını nereye yazar?",
+      "**Ömer writes his name clearly on the first page of his science notebook.**\n\nÖmer adını nereye yazar?",
       [
         "First page of his science notebook",
         "On the cover",
@@ -342,7 +342,7 @@ export const readingDetailByLevel = buildMcByLevel({
   A2: (mc) => [
     mc(
       "rd-a2-1",
-      "**Last Saturday, Omer visited his uncle in Ankara. They watched a football match on TV and ate home-made pasta for dinner together.**\n\nOmer geçen cumartesi ne yedi?",
+      "**Last Saturday, Ömer visited his uncle in Ankara. They watched a football match on TV and ate home-made pasta for dinner together.**\n\nÖmer geçen cumartesi ne yedi?",
       ["Home-made pasta", "Pizza", "Burgers", "Sushi"],
       0,
     ),
@@ -354,7 +354,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-3",
-      "**Sahin is learning to drive. Sahin takes lessons twice a week with a patient instructor and hopes to pass his test next month.**\n\nSahin sürüş dersini ne sıklıkla alır?",
+      "**Şahin is learning to drive. Şahin takes lessons twice a week with a patient instructor and hopes to pass his test next month.**\n\nŞahin sürüş dersini ne sıklıkla alır?",
       ["Twice a week", "Once a year", "Every day", "Never"],
       0,
     ),
@@ -366,7 +366,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-5",
-      "**Omer works from home on Wednesdays. Omer saves time on travel and eats lunch with his family instead of in a busy office canteen.**\n\nOmer çarşambaları nereden çalışır?",
+      "**Ömer works from home on Wednesdays. Ömer saves time on travel and eats lunch with his family instead of in a busy office canteen.**\n\nÖmer çarşambaları nereden çalışır?",
       ["From home", "From a café", "From the airport", "From hospital"],
       0,
     ),
@@ -383,7 +383,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-7",
-      "**Sahin and his friends rented bicycles last Sunday and rode along the river for three hours. They stopped at a small café for ice cream.**\n\nSahin ve arkadaşları ne kiraladı?",
+      "**Şahin and his friends rented bicycles last Sunday and rode along the river for three hours. They stopped at a small café for ice cream.**\n\nŞahin ve arkadaşları ne kiraladı?",
       ["Bicycles", "Cars", "Boats", "Skis"],
       0,
     ),
@@ -395,7 +395,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-9",
-      "**Omer's laptop stopped working on Friday. Omer saved all his essays on a USB stick and borrowed another computer from the library.**\n\nOmer dosyalarını nerede sakladı?",
+      "**Ömer's laptop stopped working on Friday. Ömer saved all his essays on a USB stick and borrowed another computer from the library.**\n\nÖmer dosyalarını nerede sakladı?",
       ["On a USB stick", "On paper", "In email only", "On his phone"],
       0,
     ),
@@ -412,9 +412,9 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-11",
-      "**Sahin prefers trains to planes because Sahin can read quietly and look at the countryside through the window for hours.**\n\nSahin neden treni tercih eder?",
+      "**Şahin prefers trains to planes because Şahin can read quietly and look at the countryside through the window for hours.**\n\nŞahin neden treni tercih eder?",
       [
-        "Sahin can read quietly",
+        "Şahin can read quietly",
         "Trains are faster",
         "Planes scare him",
         "Tickets are free",
@@ -429,7 +429,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-13",
-      "**Omer joined a photography club last month. He goes out every Sunday morning to take pictures of old historical buildings.**\n\nOmer ne zaman fotoğraf çekmeye gider?",
+      "**Ömer joined a photography club last month. He goes out every Sunday morning to take pictures of old historical buildings.**\n\nÖmer ne zaman fotoğraf çekmeye gider?",
       ["Every Sunday morning", "Every evening", "On Saturdays", "At night"],
       0,
     ),
@@ -441,7 +441,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-15",
-      "**Sahin cooked traditional Turkish soup for his colleagues yesterday. Everyone loved the taste and asked him for the recipe.**\n\nSahin iş arkadaşları için ne pişirdi?",
+      "**Şahin cooked traditional Turkish soup for his colleagues yesterday. Everyone loved the taste and asked him for the recipe.**\n\nŞahin iş arkadaşları için ne pişirdi?",
       ["Traditional Turkish soup", "Pasta", "Cake", "Salad"],
       0,
     ),
@@ -453,7 +453,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-17",
-      "**Omer bought a ticket for the museum exhibition online to avoid standing in long queues at the entrance.**\n\nOmer biletini niye internetten aldı?",
+      "**Ömer bought a ticket for the museum exhibition online to avoid standing in long queues at the entrance.**\n\nÖmer biletini niye internetten aldı?",
       [
         "To avoid long queues",
         "It was free",
@@ -470,7 +470,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-19",
-      "**Sahin repaired his broken kitchen chair using wood glue and screws instead of buying a new one.**\n\nSahin neyi tamir etti?",
+      "**Şahin repaired his broken kitchen chair using wood glue and screws instead of buying a new one.**\n\nŞahin neyi tamir etti?",
       ["Kitchen chair", "Table", "Door", "Window"],
       0,
     ),
@@ -482,7 +482,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-21",
-      "**Omer woke up early to watch the sunrise over the hills behind his summer house.**\n\nOmer neden erken uyandı?",
+      "**Ömer woke up early to watch the sunrise over the hills behind his summer house.**\n\nÖmer neden erken uyandı?",
       [
         "To watch the sunrise",
         "To catch a flight",
@@ -499,7 +499,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-23",
-      "**Sahin tested a new recipe for chocolate cookies, but they stayed in the oven a bit too long.**\n\nSahin ne denedi?",
+      "**Şahin tested a new recipe for chocolate cookies, but they stayed in the oven a bit too long.**\n\nŞahin ne denedi?",
       ["Chocolate cookies", "Bread", "Cake", "Pie"],
       0,
     ),
@@ -516,7 +516,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-25",
-      "**Omer borrowed a science fiction book from the school library for the weekend.**\n\nOmer kütüphaneden ne tür bir kitap aldı?",
+      "**Ömer borrowed a science fiction book from the school library for the weekend.**\n\nÖmer kütüphaneden ne tür bir kitap aldı?",
       ["Science fiction", "History", "Biography", "Poetry"],
       0,
     ),
@@ -533,7 +533,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-27",
-      "**Sahin painted his wooden fence white to give the front yard a clean and fresh look.**\n\nSahin çiti hangi renge boyadı?",
+      "**Şahin painted his wooden fence white to give the front yard a clean and fresh look.**\n\nŞahin çiti hangi renge boyadı?",
       ["White", "Blue", "Green", "Grey"],
       0,
     ),
@@ -550,8 +550,8 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-29",
-      "**Omer lost his favorite pen during the lecture and had to borrow one from Sahin.**\n\nOmer kalemini kime ödünç verdi? (Kimden aldı?)",
-      ["Sahin", "Nisa", "Vildan", "His teacher"],
+      "**Ömer lost his favorite pen during the lecture and had to borrow one from Şahin.**\n\nÖmer kalemini kime ödünç verdi? (Kimden aldı?)",
+      ["Şahin", "Nisa", "Vildan", "His teacher"],
       0,
     ),
     mc(
@@ -562,7 +562,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-31",
-      "**Sahin cleaned the dust off his old record player and played a jazz album from the seventies.**\n\nSahin neyi temizledi?",
+      "**Şahin cleaned the dust off his old record player and played a jazz album from the seventies.**\n\nŞahin neyi temizledi?",
       ["Old record player", "Television", "Computer", "Radio"],
       0,
     ),
@@ -574,7 +574,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-33",
-      "**Omer packed extra socks and a raincoat in his backpack before leaving for the mountain hike.**\n\nOmer çantasına ne koydu?",
+      "**Ömer packed extra socks and a raincoat in his backpack before leaving for the mountain hike.**\n\nÖmer çantasına ne koydu?",
       ["Extra socks and a raincoat", "Food only", "Books", "A camera"],
       0,
     ),
@@ -586,7 +586,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-35",
-      "**Sahin organized his old photographs into a leather-bound album to preserve family memories.**\n\nSahin fotoğraflarını nereye koydu?",
+      "**Şahin organized his old photographs into a leather-bound album to preserve family memories.**\n\nŞahin fotoğraflarını nereye koydu?",
       ["Leather-bound album", "Cardboard box", "Computer", "Drawer"],
       0,
     ),
@@ -598,8 +598,8 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-37",
-      "**Omer helped his younger cousin solve a difficult mathematical puzzle.**\n\nOmer kime yardım etti?",
-      ["Cousin", "Nisa", "Sahin", "Vildan"],
+      "**Ömer helped his younger cousin solve a difficult mathematical puzzle.**\n\nÖmer kime yardım etti?",
+      ["Cousin", "Nisa", "Şahin", "Vildan"],
       0,
     ),
     mc(
@@ -610,7 +610,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-39",
-      "**Sahin tested the smoke detectors in his house to ensure safety before leaving for a long trip.**\n\nSahin neyi test etti?",
+      "**Şahin tested the smoke detectors in his house to ensure safety before leaving for a long trip.**\n\nŞahin neyi test etti?",
       ["Smoke detectors", "Door locks", "Window latches", "Water tap"],
       0,
     ),
@@ -627,7 +627,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-41",
-      "**Omer adjusted his bicycle seat height to make his daily commute more comfortable.**\n\nOmer neyi ayarladı?",
+      "**Ömer adjusted his bicycle seat height to make his daily commute more comfortable.**\n\nÖmer neyi ayarladı?",
       ["Bicycle seat height", "Handlebars", "Tire pressure", "Brakes"],
       0,
     ),
@@ -639,7 +639,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-43",
-      "**Sahin cleared out his inbox by deleting old promotional emails and replying to urgent messages.**\n\nSahin neyi temizledi?",
+      "**Şahin cleared out his inbox by deleting old promotional emails and replying to urgent messages.**\n\nŞahin neyi temizledi?",
       ["Email inbox", "Desk", "Closet", "Browser history"],
       0,
     ),
@@ -651,7 +651,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-45",
-      "**Omer checked the tyre pressure of his car before embarking on a long highway journey.**\n\nOmer neyi kontrol etti?",
+      "**Ömer checked the tyre pressure of his car before embarking on a long highway journey.**\n\nÖmer neyi kontrol etti?",
       ["Tyre pressure", "Oil level", "Engine", "Brakes"],
       0,
     ),
@@ -663,7 +663,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-47",
-      "**Sahin cleared the autumn leaves from his driveway using a large plastic rake.**\n\nSahin yoldaki yaprakları neyle temizledi?",
+      "**Şahin cleared the autumn leaves from his driveway using a large plastic rake.**\n\nŞahin yoldaki yaprakları neyle temizledi?",
       ["Plastic rake", "Broom", "Leaf blower", "Shovel"],
       0,
     ),
@@ -675,7 +675,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-49",
-      "**Omer read the user manual carefully before assembling the new bookshelf he ordered online.**\n\nOmer neyi okudu?",
+      "**Ömer read the user manual carefully before assembling the new bookshelf he ordered online.**\n\nÖmer neyi okudu?",
       ["User manual", "Story book", "Newspaper", "Magazine"],
       0,
     ),
@@ -745,7 +745,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b1-7",
-      "**Sahin negotiated a later deadline with his client after the supplier delayed delivery. Sahin sent weekly progress reports to keep everyone informed.**\n\nSahin müşteriye ne sıklıkla rapor gönderdi?",
+      "**Şahin negotiated a later deadline with his client after the supplier delayed delivery. Şahin sent weekly progress reports to keep everyone informed.**\n\nŞahin müşteriye ne sıklıkla rapor gönderdi?",
       ["Weekly", "Once a year", "Never", "Hourly"],
       0,
     ),
@@ -779,7 +779,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b1-11",
-      "**After losing his luggage at the airport, Omer bought basic clothes and filed a claim form. The airline delivered the bag to his hotel two days later.**\n\nOmer'in bavulu nereye teslim edildi?",
+      "**After losing his luggage at the airport, Ömer bought basic clothes and filed a claim form. The airline delivered the bag to his hotel two days later.**\n\nÖmer'in bavulu nereye teslim edildi?",
       ["His hotel", "His office", "The airport only", "A friend's house"],
       0,
     ),
@@ -796,7 +796,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b1-13",
-      "**Sahin participated in a regional chess tournament last weekend, winning three matches and drawing two against experienced opponents.**\n\nSahin turnuvada ne yaptı?",
+      "**Şahin participated in a regional chess tournament last weekend, winning three matches and drawing two against experienced opponents.**\n\nŞahin turnuvada ne yaptı?",
       [
         "Won three and drew two matches",
         "Lost all games",
@@ -807,8 +807,8 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b1-14",
-      "**Nisa planned a surprise anniversary party for her parents, coordinating venue bookings and catering with her brother Omer.**\n\nNisa partiyi kiminle organize etti?",
-      ["Her brother Omer", "Sahin", "Vildan", "Alone"],
+      "**Nisa planned a surprise anniversary party for her parents, coordinating venue bookings and catering with her brother Ömer.**\n\nNisa partiyi kiminle organize etti?",
+      ["Her brother Ömer", "Şahin", "Vildan", "Alone"],
       0,
     ),
     mc(
@@ -819,7 +819,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b1-16",
-      "**Omer spent the entire weekend upgrading his home network router to improve internet speed for remote work.**\n\nOmer hafta sonu ne yaptı?",
+      "**Ömer spent the entire weekend upgrading his home network router to improve internet speed for remote work.**\n\nÖmer hafta sonu ne yaptı?",
       [
         "Upgraded his home network router",
         "Painted the house",
@@ -830,7 +830,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b1-17",
-      "**Sahin discovered an old box of photographs in the attic, bringing back fond memories of his childhood summers.**\n\nSahin tavan arasında ne buldu?",
+      "**Şahin discovered an old box of photographs in the attic, bringing back fond memories of his childhood summers.**\n\nŞahin tavan arasında ne buldu?",
       ["An old box of photographs", "Old books", "A winter coat", "Tools"],
       0,
     ),
@@ -853,7 +853,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b1-20",
-      "**Omer tested a new productivity technique, working in twenty-five-minute blocks with short breaks in between.**\n\nOmer hangi tekniği denedi?",
+      "**Ömer tested a new productivity technique, working in twenty-five-minute blocks with short breaks in between.**\n\nÖmer hangi tekniği denedi?",
       [
         "Pomodoro / timed blocks",
         "Night shifts",
@@ -864,7 +864,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b1-21",
-      "**Sahin attended a seminar on renewable energy technologies to apply sustainable ideas to his architectural designs.**\n\nSahin seminere neden katıldı?",
+      "**Şahin attended a seminar on renewable energy technologies to apply sustainable ideas to his architectural designs.**\n\nŞahin seminere neden katıldı?",
       [
         "To apply sustainable ideas to designs",
         "To find a new job",
@@ -892,7 +892,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b1-24",
-      "**Omer redesigned his personal portfolio website to showcase his recent graphic design projects.**\n\nOmer neyi yeniden tasarladı?",
+      "**Ömer redesigned his personal portfolio website to showcase his recent graphic design projects.**\n\nÖmer neyi yeniden tasarladı?",
       [
         "Personal portfolio website",
         "Living room",
@@ -903,7 +903,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b1-25",
-      "**Sahin joined a local running club to prepare for the annual autumn half marathon.**\n\nSahin neden koşu kulübüne katıldı?",
+      "**Şahin joined a local running club to prepare for the annual autumn half marathon.**\n\nŞahin neden koşu kulübüne katıldı?",
       [
         "To prepare for a half marathon",
         "To lose weight",
@@ -926,13 +926,13 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b1-28",
-      "**Omer replaced the old incandescent bulbs in his apartment with energy-efficient LED lights.**\n\nOmer ampulleri neyle değiştirdi?",
+      "**Ömer replaced the old incandescent bulbs in his apartment with energy-efficient LED lights.**\n\nÖmer ampulleri neyle değiştirdi?",
       ["LED lights", "Halogen lamps", "Candles", "Fluorescent tubes"],
       0,
     ),
     mc(
       "rd-b1-29",
-      "**Sahin practiced yoga every morning for three weeks to improve his flexibility and reduce back pain.**\n\nSahin neyi geliştirmek için yoga yaptı?",
+      "**Şahin practiced yoga every morning for three weeks to improve his flexibility and reduce back pain.**\n\nŞahin neyi geliştirmek için yoga yaptı?",
       ["Flexibility and back pain reduction", "Strength", "Speed", "Endurance"],
       0,
     ),
@@ -950,13 +950,13 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b1-32",
-      "**Omer started learning Spanish using a mobile app during his daily train commute.**\n\nOmer trende ne öğrendi?",
+      "**Ömer started learning Spanish using a mobile app during his daily train commute.**\n\nÖmer trende ne öğrendi?",
       ["Spanish", "French", "German", "Italian"],
       0,
     ),
     mc(
       "rd-b1-33",
-      "**Sahin built a birdhouse out of recycled wood and mounted it on a tall oak tree in his backyard.**\n\nSahin ne inşa etti?",
+      "**Şahin built a birdhouse out of recycled wood and mounted it on a tall oak tree in his backyard.**\n\nŞahin ne inşa etti?",
       ["Birdhouse", "Dog kennel", "Greenhouse", "Fence"],
       0,
     ),
@@ -979,13 +979,13 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b1-36",
-      "**Omer participated in a local beach cleanup event, collecting plastic bottles and litter along the shore.**\n\nOmer neye katıldı?",
+      "**Ömer participated in a local beach cleanup event, collecting plastic bottles and litter along the shore.**\n\nÖmer neye katıldı?",
       ["Beach cleanup event", "Tree planting", "Marathon", "Food festival"],
       0,
     ),
     mc(
       "rd-b1-37",
-      "**Sahin prepared homemade vegetable soup and delivered a warm bowl to his elderly neighbor.**\n\nSahin komşusuna ne götürdü?",
+      "**Şahin prepared homemade vegetable soup and delivered a warm bowl to his elderly neighbor.**\n\nŞahin komşusuna ne götürdü?",
       ["Homemade vegetable soup", "Fresh bread", "Fruit basket", "Tea"],
       0,
     ),
@@ -1008,13 +1008,13 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b1-40",
-      "**Omer organized his digital photo archives into folders by year and location to find memories easily.**\n\nOmer fotoğraflarını nasıl düzenledi?",
+      "**Ömer organized his digital photo archives into folders by year and location to find memories easily.**\n\nÖmer fotoğraflarını nasıl düzenledi?",
       ["By year and location", "By color", "Randomly", "By size"],
       0,
     ),
     mc(
       "rd-b1-41",
-      "**Sahin tested a new bicycle repair kit after getting a flat tire on his way home from work.**\n\nSahin neyi test etti?",
+      "**Şahin tested a new bicycle repair kit after getting a flat tire on his way home from work.**\n\nŞahin neyi test etti?",
       ["Bicycle repair kit", "Car tools", "Helmet", "Pump"],
       0,
     ),
@@ -1032,13 +1032,13 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b1-44",
-      "**Omer upgraded the operating system on his laptop and backed up all important files to cloud storage.**\n\nOmer dosyalarını nereye yedekledi?",
+      "**Ömer upgraded the operating system on his laptop and backed up all important files to cloud storage.**\n\nÖmer dosyalarını nereye yedekledi?",
       ["Cloud storage", "External hard drive", "USB stick", "Paper"],
       0,
     ),
     mc(
       "rd-b1-45",
-      "**Sahin planted fruit trees, including apple and pear saplings, in the corner of his orchard.**\n\nSahin hangi ağaçları dikti?",
+      "**Şahin planted fruit trees, including apple and pear saplings, in the corner of his orchard.**\n\nŞahin hangi ağaçları dikti?",
       [
         "Apple and pear saplings",
         "Orange and lemon",
@@ -1061,13 +1061,13 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b1-48",
-      "**Omer installed a smart thermostat in his living room to monitor and reduce daily energy consumption.**\n\nOmer ne kurdu?",
+      "**Ömer installed a smart thermostat in his living room to monitor and reduce daily energy consumption.**\n\nÖmer ne kurdu?",
       ["Smart thermostat", "Security camera", "Smart lock", "Smoke detector"],
       0,
     ),
     mc(
       "rd-b1-49",
-      "**Sahin read a biography of a famous architect to find inspiration for his upcoming building project.**\n\nSahin ne okudu?",
+      "**Şahin read a biography of a famous architect to find inspiration for his upcoming building project.**\n\nŞahin ne okudu?",
       ["Biography of an architect", "Novel", "Science journal", "Poetry book"],
       0,
     ),
@@ -1183,7 +1183,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-13",
-      "**Omer spearheaded a corporate restructuring initiative, streamlining departmental workflows to eliminate administrative bottlenecks identified in the annual audit report.**\n\nOmer neyi yeniden yapılandırdı?",
+      "**Ömer spearheaded a corporate restructuring initiative, streamlining departmental workflows to eliminate administrative bottlenecks identified in the annual audit report.**\n\nÖmer neyi yeniden yapılandırdı?",
       [
         "Departmental workflows",
         "Marketing strategy",
@@ -1205,7 +1205,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-15",
-      "**Sahin implemented stringent cybersecurity protocols across enterprise servers after detecting unusual outbound data traffic patterns during routine maintenance.**\n\nSahin neyi uyguladı?",
+      "**Şahin implemented stringent cybersecurity protocols across enterprise servers after detecting unusual outbound data traffic patterns during routine maintenance.**\n\nŞahin neyi uyguladı?",
       [
         "Cybersecurity protocols",
         "Firewall removal",
@@ -1227,7 +1227,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-17",
-      "**Omer authored a comprehensive white paper examining the geopolitical implications of rare earth mineral monopolies on global supply chains.**\n\nOmer ne yazdı?",
+      "**Ömer authored a comprehensive white paper examining the geopolitical implications of rare earth mineral monopolies on global supply chains.**\n\nÖmer ne yazdı?",
       [
         "A comprehensive white paper",
         "A fictional novel",
@@ -1249,7 +1249,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-19",
-      "**Sahin orchestrated a seamless cloud migration strategy, transferring legacy enterprise databases to a distributed architecture without downtime.**\n\nSahin neyi koordine etti?",
+      "**Şahin orchestrated a seamless cloud migration strategy, transferring legacy enterprise databases to a distributed architecture without downtime.**\n\nŞahin neyi koordine etti?",
       [
         "Cloud migration strategy",
         "Physical office move",
@@ -1271,7 +1271,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-21",
-      "**Omer evaluated proprietary machine learning algorithms to determine their aptitude for automating complex financial fraud detection workflows.**\n\nOmer neyi değerlendirdi?",
+      "**Ömer evaluated proprietary machine learning algorithms to determine their aptitude for automating complex financial fraud detection workflows.**\n\nÖmer neyi değerlendirdi?",
       [
         "Machine learning algorithms",
         "Graphic design tools",
@@ -1293,7 +1293,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-23",
-      "**Sahin designed an intuitive user interface for an enterprise logistics platform, prioritizing operational efficiency and cognitive ergonomics.**\n\nSahin ne tasarladı?",
+      "**Şahin designed an intuitive user interface for an enterprise logistics platform, prioritizing operational efficiency and cognitive ergonomics.**\n\nŞahin ne tasarladı?",
       [
         "An intuitive user interface",
         "A physical engine",
@@ -1315,7 +1315,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-25",
-      "**Omer negotiated a lucrative licensing agreement with a multinational technology conglomerate, significantly expanding market reach.**\n\nOmer ne imzaladı?",
+      "**Ömer negotiated a lucrative licensing agreement with a multinational technology conglomerate, significantly expanding market reach.**\n\nÖmer ne imzaladı?",
       [
         "A lucrative licensing agreement",
         "A lease contract",
@@ -1337,7 +1337,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-27",
-      "**Sahin spearheaded a rigorous code review process to eradicate critical vulnerabilities prior to the software deployment deadline.**\n\nSahin neyi yönetti?",
+      "**Şahin spearheaded a rigorous code review process to eradicate critical vulnerabilities prior to the software deployment deadline.**\n\nŞahin neyi yönetti?",
       [
         "Rigorous code review process",
         "Marketing launch",
@@ -1359,7 +1359,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-29",
-      "**Omer optimized supply chain logistics by integrating predictive analytics to anticipate inventory shortages before they occurred.**\n\nOmer neyi optimize etti?",
+      "**Ömer optimized supply chain logistics by integrating predictive analytics to anticipate inventory shortages before they occurred.**\n\nÖmer neyi optimize etti?",
       [
         "Supply chain logistics",
         "Office seating",
@@ -1381,7 +1381,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-31",
-      "**Sahin administered rigorous stress tests on financial models to evaluate portfolio resilience under extreme macroeconomic shocks.**\n\nSahin ne uyguladı?",
+      "**Şahin administered rigorous stress tests on financial models to evaluate portfolio resilience under extreme macroeconomic shocks.**\n\nŞahin ne uyguladı?",
       [
         "Rigorous stress tests",
         "Marketing surveys",
@@ -1403,7 +1403,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-33",
-      "**Omer drafted intellectual property protection guidelines to safeguard proprietary software architectures from industrial espionage.**\n\nOmer ne taslağı hazırladı?",
+      "**Ömer drafted intellectual property protection guidelines to safeguard proprietary software architectures from industrial espionage.**\n\nÖmer ne taslağı hazırladı?",
       [
         "Intellectual property protection guidelines",
         "Marketing flyers",
@@ -1425,7 +1425,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-35",
-      "**Sahin engineered fault-tolerant distributed data storage systems capable of maintaining seamless operations during catastrophic node failures.**\n\nSahin ne tasarladı?",
+      "**Şahin engineered fault-tolerant distributed data storage systems capable of maintaining seamless operations during catastrophic node failures.**\n\nŞahin ne tasarladı?",
       [
         "Fault-tolerant distributed data storage systems",
         "Mechanical engines",
@@ -1447,7 +1447,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-37",
-      "**Omer orchestrated a comprehensive stakeholder consultation process to align corporate sustainability targets with international climate accords.**\n\nOmer neyi koordine etti?",
+      "**Ömer orchestrated a comprehensive stakeholder consultation process to align corporate sustainability targets with international climate accords.**\n\nÖmer neyi koordine etti?",
       [
         "Stakeholder consultation process",
         "Art exhibition",
@@ -1469,7 +1469,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-39",
-      "**Sahin deployed automated anomaly detection mechanisms within cloud telemetry streams to preemptively identify system intrusions.**\n\nSahin neyi devreye soktu?",
+      "**Şahin deployed automated anomaly detection mechanisms within cloud telemetry streams to preemptively identify system intrusions.**\n\nŞahin neyi devreye soktu?",
       [
         "Automated anomaly detection mechanisms",
         "Fire alarms",
@@ -1491,7 +1491,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-41",
-      "**Omer spearheaded an agile product development lifecycle, accelerating time-to-market for flagship software releases.**\n\nOmer neyi yönetti?",
+      "**Ömer spearheaded an agile product development lifecycle, accelerating time-to-market for flagship software releases.**\n\nÖmer neyi yönetti?",
       [
         "Agile product development lifecycle",
         "Factory assembly line",
@@ -1513,7 +1513,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-43",
-      "**Sahin architected a scalable microservices infrastructure designed to handle exponential surges in concurrent user traffic.**\n\nSahin neyi tasarladı?",
+      "**Şahin architected a scalable microservices infrastructure designed to handle exponential surges in concurrent user traffic.**\n\nŞahin neyi tasarladı?",
       [
         "Scalable microservices infrastructure",
         "A physical bridge",
@@ -1535,7 +1535,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-45",
-      "**Omer formulated a risk mitigation strategy to protect proprietary financial assets against extreme currency devaluation volatility.**\n\nOmer ne hazırladı?",
+      "**Ömer formulated a risk mitigation strategy to protect proprietary financial assets against extreme currency devaluation volatility.**\n\nÖmer ne hazırladı?",
       [
         "A risk mitigation strategy",
         "A marketing brochure",
@@ -1557,7 +1557,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-47",
-      "**Sahin integrated machine learning pipelines into legacy enterprise software to automate predictive maintenance scheduling.**\n\nSahin neyi entegre etti?",
+      "**Şahin integrated machine learning pipelines into legacy enterprise software to automate predictive maintenance scheduling.**\n\nŞahin neyi entegre etti?",
       [
         "Machine learning pipelines",
         "Audio speakers",
@@ -1579,7 +1579,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b2-49",
-      "**Omer orchestrated cross-departmental alignment workshops to synchronize product roadmaps with overarching enterprise strategic goals.**\n\nOmer neyi koordine etti?",
+      "**Ömer orchestrated cross-departmental alignment workshops to synchronize product roadmaps with overarching enterprise strategic goals.**\n\nÖmer neyi koordine etti?",
       [
         "Cross-departmental alignment workshops",
         "Music rehearsals",
@@ -1725,7 +1725,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-13",
-      "**Omer challenged prevailing macroeconomic orthodoxy, arguing that fiscal multipliers operate with asymmetrical intensity during prolonged debt deleveraging cycles.**\n\nOmer neyi savundu?",
+      "**Ömer challenged prevailing macroeconomic orthodoxy, arguing that fiscal multipliers operate with asymmetrical intensity during prolonged debt deleveraging cycles.**\n\nÖmer neyi savundu?",
       [
         "Asymmetrical fiscal multipliers during deleveraging",
         "Unchecked monetary expansion",
@@ -1747,7 +1747,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-15",
-      "**Sahin demonstrated that decentralized consensus mechanisms remain susceptible to sophisticated Sybil attacks under specific network partitioning conditions.**\n\nSahin neyi kanıtladı?",
+      "**Şahin demonstrated that decentralized consensus mechanisms remain susceptible to sophisticated Sybil attacks under specific network partitioning conditions.**\n\nŞahin neyi kanıtladı?",
       [
         "Vulnerability to Sybil attacks during partitioning",
         "Absolute cryptographic security",
@@ -1769,7 +1769,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-17",
-      "**Omer scrutinized the jurisprudential consequences of granting legal personhood to autonomous artificial intelligence agents.**\n\nOmer neyi inceledi?",
+      "**Ömer scrutinized the jurisprudential consequences of granting legal personhood to autonomous artificial intelligence agents.**\n\nÖmer neyi inceledi?",
       [
         "Legal personhood for autonomous AI",
         "Software copyright laws",
@@ -1791,7 +1791,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-19",
-      "**Sahin formulated a novel topological theorem elucidating phase transitions in non-equilibrium thermodynamic systems.**\n\nSahin ne formüle etti?",
+      "**Şahin formulated a novel topological theorem elucidating phase transitions in non-equilibrium thermodynamic systems.**\n\nŞahin ne formüle etti?",
       [
         "A novel topological theorem on phase transitions",
         "An economic growth model",
@@ -1813,7 +1813,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-21",
-      "**Omer evaluated the sociological repercussions of pervasive algorithmic sorting on civic trust and political polarization.**\n\nOmer neyi değerlendirdi?",
+      "**Ömer evaluated the sociological repercussions of pervasive algorithmic sorting on civic trust and political polarization.**\n\nÖmer neyi değerlendirdi?",
       [
         "Sociological repercussions of algorithmic sorting",
         "Server hardware performance",
@@ -1835,7 +1835,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-23",
-      "**Sahin scrutinized the epistemological limits of quantitative modelling when applied to intrinsically chaotic socio-economic ecosystems.**\n\nSahin neyi inceledi?",
+      "**Şahin scrutinized the epistemological limits of quantitative modelling when applied to intrinsically chaotic socio-economic ecosystems.**\n\nŞahin neyi inceledi?",
       [
         "Epistemological limits of quantitative modelling",
         "Software programming languages",
@@ -1857,7 +1857,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-25",
-      "**Omer explored the intricate dialectic between individual agency and structural coercion within late-capitalist urban environments.**\n\nOmer neyi araştırdı?",
+      "**Ömer explored the intricate dialectic between individual agency and structural coercion within late-capitalist urban environments.**\n\nÖmer neyi araştırdı?",
       [
         "Dialectic between individual agency and structural coercion",
         "Real estate market pricing",
@@ -1879,7 +1879,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-27",
-      "**Sahin analyzed the thermodynamic efficiency limits governing quantum computing hardware architectures at cryogenic temperatures.**\n\nSahin neyi analiz etti?",
+      "**Şahin analyzed the thermodynamic efficiency limits governing quantum computing hardware architectures at cryogenic temperatures.**\n\nŞahin neyi analiz etti?",
       [
         "Thermodynamic efficiency limits in quantum hardware",
         "Smartphone battery life",
@@ -1901,7 +1901,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-29",
-      "**Omer evaluated the macroeconomic impact of asymmetric trade shocks on emerging market currency stability.**\n\nOmer neyi değerlendirdi?",
+      "**Ömer evaluated the macroeconomic impact of asymmetric trade shocks on emerging market currency stability.**\n\nÖmer neyi değerlendirdi?",
       [
         "Macroeconomic impact of asymmetric trade shocks",
         "Stock market opening hours",
@@ -1923,7 +1923,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-31",
-      "**Sahin formulated a rigorous mathematical framework for detecting subtle anomalies in high-frequency financial transaction streams.**\n\nSahin ne formüle etti?",
+      "**Şahin formulated a rigorous mathematical framework for detecting subtle anomalies in high-frequency financial transaction streams.**\n\nŞahin ne formüle etti?",
       [
         "Mathematical framework for anomaly detection",
         "Accounting software tool",
@@ -1945,7 +1945,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-33",
-      "**Omer challenged the simplistic assumptions underlying rational choice theory when applied to altruistic collective action.**\n\nOmer neyi eleştirdi?",
+      "**Ömer challenged the simplistic assumptions underlying rational choice theory when applied to altruistic collective action.**\n\nÖmer neyi eleştirdi?",
       [
         "Simplistic assumptions of rational choice theory",
         "Microeconomic pricing models",
@@ -1967,7 +1967,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-35",
-      "**Sahin evaluated the cryptographic resilience of post-quantum encryption algorithms against sophisticated side-channel attacks.**\n\nSahin neyi değerlendirdi?",
+      "**Şahin evaluated the cryptographic resilience of post-quantum encryption algorithms against sophisticated side-channel attacks.**\n\nŞahin neyi değerlendirdi?",
       [
         "Cryptographic resilience against side-channel attacks",
         "Network firewall configurations",
@@ -1989,7 +1989,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-37",
-      "**Omer analyzed the geopolitical repercussions of strategic debt-trap diplomacy on sovereign state autonomy in developing regions.**\n\nOmer neyi analiz etti?",
+      "**Ömer analyzed the geopolitical repercussions of strategic debt-trap diplomacy on sovereign state autonomy in developing regions.**\n\nÖmer neyi analiz etti?",
       [
         "Geopolitical repercussions of debt-trap diplomacy",
         "Foreign aid distribution channels",
@@ -2011,7 +2011,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-39",
-      "**Sahin formulated an advanced computational model simulating fluid dynamics across complex porous geological formations.**\n\nSahin ne formüle etti?",
+      "**Şahin formulated an advanced computational model simulating fluid dynamics across complex porous geological formations.**\n\nŞahin ne formüle etti?",
       [
         "Computational model simulating fluid dynamics",
         "Weather forecasting tool",
@@ -2033,7 +2033,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-41",
-      "**Omer interrogated the systemic contradictions inherent in green capitalist strategies addressing global ecological crises.**\n\nOmer neyi sorguladı?",
+      "**Ömer interrogated the systemic contradictions inherent in green capitalist strategies addressing global ecological crises.**\n\nÖmer neyi sorguladı?",
       [
         "Systemic contradictions in green capitalist strategies",
         "Carbon offset pricing mechanisms",
@@ -2055,7 +2055,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-43",
-      "**Sahin investigated the stability criteria governing multi-agent reinforcement learning systems in adversarial multi-player domains.**\n\nSahin neyi araştırdı?",
+      "**Şahin investigated the stability criteria governing multi-agent reinforcement learning systems in adversarial multi-player domains.**\n\nŞahin neyi araştırdı?",
       [
         "Stability criteria in multi-agent reinforcement learning",
         "Single-player video game design",
@@ -2077,7 +2077,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-45",
-      "**Omer evaluated the systemic risks posed by opaque derivatives markets to global financial stability.**\n\nOmer neyi değerlendirdi?",
+      "**Ömer evaluated the systemic risks posed by opaque derivatives markets to global financial stability.**\n\nÖmer neyi değerlendirdi?",
       [
         "Systemic risks posed by opaque derivatives markets",
         "Retail bank customer satisfaction",
@@ -2099,7 +2099,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-47",
-      "**Sahin formulated a novel cryptographic protocol guaranteeing unlinkable transactions in distributed ledger networks.**\n\nSahin ne formüle etti?",
+      "**Şahin formulated a novel cryptographic protocol guaranteeing unlinkable transactions in distributed ledger networks.**\n\nŞahin ne formüle etti?",
       [
         "Cryptographic protocol guaranteeing unlinkable transactions",
         "Database management system",
@@ -2121,7 +2121,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c1-49",
-      "**Omer analyzed the structural dynamics of political polarization within decentralized digital communication networks.**\n\nOmer neyi analiz etti?",
+      "**Ömer analyzed the structural dynamics of political polarization within decentralized digital communication networks.**\n\nÖmer neyi analiz etti?",
       [
         "Structural dynamics of political polarization",
         "Server uptime reliability metrics",
@@ -2267,7 +2267,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-13",
-      "**Omer's critique of phenomenological epoché interrogates the illusory bracketing of socio-historical presuppositions in transcendental reduction.**\n\nOmer neyi eleştirdi?",
+      "**Ömer's critique of phenomenological epoché interrogates the illusory bracketing of socio-historical presuppositions in transcendental reduction.**\n\nÖmer neyi eleştirdi?",
       [
         "Illusory bracketing in transcendental reduction",
         "Empirical data collection methods",
@@ -2289,7 +2289,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-15",
-      "**Sahin formalizes the asymptotic limits of cryptographic entropy in post-quantum lattice-based encryption schemata.**\n\nSahin neyi formüle etti?",
+      "**Şahin formalizes the asymptotic limits of cryptographic entropy in post-quantum lattice-based encryption schemata.**\n\nŞahin neyi formüle etti?",
       [
         "Asymptotic limits of cryptographic entropy",
         "Network bandwidth allocation",
@@ -2311,7 +2311,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-17",
-      "**Omer analyzes the dialectical interplay between commodification and aesthetic autonomy in late-capitalist cultural production.**\n\nOmer neyi analiz etti?",
+      "**Ömer analyzes the dialectical interplay between commodification and aesthetic autonomy in late-capitalist cultural production.**\n\nÖmer neyi analiz etti?",
       [
         "Dialectical interplay between commodification and autonomy",
         "Art gallery ticket pricing",
@@ -2333,7 +2333,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-19",
-      "**Sahin demonstrates the undecidability of specific topological invariants within non-orientable four-dimensional manifolds.**\n\nSahin neyi gösterdi?",
+      "**Şahin demonstrates the undecidability of specific topological invariants within non-orientable four-dimensional manifolds.**\n\nŞahin neyi gösterdi?",
       [
         "Undecidability of topological invariants in 4D manifolds",
         "Arithmetic calculation errors",
@@ -2355,7 +2355,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-21",
-      "**Omer examines the epistemic violence enacted by universalizing historiographies that marginalize subaltern epistemologies.**\n\nOmer neyi inceledi?",
+      "**Ömer examines the epistemic violence enacted by universalizing historiographies that marginalize subaltern epistemologies.**\n\nÖmer neyi inceledi?",
       [
         "Epistemic violence of universalizing historiographies",
         "Museum artifact cataloging",
@@ -2377,7 +2377,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-23",
-      "**Sahin formalizes the thermodynamic constraints governing information processing efficiency in neuromorphic computing fabrics.**\n\nSahin neyi formüle etti?",
+      "**Şahin formalizes the thermodynamic constraints governing information processing efficiency in neuromorphic computing fabrics.**\n\nŞahin neyi formüle etti?",
       [
         "Thermodynamic constraints in neuromorphic computing",
         "Smartphone battery charging speeds",
@@ -2399,7 +2399,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-25",
-      "**Omer scrutinizes the ontological status of mathematical entities within structural realist philosophy of science.**\n\nOmer neyi inceledi?",
+      "**Ömer scrutinizes the ontological status of mathematical entities within structural realist philosophy of science.**\n\nÖmer neyi inceledi?",
       [
         "Ontological status of mathematical entities",
         "Laboratory experimental controls",
@@ -2421,7 +2421,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-27",
-      "**Sahin proves the computational irreducibility of complex cellular automata undergoing chaotic state transitions.**\n\nSahin neyi kanıtladı?",
+      "**Şahin proves the computational irreducibility of complex cellular automata undergoing chaotic state transitions.**\n\nŞahin neyi kanıtladı?",
       [
         "Computational irreducibility of cellular automata",
         "Simplicity of linear equations",
@@ -2443,7 +2443,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-29",
-      "**Omer evaluates the jurisprudential limits of international humanitarian law during asymmetric hybrid warfare conflicts.**\n\nOmer neyi değerlendirdi?",
+      "**Ömer evaluates the jurisprudential limits of international humanitarian law during asymmetric hybrid warfare conflicts.**\n\nÖmer neyi değerlendirdi?",
       [
         "Jurisprudential limits of international humanitarian law",
         "Military weapon manufacturing standards",
@@ -2465,7 +2465,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-31",
-      "**Sahin formalizes a rigorous category-theoretic framework unifying disparate semantic models of programming language semantics.**\n\nSahin neyi formüle etti?",
+      "**Şahin formalizes a rigorous category-theoretic framework unifying disparate semantic models of programming language semantics.**\n\nŞahin neyi formüle etti?",
       [
         "Category-theoretic framework for programming semantics",
         "Database query optimization script",
@@ -2487,7 +2487,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-33",
-      "**Omer investigates the phenomenological structures of ecstatic temporality in existentialist philosophy.**\n\nOmer neyi araştırdı?",
+      "**Ömer investigates the phenomenological structures of ecstatic temporality in existentialist philosophy.**\n\nÖmer neyi araştırdı?",
       [
         "Phenomenological structures of ecstatic temporality",
         "Empirical psychological memory tests",
@@ -2509,7 +2509,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-35",
-      "**Sahin derives the exact partition function for interacting quantum spins on frustrated two-dimensional lattices.**\n\nSahin neyi çıkardı?",
+      "**Şahin derives the exact partition function for interacting quantum spins on frustrated two-dimensional lattices.**\n\nŞahin neyi çıkardı?",
       [
         "Partition function for interacting quantum spins",
         "Macroeconomic inflation forecast",
@@ -2531,7 +2531,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-37",
-      "**Omer scrutinizes the metaphysical presuppositions governing causal inference models in epidemiological research.**\n\nOmer neyi inceledi?",
+      "**Ömer scrutinizes the metaphysical presuppositions governing causal inference models in epidemiological research.**\n\nÖmer neyi inceledi?",
       [
         "Metaphysical presuppositions in causal inference models",
         "Hospital bed occupancy rates",
@@ -2553,7 +2553,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-39",
-      "**Sahin formalizes the cohomological properties of moduli spaces parameterizing stable holomorphic vector bundles.**\n\nSahin neyi formüle etti?",
+      "**Şahin formalizes the cohomological properties of moduli spaces parameterizing stable holomorphic vector bundles.**\n\nŞahin neyi formüle etti?",
       [
         "Cohomological properties of moduli spaces",
         "Arithmetic calculation procedures",
@@ -2575,7 +2575,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-41",
-      "**Omer investigates the historical ontology of secularism as a specific political technology of religious management.**\n\nOmer neyi araştırdı?",
+      "**Ömer investigates the historical ontology of secularism as a specific political technology of religious management.**\n\nÖmer neyi araştırdı?",
       [
         "Historical ontology of secularism as political technology",
         "Religious institution tax exemptions",
@@ -2597,7 +2597,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-43",
-      "**Sahin proves the non-renormalizability of specific gravitational quantum field theories under extreme curvature conditions.**\n\nSahin neyi kanıtladı?",
+      "**Şahin proves the non-renormalizability of specific gravitational quantum field theories under extreme curvature conditions.**\n\nŞahin neyi kanıtladı?",
       [
         "Non-renormalizability of gravitational quantum fields",
         "Simplicity of classical mechanics equations",
@@ -2619,7 +2619,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-45",
-      "**Omer scrutinizes the epistemic limitations of algorithmic prediction models within judicial sentencing guidelines.**\n\nOmer neyi inceledi?",
+      "**Ömer scrutinizes the epistemic limitations of algorithmic prediction models within judicial sentencing guidelines.**\n\nÖmer neyi inceledi?",
       [
         "Epistemic limitations of sentencing prediction models",
         "Courtroom audio recording equipment",
@@ -2641,7 +2641,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-47",
-      "**Sahin formalizes the algebraic structures underlying topological quantum error-correcting codes.**\n\nSahin neyi formüle etti?",
+      "**Şahin formalizes the algebraic structures underlying topological quantum error-correcting codes.**\n\nŞahin neyi formüle etti?",
       [
         "Algebraic structures in topological error-correcting codes",
         "Computer network routing protocols",
@@ -2663,7 +2663,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-c2-49",
-      "**Omer evaluates the dialectical tension between universal human rights declarations and particularistic state sovereignty.**\n\nOmer neyi değerlendirdi?",
+      "**Ömer evaluates the dialectical tension between universal human rights declarations and particularistic state sovereignty.**\n\nÖmer neyi değerlendirdi?",
       [
         "Dialectical tension between rights and state sovereignty",
         "Diplomatic passport issuance procedures",

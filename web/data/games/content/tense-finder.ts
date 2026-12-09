@@ -104,7 +104,7 @@ export const tenseFinderByLevel = buildMcByLevel({
     sentenceMc(
       mc,
       "tf-b1-2",
-      "Omer said he had forgotten his keys.",
+      "Ömer said he had forgotten his keys.",
       ["Past Perfect", "Past Simple", "Present Perfect", "Future Perfect"],
       0,
       {

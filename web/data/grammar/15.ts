@@ -34,7 +34,7 @@ export const topicContent15: TopicContent = {
             note: "yetenek",
           },
           {
-            en: "Omer \\can't\\ drive.",
+            en: "Ömer \\can't\\ drive.",
             tr: "Araba kullanamaz.",
             note: "can't",
           },

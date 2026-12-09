@@ -241,7 +241,7 @@ export const a1SpeakingSections: SpeakingSection[] = [
       worry: "endişelenmek",
     },
     model: {
-      contactName: "Omer Halis",
+      contactName: "Ömer Halis",
       contactStatus: "online",
       messages: [
         {

@@ -4,9 +4,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
   A1: (mc) => [
     mc(
       "rh-a1-1",
-      "**Omer has a small brown dog named Max. Every evening, Omer and Max go for a long walk in the park near their house. They enjoy looking at the green trees and meeting other friendly dogs along the way.**",
+      "**Ömer has a small brown dog named Max. Every evening, Ömer and Max go for a long walk in the park near their house. They enjoy looking at the green trees and meeting other friendly dogs along the way.**",
       [
-        "Omer and his dog's evening walk",
+        "Ömer and his dog's evening walk",
         "A busy day at the local school",
         "Cooking dinner at home",
         "Travelling by bus in the city",
@@ -18,7 +18,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-2",
-      "**Nisa likes fresh red apples very much. Nisa usually eats an apple for breakfast with a glass of cold milk. Her brother Sahin prefers sweet yellow bananas in the morning before Sahin goes to school.**",
+      "**Nisa likes fresh red apples very much. Nisa usually eats an apple for breakfast with a glass of cold milk. Her brother Şahin prefers sweet yellow bananas in the morning before Şahin goes to school.**",
       [
         "Fruit choices for breakfast",
         "An exciting football match",
@@ -29,9 +29,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-3",
-      "**Sahin lives in a small white house with a green garden. Sahin plants beautiful flowers in spring and waters them every single morning before Sahin goes to work in the city center.**",
+      "**Şahin lives in a small white house with a green garden. Şahin plants beautiful flowers in spring and waters them every single morning before Şahin goes to work in the city center.**",
       [
-        "Sahin and his garden flowers",
+        "Şahin and his garden flowers",
         "Buying a new red car",
         "Learning to speak French",
         "A rainy afternoon in town",
@@ -51,9 +51,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-5",
-      "**Omer works in a tall building in the city center. Omer takes the blue bus to his office every morning at eight o'clock and returns home late in the evening to have dinner.**",
+      "**Ömer works in a tall building in the city center. Ömer takes the blue bus to his office every morning at eight o'clock and returns home late in the evening to have dinner.**",
       [
-        "Omer's daily trip to work",
+        "Ömer's daily trip to work",
         "A quiet weekend in the mountains",
         "Cooking a delicious meal",
         "Buying fruit at the market",
@@ -73,9 +73,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-7",
-      "**Sahin has a fast red bicycle. Sahin rides his bicycle to school every day because it is fun and good exercise. After school, Sahin plays football with his close friends in the yard.**",
+      "**Şahin has a fast red bicycle. Şahin rides his bicycle to school every day because it is fun and good exercise. After school, Şahin plays football with his close friends in the yard.**",
       [
-        "Sahin's bicycle ride to school",
+        "Şahin's bicycle ride to school",
         "Making a hot cup of tea",
         "Sleeping in a comfortable bed",
         "Watching a movie on television",
@@ -95,9 +95,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-9",
-      "**Omer has a small wooden desk in his bedroom. Omer sits at this desk every evening to write notes, draw pictures of animals, and complete his English homework carefully.**",
+      "**Ömer has a small wooden desk in his bedroom. Ömer sits at this desk every evening to write notes, draw pictures of animals, and complete his English homework carefully.**",
       [
-        "Omer at his study desk",
+        "Ömer at his study desk",
         "A sunny day at the beach",
         "Buying shoes at the shop",
         "Listening to loud music",
@@ -117,7 +117,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-11",
-      "**Sahin goes to the swimming pool every Saturday morning. Omer swims for one hour with his friend Omer. After swimming, they eat sandwiches and drink fresh orange juice together.**",
+      "**Şahin goes to the swimming pool every Saturday morning. Ömer swims for one hour with his friend Ömer. After swimming, they eat sandwiches and drink fresh orange juice together.**",
       [
         "Saturday morning at the pool",
         "A trip to the zoo",
@@ -128,7 +128,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-12",
-      "**Vildan is a good cook. Every Friday night, she makes delicious pizza with cheese, tomatoes, and olives. Omer and Nisa love eating Vildan's homemade pizza very much.**",
+      "**Vildan is a good cook. Every Friday night, she makes delicious pizza with cheese, tomatoes, and olives. Ömer and Nisa love eating Vildan's homemade pizza very much.**",
       [
         "Vildan's Friday night pizza",
         "Working in a big bank",
@@ -139,9 +139,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-13",
-      "**Omer has a new blue camera. Omer takes photos of birds, trees, and old buildings in Istanbul. Omer shows his best photos to Nisa and Sahin every weekend.**",
+      "**Ömer has a new blue camera. Ömer takes photos of birds, trees, and old buildings in Istanbul. Ömer shows his best photos to Nisa and Şahin every weekend.**",
       [
-        "Omer's hobby of taking photos",
+        "Ömer's hobby of taking photos",
         "Buying clothes at the mall",
         "Studying math at university",
         "Cleaning the bedroom floor",
@@ -161,9 +161,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-15",
-      "**Sahin has two small birds in a big cage. The birds are yellow and green. They sing sweet songs every morning when the sun shines through the kitchen window.**",
+      "**Şahin has two small birds in a big cage. The birds are yellow and green. They sing sweet songs every morning when the sun shines through the kitchen window.**",
       [
-        "Sahin's singing pet birds",
+        "Şahin's singing pet birds",
         "A visit to the dentist",
         "Playing basketball at night",
         "Buying bread at the bakery",
@@ -183,7 +183,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-17",
-      "**Omer and Sahin play chess together every Tuesday evening. Omer is very good at chess, and Omer teaches Sahin new moves. They drink hot coffee while they play the game.**",
+      "**Ömer and Şahin play chess together every Tuesday evening. Ömer is very good at chess, and Ömer teaches Şahin new moves. They drink hot coffee while they play the game.**",
       [
         "Tuesday evening chess games",
         "Shopping for winter coats",
@@ -205,9 +205,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-19",
-      "**Sahin works in a busy bakery on Main Street. Sahin wakes up at five o'clock to bake fresh bread and sweet cakes. Many people visit his shop every morning.**",
+      "**Şahin works in a busy bakery on Main Street. Şahin wakes up at five o'clock to bake fresh bread and sweet cakes. Many people visit his shop every morning.**",
       [
-        "Sahin's job at the bakery",
+        "Şahin's job at the bakery",
         "Playing tennis in the park",
         "Reading newspapers at home",
         "Travelling by plane to London",
@@ -216,7 +216,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-20",
-      "**Vildan has a big family. On holidays, everyone comes to Vildan's house. Omer, Nisa, and Sahin bring gifts, and they all talk, laugh, and eat a big dinner together.**",
+      "**Vildan has a big family. On holidays, everyone comes to Vildan's house. Ömer, Nisa, and Şahin bring gifts, and they all talk, laugh, and eat a big dinner together.**",
       [
         "Family gathering at Vildan's house",
         "A lonely walk in the forest",
@@ -227,9 +227,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-21",
-      "**Omer's favorite season is autumn. Omer likes the cool weather and the orange and yellow leaves on the ground. Omer wears his warm brown jacket and walks in the park.**",
+      "**Ömer's favorite season is autumn. Ömer likes the cool weather and the orange and yellow leaves on the ground. Ömer wears his warm brown jacket and walks in the park.**",
       [
-        "Why Omer loves autumn",
+        "Why Ömer loves autumn",
         "Swimming in the warm sea",
         "Eating ice cream in July",
         "Working at a supermarket",
@@ -249,7 +249,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-23",
-      "**Sahin loves watching movies at the cinema. Every Friday evening, Omer goes to the cinema with Omer. They buy popcorn and watch exciting action movies together.**",
+      "**Şahin loves watching movies at the cinema. Every Friday evening, Ömer goes to the cinema with Ömer. They buy popcorn and watch exciting action movies together.**",
       [
         "Friday night at the cinema",
         "Studying science at school",
@@ -271,9 +271,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-25",
-      "**Omer has a new red backpack for school. Inside his backpack, Omer puts his notebooks, a blue pen, a pencil, and a bottle of water. Omer is ready for his classes.**",
+      "**Ömer has a new red backpack for school. Inside his backpack, Ömer puts his notebooks, a blue pen, a pencil, and a bottle of water. Ömer is ready for his classes.**",
       [
-        "Omer's school backpack",
+        "Ömer's school backpack",
         "A trip to the mountains",
         "Cooking fish for lunch",
         "Playing guitar at a party",
@@ -293,9 +293,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-27",
-      "**Sahin has a blue car, but he prefers walking when the weather is nice. His office is only ten minutes away from his apartment, so walking is easy and fast.**",
+      "**Şahin has a blue car, but he prefers walking when the weather is nice. His office is only ten minutes away from his apartment, so walking is easy and fast.**",
       [
-        "Sahin prefers walking to work",
+        "Şahin prefers walking to work",
         "Fixing a broken computer",
         "Cooking dinner for guests",
         "Flying to another country",
@@ -315,9 +315,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-29",
-      "**Omer's birthday is in May. Every year, Nisa, Sahin, and Vildan buy him a nice present. They sing the birthday song and eat sweet strawberry cake together.**",
+      "**Ömer's birthday is in May. Every year, Nisa, Şahin, and Vildan buy him a nice present. They sing the birthday song and eat sweet strawberry cake together.**",
       [
-        "Celebrating Omer's birthday",
+        "Celebrating Ömer's birthday",
         "A busy day at the airport",
         "Cleaning the garden leaves",
         "Learning to swim in the sea",
@@ -326,7 +326,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-30",
-      "**Nisa works in a flower shop. The shop smells wonderful and has roses, tulips, and daisies. Nisa helps custOmers choose pretty flowers for their homes and friends.**",
+      "**Nisa works in a flower shop. The shop smells wonderful and has roses, tulips, and daisies. Nisa helps custÖmers choose pretty flowers for their homes and friends.**",
       [
         "Nisa's job in a flower shop",
         "Driving a bus in the city",
@@ -337,9 +337,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-31",
-      "**Sahin likes cooking breakfast on Sunday mornings. Omer fries eggs, cuts fresh tomatoes and cucumbers, and makes hot tea for Vildan and Omer.**",
+      "**Şahin likes cooking breakfast on Sunday mornings. Ömer fries eggs, cuts fresh tomatoes and cucumbers, and makes hot tea for Vildan and Ömer.**",
       [
-        "Sahin's Sunday morning breakfast",
+        "Şahin's Sunday morning breakfast",
         "Going to the dentist",
         "Buying shoes at the store",
         "Walking in the snow",
@@ -359,9 +359,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-33",
-      "**Omer goes to the library every Wednesday afternoon. The library is very quiet. Omer borrows two books about history and reads them at home during the week.**",
+      "**Ömer goes to the library every Wednesday afternoon. The library is very quiet. Ömer borrows two books about history and reads them at home during the week.**",
       [
-        "Omer's Wednesday library visits",
+        "Ömer's Wednesday library visits",
         "Playing basketball at school",
         "Eating dinner at a restaurant",
         "Shopping for groceries",
@@ -381,9 +381,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-35",
-      "**Sahin loves listening to radio programs while driving his car. Sahin listens to the morning news and his favorite pop songs on his way to the office.**",
+      "**Şahin loves listening to radio programs while driving his car. Şahin listens to the morning news and his favorite pop songs on his way to the office.**",
       [
-        "Sahin listens to the radio in his car",
+        "Şahin listens to the radio in his car",
         "Working in a quiet museum",
         "Cooking soup for lunch",
         "Playing with a small cat",
@@ -403,9 +403,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-37",
-      "**Omer and Nisa are good neighbors. They live in the same apartment building. Sometimes they drink coffee together and help each other carry heavy shopping bags.**",
+      "**Ömer and Nisa are good neighbors. They live in the same apartment building. Sometimes they drink coffee together and help each other carry heavy shopping bags.**",
       [
-        "Good neighbors Omer and Nisa",
+        "Good neighbors Ömer and Nisa",
         "A trip to a big farm",
         "Buying a new television",
         "Studying math at night",
@@ -414,9 +414,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-38",
-      "**Sahin has a big watch on his wrist. It was a gift from Vildan. Sahin looks at his watch often because he likes to be on time for all his meetings.**",
+      "**Şahin has a big watch on his wrist. It was a gift from Vildan. Şahin looks at his watch often because he likes to be on time for all his meetings.**",
       [
-        "Sahin's special watch",
+        "Şahin's special watch",
         "A day at the beach",
         "Cooking rice and chicken",
         "Walking in the dark forest",
@@ -436,9 +436,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-40",
-      "**Omer loves eating fish and salad for dinner. Every Thursday, Omer buys fresh fish from the market near the sea and cooks it in the oven with lemon.**",
+      "**Ömer loves eating fish and salad for dinner. Every Thursday, Ömer buys fresh fish from the market near the sea and cooks it in the oven with lemon.**",
       [
-        "Omer's Thursday fish dinner",
+        "Ömer's Thursday fish dinner",
         "Playing football with friends",
         "Reading books in bed",
         "Riding a bus to school",
@@ -458,9 +458,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-42",
-      "**Sahin is a teacher at a primary school. Sahin teaches math to young children. The children like Sahin because Sahin is patient, kind, and makes learning fun.**",
+      "**Şahin is a teacher at a primary school. Şahin teaches math to young children. The children like Şahin because Şahin is patient, kind, and makes learning fun.**",
       [
-        "Sahin the math teacher",
+        "Şahin the math teacher",
         "Working in a car factory",
         "Travelling by boat",
         "Buying fruit at a stand",
@@ -480,9 +480,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-44",
-      "**Omer has a green plant on his office desk. Omer waters the plant every Monday and Friday. The green leaves make his desk look nice and fresh.**",
+      "**Ömer has a green plant on his office desk. Ömer waters the plant every Monday and Friday. The green leaves make his desk look nice and fresh.**",
       [
-        "Omer's desk plant",
+        "Ömer's desk plant",
         "A fast train journey",
         "Cooking dinner for ten people",
         "Playing tennis in summer",
@@ -502,9 +502,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-46",
-      "**Sahin and Vildan like having picnics in the park. They bring a big blanket, cheese sandwiches, apples, and cold water. They sit under a tall tree and talk.**",
+      "**Şahin and Vildan like having picnics in the park. They bring a big blanket, cheese sandwiches, apples, and cold water. They sit under a tall tree and talk.**",
       [
-        "Sahin and Vildan's park picnic",
+        "Şahin and Vildan's park picnic",
         "Working late at the hospital",
         "Fixing a broken window",
         "Taking a taxi to the airport",
@@ -513,9 +513,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-47",
-      "**Omer has a pair of comfortable white sneakers. Omer wears them when Omer runs in the morning or walks around the city with Nisa on weekends.**",
+      "**Ömer has a pair of comfortable white sneakers. Ömer wears them when Ömer runs in the morning or walks around the city with Nisa on weekends.**",
       [
-        "Omer's comfortable sneakers",
+        "Ömer's comfortable sneakers",
         "Buying a wooden bed",
         "Cooking soup on a stove",
         "Studying English grammar",
@@ -535,9 +535,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a1-49",
-      "**Sahin has a bright lamp next to his bed. Sahin turns on the lamp every night to read ten pages of his favorite adventure book before turning off the light.**",
+      "**Şahin has a bright lamp next to his bed. Şahin turns on the lamp every night to read ten pages of his favorite adventure book before turning off the light.**",
       [
-        "Sahin's nightly reading habit",
+        "Şahin's nightly reading habit",
         "Shopping for new clothes",
         "Playing football on grass",
         "Cooking eggs for breakfast",
@@ -559,7 +559,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
   A2: (mc) => [
     mc(
       "rh-a2-1",
-      "**Last weekend, Omer and Nisa visited their grandparents in a quiet countryside village. They helped pick fresh strawberries in the garden and ate delicious homemade vegetable soup together around the wooden table.**",
+      "**Last weekend, Ömer and Nisa visited their grandparents in a quiet countryside village. They helped pick fresh strawberries in the garden and ate delicious homemade vegetable soup together around the wooden table.**",
       [
         "A memorable weekend in the countryside",
         "Buying a brand new smartphone",
@@ -570,9 +570,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-2",
-      "**Sahin decided to learn how to play the acoustic guitar last month. Sahin practices chords in his bedroom for an hour every night, and his fingers are finally getting stronger and faster.**",
+      "**Şahin decided to learn how to play the acoustic guitar last month. Şahin practices chords in his bedroom for an hour every night, and his fingers are finally getting stronger and faster.**",
       [
-        "Sahin's new musical hobby",
+        "Şahin's new musical hobby",
         "Traveling across foreign countries",
         "Finding a lost wallet on the bus",
         "Preparing a traditional dinner",
@@ -603,9 +603,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-5",
-      "**The neighborhood park near Omer's house has been completely renovated recently. Now it includes a modern playground for kids, a safe running track, and beautiful flower beds all around.**",
+      "**The neighborhood park near Ömer's house has been completely renovated recently. Now it includes a modern playground for kids, a safe running track, and beautiful flower beds all around.**",
       [
-        "The renovation of Omer's neighborhood park",
+        "The renovation of Ömer's neighborhood park",
         "Buying fresh bread at the corner bakery",
         "A long business meeting at the office",
         "Cleaning windows after a heavy storm",
@@ -614,9 +614,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-6",
-      "**Sahin wanted to surprise Vildan and Omer on Sunday afternoon. Omer spent the entire morning cleaning the living room and baking a rich chocolate cake completely by himself.**",
+      "**Şahin wanted to surprise Vildan and Ömer on Sunday afternoon. Ömer spent the entire morning cleaning the living room and baking a rich chocolate cake completely by himself.**",
       [
-        "Sahin's Sunday surprise for family",
+        "Şahin's Sunday surprise for family",
         "A difficult math test at school",
         "Waiting for a delayed evening train",
         "Fixing a broken bicycle tire",
@@ -625,7 +625,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-7",
-      "**Camping in the mountains requires careful preparation, as Omer and Sahin learned last summer. You need a strong waterproof tent, warm sleeping bags, a reliable flashlight, and plenty of drinking water.**",
+      "**Camping in the mountains requires careful preparation, as Ömer and Şahin learned last summer. You need a strong waterproof tent, warm sleeping bags, a reliable flashlight, and plenty of drinking water.**",
       [
         "Essential tips for mountain camping",
         "A quick bus tour of the capital city",
@@ -658,9 +658,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-10",
-      "**Omer missed his morning alarm and had to rush out the door to catch the commuter train. Fortunately, Omer arrived at the platform just two minutes before the doors closed.**",
+      "**Ömer missed his morning alarm and had to rush out the door to catch the commuter train. Fortunately, Ömer arrived at the platform just two minutes before the doors closed.**",
       [
-        "Omer's morning rush to the station",
+        "Ömer's morning rush to the station",
         "A relaxing evening by the warm fireplace",
         "Buying online tickets for the cinema",
         "Writing a long letter to an old friend",
@@ -669,7 +669,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-11",
-      "**Last winter, Sahin and Vildan visited a famous ski resort in Bursa. Although Sahin fell down in the snow several times on the first day, Sahin learned how to ski smoothly by Sunday.**",
+      "**Last winter, Şahin and Vildan visited a famous ski resort in Bursa. Although Şahin fell down in the snow several times on the first day, Şahin learned how to ski smoothly by Sunday.**",
       [
         "Learning to ski on a winter trip",
         "Swimming in the warm Mediterranean Sea",
@@ -691,9 +691,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-13",
-      "**Omer bought a second-hand bicycle and spent Saturday afternoon fixing the brakes and oiling the chain. Now the bicycle rides like new, and Omer uses it to go to the gym.**",
+      "**Ömer bought a second-hand bicycle and spent Saturday afternoon fixing the brakes and oiling the chain. Now the bicycle rides like new, and Ömer uses it to go to the gym.**",
       [
-        "Omer repairs his second-hand bicycle",
+        "Ömer repairs his second-hand bicycle",
         "Driving a taxi in heavy city traffic",
         "Planting apple trees in the backyard",
         "Watching a documentary about wild lions",
@@ -713,9 +713,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-15",
-      "**Sahin took a cooking class to learn how to make authentic Italian pasta from scratch. The chef taught the class how to mix flour and eggs and prepare a fresh tomato basil sauce.**",
+      "**Şahin took a cooking class to learn how to make authentic Italian pasta from scratch. The chef taught the class how to mix flour and eggs and prepare a fresh tomato basil sauce.**",
       [
-        "Sahin learns to make fresh pasta",
+        "Şahin learns to make fresh pasta",
         "Ordering fast food by telephone",
         "Cleaning tables in a busy restaurant",
         "Traveling by ferry across the river",
@@ -724,7 +724,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-16",
-      "**During the power outage last night, Omer, Nisa, and Vildan lit several candles in the living room. Instead of looking at their phones, they told funny childhood stories and played card games.**",
+      "**During the power outage last night, Ömer, Nisa, and Vildan lit several candles in the living room. Instead of looking at their phones, they told funny childhood stories and played card games.**",
       [
         "A fun evening without electricity",
         "Buying new lamps at the hardware store",
@@ -746,9 +746,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-18",
-      "**Sahin lost his wallet while shopping at the crowded weekend market. Luckily, an honest shopkeeper found it under a fruit stand and called Sahin using the phone number on his ID card.**",
+      "**Şahin lost his wallet while shopping at the crowded weekend market. Luckily, an honest shopkeeper found it under a fruit stand and called Şahin using the phone number on his ID card.**",
       [
-        "Sahin's lost wallet is safely returned",
+        "Şahin's lost wallet is safely returned",
         "Buying fresh vegetables for dinner",
         "Opening a savings account at the bank",
         "Working as a security guard at a mall",
@@ -768,7 +768,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-20",
-      "**Omer and Sahin attended a live outdoor jazz concert in the city square last Friday. The weather was warm, the musicians were talented, and hundreds of people danced under the stars.**",
+      "**Ömer and Şahin attended a live outdoor jazz concert in the city square last Friday. The weather was warm, the musicians were talented, and hundreds of people danced under the stars.**",
       [
         "An enjoyable outdoor jazz concert",
         "Learning to play the drums at home",
@@ -790,9 +790,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-22",
-      "**Sahin decided to redecorate his home office to make it brighter and more comfortable. Sahin painted the walls light blue, bought a supportive chair, and added a bright desk lamp.**",
+      "**Şahin decided to redecorate his home office to make it brighter and more comfortable. Şahin painted the walls light blue, bought a supportive chair, and added a bright desk lamp.**",
       [
-        "Sahin redecorates his home office",
+        "Şahin redecorates his home office",
         "Moving to a different city for work",
         "Selling old computers at a market",
         "Cleaning the garage on the weekend",
@@ -801,7 +801,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-23",
-      "**Vildan and Omer took a ferry across the Bosphorus on a sunny Sunday morning. They sat on the upper deck, drank hot Turkish tea, and threw pieces of simit to the seagulls flying beside the boat.**",
+      "**Vildan and Ömer took a ferry across the Bosphorus on a sunny Sunday morning. They sat on the upper deck, drank hot Turkish tea, and threw pieces of simit to the seagulls flying beside the boat.**",
       [
         "A sunny ferry ride across the Bosphorus",
         "Fishing from a wooden bridge at night",
@@ -823,9 +823,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-25",
-      "**Omer enjoys cycling along the coastal path early in the morning before the streets get busy. The fresh sea air helps him clear his mind and prepare for his workday.**",
+      "**Ömer enjoys cycling along the coastal path early in the morning before the streets get busy. The fresh sea air helps him clear his mind and prepare for his workday.**",
       [
-        "Omer's peaceful morning bike rides",
+        "Ömer's peaceful morning bike rides",
         "Heavy traffic jams in the city center",
         "Buying a new motorcycle for travel",
         "Swimming in the sea during winter",
@@ -834,7 +834,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-26",
-      "**Sahin and Vildan visited a pottery workshop in Cappadocia during their holiday. A local artist showed them how to shape wet clay on a spinning wheel to create small bowls.**",
+      "**Şahin and Vildan visited a pottery workshop in Cappadocia during their holiday. A local artist showed them how to shape wet clay on a spinning wheel to create small bowls.**",
       [
         "Trying pottery making on vacation",
         "Buying expensive carpets in a bazaar",
@@ -856,9 +856,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-28",
-      "**Omer started tracking his daily expenses in a small notebook to save money for a new laptop. By cooking at home instead of eating out, Omer saved enough money in four months.**",
+      "**Ömer started tracking his daily expenses in a small notebook to save money for a new laptop. By cooking at home instead of eating out, Ömer saved enough money in four months.**",
       [
-        "How Omer saved money for a laptop",
+        "How Ömer saved money for a laptop",
         "Buying the latest smartphone online",
         "Working two jobs during the summer",
         "Repairing a broken laptop screen",
@@ -867,7 +867,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-29",
-      "**Vildan loves baking bread at home every weekend. The delicious smell of fresh bread fills the whole apartment, and Omer and Sahin always eat warm slices with butter and jam.**",
+      "**Vildan loves baking bread at home every weekend. The delicious smell of fresh bread fills the whole apartment, and Ömer and Şahin always eat warm slices with butter and jam.**",
       [
         "Vildan's weekend homemade bread",
         "Opening a bakery in the neighborhood",
@@ -878,9 +878,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-30",
-      "**Sahin joined a local running club to train for his first five-kilometer charity race. Running with a group of friendly people keeps him motivated even on cold, cloudy mornings.**",
+      "**Şahin joined a local running club to train for his first five-kilometer charity race. Running with a group of friendly people keeps him motivated even on cold, cloudy mornings.**",
       [
-        "Sahin trains for a charity race",
+        "Şahin trains for a charity race",
         "Watching the Olympic Games on TV",
         "Buying expensive running shoes",
         "Walking slowly in the botanical garden",
@@ -900,9 +900,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-32",
-      "**Omer decided to clean out his closet and donate clothes Omer no longer wears. Omer packed two large bags of clean jackets and shirts and took them to a local charity center.**",
+      "**Ömer decided to clean out his closet and donate clothes Ömer no longer wears. Ömer packed two large bags of clean jackets and shirts and took them to a local charity center.**",
       [
-        "Omer donates his unused clothes",
+        "Ömer donates his unused clothes",
         "Shopping for new summer outfits",
         "Washing laundry on a rainy day",
         "Working at a clothing factory",
@@ -911,9 +911,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-33",
-      "**Sahin bought a bird feeder and hung it on a tree branch outside his window. Now, colorful birds visit his yard every morning to eat seeds while Sahin drinks his coffee.**",
+      "**Şahin bought a bird feeder and hung it on a tree branch outside his window. Now, colorful birds visit his yard every morning to eat seeds while Şahin drinks his coffee.**",
       [
-        "Attracting birds to Sahin's window",
+        "Attracting birds to Şahin's window",
         "Building a wooden house in the forest",
         "Buying a pet parrot from a shop",
         "Cleaning leaves from the roof",
@@ -933,7 +933,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-35",
-      "**Nisa loves stargazing, so Omer drove her to a dark hill far away from the city lights. Through Omer's telescope, they clearly saw the craters on the moon and bright planets.**",
+      "**Nisa loves stargazing, so Ömer drove her to a dark hill far away from the city lights. Through Ömer's telescope, they clearly saw the craters on the moon and bright planets.**",
       [
         "A night of stargazing outside the city",
         "Driving safely on dark mountain roads",
@@ -944,7 +944,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-36",
-      "**Sahin accidentally left his umbrella on the bus on his way home from work. When he checked the bus station's lost and found office the next day, Sahin was happy to get it back.**",
+      "**Şahin accidentally left his umbrella on the bus on his way home from work. When he checked the bus station's lost and found office the next day, Şahin was happy to get it back.**",
       [
         "Recovering a lost umbrella at the station",
         "Buying a strong raincoat for winter",
@@ -966,9 +966,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-38",
-      "**Omer loves gardening on his apartment balcony. Omer planted tomatoes, peppers, and strawberries in large pots, and Omer enjoys picking fresh food right outside his living room.**",
+      "**Ömer loves gardening on his apartment balcony. Ömer planted tomatoes, peppers, and strawberries in large pots, and Ömer enjoys picking fresh food right outside his living room.**",
       [
-        "Omer's productive balcony garden",
+        "Ömer's productive balcony garden",
         "Shopping for fresh fruit at the market",
         "Building wooden tables for the patio",
         "Cooking vegetable soup in winter",
@@ -977,7 +977,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-39",
-      "**Sahin organized a surprise birthday picnic for Nisa at the botanical garden. Vildan brought homemade lemonade, Omer brought music, and Nisa was thrilled to see all her friends there.**",
+      "**Şahin organized a surprise birthday picnic for Nisa at the botanical garden. Vildan brought homemade lemonade, Ömer brought music, and Nisa was thrilled to see all her friends there.**",
       [
         "Nisa's surprise birthday picnic",
         "A quiet walk in the botanical garden",
@@ -999,9 +999,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-41",
-      "**Omer tried rock climbing at an indoor climbing gym with Sahin last weekend. At first, Omer was nervous about the height, but with safety ropes and encouragement, Omer reached the top.**",
+      "**Ömer tried rock climbing at an indoor climbing gym with Şahin last weekend. At first, Ömer was nervous about the height, but with safety ropes and encouragement, Ömer reached the top.**",
       [
-        "Omer's first indoor climbing experience",
+        "Ömer's first indoor climbing experience",
         "Hiking up a snowy mountain peak",
         "Buying safety equipment for construction",
         "Working out at a traditional gym",
@@ -1021,7 +1021,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-43",
-      "**Sahin noticed that his old laptop was running very slowly. Instead of buying a new one, Sahin cleaned out unnecessary files and added more memory, making it work smoothly again.**",
+      "**Şahin noticed that his old laptop was running very slowly. Instead of buying a new one, Şahin cleaned out unnecessary files and added more memory, making it work smoothly again.**",
       [
         "Speeding up an old laptop",
         "Shopping for electronics at a mall",
@@ -1032,7 +1032,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-44",
-      "**Vildan and Omer visited an open-air food festival in the city center. They tasted traditional dishes from different regions and bought jars of local honey and olive oil to take home.**",
+      "**Vildan and Ömer visited an open-air food festival in the city center. They tasted traditional dishes from different regions and bought jars of local honey and olive oil to take home.**",
       [
         "Tasting local foods at a festival",
         "Opening a small restaurant in town",
@@ -1054,9 +1054,9 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-46",
-      "**Sahin volunteered to coach a neighborhood children's football team on weekends. Sahin teaches the kids teamwork, fair play, and basic passing skills while having lots of fun.**",
+      "**Şahin volunteered to coach a neighborhood children's football team on weekends. Şahin teaches the kids teamwork, fair play, and basic passing skills while having lots of fun.**",
       [
-        "Sahin coaches a youth football team",
+        "Şahin coaches a youth football team",
         "Watching a championship match at a stadium",
         "Buying new sports uniforms online",
         "Playing basketball with college friends",
@@ -1076,7 +1076,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-48",
-      "**Omer and Nisa went apple picking at an orchard outside the city in October. They filled two large baskets with crisp red apples and used them to bake a warm apple pie.**",
+      "**Ömer and Nisa went apple picking at an orchard outside the city in October. They filled two large baskets with crisp red apples and used them to bake a warm apple pie.**",
       [
         "Apple picking and baking in autumn",
         "Planting fruit trees on a large farm",
@@ -1087,7 +1087,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-49",
-      "**Sahin bought an alarm clock that wakes him up with gentle nature sounds instead of a loud buzzer. Waking up to bird songs makes his mornings feel much more peaceful.**",
+      "**Şahin bought an alarm clock that wakes him up with gentle nature sounds instead of a loud buzzer. Waking up to bird songs makes his mornings feel much more peaceful.**",
       [
         "A more peaceful way to wake up",
         "Buying furniture for a new bedroom",
@@ -1098,7 +1098,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-50",
-      "**Vildan organized a board game night at her apartment for Omer, Nisa, and Sahin. They played strategy games, ate snacks, and laughed together until midnight.**",
+      "**Vildan organized a board game night at her apartment for Ömer, Nisa, and Şahin. They played strategy games, ate snacks, and laughed together until midnight.**",
       [
         "A fun board game night with friends",
         "Buying video games at an electronics store",
@@ -1111,7 +1111,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
   B1: (mc) => [
     mc(
       "rh-b1-1",
-      "**Many modern cities are trying to reduce urban traffic congestion by encouraging residents like Omer and Nisa to cycle. The installation of safe bike lanes and affordable public bike rental schemes are becoming increasingly common worldwide.**",
+      "**Many modern cities are trying to reduce urban traffic congestion by encouraging residents like Ömer and Nisa to cycle. The installation of safe bike lanes and affordable public bike rental schemes are becoming increasingly common worldwide.**",
       [
         "Cities promote cycling to ease traffic",
         "The complete history of the bicycle",
@@ -1122,7 +1122,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-2",
-      "**Remote work has transformed the traditional corporate landscape for professionals such as Sahin. Employees no longer need to spend hours commuting daily, allowing them to balance professional responsibilities with personal life much more effectively.**",
+      "**Remote work has transformed the traditional corporate landscape for professionals such as Şahin. Employees no longer need to spend hours commuting daily, allowing them to balance professional responsibilities with personal life much more effectively.**",
       [
         "The rise and impact of remote work",
         "How to design a modern office building",
@@ -1144,7 +1144,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-4",
-      "**Ecotourism is gaining popularity as travelers like Nisa and Omer seek sustainable ways to explore the world. Instead of staying in massive resorts, tourists choose eco-lodges that protect local wildlife and support local communities.**",
+      "**Ecotourism is gaining popularity as travelers like Nisa and Ömer seek sustainable ways to explore the world. Instead of staying in massive resorts, tourists choose eco-lodges that protect local wildlife and support local communities.**",
       [
         "The growing trend of ecotourism",
         "Luxury hotels in coastal regions",
@@ -1155,7 +1155,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-5",
-      "**Regular physical exercise is crucial not only for physical fitness but also for mental well-being. Activities like running or swimming, which Sahin practices weekly, release endorphins that significantly reduce stress and improve sleep quality.**",
+      "**Regular physical exercise is crucial not only for physical fitness but also for mental well-being. Activities like running or swimming, which Şahin practices weekly, release endorphins that significantly reduce stress and improve sleep quality.**",
       [
         "The mental benefits of regular exercise",
         "Professional training for marathon runners",
@@ -1177,7 +1177,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-7",
-      "**Online shopping has completely revolutionized consumer habits over the past decade. With doorstep delivery and easy return policies, traditional brick-and-mortar stores face intense competition to retain custOmers like Omer.**",
+      "**Online shopping has completely revolutionized consumer habits over the past decade. With doorstep delivery and easy return policies, traditional brick-and-mortar stores face intense competition to retain custÖmers like Ömer.**",
       [
         "How online shopping changed retail",
         "The security of digital payment systems",
@@ -1199,7 +1199,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-9",
-      "**Public libraries are evolving into modern community tech hubs. Alongside traditional book lending, they now offer free coding workshops attended by Sahin, 3D printing access, and digital literacy classes for seniors.**",
+      "**Public libraries are evolving into modern community tech hubs. Alongside traditional book lending, they now offer free coding workshops attended by Şahin, 3D printing access, and digital literacy classes for seniors.**",
       [
         "Libraries transform into tech hubs",
         "The decline of printed books",
@@ -1210,7 +1210,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-10",
-      "**Financial literacy is an essential life skill that schools often overlook. Teaching young adults like Omer and Vildan budgeting, saving strategies, and the dangers of high-interest debt can prevent severe financial struggles later in life.**",
+      "**Financial literacy is an essential life skill that schools often overlook. Teaching young adults like Ömer and Vildan budgeting, saving strategies, and the dangers of high-interest debt can prevent severe financial struggles later in life.**",
       [
         "The necessity of financial literacy",
         "How global stock markets operate",
@@ -1232,7 +1232,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-12",
-      "**Time management is a critical factor in workplace productivity. By prioritizing urgent tasks and minimizing digital distractions, professionals like Omer can accomplish more work in less time without feeling overwhelmed.**",
+      "**Time management is a critical factor in workplace productivity. By prioritizing urgent tasks and minimizing digital distractions, professionals like Ömer can accomplish more work in less time without feeling overwhelmed.**",
       [
         "Mastering workplace time management",
         "The history of mechanical clocks",
@@ -1243,7 +1243,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-13",
-      "**Volunteering abroad offers young people like Sahin a unique opportunity to immerse themselves in new cultures while contributing to meaningful projects. Participants often return home with greater empathy, adaptability, and problem-solving skills.**",
+      "**Volunteering abroad offers young people like Şahin a unique opportunity to immerse themselves in new cultures while contributing to meaningful projects. Participants often return home with greater empathy, adaptability, and problem-solving skills.**",
       [
         "Personal growth through volunteering abroad",
         "How to apply for a tourist visa",
@@ -1265,7 +1265,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-15",
-      "**Renewable energy sources such as solar panels are becoming increasingly affordable for ordinary homeowners like Sahin. Installing rooftop solar systems not only reduces monthly electricity bills but also lowers a household's carbon footprint.**",
+      "**Renewable energy sources such as solar panels are becoming increasingly affordable for ordinary homeowners like Şahin. Installing rooftop solar systems not only reduces monthly electricity bills but also lowers a household's carbon footprint.**",
       [
         "Benefits of residential solar energy",
         "How fossil fuels are extracted",
@@ -1287,7 +1287,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-17",
-      "**Public speaking is a common fear, yet it is a vital skill for career advancement. Joining local speaking clubs helped Omer overcome his nervousness, structure his ideas clearly, and communicate confidently in front of large audiences.**",
+      "**Public speaking is a common fear, yet it is a vital skill for career advancement. Joining local speaking clubs helped Ömer overcome his nervousness, structure his ideas clearly, and communicate confidently in front of large audiences.**",
       [
         "Overcoming the fear of public speaking",
         "How to write a bestselling novel",
@@ -1309,7 +1309,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-19",
-      "**Coworking spaces have become ideal environments for freelancers and remote workers like Omer. These shared offices provide high-speed internet, meeting rooms, and valuable networking opportunities without the isolation of working alone at home.**",
+      "**Coworking spaces have become ideal environments for freelancers and remote workers like Ömer. These shared offices provide high-speed internet, meeting rooms, and valuable networking opportunities without the isolation of working alone at home.**",
       [
         "Why freelancers choose coworking spaces",
         "How to start a real estate business",
@@ -1331,7 +1331,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-21",
-      "**Electric vehicles are rapidly gaining market share as battery technology improves and charging stations expand. Drivers like Sahin appreciate their quiet operation, lower maintenance costs, and reduced environmental impact compared to gasoline cars.**",
+      "**Electric vehicles are rapidly gaining market share as battery technology improves and charging stations expand. Drivers like Şahin appreciate their quiet operation, lower maintenance costs, and reduced environmental impact compared to gasoline cars.**",
       [
         "The growing appeal of electric vehicles",
         "How to repair a traditional car engine",
@@ -1364,7 +1364,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-24",
-      "**Effective teamwork requires clear communication, mutual respect, and defined roles. When team members like Omer, Sahin, and Vildan share their strengths openly, groups solve complex problems much faster than individuals working alone.**",
+      "**Effective teamwork requires clear communication, mutual respect, and defined roles. When team members like Ömer, Şahin, and Vildan share their strengths openly, groups solve complex problems much faster than individuals working alone.**",
       [
         "Key ingredients for effective teamwork",
         "How to conduct a job interview",
@@ -1375,7 +1375,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-25",
-      "**Sleep hygiene plays a vital role in overall health. Avoiding caffeine late in the day and keeping screens out of the bedroom helped Sahin fall asleep faster and wake up feeling genuinely refreshed.**",
+      "**Sleep hygiene plays a vital role in overall health. Avoiding caffeine late in the day and keeping screens out of the bedroom helped Şahin fall asleep faster and wake up feeling genuinely refreshed.**",
       [
         "Improving rest through good sleep hygiene",
         "The effects of coffee on heart rate",
@@ -1397,7 +1397,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-27",
-      "**Lifelong learning has become necessary in a rapidly changing job market. Professionals like Omer regularly take online courses to update their technical skills and stay competitive in their industries.**",
+      "**Lifelong learning has become necessary in a rapidly changing job market. Professionals like Ömer regularly take online courses to update their technical skills and stay competitive in their industries.**",
       [
         "The importance of lifelong learning",
         "How universities grade student exams",
@@ -1430,7 +1430,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-30",
-      "**Public transportation systems are the backbone of sustainable cities. Investing in reliable trains, trams, and buses encourages commuters like Sahin to leave their cars at home, reducing air pollution and commute stress.**",
+      "**Public transportation systems are the backbone of sustainable cities. Investing in reliable trains, trams, and buses encourages commuters like Şahin to leave their cars at home, reducing air pollution and commute stress.**",
       [
         "Why reliable public transit matters",
         "The engineering of high-speed trains",
@@ -1441,7 +1441,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-31",
-      "**Cybersecurity awareness is essential for everyone using the internet today. Simple precautions taken by Omer, such as using strong unique passwords and enabling two-factor authentication, protect personal data from online threats.**",
+      "**Cybersecurity awareness is essential for everyone using the internet today. Simple precautions taken by Ömer, such as using strong unique passwords and enabling two-factor authentication, protect personal data from online threats.**",
       [
         "Essential habits for online security",
         "How computer hardware is manufactured",
@@ -1463,7 +1463,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-33",
-      "**Mentorship programs connect experienced professionals with newcOmers seeking career guidance. Having an experienced mentor like Vildan helped Sahin avoid common mistakes and build confidence in his new role.**",
+      "**Mentorship programs connect experienced professionals with newcÖmers seeking career guidance. Having an experienced mentor like Vildan helped Şahin avoid common mistakes and build confidence in his new role.**",
       [
         "The value of workplace mentorship",
         "How to write a professional resume",
@@ -1474,7 +1474,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-34",
-      "**Spending time in green spaces like parks and forests has been proven to lower blood pressure and reduce mental fatigue. Even a short twenty-minute walk among trees during lunch helps Omer feel refreshed.**",
+      "**Spending time in green spaces like parks and forests has been proven to lower blood pressure and reduce mental fatigue. Even a short twenty-minute walk among trees during lunch helps Ömer feel refreshed.**",
       [
         "How nature walks restore mental energy",
         "Wildlife conservation in national parks",
@@ -1518,7 +1518,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-38",
-      "**Crowdfunding platforms have made it possible for independent creators like Omer to fund innovative projects without traditional bank loans. By pitching ideas directly to the public, entrepreneurs can gather support from thousands of backers.**",
+      "**Crowdfunding platforms have made it possible for independent creators like Ömer to fund innovative projects without traditional bank loans. By pitching ideas directly to the public, entrepreneurs can gather support from thousands of backers.**",
       [
         "How crowdfunding helps independent creators",
         "Applying for a traditional business loan",
@@ -1529,7 +1529,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-39",
-      "**Hydration is essential for maintaining energy levels and cognitive focus throughout the day. Even mild dehydration can cause headaches and fatigue, which is why Sahin always keeps a refillable water bottle at his desk.**",
+      "**Hydration is essential for maintaining energy levels and cognitive focus throughout the day. Even mild dehydration can cause headaches and fatigue, which is why Şahin always keeps a refillable water bottle at his desk.**",
       [
         "Why staying hydrated boosts daily energy",
         "How municipal water is purified",
@@ -1540,7 +1540,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-40",
-      "**Board games are enjoying a renaissance among adults seeking screen-free social entertainment. Gathering with friends like Nisa, Omer, and Vildan for strategy games encourages face-to-face interaction and friendly competition.**",
+      "**Board games are enjoying a renaissance among adults seeking screen-free social entertainment. Gathering with friends like Nisa, Ömer, and Vildan for strategy games encourages face-to-face interaction and friendly competition.**",
       [
         "The modern comeback of board games",
         "How video game graphics have evolved",
@@ -1562,7 +1562,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-42",
-      "**Ergonomics in the workspace is vital for preventing chronic back and neck pain. Adjusting monitor height, using a supportive chair, and taking regular stretch breaks helped Omer stay comfortable during long coding sessions.**",
+      "**Ergonomics in the workspace is vital for preventing chronic back and neck pain. Adjusting monitor height, using a supportive chair, and taking regular stretch breaks helped Ömer stay comfortable during long coding sessions.**",
       [
         "Creating a healthy, ergonomic workspace",
         "Buying the fastest desktop computers",
@@ -1573,7 +1573,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-43",
-      "**Learning basic home repair skills saves both time and money. Knowing how to fix a leaky faucet, paint a wall, or assemble furniture empowers homeowners like Sahin to handle minor issues independently.**",
+      "**Learning basic home repair skills saves both time and money. Knowing how to fix a leaky faucet, paint a wall, or assemble furniture empowers homeowners like Şahin to handle minor issues independently.**",
       [
         "The value of basic home repair skills",
         "Hiring architects for house renovations",
@@ -1606,7 +1606,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-46",
-      "**Failure is often viewed negatively, yet it is an essential stepping stone to innovation and personal growth. Analyzing what went wrong on a project helped Omer refine his approach and succeed on his next attempt.**",
+      "**Failure is often viewed negatively, yet it is an essential stepping stone to innovation and personal growth. Analyzing what went wrong on a project helped Ömer refine his approach and succeed on his next attempt.**",
       [
         "Learning and growing from failure",
         "Why businesses avoid taking any risks",
@@ -1617,7 +1617,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-47",
-      "**Virtual reality technology is expanding far beyond video games into education and training. Medical students and engineers like Sahin can now practice complex procedures safely in realistic simulated environments.**",
+      "**Virtual reality technology is expanding far beyond video games into education and training. Medical students and engineers like Şahin can now practice complex procedures safely in realistic simulated environments.**",
       [
         "Educational uses of virtual reality",
         "The most popular video games of the decade",
@@ -1650,7 +1650,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b1-50",
-      "**Community sports leagues provide adults with a fun way to stay active and make new friends. Joining an evening volleyball team helped Vildan and Omer stay fit while building strong social connections.**",
+      "**Community sports leagues provide adults with a fun way to stay active and make new friends. Joining an evening volleyball team helped Vildan and Ömer stay fit while building strong social connections.**",
       [
         "Staying fit and social through local sports",
         "Training for professional Olympic events",
@@ -1674,7 +1674,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b2-2",
-      "**Urban planners like Omer are increasingly advocating for 'sponge cities,' urban areas designed with permeable surfaces, artificial wetlands, and rain gardens to absorb stormwater runoff naturally and mitigate catastrophic seasonal floods.**",
+      "**Urban planners like Ömer are increasingly advocating for 'sponge cities,' urban areas designed with permeable surfaces, artificial wetlands, and rain gardens to absorb stormwater runoff naturally and mitigate catastrophic seasonal floods.**",
       [
         "Sponge cities as a flood defense",
         "Architectural styles in modern capitals",
@@ -1685,7 +1685,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b2-3",
-      "**The widespread adoption of artificial intelligence in custOmer service has streamlined corporate operations, yet it frequently frustrates consumers like Sahin who struggle to navigate automated menus and resolve complex, nuanced complaints.**",
+      "**The widespread adoption of artificial intelligence in custÖmer service has streamlined corporate operations, yet it frequently frustrates consumers like Şahin who struggle to navigate automated menus and resolve complex, nuanced complaints.**",
       [
         "The double-edged sword of AI support",
         "How software engineers build chatbots",
@@ -1729,7 +1729,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b2-7",
-      "**Behavioral economists have demonstrated that humans rarely make purely rational financial choices. Emotional biases, cognitive shortcuts, and social pressures heavily influence how individuals like Sahin spend, save, and invest their money.**",
+      "**Behavioral economists have demonstrated that humans rarely make purely rational financial choices. Emotional biases, cognitive shortcuts, and social pressures heavily influence how individuals like Şahin spend, save, and invest their money.**",
       [
         "Psychology behind financial decisions",
         "Traditional theories of market supply",
@@ -1751,7 +1751,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b2-9",
-      "**Media literacy has become an indispensable skill in the digital age. Citizens like Omer and Vildan must learn to critically evaluate news sources, cross-reference claims, and identify sophisticated misinformation campaigns designed to manipulate public opinion.**",
+      "**Media literacy has become an indispensable skill in the digital age. Citizens like Ömer and Vildan must learn to critically evaluate news sources, cross-reference claims, and identify sophisticated misinformation campaigns designed to manipulate public opinion.**",
       [
         "The critical need for media literacy",
         "History of journalism and newspapers",
@@ -1795,7 +1795,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b2-13",
-      "**Citizen science initiatives empower ordinary enthusiasts like Sahin and Nisa to contribute to genuine scientific research by collecting local biodiversity data, tracking bird migrations, or classifying distant galaxies from their home computers.**",
+      "**Citizen science initiatives empower ordinary enthusiasts like Şahin and Nisa to contribute to genuine scientific research by collecting local biodiversity data, tracking bird migrations, or classifying distant galaxies from their home computers.**",
       [
         "How citizen scientists aid research",
         "Funding requirements for university labs",
@@ -1806,7 +1806,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b2-14",
-      "**The gig economy offers unprecedented flexibility for independent contractors like Omer, yet critics argue that the lack of traditional employment benefits, such as health insurance and paid leave, leaves workers financially vulnerable.**",
+      "**The gig economy offers unprecedented flexibility for independent contractors like Ömer, yet critics argue that the lack of traditional employment benefits, such as health insurance and paid leave, leaves workers financially vulnerable.**",
       [
         "Weighing flexibility and security in gig work",
         "How to launch a freelance graphic design business",
@@ -1855,7 +1855,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
         "Why emotional intelligence matters at work",
         "Measuring IQ scores in academic settings",
         "Technical training for software developers",
-        "Resolving custOmer complaints via email",
+        "Resolving custÖmer complaints via email",
       ],
       0,
     ),
@@ -1872,7 +1872,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b2-20",
-      "**The democratization of music production software has enabled bedroom producers like Sahin to record, mix, and distribute studio-quality tracks globally without relying on traditional record labels.**",
+      "**The democratization of music production software has enabled bedroom producers like Şahin to record, mix, and distribute studio-quality tracks globally without relying on traditional record labels.**",
       [
         "Independent music in the digital era",
         "The acoustics of historic concert halls",
@@ -1905,7 +1905,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b2-23",
-      "**The 'right to repair' movement advocates for legislation requiring manufacturers to make spare parts, tools, and repair manuals accessible to consumers like Omer, curbing electronic waste and extending device lifespans.**",
+      "**The 'right to repair' movement advocates for legislation requiring manufacturers to make spare parts, tools, and repair manuals accessible to consumers like Ömer, curbing electronic waste and extending device lifespans.**",
       [
         "Advocating for the right to repair",
         "The latest trends in smartphone design",
@@ -1949,7 +1949,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b2-27",
-      "**Gamification integrates game-design elements like points, badges, and leaderboards into non-game contexts such as language apps used by Sahin, boosting user engagement and motivation through immediate feedback.**",
+      "**Gamification integrates game-design elements like points, badges, and leaderboards into non-game contexts such as language apps used by Şahin, boosting user engagement and motivation through immediate feedback.**",
       [
         "Boosting motivation through gamification",
         "The economics of the video game industry",
@@ -2037,7 +2037,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b2-35",
-      "**Confirmation bias leads individuals to favor information that aligns with their preexisting beliefs while dismissing contradictory evidence, making objective critical thinking a conscious discipline that Omer strives to practice.**",
+      "**Confirmation bias leads individuals to favor information that aligns with their preexisting beliefs while dismissing contradictory evidence, making objective critical thinking a conscious discipline that Ömer strives to practice.**",
       [
         "Recognizing and countering confirmation bias",
         "How scientists design laboratory experiments",
@@ -2092,7 +2092,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b2-40",
-      "**Micro-credentials and digital badges are gaining recognition among employers like Sahin as verifiable proof of specialized skills, offering learners a flexible alternative to traditional multi-year degree programs.**",
+      "**Micro-credentials and digital badges are gaining recognition among employers like Şahin as verifiable proof of specialized skills, offering learners a flexible alternative to traditional multi-year degree programs.**",
       [
         "The rise of skill-based micro-credentials",
         "Applying for university scholarships",
@@ -2119,7 +2119,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
         "The paradox of choice overload",
         "Marketing strategies for luxury brands",
         "Comparing prices across different stores",
-        "CustOmer loyalty programs in retail",
+        "CustÖmer loyalty programs in retail",
       ],
       0,
     ),
@@ -2169,7 +2169,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-b2-47",
-      "**Open-source software thrives on collaborative global development, allowing programmers like Omer to inspect, modify, and improve code freely, which accelerates innovation and enhances security through peer review.**",
+      "**Open-source software thrives on collaborative global development, allowing programmers like Ömer to inspect, modify, and improve code freely, which accelerates innovation and enhances security through peer review.**",
       [
         "The collaborative power of open-source code",
         "Pricing models for commercial software",
@@ -2215,7 +2215,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
   C1: (mc) => [
     mc(
       "rh-c1-1",
-      "**Cognitive researchers argue that distributed practice—incorporating short, frequent intervals across study sessions as Omer does—significantly enhances long-term retention compared to intensive cramming, provided learners actively retrieve information rather than passively reread texts.**",
+      "**Cognitive researchers argue that distributed practice—incorporating short, frequent intervals across study sessions as Ömer does—significantly enhances long-term retention compared to intensive cramming, provided learners actively retrieve information rather than passively reread texts.**",
       [
         "Optimizing retention through distributed practice",
         "Why students consistently dread final exams",
@@ -2237,7 +2237,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-c1-3",
-      "**Macroeconomic analyses presented by Sahin indicate that transitioning toward a circular economy requires systemic overhauls in product design, ensuring items are modular, repairable, and biodegradable rather than engineered for premature obsolescence.**",
+      "**Macroeconomic analyses presented by Şahin indicate that transitioning toward a circular economy requires systemic overhauls in product design, ensuring items are modular, repairable, and biodegradable rather than engineered for premature obsolescence.**",
       [
         "Redesigning industry for a circular economy",
         "Global trade agreements and tariffs",
@@ -2578,7 +2578,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-c1-34",
-      "**Procedural memory enables experts like Sahin to execute complex motor sequences—such as playing intricate musical passages—effortlessly without conscious deliberation, freeing working memory for expressive interpretation.**",
+      "**Procedural memory enables experts like Şahin to execute complex motor sequences—such as playing intricate musical passages—effortlessly without conscious deliberation, freeing working memory for expressive interpretation.**",
       [
         "Mastery and automation via procedural memory",
         "Treating amnesia following brain injuries",
@@ -2699,7 +2699,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-c1-45",
-      "**Sunk cost fallacy traps decision-makers like Omer into continuing failing projects solely because they have already invested irrecoverable time, money, or effort, rather than objectively evaluating future returns.**",
+      "**Sunk cost fallacy traps decision-makers like Ömer into continuing failing projects solely because they have already invested irrecoverable time, money, or effort, rather than objectively evaluating future returns.**",
       [
         "Escaping the trap of the sunk cost fallacy",
         "Accounting methods for depreciating assets",
@@ -2778,7 +2778,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-c2-2",
-      "**Epistemological debates surrounding artificial intelligence challenge foundational notions of authorship and intentionality, forcing literary theorists like Omer to interrogate whether generated prose devoid of sentient consciousness constitutes true artistic creation or merely sophisticated stochastic mimicry.**",
+      "**Epistemological debates surrounding artificial intelligence challenge foundational notions of authorship and intentionality, forcing literary theorists like Ömer to interrogate whether generated prose devoid of sentient consciousness constitutes true artistic creation or merely sophisticated stochastic mimicry.**",
       [
         "Interrogating authorship in the age of AI",
         "The historical evolution of literary criticism",
@@ -2789,7 +2789,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-c2-3",
-      "**The architectural brutalism of the mid-twentieth century, once reviled as dystopian and totalitarian concrete monoliths, is undergoing a profound critical reassessment, championed by preservationists like Sahin who argue its monolithic purity embodies an honest, unvarnished civic ethos.**",
+      "**The architectural brutalism of the mid-twentieth century, once reviled as dystopian and totalitarian concrete monoliths, is undergoing a profound critical reassessment, championed by preservationists like Şahin who argue its monolithic purity embodies an honest, unvarnished civic ethos.**",
       [
         "Reassessing the ethos of architectural brutalism",
         "Urban planning guidelines for modern skyscrapers",
@@ -2921,7 +2921,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-c2-15",
-      "**Hauntology, a concept coined by Jacques Derrida and explored in cultural theory by Omer, examines how unresolved historical futures and nostalgic specters of lost utopian possibilities persistently disrupt the linear self-sufficiency of the cultural present.**",
+      "**Hauntology, a concept coined by Jacques Derrida and explored in cultural theory by Ömer, examines how unresolved historical futures and nostalgic specters of lost utopian possibilities persistently disrupt the linear self-sufficiency of the cultural present.**",
       [
         "Spectral nostalgia and cultural hauntology",
         "Folklore traditions surrounding ghost stories",

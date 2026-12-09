@@ -16,7 +16,7 @@ export const topicContent17: TopicContent = {
         titleEn: "Adverbs of Frequency",
         paragraphs: [
           "Sıklık zarfları bir eylemin **ne kadar sık** yapıldığını gösterir. Aşağıdaki piramit **\\always\\** (her zaman) ile **\\never\\** (hiç) arasındaki yaklaşık sırayı özetler; üst katmanlar daha yüksek sıklık demektir.",
-          "Geniş zaman cümlelerinde **\\be\\** dışındaki fiillerle zarf çoğu zaman **özne ile fiil arasında** durur: **\\I often read books.\\** **\\Vildan usually cooks dinner.\\** **\\Be\\** fiiliyle zarf **be'den sonra** gelir: **\\Sahin is always late.\\**",
+          "Geniş zaman cümlelerinde **\\be\\** dışındaki fiillerle zarf çoğu zaman **özne ile fiil arasında** durur: **\\I often read books.\\** **\\Vildan usually cooks dinner.\\** **\\Be\\** fiiliyle zarf **be'den sonra** gelir: **\\Şahin is always late.\\**",
           "**\\Always\\** %100'e yakın, **\\usually\\** çoğu zaman, **\\often\\** sık sık, **\\sometimes\\** bazen, **\\hardly ever\\** neredeyse hiç, **\\never\\** asla anlamına gelir. **\\Never\\** olumsuz anlam taşır; çifte olumsuz yapma: **\\I never smoke.\\** ( **\\I don't never…\\** yanlış).",
           "Kendi alışkanlıklarını bu zarflarla sırala; en sıktan en nadire. Piramitteki yüzdeler rehberdir — günlük dilde kesin matematik bekleme.",
         ],
@@ -50,8 +50,8 @@ export const topicContent17: TopicContent = {
             note: "sometimes",
           },
           {
-            en: "Omer \\hardly ever\\ eats fast food.",
-            tr: "Omer neredeyse hiç fast food yemez.",
+            en: "Ömer \\hardly ever\\ eats fast food.",
+            tr: "Ömer neredeyse hiç fast food yemez.",
             note: "hardly ever",
           },
           {
