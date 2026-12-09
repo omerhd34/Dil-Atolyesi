@@ -14,6 +14,7 @@ import { workshopDetailPageClassName } from "@/lib/workshopPageLayout";
 
 type PageProps = {
   params: Promise<{ locale: string; categoryId: string }>;
+  searchParams: Promise<{ tab?: string | string[] }>;
 };
 
 export function generateStaticParams() {
@@ -22,17 +23,25 @@ export function generateStaticParams() {
   }));
 }
 
-export async function generateMetadata({ params }: PageProps) {
+export async function generateMetadata({ params, searchParams }: PageProps) {
   const { locale, categoryId } = await params;
+  const resolvedSearch = await searchParams;
+  const tab = Array.isArray(resolvedSearch.tab)
+    ? resolvedSearch.tab[0]
+    : resolvedSearch.tab;
   const t = await getTranslations({ locale, namespace: "Vocabulary" });
   const tMeta = await getTranslations({ locale, namespace: "Meta" });
   const category = getVocabularyCategoryById(categoryId);
 
-  return {
-    title: category
-      ? t("documentTitle", { title: category.title })
-      : tMeta("pageTitle", { title: t("title") }),
-  };
+  if (!category) {
+    return { title: tMeta("pageTitle", { title: t("title") }) };
+  }
+
+  if (tab === "exercises") {
+    return { title: t("exercisesDocumentTitle", { title: category.title }) };
+  }
+
+  return { title: t("documentTitle", { title: category.title }) };
 }
 
 export default async function VocabularyCategoryPage({ params }: PageProps) {

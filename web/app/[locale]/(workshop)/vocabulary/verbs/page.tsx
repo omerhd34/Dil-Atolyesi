@@ -8,14 +8,22 @@ import { VerbsSection } from "@/components/features/vocabulary/VerbsSection";
 
 type PageProps = {
   params: Promise<{ locale: string }>;
+  searchParams: Promise<{ tab?: string | string[] }>;
 };
 
-export async function generateMetadata({ params }: PageProps) {
+export async function generateMetadata({ params, searchParams }: PageProps) {
   const { locale } = await params;
+  const resolvedSearch = await searchParams;
+  const tab = Array.isArray(resolvedSearch.tab)
+    ? resolvedSearch.tab[0]
+    : resolvedSearch.tab;
   const t = await getTranslations({ locale, namespace: "Vocabulary" });
 
   return {
-    title: t("verbsDocumentTitle"),
+    title:
+      tab === "exercises"
+        ? t("verbsExercisesDocumentTitle")
+        : t("verbsDocumentTitle"),
   };
 }
 

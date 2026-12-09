@@ -1,7 +1,7 @@
 export const instant = false;
 
 import { cookies } from "next/headers";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { TopicContentMissing } from "@/components/features/topics/TopicContentMissing";
 import { TopicExercisesView } from "@/components/features/topics/TopicExercisesView";
@@ -19,6 +19,7 @@ import {
   PASSED_LEVEL_EXAMS_COOKIE,
   readPassedLevelExamsFromCookieValues,
 } from "@/lib/levelExamStorage";
+import { buildTopicPageMetadata } from "@/lib/server/topicPageMetadata";
 import { canAccessLevel, getRequiredLevelToUnlock } from "@/lib/topicAccess";
 
 type PageProps = {
@@ -31,15 +32,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps) {
   const { locale, topicId } = await params;
-  const t = await getTranslations({ locale, namespace: "Topic" });
-  const tMeta = await getTranslations({ locale, namespace: "Meta" });
-  const topic = getDashboardTopicById(topicId);
-
-  return {
-    title: topic
-      ? t("documentTitle", { title: topic.title })
-      : tMeta("pageTitle", { title: t("exercises") }),
-  };
+  return buildTopicPageMetadata(locale, topicId, "exercises");
 }
 
 export default async function TopicExercisesPage({ params }: PageProps) {

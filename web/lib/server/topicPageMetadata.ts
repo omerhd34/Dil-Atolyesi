@@ -18,13 +18,13 @@ export async function buildTopicPageMetadata(
     case "lesson":
       return {
         title: topic
-          ? t("documentTitle", { title: topic.title })
+          ? t("lessonMetaTitle", { title: topic.title })
           : tMeta("pageTitle", { title: t("lesson") }),
       };
     case "exercises":
       return {
         title: topic
-          ? t("documentTitle", { title: topic.title })
+          ? t("exercisesMetaTitle", { title: topic.title })
           : tMeta("pageTitle", { title: t("exercises") }),
       };
     case "exam":
