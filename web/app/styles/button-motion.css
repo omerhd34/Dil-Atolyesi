@@ -402,6 +402,21 @@
     .workshop-motion-card--icons-static:active svg {
       transform: none;
     }
+
+    details.workshop-motion-card:hover:active {
+      transform: translateY(-4px);
+    }
+
+    details.workshop-motion-card:active {
+      transform: none;
+    }
+
+    details.workshop-motion-card[open],
+    details.workshop-motion-card[open]:hover,
+    details.workshop-motion-card[open]:active,
+    details.workshop-motion-card[open]:hover:active {
+      transform: none;
+    }
   }
 
   @keyframes phone-country-menu-enter {
