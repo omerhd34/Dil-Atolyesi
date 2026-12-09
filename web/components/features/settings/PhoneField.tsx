@@ -226,7 +226,8 @@ export function PhoneField({
                         const isSelected = country.iso === selected.iso;
                         return (
                           <li key={country.iso}>
-                            <Button variant="unstyled"
+                            <Button
+                              variant="unstyled"
                               type="button"
                               role="option"
                               aria-selected={isSelected}
@@ -275,9 +276,6 @@ export function PhoneField({
         className="inline-flex min-h-5 flex-wrap items-baseline gap-x-1.5 font-medium text-brand-900 dark:text-brand-100"
       >
         <span>{t("profilePhone")}</span>
-        <span className="text-xs font-normal text-brand-600 dark:text-brand-400">
-          ({t("profilePhoneOptional")})
-        </span>
       </label>
 
       <div
@@ -288,7 +286,8 @@ export function PhoneField({
         data-disabled={disabled || undefined}
       >
         <div className="flex shrink-0 items-stretch border-r border-(--glass-line-2)">
-          <Button variant="unstyled"
+          <Button
+            variant="unstyled"
             ref={triggerRef}
             type="button"
             disabled={disabled}

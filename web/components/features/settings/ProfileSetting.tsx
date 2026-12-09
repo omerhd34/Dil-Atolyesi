@@ -232,7 +232,6 @@ export function ProfileSetting() {
               spellCheck={false}
               maxLength={USERNAME_MAX_LENGTH}
               label={t("profileUsername")}
-              optionalLabel={t("profilePhoneOptional")}
               value={username}
               disabled={isSaving}
               error={fieldErrors.username}
@@ -247,7 +246,6 @@ export function ProfileSetting() {
               type="email"
               autoComplete="email"
               label={t("profileEmail")}
-              labelHint={t("profileEmailReadonly")}
               value={user.email}
               readOnly
               disabled
