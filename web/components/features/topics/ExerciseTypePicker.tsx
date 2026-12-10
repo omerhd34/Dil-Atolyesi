@@ -73,16 +73,16 @@ const TYPE_ITEMS: {
     Icon: ToggleRight,
   },
   {
-    type: "matching",
-    titleKey: "typeMatching",
-    descKey: "typeMatchingDesc",
-    Icon: Link2,
-  },
-  {
     type: "listening",
     titleKey: "typeListening",
     descKey: "typeListeningDesc",
     Icon: Headphones,
+  },
+  {
+    type: "matching",
+    titleKey: "typeMatching",
+    descKey: "typeMatchingDesc",
+    Icon: Link2,
   },
   {
     type: "crossword",
