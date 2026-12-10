@@ -1,3 +1,5 @@
+export { BYPASS_LEARN_WORD_LOCK } from "@/lib/contentLocks";
+
 export const LEARN_WORD_PERIOD_LIMIT = 12;
 
 export const LEARN_WORD_LOCK_MS = 24 * 60 * 60 * 1000;
@@ -8,7 +10,5 @@ export const VOCABULARY_QUIZ_CYCLE_WORD_TARGET =
   LEARN_WORD_PERIOD_LIMIT * VOCABULARY_QUIZ_CYCLE_DAYS;
 
 export const ALLOW_EARLY_VOCABULARY_QUIZ = false;
-
-export const BYPASS_LEARN_WORD_LOCK = false;
 
 export const DAILY_LEARN_WORD_LIMIT = LEARN_WORD_PERIOD_LIMIT;

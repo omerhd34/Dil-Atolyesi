@@ -4,9 +4,8 @@ import {
   type EnglishTenseDefinition,
 } from "@/data/grammar/englishTenses";
 import { isTenseTopicId } from "@/lib/grammar/tenseAccess";
+import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
 import { computeDisplayedTopicProgress } from "@/lib/topicCardProgress";
-
-export const BYPASS_TENSE_SEQUENCE_LOCK = false;
 
 export function getTenseDefinitionByTopicId(
   topicId: string,
@@ -30,7 +29,7 @@ export function getPreviousTenseInGroup(
 }
 
 export function canAccessTenseInGroupSequence(topicId: string): boolean {
-  if (BYPASS_TENSE_SEQUENCE_LOCK) {
+  if (UNLOCK_ALL_CONTENT) {
     return true;
   }
   if (!isTenseTopicId(topicId)) {

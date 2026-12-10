@@ -5,6 +5,7 @@ import {
   type VocabularyCategory,
   type VocabularyLevel,
 } from "@/data/vocabulary";
+import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
 
 export const ACTIVE_VOCABULARY_WINDOW = 3;
 
@@ -89,6 +90,10 @@ export function canAccessVocabularyLevel(
   level: VocabularyLevel,
   knownWordIds: ReadonlySet<string>,
 ): boolean {
+  if (UNLOCK_ALL_CONTENT) {
+    return true;
+  }
+
   const previous = getPreviousVocabularyLevel(level);
   if (!previous) {
     return true;
@@ -116,6 +121,10 @@ export function canAccessVocabularyCategory(
   categoryId: string,
   knownWordIds: ReadonlySet<string>,
 ): boolean {
+  if (UNLOCK_ALL_CONTENT) {
+    return getVocabularyCategoryLevel(categoryId) !== null;
+  }
+
   const level = getVocabularyCategoryLevel(categoryId);
   if (!level) {
     return false;

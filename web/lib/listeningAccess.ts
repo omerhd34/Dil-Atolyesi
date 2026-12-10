@@ -8,6 +8,7 @@ import {
   markListeningLevelPassed,
   readPassedListeningLevels,
 } from "@/lib/listeningProgressStorage";
+import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
 
 export function getPreviousListeningLevel(
   level: ListeningLevel,
@@ -40,6 +41,9 @@ export function tryMarkListeningLevelPassed(level: ListeningLevel): void {
 }
 
 export function canAccessListeningLevel(level: ListeningLevel): boolean {
+  if (UNLOCK_ALL_CONTENT) {
+    return true;
+  }
   if (level === "A1") {
     return true;
   }

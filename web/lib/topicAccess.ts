@@ -3,6 +3,7 @@ import {
   type CefrLevel,
   type DashboardTopic,
 } from "@/data/grammar/dashboardTopics";
+import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
 
 export const CEFR_LEVEL_ORDER: CefrLevel[] = [
   "A1",
@@ -12,8 +13,6 @@ export const CEFR_LEVEL_ORDER: CefrLevel[] = [
   "C1",
   "C2",
 ];
-
-export const BYPASS_LEVEL_LOCK = false;
 
 export const CEFR_LEVEL_BADGE_CLASS: Record<CefrLevel, string> = {
   A1: "bg-sky-500/15 text-sky-700 dark:bg-sky-400/30 dark:text-sky-200",
@@ -110,7 +109,7 @@ export function canAccessLevel(
   level: CefrLevel,
   passedExams: readonly CefrLevel[] = [],
 ): boolean {
-  if (BYPASS_LEVEL_LOCK) {
+  if (UNLOCK_ALL_CONTENT) {
     return true;
   }
 

@@ -8,6 +8,7 @@ import {
   markWritingLevelPassed,
   readPassedWritingLevels,
 } from "@/lib/writingProgressStorage";
+import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
 
 export function getPreviousWritingLevel(
   level: WritingLevel,
@@ -40,6 +41,9 @@ export function tryMarkWritingLevelPassed(level: WritingLevel): void {
 }
 
 export function canAccessWritingLevel(level: WritingLevel): boolean {
+  if (UNLOCK_ALL_CONTENT) {
+    return true;
+  }
   if (level === "A1") {
     return true;
   }

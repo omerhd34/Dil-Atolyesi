@@ -8,6 +8,7 @@ import {
   markSpeakingLevelPassed,
   readPassedSpeakingLevels,
 } from "@/lib/speakingProgressStorage";
+import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
 
 export function getPreviousSpeakingLevel(
   level: SpeakingLevel,
@@ -40,6 +41,9 @@ export function tryMarkSpeakingLevelPassed(level: SpeakingLevel): void {
 }
 
 export function canAccessSpeakingLevel(level: SpeakingLevel): boolean {
+  if (UNLOCK_ALL_CONTENT) {
+    return true;
+  }
   if (level === "A1") {
     return true;
   }

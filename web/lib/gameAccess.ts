@@ -6,10 +6,9 @@ import {
   getRequiredLevelToUnlock,
   isLevelExamPassed,
 } from "@/lib/topicAccess";
+import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
 
 export const GAME_LEVEL_ORDER = CEFR_LEVEL_ORDER;
-
-export const BYPASS_TENSE_GAME_LOCK = true;
 
 const GAMES_UNLOCK_AFTER_A1 = new Set<GameId>([
   "tense-finder",
@@ -19,7 +18,7 @@ const GAMES_UNLOCK_AFTER_A1 = new Set<GameId>([
 export function getRequiredCompletedLevelForGame(
   gameId: GameId,
 ): CefrLevel | null {
-  if (BYPASS_TENSE_GAME_LOCK) {
+  if (UNLOCK_ALL_CONTENT) {
     return null;
   }
   if (GAMES_UNLOCK_AFTER_A1.has(gameId)) {
@@ -32,7 +31,7 @@ export function canAccessGame(
   gameId: GameId,
   passedExams: readonly CefrLevel[] = [],
 ): boolean {
-  if (BYPASS_TENSE_GAME_LOCK) {
+  if (UNLOCK_ALL_CONTENT) {
     return true;
   }
   const required = getRequiredCompletedLevelForGame(gameId);

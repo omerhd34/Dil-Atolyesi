@@ -11,11 +11,10 @@ import {
 import { isCombinedExerciseComplete } from "@/lib/combinedExerciseProgress";
 import { canAccessTenseInGroupSequence } from "@/lib/grammar/tenseSequenceAccess";
 import { isTenseTopicId } from "@/lib/grammar/tenseAccess";
+import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
 import { computeDisplayedTopicProgress } from "@/lib/topicCardProgress";
 
 export { TOPIC_BATCH_INTERVAL };
-
-export const BYPASS_TOPIC_BATCH_LOCK = false;
 
 function getRegularTopicsForLevel(level: CefrLevel) {
   return dashboardTopics.filter(
@@ -98,7 +97,7 @@ export function canAccessGrammarTopic(topicId: string): boolean {
     return false;
   }
 
-  if (BYPASS_TOPIC_BATCH_LOCK) {
+  if (UNLOCK_ALL_CONTENT) {
     return true;
   }
 
@@ -116,7 +115,7 @@ export function canAccessCombinedExercise(combinedId: string): boolean {
     return false;
   }
 
-  if (BYPASS_TOPIC_BATCH_LOCK) {
+  if (UNLOCK_ALL_CONTENT) {
     return true;
   }
 
@@ -125,7 +124,7 @@ export function canAccessCombinedExercise(combinedId: string): boolean {
 }
 
 export function canAccessLevelProficiencyExam(level: CefrLevel): boolean {
-  if (BYPASS_TOPIC_BATCH_LOCK) {
+  if (UNLOCK_ALL_CONTENT) {
     return true;
   }
 
