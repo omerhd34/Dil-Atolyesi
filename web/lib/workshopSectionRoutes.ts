@@ -3,6 +3,7 @@ import type { ContinueActivitySkill } from "@/lib/continueActivityStorage";
 
 export const WORKSHOP_GRAMMAR_PATH = "/grammar";
 export const WORKSHOP_GRAMMAR_TIME_MAP_PATH = "/grammar/time-map";
+export const WORKSHOP_GRAMMAR_VERBS_PATH = "/grammar/verbs";
 export const WORKSHOP_VOCABULARY_PATH = "/vocabulary";
 export const WORKSHOP_READING_PATH = "/reading";
 export const WORKSHOP_LISTENING_PATH = "/listening";

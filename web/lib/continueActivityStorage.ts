@@ -3,6 +3,7 @@ import {
   migrateLocalStorageKey,
 } from "@/lib/clientStorageKeys";
 import { isVocabularyReferenceId } from "@/lib/vocabularyReferenceRoutes";
+import { WORKSHOP_GRAMMAR_VERBS_PATH } from "@/lib/workshopSectionRoutes";
 
 export type ContinueActivityKind =
   | "vocabulary_category"
@@ -116,10 +117,18 @@ function isContinueActivitySkill(
 }
 
 export function activitySkill(
-  activity: Pick<ContinueActivity, "kind" | "skill">,
+  activity: Pick<ContinueActivity, "kind" | "skill" | "vocabularyRefId">,
 ): ContinueActivitySkill | null {
   if (activity.kind === "skill_hub") {
     return activity.skill ?? null;
+  }
+
+  if (
+    activity.vocabularyRefId === "verbs" &&
+    (activity.kind === "vocabulary_reference" ||
+      activity.kind === "vocabulary_reference_exercises")
+  ) {
+    return "topics";
   }
 
   switch (activity.kind) {
@@ -247,7 +256,9 @@ function normalizeActivity(value: unknown): ContinueActivity | null {
 
   const activity: ContinueActivity = {
     kind,
-    href,
+    href: href.includes("/vocabulary/verbs")
+      ? href.replace("/vocabulary/verbs", WORKSHOP_GRAMMAR_VERBS_PATH)
+      : href,
     updatedAt: record.updatedAt,
   };
 
@@ -295,6 +306,12 @@ function normalizeActivity(value: unknown): ContinueActivity | null {
   }
   if (isContinueActivitySkill(record.skill)) {
     activity.skill = record.skill;
+  }
+  if (
+    activity.href.startsWith(WORKSHOP_GRAMMAR_VERBS_PATH) &&
+    !activity.vocabularyRefId
+  ) {
+    activity.vocabularyRefId = "verbs";
   }
 
   if (kind === "skill_hub" && !activity.skill) {

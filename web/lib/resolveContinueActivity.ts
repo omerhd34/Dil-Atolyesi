@@ -24,6 +24,7 @@ import { normalizeLegacyWorkshopPath } from "@/lib/appPaths";
 import {
   LEGACY_WORKSHOP_HASH_TO_SEGMENT,
   parseWorkshopSkillHubSegment,
+  WORKSHOP_GRAMMAR_VERBS_PATH,
   workshopSkillHubPath,
 } from "@/lib/workshopSectionRoutes";
 
@@ -42,6 +43,27 @@ function isReadingPractice(hash: string, search: string): boolean {
   );
   const tab = params.get("tab");
   return tab === "practice" || tab === "exam";
+}
+
+function parseVerbsReferenceActivity(
+  search: string,
+): Omit<ContinueActivity, "updatedAt"> {
+  const params = new URLSearchParams(
+    search.startsWith("?") ? search.slice(1) : search,
+  );
+  const query = params.toString();
+  const href = query
+    ? `${WORKSHOP_GRAMMAR_VERBS_PATH}?${query}`
+    : WORKSHOP_GRAMMAR_VERBS_PATH;
+  const isVerbExercises = params.get("tab") === "exercises";
+
+  return {
+    kind: isVerbExercises
+      ? "vocabulary_reference_exercises"
+      : "vocabulary_reference",
+    href,
+    vocabularyRefId: "verbs",
+  };
 }
 
 function parseReadingActivity(
@@ -99,16 +121,16 @@ export function parseContinueActivityFromPath(
     );
     const query = params.toString();
 
+    if (segment === "verbs") {
+      return parseVerbsReferenceActivity(search);
+    }
+
     if (isVocabularyReferenceId(segment)) {
       const href = query
         ? `/vocabulary/${segment}?${query}`
         : `/vocabulary/${segment}`;
-      const isVerbExercises =
-        segment === "verbs" && params.get("tab") === "exercises";
       return {
-        kind: isVerbExercises
-          ? "vocabulary_reference_exercises"
-          : "vocabulary_reference",
+        kind: "vocabulary_reference",
         href,
         vocabularyRefId: segment,
       };
@@ -125,6 +147,10 @@ export function parseContinueActivityFromPath(
       href,
       categoryId: segment,
     };
+  }
+
+  if (path === WORKSHOP_GRAMMAR_VERBS_PATH) {
+    return parseVerbsReferenceActivity(search);
   }
 
   const combinedMatch = path.match(/^\/grammar\/combined\/([^/]+)$/);
