@@ -75,6 +75,7 @@ export default async function CombinedExercisePage({ params }: PageProps) {
           <TopicExercisesView
             topicId={combinedExerciseStorageId(combined.id)}
             exercises={exercises}
+            mixedPractice
           />
         </TopicGrammarAccessGate>
       ) : (

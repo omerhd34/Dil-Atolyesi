@@ -110,6 +110,7 @@ export function computeExerciseTypeProgress(options: {
   progressKey?: string;
   exercises: TopicExercise[];
   completedTypes: readonly ExerciseType[];
+  treatAsMixed?: boolean;
 }): Partial<Record<ExerciseType, number>> {
   const progress: Partial<Record<ExerciseType, number>> = {};
   const completed = new Set(options.completedTypes);
@@ -118,7 +119,10 @@ export function computeExerciseTypeProgress(options: {
     ? getTopicContent(options.topicId)
     : undefined;
 
-  if (content && topicPracticeUsesMixedFormat(content) && scope) {
+  if (
+    scope &&
+    ((content && topicPracticeUsesMixedFormat(content)) || options.treatAsMixed)
+  ) {
     const mixed = readLinearSession(
       `${scope}:${PRACTICE_MIXED_SESSION_SUFFIX}`,
     );
@@ -126,7 +130,9 @@ export function computeExerciseTypeProgress(options: {
     const base = mixed && mixed.total > 0 ? toPercent(checked, mixed.total) : 0;
     const mixedComplete =
       completed.has("mixed") ||
-      (completed.has("multiple_choice") && completed.has("fill_blank"));
+      (Boolean(content && topicPracticeUsesMixedFormat(content)) &&
+        completed.has("multiple_choice") &&
+        completed.has("fill_blank"));
 
     if (toTopicQuizExercises(options.exercises).length > 0) {
       progress.mixed = mixedComplete ? 100 : base;

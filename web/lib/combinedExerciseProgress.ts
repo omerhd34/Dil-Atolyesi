@@ -16,14 +16,9 @@ export function computeCombinedExerciseProgress(
     topicId: storageId,
     exercises,
     completedTypes: getCompletedTopicExerciseTypes(storageId),
+    treatAsMixed: true,
   });
-  const types = [...new Set(exercises.map((item) => item.type))];
-  if (types.length === 0) {
-    return 0;
-  }
-
-  const total = types.reduce((sum, type) => sum + (progress[type] ?? 0), 0);
-  return Math.min(100, Math.max(0, Math.round(total / types.length)));
+  return progress.mixed ?? 0;
 }
 
 export function isCombinedExerciseComplete(combinedId: string): boolean {
