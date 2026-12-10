@@ -46,11 +46,17 @@ export function DashboardItemCardHeader({
     return (
       <CardHeader>
         <div className="flex items-start justify-between gap-3">
-          <div className="min-w-0 flex-1 space-y-1">
-            {locked ? <LockedBadge /> : null}
-            <CardTitle>{title}</CardTitle>
-            {titleSecondary}
-            {description}
+          <div className="min-w-0 flex-1">
+            {locked ? (
+              <div className="mb-1">
+                <LockedBadge />
+              </div>
+            ) : null}
+            <CardTitle className="leading-snug">{title}</CardTitle>
+            {titleSecondary ? (
+              <div className="-mt-1.5">{titleSecondary}</div>
+            ) : null}
+            {description ? <div className="mt-1">{description}</div> : null}
           </div>
           <Badge variant="outline" className="shrink-0 tabular-nums">
             {progressLabel}
@@ -70,10 +76,12 @@ export function DashboardItemCardHeader({
         </Badge>
       </div>
 
-      <div className="space-y-1">
-        <CardTitle>{title}</CardTitle>
-        {titleSecondary}
-        {description}
+      <div>
+        <CardTitle className="leading-snug">{title}</CardTitle>
+        {titleSecondary ? (
+          <div className="-mt-1.5">{titleSecondary}</div>
+        ) : null}
+        {description ? <div className="mt-1">{description}</div> : null}
       </div>
     </CardHeader>
   );
@@ -92,7 +100,7 @@ export function DashboardItemTitleSecondary({
 }: DashboardItemTitleSecondaryProps) {
   return (
     <div className="flex min-w-0 items-center gap-0.5">
-      <CardDescription className="min-w-0 font-medium tracking-wide text-brand-500 italic dark:text-brand-400">
+      <CardDescription className="min-w-0 font-medium leading-tight tracking-wide text-brand-500 italic dark:text-brand-400">
         {text}
       </CardDescription>
       <SpeakEnglishTitleButton
