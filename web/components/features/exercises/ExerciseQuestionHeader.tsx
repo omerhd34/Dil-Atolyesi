@@ -86,7 +86,11 @@ export function ExerciseQuestionHeader({
                     : undefined
                 }
               >
-                {title}
+                {typeof title === "string" ? (
+                  <LessonBoldText text={title} />
+                ) : (
+                  title
+                )}
               </div>
             ) : null}
           </div>
