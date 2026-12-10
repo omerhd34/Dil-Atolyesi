@@ -200,8 +200,8 @@ export function ProfileSetting() {
       title={t("profile")}
       description={
         <>
-          <span>{t("profileHint")}</span>
-          <span> {t("profilePhotoSpec")}</span>
+          <p>{t("profileHint")}</p>
+          <p> {t("profilePhotoSpec")}</p>
         </>
       }
       icon={<UserRound className="size-5" aria-hidden />}
