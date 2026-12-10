@@ -6,6 +6,7 @@ import { WorkshopSectionShell } from "@/components/features/dashboard/WorkshopSe
 import { FaqItem } from "@/components/features/faq/FaqItem";
 import { FAQ_ICONS } from "@/components/features/faq/faqIcons";
 import { FAQ_KEYS } from "@/components/features/faq/faqKeys";
+import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type PageProps = {
@@ -27,8 +28,12 @@ function FaqContent() {
   return (
     <section aria-labelledby="faq-heading" className="space-y-6">
       <div className="min-w-0">
-        <h1 id="faq-heading" className="page-title sm:text-[1.65rem]">
-          {t("title")}
+        <h1
+          id="faq-heading"
+          className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1 sm:text-[1.65rem]"
+        >
+          <span>{t("title")}</span>
+          <EnglishTitleMark>{t("titleEn")}</EnglishTitleMark>
         </h1>
         <p className="page-subtitle mt-1.5">
           <BoldMessageText text={t("description")} />

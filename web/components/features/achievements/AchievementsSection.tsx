@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Star, Trophy } from "lucide-react";
+import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { AchievementCard } from "@/components/features/achievements/AchievementCard";
 import { AchievementCategoryTabs } from "@/components/features/achievements/AchievementCategoryTabs";
@@ -81,21 +82,14 @@ export function AchievementsSection() {
           <span className="flex size-11 shrink-0 items-center justify-center rounded-2xl border border-amber-500/30 bg-amber-500/12 text-amber-700 dark:text-amber-200">
             <Trophy className="size-5" strokeWidth={1.75} aria-hidden />
           </span>
-          <div className="min-w-0 flex-1 space-y-1">
-            <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
-              <h1 id="achievements-heading" className="page-title">
-                {t("title")}
-              </h1>
-              {data ? (
-                <div className="inline-flex shrink-0 items-center gap-2 rounded-2xl border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 text-sm font-semibold text-amber-950 dark:text-amber-100">
-                  <Star className="size-4" aria-hidden />
-                  {t("summaryCount", {
-                    completed: data.summary.completed,
-                    total: data.summary.total,
-                  })}
-                </div>
-              ) : null}
-            </div>
+          <div className="min-w-0 space-y-1">
+            <h1
+              id="achievements-heading"
+              className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
+            >
+              <span>{t("title")}</span>
+              <EnglishTitleMark>{t("titleEn")}</EnglishTitleMark>
+            </h1>
             <p className="page-subtitle mt-0 max-w-2xl">
               <BoldMessageText text={t("subtitle")} />
             </p>
@@ -119,11 +113,20 @@ export function AchievementsSection() {
         </div>
       ) : data ? (
         <>
-          <AchievementCategoryTabs
-            value={category}
-            onChange={setCategory}
-            items={data.items}
-          />
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <AchievementCategoryTabs
+              value={category}
+              onChange={setCategory}
+              items={data.items}
+            />
+            <div className="inline-flex shrink-0 items-center gap-2 rounded-2xl border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 text-sm font-semibold text-amber-950 dark:text-amber-100">
+              <Star className="size-4" aria-hidden />
+              {t("summaryCount", {
+                completed: data.summary.completed,
+                total: data.summary.total,
+              })}
+            </div>
+          </div>
 
           <AchievementGrid items={sortedItems} onOpen={openItem} />
 

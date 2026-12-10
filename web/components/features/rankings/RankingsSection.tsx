@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Trophy } from "lucide-react";
+import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { RankingListRow } from "@/components/features/rankings/RankingListRow";
 import { RankingsMeStrip } from "@/components/features/rankings/RankingsMeStrip";
@@ -46,8 +47,14 @@ export function RankingsSection() {
             <Trophy className="size-5" strokeWidth={1.75} aria-hidden />
           </span>
           <div className="min-w-0 space-y-1">
-            <h1 id="rankings-heading" className="page-title">
-              {tDash("skillRankingsTitle")}
+            <h1
+              id="rankings-heading"
+              className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
+            >
+              <span>{tDash("skillRankingsTitle")}</span>
+              <EnglishTitleMark>
+                {tDash("skillRankingsTitleEn")}
+              </EnglishTitleMark>
             </h1>
             <p className="page-subtitle mt-0 max-w-2xl">{t("subtitle")}</p>
           </div>

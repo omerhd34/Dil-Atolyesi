@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { useMemo, useState } from "react";
 import { CombinedExerciseCard } from "@/components/features/dashboard/CombinedExerciseCard";
+import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { LevelExamCard } from "@/components/features/dashboard/LevelExamCard";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
 import { TopicCard } from "@/components/features/dashboard/TopicCard";
@@ -62,12 +63,12 @@ export function TopicsSection() {
       aria-labelledby="topics-heading"
       className="space-y-4"
     >
-      <div>
-        <h1 id="topics-heading" className="page-title">
-          {t("topicsTitle")}
-        </h1>
-        <p className="page-subtitle max-w-none">{t("topicsSubtitle")}</p>
-      </div>
+      <SectionPageHeading
+        id="topics-heading"
+        title={t("topicsTitle")}
+        titleEn={t("topicsTitleEn")}
+        subtitle={t("topicsSubtitle")}
+      />
 
       <TopicLevelFilter
         value={selectedLevel}

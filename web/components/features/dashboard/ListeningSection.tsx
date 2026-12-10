@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
+import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { ListeningSectionCard } from "@/components/features/dashboard/ListeningSectionCard";
 import { TopicLevelFilter } from "@/components/features/dashboard/TopicLevelFilter";
 import {
@@ -50,14 +51,12 @@ export function ListeningSection() {
       aria-labelledby="listening-heading"
       className="space-y-4"
     >
-      <div>
-        <h1 id="listening-heading" className="page-title">
-          {t("skillListeningTitle")}
-        </h1>
-        <p className="page-subtitle max-w-none">
-          {tListening("dashboardSubtitle")}
-        </p>
-      </div>
+      <SectionPageHeading
+        id="listening-heading"
+        title={t("skillListeningTitle")}
+        titleEn={t("skillListeningTitleEn")}
+        subtitle={tListening("dashboardSubtitle")}
+      />
 
       <TopicLevelFilter
         value={selectedLevel}

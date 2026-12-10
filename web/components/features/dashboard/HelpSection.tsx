@@ -15,6 +15,7 @@ import {
   TrendingUp,
 } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
 import { HelpRuleItem } from "@/components/features/dashboard/HelpRuleItem";
 import { HelpStepCard } from "@/components/features/dashboard/HelpStepCard";
 import {
@@ -82,8 +83,12 @@ export function HelpSection() {
       className="space-y-6 scroll-mt-24"
     >
       <div>
-        <h1 id="help-heading" className="page-title">
-          {t("helpTitle")}
+        <h1
+          id="help-heading"
+          className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
+        >
+          <span>{t("helpTitle")}</span>
+          <EnglishTitleMark>{t("helpTitleEn")}</EnglishTitleMark>
         </h1>
         <p className="page-subtitle">{t("helpSubtitle")}</p>
       </div>

@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { useVocabularyUiStore } from "@/store/vocabularyUiStore";
 import { useTranslations } from "next-intl";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
+import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { TopicLevelFilter } from "@/components/features/dashboard/TopicLevelFilter";
 import { VocabularyCategoryCard } from "@/components/features/dashboard/VocabularyCategoryCard";
 import { VocabularyLearnQuotaBanner } from "@/components/features/vocabulary/VocabularyLearnQuotaBanner";
@@ -49,12 +50,12 @@ export function VocabularySection() {
 
   return (
     <section aria-labelledby="vocabulary-heading" className="space-y-4">
-      <div>
-        <h1 id="vocabulary-heading" className="page-title">
-          {t("vocabularyTitle")}
-        </h1>
-        <p className="page-subtitle max-w-none">{t("vocabularySubtitle")}</p>
-      </div>
+      <SectionPageHeading
+        id="vocabulary-heading"
+        title={t("vocabularyTitle")}
+        titleEn={t("vocabularyTitleEn")}
+        subtitle={t("vocabularySubtitle")}
+      />
 
       <TopicLevelFilter
         value={selectedLevel}

@@ -1,5 +1,7 @@
 "use client";
 
+import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { Button } from "@/components/ui/Button";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
@@ -128,17 +130,14 @@ export function VerbsSection() {
     }
 
     const query = params.toString();
-    router.replace(
-      query ? `/vocabulary/verbs?${query}` : "/vocabulary/verbs",
-      { scroll: false },
-    );
+    router.replace(query ? `/vocabulary/verbs?${query}` : "/vocabulary/verbs", {
+      scroll: false,
+    });
   }
 
   function buildVerbsListUrl(params: URLSearchParams): string {
     const query = params.toString();
-    return query
-      ? `/vocabulary/verbs?${query}`
-      : "/vocabulary/verbs";
+    return query ? `/vocabulary/verbs?${query}` : "/vocabulary/verbs";
   }
 
   function handleFilterChange(next: VerbListFilter) {
@@ -222,10 +221,16 @@ export function VerbsSection() {
   return (
     <section aria-labelledby="verbs-heading" className="space-y-6">
       <div>
-        <h1 id="verbs-heading" className="page-title">
-          {t("verbsTitle")}
+        <h1
+          id="verbs-heading"
+          className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
+        >
+          <span>{t("verbsTitle")}</span>
+          <EnglishTitleMark>{t("verbsTitleEn")}</EnglishTitleMark>
         </h1>
-        <p className="page-subtitle max-w-3xl">{t("verbsSubtitle")}</p>
+        <p className="page-subtitle max-w-3xl">
+          <BoldMessageText text={t("verbsSubtitle")} />
+        </p>
       </div>
 
       <VocabularyCategoryTabs activeTab={tab} onChange={handleTabChange} />
@@ -241,7 +246,8 @@ export function VerbsSection() {
               {filterOptions.map((option) => {
                 const active = listFilter === option.id;
                 return (
-                  <Button variant="unstyled"
+                  <Button
+                    variant="unstyled"
                     key={option.id}
                     type="button"
                     role="tab"

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
+import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { WritingSectionCard } from "@/components/features/dashboard/WritingSectionCard";
 import { TopicLevelFilter } from "@/components/features/dashboard/TopicLevelFilter";
 import {
@@ -50,14 +51,12 @@ export function WritingSection() {
       aria-labelledby="writing-heading"
       className="space-y-4"
     >
-      <div>
-        <h1 id="writing-heading" className="page-title">
-          {t("skillWritingTitle")}
-        </h1>
-        <p className="page-subtitle max-w-none">
-          {tWriting("dashboardSubtitle")}
-        </p>
-      </div>
+      <SectionPageHeading
+        id="writing-heading"
+        title={t("skillWritingTitle")}
+        titleEn={t("skillWritingTitleEn")}
+        subtitle={tWriting("dashboardSubtitle")}
+      />
 
       <TopicLevelFilter
         value={selectedLevel}

@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { TenseHubCard } from "@/components/features/grammar/TenseHubCard";
 import { TenseTimelineExplorer } from "@/components/features/grammar/TenseTimelineExplorer";
 import {
@@ -19,12 +20,12 @@ export function GrammarTensesSection() {
   return (
     <div className="space-y-10">
       <header className="space-y-4">
-        <div className="space-y-2">
-          <h1 className="page-title">{t("title")}</h1>
-          <p className="page-subtitle max-w-none">
-            <BoldMessageText text={t("subtitle")} />
-          </p>
-        </div>
+        <SectionPageHeading
+          id="grammar-tenses-heading"
+          title={t("title")}
+          titleEn={t("titleEn")}
+          subtitle={<BoldMessageText text={t("subtitle")} />}
+        />
       </header>
 
       <TenseTimelineExplorer

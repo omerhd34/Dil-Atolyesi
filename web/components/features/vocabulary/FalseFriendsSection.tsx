@@ -1,6 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
 import { FalseFriendsTable } from "@/components/features/vocabulary/FalseFriendsTable";
 import { falseFriends } from "@/data/vocabulary/falseFriends";
 
@@ -10,8 +11,12 @@ export function FalseFriendsSection() {
   return (
     <section aria-labelledby="false-friends-heading" className="space-y-6">
       <div>
-        <h1 id="false-friends-heading" className="page-title">
-          {t("falseFriendsTitle")}
+        <h1
+          id="false-friends-heading"
+          className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
+        >
+          <span>{t("falseFriendsTitle")}</span>
+          <EnglishTitleMark>{t("falseFriendsTitleEn")}</EnglishTitleMark>
         </h1>
         <p className="page-subtitle max-w-3xl">{t("falseFriendsSubtitle")}</p>
       </div>

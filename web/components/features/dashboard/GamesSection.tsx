@@ -1,6 +1,10 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import {
+  EnglishTitleMark,
+  SectionPageHeading,
+} from "@/components/features/dashboard/SectionPageHeading";
 import { GameHubCard } from "@/components/features/games/shared/GameHubCard";
 import { GameSkillCategoryNav } from "@/components/features/games/shared/GameSkillCategoryNav";
 import { getGameCatalogSkillGroups } from "@/data/games/catalog";
@@ -14,18 +18,20 @@ export function GamesSection() {
   return (
     <section id="games" aria-labelledby="games-heading" className="space-y-8">
       <div className="space-y-4">
-        <h1 id="games-heading" className="page-title">
-          {t("skillGamesTitle")}
-        </h1>
-        <p className="page-subtitle mt-0 max-w-none">
-          {tGames("dashboardSubtitle")}
-        </p>
+        <SectionPageHeading
+          id="games-heading"
+          title={t("skillGamesTitle")}
+          titleEn={t("skillGamesTitleEn")}
+          subtitle={tGames("dashboardSubtitle")}
+          subtitleClassName="mt-0"
+        />
         <GameSkillCategoryNav />
       </div>
 
       <div className="space-y-10">
         {skillGroups.map((group) => {
           const categoryLabel = tGames(`categories.${group.category}`);
+          const categoryLabelEn = tGames(`categoriesEn.${group.category}`);
           const CategoryIcon = iconForGameSkillCategory(group.category);
 
           return (
@@ -44,7 +50,10 @@ export function GamesSection() {
                 >
                   <CategoryIcon className="size-4" strokeWidth={1.75} />
                 </span>
-                {categoryLabel}
+                <span className="inline-flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1">
+                  <span>{categoryLabel}</span>
+                  <EnglishTitleMark>{categoryLabelEn}</EnglishTitleMark>
+                </span>
               </h2>
               <ul
                 className="m-0 grid list-none gap-4 p-0 sm:grid-cols-2 xl:grid-cols-3"

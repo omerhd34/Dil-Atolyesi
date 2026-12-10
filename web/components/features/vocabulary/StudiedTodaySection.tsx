@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef } from "react";
 import { useTranslations } from "next-intl";
+import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
 import { ClipboardCheck, Plus } from "lucide-react";
 import {
   StudiedTodayWords,
@@ -131,8 +132,12 @@ export function StudiedTodaySection() {
   return (
     <section aria-labelledby="studied-today-heading" className="space-y-4">
       <div>
-        <h1 id="studied-today-heading" className="page-title">
-          {t("studiedTodayTitle")}
+        <h1
+          id="studied-today-heading"
+          className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
+        >
+          <span>{t("studiedTodayTitle")}</span>
+          <EnglishTitleMark>{t("studiedTodayTitleEn")}</EnglishTitleMark>
         </h1>
         <p className="page-subtitle">{t("studiedTodaySubtitle")}</p>
       </div>

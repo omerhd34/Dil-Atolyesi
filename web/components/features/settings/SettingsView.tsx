@@ -1,6 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
 import { Gauge } from "lucide-react";
 import { ChangePasswordSection } from "@/components/features/settings/ChangePasswordSection";
 import { NotificationSettingsSection } from "@/components/features/settings/NotificationSettingsSection";
@@ -20,7 +21,10 @@ export function SettingsView() {
   return (
     <div className="page-shell page-shell--settings">
       <header className="flex flex-col gap-1.5 border-b border-(--glass-line) pb-5">
-        <h1 className="page-title">{t("title")}</h1>
+        <h1 className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1">
+          <span>{t("title")}</span>
+          <EnglishTitleMark>{t("titleEn")}</EnglishTitleMark>
+        </h1>
         <p className="page-subtitle mt-0 max-w-2xl">{t("description")}</p>
       </header>
 
