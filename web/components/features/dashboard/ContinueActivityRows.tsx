@@ -73,9 +73,10 @@ function continueActivityIcon(activity: ContinueActivity): LucideIcon {
     case "speaking_exercises":
       return PencilLine;
     case "vocabulary_category":
+      return BookA;
     case "vocabulary_reference":
     case "vocabulary_reference_exercises":
-      return BookA;
+      return activity.vocabularyRefId === "verbs" ? SpellCheck2 : BookA;
     case "reading_text":
       return BookOpen;
     case "listening_audio":

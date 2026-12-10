@@ -24,6 +24,7 @@ import {
   WORKSHOP_GAMES_PATH,
   WORKSHOP_RANKINGS_PATH,
   WORKSHOP_GRAMMAR_PATH,
+  WORKSHOP_GRAMMAR_VERBS_PATH,
   WORKSHOP_HELP_PATH,
   WORKSHOP_LISTENING_PATH,
   WORKSHOP_READING_PATH,
@@ -71,6 +72,11 @@ export const grammarSubNav = [
     labelKey: "grammarTenses",
     Icon: Clock3,
   },
+  {
+    href: WORKSHOP_GRAMMAR_VERBS_PATH,
+    labelKey: "vocabularyVerbs",
+    Icon: ListOrdered,
+  },
 ] as const satisfies readonly {
   href: string;
   labelKey: AppNavLabelKey;
@@ -87,11 +93,6 @@ export const vocabularySubNav = [
     href: "/vocabulary/known-words",
     labelKey: "vocabularyKnown",
     Icon: CircleCheck,
-  },
-  {
-    href: "/vocabulary/verbs",
-    labelKey: "vocabularyVerbs",
-    Icon: ListOrdered,
   },
   {
     href: "/vocabulary/false-friends",

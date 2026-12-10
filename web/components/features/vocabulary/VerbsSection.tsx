@@ -24,6 +24,7 @@ import {
   type VerbExerciseSessionSeeds,
 } from "@/lib/vocabulary/generateVerbExercises";
 import type { ExerciseType } from "@/data/grammar/types";
+import { WORKSHOP_GRAMMAR_VERBS_PATH } from "@/lib/workshopSectionRoutes";
 import { VerbsAlphabetFilter } from "@/components/features/vocabulary/VerbsAlphabetFilter";
 import {
   applyVerbTableSort,
@@ -130,14 +131,21 @@ export function VerbsSection() {
     }
 
     const query = params.toString();
-    router.replace(query ? `/vocabulary/verbs?${query}` : "/vocabulary/verbs", {
-      scroll: false,
-    });
+    router.replace(
+      query
+        ? `${WORKSHOP_GRAMMAR_VERBS_PATH}?${query}`
+        : WORKSHOP_GRAMMAR_VERBS_PATH,
+      {
+        scroll: false,
+      },
+    );
   }
 
   function buildVerbsListUrl(params: URLSearchParams): string {
     const query = params.toString();
-    return query ? `/vocabulary/verbs?${query}` : "/vocabulary/verbs";
+    return query
+      ? `${WORKSHOP_GRAMMAR_VERBS_PATH}?${query}`
+      : WORKSHOP_GRAMMAR_VERBS_PATH;
   }
 
   function handleFilterChange(next: VerbListFilter) {
