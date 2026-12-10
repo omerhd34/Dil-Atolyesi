@@ -92,6 +92,7 @@ type TopicExercisesViewProps = {
   showHints?: boolean;
   onExerciseSessionStart?: (type?: ExerciseType) => void;
   typeDescOverrides?: Partial<Record<ExerciseType, string>>;
+  mixedPractice?: boolean;
 };
 
 type LinearSessionInput = {
@@ -228,12 +229,13 @@ export function TopicExercisesView({
   showHints = true,
   onExerciseSessionStart,
   typeDescOverrides,
+  mixedPractice,
 }: TopicExercisesViewProps) {
   const t = useTranslations("Topic");
   const selectionKey = progressKey ?? topicId ?? null;
-  const practiceMixed = Boolean(
-    topicId && getTopicContent(topicId)?.practiceMixed,
-  );
+  const practiceMixed =
+    mixedPractice ??
+    Boolean(topicId && getTopicContent(topicId)?.practiceMixed);
   const mixedPracticeExercises = useMemo(
     () => toTopicQuizExercises(exercises),
     [exercises],
@@ -495,11 +497,13 @@ export function TopicExercisesView({
       progressKey: selectionKey ?? undefined,
       exercises,
       completedTypes,
+      treatAsMixed: practiceMixed,
     });
   }, [
     completedTypes,
     draftVersion,
     exercises,
+    practiceMixed,
     progressReady,
     selectionKey,
     topicId,

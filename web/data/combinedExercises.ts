@@ -4,8 +4,10 @@ import {
   type DashboardTopic,
 } from "@/data/grammar/dashboardTopics";
 import { getTopicContent } from "@/data/grammar";
+import { getTopicPracticeExercises } from "@/data/grammar/topicExercises";
 import type { TopicExercise } from "@/data/grammar/types";
 import { CEFR_LEVEL_ORDER } from "@/lib/topicAccess";
+import { shuffleSeeded } from "@/lib/seededRandom";
 
 export type CombinedExercise = {
   id: string;
@@ -20,6 +22,14 @@ export type TopicGridItem =
   | { kind: "combined"; combined: CombinedExercise };
 
 export const TOPIC_BATCH_INTERVAL = 3;
+export const COMBINED_EXERCISE_QUESTION_COUNT = 40;
+
+const COMBINED_QUESTION_TYPES = [
+  "multiple_choice",
+  "fill_blank",
+  "true_false",
+  "listening",
+] as const;
 
 const CEFR_LEVEL_SLUG: Record<CefrLevel, string> = {
   A1: "a1",
@@ -133,19 +143,44 @@ export function combinedExerciseStorageId(combinedId: string): string {
 export function getCombinedExerciseQuestions(
   combined: CombinedExercise,
 ): TopicExercise[] {
-  return combined.topicIds.flatMap((topicId): TopicExercise[] => {
-    const content = getTopicContent(topicId);
-    if (!content) {
-      return [];
-    }
-    return [
-      ...(content.exercises ?? []),
-      ...(content.exercisesMultipleChoice ?? []),
-      ...(content.exercisesTrueFalse ?? []),
-      ...(content.exercisesFillBlank ?? []),
-      ...(content.exercisesMatching ?? []),
-      ...(content.exercisesCrossword ?? []),
-      ...(content.exercisesListening ?? []),
-    ];
+  const pools = COMBINED_QUESTION_TYPES.map((type) => {
+    const items = combined.topicIds.flatMap((topicId): TopicExercise[] => {
+      const content = getTopicContent(topicId);
+      if (!content) {
+        return [];
+      }
+      return getTopicPracticeExercises(content).filter(
+        (item) => item.type === type,
+      );
+    });
+    return shuffleSeeded(items, `combined:${combined.id}:${type}`);
   });
+
+  const picked: TopicExercise[] = [];
+  const perType = Math.floor(
+    COMBINED_EXERCISE_QUESTION_COUNT / COMBINED_QUESTION_TYPES.length,
+  );
+  for (const pool of pools) {
+    picked.push(...pool.slice(0, perType));
+  }
+
+  if (picked.length < COMBINED_EXERCISE_QUESTION_COUNT) {
+    const used = new Set(picked.map((item) => item.id));
+    for (const pool of pools) {
+      for (const item of pool) {
+        if (picked.length >= COMBINED_EXERCISE_QUESTION_COUNT) {
+          break;
+        }
+        if (!used.has(item.id)) {
+          used.add(item.id);
+          picked.push(item);
+        }
+      }
+    }
+  }
+
+  return shuffleSeeded(picked, `combined:${combined.id}`).slice(
+    0,
+    COMBINED_EXERCISE_QUESTION_COUNT,
+  );
 }
