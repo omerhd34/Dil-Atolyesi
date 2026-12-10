@@ -44,10 +44,11 @@ import {
   markTopicExamPassed,
 } from "@/lib/topicProgressStorage";
 import {
-  buildQuizOrderIds,
+  isQuizSessionOrder,
   orderItemsByIds,
   quizPartProgressPercent,
   quizPartSessionStarted,
+  resolveQuizSessionOrderIds,
 } from "@/lib/topicQuizOrder";
 
 type TopicExamViewProps = {
@@ -154,6 +155,7 @@ export function TopicExamView({
     useState(false);
   const [selected, setSelected] = useState<TopicQuizPart | null>(null);
   const [partOutcome, setPartOutcome] = useState<PartOutcome | null>(null);
+  const [quizDraw, setQuizDraw] = useState(0);
 
   const resolvedActivePart = useMemo<TopicQuizPart>(() => {
     if (isListeningQuiz) {
@@ -199,35 +201,16 @@ export function TopicExamView({
     [draft.parts.multiple_choice],
   );
 
-  const mixedOrderIds = useMemo(() => {
-    if (mixedQuiz.length === 0) {
-      return [] as string[];
-    }
-    const saved = draft.quizOrderByPart?.mixed;
-    if (mixedSessionStarted && saved?.length === mixedQuiz.length) {
-      return saved;
-    }
-    if (!mixedSessionStarted) {
-      if (
-        !freshMixedOrderRef.current ||
-        freshMixedOrderRef.current.length !== mixedQuiz.length
-      ) {
-        freshMixedOrderRef.current = buildQuizOrderIds(
-          mixedQuiz,
-          undefined,
-          false,
-        );
-      }
-      return freshMixedOrderRef.current;
-    }
-    if (
-      freshMixedOrderRef.current &&
-      freshMixedOrderRef.current.length === mixedQuiz.length
-    ) {
-      return freshMixedOrderRef.current;
-    }
-    return mixedQuiz.map((item) => item.id);
-  }, [draft.quizOrderByPart?.mixed, mixedQuiz, mixedSessionStarted]);
+  const mixedOrderIds = useMemo(
+    () =>
+      resolveQuizSessionOrderIds(
+        mixedQuiz,
+        draft.quizOrderByPart?.mixed,
+        mixedSessionStarted,
+        freshMixedOrderRef,
+      ),
+    [draft.quizOrderByPart?.mixed, mixedQuiz, mixedSessionStarted, quizDraw],
+  );
 
   const orderedMixedQuiz = useMemo(
     () => orderItemsByIds(mixedQuiz, mixedOrderIds),
@@ -239,39 +222,21 @@ export function TopicExamView({
     [draft.parts.listening],
   );
 
-  const listeningOrderIds = useMemo(() => {
-    if (listeningQuiz.length === 0) {
-      return [] as string[];
-    }
-    const saved = draft.quizOrderByPart?.listening;
-    if (listeningSessionStarted && saved?.length === listeningQuiz.length) {
-      return saved;
-    }
-    if (!listeningSessionStarted) {
-      if (
-        !freshListeningOrderRef.current ||
-        freshListeningOrderRef.current.length !== listeningQuiz.length
-      ) {
-        freshListeningOrderRef.current = buildQuizOrderIds(
-          listeningQuiz,
-          undefined,
-          false,
-        );
-      }
-      return freshListeningOrderRef.current;
-    }
-    if (
-      freshListeningOrderRef.current &&
-      freshListeningOrderRef.current.length === listeningQuiz.length
-    ) {
-      return freshListeningOrderRef.current;
-    }
-    return listeningQuiz.map((item) => item.id);
-  }, [
-    draft.quizOrderByPart?.listening,
-    listeningQuiz,
-    listeningSessionStarted,
-  ]);
+  const listeningOrderIds = useMemo(
+    () =>
+      resolveQuizSessionOrderIds(
+        listeningQuiz,
+        draft.quizOrderByPart?.listening,
+        listeningSessionStarted,
+        freshListeningOrderRef,
+      ),
+    [
+      draft.quizOrderByPart?.listening,
+      listeningQuiz,
+      listeningSessionStarted,
+      quizDraw,
+    ],
+  );
 
   const orderedListeningQuiz = useMemo(
     () => orderItemsByIds(listeningQuiz, listeningOrderIds),
@@ -284,86 +249,42 @@ export function TopicExamView({
     [draft.parts.error_correction],
   );
 
-  const errorCorrectionOrderIds = useMemo(() => {
-    if (errorCorrectionQuiz.length === 0) {
-      return [] as string[];
-    }
-    const saved = draft.quizOrderByPart?.error_correction;
-    if (
-      errorCorrectionSessionStarted &&
-      saved?.length === errorCorrectionQuiz.length
-    ) {
-      return saved;
-    }
-    if (!errorCorrectionSessionStarted) {
-      if (
-        !freshErrorCorrectionOrderRef.current ||
-        freshErrorCorrectionOrderRef.current.length !==
-          errorCorrectionQuiz.length
-      ) {
-        freshErrorCorrectionOrderRef.current = buildQuizOrderIds(
-          errorCorrectionQuiz,
-          undefined,
-          false,
-        );
-      }
-      return freshErrorCorrectionOrderRef.current;
-    }
-    if (
-      freshErrorCorrectionOrderRef.current &&
-      freshErrorCorrectionOrderRef.current.length === errorCorrectionQuiz.length
-    ) {
-      return freshErrorCorrectionOrderRef.current;
-    }
-    return errorCorrectionQuiz.map((item) => item.id);
-  }, [
-    draft.quizOrderByPart?.error_correction,
-    errorCorrectionQuiz,
-    errorCorrectionSessionStarted,
-  ]);
+  const errorCorrectionOrderIds = useMemo(
+    () =>
+      resolveQuizSessionOrderIds(
+        errorCorrectionQuiz,
+        draft.quizOrderByPart?.error_correction,
+        errorCorrectionSessionStarted,
+        freshErrorCorrectionOrderRef,
+      ),
+    [
+      draft.quizOrderByPart?.error_correction,
+      errorCorrectionQuiz,
+      errorCorrectionSessionStarted,
+      quizDraw,
+    ],
+  );
 
   const orderedErrorCorrectionQuiz = useMemo(
     () => orderItemsByIds(errorCorrectionQuiz, errorCorrectionOrderIds),
     [errorCorrectionOrderIds, errorCorrectionQuiz],
   );
 
-  const multipleChoiceOrderIds = useMemo(() => {
-    if (multipleChoice.length === 0) {
-      return [] as string[];
-    }
-    const saved = draft.quizOrderByPart?.multiple_choice;
-    if (
-      multipleChoiceSessionStarted &&
-      saved?.length === multipleChoice.length
-    ) {
-      return saved;
-    }
-    if (!multipleChoiceSessionStarted) {
-      if (
-        !freshMultipleChoiceOrderRef.current ||
-        freshMultipleChoiceOrderRef.current.length !== multipleChoice.length
-      ) {
-        freshMultipleChoiceOrderRef.current = buildQuizOrderIds(
-          multipleChoice,
-          undefined,
-          false,
-        );
-      }
-      return freshMultipleChoiceOrderRef.current;
-    }
-    if (
-      freshMultipleChoiceOrderRef.current &&
-      freshMultipleChoiceOrderRef.current.length === multipleChoice.length
-    ) {
-      return freshMultipleChoiceOrderRef.current;
-    }
-    return multipleChoice.map((item) => item.id);
-  }, [
-    draft.quizOrderByPart?.multiple_choice,
-    multipleChoice,
-    multipleChoice.length,
-    multipleChoiceSessionStarted,
-  ]);
+  const multipleChoiceOrderIds = useMemo(
+    () =>
+      resolveQuizSessionOrderIds(
+        multipleChoice,
+        draft.quizOrderByPart?.multiple_choice,
+        multipleChoiceSessionStarted,
+        freshMultipleChoiceOrderRef,
+      ),
+    [
+      draft.quizOrderByPart?.multiple_choice,
+      multipleChoice,
+      multipleChoiceSessionStarted,
+      quizDraw,
+    ],
+  );
 
   const orderedMultipleChoice = useMemo(
     () => orderItemsByIds(multipleChoice, multipleChoiceOrderIds),
@@ -421,11 +342,16 @@ export function TopicExamView({
       const hasProgress =
         session.index > 0 || session.slots.some((slot) => slot.checked);
       const quizOrderByPart = { ...current.quizOrderByPart };
+      const savedOrder = quizOrderByPart[part];
+      const orderMatchesSession =
+        lockOrderIds !== undefined &&
+        savedOrder?.length === lockOrderIds.length &&
+        savedOrder.every((id, index) => id === lockOrderIds[index]);
       if (
         hasProgress &&
         lockOrderIds &&
         lockOrderIds.length > 0 &&
-        !quizOrderByPart[part]?.length
+        !orderMatchesSession
       ) {
         quizOrderByPart[part] = [...lockOrderIds];
       }
@@ -822,18 +748,33 @@ export function TopicExamView({
 
   const activePart = resolvedActivePart;
   const partDraft = draft.parts[activePart];
-  const sessionInProgress = quizPartSessionStarted(activePart, partDraft);
+  const activePartItems =
+    activePart === "listening"
+      ? listeningQuiz
+      : activePart === "error_correction"
+        ? errorCorrectionQuiz
+        : activePart === "mixed"
+          ? mixedQuiz
+          : activePart === "multiple_choice"
+            ? multipleChoice
+            : [];
+  const sessionOrderReady =
+    activePart === "fill_blank" ||
+    activePart === "crossword" ||
+    isQuizSessionOrder(draft.quizOrderByPart?.[activePart], activePartItems);
+  const sessionInProgress =
+    quizPartSessionStarted(activePart, partDraft) && sessionOrderReady;
   const quizQuestionTotal = isListeningQuiz
-    ? listeningQuiz.length
+    ? orderedListeningQuiz.length
     : isErrorCorrectionQuiz
-      ? errorCorrectionQuiz.length
+      ? orderedErrorCorrectionQuiz.length
       : isMixedQuiz
-        ? mixedQuiz.length
+        ? orderedMixedQuiz.length
         : activePart === "fill_blank"
           ? fillBlanks.length
           : activePart === "crossword"
             ? totalCrosswordClueCount(crosswords)
-            : multipleChoice.length;
+            : orderedMultipleChoice.length;
 
   if (!showPicker && !quizStarted) {
     return (
@@ -856,7 +797,24 @@ export function TopicExamView({
           </p>
         ) : null}
         <div className="flex flex-wrap items-center justify-center gap-2">
-          <Button type="button" onClick={() => setQuizStarted(true)}>
+          <Button
+            type="button"
+            onClick={() => {
+              if (!sessionInProgress) {
+                if (activePart === "mixed") {
+                  freshMixedOrderRef.current = null;
+                } else if (activePart === "listening") {
+                  freshListeningOrderRef.current = null;
+                } else if (activePart === "error_correction") {
+                  freshErrorCorrectionOrderRef.current = null;
+                } else if (activePart === "multiple_choice") {
+                  freshMultipleChoiceOrderRef.current = null;
+                }
+                setQuizDraw((value) => value + 1);
+              }
+              setQuizStarted(true);
+            }}
+          >
             <Play className="size-4" aria-hidden />
             {sessionInProgress
               ? t("quizResume")
