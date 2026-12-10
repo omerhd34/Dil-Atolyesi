@@ -14,6 +14,7 @@ type NotificationItemProps = {
   typeLabel: string;
   timeLabel: string;
   dismissLabel: string;
+  layout: "popover" | "page";
   onOpen: () => void;
   onDismiss: () => void;
 };
@@ -23,11 +24,14 @@ export function NotificationItem({
   typeLabel,
   timeLabel,
   dismissLabel,
+  layout,
   onOpen,
   onDismiss,
 }: NotificationItemProps) {
   const Icon = item.type === "quiz_ready" ? ClipboardCheck : BookOpen;
   const href = resolveNotificationHref(item.type, item.href);
+  const isPage = layout === "page";
+  const isQuiz = item.type === "quiz_ready";
 
   function handleOpen() {
     onOpen();
@@ -39,33 +43,45 @@ export function NotificationItem({
         href={href}
         onClick={handleOpen}
         className={cn(
-          "flex cursor-pointer items-center gap-3 rounded-xl px-3 py-2.5 pr-10",
+          "flex cursor-pointer items-start gap-3 rounded-2xl border pr-11",
+          isPage ? "px-3.5 py-3.5" : "px-3 py-2.5",
           item.read
-            ? "bg-transparent hover:bg-muted/70"
-            : "bg-sky-500/10 hover:bg-sky-500/15",
+            ? "border-border/70 bg-background/35 hover:bg-muted/55"
+            : "border-sky-500/25 bg-sky-500/8 hover:bg-sky-500/14",
         )}
       >
         <span
           className={cn(
-            "inline-flex size-9 shrink-0 items-center justify-center rounded-lg",
-            item.type === "quiz_ready"
+            "relative inline-flex shrink-0 items-center justify-center rounded-xl",
+            isPage ? "size-11" : "size-9",
+            isQuiz
               ? "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300"
               : "bg-amber-500/15 text-amber-700 dark:text-amber-300",
           )}
           aria-hidden
         >
-          <Icon className="size-4" strokeWidth={1.75} />
+          <Icon className={isPage ? "size-5" : "size-4"} strokeWidth={1.75} />
+          {!item.read ? (
+            <span className="absolute -top-0.5 -right-0.5 size-2.5 rounded-full bg-sky-500 ring-2 ring-background" />
+          ) : null}
         </span>
 
-        <span className="min-w-0 flex-1">
+        <span className="min-w-0 flex-1 pt-0.5">
           <span className="block text-sm font-semibold text-brand-950 dark:text-brand-100">
             {item.title}
           </span>
-          <span className="mt-0.5 block text-xs text-brand-600 dark:text-brand-400">
-            <span className="block">{typeLabel}</span>
-            <span className="mt-0.5 block whitespace-nowrap tabular-nums">
-              {timeLabel}
+          <span className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-brand-600 dark:text-brand-400">
+            <span
+              className={cn(
+                "inline-flex items-center rounded-full px-2 py-0.5 font-medium",
+                isQuiz
+                  ? "bg-emerald-500/12 text-emerald-800 dark:text-emerald-200"
+                  : "bg-amber-500/12 text-amber-800 dark:text-amber-200",
+              )}
+            >
+              {typeLabel}
             </span>
+            <span className="whitespace-nowrap tabular-nums">{timeLabel}</span>
           </span>
         </span>
       </Link>
@@ -75,7 +91,7 @@ export function NotificationItem({
         variant="ghost"
         size="icon-xs"
         data-btn-motion="off"
-        className="absolute inset-y-0 right-2 my-auto rounded-full border border-transparent text-brand-600 opacity-0 group-hover:border-border group-hover:opacity-100 hover:border-destructive/40 hover:bg-transparent hover:text-destructive focus-visible:border-destructive/40 focus-visible:opacity-100 focus-visible:text-destructive dark:text-brand-400 dark:group-hover:border-white/20 dark:hover:border-red-300/50 dark:hover:text-red-300 dark:focus-visible:border-red-300/50 dark:focus-visible:text-red-300"
+        className="absolute top-2.5 right-2.5 rounded-full border border-transparent text-brand-600 opacity-70 hover:border-destructive/40 hover:bg-transparent hover:text-destructive hover:opacity-100 focus-visible:border-destructive/40 focus-visible:opacity-100 focus-visible:text-destructive dark:text-brand-400 dark:hover:border-red-300/50 dark:hover:text-red-300 dark:focus-visible:border-red-300/50 dark:focus-visible:text-red-300"
         aria-label={dismissLabel}
         onClick={onDismiss}
       >

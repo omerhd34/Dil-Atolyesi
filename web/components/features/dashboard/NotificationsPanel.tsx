@@ -4,7 +4,8 @@ import { Button } from "@/components/ui/Button";
 
 import { useMemo, useState, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
-import { CheckCheck, ChevronRight, Trash2 } from "lucide-react";
+import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
+import { Bell, CheckCheck, ChevronRight, Settings, Trash2 } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { NotificationFeaturedAlert } from "@/components/features/dashboard/NotificationFeaturedAlert";
 import { NotificationItem } from "@/components/features/dashboard/NotificationItem";
@@ -24,7 +25,7 @@ const notificationWorkshopButtonClassName =
 
 const notificationWorkshopTabClassName = cn(
   notificationWorkshopButtonClassName,
-  "notification-filter-tab inline-flex shrink-0 items-center gap-1.5 border-b-2 px-2.5 py-2 text-xs font-medium transition-none rounded-t-lg",
+  "notification-filter-tab inline-flex shrink-0 items-center gap-1.5 rounded-xl border px-2.5 py-1.5 text-xs font-medium transition-none",
 );
 
 type NotificationsPanelProps = {
@@ -135,15 +136,16 @@ export function NotificationsPanel({
     }
 
     return (
-      <div className="space-y-1">
-        <p className="px-3 pt-2 text-[0.65rem] font-semibold tracking-[0.12em] text-brand-600 uppercase dark:text-brand-400">
+      <div className="space-y-2">
+        <p className="px-1 text-xs font-semibold text-brand-600 dark:text-brand-400">
           {label}
         </p>
-        <ul className="space-y-0.5">
+        <ul className="space-y-2">
           {items.map((item) => (
             <NotificationItem
               key={item.id}
               item={item}
+              layout={layout}
               typeLabel={typeLabel(item.type)}
               timeLabel={formatNotificationTime(item.createdAt)}
               dismissLabel={t("notificationsDismiss")}
@@ -159,167 +161,237 @@ export function NotificationsPanel({
     );
   }
 
-  return (
+  const actionButtons = (
     <div
       className={cn(
-        "flex flex-col overflow-hidden",
-        isPage &&
-          "workshop-card rounded-2xl border border-border bg-card text-foreground shadow-sm",
+        "flex items-center gap-1.5",
+        isPage ? "shrink-0" : "w-full",
       )}
     >
-      {isPage ? (
-        <header className="border-b border-border px-4 py-4 md:px-6">
-          <h1 id="notifications-heading" className="page-title">
-            {t("notifications")}
-          </h1>
-        </header>
-      ) : null}
-
-      {!isCompletelyEmpty ? (
-        <div className="flex shrink-0 items-center justify-between gap-3 border-b border-border py-2 pr-2 pl-4">
-          <div className="flex w-full items-center justify-between gap-3">
-            {unreadCount > 0 ? (
-              <Button
-                variant="unstyled"
-                type="button"
-                className={cn(
-                  notificationWorkshopButtonClassName,
-                  "inline-flex gap-1 px-1 py-0.5 text-xs font-medium text-brand-600 hover:text-sky-700 dark:text-brand-400 dark:hover:text-sky-300",
-                )}
-                onClick={markAllRead}
-              >
-                <CheckCheck className="size-3.5" aria-hidden />
-                {t("notificationsMarkAllRead")}
-              </Button>
-            ) : null}
-            <Button
-              variant="unstyled"
-              type="button"
-              className={cn(
-                notificationWorkshopButtonClassName,
-                "ml-auto inline-flex items-center gap-1 px-1 py-0.5 text-xs font-medium text-brand-600 hover:text-destructive dark:text-brand-400 dark:hover:text-red-300",
-              )}
-              onClick={dismissAll}
-            >
-              {t("notificationsDismissAll")}
-              <Trash2 className="size-3.5" aria-hidden />
-            </Button>
-            {headerAction}
-          </div>
-        </div>
-      ) : null}
-
-      {!isCompletelyEmpty ? (
-        <div
-          className="flex shrink-0 gap-1 overflow-x-auto border-b border-border px-2"
-          role="tablist"
-          aria-label={t("notifications")}
+      {unreadCount > 0 ? (
+        <Button
+          variant={isPage ? "ghost" : "unstyled"}
+          size={isPage ? "sm" : undefined}
+          type="button"
+          className={cn(
+            notificationWorkshopButtonClassName,
+            isPage
+              ? "text-brand-700 dark:text-brand-200"
+              : "inline-flex gap-1 px-1 py-0.5 text-xs font-medium text-brand-600 hover:text-sky-700 dark:text-brand-400 dark:hover:text-sky-300",
+          )}
+          onClick={markAllRead}
         >
-          {filters.map((item) => {
-            const active = filter === item.id;
-            return (
-              <Button
-                variant="unstyled"
-                key={item.id}
-                type="button"
-                role="tab"
-                aria-selected={active}
-                data-btn-motion="off"
-                className={cn(
-                  notificationWorkshopTabClassName,
-                  active
-                    ? "border-sky-600 bg-sky-500/15 font-semibold text-sky-950 dark:border-sky-400 dark:bg-sky-500/22 dark:text-sky-50"
-                    : "border-transparent text-brand-600/90 hover:bg-muted/40 hover:text-brand-800 dark:text-brand-400/90 dark:hover:bg-white/5 dark:hover:text-brand-100",
-                )}
-                onClick={() => setFilter(item.id)}
-              >
-                {item.label}
-                <span
-                  className={cn(
-                    "inline-flex min-w-5 items-center justify-center rounded-full border px-1.5 py-0.5 text-[0.65rem] font-semibold transition-none",
-                    active
-                      ? "border-sky-700/50 bg-sky-600 text-white dark:border-sky-300/60 dark:bg-sky-400 dark:text-sky-950"
-                      : "border-border bg-muted/80 text-brand-600 dark:border-white/10 dark:bg-white/5 dark:text-brand-400",
-                  )}
-                >
-                  {item.count}
-                </span>
-              </Button>
-            );
-          })}
-        </div>
+          <CheckCheck className="size-3.5" aria-hidden />
+          {t("notificationsMarkAllRead")}
+        </Button>
+      ) : null}
+      <div className={cn("flex items-center gap-1.5", !isPage && "ml-auto")}>
+        <Button
+          variant={isPage ? "ghost" : "unstyled"}
+          size={isPage ? "sm" : undefined}
+          type="button"
+          className={cn(
+            notificationWorkshopButtonClassName,
+            isPage
+              ? "text-brand-700 hover:text-destructive dark:text-brand-200"
+              : "inline-flex items-center gap-1 px-1 py-0.5 text-xs font-medium text-brand-600 hover:text-destructive dark:text-brand-400 dark:hover:text-red-300",
+          )}
+          onClick={dismissAll}
+        >
+          <Trash2 className="size-3.5" aria-hidden />
+          {t("notificationsDismissAll")}
+        </Button>
+        {headerAction}
+      </div>
+    </div>
+  );
+
+  const filterTabs = (
+    <div
+      className={cn("flex gap-1.5 overflow-x-auto", isPage && "min-w-0 flex-1")}
+      role="tablist"
+      aria-label={t("notifications")}
+    >
+      {filters.map((item) => {
+        const active = filter === item.id;
+        return (
+          <Button
+            variant="unstyled"
+            key={item.id}
+            type="button"
+            role="tab"
+            aria-selected={active}
+            data-btn-motion="off"
+            className={cn(
+              notificationWorkshopTabClassName,
+              active
+                ? "border-sky-600/40 bg-sky-500/15 font-semibold text-sky-950 dark:border-sky-400/50 dark:bg-sky-500/20 dark:text-sky-50"
+                : "border-transparent bg-muted/50 text-brand-700 hover:bg-muted hover:text-brand-950 dark:bg-white/5 dark:text-brand-300 dark:hover:bg-white/10 dark:hover:text-brand-50",
+            )}
+            onClick={() => setFilter(item.id)}
+          >
+            {item.label}
+            <span
+              className={cn(
+                "inline-flex min-w-5 items-center justify-center rounded-full px-1.5 py-0.5 text-[0.65rem] font-semibold transition-none",
+                active
+                  ? "bg-sky-600 text-white dark:bg-sky-400 dark:text-sky-950"
+                  : "bg-background/80 text-brand-600 dark:bg-white/10 dark:text-brand-300",
+              )}
+            >
+              {item.count}
+            </span>
+          </Button>
+        );
+      })}
+    </div>
+  );
+
+  const listBody = (
+    <div
+      className={cn(
+        "min-h-0 overflow-y-auto",
+        isCompletelyEmpty ? "space-y-0" : "space-y-4",
+        isPage ? "max-h-none flex-1" : "max-h-80 px-2 py-2",
+      )}
+    >
+      {showFeatured && featured ? (
+        <NotificationFeaturedAlert
+          item={featured}
+          reviewLabel={t("notificationsReview")}
+          onOpen={() => {
+            markRead(featured.id);
+            onItemOpen?.();
+          }}
+        />
       ) : null}
 
-      <div
-        className={cn(
-          "min-h-0 overflow-y-auto",
-          isCompletelyEmpty ? "space-y-0" : "space-y-3",
-          isPage ? "max-h-none flex-1" : "max-h-80",
-        )}
-      >
-        {showFeatured && featured ? (
-          <NotificationFeaturedAlert
-            item={featured}
-            reviewLabel={t("notificationsReview")}
-            onOpen={() => {
-              markRead(featured.id);
-              onItemOpen?.();
-            }}
-          />
-        ) : null}
-
-        {filtered.length === 0 && !showFeatured ? (
-          <p
-            className={cn(
-              "px-2 text-center text-sm text-brand-600 dark:text-brand-400",
-              isCompletelyEmpty ? "py-4" : "py-8",
-            )}
+      {filtered.length === 0 && !showFeatured ? (
+        <div
+          className={cn(
+            "flex flex-col items-center gap-3 text-center",
+            isCompletelyEmpty ? "py-8" : "py-10",
+          )}
+        >
+          <span
+            className="flex size-12 items-center justify-center rounded-2xl bg-sky-500/10 text-sky-700 dark:bg-sky-400/15 dark:text-sky-200"
+            aria-hidden
           >
+            <Bell className="size-5" strokeWidth={1.75} />
+          </span>
+          <p className="max-w-xs text-sm text-brand-600 dark:text-brand-400">
             {t("notificationsEmpty")}
           </p>
-        ) : (
-          <>
-            {renderGroup(t("notificationsToday"), today)}
-            {renderGroup(t("notificationsEarlier"), earlier)}
-          </>
-        )}
-      </div>
+        </div>
+      ) : (
+        <>
+          {renderGroup(t("notificationsToday"), today)}
+          {renderGroup(t("notificationsEarlier"), earlier)}
+        </>
+      )}
+    </div>
+  );
 
-      <div className="shrink-0 border-t border-border">
-        {showPageLink ? (
-          <Link
-            href={WORKSHOP_NOTIFICATIONS_PATH}
-            data-btn-motion="off"
-            onClick={onItemOpen}
-            className={cn(
-              notificationWorkshopButtonClassName,
-              "notification-settings-link flex items-center justify-between gap-2 px-4 py-3 text-sm font-medium text-brand-800 hover:bg-muted/70 dark:text-brand-100 dark:hover:bg-white/5",
-            )}
-          >
-            {t("notificationsOpenPage")}
-            <ChevronRight
-              className="notification-settings-chevron size-4 opacity-60"
-              aria-hidden
-            />
-          </Link>
-        ) : null}
+  const footer = (
+    <div className={cn("shrink-0", !isPage && "border-t border-border")}>
+      {showPageLink ? (
         <Link
-          href="/settings#bildirimler"
+          href={WORKSHOP_NOTIFICATIONS_PATH}
           data-btn-motion="off"
           onClick={onItemOpen}
           className={cn(
             notificationWorkshopButtonClassName,
             "notification-settings-link flex items-center justify-between gap-2 px-4 py-3 text-sm font-medium text-brand-800 hover:bg-muted/70 dark:text-brand-100 dark:hover:bg-white/5",
-            showPageLink && "border-t border-border",
           )}
         >
-          {t("notificationsSettings")}
+          {t("notificationsOpenPage")}
           <ChevronRight
             className="notification-settings-chevron size-4 opacity-60"
             aria-hidden
           />
         </Link>
-      </div>
+      ) : null}
+      <Link
+        href="/settings#bildirimler"
+        data-btn-motion="off"
+        onClick={onItemOpen}
+        className={cn(
+          notificationWorkshopButtonClassName,
+          "notification-settings-link flex items-center justify-between gap-2 text-sm font-medium text-brand-800 dark:text-brand-100",
+          isPage
+            ? "rounded-2xl border border-border/70 px-4 py-3 hover:bg-muted/55"
+            : "px-4 py-3 hover:bg-muted/70 dark:hover:bg-white/5",
+          !isPage && showPageLink && "border-t border-border",
+        )}
+      >
+        <span className="inline-flex items-center gap-2">
+          <Settings className="size-4 opacity-70" aria-hidden />
+          {t("notificationsSettings")}
+        </span>
+        <ChevronRight
+          className="notification-settings-chevron size-4 opacity-60"
+          aria-hidden
+        />
+      </Link>
+    </div>
+  );
+
+  if (isPage) {
+    return (
+      <section
+        className="w-full space-y-4"
+        aria-labelledby="notifications-heading"
+      >
+        <header className="flex items-start gap-3">
+          <span className="flex size-11 shrink-0 items-center justify-center rounded-2xl border border-sky-500/30 bg-sky-500/12 text-sky-700 dark:text-sky-200">
+            <Bell className="size-5" strokeWidth={1.75} aria-hidden />
+          </span>
+          <div className="min-w-0 space-y-1">
+            <h1
+              id="notifications-heading"
+              className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
+            >
+              <span>{t("notifications")}</span>
+              <EnglishTitleMark>{t("notificationsEn")}</EnglishTitleMark>
+            </h1>
+            {unreadCount > 0 ? (
+              <p className="page-subtitle mt-0">
+                {t("unreadNotifications", { count: unreadCount })}
+              </p>
+            ) : null}
+          </div>
+        </header>
+
+        <div className="workshop-card space-y-4 p-4 sm:p-5">
+          {!isCompletelyEmpty ? (
+            <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+              {filterTabs}
+              {actionButtons}
+            </div>
+          ) : null}
+          {listBody}
+          {footer}
+        </div>
+      </section>
+    );
+  }
+
+  return (
+    <div className="flex min-h-0 flex-col overflow-hidden">
+      {!isCompletelyEmpty ? (
+        <div className="flex shrink-0 items-center justify-between gap-2 border-b border-border py-2 pr-2 pl-3">
+          {actionButtons}
+        </div>
+      ) : null}
+
+      {!isCompletelyEmpty ? (
+        <div className="shrink-0 border-b border-border px-2 py-2">
+          {filterTabs}
+        </div>
+      ) : null}
+
+      {listBody}
+      {footer}
     </div>
   );
 }
