@@ -15,6 +15,7 @@ import { Link } from "@/i18n/navigation";
 import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
 import { getCefrLevelBadgeClass } from "@/lib/topicAccess";
 import { TopicProgressBadge } from "@/components/features/topics/TopicProgressBadge";
+import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
 import { EnglishUiHint } from "@/components/ui/EnglishUiHint";
 import { cn } from "@/lib/utils";
 import { workshopStickyToolbarRowClassName } from "@/lib/workshopPageLayout";
@@ -124,12 +125,12 @@ export function TopicPageHeader({
       </div>
 
       <div className="space-y-1">
-        <h1 className="page-title">{title}</h1>
-        {englishTitle ? (
-          <p className="text-base font-medium tracking-wide text-brand-500 italic dark:text-brand-400">
-            {englishTitle}
-          </p>
-        ) : null}
+        <h1 className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1">
+          <span>{title}</span>
+          {englishTitle ? (
+            <EnglishTitleMark>{englishTitle}</EnglishTitleMark>
+          ) : null}
+        </h1>
         {patternSummary ? (
           <p className="text-sm leading-snug text-brand-600 dark:text-brand-300">
             {patternSummary}
