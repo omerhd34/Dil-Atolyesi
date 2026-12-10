@@ -38,7 +38,7 @@ function pickSamples(topicId: string, count: number) {
   });
 }
 
-function tsLiteral(value: unknown, indent = 0): string {
+export function tsLiteral(value: unknown, indent = 0): string {
   const pad = " ".repeat(indent);
   if (value === null) {
     return "null";
