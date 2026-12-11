@@ -24,10 +24,10 @@ export function DashboardHomeLoading() {
       </header>
 
       <div
-        className="grid items-start gap-3 md:grid-cols-2 xl:grid-cols-3"
+        className="grid items-start gap-3 sm:grid-cols-2 lg:grid-cols-4"
         aria-hidden
       >
-        {Array.from({ length: 3 }, (_, index) => (
+        {Array.from({ length: 4 }, (_, index) => (
           <div key={index} className="workshop-card space-y-3">
             <Skeleton className="h-4 w-28 rounded-md" />
             <Skeleton className="h-9 w-20 rounded-lg" />

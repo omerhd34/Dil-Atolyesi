@@ -1,9 +1,11 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { BookMarked, Flame } from "lucide-react";
+import { BookMarked, Clock, Flame } from "lucide-react";
 import { Link } from "@/i18n/navigation";
+import { useKnownTenseCount } from "@/hooks/useKnownTenseCount";
 import { useStreakQuery } from "@/hooks/useStreakQuery";
+import { WORKSHOP_GRAMMAR_TIME_MAP_PATH } from "@/lib/workshopSectionRoutes";
 import { useKnownVocabularyWordsQuery } from "@/store/api";
 import { Skeleton } from "@/components/ui/skeleton";
 import { DashboardStatHeader } from "@/components/features/dashboard/DashboardStatHeader";
@@ -81,11 +83,12 @@ export function DashboardHomeKpiStrip() {
   const t = useTranslations("Dashboard");
   const { data: streak, isLoading: streakLoading } = useStreakQuery();
   const { data: knownWords } = useKnownVocabularyWordsQuery();
+  const knownTenseCount = useKnownTenseCount();
 
   return (
     <section
       aria-label={t("homeKpiAria")}
-      className="grid items-stretch gap-3 md:grid-cols-3"
+      className="grid items-stretch gap-3 sm:grid-cols-2 lg:grid-cols-4"
     >
       <DashboardKpiCard
         titleIcon={<Flame className="size-5" strokeWidth={1.75} aria-hidden />}
@@ -111,6 +114,15 @@ export function DashboardHomeKpiStrip() {
         titleInfo={t("progressKnownWordsKpiInfo")}
         value={String(knownWords?.count ?? 0)}
         hint={t("progressKnownWordsHint")}
+      />
+
+      <DashboardKpiCard
+        href={WORKSHOP_GRAMMAR_TIME_MAP_PATH}
+        titleIcon={<Clock className="size-5" strokeWidth={1.75} aria-hidden />}
+        title={t("progressKnownTensesKpi")}
+        titleInfo={t("progressKnownTensesKpiInfo")}
+        value={String(knownTenseCount)}
+        hint={t("progressKnownTensesHint")}
       />
     </section>
   );
