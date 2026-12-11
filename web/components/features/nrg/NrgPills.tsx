@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Coins, Zap } from "lucide-react";
+import { Coins as JetonIcon, Zap } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useAuthStore } from "@/store/authStore";
 import { useNrgStore } from "@/store/nrgStore";
@@ -71,13 +71,15 @@ export function NrgPills({ className, onClick }: NrgPillsProps) {
           loading && "cursor-default opacity-90",
           className,
         )}
-        aria-label={data ? t("coinAria", { coins: data.coins }) : t("coins")}
+        aria-label={
+          data ? t("jetonAria", { jetons: data.jetons }) : t("jetons")
+        }
         aria-busy={loading}
-        title={t("coins")}
+        title={t("jetons")}
         onClick={loading ? undefined : onClick}
       >
-        <Coins className="size-4" aria-hidden />
-        {data?.coins ?? 0}
+        <JetonIcon className="size-4" aria-hidden />
+        {data?.jetons ?? 0}
       </button>
     </>
   );

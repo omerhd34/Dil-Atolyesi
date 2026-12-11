@@ -5,7 +5,7 @@ export const NRG = {
   COLLECT_AMOUNT: 100,
   COLLECT_INTERVAL_SEC: 10 * 60,
   DAILY_COLLECT_CAP: 100,
-  PER_COIN: 1000,
+  PER_JETON: 1000,
   HEARTBEAT_TICK_SEC: 30,
   PER_ANSWER: 1,
   START: 50,
@@ -15,35 +15,25 @@ export function previewNrgCollectAmount(
   nrg: number,
   pendingCollects: number,
 ): number {
-  let room = Math.max(NRG.MAX - nrg, 0);
-  let pending = pendingCollects;
-  let total = 0;
-  while (pending > 0 && room > 0) {
-    const chunk = Math.min(NRG.COLLECT_AMOUNT, room);
-    total += chunk;
-    room -= chunk;
-    pending -= 1;
-  }
-  return total;
+  if (pendingCollects <= 0) return 0;
+  return Math.min(NRG.COLLECT_AMOUNT, Math.max(NRG.MAX - nrg, 0));
 }
 
 export const DAILY_TASKS = ["vocabulary", "grammar", "skills", "game"] as const;
 export const DAILY_TASK_BONUS = { xp: 200 } as const;
-export const ACTIVITY_TYPES = ["quiz", "game", "story"] as const;
-export const ACTIVITY_GOAL = 3;
 
 export const STREAK_MILESTONE_REWARDS = [
-  { days: 7, coins: 5 },
-  { days: 14, coins: 10 },
-  { days: 21, coins: 12 },
-  { days: 42, coins: 18 },
+  { days: 7, jetons: 5 },
+  { days: 14, jetons: 10 },
+  { days: 21, jetons: 12 },
+  { days: 42, jetons: 18 },
 ] as const;
 
 export const STREAK_LEGEND_START_DAYS = 90;
 export const STREAK_LEGEND_STEP_DAYS = 30;
-export const STREAK_LEGEND_COINS = 25;
+export const STREAK_LEGEND_JETONS = 25;
 
-export const STREAK_COIN_HELP_GROUPS = [
+export const STREAK_JETON_HELP_GROUPS = [
   {
     milestones: [STREAK_MILESTONE_REWARDS[0], STREAK_MILESTONE_REWARDS[1]],
   },
@@ -52,24 +42,24 @@ export const STREAK_COIN_HELP_GROUPS = [
   },
 ] as const;
 
-export function streakCoinReward(days: number): number {
+export function streakJetonReward(days: number): number {
   const fixed = STREAK_MILESTONE_REWARDS.find((m) => m.days === days);
-  if (fixed) return fixed.coins;
+  if (fixed) return fixed.jetons;
   if (
     days >= STREAK_LEGEND_START_DAYS &&
     (days - STREAK_LEGEND_START_DAYS) % STREAK_LEGEND_STEP_DAYS === 0
   ) {
-    return STREAK_LEGEND_COINS;
+    return STREAK_LEGEND_JETONS;
   }
   return 0;
 }
 
 export function reachedStreakRewards(
   currentStreak: number,
-): Array<{ days: number; coins: number }> {
-  const rewards: Array<{ days: number; coins: number }> =
+): Array<{ days: number; jetons: number }> {
+  const rewards: Array<{ days: number; jetons: number }> =
     STREAK_MILESTONE_REWARDS.filter(({ days }) => currentStreak >= days).map(
-      ({ days, coins }) => ({ days, coins }),
+      ({ days, jetons }) => ({ days, jetons }),
     );
 
   for (
@@ -77,34 +67,34 @@ export function reachedStreakRewards(
     days <= currentStreak;
     days += STREAK_LEGEND_STEP_DAYS
   ) {
-    rewards.push({ days, coins: STREAK_LEGEND_COINS });
+    rewards.push({ days, jetons: STREAK_LEGEND_JETONS });
   }
 
   return rewards;
 }
 
-export function formatStreakCoinAmounts(
-  milestones: ReadonlyArray<{ coins: number }>,
+export function formatStreakJetonAmounts(
+  milestones: ReadonlyArray<{ jetons: number }>,
 ): string {
-  return milestones.map((m) => `+${m.coins}`).join(" / ");
+  return milestones.map((m) => `+${m.jetons}`).join(" / ");
 }
 
 export const WEEKLY_TOP_RANK_REWARDS = [
-  { rank: 1, coins: 15 },
-  { rank: 2, coins: 10 },
-  { rank: 3, coins: 5 },
-  { rank: 4, coins: 4 },
+  { rank: 1, jetons: 15 },
+  { rank: 2, jetons: 10 },
+  { rank: 3, jetons: 5 },
+  { rank: 4, jetons: 4 },
 ] as const;
 
 export const WEEKLY_RANK_MID_MIN = 5;
 export const WEEKLY_RANK_MID_MAX = 10;
-export const WEEKLY_RANK_PARTICIPANT_COINS = 2;
+export const WEEKLY_RANK_PARTICIPANT_JETONS = 2;
 
-export function weeklyRankCoinReward(rank: number): number {
+export function weeklyRankJetonReward(rank: number): number {
   const top = WEEKLY_TOP_RANK_REWARDS.find((entry) => entry.rank === rank);
-  if (top) return top.coins;
+  if (top) return top.jetons;
   if (rank >= WEEKLY_RANK_MID_MIN && rank <= WEEKLY_RANK_MID_MAX) {
-    return WEEKLY_RANK_PARTICIPANT_COINS;
+    return WEEKLY_RANK_PARTICIPANT_JETONS;
   }
   return 0;
 }

@@ -18,7 +18,7 @@ export type AchievementMetricKind =
   | "yearly_rank_first"
   | "all_time_rank_position"
   | "player_level"
-  | "coin_events_total"
+  | "jeton_events_total"
   | "vocabulary_known"
   | "placeholder";
 

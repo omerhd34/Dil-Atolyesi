@@ -1,12 +1,10 @@
-import { ACTIVITY_TYPES, DAILY_TASKS } from "@/lib/gamification/rules";
+import { DAILY_TASKS } from "@/lib/gamification/rules";
 import type { PointsEventReason } from "@/lib/points/reasons";
 
 type DailyTask = (typeof DAILY_TASKS)[number];
-type ActivityType = (typeof ACTIVITY_TYPES)[number];
 
 export type PointsGamificationMeta = {
   dailyTask?: DailyTask;
-  activity?: ActivityType;
 };
 
 const VOCABULARY_REASONS = new Set<PointsEventReason>([
@@ -40,17 +38,13 @@ export function gamificationMetaForReason(
   reason: PointsEventReason,
 ): PointsGamificationMeta {
   if (VOCABULARY_REASONS.has(reason)) {
-    return { dailyTask: "vocabulary", activity: "quiz" };
+    return { dailyTask: "vocabulary" };
   }
   if (GRAMMAR_REASONS.has(reason)) {
-    return { dailyTask: "grammar", activity: "quiz" };
+    return { dailyTask: "grammar" };
   }
   if (SKILLS_REASONS.has(reason)) {
-    const activity: ActivityType =
-      reason === "READING_PRACTICE" || reason === "READING_EXAM"
-        ? "story"
-        : "quiz";
-    return { dailyTask: "skills", activity };
+    return { dailyTask: "skills" };
   }
   return {};
 }

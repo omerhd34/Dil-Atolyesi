@@ -9,13 +9,11 @@ export type GamificationState = {
   xp: number;
   nrg: number;
   nrgMax: number;
-  coins: number;
+  jetons: number;
   pendingCollects: number;
   collectsToday: number;
   collectCap: number;
   nextCollectInSec: number;
-  activities: number;
-  activityGoal: number;
   dailyTasks: string[];
   dailyTaskTotal: number;
   doubleXp: boolean;

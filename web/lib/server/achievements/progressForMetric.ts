@@ -47,8 +47,8 @@ export function progressForMetric(
       return metrics.allTimeRank <= target ? target : 0;
     case "player_level":
       return Math.min(target, metrics.playerLevel);
-    case "coin_events_total":
-      return Math.min(target, metrics.coinEventsTotal);
+    case "jeton_events_total":
+      return Math.min(target, metrics.jetonEventsTotal);
     case "vocabulary_known":
       return Math.min(target, metrics.vocabularyKnown);
     case "placeholder":

@@ -228,7 +228,7 @@ export type NrgPayload = {
   nrg: number;
   maxNrg: number;
   msUntilNext: number;
-  coins: number;
+  jetons: number;
   dailyAnswers: number;
 };
 

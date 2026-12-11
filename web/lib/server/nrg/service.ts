@@ -1,10 +1,10 @@
 import { Prisma } from "@prisma/client";
 import {
   DAILY_ANSWER_GOAL,
-  DAILY_ANSWER_GOAL_COINS,
+  DAILY_ANSWER_GOAL_JETONS,
   NRG_MAX,
   NRG_PER_ANSWER,
-  NRG_REFILL_COIN_COST,
+  NRG_REFILL_JETON_COST,
   msUntilNextNrg,
   reachedStreakRewards,
   regenerateNrg,
@@ -37,13 +37,13 @@ async function readNrgRow(userId: string) {
   });
 }
 
-async function grantCoinsOnce(
+async function grantJetonsOnce(
   userId: string,
   sourceKey: string,
   amount: number,
 ): Promise<void> {
   try {
-    await getPrisma().coinEvent.create({
+    await getPrisma().jetonEvent.create({
       data: { userId, sourceKey, amount },
     });
   } catch (error) {
@@ -57,20 +57,20 @@ async function grantCoinsOnce(
   }
 }
 
-export async function grantStreakCoins(
+export async function grantStreakJetons(
   userId: string,
   currentStreak: number,
 ): Promise<void> {
   for (const reward of reachedStreakRewards(currentStreak)) {
-    await grantCoinsOnce(userId, `streak:${reward.days}`, reward.coins);
+    await grantJetonsOnce(userId, `streak:${reward.days}`, reward.jetons);
   }
 }
 
 export async function getNrgForUser(userId: string): Promise<NrgPayload> {
   const now = new Date();
-  const [row, coinSum] = await Promise.all([
+  const [row, jetonSum] = await Promise.all([
     readNrgRow(userId),
-    getPrisma().coinEvent.aggregate({
+    getPrisma().jetonEvent.aggregate({
       where: { userId },
       _sum: { amount: true },
     }),
@@ -84,7 +84,7 @@ export async function getNrgForUser(userId: string): Promise<NrgPayload> {
     nrg: state.nrg,
     maxNrg: NRG_MAX,
     msUntilNext: msUntilNextNrg(state, now),
-    coins: coinSum._sum.amount ?? 0,
+    jetons: jetonSum._sum.amount ?? 0,
     dailyAnswers: row.nrgDayKey === todayKey(now) ? row.nrgDayAnswers : 0,
   };
 }
@@ -123,7 +123,7 @@ export async function spendNrg(userId: string): Promise<SpendNrgPayload> {
     }
 
     if (dailyAnswers >= DAILY_ANSWER_GOAL) {
-      await grantCoinsOnce(userId, `daily:${day}`, DAILY_ANSWER_GOAL_COINS);
+      await grantJetonsOnce(userId, `daily:${day}`, DAILY_ANSWER_GOAL_JETONS);
     }
 
     return { spent: true, ...(await getNrgForUser(userId)) };
@@ -132,7 +132,7 @@ export async function spendNrg(userId: string): Promise<SpendNrgPayload> {
   throw new AppError(serverT("nrg.busy"), 409, "NRG_BUSY");
 }
 
-export async function refillNrgWithCoins(userId: string): Promise<NrgPayload> {
+export async function refillNrgWithJetons(userId: string): Promise<NrgPayload> {
   await getPrisma().$transaction(async (tx) => {
     const now = new Date();
     const row = await tx.user.findUniqueOrThrow({
@@ -160,22 +160,22 @@ export async function refillNrgWithCoins(userId: string): Promise<NrgPayload> {
       throw new AppError(serverT("nrg.busy"), 409, "NRG_BUSY");
     }
 
-    const balance = await tx.coinEvent.aggregate({
+    const balance = await tx.jetonEvent.aggregate({
       where: { userId },
       _sum: { amount: true },
     });
-    if ((balance._sum.amount ?? 0) < NRG_REFILL_COIN_COST) {
+    if ((balance._sum.amount ?? 0) < NRG_REFILL_JETON_COST) {
       throw new AppError(
-        serverT("nrg.notEnoughCoins"),
+        serverT("nrg.notEnoughJetons"),
         409,
-        "NOT_ENOUGH_COINS",
+        "NOT_ENOUGH_JETONS",
       );
     }
 
-    await tx.coinEvent.create({
+    await tx.jetonEvent.create({
       data: {
         userId,
-        amount: -NRG_REFILL_COIN_COST,
+        amount: -NRG_REFILL_JETON_COST,
         sourceKey: `refill:${row.nrgVersion}:${now.getTime()}`,
       },
     });

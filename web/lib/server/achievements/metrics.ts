@@ -35,7 +35,7 @@ export type AchievementMetricsSnapshot = {
   allTimeRank: number | null;
   leaderboardParticipants: LeaderboardParticipantCounts;
   playerLevel: number;
-  coinEventsTotal: number;
+  jetonEventsTotal: number;
   vocabularyKnown: number;
 };
 
@@ -122,7 +122,7 @@ export async function loadAchievementMetrics(
     pointsEvents,
     totalPointsAgg,
     streakRow,
-    coinEventsTotal,
+    jetonEventsTotal,
     vocabularyKnown,
     maxDaily,
     dailyBoard,
@@ -146,7 +146,7 @@ export async function loadAchievementMetrics(
       where: { userId },
       select: { currentStreak: true, lastActivityAt: true },
     }),
-    prisma.coinEvent.count({ where: { userId } }),
+    prisma.jetonEvent.count({ where: { userId } }),
     prisma.userVocabularyWord.count({
       where: { userId, status: "KNOWN" },
     }),
@@ -215,7 +215,7 @@ export async function loadAchievementMetrics(
       all: allTimeBoard.participantCount,
     },
     playerLevel: playerLevelFromTotalXp(totalPoints),
-    coinEventsTotal,
+    jetonEventsTotal,
     vocabularyKnown,
   };
 }

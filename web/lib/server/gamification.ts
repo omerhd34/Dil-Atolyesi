@@ -3,15 +3,13 @@ import { randomUUID } from "node:crypto";
 import type { Prisma } from "@prisma/client";
 import { getPrisma } from "@/lib/server/prisma";
 import {
-  ACTIVITY_GOAL,
-  ACTIVITY_TYPES,
   DAILY_TASKS,
   DAILY_TASK_BONUS,
   NRG,
   istanbulParts,
   shiftDay,
   weekKeyOf,
-  weeklyRankCoinReward,
+  weeklyRankJetonReward,
   xpMultiplier,
 } from "@/lib/gamification/rules";
 
@@ -35,27 +33,27 @@ async function loadProfile(tx: Tx, userId: string) {
   if (existing.dayKey !== dayKey) {
     return tx.gamificationProfile.update({
       where: { userId },
-      data: { dayKey, collectsToday: 0, dailyTasks: "", activityTypes: "" },
+      data: { dayKey, collectsToday: 0, dailyTasks: "" },
     });
   }
   return existing;
 }
 
-async function tokenBalance(tx: Tx, userId: string) {
-  const s = await tx.coinEvent.aggregate({
+async function jetonBalance(tx: Tx, userId: string) {
+  const s = await tx.jetonEvent.aggregate({
     where: { userId },
     _sum: { amount: true },
   });
   return s._sum.amount ?? 0;
 }
 
-async function grantCoins(
+async function grantJetons(
   tx: Tx,
   userId: string,
   amount: number,
   sourceKey: string,
 ) {
-  const r = await tx.coinEvent.createMany({
+  const r = await tx.jetonEvent.createMany({
     data: [{ userId, amount, sourceKey }],
     skipDuplicates: true,
   });
@@ -99,13 +97,14 @@ export async function getState(userId: string) {
       xp: p.xp,
       nrg: p.nrg,
       nrgMax: NRG.MAX,
-      coins: await tokenBalance(tx, userId),
+      jetons: await jetonBalance(tx, userId),
       pendingCollects: p.pendingCollects,
       collectsToday: p.collectsToday,
       collectCap: NRG.DAILY_COLLECT_CAP,
-      nextCollectInSec: Math.max(NRG.COLLECT_INTERVAL_SEC - p.activeSeconds, 0),
-      activities: csv(p.activityTypes).length,
-      activityGoal: ACTIVITY_GOAL,
+      nextCollectInSec:
+        p.pendingCollects > 0
+          ? 0
+          : Math.max(NRG.COLLECT_INTERVAL_SEC - p.activeSeconds, 0),
       dailyTasks: csv(p.dailyTasks),
       dailyTaskTotal: DAILY_TASKS.length,
       doubleXp: xpMultiplier() === 2,
@@ -117,20 +116,22 @@ export async function heartbeat(userId: string) {
   return (await getPrisma()).$transaction(async (tx) => {
     const p = await loadProfile(tx, userId);
     const now = new Date();
+    const room = Math.max(NRG.DAILY_COLLECT_CAP - p.collectsToday, 0);
+    if (p.pendingCollects >= 1 || room === 0) {
+      await tx.gamificationProfile.update({
+        where: { userId },
+        data: { lastBeatAt: now },
+      });
+      return { earned: 0 };
+    }
     let sec = p.activeSeconds + NRG.HEARTBEAT_TICK_SEC;
-    let earned = Math.floor(sec / NRG.COLLECT_INTERVAL_SEC);
-    sec -= earned * NRG.COLLECT_INTERVAL_SEC;
-    const room = Math.max(
-      NRG.DAILY_COLLECT_CAP - p.collectsToday - p.pendingCollects,
-      0,
-    );
-    earned = Math.min(earned, room);
-    if (room === 0) sec = 0;
+    const earned = sec >= NRG.COLLECT_INTERVAL_SEC ? 1 : 0;
+    if (earned) sec = 0;
     await tx.gamificationProfile.update({
       where: { userId },
       data: {
         activeSeconds: Math.floor(sec),
-        pendingCollects: { increment: earned },
+        pendingCollects: earned,
         lastBeatAt: now,
       },
     });
@@ -145,27 +146,16 @@ export async function collectNrg(userId: string) {
     const p = await loadProfile(tx, userId);
     if (p.pendingCollects <= 0 || p.nrg >= NRG.MAX) return;
 
-    let room = NRG.MAX - p.nrg;
-    let pending = p.pendingCollects;
-    let nrgToAdd = 0;
-    let collectsUsed = 0;
-
-    while (pending > 0 && room > 0) {
-      const chunk = Math.min(NRG.COLLECT_AMOUNT, room);
-      nrgToAdd += chunk;
-      room -= chunk;
-      pending -= 1;
-      collectsUsed += 1;
-    }
-
+    const nrgToAdd = Math.min(NRG.COLLECT_AMOUNT, NRG.MAX - p.nrg);
     if (nrgToAdd <= 0) return;
 
     await tx.gamificationProfile.update({
       where: { userId },
       data: {
         nrg: { increment: nrgToAdd },
-        pendingCollects: { decrement: collectsUsed },
-        collectsToday: { increment: collectsUsed },
+        pendingCollects: 0,
+        activeSeconds: 0,
+        collectsToday: { increment: 1 },
       },
     });
   });
@@ -185,12 +175,12 @@ export async function spendNrgForAnswer(userId: string) {
 export async function convertNrg(userId: string) {
   return (await getPrisma()).$transaction(async (tx) => {
     const p = await loadProfile(tx, userId);
-    if (p.nrg < NRG.PER_COIN) return { converted: false };
+    if (p.nrg < NRG.PER_JETON) return { converted: false };
     await tx.gamificationProfile.update({
       where: { userId },
-      data: { nrg: { decrement: NRG.PER_COIN } },
+      data: { nrg: { decrement: NRG.PER_JETON } },
     });
-    await grantCoins(tx, userId, 1, `nrg:${randomUUID()}`);
+    await grantJetons(tx, userId, 1, `nrg:${randomUUID()}`);
     return { converted: true };
   });
 }
@@ -201,22 +191,12 @@ export async function awardXp(
     contentKey: string;
     baseXp: number;
     dailyTask?: string;
-    activity?: string;
   },
 ) {
   return (await getPrisma()).$transaction(async (tx) => {
     const p = await loadProfile(tx, userId);
     const xp = await addXp(tx, userId, input.contentKey, input.baseXp);
     const data: Prisma.GamificationProfileUpdateInput = {};
-
-    if (
-      input.activity &&
-      (ACTIVITY_TYPES as readonly string[]).includes(input.activity)
-    ) {
-      data.activityTypes = [
-        ...new Set([...csv(p.activityTypes), input.activity]),
-      ].join(",");
-    }
     let bonus = false;
     if (
       input.dailyTask &&
@@ -253,10 +233,10 @@ export async function settleWeeklyRanking() {
   });
   let rewarded = 0;
   for (const [i, r] of rows.entries()) {
-    const amount = weeklyRankCoinReward(i + 1);
+    const amount = weeklyRankJetonReward(i + 1);
     await prisma.$transaction(async (tx) => {
       await loadProfile(tx, r.userId);
-      if (await grantCoins(tx, r.userId, amount, `weekly:${week}`)) rewarded++;
+      if (await grantJetons(tx, r.userId, amount, `weekly:${week}`)) rewarded++;
     });
   }
   return { week, rewarded };

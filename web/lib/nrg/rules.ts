@@ -2,9 +2,9 @@ export const NRG_MAX = 1000;
 export const NRG_PER_ANSWER = 1;
 export const NRG_REGEN_INTERVAL_MS = 10 * 60 * 1000;
 export const NRG_REGEN_AMOUNT = 100;
-export const NRG_REFILL_COIN_COST = 10;
+export const NRG_REFILL_JETON_COST = 10;
 export const DAILY_ANSWER_GOAL = 20;
-export const DAILY_ANSWER_GOAL_COINS = 1;
+export const DAILY_ANSWER_GOAL_JETONS = 1;
 
 export type NrgState = {
   nrg: number;

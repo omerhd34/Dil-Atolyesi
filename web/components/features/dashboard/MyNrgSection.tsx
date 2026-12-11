@@ -1,14 +1,19 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { CircleCheckBig, Coins, Download, Zap } from "lucide-react";
+import {
+  CircleCheckBig,
+  Coins as JetonIcon,
+  Download,
+  Zap,
+} from "lucide-react";
 import { DashboardMetricInfoTooltip } from "@/components/features/dashboard/DashboardMetricInfoTooltip";
 import { Skeleton } from "@/components/ui/skeleton";
 import { cn } from "@/lib/utils";
 import { useNrgStore } from "@/store/nrgStore";
 
 export function MyNrgSection() {
-  const g = useTranslations("gamification");
+  const g = useTranslations("Gamification");
   const t = useTranslations("NRG");
   const d = useTranslations("Dashboard");
   const data = useNrgStore((s) => s.data);
@@ -40,18 +45,18 @@ export function MyNrgSection() {
       ],
     },
     {
-      id: "coins",
-      title: t("coins"),
-      info: d("myCoinInfo"),
-      Icon: Coins,
+      id: "jetons",
+      title: t("jetons"),
+      info: d("myJetonInfo"),
+      Icon: JetonIcon,
       items: [
         {
-          key: "coins",
-          label: t("coins"),
-          Icon: Coins,
+          key: "jetons",
+          label: t("jetons"),
+          Icon: JetonIcon,
           iconWrapClass:
             "bg-amber-500/15 text-amber-700 dark:bg-amber-400/15 dark:text-amber-200",
-          value: data && `${data.coins}`,
+          value: data && `${data.jetons}`,
         },
         {
           key: "dailyTasks",
@@ -92,10 +97,7 @@ export function MyNrgSection() {
                 className="flex cursor-pointer flex-col rounded-xl border border-border/60 bg-surface-muted/60 px-3 py-3 text-left outline-none focus-visible:ring-2 focus-visible:ring-ring/50 disabled:cursor-default dark:border-white/10 dark:bg-white/4"
               >
                 <span className="flex w-full items-start justify-between gap-1.5">
-                  <span
-                    className="text-[0.65rem] font-semibold tracking-[0.06em] text-brand-600 uppercase dark:text-brand-400"
-                    lang={key === "coins" ? "en" : undefined}
-                  >
+                  <span className="text-[0.65rem] font-semibold tracking-[0.06em] text-brand-600 uppercase dark:text-brand-400">
                     {label}
                   </span>
                   <span

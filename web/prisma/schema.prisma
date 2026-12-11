@@ -82,8 +82,8 @@ model User {
   nrgVersion                    Int                      @default(0) @map("energyVersion")
   nrgDayKey                     String?                  @map("energyDayKey") @db.VarChar(10)
   nrgDayAnswers                 Int                      @default(0) @map("energyDayAnswers")
-  coinEvents                    CoinEvent[]
-  coinTx                        CoinTransaction[]
+  jetonEvents                   JetonEvent[]
+  jetonTx                       JetonTransaction[]
   gamificationProfiles          GamificationProfile[]
   xpEvents                      XpEvent[]
 }
@@ -258,7 +258,7 @@ model PointsEvent {
   @@index([userId, createdAt])
 }
 
-model CoinEvent {
+model JetonEvent {
   id        String   @id @default(cuid())
   userId    String
   user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
@@ -295,13 +295,12 @@ model GamificationProfile {
   userId          String    @id
   xp              Int       @default(0)
   nrg             Int       @default(0) @map("energy")
-  coins           Int       @default(0) @map("tokens")
+  jetons          Int       @default(0) @map("tokens")
   activeSeconds   Int       @default(0)
   pendingCollects Int       @default(0)
   collectsToday   Int       @default(0)
   dayKey          String    @default("")
   dailyTasks      String    @default("")
-  activityTypes   String    @default("")
   lastBeatAt      DateTime?
   updatedAt       DateTime  @updatedAt
   user            User      @relation(fields: [userId], references: [id], onDelete: Cascade)
@@ -322,7 +321,7 @@ model XpEvent {
   @@index([weekKey, xp])
 }
 
-model CoinTransaction {
+model JetonTransaction {
   id        Int      @id @default(autoincrement())
   userId    String
   amount    Int

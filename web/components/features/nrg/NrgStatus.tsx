@@ -13,7 +13,7 @@ const HEARTBEAT_MS = NRG.HEARTBEAT_TICK_SEC * 1000;
 const IDLE_LIMIT_MS = 120_000;
 
 export function NrgStatus() {
-  const g = useTranslations("gamification");
+  const g = useTranslations("Gamification");
   const authStatus = useAuthStore((s) => s.status);
   const data = useNrgStore((s) => s.data);
   const dialogOpen = useNrgStore((s) => s.dialogOpen);
@@ -85,7 +85,7 @@ export function NrgStatus() {
           g={g}
           data={data}
           canCollect={data.pendingCollects > 0 && data.nrg < data.nrgMax}
-          canConvert={data.nrg >= NRG.PER_COIN}
+          canConvert={data.nrg >= NRG.PER_JETON}
           busy={busy}
           onCollect={() => void run("collect")}
           onConvert={() => void run("convert")}

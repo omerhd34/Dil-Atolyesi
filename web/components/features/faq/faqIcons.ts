@@ -1,6 +1,6 @@
 import {
   Award,
-  Coins,
+  Coins as JetonIcon,
   HelpCircle,
   KeyRound,
   Mail,
@@ -13,7 +13,7 @@ export const FAQ_ICONS: Record<FaqKey, LucideIcon> = {
   what: HelpCircle,
   xp: Award,
   nrg: Zap,
-  coin: Coins,
+  jeton: JetonIcon,
   contact: Mail,
   google: KeyRound,
 };

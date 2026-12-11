@@ -2,7 +2,7 @@ export const FAQ_KEYS = [
   "what",
   "xp",
   "nrg",
-  "coin",
+  "jeton",
   "google",
   "contact",
 ] as const;

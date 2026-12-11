@@ -12,7 +12,7 @@ import {
   getStartOfMonthInTimeZone,
   getStartOfWeekInTimeZone,
 } from "@/lib/server/points/periods";
-import { grantStreakCoins } from "@/lib/server/nrg/service";
+import { grantStreakJetons } from "@/lib/server/nrg/service";
 import { awardXp } from "@/lib/server/gamification";
 import { gamificationMetaForReason } from "@/lib/points/gamificationMeta";
 import { syncAchievementMilestoneRewards } from "@/lib/server/achievements/milestoneRewards";
@@ -54,7 +54,7 @@ async function persistPointsEvent(
     });
     if (xpAmount > 0 && isPointsReasonEligibleForStreak(reason)) {
       const streak = await recordStreakActivity(userId);
-      await grantStreakCoins(userId, streak.currentStreak);
+      await grantStreakJetons(userId, streak.currentStreak);
     }
     if (xpAmount > 0) {
       const meta = gamificationMetaForReason(reason);

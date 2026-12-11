@@ -146,7 +146,7 @@ async function resetGamificationEconomy(userId: string): Promise<void> {
   const { dayKey } = istanbulParts(new Date());
 
   await prisma.xpEvent.deleteMany({ where: { userId } });
-  await prisma.coinEvent.deleteMany({ where: { userId } });
+  await prisma.jetonEvent.deleteMany({ where: { userId } });
 
   await prisma.gamificationProfile.upsert({
     where: { userId },
@@ -155,23 +155,21 @@ async function resetGamificationEconomy(userId: string): Promise<void> {
       dayKey,
       nrg: NRG.MAX,
       xp: 0,
-      coins: 0,
+      jetons: 0,
       pendingCollects: 0,
       activeSeconds: 0,
       collectsToday: 0,
       dailyTasks: "",
-      activityTypes: "",
     },
     update: {
       dayKey,
       nrg: NRG.MAX,
       xp: 0,
-      coins: 0,
+      jetons: 0,
       pendingCollects: 0,
       activeSeconds: 0,
       collectsToday: 0,
       dailyTasks: "",
-      activityTypes: "",
     },
   });
 }
