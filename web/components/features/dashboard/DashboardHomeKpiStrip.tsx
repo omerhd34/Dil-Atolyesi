@@ -2,127 +2,89 @@
 
 import { useTranslations } from "next-intl";
 import { BookMarked, Clock, Flame } from "lucide-react";
-import { Link } from "@/i18n/navigation";
 import { useKnownTenseCount } from "@/hooks/useKnownTenseCount";
 import { useStreakQuery } from "@/hooks/useStreakQuery";
 import { WORKSHOP_GRAMMAR_TIME_MAP_PATH } from "@/lib/workshopSectionRoutes";
 import { useKnownVocabularyWordsQuery } from "@/store/api";
-import { Skeleton } from "@/components/ui/skeleton";
-import { DashboardStatHeader } from "@/components/features/dashboard/DashboardStatHeader";
+import { DashboardKpiStatCard } from "@/components/features/dashboard/DashboardKpiStatCard";
 import { DashboardWordTimerCard } from "@/components/features/dashboard/DashboardWordTimerCard";
-import { DashboardMetricInfoTooltip } from "@/components/features/dashboard/DashboardMetricInfoTooltip";
-import { cn } from "@/lib/utils";
+import { ENGLISH_TENSES } from "@/data/grammar/englishTenses";
+import { useVocabularyUiStore } from "@/store/vocabularyUiStore";
 
-type DashboardKpiCardProps = {
-  titleIcon: React.ReactNode;
-  title: string;
-  titleInfo?: string;
-  value: string;
-  hint: string;
-  href?: string;
-  loading?: boolean;
-};
-
-function DashboardKpiCard({
-  titleIcon,
-  title,
-  titleInfo,
-  value,
-  hint,
-  href,
-  loading,
-}: DashboardKpiCardProps) {
-  const inner = (
-    <>
-      <DashboardStatHeader>
-        <p className="workshop-card__label text-base">
-          {titleIcon}
-          {title}
-          {titleInfo ? (
-            <DashboardMetricInfoTooltip
-              description={titleInfo}
-              isolateFromParentClick={Boolean(href)}
-            />
-          ) : null}
-        </p>
-      </DashboardStatHeader>
-      {loading ? (
-        <Skeleton className="mt-3 h-9 w-full rounded-lg" />
-      ) : (
-        <p className="mt-3 font-display text-3xl font-semibold tracking-tight text-brand-950 tabular-nums dark:text-brand-50">
-          {value}
-        </p>
-      )}
-      <p className="mt-1.5 text-xs leading-relaxed text-brand-600 dark:text-brand-400">
-        {hint}
-      </p>
-    </>
-  );
-
-  if (href) {
-    return (
-      <Link
-        href={href}
-        className={cn(
-          "workshop-card progress-focus-card flex min-h-30 flex-col p-4 sm:p-5 transition-[filter] hover:brightness-[1.03] focus-visible:outline-none focus-visible:ring-3 focus-visible:ring-ring/50",
-        )}
-      >
-        {inner}
-      </Link>
-    );
-  }
-
-  return (
-    <article className="workshop-card progress-focus-card flex min-h-30 flex-col p-4 sm:p-5">
-      {inner}
-    </article>
-  );
-}
+const TENSE_TOTAL = Math.max(ENGLISH_TENSES.length, 1);
 
 export function DashboardHomeKpiStrip() {
   const t = useTranslations("Dashboard");
   const { data: streak, isLoading: streakLoading } = useStreakQuery();
   const { data: knownWords } = useKnownVocabularyWordsQuery();
   const knownTenseCount = useKnownTenseCount();
+  const vocabularyLevel = useVocabularyUiStore((s) => s.selectedLevel);
+  const currentStreak = streak?.currentStreak ?? 0;
+  const longestStreak = streak?.longestStreak ?? 0;
+  const streakBarMax = Math.max(longestStreak, currentStreak, 1);
+  const knownWordCount = knownWords?.count ?? 0;
+  const knownTenseValue = Math.min(knownTenseCount, TENSE_TOTAL);
+  const tensePercent =
+    TENSE_TOTAL <= 0
+      ? 0
+      : Math.min(100, Math.round((knownTenseValue / TENSE_TOTAL) * 100));
 
   return (
     <section
       aria-label={t("homeKpiAria")}
       className="grid items-stretch gap-3 sm:grid-cols-2 lg:grid-cols-4"
     >
-      <DashboardKpiCard
-        titleIcon={<Flame className="size-5" strokeWidth={1.75} aria-hidden />}
+      <DashboardKpiStatCard
+        icon={Flame}
         title={t("progressStreakTitle")}
         titleInfo={t("progressStreakInfo")}
-        value={t("progressStreakCurrent", {
-          count: streak?.currentStreak ?? 0,
+        value={String(currentStreak)}
+        suffix={t("progressStreakSuffix")}
+        progress={currentStreak}
+        progressMax={streakBarMax}
+        progressLabel={t("progressKpiRatioAria", {
+          label: t("progressStreakTitle"),
+          value: currentStreak,
+          max: longestStreak,
         })}
-        hint={t("progressStreakLongest", {
-          count: streak?.longestStreak ?? 0,
+        footer={t("progressStreakLongest", {
+          count: longestStreak,
         })}
         loading={streakLoading && streak === undefined}
       />
 
-      <DashboardWordTimerCard variant="kpi" className="h-full" />
+      <DashboardWordTimerCard className="h-full" />
 
-      <DashboardKpiCard
+      <DashboardKpiStatCard
+        icon={BookMarked}
         href="/vocabulary/known-words"
-        titleIcon={
-          <BookMarked className="size-5" strokeWidth={1.75} aria-hidden />
-        }
         title={t("progressKnownWordsKpi")}
         titleInfo={t("progressKnownWordsKpiInfo")}
-        value={String(knownWords?.count ?? 0)}
-        hint={t("progressKnownWordsHint")}
+        trailing={vocabularyLevel}
+        value={String(knownWordCount)}
+        suffix={t("progressKnownWordsSuffix")}
+        progress={knownWordCount > 0 ? 1 : 0}
+        progressMax={1}
+        progressLabel={t("progressKnownWordsHint")}
+        footer={t("progressKnownWordsHint")}
       />
 
-      <DashboardKpiCard
+      <DashboardKpiStatCard
+        icon={Clock}
         href={WORKSHOP_GRAMMAR_TIME_MAP_PATH}
-        titleIcon={<Clock className="size-5" strokeWidth={1.75} aria-hidden />}
         title={t("progressKnownTensesKpi")}
         titleInfo={t("progressKnownTensesKpiInfo")}
-        value={String(knownTenseCount)}
-        hint={t("progressKnownTensesHint")}
+        trailing={t("progressKpiPercent", { percent: tensePercent })}
+        value={String(knownTenseValue)}
+        suffix={t("progressKnownTensesSuffix", { max: TENSE_TOTAL })}
+        progress={knownTenseValue}
+        progressMax={TENSE_TOTAL}
+        progressLabel={t("progressKpiRatioAria", {
+          label: t("progressKnownTensesKpi"),
+          value: knownTenseValue,
+          max: TENSE_TOTAL,
+        })}
+        footer={t("progressKnownTensesFooter", { count: TENSE_TOTAL })}
       />
     </section>
   );

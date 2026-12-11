@@ -28,10 +28,17 @@ export function DashboardHomeLoading() {
         aria-hidden
       >
         {Array.from({ length: 4 }, (_, index) => (
-          <div key={index} className="workshop-card space-y-3">
-            <Skeleton className="h-4 w-28 rounded-md" />
-            <Skeleton className="h-9 w-20 rounded-lg" />
-            <Skeleton className="h-3 w-full max-w-[12rem] rounded-md" />
+          <div
+            key={index}
+            className="space-y-3 rounded-[20px] border border-border/60 p-4"
+          >
+            <div className="flex items-center gap-2">
+              <Skeleton className="size-8 rounded-[10px]" />
+              <Skeleton className="h-4 w-24 rounded-md" />
+            </div>
+            <Skeleton className="h-9 w-14 rounded-md" />
+            <Skeleton className="h-1 w-full rounded-full" />
+            <Skeleton className="h-3 w-28 rounded-md" />
           </div>
         ))}
       </div>

@@ -9,6 +9,7 @@ type DashboardStatProgressBarProps = {
   fillVariant?: "default" | "warning";
   inlinePercent?: boolean;
   inlineEndLabel?: ReactNode;
+  inlineLabelSize?: "sm" | "md";
 };
 
 function progressPercent(value: number, max: number): number {
@@ -26,9 +27,11 @@ export function DashboardStatProgressBar({
   fillVariant = "default",
   inlinePercent = false,
   inlineEndLabel,
+  inlineLabelSize = "sm",
 }: DashboardStatProgressBarProps) {
   const percent = progressPercent(value, max);
   const inlineTrack = inlinePercent || inlineEndLabel != null;
+  const emphasizedLabel = inlineLabelSize === "md";
 
   const fillClass = cn(
     "rounded-full transition-[width] duration-300 ease-out",
@@ -42,7 +45,7 @@ export function DashboardStatProgressBar({
     "mt-3 overflow-hidden rounded-full",
     "bg-brand-950/8 shadow-[inset_0_0_0_1px_var(--glass-line-2)]",
     "dark:bg-white/10 dark:shadow-[inset_0_0_0_1px_var(--glass-line-2)]",
-    inlineTrack ? "relative h-6" : "h-2.5",
+    inlineTrack ? (emphasizedLabel ? "relative h-8" : "relative h-6") : "h-2.5",
     className,
   );
 
@@ -61,7 +64,12 @@ export function DashboardStatProgressBar({
           className={cn("absolute inset-y-0 left-0", fillClass)}
           style={{ width: `${percent}%` }}
         />
-        <span className="pointer-events-none absolute inset-y-0 right-0 z-10 flex items-center pl-8 pr-3 font-display text-xs font-semibold tracking-tight text-brand-950 tabular-nums dark:text-brand-100">
+        <span
+          className={cn(
+            "pointer-events-none absolute inset-y-0 right-0 z-10 flex items-center pl-8 pr-3 font-display font-semibold tracking-tight text-brand-950 tabular-nums dark:text-brand-100",
+            emphasizedLabel ? "text-base" : "text-xs",
+          )}
+        >
           {inlineEndLabel ?? `%${percent}`}
         </span>
       </div>

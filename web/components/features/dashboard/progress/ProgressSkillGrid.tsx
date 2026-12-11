@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { ChevronRight } from "lucide-react";
+import { ChartPie, ChevronRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { useLevelStatus } from "@/hooks/useLevelStatus";
 import { progressSkillMetaByKey } from "@/lib/progressSkillMeta";
@@ -83,6 +83,7 @@ export function ProgressSkillGrid() {
           id="progress-skills-heading"
           className="workshop-card__label text-base"
         >
+          <ChartPie className="size-5" aria-hidden />
           {<BoldMessageText text={t("progressSkillsTitle")} />}
           <DashboardMetricInfoTooltip description={t("progressSkillsInfo")} />
         </h2>
