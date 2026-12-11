@@ -153,20 +153,20 @@ Tüm uçlar `/api/v1` öneki altındadır. Yanıt gövdesi tutarlıdır:
 { "success": true, "data": { ... }, "error": null }
 ```
 
-Hata durumunda `success: false` ve `error` mesajı döner. Korunan uçlar geçerli access coin (Bearer veya çerez akışına göre) gerektirir.
+Hata durumunda `success: false` ve `error` mesajı döner. Korunan uçlar geçerli access token (Bearer veya çerez akışına göre) gerektirir.
 
 ### Kimlik doğrulama
 
-| Method                   | Path                 | Açıklama                                 |
-| ------------------------ | -------------------- | ---------------------------------------- |
-| `POST`                   | `/auth/register`     | Kayıt; doğrulama e-postası gönderir      |
-| `POST`                   | `/auth/verify-email` | E-posta coin ile hesabı etkinleştirir    |
-| `POST`                   | `/auth/login`        | Giriş (yalnız doğrulanmış hesap)         |
-| `POST`                   | `/auth/refresh`      | Access coin yenileme                     |
-| `POST`                   | `/auth/logout`       | Çıkış                                    |
-| `GET` / `PATCH`          | `/auth/me`           | Oturumdaki kullanıcı / profil güncelleme |
-| `POST`                   | `/auth/me/password`  | Şifre değiştirme                         |
-| `GET` / `PUT` / `DELETE` | `/auth/me/avatar`    | Avatar okuma / yükleme / silme           |
+| Method                   | Path                 | Açıklama                                   |
+| ------------------------ | -------------------- | ------------------------------------------ |
+| `POST`                   | `/auth/register`     | Kayıt; doğrulama e-postası gönderir        |
+| `POST`                   | `/auth/verify-email` | E-posta belirteci ile hesabı etkinleştirir |
+| `POST`                   | `/auth/login`        | Giriş (yalnız doğrulanmış hesap)           |
+| `POST`                   | `/auth/refresh`      | Access token yenileme                      |
+| `POST`                   | `/auth/logout`       | Çıkış                                      |
+| `GET` / `PATCH`          | `/auth/me`           | Oturumdaki kullanıcı / profil güncelleme   |
+| `POST`                   | `/auth/me/password`  | Şifre değiştirme                           |
+| `GET` / `PUT` / `DELETE` | `/auth/me/avatar`    | Avatar okuma / yükleme / silme             |
 
 ### Kelime & ilerleme
 
@@ -181,9 +181,9 @@ Hata durumunda `success: false` ve `error` mesajı döner. Korunan uçlar geçer
 | `POST`            | `/vocabulary/quiz/complete` | Sınavı tamamlama                                                                           |
 | `POST` / `DELETE` | `/vocabulary/study-timer`   | Çalışma zamanlayıcısı                                                                      |
 | `GET`             | `/streak`                   | Günlük seri okuma (kayıt sunucuda: çalışma puanları + kelime zamanlayıcısı; oyunlar hariç) |
-| `GET`             | `/energy`                   | Güç (Power), Coin ve günlük cevap sayısı                                                   |
+| `GET`             | `/energy`                   | Güç, Jeton ve günlük cevap sayısı                                                          |
 | `POST`            | `/energy/spend`             | Cevap başına 1 güç harcama                                                                 |
-| `POST`            | `/energy/refill`            | Coin ile gücü doldurma                                                                     |
+| `POST`            | `/energy/refill`            | Jeton ile gücü doldurma                                                                    |
 | `POST`            | `/progress/reset`           | Öğrenim ilerlemesini sıfırlama                                                             |
 
 ### Diğer
