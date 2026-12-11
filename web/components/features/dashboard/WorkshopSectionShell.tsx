@@ -1,4 +1,3 @@
-import { DashboardStatsBar } from "@/components/features/dashboard/DashboardStatsBar";
 import { cn } from "@/lib/utils";
 
 type WorkshopSectionShellProps = {
@@ -19,7 +18,6 @@ export function WorkshopSectionShell({
         (showStatsBar || flushTop) && "page-shell--stats-first",
       )}
     >
-      {showStatsBar ? <DashboardStatsBar /> : null}
       {children}
     </div>
   );

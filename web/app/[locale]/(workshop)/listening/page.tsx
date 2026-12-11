@@ -23,7 +23,7 @@ export default async function ListeningHubPage({ params }: PageProps) {
   setRequestLocale(locale);
 
   return (
-    <WorkshopSectionShell>
+    <WorkshopSectionShell showStatsBar={false}>
       <ListeningSection />
     </WorkshopSectionShell>
   );

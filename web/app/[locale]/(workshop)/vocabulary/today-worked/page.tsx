@@ -1,7 +1,6 @@
 export const instant = false;
 
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { DashboardStatsBar } from "@/components/features/dashboard/DashboardStatsBar";
 import { StudiedTodaySection } from "@/components/features/vocabulary/StudiedTodaySection";
 
 type PageProps = {
@@ -22,8 +21,7 @@ export default async function StudiedTodayPage({ params }: PageProps) {
   setRequestLocale(locale);
 
   return (
-    <div className="page-shell page-shell--stats-first">
-      <DashboardStatsBar />
+    <div className="page-shell">
       <StudiedTodaySection />
     </div>
   );

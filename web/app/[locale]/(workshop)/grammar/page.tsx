@@ -23,7 +23,7 @@ export default async function GrammarHubPage({ params }: PageProps) {
   setRequestLocale(locale);
 
   return (
-    <WorkshopSectionShell>
+    <WorkshopSectionShell showStatsBar={false}>
       <TopicsSection />
     </WorkshopSectionShell>
   );

@@ -2,7 +2,6 @@ export const instant = false;
 
 import { Suspense } from "react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { DashboardStatsBar } from "@/components/features/dashboard/DashboardStatsBar";
 import { VerbsSectionSkeleton } from "@/components/features/vocabulary/skeletons/VocabularyLoadingSkeletons";
 import { VerbsSection } from "@/components/features/vocabulary/VerbsSection";
 
@@ -33,8 +32,7 @@ export default async function VerbsPage({ params }: PageProps) {
   const t = await getTranslations("Vocabulary");
 
   return (
-    <div className="page-shell page-shell--stats-first">
-      <DashboardStatsBar />
+    <div className="page-shell">
       <Suspense fallback={<VerbsSectionSkeleton label={t("statusLoading")} />}>
         <VerbsSection />
       </Suspense>

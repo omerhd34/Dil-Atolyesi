@@ -23,7 +23,7 @@ export default async function VocabularyHubPage({ params }: PageProps) {
   setRequestLocale(locale);
 
   return (
-    <WorkshopSectionShell>
+    <WorkshopSectionShell showStatsBar={false}>
       <VocabularySection />
     </WorkshopSectionShell>
   );

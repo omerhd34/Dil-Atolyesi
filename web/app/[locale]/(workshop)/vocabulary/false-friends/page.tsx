@@ -2,7 +2,6 @@ export const instant = false;
 
 import { Suspense } from "react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { DashboardStatsBar } from "@/components/features/dashboard/DashboardStatsBar";
 import { FalseFriendsSectionSkeleton } from "@/components/features/vocabulary/skeletons/VocabularyLoadingSkeletons";
 import { FalseFriendsSection } from "@/components/features/vocabulary/FalseFriendsSection";
 
@@ -25,8 +24,7 @@ export default async function FalseFriendsPage({ params }: PageProps) {
   const t = await getTranslations("Vocabulary");
 
   return (
-    <div className="page-shell page-shell--stats-first">
-      <DashboardStatsBar />
+    <div className="page-shell">
       <Suspense
         fallback={<FalseFriendsSectionSkeleton label={t("statusLoading")} />}
       >

@@ -23,7 +23,7 @@ export default async function GamesHubPage({ params }: PageProps) {
   setRequestLocale(locale);
 
   return (
-    <WorkshopSectionShell>
+    <WorkshopSectionShell showStatsBar={false}>
       <GamesSection />
     </WorkshopSectionShell>
   );

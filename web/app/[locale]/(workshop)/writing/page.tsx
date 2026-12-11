@@ -23,7 +23,7 @@ export default async function WritingHubPage({ params }: PageProps) {
   setRequestLocale(locale);
 
   return (
-    <WorkshopSectionShell>
+    <WorkshopSectionShell showStatsBar={false}>
       <WritingSection />
     </WorkshopSectionShell>
   );

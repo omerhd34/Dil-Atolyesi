@@ -2,7 +2,6 @@ export const instant = false;
 
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { NotificationsPanel } from "@/components/features/dashboard/NotificationsPanel";
-import { DashboardStatsBar } from "@/components/features/dashboard/DashboardStatsBar";
 
 type PageProps = {
   params: Promise<{ locale: string }>;
@@ -24,7 +23,6 @@ export default async function NotificationsPage({ params }: PageProps) {
 
   return (
     <div className="page-shell page-shell--stats-first">
-      <DashboardStatsBar />
       <NotificationsPanel layout="page" showPageLink={false} />
     </div>
   );

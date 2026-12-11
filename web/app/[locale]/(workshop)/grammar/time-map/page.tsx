@@ -23,7 +23,7 @@ export default async function GrammarTimesMapPage({ params }: PageProps) {
   setRequestLocale(locale);
 
   return (
-    <WorkshopSectionShell>
+    <WorkshopSectionShell showStatsBar={false}>
       <GrammarTensesSection />
     </WorkshopSectionShell>
   );
