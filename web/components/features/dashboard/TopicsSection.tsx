@@ -31,6 +31,7 @@ import { isTensesHubTopic } from "@/lib/grammar/tensesHubTopics";
 
 export function TopicsSection() {
   const t = useTranslations("Dashboard");
+  const tSkills = useTranslations("Skills");
   const passedExams = usePassedLevelExams();
   const [selectedLevel, setSelectedLevel] = useState<CefrLevel>("A1");
   const [lockDialogOpen, setLockDialogOpen] = useState(false);
@@ -65,8 +66,8 @@ export function TopicsSection() {
     >
       <SectionPageHeading
         id="topics-heading"
-        title={t("topicsTitle")}
-        titleEn={t("topicsTitleEn")}
+        title={tSkills("grammar.tr")}
+        titleEn={tSkills("grammar.en")}
         subtitle={t("topicsSubtitle")}
       />
 

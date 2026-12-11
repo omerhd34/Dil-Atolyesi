@@ -24,6 +24,7 @@ import {
 export function ListeningSection() {
   const t = useTranslations("Dashboard");
   const tListening = useTranslations("Listening");
+  const tSkills = useTranslations("Skills");
   const [selectedLevel, setSelectedLevel] = useState<ListeningLevel>("A1");
   const [lockDialogOpen, setLockDialogOpen] = useState(false);
 
@@ -53,8 +54,8 @@ export function ListeningSection() {
     >
       <SectionPageHeading
         id="listening-heading"
-        title={t("skillListeningTitle")}
-        titleEn={t("skillListeningTitleEn")}
+        title={tSkills("listening.tr")}
+        titleEn={tSkills("listening.en")}
         subtitle={tListening("dashboardSubtitle")}
       />
 

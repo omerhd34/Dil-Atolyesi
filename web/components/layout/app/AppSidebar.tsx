@@ -4,9 +4,9 @@ import type { MouseEvent } from "react";
 import { useTranslations } from "next-intl";
 import {
   appNavLinks,
-  appNavTooltipKey,
   type AppNavLink,
 } from "@/components/layout/app/appNavLinks";
+import { useAppNavText } from "@/hooks/useAppNavText";
 import { sidebarNavButtonClassName } from "@/components/layout/app/sidebarNavButton";
 import { BrandHomeLink } from "@/components/brand/BrandHomeLink";
 import { GrammarNavItem } from "@/components/layout/app/GrammarNavItem";
@@ -32,6 +32,7 @@ import {
 import { NrgPills } from "@/components/features/nrg/NrgPills";
 import { TotalPointsPill } from "@/components/features/points/TotalPointsPill";
 import { useNrgStore } from "@/store/nrgStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const sidebarBrandLabelClassName =
   "font-display text-xl font-semibold tracking-tight transition-colors duration-[950ms] ease-[cubic-bezier(0.33,0,0.2,1)] group-hover/brand:text-sky-700 dark:group-hover/brand:text-sky-300";
@@ -42,7 +43,7 @@ const groupLabelClassName =
   "px-3 pt-1 pb-1.5 text-[0.65rem] font-semibold tracking-[0.12em] text-sidebar-foreground/90 group-data-[collapsible=icon]:hidden";
 
 export function AppSidebar() {
-  const t = useTranslations("AppNav");
+  const { t, label: navLabel, tooltip: navTooltip } = useAppNavText();
   const tNav = useTranslations("Nav");
   const pathname = usePathname();
   const { setOpenMobile } = useSidebar();
@@ -68,8 +69,8 @@ export function AppSidebar() {
   function renderLink(item: AppNavLink) {
     const Icon = item.Icon;
     const active = isActive(item.href);
-    const label = t(item.labelKey);
-    const tooltip = t(appNavTooltipKey(item.labelKey));
+    const label = navLabel(item.labelKey);
+    const tooltip = navTooltip(item.labelKey);
 
     return (
       <SidebarMenuItem key={item.labelKey}>
@@ -152,19 +153,25 @@ export function AppSidebar() {
               </SidebarMenu>
 
               <SidebarSeparator className="mx-0 my-2 bg-(--glass-line) group-data-[collapsible=icon]:mx-1" />
-              <p className={groupLabelClassName}>{t("groupLearning")}</p>
+              <p className={groupLabelClassName}>
+                {<BoldMessageText text={t("groupLearning")} />}
+              </p>
               <SidebarMenu className="gap-1">
                 {skillLinks.map((item) => renderNavEntry(item))}
               </SidebarMenu>
 
               <SidebarSeparator className="mx-0 my-2 bg-(--glass-line) group-data-[collapsible=icon]:mx-1" />
-              <p className={groupLabelClassName}>{t("groupPractice")}</p>
+              <p className={groupLabelClassName}>
+                {<BoldMessageText text={t("groupPractice")} />}
+              </p>
               <SidebarMenu className="gap-1">
                 {practiceLinks.map((item) => renderNavEntry(item))}
               </SidebarMenu>
 
               <SidebarSeparator className="mx-0 my-2 bg-(--glass-line) group-data-[collapsible=icon]:mx-1" />
-              <p className={groupLabelClassName}>{t("groupProgress")}</p>
+              <p className={groupLabelClassName}>
+                {<BoldMessageText text={t("groupProgress")} />}
+              </p>
               <SidebarMenu className="gap-1">
                 {progressLinks.map((item) => renderNavEntry(item))}
               </SidebarMenu>

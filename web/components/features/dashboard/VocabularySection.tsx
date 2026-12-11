@@ -23,6 +23,7 @@ import { useKnownVocabularyWordsQuery } from "@/store/api";
 
 export function VocabularySection() {
   const t = useTranslations("Dashboard");
+  const tSkills = useTranslations("Skills");
   const selectedLevel = useVocabularyUiStore((s) => s.selectedLevel);
   const setSelectedLevel = useVocabularyUiStore((s) => s.setSelectedLevel);
   const [lockDialogOpen, setLockDialogOpen] = useState(false);
@@ -53,7 +54,7 @@ export function VocabularySection() {
       <SectionPageHeading
         id="vocabulary-heading"
         title={t("vocabularyTitle")}
-        titleEn={t("vocabularyTitleEn")}
+        titleEn={tSkills("vocabulary.en")}
         subtitle={t("vocabularySubtitle")}
       />
 

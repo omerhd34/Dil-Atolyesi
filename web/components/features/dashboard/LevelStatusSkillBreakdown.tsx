@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import type { LevelSkillKey, LevelSkillProgress } from "@/lib/levelStatus";
+import type { LevelSkillProgress } from "@/lib/levelStatus";
 import { cn } from "@/lib/utils";
 
 type LevelStatusSkillBreakdownProps = {
@@ -9,18 +9,12 @@ type LevelStatusSkillBreakdownProps = {
   className?: string;
 };
 
-function skillNavKey(
-  key: LevelSkillKey,
-): "topics" | "vocabulary" | "reading" | "listening" | "writing" | "speaking" {
-  return key === "grammar" ? "topics" : key;
-}
-
 export function LevelStatusSkillBreakdown({
   skills,
   className,
 }: LevelStatusSkillBreakdownProps) {
   const t = useTranslations("Dashboard");
-  const tNav = useTranslations("AppNav");
+  const tSkills = useTranslations("Skills");
 
   return (
     <ul
@@ -28,7 +22,7 @@ export function LevelStatusSkillBreakdown({
       aria-label={t("levelStatusSkillsAria")}
     >
       {skills.map(({ key, percent }) => {
-        const label = tNav(skillNavKey(key));
+        const label = tSkills(`${key}.tr`);
         return (
           <li key={key} className="min-w-0">
             <div className="flex items-baseline justify-between gap-1">

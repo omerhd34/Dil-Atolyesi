@@ -8,16 +8,17 @@ import { progressSkillMetaByKey } from "@/lib/progressSkillMeta";
 import type { LevelSkillProgress } from "@/lib/levelStatus";
 import { DashboardMetricInfoTooltip } from "@/components/features/dashboard/DashboardMetricInfoTooltip";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 function SkillTile({ skill }: { skill: LevelSkillProgress }) {
   const t = useTranslations("Dashboard");
-  const tNav = useTranslations("AppNav");
+  const tSkills = useTranslations("Skills");
   const meta = progressSkillMetaByKey(skill.key);
   if (!meta) {
     return null;
   }
   const Icon = meta.Icon;
-  const label = tNav(meta.navKey);
+  const label = tSkills(`${skill.key}.tr`);
 
   return (
     <li className="min-w-0">
@@ -82,10 +83,12 @@ export function ProgressSkillGrid() {
           id="progress-skills-heading"
           className="workshop-card__label text-base"
         >
-          {t("progressSkillsTitle")}
+          {<BoldMessageText text={t("progressSkillsTitle")} />}
           <DashboardMetricInfoTooltip description={t("progressSkillsInfo")} />
         </h2>
-        <p className="page-subtitle">{t("progressSkillsSubtitle")}</p>
+        <p className="page-subtitle">
+          {<BoldMessageText text={t("progressSkillsSubtitle")} />}
+        </p>
       </div>
 
       <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">

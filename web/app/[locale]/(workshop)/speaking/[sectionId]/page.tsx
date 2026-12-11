@@ -32,10 +32,11 @@ export async function generateMetadata({ params, searchParams }: PageProps) {
   const tab = parseSpeakingSectionTab(resolvedSearch.tab);
   const t = await getTranslations({ locale, namespace: "Speaking" });
   const tMeta = await getTranslations({ locale, namespace: "Meta" });
+  const tSkills = await getTranslations({ locale, namespace: "Skills" });
   const section = getSpeakingSectionById(sectionId);
 
   if (!section) {
-    return { title: tMeta("pageTitle", { title: t("title") }) };
+    return { title: tMeta("pageTitle", { title: tSkills("speaking.tr") }) };
   }
 
   if (tab === "practice") {

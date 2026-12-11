@@ -53,6 +53,7 @@ export function AchievementCategoryTabs({
   items,
 }: AchievementCategoryTabsProps) {
   const t = useTranslations("Achievements");
+  const tSkills = useTranslations("Skills");
 
   return (
     <div
@@ -83,7 +84,11 @@ export function AchievementCategoryTabs({
             )}
           >
             <Icon className="size-4" aria-hidden />
-            <span>{t(`categories.${category}`)}</span>
+            <span>
+              {category === "games"
+                ? tSkills("games.tr")
+                : t(`categories.${category}`)}
+            </span>
             <span className="text-xs font-medium opacity-80">
               {categoryCountLabel(category, items)}
             </span>

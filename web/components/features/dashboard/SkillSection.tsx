@@ -1,13 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-
-const SKILL_TITLE_KEYS = {
-  listening: "skillListeningTitle",
-  writing: "skillWritingTitle",
-  speaking: "skillSpeakingTitle",
-  reading: "skillReadingTitle",
-} as const;
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const SKILL_SECTION_IDS = {
   listening: "listening",
@@ -16,7 +10,7 @@ const SKILL_SECTION_IDS = {
   reading: "reading",
 } as const;
 
-export type SkillSectionId = keyof typeof SKILL_TITLE_KEYS;
+export type SkillSectionId = keyof typeof SKILL_SECTION_IDS;
 
 type SkillSectionProps = {
   skill: SkillSectionId;
@@ -24,6 +18,7 @@ type SkillSectionProps = {
 
 export function SkillSection({ skill }: SkillSectionProps) {
   const t = useTranslations("Dashboard");
+  const tSkills = useTranslations("Skills");
   const headingId = `${skill}-heading`;
 
   return (
@@ -34,9 +29,11 @@ export function SkillSection({ skill }: SkillSectionProps) {
     >
       <div>
         <h1 id={headingId} className="page-title">
-          {t(SKILL_TITLE_KEYS[skill])}
+          {<BoldMessageText text={tSkills(`${skill}.tr`)} />}
         </h1>
-        <p className="page-subtitle mt-0">{t("skillSectionSubtitle")}</p>
+        <p className="page-subtitle mt-0">
+          {<BoldMessageText text={t("skillSectionSubtitle")} />}
+        </p>
       </div>
     </section>
   );

@@ -10,11 +10,11 @@ type PageProps = {
 
 export async function generateMetadata({ params }: PageProps) {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "Dashboard" });
+  const tSkills = await getTranslations({ locale, namespace: "Skills" });
   const tMeta = await getTranslations({ locale, namespace: "Meta" });
 
   return {
-    title: tMeta("pageTitle", { title: t("topicsTitle") }),
+    title: tMeta("pageTitle", { title: tSkills("grammar.tr") }),
   };
 }
 

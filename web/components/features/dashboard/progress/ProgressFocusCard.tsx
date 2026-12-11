@@ -9,6 +9,7 @@ import { progressSkillMetaByKey } from "@/lib/progressSkillMeta";
 import type { LevelSkillProgress } from "@/lib/levelStatus";
 import { DashboardMetricInfoTooltip } from "@/components/features/dashboard/DashboardMetricInfoTooltip";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 function pickFocusSkill(
   skills: LevelSkillProgress[],
@@ -31,12 +32,12 @@ type ProgressFocusCardProps = {
 
 export function ProgressFocusCard({ className }: ProgressFocusCardProps = {}) {
   const t = useTranslations("Dashboard");
-  const tNav = useTranslations("AppNav");
+  const tSkills = useTranslations("Skills");
   const { skills } = useLevelStatus();
 
   const focusSkill = useMemo(() => pickFocusSkill(skills), [skills]);
   const meta = focusSkill ? progressSkillMetaByKey(focusSkill.key) : undefined;
-  const label = meta ? tNav(meta.navKey) : "";
+  const label = meta ? tSkills(`${meta.key}.tr`) : "";
   const Icon = meta?.Icon;
 
   return (
@@ -48,11 +49,11 @@ export function ProgressFocusCard({ className }: ProgressFocusCardProps = {}) {
     >
       <p className="workshop-card__label text-base">
         <Target className="size-5" aria-hidden />
-        {t("progressFocusTitle")}
+        {<BoldMessageText text={t("progressFocusTitle")} />}
         <DashboardMetricInfoTooltip description={t("progressFocusInfo")} />
       </p>
       <p className="dashboard-text-dim mt-1 text-xs font-medium leading-relaxed">
-        {t("progressFocusSubtitle")}
+        {<BoldMessageText text={t("progressFocusSubtitle")} />}
       </p>
 
       {focusSkill && meta && Icon ? (
@@ -81,7 +82,7 @@ export function ProgressFocusCard({ className }: ProgressFocusCardProps = {}) {
                 {label}
               </p>
               <p className="dashboard-text-dim mt-0.5 text-xs font-medium">
-                {t("progressFocusRemaining")}
+                {<BoldMessageText text={t("progressFocusRemaining")} />}
               </p>
             </div>
             <p className="shrink-0 font-display text-2xl font-semibold leading-none tracking-tight text-brand-950 tabular-nums dark:text-brand-50">
@@ -115,7 +116,7 @@ export function ProgressFocusCard({ className }: ProgressFocusCardProps = {}) {
             className="mt-4 w-full gap-2"
             size="default"
           >
-            {t("progressFocusCta")}
+            {<BoldMessageText text={t("progressFocusCta")} />}
             <ArrowRight className="size-4 shrink-0" aria-hidden />
           </ButtonLink>
         </div>
@@ -127,7 +128,7 @@ export function ProgressFocusCard({ className }: ProgressFocusCardProps = {}) {
             aria-hidden
           />
           <p className="dashboard-text-dim mt-3 text-sm font-medium leading-relaxed">
-            {t("progressFocusAllBalanced")}
+            {<BoldMessageText text={t("progressFocusAllBalanced")} />}
           </p>
         </div>
       )}

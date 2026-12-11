@@ -27,8 +27,8 @@ import { cn } from "@/lib/utils";
 export function useContinueActivityLabels() {
   const t = useTranslations("Dashboard");
   const tNav = useTranslations("AppNav");
+  const tSkills = useTranslations("Skills");
   const tGameItems = useTranslations("Games.items");
-  const tGames = useTranslations("Games");
 
   return {
     vocabularyQuiz: t("quickContinueKindQuiz"),
@@ -39,18 +39,17 @@ export function useContinueActivityLabels() {
       "false-friends": tNav("vocabularyFalseFriends"),
     },
     combinedExercise: t("combinedExerciseTitle"),
-    skillReading: tNav("reading"),
-    skillListening: tNav("listening"),
-    skillWriting: tNav("writing"),
-    skillSpeaking: tNav("speaking"),
-    skillTopics: tNav("topics"),
-    skillVocabulary: tNav("vocabulary"),
-    skillGames: tNav("games"),
+    skillReading: tSkills("reading.tr"),
+    skillListening: tSkills("listening.tr"),
+    skillWriting: tSkills("writing.tr"),
+    skillSpeaking: tSkills("speaking.tr"),
+    skillTopics: tSkills("grammar.tr"),
+    skillVocabulary: tSkills("vocabulary.tr"),
+    skillGames: tSkills("games.tr"),
     skillHubHomeTitle: t("quickContinueSkillHubHome"),
     gameTitle: (translationKey: string) =>
       tGameItems(`${translationKey}.title`),
-    gameCategory: (category: GameSkillCategory) =>
-      tGames(`categories.${category}`),
+    gameCategory: (category: GameSkillCategory) => tSkills(`${category}.tr`),
     fallbackTitle: t("quickContinueFallback"),
   } as const;
 }

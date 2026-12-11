@@ -19,9 +19,10 @@ export async function generateMetadata({ params }: PageProps) {
   const game = getGameCatalogItem(gameId);
   const tMeta = await getTranslations({ locale, namespace: "Meta" });
   const t = await getTranslations({ locale, namespace: "Games" });
+  const tSkills = await getTranslations({ locale, namespace: "Skills" });
 
   if (!game) {
-    return { title: tMeta("pageTitle", { title: t("pageTitleFallback") }) };
+    return { title: tMeta("pageTitle", { title: tSkills("games.tr") }) };
   }
 
   const title = t(`items.${game.translationKey}.title`);

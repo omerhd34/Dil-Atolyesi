@@ -11,7 +11,7 @@ import { getGameCatalogSkillGroups } from "@/data/games/catalog";
 import { iconForGameSkillCategory } from "@/lib/gameSkillCategoryNav";
 
 export function GamesSection() {
-  const t = useTranslations("Dashboard");
+  const tSkills = useTranslations("Skills");
   const tGames = useTranslations("Games");
   const skillGroups = getGameCatalogSkillGroups();
 
@@ -20,8 +20,8 @@ export function GamesSection() {
       <div className="space-y-4">
         <SectionPageHeading
           id="games-heading"
-          title={t("skillGamesTitle")}
-          titleEn={t("skillGamesTitleEn")}
+          title={tSkills("games.tr")}
+          titleEn={tSkills("games.en")}
           subtitle={tGames("dashboardSubtitle")}
           subtitleClassName="mt-0"
         />
@@ -30,8 +30,8 @@ export function GamesSection() {
 
       <div className="space-y-10">
         {skillGroups.map((group) => {
-          const categoryLabel = tGames(`categories.${group.category}`);
-          const categoryLabelEn = tGames(`categoriesEn.${group.category}`);
+          const categoryLabel = tSkills(`${group.category}.tr`);
+          const categoryLabelEn = tSkills(`${group.category}.en`);
           const CategoryIcon = iconForGameSkillCategory(group.category);
 
           return (

@@ -4,7 +4,6 @@ import { useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Trophy } from "lucide-react";
 import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { RankingListRow } from "@/components/features/rankings/RankingListRow";
 import { RankingsMeStrip } from "@/components/features/rankings/RankingsMeStrip";
 import { RankingsPeriodButtons } from "@/components/features/rankings/RankingsPeriodButtons";
@@ -13,6 +12,7 @@ import { Button } from "@/components/ui/Button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { useRankingsQuery } from "@/hooks/useRankingsQuery";
 import type { RankingPeriodId } from "@/lib/rankings/constants";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 function listHintKey(period: RankingPeriodId): string {
   if (period === "today") return "listHints.generalToday";
@@ -26,7 +26,7 @@ function listHintKey(period: RankingPeriodId): string {
 
 export function RankingsSection() {
   const t = useTranslations("Rankings");
-  const tDash = useTranslations("Dashboard");
+  const tSkills = useTranslations("Skills");
   const [period, setPeriod] = useState<RankingPeriodId>("week");
   const { data, isLoading, isError, error, refetch } = useRankingsQuery(period);
 
@@ -51,12 +51,14 @@ export function RankingsSection() {
               id="rankings-heading"
               className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
             >
-              <span>{tDash("skillRankingsTitle")}</span>
+              <span>{<BoldMessageText text={tSkills("rankings.tr")} />}</span>
               <EnglishTitleMark>
-                {tDash("skillRankingsTitleEn")}
+                {<BoldMessageText text={tSkills("rankings.en")} />}
               </EnglishTitleMark>
             </h1>
-            <p className="page-subtitle mt-0 max-w-2xl">{t("subtitle")}</p>
+            <p className="page-subtitle mt-0 max-w-2xl">
+              {<BoldMessageText text={t("subtitle")} />}
+            </p>
           </div>
         </div>
       </header>
@@ -70,7 +72,7 @@ export function RankingsSection() {
             className="mt-3"
             onClick={() => void refetch()}
           >
-            {t("retry")}
+            {<BoldMessageText text={t("retry")} />}
           </Button>
         </div>
       ) : (
@@ -88,16 +90,22 @@ export function RankingsSection() {
               <div className="mb-4 flex flex-wrap items-start justify-between gap-2">
                 <div>
                   <h2 className="font-display text-lg font-semibold text-foreground">
-                    {t("listTitle")}
+                    {<BoldMessageText text={t("listTitle")} />}
                   </h2>
                   <p className="mt-1 max-w-2xl text-sm text-muted-foreground">
                     <BoldMessageText text={hintText} />
                   </p>
                 </div>
                 <p className="text-xs font-medium text-muted-foreground sm:text-sm">
-                  {t("playerCount", {
-                    count: showInitialSkeleton ? 0 : (data?.totalPlayers ?? 0),
-                  })}
+                  {
+                    <BoldMessageText
+                      text={t("playerCount", {
+                        count: showInitialSkeleton
+                          ? 0
+                          : (data?.totalPlayers ?? 0),
+                      })}
+                    />
+                  }
                 </p>
               </div>
 
@@ -105,7 +113,7 @@ export function RankingsSection() {
                 <RankingsListSkeleton />
               ) : listEntries.length === 0 ? (
                 <p className="py-8 text-center text-sm text-muted-foreground">
-                  {t("empty")}
+                  {<BoldMessageText text={t("empty")} />}
                 </p>
               ) : (
                 <ul className="m-0 flex list-none flex-col gap-2 p-0">

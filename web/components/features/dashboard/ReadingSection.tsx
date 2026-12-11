@@ -24,6 +24,7 @@ import {
 export function ReadingSection() {
   const t = useTranslations("Dashboard");
   const tReading = useTranslations("Reading");
+  const tSkills = useTranslations("Skills");
   const [selectedLevel, setSelectedLevel] = useState<ReadingLevel>("A1");
   const [lockDialogOpen, setLockDialogOpen] = useState(false);
 
@@ -49,8 +50,8 @@ export function ReadingSection() {
     <section id="read" aria-labelledby="reading-heading" className="space-y-4">
       <SectionPageHeading
         id="reading-heading"
-        title={t("skillReadingTitle")}
-        titleEn={t("skillReadingTitleEn")}
+        title={tSkills("reading.tr")}
+        titleEn={tSkills("reading.en")}
         subtitle={tReading("dashboardSubtitle")}
       />
 

@@ -24,6 +24,7 @@ import {
 export function WritingSection() {
   const t = useTranslations("Dashboard");
   const tWriting = useTranslations("Writing");
+  const tSkills = useTranslations("Skills");
   const [selectedLevel, setSelectedLevel] = useState<WritingLevel>("A1");
   const [lockDialogOpen, setLockDialogOpen] = useState(false);
 
@@ -53,8 +54,8 @@ export function WritingSection() {
     >
       <SectionPageHeading
         id="writing-heading"
-        title={t("skillWritingTitle")}
-        titleEn={t("skillWritingTitleEn")}
+        title={tSkills("writing.tr")}
+        titleEn={tSkills("writing.en")}
         subtitle={tWriting("dashboardSubtitle")}
       />
 

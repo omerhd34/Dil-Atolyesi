@@ -5,12 +5,9 @@ import { Button } from "@/components/ui/Button";
 import type { LucideIcon } from "lucide-react";
 import type { MouseEvent } from "react";
 import { useState } from "react";
-import { useTranslations } from "next-intl";
 import { ChevronDown, ChevronRight } from "lucide-react";
-import {
-  appNavTooltipKey,
-  type AppNavLabelKey,
-} from "@/components/layout/app/appNavLinks";
+import type { AppNavLabelKey } from "@/components/layout/app/appNavLinks";
+import { useAppNavText } from "@/hooks/useAppNavText";
 import { sidebarNavButtonClassName } from "@/components/layout/app/sidebarNavButton";
 import { Link, usePathname } from "@/i18n/navigation";
 import {
@@ -63,10 +60,10 @@ export function WorkshopCollapsibleNavItem({
   Icon,
   onNavigate,
 }: WorkshopCollapsibleNavItemProps) {
-  const t = useTranslations("AppNav");
+  const { t, label: navLabel, tooltip: navTooltip } = useAppNavText();
   const pathname = usePathname();
-  const parentLabel = t(parentLabelKey);
-  const parentTooltip = t(appNavTooltipKey(parentTooltipKey));
+  const parentLabel = navLabel(parentLabelKey);
+  const parentTooltip = navTooltip(parentTooltipKey);
   const [subNavOpen, setSubNavOpen] = useState(true);
 
   return (
@@ -119,7 +116,7 @@ export function WorkshopCollapsibleNavItem({
                 <SidebarMenuSubButton
                   isActive={itemActive}
                   size="sm"
-                  tooltip={t(appNavTooltipKey(item.labelKey))}
+                  tooltip={navTooltip(item.labelKey)}
                   className={cn(
                     "group/sub-link h-7 gap-2 rounded-md px-2 text-sm font-medium text-sidebar-foreground/55",
                     "hover:bg-transparent hover:text-sky-600 dark:hover:text-sky-300",
@@ -139,7 +136,7 @@ export function WorkshopCollapsibleNavItem({
                     )}
                     aria-hidden
                   />
-                  <span className="truncate">{t(item.labelKey)}</span>
+                  <span className="truncate">{navLabel(item.labelKey)}</span>
                 </SidebarMenuSubButton>
               </SidebarMenuSubItem>
             );

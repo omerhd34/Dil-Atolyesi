@@ -31,12 +31,13 @@ function scrollToCategory(category: GameSkillCategory) {
 
 export function GameSkillCategoryNav() {
   const tGames = useTranslations("Games");
+  const tSkills = useTranslations("Skills");
 
   return (
     <nav aria-label={tGames("skillCategoryNavAria")}>
       <ul className="m-0 flex list-none flex-wrap gap-2 p-0">
         {visibleCategories.map((category) => {
-          const label = tGames(`categories.${category}`);
+          const label = tSkills(`${category}.tr`);
           const Icon = iconForGameSkillCategory(category);
 
           return (

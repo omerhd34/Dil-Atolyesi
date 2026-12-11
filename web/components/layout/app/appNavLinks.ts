@@ -36,7 +36,9 @@ import {
 
 export type AppNavTooltipKey = `${AppNavLabelKey}Tooltip`;
 
-export function appNavTooltipKey(labelKey: AppNavLabelKey): AppNavTooltipKey {
+export function appNavTooltipKey<T extends AppNavLabelKey>(
+  labelKey: T,
+): `${T}Tooltip` {
   return `${labelKey}Tooltip`;
 }
 

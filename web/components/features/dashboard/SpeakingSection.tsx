@@ -24,6 +24,7 @@ import {
 export function SpeakingSection() {
   const t = useTranslations("Dashboard");
   const tSpeaking = useTranslations("Speaking");
+  const tSkills = useTranslations("Skills");
   const [selectedLevel, setSelectedLevel] = useState<SpeakingLevel>("A1");
   const [lockDialogOpen, setLockDialogOpen] = useState(false);
 
@@ -53,8 +54,8 @@ export function SpeakingSection() {
     >
       <SectionPageHeading
         id="speaking-heading"
-        title={t("skillSpeakingTitle")}
-        titleEn={t("skillSpeakingTitleEn")}
+        title={tSkills("speaking.tr")}
+        titleEn={tSkills("speaking.en")}
         subtitle={tSpeaking("dashboardSubtitle")}
       />
 

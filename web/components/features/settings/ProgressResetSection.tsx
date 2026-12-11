@@ -16,6 +16,7 @@ import { SettingsSection } from "@/components/features/settings/SettingsSection"
 import { clearClientProgressForScope } from "@/lib/progressResetClient";
 import { useVocabularyStore } from "@/store/vocabularyStore";
 import type { ProgressResetScope } from "@/types/api";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const SCOPES: ProgressResetScope[] = [
   "grammar",
@@ -29,6 +30,7 @@ const SCOPES: ProgressResetScope[] = [
 
 export function ProgressResetSection() {
   const t = useTranslations("Settings");
+  const tSkills = useTranslations("Skills");
   const resetProgress = useVocabularyStore((state) => state.resetProgress);
   const isLoading = useVocabularyStore((state) => state.isResettingProgress);
   const [pendingScope, setPendingScope] = useState<ProgressResetScope | null>(
@@ -81,7 +83,9 @@ export function ProgressResetSection() {
                 <RotateCcw className="size-3.5" aria-hidden />
               </span>
               <span className="min-w-0 truncate text-sm font-medium text-brand-950 dark:text-brand-100">
-                {t(`progressResetScope.${scope}.title`)}
+                {scope === "all"
+                  ? t("progressResetScope.all.title")
+                  : tSkills(`${scope}.en`)}
               </span>
             </Button>
           </li>
@@ -90,7 +94,7 @@ export function ProgressResetSection() {
 
       {error && !pendingScope ? (
         <p className="text-sm text-destructive" role="alert">
-          {t("progressResetError")}
+          {<BoldMessageText text={t("progressResetError")} />}
         </p>
       ) : null}
 
@@ -105,7 +109,9 @@ export function ProgressResetSection() {
       >
         <DialogContent className="sm:max-w-md">
           <DialogHeader>
-            <DialogTitle>{t("progressResetConfirmTitle")}</DialogTitle>
+            <DialogTitle>
+              {<BoldMessageText text={t("progressResetConfirmTitle")} />}
+            </DialogTitle>
             <DialogDescription>
               {pendingScope
                 ? t(`progressResetScope.${pendingScope}.confirm`)
@@ -114,7 +120,7 @@ export function ProgressResetSection() {
           </DialogHeader>
           {error ? (
             <p className="text-sm text-destructive" role="alert">
-              {t("progressResetError")}
+              {<BoldMessageText text={t("progressResetError")} />}
             </p>
           ) : null}
           <DialogFooter className="gap-2 sm:gap-2">
@@ -127,7 +133,7 @@ export function ProgressResetSection() {
                 setError(false);
               }}
             >
-              {t("progressResetCancel")}
+              {<BoldMessageText text={t("progressResetCancel")} />}
             </Button>
             <Button
               type="button"
@@ -136,7 +142,7 @@ export function ProgressResetSection() {
                 void handleConfirm();
               }}
             >
-              {t("progressResetConfirm")}
+              {<BoldMessageText text={t("progressResetConfirm")} />}
             </Button>
           </DialogFooter>
         </DialogContent>
@@ -168,7 +174,7 @@ export function ProgressResetSection() {
               className="w-full sm:w-auto"
               onClick={() => setDoneScope(null)}
             >
-              {t("progressResetSuccessClose")}
+              {<BoldMessageText text={t("progressResetSuccessClose")} />}
             </Button>
           </DialogFooter>
         </DialogContent>

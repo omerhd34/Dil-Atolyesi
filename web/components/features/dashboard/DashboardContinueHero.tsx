@@ -17,6 +17,7 @@ import { resolveLegacyWorkshopHref } from "@/lib/workshopSectionRoutes";
 import { DashboardStatHeader } from "@/components/features/dashboard/DashboardStatHeader";
 import { DashboardMetricInfoTooltip } from "@/components/features/dashboard/DashboardMetricInfoTooltip";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 function levelSkillKeyForContinue(
   skill: HomeSkillContinueSkill,
@@ -26,7 +27,7 @@ function levelSkillKeyForContinue(
 
 export function DashboardContinueHero({ className }: { className?: string }) {
   const t = useTranslations("Dashboard");
-  const tNav = useTranslations("AppNav");
+  const tSkills = useTranslations("Skills");
   const labels = useContinueActivityLabels();
   const storedActivities = useContinueActivities();
   const slots = useMemo(
@@ -44,7 +45,7 @@ export function DashboardContinueHero({ className }: { className?: string }) {
       <DashboardStatHeader>
         <p className="workshop-card__label text-base">
           <Play className="size-5" aria-hidden />
-          {t("homeContinueHeroTitle")}
+          {<BoldMessageText text={t("homeContinueHeroTitle")} />}
           <DashboardMetricInfoTooltip description={t("homeContinueHeroInfo")} />
         </p>
       </DashboardStatHeader>
@@ -55,7 +56,7 @@ export function DashboardContinueHero({ className }: { className?: string }) {
           if (!meta) {
             return null;
           }
-          const skillLabel = tNav(meta.navKey);
+          const skillLabel = tSkills(`${meta.key}.tr`);
           const title = activity
             ? resolveContinueActivityDisplay(activity, labels).title
             : t("homeContinueSkillNotStarted");
