@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
+import { Mic } from "lucide-react";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
 import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { SpeakingSectionCard } from "@/components/features/dashboard/SpeakingSectionCard";
@@ -57,6 +58,8 @@ export function SpeakingSection() {
         title={tSkills("speaking.tr")}
         titleEn={tSkills("speaking.en")}
         subtitle={tSpeaking("dashboardSubtitle")}
+        icon={Mic}
+        iconClassName="border-rose-500/30 bg-rose-500/12 text-rose-800 dark:text-rose-200"
       />
 
       <TopicLevelFilter

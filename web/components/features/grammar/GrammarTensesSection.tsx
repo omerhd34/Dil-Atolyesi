@@ -2,6 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { useState } from "react";
+import { Clock } from "lucide-react";
 import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { TenseHubCard } from "@/components/features/grammar/TenseHubCard";
 import { TenseTimelineExplorer } from "@/components/features/grammar/TenseTimelineExplorer";
@@ -19,14 +20,14 @@ export function GrammarTensesSection() {
 
   return (
     <div className="space-y-10">
-      <header className="space-y-4">
-        <SectionPageHeading
-          id="grammar-tenses-heading"
-          title={t("title")}
-          titleEn={t("titleEn")}
-          subtitle={<BoldMessageText text={t("subtitle")} />}
-        />
-      </header>
+      <SectionPageHeading
+        id="grammar-tenses-heading"
+        title={t("title")}
+        titleEn={t("titleEn")}
+        subtitle={t("subtitle")}
+        icon={Clock}
+        iconClassName="border-sky-500/30 bg-sky-500/12 text-sky-800 dark:text-sky-200"
+      />
 
       <TenseTimelineExplorer
         selectedSlug={selectedSlug}

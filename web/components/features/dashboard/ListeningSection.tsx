@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
+import { Headphones } from "lucide-react";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
 import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { ListeningSectionCard } from "@/components/features/dashboard/ListeningSectionCard";
@@ -57,6 +58,8 @@ export function ListeningSection() {
         title={tSkills("listening.tr")}
         titleEn={tSkills("listening.en")}
         subtitle={tListening("dashboardSubtitle")}
+        icon={Headphones}
+        iconClassName="border-violet-500/30 bg-violet-500/12 text-violet-800 dark:text-violet-200"
       />
 
       <TopicLevelFilter

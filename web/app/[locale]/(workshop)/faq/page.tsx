@@ -1,13 +1,13 @@
 export const instant = false;
 
 import { useTranslations } from "next-intl";
+import { CircleHelp } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { WorkshopSectionShell } from "@/components/features/dashboard/WorkshopSectionShell";
 import { FaqItem } from "@/components/features/faq/FaqItem";
 import { FAQ_ICONS } from "@/components/features/faq/faqIcons";
 import { FAQ_KEYS } from "@/components/features/faq/faqKeys";
-import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 
 type PageProps = {
   params: Promise<{ locale: string }>;
@@ -27,20 +27,14 @@ function FaqContent() {
 
   return (
     <section aria-labelledby="faq-heading" className="space-y-6">
-      <div className="min-w-0">
-        <h1
-          id="faq-heading"
-          className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1 sm:text-[1.65rem]"
-        >
-          <span>{<BoldMessageText text={t("title")} />}</span>
-          <EnglishTitleMark>
-            {<BoldMessageText text={t("titleEn")} />}
-          </EnglishTitleMark>
-        </h1>
-        <p className="page-subtitle mt-1.5">
-          <BoldMessageText text={t("description")} />
-        </p>
-      </div>
+      <SectionPageHeading
+        id="faq-heading"
+        title={t("title")}
+        titleEn={t("titleEn")}
+        subtitle={t("description")}
+        icon={CircleHelp}
+        iconClassName="border-sky-500/30 bg-sky-500/12 text-sky-800 dark:text-sky-200"
+      />
 
       <ul className="grid list-none gap-4 lg:grid-cols-2 lg:items-start">
         {FAQ_KEYS.map((key) => (

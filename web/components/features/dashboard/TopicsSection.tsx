@@ -1,6 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { SpellCheck2 } from "lucide-react";
 import { useMemo, useState } from "react";
 import { CombinedExerciseCard } from "@/components/features/dashboard/CombinedExerciseCard";
 import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
@@ -69,6 +70,8 @@ export function TopicsSection() {
         title={tSkills("grammar.tr")}
         titleEn={tSkills("grammar.en")}
         subtitle={t("topicsSubtitle")}
+        icon={SpellCheck2}
+        iconClassName="border-sky-500/30 bg-sky-500/12 text-sky-800 dark:text-sky-200"
       />
 
       <TopicLevelFilter

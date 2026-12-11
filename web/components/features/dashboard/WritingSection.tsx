@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
+import { PenLine } from "lucide-react";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
 import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { WritingSectionCard } from "@/components/features/dashboard/WritingSectionCard";
@@ -57,6 +58,8 @@ export function WritingSection() {
         title={tSkills("writing.tr")}
         titleEn={tSkills("writing.en")}
         subtitle={tWriting("dashboardSubtitle")}
+        icon={PenLine}
+        iconClassName="border-amber-500/30 bg-amber-500/12 text-amber-800 dark:text-amber-200"
       />
 
       <TopicLevelFilter

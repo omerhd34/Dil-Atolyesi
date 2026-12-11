@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { useVocabularyUiStore } from "@/store/vocabularyUiStore";
 import { useTranslations } from "next-intl";
+import { BookA } from "lucide-react";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
 import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { TopicLevelFilter } from "@/components/features/dashboard/TopicLevelFilter";
@@ -56,6 +57,8 @@ export function VocabularySection() {
         title={t("vocabularyTitle")}
         titleEn={tSkills("vocabulary.en")}
         subtitle={t("vocabularySubtitle")}
+        icon={BookA}
+        iconClassName="border-teal-500/30 bg-teal-500/12 text-teal-800 dark:text-teal-200"
       />
 
       <TopicLevelFilter

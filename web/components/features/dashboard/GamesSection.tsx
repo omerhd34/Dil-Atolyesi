@@ -1,6 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { Gamepad2 } from "lucide-react";
 import {
   EnglishTitleMark,
   SectionPageHeading,
@@ -23,7 +24,8 @@ export function GamesSection() {
           title={tSkills("games.tr")}
           titleEn={tSkills("games.en")}
           subtitle={tGames("dashboardSubtitle")}
-          subtitleClassName="mt-0"
+          icon={Gamepad2}
+          iconClassName="border-sky-500/30 bg-sky-500/12 text-sky-800 dark:text-sky-200"
         />
         <GameSkillCategoryNav />
       </div>

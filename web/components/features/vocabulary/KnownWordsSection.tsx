@@ -1,7 +1,8 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
+import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
+import { BookMarked } from "lucide-react";
 import { KnownWordsByCategory } from "@/components/features/dashboard/KnownWordsByCategory";
 import { useKnownVocabularyWordsQuery } from "@/store/api";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
@@ -13,20 +14,14 @@ export function KnownWordsSection() {
   return (
     <section aria-labelledby="known-words-heading" className="space-y-4">
       <div className="flex flex-wrap items-end justify-between gap-2">
-        <div>
-          <h1
-            id="known-words-heading"
-            className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
-          >
-            <span>{<BoldMessageText text={t("knownWordsTitle")} />}</span>
-            <EnglishTitleMark>
-              {<BoldMessageText text={t("knownWordsTitleEn")} />}
-            </EnglishTitleMark>
-          </h1>
-          <p className="page-subtitle">
-            {<BoldMessageText text={t("knownWordsSubtitle")} />}
-          </p>
-        </div>
+        <SectionPageHeading
+          id="known-words-heading"
+          title={t("knownWordsTitle")}
+          titleEn={t("knownWordsTitleEn")}
+          subtitle={t("knownWordsSubtitle")}
+          icon={BookMarked}
+          iconClassName="border-teal-500/30 bg-teal-500/12 text-teal-800 dark:text-teal-200"
+        />
         {data ? (
           <p className="text-sm font-medium text-brand-700 dark:text-brand-300">
             {

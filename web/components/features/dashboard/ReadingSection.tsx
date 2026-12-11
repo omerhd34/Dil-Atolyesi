@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
+import { BookOpen } from "lucide-react";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
 import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { ReadingSectionCard } from "@/components/features/dashboard/ReadingSectionCard";
@@ -47,12 +48,18 @@ export function ReadingSection() {
   }
 
   return (
-    <section id="read" aria-labelledby="reading-heading" className="space-y-4">
+    <section
+      id="read"
+      aria-labelledby="reading-heading"
+      className="space-y-4"
+    >
       <SectionPageHeading
         id="reading-heading"
         title={tSkills("reading.tr")}
         titleEn={tSkills("reading.en")}
         subtitle={tReading("dashboardSubtitle")}
+        icon={BookOpen}
+        iconClassName="border-indigo-500/30 bg-indigo-500/12 text-indigo-800 dark:text-indigo-200"
       />
 
       <TopicLevelFilter

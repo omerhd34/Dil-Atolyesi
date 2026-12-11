@@ -2,8 +2,8 @@
 
 import { useEffect, useMemo, useRef } from "react";
 import { useTranslations } from "next-intl";
-import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
-import { ClipboardCheck, Plus } from "lucide-react";
+import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
+import { ClipboardCheck, Plus, Timer } from "lucide-react";
 import {
   StudiedTodayWords,
   type StudiedTodayListWord,
@@ -132,20 +132,14 @@ export function StudiedTodaySection() {
 
   return (
     <section aria-labelledby="studied-today-heading" className="space-y-4">
-      <div>
-        <h1
-          id="studied-today-heading"
-          className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
-        >
-          <span>{<BoldMessageText text={t("studiedTodayTitle")} />}</span>
-          <EnglishTitleMark>
-            {<BoldMessageText text={t("studiedTodayTitleEn")} />}
-          </EnglishTitleMark>
-        </h1>
-        <p className="page-subtitle">
-          {<BoldMessageText text={t("studiedTodaySubtitle")} />}
-        </p>
-      </div>
+      <SectionPageHeading
+        id="studied-today-heading"
+        title={t("studiedTodayTitle")}
+        titleEn={t("studiedTodayTitleEn")}
+        subtitle={t("studiedTodaySubtitle")}
+        icon={Timer}
+        iconClassName="border-teal-500/30 bg-teal-500/12 text-teal-800 dark:text-teal-200"
+      />
 
       {showStatusRow ? (
         <div className="space-y-3">

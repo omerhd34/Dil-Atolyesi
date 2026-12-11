@@ -1,6 +1,7 @@
 "use client";
 
-import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
+import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
+import { ListTree } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
@@ -228,20 +229,14 @@ export function VerbsSection() {
 
   return (
     <section aria-labelledby="verbs-heading" className="space-y-6">
-      <div>
-        <h1
-          id="verbs-heading"
-          className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
-        >
-          <span>{<BoldMessageText text={t("verbsTitle")} />}</span>
-          <EnglishTitleMark>
-            {<BoldMessageText text={t("verbsTitleEn")} />}
-          </EnglishTitleMark>
-        </h1>
-        <p className="page-subtitle max-w-3xl">
-          <BoldMessageText text={t("verbsSubtitle")} />
-        </p>
-      </div>
+      <SectionPageHeading
+        id="verbs-heading"
+        title={t("verbsTitle")}
+        titleEn={t("verbsTitleEn")}
+        subtitle={t("verbsSubtitle")}
+        icon={ListTree}
+        iconClassName="border-sky-500/30 bg-sky-500/12 text-sky-800 dark:text-sky-200"
+      />
 
       <VocabularyCategoryTabs activeTab={tab} onChange={handleTabChange} />
 

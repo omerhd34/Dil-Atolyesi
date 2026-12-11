@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import type { LucideIcon } from "lucide-react";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { badgeVariants } from "@/components/ui/Badge";
 import { cn } from "@/lib/utils";
@@ -16,6 +17,8 @@ type SectionPageHeadingProps = {
   titleEn: string;
   subtitle: ReactNode;
   subtitleClassName?: string;
+  icon?: LucideIcon;
+  iconClassName?: string;
 };
 
 export function EnglishTitleMark({ children }: { children: ReactNode }) {
@@ -37,9 +40,11 @@ export function SectionPageHeading({
   titleEn,
   subtitle,
   subtitleClassName,
+  icon: Icon,
+  iconClassName,
 }: SectionPageHeadingProps) {
-  return (
-    <div>
+  const heading = (
+    <div className="min-w-0 space-y-1">
       <h1
         id={id}
         className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
@@ -47,9 +52,35 @@ export function SectionPageHeading({
         <span>{renderHeadingText(title)}</span>
         <EnglishTitleMark>{renderHeadingText(titleEn)}</EnglishTitleMark>
       </h1>
-      <p className={cn("page-subtitle max-w-none", subtitleClassName)}>
+      <p
+        className={cn(
+          "page-subtitle max-w-2xl",
+          Icon ? "mt-0" : null,
+          subtitleClassName,
+        )}
+      >
         {renderHeadingText(subtitle)}
       </p>
     </div>
+  );
+
+  if (!Icon) {
+    return heading;
+  }
+
+  return (
+    <header className="space-y-2">
+      <div className="flex items-start gap-3">
+        <span
+          className={cn(
+            "flex size-11 shrink-0 items-center justify-center rounded-2xl border",
+            iconClassName,
+          )}
+        >
+          <Icon className="size-5" strokeWidth={1.75} aria-hidden />
+        </span>
+        {heading}
+      </div>
+    </header>
   );
 }
