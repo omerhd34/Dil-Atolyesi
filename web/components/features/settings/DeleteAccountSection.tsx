@@ -15,6 +15,7 @@ import {
 } from "@/components/ui/dialog";
 import { useAuthStore } from "@/store/authStore";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type DeleteAccountSectionProps = {
   className?: string;
@@ -59,10 +60,10 @@ export function DeleteAccountSection({ className }: DeleteAccountSectionProps) {
                 id="settings-delete-account-title"
                 className="section-title text-base font-semibold text-(--account-accent)"
               >
-                {t("accountDeleteTitle")}
+                {<BoldMessageText text={t("accountDeleteTitle")} />}
               </h2>
               <p className="text-sm leading-relaxed text-brand-600 dark:text-brand-400">
-                {t("accountDeleteSubtitle")}
+                {<BoldMessageText text={t("accountDeleteSubtitle")} />}
               </p>
             </div>
           </div>
@@ -79,13 +80,13 @@ export function DeleteAccountSection({ className }: DeleteAccountSectionProps) {
             }}
           >
             <Trash2 className="size-4" aria-hidden />
-            {t("accountDeleteButton")}
+            {<BoldMessageText text={t("accountDeleteButton")} />}
           </Button>
         </div>
 
         {error ? (
           <p className="text-sm text-destructive" role="alert">
-            {t("accountDeleteError")}
+            {<BoldMessageText text={t("accountDeleteError")} />}
           </p>
         ) : null}
       </section>
@@ -93,9 +94,11 @@ export function DeleteAccountSection({ className }: DeleteAccountSectionProps) {
       <Dialog open={dialogOpen} onOpenChange={setDialogOpen}>
         <DialogContent className="sm:max-w-md">
           <DialogHeader>
-            <DialogTitle>{t("accountDeleteConfirmTitle")}</DialogTitle>
+            <DialogTitle>
+              {<BoldMessageText text={t("accountDeleteConfirmTitle")} />}
+            </DialogTitle>
             <DialogDescription>
-              {t("accountDeleteConfirmBody")}
+              {<BoldMessageText text={t("accountDeleteConfirmBody")} />}
             </DialogDescription>
           </DialogHeader>
           <DialogFooter className="gap-2 sm:gap-2">
@@ -105,7 +108,7 @@ export function DeleteAccountSection({ className }: DeleteAccountSectionProps) {
               disabled={isLoading}
               onClick={() => setDialogOpen(false)}
             >
-              {t("accountDeleteCancel")}
+              {<BoldMessageText text={t("accountDeleteCancel")} />}
             </Button>
             <Button
               type="button"
@@ -120,7 +123,7 @@ export function DeleteAccountSection({ className }: DeleteAccountSectionProps) {
               ) : (
                 <Trash2 className="size-4" aria-hidden />
               )}
-              {t("accountDeleteConfirm")}
+              {<BoldMessageText text={t("accountDeleteConfirm")} />}
             </Button>
           </DialogFooter>
         </DialogContent>

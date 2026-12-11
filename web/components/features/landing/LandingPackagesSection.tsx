@@ -11,6 +11,7 @@ import {
   landingMotionIconClass,
 } from "@/lib/landing/landingMotionCard";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const PACKAGE_KEYS = ["starter", "pro"] as const;
 
@@ -62,20 +63,20 @@ export function LandingPackagesSection() {
                       </span>
                       {highlighted ? (
                         <Badge variant="secondary">
-                          {t(`items.${key}.badge`)}
+                          {<BoldMessageText text={t(`items.${key}.badge`)} />}
                         </Badge>
                       ) : (
                         <Badge variant="outline">
-                          {t(`items.${key}.badge`)}
+                          {<BoldMessageText text={t(`items.${key}.badge`)} />}
                         </Badge>
                       )}
                     </div>
                     <div className="space-y-1">
                       <CardTitle className="text-xl sm:text-2xl">
-                        {t(`items.${key}.name`)}
+                        {<BoldMessageText text={t(`items.${key}.name`)} />}
                       </CardTitle>
                       <p className="font-display text-2xl font-semibold tracking-tight text-brand-950 dark:text-brand-50">
-                        {t(`items.${key}.price`)}
+                        {<BoldMessageText text={t(`items.${key}.price`)} />}
                       </p>
                     </div>
                   </CardHeader>
@@ -86,7 +87,7 @@ export function LandingPackagesSection() {
                         landingMotionBodyClass,
                       )}
                     >
-                      {t(`items.${key}.body`)}
+                      {<BoldMessageText text={t(`items.${key}.body`)} />}
                     </p>
                   </CardContent>
                 </Card>

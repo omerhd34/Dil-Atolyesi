@@ -7,6 +7,7 @@ import {
   getAdjacentGrammarTopics,
   getGrammarTopicWorkshopHref,
 } from "@/lib/topicNavigation";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type TopicAdjacentNavProps = {
   topicId: string;
@@ -35,9 +36,9 @@ export function TopicAdjacentNav({
         href={href}
         variant="outline"
         className="gap-2"
-        aria-label={`${t("nextTopic")}: ${next.title}`}
+        aria-label={`${(<BoldMessageText text={t("nextTopic")} />)}: ${next.title}`}
       >
-        {t("nextTopic")}
+        {<BoldMessageText text={t("nextTopic")} />}
         <ChevronRight className="size-4" aria-hidden />
       </ButtonLink>
     </nav>

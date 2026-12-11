@@ -4,6 +4,8 @@ import { useTranslations } from "next-intl";
 import { Award } from "lucide-react";
 import { usePointsQuery } from "@/hooks/usePointsQuery";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+
 
 export function TotalPointsPill({ className }: { className?: string }) {
   const t = useTranslations("Dashboard");
@@ -23,7 +25,7 @@ export function TotalPointsPill({ className }: { className?: string }) {
         className,
       )}
       title="XP (Experience Points)"
-      aria-label={`${t("workshopTotalPointsTitle")}: ${total}`}
+      aria-label={`${<BoldMessageText text={t("myPointsTotalCardHint")} />}: ${total}`}
     >
       <Award className="size-4" aria-hidden />
       {total}

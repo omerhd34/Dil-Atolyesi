@@ -11,6 +11,7 @@ import {
 } from "@/store/api";
 import { useVocabularyStore } from "@/store/vocabularyStore";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export function useStudyCycleOpen(): { open: boolean; ready: boolean } {
   const studied = useStudiedTodayVocabularyWordsQuery();
@@ -64,11 +65,11 @@ export function StartStudyTimerButton({
         }}
       >
         <Timer className="size-3.5 text-current" aria-hidden />
-        {t("startStudyTimer")}
+        {<BoldMessageText text={t("startStudyTimer")} />}
       </Button>
       {hasError ? (
         <p className="text-xs text-destructive" role="alert">
-          {t("startStudyTimerError")}
+          {<BoldMessageText text={t("startStudyTimerError")} />}
         </p>
       ) : null}
     </span>

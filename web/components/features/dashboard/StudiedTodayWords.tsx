@@ -8,6 +8,7 @@ import { ChevronDown } from "lucide-react";
 import type { StudiedTodayVocabularyWord } from "@/store/api";
 import { StudiedTodayWordRow } from "@/components/features/dashboard/StudiedTodayWordRow";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export type StudiedTodayListWord = Pick<
   StudiedTodayVocabularyWord,
@@ -68,7 +69,8 @@ export function StudiedTodayWords({ words }: StudiedTodayWordsProps) {
         return (
           <li key={group.categoryId}>
             <div className="overflow-hidden rounded-2xl border border-brand-200/80 dark:border-brand-800/70">
-              <Button variant="unstyled"
+              <Button
+                variant="unstyled"
                 type="button"
                 aria-expanded={isOpen}
                 onClick={() => {
@@ -87,9 +89,13 @@ export function StudiedTodayWords({ words }: StudiedTodayWordsProps) {
                     {group.categoryTitle}
                   </span>
                   <span className="mt-0.5 block text-xs text-brand-500 dark:text-brand-400">
-                    {t("studiedTodayCategoryCount", {
-                      count: group.words.length,
-                    })}
+                    {
+                      <BoldMessageText
+                        text={t("studiedTodayCategoryCount", {
+                          count: group.words.length,
+                        })}
+                      />
+                    }
                   </span>
                 </span>
                 <ChevronDown

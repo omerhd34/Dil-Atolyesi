@@ -6,6 +6,7 @@ import { Lightbulb } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { LessonBoldText } from "@/components/features/topics/LessonBoldText";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ExerciseQuestionHeaderProps = {
   number?: number;
@@ -111,7 +112,7 @@ export function ExerciseQuestionHeader({
                 }}
               >
                 <Lightbulb className="size-4" aria-hidden />
-                {t("hint")}
+                {<BoldMessageText text={t("hint")} />}
               </Button>
             ) : null}
           </div>

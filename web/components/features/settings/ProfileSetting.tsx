@@ -24,6 +24,7 @@ import {
   LOGIN_USERNAME_PATTERN,
   USERNAME_MAX_LENGTH,
 } from "@/lib/loginIdentifier";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type FieldErrors = {
   name?: string;
@@ -200,8 +201,8 @@ export function ProfileSetting() {
       title={t("profile")}
       description={
         <>
-          <p>{t("profileHint")}</p>
-          <p> {t("profilePhotoSpec")}</p>
+          <p>{<BoldMessageText text={t("profileHint")} />}</p>
+          <p> {<BoldMessageText text={t("profilePhotoSpec")} />}</p>
         </>
       }
       icon={<UserRound className="size-5" aria-hidden />}
@@ -298,7 +299,7 @@ export function ProfileSetting() {
                 }}
               >
                 <ImagePlus aria-hidden />
-                {t("profilePhotoChange")}
+                {<BoldMessageText text={t("profilePhotoChange")} />}
               </Button>
               {canRemovePhoto ? (
                 <Button
@@ -313,7 +314,7 @@ export function ProfileSetting() {
                   }}
                 >
                   <Trash2 className="size-3.5" aria-hidden />
-                  {t("profilePhotoRemove")}
+                  {<BoldMessageText text={t("profilePhotoRemove")} />}
                 </Button>
               ) : null}
 

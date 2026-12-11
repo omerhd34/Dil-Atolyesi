@@ -17,6 +17,7 @@ import type {
 import { VerbFormSpeakButton } from "@/components/features/vocabulary/VerbFormSpeakButton";
 import { Badge } from "@/components/ui/Badge";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 function VerbFormCell({ form, muted }: { form: string; muted?: boolean }) {
   return (
@@ -61,7 +62,11 @@ export function VerbsTable({
   const t = useTranslations("Vocabulary");
 
   if (verbs.length === 0) {
-    return <p className="page-subtitle mt-0">{t("verbsEmptyFilter")}</p>;
+    return (
+      <p className="page-subtitle mt-0">
+        {<BoldMessageText text={t("verbsEmptyFilter")} />}
+      </p>
+    );
   }
 
   const typeSortable = listFilter === "all";
@@ -88,7 +93,8 @@ export function VerbsTable({
                   : "none"
               }
             >
-              <Button variant="unstyled"
+              <Button
+                variant="unstyled"
                 type="button"
                 className={headerButtonClassName}
                 onClick={onSortInfinitive}
@@ -100,7 +106,9 @@ export function VerbsTable({
                       : t("verbsSortInfinitive")
                 }
               >
-                <span>{t("verbsColInfinitive")}</span>
+                <span>
+                  {<BoldMessageText text={t("verbsColInfinitive")} />}
+                </span>
                 {sortKey === "infinitive" ? (
                   infinitiveDescending ? (
                     <ArrowDownAZ
@@ -122,10 +130,10 @@ export function VerbsTable({
               </Button>
             </th>
             <th scope="col" className="px-4 py-3 font-semibold text-foreground">
-              {t("verbsColPastSimple")}
+              {<BoldMessageText text={t("verbsColPastSimple")} />}
             </th>
             <th scope="col" className="px-4 py-3 font-semibold text-foreground">
-              {t("verbsColPastParticiple")}
+              {<BoldMessageText text={t("verbsColPastParticiple")} />}
             </th>
             <th
               scope="col"
@@ -133,7 +141,8 @@ export function VerbsTable({
               aria-sort={sortKey === "type" ? "other" : "none"}
             >
               {typeSortable ? (
-                <Button variant="unstyled"
+                <Button
+                  variant="unstyled"
                   type="button"
                   className={cn(
                     headerButtonClassName,
@@ -143,7 +152,7 @@ export function VerbsTable({
                   aria-label={t("verbsSortType")}
                   aria-pressed={sortKey === "type"}
                 >
-                  <span>{t("verbsColType")}</span>
+                  <span>{<BoldMessageText text={t("verbsColType")} />}</span>
                   {sortKey === "type" ? (
                     <ArrowDownWideNarrow
                       className={sortIconActiveClassName}
@@ -163,7 +172,7 @@ export function VerbsTable({
                     "cursor-default hover:text-foreground",
                   )}
                 >
-                  <span>{t("verbsColType")}</span>
+                  <span>{<BoldMessageText text={t("verbsColType")} />}</span>
                   <ChevronsUpDown
                     className={cn(sortIconMutedClassName, "invisible")}
                     aria-hidden

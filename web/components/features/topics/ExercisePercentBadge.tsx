@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { Badge } from "@/components/ui/Badge";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ExercisePercentBadgeProps = {
   percent: number;
@@ -30,7 +31,7 @@ export function ExercisePercentBadge({
             : "text-brand-500 dark:text-brand-400",
       )}
     >
-      {t("typeProgressBadge", { percent: value })}
+      {<BoldMessageText text={t("typeProgressBadge", { percent: value })} />}
     </Badge>
   );
 }

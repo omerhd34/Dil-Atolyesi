@@ -1,8 +1,8 @@
 "use client";
 
 import { CircleCheck } from "lucide-react";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type PointsOnceEarnedHintProps = {
   text: string;

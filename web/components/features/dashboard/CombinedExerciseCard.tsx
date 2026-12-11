@@ -16,6 +16,7 @@ import type { CombinedExercise } from "@/data/combinedExercises";
 import { useCombinedExerciseProgress } from "@/hooks/useCombinedExerciseProgress";
 import { EnglishUiHint } from "@/components/ui/EnglishUiHint";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type CombinedExerciseCardProps = {
   combined: CombinedExercise;
@@ -43,7 +44,11 @@ export function CombinedExerciseCard({
             className="gap-1 border-transparent bg-amber-500/20 text-amber-900 uppercase dark:bg-amber-400/20 dark:text-amber-200"
           >
             <Layers className="size-3" aria-hidden />
-            {t("combinedExerciseLabel", { index: combined.index })}
+            {
+              <BoldMessageText
+                text={t("combinedExerciseLabel", { index: combined.index })}
+              />
+            }
           </Badge>
           {locked ? (
             <Badge
@@ -51,7 +56,7 @@ export function CombinedExerciseCard({
               className="gap-1 border-amber-500/40 text-amber-700 dark:text-amber-300"
             >
               <Lock className="size-3" aria-hidden />
-              {t("locked")}
+              {<BoldMessageText text={t("locked")} />}
             </Badge>
           ) : null}
           <Badge
@@ -59,16 +64,26 @@ export function CombinedExerciseCard({
             aria-label={t("combinedExerciseProgressAria", { progress })}
             className="ml-auto tabular-nums"
           >
-            {t("combinedExerciseProgress", { progress })}
+            {
+              <BoldMessageText
+                text={t("combinedExerciseProgress", { progress })}
+              />
+            }
           </Badge>
         </div>
 
         <div className="space-y-1">
-          <CardTitle>{t("combinedExerciseTitle")}</CardTitle>
+          <CardTitle>
+            {<BoldMessageText text={t("combinedExerciseTitle")} />}
+          </CardTitle>
           <CardDescription className="not-italic">
-            {t("combinedExerciseSubtitle", {
-              count: combined.topics.length,
-            })}
+            {
+              <BoldMessageText
+                text={t("combinedExerciseSubtitle", {
+                  count: combined.topics.length,
+                })}
+              />
+            }
           </CardDescription>
         </div>
       </CardHeader>
@@ -81,7 +96,7 @@ export function CombinedExerciseCard({
           >
             <Button type="button" size="sm" disabled className="w-full">
               <RefreshCw aria-hidden />
-              {t("combinedExerciseCta")}
+              {<BoldMessageText text={t("combinedExerciseCta")} />}
             </Button>
           </EnglishUiHint>
         ) : (
@@ -95,7 +110,7 @@ export function CombinedExerciseCard({
               className="w-full"
             >
               <RefreshCw aria-hidden />
-              {t("combinedExerciseCta")}
+              {<BoldMessageText text={t("combinedExerciseCta")} />}
             </ButtonLink>
           </EnglishUiHint>
         )}

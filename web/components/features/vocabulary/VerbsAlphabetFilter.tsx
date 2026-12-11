@@ -9,6 +9,7 @@ import {
 } from "@/lib/topicAccess";
 import { VERBS_ALPHABET_LETTERS } from "@/lib/vocabulary/sortVerbs";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const LETTER_BUTTON_CLASS = cn(
   "interaction-motion inline-flex min-h-7 min-w-7 cursor-pointer items-center justify-center rounded-md px-1.5 text-xs font-semibold tabular-nums",
@@ -36,7 +37,8 @@ export function VerbsAlphabetFilter({
       aria-label={t("verbsLetterFilterAria")}
       className={cn("flex flex-wrap items-center gap-1", className)}
     >
-      <Button variant="unstyled"
+      <Button
+        variant="unstyled"
         type="button"
         role="tab"
         aria-selected={activeLetter === null}
@@ -48,14 +50,15 @@ export function VerbsAlphabetFilter({
             : VERB_LIST_FILTER_INACTIVE_CLASS,
         )}
       >
-        {t("verbsFilterAll")}
+        {<BoldMessageText text={t("verbsFilterAll")} />}
       </Button>
       {VERBS_ALPHABET_LETTERS.filter((letter) =>
         availableLetters.has(letter),
       ).map((letter) => {
         const active = activeLetter === letter;
         return (
-          <Button variant="unstyled"
+          <Button
+            variant="unstyled"
             key={letter}
             type="button"
             role="tab"

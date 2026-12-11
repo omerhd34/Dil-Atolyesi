@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { Link, useRouter } from "@/i18n/navigation";
 import { AUTH_ACCOUNT_PATH } from "@/lib/appPaths";
 import { useAuthStore } from "@/store/authStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type VerifyEmailClientProps = {
   token: string | null;
@@ -61,7 +62,7 @@ export function VerifyEmailClient({ token }: VerifyEmailClientProps) {
             href={AUTH_ACCOUNT_PATH}
             className="font-medium text-brand-800 underline-offset-2 hover:underline dark:text-brand-400"
           >
-            {t("enterWorkshop")}
+            {<BoldMessageText text={t("enterWorkshop")} />}
           </Link>
         </p>
       </div>

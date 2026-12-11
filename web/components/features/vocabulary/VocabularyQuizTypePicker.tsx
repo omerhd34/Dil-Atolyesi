@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import type { VocabularyQuizType } from "@/lib/vocabulary/generateQuizQuestions";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type VocabularyQuizTypePickerProps = {
   counts: Record<VocabularyQuizType, number>;
@@ -66,8 +67,12 @@ export function VocabularyQuizTypePicker({
   return (
     <div className="w-full space-y-4">
       <div className="space-y-1">
-        <h2 className="section-title">{t("quizChooseTypeTitle")}</h2>
-        <p className="page-subtitle mt-0">{t("quizChooseTypeSubtitle")}</p>
+        <h2 className="section-title">
+          {<BoldMessageText text={t("quizChooseTypeTitle")} />}
+        </h2>
+        <p className="page-subtitle mt-0">
+          {<BoldMessageText text={t("quizChooseTypeSubtitle")} />}
+        </p>
       </div>
 
       <ul
@@ -99,10 +104,10 @@ export function VocabularyQuizTypePicker({
                 </span>
                 <span className="space-y-1">
                   <span className="block font-display text-base font-semibold text-brand-950 dark:text-brand-100">
-                    {t(titleKey)}
+                    {<BoldMessageText text={t(titleKey)} />}
                   </span>
                   <span className="block text-sm text-brand-600 dark:text-brand-400">
-                    {t(descKey)}
+                    {<BoldMessageText text={t(descKey)} />}
                   </span>
                   <span className="block text-xs text-brand-500">
                     {disabled

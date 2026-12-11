@@ -17,6 +17,7 @@ import { getApiErrorCode } from "@/lib/apiClient";
 import { vocabularyStatusActivityId } from "@/lib/vocabularyActivity";
 import { markVocabularyActivities } from "@/lib/vocabularyActivityStorage";
 import { LEARN_WORD_PERIOD_LIMIT } from "@/lib/vocabularyLimits";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type VocabularyWordListProps = {
   categoryId: string;
@@ -82,7 +83,11 @@ export function VocabularyWordList({
   }
 
   if (words.length === 0) {
-    return <p className="page-subtitle mt-0">{t("emptyWords")}</p>;
+    return (
+      <p className="page-subtitle mt-0">
+        {<BoldMessageText text={t("emptyWords")} />}
+      </p>
+    );
   }
 
   return (

@@ -25,6 +25,7 @@ import { TENSE_PROGRESS_RING_COLOR } from "@/lib/grammar/tenseTopicPresentation"
 import { canAccessLevel } from "@/lib/topicAccess";
 import { canAccessGrammarTopicOrExam } from "@/lib/topicItemAccess";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type TenseHubCardProps = {
   tense: EnglishTenseDefinition;
@@ -112,7 +113,7 @@ export function TenseHubCard({
                 className={subjectButtonClassName}
               >
                 <BookOpen className="text-current" aria-hidden />
-                {tDashboard("lesson")}
+                {<BoldMessageText text={tDashboard("lesson")} />}
               </Button>
             </EnglishUiHint>
           ) : (
@@ -128,7 +129,7 @@ export function TenseHubCard({
                 aria-label={t("openLessonAria", { title })}
               >
                 <BookOpen className="text-current" aria-hidden />
-                {tDashboard("lesson")}
+                {<BoldMessageText text={tDashboard("lesson")} />}
               </ButtonLink>
             </EnglishUiHint>
           )}

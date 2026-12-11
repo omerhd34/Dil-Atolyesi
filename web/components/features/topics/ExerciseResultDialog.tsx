@@ -14,6 +14,7 @@ import {
 } from "@/components/ui/dialog";
 import { LessonBoldText } from "@/components/features/topics/LessonBoldText";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ExerciseResultDialogProps = {
   open: boolean;
@@ -99,7 +100,9 @@ export function ExerciseResultDialog({
               {visibleTitle}
             </DialogTitle>
           ) : (
-            <DialogTitle className="sr-only">{t("incorrect")}</DialogTitle>
+            <DialogTitle className="sr-only">
+              {<BoldMessageText text={t("incorrect")} />}
+            </DialogTitle>
           )}
           <DialogDescription className="text-pretty text-sm leading-relaxed">
             {descriptionUsesLessonBold ? (
@@ -111,7 +114,11 @@ export function ExerciseResultDialog({
           {isCorrect && xpEarnedAmount != null && xpEarnedAmount > 0 ? (
             <p className="inline-flex items-center justify-center gap-1.5 text-sm font-semibold text-amber-700 dark:text-amber-300">
               <Award className="size-4 shrink-0" aria-hidden />
-              {t("correctDialogXpEarned", { count: xpEarnedAmount })}
+              {
+                <BoldMessageText
+                  text={t("correctDialogXpEarned", { count: xpEarnedAmount })}
+                />
+              }
             </p>
           ) : null}
         </DialogHeader>
@@ -144,7 +151,7 @@ export function ExerciseResultDialog({
                 onClick={() => onOpenChange(false)}
               >
                 <Eye className="size-4" aria-hidden />
-                {t("seeQuestion")}
+                {<BoldMessageText text={t("seeQuestion")} />}
               </Button>
               <Button
                 type="button"

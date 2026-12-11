@@ -16,6 +16,7 @@ import {
   isVocabularyWordsTimeEarned,
 } from "@/lib/vocabularyWordsTimeStorage";
 import { useAuthStore } from "@/store/authStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type VocabularyWordsTimeTrackerProps = {
   categoryId: string;
@@ -173,7 +174,9 @@ export function VocabularyWordsTimeTracker({
     return (
       <Alert className="border-emerald-500/30 bg-emerald-500/10">
         <Clock aria-hidden />
-        <AlertTitle>{t("wordsTimerDoneTitle")}</AlertTitle>
+        <AlertTitle>
+          {<BoldMessageText text={t("wordsTimerDoneTitle")} />}
+        </AlertTitle>
         <AlertDescription className="space-y-2">
           <p>
             {completedThisSessionRef.current
@@ -183,7 +186,11 @@ export function VocabularyWordsTimeTracker({
           {pointsEarned != null && pointsEarned > 0 ? (
             <p className="inline-flex items-center gap-2 text-sm font-medium text-amber-800 dark:text-amber-200">
               <Award className="size-4 shrink-0" aria-hidden />
-              {t("wordsTimerPointsEarned", { count: pointsEarned })}
+              {
+                <BoldMessageText
+                  text={t("wordsTimerPointsEarned", { count: pointsEarned })}
+                />
+              }
             </p>
           ) : pointsAlreadyCounted ? (
             <PointsOnceEarnedHint text={t("wordsTimerPointsOnceEarned")} />
@@ -196,11 +203,15 @@ export function VocabularyWordsTimeTracker({
   return (
     <Alert variant="warning">
       <Clock aria-hidden />
-      <AlertTitle>{t("wordsTimerTitle")}</AlertTitle>
+      <AlertTitle>{<BoldMessageText text={t("wordsTimerTitle")} />}</AlertTitle>
       <AlertDescription>
-        {t("wordsTimerBody", {
-          time: formatRemaining(remainingMs),
-        })}
+        {
+          <BoldMessageText
+            text={t("wordsTimerBody", {
+              time: formatRemaining(remainingMs),
+            })}
+          />
+        }
       </AlertDescription>
     </Alert>
   );

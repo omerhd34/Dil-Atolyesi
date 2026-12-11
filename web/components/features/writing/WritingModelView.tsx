@@ -21,6 +21,7 @@ import {
   wordIndexAtChar,
 } from "@/lib/reading/readingSpeakHighlight";
 import { speakDialogue, stopSpeaking } from "@/lib/speakText";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type WritingModelViewProps = {
   section: WritingSection;
@@ -161,7 +162,7 @@ export function WritingModelView({ section }: WritingModelViewProps) {
         </div>
         {!modelViewed ? (
           <p className="text-sm text-brand-600 dark:text-brand-400">
-            {t("modelHint")}
+            {<BoldMessageText text={t("modelHint")} />}
           </p>
         ) : null}
       </div>

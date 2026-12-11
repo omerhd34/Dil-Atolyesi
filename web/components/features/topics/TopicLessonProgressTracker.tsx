@@ -17,6 +17,7 @@ import {
   markTopicLessonViewed,
 } from "@/lib/topicProgressStorage";
 import { useAuthStore } from "@/store/authStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type TopicLessonProgressTrackerProps = {
   topicId: string;
@@ -234,7 +235,9 @@ export function TopicLessonProgressTracker({
     return (
       <Alert className="border-emerald-500/30 bg-emerald-500/10">
         <Clock aria-hidden />
-        <AlertTitle>{t("lessonTimerDoneTitle")}</AlertTitle>
+        <AlertTitle>
+          {<BoldMessageText text={t("lessonTimerDoneTitle")} />}
+        </AlertTitle>
         <AlertDescription className="space-y-2">
           <p>
             {waivedByExam
@@ -246,7 +249,11 @@ export function TopicLessonProgressTracker({
           {pointsEarned != null && pointsEarned > 0 ? (
             <p className="inline-flex items-center gap-2 text-sm font-medium text-amber-800 dark:text-amber-200">
               <Award className="size-4 shrink-0" aria-hidden />
-              {t("lessonTimerPointsEarned", { count: pointsEarned })}
+              {
+                <BoldMessageText
+                  text={t("lessonTimerPointsEarned", { count: pointsEarned })}
+                />
+              }
             </p>
           ) : pointsAlreadyCounted && !waivedByExam ? (
             <PointsOnceEarnedHint text={t("lessonTimerPointsOnceEarned")} />
@@ -259,12 +266,18 @@ export function TopicLessonProgressTracker({
   return (
     <Alert variant="warning">
       <Clock aria-hidden />
-      <AlertTitle>{t("lessonTimerTitle")}</AlertTitle>
+      <AlertTitle>
+        {<BoldMessageText text={t("lessonTimerTitle")} />}
+      </AlertTitle>
       <AlertDescription>
-        {t("lessonTimerBody", {
-          time: formatRemaining(remainingMs),
-          minutes: formatRequiredMinutes(requiredMs),
-        })}
+        {
+          <BoldMessageText
+            text={t("lessonTimerBody", {
+              time: formatRemaining(remainingMs),
+              minutes: formatRequiredMinutes(requiredMs),
+            })}
+          />
+        }
       </AlertDescription>
     </Alert>
   );

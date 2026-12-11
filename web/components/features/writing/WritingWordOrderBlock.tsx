@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/Button";
 import type { WritingWordOrderQuestion } from "@/data/writings/types";
 import { cn } from "@/lib/utils";
 import { trySpendNrg } from "@/store/nrgStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type WritingWordOrderBlockProps = {
   question: WritingWordOrderQuestion;
@@ -160,12 +161,12 @@ export function WritingWordOrderBlock({
           onClick={handleCheck}
         >
           <Check className="size-4" aria-hidden />
-          {t("checkAnswers")}
+          {<BoldMessageText text={t("checkAnswers")} />}
         </ExerciseCheckButton>
         {revealed ? (
           <Button type="button" variant="outline" onClick={handleReset}>
             <RotateCcw aria-hidden />
-            {t("wordOrderTryAgain")}
+            {<BoldMessageText text={t("wordOrderTryAgain")} />}
           </Button>
         ) : null}
       </div>

@@ -28,6 +28,7 @@ import {
 } from "@/lib/vocabulary/similarWords";
 import { speakIconButtonClassName } from "@/lib/speakIconButton";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type VocabularyWordCardProps = {
   word: VocabularyWord;
@@ -66,7 +67,8 @@ function VocabularySpeakIconButton({
   onClick,
 }: VocabularySpeakIconButtonProps) {
   return (
-    <Button variant="unstyled"
+    <Button
+      variant="unstyled"
       type="button"
       data-btn-motion="off"
       onClick={onClick}
@@ -234,7 +236,7 @@ export function VocabularyWordCard({
             {isKnown ? (
               <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/15 px-2.5 py-1 text-[11px] font-semibold tracking-wide text-emerald-800 uppercase dark:text-emerald-200">
                 <Check className="size-3" aria-hidden />
-                {t("knownBadge")}
+                {<BoldMessageText text={t("knownBadge")} />}
               </span>
             ) : null}
             {isLearning ? (
@@ -274,7 +276,7 @@ export function VocabularyWordCard({
               }}
             >
               <Check className="size-3.5" aria-hidden />
-              {t("knowWord")}
+              {<BoldMessageText text={t("knowWord")} />}
             </Button>
             <Button
               type="button"
@@ -330,7 +332,8 @@ export function VocabularyWordCard({
                       className="inline-flex items-center gap-2"
                     >
                       {canNavigate ? (
-                        <Button variant="unstyled"
+                        <Button
+                          variant="unstyled"
                           type="button"
                           onClick={() => {
                             if (similar.targetWordId) {
@@ -366,7 +369,8 @@ export function VocabularyWordCard({
             ) : null}
 
             <div className="rounded-[1.35rem] border border-sky-500/15 bg-sky-500/8 px-4 py-3 dark:border-sky-400/15 dark:bg-sky-400/10">
-              <Button variant="unstyled"
+              <Button
+                variant="unstyled"
                 type="button"
                 data-btn-motion="off"
                 onClick={() => setExamplesOpen((open) => !open)}
@@ -378,7 +382,7 @@ export function VocabularyWordCard({
                   <MessageCircle className="size-3.5" aria-hidden />
                 </span>
                 <span className="flex-1 text-sm font-semibold text-brand-950 dark:text-brand-100">
-                  {t("examplesTitle")}
+                  {<BoldMessageText text={t("examplesTitle")} />}
                 </span>
                 <ChevronDown
                   className={cn(
@@ -429,7 +433,7 @@ export function VocabularyWordCard({
                 aria-label={t("similarExamplesTitle")}
               >
                 <p className="text-sm font-semibold text-brand-950 dark:text-brand-100">
-                  {t("similarExamplesTitle")}
+                  {<BoldMessageText text={t("similarExamplesTitle")} />}
                 </p>
                 <ul className="mt-3 space-y-3">
                   {similarWordsWithoutLink.map((similar) => {
@@ -455,7 +459,13 @@ export function VocabularyWordCard({
                           />
                           <div className="min-w-0 space-y-1">
                             <p className="text-xs font-semibold tracking-wide text-emerald-800 uppercase dark:text-emerald-200">
-                              {t("similarWordLabel", { word: similar.label })}
+                              {
+                                <BoldMessageText
+                                  text={t("similarWordLabel", {
+                                    word: similar.label,
+                                  })}
+                                />
+                              }
                             </p>
                             <p className="text-sm leading-relaxed text-brand-800 dark:text-brand-200">
                               {highlightWord(

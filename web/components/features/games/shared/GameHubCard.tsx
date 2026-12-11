@@ -4,7 +4,6 @@ import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Lock, Play } from "lucide-react";
 import type { GameCatalogItem } from "@/data/games/catalog";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
 import { useCanAccessGame } from "@/hooks/useGameAccess";
 import { getRequiredCompletedLevelForGame } from "@/lib/gameAccess";
@@ -19,6 +18,7 @@ import {
   CardTitle,
 } from "@/components/ui/Card";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type GameHubCardProps = {
   game: GameCatalogItem;
@@ -61,7 +61,7 @@ export function GameHubCard({ game }: GameHubCardProps) {
                     className="gap-1 border-amber-500/40 text-amber-700 dark:text-amber-300"
                   >
                     <Lock className="size-3" aria-hidden />
-                    {tDashboard("locked")}
+                    {<BoldMessageText text={tDashboard("locked")} />}
                   </Badge>
                 ) : null}
               </div>
@@ -89,7 +89,7 @@ export function GameHubCard({ game }: GameHubCardProps) {
               className="w-full"
             >
               <Play className="size-4" aria-hidden />
-              {t("play")}
+              {<BoldMessageText text={t("play")} />}
             </ButtonLink>
           ) : (
             <Button
@@ -100,7 +100,7 @@ export function GameHubCard({ game }: GameHubCardProps) {
               onClick={() => setLockDialogOpen(true)}
             >
               <Lock className="size-4" aria-hidden />
-              {t("play")}
+              {<BoldMessageText text={t("play")} />}
             </Button>
           )}
         </CardFooter>

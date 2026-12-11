@@ -1,6 +1,5 @@
 "use client";
 
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { useTranslations } from "next-intl";
 import { Check, LetterF, LetterM, type LucideIcon } from "lucide-react";
 import { useBrowserSpeechVoices } from "@/hooks/useBrowserSpeechVoices";
@@ -12,6 +11,7 @@ import {
   type SpeechVoiceGender,
 } from "@/lib/speechVoiceGender";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const GENDER_LABEL_KEYS = {
   female: "speechVoiceFemale",
@@ -54,10 +54,10 @@ export function SpeechVoiceControl({
       )}
     >
       <legend className="text-md font-medium text-brand-950 dark:text-brand-100">
-        {t("speechVoiceGenderLabel")}
+        {<BoldMessageText text={t("speechVoiceGenderLabel")} />}
       </legend>
       <p className="text-sm leading-relaxed text-brand-600 dark:text-brand-400">
-        {t("speechVoiceGenderHint")}
+        {<BoldMessageText text={t("speechVoiceGenderHint")} />}
       </p>
       {showBrowserHint ? (
         <p

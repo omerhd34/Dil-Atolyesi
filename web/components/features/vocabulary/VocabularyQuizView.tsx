@@ -23,6 +23,7 @@ import {
 import { writeLastVocabularyQuizResult } from "@/lib/vocabularyQuizResultStorage";
 import { cn } from "@/lib/utils";
 import { trySpendNrg } from "@/store/nrgStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export function VocabularyQuizView() {
   const t = useTranslations("Vocabulary");
@@ -144,7 +145,9 @@ export function VocabularyQuizView() {
   if (finished && totalQuestions > 0) {
     return (
       <div className="workshop-card mx-auto max-w-lg space-y-5 text-center">
-        <h2 className="page-title">{t("quizFinishedTitle")}</h2>
+        <h2 className="page-title">
+          {<BoldMessageText text={t("quizFinishedTitle")} />}
+        </h2>
         <p
           className="font-display text-5xl font-semibold tabular-nums tracking-tight text-brand-950 dark:text-brand-100"
           aria-label={t("quizFinishedScorePercent", { score: scorePercent })}
@@ -155,15 +158,21 @@ export function VocabularyQuizView() {
           </span>
         </p>
         <p className="page-subtitle mt-0">
-          {t("quizFinishedScoreDetail", {
-            correct: correctCount,
-            total: totalQuestions,
-          })}
+          {
+            <BoldMessageText
+              text={t("quizFinishedScoreDetail", {
+                correct: correctCount,
+                total: totalQuestions,
+              })}
+            />
+          }
         </p>
-        <p className="page-subtitle mt-0">{t("quizFinishedHint")}</p>
+        <p className="page-subtitle mt-0">
+          {<BoldMessageText text={t("quizFinishedHint")} />}
+        </p>
         <div className="flex flex-wrap justify-center gap-2">
           <ButtonLink href="/vocabulary/today-worked" variant="outline">
-            {t("quizBackToStudied")}
+            {<BoldMessageText text={t("quizBackToStudied")} />}
           </ButtonLink>
           <ButtonLink
             href="/dashboard"
@@ -171,7 +180,7 @@ export function VocabularyQuizView() {
               void refetch();
             }}
           >
-            {t("backToDashboard")}
+            {<BoldMessageText text={t("backToDashboard")} />}
           </ButtonLink>
         </div>
       </div>
@@ -187,7 +196,7 @@ export function VocabularyQuizView() {
   if (!quizInProgress && isError && words.length === 0) {
     return (
       <p className="text-sm text-destructive" role="alert">
-        {t("quizError")}
+        {<BoldMessageText text={t("quizError")} />}
       </p>
     );
   }
@@ -195,16 +204,26 @@ export function VocabularyQuizView() {
   if (!quizInProgress && words.length === 0) {
     return (
       <div className="workshop-card mx-auto max-w-lg space-y-4 text-center">
-        <h2 className="page-title">{t("quizEmptyTitle")}</h2>
-        <p className="page-subtitle mt-0">{t("quizEmptyBody")}</p>
+        <h2 className="page-title">
+          {<BoldMessageText text={t("quizEmptyTitle")} />}
+        </h2>
+        <p className="page-subtitle mt-0">
+          {<BoldMessageText text={t("quizEmptyBody")} />}
+        </p>
         {data?.nextDueAt && remainingMs > 0 ? (
           <p className="font-mono text-sm font-semibold tabular-nums text-amber-800 dark:text-amber-200">
-            {t("quizNextDue", { time: formatDurationHms(remainingMs) })}
+            {
+              <BoldMessageText
+                text={t("quizNextDue", {
+                  time: formatDurationHms(remainingMs),
+                })}
+              />
+            }
           </p>
         ) : null}
         <ButtonLink href="/dashboard" variant="outline">
           <ArrowLeft className="size-4" aria-hidden />
-          {t("backToDashboard")}
+          {<BoldMessageText text={t("backToDashboard")} />}
         </ButtonLink>
       </div>
     );
@@ -224,14 +243,18 @@ export function VocabularyQuizView() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <ButtonLink href="/vocabulary/today-worked" variant="outline" size="sm">
           <ArrowLeft className="size-4" aria-hidden />
-          {t("quizBackToStudied")}
+          {<BoldMessageText text={t("quizBackToStudied")} />}
         </ButtonLink>
 
         <p className="text-sm text-brand-500 dark:text-brand-400">
-          {t("quizProgress", {
-            current: index + 1,
-            total: items.length,
-          })}
+          {
+            <BoldMessageText
+              text={t("quizProgress", {
+                current: index + 1,
+                total: items.length,
+              })}
+            />
+          }
         </p>
       </div>
 
@@ -249,7 +272,7 @@ export function VocabularyQuizView() {
                 onClick={() => speakText(question.speakText!)}
               >
                 <Volume2 className="size-4" aria-hidden />
-                {t("quizPlayAudio")}
+                {<BoldMessageText text={t("quizPlayAudio")} />}
               </Button>
             ) : null
           }
@@ -327,7 +350,7 @@ export function VocabularyQuizView() {
                 void handleCheck();
               }}
             >
-              {t("quizCheck")}
+              {<BoldMessageText text={t("quizCheck")} />}
             </ExerciseCheckButton>
           ) : !resultOpen ? (
             <Button

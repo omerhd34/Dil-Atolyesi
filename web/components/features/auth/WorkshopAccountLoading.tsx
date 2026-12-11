@@ -5,6 +5,7 @@ import { AuthTabs } from "@/components/features/auth/AuthTabs";
 import { WorkshopAccountShell } from "@/components/features/auth/WorkshopAccountShell";
 import { LoadingStatus } from "@/components/ui/loading/LoadingStatus";
 import { Skeleton } from "@/components/ui/skeleton";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type WorkshopAccountLoadingProps = {
   withShell?: boolean;
@@ -57,7 +58,7 @@ export function WorkshopAccountLoading({
           <div className="auth-card-forms">
             <div className="split-form login-form signin pointer-events-none select-none">
               <div className="split-form-head auth-form-head-sr">
-                <h1>{t("loginTitle")}</h1>
+                <h1>{<BoldMessageText text={t("loginTitle")} />}</h1>
               </div>
 
               <AuthFieldSkeleton />

@@ -9,6 +9,8 @@ import { Button } from "@/components/ui/Button";
 import type { WritingCategorizeExercise } from "@/data/writings/types";
 import { cn } from "@/lib/utils";
 import { trySpendNrg } from "@/store/nrgStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+
 
 type WritingCategorizeBlockProps = {
   exercise: WritingCategorizeExercise;
@@ -272,12 +274,12 @@ export function WritingCategorizeBlock({
         className={cn(dropZoneClass("pool"), "min-h-20")}
       >
         <p className="text-xs font-medium uppercase tracking-wide text-brand-600 dark:text-brand-400">
-          {t("categorizePoolLabel")}
+          {<BoldMessageText text={t("categorizePoolLabel")} />}
         </p>
         <div className="mt-2 flex flex-wrap gap-2">
           {poolPhraseIndices.length === 0 ? (
             <p className="text-sm text-muted-foreground">
-              {t("categorizePoolEmpty")}
+              {<BoldMessageText text={t("categorizePoolEmpty")} />}
             </p>
           ) : (
             poolPhraseIndices.map((index) => {
@@ -351,23 +353,23 @@ export function WritingCategorizeBlock({
           onClick={handleCheck}
         >
           <Check className="size-4" aria-hidden />
-          {t("checkAnswers")}
+          {<BoldMessageText text={t("checkAnswers")} />}
         </ExerciseCheckButton>
         {revealed ? (
           <Button type="button" variant="outline" onClick={handleReset}>
             <RotateCcw aria-hidden />
-            {t("categorizeTryAgain")}
+            {<BoldMessageText text={t("categorizeTryAgain")} />}
           </Button>
         ) : null}
       </div>
 
       {revealed ? (
         <p className="text-sm font-medium text-brand-800 dark:text-brand-200">
-          {t("scoreSummary", {
+          {<BoldMessageText text={t("scoreSummary", {
             correct,
             total,
             percent: Math.round((correct / total) * 100),
-          })}
+          })} />}
         </p>
       ) : null}
     </div>

@@ -4,6 +4,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import type { ReactNode } from "react";
 import { Button } from "@/components/ui/Button";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ExerciseStepNavProps = {
   canGoPrevious: boolean;
@@ -41,7 +42,7 @@ export function ExerciseStepNav({
         disabled={!canGoPrevious}
       >
         <ChevronLeft className="size-4" aria-hidden />
-        {t("previous")}
+        {<BoldMessageText text={t("previous")} />}
       </Button>
       <Button
         type="button"

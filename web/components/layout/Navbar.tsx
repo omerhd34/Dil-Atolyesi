@@ -15,6 +15,7 @@ import { MarketingNavLink } from "@/components/layout/MarketingNavLink";
 import { marketingNavItemKey, navLinks } from "@/components/layout/navLinks";
 import { AUTH_ACCOUNT_PATH } from "@/lib/appPaths";
 import { useAuthStore } from "@/store/authStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export function Navbar() {
   const t = useTranslations("Nav");
@@ -67,7 +68,7 @@ export function Navbar() {
                   strokeWidth={1.75}
                   aria-hidden
                 />
-                {t(item.labelKey)}
+                {<BoldMessageText text={t(item.labelKey)} />}
               </MarketingNavLink>
             );
           })}
@@ -79,7 +80,7 @@ export function Navbar() {
             <>
               <ButtonLink href="/dashboard" size="sm">
                 <Layers className="size-4" strokeWidth={1.75} aria-hidden />
-                {t("myWorkshop")}
+                {<BoldMessageText text={t("myWorkshop")} />}
               </ButtonLink>
               <UserMenu
                 user={user}
@@ -90,7 +91,7 @@ export function Navbar() {
           ) : (
             <ButtonLink href={AUTH_ACCOUNT_PATH} size="sm">
               <Layers className="size-4" strokeWidth={1.75} aria-hidden />
-              {t("enterWorkshop")}
+              {<BoldMessageText text={t("enterWorkshop")} />}
             </ButtonLink>
           )}
         </nav>
@@ -142,7 +143,7 @@ export function Navbar() {
                     strokeWidth={1.75}
                     aria-hidden
                   />
-                  {t(item.labelKey)}
+                  {<BoldMessageText text={t(item.labelKey)} />}
                 </MarketingNavLink>
               );
             })}
@@ -155,7 +156,7 @@ export function Navbar() {
                   onClick={() => setOpen(false)}
                 >
                   <Layers className="size-4" strokeWidth={1.75} aria-hidden />
-                  {t("myWorkshop")}
+                  {<BoldMessageText text={t("myWorkshop")} />}
                 </ButtonLink>
                 <div className="flex items-center gap-3 px-1 py-2">
                   <ProfileAvatar
@@ -184,7 +185,7 @@ export function Navbar() {
                 onClick={() => setOpen(false)}
               >
                 <Layers className="size-4" strokeWidth={1.75} aria-hidden />
-                {t("enterWorkshop")}
+                {<BoldMessageText text={t("enterWorkshop")} />}
               </ButtonLink>
             )}
           </div>

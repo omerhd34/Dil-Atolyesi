@@ -15,6 +15,7 @@ import { READING_WORD_SURFACE_HIGHLIGHT_CLASS } from "@/lib/reading/readingSpeak
 import { speakIconButtonClasses } from "@/lib/speakIconButton";
 import { speakText } from "@/lib/speakText";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ReadingWordLookupPopoverProps = {
   tokenId: string;
@@ -134,12 +135,12 @@ export function ReadingWordLookupPopover({
           </p>
         ) : (
           <p className="text-sm text-muted-foreground">
-            {t("wordTranslationMissing")}
+            {<BoldMessageText text={t("wordTranslationMissing")} />}
           </p>
         )}
 
         <p className="border-t border-border pt-2 text-[10px] font-medium tracking-wide text-muted-foreground uppercase">
-          {t("wordDictionaryBrand")}
+          {<BoldMessageText text={t("wordDictionaryBrand")} />}
         </p>
       </PopoverContent>
     </Popover>

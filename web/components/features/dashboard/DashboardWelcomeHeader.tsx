@@ -7,6 +7,7 @@ import { useStreakQuery } from "@/hooks/useStreakQuery";
 import { Skeleton } from "@/components/ui/skeleton";
 import { resolveUserDisplayName } from "@/lib/resolveUserDisplayName";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export function DashboardWelcomeHeader() {
   const t = useTranslations("Dashboard");
@@ -26,7 +27,7 @@ export function DashboardWelcomeHeader() {
             : t("homeWelcomeGuest")}
         </h1>
         <p className="page-subtitle dashboard-text-dim mt-1.5 font-medium">
-          {t("homeWelcomeSubtitle")}
+          {<BoldMessageText text={t("homeWelcomeSubtitle")} />}
         </p>
       </div>
 
@@ -45,7 +46,7 @@ export function DashboardWelcomeHeader() {
             className="size-4 shrink-0 text-orange-600 dark:text-orange-300"
             aria-hidden
           />
-          {t("homeStreakBadge", { count: streakCount })}
+          {<BoldMessageText text={t("homeStreakBadge", { count: streakCount })} />}
         </div>
       ) : null}
     </header>

@@ -5,6 +5,7 @@ import { Volume2 } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { speakIconButtonClasses } from "@/lib/speakIconButton";
 import { speakText } from "@/lib/speakText";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ExerciseListenWordButtonProps = {
   text: string;
@@ -35,7 +36,7 @@ export function ExerciseListenWordButton({
       }}
     >
       <Volume2 className="size-4" aria-hidden />
-      {t("listen")}
+      {<BoldMessageText text={t("listen")} />}
     </Button>
   );
 }

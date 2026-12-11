@@ -23,6 +23,7 @@ import {
   BYPASS_LEARN_WORD_LOCK,
   LEARN_WORD_PERIOD_LIMIT,
 } from "@/lib/vocabularyLimits";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type DashboardWordTimerCardProps = {
   className?: string;
@@ -73,7 +74,7 @@ export function DashboardWordTimerCard({
       >
         <p className="workshop-card__label text-base">
           <Timer className="size-5" aria-hidden />
-          {t("wordTimer")}
+          {<BoldMessageText text={t("wordTimer")} />}
           <DashboardMetricInfoTooltip description={t("wordTimerInfo")} />
         </p>
       </DashboardStatHeader>
@@ -98,7 +99,7 @@ export function DashboardWordTimerCard({
           {dueCount > 0 ? (
             <ButtonLink href="/vocabulary/exam" size="sm">
               <ClipboardCheck className="size-3.5 text-current" aria-hidden />
-              {t("quizCardCta")}
+              {<BoldMessageText text={t("quizCardCta")} />}
             </ButtonLink>
           ) : null}
         </div>
@@ -111,7 +112,7 @@ export function DashboardWordTimerCard({
           }}
         >
           <BookOpen className="size-3.5 text-current" aria-hidden />
-          {t("selectWord")}
+          {<BoldMessageText text={t("selectWord")} />}
         </Button>
       </div>
     </article>

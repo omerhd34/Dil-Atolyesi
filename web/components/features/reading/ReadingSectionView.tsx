@@ -13,6 +13,7 @@ import {
 import { useTranslations } from "next-intl";
 
 export type { ReadingSectionTab } from "@/lib/readingSectionTab";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ReadingSectionViewProps = {
   section: ReadingSection;
@@ -39,7 +40,7 @@ export function ReadingSectionView({ section }: ReadingSectionViewProps) {
         aria-labelledby={readingSectionHeadingId("text")}
       >
         <h2 id={readingSectionHeadingId("text")} className="sr-only">
-          {t("tabText")}
+          {<BoldMessageText text={t("tabText")} />}
         </h2>
         <ReadingTextView section={section} />
       </section>
@@ -53,7 +54,7 @@ export function ReadingSectionView({ section }: ReadingSectionViewProps) {
           id={readingSectionHeadingId("practice")}
           className="section-title mb-2 scroll-mt-24"
         >
-          {t("tabPractice")}
+          {<BoldMessageText text={t("tabPractice")} />}
         </h2>
         <ReadingExercisesView section={section} />
       </section>

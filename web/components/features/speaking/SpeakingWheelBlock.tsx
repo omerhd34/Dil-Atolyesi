@@ -17,6 +17,7 @@ import type {
   SpeakingWheelExercise,
 } from "@/data/speakings/types";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type SpeakingWheelBlockProps = {
   exercise: SpeakingWheelExercise;
@@ -237,10 +238,14 @@ export function SpeakingWheelBlock({
     <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:gap-8">
       <div className="flex shrink-0 flex-col items-start gap-3">
         <p className="text-sm text-brand-600 dark:text-brand-400">
-          {t("wheelProgress", {
-            done: completedIds.size,
-            total: exercise.items.length,
-          })}
+          {
+            <BoldMessageText
+              text={t("wheelProgress", {
+                done: completedIds.size,
+                total: exercise.items.length,
+              })}
+            />
+          }
         </p>
         <Button
           type="button"

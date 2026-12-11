@@ -5,6 +5,8 @@ import { Button } from "@/components/ui/Button";
 import type { RankingPeriodId } from "@/lib/rankings/constants";
 import { RANKING_PERIOD_IDS } from "@/lib/rankings/constants";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+
 
 type RankingsPeriodButtonsProps = {
   value: RankingPeriodId;
@@ -47,7 +49,7 @@ export function RankingsPeriodButtons({
                 : "border-transparent bg-transparent text-muted-foreground hover:bg-(--glass-1)/60 hover:text-foreground",
             )}
           >
-            {t(`periods.${period}`)}
+            {<BoldMessageText text={t(`periods.${period}`)} />}
           </Button>
         );
       })}

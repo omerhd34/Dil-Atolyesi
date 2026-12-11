@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/Badge";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
 import { workshopStickyToolbarRowClassName } from "@/lib/workshopPageLayout";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type VocabularyCategoryHeaderProps = {
   title: string;
@@ -28,11 +29,11 @@ export function VocabularyCategoryHeader({
       <div className={workshopStickyToolbarRowClassName}>
         <ButtonLink href="/vocabulary" variant="outline" size="sm">
           <ArrowLeft className="size-4" aria-hidden />
-          {t("backToVocabulary")}
+          {<BoldMessageText text={t("backToVocabulary")} />}
         </ButtonLink>
 
         <Badge variant="secondary" className="shrink-0">
-          {t("categoryLabel", { index })}
+          {<BoldMessageText text={t("categoryLabel", { index })} />}
         </Badge>
       </div>
 
@@ -44,7 +45,7 @@ export function VocabularyCategoryHeader({
           </p>
         ) : null}
         <p className="page-subtitle mt-0">
-          {t("wordCount", { count: wordCount })}
+          {<BoldMessageText text={t("wordCount", { count: wordCount })} />}
         </p>
       </div>
     </header>

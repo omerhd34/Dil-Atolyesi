@@ -10,6 +10,7 @@ import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
 import { getCefrLevelBadgeClass } from "@/lib/topicAccess";
 import { cn } from "@/lib/utils";
 import { workshopStickyToolbarRowClassName } from "@/lib/workshopPageLayout";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type SpeakingPageHeaderProps = {
   title: string;
@@ -34,12 +35,12 @@ export function SpeakingPageHeader({
       <div className={workshopStickyToolbarRowClassName}>
         <ButtonLink href="/speaking" variant="outline" size="sm">
           <ArrowLeft className="size-4" aria-hidden />
-          {t("backToSpeaking")}
+          {<BoldMessageText text={t("backToSpeaking")} />}
         </ButtonLink>
 
         <div className="flex shrink-0 flex-wrap items-center justify-end gap-2">
           <p className="inline-flex w-fit rounded-md bg-zinc-500/15 px-2 py-1 text-[11px] font-semibold tracking-wide text-zinc-700 uppercase dark:bg-zinc-400/15 dark:text-zinc-300">
-            {t("sectionLabel", { index })}
+            {<BoldMessageText text={t("sectionLabel", { index })} />}
           </p>
           <p
             className={cn(

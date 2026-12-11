@@ -1,6 +1,6 @@
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { LandingReveal } from "@/components/features/landing/LandingReveal";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type LandingSectionIntroProps = {
   headingId: string;

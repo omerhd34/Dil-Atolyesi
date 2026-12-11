@@ -1,11 +1,11 @@
 import type { LucideIcon } from "lucide-react";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { Card, CardContent } from "@/components/ui/Card";
 import {
   landingMotionBodyClass,
   landingMotionCardClass,
 } from "@/lib/landing/landingMotionCard";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type EducationStepCardProps = {
   index: number;

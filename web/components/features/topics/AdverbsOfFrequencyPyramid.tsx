@@ -4,6 +4,7 @@ import { LessonSpeakButton } from "@/components/features/topics/LessonSpeakButto
 import { resolveLessonExampleTr } from "@/lib/grammar/lessonExampleTr";
 import { cn } from "@/lib/utils";
 import { useTranslations } from "next-intl";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type FrequencyRow = {
   speak: string;
@@ -104,15 +105,15 @@ export function AdverbsOfFrequencyPyramid({
 
         <div className="relative mb-5 flex flex-col items-center gap-1 sm:mb-6">
           <span className="font-display text-xs font-semibold tracking-[0.2em] text-brand-500 uppercase dark:text-brand-400">
-            {t("adverbsFrequencyScaleTitle")}
+            {<BoldMessageText text={t("adverbsFrequencyScaleTitle")} />}
           </span>
           <div className="flex items-center gap-2 text-xs text-muted-foreground">
-            <span>{t("adverbsFrequencyMore")}</span>
+            <span>{<BoldMessageText text={t("adverbsFrequencyMore")} />}</span>
             <span
               className="inline-block h-px w-8 bg-linear-to-r from-emerald-500 via-amber-400 to-cyan-500"
               aria-hidden
             />
-            <span>{t("adverbsFrequencyLess")}</span>
+            <span>{<BoldMessageText text={t("adverbsFrequencyLess")} />}</span>
           </div>
         </div>
 

@@ -16,6 +16,7 @@ import type {
   SpeakingAnagramWord,
 } from "@/data/speakings/types";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type WordState = {
   slots: Array<string | null>;
@@ -287,7 +288,7 @@ export function SpeakingAnagramBlock({
         <div className="speaking-card-face rounded-2xl border border-border/50 bg-linear-to-b from-card to-muted/30 p-4">
           <div className="space-y-1 border-b border-border/40 pb-3 text-center">
             <p className="text-xs font-medium uppercase tracking-wide text-brand-500">
-              {t("anagramSpeakTopic")}
+              {<BoldMessageText text={t("anagramSpeakTopic")} />}
             </p>
             <p className="text-base font-medium text-brand-800 dark:text-brand-200">
               {question.speakWhenDone}
@@ -301,7 +302,7 @@ export function SpeakingAnagramBlock({
           <div className="overflow-visible pt-3">
             {speakingDone ? (
               <p className="py-4 text-center text-sm font-medium text-emerald-600 dark:text-emerald-400">
-                {t("anagramSpeakDone")}
+                {<BoldMessageText text={t("anagramSpeakDone")} />}
               </p>
             ) : (
               <SpeakingTimedMicControl
@@ -322,7 +323,7 @@ export function SpeakingAnagramBlock({
             onClick={handleTryAgain}
           >
             <RotateCcw className="size-4" aria-hidden />
-            {t("anagramTryAgain")}
+            {<BoldMessageText text={t("anagramTryAgain")} />}
           </Button>
         </div>
       ) : null}

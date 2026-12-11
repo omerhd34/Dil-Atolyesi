@@ -17,6 +17,7 @@ import { useLevelExamPercent } from "@/hooks/useLevelExamPercent";
 import { getNextLevel } from "@/lib/topicAccess";
 import { EnglishUiHint } from "@/components/ui/EnglishUiHint";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type LevelExamCardProps = {
   topic: DashboardTopic;
@@ -47,7 +48,7 @@ export function LevelExamCard({
             className="gap-1 border-transparent bg-red-500/20 text-red-900 uppercase dark:bg-red-400/20 dark:text-red-200"
           >
             <GraduationCap className="size-3" aria-hidden />
-            {t("examLabel")}
+            {<BoldMessageText text={t("examLabel")} />}
           </Badge>
           {passed ? (
             <Badge
@@ -55,7 +56,7 @@ export function LevelExamCard({
               className="gap-1 border-emerald-500/40 text-emerald-700 dark:text-emerald-300"
             >
               <Check className="size-3" aria-hidden />
-              {t("examPassed")}
+              {<BoldMessageText text={t("examPassed")} />}
             </Badge>
           ) : null}
           {locked ? (
@@ -64,7 +65,7 @@ export function LevelExamCard({
               className="gap-1 border-amber-500/40 text-amber-700 dark:text-amber-300"
             >
               <Lock className="size-3" aria-hidden />
-              {t("locked")}
+              {<BoldMessageText text={t("locked")} />}
             </Badge>
           ) : null}
           <Badge
@@ -72,12 +73,12 @@ export function LevelExamCard({
             aria-label={t("examProgressAria", { progress })}
             className="ml-auto tabular-nums"
           >
-            {t("examProgress", { progress })}
+            {<BoldMessageText text={t("examProgress", { progress })} />}
           </Badge>
         </div>
 
         <div className="space-y-1">
-          <CardTitle>{t("examTitle", { level: topic.level })}</CardTitle>
+          <CardTitle>{<BoldMessageText text={t("examTitle", { level: topic.level })} />}</CardTitle>
           <CardDescription className="not-italic">
             {nextLevel
               ? t("examSubtitle", { nextLevel })
@@ -91,7 +92,7 @@ export function LevelExamCard({
           <EnglishUiHint hint={t("examCtaHint")} wrapperClassName="w-full">
             <Button type="button" size="sm" disabled className="w-full">
               <GraduationCap aria-hidden />
-              {t("examCta")}
+              {<BoldMessageText text={t("examCta")} />}
             </Button>
           </EnglishUiHint>
         ) : passed ? (
@@ -100,7 +101,7 @@ export function LevelExamCard({
             size="sm"
             className="w-full"
           >
-            {t("examRetakeCta")}
+            {<BoldMessageText text={t("examRetakeCta")} />}
           </ButtonLink>
         ) : (
           <EnglishUiHint hint={t("examCtaHint")} wrapperClassName="w-full">
@@ -110,7 +111,7 @@ export function LevelExamCard({
               className="w-full"
             >
               <GraduationCap aria-hidden />
-              {t("examCta")}
+              {<BoldMessageText text={t("examCta")} />}
             </ButtonLink>
           </EnglishUiHint>
         )}

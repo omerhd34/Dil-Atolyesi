@@ -1,7 +1,6 @@
 "use client";
 
 import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { Button } from "@/components/ui/Button";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
@@ -44,6 +43,7 @@ import { useRouter } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
 export type { VerbListFilter } from "@/lib/vocabulary/sortVerbs";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export function VerbsSection() {
   const t = useTranslations("Vocabulary");
@@ -233,8 +233,10 @@ export function VerbsSection() {
           id="verbs-heading"
           className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
         >
-          <span>{t("verbsTitle")}</span>
-          <EnglishTitleMark>{t("verbsTitleEn")}</EnglishTitleMark>
+          <span>{<BoldMessageText text={t("verbsTitle")} />}</span>
+          <EnglishTitleMark>
+            {<BoldMessageText text={t("verbsTitleEn")} />}
+          </EnglishTitleMark>
         </h1>
         <p className="page-subtitle max-w-3xl">
           <BoldMessageText text={t("verbsSubtitle")} />
@@ -296,7 +298,7 @@ export function VerbsSection() {
               )}
               aria-hidden={listFilter !== "irregular"}
             >
-              {t("verbsIrregularHint")}
+              {<BoldMessageText text={t("verbsIrregularHint")} />}
             </p>
             <p
               className={cn(
@@ -305,7 +307,7 @@ export function VerbsSection() {
               )}
               aria-hidden={listFilter === "irregular"}
             >
-              {t("verbsRegularHint")}
+              {<BoldMessageText text={t("verbsRegularHint")} />}
             </p>
           </div>
 

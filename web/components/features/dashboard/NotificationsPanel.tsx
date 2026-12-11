@@ -17,6 +17,7 @@ import type {
 } from "@/lib/notificationsStorage";
 import { WORKSHOP_NOTIFICATIONS_PATH } from "@/lib/workshopSectionRoutes";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type NotificationFilter = "all" | AppNotificationType;
 
@@ -124,10 +125,11 @@ export function NotificationsPanel({
 
   const isCompletelyEmpty = notifications.length === 0;
 
-  function typeLabel(type: AppNotificationType): string {
-    return type === "quiz_ready"
-      ? t("notificationsTypeQuiz")
-      : t("notificationsTypeStudy");
+  function typeLabel(type: AppNotificationType): string | undefined {
+    if (type === "quiz_ready") {
+      return t("notificationsTypeQuiz");
+    }
+    return isPage ? t("notificationsTypeStudy") : undefined;
   }
 
   function renderGroup(label: string, items: AppNotification[]): ReactNode {
@@ -182,7 +184,7 @@ export function NotificationsPanel({
           onClick={markAllRead}
         >
           <CheckCheck className="size-3.5" aria-hidden />
-          {t("notificationsMarkAllRead")}
+          {<BoldMessageText text={t("notificationsMarkAllRead")} />}
         </Button>
       ) : null}
       <div className={cn("flex items-center gap-1.5", !isPage && "ml-auto")}>
@@ -199,7 +201,7 @@ export function NotificationsPanel({
           onClick={dismissAll}
         >
           <Trash2 className="size-3.5" aria-hidden />
-          {t("notificationsDismissAll")}
+          {<BoldMessageText text={t("notificationsDismissAll")} />}
         </Button>
         {headerAction}
       </div>
@@ -280,7 +282,7 @@ export function NotificationsPanel({
             <Bell className="size-5" strokeWidth={1.75} />
           </span>
           <p className="max-w-xs text-sm text-brand-600 dark:text-brand-400">
-            {t("notificationsEmpty")}
+            {<BoldMessageText text={t("notificationsEmpty")} />}
           </p>
         </div>
       ) : (
@@ -304,7 +306,7 @@ export function NotificationsPanel({
             "notification-settings-link flex items-center justify-between gap-2 px-4 py-3 text-sm font-medium text-brand-800 hover:bg-muted/70 dark:text-brand-100 dark:hover:bg-white/5",
           )}
         >
-          {t("notificationsOpenPage")}
+          {<BoldMessageText text={t("notificationsOpenPage")} />}
           <ChevronRight
             className="notification-settings-chevron size-4 opacity-60"
             aria-hidden
@@ -326,7 +328,7 @@ export function NotificationsPanel({
       >
         <span className="inline-flex items-center gap-2">
           <Settings className="size-4 opacity-70" aria-hidden />
-          {t("notificationsSettings")}
+          {<BoldMessageText text={t("notificationsSettings")} />}
         </span>
         <ChevronRight
           className="notification-settings-chevron size-4 opacity-60"
@@ -351,12 +353,18 @@ export function NotificationsPanel({
               id="notifications-heading"
               className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
             >
-              <span>{t("notifications")}</span>
-              <EnglishTitleMark>{t("notificationsEn")}</EnglishTitleMark>
+              <span>{<BoldMessageText text={t("notifications")} />}</span>
+              <EnglishTitleMark>
+                {<BoldMessageText text={t("notificationsEn")} />}
+              </EnglishTitleMark>
             </h1>
             {unreadCount > 0 ? (
               <p className="page-subtitle mt-0">
-                {t("unreadNotifications", { count: unreadCount })}
+                {
+                  <BoldMessageText
+                    text={t("unreadNotifications", { count: unreadCount })}
+                  />
+                }
               </p>
             ) : null}
           </div>

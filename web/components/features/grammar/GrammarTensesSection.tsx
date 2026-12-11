@@ -2,7 +2,6 @@
 
 import { useTranslations } from "next-intl";
 import { useState } from "react";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { TenseHubCard } from "@/components/features/grammar/TenseHubCard";
 import { TenseTimelineExplorer } from "@/components/features/grammar/TenseTimelineExplorer";
@@ -11,6 +10,7 @@ import {
   tensesByGroup,
   type EnglishTenseDefinition,
 } from "@/data/grammar/englishTenses";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export function GrammarTensesSection() {
   const t = useTranslations("GrammarTenses");
@@ -40,7 +40,7 @@ export function GrammarTensesSection() {
           className="space-y-4"
         >
           <h2 id={`tense-group-${group}`} className="section-title">
-            {t(`group.${group}`)}
+            {<BoldMessageText text={t(`group.${group}`)} />}
           </h2>
           <div className="grid grid-cols-1 gap-4 overflow-visible xs:grid-cols-2 lg:grid-cols-4">
             {tensesByGroup(group).map((tense) => (

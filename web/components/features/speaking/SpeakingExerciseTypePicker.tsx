@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { Badge } from "@/components/ui/Badge";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export type SpeakingExercisePart =
   | "wheel"
@@ -75,8 +76,12 @@ export function SpeakingExerciseTypePicker({
   return (
     <div className="w-full space-y-4">
       <div className="space-y-1">
-        <h2 className="section-title">{t("chooseTypeTitle")}</h2>
-        <p className="page-subtitle mt-0">{t("chooseTypeSubtitle")}</p>
+        <h2 className="section-title">
+          {<BoldMessageText text={t("chooseTypeTitle")} />}
+        </h2>
+        <p className="page-subtitle mt-0">
+          {<BoldMessageText text={t("chooseTypeSubtitle")} />}
+        </p>
       </div>
 
       <ul
@@ -118,7 +123,11 @@ export function SpeakingExerciseTypePicker({
                         : "text-brand-500 dark:text-brand-400",
                   )}
                 >
-                  {t("typeProgressBadge", { percent })}
+                  {
+                    <BoldMessageText
+                      text={t("typeProgressBadge", { percent })}
+                    />
+                  }
                 </Badge>
                 <span
                   className={cn(
@@ -136,13 +145,13 @@ export function SpeakingExerciseTypePicker({
                 </span>
                 <span className="space-y-1">
                   <span className="block font-display text-base font-semibold text-brand-950 dark:text-brand-100">
-                    {t(titleKey)}
+                    {<BoldMessageText text={t(titleKey)} />}
                   </span>
                   <span className="block text-sm text-brand-600 dark:text-brand-400">
-                    {t(descKey)}
+                    {<BoldMessageText text={t(descKey)} />}
                   </span>
                   <span className="block text-xs text-brand-500 dark:text-brand-500">
-                    {t("itemCount", { count })}
+                    {<BoldMessageText text={t("itemCount", { count })} />}
                   </span>
                 </span>
               </Button>

@@ -19,6 +19,7 @@ import {
   DashboardProgressCard,
   dashboardItemCardFooterClass,
 } from "@/components/features/dashboard/DashboardProgressCard";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ListeningSectionCardProps = {
   section: ListeningSection;
@@ -47,7 +48,7 @@ export function ListeningSectionCard({
       <DashboardItemCardHeader
         indexBadge={
           <Badge variant="secondary">
-            {tListening("sectionLabel", { index })}
+            {<BoldMessageText text={tListening("sectionLabel", { index })} />}
           </Badge>
         }
         progressLabel={t("vocabularyProgress", { progress: percent })}
@@ -65,7 +66,7 @@ export function ListeningSectionCard({
             >
               <Button type="button" variant="outline" size="sm" disabled>
                 <Headphones className="text-current" aria-hidden />
-                {tListening("openAudio")}
+                {<BoldMessageText text={tListening("openAudio")} />}
               </Button>
             </EnglishUiHint>
             <EnglishUiHint
@@ -74,7 +75,7 @@ export function ListeningSectionCard({
             >
               <Button type="button" variant="outline" size="sm" disabled>
                 <PencilLine className="text-current" aria-hidden />
-                {tListening("openPractice")}
+                {<BoldMessageText text={tListening("openPractice")} />}
               </Button>
             </EnglishUiHint>
           </>
@@ -90,7 +91,7 @@ export function ListeningSectionCard({
                 size="sm"
               >
                 <Headphones className="text-current" aria-hidden />
-                {tListening("openAudio")}
+                {<BoldMessageText text={tListening("openAudio")} />}
               </ButtonLink>
             </EnglishUiHint>
             <EnglishUiHint
@@ -103,7 +104,7 @@ export function ListeningSectionCard({
                 size="sm"
               >
                 <PencilLine className="text-current" aria-hidden />
-                {tListening("openPractice")}
+                {<BoldMessageText text={tListening("openPractice")} />}
               </ButtonLink>
             </EnglishUiHint>
           </>

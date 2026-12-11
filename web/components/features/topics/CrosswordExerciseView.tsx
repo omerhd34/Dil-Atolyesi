@@ -10,7 +10,6 @@ import { ExerciseQuestionHeader } from "@/components/features/exercises/Exercise
 import { ExercisePercentBadge } from "@/components/features/topics/ExercisePercentBadge";
 import { ExerciseResultDialog } from "@/components/features/topics/ExerciseResultDialog";
 import { LessonBoldText } from "@/components/features/topics/LessonBoldText";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { PointsOnceEarnedHint } from "@/components/features/points/PointsOnceEarnedHint";
 import { examPassCopy } from "@/lib/examPassThreshold";
 import type {
@@ -34,6 +33,7 @@ import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
 import { useCorrectAnswerMetricAward } from "@/hooks/useCorrectAnswerMetricAward";
 import { cn } from "@/lib/utils";
 import { trySpendNrg } from "@/store/nrgStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type CrosswordExerciseViewProps = {
   exercises: CrosswordExercise[];
@@ -346,7 +346,11 @@ export function CrosswordExerciseView({
   }
 
   if (!exercise || !solution) {
-    return <p className="page-subtitle mt-0">{t("noExercisesForType")}</p>;
+    return (
+      <p className="page-subtitle mt-0">
+        {<BoldMessageText text={t("noExercisesForType")} />}
+      </p>
+    );
   }
 
   const clues = [...exercise.clues].sort((a, b) => a.number - b.number);
@@ -463,11 +467,17 @@ export function CrosswordExerciseView({
   if (finished) {
     return (
       <div className="workshop-card mx-auto max-w-lg space-y-4 text-center">
-        <h2 className="page-title">{t("crosswordComplete")}</h2>
+        <h2 className="page-title">
+          {<BoldMessageText text={t("crosswordComplete")} />}
+        </h2>
         {pointsEarned != null && pointsEarned > 0 ? (
           <p className="inline-flex items-center justify-center gap-2 text-sm font-medium text-amber-700 dark:text-amber-300">
             <Award className="size-4 shrink-0" aria-hidden />
-            {t("finishedPointsEarned", { count: pointsEarned })}
+            {
+              <BoldMessageText
+                text={t("finishedPointsEarned", { count: pointsEarned })}
+              />
+            }
           </p>
         ) : pointsAlreadyCounted ? (
           <PointsOnceEarnedHint text={t("finishedPointsOnceEarned")} />
@@ -499,10 +509,14 @@ export function CrosswordExerciseView({
       >
         {exercises.length > 1 ? (
           <p className="text-sm text-brand-500 dark:text-brand-400">
-            {t("crosswordProgress", {
-              current: puzzleIndex + 1,
-              total: exercises.length,
-            })}
+            {
+              <BoldMessageText
+                text={t("crosswordProgress", {
+                  current: puzzleIndex + 1,
+                  total: exercises.length,
+                })}
+              />
+            }
           </p>
         ) : null}
         {liveProgressPercent ? (
@@ -702,7 +716,7 @@ export function CrosswordExerciseView({
             }}
           >
             <RotateCcw className="size-4" aria-hidden />
-            {t("restart")}
+            {<BoldMessageText text={t("restart")} />}
           </Button>
           {!checked || !isCorrect ? (
             <ExerciseCheckButton
@@ -711,7 +725,7 @@ export function CrosswordExerciseView({
               onClick={handleCheck}
             >
               <Check className="size-4" aria-hidden />
-              {t("check")}
+              {<BoldMessageText text={t("check")} />}
             </ExerciseCheckButton>
           ) : !resultOpen ? (
             <Button type="button" className="gap-2" onClick={handleContinue}>

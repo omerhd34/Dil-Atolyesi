@@ -9,9 +9,9 @@ import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/game
 import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
 import { InstantMultipleChoiceOptions } from "@/components/features/exercises/InstantMultipleChoiceOptions";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import type { GamePictureWordRound } from "@/data/games/types";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type GamePictureWordSessionProps = {
   rounds: GamePictureWordRound[];
@@ -77,7 +77,7 @@ export function GamePictureWordSession({
       </div>
 
       <p id={selectPromptId} className="sr-only">
-        {t("pictureWordStepPrompt")} {round.wordEn}
+        {<BoldMessageText text={t("pictureWordStepPrompt")} />} {round.wordEn}
       </p>
 
       <InstantMultipleChoiceOptions
@@ -111,7 +111,7 @@ export function GamePictureWordSession({
       ) : null}
       {checked && isCorrect ? (
         <p className="sr-only" role="status" aria-live="polite">
-          {t("mcGameCorrect")}
+          {<BoldMessageText text={t("mcGameCorrect")} />}
         </p>
       ) : null}
 
@@ -132,7 +132,7 @@ export function GamePictureWordSession({
           {!checked ? (
             <ExerciseCheckButton type="submit" disabled={selected === null}>
               <ListChecks className="size-4" aria-hidden />
-              {t("checkAnswer")}
+              {<BoldMessageText text={t("checkAnswer")} />}
             </ExerciseCheckButton>
           ) : null}
         </ExerciseStepNav>

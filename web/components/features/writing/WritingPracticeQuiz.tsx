@@ -28,6 +28,7 @@ import { cn } from "@/lib/utils";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { recordWritingCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
 import { trySpendNrg } from "@/store/nrgStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
 const OPTION_LETTERS = ["A", "B", "C", "D", "E", "F"] as const;
@@ -170,7 +171,11 @@ export function WritingPracticeQuiz({
   }
 
   if (totalGradableItems(block) === 0) {
-    return <p className="page-subtitle mt-0">{t("noExercises")}</p>;
+    return (
+      <p className="page-subtitle mt-0">
+        {<BoldMessageText text={t("noExercises")} />}
+      </p>
+    );
   }
 
   let questionNumber = 0;
@@ -192,7 +197,7 @@ export function WritingPracticeQuiz({
           title={
             <>
               <p className="text-xs font-semibold uppercase tracking-wide text-sky-800 dark:text-sky-300">
-                {t("task1Title")}
+                {<BoldMessageText text={t("task1Title")} />}
               </p>
               <p className="mt-1 text-base font-medium text-brand-800 dark:text-brand-200">
                 {block.categorize.instructionTr ?? block.categorize.instruction}
@@ -263,10 +268,7 @@ export function WritingPracticeQuiz({
                       ),
                     );
                     if (isCorrect) {
-                      void recordWritingCorrectAnswer(
-                        sectionId,
-                        question.id,
-                      );
+                      void recordWritingCorrectAnswer(sectionId, question.id);
                     }
                   }}
                 />
@@ -313,10 +315,7 @@ export function WritingPracticeQuiz({
                       ),
                     );
                     if (isCorrect) {
-                      void recordWritingCorrectAnswer(
-                        sectionId,
-                        question.id,
-                      );
+                      void recordWritingCorrectAnswer(sectionId, question.id);
                     }
                   }}
                 />
@@ -353,10 +352,7 @@ export function WritingPracticeQuiz({
                       prev.map((score, i) => (i === index ? isCorrect : score)),
                     );
                     if (isCorrect) {
-                      void recordWritingCorrectAnswer(
-                        sectionId,
-                        question.id,
-                      );
+                      void recordWritingCorrectAnswer(sectionId, question.id);
                     }
                   }}
                   onReset={() => {
@@ -423,11 +419,15 @@ export function WritingPracticeQuiz({
                   : t("practiceMissedTitle")}
             </DialogTitle>
             <DialogDescription className="text-base text-brand-700 dark:text-brand-300">
-              {t("scoreSummary", { correct, total, percent })}
+              {
+                <BoldMessageText
+                  text={t("scoreSummary", { correct, total, percent })}
+                />
+              }
             </DialogDescription>
             {passed && !modelViewed ? (
               <p className="text-center text-sm text-brand-700 dark:text-brand-300">
-                {t("practiceNeedModel")}
+                {<BoldMessageText text={t("practiceNeedModel")} />}
               </p>
             ) : null}
           </DialogHeader>
@@ -439,7 +439,7 @@ export function WritingPracticeQuiz({
               onClick={handleReset}
             >
               <RotateCcw aria-hidden />
-              {t("resetAnswers")}
+              {<BoldMessageText text={t("resetAnswers")} />}
             </Button>
             {passed && !modelViewed ? (
               <Button
@@ -450,7 +450,7 @@ export function WritingPracticeQuiz({
                   scrollToWritingSection("model");
                 }}
               >
-                {t("openModel")}
+                {<BoldMessageText text={t("openModel")} />}
               </Button>
             ) : (
               <Button
@@ -459,7 +459,7 @@ export function WritingPracticeQuiz({
                 onClick={() => setSummaryOpen(false)}
               >
                 <Check aria-hidden />
-                {t("continue")}
+                {<BoldMessageText text={t("continue")} />}
               </Button>
             )}
           </DialogFooter>
@@ -469,7 +469,7 @@ export function WritingPracticeQuiz({
       {allDone && !summaryOpen ? (
         <Button type="button" variant="outline" onClick={handleReset}>
           <RotateCcw aria-hidden />
-          {t("resetAnswers")}
+          {<BoldMessageText text={t("resetAnswers")} />}
         </Button>
       ) : null}
     </div>

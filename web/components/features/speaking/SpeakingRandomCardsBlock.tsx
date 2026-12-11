@@ -10,6 +10,7 @@ import type {
   SpeakingRandomCardsExercise,
 } from "@/data/speakings/types";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const DEAL_MS = 720;
 const DECK_DRAW_MS = 520;
@@ -153,10 +154,14 @@ export function SpeakingRandomCardsBlock({
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <p className="text-sm text-brand-600 dark:text-brand-400">
-          {t("cardsProgress", {
-            done: completedIds.size,
-            total: exercise.items.length,
-          })}
+          {
+            <BoldMessageText
+              text={t("cardsProgress", {
+                done: completedIds.size,
+                total: exercise.items.length,
+              })}
+            />
+          }
         </p>
         <div className="flex flex-wrap gap-2">
           <Button
@@ -167,7 +172,7 @@ export function SpeakingRandomCardsBlock({
             onClick={handleReshuffleClick}
           >
             <Shuffle className="size-4" aria-hidden />
-            {t("cardsShuffle")}
+            {<BoldMessageText text={t("cardsShuffle")} />}
           </Button>
           <Button
             type="button"
@@ -177,7 +182,7 @@ export function SpeakingRandomCardsBlock({
             onClick={handleUndo}
           >
             <Undo2 className="size-4" aria-hidden />
-            {t("cardsUndo")}
+            {<BoldMessageText text={t("cardsUndo")} />}
           </Button>
         </div>
       </div>
@@ -190,7 +195,8 @@ export function SpeakingRandomCardsBlock({
               aria-hidden
             />
           ) : null}
-          <Button variant="unstyled"
+          <Button
+            variant="unstyled"
             type="button"
             className={cn(
               "group relative h-48 w-36 cursor-pointer rounded-2xl border-0 p-0 outline-none focus-visible:ring-2 focus-visible:ring-sky-500/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:cursor-not-allowed disabled:opacity-45",
@@ -221,10 +227,10 @@ export function SpeakingRandomCardsBlock({
                 {remainingInDeck}
               </span>
               <span className="max-w-28 text-center text-[0.65rem] font-semibold uppercase tracking-wide text-white/85">
-                {t("cardsInDeck")}
+                {<BoldMessageText text={t("cardsInDeck")} />}
               </span>
               <span className="mt-1 rounded-full bg-white/15 px-2 py-0.5 text-[0.6rem] font-medium text-white/90 opacity-0 transition-opacity group-hover:enabled:opacity-100">
-                {t("cardsTapDeck")}
+                {<BoldMessageText text={t("cardsTapDeck")} />}
               </span>
             </div>
           </Button>
@@ -243,7 +249,7 @@ export function SpeakingRandomCardsBlock({
           ) : (
             <div className="workshop-card flex items-center justify-center p-6">
               <p className="text-center text-sm text-brand-500 dark:text-brand-400">
-                {t("cardsDealHint")}
+                {<BoldMessageText text={t("cardsDealHint")} />}
               </p>
             </div>
           )}

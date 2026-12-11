@@ -23,6 +23,7 @@ import { useCorrectAnswerMetricAward } from "@/hooks/useCorrectAnswerMetricAward
 import { multipleChoiceSpeakText } from "@/lib/exerciseSpeakText";
 import { cn } from "@/lib/utils";
 import { trySpendNrg } from "@/store/nrgStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export type ExerciseSessionResult = {
   correct: number;
@@ -162,7 +163,11 @@ export function MultipleChoiceExercises({
   }
 
   if (exercises.length === 0 || !current) {
-    return <p className="page-subtitle mt-0">{t("noExercisesForType")}</p>;
+    return (
+      <p className="page-subtitle mt-0">
+        {<BoldMessageText text={t("noExercisesForType")} />}
+      </p>
+    );
   }
 
   if (!exercise) {
@@ -232,7 +237,14 @@ export function MultipleChoiceExercises({
     >
       <div className="flex items-center justify-between gap-3">
         <p className="text-sm text-brand-500 dark:text-brand-400">
-          {t("progress", { current: index + 1, total: exercises.length })}
+          {
+            <BoldMessageText
+              text={t("progress", {
+                current: index + 1,
+                total: exercises.length,
+              })}
+            />
+          }
         </p>
         {liveProgressPercent ? (
           <ExercisePercentBadge percent={percent} />
@@ -282,7 +294,7 @@ export function MultipleChoiceExercises({
                   }}
                 >
                   <RotateCcw className="size-4" aria-hidden />
-                  {t("restart")}
+                  {<BoldMessageText text={t("restart")} />}
                 </Button>
               ) : null
             }
@@ -293,7 +305,7 @@ export function MultipleChoiceExercises({
                 disabled={current.selected === null}
               >
                 <ListChecks className="size-4" aria-hidden />
-                {t("check")}
+                {<BoldMessageText text={t("check")} />}
               </ExerciseCheckButton>
             ) : null}
           </ExerciseStepNav>

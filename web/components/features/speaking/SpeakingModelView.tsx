@@ -22,6 +22,7 @@ import {
   wordIndexAtChar,
 } from "@/lib/reading/readingSpeakHighlight";
 import { speakDialogue, stopSpeaking } from "@/lib/speakText";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type SpeakingModelViewProps = {
   section: SpeakingSection;
@@ -169,12 +170,12 @@ export function SpeakingModelView({ section }: SpeakingModelViewProps) {
             }}
           >
             <RotateCcw className="size-4" aria-hidden />
-            {t("resetDialogue")}
+            {<BoldMessageText text={t("resetDialogue")} />}
           </Button>
         </div>
         {!modelViewed ? (
           <p className="text-sm text-brand-600 dark:text-brand-400">
-            {t("modelHint")}
+            {<BoldMessageText text={t("modelHint")} />}
           </p>
         ) : null}
       </div>

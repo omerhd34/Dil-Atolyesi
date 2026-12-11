@@ -11,7 +11,7 @@ import {
 
 type NotificationItemProps = {
   item: AppNotification;
-  typeLabel: string;
+  typeLabel?: string;
   timeLabel: string;
   dismissLabel: string;
   layout: "popover" | "page";
@@ -71,16 +71,18 @@ export function NotificationItem({
             {item.title}
           </span>
           <span className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-brand-600 dark:text-brand-400">
-            <span
-              className={cn(
-                "inline-flex items-center rounded-full px-2 py-0.5 font-medium",
-                isQuiz
-                  ? "bg-emerald-500/12 text-emerald-800 dark:text-emerald-200"
-                  : "bg-amber-500/12 text-amber-800 dark:text-amber-200",
-              )}
-            >
-              {typeLabel}
-            </span>
+            {typeLabel ? (
+              <span
+                className={cn(
+                  "inline-flex items-center rounded-full px-2 py-0.5 font-medium",
+                  isQuiz
+                    ? "bg-emerald-500/12 text-emerald-800 dark:text-emerald-200"
+                    : "bg-amber-500/12 text-amber-800 dark:text-amber-200",
+                )}
+              >
+                {typeLabel}
+              </span>
+            ) : null}
             <span className="whitespace-nowrap tabular-nums">{timeLabel}</span>
           </span>
         </span>

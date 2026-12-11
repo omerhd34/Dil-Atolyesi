@@ -18,6 +18,7 @@ import {
   DashboardProgressCard,
   dashboardItemCardFooterClass,
 } from "@/components/features/dashboard/DashboardProgressCard";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type VocabularyCategoryCardProps = {
   category: VocabularyCategory;
@@ -45,7 +46,7 @@ export function VocabularyCategoryCard({
       <DashboardItemCardHeader
         indexBadge={
           <Badge variant="secondary">
-            {t("vocabularyCategoryLabel", { index })}
+            {<BoldMessageText text={t("vocabularyCategoryLabel", { index })} />}
           </Badge>
         }
         progressLabel={t("vocabularyProgress", { progress: percent })}
@@ -63,7 +64,7 @@ export function VocabularyCategoryCard({
             >
               <Button type="button" variant="outline" size="sm" disabled>
                 <BookOpen className="text-current" aria-hidden />
-                {t("vocabularyOpenCategory")}
+                {<BoldMessageText text={t("vocabularyOpenCategory")} />}
               </Button>
             </EnglishUiHint>
             <EnglishUiHint
@@ -72,7 +73,7 @@ export function VocabularyCategoryCard({
             >
               <Button type="button" variant="outline" size="sm" disabled>
                 <PencilLine className="text-current" aria-hidden />
-                {t("vocabularyOpenExercises")}
+                {<BoldMessageText text={t("vocabularyOpenExercises")} />}
               </Button>
             </EnglishUiHint>
           </>
@@ -88,7 +89,7 @@ export function VocabularyCategoryCard({
                 size="sm"
               >
                 <BookOpen className="text-current" aria-hidden />
-                {t("vocabularyOpenCategory")}
+                {<BoldMessageText text={t("vocabularyOpenCategory")} />}
               </ButtonLink>
             </EnglishUiHint>
             <EnglishUiHint
@@ -101,7 +102,7 @@ export function VocabularyCategoryCard({
                 size="sm"
               >
                 <PencilLine className="text-current" aria-hidden />
-                {t("vocabularyOpenExercises")}
+                {<BoldMessageText text={t("vocabularyOpenExercises")} />}
               </ButtonLink>
             </EnglishUiHint>
           </>

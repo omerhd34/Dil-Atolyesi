@@ -7,6 +7,7 @@ import { toast } from "@/components/ui/toast";
 import { useSpeakingTimedRecorder } from "@/hooks/useSpeakingTimedRecorder";
 import { formatDurationMmSs } from "@/lib/formatDuration";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type SpeakingTimedMicControlProps = {
   sessionKey: string;
@@ -81,10 +82,14 @@ export function SpeakingTimedMicControl({
         </Button>
         <div className="min-w-0 space-y-1 overflow-hidden">
           <p className="truncate font-mono text-sm font-semibold tabular-nums text-brand-900 dark:text-brand-100">
-            {t("wheelSpeakTimer", {
-              elapsed: elapsedLabel,
-              required: requiredLabel,
-            })}
+            {
+              <BoldMessageText
+                text={t("wheelSpeakTimer", {
+                  elapsed: elapsedLabel,
+                  required: requiredLabel,
+                })}
+              />
+            }
           </p>
           <div
             className="box-border h-1.5 w-full max-w-full overflow-hidden rounded-full bg-brand-950/10 dark:bg-white/10"

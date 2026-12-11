@@ -15,6 +15,7 @@ import { Button } from "@/components/ui/Button";
 import { NotificationsPanel } from "@/components/features/dashboard/NotificationsPanel";
 import { useAppNotifications } from "@/hooks/useAppNotifications";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const NOTIFICATIONS_POPOVER_WIDTH = 352;
 const VIEWPORT_MARGIN = 16;
@@ -166,7 +167,11 @@ export function NotificationsMenu({
               {unreadCount > 99 ? "99+" : unreadCount}
             </span>
             <span className="sr-only">
-              {t("unreadNotifications", { count: unreadCount })}
+              {
+                <BoldMessageText
+                  text={t("unreadNotifications", { count: unreadCount })}
+                />
+              }
             </span>
           </>
         ) : null}

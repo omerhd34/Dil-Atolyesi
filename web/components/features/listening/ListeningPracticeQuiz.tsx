@@ -35,6 +35,8 @@ import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { cn } from "@/lib/utils";
 import { recordListeningCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
 import { trySpendNrg } from "@/store/nrgStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+
 
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
 const OPTION_LETTERS = ["A", "B", "C", "D", "E", "F"] as const;
@@ -207,14 +209,14 @@ export function ListeningPracticeQuiz({
   }
 
   if (totalGradableItems(block) === 0) {
-    return <p className="page-subtitle mt-0">{t("noExercises")}</p>;
+    return <p className="page-subtitle mt-0">{<BoldMessageText text={t("noExercises")} />}</p>;
   }
 
   let questionNumber = 0;
 
   return (
     <div className="space-y-6">
-      <p className="page-subtitle mt-0">{t("practiceIntro")}</p>
+      <p className="page-subtitle mt-0">{<BoldMessageText text={t("practiceIntro")} />}</p>
 
       <div className="workshop-card space-y-8 p-4 sm:p-6">
         {listenChoice.length > 0 ? (
@@ -378,11 +380,11 @@ export function ListeningPracticeQuiz({
                   : t("practiceMissedTitle")}
             </DialogTitle>
             <DialogDescription className="text-base text-brand-700 dark:text-brand-300">
-              {t("scoreSummary", { correct, total, percent })}
+              {<BoldMessageText text={t("scoreSummary", { correct, total, percent })} />}
             </DialogDescription>
             {passed && !listened ? (
               <p className="text-center text-sm text-brand-700 dark:text-brand-300">
-                {t("practiceNeedListen")}
+                {<BoldMessageText text={t("practiceNeedListen")} />}
               </p>
             ) : null}
           </DialogHeader>
@@ -394,7 +396,7 @@ export function ListeningPracticeQuiz({
               onClick={handleReset}
             >
               <RotateCcw aria-hidden />
-              {t("resetAnswers")}
+              {<BoldMessageText text={t("resetAnswers")} />}
             </Button>
             {passed && !listened ? (
               <Button
@@ -406,7 +408,7 @@ export function ListeningPracticeQuiz({
                 }}
               >
                 <Volume2 aria-hidden />
-                {t("listenAll")}
+                {<BoldMessageText text={t("listenAll")} />}
               </Button>
             ) : (
               <Button
@@ -415,7 +417,7 @@ export function ListeningPracticeQuiz({
                 onClick={() => setSummaryOpen(false)}
               >
                 <Check aria-hidden />
-                {t("continue")}
+                {<BoldMessageText text={t("continue")} />}
               </Button>
             )}
           </DialogFooter>
@@ -425,7 +427,7 @@ export function ListeningPracticeQuiz({
       {allDone && !summaryOpen ? (
         <Button type="button" variant="outline" onClick={handleReset}>
           <RotateCcw aria-hidden />
-          {t("resetAnswers")}
+          {<BoldMessageText text={t("resetAnswers")} />}
         </Button>
       ) : null}
     </div>

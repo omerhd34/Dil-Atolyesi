@@ -7,7 +7,6 @@ import { AchievementIcon } from "@/components/features/achievements/AchievementI
 import { AchievementMilestoneRewards } from "@/components/features/achievements/AchievementMilestoneRewards";
 import { AchievementProgressBar } from "@/components/features/achievements/AchievementProgressBar";
 import { TenseAchievementActionButton } from "@/components/features/achievements/TenseAchievementActionButton";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { Button } from "@/components/ui/Button";
 import {
   Dialog,
@@ -27,6 +26,7 @@ import { formatAchievementMilestoneAria } from "@/lib/achievements/milestoneAria
 import { canUseTenseAchievementAction } from "@/lib/achievements/tenseAchievementAccess";
 import { tenseAchievementAction } from "@/lib/achievements/tenseAchievementActions";
 import type { AchievementItemPayload } from "@/lib/achievements/types";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type AchievementDetailDialogProps = {
   item: AchievementItemPayload | null;
@@ -153,7 +153,7 @@ export function AchievementDetailDialog({
           )
         ) : (
           <p className="text-center text-sm font-medium text-emerald-700 dark:text-emerald-300">
-            {t("completedBadge")}
+            {<BoldMessageText text={t("completedBadge")} />}
           </p>
         )}
 
@@ -175,7 +175,7 @@ export function AchievementDetailDialog({
             onClick={() => onOpenChange(false)}
           >
             <X className="size-4" strokeWidth={2} aria-hidden />
-            {t("dialogClose")}
+            {<BoldMessageText text={t("dialogClose")} />}
           </Button>
         </DialogFooter>
       </DialogContent>

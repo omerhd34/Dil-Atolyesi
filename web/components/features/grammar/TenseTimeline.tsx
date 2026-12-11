@@ -2,6 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const TIMELINE_TICKS = [8, 22, 36, 50, 64, 78, 92] as const;
 const NOW_PERCENT = 50;
@@ -39,7 +40,9 @@ export function TenseTimeline({
     <div className={cn("space-y-5", className)}>
       <div className="relative pt-0.5">
         <div className="grid grid-cols-3 gap-2 text-xs sm:text-sm">
-          <span className="font-medium text-muted-foreground">{t("past")}</span>
+          <span className="font-medium text-muted-foreground">
+            {<BoldMessageText text={t("past")} />}
+          </span>
           <span
             className={cn(
               "text-center text-[0.65rem] font-bold tracking-[0.2em] uppercase sm:text-xs",
@@ -48,10 +51,10 @@ export function TenseTimeline({
                 : "text-muted-foreground",
             )}
           >
-            {t("now")}
+            {<BoldMessageText text={t("now")} />}
           </span>
           <span className="text-end font-medium text-muted-foreground">
-            {t("future")}
+            {<BoldMessageText text={t("future")} />}
           </span>
         </div>
 

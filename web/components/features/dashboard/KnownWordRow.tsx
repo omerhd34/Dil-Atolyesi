@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/Button";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { useVocabularyLearnLimitReached } from "@/components/features/vocabulary/VocabularyLearnQuotaBanner";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type KnownWordRowProps = {
   word: KnownVocabularyWord;
@@ -54,7 +55,7 @@ export function KnownWordRow({ word, compact = false }: KnownWordRowProps) {
           </h3>
           <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500/15 px-2 py-0.5 text-[11px] font-semibold tracking-wide text-emerald-800 uppercase dark:text-emerald-200">
             <Check className="size-3" aria-hidden />
-            {t("knownWordsBadge")}
+            {<BoldMessageText text={t("knownWordsBadge")} />}
           </span>
         </div>
         <p className="mt-0.5 text-sm text-brand-600 dark:text-brand-400">
@@ -81,14 +82,14 @@ export function KnownWordRow({ word, compact = false }: KnownWordRowProps) {
           }}
         >
           <BookOpen className="size-3.5" aria-hidden />
-          {t("knownWordsRelearn")}
+          {<BoldMessageText text={t("knownWordsRelearn")} />}
         </Button>
         <ButtonLink
           href={`/vocabulary/${word.categoryId}`}
           size="sm"
           variant="outline"
         >
-          {t("knownWordsOpenCategory")}
+          {<BoldMessageText text={t("knownWordsOpenCategory")} />}
         </ButtonLink>
       </div>
     </article>

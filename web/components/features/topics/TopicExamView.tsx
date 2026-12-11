@@ -50,6 +50,7 @@ import {
   quizPartSessionStarted,
   resolveQuizSessionOrderIds,
 } from "@/lib/topicQuizOrder";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type TopicExamViewProps = {
   topicId: string;
@@ -603,7 +604,11 @@ export function TopicExamView({
     fillBlanks.length === 0 &&
     crosswords.length === 0
   ) {
-    return <p className="page-subtitle mt-0">{t("noExamQuestions")}</p>;
+    return (
+      <p className="page-subtitle mt-0">
+        {<BoldMessageText text={t("noExamQuestions")} />}
+      </p>
+    );
   }
 
   function handleComplete(
@@ -679,13 +684,21 @@ export function TopicExamView({
         {allPassed ? (
           <Alert className="border-emerald-500/40 bg-emerald-500/10">
             <CheckCircle2 className="text-emerald-600 dark:text-emerald-400" />
-            <AlertTitle>{t("topicExamPassedTitle")}</AlertTitle>
+            <AlertTitle>
+              {<BoldMessageText text={t("topicExamPassedTitle")} />}
+            </AlertTitle>
             <AlertDescription className="space-y-2">
-              <p>{t("topicExamPassedBody")}</p>
+              <p>{<BoldMessageText text={t("topicExamPassedBody")} />}</p>
               {examPointsEarned != null && examPointsEarned > 0 ? (
                 <p className="inline-flex items-center gap-2 text-sm font-medium text-amber-800 dark:text-amber-200">
                   <Award className="size-4 shrink-0" aria-hidden />
-                  {t("finishedPointsEarned", { count: examPointsEarned })}
+                  {
+                    <BoldMessageText
+                      text={t("finishedPointsEarned", {
+                        count: examPointsEarned,
+                      })}
+                    />
+                  }
                 </p>
               ) : examPointsAlreadyCounted ? (
                 <PointsOnceEarnedHint
@@ -782,18 +795,24 @@ export function TopicExamView({
         <span className="mx-auto inline-flex size-12 items-center justify-center rounded-full bg-sky-500/15 text-sky-700 dark:bg-sky-400/15 dark:text-sky-300">
           <Play className="size-5" aria-hidden />
         </span>
-        <h2 className="section-title">{t("quizStartTitle")}</h2>
+        <h2 className="section-title">
+          {<BoldMessageText text={t("quizStartTitle")} />}
+        </h2>
         <p className="page-subtitle mt-0">
           <LessonBoldText
             text={quizIntro ?? t("quizSingleIntro", examPassCopy)}
           />
         </p>
         <p className="text-sm font-medium text-muted-foreground">
-          {t("questionCount", { count: quizQuestionTotal })}
+          {
+            <BoldMessageText
+              text={t("questionCount", { count: quizQuestionTotal })}
+            />
+          }
         </p>
         {allPassed && !sessionInProgress ? (
           <p className="text-sm text-emerald-700 dark:text-emerald-300">
-            {t("typeCompletedDesc")}
+            {<BoldMessageText text={t("typeCompletedDesc")} />}
           </p>
         ) : null}
         <div className="flex flex-wrap items-center justify-center gap-2">
@@ -833,7 +852,7 @@ export function TopicExamView({
               }}
             >
               <RotateCcw className="size-4" aria-hidden />
-              {t("restart")}
+              {<BoldMessageText text={t("restart")} />}
             </Button>
           ) : null}
         </div>
@@ -854,7 +873,7 @@ export function TopicExamView({
           }}
         >
           <ArrowLeft className="size-4" aria-hidden />
-          {t("quizBackToParts")}
+          {<BoldMessageText text={t("quizBackToParts")} />}
         </Button>
       ) : (
         <p className="page-subtitle mt-0">
@@ -866,9 +885,11 @@ export function TopicExamView({
 
       {partOutcome === "failed" ? (
         <Alert className="border-amber-500/40 bg-amber-500/10">
-          <AlertTitle>{t("topicExamFailedTitle")}</AlertTitle>
+          <AlertTitle>
+            {<BoldMessageText text={t("topicExamFailedTitle")} />}
+          </AlertTitle>
           <AlertDescription>
-            {t("topicExamFailedBody", examPassCopy)}
+            {<BoldMessageText text={t("topicExamFailedBody", examPassCopy)} />}
           </AlertDescription>
         </Alert>
       ) : null}
@@ -891,7 +912,13 @@ export function TopicExamView({
             examPointsEarned > 0 ? (
               <p className="inline-flex items-center gap-2 text-sm font-medium text-amber-800 dark:text-amber-200">
                 <Award className="size-4 shrink-0" aria-hidden />
-                {t("finishedPointsEarned", { count: examPointsEarned })}
+                {
+                  <BoldMessageText
+                    text={t("finishedPointsEarned", {
+                      count: examPointsEarned,
+                    })}
+                  />
+                }
               </p>
             ) : allPassed &&
               isLevelExamTopicId(topicId) &&
@@ -905,7 +932,7 @@ export function TopicExamView({
       {partOutcome === "passed" ? (
         showPicker ? null : (
           <ButtonLink href="/grammar" size="sm">
-            {t("examBackToTopics")}
+            {<BoldMessageText text={t("examBackToTopics")} />}
           </ButtonLink>
         )
       ) : activePart === "listening" ? (

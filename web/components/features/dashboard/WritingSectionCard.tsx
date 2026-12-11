@@ -20,6 +20,7 @@ import {
   DashboardProgressCard,
   dashboardItemCardFooterClass,
 } from "@/components/features/dashboard/DashboardProgressCard";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type WritingSectionCardProps = {
   section: WritingSection;
@@ -46,7 +47,7 @@ export function WritingSectionCard({
       <DashboardItemCardHeader
         indexBadge={
           <Badge variant="secondary">
-            {tWriting("sectionLabel", { index })}
+            {<BoldMessageText text={tWriting("sectionLabel", { index })} />}
           </Badge>
         }
         progressLabel={t("vocabularyProgress", { progress: percent })}
@@ -67,7 +68,7 @@ export function WritingSectionCard({
             >
               <Button type="button" variant="outline" size="sm" disabled>
                 <MessageSquare className="text-current" aria-hidden />
-                {tWriting("openModel")}
+                {<BoldMessageText text={tWriting("openModel")} />}
               </Button>
             </EnglishUiHint>
             <EnglishUiHint
@@ -76,7 +77,7 @@ export function WritingSectionCard({
             >
               <Button type="button" variant="outline" size="sm" disabled>
                 <PencilLine className="text-current" aria-hidden />
-                {tWriting("openPractice")}
+                {<BoldMessageText text={tWriting("openPractice")} />}
               </Button>
             </EnglishUiHint>
           </>
@@ -92,7 +93,7 @@ export function WritingSectionCard({
                 size="sm"
               >
                 <MessageSquare className="text-current" aria-hidden />
-                {tWriting("openModel")}
+                {<BoldMessageText text={tWriting("openModel")} />}
               </ButtonLink>
             </EnglishUiHint>
             <EnglishUiHint
@@ -105,7 +106,7 @@ export function WritingSectionCard({
                 size="sm"
               >
                 <PencilLine className="text-current" aria-hidden />
-                {tWriting("openPractice")}
+                {<BoldMessageText text={tWriting("openPractice")} />}
               </ButtonLink>
             </EnglishUiHint>
           </>

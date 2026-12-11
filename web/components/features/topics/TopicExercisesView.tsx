@@ -78,6 +78,7 @@ import {
 import { toTopicQuizExercises } from "@/lib/topicExam";
 import { shuffleSeeded } from "@/lib/seededRandom";
 import { getNextLevel } from "@/lib/topicAccess";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import {
   isVerbFormMatchingExercise,
   verbFormMatchingForListeningUi,
@@ -987,13 +988,17 @@ export function TopicExercisesView({
     if (levelExamCrosswords === null || levelExamFillBlanks === null) {
       return (
         <p className="page-subtitle mt-0">
-          {t("levelExamIntro", examPassCopy)}
+          {<BoldMessageText text={t("levelExamIntro", examPassCopy)} />}
         </p>
       );
     }
 
     if (levelExamCrosswords.length === 0 || levelExamFillBlanks.length === 0) {
-      return <p className="page-subtitle mt-0">{t("noExamQuestions")}</p>;
+      return (
+        <p className="page-subtitle mt-0">
+          {<BoldMessageText text={t("noExamQuestions")} />}
+        </p>
+      );
     }
 
     if (levelExamPassed) {
@@ -1002,7 +1007,9 @@ export function TopicExercisesView({
           className="workshop-card mx-auto max-w-lg space-y-3 border-emerald-500/40 bg-emerald-500/10 text-center"
           role="status"
         >
-          <h2 className="section-title">{t("examPassedTitle")}</h2>
+          <h2 className="section-title">
+            {<BoldMessageText text={t("examPassedTitle")} />}
+          </h2>
           <p className="page-subtitle mt-0">
             {nextLevel
               ? t("examPassedBody", { nextLevel })
@@ -1010,13 +1017,19 @@ export function TopicExercisesView({
           </p>
           {levelExamPointsEarned != null && levelExamPointsEarned > 0 ? (
             <p className="inline-flex items-center justify-center gap-2 text-sm font-medium text-amber-800 dark:text-amber-200">
-              {t("finishedPointsEarned", { count: levelExamPointsEarned })}
+              {
+                <BoldMessageText
+                  text={t("finishedPointsEarned", {
+                    count: levelExamPointsEarned,
+                  })}
+                />
+              }
             </p>
           ) : levelExamPointsAlreadyCounted ? (
             <PointsOnceEarnedHint text={t("finishedExamPointsOnceEarned")} />
           ) : null}
           <ButtonLink href="/grammar" size="sm">
-            {t("examBackToTopics")}
+            {<BoldMessageText text={t("examBackToTopics")} />}
           </ButtonLink>
         </div>
       );
@@ -1026,7 +1039,7 @@ export function TopicExercisesView({
       return (
         <div className="space-y-4">
           <p className="page-subtitle mt-0">
-            {t("levelExamIntro", examPassCopy)}
+            {<BoldMessageText text={t("levelExamIntro", examPassCopy)} />}
           </p>
           <ExerciseTypePicker
             counts={levelExamCounts}
@@ -1064,7 +1077,7 @@ export function TopicExercisesView({
           onClick={backToLevelExamPicker}
         >
           <ArrowLeft className="size-4" aria-hidden />
-          {t("backToTypes")}
+          {<BoldMessageText text={t("backToTypes")} />}
         </Button>
 
         {levelPartOutcome === "failed" ? (
@@ -1072,14 +1085,20 @@ export function TopicExercisesView({
             className="workshop-card space-y-3 border-amber-500/40 bg-amber-500/10 text-center"
             role="status"
           >
-            <h2 className="section-title">{t("levelExamPartFailedTitle")}</h2>
+            <h2 className="section-title">
+              {<BoldMessageText text={t("levelExamPartFailedTitle")} />}
+            </h2>
             <p className="page-subtitle mt-0">
-              {t("levelExamPartFailedBody", examPassCopy)}
+              {
+                <BoldMessageText
+                  text={t("levelExamPartFailedBody", examPassCopy)}
+                />
+              }
             </p>
             <div className="flex flex-wrap justify-center gap-2">
               <Button type="button" size="sm" onClick={retryCurrentLevelPart}>
                 <RotateCcw className="size-4" aria-hidden />
-                {t("retry")}
+                {<BoldMessageText text={t("retry")} />}
               </Button>
               <Button
                 type="button"
@@ -1087,7 +1106,7 @@ export function TopicExercisesView({
                 variant="outline"
                 onClick={backToLevelExamPicker}
               >
-                {t("backToTypes")}
+                {<BoldMessageText text={t("backToTypes")} />}
               </Button>
             </div>
           </div>
@@ -1098,12 +1117,18 @@ export function TopicExercisesView({
             className="workshop-card space-y-3 border-emerald-500/40 bg-emerald-500/10 text-center"
             role="status"
           >
-            <h2 className="section-title">{t("levelExamPartPassedTitle")}</h2>
+            <h2 className="section-title">
+              {<BoldMessageText text={t("levelExamPartPassedTitle")} />}
+            </h2>
             <p className="page-subtitle mt-0">
-              {t("levelExamPartPassedBody", examPassCopy)}
+              {
+                <BoldMessageText
+                  text={t("levelExamPartPassedBody", examPassCopy)}
+                />
+              }
             </p>
             <Button type="button" size="sm" onClick={backToLevelExamPicker}>
-              {t("backToTypes")}
+              {<BoldMessageText text={t("backToTypes")} />}
             </Button>
           </div>
         ) : null}
@@ -1152,7 +1177,11 @@ export function TopicExercisesView({
   }
 
   if (exercises.length === 0) {
-    return <p className="page-subtitle mt-0">{t("noExercises")}</p>;
+    return (
+      <p className="page-subtitle mt-0">
+        {<BoldMessageText text={t("noExercises")} />}
+      </p>
+    );
   }
 
   if (!isExam && selectionKey && !sessionReady) {
@@ -1194,7 +1223,7 @@ export function TopicExercisesView({
           onClick={backToExerciseTypePicker}
         >
           <ArrowLeft className="size-4" aria-hidden />
-          {t("backToTypes")}
+          {<BoldMessageText text={t("backToTypes")} />}
         </Button>
 
         {selectedType === "mixed" && mixedPracticeExercises.length > 0 ? (
@@ -1300,7 +1329,7 @@ export function TopicExercisesView({
         onClick={() => setSelectedType(null)}
       >
         <ArrowLeft className="size-4" aria-hidden />
-        {t("backToTypes")}
+        {<BoldMessageText text={t("backToTypes")} />}
       </Button>
 
       {selectedType === "multiple_choice" ? (

@@ -8,6 +8,7 @@ import { ChevronDown } from "lucide-react";
 import type { KnownVocabularyWord } from "@/store/api";
 import { KnownWordRow } from "@/components/features/dashboard/KnownWordRow";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type KnownWordsByCategoryProps = {
   words: KnownVocabularyWord[];
@@ -51,7 +52,8 @@ export function KnownWordsByCategory({ words }: KnownWordsByCategoryProps) {
         return (
           <li key={group.categoryId}>
             <div className="overflow-hidden rounded-2xl border border-brand-200/80 dark:border-brand-800/70">
-              <Button variant="unstyled"
+              <Button
+                variant="unstyled"
                 type="button"
                 aria-expanded={isOpen}
                 onClick={() => {
@@ -70,9 +72,13 @@ export function KnownWordsByCategory({ words }: KnownWordsByCategoryProps) {
                     {group.categoryTitle}
                   </span>
                   <span className="mt-0.5 block text-xs text-brand-500 dark:text-brand-400">
-                    {t("knownWordsCategoryCount", {
-                      count: group.words.length,
-                    })}
+                    {
+                      <BoldMessageText
+                        text={t("knownWordsCategoryCount", {
+                          count: group.words.length,
+                        })}
+                      />
+                    }
                   </span>
                 </span>
                 <ChevronDown

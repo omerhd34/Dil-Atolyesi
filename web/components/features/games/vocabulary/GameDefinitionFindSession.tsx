@@ -10,7 +10,6 @@ import {
 } from "react";
 import { CircleHelp, Lightbulb, ListChecks } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
@@ -31,6 +30,7 @@ import {
   starterRevealedIndices,
 } from "@/lib/games/definitionFind";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type GameDefinitionFindSessionProps = {
   rounds: GameDefinitionFindRound[];
@@ -310,7 +310,7 @@ export function GameDefinitionFindSession({
           onClick={handleCheck}
         >
           <ListChecks className="size-4 shrink-0" aria-hidden />
-          {t("checkAnswer")}
+          {<BoldMessageText text={t("checkAnswer")} />}
         </ExerciseCheckButton>
 
         <Button
@@ -321,7 +321,7 @@ export function GameDefinitionFindSession({
           onClick={revealNextLetter}
         >
           <Lightbulb className="size-4 shrink-0" aria-hidden />
-          {t("definitionFindRevealLetter")}
+          {<BoldMessageText text={t("definitionFindRevealLetter")} />}
         </Button>
 
         <Button
@@ -332,7 +332,7 @@ export function GameDefinitionFindSession({
           onClick={handleGiveUp}
         >
           <CircleHelp className="size-4 shrink-0" aria-hidden />
-          {t("definitionFindGiveUp")}
+          {<BoldMessageText text={t("definitionFindGiveUp")} />}
         </Button>
       </div>
 
@@ -361,7 +361,7 @@ export function GameDefinitionFindSession({
 
       {usedHint && !finished ? (
         <p className="text-center text-xs text-muted-foreground">
-          {t("definitionFindHintUsed")}
+          {<BoldMessageText text={t("definitionFindHintUsed")} />}
         </p>
       ) : null}
 

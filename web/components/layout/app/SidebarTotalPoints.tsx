@@ -28,7 +28,7 @@ export function SidebarTotalPoints() {
   }
 
   const total = data?.total ?? 0;
-  const title = t("workshopTotalPointsTitle");
+  const title = t("myPointsTotalCardHint");
   const hint = t("myPointsTotalCardHint");
   const tooltip = isLoading && !data ? title : `${title}: ${total}`;
 

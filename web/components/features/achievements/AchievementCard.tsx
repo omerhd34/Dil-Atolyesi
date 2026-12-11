@@ -8,7 +8,6 @@ import { AchievementIcon } from "@/components/features/achievements/AchievementI
 import { AchievementMilestoneRewards } from "@/components/features/achievements/AchievementMilestoneRewards";
 import { AchievementProgressBar } from "@/components/features/achievements/AchievementProgressBar";
 import { TenseAchievementActionButton } from "@/components/features/achievements/TenseAchievementActionButton";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { CATEGORY_CARD_ACCENT } from "@/components/features/achievements/achievementCategoryStyles";
 import { Button } from "@/components/ui/Button";
 import { formatAchievementMilestoneAria } from "@/lib/achievements/milestoneAria";
@@ -22,6 +21,7 @@ import { LOGIN_STREAK_ACHIEVEMENT_ID } from "@/lib/achievements/streakAchievemen
 import type { AchievementItemPayload } from "@/lib/achievements/types";
 import { useTopicItemAccessVersion } from "@/hooks/useTopicItemAccessVersion";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type AchievementCardProps = {
   item: AchievementItemPayload;
@@ -158,7 +158,7 @@ export function AchievementCard({ item, onOpen }: AchievementCardProps) {
           {!item.milestones?.length ? (
             <span className="inline-flex w-fit items-center gap-1 rounded-full border border-amber-500/35 bg-amber-500/12 px-2.5 py-1 text-xs font-semibold text-amber-900 dark:text-amber-100">
               <Sparkles className="size-3.5" aria-hidden />
-              {t("rewardXp", { xp: item.rewardXp })}
+              {<BoldMessageText text={t("rewardXp", { xp: item.rewardXp })} />}
             </span>
           ) : null}
           {tenseAction ? (

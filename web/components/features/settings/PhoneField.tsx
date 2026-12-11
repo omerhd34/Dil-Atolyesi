@@ -24,6 +24,7 @@ import {
   PHONE_REGION_ORDER,
   type PhoneCountryCode,
 } from "@/lib/phoneCountryCodes";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type PhoneFieldProps = {
   countryIso: string;
@@ -213,13 +214,17 @@ export function PhoneField({
             <div className="max-h-64 overflow-y-auto p-1.5">
               {groupedCountries.length === 0 ? (
                 <p className="px-2.5 py-3 text-xs text-brand-600 dark:text-brand-400">
-                  {t("profilePhoneCountryEmpty")}
+                  {<BoldMessageText text={t("profilePhoneCountryEmpty")} />}
                 </p>
               ) : (
                 groupedCountries.map((group) => (
                   <div key={group.region} className="mb-1.5 last:mb-0">
                     <p className="px-2.5 py-1 text-[0.7rem] font-semibold tracking-wide text-brand-500 uppercase dark:text-brand-400">
-                      {t(`phoneRegion.${group.region}`)}
+                      {
+                        <BoldMessageText
+                          text={t(`phoneRegion.${group.region}`)}
+                        />
+                      }
                     </p>
                     <ul className="space-y-0.5">
                       {group.countries.map((country) => {
@@ -246,7 +251,7 @@ export function PhoneField({
                                 {country.dialCode}
                               </span>
                               <span className="min-w-0 flex-1 truncate">
-                                {t(country.labelKey)}
+                                {<BoldMessageText text={t(country.labelKey)} />}
                               </span>
                               {isSelected ? (
                                 <Check
@@ -275,7 +280,7 @@ export function PhoneField({
         htmlFor={inputId}
         className="inline-flex min-h-5 flex-wrap items-baseline gap-x-1.5 font-medium text-brand-900 dark:text-brand-100"
       >
-        <span>{t("profilePhone")}</span>
+        <span>{<BoldMessageText text={t("profilePhone")} />}</span>
       </label>
 
       <div

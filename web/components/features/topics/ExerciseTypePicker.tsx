@@ -16,6 +16,7 @@ import {
 import { Badge } from "@/components/ui/Badge";
 import type { ExerciseType } from "@/data/grammar/types";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ExerciseTypePickerProps = {
   counts: Record<ExerciseType, number>;
@@ -163,7 +164,11 @@ export function ExerciseTypePicker({
                         : "text-brand-500 dark:text-brand-400",
                   )}
                 >
-                  {t("typeProgressBadge", { percent })}
+                  {
+                    <BoldMessageText
+                      text={t("typeProgressBadge", { percent })}
+                    />
+                  }
                 </Badge>
                 <span
                   className={cn(
@@ -181,7 +186,7 @@ export function ExerciseTypePicker({
                 </span>
                 <span className="space-y-1">
                   <span className="block font-display text-base font-semibold text-brand-950 dark:text-brand-100">
-                    {t(titleKey)}
+                    {<BoldMessageText text={t(titleKey)} />}
                   </span>
                   <span className="block text-sm text-brand-600 dark:text-brand-400">
                     {done

@@ -32,8 +32,10 @@ function FaqContent() {
           id="faq-heading"
           className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1 sm:text-[1.65rem]"
         >
-          <span>{t("title")}</span>
-          <EnglishTitleMark>{t("titleEn")}</EnglishTitleMark>
+          <span>{<BoldMessageText text={t("title")} />}</span>
+          <EnglishTitleMark>
+            {<BoldMessageText text={t("titleEn")} />}
+          </EnglishTitleMark>
         </h1>
         <p className="page-subtitle mt-1.5">
           <BoldMessageText text={t("description")} />

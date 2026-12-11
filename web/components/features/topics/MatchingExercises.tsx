@@ -21,6 +21,7 @@ import {
 import { useExerciseNavigation } from "@/hooks/useExerciseNavigation";
 import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
 import { recordGrammarScopeCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ExerciseSessionResult = {
   correct: number;
@@ -234,7 +235,14 @@ export function MatchingExercises({
     <div className="mx-auto max-w-3xl space-y-4">
       <div className="flex items-center justify-between gap-3">
         <p className="text-sm text-brand-500 dark:text-brand-400">
-          {t("progress", { current: index + 1, total: exercises.length })}
+          {
+            <BoldMessageText
+              text={t("progress", {
+                current: index + 1,
+                total: exercises.length,
+              })}
+            />
+          }
         </p>
         {liveProgressPercent ? (
           <ExercisePercentBadge percent={percent} />
@@ -283,7 +291,7 @@ export function MatchingExercises({
                     }}
                   >
                     <RotateCcw className="size-4" aria-hidden />
-                    {t("restart")}
+                    {<BoldMessageText text={t("restart")} />}
                   </Button>
                 ) : onBackToTypes ? (
                   <Button
@@ -291,7 +299,7 @@ export function MatchingExercises({
                     variant="outline"
                     onClick={onBackToTypes}
                   >
-                    {t("backToTypes")}
+                    {<BoldMessageText text={t("backToTypes")} />}
                   </Button>
                 ) : null
               }

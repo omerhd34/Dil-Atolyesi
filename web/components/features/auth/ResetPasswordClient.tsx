@@ -9,6 +9,7 @@ import { AuthPasswordToggle } from "@/components/features/auth/AuthPasswordToggl
 import { AuthSubmitButton } from "@/components/features/auth/AuthSubmitButton";
 import { Link } from "@/i18n/navigation";
 import { AUTH_ACCOUNT_PATH } from "@/lib/appPaths";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ResetPasswordClientProps = {
   token: string | null;
@@ -29,14 +30,14 @@ export function ResetPasswordClient({ token }: ResetPasswordClientProps) {
     return (
       <div className="space-y-4">
         <p className="text-sm text-red-600 dark:text-red-400" role="alert">
-          {t("invalidLink")}
+          {<BoldMessageText text={t("invalidLink")} />}
         </p>
         <p className="page-subtitle mt-0">
           <Link
             href={AUTH_ACCOUNT_PATH}
             className="font-medium text-brand-800 underline-offset-2 hover:underline dark:text-brand-400"
           >
-            {t("backToLogin")}
+            {<BoldMessageText text={t("backToLogin")} />}
           </Link>
         </p>
       </div>
@@ -47,14 +48,14 @@ export function ResetPasswordClient({ token }: ResetPasswordClientProps) {
     return (
       <div className="space-y-4">
         <p className="page-subtitle mt-0" aria-live="polite">
-          {t("success")}
+          {<BoldMessageText text={t("success")} />}
         </p>
         <p className="page-subtitle mt-0">
           <Link
             href={AUTH_ACCOUNT_PATH}
             className="font-medium text-brand-800 underline-offset-2 hover:underline dark:text-brand-400"
           >
-            {t("goLogin")}
+            {<BoldMessageText text={t("goLogin")} />}
           </Link>
         </p>
       </div>
@@ -147,7 +148,7 @@ export function ResetPasswordClient({ token }: ResetPasswordClientProps) {
         ) : (
           <Lock className="size-4" aria-hidden />
         )}
-        {t("submit")}
+        {<BoldMessageText text={t("submit")} />}
       </AuthSubmitButton>
     </form>
   );

@@ -28,6 +28,7 @@ import { Link } from "@/i18n/navigation";
 import { useProfileAvatarUpload } from "@/hooks/useProfileAvatarUpload";
 import type { AuthUser } from "@/store/api";
 import { useAuthStore } from "@/store/authStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const ROW_SELECTOR = ".menu-item, .sign-out-row";
 const UNREAD_MESSAGES = 3;
@@ -221,7 +222,11 @@ export function UserMenu({ user, isLoggingOut, onLogout }: UserMenuProps) {
                 {UNREAD_MESSAGES}
               </span>
               <span className="sr-only">
-                {t("unreadMessages", { count: UNREAD_MESSAGES })}
+                {
+                  <BoldMessageText
+                    text={t("unreadMessages", { count: UNREAD_MESSAGES })}
+                  />
+                }
               </span>
             </>
           ) : null}
@@ -308,11 +313,13 @@ export function UserMenu({ user, isLoggingOut, onLogout }: UserMenuProps) {
                     strokeWidth={1.75}
                     aria-hidden
                   />
-                  <span className="menu-item__label">{t(item.key)}</span>
+                  <span className="menu-item__label">
+                    {<BoldMessageText text={t(item.key)} />}
+                  </span>
                   {item.isNew ? (
                     <span className="menu-item__new">
                       <span className="menu-item__new-dot" aria-hidden />
-                      {t("newBadge")}
+                      {<BoldMessageText text={t("newBadge")} />}
                     </span>
                   ) : null}
                   {item.shortcut ? (
@@ -346,7 +353,9 @@ export function UserMenu({ user, isLoggingOut, onLogout }: UserMenuProps) {
                 strokeWidth={1.75}
                 aria-hidden
               />
-              <span className="menu-item__label">{t("logout")}</span>
+              <span className="menu-item__label">
+                {<BoldMessageText text={t("logout")} />}
+              </span>
             </Button>
           </nav>
         </div>

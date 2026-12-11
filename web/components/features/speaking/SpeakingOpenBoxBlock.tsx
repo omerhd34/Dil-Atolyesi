@@ -8,6 +8,7 @@ import { Check } from "lucide-react";
 import { SpeakingTimedMicControl } from "@/components/features/speaking/SpeakingTimedMicControl";
 import type { SpeakingOpenBoxExercise } from "@/data/speakings/types";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type SpeakingOpenBoxBlockProps = {
   exercise: SpeakingOpenBoxExercise;
@@ -33,17 +34,22 @@ export function SpeakingOpenBoxBlock({
   return (
     <div className="space-y-4">
       <p className="text-sm text-brand-600 dark:text-brand-400">
-        {t("openBoxProgress", {
-          done: completedIds.size,
-          total: exercise.items.length,
-        })}
+        {
+          <BoldMessageText
+            text={t("openBoxProgress", {
+              done: completedIds.size,
+              total: exercise.items.length,
+            })}
+          />
+        }
       </p>
       <div className="grid grid-cols-3 gap-2 sm:grid-cols-4 sm:gap-3 md:grid-cols-6">
         {exercise.items.map((item, index) => {
           const done = completedIds.has(item.id);
           const isSelected = selectedId === item.id;
           return (
-            <Button variant="unstyled"
+            <Button
+              variant="unstyled"
               key={item.id}
               type="button"
               className={cn(

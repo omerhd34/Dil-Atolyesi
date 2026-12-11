@@ -4,7 +4,6 @@ import { useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Star, Trophy } from "lucide-react";
 import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { AchievementCard } from "@/components/features/achievements/AchievementCard";
 import { AchievementCategoryTabs } from "@/components/features/achievements/AchievementCategoryTabs";
 import { AchievementDetailDialog } from "@/components/features/achievements/AchievementDetailDialog";
@@ -16,6 +15,7 @@ import type { AchievementCategoryId } from "@/lib/achievements/constants";
 import { LOGIN_STREAK_ACHIEVEMENT_ID } from "@/lib/achievements/streakAchievements";
 import type { AchievementItemPayload } from "@/lib/achievements/types";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 function filterByCategory(
   items: AchievementItemPayload[],
@@ -87,8 +87,10 @@ export function AchievementsSection() {
               id="achievements-heading"
               className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
             >
-              <span>{t("title")}</span>
-              <EnglishTitleMark>{t("titleEn")}</EnglishTitleMark>
+              <span>{<BoldMessageText text={t("title")} />}</span>
+              <EnglishTitleMark>
+                {<BoldMessageText text={t("titleEn")} />}
+              </EnglishTitleMark>
             </h1>
             <p className="page-subtitle mt-0 max-w-2xl">
               <BoldMessageText text={t("subtitle")} />
@@ -108,7 +110,7 @@ export function AchievementsSection() {
             className="mt-3"
             onClick={() => void refetch()}
           >
-            {t("retry")}
+            {<BoldMessageText text={t("retry")} />}
           </Button>
         </div>
       ) : data ? (
@@ -121,10 +123,14 @@ export function AchievementsSection() {
             />
             <div className="inline-flex shrink-0 items-center gap-2 rounded-2xl border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 text-sm font-semibold text-amber-950 dark:text-amber-100">
               <Star className="size-4" aria-hidden />
-              {t("summaryCount", {
-                completed: data.summary.completed,
-                total: data.summary.total,
-              })}
+              {
+                <BoldMessageText
+                  text={t("summaryCount", {
+                    completed: data.summary.completed,
+                    total: data.summary.total,
+                  })}
+                />
+              }
             </div>
           </div>
 

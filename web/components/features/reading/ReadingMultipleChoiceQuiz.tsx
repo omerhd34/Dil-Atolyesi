@@ -28,6 +28,8 @@ import { InstantMultipleChoiceOptions } from "@/components/features/exercises/In
 import { cn } from "@/lib/utils";
 import { recordReadingCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
 import { trySpendNrg } from "@/store/nrgStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+
 
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
 
@@ -106,7 +108,7 @@ export function ReadingMultipleChoiceQuiz({
   }, [allRevealed, onComplete, questions, slots]);
 
   if (questions.length === 0) {
-    return <p className="page-subtitle mt-0">{t("noExercises")}</p>;
+    return <p className="page-subtitle mt-0">{<BoldMessageText text={t("noExercises")} />}</p>;
   }
 
   function handleSelect(questionIndex: number, optionIndex: number) {
@@ -138,7 +140,7 @@ export function ReadingMultipleChoiceQuiz({
 
   return (
     <div className="space-y-4">
-      <p className="page-subtitle mt-0">{t("sectionMultipleChoice")}</p>
+      <p className="page-subtitle mt-0">{<BoldMessageText text={t("sectionMultipleChoice")} />}</p>
 
       <div className="workshop-card space-y-0 p-4 sm:p-6">
         {questions.map((question, questionIndex) => {
@@ -193,15 +195,15 @@ export function ReadingMultipleChoiceQuiz({
                   : t("practiceMissedTitle")}
             </DialogTitle>
             <DialogDescription className="text-base text-brand-700 dark:text-brand-300">
-              {t("scoreSummary", {
+              {<BoldMessageText text={t("scoreSummary", {
                 correct,
                 total: questions.length,
                 percent,
-              })}
+              })} />}
             </DialogDescription>
             {passed && !listened ? (
               <p className="text-center text-sm text-brand-700 dark:text-brand-300">
-                {t("practiceNeedListen")}
+                {<BoldMessageText text={t("practiceNeedListen")} />}
               </p>
             ) : null}
           </DialogHeader>
@@ -213,7 +215,7 @@ export function ReadingMultipleChoiceQuiz({
               onClick={handleReset}
             >
               <RotateCcw aria-hidden />
-              {t("resetAnswers")}
+              {<BoldMessageText text={t("resetAnswers")} />}
             </Button>
             {passed && !listened ? (
               <Button
@@ -225,7 +227,7 @@ export function ReadingMultipleChoiceQuiz({
                 }}
               >
                 <Volume2 aria-hidden />
-                {t("listenAll")}
+                {<BoldMessageText text={t("listenAll")} />}
               </Button>
             ) : (
               <Button
@@ -234,7 +236,7 @@ export function ReadingMultipleChoiceQuiz({
                 onClick={() => setSummaryOpen(false)}
               >
                 <Check aria-hidden />
-                {t("continue")}
+                {<BoldMessageText text={t("continue")} />}
               </Button>
             )}
           </DialogFooter>
@@ -244,7 +246,7 @@ export function ReadingMultipleChoiceQuiz({
       {hasAnyAnswer && !summaryOpen ? (
         <Button type="button" variant="outline" onClick={handleReset}>
           <RotateCcw aria-hidden />
-          {t("resetAnswers")}
+          {<BoldMessageText text={t("resetAnswers")} />}
         </Button>
       ) : null}
     </div>

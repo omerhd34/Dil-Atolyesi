@@ -25,6 +25,7 @@ import {
   markListeningListened,
 } from "@/lib/listeningProgressStorage";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ListeningAudioViewProps = {
   section: ListeningSection;
@@ -112,7 +113,7 @@ export function ListeningAudioView({
             />
           </div>
           <p className="text-sm text-brand-600 dark:text-brand-400">
-            {t("audioHint")}
+            {<BoldMessageText text={t("audioHint")} />}
           </p>
         </div>
         <div className="flex flex-wrap items-center justify-center gap-2">

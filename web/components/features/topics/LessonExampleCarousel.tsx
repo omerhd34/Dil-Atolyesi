@@ -16,6 +16,7 @@ import {
 import type { TopicLessonExample } from "@/data/grammar/types";
 import { resolveLessonExampleTr } from "@/lib/grammar/lessonExampleTr";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type LessonExampleCarouselProps = {
   title: string;
@@ -107,7 +108,7 @@ function CardFlipHint() {
   return (
     <p className="absolute inset-x-0 bottom-3 inline-flex items-center justify-center gap-1 text-xs text-brand-400">
       <RefreshCw className="size-3" aria-hidden />
-      {t("cardHint")}
+      {<BoldMessageText text={t("cardHint")} />}
     </p>
   );
 }

@@ -2,6 +2,7 @@ import { getTranslations } from "next-intl/server";
 import { Lock } from "lucide-react";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import type { CefrLevel } from "@/data/grammar/dashboardTopics";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type TopicLevelLockedProps = {
   level: CefrLevel;
@@ -19,12 +20,14 @@ export async function TopicLevelLocked({
       <span className="mx-auto inline-flex size-12 items-center justify-center rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-300">
         <Lock className="size-5" aria-hidden />
       </span>
-      <h2 className="section-title">{t("levelLockedTitle", { level })}</h2>
+      <h2 className="section-title">
+        {<BoldMessageText text={t("levelLockedTitle", { level })} />}
+      </h2>
       <p className="page-subtitle mt-0">
-        {t("levelLockedBody", { requiredLevel })}
+        {<BoldMessageText text={t("levelLockedBody", { requiredLevel })} />}
       </p>
       <ButtonLink href="/grammar" variant="outline">
-        {t("backToTopics")}
+        {<BoldMessageText text={t("backToTopics")} />}
       </ButtonLink>
     </div>
   );

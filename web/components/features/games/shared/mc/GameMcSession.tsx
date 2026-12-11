@@ -11,8 +11,8 @@ import { InstantMultipleChoiceOptions } from "@/components/features/exercises/In
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import type { MultipleChoiceExercise } from "@/data/grammar/types";
 import { multipleChoiceSpeakText } from "@/lib/exerciseSpeakText";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const LISTENING_CATCH_FEEDBACK_LABEL_CLASS =
   "text-sm font-medium text-muted-foreground";
@@ -170,7 +170,7 @@ export function GameMcSession({
           {!checked ? (
             <ExerciseCheckButton type="submit" disabled={selected === null}>
               <ListChecks className="size-4" aria-hidden />
-              {t("checkAnswer")}
+              {<BoldMessageText text={t("checkAnswer")} />}
             </ExerciseCheckButton>
           ) : null}
         </ExerciseStepNav>

@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { Badge } from "@/components/ui/Badge";
 import { useTopicProgress } from "@/hooks/useTopicProgress";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type TopicProgressBadgeProps = {
   topicId: string;
@@ -35,7 +36,7 @@ export function TopicProgressBadge({
         className,
       )}
     >
-      {t("typeProgressBadge", { percent: progress })}
+      {<BoldMessageText text={t("typeProgressBadge", { percent: progress })} />}
     </Badge>
   );
 }

@@ -34,6 +34,8 @@ import { cn } from "@/lib/utils";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { recordSpeakingCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
 import { trySpendNrg } from "@/store/nrgStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+
 
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
 
@@ -215,7 +217,7 @@ export function SpeakingPracticeQuiz({
   }
 
   if (totalGradableItems(block) === 0) {
-    return <p className="page-subtitle mt-0">{t("noExercises")}</p>;
+    return <p className="page-subtitle mt-0">{<BoldMessageText text={t("noExercises")} />}</p>;
   }
 
   type PracticePartConfig = {
@@ -235,7 +237,7 @@ export function SpeakingPracticeQuiz({
           title={
             <>
               <p className="text-xs font-semibold uppercase tracking-wide text-sky-800 dark:text-sky-300">
-                {t("task1Title")}
+                {<BoldMessageText text={t("task1Title")} />}
               </p>
               <p className="mt-1 text-base font-medium text-brand-800 dark:text-brand-200">
                 {block.wheel.instructionTr ?? block.wheel.instruction}
@@ -385,7 +387,7 @@ export function SpeakingPracticeQuiz({
             onClick={() => setSelectedPart(null)}
           >
             <ArrowLeft className="size-4" aria-hidden />
-            {t("backToExerciseTypes")}
+            {<BoldMessageText text={t("backToExerciseTypes")} />}
           </Button>
           <div className="workshop-card space-y-6 p-4 sm:p-6">
             {activePart.header}
@@ -426,11 +428,11 @@ export function SpeakingPracticeQuiz({
                   : t("practiceMissedTitle")}
             </DialogTitle>
             <DialogDescription className="text-base text-brand-700 dark:text-brand-300">
-              {t("scoreSummary", { correct, total, percent })}
+              {<BoldMessageText text={t("scoreSummary", { correct, total, percent })} />}
             </DialogDescription>
             {passed && !modelViewed ? (
               <p className="text-center text-sm text-brand-700 dark:text-brand-300">
-                {t("practiceNeedModel")}
+                {<BoldMessageText text={t("practiceNeedModel")} />}
               </p>
             ) : null}
           </DialogHeader>
@@ -442,7 +444,7 @@ export function SpeakingPracticeQuiz({
               onClick={handleReset}
             >
               <RotateCcw aria-hidden />
-              {t("resetAnswers")}
+              {<BoldMessageText text={t("resetAnswers")} />}
             </Button>
             {passed && !modelViewed ? (
               <Button
@@ -450,7 +452,7 @@ export function SpeakingPracticeQuiz({
                 className="w-full sm:w-auto"
                 onClick={openModelTab}
               >
-                {t("openModel")}
+                {<BoldMessageText text={t("openModel")} />}
               </Button>
             ) : (
               <Button
@@ -459,7 +461,7 @@ export function SpeakingPracticeQuiz({
                 onClick={() => setSummaryOpen(false)}
               >
                 <Check aria-hidden />
-                {t("continue")}
+                {<BoldMessageText text={t("continue")} />}
               </Button>
             )}
           </DialogFooter>
@@ -469,7 +471,7 @@ export function SpeakingPracticeQuiz({
       {allDone && !summaryOpen ? (
         <Button type="button" variant="outline" onClick={handleReset}>
           <RotateCcw aria-hidden />
-          {t("resetAnswers")}
+          {<BoldMessageText text={t("resetAnswers")} />}
         </Button>
       ) : null}
     </div>

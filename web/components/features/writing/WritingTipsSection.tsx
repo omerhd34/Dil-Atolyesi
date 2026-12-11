@@ -2,6 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import type { WritingTip } from "@/data/writings/types";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type WritingTipsSectionProps = {
   tips: WritingTip[];
@@ -24,7 +25,7 @@ export function WritingTipsSection({ tips }: WritingTipsSectionProps) {
           id="writing-ipuclari-heading"
           className="section-title scroll-mt-24"
         >
-          {t("tipsTitle")}
+          {<BoldMessageText text={t("tipsTitle")} />}
         </h2>
         <ol className="list-decimal space-y-3 ps-5 leading-relaxed text-brand-800 dark:text-brand-200">
           {tips.map((tip, index) => (

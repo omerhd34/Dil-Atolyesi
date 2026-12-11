@@ -7,6 +7,8 @@ import { RankingScoreText } from "@/components/features/rankings/RankingScoreTex
 import type { RankingsMeSummary } from "@/lib/rankings/types";
 import { useAuthStore } from "@/store/authStore";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+
 
 type RankingsMeStripProps = {
   me: RankingsMeSummary;
@@ -75,13 +77,13 @@ export function RankingsMeStrip({
 
           <div className="min-w-0 flex-1">
             <p className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">
-              {t("meYou")}
+              {<BoldMessageText text={t("meYou")} />}
             </p>
             <p className="truncate font-display text-lg font-bold text-foreground sm:text-xl">
               {me.displayName}
             </p>
             <p className="mt-0.5 text-xs text-muted-foreground sm:text-sm">
-              {t("levelShort", { level: me.level })}
+              {<BoldMessageText text={t("levelShort", { level: me.level })} />}
             </p>
             {me.rank == null ? (
               <p className="mt-1 text-xs text-muted-foreground">
@@ -96,10 +98,10 @@ export function RankingsMeStrip({
             {me.rank != null ? (
               <div className="flex min-w-[4.5rem] flex-col items-center justify-center rounded-xl border border-border/60 bg-muted/25 px-3 py-2 sm:min-w-[5rem]">
                 <span className="text-[10px] font-semibold tracking-wider text-muted-foreground uppercase sm:text-xs">
-                  {t("meRankCaption")}
+                  {<BoldMessageText text={t("meRankCaption")} />}
                 </span>
                 <span className="font-display text-2xl font-bold text-amber-700 tabular-nums dark:text-amber-300 sm:text-3xl">
-                  {t("rankLabel", { rank: me.rank })}
+                  {<BoldMessageText text={t("rankLabel", { rank: me.rank })} />}
                 </span>
               </div>
             ) : null}

@@ -6,6 +6,7 @@ import { usePointsQuery } from "@/hooks/usePointsQuery";
 import { Skeleton } from "@/components/ui/skeleton";
 import { DashboardMetricInfoTooltip } from "@/components/features/dashboard/DashboardMetricInfoTooltip";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const PERIOD_KEYS = [
   {
@@ -60,12 +61,14 @@ export function MyPointsSection() {
         className="workshop-card__label min-w-0 text-base"
       >
         <Award className="size-5" strokeWidth={1.75} aria-hidden />
-        {t("myPoints")}
+        {<BoldMessageText text={t("myPoints")} />}
         <DashboardMetricInfoTooltip description={t("myPointsInfo")} />
       </h2>
 
       {isError ? (
-        <p className="text-sm text-destructive">{t("myPointsError")}</p>
+        <p className="text-sm text-destructive">
+          {<BoldMessageText text={t("myPointsError")} />}
+        </p>
       ) : null}
 
       <dl className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3">
@@ -79,7 +82,7 @@ export function MyPointsSection() {
               >
                 <div className="flex items-start justify-between gap-1.5">
                   <dt className="text-[0.65rem] font-semibold tracking-[0.06em] text-brand-600 uppercase dark:text-brand-400">
-                    {t(labelKey)}
+                    {<BoldMessageText text={t(labelKey)} />}
                   </dt>
                   <span
                     className={cn(

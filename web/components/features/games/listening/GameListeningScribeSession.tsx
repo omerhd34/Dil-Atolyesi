@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import { ListChecks } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
 import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
 import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
@@ -18,6 +17,7 @@ import {
   scribeAnswerFromRound,
 } from "@/lib/games/listeningScribe";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type GameListeningScribeSessionProps = {
   rounds: GameListeningScribeRound[];
@@ -87,9 +87,13 @@ export function GameListeningScribeSession({
 
       {attempts > 0 && attemptsLeft > 0 && !locked ? (
         <p className="text-sm text-muted-foreground" role="status">
-          {tTopic("listeningDictationAttemptsLeft", {
-            remaining: attemptsLeft,
-          })}
+          {
+            <BoldMessageText
+              text={tTopic("listeningDictationAttemptsLeft", {
+                remaining: attemptsLeft,
+              })}
+            />
+          }
         </p>
       ) : null}
 
@@ -112,7 +116,9 @@ export function GameListeningScribeSession({
         }}
       >
         <label className="flex w-full flex-col gap-1.5 text-sm">
-          <span className="sr-only">{tTopic("listeningWriteAria")}</span>
+          <span className="sr-only">
+            {<BoldMessageText text={tTopic("listeningWriteAria")} />}
+          </span>
           <input
             type="text"
             value={writtenAnswer}
@@ -151,7 +157,7 @@ export function GameListeningScribeSession({
 
         {checked && isCorrect ? (
           <p className="text-sm font-medium text-emerald-800 dark:text-emerald-200">
-            {t("mcGameCorrect")}
+            {<BoldMessageText text={t("mcGameCorrect")} />}
           </p>
         ) : null}
 
@@ -160,7 +166,7 @@ export function GameListeningScribeSession({
             className="text-sm font-medium text-muted-foreground"
             role="status"
           >
-            {t("listeningScribeTryAgain")}
+            {<BoldMessageText text={t("listeningScribeTryAgain")} />}
           </p>
         ) : null}
 
@@ -179,7 +185,7 @@ export function GameListeningScribeSession({
           ) ? (
             <ExerciseCheckButton type="submit" disabled={!writtenAnswer.trim()}>
               <ListChecks className="size-4" aria-hidden />
-              {t("checkAnswer")}
+              {<BoldMessageText text={t("checkAnswer")} />}
             </ExerciseCheckButton>
           ) : null}
         </ExerciseStepNav>

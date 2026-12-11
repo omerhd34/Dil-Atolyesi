@@ -24,6 +24,7 @@ import {
   SKY_OPTION_SELECTED_CLASSES,
 } from "@/lib/topicAccess";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const TENSE_PICKER_IDLE_CLASS =
   "border-border/60 bg-background/50 text-muted-foreground " +
@@ -73,7 +74,7 @@ export function TenseTimelineExplorer({
                   id={`tense-timeline-picker-${group}`}
                   className="text-[0.65rem] font-semibold tracking-[0.14em] text-muted-foreground uppercase"
                 >
-                  {t(`groupShort.${group}`)}
+                  {<BoldMessageText text={t(`groupShort.${group}`)} />}
                 </p>
                 <div
                   aria-labelledby={`tense-timeline-picker-${group}`}

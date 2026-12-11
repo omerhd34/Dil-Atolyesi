@@ -19,6 +19,7 @@ import {
   DashboardProgressCard,
   dashboardItemCardFooterClass,
 } from "@/components/features/dashboard/DashboardProgressCard";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ReadingSectionCardProps = {
   section: ReadingSection;
@@ -45,7 +46,7 @@ export function ReadingSectionCard({
       <DashboardItemCardHeader
         indexBadge={
           <Badge variant="secondary">
-            {tReading("sectionLabel", { index })}
+            {<BoldMessageText text={tReading("sectionLabel", { index })} />}
           </Badge>
         }
         progressLabel={t("vocabularyProgress", { progress: percent })}
@@ -63,7 +64,7 @@ export function ReadingSectionCard({
             >
               <Button type="button" variant="outline" size="sm" disabled>
                 <BookOpen className="text-current" aria-hidden />
-                {tReading("openText")}
+                {<BoldMessageText text={tReading("openText")} />}
               </Button>
             </EnglishUiHint>
             <EnglishUiHint
@@ -72,7 +73,7 @@ export function ReadingSectionCard({
             >
               <Button type="button" variant="outline" size="sm" disabled>
                 <PencilLine className="text-current" aria-hidden />
-                {tReading("openPractice")}
+                {<BoldMessageText text={tReading("openPractice")} />}
               </Button>
             </EnglishUiHint>
           </>
@@ -88,7 +89,7 @@ export function ReadingSectionCard({
                 size="sm"
               >
                 <BookOpen className="text-current" aria-hidden />
-                {tReading("openText")}
+                {<BoldMessageText text={tReading("openText")} />}
               </ButtonLink>
             </EnglishUiHint>
             <EnglishUiHint
@@ -101,7 +102,7 @@ export function ReadingSectionCard({
                 size="sm"
               >
                 <PencilLine className="text-current" aria-hidden />
-                {tReading("openPractice")}
+                {<BoldMessageText text={tReading("openPractice")} />}
               </ButtonLink>
             </EnglishUiHint>
           </>

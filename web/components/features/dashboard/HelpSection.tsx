@@ -30,6 +30,7 @@ import {
   LEARN_WORD_PERIOD_LIMIT,
   VOCABULARY_QUIZ_CYCLE_WORD_TARGET,
 } from "@/lib/vocabularyLimits";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const RULE_KEYS = [
   "levelProgression",
@@ -87,10 +88,14 @@ export function HelpSection() {
           id="help-heading"
           className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
         >
-          <span>{t("helpTitle")}</span>
-          <EnglishTitleMark>{t("helpTitleEn")}</EnglishTitleMark>
+          <span>{<BoldMessageText text={t("helpTitle")} />}</span>
+          <EnglishTitleMark>
+            {<BoldMessageText text={t("helpTitleEn")} />}
+          </EnglishTitleMark>
         </h1>
-        <p className="page-subtitle">{t("helpSubtitle")}</p>
+        <p className="page-subtitle">
+          {<BoldMessageText text={t("helpSubtitle")} />}
+        </p>
       </div>
 
       <div className="flex flex-col gap-6">
@@ -103,15 +108,23 @@ export function HelpSection() {
               <ScrollText className="size-5" strokeWidth={1.75} />
             </span>
             <div className="min-w-0 space-y-1">
-              <CardTitle className="text-lg">{t("helpRulesTitle")}</CardTitle>
-              <CardDescription>{t("helpRulesSubtitle")}</CardDescription>
+              <CardTitle className="text-lg">
+                {<BoldMessageText text={t("helpRulesTitle")} />}
+              </CardTitle>
+              <CardDescription>
+                {<BoldMessageText text={t("helpRulesSubtitle")} />}
+              </CardDescription>
             </div>
           </CardHeader>
           <CardContent>
             <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
               {RULE_KEYS.map((key) => (
                 <HelpRuleItem key={key} icon={RULE_ICONS[key]}>
-                  {t(`helpRules.${key}`, messageValues)}
+                  {
+                    <BoldMessageText
+                      text={t(`helpRules.${key}`, messageValues)}
+                    />
+                  }
                 </HelpRuleItem>
               ))}
             </ul>
@@ -127,8 +140,12 @@ export function HelpSection() {
               <ListOrdered className="size-5" strokeWidth={1.75} />
             </span>
             <div className="min-w-0 space-y-1">
-              <CardTitle className="text-lg">{t("helpStepsTitle")}</CardTitle>
-              <CardDescription>{t("helpStepsSubtitle")}</CardDescription>
+              <CardTitle className="text-lg">
+                {<BoldMessageText text={t("helpStepsTitle")} />}
+              </CardTitle>
+              <CardDescription>
+                {<BoldMessageText text={t("helpStepsSubtitle")} />}
+              </CardDescription>
             </div>
           </CardHeader>
           <CardContent>

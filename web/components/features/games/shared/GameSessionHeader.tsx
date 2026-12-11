@@ -11,6 +11,7 @@ import {
   GAME_ROUND_PILL_CLASS,
   GAME_STEP_PROMPT_CLASS,
 } from "@/components/features/games/shared/gameSessionLayout";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type GameSessionHeaderProps = {
   roundNumber: number;
@@ -70,11 +71,18 @@ export function GameSessionHeader({
           onClick={onHintToggle}
         >
           <Lightbulb className="size-4" aria-hidden />
-          {tExercises("hint")}
+          {<BoldMessageText text={tExercises("hint")} />}
         </Button>
       ) : null}
       <span className={GAME_ROUND_PILL_CLASS}>
-        {t("roundProgress", { current: roundNumber, total: totalRounds })}
+        {
+          <BoldMessageText
+            text={t("roundProgress", {
+              current: roundNumber,
+              total: totalRounds,
+            })}
+          />
+        }
       </span>
     </div>
   );

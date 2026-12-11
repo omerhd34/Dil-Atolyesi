@@ -3,7 +3,6 @@
 import { useMemo, useState } from "react";
 import { ListChecks } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { LessonBoldText } from "@/components/features/topics/LessonBoldText";
 import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
 import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
@@ -12,6 +11,7 @@ import { InstantMultipleChoiceOptions } from "@/components/features/exercises/In
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import type { GameWordWebRound } from "@/data/games/types";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const BLANK_TOKEN = "___";
 
@@ -112,7 +112,7 @@ export function GameWordWebSession({ rounds }: GameWordWebSessionProps) {
       </div>
 
       <p id={selectPromptId} className="sr-only">
-        {t("wordWebStepPrompt")} {round.meaningTr}
+        {<BoldMessageText text={t("wordWebStepPrompt")} />} {round.meaningTr}
       </p>
 
       <InstantMultipleChoiceOptions
@@ -146,7 +146,7 @@ export function GameWordWebSession({ rounds }: GameWordWebSessionProps) {
       ) : null}
       {checked && isCorrect ? (
         <p className="sr-only" role="status" aria-live="polite">
-          {t("mcGameCorrect")}
+          {<BoldMessageText text={t("mcGameCorrect")} />}
         </p>
       ) : null}
 
@@ -167,7 +167,7 @@ export function GameWordWebSession({ rounds }: GameWordWebSessionProps) {
           {!checked ? (
             <ExerciseCheckButton type="submit" disabled={selected === null}>
               <ListChecks className="size-4" aria-hidden />
-              {t("checkAnswer")}
+              {<BoldMessageText text={t("checkAnswer")} />}
             </ExerciseCheckButton>
           ) : null}
         </ExerciseStepNav>

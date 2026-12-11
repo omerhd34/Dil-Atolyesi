@@ -16,6 +16,7 @@ import { Link } from "@/i18n/navigation";
 import { resolveUserDisplayName } from "@/lib/resolveUserDisplayName";
 import { useAuthStore } from "@/store/authStore";
 import type { AuthUser } from "@/types/api";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const rowClassName =
   "flex w-full cursor-pointer items-center justify-between gap-3 rounded-none border-t border-border px-4 py-3.5 text-sm font-medium outline-none hover:bg-accent focus-visible:bg-accent";
@@ -114,7 +115,7 @@ export function ProfileMenu({
           className={rowClassName}
           onClick={() => setOpen(false)}
         >
-          {tSettings("title")}
+          {<BoldMessageText text={tSettings("title")} />}
           <ChevronRight className="size-4 text-muted-foreground" aria-hidden />
         </Link>
         <Button
@@ -125,7 +126,7 @@ export function ProfileMenu({
           disabled={isLoggingOut}
           onClick={onLogout}
         >
-          {t("logoutTooltip")}
+          {<BoldMessageText text={t("logoutTooltip")} />}
           <LogOut className="size-4 text-muted-foreground" aria-hidden />
         </Button>
       </PopoverContent>

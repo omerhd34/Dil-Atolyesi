@@ -7,6 +7,7 @@ import { RankingScoreText } from "@/components/features/rankings/RankingScoreTex
 import { rankingTitleKey } from "@/lib/rankings/titleTier";
 import type { RankingListEntry } from "@/lib/rankings/types";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type PodiumSlotProps = {
   entry: RankingListEntry;
@@ -57,7 +58,7 @@ function PodiumCard({ entry, place }: PodiumSlotProps) {
         {entry.displayName}
       </p>
       <p className="mt-1 text-xs font-semibold opacity-80">
-        {t("rankLabel", { rank: entry.rank })}
+        {<BoldMessageText text={t("rankLabel", { rank: entry.rank })} />}
       </p>
       <div className="mt-2">
         <RankingScoreText score={entry.score} prominent />

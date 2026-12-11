@@ -19,6 +19,7 @@ import {
   useVocabularyLearnQuotaQuery,
   useVocabularyQuizQuery,
 } from "@/store/api";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export function StudiedTodaySection() {
   const t = useTranslations("Dashboard");
@@ -136,10 +137,14 @@ export function StudiedTodaySection() {
           id="studied-today-heading"
           className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
         >
-          <span>{t("studiedTodayTitle")}</span>
-          <EnglishTitleMark>{t("studiedTodayTitleEn")}</EnglishTitleMark>
+          <span>{<BoldMessageText text={t("studiedTodayTitle")} />}</span>
+          <EnglishTitleMark>
+            {<BoldMessageText text={t("studiedTodayTitleEn")} />}
+          </EnglishTitleMark>
         </h1>
-        <p className="page-subtitle">{t("studiedTodaySubtitle")}</p>
+        <p className="page-subtitle">
+          {<BoldMessageText text={t("studiedTodaySubtitle")} />}
+        </p>
       </div>
 
       {showStatusRow ? (
@@ -157,7 +162,11 @@ export function StudiedTodaySection() {
                 )}
               >
                 <p className="text-sm font-medium text-brand-800 dark:text-brand-200">
-                  {t("quizCardReady", { count: dueCount })}
+                  {
+                    <BoldMessageText
+                      text={t("quizCardReady", { count: dueCount })}
+                    />
+                  }
                 </p>
                 <ButtonLink
                   href="/vocabulary/exam"
@@ -165,7 +174,7 @@ export function StudiedTodaySection() {
                   className="shrink-0"
                 >
                   <ClipboardCheck className="size-3.5" aria-hidden />
-                  {t("quizCardCta")}
+                  {<BoldMessageText text={t("quizCardCta")} />}
                 </ButtonLink>
               </div>
             ) : null}
@@ -181,16 +190,18 @@ export function StudiedTodaySection() {
 
       {isError ? (
         <p className="text-sm text-destructive" role="alert">
-          {t("studiedTodayError")}
+          {<BoldMessageText text={t("studiedTodayError")} />}
         </p>
       ) : null}
 
       {!isLoading && !isError && studied && visibleWords.length === 0 ? (
         <div className="rounded-2xl border border-dashed border-brand-300/80 px-4 py-8 text-center dark:border-brand-700">
-          <p className="page-subtitle mt-0">{t("studiedTodayEmpty")}</p>
+          <p className="page-subtitle mt-0">
+            {<BoldMessageText text={t("studiedTodayEmpty")} />}
+          </p>
           <ButtonLink href="/vocabulary" size="sm" className="mt-4">
             <Plus className="size-3.5" aria-hidden />
-            {t("studiedTodayAddWords")}
+            {<BoldMessageText text={t("studiedTodayAddWords")} />}
           </ButtonLink>
         </div>
       ) : null}

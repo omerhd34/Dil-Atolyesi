@@ -23,6 +23,7 @@ import {
   speakText,
 } from "@/lib/speakText";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const GENDER_LABEL_KEYS = {
   female: "speechVoiceFemale",
@@ -205,7 +206,7 @@ function RateStepper() {
           className="min-w-0 flex-1 text-center text-sm font-semibold tabular-nums"
           aria-live="polite"
         >
-          {t(RATE_LABEL_KEYS[index]!)}
+          {<BoldMessageText text={t(RATE_LABEL_KEYS[index]!)} />}
         </span>
         <Button
           variant="unstyled"

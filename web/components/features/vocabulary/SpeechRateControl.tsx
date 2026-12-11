@@ -9,6 +9,7 @@ import {
   type SpeechRatePreset,
 } from "@/lib/speakText";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const RATE_LABEL_KEYS = [
   "speechRateVerySlow",
@@ -49,11 +50,11 @@ export function SpeechRateControl({
       )}
     >
       <legend className="text-md font-medium text-brand-950 dark:text-brand-100">
-        {t("speechRateLabel")}
+        {<BoldMessageText text={t("speechRateLabel")} />}
       </legend>
       {isSettings ? (
         <p className="text-sm leading-relaxed text-brand-600 dark:text-brand-400">
-          {t("speechRateHint")}
+          {<BoldMessageText text={t("speechRateHint")} />}
         </p>
       ) : null}
       <ul

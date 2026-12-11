@@ -5,6 +5,7 @@ import { LandingSectionFrame } from "@/components/features/landing/LandingSectio
 import { LandingSectionIntro } from "@/components/features/landing/LandingSectionIntro";
 import { Card, CardContent } from "@/components/ui/Card";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type LandingContactSectionProps = {
   standalone?: boolean;
@@ -42,7 +43,7 @@ export function LandingContactSection({
               </span>
               <div className="min-w-0 space-y-1">
                 <p className="text-xs font-semibold tracking-[0.14em] text-brand-800/70 uppercase dark:text-brand-400/70">
-                  {t("emailLabel")}
+                  {<BoldMessageText text={t("emailLabel")} />}
                 </p>
                 <a
                   href={`mailto:${email}`}
@@ -57,7 +58,7 @@ export function LandingContactSection({
                 <Clock className="size-5" strokeWidth={1.75} aria-hidden />
               </span>
               <p className="text-sm leading-6 text-brand-600 sm:text-base sm:leading-7 dark:text-brand-400">
-                {t("responseNote")}
+                {<BoldMessageText text={t("responseNote")} />}
               </p>
             </div>
           </CardContent>

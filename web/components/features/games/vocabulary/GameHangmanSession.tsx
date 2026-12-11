@@ -2,7 +2,6 @@
 
 import { useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
 import { HangmanFigure } from "@/components/features/games/vocabulary/HangmanFigure";
 import { HangmanLetterSlots } from "@/components/features/games/vocabulary/HangmanLetterSlots";
@@ -20,6 +19,7 @@ import {
   normalizeHangmanAnswer,
 } from "@/lib/games/hangman";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type GameHangmanSessionProps = {
   rounds: GameHangmanRound[];

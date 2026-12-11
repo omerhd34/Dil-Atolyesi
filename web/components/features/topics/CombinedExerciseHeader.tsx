@@ -7,6 +7,7 @@ import type { CombinedExercise } from "@/data/combinedExercises";
 import { getCefrLevelBadgeClass } from "@/lib/topicAccess";
 import { cn } from "@/lib/utils";
 import { workshopStickyToolbarRowClassName } from "@/lib/workshopPageLayout";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type CombinedExerciseHeaderProps = {
   combined: CombinedExercise;
@@ -22,13 +23,17 @@ export function CombinedExerciseHeader({
       <div className={workshopStickyToolbarRowClassName}>
         <ButtonLink href="/grammar" variant="outline" size="sm">
           <ArrowLeft className="size-4" aria-hidden />
-          {t("backToTopics")}
+          {<BoldMessageText text={t("backToTopics")} />}
         </ButtonLink>
 
         <div className="flex shrink-0 flex-wrap items-center justify-end gap-2">
           <p className="inline-flex w-fit items-center gap-1 rounded-md bg-sky-500/15 px-2 py-1 text-[11px] font-semibold tracking-wide text-sky-800 uppercase dark:bg-sky-400/20 dark:text-sky-200">
             <Layers className="size-3" aria-hidden />
-            {t("combinedExerciseLabel", { index: combined.index })}
+            {
+              <BoldMessageText
+                text={t("combinedExerciseLabel", { index: combined.index })}
+              />
+            }
           </p>
           <p
             className={cn(
@@ -42,11 +47,17 @@ export function CombinedExerciseHeader({
       </div>
 
       <div className="space-y-2">
-        <h1 className="page-title">{t("combinedExerciseTitle")}</h1>
+        <h1 className="page-title">
+          {<BoldMessageText text={t("combinedExerciseTitle")} />}
+        </h1>
         <p className="max-w-3xl text-sm text-brand-600 dark:text-brand-400">
-          {t("combinedExerciseSubtitle", {
-            count: combined.topics.length,
-          })}
+          {
+            <BoldMessageText
+              text={t("combinedExerciseSubtitle", {
+                count: combined.topics.length,
+              })}
+            />
+          }
         </p>
       </div>
     </header>

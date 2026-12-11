@@ -19,6 +19,7 @@ import {
   DashboardProgressCard,
   dashboardItemCardFooterClass,
 } from "@/components/features/dashboard/DashboardProgressCard";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type SpeakingSectionCardProps = {
   section: SpeakingSection;
@@ -47,7 +48,7 @@ export function SpeakingSectionCard({
       <DashboardItemCardHeader
         indexBadge={
           <Badge variant="secondary">
-            {tSpeaking("sectionLabel", { index })}
+            {<BoldMessageText text={tSpeaking("sectionLabel", { index })} />}
           </Badge>
         }
         progressLabel={t("vocabularyProgress", { progress: percent })}
@@ -68,7 +69,7 @@ export function SpeakingSectionCard({
             >
               <Button type="button" variant="outline" size="sm" disabled>
                 <MessageSquare className="text-current" aria-hidden />
-                {tSpeaking("openModel")}
+                {<BoldMessageText text={tSpeaking("openModel")} />}
               </Button>
             </EnglishUiHint>
             <EnglishUiHint
@@ -77,7 +78,7 @@ export function SpeakingSectionCard({
             >
               <Button type="button" variant="outline" size="sm" disabled>
                 <PencilLine className="text-current" aria-hidden />
-                {tSpeaking("openPractice")}
+                {<BoldMessageText text={tSpeaking("openPractice")} />}
               </Button>
             </EnglishUiHint>
           </>
@@ -93,7 +94,7 @@ export function SpeakingSectionCard({
                 size="sm"
               >
                 <MessageSquare className="text-current" aria-hidden />
-                {tSpeaking("openModel")}
+                {<BoldMessageText text={tSpeaking("openModel")} />}
               </ButtonLink>
             </EnglishUiHint>
             <EnglishUiHint
@@ -106,7 +107,7 @@ export function SpeakingSectionCard({
                 size="sm"
               >
                 <PencilLine className="text-current" aria-hidden />
-                {tSpeaking("openPractice")}
+                {<BoldMessageText text={tSpeaking("openPractice")} />}
               </ButtonLink>
             </EnglishUiHint>
           </>

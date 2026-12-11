@@ -1,10 +1,10 @@
 "use client";
 
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { useTranslations } from "next-intl";
 import { useBrowserSpeechVoices } from "@/hooks/useBrowserSpeechVoices";
 import { getTurkishFemaleMissingMessageKey } from "@/lib/browserSpeechHint";
 import { hasTurkishFemaleSpeechVoice } from "@/lib/speechVoiceGender";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export function SpeechBrowserVoiceHint() {
   const t = useTranslations("Settings");

@@ -17,6 +17,7 @@ import {
   LEARN_WORD_PERIOD_LIMIT,
 } from "@/lib/vocabularyLimits";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type VocabularyLearnQuotaBannerProps = {
   className?: string;
@@ -73,7 +74,13 @@ export function VocabularyLearnQuotaBanner({
               )}
             >
               <p className="text-sm font-medium text-brand-800 dark:text-brand-200">
-                {tDashboard("quizCardReady", { count: quiz?.dueCount ?? 0 })}
+                {
+                  <BoldMessageText
+                    text={tDashboard("quizCardReady", {
+                      count: quiz?.dueCount ?? 0,
+                    })}
+                  />
+                }
               </p>
               <ButtonLink
                 href="/vocabulary/exam"
@@ -81,7 +88,7 @@ export function VocabularyLearnQuotaBanner({
                 className="shrink-0"
               >
                 <ClipboardCheck className="size-3.5" aria-hidden />
-                {t("startQuizEarly")}
+                {<BoldMessageText text={t("startQuizEarly")} />}
               </ButtonLink>
             </div>
           ) : null}

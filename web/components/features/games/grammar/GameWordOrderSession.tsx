@@ -3,7 +3,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Check, GripVertical, RotateCcw } from "lucide-react";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
 import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
 import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
@@ -11,6 +10,7 @@ import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import { Button } from "@/components/ui/Button";
 import type { GameWordOrderRound } from "@/data/games/types";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type GameWordOrderSessionProps = {
   rounds: GameWordOrderRound[];
@@ -293,7 +293,7 @@ export function GameWordOrderSession({
       >
         {slotsEmpty && !revealed ? (
           <p className="pointer-events-none text-center text-sm text-muted-foreground/80">
-            {t("wordOrderSlotsPlaceholder")}
+            {<BoldMessageText text={t("wordOrderSlotsPlaceholder")} />}
           </p>
         ) : null}
         <div className="flex flex-wrap gap-2">
@@ -405,31 +405,35 @@ export function GameWordOrderSession({
             onClick={handleCheck}
           >
             <Check className="size-4 shrink-0" aria-hidden />
-            {t("checkAnswer")}
+            {<BoldMessageText text={t("checkAnswer")} />}
           </ExerciseCheckButton>
         ) : (
           <div
             className="flex h-11 min-w-0 flex-1 items-center justify-center rounded-xl border border-teal-500/30 bg-teal-500/12 px-4 text-sm font-medium text-teal-900 dark:text-teal-100"
             aria-live="polite"
           >
-            {t("wordsRemaining", { count: bank.length })}
+            {
+              <BoldMessageText
+                text={t("wordsRemaining", { count: bank.length })}
+              />
+            }
           </div>
         )}
       </div>
 
       {revealed && !isCorrect ? (
         <div className="space-y-1 rounded-xl border border-border/80 bg-muted/30 px-4 py-3 text-sm text-muted-foreground">
-          <p>{t("wordOrderWrong")}</p>
+          <p>{<BoldMessageText text={t("wordOrderWrong")} />}</p>
           <p>
             <BoldMessageText
-              text={`${t("wordOrderWrongAnswerPrefix")}**${round.answer.join(" ")}**`}
+              text={`${(<BoldMessageText text={t("wordOrderWrongAnswerPrefix")} />)}**${round.answer.join(" ")}**`}
             />
           </p>
         </div>
       ) : null}
       {revealed && isCorrect ? (
         <p className="sr-only" role="status" aria-live="polite">
-          {t("wordOrderCorrect")}
+          {<BoldMessageText text={t("wordOrderCorrect")} />}
         </p>
       ) : null}
 

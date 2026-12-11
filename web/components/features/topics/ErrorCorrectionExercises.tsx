@@ -25,6 +25,7 @@ import {
 } from "@/lib/errorCorrection";
 import { cn } from "@/lib/utils";
 import { trySpendNrg } from "@/store/nrgStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ExerciseSessionResult = {
   correct: number;
@@ -174,7 +175,11 @@ export function ErrorCorrectionExercises({
   }
 
   if (exercises.length === 0 || !current) {
-    return <p className="page-subtitle mt-0">{t("noExercisesForType")}</p>;
+    return (
+      <p className="page-subtitle mt-0">
+        {<BoldMessageText text={t("noExercisesForType")} />}
+      </p>
+    );
   }
 
   const exercise = exercises[index];
@@ -244,7 +249,14 @@ export function ErrorCorrectionExercises({
     <div className="mx-auto max-w-2xl space-y-4">
       <div className="flex items-center justify-between gap-3">
         <p className="text-sm text-brand-500 dark:text-brand-400">
-          {t("progress", { current: index + 1, total: exercises.length })}
+          {
+            <BoldMessageText
+              text={t("progress", {
+                current: index + 1,
+                total: exercises.length,
+              })}
+            />
+          }
         </p>
         {liveProgressPercent ? (
           <ExercisePercentBadge percent={percent} />
@@ -312,7 +324,7 @@ export function ErrorCorrectionExercises({
 
           <label className="flex w-full flex-col gap-1.5 text-sm">
             <span className="text-brand-600 dark:text-brand-400">
-              {t("errorCorrectionFixLabel")}
+              {<BoldMessageText text={t("errorCorrectionFixLabel")} />}
             </span>
             <input
               type="text"
@@ -361,7 +373,7 @@ export function ErrorCorrectionExercises({
                   }}
                 >
                   <RotateCcw className="size-4" aria-hidden />
-                  {t("restart")}
+                  {<BoldMessageText text={t("restart")} />}
                 </Button>
               ) : null
             }
@@ -369,7 +381,7 @@ export function ErrorCorrectionExercises({
             {!current.checked ? (
               <Button type="submit" className="gap-2" disabled={!canCheck}>
                 <ListChecks className="size-4" aria-hidden />
-                {t("check")}
+                {<BoldMessageText text={t("check")} />}
               </Button>
             ) : null}
           </ExerciseStepNav>

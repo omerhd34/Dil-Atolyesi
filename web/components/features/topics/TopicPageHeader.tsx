@@ -23,6 +23,7 @@ import {
   getAdjacentGrammarTopics,
   getGrammarTopicWorkshopHref,
 } from "@/lib/topicNavigation";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export type TopicSectionNavItem = {
   id: string;
@@ -92,7 +93,7 @@ export function TopicPageHeader({
         <div className="flex min-w-0 flex-wrap items-center gap-2">
           <ButtonLink href="/grammar" variant="outline" size="sm">
             <ArrowLeft className="size-4" aria-hidden />
-            {t("backToTopics")}
+            {<BoldMessageText text={t("backToTopics")} />}
           </ButtonLink>
           {previousTopic && previousTopicHref ? (
             <ButtonLink
@@ -100,10 +101,12 @@ export function TopicPageHeader({
               variant="outline"
               size="sm"
               className="gap-1.5"
-              aria-label={`${t("previousTopic")}: ${previousTopic.title}`}
+              aria-label={`${(<BoldMessageText text={t("previousTopic")} />)}: ${previousTopic.title}`}
             >
               <ChevronLeft className="size-4 shrink-0" aria-hidden />
-              <span className="truncate">{t("previousTopic")}</span>
+              <span className="truncate">
+                {<BoldMessageText text={t("previousTopic")} />}
+              </span>
             </ButtonLink>
           ) : null}
         </div>
@@ -156,7 +159,7 @@ export function TopicPageHeader({
                 aria-current={activeTab === "lesson" ? "page" : undefined}
               >
                 <BookOpen className="size-4" aria-hidden />
-                {t("lesson")}
+                {<BoldMessageText text={t("lesson")} />}
               </Link>
             </EnglishUiHint>
             <EnglishUiHint hint={t("exercisesHint")}>
@@ -171,7 +174,7 @@ export function TopicPageHeader({
                 aria-current={activeTab === "exercises" ? "page" : undefined}
               >
                 <PencilLine className="size-4" aria-hidden />
-                {t("exercises")}
+                {<BoldMessageText text={t("exercises")} />}
               </Link>
             </EnglishUiHint>
             {showTopicExamTab ? (
@@ -187,7 +190,7 @@ export function TopicPageHeader({
                   aria-current={activeTab === "exam" ? "page" : undefined}
                 >
                   <ClipboardCheck className="size-4" aria-hidden />
-                  {t("topicExamTab")}
+                  {<BoldMessageText text={t("topicExamTab")} />}
                 </Link>
               </EnglishUiHint>
             ) : null}

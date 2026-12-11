@@ -1,12 +1,12 @@
 import { ChevronDown } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import {
   landingMotionBodyClass,
   landingMotionCardClass,
   landingMotionIconClass,
 } from "@/lib/landing/landingMotionCard";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export const FAQ_ACCORDION_NAME = "dil-atolyesi-faq";
 

@@ -1,4 +1,5 @@
 import type { LucideIcon } from "lucide-react";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { cn } from "@/lib/utils";
 
 type HelpStepCardProps = {
@@ -35,7 +36,7 @@ export function HelpStepCard({
             {stepLabel}
           </span>
           <h3 className="m-0 mt-1.5 font-display text-base font-semibold leading-tight tracking-tight text-brand-950 dark:text-brand-100">
-            {title}
+            <BoldMessageText text={title} />
           </h3>
         </div>
         <span
@@ -51,7 +52,7 @@ export function HelpStepCard({
           <Icon className="size-5 text-current" strokeWidth={1.75} />
         </span>
         <p className="col-span-2 text-sm leading-6 text-brand-600 dark:text-brand-400">
-          {body}
+          <BoldMessageText text={body} />
         </p>
       </div>
     </li>

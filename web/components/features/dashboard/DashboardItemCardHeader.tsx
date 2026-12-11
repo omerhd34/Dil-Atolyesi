@@ -6,6 +6,7 @@ import { Lock } from "lucide-react";
 import { Badge } from "@/components/ui/Badge";
 import { CardDescription, CardHeader, CardTitle } from "@/components/ui/Card";
 import { SpeakEnglishTitleButton } from "@/components/ui/SpeakEnglishTitleButton";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type DashboardItemCardHeaderProps = {
   indexBadge: ReactNode;
@@ -26,7 +27,7 @@ function LockedBadge() {
       className="gap-1 border-amber-500/40 text-amber-700 dark:text-amber-300"
     >
       <Lock className="size-3" aria-hidden />
-      {t("locked")}
+      {<BoldMessageText text={t("locked")} />}
     </Badge>
   );
 }

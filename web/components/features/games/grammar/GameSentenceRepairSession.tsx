@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import { AlertCircle, ListChecks } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
 import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
 import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
@@ -12,6 +11,7 @@ import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import type { MultipleChoiceExercise } from "@/data/grammar/types";
 import { multipleChoiceSpeakText } from "@/lib/exerciseSpeakText";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type GameSentenceRepairSessionProps = {
   rounds: MultipleChoiceExercise[];
@@ -131,7 +131,7 @@ export function GameSentenceRepairSession({
       ) : null}
       {checked && isCorrect ? (
         <p className="sr-only" role="status" aria-live="polite">
-          {t("sentenceRepairCorrect")}
+          {<BoldMessageText text={t("sentenceRepairCorrect")} />}
         </p>
       ) : null}
 
@@ -152,7 +152,7 @@ export function GameSentenceRepairSession({
           {!checked ? (
             <ExerciseCheckButton type="submit" disabled={selected === null}>
               <ListChecks className="size-4" aria-hidden />
-              {t("checkAnswer")}
+              {<BoldMessageText text={t("checkAnswer")} />}
             </ExerciseCheckButton>
           ) : null}
         </ExerciseStepNav>

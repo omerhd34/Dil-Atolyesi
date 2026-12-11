@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { ArrowLeft, RotateCcw } from "lucide-react";
 import { Button } from "@/components/ui/Button";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ExerciseFinishedActionsProps = {
   onRetry: () => void;
@@ -19,12 +20,12 @@ export function ExerciseFinishedActions({
     <div className="flex flex-wrap items-center justify-center gap-2">
       <Button type="button" onClick={onRetry}>
         <RotateCcw className="size-4" aria-hidden />
-        {t("retry")}
+        {<BoldMessageText text={t("retry")} />}
       </Button>
       {onBackToTypes ? (
         <Button type="button" variant="outline" onClick={onBackToTypes}>
           <ArrowLeft className="size-4" aria-hidden />
-          {t("backToTypes")}
+          {<BoldMessageText text={t("backToTypes")} />}
         </Button>
       ) : null}
     </div>

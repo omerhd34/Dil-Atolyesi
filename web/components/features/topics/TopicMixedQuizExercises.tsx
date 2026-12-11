@@ -46,6 +46,7 @@ import {
 } from "@/lib/listeningDictation";
 import { cn } from "@/lib/utils";
 import { trySpendNrg } from "@/store/nrgStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export type ExerciseSessionResult = {
   correct: number;
@@ -304,7 +305,11 @@ export function TopicMixedQuizExercises({
   });
 
   if (exercises.length === 0 || !current) {
-    return <p className="page-subtitle mt-0">{t("noExamQuestions")}</p>;
+    return (
+      <p className="page-subtitle mt-0">
+        {<BoldMessageText text={t("noExamQuestions")} />}
+      </p>
+    );
   }
 
   const exercise = exercises[index];
@@ -347,7 +352,14 @@ export function TopicMixedQuizExercises({
       <div className="mx-auto max-w-3xl space-y-4">
         <div className="flex items-center justify-between gap-3">
           <p className="text-sm text-brand-500 dark:text-brand-400">
-            {t("progress", { current: index + 1, total: exercises.length })}
+            {
+              <BoldMessageText
+                text={t("progress", {
+                  current: index + 1,
+                  total: exercises.length,
+                })}
+              />
+            }
           </p>
           {liveProgressPercent ? (
             <ExercisePercentBadge percent={percent} />
@@ -396,7 +408,7 @@ export function TopicMixedQuizExercises({
                       }}
                     >
                       <RotateCcw className="size-4" aria-hidden />
-                      {t("restart")}
+                      {<BoldMessageText text={t("restart")} />}
                     </Button>
                   ) : null
                 }
@@ -459,7 +471,14 @@ export function TopicMixedQuizExercises({
       <div className="mx-auto max-w-2xl space-y-4">
         <div className="flex items-center justify-between gap-3">
           <p className="text-sm text-brand-500 dark:text-brand-400">
-            {t("progress", { current: index + 1, total: exercises.length })}
+            {
+              <BoldMessageText
+                text={t("progress", {
+                  current: index + 1,
+                  total: exercises.length,
+                })}
+              />
+            }
           </p>
           <div className="flex shrink-0 items-center gap-2">
             {listeningAttempts > 0 &&
@@ -469,9 +488,13 @@ export function TopicMixedQuizExercises({
                 variant="outline"
                 className="max-w-44 truncate text-xs tabular-nums sm:max-w-none"
               >
-                {t("listeningDictationAttemptsLeft", {
-                  remaining: listeningAttemptsLeft,
-                })}
+                {
+                  <BoldMessageText
+                    text={t("listeningDictationAttemptsLeft", {
+                      remaining: listeningAttemptsLeft,
+                    })}
+                  />
+                }
               </Badge>
             ) : null}
             {listeningLocked &&
@@ -482,7 +505,11 @@ export function TopicMixedQuizExercises({
                 variant="outline"
                 className="max-w-44 truncate text-xs text-red-700 dark:text-red-300 sm:max-w-none"
               >
-                {t("listeningDictationNoAttemptsLeft")}
+                {
+                  <BoldMessageText
+                    text={t("listeningDictationNoAttemptsLeft")}
+                  />
+                }
               </Badge>
             ) : null}
             {liveProgressPercent ? (
@@ -503,14 +530,16 @@ export function TopicMixedQuizExercises({
                 size="sm"
                 onClick={() => speakText(listeningExercise.speakText)}
               >
-                {t("playAudio")}
+                {<BoldMessageText text={t("playAudio")} />}
               </Button>
             }
           />
 
           <form className="space-y-4" onSubmit={handleListeningCheck}>
             <label className="flex w-full flex-col gap-1.5 text-sm">
-              <span className="sr-only">{t("listeningWriteAria")}</span>
+              <span className="sr-only">
+                {<BoldMessageText text={t("listeningWriteAria")} />}
+              </span>
               <input
                 type="text"
                 value={current.answer}
@@ -565,7 +594,7 @@ export function TopicMixedQuizExercises({
                     }}
                   >
                     <RotateCcw className="size-4" aria-hidden />
-                    {t("restart")}
+                    {<BoldMessageText text={t("restart")} />}
                   </Button>
                 ) : null
               }
@@ -580,7 +609,7 @@ export function TopicMixedQuizExercises({
                   disabled={!current.answer.trim()}
                 >
                   <ListChecks className="size-4" aria-hidden />
-                  {t("check")}
+                  {<BoldMessageText text={t("check")} />}
                 </ExerciseCheckButton>
               ) : null}
             </ExerciseStepNav>
@@ -660,7 +689,14 @@ export function TopicMixedQuizExercises({
     >
       <div className="flex items-center justify-between gap-3">
         <p className="text-sm text-brand-500 dark:text-brand-400">
-          {t("progress", { current: index + 1, total: exercises.length })}
+          {
+            <BoldMessageText
+              text={t("progress", {
+                current: index + 1,
+                total: exercises.length,
+              })}
+            />
+          }
         </p>
         {liveProgressPercent ? (
           <ExercisePercentBadge percent={percent} />
@@ -739,7 +775,7 @@ export function TopicMixedQuizExercises({
                   }}
                 >
                   <RotateCcw className="size-4" aria-hidden />
-                  {t("restart")}
+                  {<BoldMessageText text={t("restart")} />}
                 </Button>
               ) : null
             }
@@ -747,7 +783,7 @@ export function TopicMixedQuizExercises({
             {!current.checked ? (
               <ExerciseCheckButton type="submit" disabled={!canSubmitCheck()}>
                 <ListChecks className="size-4" aria-hidden />
-                {t("check")}
+                {<BoldMessageText text={t("check")} />}
               </ExerciseCheckButton>
             ) : null}
           </ExerciseStepNav>

@@ -5,11 +5,11 @@ import { Button } from "@/components/ui/Button";
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import type { GameErrorHuntRound } from "@/data/games/types";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type GameErrorHuntSessionProps = {
   rounds: GameErrorHuntRound[];
@@ -94,7 +94,11 @@ export function GameErrorHuntSession({ rounds }: GameErrorHuntSessionProps) {
       ) : null}
       {revealed && isCorrect ? (
         <p className="sr-only" role="status" aria-live="polite">
-          {t("errorHuntCorrect", { correction: round.correction })}
+          {
+            <BoldMessageText
+              text={t("errorHuntCorrect", { correction: round.correction })}
+            />
+          }
         </p>
       ) : null}
       <ExerciseStepNav

@@ -16,6 +16,7 @@ import {
 import { useStudiedTodayVocabularyWordsQuery } from "@/store/api";
 import { useVocabularyStore } from "@/store/vocabularyStore";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 let cancelRequest: Promise<unknown> | null = null;
 
@@ -79,7 +80,7 @@ export function CancelStudyTimerButton({
         }}
       >
         <TimerOff className="size-3.5" aria-hidden />
-        {t("cancelStudyTimer")}
+        {<BoldMessageText text={t("cancelStudyTimer")} />}
       </Button>
       <Dialog
         open={open}
@@ -95,21 +96,29 @@ export function CancelStudyTimerButton({
       >
         <DialogContent className="sm:max-w-md">
           <DialogHeader>
-            <DialogTitle>{t("cancelStudyTimerTitle")}</DialogTitle>
+            <DialogTitle>
+              {<BoldMessageText text={t("cancelStudyTimerTitle")} />}
+            </DialogTitle>
             <DialogDescription>
-              {t("cancelStudyTimerDescription", { count: cancellableCount })}
+              {
+                <BoldMessageText
+                  text={t("cancelStudyTimerDescription", {
+                    count: cancellableCount,
+                  })}
+                />
+              }
             </DialogDescription>
           </DialogHeader>
           {hasError ? (
             <p className="text-sm text-destructive" role="alert">
-              {t("cancelStudyTimerError")}
+              {<BoldMessageText text={t("cancelStudyTimerError")} />}
             </p>
           ) : null}
           <DialogFooter>
             <DialogClose
               render={<Button variant="outline" disabled={isLoading} />}
             >
-              {t("cancelStudyTimerDismiss")}
+              {<BoldMessageText text={t("cancelStudyTimerDismiss")} />}
             </DialogClose>
             <Button
               type="button"
@@ -119,7 +128,7 @@ export function CancelStudyTimerButton({
                 void handleCancel();
               }}
             >
-              {t("cancelStudyTimerConfirm")}
+              {<BoldMessageText text={t("cancelStudyTimerConfirm")} />}
             </Button>
           </DialogFooter>
         </DialogContent>
@@ -151,7 +160,11 @@ export function ActiveStudyTimerNotice({
       )}
     >
       <p className="text-sm font-medium text-brand-800 dark:text-brand-200">
-        {t("studyTimerActiveHint", { count: cancellableCount })}
+        {
+          <BoldMessageText
+            text={t("studyTimerActiveHint", { count: cancellableCount })}
+          />
+        }
       </p>
       <CancelStudyTimerButton />
     </div>

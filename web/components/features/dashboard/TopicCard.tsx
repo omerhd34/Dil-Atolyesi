@@ -26,6 +26,7 @@ import {
   TENSES_HUB_BADGE_CLASS,
 } from "@/lib/grammar/tenseTopicPresentation";
 import { isTensesHubTopic } from "@/lib/grammar/tensesHubTopics";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 type TopicCardProps = {
   topic: DashboardTopic;
   index: number;
@@ -61,10 +62,12 @@ export function TopicCard({ topic, index, locked = false }: TopicCardProps) {
           showTensesHubBadge ? (
             <Badge variant="outline" className={TENSES_HUB_BADGE_CLASS}>
               <Clock3 className="size-3 shrink-0" strokeWidth={2} aria-hidden />
-              {t("tensesHubLabel")}
+              {<BoldMessageText text={t("tensesHubLabel")} />}
             </Badge>
           ) : index > 0 ? (
-            <Badge variant="secondary">{t("topicLabel", { index })}</Badge>
+            <Badge variant="secondary">
+              {<BoldMessageText text={t("topicLabel", { index })} />}
+            </Badge>
           ) : null
         }
         progressLabel={`%${progress}`}
@@ -80,19 +83,19 @@ export function TopicCard({ topic, index, locked = false }: TopicCardProps) {
             <EnglishUiHint hint={t("lessonHint")} wrapperClassName="w-full">
               <Button type="button" variant="outline" size="sm" disabled>
                 <BookOpen className="text-current" aria-hidden />
-                {t("lesson")}
+                {<BoldMessageText text={t("lesson")} />}
               </Button>
             </EnglishUiHint>
             <EnglishUiHint hint={t("exercisesHint")} wrapperClassName="w-full">
               <Button type="button" variant="outline" size="sm" disabled>
                 <PencilLine className="text-current" aria-hidden />
-                {t("exercises")}
+                {<BoldMessageText text={t("exercises")} />}
               </Button>
             </EnglishUiHint>
             <EnglishUiHint hint={t("topicExamHint")} wrapperClassName="w-full">
               <Button type="button" size="sm" disabled>
                 <ClipboardCheck className="text-current" aria-hidden />
-                {t("topicExam")}
+                {<BoldMessageText text={t("topicExam")} />}
               </Button>
             </EnglishUiHint>
           </>
@@ -105,7 +108,7 @@ export function TopicCard({ topic, index, locked = false }: TopicCardProps) {
                 size="sm"
               >
                 <BookOpen className="text-current" aria-hidden />
-                {t("lesson")}
+                {<BoldMessageText text={t("lesson")} />}
               </ButtonLink>
             </EnglishUiHint>
             <EnglishUiHint hint={t("exercisesHint")} wrapperClassName="w-full">
@@ -115,13 +118,13 @@ export function TopicCard({ topic, index, locked = false }: TopicCardProps) {
                 size="sm"
               >
                 <PencilLine className="text-current" aria-hidden />
-                {t("exercises")}
+                {<BoldMessageText text={t("exercises")} />}
               </ButtonLink>
             </EnglishUiHint>
             <EnglishUiHint hint={t("topicExamHint")} wrapperClassName="w-full">
               <ButtonLink href={`/grammar/${topic.id}/exam`} size="sm">
                 <ClipboardCheck className="text-current" aria-hidden />
-                {t("topicExam")}
+                {<BoldMessageText text={t("topicExam")} />}
               </ButtonLink>
             </EnglishUiHint>
           </>

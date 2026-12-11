@@ -1,6 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { ArrowLeft } from "lucide-react";
 import type { GameCatalogTranslationKey } from "@/data/games/catalog";
 import { ButtonLink } from "@/components/ui/ButtonLink";
@@ -20,13 +21,15 @@ export function GamePageHeader({ translationKey }: GamePageHeaderProps) {
       <div className={workshopStickyToolbarRowClassName}>
         <ButtonLink href="/games" variant="outline" size="sm">
           <ArrowLeft className="size-4" aria-hidden />
-          {t("backToGames")}
+          {<BoldMessageText text={t("backToGames")} />}
         </ButtonLink>
       </div>
       <div className="space-y-2">
-        <h1 className="page-title">{title}</h1>
+        <h1 className="page-title">
+          <BoldMessageText text={title} />
+        </h1>
         <p className="page-subtitle mt-0 max-w-2xl text-pretty">
-          {description}
+          <BoldMessageText text={description} />
         </p>
       </div>
     </header>

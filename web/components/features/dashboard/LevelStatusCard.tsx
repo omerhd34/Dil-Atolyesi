@@ -9,6 +9,7 @@ import { DashboardStatProgressBar } from "@/components/features/dashboard/Dashbo
 import { LevelStatusSkillBreakdown } from "@/components/features/dashboard/LevelStatusSkillBreakdown";
 import { DashboardMetricInfoTooltip } from "@/components/features/dashboard/DashboardMetricInfoTooltip";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type LevelStatusCardProps = {
   className?: string;
@@ -38,7 +39,7 @@ export function LevelStatusCard({
       >
         <p className="workshop-card__label text-base">
           <GraduationCap className="size-5" aria-hidden />
-          {t("levelStatus")}
+          {<BoldMessageText text={t("levelStatus")} />}
           <DashboardMetricInfoTooltip description={t("levelStatusInfo")} />
         </p>
       </DashboardStatHeader>

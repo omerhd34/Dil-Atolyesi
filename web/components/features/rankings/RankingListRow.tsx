@@ -7,6 +7,7 @@ import { RankingScoreText } from "@/components/features/rankings/RankingScoreTex
 import { rankingTitleKey } from "@/lib/rankings/titleTier";
 import type { RankingListEntry } from "@/lib/rankings/types";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const RANK_RING: Record<number, string> = {
   1: "border-amber-400/70 shadow-[0_0_20px_-4px] shadow-amber-500/50",
@@ -63,9 +64,9 @@ export function RankingListRow({ entry }: RankingListRowProps) {
           {entry.displayName}
         </p>
         <p className="mt-0.5 truncate text-xs text-muted-foreground sm:text-sm">
-          {t("levelShort", { level: entry.level })}
+          {<BoldMessageText text={t("levelShort", { level: entry.level })} />}
           <span className="mx-1.5 opacity-40">·</span>
-          {t(titleKey)}
+          {<BoldMessageText text={t(titleKey)} />}
         </p>
       </div>
 

@@ -44,6 +44,7 @@ import { speakIconButtonClasses } from "@/lib/speakIconButton";
 import { speakText, stopSpeaking } from "@/lib/speakText";
 import { cn } from "@/lib/utils";
 import { trySpendNrg } from "@/store/nrgStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ExerciseSessionResult = {
   correct: number;
@@ -696,7 +697,11 @@ export function ListeningExercises({
   });
 
   if (exercises.length === 0 || !current || !exercise) {
-    return <p className="page-subtitle mt-0">{t("noExercisesForType")}</p>;
+    return (
+      <p className="page-subtitle mt-0">
+        {<BoldMessageText text={t("noExercisesForType")} />}
+      </p>
+    );
   }
 
   const isCorrect = current.checked && isListeningCorrect(exercise, current);
@@ -861,7 +866,14 @@ export function ListeningExercises({
     >
       <div className="flex items-center justify-between gap-3">
         <p className="text-sm text-brand-500 dark:text-brand-400">
-          {t("progress", { current: index + 1, total: exercises.length })}
+          {
+            <BoldMessageText
+              text={t("progress", {
+                current: index + 1,
+                total: exercises.length,
+              })}
+            />
+          }
         </p>
         <div className="flex shrink-0 items-center gap-2">
           {dictation &&
@@ -872,9 +884,13 @@ export function ListeningExercises({
               variant="outline"
               className="max-w-44 truncate text-xs tabular-nums sm:max-w-none"
             >
-              {t("listeningDictationAttemptsLeft", {
-                remaining: dictationAttemptsLeft,
-              })}
+              {
+                <BoldMessageText
+                  text={t("listeningDictationAttemptsLeft", {
+                    remaining: dictationAttemptsLeft,
+                  })}
+                />
+              }
             </Badge>
           ) : null}
           {dictation &&
@@ -886,7 +902,7 @@ export function ListeningExercises({
               variant="outline"
               className="max-w-44 truncate text-xs text-red-700 dark:text-red-300 sm:max-w-none"
             >
-              {t("listeningDictationNoAttemptsLeft")}
+              {<BoldMessageText text={t("listeningDictationNoAttemptsLeft")} />}
             </Badge>
           ) : null}
           <ExercisePercentBadge percent={percent} />
@@ -908,7 +924,7 @@ export function ListeningExercises({
                 onClick={() => speakText(exercise.speakText)}
               >
                 <Volume2 className="size-4" aria-hidden />
-                {t("playAudio")}
+                {<BoldMessageText text={t("playAudio")} />}
               </Button>
             }
           />
@@ -936,7 +952,9 @@ export function ListeningExercises({
         ) : dictation ? (
           <form className="space-y-4" onSubmit={handleDictationCheck}>
             <label className="flex w-full flex-col gap-1.5 text-sm">
-              <span className="sr-only">{t("listeningWriteAria")}</span>
+              <span className="sr-only">
+                {<BoldMessageText text={t("listeningWriteAria")} />}
+              </span>
               <input
                 type="text"
                 value={current.writtenAnswer}
@@ -990,7 +1008,7 @@ export function ListeningExercises({
                     }}
                   >
                     <RotateCcw className="size-4" aria-hidden />
-                    {t("restart")}
+                    {<BoldMessageText text={t("restart")} />}
                   </Button>
                 ) : null
               }
@@ -1005,7 +1023,7 @@ export function ListeningExercises({
                   disabled={!current.writtenAnswer.trim()}
                 >
                   <ListChecks className="size-4" aria-hidden />
-                  {t("check")}
+                  {<BoldMessageText text={t("check")} />}
                 </ExerciseCheckButton>
               ) : null}
             </ExerciseStepNav>
@@ -1032,7 +1050,7 @@ export function ListeningExercises({
                   }}
                 >
                   <RotateCcw className="size-4" aria-hidden />
-                  {t("restart")}
+                  {<BoldMessageText text={t("restart")} />}
                 </Button>
               ) : null
             }
@@ -1043,7 +1061,7 @@ export function ListeningExercises({
                   variant="outline"
                   onClick={resetCurrentVerbBatch}
                 >
-                  {t("listeningVerbReset")}
+                  {<BoldMessageText text={t("listeningVerbReset")} />}
                 </Button>
               ) : null
             }

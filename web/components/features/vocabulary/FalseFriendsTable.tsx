@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import type { FalseFriendEntry } from "@/data/vocabulary/falseFriends";
 import { VerbFormSpeakButton } from "@/components/features/vocabulary/VerbFormSpeakButton";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type FalseFriendsTableProps = {
   entries: FalseFriendEntry[];
@@ -17,19 +18,19 @@ export function FalseFriendsTable({ entries }: FalseFriendsTableProps) {
         <thead>
           <tr className="border-b border-border bg-muted/50">
             <th scope="col" className="px-4 py-3 font-semibold">
-              {t("falseFriendsColEnglish")}
+              {<BoldMessageText text={t("falseFriendsColEnglish")} />}
             </th>
             <th scope="col" className="px-4 py-3 font-semibold">
-              {t("falseFriendsColMeaning")}
+              {<BoldMessageText text={t("falseFriendsColMeaning")} />}
             </th>
             <th
               scope="col"
               className="hidden px-4 py-3 font-semibold md:table-cell"
             >
-              {t("falseFriendsColTrap")}
+              {<BoldMessageText text={t("falseFriendsColTrap")} />}
             </th>
             <th scope="col" className="px-4 py-3 font-semibold">
-              {t("falseFriendsColExample")}
+              {<BoldMessageText text={t("falseFriendsColExample")} />}
             </th>
           </tr>
         </thead>

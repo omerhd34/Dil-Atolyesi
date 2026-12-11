@@ -6,6 +6,7 @@ import type { StudiedTodayVocabularyWord } from "@/store/api";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { useCountdown } from "@/hooks/useCountdown";
 import { formatDurationHms } from "@/lib/formatDuration";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type StudiedTodayWordRowProps = {
   word: Pick<
@@ -69,7 +70,7 @@ export function StudiedTodayWordRow({
         ) : null}
         {examReady ? (
           <p className="mt-1 text-xs font-semibold text-emerald-800 dark:text-emerald-200">
-            {t("studiedTodayDueNow")}
+            {<BoldMessageText text={t("studiedTodayDueNow")} />}
           </p>
         ) : word.dueAt ? (
           <p className="mt-1 font-mono text-xs font-semibold tabular-nums text-amber-800 dark:text-amber-200">
@@ -84,7 +85,7 @@ export function StudiedTodayWordRow({
         size="sm"
         variant="outline"
       >
-        {t("knownWordsOpenCategory")}
+        {<BoldMessageText text={t("knownWordsOpenCategory")} />}
       </ButtonLink>
     </article>
   );

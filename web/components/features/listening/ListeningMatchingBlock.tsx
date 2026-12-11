@@ -30,6 +30,8 @@ import { Button } from "@/components/ui/Button";
 import { shuffleIndicesSeeded } from "@/lib/shuffleIndices";
 import { cn } from "@/lib/utils";
 import { trySpendNrg } from "@/store/nrgStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+
 
 type ListeningMatchingBlockProps = {
   usesNrg?: boolean;
@@ -463,9 +465,9 @@ export function ListeningMatchingBlock({
             className="w-full border-emerald-500/35 bg-emerald-500/10 text-emerald-900 dark:text-emerald-100"
           >
             <CheckCircle2 className="text-emerald-600 dark:text-emerald-400" />
-            <AlertTitle>{t("matchAllCorrect")}</AlertTitle>
+            <AlertTitle>{<BoldMessageText text={t("matchAllCorrect")} />}</AlertTitle>
             <AlertDescription className="text-emerald-800/90 dark:text-emerald-200/90">
-              {t("matchAllCorrectHint")}
+              {<BoldMessageText text={t("matchAllCorrectHint")} />}
             </AlertDescription>
           </Alert>
         ) : null}
@@ -473,7 +475,7 @@ export function ListeningMatchingBlock({
         {revealed && !allCorrect ? (
           <Alert variant="destructive" role="status" className="w-full">
             <TriangleAlert />
-            <AlertTitle>{t("matchSomeWrong")}</AlertTitle>
+            <AlertTitle>{<BoldMessageText text={t("matchSomeWrong")} />}</AlertTitle>
             <AlertDescription>
               {wrongMatchHint ?? t("matchSomeWrongHint")}
             </AlertDescription>
@@ -495,7 +497,7 @@ export function ListeningMatchingBlock({
               onClick={handleCheck}
             >
               <ListChecks className="size-4" aria-hidden />
-              {t("checkMatches")}
+              {<BoldMessageText text={t("checkMatches")} />}
             </ExerciseCheckButton>
           ) : !allCorrect && showInQuestionRetry ? (
             <Button
@@ -508,7 +510,7 @@ export function ListeningMatchingBlock({
               onClick={handleRetry}
             >
               <RotateCcw className="size-4" aria-hidden />
-              {t("matchTryAgain")}
+              {<BoldMessageText text={t("matchTryAgain")} />}
             </Button>
           ) : null}
         </div>

@@ -1,7 +1,6 @@
 import { BookMarked, Brain, MessageCircle, TrendingUp } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { LandingReveal } from "@/components/features/landing/LandingReveal";
 import { LandingSectionFrame } from "@/components/features/landing/LandingSectionFrame";
 import { LandingSectionIntro } from "@/components/features/landing/LandingSectionIntro";
@@ -12,6 +11,7 @@ import {
   landingMotionIconClass,
 } from "@/lib/landing/landingMotionCard";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const BENEFIT_KEYS = ["vocabulary", "grammar", "skills", "confidence"] as const;
 
@@ -59,7 +59,7 @@ export function LandingBenefitsSection() {
                       <Icon className="size-5" strokeWidth={1.75} aria-hidden />
                     </span>
                     <CardTitle className="text-lg sm:text-xl">
-                      {t(`items.${key}.title`)}
+                      {<BoldMessageText text={t(`items.${key}.title`)} />}
                     </CardTitle>
                   </CardHeader>
                   <CardContent>

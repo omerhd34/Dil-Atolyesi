@@ -22,6 +22,7 @@ import { useCorrectAnswerMetricAward } from "@/hooks/useCorrectAnswerMetricAward
 import { fillBlankSpeakText } from "@/lib/exerciseSpeakText";
 import { cn } from "@/lib/utils";
 import { trySpendNrg } from "@/store/nrgStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ExerciseSessionResult = {
   correct: number;
@@ -172,7 +173,11 @@ export function FillBlankExercises({
   }
 
   if (exercises.length === 0 || !current) {
-    return <p className="page-subtitle mt-0">{t("noExercisesForType")}</p>;
+    return (
+      <p className="page-subtitle mt-0">
+        {<BoldMessageText text={t("noExercisesForType")} />}
+      </p>
+    );
   }
 
   const exercise = exercises[index];
@@ -227,7 +232,14 @@ export function FillBlankExercises({
     <div className="mx-auto max-w-2xl space-y-4">
       <div className="flex items-center justify-between gap-3">
         <p className="text-sm text-brand-500 dark:text-brand-400">
-          {t("progress", { current: index + 1, total: exercises.length })}
+          {
+            <BoldMessageText
+              text={t("progress", {
+                current: index + 1,
+                total: exercises.length,
+              })}
+            />
+          }
         </p>
         {liveProgressPercent ? (
           <ExercisePercentBadge percent={percent} />
@@ -293,7 +305,7 @@ export function FillBlankExercises({
                   }}
                 >
                   <RotateCcw className="size-4" aria-hidden />
-                  {t("restart")}
+                  {<BoldMessageText text={t("restart")} />}
                 </Button>
               ) : null
             }
@@ -304,7 +316,7 @@ export function FillBlankExercises({
                 disabled={!current.answer.trim()}
               >
                 <ListChecks className="size-4" aria-hidden />
-                {t("check")}
+                {<BoldMessageText text={t("check")} />}
               </ExerciseCheckButton>
             ) : null}
           </ExerciseStepNav>

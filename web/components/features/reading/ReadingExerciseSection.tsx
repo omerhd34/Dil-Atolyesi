@@ -21,6 +21,7 @@ import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { cn } from "@/lib/utils";
 import { recordReadingCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
 import { trySpendNrg } from "@/store/nrgStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const PASS_PERCENT = EXAM_PASS_PERCENT;
 
@@ -151,7 +152,11 @@ export function ReadingExerciseSection({
   }, [isCorrect, item, resultOpen, sectionId]);
 
   if (items.length === 0) {
-    return <p className="page-subtitle mt-0">{tReading("noExercises")}</p>;
+    return (
+      <p className="page-subtitle mt-0">
+        {<BoldMessageText text={tReading("noExercises")} />}
+      </p>
+    );
   }
 
   if (!item || !current) {
@@ -171,16 +176,22 @@ export function ReadingExerciseSection({
   if (finished) {
     return (
       <div className="workshop-card mx-auto max-w-lg space-y-4 text-center">
-        <h2 className="page-title">{tTopic("finishedTitle")}</h2>
+        <h2 className="page-title">
+          {<BoldMessageText text={tTopic("finishedTitle")} />}
+        </h2>
         <p className="page-subtitle mt-0">
-          {tReading("scoreSummary", {
-            correct: correctCount,
-            total: items.length,
-            percent: scorePercent,
-          })}
+          {
+            <BoldMessageText
+              text={tReading("scoreSummary", {
+                correct: correctCount,
+                total: items.length,
+                percent: scorePercent,
+              })}
+            />
+          }
         </p>
         <Button type="button" onClick={resetSession}>
-          {tTopic("retry")}
+          {<BoldMessageText text={tTopic("retry")} />}
         </Button>
       </div>
     );
@@ -211,7 +222,14 @@ export function ReadingExerciseSection({
     <div className="mx-auto max-w-2xl space-y-4">
       <div className="flex items-center justify-between gap-3">
         <p className="text-sm text-brand-500 dark:text-brand-400">
-          {tTopic("progress", { current: index + 1, total: items.length })}
+          {
+            <BoldMessageText
+              text={tTopic("progress", {
+                current: index + 1,
+                total: items.length,
+              })}
+            />
+          }
         </p>
         <ExercisePercentBadge percent={percent} />
       </div>
@@ -243,7 +261,7 @@ export function ReadingExerciseSection({
                   onClick={resetSession}
                 >
                   <RotateCcw className="size-4" aria-hidden />
-                  {tTopic("restart")}
+                  {<BoldMessageText text={tTopic("restart")} />}
                 </Button>
               ) : null
             }
@@ -254,7 +272,7 @@ export function ReadingExerciseSection({
                 disabled={!canCheckItem(item, current)}
               >
                 <ListChecks className="size-4" aria-hidden />
-                {tTopic("check")}
+                {<BoldMessageText text={tTopic("check")} />}
               </ExerciseCheckButton>
             ) : null}
           </ExerciseStepNav>
@@ -299,9 +317,13 @@ function ExerciseQuestionBody({
                 {item.question.prompt}{" "}
                 <span className="text-base font-normal text-brand-500">
                   (
-                  {tReading("paragraphRef", {
-                    number: item.question.paragraphRef,
-                  })}
+                  {
+                    <BoldMessageText
+                      text={tReading("paragraphRef", {
+                        number: item.question.paragraphRef,
+                      })}
+                    />
+                  }
                   )
                 </span>
               </>

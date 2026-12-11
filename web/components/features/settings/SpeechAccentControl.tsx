@@ -15,6 +15,7 @@ import {
 } from "@/lib/speechEnglishAccent";
 import { speakText } from "@/lib/speakText";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const ACCENT_LABEL_KEYS = {
   american: "speechAccentAmerican",
@@ -48,7 +49,7 @@ export function SpeechAccentControl({
     >
       <legend className="text-md font-medium text-brand-950 dark:text-brand-100">
         <span className="inline-flex items-center gap-1.5">
-          {t("speechAccentLabel")}
+          {<BoldMessageText text={t("speechAccentLabel")} />}
           <Tooltip>
             <TooltipTrigger
               type="button"
@@ -61,13 +62,13 @@ export function SpeechAccentControl({
               side="top"
               className="max-w-xs text-xs leading-relaxed"
             >
-              {t("speechAccentHelp")}
+              {<BoldMessageText text={t("speechAccentHelp")} />}
             </TooltipContent>
           </Tooltip>
         </span>
       </legend>
       <p className="text-sm leading-relaxed text-brand-600 dark:text-brand-400">
-        {t("speechAccentHint")}
+        {<BoldMessageText text={t("speechAccentHint")} />}
       </p>
       <ul
         className={cn(

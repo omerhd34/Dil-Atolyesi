@@ -39,6 +39,7 @@ import { AUTH_ACCOUNT_PATH } from "@/lib/appPaths";
 import { createLoginSchema, createRegisterSchema } from "@/lib/authValidation";
 import { cn } from "@/lib/utils";
 import { useAuthStore } from "@/store/authStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export type { AuthMode };
 
@@ -426,7 +427,7 @@ export function WorkshopAccountAuth({
               aria-hidden={mode !== "giris"}
             >
               <div className="split-form-head auth-form-head-sr">
-                <h1>{t("loginTitle")}</h1>
+                <h1>{<BoldMessageText text={t("loginTitle")} />}</h1>
               </div>
 
               <AuthEmailField
@@ -471,7 +472,7 @@ export function WorkshopAccountAuth({
                   className="auth-forgot-link auth-forgot-link-below-lg"
                   onClick={() => switchMode("sifre")}
                 >
-                  {t("forgotPasswordLink")}
+                  {<BoldMessageText text={t("forgotPasswordLink")} />}
                 </Button>
               </div>
 
@@ -490,7 +491,7 @@ export function WorkshopAccountAuth({
                 ) : (
                   <LogIn className="size-4" aria-hidden />
                 )}
-                {t("submitLogin")}
+                {<BoldMessageText text={t("submitLogin")} />}
               </AuthSubmitButton>
 
               {googleAuthEnabled ? (
@@ -508,8 +509,8 @@ export function WorkshopAccountAuth({
                 aria-hidden={mode !== "kayit"}
               >
                 <div className="split-form-head">
-                  <h1>{t("checkEmailTitle")}</h1>
-                  <p>{t("checkEmailBody", { email: submittedEmail })}</p>
+                  <h1>{<BoldMessageText text={t("checkEmailTitle")} />}</h1>
+                  <p>{<BoldMessageText text={t("checkEmailBody", { email: submittedEmail })} />}</p>
                 </div>
                 <AuthSubmitButton
                   type="button"
@@ -517,7 +518,7 @@ export function WorkshopAccountAuth({
                   onClick={() => switchMode("giris")}
                 >
                   <LogIn className="size-4" aria-hidden />
-                  {t("goLogin")}
+                  {<BoldMessageText text={t("goLogin")} />}
                 </AuthSubmitButton>
               </div>
             ) : (
@@ -528,7 +529,7 @@ export function WorkshopAccountAuth({
                 aria-hidden={mode !== "kayit"}
               >
                 <div className="split-form-head auth-form-head-sr">
-                  <h1>{t("registerTitle")}</h1>
+                  <h1>{<BoldMessageText text={t("registerTitle")} />}</h1>
                 </div>
 
                 <AuthFloatingField
@@ -597,7 +598,7 @@ export function WorkshopAccountAuth({
                         setAcceptedTerms(event.target.checked)
                       }
                     />
-                    <span>{t("agreeTerms")}</span>
+                    <span>{<BoldMessageText text={t("agreeTerms")} />}</span>
                   </label>
                   {fieldErrors.terms ? (
                     <AuthFormMessage>{fieldErrors.terms}</AuthFormMessage>
@@ -617,7 +618,7 @@ export function WorkshopAccountAuth({
                   ) : (
                     <UserPlus className="size-4" aria-hidden />
                   )}
-                  {t("submitRegister")}
+                  {<BoldMessageText text={t("submitRegister")} />}
                 </AuthSubmitButton>
 
                 {googleAuthEnabled ? (
@@ -636,7 +637,7 @@ export function WorkshopAccountAuth({
               aria-hidden={mode !== "sifre"}
             >
               <div className="split-form-head auth-form-head-sr">
-                <h1>{t("forgotTitle")}</h1>
+                <h1>{<BoldMessageText text={t("forgotTitle")} />}</h1>
               </div>
 
               <AuthEmailField
@@ -666,7 +667,7 @@ export function WorkshopAccountAuth({
                 ) : (
                   <Link2 className="size-4" aria-hidden />
                 )}
-                {t("submitForgot")}
+                {<BoldMessageText text={t("submitForgot")} />}
               </AuthSubmitButton>
             </form>
           </div>

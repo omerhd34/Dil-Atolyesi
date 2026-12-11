@@ -1,6 +1,5 @@
 import { CircleHelp, Rocket, Sparkles } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { BrandMark } from "@/components/brand/BrandMark";
 import { HeroLevelPath } from "@/components/features/landing/HeroLevelPath";
 import { Badge } from "@/components/ui/Badge";
@@ -8,6 +7,7 @@ import { ButtonAnchor } from "@/components/ui/ButtonAnchor";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Container } from "@/components/ui/Container";
 import { AUTH_ACCOUNT_PATH } from "@/lib/appPaths";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export function LandingHero() {
   const t = useTranslations("Landing");
@@ -31,7 +31,7 @@ export function LandingHero() {
                   strokeWidth={2}
                   aria-hidden
                 />
-                {tNav("brand")}
+                {<BoldMessageText text={tNav("brand")} />}
               </span>
               <Badge
                 variant="secondary"
@@ -39,13 +39,13 @@ export function LandingHero() {
                 title={t("aiBadgeLabel")}
                 className="tracking-[0.14em] uppercase"
               >
-                {t("aiBadge")}
+                {<BoldMessageText text={t("aiBadge")} />}
               </Badge>
             </div>
 
             <div className="space-y-4">
               <h1 className="max-w-full font-display text-[2rem] font-semibold leading-[1.12] tracking-tight text-brand-950 sm:text-5xl sm:leading-[1.1] lg:text-[3.25rem] xl:text-6xl dark:text-brand-50">
-                {t("headline")}
+                {<BoldMessageText text={t("headline")} />}
               </h1>
               <p className="max-w-full text-base leading-7 text-brand-700 sm:text-lg sm:leading-8 dark:text-brand-300">
                 <BoldMessageText
@@ -63,7 +63,7 @@ export function LandingHero() {
                 className="w-full min-[480px]:w-auto"
               >
                 <CircleHelp className="size-4" strokeWidth={1.75} aria-hidden />
-                {t("ctaHowItWorks")}
+                {<BoldMessageText text={t("ctaHowItWorks")} />}
               </ButtonAnchor>
               <ButtonLink
                 href={AUTH_ACCOUNT_PATH}
@@ -71,7 +71,7 @@ export function LandingHero() {
                 className="w-full min-[480px]:w-auto"
               >
                 <Rocket className="size-4" strokeWidth={1.75} aria-hidden />
-                {t("ctaStartLearning")}
+                {<BoldMessageText text={t("ctaStartLearning")} />}
               </ButtonLink>
             </div>
           </div>

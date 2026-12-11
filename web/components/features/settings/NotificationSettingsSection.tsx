@@ -17,6 +17,7 @@ import { useNotificationPreferences } from "@/hooks/useNotificationPreferences";
 import { requestBrowserNotificationPermission } from "@/lib/browserNotification";
 import { cn } from "@/lib/utils";
 import { useAuthStore } from "@/store/authStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 function NotificationRow({
   title,
@@ -208,7 +209,7 @@ export function NotificationSettingsSection() {
             extra={
               !hasVerifiedEmail ? (
                 <span className="block text-xs text-amber-700 dark:text-amber-300">
-                  {t("notificationsEmailUnverified")}
+                  {<BoldMessageText text={t("notificationsEmailUnverified")} />}
                 </span>
               ) : null
             }
@@ -226,11 +227,11 @@ export function NotificationSettingsSection() {
             extra={
               pushHint === "unsupported" ? (
                 <span className="block text-xs text-amber-700 dark:text-amber-300">
-                  {t("notificationsBrowserPushUnsupported")}
+                  {<BoldMessageText text={t("notificationsBrowserPushUnsupported")} />}
                 </span>
               ) : pushHint === "denied" ? (
                 <span className="block text-xs text-amber-700 dark:text-amber-300">
-                  {t("notificationsBrowserPushDenied")}
+                  {<BoldMessageText text={t("notificationsBrowserPushDenied")} />}
                 </span>
               ) : null
             }

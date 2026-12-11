@@ -25,6 +25,7 @@ import { generateVocabularyExercises } from "@/lib/vocabulary/generateExercises"
 import { vocabularyExerciseProgressKey } from "@/lib/vocabularySectionProgress";
 import { useKnownVocabularyWordsQuery } from "@/store/api";
 import { useVocabularyUiStore } from "@/store/vocabularyUiStore";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type VocabularyCategoryViewProps = {
   categoryId: string;
@@ -93,7 +94,7 @@ export function VocabularyCategoryView({
   if (isError && !knownWords) {
     return (
       <p className="text-sm text-red-600 dark:text-red-400" role="alert">
-        {t("statusError")}
+        {<BoldMessageText text={t("statusError")} />}
       </p>
     );
   }

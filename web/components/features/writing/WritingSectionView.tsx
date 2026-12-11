@@ -12,6 +12,7 @@ import {
   writingSectionHeadingId,
 } from "@/lib/writingSectionTab";
 import { useTranslations } from "next-intl";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type WritingSectionViewProps = {
   section: WritingSection;
@@ -39,7 +40,7 @@ export function WritingSectionView({ section }: WritingSectionViewProps) {
         className="pt-2 sm:pt-4"
       >
         <h2 id={writingSectionHeadingId("model")} className="sr-only">
-          {t("tabModel")}
+          {<BoldMessageText text={t("tabModel")} />}
         </h2>
         <WritingModelView section={section} />
       </section>
@@ -57,7 +58,7 @@ export function WritingSectionView({ section }: WritingSectionViewProps) {
           id={writingSectionHeadingId("practice")}
           className="section-title mb-2 scroll-mt-24"
         >
-          {t("tabPractice")}
+          {<BoldMessageText text={t("tabPractice")} />}
         </h2>
         <WritingExercisesView section={section} />
       </section>

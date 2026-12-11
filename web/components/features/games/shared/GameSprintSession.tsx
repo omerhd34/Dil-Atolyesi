@@ -12,6 +12,7 @@ import {
 import { Button } from "@/components/ui/Button";
 import type { MultipleChoiceExercise } from "@/data/grammar/types";
 import { shuffleRandom } from "@/lib/seededRandom";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const SPRINT_SECONDS = 60;
 
@@ -84,7 +85,7 @@ export function GameSprintSession({ rounds }: GameSprintSessionProps) {
   const timerPill = (
     <span className={`${GAME_ROUND_PILL_CLASS} inline-flex items-center gap-1`}>
       <Timer className="size-3.5" aria-hidden />
-      {t("sprintTimeLeft", { seconds: secondsLeft })}
+      {<BoldMessageText text={t("sprintTimeLeft", { seconds: secondsLeft })} />}
     </span>
   );
 
@@ -99,18 +100,20 @@ export function GameSprintSession({ rounds }: GameSprintSessionProps) {
             trailing={timerPill}
           />
           <p className="text-sm text-muted-foreground">
-            {t("sprintInstruction")}
+            {<BoldMessageText text={t("sprintInstruction")} />}
           </p>
           <Button type="button" onClick={handleStart}>
-            {t("sprintStart")}
+            {<BoldMessageText text={t("sprintStart")} />}
           </Button>
         </>
       ) : (
         <>
-          <p className="text-sm font-medium">{t("sprintScore", { score })}</p>
+          <p className="text-sm font-medium">
+            {<BoldMessageText text={t("sprintScore", { score })} />}
+          </p>
           {finished ? (
             <p className="text-sm text-muted-foreground">
-              {t("sprintFinished")}
+              {<BoldMessageText text={t("sprintFinished")} />}
             </p>
           ) : current ? (
             <div className="space-y-3">

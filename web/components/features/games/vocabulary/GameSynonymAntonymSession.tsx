@@ -9,9 +9,9 @@ import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseChe
 import { InstantMultipleChoiceOptions } from "@/components/features/exercises/InstantMultipleChoiceOptions";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import { Badge } from "@/components/ui/Badge";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import type { GameSynonymAntonymRound } from "@/data/games/types";
 import { cn } from "@/lib/utils";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type GameSynonymAntonymSessionProps = {
   rounds: GameSynonymAntonymRound[];
@@ -124,7 +124,7 @@ export function GameSynonymAntonymSession({
       ) : null}
       {checked && isCorrect ? (
         <p className="sr-only" role="status" aria-live="polite">
-          {t("mcGameCorrect")}
+          {<BoldMessageText text={t("mcGameCorrect")} />}
         </p>
       ) : null}
 
@@ -145,7 +145,7 @@ export function GameSynonymAntonymSession({
           {!checked ? (
             <ExerciseCheckButton type="submit" disabled={selected === null}>
               <ListChecks className="size-4" aria-hidden />
-              {t("checkAnswer")}
+              {<BoldMessageText text={t("checkAnswer")} />}
             </ExerciseCheckButton>
           ) : null}
         </ExerciseStepNav>

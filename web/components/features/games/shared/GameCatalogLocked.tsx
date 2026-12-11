@@ -2,9 +2,9 @@
 
 import { useTranslations } from "next-intl";
 import { Lock } from "lucide-react";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import type { CefrLevel } from "@/data/grammar/cefrLevel";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type GameCatalogLockedProps = {
   gameTitle: string;
@@ -23,16 +23,16 @@ export function GameCatalogLocked({
         <Lock className="size-5" aria-hidden />
       </span>
       <h2 className="section-title">
-        {t("gameLockedTitle", { title: gameTitle })}
+        {<BoldMessageText text={t("gameLockedTitle", { title: gameTitle })} />}
       </h2>
       <p className="page-subtitle mt-0">
         <BoldMessageText text={t("gameLockedBody", { requiredLevel })} />
       </p>
       <ButtonLink href="/grammar" variant="default" size="sm">
-        {t("gameLockedCta")}
+        {<BoldMessageText text={t("gameLockedCta")} />}
       </ButtonLink>
       <ButtonLink href="/games" variant="outline">
-        {t("backToGames")}
+        {<BoldMessageText text={t("backToGames")} />}
       </ButtonLink>
     </div>
   );

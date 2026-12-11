@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { Lock } from "lucide-react";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { ACTIVE_VOCABULARY_WINDOW } from "@/lib/vocabularyAccess";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type VocabularyCategoryLockedProps = {
   index: number;
@@ -36,7 +37,7 @@ export function VocabularyCategoryLocked({
           : t("categoryLockedBody", { window: ACTIVE_VOCABULARY_WINDOW })}
       </p>
       <ButtonLink href="/vocabulary" variant="outline">
-        {t("backToVocabulary")}
+        {<BoldMessageText text={t("backToVocabulary")} />}
       </ButtonLink>
     </div>
   );

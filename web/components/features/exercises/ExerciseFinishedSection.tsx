@@ -4,9 +4,9 @@ import { useTranslations } from "next-intl";
 import { Award } from "lucide-react";
 import { ExerciseFinishedActions } from "@/components/features/exercises/ExerciseFinishedActions";
 import { ExercisePercentBadge } from "@/components/features/topics/ExercisePercentBadge";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { PointsOnceEarnedHint } from "@/components/features/points/PointsOnceEarnedHint";
 import { examPassCopy } from "@/lib/examPassThreshold";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ExerciseFinishedSectionProps = {
   correct: number;
@@ -38,14 +38,20 @@ export function ExerciseFinishedSection({
           ariaLabel={t("finishedScorePercentAria", { percent: scorePercent })}
         />
       </div>
-      <h2 className="page-title">{t("finishedTitle")}</h2>
+      <h2 className="page-title">
+        {<BoldMessageText text={t("finishedTitle")} />}
+      </h2>
       <p className="page-subtitle mt-0">
-        {t("finishedScore", { correct, total })}
+        {<BoldMessageText text={t("finishedScore", { correct, total })} />}
       </p>
       {pointsEarned != null && pointsEarned > 0 ? (
         <p className="inline-flex items-center justify-center gap-2 text-sm font-medium text-amber-700 dark:text-amber-300">
           <Award className="size-4 shrink-0" aria-hidden />
-          {t("finishedPointsEarned", { count: pointsEarned })}
+          {
+            <BoldMessageText
+              text={t("finishedPointsEarned", { count: pointsEarned })}
+            />
+          }
         </p>
       ) : pointsAlreadyCounted ? (
         <PointsOnceEarnedHint text={t("finishedPointsOnceEarned")} />
