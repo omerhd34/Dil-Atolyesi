@@ -2,7 +2,7 @@
 "use client";
 
 import { create } from "zustand";
-import { apiRequest } from "@/lib/apiClient";
+import { apiRequest, setAccessTokenRefresher } from "@/lib/apiClient";
 import { prefetchWorkshopDashboardData } from "@/lib/prefetchWorkshopDashboard";
 import { clearSessionHint, writeSessionHint } from "@/lib/sessionHint";
 import type {
@@ -282,3 +282,13 @@ export const useAuthStore = create<AuthState>((set, get) => ({
     }
   },
 }));
+
+setAccessTokenRefresher(async () => {
+  try {
+    const data = await useAuthStore.getState().refresh();
+    return data.accessToken;
+  } catch {
+    useAuthStore.getState().setAnonymous();
+    return null;
+  }
+});

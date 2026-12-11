@@ -40,13 +40,35 @@ type ApiRequestOptions = {
   method?: "GET" | "POST" | "PUT" | "PATCH" | "DELETE";
   body?: unknown;
   accessToken?: string | null;
+  retried?: boolean;
 };
+
+type TokenRefresher = () => Promise<string | null>;
+
+let tokenRefresher: TokenRefresher | null = null;
+let refreshInFlight: Promise<string | null> | null = null;
+
+export function setAccessTokenRefresher(refresher: TokenRefresher) {
+  tokenRefresher = refresher;
+}
+
+function refreshAccessToken(): Promise<string | null> {
+  if (!tokenRefresher) {
+    return Promise.resolve(null);
+  }
+  if (!refreshInFlight) {
+    refreshInFlight = tokenRefresher().finally(() => {
+      refreshInFlight = null;
+    });
+  }
+  return refreshInFlight;
+}
 
 export async function apiRequest<T>(
   path: string,
   options: ApiRequestOptions = {},
 ): Promise<T> {
-  const { method = "GET", body, accessToken } = options;
+  const { method = "GET", body, accessToken, retried = false } = options;
   const headers = new Headers();
 
   if (body !== undefined) {
@@ -95,6 +117,19 @@ export async function apiRequest<T>(
   }
 
   if (!payload.success) {
+    const unauthorized =
+      response.status === 401 && payload.error.code === "UNAUTHORIZED";
+    if (unauthorized && accessToken && !retried) {
+      const nextToken = await refreshAccessToken();
+      if (nextToken) {
+        return apiRequest<T>(path, {
+          ...options,
+          accessToken: nextToken,
+          retried: true,
+        });
+      }
+    }
+
     throw new ApiClientError(payload.error.message, {
       code: payload.error.code,
       details: payload.error.details,
