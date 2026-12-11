@@ -4,8 +4,42 @@
   },
   "Meta": {
     "title": "Dil Atölyesi",
-    "description": "Yapay zeka destekli alıştırmalarla adım adım İngilizce öğren",
+    "description": "Dil bilgisi, kelime, okuma, dinleme, yazma ve konuşma alıştırmalarıyla İngilizceni kendi hızında ilerlet.",
     "pageTitle": "Dil Atölyesi - {title}"
+  },
+  "Skills": {
+    "grammar": {
+      "tr": "Dil Bilgisi",
+      "en": "Grammar"
+    },
+    "vocabulary": {
+      "tr": "Kelime Bilgisi",
+      "en": "Vocabulary"
+    },
+    "reading": {
+      "tr": "Okuma",
+      "en": "Reading"
+    },
+    "listening": {
+      "tr": "Dinleme",
+      "en": "Listening"
+    },
+    "writing": {
+      "tr": "Yazma",
+      "en": "Writing"
+    },
+    "speaking": {
+      "tr": "Konuşma",
+      "en": "Speaking"
+    },
+    "games": {
+      "tr": "Oyunlar",
+      "en": "Games"
+    },
+    "rankings": {
+      "tr": "Sıralama",
+      "en": "Ranking"
+    }
   },
   "Nav": {
     "home": "Kontrol Paneli",
@@ -37,40 +71,24 @@
   "AppNav": {
     "menu": "Uygulama menüsü",
     "home": "Kontrol Paneli",
-    "topics": "Dil Bilgisi",
     "grammarTenses": "Zaman Haritası",
-    "vocabulary": "Kelime Bilgisi",
     "vocabularyStudiedToday": "Bugün Çalışılan Kelimeler",
     "vocabularyKnown": "Bilinen Kelimeler",
     "vocabularyVerbs": "Düzenli ve Düzensiz Fiiller",
     "vocabularyFalseFriends": "Çeviri Tuzakları",
-    "listening": "Dinleme",
-    "writing": "Yazma",
-    "speaking": "Konuşma",
-    "games": "Oyunlar",
-    "rankings": "Sıralama",
-    "reading": "Okuma",
     "help": "Yardım",
     "settings": "Settings",
     "appearance": "Appearance",
     "homeTooltip": "Dashboard",
-    "topicsTooltip": "Grammar",
     "grammarTensesTooltip": "Time Map",
     "grammarSubNavExpand": "Grammar alt menüsünü aç",
     "grammarSubNavCollapse": "Grammar alt menüsünü kapat",
     "vocabularySubNavExpand": "Vocabulary alt menüsünü aç",
     "vocabularySubNavCollapse": "Vocabulary alt menüsünü kapat",
-    "vocabularyTooltip": "Vocabulary",
     "vocabularyStudiedTodayTooltip": "Words Studied Today",
     "vocabularyKnownTooltip": "Known Words",
     "vocabularyVerbsTooltip": "Regular & Irregular Verbs",
     "vocabularyFalseFriendsTooltip": "Translation Traps",
-    "listeningTooltip": "Listening",
-    "writingTooltip": "Writing",
-    "speakingTooltip": "Speaking",
-    "gamesTooltip": "Games",
-    "rankingsTooltip": "Ranking",
-    "readingTooltip": "Reading",
     "helpTooltip": "Yardım",
     "settingsTooltip": "Ayarlar",
     "logout": "Logout",
@@ -253,32 +271,26 @@
     "progressResetSuccessClose": "Tamam",
     "progressResetScope": {
       "grammar": {
-        "title": "Grammar",
         "confirm": "Grammar öğrenim kayıtların silinecek.",
         "success": "Grammar öğrenimi sıfırlandı."
       },
       "vocabulary": {
-        "title": "Vocabulary",
         "confirm": "Tüm kelime ilerlemelerin silinecek.",
         "success": "Vocabulary öğrenimi sıfırlandı."
       },
       "reading": {
-        "title": "Reading",
         "confirm": "Reading ilerlemen silinecek.",
         "success": "Reading öğrenimi sıfırlandı."
       },
       "listening": {
-        "title": "Listening",
         "confirm": "Listening ilerlemen silinecek.",
         "success": "Listening öğrenimi sıfırlandı."
       },
       "writing": {
-        "title": "Writing",
         "confirm": "Writing ilerlemen silinecek.",
         "success": "Writing öğrenimi sıfırlandı."
       },
       "speaking": {
-        "title": "Speaking",
         "confirm": "Speaking ilerlemen silinecek.",
         "success": "Speaking öğrenimi sıfırlandı."
       },
@@ -321,9 +333,9 @@
     "monthly": "Aylık",
     "total": "Toplam",
     "myPointsTotalCardHint": "Toplam XP",
-    "workshopTotalPointsTitle": "Toplam XP",
     "levelStatus": "Seviye durumu",
-    "levelStatusInfo": "Aktif CEFR seviyendeki birleşik ilerleme. Yüzde, Grammar, Vocabulary, Reading, Listening, Writing ve Speaking tamamlanmalarının ortak özetidir.",
+    "levelStatusInfo": "Aktif CEFR seviyendeki birleşik ilerleme. Yüzde, **Dil Bilgisi**, **Kelime Bilgisi**, **Okuma**, **Dinleme**, **Yazma** ve **Konuşma** tamamlanmalarının ortak özetidir.",
+
     "levelStatusHint": "Grammar, Vocabulary, Reading, Listening, Writing ve Speaking için ayrı yüzdeler.",
     "levelStatusOverviewHint": "Tüm çalışma alanlarının birleşik ilerlemesi.",
     "levelStatusComplete": "{level} seviyesi tamamlandı.",
@@ -375,8 +387,6 @@
     "quizReadyNotificationBody": "{count} kelimenin çalışma süresi bitti. Sınava girebilirsin.",
     "learnMissedNotificationTitle": "Bir gündür kelime seçilmedi.",
     "learnMissedNotificationBody": "Yeni kelime seçmeden bir gün geçti. Çalışmaya devam etmek için kelime seç.",
-    "topicsTitle": "Dil Bilgisi",
-    "topicsTitleEn": "Grammar",
     "topicsSubtitle": "Seviyene uygun konular; sınavı geçince üst seviye açılır.",
     "topicLabel": "{index}. KONU",
     "tensesHubLabel": "ZAMANLAR",
@@ -412,7 +422,6 @@
     "topicsLevelLockedCta": "Anladım",
     "levelLockedHint": "{level} konularını açmak için önce {requiredLevel} seviyesinin sınavını geçmelisin.",
     "vocabularyTitle": "Kelimeler",
-    "vocabularyTitleEn": "Vocabulary",
     "vocabularySubtitle": "Kelime setlerini A1–C2 seviyelerine göre çalış.",
     "vocabularyLevelLockedTitle": "{level} seviyesi kilitli",
     "vocabularyLevelLockedHint": "{level} kelimelerini açmak için önce {requiredLevel} seviyesini tamamlamalısın.",
@@ -425,18 +434,21 @@
     "vocabularyOpenExercises": "Exercises",
     "vocabularyOpenExercisesHint": "Alıştırmalar",
     "progressStreakTitle": "Gün serisi",
-    "progressStreakInfo": "Gün serisi, ardışık günlerde gramer, kelime, okuma, dinleme, yazma veya konuşmada en az bir çalışma yaptığını gösterir. Oyunlar seriye dahil değildir. Bir gün çalışmazsan seri sıfırlanır; şimdiye kadarki en uzun serin ayrıca kayıtlı kalır.",
+    "progressStreakInfo": "Gün serisi, ardışık günlerde **dil bilgisi**, **kelime bilgisi**, **okuma**, **dinleme**, **yazma** veya **konuşma**da en az bir çalışma yaptığını gösterir. Oyunlar seriye dahil değildir. Bir gün çalışmazsan **seri sıfırlanır**; şimdiye kadarki en uzun serin ayrıca kayıtlı kalır.",
     "progressStreakCurrent": "{count} gün",
     "progressStreakLongest": "En uzun seri: {count} gün",
     "progressKnownWordsKpi": "Bilinen kelime",
     "progressKnownWordsKpiInfo": "Kelime çalışırken öğrendim diye işaretlediğin kelimelerin toplamı. Listeyi görmek için karta dokun.",
     "progressKnownWordsHint": "İşaretlediğin toplam kelime",
-    "progressHeroActiveLevel": "Aktif seviye özeti",
+    "progressKnownTensesKpi": "Bilinen Zamanlar",
+    "progressKnownTensesKpiInfo": "Konu, alıştırma ve quizi bitirip **%100**'e ulaştığın zamanların toplamı. Haritayı açmak için karta dokun.",
+    "progressKnownTensesHint": "Tamamladığın toplam zaman",
+    "progressHeroActiveLevel": "Aktif Seviye Özeti",
     "progressHeroActiveLevelInfo": "Şu an çalıştığın seviyedeki genel ilerleme ve A1–C2 yol haritası. Yeterlilik sınavını geçince sıradaki seviye açılır.",
     "progressHeroNextLevel": "Sıradaki hedef: {level}",
     "progressHeroAllComplete": "Tüm seviyeler tamamlandı — harika iş!",
     "progressRingAria": "{level} seviyesinde %{percent} tamamlandı",
-    "progressSkillsTitle": "Beceri dağılımı",
+    "progressSkillsTitle": "Beceri Dağılımı",
     "progressSkillsInfo": "Mevcut seviyende her çalışma alanının tamamlanma yüzdesi. Karta dokunarak ilgili bölüme geçersin.",
     "progressSkillsSubtitle": "Her alana dokunarak ilgili bölüme geçebilirsin.",
     "progressFocusTitle": "Önerilen odak",
@@ -521,21 +533,9 @@
         "body": "Dashboard'dan XP'ni, seviye durumunu ve bilinen kelimelerini izle; düzenli kısa oturumlarla devam et."
       }
     },
-    "skillListeningTitle": "Dinleme",
-    "skillListeningTitleEn": "Listening",
-    "skillWritingTitle": "Yazma",
-    "skillWritingTitleEn": "Writing",
-    "skillSpeakingTitle": "Konuşma",
-    "skillSpeakingTitleEn": "Speaking",
-    "skillGamesTitle": "Oyunlar",
-    "skillGamesTitleEn": "Games",
-    "skillRankingsTitle": "Sıralama",
-    "skillRankingsTitleEn": "Ranking",
-    "skillReadingTitle": "Okuma",
-    "skillReadingTitleEn": "Reading",
     "skillSectionSubtitle": "Bu bölüm henüz hazır değil.",
-    "myNrgInfo": "Her cevap 1 güç harcar. Uygulamada aktif kaldığın her 10 dakikada 100 güçlük bir toplama hakkı kazanırsın; Topla ile alırsın. Günde en fazla 100 toplama yapılır ve en fazla 1000 güç biriktirebilirsin.",
-    "myCoinInfo": "Coin; 1000 gücü 1 Coin'e çevirerek veya seri ödülleriyle kazanılır."
+    "myNrgInfo": "Her cevap 1 güç harcar. Uygulamada aktifken 10 dakika dolunca Topla butonu ile +100 güç alırsın; süre topladıktan sonra yeniden başlar, bekleyen hak birikmez. Günde en fazla 100 toplama yapılır ve en fazla 1000 güç biriktirebilirsin.",
+    "myJetonInfo": "Jeton; 1000 gücü 1 Jeton'a çevirerek veya seri ödülleriyle kazanılır."
   },
   "Rankings": {
     "subtitle": "En çok XP kazanan öğrenciler burada! Sıralamayı yükselt ve zirveye oyna.",
@@ -582,7 +582,6 @@
     "titleLegend": "Aylık Efsane"
   },
   "Reading": {
-    "title": "Reading",
     "documentTitle": "Dil Atölyesi - {title}",
     "documentTitlePractice": "Dil Atölyesi - {title} - Alıştırmalar",
     "dashboardSubtitle": "Her bölümü geçmek için metni dinle ve alıştırmaları tamamla.",
@@ -631,7 +630,6 @@
     "continue": "Tamam"
   },
   "Listening": {
-    "title": "Listening",
     "documentTitle": "Dil Atölyesi - {title}",
     "documentTitlePractice": "Dil Atölyesi - {title} - Alıştırmalar",
     "dashboardSubtitle": "Her bölümü geçmek için kaydı dinle ve alıştırmaları tamamla.",
@@ -644,7 +642,6 @@
     "openPractice": "Exercises",
     "openPracticeHint": "Alıştırmalar",
     "backToListening": "Listening'e dön",
-    "tabAudio": "Listening",
     "tabPractice": "Exercises",
     "listenAll": "Kaydı dinle",
     "listenPlay": "Dinle",
@@ -682,7 +679,6 @@
     "continue": "Tamam"
   },
   "Writing": {
-    "title": "Writing",
     "documentTitle": "Dil Atölyesi - {title}",
     "documentTitlePractice": "Dil Atölyesi - {title} - Alıştırmalar",
     "dashboardSubtitle": "Her bölümü geçmek için örnek mesajı incele ve alıştırmaları tamamla.",
@@ -733,26 +729,9 @@
     "continue": "Tamam"
   },
   "Games": {
-    "pageTitleFallback": "Oyunlar",
     "dashboardSubtitle": "Grammar, kelime ve diğer becerilerde oyunlarla pratik yap; seviyeni ilerlettikçe yeni modlar açılır.",
     "skillCategoryNavAria": "Oyun bölümleri",
     "categoryGamesAria": "{category} oyunları",
-    "categories": {
-      "grammar": "Dil Bilgisi",
-      "vocabulary": "Kelime Bilgisi",
-      "reading": "Okuma",
-      "listening": "Dinleme",
-      "writing": "Yazma",
-      "speaking": "Konuşma"
-    },
-    "categoriesEn": {
-      "grammar": "Grammar",
-      "vocabulary": "Vocabulary",
-      "reading": "Reading",
-      "listening": "Listening",
-      "writing": "Writing",
-      "speaking": "Speaking"
-    },
     "play": "Oyna",
     "backToGames": "Oyunlara dön",
     "gameLockedTitle": "{title} kilitli",
@@ -898,7 +877,6 @@
     }
   },
   "Speaking": {
-    "title": "Konuşma",
     "documentTitle": "Dil Atölyesi - {title}",
     "documentTitlePractice": "Dil Atölyesi - {title} - Alıştırmalar",
     "dashboardSubtitle": "Her bölümü geçmek için örnek diyaloğu incele ve dört konuşma etkinliğini tamamla.",
@@ -991,18 +969,18 @@
     "continue": "Tamam"
   },
   "NRG": {
-    "title": "Güç ve Coin",
+    "title": "Güç ve Jeton",
     "emptyTitle": "Güç bitti",
-    "description": "Her cevap {cost} güç harcar. Uygulamada aktifken 10 dakikada bir toplama hakkı kazanırsın; Güç & Coin Sistemi penceresinden Topla ile alırsın.",
-    "nrg": "Güç (Power)",
-    "coins": "Coin",
+    "description": "Her cevap {cost} güç harcar. Uygulamada aktifken 10 dakika dolunca Güç ve Jeton Sistemi penceresinden Topla butonu ile +100 güç alırsın; süre topladıktan sonra yeniden başlar.",
+    "nrg": "Güç",
+    "jetons": "Jeton",
     "nrgAria": "Güç: {nrg} / {max}",
-    "coinAria": "Coin: {coins}",
+    "jetonAria": "Jeton: {jetons}",
     "full": "Güç dolu.",
     "nextIn": "Sonraki güç: {time} (her {minutes} dakikada 1)",
-    "earnDaily": "Günde {goal} cevap ver: +{coins} Coin (bugün {done}/{goal})",
+    "earnDaily": "Günde {goal} cevap ver: +{jetons} Jeton (bugün {done}/{goal})",
     "earnStreak": "Seri ödülleri: 7. / 14. gün +5 / +10, 21. / 42. gün +12 / +18, 90. günden sonra her 30 günde +25",
-    "refill": "Güç doldur ({cost} Coin)",
+    "refill": "Güç doldur ({cost} Jeton)",
     "refillFailed": "Güç doldurulamadı"
   },
   "Exercises": {
@@ -1411,12 +1389,12 @@
         "answer": "**XP**, çalışmalarından kazandığın ilerleme puanıdır. Grammar'da konu süresi, alıştırma, konu sınavı ve yeterlilik sınavından; **Karma Alıştırmalar**'dan; Vocabulary'de kelime süresi, alıştırma ve kelime sınavından; Reading, Listening, Writing ve Speaking alıştırmalarından kazanırsın. Aynı etkinliği tekrarlamak ek XP getirmez. Paneldeki **4 günlük görevin** tamamını bitirdiğin günde **+200 XP** bonusu alırsın; gün içinde bazen **2× XP** dönemleri açılır."
       },
       "nrg": {
-        "question": "Güç (Power) nedir ve nasıl kazanırım?",
-        "answer": "**Güç**, soru cevaplarken harcadığın kaynaktır; her cevap 1 güç harcar. Uygulamada aktif kaldığın her 10 dakikada 100 güçlük bir toplama hakkı kazanırsın ve **Topla** butonuyla alırsın. Günde en fazla 100 toplama yapılır, en fazla 1000 güç biriktirebilirsin."
+        "question": "Güç nedir ve nasıl kazanırım?",
+        "answer": "**Güç**, soru cevaplarken harcadığın kaynaktır; her cevap 1 güç harcar. Uygulamada aktifken 10 dakika dolunca **Topla** ile +100 güç alırsın. Süre topladıktan sonra yeniden başlar; bekleyen hak birikmez. Günde en fazla 100 toplama yapılır, en fazla 1000 güç biriktirebilirsin."
       },
-      "coin": {
-        "question": "Coin nedir ve nasıl kazanırım?",
-        "answer": "**Coin**, uygulama içi ödül birimidir. **1000 gücü** **Coin Al** butonuyla 1 Coin'e çevirebilirsin. Çalışma serisi ödülleri: 7. günde 5, 14. günde 10, 21. günde 12, 42. günde 18 Coin; 90. günden itibaren her 30 günde 25 Coin. Haftalık XP sıralamasında 1–4. sıra 15/10/5/4, 5–10. sıra 2 Coin kazanır."
+      "jeton": {
+        "question": "Jeton nedir ve nasıl kazanırım?",
+        "answer": "**Jeton**, uygulama içi ödül birimidir. **1000 gücü** **Jeton Al** butonuyla 1 Jeton'a çevirebilirsin. Çalışma serisi ödülleri: Yedinci günde **5**, on dördüncü günde **10**, yirmi birinci günde **12**, kırk ikinci günde **18 Jeton**; doksanıncı günden itibaren her 30 günde **25 Jeton**. Haftalık XP sıralamasında **1–4. sıra** 15/10/5/4, **5–10. sıra** 2 Jeton kazanır."
       },
       "level": {
         "question": "Hangi seviyeye uygun?",
@@ -1599,7 +1577,7 @@
   },
   "Server": {
     "nrg": {
-      "notEnoughCoins": "Yeterli Coin yok.",
+      "notEnoughJetons": "Yeterli Jeton yok.",
       "alreadyFull": "Güç zaten dolu.",
       "busy": "İşlem tamamlanamadı, tekrar dene."
     },
@@ -1721,38 +1699,36 @@
       "invalidPhone": "Geçersiz telefon numarası."
     }
   },
-  "gamification": {
+  "Gamification": {
     "nrg": {
-      "title": "Güç & Coin Sistemi",
-      "subtitle": "Aktifken güç biriktir, Topla ile al; 1000 gücü Coin'e çevir.",
+      "title": "Güç & Jeton Sistemi",
+      "subtitle": "Aktifken güç biriktir, Topla butonu ile al; **1000 gücü** **Jeton**'a çevir.",
       "label": "Güç",
-      "currentCoin": "Mevcut Coin",
-      "activity": "Aktivite Durumu",
-      "activityHint": "Quiz çöz, oyun oyna veya hikaye oku!",
+      "currentJeton": "Mevcut Jeton",
       "dailyCollect": "Günlük Toplama",
-      "collect": "Toplama:",
-      "interval": "Süre:",
+      "collect": "Toplama",
+      "interval": "Süre",
       "intervalValue": "10 dk",
-      "conversion": "Dönüşüm:",
-      "conversionValue": "1000 Güç = 1 Coin",
+      "conversion": "Çevirim",
+      "conversionValue": "1000 Güç = 1 Jeton",
       "collectButton": "Topla",
-      "getCoin": "Coin Al",
-      "waitHint": "Güç toplamak için uygulamada aktif ol ve bekle!",
+      "getJeton": "Jeton Al",
+      "waitHint": "**10 dakika** aktif kal, Topla butonu ile **+100 güç** kazan.",
       "close": "Kapat",
       "errorGeneric": "İşlem başarısız, tekrar dene."
     },
-    "coinHelp": {
-      "title": "Coin'i başka nasıl kazanırım?",
+    "jetonHelp": {
+      "title": "Jetonu başka nasıl kazanırım?",
       "streakA": "İlk seri hedefleri — 7. ve 14. gün",
       "streakB": "Uzun soluklu seri — 21. ve 42. gün",
       "streakC": "90. günden itibaren her +30 gün",
       "weeklyTop": "Haftalık ilk 5 sıralama",
       "weeklyRank": "Haftalık 5–10. sıralama",
       "nrg": "1000 Güç",
-      "note": "Coin yalnız avatar alır; XP'ye ve sıralamaya etkisi yoktur.",
+      "note": "Jeton yalnız avatar alır; XP'ye ve sıralamaya etkisi yoktur.",
       "details": "Ayrıntılar",
-      "detailTitle": "Coin ne işe yarar, nasıl kazanırım?",
-      "detailIntro": "Coin'lerle Dükkân'dan avatar ve Seri penceresinden **Seri Koruma** alırsın. XP'ye ve sıralamaya etkisi yoktur. Coin'i çalışarak kazanırsın:"
+      "detailTitle": "Jeton ne işe yarar, nasıl kazanırım?",
+      "detailIntro": "Jetonlarla Dükkân'dan avatar ve Seri penceresinden **Seri Koruma** alırsın. XP'ye ve sıralamaya etkisi yoktur. Jetonu çalışarak kazanırsın:"
     },
     "dailyTasks": {
       "label": "Günlük görevler"
@@ -1772,7 +1748,6 @@
       "learning": "Öğrenme",
       "tenses": "Zamanlar",
       "vocabulary": "Kelime",
-      "games": "Oyunlar",
       "streak": "Seri",
       "energy": "Güç",
       "economy": "Ekonomi",
