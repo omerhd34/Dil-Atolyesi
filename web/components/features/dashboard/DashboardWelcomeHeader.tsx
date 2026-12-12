@@ -4,7 +4,6 @@ import { useTranslations } from "next-intl";
 import { Flame } from "lucide-react";
 import { useAuthStore } from "@/store/authStore";
 import { useStreakQuery } from "@/hooks/useStreakQuery";
-import { Skeleton } from "@/components/ui/skeleton";
 import { resolveUserDisplayName } from "@/lib/resolveUserDisplayName";
 import { cn } from "@/lib/utils";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
@@ -12,7 +11,7 @@ import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 export function DashboardWelcomeHeader() {
   const t = useTranslations("Dashboard");
   const user = useAuthStore((s) => s.user);
-  const { data: streak, isLoading } = useStreakQuery();
+  const { data: streak } = useStreakQuery();
   const streakCount = streak?.currentStreak ?? 0;
   const showStreak = streakCount > 0;
 
@@ -31,9 +30,7 @@ export function DashboardWelcomeHeader() {
         </p>
       </div>
 
-      {isLoading ? (
-        <Skeleton className="h-9 w-28 shrink-0 rounded-full" />
-      ) : showStreak ? (
+      {showStreak ? (
         <div
           className={cn(
             "inline-flex w-fit shrink-0 items-center gap-2 rounded-full px-3.5 py-2 text-sm font-semibold",
@@ -46,7 +43,11 @@ export function DashboardWelcomeHeader() {
             className="size-4 shrink-0 text-orange-600 dark:text-orange-300"
             aria-hidden
           />
-          {<BoldMessageText text={t("homeStreakBadge", { count: streakCount })} />}
+          {
+            <BoldMessageText
+              text={t("homeStreakBadge", { count: streakCount })}
+            />
+          }
         </div>
       ) : null}
     </header>

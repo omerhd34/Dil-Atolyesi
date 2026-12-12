@@ -15,7 +15,7 @@ const TENSE_TOTAL = Math.max(ENGLISH_TENSES.length, 1);
 
 export function DashboardHomeKpiStrip() {
   const t = useTranslations("Dashboard");
-  const { data: streak, isLoading: streakLoading } = useStreakQuery();
+  const { data: streak } = useStreakQuery();
   const { data: knownWords } = useKnownVocabularyWordsQuery();
   const knownTenseCount = useKnownTenseCount();
   const vocabularyLevel = useVocabularyUiStore((s) => s.selectedLevel);
@@ -50,7 +50,6 @@ export function DashboardHomeKpiStrip() {
         footer={t("progressStreakLongest", {
           count: longestStreak,
         })}
-        loading={streakLoading && streak === undefined}
       />
 
       <DashboardWordTimerCard className="h-full" />

@@ -7,6 +7,7 @@ import { VocabularySectionSkeleton } from "@/components/features/dashboard/Vocab
 import { WorkshopLoading } from "@/components/features/dashboard/WorkshopLoading";
 import { LearnMissedDayNotificationWatcher } from "@/components/features/dashboard/LearnMissedDayNotificationWatcher";
 import { QuizReadyNotificationWatcher } from "@/components/features/dashboard/QuizReadyNotificationWatcher";
+import { useSessionHint } from "@/components/providers/SessionHintProvider";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { AUTH_ACCOUNT_PATH, WORKSHOP_PATH } from "@/lib/appPaths";
 import { useAuthStore } from "@/store/authStore";
@@ -19,9 +20,11 @@ export function WorkshopGate({ children }: WorkshopGateProps) {
   const user = useAuthStore((state) => state.user);
   const status = useAuthStore((state) => state.status);
   const isLoggingOut = useAuthStore((state) => state.isLoggingOut);
+  const sessionHint = useSessionHint();
   const router = useRouter();
   const pathname = usePathname();
   const ready = status === "authenticated" && Boolean(user);
+  const canShowApp = ready || (status === "unknown" && sessionHint !== null);
   const onDashboard =
     pathname === WORKSHOP_PATH || pathname.endsWith(WORKSHOP_PATH);
   const onVocabularyHub =
@@ -37,7 +40,7 @@ export function WorkshopGate({ children }: WorkshopGateProps) {
     return <WorkshopAccountLoading />;
   }
 
-  if (status === "unknown" || !ready) {
+  if (!canShowApp) {
     if (onDashboard) {
       return <DashboardHomeLoading />;
     }

@@ -19,6 +19,7 @@ type SectionPageHeadingProps = {
   subtitleClassName?: string;
   icon?: LucideIcon;
   iconClassName?: string;
+  action?: ReactNode;
 };
 
 export function EnglishTitleMark({ children }: { children: ReactNode }) {
@@ -42,25 +43,33 @@ export function SectionPageHeading({
   subtitleClassName,
   icon: Icon,
   iconClassName,
+  action,
 }: SectionPageHeadingProps) {
   const heading = (
-    <div className="min-w-0 space-y-1">
-      <h1
-        id={id}
-        className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
-      >
-        <span>{renderHeadingText(title)}</span>
-        <EnglishTitleMark>{renderHeadingText(titleEn)}</EnglishTitleMark>
-      </h1>
-      <p
-        className={cn(
-          "page-subtitle max-w-2xl",
-          Icon ? "mt-0" : null,
-          subtitleClassName,
-        )}
-      >
-        {renderHeadingText(subtitle)}
-      </p>
+    <div
+      className={cn(
+        "min-w-0 flex-1",
+        action && "flex items-start justify-between gap-3",
+      )}
+    >
+      <div className="min-w-0">
+        <h1
+          id={id}
+          className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1 leading-tight"
+        >
+          <span>{renderHeadingText(title)}</span>
+          <EnglishTitleMark>{renderHeadingText(titleEn)}</EnglishTitleMark>
+        </h1>
+        <p
+          className={cn(
+            "page-subtitle mt-0.5 max-w-2xl leading-snug",
+            subtitleClassName,
+          )}
+        >
+          {renderHeadingText(subtitle)}
+        </p>
+      </div>
+      {action ? <div className="shrink-0">{action}</div> : null}
     </div>
   );
 

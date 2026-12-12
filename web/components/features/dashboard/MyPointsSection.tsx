@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Award, CalendarDays, CalendarRange, Sun } from "lucide-react";
+import { CalendarDays, CalendarRange, Sparkles, Sun } from "lucide-react";
 import { usePointsQuery } from "@/hooks/usePointsQuery";
 import { Skeleton } from "@/components/ui/skeleton";
 import { DashboardMetricInfoTooltip } from "@/components/features/dashboard/DashboardMetricInfoTooltip";
@@ -40,7 +40,7 @@ const PERIOD_KEYS = [
     key: "total",
     labelKey: "total",
     hintKey: "myPointsTotalCardHint",
-    Icon: Award,
+    Icon: Sparkles,
     iconWrapClass:
       "bg-emerald-500/15 text-emerald-700 dark:bg-emerald-400/15 dark:text-emerald-200",
     valueKey: "total" as const,
@@ -60,7 +60,7 @@ export function MyPointsSection() {
         id="my-points-heading"
         className="workshop-card__label min-w-0 text-base"
       >
-        <Award className="size-5" strokeWidth={1.75} aria-hidden />
+        <Sparkles className="size-5" strokeWidth={1.75} aria-hidden />
         {<BoldMessageText text={t("myPoints")} />}
         <DashboardMetricInfoTooltip description={t("myPointsInfo")} />
       </h2>
