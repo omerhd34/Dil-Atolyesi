@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { BookOpen } from "lucide-react";
+import { ArrowRight, BookOpen } from "lucide-react";
 import type { StudiedTodayVocabularyWord } from "@/store/api";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { useCountdown } from "@/hooks/useCountdown";
@@ -15,6 +15,7 @@ type StudiedTodayWordRowProps = {
   > & {
     dueAt?: string;
     examReady?: boolean;
+    practiceProgress?: { correct: number; total: number };
   };
   compact?: boolean;
 };
@@ -39,27 +40,9 @@ export function StudiedTodayWordRow({
       }
     >
       <div className="min-w-0">
-        <div className="flex flex-wrap items-center gap-2">
-          <h3 className="font-display text-base font-semibold tracking-tight text-brand-950 dark:text-brand-100">
-            {word.en}
-          </h3>
-          <span
-            className={
-              examReady
-                ? "inline-flex items-center gap-1 rounded-md bg-emerald-500/15 px-2 py-0.5 text-[11px] font-semibold tracking-wide text-emerald-800 uppercase dark:text-emerald-200"
-                : waitingForTimer
-                  ? "inline-flex items-center gap-1 rounded-md bg-amber-500/15 px-2 py-0.5 text-[11px] font-semibold tracking-wide text-amber-800 uppercase dark:text-amber-200"
-                  : "inline-flex items-center gap-1 rounded-md bg-sky-500/15 px-2 py-0.5 text-[11px] font-semibold tracking-wide text-sky-800 uppercase dark:text-sky-200"
-            }
-          >
-            <BookOpen className="size-3" aria-hidden />
-            {examReady
-              ? t("studiedTodayReadyBadge")
-              : waitingForTimer
-                ? t("studiedTodayPendingBadge")
-                : t("studiedTodayBadge")}
-          </span>
-        </div>
+        <h3 className="font-display text-base font-semibold tracking-tight text-brand-950 dark:text-brand-100">
+          {word.en}
+        </h3>
         <p className="mt-0.5 text-sm text-brand-600 dark:text-brand-400">
           {word.tr}
         </p>
@@ -68,25 +51,43 @@ export function StudiedTodayWordRow({
             {word.categoryTitle}
           </p>
         ) : null}
-        {examReady ? (
-          <p className="mt-1 text-xs font-semibold text-emerald-800 dark:text-emerald-200">
-            {<BoldMessageText text={t("studiedTodayDueNow")} />}
-          </p>
-        ) : word.dueAt ? (
+        {!examReady && word.dueAt && remainingMs > 0 ? (
           <p className="mt-1 font-mono text-xs font-semibold tabular-nums text-amber-800 dark:text-amber-200">
-            {remainingMs > 0
-              ? t("studiedTodayDue", { time: formatDurationHms(remainingMs) })
-              : t("studiedTodayDueNow")}
+            {t("studiedTodayDue", { time: formatDurationHms(remainingMs) })}
           </p>
         ) : null}
       </div>
-      <ButtonLink
-        href={`/vocabulary/${word.categoryId}`}
-        size="sm"
-        variant="outline"
-      >
-        {<BoldMessageText text={t("knownWordsOpenCategory")} />}
-      </ButtonLink>
+      <div className="flex flex-wrap items-center gap-2">
+        <span
+          className={
+            examReady
+              ? "inline-flex items-center gap-1 rounded-md bg-emerald-500/15 px-2 py-0.5 text-[11px] font-semibold tracking-wide text-emerald-800 uppercase dark:text-emerald-200"
+              : waitingForTimer
+                ? "inline-flex items-center gap-1 rounded-md bg-amber-500/15 px-2 py-0.5 text-[11px] font-semibold tracking-wide text-amber-800 uppercase dark:text-amber-200"
+                : "inline-flex items-center gap-1 rounded-md bg-sky-500/15 px-2 py-0.5 text-[11px] font-semibold tracking-wide text-sky-800 uppercase dark:text-sky-200"
+          }
+        >
+          <BookOpen className="size-3" aria-hidden />
+          {examReady
+            ? word.practiceProgress
+              ? t("studiedTodayPracticeProgress", {
+                  correct: word.practiceProgress.correct,
+                  total: word.practiceProgress.total,
+                })
+              : t("studiedTodayReadyBadge")
+            : waitingForTimer
+              ? t("studiedTodayPendingBadge")
+              : t("studiedTodayBadge")}
+        </span>
+        <ButtonLink
+          href={`/vocabulary/${word.categoryId}`}
+          size="sm"
+          variant="outline"
+        >
+          {<BoldMessageText text={t("knownWordsOpenCategory")} />}
+          <ArrowRight className="size-4" aria-hidden />
+        </ButtonLink>
+      </div>
     </article>
   );
 }

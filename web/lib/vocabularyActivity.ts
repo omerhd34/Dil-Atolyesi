@@ -33,7 +33,6 @@ export function listWordActivityIds(
   });
 
   ids.push(vocabularyStatusActivityId(word.id, "known"));
-  ids.push(vocabularyStatusActivityId(word.id, "relearn"));
   return ids;
 }
 

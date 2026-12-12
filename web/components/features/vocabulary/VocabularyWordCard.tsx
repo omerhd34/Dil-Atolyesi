@@ -3,11 +3,10 @@
 import { useState, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import {
-  BookOpen,
+  BookPlus,
   Check,
   ChevronDown,
   MessageCircle,
-  Timer,
   Volume2,
 } from "lucide-react";
 import type { VocabularyWord } from "@/data/vocabulary";
@@ -36,7 +35,6 @@ type VocabularyWordCardProps = {
   categoryWords: VocabularyWord[];
   index: number;
   status?: VocabularyWordStatusValue;
-  timerPending?: boolean;
   learnDisabled: boolean;
   isUpdating: boolean;
   onSetStatus: (
@@ -151,7 +149,6 @@ export function VocabularyWordCard({
   categoryWords,
   index,
   status,
-  timerPending = false,
   learnDisabled,
   isUpdating,
   onSetStatus,
@@ -160,7 +157,8 @@ export function VocabularyWordCard({
   const [examplesOpen, setExamplesOpen] = useState(true);
   const isKnown = status === "KNOWN";
   const isLearning = status === "LEARNING";
-  const knowDisabled = learnDisabled || isLearning;
+  // Defterdeki kelime de "Kelimeyi biliyorum" ile bilinenlere geçebilir.
+  const knowDisabled = learnDisabled && !isLearning;
   const learnButtonDisabled = isUpdating || learnDisabled;
   const examplesSectionId = `vocab-examples-${word.id}`;
   const similarWords = getSimilarWords(word, categoryWords);
@@ -205,7 +203,7 @@ export function VocabularyWordCard({
       <div className="flex min-w-0 flex-1 flex-col gap-5 p-5 sm:p-6">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex min-w-0 flex-wrap items-center gap-2">
-            <h2 className="inline-flex max-w-full items-center gap-2.5 rounded-2xl border border-rose-500/20 bg-rose-500/8 py-2 pr-4 pl-3 dark:border-rose-400/20 dark:bg-rose-400/10">
+            <h2 className="inline-flex h-14 max-w-full items-center gap-2.5 rounded-2xl border border-rose-500/20 bg-rose-500/8 pr-4 pl-3 dark:border-rose-400/20 dark:bg-rose-400/10">
               <LanguageFlag
                 code="tr"
                 title={t("turkish")}
@@ -215,7 +213,7 @@ export function VocabularyWordCard({
                 {word.tr}
               </span>
             </h2>
-            <p className="inline-flex items-center gap-2 rounded-2xl border border-sky-500/20 bg-sky-500/8 py-2 pr-2 pl-3 dark:border-sky-400/20 dark:bg-sky-400/10">
+            <p className="inline-flex h-14 items-center gap-2 rounded-2xl border border-sky-500/20 bg-sky-500/8 pr-2 pl-3 dark:border-sky-400/20 dark:bg-sky-400/10">
               <LanguageFlag
                 code="en"
                 title={t("english")}
@@ -233,22 +231,6 @@ export function VocabularyWordCard({
                 }}
               />
             </p>
-            {isKnown ? (
-              <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/15 px-2.5 py-1 text-[11px] font-semibold tracking-wide text-emerald-800 uppercase dark:text-emerald-200">
-                <Check className="size-3" aria-hidden />
-                {<BoldMessageText text={t("knownBadge")} />}
-              </span>
-            ) : null}
-            {isLearning ? (
-              <span className="inline-flex items-center gap-1 rounded-full bg-sky-500/15 px-2.5 py-1 text-[11px] font-semibold tracking-wide text-sky-800 uppercase dark:text-sky-200">
-                {timerPending ? (
-                  <Timer className="size-3" aria-hidden />
-                ) : (
-                  <BookOpen className="size-3" aria-hidden />
-                )}
-                {timerPending ? t("timerPendingBadge") : t("learningBadge")}
-              </span>
-            ) : null}
           </div>
 
           <div className="flex flex-wrap justify-end gap-2">
@@ -307,8 +289,8 @@ export function VocabularyWordCard({
                 onSetStatus("LEARNING", isKnown ? "relearn" : "learn");
               }}
             >
-              <BookOpen className="size-3.5" aria-hidden />
-              {isKnown ? t("relearnWord") : t("learnWord")}
+              <BookPlus className="size-3.5" aria-hidden />
+              {isLearning ? t("removeFromNotebook") : t("addToNotebook")}
             </Button>
           </div>
         </div>

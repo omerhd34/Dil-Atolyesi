@@ -39,7 +39,6 @@ export function VocabularyWordList({
   const learnLimitReached = useVocabularyLearnLimitReached();
   const learnLimit =
     data?.learnLimit ?? data?.dailyLearnLimit ?? LEARN_WORD_PERIOD_LIMIT;
-  const pendingWordIds = new Set(data?.pendingStudyWordIds ?? []);
 
   useEffect(() => {
     if (!data?.statuses) {
@@ -116,7 +115,6 @@ export function VocabularyWordList({
                 categoryWords={words}
                 index={index + 1}
                 status={data?.statuses[word.id]}
-                timerPending={pendingWordIds.has(word.id)}
                 learnDisabled={learnLimitReached}
                 isUpdating={pendingWordId === word.id}
                 onSetStatus={(nextStatus, activity) => {
