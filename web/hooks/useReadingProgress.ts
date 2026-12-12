@@ -54,7 +54,7 @@ export function useReadingSectionStatus(sectionId: string) {
     return {
       listened,
       practiceDone,
-      complete: listened && practiceDone,
+      complete: practiceDone,
       percent: passagePercent(sectionId),
     };
   }, [sectionId]);

@@ -2,7 +2,6 @@
 
 import { WritingPracticeQuiz } from "@/components/features/writing/WritingPracticeQuiz";
 import type { WritingSection } from "@/data/writings/types";
-import { useWritingSectionStatus } from "@/hooks/useWritingProgress";
 import { tryMarkWritingLevelPassed } from "@/lib/writingAccess";
 import {
   clearWritingPracticeProgress,
@@ -15,8 +14,6 @@ type WritingExercisesViewProps = {
 };
 
 export function WritingExercisesView({ section }: WritingExercisesViewProps) {
-  const { modelViewed } = useWritingSectionStatus(section.id);
-
   function handleAllTasksComplete(
     passed: boolean,
     _percent: number,
@@ -37,7 +34,6 @@ export function WritingExercisesView({ section }: WritingExercisesViewProps) {
     <WritingPracticeQuiz
       sectionId={section.id}
       block={section.practice}
-      modelViewed={modelViewed}
       onAllTasksComplete={handleAllTasksComplete}
       onPracticeReset={handlePracticeReset}
     />

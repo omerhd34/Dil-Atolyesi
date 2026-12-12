@@ -70,6 +70,7 @@ export type WritingSection = {
   level: WritingLevel;
   title: string;
   titleEn: string;
+  viewMinutes?: number;
   summary?: string;
   summaryTr?: string;
   glossary?: ReadingWordGlossary;

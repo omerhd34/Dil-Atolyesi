@@ -1,7 +1,8 @@
 import type { WritingLevel } from "@/data/writings/types";
-import { awardPointsActivityAsync } from "@/lib/points/award";
-import { withMetricCorrectCount } from "@/lib/points/completionSourceKey";
-import { awardWritingLessonTime } from "@/lib/points/sectionStudyAward";
+import {
+  awardWritingLessonTime,
+  noteSkillSectionCompletion,
+} from "@/lib/points/sectionStudyAward";
 
 const STORAGE_KEY = "eng_writing_progress_v1";
 const PASSED_EVENT = "writing-progress-changed";
@@ -51,40 +52,56 @@ export function readWritingProgress(): WritingProgressMap {
   return readRaw();
 }
 
-function tryAwardWritingChatComplete(sectionId: string): void {
-  if (!isWritingModelViewed(sectionId)) {
+function tryAwardWritingLesson(sectionId: string): void {
+  if (!isWritingPracticeDone(sectionId)) {
     return;
   }
   awardWritingLessonTime(sectionId);
 }
 
+function awardWritingSectionIfComplete(
+  sectionId: string,
+  wasComplete: boolean,
+): void {
+  noteSkillSectionCompletion(
+    `writing:section:${sectionId}`,
+    wasComplete,
+    isWritingSectionComplete(sectionId),
+  );
+}
+
 export function markWritingModelTranslationShown(sectionId: string): void {
+  const wasComplete = isWritingSectionComplete(sectionId);
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], modelTranslationShown: true };
   writeRaw(next);
-  tryAwardWritingChatComplete(sectionId);
+  awardWritingSectionIfComplete(sectionId, wasComplete);
 }
 
 export function markWritingModelListened(sectionId: string): void {
+  const wasComplete = isWritingSectionComplete(sectionId);
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], modelListened: true };
   writeRaw(next);
-  tryAwardWritingChatComplete(sectionId);
+  awardWritingSectionIfComplete(sectionId, wasComplete);
 }
 
 export function markWritingPracticeAllDone(sectionId: string): void {
+  const wasComplete = isWritingSectionComplete(sectionId);
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], practiceAllDone: true };
   writeRaw(next);
+  awardWritingSectionIfComplete(sectionId, wasComplete);
 }
 
 export function markWritingPracticeDone(
   sectionId: string,
-  correctCount: number,
+  _correctCount: number,
 ): void {
   if (readRaw()[sectionId]?.practiceDone === true) {
     return;
   }
+  const wasComplete = isWritingSectionComplete(sectionId);
   const next = { ...readRaw() };
   next[sectionId] = {
     ...next[sectionId],
@@ -92,10 +109,8 @@ export function markWritingPracticeDone(
     practiceDone: true,
   };
   writeRaw(next);
-  void awardPointsActivityAsync(
-    "WRITING_PRACTICE",
-    withMetricCorrectCount(`writing:practice:${sectionId}`, correctCount),
-  );
+  tryAwardWritingLesson(sectionId);
+  awardWritingSectionIfComplete(sectionId, wasComplete);
 }
 
 export function clearWritingPracticeProgress(sectionId: string): void {
@@ -148,25 +163,11 @@ export function isWritingPracticeDone(sectionId: string): boolean {
 }
 
 export function isWritingSectionComplete(sectionId: string): boolean {
-  return (
-    isWritingModelViewed(sectionId) &&
-    isWritingPracticeAllDone(sectionId) &&
-    isWritingPracticeDone(sectionId)
-  );
+  return isWritingPracticeDone(sectionId);
 }
 
 export function writingSectionPercent(sectionId: string): number {
-  let percent = 0;
-  if (isWritingModelTranslationShown(sectionId)) {
-    percent += 25;
-  }
-  if (isWritingModelListened(sectionId)) {
-    percent += 25;
-  }
-  if (isWritingPracticeDone(sectionId)) {
-    percent += 50;
-  }
-  return percent;
+  return isWritingPracticeDone(sectionId) ? 100 : 0;
 }
 
 export const WRITING_PROGRESS_EVENT = PASSED_EVENT;

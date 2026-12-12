@@ -200,6 +200,7 @@ export const a1SpeakingSections: SpeakingSection[] = [
     level: "A1",
     title: "Konuşma etkinliği",
     titleEn: "Speaking activity",
+    viewMinutes: 17,
     summary:
       "Plan an evening English speaking practice with a friend in a short chat.",
     summaryTr:
@@ -294,15 +295,15 @@ export const a1SpeakingSections: SpeakingSection[] = [
         id: "wheel-1",
         instruction:
           "Spin the wheel and speak about the topic for two minutes.",
-        instructionTr: "Çarkı çevir ve çıkan konu hakkında 2 dakika konuş.",
+        instructionTr: "Çarkı çevir ve çıkan bölüm hakkında 2 dakika konuş.",
         items: A1_SPEAKING_PROMPTS,
-        hint: "Her konu için önce kısa not al, sonra yüksek sesle konuş.",
+        hint: "Her bölüm için önce kısa not al, sonra yüksek sesle konuş.",
       },
       openBox: {
         id: "box-1",
         instruction: "Open a box and speak about the topic for two minutes.",
         instructionTr:
-          "Bir kutuya dokun; çıkan konuda mikrofonla 2 dakika konuş.",
+          "Bir kutuya dokun; çıkan bölüm hakkında mikrofonla 2 dakika konuş.",
         items: A1_BOX_PROMPTS,
         hint: "Kutuları sırayla veya rastgele açabilirsin.",
       },
@@ -310,7 +311,8 @@ export const a1SpeakingSections: SpeakingSection[] = [
         id: "cards-1",
         instruction:
           "Shuffle the deck, deal a card and speak about the prompt.",
-        instructionTr: "Desteye dokun; çıkan konuda mikrofonla 2 dakika konuş.",
+        instructionTr:
+          "Desteye dokun; çıkan bölüm hakkında mikrofonla 2 dakika konuş.",
         items: A1_CARD_PROMPTS,
         hint: "Tüm kartlar bitene kadar devam et.",
       },

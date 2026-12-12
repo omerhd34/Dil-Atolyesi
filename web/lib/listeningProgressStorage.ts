@@ -1,7 +1,8 @@
 import type { ListeningLevel } from "@/data/listenings/types";
-import { awardPointsActivityAsync } from "@/lib/points/award";
-import { withMetricCorrectCount } from "@/lib/points/completionSourceKey";
-import { awardListeningLessonTime } from "@/lib/points/sectionStudyAward";
+import {
+  awardListeningLessonTime,
+  noteSkillSectionCompletion,
+} from "@/lib/points/sectionStudyAward";
 
 const STORAGE_KEY = "eng_listening_progress_v1";
 const PASSED_EVENT = "listening-progress-changed";
@@ -48,30 +49,49 @@ export function readListeningProgress(): ListeningProgressMap {
   return readRaw();
 }
 
+function awardListeningSectionIfComplete(
+  sectionId: string,
+  wasComplete: boolean,
+): void {
+  noteSkillSectionCompletion(
+    `listening:section:${sectionId}`,
+    wasComplete,
+    isListeningSectionComplete(sectionId),
+  );
+}
+
+function tryAwardListeningLesson(sectionId: string): void {
+  if (!isListeningListened(sectionId) || !isListeningPracticeDone(sectionId)) {
+    return;
+  }
+  awardListeningLessonTime(sectionId);
+}
+
 export function markListeningListened(sectionId: string): void {
   if (isListeningListened(sectionId)) {
     return;
   }
+  const wasComplete = isListeningSectionComplete(sectionId);
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], listened: true };
   writeRaw(next);
-  awardListeningLessonTime(sectionId);
+  tryAwardListeningLesson(sectionId);
+  awardListeningSectionIfComplete(sectionId, wasComplete);
 }
 
 export function markListeningPracticeDone(
   sectionId: string,
-  correctCount: number,
+  _correctCount: number,
 ): void {
   if (isListeningPracticeDone(sectionId)) {
     return;
   }
+  const wasComplete = isListeningSectionComplete(sectionId);
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], practiceDone: true };
   writeRaw(next);
-  void awardPointsActivityAsync(
-    "LISTENING_PRACTICE",
-    withMetricCorrectCount(`listening:practice:${sectionId}`, correctCount),
-  );
+  tryAwardListeningLesson(sectionId);
+  awardListeningSectionIfComplete(sectionId, wasComplete);
 }
 
 export function isListeningListened(sectionId: string): boolean {

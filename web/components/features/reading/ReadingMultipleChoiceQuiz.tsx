@@ -2,14 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
-import {
-  Check,
-  CheckCircle2,
-  RotateCcw,
-  Volume2,
-  X,
-  XCircle,
-} from "lucide-react";
+import { Check, CheckCircle2, RotateCcw, X, XCircle } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import {
   Dialog,
@@ -22,7 +15,6 @@ import {
 import { Separator } from "@/components/ui/separator";
 import { ExerciseQuestionHeader } from "@/components/features/exercises/ExerciseQuestionHeader";
 import type { ReadingMultipleChoiceQuestion } from "@/data/readings/types";
-import { scrollToReadingSection } from "@/lib/readingSectionTab";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { InstantMultipleChoiceOptions } from "@/components/features/exercises/InstantMultipleChoiceOptions";
 import { cn } from "@/lib/utils";
@@ -43,10 +35,8 @@ type SkillQuizNamespace = "Reading" | "Listening";
 type ReadingMultipleChoiceQuizProps = {
   sectionId: string;
   questions: ReadingMultipleChoiceQuestion[];
-  listened?: boolean;
   onComplete?: (passed: boolean, percent: number, correctCount: number) => void;
   messageNamespace?: SkillQuizNamespace;
-  scrollToAudio?: () => void;
 };
 
 function scoreFromSlots(
@@ -69,13 +59,10 @@ function scoreFromSlots(
 export function ReadingMultipleChoiceQuiz({
   sectionId,
   questions,
-  listened = false,
   onComplete,
   messageNamespace = "Reading",
-  scrollToAudio,
 }: ReadingMultipleChoiceQuizProps) {
   const t = useTranslations(messageNamespace);
-  const goToAudio = scrollToAudio ?? (() => scrollToReadingSection("text"));
   const completionSentRef = useRef(false);
   const [summaryOpen, setSummaryOpen] = useState(false);
   const [slots, setSlots] = useState<Array<QuestionSlot | null>>(() =>
@@ -88,7 +75,7 @@ export function ReadingMultipleChoiceQuiz({
     [questions, slots],
   );
   const passed = percent >= PRACTICE_PASS_PERCENT;
-  const sectionComplete = passed && listened;
+  const sectionComplete = passed;
 
   useEffect(() => {
     if (!allRevealed) {
@@ -201,11 +188,6 @@ export function ReadingMultipleChoiceQuiz({
                 percent,
               })} />}
             </DialogDescription>
-            {passed && !listened ? (
-              <p className="text-center text-sm text-brand-700 dark:text-brand-300">
-                {<BoldMessageText text={t("practiceNeedListen")} />}
-              </p>
-            ) : null}
           </DialogHeader>
           <DialogFooter className="sm:justify-center">
             <Button
@@ -217,28 +199,14 @@ export function ReadingMultipleChoiceQuiz({
               <RotateCcw aria-hidden />
               {<BoldMessageText text={t("resetAnswers")} />}
             </Button>
-            {passed && !listened ? (
-              <Button
-                type="button"
-                className="w-full sm:w-auto"
-                onClick={() => {
-                  setSummaryOpen(false);
-                  goToAudio();
-                }}
-              >
-                <Volume2 aria-hidden />
-                {<BoldMessageText text={t("listenAll")} />}
-              </Button>
-            ) : (
-              <Button
-                type="button"
-                className="w-full sm:w-auto"
-                onClick={() => setSummaryOpen(false)}
-              >
-                <Check aria-hidden />
-                {<BoldMessageText text={t("continue")} />}
-              </Button>
-            )}
+            <Button
+              type="button"
+              className="w-full sm:w-auto"
+              onClick={() => setSummaryOpen(false)}
+            >
+              <Check aria-hidden />
+              {<BoldMessageText text={t("continue")} />}
+            </Button>
           </DialogFooter>
         </DialogContent>
       </Dialog>

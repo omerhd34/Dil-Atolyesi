@@ -6,6 +6,7 @@ import {
   SPEAKING_PROGRESS_EVENT,
   isSpeakingModelListened,
   isSpeakingModelTranslationShown,
+  isSpeakingChatFullyPassed,
   isSpeakingModelViewed,
   isSpeakingPracticeAllDone,
   isSpeakingPracticeDone,
@@ -42,12 +43,14 @@ export function useSpeakingSectionStatus(sectionId: string) {
     const modelViewed = isSpeakingModelViewed(sectionId);
     const practiceAllDone = isSpeakingPracticeAllDone(sectionId);
     const practiceDone = isSpeakingPracticeDone(sectionId);
+    const chatComplete = isSpeakingChatFullyPassed(sectionId);
     return {
       modelTranslationShown,
       modelListened,
       modelViewed,
       practiceAllDone,
       practiceDone,
+      chatComplete,
       complete: modelViewed && practiceAllDone && practiceDone,
       percent: speakingSectionPercent(sectionId),
     };
@@ -59,6 +62,7 @@ export function useSpeakingSectionStatus(sectionId: string) {
     modelViewed: false,
     practiceAllDone: false,
     practiceDone: false,
+    chatComplete: false,
     complete: false,
     percent: 0,
   }));

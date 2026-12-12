@@ -2,8 +2,17 @@
 
 import { useEffect } from "react";
 import type { WritingSection } from "@/data/writings/types";
+import { SkillLessonRewardBanner } from "@/components/features/points/SkillLessonRewardBanner";
 import { WritingExercisesView } from "@/components/features/writing/WritingExercisesView";
 import { WritingModelView } from "@/components/features/writing/WritingModelView";
+import { useWritingSectionStatus } from "@/hooks/useWritingProgress";
+import {
+  resolveStudyMinutes,
+  WRITING_LESSON_TIME_MINUTES,
+  WRITING_LESSON_TIME_XP,
+} from "@/lib/points/xpAmounts";
+import { useSkillViewCountdown } from "@/hooks/useSkillViewCountdown";
+import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { WritingTipsSection } from "@/components/features/writing/WritingTipsSection";
 import {
   WRITING_SECTION_ANCHORS,
@@ -20,6 +29,15 @@ type WritingSectionViewProps = {
 
 export function WritingSectionView({ section }: WritingSectionViewProps) {
   const t = useTranslations("Writing");
+  const { practiceDone } = useWritingSectionStatus(section.id);
+  const viewMinutes = resolveStudyMinutes(
+    section.viewMinutes,
+    WRITING_LESSON_TIME_MINUTES,
+  );
+  const remainingTime = useSkillViewCountdown(
+    `writing:${section.id}`,
+    viewMinutes,
+  );
 
   useEffect(() => {
     const tab = tabFromWritingLocationHash();
@@ -42,6 +60,21 @@ export function WritingSectionView({ section }: WritingSectionViewProps) {
         <h2 id={writingSectionHeadingId("model")} className="sr-only">
           {<BoldMessageText text={t("tabModel")} />}
         </h2>
+        <div className="mb-4">
+          <SkillLessonRewardBanner
+            earned={practiceDone}
+            title={t("studyRewardTitle")}
+            body={t("studyRewardBody", {
+              percent: EXAM_PASS_PERCENT,
+              time: remainingTime,
+            })}
+            doneTitle={t("studyRewardDoneTitle")}
+            doneBody={t("studyRewardDoneBody")}
+            remainingTime={remainingTime}
+            remainingLabel={t("remainingTime", { time: remainingTime })}
+            xpLabel={t("studyRewardXp", { count: WRITING_LESSON_TIME_XP })}
+          />
+        </div>
         <WritingModelView section={section} />
       </section>
 

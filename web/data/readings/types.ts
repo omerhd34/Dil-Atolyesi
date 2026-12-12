@@ -80,6 +80,7 @@ export type ReadingSection = {
   level: ReadingLevel;
   title: string;
   titleEn: string;
+  viewMinutes?: number;
   textTitle?: string;
   body: ReadingTextBody;
   subsections?: ReadingSubsection[];

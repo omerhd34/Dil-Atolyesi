@@ -6,6 +6,7 @@ export const a1ReadingSections: ReadingSection[] = [
     level: "A1",
     title: "Harika Ailem",
     titleEn: "My Wonderful Family",
+    viewMinutes: 13,
     body: {
       glossary: {
         is: "-dır, -dir",

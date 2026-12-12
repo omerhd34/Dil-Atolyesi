@@ -2,9 +2,18 @@
 
 import { useEffect, useState } from "react";
 import type { ListeningSection } from "@/data/listenings/types";
+import { SkillLessonRewardBanner } from "@/components/features/points/SkillLessonRewardBanner";
 import { ListeningAudioView } from "@/components/features/listening/ListeningAudioView";
 import { ListeningExercisesView } from "@/components/features/listening/ListeningExercisesView";
 import { useListeningSectionSpeak } from "@/hooks/useListeningSectionSpeak";
+import { useListeningSectionStatus } from "@/hooks/useListeningProgress";
+import {
+  LISTENING_LESSON_TIME_MINUTES,
+  LISTENING_LESSON_TIME_XP,
+  resolveStudyMinutes,
+} from "@/lib/points/xpAmounts";
+import { useSkillViewCountdown } from "@/hooks/useSkillViewCountdown";
+import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import {
   LISTENING_SECTION_ANCHORS,
   listeningSectionHeadingId,
@@ -20,6 +29,15 @@ type ListeningSectionViewProps = {
 
 export function ListeningSectionView({ section }: ListeningSectionViewProps) {
   const t = useTranslations("Listening");
+  const { listened, practiceDone } = useListeningSectionStatus(section.id);
+  const viewMinutes = resolveStudyMinutes(
+    section.viewMinutes,
+    LISTENING_LESSON_TIME_MINUTES,
+  );
+  const remainingTime = useSkillViewCountdown(
+    `listening:${section.id}`,
+    viewMinutes,
+  );
   const tSkills = useTranslations("Skills");
   const speak = useListeningSectionSpeak(section);
   const [showTranscript, setShowTranscript] = useState(false);
@@ -45,6 +63,21 @@ export function ListeningSectionView({ section }: ListeningSectionViewProps) {
         <h2 id={listeningSectionHeadingId("audio")} className="sr-only">
           {<BoldMessageText text={tSkills("listening.en")} />}
         </h2>
+        <div className="mb-4">
+          <SkillLessonRewardBanner
+            earned={listened && practiceDone}
+            title={t("studyRewardTitle")}
+            body={t("studyRewardBody", {
+              percent: EXAM_PASS_PERCENT,
+              time: remainingTime,
+            })}
+            doneTitle={t("studyRewardDoneTitle")}
+            doneBody={t("studyRewardDoneBody")}
+            remainingTime={remainingTime}
+            remainingLabel={t("remainingTime", { time: remainingTime })}
+            xpLabel={t("studyRewardXp", { count: LISTENING_LESSON_TIME_XP })}
+          />
+        </div>
         <ListeningAudioView
           section={section}
           speak={speak}

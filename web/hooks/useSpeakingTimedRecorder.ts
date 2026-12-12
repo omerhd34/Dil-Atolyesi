@@ -2,8 +2,9 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { SPEAKING_WHEEL_REQUIRED_MS } from "@/lib/speakingPracticeDuration";
 
-const DEFAULT_SPEAKING_REQUIRED_MS = 2 * 60 * 1000;
+const DEFAULT_SPEAKING_REQUIRED_MS = SPEAKING_WHEEL_REQUIRED_MS;
 
 type UseSpeakingTimedRecorderOptions = {
   sessionKey: string;

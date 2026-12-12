@@ -23,7 +23,6 @@ import type {
   WritingMultipleChoiceQuestion,
 } from "@/data/writings/types";
 import { Fragment, type ReactNode } from "react";
-import { scrollToWritingSection } from "@/lib/writingSectionTab";
 import { cn } from "@/lib/utils";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { recordWritingCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
@@ -38,7 +37,6 @@ type McqSlot = { selected: number; revealed: boolean };
 type WritingPracticeQuizProps = {
   sectionId: string;
   block: WritingExerciseBlock;
-  modelViewed?: boolean;
   onAllTasksComplete?: (
     passed: boolean,
     percent: number,
@@ -62,7 +60,6 @@ function totalGradableItems(block: WritingExerciseBlock): number {
 export function WritingPracticeQuiz({
   sectionId,
   block,
-  modelViewed = false,
   onAllTasksComplete,
   onPracticeReset,
 }: WritingPracticeQuizProps) {
@@ -146,7 +143,7 @@ export function WritingPracticeQuiz({
   ]);
 
   const passed = percent >= PRACTICE_PASS_PERCENT;
-  const sectionComplete = passed && modelViewed;
+  const sectionComplete = passed;
 
   useEffect(() => {
     if (!allDone) {
@@ -425,11 +422,6 @@ export function WritingPracticeQuiz({
                 />
               }
             </DialogDescription>
-            {passed && !modelViewed ? (
-              <p className="text-center text-sm text-brand-700 dark:text-brand-300">
-                {<BoldMessageText text={t("practiceNeedModel")} />}
-              </p>
-            ) : null}
           </DialogHeader>
           <DialogFooter className="sm:justify-center">
             <Button
@@ -441,27 +433,14 @@ export function WritingPracticeQuiz({
               <RotateCcw aria-hidden />
               {<BoldMessageText text={t("resetAnswers")} />}
             </Button>
-            {passed && !modelViewed ? (
-              <Button
-                type="button"
-                className="w-full sm:w-auto"
-                onClick={() => {
-                  setSummaryOpen(false);
-                  scrollToWritingSection("model");
-                }}
-              >
-                {<BoldMessageText text={t("openModel")} />}
-              </Button>
-            ) : (
-              <Button
-                type="button"
-                className="w-full sm:w-auto"
-                onClick={() => setSummaryOpen(false)}
-              >
-                <Check aria-hidden />
-                {<BoldMessageText text={t("continue")} />}
-              </Button>
-            )}
+            <Button
+              type="button"
+              className="w-full sm:w-auto"
+              onClick={() => setSummaryOpen(false)}
+            >
+              <Check aria-hidden />
+              {<BoldMessageText text={t("continue")} />}
+            </Button>
           </DialogFooter>
         </DialogContent>
       </Dialog>

@@ -45,7 +45,7 @@ export function WritingModelView({ section }: WritingModelViewProps) {
       ),
     [section.model.messages],
   );
-  const { modelViewed, modelTranslationShown, modelListened } =
+  const { complete, modelTranslationShown, modelListened } =
     useWritingSectionStatus(section.id);
   const summaryEn = getDistinctSecondaryTitle(
     section.summaryTr ?? "",
@@ -160,7 +160,7 @@ export function WritingModelView({ section }: WritingModelViewProps) {
             {speaking ? t("listenStop") : t("listenAll")}
           </Button>
         </div>
-        {!modelViewed ? (
+        {!complete ? (
           <p className="text-sm text-brand-600 dark:text-brand-400">
             {<BoldMessageText text={t("modelHint")} />}
           </p>

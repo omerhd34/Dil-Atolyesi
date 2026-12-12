@@ -19,6 +19,7 @@ import { SpeakingOpenBoxBlock } from "@/components/features/speaking/SpeakingOpe
 import { SpeakingRandomCardsBlock } from "@/components/features/speaking/SpeakingRandomCardsBlock";
 import { SpeakingWheelBlock } from "@/components/features/speaking/SpeakingWheelBlock";
 import { Button } from "@/components/ui/Button";
+import { SPEAKING_PRACTICE_MINUTES } from "@/lib/points/xpAmounts";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import {
   Dialog,
@@ -35,7 +36,6 @@ import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { recordSpeakingCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
 import { trySpendNrg } from "@/store/nrgStore";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
-
 
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
 
@@ -217,7 +217,11 @@ export function SpeakingPracticeQuiz({
   }
 
   if (totalGradableItems(block) === 0) {
-    return <p className="page-subtitle mt-0">{<BoldMessageText text={t("noExercises")} />}</p>;
+    return (
+      <p className="page-subtitle mt-0">
+        {<BoldMessageText text={t("noExercises")} />}
+      </p>
+    );
   }
 
   type PracticePartConfig = {
@@ -327,7 +331,10 @@ export function SpeakingPracticeQuiz({
       header: (
         <SpeakingPracticePartHeading
           title={t("task4Title")}
-          subtitle={t("anagramInstruction", { total: anagram.length })}
+          subtitle={t("anagramInstruction", {
+            total: anagram.length,
+            minutes: SPEAKING_PRACTICE_MINUTES,
+          })}
         />
       ),
       body: (
@@ -346,10 +353,7 @@ export function SpeakingPracticeQuiz({
                     prev.map((score, i) => (i === index ? isCorrect : score)),
                   );
                   if (isCorrect) {
-                    void recordSpeakingCorrectAnswer(
-                      sectionId,
-                      question.id,
-                    );
+                    void recordSpeakingCorrectAnswer(sectionId, question.id);
                   }
                 }}
                 onReset={() => {
@@ -428,7 +432,11 @@ export function SpeakingPracticeQuiz({
                   : t("practiceMissedTitle")}
             </DialogTitle>
             <DialogDescription className="text-base text-brand-700 dark:text-brand-300">
-              {<BoldMessageText text={t("scoreSummary", { correct, total, percent })} />}
+              {
+                <BoldMessageText
+                  text={t("scoreSummary", { correct, total, percent })}
+                />
+              }
             </DialogDescription>
             {passed && !modelViewed ? (
               <p className="text-center text-sm text-brand-700 dark:text-brand-300">

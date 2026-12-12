@@ -1,7 +1,10 @@
 import type { ReadingLevel } from "@/data/readings/types";
 import { awardPointsActivityAsync } from "@/lib/points/award";
 import { withMetricCorrectCount } from "@/lib/points/completionSourceKey";
-import { awardReadingLessonTime } from "@/lib/points/sectionStudyAward";
+import {
+  awardReadingLessonTime,
+  noteSkillSectionCompletion,
+} from "@/lib/points/sectionStudyAward";
 
 const STORAGE_KEY = "eng_reading_progress_v1";
 const PASSED_EVENT = "reading-progress-changed";
@@ -85,32 +88,47 @@ export function readReadingProgress(): ReadingProgressMap {
   return readRaw();
 }
 
+function awardReadingSectionIfComplete(id: string, wasComplete: boolean): void {
+  noteSkillSectionCompletion(
+    `reading:section:${id}`,
+    wasComplete,
+    isReadingSectionComplete(id),
+  );
+}
+
+function tryAwardReadingLesson(id: string): void {
+  if (!isReadingPracticeComplete(id)) {
+    return;
+  }
+  awardReadingLessonTime(id);
+}
+
 export function markReadingListened(sectionId: string): void {
   const id = normalizeSectionId(sectionId);
   if (isReadingListened(id)) {
     return;
   }
+  const wasComplete = isReadingSectionComplete(id);
   const next = { ...readRaw() };
   next[id] = { ...next[id], listened: true };
   writeRaw(next);
-  awardReadingLessonTime(id);
+  awardReadingSectionIfComplete(id, wasComplete);
 }
 
 export function markReadingPracticeDone(
   sectionId: string,
-  correctCount: number,
+  _correctCount: number,
 ): void {
   const id = normalizeSectionId(sectionId);
   if (isReadingPracticeDone(id)) {
     return;
   }
+  const wasComplete = isReadingSectionComplete(id);
   const next = { ...readRaw() };
   next[id] = { ...next[id], practiceDone: true };
   writeRaw(next);
-  void awardPointsActivityAsync(
-    "READING_PRACTICE",
-    withMetricCorrectCount(`reading:practice:${id}`, correctCount),
-  );
+  tryAwardReadingLesson(id);
+  awardReadingSectionIfComplete(id, wasComplete);
 }
 
 export function markReadingExamPassed(
@@ -121,6 +139,7 @@ export function markReadingExamPassed(
   if (isReadingExamPassed(id)) {
     return;
   }
+  const wasComplete = isReadingSectionComplete(id);
   const next = { ...readRaw() };
   next[id] = {
     ...next[id],
@@ -132,6 +151,7 @@ export function markReadingExamPassed(
     "READING_EXAM",
     withMetricCorrectCount(`reading:exam:${id}`, correctCount),
   );
+  awardReadingSectionIfComplete(id, wasComplete);
 }
 
 export function isReadingExamPassed(sectionId: string): boolean {
@@ -154,19 +174,11 @@ export function isReadingPracticeComplete(sectionId: string): boolean {
 }
 
 export function isReadingSectionComplete(sectionId: string): boolean {
-  return isReadingListened(sectionId) && isReadingPracticeComplete(sectionId);
+  return isReadingPracticeComplete(sectionId);
 }
 
 export function readingSectionPercent(sectionId: string): number {
-  const listened = isReadingListened(sectionId);
-  const practiced = isReadingPracticeComplete(sectionId);
-  if (listened && practiced) {
-    return 100;
-  }
-  if (listened || practiced) {
-    return 50;
-  }
-  return 0;
+  return isReadingPracticeComplete(sectionId) ? 100 : 0;
 }
 
 export const READING_PROGRESS_EVENT = PASSED_EVENT;

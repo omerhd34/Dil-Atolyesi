@@ -6,6 +6,7 @@ export const a1WritingSections: WritingSection[] = [
     level: "A1",
     title: "Geç kalacağını haber veren mesaj",
     titleEn: "A message to say you're late",
+    viewMinutes: 17,
     summary:
       "Learn how to write text messages to tell a friend you're going to be late.",
     summaryTr:

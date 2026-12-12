@@ -3,8 +3,17 @@
 import { useEffect } from "react";
 import { useSearchParams } from "next/navigation";
 import type { SpeakingSection } from "@/data/speakings/types";
+import { SkillLessonRewardBanner } from "@/components/features/points/SkillLessonRewardBanner";
 import { SpeakingExercisesView } from "@/components/features/speaking/SpeakingExercisesView";
 import { SpeakingModelView } from "@/components/features/speaking/SpeakingModelView";
+import { useSpeakingSectionStatus } from "@/hooks/useSpeakingProgress";
+import {
+  resolveStudyMinutes,
+  SPEAKING_LESSON_TIME_MINUTES,
+  SPEAKING_LESSON_TIME_XP,
+} from "@/lib/points/xpAmounts";
+import { useSkillViewCountdown } from "@/hooks/useSkillViewCountdown";
+import { useTranslations } from "next-intl";
 import { SpeakingSectionTabs } from "@/components/features/speaking/SpeakingSectionTabs";
 import { useRouter } from "@/i18n/navigation";
 import {
@@ -27,6 +36,16 @@ function speakingSectionHref(
 }
 
 export function SpeakingSectionView({ section }: SpeakingSectionViewProps) {
+  const t = useTranslations("Speaking");
+  const { chatComplete } = useSpeakingSectionStatus(section.id);
+  const viewMinutes = resolveStudyMinutes(
+    section.viewMinutes,
+    SPEAKING_LESSON_TIME_MINUTES,
+  );
+  const remainingTime = useSkillViewCountdown(
+    `speaking:${section.id}`,
+    viewMinutes,
+  );
   const router = useRouter();
   const searchParams = useSearchParams();
   const tab = parseSpeakingSectionTab(searchParams.get("tab") ?? undefined);
@@ -49,11 +68,23 @@ export function SpeakingSectionView({ section }: SpeakingSectionViewProps) {
   }
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-8">
       <SpeakingSectionTabs activeTab={tab} onChange={handleTabChange} />
 
       {tab === "model" ? (
-        <SpeakingModelView section={section} />
+        <div className="space-y-4">
+          <SkillLessonRewardBanner
+            earned={chatComplete}
+            title={t("studyRewardTitle")}
+            body={t("studyRewardBody")}
+            doneTitle={t("studyRewardDoneTitle")}
+            doneBody={t("studyRewardDoneBody")}
+            remainingTime={remainingTime}
+            remainingLabel={t("remainingTime", { time: remainingTime })}
+            xpLabel={t("studyRewardXp", { count: SPEAKING_LESSON_TIME_XP })}
+          />
+          <SpeakingModelView section={section} />
+        </div>
       ) : (
         <SpeakingExercisesView section={section} />
       )}

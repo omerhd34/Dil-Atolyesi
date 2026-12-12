@@ -3,7 +3,6 @@
 import { ReadingExerciseSection } from "@/components/features/reading/ReadingExerciseSection";
 import { ReadingMultipleChoiceQuiz } from "@/components/features/reading/ReadingMultipleChoiceQuiz";
 import type { ReadingSection } from "@/data/readings/types";
-import { useReadingSectionStatus } from "@/hooks/useReadingProgress";
 import { tryMarkReadingLevelPassed } from "@/lib/readingAccess";
 import { markReadingPracticeDone } from "@/lib/readingProgressStorage";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
@@ -15,7 +14,6 @@ type ReadingExercisesViewProps = {
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
 
 export function ReadingExercisesView({ section }: ReadingExercisesViewProps) {
-  const { listened } = useReadingSectionStatus(section.id);
   const block = section.practice;
   const multipleChoice = block.multipleChoice ?? [];
 
@@ -36,7 +34,6 @@ export function ReadingExercisesView({ section }: ReadingExercisesViewProps) {
       <ReadingMultipleChoiceQuiz
         sectionId={section.id}
         questions={multipleChoice}
-        listened={listened}
         onComplete={handleComplete}
       />
     );

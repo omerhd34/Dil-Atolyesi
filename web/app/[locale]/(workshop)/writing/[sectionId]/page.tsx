@@ -15,7 +15,7 @@ import {
   getRequiredWritingLevelToUnlock,
 } from "@/lib/writingAccess";
 import { parseWritingSectionTab } from "@/lib/writingSectionTab";
-import { workshopDetailPageClassName } from "@/lib/workshopPageLayout";
+import { workshopDetailPageClassNameWide } from "@/lib/workshopPageLayout";
 
 type PageProps = {
   params: Promise<{ locale: string; sectionId: string }>;
@@ -67,7 +67,7 @@ export default async function WritingSectionPage({
   const requiredLevel = getRequiredWritingLevelToUnlock(section.level);
 
   return (
-    <div className={workshopDetailPageClassName}>
+    <div className={workshopDetailPageClassNameWide}>
       <WritingPageHeader
         title={section.title}
         titleEn={section.titleEn}

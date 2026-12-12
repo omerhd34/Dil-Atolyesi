@@ -6,6 +6,7 @@ export const a1ListeningSections: ListeningSection[] = [
     level: "A1",
     title: "Kafede Bir Sabah",
     titleEn: "A Morning at the Café",
+    viewMinutes: 16,
     body: {
       glossary: {
         usually: "genellikle",

@@ -62,7 +62,7 @@ export function useWritingSectionStatus(sectionId: string) {
       modelViewed,
       practiceAllDone,
       practiceDone,
-      complete: modelViewed && practiceAllDone && practiceDone,
+      complete: practiceDone,
       percent: writingSectionPercent(sectionId),
     };
   }, [sectionId]);

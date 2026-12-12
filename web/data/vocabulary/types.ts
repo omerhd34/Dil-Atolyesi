@@ -25,5 +25,6 @@ export type VocabularyCategory = {
   title: string;
   titleEn?: string;
   level?: VocabularyLevel;
+  viewMinutes?: number;
   words: VocabularyWord[];
 };

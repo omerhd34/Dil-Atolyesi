@@ -1,1 +1,5 @@
-export const SPEAKING_WHEEL_REQUIRED_MS = 2 * 60 * 1000;
+import { minutesToMs, SPEAKING_PRACTICE_MINUTES } from "@/lib/points/xpAmounts";
+
+export const SPEAKING_WHEEL_REQUIRED_MS = minutesToMs(
+  SPEAKING_PRACTICE_MINUTES,
+);

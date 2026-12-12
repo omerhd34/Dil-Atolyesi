@@ -15,7 +15,7 @@ import {
   getRequiredListeningLevelToUnlock,
 } from "@/lib/listeningAccess";
 import { parseListeningSectionTab } from "@/lib/listeningSectionTab";
-import { workshopDetailPageClassName } from "@/lib/workshopPageLayout";
+import { workshopDetailPageClassNameWide } from "@/lib/workshopPageLayout";
 
 type PageProps = {
   params: Promise<{ locale: string; sectionId: string }>;
@@ -64,7 +64,7 @@ export default async function ListeningSectionPage({
   const requiredLevel = getRequiredListeningLevelToUnlock(section.level);
 
   return (
-    <div className={workshopDetailPageClassName}>
+    <div className={workshopDetailPageClassNameWide}>
       <ListeningPageHeader
         title={section.title}
         titleEn={section.titleEn}
