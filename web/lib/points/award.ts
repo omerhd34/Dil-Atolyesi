@@ -8,6 +8,15 @@ export type AwardPointsActivityResult = {
 
 let awardChain: Promise<void> = Promise.resolve();
 
+const SILENT_XP_REASONS: ReadonlySet<PointsEventReason> = new Set([
+  "VOCABULARY_WORDS_TIME",
+  "GRAMMAR_LESSON_TIME",
+  "READING_LESSON_TIME",
+  "LISTENING_LESSON_TIME",
+  "WRITING_LESSON_TIME",
+  "SPEAKING_LESSON_TIME",
+]);
+
 export type AwardPointsActivityOptions = {
   showXpOverlay?: boolean;
   refreshAchievements?: boolean;
@@ -49,7 +58,10 @@ export async function awardPointsActivityAsync(
       if (data.awarded) {
         if (data.amount > 0) {
           const { usePointsStore } = await import("@/store/pointsStore");
-          if (options?.showXpOverlay !== false) {
+          if (
+            options?.showXpOverlay !== false &&
+            !SILENT_XP_REASONS.has(reason)
+          ) {
             showXpReward(data.amount);
           }
           usePointsStore.getState().applyXpDelta(data.amount);

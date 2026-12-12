@@ -5,7 +5,7 @@ import { Sparkles } from "lucide-react";
 import { ExerciseFinishedActions } from "@/components/features/exercises/ExerciseFinishedActions";
 import { ExercisePercentBadge } from "@/components/features/topics/ExercisePercentBadge";
 import { PointsOnceEarnedHint } from "@/components/features/points/PointsOnceEarnedHint";
-import { examPassCopy } from "@/lib/examPassThreshold";
+import { exercisePassCopy } from "@/lib/examPassThreshold";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ExerciseFinishedSectionProps = {
@@ -58,7 +58,7 @@ export function ExerciseFinishedSection({
       ) : pointsBelowPassThreshold ? (
         <p className="text-muted-foreground text-sm">
           <BoldMessageText
-            text={t("finishedPointsBelowPassThreshold", examPassCopy)}
+            text={t("finishedPointsBelowPassThreshold", exercisePassCopy)}
           />
         </p>
       ) : null}

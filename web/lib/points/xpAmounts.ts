@@ -1,7 +1,7 @@
 import type { ExerciseType } from "@/data/grammar/types";
 import type { PointsEventReason } from "@/lib/points/reasons";
 
-/** Kelime öğrenme ve dil becerisi bölüm süresi */
+/** Kelime sınavı bitip kelime öğrenilince */
 export const STUDY_LESSON_XP = 15;
 export const VOCABULARY_LEARN_XP = STUDY_LESSON_XP;
 
@@ -46,13 +46,22 @@ export const GRAMMAR_EXERCISE_XP_BY_TYPE = {
   mixed: EXERCISE_SET_COMPLETE_XP,
 } as const satisfies Record<ExerciseType, number>;
 
-export const READING_PRACTICE_COMPLETE_XP = EXERCISE_SET_COMPLETE_XP;
-export const LISTENING_PRACTICE_COMPLETE_XP = EXERCISE_SET_COMPLETE_XP;
-export const WRITING_PRACTICE_COMPLETE_XP = EXERCISE_SET_COMPLETE_XP;
+export const READING_PRACTICE_COMPLETE_XP = 50;
+export const LISTENING_PRACTICE_COMPLETE_XP = 50;
+export const WRITING_PRACTICE_COMPLETE_XP = 50;
 export const SPEAKING_PRACTICE_MINUTES = 2;
-export const SPEAKING_PRACTICE_COMPLETE_XP = EXERCISE_SET_COMPLETE_XP;
-export const VOCABULARY_CATEGORY_EXERCISE_COMPLETE_XP =
-  EXERCISE_SET_COMPLETE_XP;
+export const SPEAKING_PRACTICE_COMPLETE_XP = 30;
+export const VOCABULARY_CATEGORY_EXERCISE_COMPLETE_XP = 30;
+
+export const VOCABULARY_EXERCISE_XP_BY_TYPE = {
+  multiple_choice: VOCABULARY_CATEGORY_EXERCISE_COMPLETE_XP,
+  true_false: VOCABULARY_CATEGORY_EXERCISE_COMPLETE_XP,
+  fill_blank: VOCABULARY_CATEGORY_EXERCISE_COMPLETE_XP,
+  matching: VOCABULARY_CATEGORY_EXERCISE_COMPLETE_XP,
+  listening: VOCABULARY_CATEGORY_EXERCISE_COMPLETE_XP,
+  crossword: VOCABULARY_CATEGORY_EXERCISE_COMPLETE_XP,
+  mixed: VOCABULARY_CATEGORY_EXERCISE_COMPLETE_XP,
+} as const satisfies Record<ExerciseType, number>;
 
 /** Test / kelime sınavı döngüsü tamamlama */
 export const QUIZ_COMPLETE_XP = 30;

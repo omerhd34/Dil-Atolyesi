@@ -28,7 +28,10 @@ import type {
   TopicQuizExercise,
 } from "@/data/grammar/types";
 import { examPassCopy } from "@/lib/examPassThreshold";
-import { GRAMMAR_EXERCISE_XP_BY_TYPE } from "@/lib/points/xpAmounts";
+import {
+  GRAMMAR_EXERCISE_XP_BY_TYPE,
+  VOCABULARY_EXERCISE_XP_BY_TYPE,
+} from "@/lib/points/xpAmounts";
 import { didPassExamScore, markLevelExamPassed } from "@/lib/levelExamStorage";
 import {
   LEVEL_EXAM_PROGRESS_EVENT,
@@ -312,6 +315,12 @@ export function TopicExercisesView({
         : null,
     [progressKey],
   );
+
+  const exerciseXpByType = topicId
+    ? GRAMMAR_EXERCISE_XP_BY_TYPE
+    : vocabularyCategoryId
+      ? VOCABULARY_EXERCISE_XP_BY_TYPE
+      : undefined;
 
   useEffect(() => {
     if (vocabularyCategoryId !== null) {
@@ -1202,7 +1211,7 @@ export function TopicExercisesView({
           progressPercents={typeProgress}
           onSelect={beginExerciseSession}
           typeDescOverrides={typeDescOverrides}
-          xpByType={topicId ? GRAMMAR_EXERCISE_XP_BY_TYPE : undefined}
+          xpByType={exerciseXpByType}
         />
       );
     }
@@ -1306,7 +1315,7 @@ export function TopicExercisesView({
         progressPercents={typeProgress}
         onSelect={beginExerciseSession}
         typeDescOverrides={typeDescOverrides}
-        xpByType={topicId ? GRAMMAR_EXERCISE_XP_BY_TYPE : undefined}
+        xpByType={exerciseXpByType}
       />
     );
   }
