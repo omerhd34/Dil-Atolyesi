@@ -11,6 +11,7 @@ const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: true,
     hideLogsAfterAbort: true,
+    turbopackFileSystemCacheForDev: false,
   },
   cacheComponents: true,
   images: {
