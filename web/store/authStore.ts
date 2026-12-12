@@ -55,6 +55,8 @@ type AuthState = {
   removeAvatar: () => Promise<AuthUser>;
 };
 
+let refreshInFlight: Promise<AuthPayload> | null = null;
+
 export const useAuthStore = create<AuthState>((set, get) => ({
   user: null,
   accessToken: null,
@@ -152,21 +154,30 @@ export const useAuthStore = create<AuthState>((set, get) => ({
     }
   },
 
-  refresh: async () => {
-    set({ isRefreshing: true });
-    try {
-      const data = await apiRequest<AuthPayload>("/auth/refresh", {
-        method: "POST",
-        body: {},
-      });
-      get().setCredentials({
-        user: data.user,
-        accessToken: data.accessToken,
-      });
-      return data;
-    } finally {
-      set({ isRefreshing: false });
+  refresh: () => {
+    if (refreshInFlight) {
+      return refreshInFlight;
     }
+
+    set({ isRefreshing: true });
+    const pending = apiRequest<AuthPayload>("/auth/refresh", {
+      method: "POST",
+      body: {},
+    })
+      .then((data) => {
+        get().setCredentials({
+          user: data.user,
+          accessToken: data.accessToken,
+        });
+        return data;
+      })
+      .finally(() => {
+        refreshInFlight = null;
+        set({ isRefreshing: false });
+      });
+
+    refreshInFlight = pending;
+    return pending;
   },
 
   changePassword: async (body) => {
@@ -284,10 +295,15 @@ export const useAuthStore = create<AuthState>((set, get) => ({
 }));
 
 setAccessTokenRefresher(async () => {
+  const accessTokenBefore = useAuthStore.getState().accessToken;
   try {
     const data = await useAuthStore.getState().refresh();
     return data.accessToken;
   } catch {
+    const accessTokenAfter = useAuthStore.getState().accessToken;
+    if (accessTokenAfter && accessTokenAfter !== accessTokenBefore) {
+      return accessTokenAfter;
+    }
     useAuthStore.getState().setAnonymous();
     return null;
   }

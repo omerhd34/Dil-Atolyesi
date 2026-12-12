@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Award } from "lucide-react";
+import { Sparkles } from "lucide-react";
 import { usePathname } from "@/i18n/navigation";
 import { usePointsQuery } from "@/hooks/usePointsQuery";
 import { sidebarNavButtonClassName } from "@/components/layout/app/sidebarNavButton";
@@ -40,7 +40,7 @@ export function SidebarTotalPoints() {
         className={cn(sidebarNavButtonClassName, railIconButtonClassName)}
         aria-label={tooltip}
       >
-        <Award
+        <Sparkles
           className="size-4 text-amber-600 dark:text-amber-400"
           strokeWidth={1.75}
           aria-hidden
@@ -60,7 +60,7 @@ export function SidebarTotalPoints() {
         className="flex size-8 shrink-0 items-center justify-center rounded-full bg-linear-to-br from-amber-400 to-orange-500 text-white shadow-[0_3px_10px_-3px_rgb(249_115_22/0.65)]"
         aria-hidden
       >
-        <Award className="size-4" strokeWidth={2} />
+        <Sparkles className="size-4" strokeWidth={2} />
       </span>
 
       <span className="min-w-0 truncate text-sm font-semibold text-foreground">

@@ -10,14 +10,32 @@ type AuthSessionBootstrapProps = {
   children: React.ReactNode;
 };
 
+let sessionBootstrap: Promise<void> | null = null;
+
+function bootstrapSession(): Promise<void> {
+  if (!sessionBootstrap) {
+    sessionBootstrap = useAuthStore
+      .getState()
+      .refresh()
+      .then(() => undefined)
+      .catch(() => {
+        if (useAuthStore.getState().status === "unknown") {
+          useAuthStore.getState().setAnonymous();
+        }
+      })
+      .finally(() => {
+        sessionBootstrap = null;
+      });
+  }
+
+  return sessionBootstrap;
+}
+
 export function AuthSessionBootstrap({ children }: AuthSessionBootstrapProps) {
   const accessToken = useAuthStore((state) => state.accessToken);
   const status = useAuthStore((state) => state.status);
   const user = useAuthStore((state) => state.user);
-  const refresh = useAuthStore((state) => state.refresh);
-  const setAnonymous = useAuthStore((state) => state.setAnonymous);
   const clearVocabulary = useVocabularyStore((state) => state.clearAll);
-  const started = useRef(false);
   const vocabularySynced = useRef(false);
 
   useEffect(() => {
@@ -46,19 +64,12 @@ export function AuthSessionBootstrap({ children }: AuthSessionBootstrapProps) {
   }, [clearVocabulary, status, user]);
 
   useEffect(() => {
-    if (started.current || accessToken) {
+    if (status !== "unknown" || accessToken) {
       return;
     }
-    started.current = true;
 
-    void (async () => {
-      try {
-        await refresh();
-      } catch {
-        setAnonymous();
-      }
-    })();
-  }, [accessToken, refresh, setAnonymous]);
+    void bootstrapSession();
+  }, [accessToken, status]);
 
   return children;
 }

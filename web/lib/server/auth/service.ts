@@ -33,6 +33,19 @@ import { serverT } from "@/lib/server/serverMessages";
 
 const VERIFICATION_TOKEN_TTL_MS = 24 * 60 * 60 * 1000;
 const PASSWORD_RESET_TOKEN_TTL_MS = 60 * 60 * 1000;
+const REFRESH_ROTATION_REPLAY_MS = 15_000;
+
+type IssuedSession = {
+  user: ReturnType<typeof toPublicUser>;
+  accessToken: string;
+  refreshToken: string;
+};
+
+const refreshRotationReplay = new Map<
+  string,
+  { session: IssuedSession; expiresAt: number }
+>();
+const refreshRotationInFlight = new Map<string, Promise<IssuedSession>>();
 
 function hashToken(token: string): string {
   return createHash("sha256").update(token).digest("hex");
@@ -445,6 +458,38 @@ export async function refreshSession(rawRefreshToken: string | undefined) {
     );
   }
 
+  const consumedHash = hashToken(rawRefreshToken);
+  const now = Date.now();
+  const replay = refreshRotationReplay.get(consumedHash);
+  if (replay && replay.expiresAt > now) {
+    return replay.session;
+  }
+  refreshRotationReplay.delete(consumedHash);
+
+  const inFlight = refreshRotationInFlight.get(consumedHash);
+  if (inFlight) {
+    return inFlight;
+  }
+
+  const rotation = rotateRefreshSession(rawRefreshToken)
+    .then((session) => {
+      refreshRotationReplay.set(consumedHash, {
+        session,
+        expiresAt: Date.now() + REFRESH_ROTATION_REPLAY_MS,
+      });
+      return session;
+    })
+    .finally(() => {
+      refreshRotationInFlight.delete(consumedHash);
+    });
+
+  refreshRotationInFlight.set(consumedHash, rotation);
+  return rotation;
+}
+
+async function rotateRefreshSession(
+  rawRefreshToken: string,
+): Promise<IssuedSession> {
   let payload;
 
   try {

@@ -7,6 +7,7 @@ import { DashboardHomeLoading } from "@/components/features/dashboard/DashboardH
 import { AppShell } from "@/components/layout/app/AppShell";
 import { useRouter, usePathname } from "@/i18n/navigation";
 import { isAuthAccountPath, WORKSHOP_PATH } from "@/lib/appPaths";
+import { SessionHintProvider } from "@/components/providers/SessionHintProvider";
 import { prefetchWorkshopDashboardData } from "@/lib/prefetchWorkshopDashboard";
 import type { SessionHint } from "@/lib/sessionHint";
 import { useAuthStore } from "@/store/authStore";
@@ -71,19 +72,17 @@ export function SiteChrome({
 
   const workshopChromeUser = shellUser && !onAccountPage ? shellUser : null;
 
-  if (workshopChromeUser) {
-    return (
-      <AppShell user={toAuthUser(workshopChromeUser)} sidebarOpen={sidebarOpen}>
-        {children}
-      </AppShell>
-    );
-  }
-
-  return (
+  const frame = workshopChromeUser ? (
+    <AppShell user={toAuthUser(workshopChromeUser)} sidebarOpen={sidebarOpen}>
+      {children}
+    </AppShell>
+  ) : (
     <>
       <Navbar />
       <main className="flex-1">{children}</main>
       <Footer />
     </>
   );
+
+  return <SessionHintProvider hint={initialUser}>{frame}</SessionHintProvider>;
 }
