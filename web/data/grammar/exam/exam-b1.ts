@@ -31,7 +31,7 @@ export const topicContentExamB1: TopicContent = {
       },
     ],
   },
-  exercises: [
+  exercisesMultipleChoice: [
     {
       id: "exam-b1-ex-125-1-1",
       subtopicId: "exam-b1-1",
@@ -61,17 +61,8 @@ export const topicContentExamB1: TopicContent = {
       correctIndex: 0,
       explanation: "Örnek + kısa pratik, kalıcı öğrenmeye yardımcı olur.",
     },
-    {
-      id: "exam-b1-tf-125-1-1",
-      subtopicId: "exam-b1-1",
-      type: "true_false",
-      prompt:
-        '"B1 Yeterlilik Sınavı" başlığı "B1 Yeterlilik Sınavı" konusunun bir parçasıdır.',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        'Bu alt başlık "B1 Yeterlilik Sınavı" konusu altında işlenir.',
-    },
+  ],
+  exercisesFillBlank: [
     {
       id: "exam-b1-fb-125-1-1",
       subtopicId: "exam-b1-1",
@@ -80,6 +71,21 @@ export const topicContentExamB1: TopicContent = {
       answer: "B1",
       explanation: "Bu konu B1 seviyesindedir.",
     },
+  ],
+  exercisesTrueFalse: [
+    {
+      id: "exam-b1-tf-125-1-1",
+      subtopicId: "exam-b1-1",
+      type: "true_false",
+      prompt:
+        '"B1 Yeterlilik Sınavı" başlığı "B1 Yeterlilik Sınavı" bölümünün bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
+      correctIndex: 0,
+      explanation:
+        'Bu alt başlık "B1 Yeterlilik Sınavı" konusu altında işlenir.',
+    },
+  ],
+  exercisesMatching: [
     {
       id: "exam-b1-match-1",
       subtopicId: "exam-b1-1",
@@ -112,6 +118,8 @@ export const topicContentExamB1: TopicContent = {
         },
       ],
     },
+  ],
+  exercisesCrossword: [
     {
       id: "exam-b1-cw-1",
       subtopicId: "exam-b1-1",

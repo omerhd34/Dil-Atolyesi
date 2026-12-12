@@ -31,7 +31,7 @@ export const topicContentExamA2: TopicContent = {
       },
     ],
   },
-  exercises: [
+  exercisesMultipleChoice: [
     {
       id: "exam-a2-ex-124-1-1",
       subtopicId: "exam-a2-1",
@@ -61,17 +61,8 @@ export const topicContentExamA2: TopicContent = {
       correctIndex: 0,
       explanation: "Örnek + kısa pratik, kalıcı öğrenmeye yardımcı olur.",
     },
-    {
-      id: "exam-a2-tf-124-1-1",
-      subtopicId: "exam-a2-1",
-      type: "true_false",
-      prompt:
-        '"A2 Yeterlilik Sınavı" başlığı "A2 Yeterlilik Sınavı" konusunun bir parçasıdır.',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        'Bu alt başlık "A2 Yeterlilik Sınavı" konusu altında işlenir.',
-    },
+  ],
+  exercisesFillBlank: [
     {
       id: "exam-a2-fb-124-1-1",
       subtopicId: "exam-a2-1",
@@ -80,6 +71,21 @@ export const topicContentExamA2: TopicContent = {
       answer: "A2",
       explanation: "Bu konu A2 seviyesindedir.",
     },
+  ],
+  exercisesTrueFalse: [
+    {
+      id: "exam-a2-tf-124-1-1",
+      subtopicId: "exam-a2-1",
+      type: "true_false",
+      prompt:
+        '"A2 Yeterlilik Sınavı" başlığı "A2 Yeterlilik Sınavı" bölümünün bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
+      correctIndex: 0,
+      explanation:
+        'Bu alt başlık "A2 Yeterlilik Sınavı" konusu altında işlenir.',
+    },
+  ],
+  exercisesMatching: [
     {
       id: "exam-a2-match-1",
       subtopicId: "exam-a2-1",
@@ -112,6 +118,8 @@ export const topicContentExamA2: TopicContent = {
         },
       ],
     },
+  ],
+  exercisesCrossword: [
     {
       id: "exam-a2-cw-1",
       subtopicId: "exam-a2-1",
