@@ -31,7 +31,7 @@ export const topicContentExamC2: TopicContent = {
       },
     ],
   },
-  exercises: [
+  exercisesMultipleChoice: [
     {
       id: "exam-c2-ex-128-1-1",
       subtopicId: "exam-c2-1",
@@ -61,17 +61,8 @@ export const topicContentExamC2: TopicContent = {
       correctIndex: 0,
       explanation: "Örnek + kısa pratik, kalıcı öğrenmeye yardımcı olur.",
     },
-    {
-      id: "exam-c2-tf-128-1-1",
-      subtopicId: "exam-c2-1",
-      type: "true_false",
-      prompt:
-        '"C2 Yeterlilik Sınavı" başlığı "C2 Yeterlilik Sınavı" konusunun bir parçasıdır.',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        'Bu alt başlık "C2 Yeterlilik Sınavı" konusu altında işlenir.',
-    },
+  ],
+  exercisesFillBlank: [
     {
       id: "exam-c2-fb-128-1-1",
       subtopicId: "exam-c2-1",
@@ -80,6 +71,21 @@ export const topicContentExamC2: TopicContent = {
       answer: "C2",
       explanation: "Bu konu C2 seviyesindedir.",
     },
+  ],
+  exercisesTrueFalse: [
+    {
+      id: "exam-c2-tf-128-1-1",
+      subtopicId: "exam-c2-1",
+      type: "true_false",
+      prompt:
+        '"C2 Yeterlilik Sınavı" başlığı "C2 Yeterlilik Sınavı" bölümünün bir parçasıdır.',
+      options: ["Doğru", "Yanlış"],
+      correctIndex: 0,
+      explanation:
+        'Bu alt başlık "C2 Yeterlilik Sınavı" konusu altında işlenir.',
+    },
+  ],
+  exercisesMatching: [
     {
       id: "exam-c2-match-1",
       subtopicId: "exam-c2-1",
@@ -112,6 +118,8 @@ export const topicContentExamC2: TopicContent = {
         },
       ],
     },
+  ],
+  exercisesCrossword: [
     {
       id: "exam-c2-cw-1",
       subtopicId: "exam-c2-1",
