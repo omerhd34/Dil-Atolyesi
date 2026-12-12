@@ -1,0 +1,381 @@
+{
+  "title": "Atölye",
+  "loading": "Oturum kontrol ediliyor…",
+  "statsAria": "Özet istatistikler",
+  "homeWelcome": "Hoş geldin, {name}!",
+  "homeWelcomeGuest": "Hoş geldin!",
+  "homeWelcomeSubtitle": "Şimdi hangi beceriyi güçlendirmek istersin?",
+  "homeStreakBadge": "{count} gün seri",
+  "homeKpiAria": "Kontrol paneli özeti",
+  "homeMainAria": "Devam et ve günlük özet",
+  "homeContinueHeroTitle": "Devam et",
+  "homeContinueHeroInfo": "Her beceri alanında kaldığın son bölüm veya başlangıç noktası. Satıra dokunarak doğrudan o bölüme gidersin.",
+  "homeContinueSkillNotStarted": "Başlanmadı",
+  "myPoints": "XP",
+  "myPointsInfo": "Grammar'da bölüm süresi, alıştırma, quiz ve yeterlilik sınavı; Genel Tekrar; Vocabulary'de kelime sekmesi süresi ve alıştırma; kelime sınavı; Reading, Listening, Writing ve Speaking alıştırmalarından kazandığın XP burada toplanır. Aynı etkinliği tekrarlamak ek XP getirmez.",
+  "myPointsDailyHint": "Bugün kazandığın XP",
+  "myPointsWeeklyHint": "Bu hafta kazandığın XP",
+  "myPointsMonthlyHint": "Bu ay kazandığın XP",
+  "myPointsError": "XP yüklenemedi. Sayfayı yenileyip tekrar dene.",
+  "daily": "Günlük",
+  "weekly": "Haftalık",
+  "monthly": "Aylık",
+  "total": "Toplam",
+  "myPointsTotalCardHint": "Toplam XP",
+  "levelStatus": "Seviye durumu",
+  "levelStatusInfo": "Aktif CEFR seviyendeki birleşik ilerleme. Yüzde, **Dil Bilgisi**, **Kelime Bilgisi**, **Okuma**, **Dinleme**, **Yazma** ve **Konuşma** tamamlanmalarının ortak özetidir.",
+
+  "levelStatusHint": "Grammar, Vocabulary, Reading, Listening, Writing ve Speaking için ayrı yüzdeler.",
+  "levelStatusOverviewHint": "Tüm çalışma alanlarının birleşik ilerlemesi.",
+  "levelStatusComplete": "{level} seviyesi tamamlandı.",
+  "levelStatusProgressAria": "{level} — tüm çalışma alanlarında birleşik ilerleme %{percent}",
+  "levelStatusSkillsAria": "Çalışma alanlarına göre seviye ilerlemesi",
+  "levelStatusSkillProgressAria": "{skill} %{percent}",
+  "wordTimerIdleHint": "Kelime seçip süreyi başlat — sayaç burada işler.",
+  "wordTimerKpiHint": "Kelime seç, süreyi başlat",
+  "wordTimerStatusIdle": "Bekliyor",
+  "wordTimerStatusLocked": "Kilitli",
+  "wordTimerStatusActive": "İşliyor",
+  "wordTimerStatusPending": "Seçildi",
+  "wordTimerStatusQuiz": "Sınav",
+  "quickContinue": "Hızlı devam",
+  "quickContinueInfo": "En son bıraktığın ders, kelime sınavı, oyun veya bölüm burada listelenir. Kaldığın yere tek dokunuşla dönersin.",
+  "quickContinueGo": "Git",
+  "quickContinueFallback": "Son çalışman",
+  "quickContinueKindQuiz": "Kelime Sınavı",
+  "quickContinueSkillHubHome": "Kontrol Paneli",
+  "wordTimer": "Kelime Sınav Sayacı",
+  "wordTimerInfo": "Kelime öğrenmek için seçtiğin kelimelerde süreyi başlattığında geri sayım burada görünür. Süre bitince o kelimelerin sınavına girebilirsin.",
+  "wordTimerQuota": "{selected}/{limit} öğrenme seçimi",
+  "wordTimerRemaining": "**{time}**",
+  "studyTimerPendingHint": "{count} kelime seçtin. Süreyi başlatınca bugün çalışılanlara eklenir ve sınav sayacı o anda başlar.",
+  "studyTimerBlockedHint": "{count} kelime seçtin. Önceki süre bitip sınava girmeden bu kelimelerde süre başlatılamaz.",
+  "startStudyTimer": "Süreyi başlat",
+  "startStudyTimerError": "Süre başlatılamadı. Lütfen tekrar dene.",
+  "studyTimerActiveHint": "{count} kelimenin sınav sayacı işliyor. İptal edersen yeni kelime ekleyip süreyi yeniden başlatabilirsin.",
+  "cancelStudyTimer": "Süreyi iptal et",
+  "cancelStudyTimerTitle": "Sınav süresini iptal et",
+  "cancelStudyTimerDescription": "{count} kelimenin sınav sayacı durur. Kelimeler seçim listesine döner; yeni kelime ekleyip süreyi yeniden başlatabilirsin.",
+  "cancelStudyTimerConfirm": "Süreyi iptal et",
+  "cancelStudyTimerDismiss": "Vazgeç",
+  "cancelStudyTimerError": "Süre iptal edilemedi. Lütfen tekrar dene.",
+  "selectWord": "Kelime seç",
+  "notifications": "Bildirimler",
+  "notificationsEn": "Notifications",
+  "notificationsTooltip": "Bildirimler",
+  "unreadNotifications": "{count} okunmamış bildirim",
+  "notificationsEmpty": "Henüz bildirimin yok.",
+  "notificationsMarkAllRead": "Tümünü okundu say",
+  "notificationsDismissAll": "Tümünü sil",
+  "notificationsDismiss": "Bildirimi sil",
+  "notificationsFilterAll": "Tümü",
+  "notificationsFilterQuiz": "EXAM",
+  "notificationsFilterStudy": "Çalışma",
+  "notificationsTypeQuiz": "Kelime sınavı",
+  "notificationsTypeStudy": "Öğrenme",
+  "notificationsToday": "Bugün",
+  "notificationsEarlier": "Daha önce",
+  "notificationsReview": "İncele",
+  "notificationsSettings": "Bildirim ayarları",
+  "notificationsOpenPage": "Tüm bildirimler",
+  "quizReadyNotificationTitle": "Süre doldu, sınav hazır.",
+  "quizReadyNotificationBody": "{count} kelimenin çalışma süresi bitti. Sınava girebilirsin.",
+  "learnMissedNotificationTitle": "Bir gündür kelime seçilmedi.",
+  "learnMissedNotificationBody": "Yeni kelime seçmeden bir gün geçti. Çalışmaya devam etmek için kelime seç.",
+  "topicsSubtitle": "Seviyeni seç ve konuları sırayla çalış. Bir seviyenin sınavını geçince bir sonraki seviye açılır.",
+  "topicLabel": "{index}. BÖLÜM",
+  "tensesHubLabel": "ZAMANLAR",
+  "tenseTopicProgressAria": "Zaman ilerlemesi %{progress}",
+  "speakEnglishTitle": "{title} başlığını dinle",
+  "topicProgressAria": "Bölüm ilerlemesi %{progress}",
+  "lesson": "Bölüm",
+  "lessonHint": "Subject",
+  "exercises": "Alıştırmalar",
+  "exercisesHint": "Exercises",
+  "topicExam": "Test",
+  "topicExamHint": "Test",
+  "combinedExerciseLabel": "{index}. Tekrar",
+  "combinedExerciseTitle": "Karma Alıştırmalar",
+  "combinedExerciseSubtitle": "{count} bölüm, tek alıştırma: Ne kadarı aklında?",
+  "combinedExerciseCta": "Karma Alıştırmalar",
+  "combinedExerciseCtaHint": "MIXED PRACTICE",
+  "combinedExerciseProgress": "%{progress}",
+  "combinedExerciseProgressAria": "Tekrar ilerlemesi %{progress}",
+  "examLabel": "EXAM",
+  "examTitle": "{level} yeterlilik sınavı",
+  "examSubtitle": "Bu seviyenin sınavını geçerek {nextLevel} seviyesini aç.",
+  "examSubtitleFinal": "Bu seviyenin yeterlilik sınavını tamamla.",
+  "examCta": "EXAM",
+  "examCtaHint": "Yeterlilik sınavı",
+  "examRetakeCta": "Sınavı tekrar çöz",
+  "examPassed": "Geçildi",
+  "examProgress": "%{progress}",
+  "examProgressAria": "Sınav ilerlemesi %{progress}",
+  "levelFilterAria": "Seviye seçimi",
+  "locked": "Kilitli",
+  "topicsLevelLockedTitle": "{level} seviyesi kilitli",
+  "topicsLevelLockedCta": "Anladım",
+  "levelLockedHint": "{level} bölümlerini açmak için önce {requiredLevel} seviyesinin sınavını geçmelisin.",
+  "vocabularyTitle": "Kelime Bilgisi",
+  "vocabularySubtitle": "Kelimeleri A1’den C2’ye, günlük hayattaki temel sözcüklerden incelikli ve ileri anlatıma doğru ilerleterek öğren.",
+  "vocabularyLevelLockedTitle": "{level} seviyesi kilitli",
+  "vocabularyLevelLockedHint": "{level} kelimelerini açmak için önce {requiredLevel} seviyesini tamamlamalısın.",
+  "vocabularyLevelLockedCta": "Anladım",
+  "vocabularyLevelLockedShort": "Önceki seviyeyi tamamla",
+  "vocabularyBackToLevels": "Seviyelere dön",
+  "vocabularyLevelViewSubtitle": "{level} - {name}",
+  "vocabularyLevelEmpty": "Bu seviyede henüz kelime bölümü yok.",
+  "vocabularyLevelWordCount": "{count} kelime",
+  "vocabularyLevelSectionCount": "{count} bölüm",
+  "vocabularyLevelProgress": "%{progress}",
+  "vocabularyLevelProgressAria": "{level} kelime ilerlemesi %{progress}",
+  "vocabularyLevelOpenAria": "{level} {name} seviyesini aç",
+  "skillLevelProgressAria": "{level} ilerlemesi %{progress}",
+  "skillLevelSectionCount": "{count} bölüm",
+  "skillLevelEmpty": "Bu seviyede henüz içerik yok.",
+  "grammarLevels": {
+    "A1": {
+      "blurb": "Alfabe ve Ses Bilgisi, Özne Zamirleri, Olmak Fiili, İyelik Sıfatları, İyelik Zamirleri, Tanımlıklar, Tekil ve Çoğul İsimler, Sahiplik Bildirme, Varlık Bildirme, Sayılabilen ve Sayılamayan İsimler, Miktar Belirteçleri, Yer Edatları, Zaman Edatları, Emir Cümleleri, Kipler: Yapabilmek ve İzin, Geniş Zaman, Sıklık Zarfları, Temel Soru Kelimeleri, Nesne Zamirleri, Sıfatlar, Zarflar, İyelik Eki, Temel Bağlaçlar, İstek Bildirme, Temel Cümle Yapısı, Fiillerin Temel Biçimleri"
+    },
+    "A2": {
+      "blurb": "Şimdiki Zaman, Geniş Zaman ve Şimdiki Zaman, Durum Fiilleri, Di'li Geçmiş Zaman, Olmak Fiilinin Geçmiş Hâli, Düzenli ve Düzensiz Fiiller, Geçmiş Zaman İfadeleri, Gelecek Zaman, Be Going To, Gelecek Zaman Yapılarının Karşılaştırılması, Yetenek ve İzin, Zorunluluk ve Yasak, Zorunda Olmama, Tavsiye, Olasılık, Karşılaştırma Sıfatları, Üstünlük Sıfatları, Eşitlik Karşılaştırmaları, Fazlalık ve Yeterlilik, Durum Zarfları, Belirsiz Zamirler, Seçim ve Birliktelik Yapıları, İleri Miktar Belirteçleri, Hareket Edatları, Gerund ve Mastar, Fiil Kalıpları, Sıfırıncı Koşul, Birinci Koşul, Temel İlgi Cümlecikleri, Dönüşlü Zamirler, Geçmiş Alışkanlıklar, Temel Edilgen Yapı, Soru Eklentileri, Katılma ve Benzerlik, Dolaylı Sorular"
+    },
+    "B1": {
+      "blurb": "Yakın Geçmiş Zaman, Present Perfect Zaman İfadeleri, Present Perfect ve Past Simple, Yakın Geçmişten Günümüze Süregelen Zaman, Present Perfect Simple ve Continuous, Geçmişte Devam Eden Zaman, Past Simple ve Past Continuous, Geçmişte Tamamlanmış Zaman, Past Perfect ve Past Simple, Gelecekte Devam Eden Zaman, İleri Gelecek Zaman Yapıları, İkinci Koşul, Üçüncü Koşul, Koşul Cümlelerinin Karşılaştırılması, Koşul Bağlaçları, Çıkarım Bildiren Modallar, Modal Perfect, Geçmişte Tavsiye ve Pişmanlık, Edilgen Yapı, Etken ve Edilgen, Dolaylı Anlatım, Dolaylı Sorular, Dolaylı Emir ve Rica, Aktarım Fiilleri, İlgi Cümlecikleri, İlgi Zamirleri, Gerund ve Infinitive, Yaptırma ve İzin, Alışkanlık Yapıları, Wish, Bir İşi Başkasına Yaptırma, Deyimsel Fiiller, Phrasal Verbs, Bağlayıcı İfadeler, Zıtlık Yapıları, Derece ve Vurgu, Vurgulu Do, Soru Kelimesi ve Infinitive, -ed ve -ing Sıfatları"
+    },
+    "B2": {
+      "blurb": "Geçmişte Süreklilik Bildiren Zaman, Gelecekte Tamamlanmış Zaman, Gelecekte Süreklilik, Geçmişten Bakılan Gelecek, Karma Koşul Cümleleri, İleri Koşul Yapıları, Devrik Koşul, İleri Wish, Keşke, Tercih Yapıları, Zamanı Geldi Yapısı, İleri Modal Fiiller, Needn't Have ve Didn't Need To, İleri Modal Perfect, İleri Edilgen Yapılar, Edilgen Aktarım, İleri Ettirgen Yapılar, İleri Dolaylı Anlatım, Kısaltılmış İlgi Cümlecikleri, Participle Cümlecikleri, Perfect Participle, Öne Taşıma, Eksiltili Yapılar, İkame Yapıları, İleri Soru Eklentileri, Karmaşık İsim Öbekleri, İleri Artikel, Belirleyiciler, İleri Miktar Belirteçleri, İleri Edatlar, Bağımlı Edatlar, Söylem Belirteçleri, İleri Bağlayıcı İfadeler, İsimleştirme, Paralel Yapılar"
+    },
+    "C1": {
+      "blurb": "İleri Zaman ve Görünüş, Karmaşık Perfect Yapıları, İleri Gelecek Zaman, İleri Modal Perfect, Modal Çıkarım, Devrik Koşul, Örtük Koşul, Subjunctive, Mandative Subjunctive, İleri Edilgen, Edilgen Infinitive ve Gerund, Perfect Edilgen, Karmaşık Aktarım, İleri Ettirgen, İleri İlgi Cümlecikleri, Participle Cümlecikleri, Bağımsız Participle, Kısaltılmış Zarf Cümlecikleri, İleri Infinitive, Perfect Gerund ve Infinitive, Fiil Tamamlama, Devrik Yapılar, Cleft Cümleleri, Ellipsis ve Substitution, Dislocation, Fronting, İsimleştirme, İsim Cümlecikleri, Zarf Cümlecikleri, Taviz Yapıları, İleri Bağlaçlar, Edat Öbekleri, Belirleyiciler, Artikel, Bağdaşıklık, Noktalama"
+    },
+    "C2": {
+      "blurb": "Kapsamlı Grammar Hâkimiyeti, Zaman ve Görünüş İncelikleri, Modal Fiillerin İnce Anlam Farkları, İleri Subjunctive, Karmaşık Koşul, Üslupsal Devrik Yapılar, Öne Taşıma ve Odaklama, Vurgu Cümleleri, İç İçe Cümlecikler, Cümlecik Kısaltmaları, Karmaşık Participle, Bağımsız Yapılar, İsimleştirme ve Fiilleştirme, Karmaşık Sözdizimi, Bilgi Yapısı, Edimbilimsel Anlam, İma ve Önvarsayım, Anlam Belirsizliği, Söylem Yapıları, Dil Düzeyi ve Üslup, Retorik, İroni ve Hiciv, Deyimsel Dil, Eşdizim Kalıpları, Sözcüksel Hassasiyet, Noktalama ve Üslup"
+    }
+  },
+  "readingLevels": {
+    "A1": {
+      "blurb": "Harika Ailem"
+    },
+    "A2": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "B1": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "B2": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "C1": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "C2": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    }
+  },
+  "listeningLevels": {
+    "A1": {
+      "blurb": "Kafede Bir Sabah"
+    },
+    "A2": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "B1": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "B2": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "C1": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "C2": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    }
+  },
+  "writingLevels": {
+    "A1": {
+      "blurb": "Geç kalacağını haber veren mesaj"
+    },
+    "A2": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "B1": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "B2": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "C1": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "C2": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    }
+  },
+  "speakingLevels": {
+    "A1": {
+      "blurb": "Konuşma etkinliği"
+    },
+    "A2": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "B1": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "B2": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "C1": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "C2": {
+      "blurb": "Bu seviyede henüz bölüm yok."
+    }
+  },
+  "vocabularyLevels": {
+    "A1": {
+      "name": "Başlangıç",
+      "blurb": "Selamlaşma ve Vedalaşma, İnsanlar, Sayılar, Aile, Renkler, Aylar ve Mevsimler, Saat ve Tarih, Kişisel Bilgiler, Vücut, Sıfatlar, Ev ve Odalar, Mobilya ve Ev Eşyaları, Meslekler, Kıyafetler ve Ayakkabılar, Hayvanlar, Temel ve Yararlı Fiiller, Yiyecekler ve Malzemeler, Hava Durumu ve Doğa, Okul, Şehir, Boş Zaman Etkinlikleri, Ulaşım, Yönler ve Kıtalar, Zarflar ve Zamirler, Edatlar ve Belirleyiciler"
+    },
+    "A2": {
+      "name": "Temel",
+      "blurb": "Ev Aletleri ve Cihazlar, Kıyafetler ve Aksesuarlar, Renkler ve Şekiller, Bilgisayar ve Bilgi, Okul ve Eğitim, Hayvanlar, Görünüş, İnsan Vücudu, Bağlaçlar ve Edatlar, İletişim, Sinema ve Tiyatro"
+    },
+    "B1": {
+      "name": "Orta",
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "B2": {
+      "name": "Orta üstü",
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "C1": {
+      "name": "İleri",
+      "blurb": "Bu seviyede henüz bölüm yok."
+    },
+    "C2": {
+      "name": "Ustalık",
+      "blurb": "Bu seviyede henüz bölüm yok."
+    }
+  },
+  "vocabularyCategoryLabel": "{index}. BÖLÜM",
+  "vocabularyProgress": "%{progress}",
+  "vocabularyProgressAria": "Bölüm ilerlemesi %{progress}",
+  "vocabularyOpenCategory": "Kelimeler",
+  "vocabularyOpenCategoryHint": "Words",
+  "vocabularyOpenExercises": "Alıştırmalar",
+  "vocabularyOpenExercisesHint": "Exercises",
+  "progressStreakTitle": "Gün serisi",
+  "progressStreakInfo": "Gün serisi, ardışık günlerde **dil bilgisi**, **kelime bilgisi**, **okuma**, **dinleme**, **yazma** veya **konuşma**da en az bir çalışma yaptığını gösterir. Oyunlar seriye dahil değildir. Bir gün çalışmazsan **seri sıfırlanır**; şimdiye kadarki en uzun serin ayrıca kayıtlı kalır.",
+  "progressStreakCurrent": "{count} gün",
+  "progressStreakSuffix": "gün",
+  "progressStreakLongest": "En uzun seri: {count} gün",
+  "progressKnownWordsKpi": "Bilinen Kelimeler",
+  "progressKnownWordsKpiInfo": "Kelime çalışırken öğrendim diye işaretlediğin kelimelerin toplamı. Listeyi görmek için karta dokun.",
+  "progressKnownWordsHint": "İşaretlediğin toplam kelime",
+  "progressKnownWordsSuffix": "kelime öğrenildi",
+  "progressKnownWordsFooter": "Hedef {target} kelime",
+  "progressKnownWordsCta": "Kelimeleri gör",
+  "progressKnownTensesKpi": "Bilinen Zamanlar",
+  "progressKnownTensesKpiInfo": "Bölüm, alıştırma ve testi bitirip **%100**'e ulaştığın zamanların toplamı.",
+  "progressKnownTensesHint": "Tamamladığın toplam zaman",
+  "progressKnownTensesSuffix": "/{max} tamamlandı",
+  "progressKnownTensesFooter": "{count} İngilizce zaman",
+  "progressKnownTensesCta": "Haritayı aç",
+  "progressKpiPercent": "%{percent}",
+  "progressKpiRatioAria": "{label}: {value}/{max}",
+  "progressHeroActiveLevel": "Aktif Seviye",
+  "progressHeroActiveLevelInfo": "Şu an çalıştığın seviyedeki genel ilerleme ve A1–C2 yol haritası. Yeterlilik sınavını geçince sıradaki seviye açılır.",
+  "progressHeroNextLevel": "Sıradaki hedef: {level}",
+  "progressHeroAllComplete": "Tüm seviyeler tamamlandı — harika iş!",
+  "progressRingAria": "{level} seviyesinde %{percent} tamamlandı",
+  "progressSkillsTitle": "Beceri Dağılımı",
+  "progressSkillsInfo": "Mevcut seviyende her çalışma alanının tamamlanma yüzdesi. Karta dokunarak ilgili bölüme geçersin.",
+  "progressSkillsSubtitle": "Her alana dokunarak ilgili bölüme geçebilirsin.",
+  "progressFocusTitle": "Önerilen odak",
+  "progressFocusInfo": "İlerlemesi en düşük beceri önerilir; oraya odaklanmak seviye çubuğunu daha hızlı doldurur.",
+  "progressFocusSubtitle": "Önce burayı güçlendirmek en hızlı ilerlemeyi sağlar.",
+  "progressFocusCta": "Çalışmaya git",
+  "progressFocusSkillAria": "{skill} — %{percent} tamamlandı",
+  "progressFocusRemaining": "Bu alanda gelişim için iyi bir başlangıç noktası.",
+  "progressFocusAllBalanced": "Tüm beceriler dengeli görünüyor. İstediğin alandan devam edebilirsin.",
+  "progressRoadmapPassed": "Geçildi",
+  "progressRoadmapCurrent": "Şu an",
+  "progressRoadmapUpcoming": "Sırada",
+  "knownWordsTitle": "Bilinen Kelimeler",
+  "knownWordsTitleEn": "Known Words",
+  "knownWordsDocumentTitle": "Dil Atölyesi - Bilinen Kelimeler",
+  "knownWordsSubtitle": "Kelimeler bölümlere göre gruplanır. Bir bölümü açıp bakabilirsin.",
+  "knownWordsCount": "{count} kelime",
+  "knownWordsCategoryCount": "{count} kelime",
+  "knownWordsBadge": "Biliyorum",
+  "knownWordsListAria": "Bilinen kelimeler listesi",
+  "knownWordsLoading": "Bilinen kelimeler yükleniyor…",
+  "knownWordsError": "Bilinen kelimeler yüklenemedi. Lütfen tekrar dene.",
+  "knownWordsEmpty": "Henüz bilinen kelime yok. Kelime listelerinden işaretlemeye başlayabilirsin.",
+  "knownWordsOpenCategory": "Bölüme git",
+  "knownWordsRelearn": "Tekrar öğren",
+  "knownWordsRelearnLocked": "Öğrenme kotası dolu. Süre bitince tekrar deneyebilirsin.",
+  "studiedTodayTitle": "Bugün çalışılan kelimeler",
+  "studiedTodayTitleEn": "Words Studied Today",
+  "studiedTodayDocumentTitle": "Dil Atölyesi - Bugün Çalışılan Kelimeler",
+  "studiedTodaySubtitle": "Süreyi başlattığın kelimeler 30 saniye sonra günün kelime sınavında sorulur.",
+  "studiedTodayCategoryCount": "{count} kelime",
+  "studiedTodayListAria": "Bugün çalışılan kelimeler listesi",
+  "studiedTodayLoading": "Çalışılan kelimeler yükleniyor…",
+  "studiedTodayError": "Çalışılan kelimeler yüklenemedi. Lütfen tekrar dene.",
+  "studiedTodayEmpty": "Henüz süre başlatılan kelime yok. Kelime seçip zamanlayıcıdan süreyi başlatınca burada görünür.",
+  "studiedTodayAddWords": "Yeni kelime ekle",
+  "studiedTodayBadge": "Sınav bekliyor",
+  "studiedTodayReadyBadge": "Sınava hazır",
+  "studiedTodayPendingBadge": "Süre bekliyor",
+  "studiedTodayDue": "Sınava kalan: **{time}**",
+  "studiedTodayDueNow": "Sınav zamanı geldi",
+  "quizCardReady": "{count} kelime sınava hazır.",
+  "quizCardCta": "Sınava Gir",
+  "helpTitle": "Yardım",
+  "helpTitleEn": "Help",
+  "helpSubtitle": "Dil Atölyesi'nde nasıl ilerleyeceğini, seviye ve kelime kurallarını ve günlük çalışma akışını burada bulursun.",
+  "helpRulesTitle": "Kurallar",
+  "helpRulesSubtitle": "Seviye kilidi, dil bilgisi sırası ve kelime çalışma döngüsünün temel kuralları.",
+  "helpRules": {
+    "levelProgression": "Bir üst CEFR seviyesini ancak alt seviyenin yeterlilik sınavını geçerek açarsın; kilitli seviyedeki içeriklere giremezsin.",
+    "grammarSequence": "Grammar'da her bölüm için önce bölüm anlatımı, sonra alıştırma ve bölüm sınavı vardır; sıradaki bölüm ancak öncekileri tamamlayınca açılır.",
+    "vocabularyWindow": "Kelimelerde aynı seviyede aynı anda en fazla {window} bölüm açıktır; açık bölümlerden birini bitirince sıradaki bölüm açılır.",
+    "studyTimer": "Öğrenmek istediğin kelimeleri seçip süreyi başlatırsın; süre bitince (yaklaşık 30 saniye) o kelimeler sınava hazır hâle gelir.",
+    "wordQuota": "Her öğrenme döngüsünde en fazla {limit} kelime seçebilirsin; önceki döngünün süresi bitip sınava girmeden yeni süre başlatamazsın.",
+    "skillsCompletion": "Reading, Listening, Writing ve Speaking bölümlerinde içeriği dinleyip veya okuyup alıştırmaları tamamlamadan bölüm tamamlanmış sayılmaz."
+  },
+  "helpStepsTitle": "Neler yapılmalıdır?",
+  "helpStepsSubtitle": "Günlük oturumda izlemen önerilen sıra; üst kartlardan kaldığın yere hızlı dönebilirsin.",
+  "helpSteps": {
+    "overview": {
+      "title": "Atölyeni kontrol et",
+      "body": "Üstteki kartlardan seviye ilerlemeni, hızlı devam bağlantılarını ve kelime sınav sayacını gözden geçir; kaldığın yere oradan dönebilirsin."
+    },
+    "grammar": {
+      "title": "Grammar ile devam et",
+      "body": "Seviyene uygun bölüme gir; bölüm anlatımını oku, alıştırmayı bitir ve bölüm sınavını geç. Gerekirse birleşik alıştırmalarla pekiştir."
+    },
+    "vocabulary": {
+      "title": "Kelime çalış",
+      "body": "Kelimeler bölümünden öğrenmek istediğin kelimeleri işaretle ve süreyi başlat. Süre dolunca kelime sınavına gir; tam bir döngüde en fazla {limit} kelime seçilir (hedef: {quizTarget} kelime)."
+    },
+    "skills": {
+      "title": "Beceri bölümlerini tamamla",
+      "body": "Reading, Listening, Writing ve Speaking'de sırayla ilerle; her bölümde metni oku veya dinle, alıştırmaları bitir."
+    },
+    "levelExam": {
+      "title": "Yeterlilik sınavına gir",
+      "body": "Seviyendeki dil bilgisi bölümlerini ve alıştırmaları bitirdikten sonra o seviyenin yeterlilik sınavına gir; geçince bir üst seviye açılır."
+    },
+    "progress": {
+      "title": "İlerlemeni takip et",
+      "body": "Dashboard'dan XP'ni, seviye durumunu ve bilinen kelimelerini izle; düzenli kısa oturumlarla devam et."
+    }
+  },
+  "skillSectionSubtitle": "Bu bölüm henüz hazır değil.",
+  "myNrgInfo": "Her cevap 1 güç harcar. Uygulamada aktifken 10 dakika dolunca Topla butonu ile +100 güç alırsın; süre topladıktan sonra yeniden başlar, bekleyen hak birikmez. Günde en fazla 100 toplama yapılır ve en fazla 1000 güç biriktirebilirsin.",
+  "myJetonInfo": "Jeton; 1000 gücü 1 Jeton'a çevirerek veya seri ödülleriyle kazanılır."
+}

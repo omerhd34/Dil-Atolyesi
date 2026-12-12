@@ -1,0 +1,148 @@
+{
+  "dashboardSubtitle": "Grammar, kelime ve diğer becerilerde oyunlarla pratik yap; seviyeni ilerlettikçe yeni modlar açılır.",
+  "skillCategoryNavAria": "Oyun bölümleri",
+  "categoryGamesAria": "{category} oyunları",
+  "play": "Oyna",
+  "backToGames": "Oyunlara dön",
+  "gameLockedTitle": "{title} kilitli",
+  "gameLockedBody": "Bu oyunu oynamak için önce **{requiredLevel}** seviyesini tamamlamalısın. **A1**'de yalnızca **Present Simple** işlenir; zaman tanıma ve dönüştürme için daha fazla zaman bölümü gerekir.",
+  "gameLockedCta": "Grammar'e git",
+  "levelLockedTitle": "{level} seviyesi kilitli",
+  "levelLockedHint": "{level} oyun modunu açmak için önce {requiredLevel} seviyesinin sınavını geçmelisin.",
+  "wordOrderBuildPrompt": "Cümleyi İngilizce oluştur.",
+  "wordOrderSlotsPlaceholder": "Kelimeye bas veya sürükleyerek cümleyi buraya diz.",
+  "wordsRemaining": "{count} kelime kaldı.",
+  "wordSlotsAria": "Cümle alanları",
+  "wordBankAria": "Kelime havuzu",
+  "checkAnswer": "Kontrol et",
+  "wordOrderCorrect": "Doğru cümle!",
+  "wordOrderWrong": "Sıra doğru değil — tekrar dene veya sonrakine geç.",
+  "wordOrderWrongAnswerPrefix": "Doğrusu: ",
+  "roundProgress": "{current} / {total}",
+  "nextRound": "Sonraki",
+  "tryAgain": "Tekrar dene",
+  "sentenceRepairStepPrompt": "Doğru cümleyi seç.",
+  "sentenceRepairSelectPrompt": "**Doğru cümleyi seç.**",
+  "sentenceRepairCorrect": "Doğru cümle!",
+  "sentenceRepairWrongFallback": "Doğru seçenek yeşil ile gösteriliyor; kuralı tekrar gözden geçir.",
+  "tenseFinderStepPrompt": "Cümledeki zamanı seç:",
+  "tenseChangerStepPrompt": "Hedef zamana uygun cümleyi seç.",
+  "meaningChoiceStepPrompt": "Doğru seçeneği işaretle.",
+  "readingHeadlineStepPrompt": "Metne en uygun başlığı seç.",
+  "readingDetailStepPrompt": "Metne uygun cevabı seç.",
+  "readingVerifyStepPrompt": "Metinle uyumlu ifadeyi seç.",
+  "listeningCatchStepPrompt": "Dinle ve doğru anlamı seç.",
+  "listeningCatchSpokenReveal": "İngilizce yazılışı: **{text}**",
+  "listeningScribeStepPrompt": "Dinle ve duyduğunu İngilizce yaz.",
+  "listeningScribeTryAgain": "Henüz doğru değil — tekrar dinleyip yaz.",
+  "listeningScribeWrong": "Doğru yazılış: **{answer}**",
+  "listeningVerifyStepPrompt": "Dinle; duyduğun cümleyi en iyi anlatan ifadeyi seç.",
+  "mcGameCorrect": "Doğru!",
+  "mcGameWrong": "Doğru cevap: **{answer}**",
+  "tenseFinderCorrect": "Doğru zaman!",
+  "errorHuntInstruction": "Cümledeki hatalı kelimeyi seç.",
+  "errorHuntCorrect": "Doğru! Olması gereken: **{correction}**",
+  "errorHuntWrong": "Doğru cevap: **{correction}**",
+  "wordMatchStepPrompt": "Kelime çiftlerini eşleştir:",
+  "definitionFindPrompt": "Bu tanım hangi kelimeyi anlatıyor?",
+  "definitionFindSlotsAria": "Kelime harf kutuları",
+  "definitionFindLetterAria": "{index}. harf",
+  "definitionFindRevealLetter": "Harf aç",
+  "definitionFindGiveUp": "Bilmiyorum",
+  "definitionFindCorrect": "Doğru!",
+  "definitionFindWrong": "Doğru cevap: **{word}**",
+  "definitionFindRevealAnswer": "Kelime: **{word}**",
+  "definitionFindHintUsed": "Harf açtığında ipucu kullandın; yine de devam edebilirsin.",
+  "pictureWordStepPrompt": "Bu resmin İngilizcesi hangisi?",
+  "wordWebStepPrompt": "Boşluğa hangi kelime gelir?",
+  "synonymAntonymStepPrompt": "Doğru kelimeyi seç:",
+  "synonymAntonymRelationSynonym": "Eş anlam",
+  "synonymAntonymRelationAntonym": "Zıt anlam",
+  "hangmanStepPrompt": "Tanıma göre harf tahmin et:",
+  "hangmanMistakes": "Hata: **{count}** / **{max}**",
+  "hangmanLivesAria": "Kalan haklar",
+  "hangmanKeyboardAria": "Harf klavyesi",
+  "hangmanWin": "Tebrikler! Kelime: **{word}**",
+  "hangmanLose": "Hakların bitti. Kelime: **{word}**",
+  "sprintStepPrompt": "Doğru seçeneği işaretle:",
+  "sprintInstruction": "60 saniye içinde mümkün olduğunca çok doğru cevap ver.",
+  "sprintStart": "Başla",
+  "sprintTimeLeft": "{seconds} sn",
+  "sprintScore": "Skor: {score}",
+  "sprintFinished": "Sprint bitti!",
+  "sprintOptionsAria": "Cevap seçenekleri",
+  "items": {
+    "sentenceBuild": {
+      "title": "Cümle Kur",
+      "description": "Verilen kelimeleri doğru sırayla birleştirerek İngilizce cümle oluştur."
+    },
+    "sentenceRepair": {
+      "title": "Cümle Tamiri",
+      "description": "Eksik veya hatalı cümleleri düzelt; doğru dil bilgisi ve kelime kullanımını uygula."
+    },
+    "tenseFinder": {
+      "title": "Zaman Bulucu",
+      "description": "Cümlede kullanılan zamanı tanı ve seç."
+    },
+    "tenseChanger": {
+      "title": "Zaman Değiştirici",
+      "description": "Cümleyi hedef zamana çevir; anlamı koruyarak doğru yapıyı kur."
+    },
+    "meaningChoice": {
+      "title": "Anlam Seçimi",
+      "description": "Türkçe soru veya yönergeye uygun doğru İngilizce cümleyi veya ifadeyi seç."
+    },
+    "errorHunt": {
+      "title": "Hata Avı",
+      "description": "Cümledeki tek dil bilgisi veya kelime hatasını bul ve işaretle."
+    },
+    "hangman": {
+      "title": "Adam Asmaca",
+      "description": "Tanım veya harf ipuçlarından kelimeyi tahmin et; az denemeyle doğru yazılışı bul."
+    },
+    "wordMatch": {
+      "title": "Kelime Eşleştir",
+      "description": "İngilizce kelimeleri Türkçe anlamlarıyla eşleştir; dinleme ile telaffuzu da pekiştir."
+    },
+    "definitionFind": {
+      "title": "Tanımdan Bul",
+      "description": "İngilizce tanımdan hedef kelimeyi harf harf yaz; ipucuyla harf açabilirsin."
+    },
+    "pictureWord": {
+      "title": "Resimden Kelime",
+      "description": "Görseldeki nesne veya kavram için doğru İngilizce kelimeyi seç."
+    },
+    "wordWeb": {
+      "title": "Kelime Ağı",
+      "description": "Türkçe anlama uygun İngilizce kelimeyi kalıp boşluğuna yerleştir; kolokasyonları pekiştir."
+    },
+    "synonymAntonym": {
+      "title": "Eş mi, Zıt mı?",
+      "description": "Verilen kelimenin eş veya zıt anlamlısını seç; anlam ilişkilerini pekiştir."
+    },
+    "readingHeadline": {
+      "title": "Başlık Bul",
+      "description": "İngilizce metni oku ve ana fikre en uygun başlığı seç."
+    },
+    "readingDetail": {
+      "title": "Metinden Bul",
+      "description": "Kısa İngilizce metni oku; metinde geçen doğru bilgiyi veya ayrıntıyı seç."
+    },
+    "readingVerify": {
+      "title": "Doğru İfade",
+      "description": "Metni oku; metinle uyumlu ifadeyi işaretle."
+    },
+    "listeningCatch": {
+      "title": "Dinle & Yakala",
+      "description": "Her oturumda karışık kelime ve cümleleri dinle; doğru Türkçe anlamı seç."
+    },
+    "listeningScribe": {
+      "title": "Dinle & Yaz",
+      "description": "Her oturumda karışık kelime ve cümleleri dinle; duyduğunu İngilizce yaz."
+    },
+    "listeningVerify": {
+      "title": "Dinle & Doğrula",
+      "description": "Dinlediğin cümlenin anlamına en uygun İngilizce ifadeyi seç."
+    }
+  }
+}

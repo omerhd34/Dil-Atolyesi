@@ -1,4 +1,4 @@
-import brand from "@/messages/tr.json";
+import brand from "@/messages/tr";
 
 export const BRAND_NAME = brand.Meta.title;
 

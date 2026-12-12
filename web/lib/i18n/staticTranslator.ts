@@ -1,5 +1,5 @@
 import { createTranslator, type AbstractIntlMessages } from "next-intl";
-import trMessages from "@/messages/tr.json";
+import trMessages from "@/messages/tr";
 
 export type StaticTranslator = (
   key: string,

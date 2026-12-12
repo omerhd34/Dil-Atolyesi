@@ -1,0 +1,26 @@
+{
+  "true": "Doğru",
+  "false": "Yanlış",
+  "optionN": "Seçenek {n}",
+  "translateWord": "\"{word}\" kelimesinin İngilizcesi nedir?",
+  "notMeaning": "{word} (değil)",
+  "meaningStatement": "\"{en}\" kelimesi \"{tr}\" anlamına gelir.",
+  "listenWord": "Dinlediğin kelimeyi İngilizce olarak yaz.",
+  "matchWords": "İngilizce kelimeleri Türkçe anlamlarıyla eşleştir.",
+  "listenVerb": "Dinlediğin fiili İngilizce olarak yaz (V1).",
+  "regularVerbStatement": "\"{verb}\" fiili düzenli (regular) bir fiildir.",
+  "writtenInEnglish": "\"{text}\" İngilizcede _____ olarak yazılır.",
+  "crosswordFailed": "Yeterlilik bulmacası üretilemedi: {level}",
+  "distractors": {
+    "none": "Hiçbiri",
+    "allCorrect": "Hepsi doğru",
+    "unclear": "Belirsiz",
+    "offTopic": "Konu dışı",
+    "wrongPattern": "Yanlış kalıp",
+    "notSynonym": "Eş anlamlı değil",
+    "skipped": "Atlanır",
+    "noExample": "Örnek yok",
+    "completelyDifferent": "Tamamen farklı",
+    "memorizeOnly": "Sadece ezber"
+  }
+}

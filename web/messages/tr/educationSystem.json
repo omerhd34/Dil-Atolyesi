@@ -1,0 +1,30 @@
+{
+  "title": "Eğitim Sistemi",
+  "subtitle": "Önce kısa bir seviye sınavıyla başlangıç basamağını belirlersin, ardından seviyene uygun derslerle ilerlersin. **Yapay zeka (AI)** destekli **çoktan seçmeli**, **boşluk doldurma**, **doğru/yanlış**, **dinleyip yazma**, **bulmaca** ve **eşleştirme** alıştırmalarıyla öğrendiklerini pekiştirir, panelinden gelişimini takip edersin.",
+  "steps": {
+    "level": {
+      "title": "Seviyeni belirle",
+      "body": "Üye olduktan sonra kısa bir **seviye sınavına** girer ve **A1** ile **C2** arasında bir basamağa yerleştirilirsin. Sonuç yalnızca bir öneridir: istersen daha alt bir seviyeden, hatta **A1**'den başlayıp temelini baştan kurabilirsin."
+    },
+    "lessons": {
+      "title": "Günlük derslerle ilerle",
+      "body": "Seviyene uygun dersler sırayla açılır. Her ders **tek bir bölüme** odaklanır: dinleme, okuma, yazma, konuşma ya da dil bilgisi. Boş günlerde fazlasını yapabilir, yoğun günlerde **kısa bir çalışmayla** yetinebilirsin."
+    },
+    "practice": {
+      "title": "Yapay zeka ile pekiştir",
+      "body": "Her dersin ardından **yapay zeka** senin için alıştırma seti hazırlar: çoktan seçmeli, boşluk doldurma, doğru/yanlış, dinleyip yazma, bulmaca ve eşleştirme. Zorlandığın bölümler setlerde **daha sık** karşına çıkar."
+    },
+    "progress": {
+      "title": "İlerlemeni gör",
+      "body": "Tamamladığın dersler, güçlenen kelimelerin ve sıradaki adımın panelinde tek bakışta durur. Hangi bölümde **daha fazla pratik** gerektiğini net görür, çalışmanı buna göre planlarsın."
+    },
+    "vocabulary": {
+      "title": "Kelime çalışması",
+      "body": "Öğrenmek istediğin kelimeleri bölümlerden seçip **çalışma süreni** başlatırsın. Süre dolunca kısa bir **kelime sınavına** girersin; doğru bildiklerin bilinenlere geçer, tekrar etmek istediklerin **aralıklı tekrarla** yeniden karşına çıkar."
+    },
+    "levelAdvance": {
+      "title": "Yeterlilik ile yüksel",
+      "body": "Seviyendeki bölümleri bitirince **yeterlilik sınavına** girebilirsin. Sınavı geçtiğinde bir üst **dil seviyesi** açılır ve kilitli içerikler sırayla erişimine sunulur."
+    }
+  }
+}

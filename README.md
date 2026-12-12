@@ -71,7 +71,8 @@ eng_web/
     ├── data/                       # Konu, kelime, okuma, dinleme, ... içeriği
     ├── lib/                        # İstemci yardımcıları
     │   └── server/                 # Prisma, JWT, mail (yalnız sunucu)
-    ├── messages/tr.json            # UI metinleri (sabit string yok)
+    ├── messages/tr/                # UI metinleri, ad alanı başına bir JSON
+    │   └── index.ts                # tr mesajlarını birleştirir
     ├── prisma/schema.prisma        # Veri modeli
     └── store/                      # Zustand mağazaları
 ```
@@ -196,7 +197,7 @@ Hata durumunda `success: false` ve `error` mesajı döner. Korunan uçlar geçer
 
 ## Mimari notlar
 
-**i18n** — UI metinleri `messages/tr.json` ve `messages/en.json`. Vurgu: `**kalın**` (Grammar dersleriyle aynı); render: `<BoldMessageText text={t("key")} />` veya `<RichText messageKey="..." />`.
+**i18n** — UI metinleri `messages/tr/` altında ad alanına göre ayrılmış JSON dosyalarında durur; `messages/tr/index.ts` bunları birleştirir. Vurgu: `**kalın**` (Grammar dersleriyle aynı); render: `<BoldMessageText text={t("key")} />` veya `<RichText messageKey="..." />`.
 
 **İçerik vs. veritabanı** — Ders konuları, okuma metinleri ve benzeri statik içerik `web/data/` altında versiyonlanır. Prisma modelleri (`User`, `UserVocabularyWord`, `Streak`, `UserProgress`, `Course`, …) kullanıcıya özel durumu ve genişleme için kurs yapısını tutar.
 

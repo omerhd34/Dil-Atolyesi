@@ -1,0 +1,40 @@
+{
+  "items": {
+    "what": {
+      "question": "Dil Atölyesi nedir?",
+      "answer": "**Dil Atölyesi**, İngilizceyi kendi hızında çalışman için kurulmuş bir öğrenme platformudur. **Grammar**, **kelime**, **okuma**, **dinleme**, **yazma** ve **konuşma** aynı atölyede durur; oyunlar ve panel de ilerlemeni görünür kılar. Ne zaman çalışacağını ve ne kadar ilerleyeceğini sen belirlersin."
+    },
+    "level": {
+      "question": "Hangi seviyeden başlamalıyım?",
+      "answer": "Yol **A1**’den **C2**’ye kadar sıralıdır. Kısa bir **seviye sınavı** sana uygun basamağı önerir; bu sonuç bir zorunluluk değildir. Temelini güçlendirmek istersen **A1**’den de başlayabilirsin. Bir üst seviye, bulunduğun seviyedeki içerikleri bitirip o seviyenin **yeterlilik sınavını** geçince açılır."
+    },
+    "time": {
+      "question": "Günde ne kadar çalışmalıyım?",
+      "answer": "Zorunlu bir süre yoktur. Yoğun bir günde **kısa bir çalışma** serini korumaya yeter; vaktin varsa daha uzun oturabilirsin. Uygulamada **10 dakika** aktif kalınca **+100 güç** toplama hakkın açılır. Paneldeki **4 günlük görev** aynı gün içinde **kelime**, **grammar**, bir **beceri** ve bir **oyun** adımı ister."
+    },
+    "xp": {
+      "question": "XP nedir ve nasıl kazanırım?",
+      "answer": "**XP(Experience Points)**, çalışmalarından biriken ilerleme puanıdır. **Grammar**’da bölüm süresi, alıştırma, bölüm sınavı ve **yeterlilik sınavı**; **Kelime**’de öğrenme, süre ve sınav; **Okuma**, **Dinleme**, **Yazma** ve **Konuşma** çalışmalarından kazanırsın. Aynı içeriği yeniden yapmak ek **XP** vermez; puan ilk tamamlamada yazılır. Günün **4 görevini** bitirdiğinde bir kez **+200 XP** alırsın. Gün içinde iki kez, **30 dakika** süren **2× XP** penceresi açılabilir; o aralıkta kazandığın puan ikiye katlanır. Günlük **+200 XP** bonusu bu çarpana girmez."
+    },
+    "nrg": {
+      "question": "Güç nedir ve nasıl kazanırım?",
+      "answer": "**Güç**, soru yanıtlarken harcadığın kaynaktır; her cevap **1 güç** gider. Yeni hesap **50 güç** ile açılır. Uygulamada aktifken **10 dakika** dolunca **Topla** ile **+100 güç** alırsın. Topladıktan sonra süre baştan sayılır; bekleyen hak birikmez. Günde en fazla **100** kez toplayabilir, en fazla **1000 güç** tutabilirsin. Depo doluyken toplama yeni güç eklemez."
+    },
+    "jeton": {
+      "question": "Jeton nedir ve nasıl kazanırım?",
+      "answer": "**Jeton**, atölyedeki ödül birimidir. **1000 gücü** **Jeton Al** ile **1 Jetona** çevirirsin. Seri ödülleri: **7.** günde **5**, **14.** günde **10**, **21.** günde **12**, **42.** günde **18 Jeton**; **90.** günden sonra her **30** günde **25 Jeton**. Haftalık **XP** sıralamasında **1.** sıra **15**, **2.** **10**, **3.** **5**, **4.** **4**, **5–10.** sıra **2 Jeton** alır. **Jeton**, **XP**’yi ve sıralamadaki puanını değiştirmez."
+    },
+    "streak": {
+      "question": "Seri nasıl işler?",
+      "answer": "**Seri**, art arda çalıştığın gün sayısıdır. Gün, **Türkiye saatiyle** gece yarısında yenilenir. O gün **XP** kazandıran bir çalışma yaptığında seri ilerler; aynı gün içinde ikinci kez artmaz. Bir günü boş bırakırsan seri **0**’a döner. **7**, **14**, **21** ve **42.** günlerde ve **90.** günden itibaren her **30** günde **Jeton** ödülü açılır."
+    },
+    "google": {
+      "question": "Google ile kaydoldum, neden şifremle giriş yapamıyorum?",
+      "answer": "**Google** ile açılan hesapta başlangıçta bir Dil Atölyesi şifresi yoktur. Google hesabının şifresi burada geçerli değildir; **Google ile giriş yap** butonunu kullan. E-posta ve şifreyle de girmek istersen, girişten sonra **Ayarlar** içindeki **Şifre belirle** bölümünden bir şifre oluştur. Şifre belirlemeden **Şifremi Unuttum** bu hesap için çalışmaz."
+    },
+    "contact": {
+      "question": "Yardım için kime yazabilirim?",
+      "answer": "**İletişim** sayfasından ya da **admin@dilatolyesi.com** adresinden yazabilirsin. Genelde bir iş günü içinde dönüş yaparız."
+    }
+  }
+}
