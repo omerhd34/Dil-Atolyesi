@@ -9,13 +9,20 @@ import {
   readReadingProgress,
   readingSectionPercent,
 } from "@/lib/readingProgressStorage";
+import { SKILL_VIEW_TIME_CHANGED_EVENT } from "@/lib/skillViewTimeStorage";
 
-export function passagePercent(sectionId: string): number {
-  return readingSectionPercent(sectionId);
+export function passagePercent(
+  sectionId: string,
+  viewMinutes?: number,
+): number {
+  return readingSectionPercent(sectionId, viewMinutes);
 }
 
 export function useReadingSectionPercent(section: ReadingSection): number {
-  const compute = useCallback(() => passagePercent(section.id), [section.id]);
+  const compute = useCallback(
+    () => passagePercent(section.id, section.viewMinutes),
+    [section.id, section.viewMinutes],
+  );
 
   const [percent, setPercent] = useState(0);
 
@@ -27,7 +34,11 @@ export function useReadingSectionPercent(section: ReadingSection): number {
     }
 
     window.addEventListener(READING_PROGRESS_EVENT, onChange);
-    return () => window.removeEventListener(READING_PROGRESS_EVENT, onChange);
+    window.addEventListener(SKILL_VIEW_TIME_CHANGED_EVENT, onChange);
+    return () => {
+      window.removeEventListener(READING_PROGRESS_EVENT, onChange);
+      window.removeEventListener(SKILL_VIEW_TIME_CHANGED_EVENT, onChange);
+    };
   }, [compute]);
 
   return percent;
@@ -74,7 +85,11 @@ export function useReadingSectionStatus(sectionId: string) {
     }
 
     window.addEventListener(READING_PROGRESS_EVENT, onChange);
-    return () => window.removeEventListener(READING_PROGRESS_EVENT, onChange);
+    window.addEventListener(SKILL_VIEW_TIME_CHANGED_EVENT, onChange);
+    return () => {
+      window.removeEventListener(READING_PROGRESS_EVENT, onChange);
+      window.removeEventListener(SKILL_VIEW_TIME_CHANGED_EVENT, onChange);
+    };
   }, [compute]);
 
   return status;

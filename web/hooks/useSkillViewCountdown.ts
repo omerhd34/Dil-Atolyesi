@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { minutesToMs } from "@/lib/points/xpAmounts";
 import {
   SKILL_VIEW_TIME_CHANGED_EVENT,
@@ -21,8 +21,13 @@ function formatRemaining(ms: number): string {
 export function useSkillViewCountdown(
   storageKey: string,
   viewMinutes: number,
+  onReached?: () => void,
 ): string {
   const requiredMs = minutesToMs(viewMinutes);
+  const onReachedRef = useRef(onReached);
+  useEffect(() => {
+    onReachedRef.current = onReached;
+  }, [onReached]);
   const [remainingMs, setRemainingMs] = useState(() =>
     getSkillViewRemainingMs(storageKey, requiredMs),
   );
@@ -45,8 +50,16 @@ export function useSkillViewCountdown(
       if (delta <= 0) {
         return;
       }
+      const before = getSkillViewRemainingMs(storageKey, requiredMs);
+      if (before <= 0) {
+        return;
+      }
       addSkillViewMs(storageKey, delta, requiredMs);
-      setRemainingMs(getSkillViewRemainingMs(storageKey, requiredMs));
+      const after = getSkillViewRemainingMs(storageKey, requiredMs);
+      setRemainingMs(after);
+      if (after <= 0) {
+        onReachedRef.current?.();
+      }
     }
 
     const intervalId = window.setInterval(() => {

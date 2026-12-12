@@ -2,7 +2,7 @@ import { getTopicContent } from "@/data/grammar";
 import { isLevelExamTopicId } from "@/data/grammar/levelExamTopicIds";
 import type { ExerciseType } from "@/data/grammar/types";
 import type { ExerciseCompleteOutcome } from "@/lib/exerciseCompleteOutcome";
-import { didPassExamScore } from "@/lib/examPassThreshold";
+import { didPassExerciseScore } from "@/lib/examPassThreshold";
 import type { ExerciseSessionResult } from "@/hooks/useExerciseCompletionPoints";
 import { awardPointsActivityAsync } from "@/lib/points/award";
 import {
@@ -211,7 +211,7 @@ export async function completeTopicExerciseTypeForPoints(
   type: ExerciseType,
   session: ExerciseSessionResult,
 ): Promise<ExerciseCompleteOutcome> {
-  if (!didPassExamScore(session.correct, session.total)) {
+  if (!didPassExerciseScore(session.correct, session.total)) {
     return { pointsBelowPassThreshold: true };
   }
 

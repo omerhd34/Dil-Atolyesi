@@ -21,9 +21,14 @@ import {
   isTopicExamPassed,
 } from "@/lib/topicProgressStorage";
 
+export const TOPIC_LESSON_SHARE = 40;
+export const TOPIC_EXERCISES_SHARE = 30;
+export const TOPIC_QUIZ_SHARE = 30;
+
 export type TopicProgressWeights = {
-  pillarCount: number;
-  pillarPercent: number;
+  lessonPercent: number;
+  exercisesPercent: number;
+  quizPercent: number;
   exerciseTypeCount: number;
   quizPartCount: number;
 };
@@ -104,51 +109,41 @@ function pillarShareFromItemPercents(
   }, 0);
 }
 
-function topicProgressPillarCount(topicId: string): number {
-  const hasLesson = getTopicContent(topicId) !== undefined;
-  const hasExercises = availableExerciseTypes(topicId).length > 0;
-  const hasQuiz = availableQuizParts(topicId).length > 0;
-
-  let count = 0;
-  if (hasLesson) {
-    count += 1;
-  }
-  if (hasExercises) {
-    count += 1;
-  }
-  if (hasQuiz) {
-    count += 1;
-  }
-  return Math.max(count, 1);
-}
-
 export function getTopicProgressWeights(topicId: string): TopicProgressWeights {
   const exerciseTypeCount = availableExerciseTypes(topicId).length;
   const quizPartCount = availableQuizParts(topicId).length;
-  const pillarCount = topicProgressPillarCount(topicId);
+  const hasLesson = getTopicContent(topicId) !== undefined;
+
+  const lessonBase = hasLesson ? TOPIC_LESSON_SHARE : 0;
+  const exercisesBase = exerciseTypeCount > 0 ? TOPIC_EXERCISES_SHARE : 0;
+  const quizBase = quizPartCount > 0 ? TOPIC_QUIZ_SHARE : 0;
+  const baseTotal = lessonBase + exercisesBase + quizBase;
+  const scale = baseTotal > 0 ? 100 / baseTotal : 0;
 
   return {
-    pillarCount,
-    pillarPercent: 100 / pillarCount,
+    lessonPercent: lessonBase * scale,
+    exercisesPercent: exercisesBase * scale,
+    quizPercent: quizBase * scale,
     exerciseTypeCount,
     quizPartCount,
   };
 }
 
 export function topicExerciseTypeWeightPercent(topicId: string): number {
-  const { pillarPercent, exerciseTypeCount } = getTopicProgressWeights(topicId);
+  const { exercisesPercent, exerciseTypeCount } =
+    getTopicProgressWeights(topicId);
   if (exerciseTypeCount <= 0) {
     return 0;
   }
-  return pillarPercent / exerciseTypeCount;
+  return exercisesPercent / exerciseTypeCount;
 }
 
 export function topicQuizPartWeightPercent(topicId: string): number {
-  const { pillarPercent, quizPartCount } = getTopicProgressWeights(topicId);
+  const { quizPercent, quizPartCount } = getTopicProgressWeights(topicId);
   if (quizPartCount <= 0) {
     return 0;
   }
-  return pillarPercent / quizPartCount;
+  return quizPercent / quizPartCount;
 }
 
 function pointsFromPercent(share: number, percent: number): number {
@@ -159,12 +154,17 @@ function pointsFromPercent(share: number, percent: number): number {
 export function computeDisplayedTopicProgress(topicId: string): number {
   const content = getTopicContent(topicId);
   const record = getTopicProgressRecord(topicId);
-  const { pillarPercent, exerciseTypeCount, quizPartCount } =
-    getTopicProgressWeights(topicId);
+  const {
+    lessonPercent: lessonShare,
+    exercisesPercent,
+    quizPercent,
+    exerciseTypeCount,
+    quizPartCount,
+  } = getTopicProgressWeights(topicId);
 
   const lessonPoints =
     content !== undefined
-      ? pointsFromPercent(pillarPercent, lessonPercent(topicId))
+      ? pointsFromPercent(lessonShare, lessonPercent(topicId))
       : 0;
 
   const types = availableExerciseTypes(topicId);
@@ -176,11 +176,11 @@ export function computeDisplayedTopicProgress(topicId: string): number {
   const exerciseTypePercents = types.map((type) => typeProgress[type] ?? 0);
   const exercisePoints =
     exerciseTypeCount > 0
-      ? pillarShareFromItemPercents(pillarPercent, exerciseTypePercents)
+      ? pillarShareFromItemPercents(exercisesPercent, exerciseTypePercents)
       : 0;
 
   const quizPoints =
-    quizPartCount > 0 && isTopicExamPassed(topicId) ? pillarPercent : 0;
+    quizPartCount > 0 && isTopicExamPassed(topicId) ? quizPercent : 0;
 
   const total = lessonPoints + exercisePoints + quizPoints;
   return Math.min(100, Math.max(0, Math.round(total)));

@@ -1,8 +1,12 @@
-import type { ListeningLevel } from "@/data/listenings/types";
+import { getListeningSectionById } from "@/lib/listeningContent";
+import { LISTENING_LESSON_TIME_MINUTES } from "@/lib/points/xpAmounts";
 import {
-  awardListeningLessonTime,
-  noteSkillSectionCompletion,
-} from "@/lib/points/sectionStudyAward";
+  isSkillViewTimeComplete,
+  skillSectionPercent,
+} from "@/lib/skillSectionProgress";
+import type { ListeningLevel } from "@/data/listenings/types";
+import { awardPointsActivityAsync } from "@/lib/points/award";
+import { noteSkillSectionCompletion } from "@/lib/points/sectionStudyAward";
 
 const STORAGE_KEY = "eng_listening_progress_v1";
 const PASSED_EVENT = "listening-progress-changed";
@@ -60,11 +64,14 @@ function awardListeningSectionIfComplete(
   );
 }
 
-function tryAwardListeningLesson(sectionId: string): void {
+function awardListeningPractice(sectionId: string): void {
   if (!isListeningListened(sectionId) || !isListeningPracticeDone(sectionId)) {
     return;
   }
-  awardListeningLessonTime(sectionId);
+  void awardPointsActivityAsync(
+    "LISTENING_PRACTICE",
+    `listening:practice:${sectionId}`,
+  );
 }
 
 export function markListeningListened(sectionId: string): void {
@@ -75,7 +82,7 @@ export function markListeningListened(sectionId: string): void {
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], listened: true };
   writeRaw(next);
-  tryAwardListeningLesson(sectionId);
+  awardListeningPractice(sectionId);
   awardListeningSectionIfComplete(sectionId, wasComplete);
 }
 
@@ -90,7 +97,7 @@ export function markListeningPracticeDone(
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], practiceDone: true };
   writeRaw(next);
-  tryAwardListeningLesson(sectionId);
+  awardListeningPractice(sectionId);
   awardListeningSectionIfComplete(sectionId, wasComplete);
 }
 
@@ -102,20 +109,49 @@ export function isListeningPracticeDone(sectionId: string): boolean {
   return readRaw()[sectionId]?.practiceDone === true;
 }
 
-export function isListeningSectionComplete(sectionId: string): boolean {
-  return isListeningListened(sectionId) && isListeningPracticeDone(sectionId);
+export function isListeningViewTimeComplete(sectionId: string): boolean {
+  return isSkillViewTimeComplete(
+    `listening:${sectionId}`,
+    getListeningSectionById(sectionId)?.viewMinutes,
+    LISTENING_LESSON_TIME_MINUTES,
+  );
 }
 
-export function listeningSectionPercent(sectionId: string): number {
-  const listened = isListeningListened(sectionId);
-  const practiced = isListeningPracticeDone(sectionId);
-  if (listened && practiced) {
-    return 100;
+export function isListeningSectionComplete(sectionId: string): boolean {
+  return (
+    isListeningViewTimeComplete(sectionId) &&
+    isListeningPracticeDone(sectionId) &&
+    isListeningListened(sectionId)
+  );
+}
+
+/** Gerekli süre dolduğu an çağrılır; alıştırma önceden bittiyse bölümü tamamlar. */
+export function noteListeningViewTimeReached(sectionId: string): void {
+  const id = sectionId;
+  if (!isListeningPracticeDone(id)) {
+    return;
   }
-  if (listened || practiced) {
-    return 50;
-  }
-  return 0;
+  noteSkillSectionCompletion(
+    `listening:section:${id}`,
+    false,
+    isListeningSectionComplete(id),
+  );
+}
+
+export function listeningSectionPercent(
+  sectionId: string,
+  viewMinutes?: number,
+): number {
+  return skillSectionPercent(
+    viewMinutes === undefined
+      ? isListeningViewTimeComplete(sectionId)
+      : isSkillViewTimeComplete(
+          `listening:${sectionId}`,
+          viewMinutes,
+          LISTENING_LESSON_TIME_MINUTES,
+        ),
+    isListeningPracticeDone(sectionId),
+  );
 }
 
 export const LISTENING_PROGRESS_EVENT = PASSED_EVENT;

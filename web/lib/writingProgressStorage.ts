@@ -1,8 +1,12 @@
-import type { WritingLevel } from "@/data/writings/types";
+import { getWritingSectionById } from "@/lib/writingContent";
+import { WRITING_LESSON_TIME_MINUTES } from "@/lib/points/xpAmounts";
 import {
-  awardWritingLessonTime,
-  noteSkillSectionCompletion,
-} from "@/lib/points/sectionStudyAward";
+  isSkillViewTimeComplete,
+  skillSectionPercent,
+} from "@/lib/skillSectionProgress";
+import type { WritingLevel } from "@/data/writings/types";
+import { awardPointsActivityAsync } from "@/lib/points/award";
+import { noteSkillSectionCompletion } from "@/lib/points/sectionStudyAward";
 
 const STORAGE_KEY = "eng_writing_progress_v1";
 const PASSED_EVENT = "writing-progress-changed";
@@ -52,11 +56,11 @@ export function readWritingProgress(): WritingProgressMap {
   return readRaw();
 }
 
-function tryAwardWritingLesson(sectionId: string): void {
-  if (!isWritingPracticeDone(sectionId)) {
-    return;
-  }
-  awardWritingLessonTime(sectionId);
+function awardWritingPractice(sectionId: string): void {
+  void awardPointsActivityAsync(
+    "WRITING_PRACTICE",
+    `writing:practice:${sectionId}`,
+  );
 }
 
 function awardWritingSectionIfComplete(
@@ -109,7 +113,7 @@ export function markWritingPracticeDone(
     practiceDone: true,
   };
   writeRaw(next);
-  tryAwardWritingLesson(sectionId);
+  awardWritingPractice(sectionId);
   awardWritingSectionIfComplete(sectionId, wasComplete);
 }
 
@@ -162,12 +166,47 @@ export function isWritingPracticeDone(sectionId: string): boolean {
   return readRaw()[sectionId]?.practiceDone === true;
 }
 
-export function isWritingSectionComplete(sectionId: string): boolean {
-  return isWritingPracticeDone(sectionId);
+export function isWritingViewTimeComplete(sectionId: string): boolean {
+  return isSkillViewTimeComplete(
+    `writing:${sectionId}`,
+    getWritingSectionById(sectionId)?.viewMinutes,
+    WRITING_LESSON_TIME_MINUTES,
+  );
 }
 
-export function writingSectionPercent(sectionId: string): number {
-  return isWritingPracticeDone(sectionId) ? 100 : 0;
+export function isWritingSectionComplete(sectionId: string): boolean {
+  return (
+    isWritingViewTimeComplete(sectionId) && isWritingPracticeDone(sectionId)
+  );
+}
+
+/** Gerekli süre dolduğu an çağrılır; alıştırma önceden bittiyse bölümü tamamlar. */
+export function noteWritingViewTimeReached(sectionId: string): void {
+  const id = sectionId;
+  if (!isWritingPracticeDone(id)) {
+    return;
+  }
+  noteSkillSectionCompletion(
+    `writing:section:${id}`,
+    false,
+    isWritingSectionComplete(id),
+  );
+}
+
+export function writingSectionPercent(
+  sectionId: string,
+  viewMinutes?: number,
+): number {
+  return skillSectionPercent(
+    viewMinutes === undefined
+      ? isWritingViewTimeComplete(sectionId)
+      : isSkillViewTimeComplete(
+          `writing:${sectionId}`,
+          viewMinutes,
+          WRITING_LESSON_TIME_MINUTES,
+        ),
+    isWritingPracticeDone(sectionId),
+  );
 }
 
 export const WRITING_PROGRESS_EVENT = PASSED_EVENT;

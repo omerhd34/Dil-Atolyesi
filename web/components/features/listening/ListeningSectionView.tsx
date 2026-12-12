@@ -9,10 +9,16 @@ import { useListeningSectionSpeak } from "@/hooks/useListeningSectionSpeak";
 import { useListeningSectionStatus } from "@/hooks/useListeningProgress";
 import {
   LISTENING_LESSON_TIME_MINUTES,
-  LISTENING_LESSON_TIME_XP,
+  LISTENING_PRACTICE_COMPLETE_XP,
   resolveStudyMinutes,
 } from "@/lib/points/xpAmounts";
 import { useSkillViewCountdown } from "@/hooks/useSkillViewCountdown";
+import { toast } from "@/components/ui/toast";
+import { tryMarkListeningLevelPassed } from "@/lib/listeningAccess";
+import {
+  isListeningSectionComplete,
+  noteListeningViewTimeReached,
+} from "@/lib/listeningProgressStorage";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import {
   LISTENING_SECTION_ANCHORS,
@@ -37,6 +43,17 @@ export function ListeningSectionView({ section }: ListeningSectionViewProps) {
   const remainingTime = useSkillViewCountdown(
     `listening:${section.id}`,
     viewMinutes,
+    () => {
+      noteListeningViewTimeReached(section.id);
+      tryMarkListeningLevelPassed(section.level);
+      if (isListeningSectionComplete(section.id)) {
+        toast.add({
+          id: `listening-section-complete-${section.id}`,
+          type: "success",
+          title: t("sectionPassedTitle"),
+        });
+      }
+    },
   );
   const tSkills = useTranslations("Skills");
   const speak = useListeningSectionSpeak(section);
@@ -75,7 +92,9 @@ export function ListeningSectionView({ section }: ListeningSectionViewProps) {
             doneBody={t("studyRewardDoneBody")}
             remainingTime={remainingTime}
             remainingLabel={t("remainingTime", { time: remainingTime })}
-            xpLabel={t("studyRewardXp", { count: LISTENING_LESSON_TIME_XP })}
+            xpLabel={t("studyRewardXp", {
+              count: LISTENING_PRACTICE_COMPLETE_XP,
+            })}
           />
         </div>
         <ListeningAudioView
@@ -89,7 +108,6 @@ export function ListeningSectionView({ section }: ListeningSectionViewProps) {
       </section>
 
       <section
-        id={LISTENING_SECTION_ANCHORS.practice}
         aria-labelledby={listeningSectionHeadingId("practice")}
         className="min-h-[calc(100svh-6rem)] border-t border-border pt-10 pb-16"
       >

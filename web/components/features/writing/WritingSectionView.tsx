@@ -9,9 +9,15 @@ import { useWritingSectionStatus } from "@/hooks/useWritingProgress";
 import {
   resolveStudyMinutes,
   WRITING_LESSON_TIME_MINUTES,
-  WRITING_LESSON_TIME_XP,
+  WRITING_PRACTICE_COMPLETE_XP,
 } from "@/lib/points/xpAmounts";
 import { useSkillViewCountdown } from "@/hooks/useSkillViewCountdown";
+import { toast } from "@/components/ui/toast";
+import { tryMarkWritingLevelPassed } from "@/lib/writingAccess";
+import {
+  isWritingSectionComplete,
+  noteWritingViewTimeReached,
+} from "@/lib/writingProgressStorage";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { WritingTipsSection } from "@/components/features/writing/WritingTipsSection";
 import {
@@ -37,6 +43,17 @@ export function WritingSectionView({ section }: WritingSectionViewProps) {
   const remainingTime = useSkillViewCountdown(
     `writing:${section.id}`,
     viewMinutes,
+    () => {
+      noteWritingViewTimeReached(section.id);
+      tryMarkWritingLevelPassed(section.level);
+      if (isWritingSectionComplete(section.id)) {
+        toast.add({
+          id: `writing-section-complete-${section.id}`,
+          type: "success",
+          title: t("sectionPassedTitle"),
+        });
+      }
+    },
   );
 
   useEffect(() => {
@@ -55,7 +72,6 @@ export function WritingSectionView({ section }: WritingSectionViewProps) {
       <section
         id={WRITING_SECTION_ANCHORS.model}
         aria-labelledby={writingSectionHeadingId("model")}
-        className="pt-2 sm:pt-4"
       >
         <h2 id={writingSectionHeadingId("model")} className="sr-only">
           {<BoldMessageText text={t("tabModel")} />}
@@ -72,7 +88,9 @@ export function WritingSectionView({ section }: WritingSectionViewProps) {
             doneBody={t("studyRewardDoneBody")}
             remainingTime={remainingTime}
             remainingLabel={t("remainingTime", { time: remainingTime })}
-            xpLabel={t("studyRewardXp", { count: WRITING_LESSON_TIME_XP })}
+            xpLabel={t("studyRewardXp", {
+              count: WRITING_PRACTICE_COMPLETE_XP,
+            })}
           />
         </div>
         <WritingModelView section={section} />
@@ -83,7 +101,6 @@ export function WritingSectionView({ section }: WritingSectionViewProps) {
       ) : null}
 
       <section
-        id={WRITING_SECTION_ANCHORS.practice}
         aria-labelledby={writingSectionHeadingId("practice")}
         className="min-h-[calc(100svh-6rem)] border-t border-border pt-10 pb-16"
       >

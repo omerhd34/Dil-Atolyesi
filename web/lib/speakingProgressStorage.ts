@@ -1,7 +1,6 @@
 import type { SpeakingLevel } from "@/data/speakings/types";
 import { getSpeakingSectionById } from "@/lib/speakingContent";
 import { awardPointsActivityAsync } from "@/lib/points/award";
-import { withMetricCorrectCount } from "@/lib/points/completionSourceKey";
 import {
   awardSpeakingLessonTime,
   noteSkillSectionCompletion,
@@ -115,9 +114,19 @@ export function markSpeakingPracticeAllDone(sectionId: string): void {
   awardSpeakingSectionIfComplete(sectionId, wasComplete);
 }
 
+export function awardSpeakingPracticePart(
+  sectionId: string,
+  part: string,
+): void {
+  void awardPointsActivityAsync(
+    "SPEAKING_PRACTICE",
+    `speaking:practice:${sectionId}:${part}`,
+  );
+}
+
 export function markSpeakingPracticeDone(
   sectionId: string,
-  correctCount: number,
+  _correctCount: number,
 ): void {
   if (readRaw()[sectionId]?.practiceDone === true) {
     return;
@@ -130,10 +139,6 @@ export function markSpeakingPracticeDone(
     practiceDone: true,
   };
   writeRaw(next);
-  void awardPointsActivityAsync(
-    "SPEAKING_PRACTICE",
-    withMetricCorrectCount(`speaking:practice:${sectionId}`, correctCount),
-  );
   awardSpeakingSectionIfComplete(sectionId, wasComplete);
 }
 
@@ -278,18 +283,16 @@ export function isSpeakingSectionComplete(sectionId: string): boolean {
   );
 }
 
+/** Sohbet (tüm satırlar doğru okununca) payı. */
+export const SPEAKING_CHAT_SHARE = 50;
+/** Alıştırmalar payı. */
+export const SPEAKING_PRACTICE_SHARE = 50;
+
 export function speakingSectionPercent(sectionId: string): number {
-  let percent = 0;
-  if (isSpeakingModelTranslationShown(sectionId)) {
-    percent += 25;
-  }
-  if (isSpeakingModelListened(sectionId)) {
-    percent += 25;
-  }
-  if (isSpeakingPracticeDone(sectionId)) {
-    percent += 50;
-  }
-  return percent;
+  return (
+    (isSpeakingChatFullyPassed(sectionId) ? SPEAKING_CHAT_SHARE : 0) +
+    (isSpeakingPracticeDone(sectionId) ? SPEAKING_PRACTICE_SHARE : 0)
+  );
 }
 
 export const SPEAKING_PROGRESS_EVENT = PASSED_EVENT;

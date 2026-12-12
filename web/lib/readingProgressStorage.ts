@@ -1,10 +1,13 @@
+import { getReadingSectionById } from "@/lib/readingContent";
+import { READING_LESSON_TIME_MINUTES } from "@/lib/points/xpAmounts";
+import {
+  isSkillViewTimeComplete,
+  skillSectionPercent,
+} from "@/lib/skillSectionProgress";
 import type { ReadingLevel } from "@/data/readings/types";
 import { awardPointsActivityAsync } from "@/lib/points/award";
 import { withMetricCorrectCount } from "@/lib/points/completionSourceKey";
-import {
-  awardReadingLessonTime,
-  noteSkillSectionCompletion,
-} from "@/lib/points/sectionStudyAward";
+import { noteSkillSectionCompletion } from "@/lib/points/sectionStudyAward";
 
 const STORAGE_KEY = "eng_reading_progress_v1";
 const PASSED_EVENT = "reading-progress-changed";
@@ -96,11 +99,8 @@ function awardReadingSectionIfComplete(id: string, wasComplete: boolean): void {
   );
 }
 
-function tryAwardReadingLesson(id: string): void {
-  if (!isReadingPracticeComplete(id)) {
-    return;
-  }
-  awardReadingLessonTime(id);
+function awardReadingPractice(id: string): void {
+  void awardPointsActivityAsync("READING_PRACTICE", `reading:practice:${id}`);
 }
 
 export function markReadingListened(sectionId: string): void {
@@ -127,7 +127,7 @@ export function markReadingPracticeDone(
   const next = { ...readRaw() };
   next[id] = { ...next[id], practiceDone: true };
   writeRaw(next);
-  tryAwardReadingLesson(id);
+  awardReadingPractice(id);
   awardReadingSectionIfComplete(id, wasComplete);
 }
 
@@ -173,12 +173,47 @@ export function isReadingPracticeComplete(sectionId: string): boolean {
   return isReadingPracticeDone(sectionId) || isReadingExamPassed(sectionId);
 }
 
-export function isReadingSectionComplete(sectionId: string): boolean {
-  return isReadingPracticeComplete(sectionId);
+export function isReadingViewTimeComplete(sectionId: string): boolean {
+  return isSkillViewTimeComplete(
+    `reading:${sectionId}`,
+    getReadingSectionById(sectionId)?.viewMinutes,
+    READING_LESSON_TIME_MINUTES,
+  );
 }
 
-export function readingSectionPercent(sectionId: string): number {
-  return isReadingPracticeComplete(sectionId) ? 100 : 0;
+export function isReadingSectionComplete(sectionId: string): boolean {
+  return (
+    isReadingViewTimeComplete(sectionId) && isReadingPracticeComplete(sectionId)
+  );
+}
+
+/** Gerekli süre dolduğu an çağrılır; alıştırma önceden bittiyse bölümü tamamlar. */
+export function noteReadingViewTimeReached(sectionId: string): void {
+  const id = normalizeSectionId(sectionId);
+  if (!isReadingPracticeComplete(id)) {
+    return;
+  }
+  noteSkillSectionCompletion(
+    `reading:section:${id}`,
+    false,
+    isReadingSectionComplete(id),
+  );
+}
+
+export function readingSectionPercent(
+  sectionId: string,
+  viewMinutes?: number,
+): number {
+  return skillSectionPercent(
+    viewMinutes === undefined
+      ? isReadingViewTimeComplete(sectionId)
+      : isSkillViewTimeComplete(
+          `reading:${sectionId}`,
+          viewMinutes,
+          READING_LESSON_TIME_MINUTES,
+        ),
+    isReadingPracticeComplete(sectionId),
+  );
 }
 
 export const READING_PROGRESS_EVENT = PASSED_EVENT;

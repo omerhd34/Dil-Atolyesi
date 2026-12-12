@@ -8,6 +8,7 @@ import {
   Disc3,
   Layers,
   PackageOpen,
+  Sparkles,
   SpellCheck,
 } from "lucide-react";
 import { Badge } from "@/components/ui/Badge";
@@ -24,6 +25,7 @@ type SpeakingExerciseTypePickerProps = {
   available: SpeakingExercisePart[];
   counts: Partial<Record<SpeakingExercisePart, number>>;
   progressPercents: Partial<Record<SpeakingExercisePart, number>>;
+  xp: number;
   onSelect: (part: SpeakingExercisePart) => void;
 };
 
@@ -67,6 +69,7 @@ export function SpeakingExerciseTypePicker({
   available,
   counts,
   progressPercents,
+  xp,
   onSelect,
 }: SpeakingExerciseTypePickerProps) {
   const t = useTranslations("Speaking");
@@ -150,8 +153,25 @@ export function SpeakingExerciseTypePicker({
                   <span className="block text-sm text-brand-600 dark:text-brand-400">
                     {<BoldMessageText text={t(descKey)} />}
                   </span>
-                  <span className="block text-xs text-brand-500 dark:text-brand-500">
+                </span>
+                <span className="mt-auto flex w-full items-center justify-between gap-3 pt-1">
+                  <span className="text-xs text-brand-500 dark:text-brand-500">
                     {<BoldMessageText text={t("itemCount", { count })} />}
+                  </span>
+                  <span
+                    className={cn(
+                      "inline-flex shrink-0 items-center gap-1 text-xs font-semibold tabular-nums",
+                      done
+                        ? "text-emerald-700 dark:text-emerald-300"
+                        : "text-sky-700 dark:text-sky-300",
+                    )}
+                  >
+                    <Sparkles className="size-3.5" aria-hidden />
+                    {
+                      <BoldMessageText
+                        text={t("typeXpReward", { count: xp })}
+                      />
+                    }
                   </span>
                 </span>
               </Button>

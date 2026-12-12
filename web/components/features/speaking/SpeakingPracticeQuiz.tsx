@@ -19,7 +19,10 @@ import { SpeakingOpenBoxBlock } from "@/components/features/speaking/SpeakingOpe
 import { SpeakingRandomCardsBlock } from "@/components/features/speaking/SpeakingRandomCardsBlock";
 import { SpeakingWheelBlock } from "@/components/features/speaking/SpeakingWheelBlock";
 import { Button } from "@/components/ui/Button";
-import { SPEAKING_PRACTICE_MINUTES } from "@/lib/points/xpAmounts";
+import {
+  SPEAKING_PRACTICE_COMPLETE_XP,
+  SPEAKING_PRACTICE_MINUTES,
+} from "@/lib/points/xpAmounts";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import {
   Dialog,
@@ -32,7 +35,8 @@ import {
 import { Separator } from "@/components/ui/separator";
 import type { SpeakingExerciseBlock } from "@/data/speakings/types";
 import { cn } from "@/lib/utils";
-import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
+import { didPassExamScore, EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
+import { awardSpeakingPracticePart } from "@/lib/speakingProgressStorage";
 import { recordSpeakingCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
 import { trySpendNrg } from "@/store/nrgStore";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
@@ -84,6 +88,7 @@ export function SpeakingPracticeQuiz({
 
   const [summaryOpen, setSummaryOpen] = useState(false);
   const completionSentRef = useRef(false);
+  const awardedPartsRef = useRef<Set<SpeakingExercisePart>>(new Set());
 
   const { correct, total, percent, allDone } = useMemo(() => {
     const totalItems = totalGradableItems(block);
@@ -197,6 +202,43 @@ export function SpeakingPracticeQuiz({
     cardsDone.size,
     exerciseCounts,
     wheelDone.size,
+  ]);
+
+  useEffect(() => {
+    for (const part of availableParts) {
+      if (awardedPartsRef.current.has(part)) {
+        continue;
+      }
+      const total = exerciseCounts[part];
+      let correct = 0;
+      let answered = 0;
+      if (part === "wheel") {
+        correct = wheelDone.size;
+        answered = wheelDone.size;
+      } else if (part === "openBox") {
+        correct = boxDone.size;
+        answered = boxDone.size;
+      } else if (part === "randomCards") {
+        correct = cardsDone.size;
+        answered = cardsDone.size;
+      } else {
+        answered = anagramScores.filter((score) => score !== null).length;
+        correct = anagramScores.filter((score) => score === true).length;
+      }
+      if (answered < total || !didPassExamScore(correct, total)) {
+        continue;
+      }
+      awardedPartsRef.current.add(part);
+      awardSpeakingPracticePart(sectionId, part);
+    }
+  }, [
+    anagramScores,
+    availableParts,
+    boxDone,
+    cardsDone,
+    exerciseCounts,
+    sectionId,
+    wheelDone,
   ]);
 
   function handleReset() {
@@ -380,6 +422,7 @@ export function SpeakingPracticeQuiz({
           available={availableParts}
           counts={exerciseCounts}
           progressPercents={progressPercents}
+          xp={SPEAKING_PRACTICE_COMPLETE_XP}
           onSelect={setSelectedPart}
         />
       ) : activePart ? (
