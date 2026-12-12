@@ -8,10 +8,16 @@ import { ReadingTextView } from "@/components/features/reading/ReadingTextView";
 import { useReadingSectionStatus } from "@/hooks/useReadingProgress";
 import {
   READING_LESSON_TIME_MINUTES,
-  READING_LESSON_TIME_XP,
+  READING_PRACTICE_COMPLETE_XP,
   resolveStudyMinutes,
 } from "@/lib/points/xpAmounts";
 import { useSkillViewCountdown } from "@/hooks/useSkillViewCountdown";
+import { toast } from "@/components/ui/toast";
+import { tryMarkReadingLevelPassed } from "@/lib/readingAccess";
+import {
+  isReadingSectionComplete,
+  noteReadingViewTimeReached,
+} from "@/lib/readingProgressStorage";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import {
   READING_SECTION_ANCHORS,
@@ -38,6 +44,17 @@ export function ReadingSectionView({ section }: ReadingSectionViewProps) {
   const remainingTime = useSkillViewCountdown(
     `reading:${section.id}`,
     viewMinutes,
+    () => {
+      noteReadingViewTimeReached(section.id);
+      tryMarkReadingLevelPassed(section.level);
+      if (isReadingSectionComplete(section.id)) {
+        toast.add({
+          id: `reading-section-complete-${section.id}`,
+          type: "success",
+          title: t("sectionPassedTitle"),
+        });
+      }
+    },
   );
 
   useEffect(() => {
@@ -72,14 +89,15 @@ export function ReadingSectionView({ section }: ReadingSectionViewProps) {
             doneBody={t("studyRewardDoneBody")}
             remainingTime={remainingTime}
             remainingLabel={t("remainingTime", { time: remainingTime })}
-            xpLabel={t("studyRewardXp", { count: READING_LESSON_TIME_XP })}
+            xpLabel={t("studyRewardXp", {
+              count: READING_PRACTICE_COMPLETE_XP,
+            })}
           />
           <ReadingTextView section={section} />
         </div>
       </section>
 
       <section
-        id={READING_SECTION_ANCHORS.practice}
         aria-labelledby={readingSectionHeadingId("practice")}
         className="min-h-[calc(100svh-6rem)] border-t border-border pt-10 pb-16"
       >

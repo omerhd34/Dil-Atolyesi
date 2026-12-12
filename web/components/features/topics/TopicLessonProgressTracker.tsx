@@ -3,8 +3,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Clock, Sparkles } from "lucide-react";
-import { PointsOnceEarnedHint } from "@/components/features/points/PointsOnceEarnedHint";
+import { Clock } from "lucide-react";
 import { XpRewardAside } from "@/components/features/points/XpRewardAside";
 import {
   Alert,
@@ -253,18 +252,6 @@ export function TopicLessonProgressTracker({
                 ? t("lessonTimerDoneBody")
                 : t("lessonTimerAlreadyDoneBody")}
           </p>
-          {pointsEarned != null && pointsEarned > 0 ? (
-            <p className="inline-flex items-center gap-2 text-sm font-medium text-amber-800 dark:text-amber-200">
-              <Sparkles className="size-4 shrink-0" aria-hidden />
-              {
-                <BoldMessageText
-                  text={t("lessonTimerPointsEarned", { count: pointsEarned })}
-                />
-              }
-            </p>
-          ) : pointsAlreadyCounted && !waivedByExam ? (
-            <PointsOnceEarnedHint text={t("lessonTimerPointsOnceEarned")} />
-          ) : null}
         </AlertDescription>
       </Alert>
     );

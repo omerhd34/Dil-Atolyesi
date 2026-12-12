@@ -93,19 +93,19 @@ function vocabularyPercents(
 
 function readingPercents(level: CefrLevel): number[] {
   return getReadingSectionsByLevel(level).map((section) =>
-    readingSectionPercent(section.id),
+    readingSectionPercent(section.id, section.viewMinutes),
   );
 }
 
 function listeningPercents(level: CefrLevel): number[] {
   return getListeningSectionsByLevel(level).map((section) =>
-    listeningSectionPercent(section.id),
+    listeningSectionPercent(section.id, section.viewMinutes),
   );
 }
 
 function writingPercents(level: CefrLevel): number[] {
   return getWritingSectionsByLevel(level).map((section) =>
-    writingSectionPercent(section.id),
+    writingSectionPercent(section.id, section.viewMinutes),
   );
 }
 

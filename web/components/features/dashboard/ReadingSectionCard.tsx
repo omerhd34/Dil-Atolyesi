@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { BookOpen, PencilLine } from "lucide-react";
+import { BookOpen } from "lucide-react";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { ButtonLink } from "@/components/ui/ButtonLink";
@@ -9,7 +9,6 @@ import { CardFooter } from "@/components/ui/Card";
 import type { ReadingSection } from "@/data/readings/types";
 import { useReadingSectionPercent } from "@/hooks/useReadingProgress";
 import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
-import { READING_SECTION_ANCHORS } from "@/lib/readingSectionTab";
 import { EnglishUiHint } from "@/components/ui/EnglishUiHint";
 import {
   DashboardItemCardHeader,
@@ -55,57 +54,31 @@ export function ReadingSectionCard({
         titleSecondary={titleEn ? dashboardItemTitleSecondary(titleEn) : null}
       />
 
-      <CardFooter className={dashboardItemCardFooterClass(2)}>
+      <CardFooter className={dashboardItemCardFooterClass(1)}>
         {locked ? (
-          <>
-            <EnglishUiHint
-              hint={tReading("openTextHint")}
-              wrapperClassName="w-full"
-            >
-              <Button type="button" variant="outline" size="sm" disabled>
-                <BookOpen className="text-current" aria-hidden />
-                {<BoldMessageText text={tReading("openText")} />}
-              </Button>
-            </EnglishUiHint>
-            <EnglishUiHint
-              hint={tReading("openPracticeHint")}
-              wrapperClassName="w-full"
-            >
-              <Button type="button" variant="outline" size="sm" disabled>
-                <PencilLine className="text-current" aria-hidden />
-                {<BoldMessageText text={tReading("openPractice")} />}
-              </Button>
-            </EnglishUiHint>
-          </>
+          <EnglishUiHint
+            hint={tReading("openTextHint")}
+            wrapperClassName="w-full"
+          >
+            <Button type="button" variant="outline" size="sm" disabled>
+              <BookOpen className="text-current" aria-hidden />
+              {<BoldMessageText text={tReading("openText")} />}
+            </Button>
+          </EnglishUiHint>
         ) : (
-          <>
-            <EnglishUiHint
-              hint={tReading("openTextHint")}
-              wrapperClassName="w-full"
+          <EnglishUiHint
+            hint={tReading("openTextHint")}
+            wrapperClassName="w-full"
+          >
+            <ButtonLink
+              href={`/reading/${section.id}`}
+              variant="outline"
+              size="sm"
             >
-              <ButtonLink
-                href={`/reading/${section.id}`}
-                variant="outline"
-                size="sm"
-              >
-                <BookOpen className="text-current" aria-hidden />
-                {<BoldMessageText text={tReading("openText")} />}
-              </ButtonLink>
-            </EnglishUiHint>
-            <EnglishUiHint
-              hint={tReading("openPracticeHint")}
-              wrapperClassName="w-full"
-            >
-              <ButtonLink
-                href={`/reading/${section.id}#${READING_SECTION_ANCHORS.practice}`}
-                variant="outline"
-                size="sm"
-              >
-                <PencilLine className="text-current" aria-hidden />
-                {<BoldMessageText text={tReading("openPractice")} />}
-              </ButtonLink>
-            </EnglishUiHint>
-          </>
+              <BookOpen className="text-current" aria-hidden />
+              {<BoldMessageText text={tReading("openText")} />}
+            </ButtonLink>
+          </EnglishUiHint>
         )}
       </CardFooter>
     </DashboardProgressCard>
