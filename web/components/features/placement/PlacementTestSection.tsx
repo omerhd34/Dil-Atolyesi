@@ -1,0 +1,604 @@
+/* eslint-disable react-hooks/refs */
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { LessonSpeakButton } from "@/components/features/topics/LessonSpeakButton";
+import { useTranslations } from "next-intl";
+import { ArrowRight, ClipboardCheck, Clock, ListChecks } from "lucide-react";
+import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
+import { Button } from "@/components/ui/Button";
+import { ButtonLink } from "@/components/ui/ButtonLink";
+import { Card, CardContent } from "@/components/ui/Card";
+import { Input } from "@/components/ui/Input";
+import type { CefrLevel } from "@/data/grammar/cefrLevel";
+import {
+  PLACEMENT_DURATION_MS,
+  placementQuestions,
+  type PlacementAnswer,
+  type PlacementQuestion,
+} from "@/data/placement/questions";
+import { usePlacementLevel } from "@/hooks/usePlacementLevel";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import { skillLevelPath } from "@/lib/cefrPaths";
+import { resolvePlacementLevel } from "@/lib/placement/resolvePlacementLevel";
+import { pauseSpeaking } from "@/lib/speakText";
+import { writePlacementLevel } from "@/lib/placementStorage";
+import { CEFR_LEVEL_BADGE_CLASS, CEFR_LEVEL_ORDER } from "@/lib/topicAccess";
+import { cn } from "@/lib/utils";
+
+type Phase = "intro" | "quiz" | "result";
+
+const OPTION_MARKS = ["A", "B", "C", "D", "E"] as const;
+const UNKNOWN_CHOICE_INDEX = 4;
+
+function revealedChoiceClass(isAnswer: boolean, isPicked: boolean): string {
+  if (isAnswer) {
+    return "border border-emerald-500 bg-emerald-100 text-emerald-950 hover:bg-emerald-100 hover:text-emerald-950 dark:border-emerald-400 dark:bg-emerald-950/70 dark:text-emerald-50 dark:hover:bg-emerald-950/70 dark:hover:text-emerald-50";
+  }
+  if (isPicked) {
+    return "border border-red-500 bg-red-100 text-red-950 hover:bg-red-100 hover:text-red-950 dark:border-red-400 dark:bg-red-950/70 dark:text-red-50 dark:hover:bg-red-950/70 dark:hover:text-red-50";
+  }
+  return "";
+}
+
+function revealedMarkClass(isAnswer: boolean, isPicked: boolean): string {
+  if (isAnswer) {
+    return "bg-emerald-600 text-white dark:bg-emerald-500";
+  }
+  if (isPicked) {
+    return "bg-red-600 text-white dark:bg-red-500";
+  }
+  return "bg-brand-500/10";
+}
+
+const LEVEL_STEPS = [
+  {
+    icon: ListChecks,
+    titleKey: "stepQuestions",
+    hintKey: "stepQuestionsHint",
+  },
+  {
+    icon: Clock,
+    titleKey: "stepStop",
+    hintKey: "stepStopHint",
+  },
+] as const;
+
+function formatRemaining(ms: number): string {
+  const totalSeconds = Math.ceil(ms / 1000);
+  const minutes = Math.floor(totalSeconds / 60);
+  const seconds = totalSeconds % 60;
+  return `${minutes}:${seconds.toString().padStart(2, "0")}`;
+}
+
+export function PlacementTestSection() {
+  const t = useTranslations("Placement");
+  const tLevels = useTranslations("Dashboard");
+  const savedLevel = usePlacementLevel();
+  const [phase, setPhase] = useState<Phase>("intro");
+  const [index, setIndex] = useState(0);
+  const [draft, setDraft] = useState<PlacementAnswer | null>(null);
+  const [revealed, setRevealed] = useState(false);
+  const [answers, setAnswers] = useState<Record<string, PlacementAnswer>>({});
+  const [resultLevel, setResultLevel] = useState(savedLevel);
+  const [deadline, setDeadline] = useState<number | null>(null);
+  const [remainingMs, setRemainingMs] = useState(PLACEMENT_DURATION_MS);
+  const answersRef = useRef(answers);
+  const finishedRef = useRef(false);
+  answersRef.current = answers;
+
+  useEffect(() => {
+    return () => {
+      pauseSpeaking();
+    };
+  }, [index, phase]);
+
+  const question = placementQuestions[index];
+  const total = placementQuestions.length;
+  const levelName = resultLevel
+    ? tLevels(`vocabularyLevels.${resultLevel}.name`)
+    : "";
+
+  function levelLabel(level: CefrLevel) {
+    return tLevels(`vocabularyLevels.${level}.name`);
+  }
+
+  function finish(nextAnswers: Record<string, PlacementAnswer>) {
+    if (finishedRef.current) {
+      return;
+    }
+    finishedRef.current = true;
+    const level = resolvePlacementLevel(nextAnswers);
+    writePlacementLevel(level);
+    setResultLevel(level);
+    setDeadline(null);
+    setPhase("result");
+  }
+
+  function start() {
+    finishedRef.current = false;
+    setAnswers({});
+    setIndex(0);
+    setDraft(null);
+    setRevealed(false);
+    setDeadline(Date.now() + PLACEMENT_DURATION_MS);
+    setRemainingMs(PLACEMENT_DURATION_MS);
+    setPhase("quiz");
+  }
+
+  useEffect(() => {
+    if (phase !== "quiz" || deadline === null) {
+      return;
+    }
+    const tick = () => {
+      const left = Math.max(0, deadline - Date.now());
+      setRemainingMs(left);
+      if (left === 0) {
+        finish(answersRef.current);
+      }
+    };
+    tick();
+    const id = window.setInterval(tick, 250);
+    return () => window.clearInterval(id);
+  }, [phase, deadline]);
+
+  function revealChoice(answer: PlacementAnswer) {
+    if (revealed || !question) {
+      return;
+    }
+    setDraft(answer);
+    setRevealed(true);
+    setAnswers((current) => ({ ...current, [question.id]: answer }));
+  }
+
+  function checkFill() {
+    if (revealed || !question || question.type !== "fill_blank") {
+      return;
+    }
+    const value = draft?.kind === "text" ? draft.value : "";
+    const answer: PlacementAnswer = { kind: "text", value };
+    setDraft(answer);
+    setRevealed(true);
+    setAnswers((current) => ({ ...current, [question.id]: answer }));
+  }
+
+  function continueQuiz() {
+    if (!question || !revealed) {
+      return;
+    }
+    if (index >= total - 1) {
+      finish(answers);
+      return;
+    }
+    setIndex((value) => value + 1);
+    setDraft(null);
+    setRevealed(false);
+  }
+
+  return (
+    <section aria-labelledby="placement-heading" className="space-y-4">
+      <SectionPageHeading
+        id="placement-heading"
+        title={t("title")}
+        titleEn={t("titleEn")}
+        subtitle={t("subtitle")}
+        icon={ClipboardCheck}
+        iconClassName="border-sky-500/30 bg-sky-500/12 text-sky-800 dark:text-sky-200"
+      />
+
+      {phase === "intro" ? (
+        <div className="flex flex-col items-start gap-4">
+          <div className="grid w-full items-stretch gap-4 lg:grid-cols-[minmax(0,1.4fr)_minmax(16rem,0.8fr)]">
+            <Card className="h-full">
+              <CardContent className="flex flex-1 flex-col gap-5">
+                <ul className="grid gap-3 sm:grid-cols-3 lg:grid-cols-1">
+                  {LEVEL_STEPS.map((step) => {
+                    const Icon = step.icon;
+                    return (
+                      <li
+                        key={step.titleKey}
+                        className="rounded-2xl bg-brand-500/6 px-3 py-3 dark:bg-white/5"
+                      >
+                        <span className="mb-2 flex size-8 items-center justify-center rounded-xl bg-sky-500/12 text-sky-800 dark:text-sky-100">
+                          <Icon className="size-4" aria-hidden />
+                        </span>
+                        <p className="text-sm font-semibold text-brand-950 dark:text-brand-50">
+                          <BoldMessageText text={t(step.titleKey)} />
+                        </p>
+                        <p className="mt-1 text-sm text-brand-600 dark:text-brand-300">
+                          <BoldMessageText text={t(step.hintKey)} />
+                        </p>
+                      </li>
+                    );
+                  })}
+                </ul>
+                {savedLevel ? (
+                  <p className="text-sm text-brand-700 dark:text-brand-200">
+                    <BoldMessageText
+                      text={t("savedResult", {
+                        level: savedLevel,
+                        name: levelLabel(savedLevel),
+                      })}
+                    />
+                  </p>
+                ) : null}
+              </CardContent>
+            </Card>
+
+            <Card className="h-full">
+              <CardContent className="flex flex-1 flex-col gap-3">
+                <p className="text-sm font-semibold text-brand-950 dark:text-brand-50">
+                  <BoldMessageText text={t("levelPathTitle")} />
+                </p>
+                <ol className="grid grid-cols-2 gap-x-5 gap-y-6">
+                  {CEFR_LEVEL_ORDER.map((level) => {
+                    const reached =
+                      savedLevel !== null &&
+                      CEFR_LEVEL_ORDER.indexOf(level) <=
+                        CEFR_LEVEL_ORDER.indexOf(savedLevel);
+                    return (
+                      <li
+                        key={level}
+                        className={cn(
+                          "flex items-center gap-3 rounded-2xl px-3 py-2",
+                          reached
+                            ? "bg-sky-500/10"
+                            : "bg-brand-500/5 dark:bg-white/5",
+                        )}
+                      >
+                        <span
+                          className={cn(
+                            "flex size-9 shrink-0 items-center justify-center rounded-xl text-sm font-semibold",
+                            CEFR_LEVEL_BADGE_CLASS[level],
+                          )}
+                        >
+                          {level}
+                        </span>
+                        <span className="text-sm text-brand-800 dark:text-brand-100">
+                          <BoldMessageText text={levelLabel(level)} />
+                        </span>
+                      </li>
+                    );
+                  })}
+                </ol>
+              </CardContent>
+            </Card>
+          </div>
+          <Button type="button" className="w-fit" onClick={start}>
+            <BoldMessageText text={savedLevel ? t("retake") : t("start")} />
+            <ArrowRight className="size-4" aria-hidden />
+          </Button>
+        </div>
+      ) : null}
+
+      {phase === "quiz" && question ? (
+        <Card
+          className={cn(
+            "mx-auto w-full",
+            question.passage ? "max-w-5xl" : "max-w-2xl",
+          )}
+        >
+          <CardContent className="flex flex-col gap-5">
+            <div className="flex flex-col gap-2">
+              <div className="flex items-center justify-between gap-3">
+                <p className="text-sm font-medium text-brand-600 dark:text-brand-300">
+                  <BoldMessageText
+                    text={t("questionProgress", {
+                      current: index + 1,
+                      total,
+                    })}
+                  />
+                </p>
+                <p
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold tabular-nums text-brand-900 dark:text-brand-50"
+                  aria-label={t("timeRemaining", {
+                    time: formatRemaining(remainingMs),
+                  })}
+                >
+                  <Clock className="size-4" aria-hidden />
+                  {formatRemaining(remainingMs)}
+                </p>
+              </div>
+              <div
+                className="h-1.5 overflow-hidden rounded-full bg-brand-500/10 dark:bg-white/10"
+                role="progressbar"
+                aria-valuemin={1}
+                aria-valuemax={total}
+                aria-valuenow={index + 1}
+                aria-label={t("questionProgress", {
+                  current: index + 1,
+                  total,
+                })}
+              >
+                <div
+                  className="h-full rounded-full bg-sky-500"
+                  style={{ width: `${((index + 1) / total) * 100}%` }}
+                />
+              </div>
+            </div>
+
+            <QuestionBody
+              question={question}
+              draft={draft}
+              revealed={revealed}
+              onChoice={revealChoice}
+              onFillChange={(value) => setDraft({ kind: "text", value })}
+              onCheckFill={checkFill}
+              onContinue={continueQuiz}
+              isLast={index >= total - 1}
+            />
+          </CardContent>
+        </Card>
+      ) : null}
+
+      {phase === "result" && resultLevel ? (
+        <Card className="mx-auto w-full max-w-2xl">
+          <CardContent className="flex flex-col items-start gap-4">
+            <span
+              className={cn(
+                "flex size-16 items-center justify-center rounded-2xl text-xl font-semibold",
+                CEFR_LEVEL_BADGE_CLASS[resultLevel],
+              )}
+            >
+              {resultLevel}
+            </span>
+            <div className="space-y-2">
+              <p className="font-display text-2xl font-semibold tracking-tight text-brand-950 dark:text-brand-50">
+                <BoldMessageText
+                  text={t("resultTitle", {
+                    level: resultLevel,
+                    name: levelName,
+                  })}
+                />
+              </p>
+              <p className="max-w-xl text-sm leading-relaxed text-brand-700 dark:text-brand-200">
+                <BoldMessageText
+                  text={t("resultBody", { level: resultLevel })}
+                />
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              <ButtonLink href={skillLevelPath("/grammar", resultLevel)}>
+                <BoldMessageText
+                  text={t("openLevel", { level: resultLevel })}
+                />
+                <ArrowRight className="size-4" aria-hidden />
+              </ButtonLink>
+              <Button type="button" variant="outline" onClick={start}>
+                <BoldMessageText text={t("retake")} />
+              </Button>
+            </div>
+          </CardContent>
+        </Card>
+      ) : null}
+    </section>
+  );
+}
+
+function QuestionBody({
+  question,
+  draft,
+  revealed,
+  onChoice,
+  onFillChange,
+  onCheckFill,
+  onContinue,
+  isLast,
+}: {
+  question: PlacementQuestion;
+  draft: PlacementAnswer | null;
+  revealed: boolean;
+  onChoice: (answer: PlacementAnswer) => void;
+  onFillChange: (value: string) => void;
+  onCheckFill: () => void;
+  onContinue: () => void;
+  isLast: boolean;
+}) {
+  const t = useTranslations("Placement");
+  const skillLabel =
+    question.skill === "grammar"
+      ? t("skillGrammar")
+      : question.skill === "vocabulary"
+        ? t("skillVocabulary")
+        : question.skill === "reading"
+          ? t("skillReading")
+          : t("skillListening");
+  const lead =
+    question.type === "multiple_choice"
+      ? t("promptChoice")
+      : question.type === "true_false"
+        ? t("promptTrueFalse")
+        : t("promptFill");
+
+  return (
+    <div className="flex flex-col gap-5">
+      <div className="flex flex-wrap items-center gap-2">
+        <span className="rounded-xl bg-brand-500/10 px-2.5 py-1 text-xs font-semibold text-brand-800 dark:bg-white/10 dark:text-brand-100">
+          <BoldMessageText text={skillLabel} />
+        </span>
+      </div>
+
+      <div
+        className={cn(
+          "grid gap-4",
+          question.passage && "lg:grid-cols-2 lg:items-start",
+        )}
+      >
+        {question.passage ? (
+          <p className="rounded-2xl bg-brand-500/6 p-4 text-sm leading-relaxed whitespace-pre-wrap text-brand-800 dark:bg-white/5 dark:text-brand-100">
+            {question.passage}
+          </p>
+        ) : null}
+        {question.listenText ? (
+          <div className="flex items-center gap-3 rounded-2xl bg-brand-500/6 p-4 dark:bg-white/5">
+            <LessonSpeakButton
+              text={question.listenText}
+              size="icon-sm"
+              ariaLabel={t("playListening")}
+            />
+            <p className="text-sm leading-relaxed text-brand-800 dark:text-brand-100">
+              <BoldMessageText text={t("listeningHint")} />
+            </p>
+          </div>
+        ) : null}
+        <div className="space-y-4">
+          <div className="space-y-1">
+            <p className="text-sm text-brand-600 dark:text-brand-300">
+              <BoldMessageText text={lead} />
+            </p>
+            <p className="font-display text-xl font-semibold tracking-tight text-brand-950 dark:text-brand-50">
+              {question.prompt}
+            </p>
+          </div>
+
+          {question.type === "multiple_choice" ? (
+            <div className="grid gap-2">
+              {question.options.map((option, optionIndex) => {
+                const isAnswer = optionIndex === question.answerIndex;
+                const isPicked =
+                  draft?.kind === "choice" && draft.index === optionIndex;
+                return (
+                  <Button
+                    key={option}
+                    type="button"
+                    variant={
+                      revealed && (isAnswer || isPicked) ? "ghost" : "outline"
+                    }
+                    className={cn(
+                      "h-auto w-full justify-start gap-3 px-3 py-3 text-left whitespace-normal",
+                      revealed && "pointer-events-none",
+                      revealed && revealedChoiceClass(isAnswer, isPicked),
+                    )}
+                    aria-pressed={isPicked}
+                    onClick={() =>
+                      onChoice({ kind: "choice", index: optionIndex })
+                    }
+                  >
+                    <span
+                      className={cn(
+                        "flex size-7 shrink-0 items-center justify-center rounded-lg text-xs font-semibold",
+                        revealed
+                          ? revealedMarkClass(isAnswer, isPicked)
+                          : "bg-brand-500/10",
+                      )}
+                    >
+                      {OPTION_MARKS[optionIndex]}
+                    </span>
+                    <span>{option}</span>
+                  </Button>
+                );
+              })}
+              <Button
+                type="button"
+                variant={
+                  revealed &&
+                  draft?.kind === "choice" &&
+                  draft.index === UNKNOWN_CHOICE_INDEX
+                    ? "ghost"
+                    : "outline"
+                }
+                className={cn(
+                  "h-auto w-full justify-start gap-3 px-3 py-3 text-left whitespace-normal",
+                  revealed && "pointer-events-none",
+                  revealed &&
+                    draft?.kind === "choice" &&
+                    draft.index === UNKNOWN_CHOICE_INDEX &&
+                    revealedChoiceClass(false, true),
+                )}
+                aria-pressed={
+                  draft?.kind === "choice" &&
+                  draft.index === UNKNOWN_CHOICE_INDEX
+                }
+                onClick={() =>
+                  onChoice({ kind: "choice", index: UNKNOWN_CHOICE_INDEX })
+                }
+              >
+                <span
+                  className={cn(
+                    "flex size-7 shrink-0 items-center justify-center rounded-lg text-xs font-semibold",
+                    revealed &&
+                      draft?.kind === "choice" &&
+                      draft.index === UNKNOWN_CHOICE_INDEX
+                      ? revealedMarkClass(false, true)
+                      : "bg-brand-500/10",
+                  )}
+                >
+                  {OPTION_MARKS[UNKNOWN_CHOICE_INDEX]}
+                </span>
+                <span>
+                  <BoldMessageText text={t("unknownChoice")} />
+                </span>
+              </Button>
+            </div>
+          ) : null}
+
+          {question.type === "true_false" ? (
+            <div className="grid gap-2 sm:grid-cols-2">
+              {[true, false].map((value) => {
+                const isAnswer = question.answer === value;
+                const isPicked =
+                  draft?.kind === "boolean" && draft.value === value;
+                return (
+                  <Button
+                    key={value ? "true" : "false"}
+                    type="button"
+                    variant={
+                      revealed && (isAnswer || isPicked) ? "ghost" : "outline"
+                    }
+                    className={cn(
+                      "h-auto py-3",
+                      revealed && "pointer-events-none",
+                      revealed && revealedChoiceClass(isAnswer, isPicked),
+                    )}
+                    aria-pressed={isPicked}
+                    onClick={() => onChoice({ kind: "boolean", value })}
+                  >
+                    <BoldMessageText
+                      text={t(value ? "trueOption" : "falseOption")}
+                    />
+                  </Button>
+                );
+              })}
+            </div>
+          ) : null}
+
+          {question.type === "fill_blank" ? (
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
+              <div className="min-w-0 flex-1">
+                <Input
+                  label={t("fillLabel")}
+                  name="placement-fill"
+                  value={draft?.kind === "text" ? draft.value : ""}
+                  placeholder={t("fillPlaceholder")}
+                  disabled={revealed}
+                  autoComplete="off"
+                  onChange={(event) => onFillChange(event.target.value)}
+                  onKeyDown={(event) => {
+                    if (event.key === "Enter") {
+                      event.preventDefault();
+                      onCheckFill();
+                    }
+                  }}
+                />
+              </div>
+              {revealed ? null : (
+                <Button type="button" onClick={onCheckFill}>
+                  <BoldMessageText text={t("check")} />
+                </Button>
+              )}
+            </div>
+          ) : null}
+
+          {revealed ? (
+            <div className="flex justify-end">
+              <Button type="button" onClick={onContinue}>
+                <BoldMessageText text={isLast ? t("seeResult") : t("next")} />
+                <ArrowRight className="size-4" aria-hidden />
+              </Button>
+            </div>
+          ) : null}
+        </div>
+      </div>
+    </div>
+  );
+}

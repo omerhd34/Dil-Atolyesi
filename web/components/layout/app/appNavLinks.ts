@@ -4,6 +4,7 @@ import {
   BookOpen,
   CalendarDays,
   CircleCheck,
+  ClipboardCheck,
   CircleHelp,
   Clock3,
   Gamepad2,
@@ -22,6 +23,7 @@ import { WORKSHOP_PATH } from "@/lib/appPaths";
 import {
   WORKSHOP_ACHIEVEMENTS_PATH,
   WORKSHOP_GAMES_PATH,
+  WORKSHOP_PLACEMENT_PATH,
   WORKSHOP_RANKINGS_PATH,
   WORKSHOP_GRAMMAR_PATH,
   WORKSHOP_GRAMMAR_VERBS_PATH,
@@ -56,6 +58,7 @@ export type AppNavLabelKey =
   | "speaking"
   | "games"
   | "rankings"
+  | "placement"
   | "achievements"
   | "reading"
   | "exercises"
@@ -166,6 +169,11 @@ export const appNavLinks: AppNavLink[] = [
     href: WORKSHOP_GAMES_PATH,
     labelKey: "games",
     Icon: Gamepad2,
+  },
+  {
+    href: WORKSHOP_PLACEMENT_PATH,
+    labelKey: "placement",
+    Icon: ClipboardCheck,
   },
   {
     href: WORKSHOP_RANKINGS_PATH,

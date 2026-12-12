@@ -108,7 +108,7 @@ export function AppSidebar() {
   const practiceLinks = primaryNavLinks.filter(
     (item) => item.labelKey === "games",
   );
-  const progressNavOrder = ["rankings", "achievements"] as const;
+  const progressNavOrder = ["placement", "rankings", "achievements"] as const;
   const progressLinks = progressNavOrder
     .map((labelKey) =>
       primaryNavLinks.find((item) => item.labelKey === labelKey),
@@ -116,9 +116,14 @@ export function AppSidebar() {
     .filter((item): item is AppNavLink => item != null);
   const skillLinks = primaryNavLinks.filter(
     (item) =>
-      !["home", "games", "rankings", "achievements", "faq"].includes(
-        item.labelKey,
-      ),
+      ![
+        "home",
+        "games",
+        "placement",
+        "rankings",
+        "achievements",
+        "faq",
+      ].includes(item.labelKey),
   );
   const faqLinks = primaryNavLinks.filter((item) => item.labelKey === "faq");
 
