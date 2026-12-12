@@ -7,7 +7,6 @@ import { useStreakQuery } from "@/hooks/useStreakQuery";
 import { WORKSHOP_GRAMMAR_TIME_MAP_PATH } from "@/lib/workshopSectionRoutes";
 import { useKnownVocabularyWordsQuery } from "@/store/api";
 import { DashboardKpiStatCard } from "@/components/features/dashboard/DashboardKpiStatCard";
-import { DashboardWordTimerCard } from "@/components/features/dashboard/DashboardWordTimerCard";
 import { ENGLISH_TENSES } from "@/data/grammar/englishTenses";
 import { useVocabularyUiStore } from "@/store/vocabularyUiStore";
 
@@ -32,7 +31,7 @@ export function DashboardHomeKpiStrip() {
   return (
     <section
       aria-label={t("homeKpiAria")}
-      className="grid items-stretch gap-3 sm:grid-cols-2 lg:grid-cols-4"
+      className="grid items-stretch gap-3 sm:grid-cols-2 lg:grid-cols-3"
     >
       <DashboardKpiStatCard
         icon={Flame}
@@ -51,8 +50,6 @@ export function DashboardHomeKpiStrip() {
           count: longestStreak,
         })}
       />
-
-      <DashboardWordTimerCard className="h-full" />
 
       <DashboardKpiStatCard
         icon={BookMarked}

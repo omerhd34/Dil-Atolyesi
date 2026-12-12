@@ -3,8 +3,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Clock, Sparkles } from "lucide-react";
-import { PointsOnceEarnedHint } from "@/components/features/points/PointsOnceEarnedHint";
+import { Clock } from "lucide-react";
 import { XpRewardAside } from "@/components/features/points/XpRewardAside";
 import {
   Alert,
@@ -51,7 +50,6 @@ export function VocabularyWordsTimeTracker({
     getVocabularyWordsViewMs(categoryId),
   );
   const [pointsEarned, setPointsEarned] = useState<number | null>(null);
-  const [pointsAlreadyCounted, setPointsAlreadyCounted] = useState(false);
   const pointsRequestedRef = useRef(false);
   const completedThisSessionRef = useRef(false);
   const accessToken = useAuthStore((state) => state.accessToken);
@@ -73,7 +71,6 @@ export function VocabularyWordsTimeTracker({
       return;
     }
     if (outcome.pointsAlreadyCounted) {
-      setPointsAlreadyCounted(true);
       return;
     }
     pointsRequestedRef.current = false;
@@ -83,17 +80,11 @@ export function VocabularyWordsTimeTracker({
     if (!earned) {
       return;
     }
-    if (pointsEarned != null || pointsAlreadyCounted) {
+    if (pointsEarned != null) {
       return;
     }
     void requestWordsTimePoints();
-  }, [
-    earned,
-    accessToken,
-    pointsEarned,
-    pointsAlreadyCounted,
-    requestWordsTimePoints,
-  ]);
+  }, [earned, accessToken, pointsEarned, requestWordsTimePoints]);
 
   useEffect(() => {
     if (isVocabularyWordsTimeEarned(categoryId)) {
@@ -107,7 +98,6 @@ export function VocabularyWordsTimeTracker({
     pointsRequestedRef.current = false;
     completedThisSessionRef.current = false;
     setPointsEarned(null);
-    setPointsAlreadyCounted(false);
     setSpentMs(getVocabularyWordsViewMs(categoryId));
 
     let lastTick = Date.now();
@@ -184,24 +174,12 @@ export function VocabularyWordsTimeTracker({
         <AlertTitle>
           {<BoldMessageText text={t("wordsTimerDoneTitle")} />}
         </AlertTitle>
-        <AlertDescription className="space-y-2">
+        <AlertDescription>
           <p>
             {completedThisSessionRef.current
               ? t("wordsTimerDoneBody")
               : t("wordsTimerAlreadyDoneBody")}
           </p>
-          {pointsEarned != null && pointsEarned > 0 ? (
-            <p className="inline-flex items-center gap-2 text-sm font-medium text-amber-800 dark:text-amber-200">
-              <Sparkles className="size-4 shrink-0" aria-hidden />
-              {
-                <BoldMessageText
-                  text={t("wordsTimerPointsEarned", { count: pointsEarned })}
-                />
-              }
-            </p>
-          ) : pointsAlreadyCounted ? (
-            <PointsOnceEarnedHint text={t("wordsTimerPointsOnceEarned")} />
-          ) : null}
         </AlertDescription>
       </Alert>
     );

@@ -3,16 +3,13 @@
 import { useEffect, useMemo, useRef } from "react";
 import { useTranslations } from "next-intl";
 import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
-import { ClipboardCheck, Plus, Timer } from "lucide-react";
+import { Dumbbell, Notebook, Plus } from "lucide-react";
 import {
   StudiedTodayWords,
   type StudiedTodayListWord,
 } from "@/components/features/dashboard/StudiedTodayWords";
 import { StudiedTodayLoadingSkeleton } from "@/components/features/dashboard/StudiedTodayLoadingSkeleton";
-import { ActiveStudyTimerNotice } from "@/components/features/vocabulary/CancelStudyTimerButton";
-import { StudyTimerPendingNotice } from "@/components/features/vocabulary/StartStudyTimerButton";
 import { ButtonLink } from "@/components/ui/ButtonLink";
-import { cn } from "@/lib/utils";
 import { getVocabularyWordById } from "@/data/vocabulary";
 import {
   useStudiedTodayVocabularyWordsQuery,
@@ -62,10 +59,14 @@ export function StudiedTodaySection() {
         categoryId: found.category.id,
         categoryTitle: found.category.title,
         examReady: true,
+        practiceProgress: {
+          correct: word.correctCount,
+          total: quiz?.knownThreshold ?? 5,
+        },
       });
     }
     return words;
-  }, [quiz?.words]);
+  }, [quiz?.words, quiz?.knownThreshold]);
   const visibleWords = useMemo(() => {
     const byId = new Map<string, StudiedTodayListWord>();
     for (const word of dueWords) {
@@ -84,6 +85,8 @@ export function StudiedTodaySection() {
     return [...byId.values()];
   }, [dueWords, pendingWords, studied?.words]);
   const dueCount = quiz?.dueCount ?? dueWords.length;
+  const practiceMinWords = quiz?.practiceMinWords ?? 10;
+  const practiceAvailable = dueCount >= practiceMinWords;
   const nextStudiedDueAt = useMemo(() => {
     const words = studied?.words ?? [];
     if (words.length === 0) {
@@ -121,15 +124,6 @@ export function StudiedTodaySection() {
     return () => window.clearTimeout(timeoutId);
   }, [nextStudiedDueAt, refetchQuiz, refetchStudied]);
 
-  const showPendingCard = pendingWords.length > 0;
-  const showQuizCard = dueCount > 0;
-  const showStatusRow = studied && (showPendingCard || showQuizCard);
-  const bothInRow = showPendingCard && showQuizCard;
-  const rowChildWidth = cn(
-    "min-w-0",
-    bothInRow ? "min-w-0 flex-1 basis-0" : "w-full flex-1",
-  );
-
   return (
     <section aria-labelledby="studied-today-heading" className="space-y-4">
       <SectionPageHeading
@@ -137,46 +131,47 @@ export function StudiedTodaySection() {
         title={t("studiedTodayTitle")}
         titleEn={t("studiedTodayTitleEn")}
         subtitle={t("studiedTodaySubtitle")}
-        icon={Timer}
+        icon={Notebook}
         iconClassName="border-teal-500/30 bg-teal-500/12 text-teal-800 dark:text-teal-200"
       />
 
-      {showStatusRow ? (
-        <div className="space-y-3">
-          <ActiveStudyTimerNotice />
-          <div className="flex flex-row items-stretch gap-3">
-            {showPendingCard ? (
-              <StudyTimerPendingNotice className={rowChildWidth} />
-            ) : null}
-            {showQuizCard ? (
-              <div
-                className={cn(
-                  "flex min-h-12 flex-wrap items-center justify-between gap-3 rounded-2xl border border-brand-200/70 bg-brand-50/50 px-4 py-3 dark:border-brand-800/70 dark:bg-brand-900/40",
-                  rowChildWidth,
-                )}
-              >
-                <p className="text-sm font-medium text-brand-800 dark:text-brand-200">
-                  {
-                    <BoldMessageText
-                      text={t("quizCardReady", { count: dueCount })}
-                    />
-                  }
-                </p>
-                <ButtonLink
-                  href="/vocabulary/exam"
-                  size="sm"
-                  className="shrink-0"
-                >
-                  <ClipboardCheck className="size-3.5" aria-hidden />
-                  {<BoldMessageText text={t("quizCardCta")} />}
-                </ButtonLink>
-              </div>
-            ) : null}
-          </div>
+      {dueCount > 0 ? (
+        <div className="flex min-h-12 flex-wrap items-center justify-between gap-3 rounded-2xl border border-brand-200/70 bg-brand-50/50 px-4 py-3 dark:border-brand-800/70 dark:bg-brand-900/40">
+          <p className="text-sm font-medium text-brand-800 dark:text-brand-200">
+            {practiceAvailable ? (
+              <BoldMessageText text={t("quizCardReady", { count: dueCount })} />
+            ) : (
+              <BoldMessageText
+                text={t("quizCardLocked", {
+                  count: dueCount,
+                  min: practiceMinWords,
+                  remaining: practiceMinWords - dueCount,
+                })}
+              />
+            )}
+          </p>
+          {practiceAvailable ? (
+            <ButtonLink
+              href="/vocabulary/word-notebook/practice"
+              size="sm"
+              className="shrink-0"
+            >
+              <Dumbbell className="size-3.5" aria-hidden />
+              {<BoldMessageText text={t("quizCardCta")} />}
+            </ButtonLink>
+          ) : (
+            <ButtonLink
+              href="/vocabulary"
+              size="sm"
+              variant="outline"
+              className="shrink-0"
+            >
+              <Plus className="size-3.5" aria-hidden />
+              {<BoldMessageText text={t("studiedTodayAddWords")} />}
+            </ButtonLink>
+          )}
         </div>
-      ) : (
-        <ActiveStudyTimerNotice />
-      )}
+      ) : null}
 
       {isLoading ? (
         <StudiedTodayLoadingSkeleton label={t("studiedTodayLoading")} />

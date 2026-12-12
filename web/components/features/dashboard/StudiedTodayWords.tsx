@@ -16,6 +16,7 @@ export type StudiedTodayListWord = Pick<
 > & {
   dueAt?: string;
   examReady?: boolean;
+  practiceProgress?: { correct: number; total: number };
 };
 
 type StudiedTodayWordsProps = {
