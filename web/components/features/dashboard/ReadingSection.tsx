@@ -1,12 +1,16 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { BookOpen } from "lucide-react";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
 import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { ReadingSectionCard } from "@/components/features/dashboard/ReadingSectionCard";
-import { TopicLevelFilter } from "@/components/features/dashboard/TopicLevelFilter";
+import {
+  SkillLevelBackLink,
+  SkillLevelPicker,
+} from "@/components/features/dashboard/SkillLevelPicker";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import {
   READING_LEVEL_ORDER,
   getReadingSectionsByLevel,
@@ -17,77 +21,116 @@ import {
   canAccessReadingLevel,
   getRequiredReadingLevelToUnlock,
 } from "@/lib/readingAccess";
+import { useReadingLevelUnlockedCheck } from "@/hooks/useReadingLevelAccess";
+import { useClientSkillPercents } from "@/hooks/useClientSkillPercents";
+import { useRouter } from "@/i18n/navigation";
+import { readingLevelPercent } from "@/lib/levelStatus";
 import {
-  useCanAccessReadingLevel,
-  useReadingLevelUnlockedCheck,
-} from "@/hooks/useReadingLevelAccess";
+  READING_LEVEL_PASSED_EVENT,
+  READING_PROGRESS_EVENT,
+} from "@/lib/readingProgressStorage";
 
-export function ReadingSection() {
+type ReadingSectionProps = {
+  activeLevel: ReadingLevel | null;
+};
+
+export function ReadingSection({ activeLevel }: ReadingSectionProps) {
   const t = useTranslations("Dashboard");
   const tReading = useTranslations("Reading");
   const tSkills = useTranslations("Skills");
-  const [selectedLevel, setSelectedLevel] = useState<ReadingLevel>("A1");
-  const [lockDialogOpen, setLockDialogOpen] = useState(false);
+  const router = useRouter();
+  const isUnlocked = useReadingLevelUnlockedCheck();
+  const [lockedLevel, setLockedLevel] = useState<ReadingLevel | null>(null);
+  const percents = useClientSkillPercents(
+    (level) => readingLevelPercent(level),
+    [],
+    [READING_PROGRESS_EVENT, READING_LEVEL_PASSED_EVENT],
+  );
+  const levelOpen = activeLevel !== null && isUnlocked(activeLevel);
+  const sections = activeLevel ? getReadingSectionsByLevel(activeLevel) : [];
+  const requiredLevel = lockedLevel
+    ? getRequiredReadingLevelToUnlock(lockedLevel)
+    : null;
 
-  const isReadingLevelUnlocked = useReadingLevelUnlockedCheck();
-  const sections = getReadingSectionsByLevel(selectedLevel);
-  const levelUnlocked = useCanAccessReadingLevel(selectedLevel);
-  const requiredLevel = getRequiredReadingLevelToUnlock(selectedLevel);
-
-  function handleLevelChange(level: CefrLevel) {
-    if (!READING_LEVEL_ORDER.includes(level as ReadingLevel)) {
-      return;
+  useEffect(() => {
+    if (activeLevel && !canAccessReadingLevel(activeLevel)) {
+      router.replace("/reading", { scroll: false });
     }
-    const next = level as ReadingLevel;
-    setSelectedLevel(next);
-    if (!canAccessReadingLevel(next)) {
-      setLockDialogOpen(true);
-      return;
-    }
-    setLockDialogOpen(false);
-  }
+  }, [activeLevel, isUnlocked, router]);
 
   return (
-    <section
-      id="read"
-      aria-labelledby="reading-heading"
-      className="space-y-4"
-    >
+    <section id="read" aria-labelledby="reading-heading" className="space-y-4">
       <SectionPageHeading
         id="reading-heading"
         title={tSkills("reading.tr")}
         titleEn={tSkills("reading.en")}
-        subtitle={tReading("dashboardSubtitle")}
+        subtitle={
+          levelOpen && activeLevel
+            ? t("vocabularyLevelViewSubtitle", {
+                level: activeLevel,
+                name: t(`vocabularyLevels.${activeLevel}.name`),
+              })
+            : tReading("dashboardSubtitle")
+        }
         icon={BookOpen}
         iconClassName="border-indigo-500/30 bg-indigo-500/12 text-indigo-800 dark:text-indigo-200"
+        action={
+          levelOpen && activeLevel ? (
+            <SkillLevelBackLink href="/reading" />
+          ) : null
+        }
       />
 
-      <TopicLevelFilter
-        value={selectedLevel}
-        onChange={handleLevelChange}
-        levels={READING_LEVEL_ORDER}
-        isUnlocked={(level) => isReadingLevelUnlocked(level as ReadingLevel)}
-      />
-
-      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-        {sections.map((section, index) => (
-          <ReadingSectionCard
-            key={section.id}
-            section={section}
-            index={index + 1}
-            locked={!levelUnlocked}
-          />
-        ))}
-      </div>
+      {levelOpen && activeLevel ? (
+        <>
+          {sections.length === 0 ? (
+            <p className="page-subtitle mt-0">
+              <BoldMessageText text={t("skillLevelEmpty")} />
+            </p>
+          ) : (
+            <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+              {sections.map((section, index) => (
+                <ReadingSectionCard
+                  key={section.id}
+                  section={section}
+                  index={index + 1}
+                  locked={!isUnlocked(activeLevel)}
+                />
+              ))}
+            </div>
+          )}
+        </>
+      ) : (
+        <SkillLevelPicker
+          basePath="/reading"
+          blurb={(level) => t(`readingLevels.${level}.blurb`)}
+          countLabel={(count) => t("skillLevelSectionCount", { count })}
+          onLocked={(level) => setLockedLevel(level as ReadingLevel)}
+          items={READING_LEVEL_ORDER.map((level) => ({
+            level: level as CefrLevel,
+            unlocked: isUnlocked(level),
+            count: getReadingSectionsByLevel(level).length,
+            percent: percents[level] ?? 0,
+          }))}
+        />
+      )}
 
       <LevelLockedDialog
-        open={lockDialogOpen}
-        onOpenChange={setLockDialogOpen}
-        title={tReading("levelLockedTitle", { level: selectedLevel })}
+        open={lockedLevel !== null}
+        onOpenChange={(open) => {
+          if (!open) {
+            setLockedLevel(null);
+          }
+        }}
+        title={
+          lockedLevel
+            ? tReading("levelLockedTitle", { level: lockedLevel })
+            : ""
+        }
         description={
-          requiredLevel
+          lockedLevel && requiredLevel
             ? tReading("levelLockedHint", {
-                level: selectedLevel,
+                level: lockedLevel,
                 requiredLevel,
               })
             : null

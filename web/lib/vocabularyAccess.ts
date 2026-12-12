@@ -6,6 +6,7 @@ import {
   type VocabularyLevel,
 } from "@/data/vocabulary";
 import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
+import { isLevelWithinPlacement } from "@/lib/placementStorage";
 
 export const ACTIVE_VOCABULARY_WINDOW = 3;
 
@@ -57,6 +58,39 @@ export function countCompletedVocabularyCategoriesInLevel(
   }, 0);
 }
 
+export function getVocabularyLevelStats(
+  level: VocabularyLevel,
+  knownWordIds: ReadonlySet<string>,
+): {
+  wordCount: number;
+  knownCount: number;
+  sectionCount: number;
+  percent: number;
+} {
+  const categories = getVocabularyCategoriesForLevel(level);
+  let wordCount = 0;
+  let knownCount = 0;
+
+  for (const category of categories) {
+    for (const word of category.words) {
+      wordCount += 1;
+      if (knownWordIds.has(word.id)) {
+        knownCount += 1;
+      }
+    }
+  }
+
+  const percent =
+    wordCount === 0 ? 0 : Math.round((knownCount / wordCount) * 100);
+
+  return {
+    wordCount,
+    knownCount,
+    sectionCount: categories.length,
+    percent,
+  };
+}
+
 export function isVocabularyLevelComplete(
   level: VocabularyLevel,
   knownWordIds: ReadonlySet<string>,
@@ -90,10 +124,9 @@ export function canAccessVocabularyLevel(
   level: VocabularyLevel,
   knownWordIds: ReadonlySet<string>,
 ): boolean {
-  if (UNLOCK_ALL_CONTENT) {
+  if (isLevelWithinPlacement(level)) {
     return true;
   }
-
   const previous = getPreviousVocabularyLevel(level);
   if (!previous) {
     return true;
@@ -121,13 +154,13 @@ export function canAccessVocabularyCategory(
   categoryId: string,
   knownWordIds: ReadonlySet<string>,
 ): boolean {
-  if (UNLOCK_ALL_CONTENT) {
-    return getVocabularyCategoryLevel(categoryId) !== null;
+  const level = getVocabularyCategoryLevel(categoryId);
+  if (!level || !canAccessVocabularyLevel(level, knownWordIds)) {
+    return false;
   }
 
-  const level = getVocabularyCategoryLevel(categoryId);
-  if (!level) {
-    return false;
+  if (UNLOCK_ALL_CONTENT) {
+    return true;
   }
 
   const index = getVocabularyCategoryIndexInLevel(categoryId);

@@ -1,12 +1,16 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Headphones } from "lucide-react";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
 import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { ListeningSectionCard } from "@/components/features/dashboard/ListeningSectionCard";
-import { TopicLevelFilter } from "@/components/features/dashboard/TopicLevelFilter";
+import {
+  SkillLevelBackLink,
+  SkillLevelPicker,
+} from "@/components/features/dashboard/SkillLevelPicker";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import {
   LISTENING_LEVEL_ORDER,
   getListeningSectionsByLevel,
@@ -17,35 +21,42 @@ import {
   canAccessListeningLevel,
   getRequiredListeningLevelToUnlock,
 } from "@/lib/listeningAccess";
+import { useListeningLevelUnlockedCheck } from "@/hooks/useListeningLevelAccess";
+import { useClientSkillPercents } from "@/hooks/useClientSkillPercents";
+import { useRouter } from "@/i18n/navigation";
+import { listeningLevelPercent } from "@/lib/levelStatus";
 import {
-  useCanAccessListeningLevel,
-  useListeningLevelUnlockedCheck,
-} from "@/hooks/useListeningLevelAccess";
+  LISTENING_LEVEL_PASSED_EVENT,
+  LISTENING_PROGRESS_EVENT,
+} from "@/lib/listeningProgressStorage";
 
-export function ListeningSection() {
+type ListeningSectionProps = {
+  activeLevel: ListeningLevel | null;
+};
+
+export function ListeningSection({ activeLevel }: ListeningSectionProps) {
   const t = useTranslations("Dashboard");
   const tListening = useTranslations("Listening");
   const tSkills = useTranslations("Skills");
-  const [selectedLevel, setSelectedLevel] = useState<ListeningLevel>("A1");
-  const [lockDialogOpen, setLockDialogOpen] = useState(false);
+  const router = useRouter();
+  const isUnlocked = useListeningLevelUnlockedCheck();
+  const [lockedLevel, setLockedLevel] = useState<ListeningLevel | null>(null);
+  const percents = useClientSkillPercents(
+    (level) => listeningLevelPercent(level),
+    [],
+    [LISTENING_PROGRESS_EVENT, LISTENING_LEVEL_PASSED_EVENT],
+  );
+  const levelOpen = activeLevel !== null && isUnlocked(activeLevel);
+  const sections = activeLevel ? getListeningSectionsByLevel(activeLevel) : [];
+  const requiredLevel = lockedLevel
+    ? getRequiredListeningLevelToUnlock(lockedLevel)
+    : null;
 
-  const isListeningLevelUnlocked = useListeningLevelUnlockedCheck();
-  const sections = getListeningSectionsByLevel(selectedLevel);
-  const levelUnlocked = useCanAccessListeningLevel(selectedLevel);
-  const requiredLevel = getRequiredListeningLevelToUnlock(selectedLevel);
-
-  function handleLevelChange(level: CefrLevel) {
-    if (!LISTENING_LEVEL_ORDER.includes(level as ListeningLevel)) {
-      return;
+  useEffect(() => {
+    if (activeLevel && !canAccessListeningLevel(activeLevel)) {
+      router.replace("/listening", { scroll: false });
     }
-    const next = level as ListeningLevel;
-    setSelectedLevel(next);
-    if (!canAccessListeningLevel(next)) {
-      setLockDialogOpen(true);
-      return;
-    }
-    setLockDialogOpen(false);
-  }
+  }, [activeLevel, isUnlocked, router]);
 
   return (
     <section
@@ -57,39 +68,73 @@ export function ListeningSection() {
         id="listening-heading"
         title={tSkills("listening.tr")}
         titleEn={tSkills("listening.en")}
-        subtitle={tListening("dashboardSubtitle")}
+        subtitle={
+          levelOpen && activeLevel
+            ? t("vocabularyLevelViewSubtitle", {
+                level: activeLevel,
+                name: t(`vocabularyLevels.${activeLevel}.name`),
+              })
+            : tListening("dashboardSubtitle")
+        }
         icon={Headphones}
         iconClassName="border-violet-500/30 bg-violet-500/12 text-violet-800 dark:text-violet-200"
-      />
-
-      <TopicLevelFilter
-        value={selectedLevel}
-        onChange={handleLevelChange}
-        levels={LISTENING_LEVEL_ORDER}
-        isUnlocked={(level) =>
-          isListeningLevelUnlocked(level as ListeningLevel)
+        action={
+          levelOpen && activeLevel ? (
+            <SkillLevelBackLink href="/listening" />
+          ) : null
         }
       />
 
-      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-        {sections.map((section, index) => (
-          <ListeningSectionCard
-            key={section.id}
-            section={section}
-            index={index + 1}
-            locked={!levelUnlocked}
-          />
-        ))}
-      </div>
+      {levelOpen && activeLevel ? (
+        <>
+          {sections.length === 0 ? (
+            <p className="page-subtitle mt-0">
+              <BoldMessageText text={t("skillLevelEmpty")} />
+            </p>
+          ) : (
+            <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+              {sections.map((section, index) => (
+                <ListeningSectionCard
+                  key={section.id}
+                  section={section}
+                  index={index + 1}
+                  locked={!isUnlocked(activeLevel)}
+                />
+              ))}
+            </div>
+          )}
+        </>
+      ) : (
+        <SkillLevelPicker
+          basePath="/listening"
+          blurb={(level) => t(`listeningLevels.${level}.blurb`)}
+          countLabel={(count) => t("skillLevelSectionCount", { count })}
+          onLocked={(level) => setLockedLevel(level as ListeningLevel)}
+          items={LISTENING_LEVEL_ORDER.map((level) => ({
+            level: level as CefrLevel,
+            unlocked: isUnlocked(level),
+            count: getListeningSectionsByLevel(level).length,
+            percent: percents[level] ?? 0,
+          }))}
+        />
+      )}
 
       <LevelLockedDialog
-        open={lockDialogOpen}
-        onOpenChange={setLockDialogOpen}
-        title={tListening("levelLockedTitle", { level: selectedLevel })}
+        open={lockedLevel !== null}
+        onOpenChange={(open) => {
+          if (!open) {
+            setLockedLevel(null);
+          }
+        }}
+        title={
+          lockedLevel
+            ? tListening("levelLockedTitle", { level: lockedLevel })
+            : ""
+        }
         description={
-          requiredLevel
+          lockedLevel && requiredLevel
             ? tListening("levelLockedHint", {
-                level: selectedLevel,
+                level: lockedLevel,
                 requiredLevel,
               })
             : null

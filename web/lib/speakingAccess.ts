@@ -9,6 +9,7 @@ import {
   readPassedSpeakingLevels,
 } from "@/lib/speakingProgressStorage";
 import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
+import { isLevelWithinPlacement } from "@/lib/placementStorage";
 
 export function getPreviousSpeakingLevel(
   level: SpeakingLevel,
@@ -41,7 +42,7 @@ export function tryMarkSpeakingLevelPassed(level: SpeakingLevel): void {
 }
 
 export function canAccessSpeakingLevel(level: SpeakingLevel): boolean {
-  if (UNLOCK_ALL_CONTENT) {
+  if (UNLOCK_ALL_CONTENT || isLevelWithinPlacement(level)) {
     return true;
   }
   if (level === "A1") {

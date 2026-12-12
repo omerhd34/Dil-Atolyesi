@@ -9,6 +9,7 @@ import {
   readPassedReadingLevels,
 } from "@/lib/readingProgressStorage";
 import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
+import { isLevelWithinPlacement } from "@/lib/placementStorage";
 
 export function getPreviousReadingLevel(
   level: ReadingLevel,
@@ -41,7 +42,7 @@ export function tryMarkReadingLevelPassed(level: ReadingLevel): void {
 }
 
 export function canAccessReadingLevel(level: ReadingLevel): boolean {
-  if (UNLOCK_ALL_CONTENT) {
+  if (UNLOCK_ALL_CONTENT || isLevelWithinPlacement(level)) {
     return true;
   }
   if (level === "A1") {

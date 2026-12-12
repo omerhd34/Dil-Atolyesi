@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import type { SpeakingLevel } from "@/data/speakings/types";
+import { PLACEMENT_LEVEL_EVENT } from "@/lib/placementStorage";
 import { canAccessSpeakingLevel } from "@/lib/speakingAccess";
 import {
   SPEAKING_LEVEL_PASSED_EVENT,
@@ -20,9 +21,11 @@ export function useSpeakingLevelUnlockedCheck(): (
 
     window.addEventListener(SPEAKING_PROGRESS_EVENT, refresh);
     window.addEventListener(SPEAKING_LEVEL_PASSED_EVENT, refresh);
+    window.addEventListener(PLACEMENT_LEVEL_EVENT, refresh);
     return () => {
       window.removeEventListener(SPEAKING_PROGRESS_EVENT, refresh);
       window.removeEventListener(SPEAKING_LEVEL_PASSED_EVENT, refresh);
+      window.removeEventListener(PLACEMENT_LEVEL_EVENT, refresh);
     };
   }, []);
 
@@ -48,9 +51,11 @@ export function useCanAccessSpeakingLevel(level: SpeakingLevel): boolean {
 
     window.addEventListener(SPEAKING_PROGRESS_EVENT, refresh);
     window.addEventListener(SPEAKING_LEVEL_PASSED_EVENT, refresh);
+    window.addEventListener(PLACEMENT_LEVEL_EVENT, refresh);
     return () => {
       window.removeEventListener(SPEAKING_PROGRESS_EVENT, refresh);
       window.removeEventListener(SPEAKING_LEVEL_PASSED_EVENT, refresh);
+      window.removeEventListener(PLACEMENT_LEVEL_EVENT, refresh);
     };
   }, [compute]);
 

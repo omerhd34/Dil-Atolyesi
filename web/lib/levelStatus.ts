@@ -147,6 +147,29 @@ function levelSkillPercents(
   return bands.map((band) => skillBandPercent(band, targetSize));
 }
 
+export function grammarLevelPercent(
+  level: CefrLevel,
+  passedExams: readonly CefrLevel[] = [],
+): number {
+  return averagePercents(grammarPercents(level, passedExams));
+}
+
+export function readingLevelPercent(level: CefrLevel): number {
+  return averagePercents(readingPercents(level));
+}
+
+export function listeningLevelPercent(level: CefrLevel): number {
+  return averagePercents(listeningPercents(level));
+}
+
+export function writingLevelPercent(level: CefrLevel): number {
+  return averagePercents(writingPercents(level));
+}
+
+export function speakingLevelPercent(level: CefrLevel): number {
+  return averagePercents(speakingPercents(level));
+}
+
 export function getActiveCefrLevel(
   passedExams: readonly CefrLevel[] = [],
 ): CefrLevel {

@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import type { ReadingLevel } from "@/data/readings/types";
+import { PLACEMENT_LEVEL_EVENT } from "@/lib/placementStorage";
 import { canAccessReadingLevel } from "@/lib/readingAccess";
 import {
   READING_LEVEL_PASSED_EVENT,
@@ -20,9 +21,11 @@ export function useReadingLevelUnlockedCheck(): (
 
     window.addEventListener(READING_PROGRESS_EVENT, refresh);
     window.addEventListener(READING_LEVEL_PASSED_EVENT, refresh);
+    window.addEventListener(PLACEMENT_LEVEL_EVENT, refresh);
     return () => {
       window.removeEventListener(READING_PROGRESS_EVENT, refresh);
       window.removeEventListener(READING_LEVEL_PASSED_EVENT, refresh);
+      window.removeEventListener(PLACEMENT_LEVEL_EVENT, refresh);
     };
   }, []);
 
@@ -48,9 +51,11 @@ export function useCanAccessReadingLevel(level: ReadingLevel): boolean {
 
     window.addEventListener(READING_PROGRESS_EVENT, refresh);
     window.addEventListener(READING_LEVEL_PASSED_EVENT, refresh);
+    window.addEventListener(PLACEMENT_LEVEL_EVENT, refresh);
     return () => {
       window.removeEventListener(READING_PROGRESS_EVENT, refresh);
       window.removeEventListener(READING_LEVEL_PASSED_EVENT, refresh);
+      window.removeEventListener(PLACEMENT_LEVEL_EVENT, refresh);
     };
   }, [compute]);
 

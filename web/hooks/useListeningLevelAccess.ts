@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import type { ListeningLevel } from "@/data/listenings/types";
+import { PLACEMENT_LEVEL_EVENT } from "@/lib/placementStorage";
 import { canAccessListeningLevel } from "@/lib/listeningAccess";
 import {
   LISTENING_LEVEL_PASSED_EVENT,
@@ -20,9 +21,11 @@ export function useListeningLevelUnlockedCheck(): (
 
     window.addEventListener(LISTENING_PROGRESS_EVENT, refresh);
     window.addEventListener(LISTENING_LEVEL_PASSED_EVENT, refresh);
+    window.addEventListener(PLACEMENT_LEVEL_EVENT, refresh);
     return () => {
       window.removeEventListener(LISTENING_PROGRESS_EVENT, refresh);
       window.removeEventListener(LISTENING_LEVEL_PASSED_EVENT, refresh);
+      window.removeEventListener(PLACEMENT_LEVEL_EVENT, refresh);
     };
   }, []);
 
@@ -48,9 +51,11 @@ export function useCanAccessListeningLevel(level: ListeningLevel): boolean {
 
     window.addEventListener(LISTENING_PROGRESS_EVENT, refresh);
     window.addEventListener(LISTENING_LEVEL_PASSED_EVENT, refresh);
+    window.addEventListener(PLACEMENT_LEVEL_EVENT, refresh);
     return () => {
       window.removeEventListener(LISTENING_PROGRESS_EVENT, refresh);
       window.removeEventListener(LISTENING_LEVEL_PASSED_EVENT, refresh);
+      window.removeEventListener(PLACEMENT_LEVEL_EVENT, refresh);
     };
   }, [compute]);
 

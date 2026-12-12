@@ -9,6 +9,7 @@ import {
   readPassedWritingLevels,
 } from "@/lib/writingProgressStorage";
 import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
+import { isLevelWithinPlacement } from "@/lib/placementStorage";
 
 export function getPreviousWritingLevel(
   level: WritingLevel,
@@ -41,7 +42,7 @@ export function tryMarkWritingLevelPassed(level: WritingLevel): void {
 }
 
 export function canAccessWritingLevel(level: WritingLevel): boolean {
-  if (UNLOCK_ALL_CONTENT) {
+  if (UNLOCK_ALL_CONTENT || isLevelWithinPlacement(level)) {
     return true;
   }
   if (level === "A1") {

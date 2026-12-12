@@ -3,9 +3,11 @@ export const instant = false;
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { SpeakingSection } from "@/components/features/dashboard/SpeakingSection";
 import { WorkshopSectionShell } from "@/components/features/dashboard/WorkshopSectionShell";
+import { parseCefrLevelParam } from "@/lib/cefrPaths";
 
 type PageProps = {
   params: Promise<{ locale: string }>;
+  searchParams: Promise<{ level?: string | string[] }>;
 };
 
 export async function generateMetadata({ params }: PageProps) {
@@ -18,13 +20,19 @@ export async function generateMetadata({ params }: PageProps) {
   };
 }
 
-export default async function SpeakingHubPage({ params }: PageProps) {
+export default async function SpeakingHubPage({
+  params,
+  searchParams,
+}: PageProps) {
   const { locale } = await params;
+  const resolvedSearch = await searchParams;
   setRequestLocale(locale);
 
   return (
     <WorkshopSectionShell showStatsBar={false}>
-      <SpeakingSection />
+      <SpeakingSection
+        activeLevel={parseCefrLevelParam(resolvedSearch.level)}
+      />
     </WorkshopSectionShell>
   );
 }

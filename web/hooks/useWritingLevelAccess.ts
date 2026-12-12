@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import type { WritingLevel } from "@/data/writings/types";
+import { PLACEMENT_LEVEL_EVENT } from "@/lib/placementStorage";
 import { canAccessWritingLevel } from "@/lib/writingAccess";
 import {
   WRITING_LEVEL_PASSED_EVENT,
@@ -20,9 +21,11 @@ export function useWritingLevelUnlockedCheck(): (
 
     window.addEventListener(WRITING_PROGRESS_EVENT, refresh);
     window.addEventListener(WRITING_LEVEL_PASSED_EVENT, refresh);
+    window.addEventListener(PLACEMENT_LEVEL_EVENT, refresh);
     return () => {
       window.removeEventListener(WRITING_PROGRESS_EVENT, refresh);
       window.removeEventListener(WRITING_LEVEL_PASSED_EVENT, refresh);
+      window.removeEventListener(PLACEMENT_LEVEL_EVENT, refresh);
     };
   }, []);
 
@@ -48,9 +51,11 @@ export function useCanAccessWritingLevel(level: WritingLevel): boolean {
 
     window.addEventListener(WRITING_PROGRESS_EVENT, refresh);
     window.addEventListener(WRITING_LEVEL_PASSED_EVENT, refresh);
+    window.addEventListener(PLACEMENT_LEVEL_EVENT, refresh);
     return () => {
       window.removeEventListener(WRITING_PROGRESS_EVENT, refresh);
       window.removeEventListener(WRITING_LEVEL_PASSED_EVENT, refresh);
+      window.removeEventListener(PLACEMENT_LEVEL_EVENT, refresh);
     };
   }, [compute]);
 

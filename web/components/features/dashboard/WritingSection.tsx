@@ -1,12 +1,16 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { PenLine } from "lucide-react";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
 import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { WritingSectionCard } from "@/components/features/dashboard/WritingSectionCard";
-import { TopicLevelFilter } from "@/components/features/dashboard/TopicLevelFilter";
+import {
+  SkillLevelBackLink,
+  SkillLevelPicker,
+} from "@/components/features/dashboard/SkillLevelPicker";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import {
   WRITING_LEVEL_ORDER,
   getWritingSectionsByLevel,
@@ -17,35 +21,42 @@ import {
   canAccessWritingLevel,
   getRequiredWritingLevelToUnlock,
 } from "@/lib/writingAccess";
+import { useWritingLevelUnlockedCheck } from "@/hooks/useWritingLevelAccess";
+import { useClientSkillPercents } from "@/hooks/useClientSkillPercents";
+import { useRouter } from "@/i18n/navigation";
+import { writingLevelPercent } from "@/lib/levelStatus";
 import {
-  useCanAccessWritingLevel,
-  useWritingLevelUnlockedCheck,
-} from "@/hooks/useWritingLevelAccess";
+  WRITING_LEVEL_PASSED_EVENT,
+  WRITING_PROGRESS_EVENT,
+} from "@/lib/writingProgressStorage";
 
-export function WritingSection() {
+type WritingSectionProps = {
+  activeLevel: WritingLevel | null;
+};
+
+export function WritingSection({ activeLevel }: WritingSectionProps) {
   const t = useTranslations("Dashboard");
   const tWriting = useTranslations("Writing");
   const tSkills = useTranslations("Skills");
-  const [selectedLevel, setSelectedLevel] = useState<WritingLevel>("A1");
-  const [lockDialogOpen, setLockDialogOpen] = useState(false);
+  const router = useRouter();
+  const isUnlocked = useWritingLevelUnlockedCheck();
+  const [lockedLevel, setLockedLevel] = useState<WritingLevel | null>(null);
+  const percents = useClientSkillPercents(
+    (level) => writingLevelPercent(level),
+    [],
+    [WRITING_PROGRESS_EVENT, WRITING_LEVEL_PASSED_EVENT],
+  );
+  const levelOpen = activeLevel !== null && isUnlocked(activeLevel);
+  const sections = activeLevel ? getWritingSectionsByLevel(activeLevel) : [];
+  const requiredLevel = lockedLevel
+    ? getRequiredWritingLevelToUnlock(lockedLevel)
+    : null;
 
-  const isWritingLevelUnlocked = useWritingLevelUnlockedCheck();
-  const sections = getWritingSectionsByLevel(selectedLevel);
-  const levelUnlocked = useCanAccessWritingLevel(selectedLevel);
-  const requiredLevel = getRequiredWritingLevelToUnlock(selectedLevel);
-
-  function handleLevelChange(level: CefrLevel) {
-    if (!WRITING_LEVEL_ORDER.includes(level as WritingLevel)) {
-      return;
+  useEffect(() => {
+    if (activeLevel && !canAccessWritingLevel(activeLevel)) {
+      router.replace("/writing", { scroll: false });
     }
-    const next = level as WritingLevel;
-    setSelectedLevel(next);
-    if (!canAccessWritingLevel(next)) {
-      setLockDialogOpen(true);
-      return;
-    }
-    setLockDialogOpen(false);
-  }
+  }, [activeLevel, isUnlocked, router]);
 
   return (
     <section
@@ -57,37 +68,73 @@ export function WritingSection() {
         id="writing-heading"
         title={tSkills("writing.tr")}
         titleEn={tSkills("writing.en")}
-        subtitle={tWriting("dashboardSubtitle")}
+        subtitle={
+          levelOpen && activeLevel
+            ? t("vocabularyLevelViewSubtitle", {
+                level: activeLevel,
+                name: t(`vocabularyLevels.${activeLevel}.name`),
+              })
+            : tWriting("dashboardSubtitle")
+        }
         icon={PenLine}
         iconClassName="border-amber-500/30 bg-amber-500/12 text-amber-800 dark:text-amber-200"
+        action={
+          levelOpen && activeLevel ? (
+            <SkillLevelBackLink href="/writing" />
+          ) : null
+        }
       />
 
-      <TopicLevelFilter
-        value={selectedLevel}
-        onChange={handleLevelChange}
-        levels={WRITING_LEVEL_ORDER}
-        isUnlocked={(level) => isWritingLevelUnlocked(level as WritingLevel)}
-      />
-
-      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-        {sections.map((section, index) => (
-          <WritingSectionCard
-            key={section.id}
-            section={section}
-            index={index + 1}
-            locked={!levelUnlocked}
-          />
-        ))}
-      </div>
+      {levelOpen && activeLevel ? (
+        <>
+          {sections.length === 0 ? (
+            <p className="page-subtitle mt-0">
+              <BoldMessageText text={t("skillLevelEmpty")} />
+            </p>
+          ) : (
+            <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+              {sections.map((section, index) => (
+                <WritingSectionCard
+                  key={section.id}
+                  section={section}
+                  index={index + 1}
+                  locked={!isUnlocked(activeLevel)}
+                />
+              ))}
+            </div>
+          )}
+        </>
+      ) : (
+        <SkillLevelPicker
+          basePath="/writing"
+          blurb={(level) => t(`writingLevels.${level}.blurb`)}
+          countLabel={(count) => t("skillLevelSectionCount", { count })}
+          onLocked={(level) => setLockedLevel(level as WritingLevel)}
+          items={WRITING_LEVEL_ORDER.map((level) => ({
+            level: level as CefrLevel,
+            unlocked: isUnlocked(level),
+            count: getWritingSectionsByLevel(level).length,
+            percent: percents[level] ?? 0,
+          }))}
+        />
+      )}
 
       <LevelLockedDialog
-        open={lockDialogOpen}
-        onOpenChange={setLockDialogOpen}
-        title={tWriting("levelLockedTitle", { level: selectedLevel })}
+        open={lockedLevel !== null}
+        onOpenChange={(open) => {
+          if (!open) {
+            setLockedLevel(null);
+          }
+        }}
+        title={
+          lockedLevel
+            ? tWriting("levelLockedTitle", { level: lockedLevel })
+            : ""
+        }
         description={
-          requiredLevel
+          lockedLevel && requiredLevel
             ? tWriting("levelLockedHint", {
-                level: selectedLevel,
+                level: lockedLevel,
                 requiredLevel,
               })
             : null

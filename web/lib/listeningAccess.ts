@@ -9,6 +9,7 @@ import {
   readPassedListeningLevels,
 } from "@/lib/listeningProgressStorage";
 import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
+import { isLevelWithinPlacement } from "@/lib/placementStorage";
 
 export function getPreviousListeningLevel(
   level: ListeningLevel,
@@ -41,7 +42,7 @@ export function tryMarkListeningLevelPassed(level: ListeningLevel): void {
 }
 
 export function canAccessListeningLevel(level: ListeningLevel): boolean {
-  if (UNLOCK_ALL_CONTENT) {
+  if (UNLOCK_ALL_CONTENT || isLevelWithinPlacement(level)) {
     return true;
   }
   if (level === "A1") {

@@ -1,12 +1,16 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Mic } from "lucide-react";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
 import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { SpeakingSectionCard } from "@/components/features/dashboard/SpeakingSectionCard";
-import { TopicLevelFilter } from "@/components/features/dashboard/TopicLevelFilter";
+import {
+  SkillLevelBackLink,
+  SkillLevelPicker,
+} from "@/components/features/dashboard/SkillLevelPicker";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import {
   SPEAKING_LEVEL_ORDER,
   getSpeakingSectionsByLevel,
@@ -17,35 +21,42 @@ import {
   canAccessSpeakingLevel,
   getRequiredSpeakingLevelToUnlock,
 } from "@/lib/speakingAccess";
+import { useSpeakingLevelUnlockedCheck } from "@/hooks/useSpeakingLevelAccess";
+import { useClientSkillPercents } from "@/hooks/useClientSkillPercents";
+import { useRouter } from "@/i18n/navigation";
+import { speakingLevelPercent } from "@/lib/levelStatus";
 import {
-  useCanAccessSpeakingLevel,
-  useSpeakingLevelUnlockedCheck,
-} from "@/hooks/useSpeakingLevelAccess";
+  SPEAKING_LEVEL_PASSED_EVENT,
+  SPEAKING_PROGRESS_EVENT,
+} from "@/lib/speakingProgressStorage";
 
-export function SpeakingSection() {
+type SpeakingSectionProps = {
+  activeLevel: SpeakingLevel | null;
+};
+
+export function SpeakingSection({ activeLevel }: SpeakingSectionProps) {
   const t = useTranslations("Dashboard");
   const tSpeaking = useTranslations("Speaking");
   const tSkills = useTranslations("Skills");
-  const [selectedLevel, setSelectedLevel] = useState<SpeakingLevel>("A1");
-  const [lockDialogOpen, setLockDialogOpen] = useState(false);
+  const router = useRouter();
+  const isUnlocked = useSpeakingLevelUnlockedCheck();
+  const [lockedLevel, setLockedLevel] = useState<SpeakingLevel | null>(null);
+  const percents = useClientSkillPercents(
+    (level) => speakingLevelPercent(level),
+    [],
+    [SPEAKING_PROGRESS_EVENT, SPEAKING_LEVEL_PASSED_EVENT],
+  );
+  const levelOpen = activeLevel !== null && isUnlocked(activeLevel);
+  const sections = activeLevel ? getSpeakingSectionsByLevel(activeLevel) : [];
+  const requiredLevel = lockedLevel
+    ? getRequiredSpeakingLevelToUnlock(lockedLevel)
+    : null;
 
-  const isSpeakingLevelUnlocked = useSpeakingLevelUnlockedCheck();
-  const sections = getSpeakingSectionsByLevel(selectedLevel);
-  const levelUnlocked = useCanAccessSpeakingLevel(selectedLevel);
-  const requiredLevel = getRequiredSpeakingLevelToUnlock(selectedLevel);
-
-  function handleLevelChange(level: CefrLevel) {
-    if (!SPEAKING_LEVEL_ORDER.includes(level as SpeakingLevel)) {
-      return;
+  useEffect(() => {
+    if (activeLevel && !canAccessSpeakingLevel(activeLevel)) {
+      router.replace("/speaking", { scroll: false });
     }
-    const next = level as SpeakingLevel;
-    setSelectedLevel(next);
-    if (!canAccessSpeakingLevel(next)) {
-      setLockDialogOpen(true);
-      return;
-    }
-    setLockDialogOpen(false);
-  }
+  }, [activeLevel, isUnlocked, router]);
 
   return (
     <section
@@ -57,37 +68,73 @@ export function SpeakingSection() {
         id="speaking-heading"
         title={tSkills("speaking.tr")}
         titleEn={tSkills("speaking.en")}
-        subtitle={tSpeaking("dashboardSubtitle")}
+        subtitle={
+          levelOpen && activeLevel
+            ? t("vocabularyLevelViewSubtitle", {
+                level: activeLevel,
+                name: t(`vocabularyLevels.${activeLevel}.name`),
+              })
+            : tSpeaking("dashboardSubtitle")
+        }
         icon={Mic}
         iconClassName="border-rose-500/30 bg-rose-500/12 text-rose-800 dark:text-rose-200"
+        action={
+          levelOpen && activeLevel ? (
+            <SkillLevelBackLink href="/speaking" />
+          ) : null
+        }
       />
 
-      <TopicLevelFilter
-        value={selectedLevel}
-        onChange={handleLevelChange}
-        levels={SPEAKING_LEVEL_ORDER}
-        isUnlocked={(level) => isSpeakingLevelUnlocked(level as SpeakingLevel)}
-      />
-
-      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-        {sections.map((section, index) => (
-          <SpeakingSectionCard
-            key={section.id}
-            section={section}
-            index={index + 1}
-            locked={!levelUnlocked}
-          />
-        ))}
-      </div>
+      {levelOpen && activeLevel ? (
+        <>
+          {sections.length === 0 ? (
+            <p className="page-subtitle mt-0">
+              <BoldMessageText text={t("skillLevelEmpty")} />
+            </p>
+          ) : (
+            <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+              {sections.map((section, index) => (
+                <SpeakingSectionCard
+                  key={section.id}
+                  section={section}
+                  index={index + 1}
+                  locked={!isUnlocked(activeLevel)}
+                />
+              ))}
+            </div>
+          )}
+        </>
+      ) : (
+        <SkillLevelPicker
+          basePath="/speaking"
+          blurb={(level) => t(`speakingLevels.${level}.blurb`)}
+          countLabel={(count) => t("skillLevelSectionCount", { count })}
+          onLocked={(level) => setLockedLevel(level as SpeakingLevel)}
+          items={SPEAKING_LEVEL_ORDER.map((level) => ({
+            level: level as CefrLevel,
+            unlocked: isUnlocked(level),
+            count: getSpeakingSectionsByLevel(level).length,
+            percent: percents[level] ?? 0,
+          }))}
+        />
+      )}
 
       <LevelLockedDialog
-        open={lockDialogOpen}
-        onOpenChange={setLockDialogOpen}
-        title={tSpeaking("levelLockedTitle", { level: selectedLevel })}
+        open={lockedLevel !== null}
+        onOpenChange={(open) => {
+          if (!open) {
+            setLockedLevel(null);
+          }
+        }}
+        title={
+          lockedLevel
+            ? tSpeaking("levelLockedTitle", { level: lockedLevel })
+            : ""
+        }
         description={
-          requiredLevel
+          lockedLevel && requiredLevel
             ? tSpeaking("levelLockedHint", {
-                level: selectedLevel,
+                level: lockedLevel,
                 requiredLevel,
               })
             : null

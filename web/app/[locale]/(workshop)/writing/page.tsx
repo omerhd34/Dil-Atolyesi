@@ -3,9 +3,11 @@ export const instant = false;
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { WritingSection } from "@/components/features/dashboard/WritingSection";
 import { WorkshopSectionShell } from "@/components/features/dashboard/WorkshopSectionShell";
+import { parseCefrLevelParam } from "@/lib/cefrPaths";
 
 type PageProps = {
   params: Promise<{ locale: string }>;
+  searchParams: Promise<{ level?: string | string[] }>;
 };
 
 export async function generateMetadata({ params }: PageProps) {
@@ -18,13 +20,17 @@ export async function generateMetadata({ params }: PageProps) {
   };
 }
 
-export default async function WritingHubPage({ params }: PageProps) {
+export default async function WritingHubPage({
+  params,
+  searchParams,
+}: PageProps) {
   const { locale } = await params;
+  const resolvedSearch = await searchParams;
   setRequestLocale(locale);
 
   return (
     <WorkshopSectionShell showStatsBar={false}>
-      <WritingSection />
+      <WritingSection activeLevel={parseCefrLevelParam(resolvedSearch.level)} />
     </WorkshopSectionShell>
   );
 }

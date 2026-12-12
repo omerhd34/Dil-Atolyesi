@@ -4,6 +4,7 @@ import {
   type DashboardTopic,
 } from "@/data/grammar/dashboardTopics";
 import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
+import { isLevelWithinPlacement } from "@/lib/placementStorage";
 
 export const CEFR_LEVEL_ORDER: CefrLevel[] = [
   "A1",
@@ -109,7 +110,7 @@ export function canAccessLevel(
   level: CefrLevel,
   passedExams: readonly CefrLevel[] = [],
 ): boolean {
-  if (UNLOCK_ALL_CONTENT) {
+  if (UNLOCK_ALL_CONTENT || isLevelWithinPlacement(level)) {
     return true;
   }
 
