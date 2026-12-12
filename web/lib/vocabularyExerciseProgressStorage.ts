@@ -4,7 +4,7 @@ import {
   migrateLocalStorageKey,
 } from "@/lib/clientStorageKeys";
 import type { ExerciseCompleteOutcome } from "@/lib/exerciseCompleteOutcome";
-import { didPassExamScore } from "@/lib/examPassThreshold";
+import { didPassExerciseScore } from "@/lib/examPassThreshold";
 import type { ExerciseSessionResult } from "@/hooks/useExerciseCompletionPoints";
 import { awardPointsActivityAsync } from "@/lib/points/award";
 import { withMetricCorrectCount } from "@/lib/points/completionSourceKey";
@@ -83,7 +83,7 @@ export async function markVocabularyExerciseTypeCompleted(
   type: ExerciseType,
   session: ExerciseSessionResult,
 ): Promise<ExerciseCompleteOutcome> {
-  if (!didPassExamScore(session.correct, session.total)) {
+  if (!didPassExerciseScore(session.correct, session.total)) {
     return { pointsBelowPassThreshold: true };
   }
 

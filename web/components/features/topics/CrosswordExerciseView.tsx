@@ -17,7 +17,7 @@ import { ExercisePercentBadge } from "@/components/features/topics/ExercisePerce
 import { ExerciseResultDialog } from "@/components/features/topics/ExerciseResultDialog";
 import { LessonBoldText } from "@/components/features/topics/LessonBoldText";
 import { PointsOnceEarnedHint } from "@/components/features/points/PointsOnceEarnedHint";
-import { examPassCopy } from "@/lib/examPassThreshold";
+import { exercisePassCopy } from "@/lib/examPassThreshold";
 import type {
   CrosswordDirection,
   CrosswordExercise,
@@ -490,7 +490,7 @@ export function CrosswordExerciseView({
         ) : pointsBelowPassThreshold ? (
           <p className="text-muted-foreground text-sm">
             <BoldMessageText
-              text={t("finishedPointsBelowPassThreshold", examPassCopy)}
+              text={t("finishedPointsBelowPassThreshold", exercisePassCopy)}
             />
           </p>
         ) : null}
