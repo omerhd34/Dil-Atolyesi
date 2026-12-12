@@ -43,7 +43,7 @@
   "matchAllCorrect": "Tüm eşleştirmeler doğru",
   "matchAllCorrectHint": "Bu soru için tüm çiftler doğru eşleşti.",
   "matchSomeWrong": "Bazı eşleştirmeler yanlış",
-  "matchSomeWrongHint": "Kırmızıyla işaretlenen çiftler hatalı. Kaydı veya ipucunu bir kez daha dinleyip «Tekrar dene» ile sıfırlayarak yeniden eşleştirebilirsin.",
+  "matchSomeWrongHint": "Kaydı veya ipucunu bir kez daha dinleyip «Tekrar dene» ile sıfırlayarak yeniden eşleştirebilirsin.",
   "matchTryAgain": "Tekrar dene",
   "optionsAria": "Cevap seçenekleri",
   "noExercises": "Bu bölüm için soru henüz eklenmedi.",
