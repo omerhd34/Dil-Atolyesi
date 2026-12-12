@@ -282,6 +282,7 @@ model UserVocabularyWord {
   passedFillBlank      Boolean              @default(false)
   passedTrueFalse      Boolean              @default(false)
   passedListening      Boolean              @default(false)
+  practiceCorrectCount Int                  @default(0)
   createdAt            DateTime             @default(now())
   updatedAt            DateTime             @updatedAt
 

@@ -3,6 +3,7 @@ export const instant = false;
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { VocabularyQuizView } from "@/components/features/vocabulary/VocabularyQuizView";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import { VOCABULARY_PRACTICE_KNOWN_THRESHOLD } from "@/lib/vocabularyLimits";
 
 type PageProps = {
   params: Promise<{ locale: string }>;
@@ -29,7 +30,13 @@ export default async function VocabularyQuizPage({ params }: PageProps) {
           {<BoldMessageText text={t("quizTitle")} />}
         </h1>
         <p className="text-sm text-brand-600 dark:text-brand-400">
-          {<BoldMessageText text={t("quizSubtitle")} />}
+          {
+            <BoldMessageText
+              text={t("quizSubtitle", {
+                threshold: VOCABULARY_PRACTICE_KNOWN_THRESHOLD,
+              })}
+            />
+          }
         </p>
       </div>
       <VocabularyQuizView />

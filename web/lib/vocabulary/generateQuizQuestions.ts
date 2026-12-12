@@ -3,6 +3,7 @@ import {
   vocabularyQuizTrueFalseUsesCorrectMeaning,
 } from "@/lib/vocabulary/vocabularyQuizTrueFalse";
 import { createStaticTranslator } from "@/lib/i18n/staticTranslator";
+import { vocabularyCategories } from "@/data/vocabulary";
 
 const quizT = createStaticTranslator("Quiz");
 
@@ -47,16 +48,51 @@ function shuffle<T>(items: T[]): T[] {
   return copy;
 }
 
+let globalWordPool: { id: string; en: string; tr: string }[] | null = null;
+
+function allVocabularyWords(): { id: string; en: string; tr: string }[] {
+  if (!globalWordPool) {
+    globalWordPool = vocabularyCategories.flatMap((category) =>
+      category.words.map((word) => ({ id: word.id, en: word.en, tr: word.tr })),
+    );
+  }
+  return globalWordPool;
+}
+
 function distractors(
   words: VocabularyQuizWordInput[],
   excludeId: string,
   field: "en" | "tr",
   count: number,
 ): string[] {
-  const pool = shuffle(
+  const exclude = words.find((word) => word.id === excludeId)?.[field];
+  const seen = new Set<string>(exclude ? [exclude.toLowerCase()] : []);
+  const picked: string[] = [];
+
+  function take(candidates: string[]) {
+    for (const value of shuffle(candidates)) {
+      if (picked.length >= count) {
+        return;
+      }
+      const key = value.toLowerCase();
+      if (seen.has(key)) {
+        continue;
+      }
+      seen.add(key);
+      picked.push(value);
+    }
+  }
+
+  take(
     words.filter((word) => word.id !== excludeId).map((word) => word[field]),
   );
-  const picked = pool.slice(0, count);
+  if (picked.length < count) {
+    take(
+      allVocabularyWords()
+        .filter((word) => word.id !== excludeId)
+        .map((word) => word[field]),
+    );
+  }
   while (picked.length < count) {
     picked.push(quizT("optionN", { n: picked.length + 1 }));
   }

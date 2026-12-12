@@ -133,6 +133,7 @@ export type VocabularyQuizWord = {
   en: string;
   tr: string;
   passed: VocabularyQuizTypeProgress;
+  correctCount: number;
 };
 
 export type VocabularyQuizQuestion = {
@@ -153,6 +154,8 @@ export type VocabularyQuizPayload = {
     true_false: number;
     listening: number;
   };
+  knownThreshold: number;
+  practiceMinWords: number;
 };
 
 export type VocabularyQuizAnswerBody = {
@@ -176,11 +179,8 @@ export type VocabularyQuizAnswerPayload = {
   dueCount: number;
   newlyKnown: boolean;
   passed: VocabularyQuizTypeProgress;
-  xpAwarded?: number;
-};
-
-export type VocabularyQuizCompletePayload = {
-  knownCount: number;
+  correctCount: number;
+  knownThreshold: number;
   xpAwarded?: number;
 };
 
