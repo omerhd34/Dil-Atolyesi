@@ -2,15 +2,17 @@
 
 import { useTranslations } from "next-intl";
 import { Lock } from "lucide-react";
+import type { VocabularyLevel } from "@/data/vocabulary";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { ACTIVE_VOCABULARY_WINDOW } from "@/lib/vocabularyAccess";
+import { vocabularyLevelPath } from "@/lib/vocabularyPaths";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type VocabularyCategoryLockedProps = {
   index: number;
   reason?: "level" | "window";
   requiredLevel?: string | null;
-  level?: string | null;
+  level?: VocabularyLevel | null;
 };
 
 export function VocabularyCategoryLocked({
@@ -36,7 +38,10 @@ export function VocabularyCategoryLocked({
           ? t("levelLockedBody", { level, requiredLevel })
           : t("categoryLockedBody", { window: ACTIVE_VOCABULARY_WINDOW })}
       </p>
-      <ButtonLink href="/vocabulary" variant="outline">
+      <ButtonLink
+        href={level ? vocabularyLevelPath(level) : "/vocabulary"}
+        variant="outline"
+      >
         {<BoldMessageText text={t("backToVocabulary")} />}
       </ButtonLink>
     </div>

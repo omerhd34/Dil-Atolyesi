@@ -4,7 +4,10 @@ import { AppError } from "@/lib/server/AppError";
 import { getPrisma } from "@/lib/server/prisma";
 import { withMetricCorrectCount } from "@/lib/points/completionSourceKey";
 import { awardPoints } from "@/lib/server/points/service";
-import { releaseLearnSelections } from "@/lib/server/vocabulary/service";
+import {
+  awardVocabularySectionIfComplete,
+  releaseLearnSelections,
+} from "@/lib/server/vocabulary/service";
 import {
   ALLOW_EARLY_VOCABULARY_QUIZ,
   VOCABULARY_QUIZ_DUE_MS,
@@ -377,8 +380,21 @@ export async function completeVocabularyQuiz(
     withMetricCorrectCount(batchKey, uniqueIds.length * 4),
   );
 
+  const categoryIds = new Set<string>();
+  for (const wordId of uniqueIds) {
+    const found = getVocabularyWordById(wordId);
+    if (found?.category.id) {
+      categoryIds.add(found.category.id);
+    }
+  }
+  let sectionXp = 0;
+  for (const categoryId of categoryIds) {
+    sectionXp += await awardVocabularySectionIfComplete(userId, categoryId);
+  }
+  const xpAwarded = (xpResult.awarded ? xpResult.amount : 0) + sectionXp;
+
   return {
     knownCount: rows.length,
-    ...(xpResult.awarded ? { xpAwarded: xpResult.amount } : {}),
+    ...(xpAwarded > 0 ? { xpAwarded } : {}),
   };
 }

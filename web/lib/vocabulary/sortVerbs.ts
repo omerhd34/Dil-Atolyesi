@@ -81,10 +81,5 @@ export function applyVerbTableSort(
     });
   }
 
-  return items.sort((a, b) => {
-    if (listFilter === "all" && a.regular !== b.regular) {
-      return a.regular ? -1 : 1;
-    }
-    return compareInfinitive(a, b);
-  });
+  return items.sort(compareInfinitive);
 }

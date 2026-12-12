@@ -111,7 +111,7 @@ export function VocabularyCategoryView({
   }
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-8">
       <VocabularyCategoryTabs activeTab={tab} onChange={handleTabChange} />
 
       {tab === "words" ? (

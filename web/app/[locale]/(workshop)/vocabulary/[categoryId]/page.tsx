@@ -63,6 +63,7 @@ export default async function VocabularyCategoryPage({ params }: PageProps) {
         titleEn={category.titleEn}
         index={index}
         wordCount={category.words.length}
+        level={category.level}
       />
       <Suspense
         fallback={<VocabularyCategoryViewSkeleton label={t("statusLoading")} />}

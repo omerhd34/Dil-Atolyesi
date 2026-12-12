@@ -15,8 +15,14 @@ type VerbFormSpeakButtonProps = {
 };
 
 function toSpokenForm(form: string): string {
-  const primary = form.split("/")[0]?.trim() ?? form;
-  return primary.replace(/\s+/g, " ").trim();
+  const parts = form
+    .split("/")
+    .map((part) => part.replace(/\s+/g, " ").trim())
+    .filter(Boolean);
+  if (parts.length === 0) {
+    return form.trim();
+  }
+  return parts.join(", ");
 }
 
 export function VerbFormSpeakButton({
@@ -28,7 +34,8 @@ export function VerbFormSpeakButton({
   const spoken = toSpokenForm(form);
 
   return (
-    <Button variant="unstyled"
+    <Button
+      variant="unstyled"
       type="button"
       data-btn-motion="off"
       onClick={() => speakText(spoken, lang)}
