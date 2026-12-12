@@ -1,0 +1,15 @@
+{
+  "title": "Güç ve Jeton",
+  "emptyTitle": "Güç bitti",
+  "description": "Her cevap {cost} güç harcar. Uygulamada aktifken 10 dakika dolunca Güç ve Jeton Sistemi penceresinden Topla butonu ile +100 güç alırsın; süre topladıktan sonra yeniden başlar.",
+  "nrg": "Güç",
+  "jetons": "Jeton",
+  "nrgAria": "Güç: {nrg} / {max}",
+  "jetonAria": "Jeton: {jetons}",
+  "full": "Güç dolu.",
+  "nextIn": "Sonraki güç: {time} (her {minutes} dakikada 1)",
+  "earnDaily": "Günde {goal} cevap ver: +{jetons} Jeton (bugün {done}/{goal})",
+  "earnStreak": "Seri ödülleri: 7. / 14. gün +5 / +10, 21. / 42. gün +12 / +18, 90. günden sonra her 30 günde +25",
+  "refill": "Güç doldur ({cost} Jeton)",
+  "refillFailed": "Güç doldurulamadı"
+}

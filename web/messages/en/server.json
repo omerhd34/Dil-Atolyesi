@@ -1,0 +1,124 @@
+{
+  "nrg": {
+    "notEnoughJetons": "Yeterli Jeton yok.",
+    "alreadyFull": "Güç zaten dolu.",
+    "busy": "İşlem tamamlanamadı, tekrar dene."
+  },
+  "common": {
+    "userNotFound": "Kullanıcı bulunamadı.",
+    "authRequired": "Oturum açmak gerekiyor.",
+    "invalidAccessToken": "Erişim belirteci geçersiz veya süresi dolmuş.",
+    "validationFailed": "Doğrulama başarısız.",
+    "internalError": "Sunucuda beklenmeyen bir hata oluştu.",
+    "databaseUnavailable": "Veritabanı bağlantısı şu an kullanılamıyor.",
+    "databaseHostUnreachable": "Veritabanı sunucusu canlı ortamdan erişilebilir olmalı (localhost olamaz).",
+    "loggedOut": "Çıkış yapıldı."
+  },
+  "auth": {
+    "useGoogleLogin": "Bu hesap Google ile oluşturuldu. Giriş yapmak için Google'ı kullanın.",
+    "emailExists": "Bu e-posta adresi zaten kayıtlı.",
+    "verificationEmailFailed": "Doğrulama e-postası gönderilemedi.",
+    "invalidVerificationToken": "Doğrulama bağlantısı geçersiz veya süresi dolmuş.",
+    "resetEmailFailed": "Şifre sıfırlama e-postası gönderilemedi.",
+    "invalidResetToken": "Şifre sıfırlama bağlantısı geçersiz veya süresi dolmuş.",
+    "passwordResetSuccess": "Şifreniz başarıyla güncellendi.",
+    "invalidCredentials": "E-posta, kullanıcı adı veya şifre hatalı.",
+    "emailNotVerified": "E-posta adresi doğrulanmamış.",
+    "googleAccountMismatch": "Bu Google hesabı bu kullanıcıyla eşleşmiyor.",
+    "refreshTokenRequired": "Yenileme belirteci gerekli.",
+    "invalidRefreshToken": "Yenileme belirteci geçersiz veya süresi dolmuş.",
+    "usernameTaken": "Bu kullanıcı adı zaten alınmış.",
+    "noPasswordSet": "Bu hesap için henüz bir şifre belirlenmemiş.",
+    "invalidCurrentPassword": "Mevcut şifre hatalı.",
+    "passwordUpdated": "Şifre güncellendi.",
+    "passwordAlreadySet": "Bu hesap için zaten bir şifre belirlenmiş durumda.",
+    "passwordSet": "Şifre belirlendi.",
+    "accountDeleted": "Hesap silindi."
+  },
+  "google": {
+    "disabled": "Google ile giriş yapılandırılmamış.",
+    "tokenExchangeFailed": "Google oturum kodu doğrulanamadı.",
+    "profileFetchFailed": "Google profil bilgileri alınamadı.",
+    "profileIncomplete": "Google profil bilgileri eksik.",
+    "emailUnverified": "Google hesabının e-postası doğrulanmamış."
+  },
+  "avatar": {
+    "invalidImage": "Geçersiz profil fotoğrafı. JPEG, PNG veya WebP kullan.",
+    "tooLarge": "Profil fotoğrafı 1 bayt ile 400 KB arasında olmalıdır.",
+    "notFound": "Profil fotoğrafı bulunamadı."
+  },
+  "notifications": {
+    "emailNotVerified": "E-posta adresi doğrulanmamış.",
+    "emailDisabled": "E-posta bildirimi kapalı.",
+    "emailScheduledOnly": "Hatırlatma e-postaları yalnızca 10:00 ve 22:00'de gönderilir."
+  },
+  "vocabulary": {
+    "categoryNotFound": "Kelime kategorisi bulunamadı.",
+    "categoryLocked": "Kelime kategorisi kilitli.",
+    "wordNotFound": "Kelime bulunamadı.",
+    "quizRequired": "Öğrenilmekte olan kelimeler yalnızca sınav ile bilinen kelimeye dönüşebilir.",
+    "learnPeriodLocked": "Kelime öğrenme süresi kilitli.",
+    "learnPeriodLimit": "Kelime öğrenme süresi sınırına ulaşıldı.",
+    "studyCycleOpen": "Yeni bir sayaç başlatmadan önce mevcut çalışma turu bitirilip sınavı yapılmalıdır.",
+    "noPendingStudyWords": "Çalışma sayacını bekleyen kelime yok.",
+    "notInQuiz": "Kelime öğrenme sınavında değil.",
+    "notDue": "Kelimenin sınav zamanı henüz gelmedi.",
+    "quizPrompt": "\"{word}\" kelimesinin İngilizcesi nedir?"
+  },
+  "mail": {
+    "greeting": "Merhaba,",
+    "greetingNamed": "Merhaba {name},",
+    "verification": {
+      "subject": "{brand} — Hesabını doğrula",
+      "textIntro": "{brand} hesabını etkinleştirmek için aşağıdaki bağlantıya tıkla. Hesabın açılacak ve otomatik giriş yapılacak:",
+      "textNote": "Bu bağlantı 24 saat geçerlidir. Sen kayıt olmadıysan bu e-postayı yok sayabilirsin.",
+      "preheader": "Hesabını etkinleştirmek için doğrulama bağlantısına tıkla.",
+      "eyebrow": "Hesap doğrulama",
+      "heading": "Hesabını doğrula",
+      "paragraph": "Kayıt işlemini tamamlamak için aşağıdaki butona tıkla. Hesabın etkinleşecek ve otomatik olarak giriş yapacaksın.",
+      "button": "Hesabı etkinleştir",
+      "footerExpiry": "Bu bağlantı 24 saat geçerlidir.",
+      "footerIgnore": "Sen kayıt olmadıysan bu e-postayı yok sayabilirsin."
+    },
+    "reminder": {
+      "settingsHint": "Bildirim ayarlarını hesap ayarlarından kapatabilirsin.",
+      "quizReady": {
+        "subject": "{brand} — Süre doldu, sınav hazır",
+        "heading": "Süre doldu, sınav hazır",
+        "lead": "{count} kelimenin çalışma süresi bitti. Sınava girebilirsin.",
+        "eyebrow": "Kelime sınavı",
+        "button": "Sınava git"
+      },
+      "learnMissedDay": {
+        "subject": "{brand} — Bir gündür kelime seçilmedi.",
+        "heading": "Bir gündür kelime seçilmedi.",
+        "lead": "Yeni kelime seçmeden bir gün geçti. Çalışmaya devam etmek için kelime seç.",
+        "eyebrow": "Öğrenme hatırlatması",
+        "button": "Kelime seç"
+      }
+    },
+    "passwordReset": {
+      "subject": "{brand} — Şifre sıfırlama bağlantısı",
+      "textIntro": "{brand} hesabının şifresini sıfırlamak için aşağıdaki bağlantıya tıkla:",
+      "textNote": "Bu bağlantı 1 saat geçerlidir. Şifre sıfırlama talebinde bulunmadıysan bu e-postayı yok sayabilirsin.",
+      "preheader": "Şifreni sıfırlamak için bağlantıya tıkla.",
+      "eyebrow": "Güvenlik",
+      "heading": "Şifreni sıfırla",
+      "paragraph": "Hesabın için şifre sıfırlama talebi aldık. Yeni şifreni belirlemek için aşağıdaki butona tıkla.",
+      "button": "Şifremi sıfırla",
+      "footerExpiry": "Bu bağlantı 1 saat geçerlidir.",
+      "footerIgnore": "Şifre sıfırlama talebinde bulunmadıysan bu e-postayı yok sayabilirsin."
+    },
+    "layout": {
+      "linkFallback": "Buton çalışmazsa bu bağlantıyı tarayıcına yapıştır:",
+      "tagline": "İngilizce öğrenme atölyesi"
+    }
+  },
+  "validation": {
+    "invalidEmail": "Geçersiz e-posta adresi.",
+    "invalidUsername": "Geçersiz kullanıcı adı.",
+    "newPasswordDifferent": "Yeni şifre, mevcut şifreden farklı olmalıdır.",
+    "lastNameSingleWord": "Soyisim tek kelime olmalıdır.",
+    "invalidPhone": "Geçersiz telefon numarası."
+  }
+}

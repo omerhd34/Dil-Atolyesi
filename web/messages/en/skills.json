@@ -1,0 +1,34 @@
+{
+  "grammar": {
+    "tr": "Dil Bilgisi",
+    "en": "Grammar"
+  },
+  "vocabulary": {
+    "tr": "Kelime Bilgisi",
+    "en": "Vocabulary"
+  },
+  "reading": {
+    "tr": "Okuma",
+    "en": "Reading"
+  },
+  "listening": {
+    "tr": "Dinleme",
+    "en": "Listening"
+  },
+  "writing": {
+    "tr": "Yazma",
+    "en": "Writing"
+  },
+  "speaking": {
+    "tr": "Konuşma",
+    "en": "Speaking"
+  },
+  "games": {
+    "tr": "Oyunlar",
+    "en": "Games"
+  },
+  "rankings": {
+    "tr": "Sıralama",
+    "en": "Ranking"
+  }
+}
