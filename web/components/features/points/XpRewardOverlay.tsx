@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { Sparkles } from "lucide-react";
 import { useXpRewardStore } from "@/store/xpRewardStore";
 import { cn } from "@/lib/utils";
 
@@ -55,7 +56,11 @@ export function XpRewardOverlay() {
         )}
         role="status"
       >
-        <p className="font-display text-center text-4xl font-bold tracking-tight tabular-nums sm:text-5xl">
+        <p className="inline-flex items-center justify-center gap-2 font-display text-center text-4xl font-bold tracking-tight tabular-nums sm:text-5xl">
+          <Sparkles
+            className="size-8 text-amber-600 sm:size-10 dark:text-amber-400"
+            aria-hidden
+          />
           <span className="text-amber-600 dark:text-amber-400">
             +{active.amount}
           </span>{" "}

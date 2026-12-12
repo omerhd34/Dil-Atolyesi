@@ -36,7 +36,17 @@ const SKILLS_REASONS = new Set<PointsEventReason>([
 
 export function gamificationMetaForReason(
   reason: PointsEventReason,
+  sourceKey?: string,
 ): PointsGamificationMeta {
+  if (reason === "SECTION_STUDY_COMPLETE") {
+    if (sourceKey?.startsWith("grammar:")) {
+      return { dailyTask: "grammar" };
+    }
+    if (sourceKey?.startsWith("vocabulary:")) {
+      return { dailyTask: "vocabulary" };
+    }
+    return { dailyTask: "skills" };
+  }
   if (VOCABULARY_REASONS.has(reason)) {
     return { dailyTask: "vocabulary" };
   }

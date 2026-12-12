@@ -60,7 +60,9 @@ export async function awardPointsActivityAsync(
           void useNrgStore.getState().fetchState();
         }
         if (options?.refreshAchievements) {
-          window.dispatchEvent(new CustomEvent("achievements-progress-changed"));
+          window.dispatchEvent(
+            new CustomEvent("achievements-progress-changed"),
+          );
         }
       }
       return data;

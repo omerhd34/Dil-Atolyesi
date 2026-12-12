@@ -3,9 +3,21 @@ import {
   clientStorageEvent,
   migrateLocalStorageKey,
 } from "@/lib/clientStorageKeys";
+import { getVocabularyCategoryById } from "@/data/vocabulary";
 import { awardPointsActivityAsync } from "@/lib/points/award";
+import {
+  minutesToMs,
+  resolveStudyMinutes,
+  VOCABULARY_WORDS_TIME_MINUTES,
+} from "@/lib/points/xpAmounts";
 
-export const VOCABULARY_WORDS_VIEW_REQUIRED_MS = 5 * 60 * 1000;
+export function getVocabularyWordsRequiredMs(categoryId: string): number {
+  const minutes = resolveStudyMinutes(
+    getVocabularyCategoryById(categoryId)?.viewMinutes,
+    VOCABULARY_WORDS_TIME_MINUTES,
+  );
+  return minutesToMs(minutes);
+}
 
 const STORAGE_SUFFIX = "vocabulary-words-time";
 export const VOCABULARY_WORDS_TIME_CHANGED_EVENT = clientStorageEvent(
@@ -59,13 +71,13 @@ function writeAll(map: WordsTimeMap): void {
 }
 
 export function getVocabularyWordsViewMs(categoryId: string): number {
-  const requiredMs = VOCABULARY_WORDS_VIEW_REQUIRED_MS;
+  const requiredMs = getVocabularyWordsRequiredMs(categoryId);
   const viewMs = readAll()[categoryId]?.viewMs ?? 0;
   return Math.min(requiredMs, Math.max(0, viewMs));
 }
 
 export function getVocabularyWordsViewRemainingMs(categoryId: string): number {
-  const requiredMs = VOCABULARY_WORDS_VIEW_REQUIRED_MS;
+  const requiredMs = getVocabularyWordsRequiredMs(categoryId);
   return Math.max(0, requiredMs - getVocabularyWordsViewMs(categoryId));
 }
 
@@ -82,7 +94,7 @@ export function addVocabularyWordsViewMs(
   categoryId: string,
   deltaMs: number,
 ): VocabularyWordsTimeTickResult {
-  const requiredMs = VOCABULARY_WORDS_VIEW_REQUIRED_MS;
+  const requiredMs = getVocabularyWordsRequiredMs(categoryId);
   if (deltaMs <= 0) {
     return {
       complete: isVocabularyWordsTimeEarned(categoryId),

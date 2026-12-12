@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Award } from "lucide-react";
+import { Sparkles } from "lucide-react";
 import { StatPillTooltip } from "@/components/features/stats/StatPillTooltip";
 import { usePointsQuery } from "@/hooks/usePointsQuery";
 import { Link } from "@/i18n/navigation";
@@ -28,7 +28,7 @@ export function TotalPointsPill({ className }: { className?: string }) {
         )}
         aria-label={`${t("myPointsTotalCardHint")}: ${total}`}
       >
-        <Award className="size-4" aria-hidden />
+        <Sparkles className="size-4" aria-hidden />
         {total}
       </Link>
     </StatPillTooltip>

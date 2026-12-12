@@ -1,4 +1,3 @@
-import type { ExerciseType } from "@/data/grammar/types";
 import {
   awardPointsActivityAsync,
   type AwardPointsActivityResult,

@@ -1,35 +1,72 @@
+import type { ExerciseType } from "@/data/grammar/types";
 import type { PointsEventReason } from "@/lib/points/reasons";
 
-/** Subject / lesson / kelime öğrenme tamamlama */
+/** Kelime öğrenme ve dil becerisi bölüm süresi */
 export const STUDY_LESSON_XP = 15;
 export const VOCABULARY_LEARN_XP = STUDY_LESSON_XP;
-export const GRAMMAR_LESSON_TIME_XP = STUDY_LESSON_XP;
-export const READING_LESSON_TIME_XP = STUDY_LESSON_XP;
-export const LISTENING_LESSON_TIME_XP = STUDY_LESSON_XP;
-export const WRITING_LESSON_TIME_XP = STUDY_LESSON_XP;
-export const SPEAKING_LESSON_TIME_XP = STUDY_LESSON_XP;
+
+/* Ders / bölüm süresinin XP'si her yerde aynıdır. */
+export const STUDY_TIME_XP = 30;
+
+export const GRAMMAR_LESSON_TIME_MINUTES = 10;
+export const GRAMMAR_LESSON_TIME_XP = STUDY_TIME_XP;
+export const READING_LESSON_TIME_MINUTES = 10;
+export const READING_LESSON_TIME_XP = STUDY_TIME_XP;
+export const LISTENING_LESSON_TIME_MINUTES = 10;
+export const LISTENING_LESSON_TIME_XP = STUDY_TIME_XP;
+export const WRITING_LESSON_TIME_MINUTES = 10;
+export const WRITING_LESSON_TIME_XP = STUDY_TIME_XP;
+export const SPEAKING_LESSON_TIME_MINUTES = 10;
+export const SPEAKING_LESSON_TIME_XP = STUDY_TIME_XP;
+
+/** Kelime sekmesinde `viewMinutes` yoksa kullanılacak süre ve XP */
+export const VOCABULARY_WORDS_TIME_MINUTES = 10;
+export const VOCABULARY_WORDS_TIME_XP = STUDY_TIME_XP;
+
+export function resolveStudyMinutes(
+  viewMinutes: number | undefined,
+  fallbackMinutes: number,
+): number {
+  if (viewMinutes !== undefined && viewMinutes > 0) {
+    return viewMinutes;
+  }
+  return fallbackMinutes;
+}
 
 /** Words süresi + egzersiz türü / set tamamlama */
 export const EXERCISE_SET_COMPLETE_XP = 20;
-export const VOCABULARY_WORDS_TIME_XP = EXERCISE_SET_COMPLETE_XP;
-export const GRAMMAR_EXERCISE_TYPE_COMPLETE_XP = EXERCISE_SET_COMPLETE_XP;
+
+export const GRAMMAR_EXERCISE_XP_BY_TYPE = {
+  multiple_choice: 20,
+  true_false: 20,
+  fill_blank: 25,
+  matching: 30,
+  listening: 35,
+  crossword: 40,
+  mixed: EXERCISE_SET_COMPLETE_XP,
+} as const satisfies Record<ExerciseType, number>;
+
 export const READING_PRACTICE_COMPLETE_XP = EXERCISE_SET_COMPLETE_XP;
 export const LISTENING_PRACTICE_COMPLETE_XP = EXERCISE_SET_COMPLETE_XP;
 export const WRITING_PRACTICE_COMPLETE_XP = EXERCISE_SET_COMPLETE_XP;
+export const SPEAKING_PRACTICE_MINUTES = 2;
 export const SPEAKING_PRACTICE_COMPLETE_XP = EXERCISE_SET_COMPLETE_XP;
 export const VOCABULARY_CATEGORY_EXERCISE_COMPLETE_XP =
   EXERCISE_SET_COMPLETE_XP;
 
-/** Quiz / kelime sınavı döngüsü tamamlama */
+/** Test / kelime sınavı döngüsü tamamlama */
 export const QUIZ_COMPLETE_XP = 30;
 export const VOCABULARY_QUIZ_COMPLETE_XP = QUIZ_COMPLETE_XP;
 
-/** Konu (topic) quiz / sınavı tamamlama */
+/** Konu (topic) testini tamamlama */
 export const TOPIC_EXAM_COMPLETE_XP = 50;
 export const GRAMMAR_TOPIC_EXAM_COMPLETE_XP = TOPIC_EXAM_COMPLETE_XP;
 
 /** Grammar Seviye sınavı tamamlama */
 export const GRAMMAR_LEVEL_EXAM_XP = 100;
+
+/** Konu veya bölümün tamamlanması */
+export const SECTION_COMPLETE_XP = 100;
 
 /** Reading bölüm sınavı tamamlama */
 export const READING_EXAM_COMPLETE_XP = 40;
@@ -37,7 +74,6 @@ export const READING_EXAM_COMPLETE_XP = 40;
 const COMPLETION_XP_BY_REASON: Partial<Record<PointsEventReason, number>> = {
   VOCABULARY_QUIZ_COMPLETE: VOCABULARY_QUIZ_COMPLETE_XP,
   VOCABULARY_CATEGORY_EXERCISE: VOCABULARY_CATEGORY_EXERCISE_COMPLETE_XP,
-  GRAMMAR_EXERCISE: GRAMMAR_EXERCISE_TYPE_COMPLETE_XP,
   GRAMMAR_TOPIC_EXAM: GRAMMAR_TOPIC_EXAM_COMPLETE_XP,
   READING_LESSON_TIME: READING_LESSON_TIME_XP,
   READING_PRACTICE: READING_PRACTICE_COMPLETE_XP,
@@ -50,11 +86,32 @@ const COMPLETION_XP_BY_REASON: Partial<Record<PointsEventReason, number>> = {
   SPEAKING_PRACTICE: SPEAKING_PRACTICE_COMPLETE_XP,
 };
 
+export function minutesToMs(minutes: number): number {
+  return Math.round(minutes * 60_000);
+}
+
+export function grammarExerciseCompleteXp(
+  exerciseType: string | undefined,
+): number {
+  if (
+    exerciseType !== undefined &&
+    Object.hasOwn(GRAMMAR_EXERCISE_XP_BY_TYPE, exerciseType)
+  ) {
+    return GRAMMAR_EXERCISE_XP_BY_TYPE[
+      exerciseType as keyof typeof GRAMMAR_EXERCISE_XP_BY_TYPE
+    ];
+  }
+  return EXERCISE_SET_COMPLETE_XP;
+}
+
 export function resolvePointsAmount(
   reason: PointsEventReason,
   _correctCount?: number,
-  _exerciseType?: string,
+  exerciseType?: string,
 ): number {
+  if (reason === "GRAMMAR_EXERCISE") {
+    return grammarExerciseCompleteXp(exerciseType);
+  }
   if (reason === "VOCABULARY_LEARN") {
     return VOCABULARY_LEARN_XP;
   }
@@ -66,6 +123,9 @@ export function resolvePointsAmount(
   }
   if (reason === "GRAMMAR_LEVEL_EXAM") {
     return GRAMMAR_LEVEL_EXAM_XP;
+  }
+  if (reason === "SECTION_STUDY_COMPLETE") {
+    return SECTION_COMPLETE_XP;
   }
   const completionXp = COMPLETION_XP_BY_REASON[reason];
   if (completionXp !== undefined) {

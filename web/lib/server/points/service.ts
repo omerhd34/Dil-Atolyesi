@@ -57,7 +57,7 @@ async function persistPointsEvent(
       await grantStreakJetons(userId, streak.currentStreak);
     }
     if (xpAmount > 0) {
-      const meta = gamificationMetaForReason(reason);
+      const meta = gamificationMetaForReason(reason, sourceKey);
       await awardXp(userId, {
         contentKey: sourceKey,
         baseXp: xpAmount,
