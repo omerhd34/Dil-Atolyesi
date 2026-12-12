@@ -30,6 +30,7 @@ import {
   speakSequenceItemsFromDialogue,
   speakText,
   SPEECH_PLAYBACK_CHANGED_EVENT,
+  type SpeakDialogueLine,
   type SpeechPlaybackSnapshot,
 } from "@/lib/speakText";
 import { speakIconButtonClasses } from "@/lib/speakIconButton";
@@ -37,20 +38,28 @@ import { cn } from "@/lib/utils";
 
 type LessonSpeakButtonProps = {
   text: string;
+  lines?: readonly SpeakDialogueLine[];
   lang?: string;
   className?: string;
   size?: "icon-xs" | "icon-sm";
   ariaLabel?: string;
   transport?: boolean;
+  autoPlay?: boolean;
+  maxPlays?: number;
+  onPlaysUsedChange?: (used: number) => void;
 };
 
 export function LessonSpeakButton({
   text,
+  lines,
   lang = "en-US",
   className,
   size = "icon-xs",
   ariaLabel,
   transport = false,
+  autoPlay = false,
+  maxPlays,
+  onPlaysUsedChange,
 }: LessonSpeakButtonProps) {
   const t = useTranslations("Topic");
   const [speaking, setSpeaking] = useState(false);
@@ -64,21 +73,35 @@ export function LessonSpeakButton({
     speaking: false,
   }));
   const aliveRef = useRef(true);
+  const playsRef = useRef(0);
+  const [playsUsed, setPlaysUsed] = useState(0);
+  const onPlaysUsedChangeRef = useRef(onPlaysUsedChange);
+  onPlaysUsedChangeRef.current = onPlaysUsedChange;
 
   const resumeKeyForSpeech = useCallback((): string => {
+    if (lines && lines.length > 0) {
+      return lines.map((line) => line.text).join("\n");
+    }
     if (isTurkishLessonSpeech(lang)) {
       return lessonSpeakResumeKey(text);
     }
     return lessonTextToSpeech(text);
-  }, [text, lang]);
+  }, [lines, text, lang]);
 
   const buildDialogueLines = useCallback(() => {
+    if (lines && lines.length > 0) {
+      return lines.map((line) => ({
+        text: line.text,
+        gender: line.gender,
+        lang,
+      }));
+    }
     if (isTurkishLessonSpeech(lang)) {
       return lessonTextToSpeakLines(text);
     }
     const spoken = lessonTextToSpeech(text);
     return spoken ? [{ text: spoken, lang }] : [];
-  }, [text, lang]);
+  }, [lines, text, lang]);
 
   const buildSequenceItems = useCallback(() => {
     const lines = buildDialogueLines();
@@ -135,10 +158,31 @@ export function LessonSpeakButton({
     }
   };
 
+  function consumeFreshPlay(fromBeginning: boolean): boolean {
+    if (maxPlays === undefined) {
+      return true;
+    }
+    const resuming = !fromBeginning && canResumeSpeech(resumeKeyForSpeech());
+    if (resuming) {
+      return true;
+    }
+    if (playsRef.current >= maxPlays) {
+      return false;
+    }
+    playsRef.current += 1;
+    setPlaysUsed(playsRef.current);
+    onPlaysUsedChangeRef.current?.(playsRef.current);
+    return true;
+  }
+
   function startSpeech(fromBeginning = false) {
+    if (!consumeFreshPlay(fromBeginning)) {
+      setSpeaking(false);
+      return;
+    }
     const resumeKey = resumeKeyForSpeech();
-    const lines = buildDialogueLines();
-    if (lines.length === 0) {
+    const dialogueLines = buildDialogueLines();
+    if (dialogueLines.length === 0) {
       setSpeaking(false);
       return;
     }
@@ -149,10 +193,13 @@ export function LessonSpeakButton({
 
     setSpeaking(true);
 
-    if (isTurkishLessonSpeech(lang)) {
+    if (
+      (lines !== undefined && lines.length > 0) ||
+      isTurkishLessonSpeech(lang)
+    ) {
       speakDialogue(
-        lines,
-        "tr-TR",
+        dialogueLines,
+        isTurkishLessonSpeech(lang) ? "tr-TR" : lang,
         undefined,
         speakCallbacksRef.current,
         playbackOpts,
@@ -167,6 +214,24 @@ export function LessonSpeakButton({
     }
     speakText(spoken, lang, undefined, speakCallbacksRef.current, playbackOpts);
   }
+
+  const startSpeechRef = useRef(startSpeech);
+  startSpeechRef.current = startSpeech;
+
+  useEffect(() => {
+    playsRef.current = 0;
+    setPlaysUsed(0);
+    if (!autoPlay) {
+      return;
+    }
+    const id = window.setTimeout(() => {
+      if (!aliveRef.current) {
+        return;
+      }
+      startSpeechRef.current(true);
+    }, 0);
+    return () => window.clearTimeout(id);
+  }, [autoPlay, text, lines]);
 
   function handlePause() {
     if (!speaking) {
@@ -223,6 +288,8 @@ export function LessonSpeakButton({
 
   const resumeKey = resumeKeyForSpeech();
   const canResume = canResumeSpeech(resumeKey) || playback.paused;
+  const playsLocked =
+    maxPlays !== undefined && playsUsed >= maxPlays && !speaking && !canResume;
   const playLabel = ariaLabel ?? t("speakItem", { text });
   const transportPlayLabel = canResume
     ? t("listenResume")
@@ -237,6 +304,7 @@ export function LessonSpeakButton({
         data-btn-motion="off"
         className={speakIconButtonClasses(className)}
         aria-pressed={speaking}
+        disabled={playsLocked}
         aria-label={
           speaking ? t("listenStop") : canResume ? t("listenResume") : playLabel
         }
@@ -289,6 +357,7 @@ export function LessonSpeakButton({
           size={transportIconSize}
           data-btn-motion="off"
           aria-label={transportPlayLabel}
+          disabled={playsLocked}
           onClick={handlePlay}
         >
           <Play aria-hidden />
