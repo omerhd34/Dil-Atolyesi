@@ -3,7 +3,13 @@
 
 import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeft, Award, CheckCircle2, Play, RotateCcw } from "lucide-react";
+import {
+  ArrowLeft,
+  CheckCircle2,
+  Play,
+  RotateCcw,
+  Sparkles,
+} from "lucide-react";
 import { PointsOnceEarnedHint } from "@/components/features/points/PointsOnceEarnedHint";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/Button";
@@ -30,6 +36,10 @@ import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
 import { clearCrosswordDraft } from "@/lib/exerciseDraftStorage";
 import { totalCrosswordClueCount } from "@/lib/exerciseTypeProgress";
 import { examPassCopy } from "@/lib/examPassThreshold";
+import {
+  GRAMMAR_LEVEL_EXAM_XP,
+  GRAMMAR_TOPIC_EXAM_COMPLETE_XP,
+} from "@/lib/points/xpAmounts";
 import { didPassTopicExamScore } from "@/lib/topicExam";
 import {
   emptyTopicExamDraft,
@@ -691,7 +701,7 @@ export function TopicExamView({
               <p>{<BoldMessageText text={t("topicExamPassedBody")} />}</p>
               {examPointsEarned != null && examPointsEarned > 0 ? (
                 <p className="inline-flex items-center gap-2 text-sm font-medium text-amber-800 dark:text-amber-200">
-                  <Award className="size-4 shrink-0" aria-hidden />
+                  <Sparkles className="size-4 shrink-0" aria-hidden />
                   {
                     <BoldMessageText
                       text={t("finishedPointsEarned", {
@@ -790,71 +800,81 @@ export function TopicExamView({
             : orderedMultipleChoice.length;
 
   if (!showPicker && !quizStarted) {
+    const examXp = isLevelExamTopicId(topicId)
+      ? GRAMMAR_LEVEL_EXAM_XP
+      : GRAMMAR_TOPIC_EXAM_COMPLETE_XP;
+
     return (
-      <div className="workshop-card mx-auto max-w-lg space-y-4 text-center">
-        <span className="mx-auto inline-flex size-12 items-center justify-center rounded-full bg-sky-500/15 text-sky-700 dark:bg-sky-400/15 dark:text-sky-300">
-          <Play className="size-5" aria-hidden />
-        </span>
-        <h2 className="section-title">
-          {<BoldMessageText text={t("quizStartTitle")} />}
-        </h2>
-        <p className="page-subtitle mt-0">
-          <LessonBoldText
-            text={quizIntro ?? t("quizSingleIntro", examPassCopy)}
-          />
-        </p>
-        <p className="text-sm font-medium text-muted-foreground">
+      <div className="workshop-card relative mx-auto max-w-lg text-center">
+        <p className="absolute top-5 right-5 text-sm font-medium text-muted-foreground sm:top-6 sm:right-6">
           {
             <BoldMessageText
               text={t("questionCount", { count: quizQuestionTotal })}
             />
           }
         </p>
-        {allPassed && !sessionInProgress ? (
-          <p className="text-sm text-emerald-700 dark:text-emerald-300">
-            {<BoldMessageText text={t("typeCompletedDesc")} />}
+        <span className="absolute right-5 bottom-5 inline-flex items-center gap-1 text-xs font-semibold text-sky-700 tabular-nums sm:right-6 sm:bottom-6 dark:text-sky-300">
+          <Sparkles className="size-3.5" aria-hidden />
+          {<BoldMessageText text={t("typeXpReward", { count: examXp })} />}
+        </span>
+        <div className="space-y-4 px-10 pt-1 pb-6 sm:px-14">
+          <span className="mx-auto inline-flex size-12 items-center justify-center rounded-full bg-sky-500/15 text-sky-700 dark:bg-sky-400/15 dark:text-sky-300">
+            <Play className="size-5" aria-hidden />
+          </span>
+          <h2 className="section-title">
+            {<BoldMessageText text={t("quizStartTitle")} />}
+          </h2>
+          <p className="page-subtitle mt-0">
+            <LessonBoldText
+              text={quizIntro ?? t("quizSingleIntro", examPassCopy)}
+            />
           </p>
-        ) : null}
-        <div className="flex flex-wrap items-center justify-center gap-2">
-          <Button
-            type="button"
-            onClick={() => {
-              if (!sessionInProgress) {
-                if (activePart === "mixed") {
-                  freshMixedOrderRef.current = null;
-                } else if (activePart === "listening") {
-                  freshListeningOrderRef.current = null;
-                } else if (activePart === "error_correction") {
-                  freshErrorCorrectionOrderRef.current = null;
-                } else if (activePart === "multiple_choice") {
-                  freshMultipleChoiceOrderRef.current = null;
-                }
-                setQuizDraw((value) => value + 1);
-              }
-              setQuizStarted(true);
-            }}
-          >
-            <Play className="size-4" aria-hidden />
-            {sessionInProgress
-              ? t("quizResume")
-              : allPassed
-                ? t("retry")
-                : t("quizStart")}
-          </Button>
-          {sessionInProgress ? (
+          {allPassed && !sessionInProgress ? (
+            <p className="text-sm text-emerald-700 dark:text-emerald-300">
+              {<BoldMessageText text={t("typeCompletedDesc")} />}
+            </p>
+          ) : null}
+          <div className="flex flex-wrap items-center justify-center gap-2">
             <Button
               type="button"
-              variant="outline"
               onClick={() => {
-                clearPartPass(activePart);
-                setPartOutcome(null);
+                if (!sessionInProgress) {
+                  if (activePart === "mixed") {
+                    freshMixedOrderRef.current = null;
+                  } else if (activePart === "listening") {
+                    freshListeningOrderRef.current = null;
+                  } else if (activePart === "error_correction") {
+                    freshErrorCorrectionOrderRef.current = null;
+                  } else if (activePart === "multiple_choice") {
+                    freshMultipleChoiceOrderRef.current = null;
+                  }
+                  setQuizDraw((value) => value + 1);
+                }
                 setQuizStarted(true);
               }}
             >
-              <RotateCcw className="size-4" aria-hidden />
-              {<BoldMessageText text={t("restart")} />}
+              <Play className="size-4" aria-hidden />
+              {sessionInProgress
+                ? t("quizResume")
+                : allPassed
+                  ? t("retry")
+                  : t("quizStart")}
             </Button>
-          ) : null}
+            {sessionInProgress ? (
+              <Button
+                type="button"
+                variant="outline"
+                onClick={() => {
+                  clearPartPass(activePart);
+                  setPartOutcome(null);
+                  setQuizStarted(true);
+                }}
+              >
+                <RotateCcw className="size-4" aria-hidden />
+                {<BoldMessageText text={t("restart")} />}
+              </Button>
+            ) : null}
+          </div>
         </div>
       </div>
     );
@@ -911,7 +931,7 @@ export function TopicExamView({
             examPointsEarned != null &&
             examPointsEarned > 0 ? (
               <p className="inline-flex items-center gap-2 text-sm font-medium text-amber-800 dark:text-amber-200">
-                <Award className="size-4 shrink-0" aria-hidden />
+                <Sparkles className="size-4 shrink-0" aria-hidden />
                 {
                   <BoldMessageText
                     text={t("finishedPointsEarned", {

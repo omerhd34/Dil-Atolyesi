@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/Button";
 
 import { useTranslations } from "next-intl";
 import {
+  Sparkles,
   CheckCircle2,
   CircleHelp,
   Grid3x3,
@@ -27,6 +28,7 @@ type ExerciseTypePickerProps = {
   title?: string;
   subtitle?: string;
   typeDescOverrides?: Partial<Record<ExerciseType, string>>;
+  xpByType?: Partial<Record<ExerciseType, number>>;
 };
 
 const TYPE_ITEMS: {
@@ -102,6 +104,7 @@ export function ExerciseTypePicker({
   title,
   subtitle,
   typeDescOverrides,
+  xpByType,
 }: ExerciseTypePickerProps) {
   const t = useTranslations("Topic");
   const visibleItems = TYPE_ITEMS.filter((item) => counts[item.type] > 0);
@@ -137,6 +140,7 @@ export function ExerciseTypePicker({
             ),
           );
           const done = percent >= completeAt;
+          const xp = xpByType?.[type];
 
           return (
             <li key={type}>
@@ -193,9 +197,28 @@ export function ExerciseTypePicker({
                       ? t("typeCompletedDesc")
                       : (typeDescOverrides?.[type] ?? t(descKey))}
                   </span>
-                  <span className="block text-xs text-brand-500 dark:text-brand-500">
+                </span>
+                <span className="mt-auto flex w-full items-center justify-between gap-3 pt-1">
+                  <span className="text-xs text-brand-500 dark:text-brand-500">
                     {countLabel}
                   </span>
+                  {xp !== undefined ? (
+                    <span
+                      className={cn(
+                        "inline-flex shrink-0 items-center gap-1 text-xs font-semibold tabular-nums",
+                        done
+                          ? "text-emerald-700 dark:text-emerald-300"
+                          : "text-sky-700 dark:text-sky-300",
+                      )}
+                    >
+                      <Sparkles className="size-3.5" aria-hidden />
+                      {
+                        <BoldMessageText
+                          text={t("typeXpReward", { count: xp })}
+                        />
+                      }
+                    </span>
+                  ) : null}
                 </span>
               </Button>
             </li>

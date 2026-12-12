@@ -14,6 +14,7 @@ import {
   resolveTopicListeningQuiz,
 } from "@/lib/topicExam";
 import type { TopicQuizPart } from "@/lib/topicExamDraftStorage";
+import { setGrammarTopicProgressReader } from "@/lib/points/sectionStudyAward";
 import {
   getLessonViewRequiredMs,
   getTopicProgressRecord,
@@ -184,3 +185,5 @@ export function computeDisplayedTopicProgress(topicId: string): number {
   const total = lessonPoints + exercisePoints + quizPoints;
   return Math.min(100, Math.max(0, Math.round(total)));
 }
+
+setGrammarTopicProgressReader(computeDisplayedTopicProgress);

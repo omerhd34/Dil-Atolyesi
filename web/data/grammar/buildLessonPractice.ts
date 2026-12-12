@@ -233,7 +233,7 @@ function collectBank(content: TopicContent): LessonBank {
   walkLesson(content.lesson, (part) => {
     for (const paragraph of part.paragraphs ?? []) {
       for (const token of englishTokens(paragraph)) {
-        addWord(token, `${content.title} konusunda geçen kelime`, false);
+        addWord(token, `${content.title} bölümünde geçen kelime`, false);
       }
     }
   });

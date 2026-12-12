@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
-import { Award, CheckCircle2, ChevronRight, Eye, X } from "lucide-react";
+import { CheckCircle2, ChevronRight, Eye, Sparkles, X } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import {
   Dialog,
@@ -113,7 +113,7 @@ export function ExerciseResultDialog({
           </DialogDescription>
           {isCorrect && xpEarnedAmount != null && xpEarnedAmount > 0 ? (
             <p className="inline-flex items-center justify-center gap-1.5 text-sm font-semibold text-amber-700 dark:text-amber-300">
-              <Award className="size-4 shrink-0" aria-hidden />
+              <Sparkles className="size-4 shrink-0" aria-hidden />
               {
                 <BoldMessageText
                   text={t("correctDialogXpEarned", { count: xpEarnedAmount })}

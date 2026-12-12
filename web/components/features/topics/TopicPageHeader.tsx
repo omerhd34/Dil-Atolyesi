@@ -18,6 +18,7 @@ import { TopicProgressBadge } from "@/components/features/topics/TopicProgressBa
 import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
 import { EnglishUiHint } from "@/components/ui/EnglishUiHint";
 import { cn } from "@/lib/utils";
+import { skillLevelPath } from "@/lib/cefrPaths";
 import { workshopStickyToolbarRowClassName } from "@/lib/workshopPageLayout";
 import {
   getAdjacentGrammarTopics,
@@ -91,7 +92,11 @@ export function TopicPageHeader({
     <header className="space-y-4">
       <div className={cn(workshopStickyToolbarRowClassName)}>
         <div className="flex min-w-0 flex-wrap items-center gap-2">
-          <ButtonLink href="/grammar" variant="outline" size="sm">
+          <ButtonLink
+            href={skillLevelPath("/grammar", level)}
+            variant="outline"
+            size="sm"
+          >
             <ArrowLeft className="size-4" aria-hidden />
             {<BoldMessageText text={t("backToTopics")} />}
           </ButtonLink>

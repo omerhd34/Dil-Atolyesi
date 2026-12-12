@@ -3,9 +3,15 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Award, Clock } from "lucide-react";
+import { Clock, Sparkles } from "lucide-react";
 import { PointsOnceEarnedHint } from "@/components/features/points/PointsOnceEarnedHint";
-import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
+import { XpRewardAside } from "@/components/features/points/XpRewardAside";
+import {
+  Alert,
+  AlertAction,
+  AlertDescription,
+  AlertTitle,
+} from "@/components/ui/alert";
 import {
   TOPIC_PROGRESS_CHANGED_EVENT,
   addTopicLessonViewMs,
@@ -16,6 +22,7 @@ import {
   isLessonWaitWaivedByExam,
   markTopicLessonViewed,
 } from "@/lib/topicProgressStorage";
+import { GRAMMAR_LESSON_TIME_XP } from "@/lib/points/xpAmounts";
 import { useAuthStore } from "@/store/authStore";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
@@ -248,7 +255,7 @@ export function TopicLessonProgressTracker({
           </p>
           {pointsEarned != null && pointsEarned > 0 ? (
             <p className="inline-flex items-center gap-2 text-sm font-medium text-amber-800 dark:text-amber-200">
-              <Award className="size-4 shrink-0" aria-hidden />
+              <Sparkles className="size-4 shrink-0" aria-hidden />
               {
                 <BoldMessageText
                   text={t("lessonTimerPointsEarned", { count: pointsEarned })}
@@ -264,7 +271,7 @@ export function TopicLessonProgressTracker({
   }
 
   return (
-    <Alert variant="warning">
+    <Alert variant="warning" className="pr-28">
       <Clock aria-hidden />
       <AlertTitle>
         {<BoldMessageText text={t("lessonTimerTitle")} />}
@@ -273,12 +280,20 @@ export function TopicLessonProgressTracker({
         {
           <BoldMessageText
             text={t("lessonTimerBody", {
-              time: formatRemaining(remainingMs),
               minutes: formatRequiredMinutes(requiredMs),
             })}
           />
         }
       </AlertDescription>
+      <AlertAction className="top-1/2 right-4 -translate-y-1/2">
+        <XpRewardAside
+          remainingTime={formatRemaining(remainingMs)}
+          remainingLabel={t("remainingTime", {
+            time: formatRemaining(remainingMs),
+          })}
+          xpLabel={t("typeXpReward", { count: GRAMMAR_LESSON_TIME_XP })}
+        />
+      </AlertAction>
     </Alert>
   );
 }

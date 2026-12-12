@@ -6,6 +6,7 @@ import { ButtonLink } from "@/components/ui/ButtonLink";
 import type { CombinedExercise } from "@/data/combinedExercises";
 import { getCefrLevelBadgeClass } from "@/lib/topicAccess";
 import { cn } from "@/lib/utils";
+import { skillLevelPath } from "@/lib/cefrPaths";
 import { workshopStickyToolbarRowClassName } from "@/lib/workshopPageLayout";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
@@ -21,7 +22,11 @@ export function CombinedExerciseHeader({
   return (
     <header className="space-y-4">
       <div className={workshopStickyToolbarRowClassName}>
-        <ButtonLink href="/grammar" variant="outline" size="sm">
+        <ButtonLink
+          href={skillLevelPath("/grammar", combined.level)}
+          variant="outline"
+          size="sm"
+        >
           <ArrowLeft className="size-4" aria-hidden />
           {<BoldMessageText text={t("backToTopics")} />}
         </ButtonLink>

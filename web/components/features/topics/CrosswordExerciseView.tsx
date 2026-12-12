@@ -1,7 +1,13 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Award, Check, ChevronRight, RotateCcw, Volume2 } from "lucide-react";
+import {
+  Check,
+  ChevronRight,
+  RotateCcw,
+  Sparkles,
+  Volume2,
+} from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
 import { Button } from "@/components/ui/Button";
@@ -472,7 +478,7 @@ export function CrosswordExerciseView({
         </h2>
         {pointsEarned != null && pointsEarned > 0 ? (
           <p className="inline-flex items-center justify-center gap-2 text-sm font-medium text-amber-700 dark:text-amber-300">
-            <Award className="size-4 shrink-0" aria-hidden />
+            <Sparkles className="size-4 shrink-0" aria-hidden />
             {
               <BoldMessageText
                 text={t("finishedPointsEarned", { count: pointsEarned })}

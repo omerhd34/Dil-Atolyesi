@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Award } from "lucide-react";
+import { Sparkles } from "lucide-react";
 import { ExerciseFinishedActions } from "@/components/features/exercises/ExerciseFinishedActions";
 import { ExercisePercentBadge } from "@/components/features/topics/ExercisePercentBadge";
 import { PointsOnceEarnedHint } from "@/components/features/points/PointsOnceEarnedHint";
@@ -46,7 +46,7 @@ export function ExerciseFinishedSection({
       </p>
       {pointsEarned != null && pointsEarned > 0 ? (
         <p className="inline-flex items-center justify-center gap-2 text-sm font-medium text-amber-700 dark:text-amber-300">
-          <Award className="size-4 shrink-0" aria-hidden />
+          <Sparkles className="size-4 shrink-0" aria-hidden />
           {
             <BoldMessageText
               text={t("finishedPointsEarned", { count: pointsEarned })}

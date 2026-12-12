@@ -8,6 +8,7 @@ import { clearTopicExamDrafts } from "@/lib/topicExamDraftStorage";
 import { clearTopicProgressStorage } from "@/lib/topicProgressStorage";
 import { clearVocabularyActivityStorage } from "@/lib/vocabularyActivityStorage";
 import { clearLastVocabularyQuizResult } from "@/lib/vocabularyQuizResultStorage";
+import { clearPlacementLevel } from "@/lib/placementStorage";
 import { clearWritingProgressStorage } from "@/lib/writingProgressStorage";
 import type { ProgressResetScope } from "@/validators/progress.schema";
 
@@ -51,6 +52,7 @@ export function clearClientProgressForScope(scope: ProgressResetScope): void {
       clearListeningProgressStorage();
       clearWritingProgressStorage();
       clearSpeakingProgressStorage();
+      clearPlacementLevel();
       break;
     default: {
       const _exhaustive: never = scope;

@@ -1,4 +1,5 @@
 import type { DashboardTopic } from "@/data/grammar/dashboardTopics";
+import { GRAMMAR_LESSON_TIME_MINUTES } from "@/lib/points/xpAmounts";
 import type { TopicContent as TopicContentType } from "@/data/grammar/types";
 
 export type TopicCatalogSeed = Pick<
@@ -114,7 +115,7 @@ export function buildPracticeExercises(
       id: `${topic.id}-tf-${subtopic.id}-1`,
       subtopicId: subtopic.id,
       type: "true_false",
-      prompt: `"${subtopic.title}" başlığı "${topic.title}" konusunun bir parçasıdır.`,
+      prompt: `"${subtopic.title}" başlığı "${topic.title}" bölümünün bir parçasıdır.`,
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation: `Bu alt başlık "${topic.title}" konusu altında işlenir.`,
@@ -439,8 +440,8 @@ export function createTopicContentFromSeed(
     titleEng: seed.titleEng,
     titleEx: seed.titleEx,
     intro: `**${seed.title.trim()}** (${seed.titleEng.trim()}) konusuna giriş;.`,
-    viewMinutes: 10,
-    quizIntro: `${seed.title} konusunu pekiştiren quiz. Başarılar.`,
+    viewMinutes: GRAMMAR_LESSON_TIME_MINUTES,
+    quizIntro: `${seed.title} bölümünü pekiştiren quiz. Başarılar.`,
     lesson: {
       parts: [
         {

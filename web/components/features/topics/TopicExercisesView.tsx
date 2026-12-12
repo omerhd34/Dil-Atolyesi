@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeft, CheckCircle2, RotateCcw } from "lucide-react";
+import { ArrowLeft, CheckCircle2, RotateCcw, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
@@ -28,6 +28,7 @@ import type {
   TopicQuizExercise,
 } from "@/data/grammar/types";
 import { examPassCopy } from "@/lib/examPassThreshold";
+import { GRAMMAR_EXERCISE_XP_BY_TYPE } from "@/lib/points/xpAmounts";
 import { didPassExamScore, markLevelExamPassed } from "@/lib/levelExamStorage";
 import {
   LEVEL_EXAM_PROGRESS_EVENT,
@@ -1017,6 +1018,7 @@ export function TopicExercisesView({
           </p>
           {levelExamPointsEarned != null && levelExamPointsEarned > 0 ? (
             <p className="inline-flex items-center justify-center gap-2 text-sm font-medium text-amber-800 dark:text-amber-200">
+              <Sparkles className="size-4 shrink-0" aria-hidden />
               {
                 <BoldMessageText
                   text={t("finishedPointsEarned", {
@@ -1200,6 +1202,7 @@ export function TopicExercisesView({
           progressPercents={typeProgress}
           onSelect={beginExerciseSession}
           typeDescOverrides={typeDescOverrides}
+          xpByType={topicId ? GRAMMAR_EXERCISE_XP_BY_TYPE : undefined}
         />
       );
     }
@@ -1303,6 +1306,7 @@ export function TopicExercisesView({
         progressPercents={typeProgress}
         onSelect={beginExerciseSession}
         typeDescOverrides={typeDescOverrides}
+        xpByType={topicId ? GRAMMAR_EXERCISE_XP_BY_TYPE : undefined}
       />
     );
   }

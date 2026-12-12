@@ -5,6 +5,16 @@ import type { ExerciseCompleteOutcome } from "@/lib/exerciseCompleteOutcome";
 import { didPassExamScore } from "@/lib/examPassThreshold";
 import type { ExerciseSessionResult } from "@/hooks/useExerciseCompletionPoints";
 import { awardPointsActivityAsync } from "@/lib/points/award";
+import {
+  GRAMMAR_LESSON_TIME_MINUTES,
+  minutesToMs,
+  resolveStudyMinutes,
+} from "@/lib/points/xpAmounts";
+import {
+  grammarTopicPercent,
+  noteGrammarTopicCompletion,
+} from "@/lib/points/sectionStudyAward";
+import "@/lib/topicCardProgress";
 import { withMetricCorrectCount } from "@/lib/points/completionSourceKey";
 import {
   clientStorageEvent,
@@ -16,17 +26,12 @@ export const TOPIC_PROGRESS_CHANGED_EVENT = clientStorageEvent(
   "topic-progress-changed",
 );
 
-const DEFAULT_LESSON_VIEW_MINUTES = 3;
-
 export function getLessonViewRequiredMs(topicId: string): number {
-  const minutes = getTopicContent(topicId)?.viewMinutes;
-  if (minutes === undefined) {
-    return DEFAULT_LESSON_VIEW_MINUTES * 60 * 1000;
-  }
-  if (!Number.isFinite(minutes) || minutes < 0) {
-    return DEFAULT_LESSON_VIEW_MINUTES * 60 * 1000;
-  }
-  return Math.round(minutes * 60 * 1000);
+  const minutes = resolveStudyMinutes(
+    getTopicContent(topicId)?.viewMinutes,
+    GRAMMAR_LESSON_TIME_MINUTES,
+  );
+  return minutesToMs(minutes);
 }
 
 export type TopicProgressRecord = {
@@ -136,6 +141,7 @@ export function addTopicLessonViewMs(
     return { complete: true, newlyCompleted: false };
   }
 
+  const wasTopicPercent = grammarTopicPercent(topicId);
   const nextMs = Math.min(requiredMs, (current.lessonViewMs ?? 0) + deltaMs);
   const lessonViewed = requiredMs <= 0 || nextMs >= requiredMs;
   const newlyCompleted = !wasEarned && lessonViewed;
@@ -149,6 +155,10 @@ export function addTopicLessonViewMs(
     },
   });
 
+  if (newlyCompleted) {
+    noteGrammarTopicCompletion(topicId, wasTopicPercent);
+  }
+
   return { complete: lessonViewed, newlyCompleted };
 }
 
@@ -159,6 +169,7 @@ export function markTopicLessonViewed(topicId: string): boolean {
   if (isLessonProgressEarned(current, requiredMs)) {
     return false;
   }
+  const wasTopicPercent = grammarTopicPercent(topicId);
   writeAll({
     ...all,
     [topicId]: {
@@ -167,6 +178,7 @@ export function markTopicLessonViewed(topicId: string): boolean {
       lessonViewMs: requiredMs,
     },
   });
+  noteGrammarTopicCompletion(topicId, wasTopicPercent);
   return true;
 }
 
@@ -209,6 +221,7 @@ export async function completeTopicExerciseTypeForPoints(
   if (completed.has(type)) {
     return { pointsAlreadyCounted: true };
   }
+  const wasTopicPercent = grammarTopicPercent(topicId);
   completed.add(type);
   writeAll({
     ...all,
@@ -229,6 +242,7 @@ export async function completeTopicExerciseTypeForPoints(
     type,
     { showXpOverlay: true },
   );
+  noteGrammarTopicCompletion(topicId, wasTopicPercent);
   if (result?.awarded && result.amount > 0) {
     return { pointsEarned: result.amount };
   }
@@ -279,6 +293,7 @@ export async function markTopicExamPassed(
   const all = readAll();
   const current = all[topicId] ?? {};
   const alreadyPassed = current.examPassed === true;
+  const wasTopicPercent = grammarTopicPercent(topicId);
   if (!alreadyPassed) {
     writeAll({
       ...all,
@@ -290,6 +305,10 @@ export async function markTopicExamPassed(
   }
 
   const correct = examResult?.correct ?? 0;
+
+  if (!isLevelExamTopicId(topicId)) {
+    noteGrammarTopicCompletion(topicId, wasTopicPercent);
+  }
 
   if (isLevelExamTopicId(topicId)) {
     const result = await awardPointsActivityAsync(
