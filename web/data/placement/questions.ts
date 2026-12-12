@@ -16,6 +16,7 @@ type PlacementQuestionBase = {
   prompt: string;
   passage?: string;
   listenText?: string;
+  listenLines?: readonly { text: string; gender: "female" | "male" }[];
 };
 
 export type PlacementMultipleChoiceQuestion = PlacementQuestionBase & {

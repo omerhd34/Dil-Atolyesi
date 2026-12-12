@@ -2,6 +2,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { PlacementListeningRate } from "@/components/features/placement/PlacementListeningRate";
 import { LessonSpeakButton } from "@/components/features/topics/LessonSpeakButton";
 import { useTranslations } from "next-intl";
 import { ArrowRight, ClipboardCheck, Clock, ListChecks } from "lucide-react";
@@ -20,6 +21,7 @@ import {
 import { usePlacementLevel } from "@/hooks/usePlacementLevel";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { skillLevelPath } from "@/lib/cefrPaths";
+import { progressSkillMetaByKey } from "@/lib/progressSkillMeta";
 import { resolvePlacementLevel } from "@/lib/placement/resolvePlacementLevel";
 import { pauseSpeaking } from "@/lib/speakText";
 import { writePlacementLevel } from "@/lib/placementStorage";
@@ -30,6 +32,8 @@ type Phase = "intro" | "quiz" | "result";
 
 const OPTION_MARKS = ["A", "B", "C", "D", "E"] as const;
 const UNKNOWN_CHOICE_INDEX = 4;
+const ADVANCE_AFTER_ANSWER_MS = 1000;
+const LISTENING_PLAY_LIMIT = 3;
 
 function revealedChoiceClass(isAnswer: boolean, isPicked: boolean): string {
   if (isAnswer) {
@@ -175,6 +179,19 @@ export function PlacementTestSection() {
     setRevealed(false);
   }
 
+  const continueRef = useRef(continueQuiz);
+  continueRef.current = continueQuiz;
+
+  useEffect(() => {
+    if (phase !== "quiz" || !revealed) {
+      return;
+    }
+    const id = window.setTimeout(() => {
+      continueRef.current();
+    }, ADVANCE_AFTER_ANSWER_MS);
+    return () => window.clearTimeout(id);
+  }, [phase, revealed, index]);
+
   return (
     <section aria-labelledby="placement-heading" className="space-y-4">
       <SectionPageHeading
@@ -272,12 +289,7 @@ export function PlacementTestSection() {
       ) : null}
 
       {phase === "quiz" && question ? (
-        <Card
-          className={cn(
-            "mx-auto w-full",
-            question.passage ? "max-w-5xl" : "max-w-2xl",
-          )}
-        >
+        <Card className="mx-auto w-full max-w-3xl">
           <CardContent className="flex flex-col gap-5">
             <div className="flex flex-col gap-2">
               <div className="flex items-center justify-between gap-3">
@@ -315,18 +327,15 @@ export function PlacementTestSection() {
                   style={{ width: `${((index + 1) / total) * 100}%` }}
                 />
               </div>
+              <QuestionBody
+                question={question}
+                draft={draft}
+                revealed={revealed}
+                onChoice={revealChoice}
+                onFillChange={(value) => setDraft({ kind: "text", value })}
+                onCheckFill={checkFill}
+              />
             </div>
-
-            <QuestionBody
-              question={question}
-              draft={draft}
-              revealed={revealed}
-              onChoice={revealChoice}
-              onFillChange={(value) => setDraft({ kind: "text", value })}
-              onCheckFill={checkFill}
-              onContinue={continueQuiz}
-              isLast={index >= total - 1}
-            />
           </CardContent>
         </Card>
       ) : null}
@@ -382,8 +391,6 @@ function QuestionBody({
   onChoice,
   onFillChange,
   onCheckFill,
-  onContinue,
-  isLast,
 }: {
   question: PlacementQuestion;
   draft: PlacementAnswer | null;
@@ -391,10 +398,12 @@ function QuestionBody({
   onChoice: (answer: PlacementAnswer) => void;
   onFillChange: (value: string) => void;
   onCheckFill: () => void;
-  onContinue: () => void;
-  isLast: boolean;
 }) {
   const t = useTranslations("Placement");
+  const [listensUsed, setListensUsed] = useState(0);
+  useEffect(() => {
+    setListensUsed(0);
+  }, [question.id]);
   const skillLabel =
     question.skill === "grammar"
       ? t("skillGrammar")
@@ -404,200 +413,216 @@ function QuestionBody({
           ? t("skillReading")
           : t("skillListening");
   const lead =
-    question.type === "multiple_choice"
-      ? t("promptChoice")
-      : question.type === "true_false"
-        ? t("promptTrueFalse")
-        : t("promptFill");
+    question.type === "true_false"
+      ? t("promptTrueFalse")
+      : question.type === "fill_blank"
+        ? t("promptFill")
+        : null;
 
   return (
-    <div className="flex flex-col gap-5">
-      <div className="flex flex-wrap items-center gap-2">
-        <span className="rounded-xl bg-brand-500/10 px-2.5 py-1 text-xs font-semibold text-brand-800 dark:bg-white/10 dark:text-brand-100">
-          <BoldMessageText text={skillLabel} />
-        </span>
-      </div>
-
-      <div
-        className={cn(
-          "grid gap-4",
-          question.passage && "lg:grid-cols-2 lg:items-start",
-        )}
-      >
-        {question.passage ? (
-          <p className="rounded-2xl bg-brand-500/6 p-4 text-sm leading-relaxed whitespace-pre-wrap text-brand-800 dark:bg-white/5 dark:text-brand-100">
-            {question.passage}
+    <div className="flex flex-col gap-4">
+      {question.passage ? (
+        <p className="rounded-2xl bg-brand-500/6 p-4 text-sm leading-relaxed whitespace-pre-wrap text-brand-800 dark:bg-white/5 dark:text-brand-100">
+          {question.passage}
+        </p>
+      ) : null}
+      {question.listenText || question.listenLines?.length ? (
+        <div className="flex items-center gap-3 rounded-2xl bg-brand-500/6 p-4 dark:bg-white/5">
+          <LessonSpeakButton
+            text={
+              question.listenText ||
+              question.listenLines?.map((line) => line.text).join(" ") ||
+              ""
+            }
+            lines={question.listenLines}
+            size="icon-sm"
+            ariaLabel={t("playListening")}
+            maxPlays={LISTENING_PLAY_LIMIT}
+            onPlaysUsedChange={setListensUsed}
+          />
+          <p className="min-w-0 flex-1 text-sm leading-relaxed text-brand-800 dark:text-brand-100">
+            <BoldMessageText text={t("listeningHint")} />
           </p>
-        ) : null}
-        {question.listenText ? (
-          <div className="flex items-center gap-3 rounded-2xl bg-brand-500/6 p-4 dark:bg-white/5">
-            <LessonSpeakButton
-              text={question.listenText}
-              size="icon-sm"
-              ariaLabel={t("playListening")}
+          <PlacementListeningRate />
+          <p className="shrink-0 text-sm font-medium text-brand-700 dark:text-brand-200">
+            <BoldMessageText
+              text={
+                listensUsed >= LISTENING_PLAY_LIMIT
+                  ? t("listeningPlaysDone")
+                  : t("listeningPlaysLeft", {
+                      count: LISTENING_PLAY_LIMIT - listensUsed,
+                    })
+              }
             />
-            <p className="text-sm leading-relaxed text-brand-800 dark:text-brand-100">
-              <BoldMessageText text={t("listeningHint")} />
-            </p>
-          </div>
-        ) : null}
-        <div className="space-y-4">
-          <div className="space-y-1">
-            <p className="text-sm text-brand-600 dark:text-brand-300">
-              <BoldMessageText text={lead} />
-            </p>
-            <p className="font-display text-xl font-semibold tracking-tight text-brand-950 dark:text-brand-50">
+          </p>
+        </div>
+      ) : null}
+      <div className="space-y-4">
+        <div className="flex items-start justify-between gap-3">
+          <div
+            className={cn(
+              "min-w-0 space-y-1",
+              !question.passage &&
+                !question.listenText &&
+                !question.listenLines?.length &&
+                "pt-3",
+            )}
+          >
+            {lead ? (
+              <p className="text-sm text-brand-600 dark:text-brand-300">
+                <BoldMessageText text={lead} />
+              </p>
+            ) : null}
+            <p className="font-display text-xl font-semibold tracking-tight whitespace-pre-line text-brand-950 dark:text-brand-50">
               {question.prompt}
             </p>
           </div>
+          <span
+            className={cn(
+              "shrink-0 rounded-xl px-2.5 py-1 text-xs font-semibold",
+              progressSkillMetaByKey(question.skill)?.tileClass,
+            )}
+          >
+            <BoldMessageText text={skillLabel} />
+          </span>
+        </div>
 
-          {question.type === "multiple_choice" ? (
-            <div className="grid gap-2">
-              {question.options.map((option, optionIndex) => {
-                const isAnswer = optionIndex === question.answerIndex;
-                const isPicked =
-                  draft?.kind === "choice" && draft.index === optionIndex;
-                return (
-                  <Button
-                    key={option}
-                    type="button"
-                    variant={
-                      revealed && (isAnswer || isPicked) ? "ghost" : "outline"
-                    }
+        {question.type === "multiple_choice" ? (
+          <div className="grid gap-2">
+            {question.options.map((option, optionIndex) => {
+              const isAnswer = optionIndex === question.answerIndex;
+              const isPicked =
+                draft?.kind === "choice" && draft.index === optionIndex;
+              return (
+                <Button
+                  key={option}
+                  type="button"
+                  variant={
+                    revealed && (isAnswer || isPicked) ? "ghost" : "outline"
+                  }
+                  className={cn(
+                    "h-auto w-full justify-start gap-3 px-3 py-3 text-left whitespace-normal",
+                    revealed && "pointer-events-none",
+                    revealed && revealedChoiceClass(isAnswer, isPicked),
+                  )}
+                  aria-pressed={isPicked}
+                  onClick={() =>
+                    onChoice({ kind: "choice", index: optionIndex })
+                  }
+                >
+                  <span
                     className={cn(
-                      "h-auto w-full justify-start gap-3 px-3 py-3 text-left whitespace-normal",
-                      revealed && "pointer-events-none",
-                      revealed && revealedChoiceClass(isAnswer, isPicked),
+                      "flex size-7 shrink-0 items-center justify-center rounded-lg text-xs font-semibold",
+                      revealed
+                        ? revealedMarkClass(isAnswer, isPicked)
+                        : "bg-brand-500/10",
                     )}
-                    aria-pressed={isPicked}
-                    onClick={() =>
-                      onChoice({ kind: "choice", index: optionIndex })
-                    }
                   >
-                    <span
-                      className={cn(
-                        "flex size-7 shrink-0 items-center justify-center rounded-lg text-xs font-semibold",
-                        revealed
-                          ? revealedMarkClass(isAnswer, isPicked)
-                          : "bg-brand-500/10",
-                      )}
-                    >
-                      {OPTION_MARKS[optionIndex]}
-                    </span>
-                    <span>{option}</span>
-                  </Button>
-                );
-              })}
-              <Button
-                type="button"
-                variant={
-                  revealed &&
+                    {OPTION_MARKS[optionIndex]}
+                  </span>
+                  <span>{option}</span>
+                </Button>
+              );
+            })}
+            <Button
+              type="button"
+              variant={
+                revealed &&
+                draft?.kind === "choice" &&
+                draft.index === UNKNOWN_CHOICE_INDEX
+                  ? "ghost"
+                  : "outline"
+              }
+              className={cn(
+                "h-auto w-full justify-start gap-3 px-3 py-3 text-left whitespace-normal",
+                revealed && "pointer-events-none",
+                revealed &&
                   draft?.kind === "choice" &&
-                  draft.index === UNKNOWN_CHOICE_INDEX
-                    ? "ghost"
-                    : "outline"
-                }
+                  draft.index === UNKNOWN_CHOICE_INDEX &&
+                  revealedChoiceClass(false, true),
+              )}
+              aria-pressed={
+                draft?.kind === "choice" && draft.index === UNKNOWN_CHOICE_INDEX
+              }
+              onClick={() =>
+                onChoice({ kind: "choice", index: UNKNOWN_CHOICE_INDEX })
+              }
+            >
+              <span
                 className={cn(
-                  "h-auto w-full justify-start gap-3 px-3 py-3 text-left whitespace-normal",
-                  revealed && "pointer-events-none",
+                  "flex size-7 shrink-0 items-center justify-center rounded-lg text-xs font-semibold",
                   revealed &&
                     draft?.kind === "choice" &&
-                    draft.index === UNKNOWN_CHOICE_INDEX &&
-                    revealedChoiceClass(false, true),
+                    draft.index === UNKNOWN_CHOICE_INDEX
+                    ? revealedMarkClass(false, true)
+                    : "bg-brand-500/10",
                 )}
-                aria-pressed={
-                  draft?.kind === "choice" &&
-                  draft.index === UNKNOWN_CHOICE_INDEX
-                }
-                onClick={() =>
-                  onChoice({ kind: "choice", index: UNKNOWN_CHOICE_INDEX })
-                }
               >
-                <span
+                {OPTION_MARKS[UNKNOWN_CHOICE_INDEX]}
+              </span>
+              <span>
+                <BoldMessageText text={t("unknownChoice")} />
+              </span>
+            </Button>
+          </div>
+        ) : null}
+
+        {question.type === "true_false" ? (
+          <div className="grid gap-2 sm:grid-cols-2">
+            {[true, false].map((value) => {
+              const isAnswer = question.answer === value;
+              const isPicked =
+                draft?.kind === "boolean" && draft.value === value;
+              return (
+                <Button
+                  key={value ? "true" : "false"}
+                  type="button"
+                  variant={
+                    revealed && (isAnswer || isPicked) ? "ghost" : "outline"
+                  }
                   className={cn(
-                    "flex size-7 shrink-0 items-center justify-center rounded-lg text-xs font-semibold",
-                    revealed &&
-                      draft?.kind === "choice" &&
-                      draft.index === UNKNOWN_CHOICE_INDEX
-                      ? revealedMarkClass(false, true)
-                      : "bg-brand-500/10",
+                    "h-auto py-3",
+                    revealed && "pointer-events-none",
+                    revealed && revealedChoiceClass(isAnswer, isPicked),
                   )}
+                  aria-pressed={isPicked}
+                  onClick={() => onChoice({ kind: "boolean", value })}
                 >
-                  {OPTION_MARKS[UNKNOWN_CHOICE_INDEX]}
-                </span>
-                <span>
-                  <BoldMessageText text={t("unknownChoice")} />
-                </span>
-              </Button>
-            </div>
-          ) : null}
-
-          {question.type === "true_false" ? (
-            <div className="grid gap-2 sm:grid-cols-2">
-              {[true, false].map((value) => {
-                const isAnswer = question.answer === value;
-                const isPicked =
-                  draft?.kind === "boolean" && draft.value === value;
-                return (
-                  <Button
-                    key={value ? "true" : "false"}
-                    type="button"
-                    variant={
-                      revealed && (isAnswer || isPicked) ? "ghost" : "outline"
-                    }
-                    className={cn(
-                      "h-auto py-3",
-                      revealed && "pointer-events-none",
-                      revealed && revealedChoiceClass(isAnswer, isPicked),
-                    )}
-                    aria-pressed={isPicked}
-                    onClick={() => onChoice({ kind: "boolean", value })}
-                  >
-                    <BoldMessageText
-                      text={t(value ? "trueOption" : "falseOption")}
-                    />
-                  </Button>
-                );
-              })}
-            </div>
-          ) : null}
-
-          {question.type === "fill_blank" ? (
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
-              <div className="min-w-0 flex-1">
-                <Input
-                  label={t("fillLabel")}
-                  name="placement-fill"
-                  value={draft?.kind === "text" ? draft.value : ""}
-                  placeholder={t("fillPlaceholder")}
-                  disabled={revealed}
-                  autoComplete="off"
-                  onChange={(event) => onFillChange(event.target.value)}
-                  onKeyDown={(event) => {
-                    if (event.key === "Enter") {
-                      event.preventDefault();
-                      onCheckFill();
-                    }
-                  }}
-                />
-              </div>
-              {revealed ? null : (
-                <Button type="button" onClick={onCheckFill}>
-                  <BoldMessageText text={t("check")} />
+                  <BoldMessageText
+                    text={t(value ? "trueOption" : "falseOption")}
+                  />
                 </Button>
-              )}
-            </div>
-          ) : null}
+              );
+            })}
+          </div>
+        ) : null}
 
-          {revealed ? (
-            <div className="flex justify-end">
-              <Button type="button" onClick={onContinue}>
-                <BoldMessageText text={isLast ? t("seeResult") : t("next")} />
-                <ArrowRight className="size-4" aria-hidden />
-              </Button>
+        {question.type === "fill_blank" ? (
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
+            <div className="min-w-0 flex-1">
+              <Input
+                label={t("fillLabel")}
+                name="placement-fill"
+                value={draft?.kind === "text" ? draft.value : ""}
+                placeholder={t("fillPlaceholder")}
+                disabled={revealed}
+                autoComplete="off"
+                onChange={(event) => onFillChange(event.target.value)}
+                onKeyDown={(event) => {
+                  if (event.key === "Enter") {
+                    event.preventDefault();
+                    onCheckFill();
+                  }
+                }}
+              />
             </div>
-          ) : null}
-        </div>
+            {revealed ? null : (
+              <Button type="button" onClick={onCheckFill}>
+                <BoldMessageText text={t("check")} />
+              </Button>
+            )}
+          </div>
+        ) : null}
       </div>
     </div>
   );
