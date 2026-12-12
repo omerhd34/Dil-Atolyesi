@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useCallback, useEffect } from "react";
 import { useAuthStore } from "@/store/authStore";
 import { useVocabularyStore, type QueryEntry } from "@/store/vocabularyStore";
 
@@ -34,9 +34,14 @@ export function useVocabularyStatusQuery(args: { categoryId: string }) {
     void fetchStatus(categoryId);
   }, [categoryId, fetchStatus]);
 
+  const refetch = useCallback(
+    () => fetchStatus(categoryId, { force: true }),
+    [categoryId, fetchStatus],
+  );
+
   return {
     ...queryFlags(entry),
-    refetch: () => fetchStatus(categoryId, { force: true }),
+    refetch,
   };
 }
 
@@ -59,9 +64,14 @@ export function useVocabularyLearnQuotaQuery() {
 
   useAuthenticatedVocabularyFetch(fetchLearnQuota);
 
+  const refetch = useCallback(
+    () => fetchLearnQuota({ force: true }),
+    [fetchLearnQuota],
+  );
+
   return {
     ...queryFlags(entry),
-    refetch: () => fetchLearnQuota({ force: true }),
+    refetch,
   };
 }
 
@@ -71,9 +81,14 @@ export function useKnownVocabularyWordsQuery() {
 
   useAuthenticatedVocabularyFetch(fetchKnownWords);
 
+  const refetch = useCallback(
+    () => fetchKnownWords({ force: true }),
+    [fetchKnownWords],
+  );
+
   return {
     ...queryFlags(entry),
-    refetch: () => fetchKnownWords({ force: true }),
+    refetch,
   };
 }
 
@@ -85,9 +100,14 @@ export function useStudiedTodayVocabularyWordsQuery() {
 
   useAuthenticatedVocabularyFetch(fetchStudiedToday);
 
+  const refetch = useCallback(
+    () => fetchStudiedToday({ force: true }),
+    [fetchStudiedToday],
+  );
+
   return {
     ...queryFlags(entry),
-    refetch: () => fetchStudiedToday({ force: true }),
+    refetch,
   };
 }
 
@@ -97,8 +117,10 @@ export function useVocabularyQuizQuery() {
 
   useAuthenticatedVocabularyFetch(fetchQuiz);
 
+  const refetch = useCallback(() => fetchQuiz({ force: true }), [fetchQuiz]);
+
   return {
     ...queryFlags(entry),
-    refetch: () => fetchQuiz({ force: true }),
+    refetch,
   };
 }

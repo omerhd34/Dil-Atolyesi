@@ -2,7 +2,14 @@
 
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
-import { ArrowLeft, Volume2 } from "lucide-react";
+import {
+  ArrowLeft,
+  LayoutDashboard,
+  Notebook,
+  Plus,
+  RotateCcw,
+  Volume2,
+} from "lucide-react";
 import { useVocabularyQuizQuery } from "@/store/api";
 import { useVocabularyStore } from "@/store/vocabularyStore";
 import type { VocabularyQuizWord } from "@/types/api";
@@ -29,7 +36,6 @@ export function VocabularyQuizView() {
   const t = useTranslations("Vocabulary");
   const { data, isLoading, isError, refetch } = useVocabularyQuizQuery();
   const answerQuiz = useVocabularyStore((state) => state.answerQuiz);
-  const completeQuiz = useVocabularyStore((state) => state.completeQuiz);
   const isSubmitting = useVocabularyStore((state) => state.isAnsweringQuiz);
 
   const [items, setItems] = useState<VocabularyQuizItem[]>([]);
@@ -39,6 +45,7 @@ export function VocabularyQuizView() {
   const [checked, setChecked] = useState(false);
   const [lastCorrect, setLastCorrect] = useState<boolean | null>(null);
   const [lastNewlyKnown, setLastNewlyKnown] = useState(false);
+  const [lastWordCorrectCount, setLastWordCorrectCount] = useState(0);
   const [expected, setExpected] = useState<string | null>(null);
   const [correctCount, setCorrectCount] = useState(0);
   const [finished, setFinished] = useState(false);
@@ -57,8 +64,15 @@ export function VocabularyQuizView() {
     stopSpeaking();
   }, [index, question?.id]);
 
+  const sessionStarted = items.length > 0;
+  const knownThreshold = data?.knownThreshold ?? 5;
+  const practiceMinWords = data?.practiceMinWords ?? 10;
+  const practiceAvailable = words.length >= practiceMinWords;
+
   useEffect(() => {
-    if (!wordKey || finished) {
+    // Oturum sürerken kelime listesi değişse de (ör. kelime bilinenlere geçti)
+    // soruları yeniden üretme.
+    if (!wordKey || finished || sessionStarted || !practiceAvailable) {
       return;
     }
 
@@ -72,7 +86,7 @@ export function VocabularyQuizView() {
     setExpected(null);
     setResultOpen(false);
     setCorrectCount(0);
-  }, [wordKey, finished]);
+  }, [wordKey, finished, sessionStarted, practiceAvailable]);
 
   async function handleCheck() {
     if (!question || checked) {
@@ -94,10 +108,22 @@ export function VocabularyQuizView() {
       setChecked(true);
       setLastCorrect(result.correct);
       setLastNewlyKnown(result.newlyKnown);
+      setLastWordCorrectCount(result.correctCount);
       setExpected(question.expectedDisplay);
       setResultOpen(true);
       if (result.correct) {
         setCorrectCount((value) => value + 1);
+      }
+      if (result.newlyKnown) {
+        // Bilinenlere geçen kelimenin kalan sorularını oturumdan çıkar.
+        const currentIndex = index;
+        const learnedWordId = question.wordId;
+        setItems((prev) =>
+          prev.filter(
+            (item, itemIndex) =>
+              itemIndex <= currentIndex || item.wordId !== learnedWordId,
+          ),
+        );
       }
     } catch {
       setChecked(true);
@@ -112,12 +138,6 @@ export function VocabularyQuizView() {
     if (index >= items.length - 1) {
       const total = items.length;
       const score = total > 0 ? Math.round((correctCount / total) * 100) : 0;
-      const wordIds = [...new Set(items.map((item) => item.wordId))];
-      if (wordIds.length > 0) {
-        try {
-          await completeQuiz({ wordIds });
-        } catch {}
-      }
       writeLastVocabularyQuizResult({
         score,
         correct: correctCount,
@@ -168,10 +188,27 @@ export function VocabularyQuizView() {
           }
         </p>
         <p className="page-subtitle mt-0">
-          {<BoldMessageText text={t("quizFinishedHint")} />}
+          {
+            <BoldMessageText
+              text={t("quizFinishedHint", { threshold: knownThreshold })}
+            />
+          }
         </p>
         <div className="flex flex-wrap justify-center gap-2">
+          {practiceAvailable ? (
+            <Button
+              type="button"
+              onClick={() => {
+                setItems([]);
+                setFinished(false);
+              }}
+            >
+              <RotateCcw className="size-4" aria-hidden />
+              {<BoldMessageText text={t("quizPracticeAgain")} />}
+            </Button>
+          ) : null}
           <ButtonLink href="/vocabulary/word-notebook" variant="outline">
+            <Notebook className="size-4" aria-hidden />
             {<BoldMessageText text={t("quizBackToStudied")} />}
           </ButtonLink>
           <ButtonLink
@@ -180,6 +217,7 @@ export function VocabularyQuizView() {
               void refetch();
             }}
           >
+            <LayoutDashboard className="size-4" aria-hidden />
             {<BoldMessageText text={t("backToDashboard")} />}
           </ButtonLink>
         </div>
@@ -198,6 +236,40 @@ export function VocabularyQuizView() {
       <p className="text-sm text-destructive" role="alert">
         {<BoldMessageText text={t("quizError")} />}
       </p>
+    );
+  }
+
+  if (!quizInProgress && words.length > 0 && !practiceAvailable) {
+    return (
+      <div className="workshop-card mx-auto max-w-lg space-y-4 text-center">
+        <h2 className="page-title">
+          {<BoldMessageText text={t("quizLockedTitle")} />}
+        </h2>
+        <p className="page-subtitle mt-0">
+          {
+            <BoldMessageText
+              text={t("quizLockedBody", {
+                count: words.length,
+                min: practiceMinWords,
+              })}
+            />
+          }
+        </p>
+        <div className="flex flex-wrap justify-center gap-2">
+          <ButtonLink href="/vocabulary" size="sm">
+            <Plus className="size-4" aria-hidden />
+            {<BoldMessageText text={t("quizLockedAddWords")} />}
+          </ButtonLink>
+          <ButtonLink
+            href="/vocabulary/word-notebook"
+            variant="outline"
+            size="sm"
+          >
+            <ArrowLeft className="size-4" aria-hidden />
+            {<BoldMessageText text={t("quizBackToStudied")} />}
+          </ButtonLink>
+        </div>
+      </div>
     );
   }
 
@@ -376,7 +448,10 @@ export function VocabularyQuizView() {
           lastCorrect
             ? lastNewlyKnown
               ? t("quizCorrectFeedback")
-              : t("quizCorrectPartialFeedback")
+              : t("quizCorrectPartialFeedback", {
+                  count: lastWordCorrectCount,
+                  total: knownThreshold,
+                })
             : undefined
         }
         explanation={

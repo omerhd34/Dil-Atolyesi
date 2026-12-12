@@ -106,10 +106,13 @@ export function parseContinueActivityFromPath(
       .replace(/\/bugun-calisilan$/, "/word-notebook");
   }
 
-  if (path === "/vocabulary/exam") {
+  if (
+    path === "/vocabulary/exam" ||
+    path === "/vocabulary/word-notebook/practice"
+  ) {
     return {
       kind: "vocabulary_quiz",
-      href: "/vocabulary/exam",
+      href: "/vocabulary/word-notebook/practice",
     };
   }
 

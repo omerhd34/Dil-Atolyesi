@@ -12,6 +12,16 @@ const LEGACY_VOCABULARY_VERBS_PATH = "/vocabulary/verbs";
 export function getLegacyRouteRedirects() {
   return [
     {
+      source: "/vocabulary/exam",
+      destination: "/vocabulary/word-notebook/practice",
+      permanent: true,
+    },
+    {
+      source: "/:locale/vocabulary/exam",
+      destination: "/:locale/vocabulary/word-notebook/practice",
+      permanent: true,
+    },
+    {
       source: LEGACY_WORKSHOP_REDIRECT_PREFIX,
       destination: WORKSHOP_PATH,
       permanent: true,

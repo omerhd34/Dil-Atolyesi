@@ -23,6 +23,7 @@ const VOCABULARY_WORD_COLUMNS: Array<[string, string]> = [
   ["passedFillBlank", "BOOLEAN NOT NULL DEFAULT false"],
   ["passedTrueFalse", "BOOLEAN NOT NULL DEFAULT false"],
   ["passedListening", "BOOLEAN NOT NULL DEFAULT false"],
+  ["practiceCorrectCount", "INTEGER NOT NULL DEFAULT 0"],
 ];
 
 export type ProgressResetPayload = {

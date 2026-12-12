@@ -2,7 +2,7 @@ import type { LucideIcon } from "lucide-react";
 import {
   BookA,
   BookOpen,
-  CalendarDays,
+  Notebook,
   CircleCheck,
   ClipboardCheck,
   CircleHelp,
@@ -90,9 +90,9 @@ export const grammarSubNav = [
 
 export const vocabularySubNav = [
   {
-    href: "/vocabulary/today-worked",
+    href: "/vocabulary/word-notebook",
     labelKey: "vocabularyStudiedToday",
-    Icon: CalendarDays,
+    Icon: Notebook,
   },
   {
     href: "/vocabulary/known-words",

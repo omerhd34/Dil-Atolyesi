@@ -7,9 +7,12 @@ import { awardPoints } from "@/lib/server/points/service";
 import {
   awardVocabularySectionIfComplete,
   releaseLearnSelections,
+  startPendingNotebookStudy,
 } from "@/lib/server/vocabulary/service";
 import {
   ALLOW_EARLY_VOCABULARY_QUIZ,
+  VOCABULARY_PRACTICE_KNOWN_THRESHOLD,
+  VOCABULARY_PRACTICE_MIN_WORDS,
   VOCABULARY_QUIZ_DUE_MS,
 } from "@/lib/vocabularyLimits";
 import type { VocabularyQuizType } from "@/lib/vocabulary/generateQuizQuestions";
@@ -30,6 +33,7 @@ export type VocabularyQuizWord = {
   en: string;
   tr: string;
   passed: VocabularyQuizTypeProgress;
+  correctCount: number;
 };
 
 export type VocabularyQuizQuestion = {
@@ -45,6 +49,8 @@ export type VocabularyQuizPayload = {
   nextDueAt: string | null;
   earlyAccess: boolean;
   typeCounts: Record<VocabularyQuizType, number>;
+  knownThreshold: number;
+  practiceMinWords: number;
 };
 
 export type VocabularyQuizAnswerPayload = {
@@ -54,6 +60,8 @@ export type VocabularyQuizAnswerPayload = {
   dueCount: number;
   newlyKnown: boolean;
   passed: VocabularyQuizTypeProgress;
+  correctCount: number;
+  knownThreshold: number;
   xpAwarded?: number;
 };
 
@@ -136,6 +144,7 @@ function countRemainingByType(
 export async function getVocabularyQuizForUser(
   userId: string,
 ): Promise<VocabularyQuizPayload> {
+  await startPendingNotebookStudy(userId);
   const prisma = getPrisma();
   const threshold = dueThreshold();
   const earlyAccess = ALLOW_EARLY_VOCABULARY_QUIZ;
@@ -154,6 +163,7 @@ export async function getVocabularyQuizForUser(
       passedFillBlank: true,
       passedTrueFalse: true,
       passedListening: true,
+      practiceCorrectCount: true,
     },
   });
 
@@ -185,6 +195,7 @@ export async function getVocabularyQuizForUser(
       en: found.word.en,
       tr: found.word.tr,
       passed,
+      correctCount: row.practiceCorrectCount,
     });
 
     const distractors = shuffle(
@@ -218,6 +229,8 @@ export async function getVocabularyQuizForUser(
     nextDueAt,
     earlyAccess,
     typeCounts: countRemainingByType(words),
+    knownThreshold: VOCABULARY_PRACTICE_KNOWN_THRESHOLD,
+    practiceMinWords: VOCABULARY_PRACTICE_MIN_WORDS,
   };
 }
 
@@ -245,6 +258,7 @@ export async function answerVocabularyQuizQuestion(
       passedFillBlank: true,
       passedTrueFalse: true,
       passedListening: true,
+      practiceCorrectCount: true,
     },
   });
 
@@ -270,15 +284,16 @@ export async function answerVocabularyQuizQuestion(
   let status: "KNOWN" | "LEARNING" = "LEARNING";
   let xpAwarded: number | undefined;
 
+  let correctCount = existing.practiceCorrectCount;
+
   if (correct) {
-    const newlyPassedType = !passed[quizType];
     passed = {
       ...passed,
       [quizType]: true,
     };
-
-    newlyKnown = false;
-    status = "LEARNING";
+    correctCount += 1;
+    newlyKnown = correctCount >= VOCABULARY_PRACTICE_KNOWN_THRESHOLD;
+    status = newlyKnown ? "KNOWN" : "LEARNING";
 
     await awardPoints(
       userId,
@@ -290,12 +305,18 @@ export async function answerVocabularyQuizQuestion(
       where: { id: existing.id },
       data: {
         status,
+        ...(newlyKnown ? { statusSetAt: new Date() } : {}),
+        practiceCorrectCount: correctCount,
         passedMultipleChoice: passed.multiple_choice,
         passedFillBlank: passed.fill_blank,
         passedTrueFalse: passed.true_false,
         passedListening: passed.listening,
       },
     });
+
+    if (newlyKnown) {
+      xpAwarded = await promoteWordToKnown(userId, wordId, found.category.id);
+    }
   }
 
   const quiz = await getVocabularyQuizForUser(userId);
@@ -315,7 +336,7 @@ export async function answerVocabularyQuizQuestion(
       withMetricCorrectCount(batchKey, totalCorrectTypes),
     );
     if (xpResult.awarded) {
-      xpAwarded = xpResult.amount;
+      xpAwarded = (xpAwarded ?? 0) + xpResult.amount;
     }
   }
 
@@ -329,72 +350,29 @@ export async function answerVocabularyQuizQuestion(
     dueCount: quiz.dueCount,
     newlyKnown,
     passed,
-    ...(xpAwarded !== undefined ? { xpAwarded } : {}),
+    correctCount,
+    knownThreshold: VOCABULARY_PRACTICE_KNOWN_THRESHOLD,
+    ...(xpAwarded ? { xpAwarded } : {}),
   };
 }
 
-export async function completeVocabularyQuiz(
+/** Kelime bilinenlere geçince öğrenme hakkını geri verir ve XP dağıtır. */
+async function promoteWordToKnown(
   userId: string,
-  wordIds: string[],
-): Promise<{ knownCount: number; xpAwarded?: number }> {
-  const uniqueIds = [...new Set(wordIds)];
-  if (uniqueIds.length === 0) {
-    return { knownCount: 0 };
-  }
+  wordId: string,
+  categoryId: string,
+): Promise<number | undefined> {
+  await releaseLearnSelections(userId, 1);
 
-  const prisma = getPrisma();
-  const rows = await prisma.userVocabularyWord.findMany({
-    where: {
-      userId,
-      status: "LEARNING",
-      wordId: { in: uniqueIds },
-    },
-    select: { id: true },
-  });
-
-  if (rows.length === 0) {
-    return { knownCount: 0 };
-  }
-
-  const now = new Date();
-  await prisma.userVocabularyWord.updateMany({
-    where: { id: { in: rows.map((row) => row.id) } },
-    data: {
-      status: "KNOWN",
-      statusSetAt: now,
-      passedMultipleChoice: true,
-      passedFillBlank: true,
-      passedTrueFalse: true,
-      passedListening: true,
-    },
-  });
-  await releaseLearnSelections(userId, rows.length);
-
-  const batchKey = `vocab:quiz-complete:${uniqueIds.sort().join(",")}`.slice(
-    0,
-    191,
-  );
-  const xpResult = await awardPoints(
+  let xp = 0;
+  const learnResult = await awardPoints(
     userId,
-    "VOCABULARY_QUIZ_COMPLETE",
-    withMetricCorrectCount(batchKey, uniqueIds.length * 4),
+    "VOCABULARY_LEARN",
+    `vocab:learn:${wordId}`,
   );
-
-  const categoryIds = new Set<string>();
-  for (const wordId of uniqueIds) {
-    const found = getVocabularyWordById(wordId);
-    if (found?.category.id) {
-      categoryIds.add(found.category.id);
-    }
+  if (learnResult.awarded) {
+    xp += learnResult.amount;
   }
-  let sectionXp = 0;
-  for (const categoryId of categoryIds) {
-    sectionXp += await awardVocabularySectionIfComplete(userId, categoryId);
-  }
-  const xpAwarded = (xpResult.awarded ? xpResult.amount : 0) + sectionXp;
-
-  return {
-    knownCount: rows.length,
-    ...(xpAwarded > 0 ? { xpAwarded } : {}),
-  };
+  xp += await awardVocabularySectionIfComplete(userId, categoryId);
+  return xp > 0 ? xp : undefined;
 }

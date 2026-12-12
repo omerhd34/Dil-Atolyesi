@@ -197,6 +197,20 @@ function toStatusPayload(
   };
 }
 
+export async function startPendingNotebookStudy(userId: string): Promise<void> {
+  const prisma = getPrisma();
+  await prisma.userVocabularyWord.updateMany({
+    where: {
+      userId,
+      status: "LEARNING",
+      studyStartedAt: null,
+    },
+    data: {
+      studyStartedAt: new Date(),
+    },
+  });
+}
+
 async function listPendingStudyWordIds(userId: string): Promise<string[]> {
   const prisma = getPrisma();
   const rows = await prisma.userVocabularyWord.findMany({
@@ -230,6 +244,8 @@ export async function getVocabularyStatusForUser(
     }
     wordIds = category.words.map((word) => word.id);
   }
+
+  await startPendingNotebookStudy(userId);
 
   const [rows, quota, pendingStudyWordIds] = await Promise.all([
     prisma.userVocabularyWord.findMany({
@@ -299,6 +315,8 @@ export async function getStudiedTodayVocabularyWordsForUser(
   if (ALLOW_EARLY_VOCABULARY_QUIZ) {
     return { words: [], count: 0, cancellableCount: 0 };
   }
+
+  await startPendingNotebookStudy(userId);
 
   const prisma = getPrisma();
   const threshold = new Date(Date.now() - VOCABULARY_QUIZ_DUE_MS);
@@ -410,15 +428,11 @@ export async function setVocabularyWordStatus(
   const quota = await getLearnQuotaState(userId);
   const periodLocked = !BYPASS_LEARN_WORD_LOCK && Boolean(quota.lockedUntil);
 
-  if (status === "KNOWN" && wasLearning) {
-    throw new AppError(
-      serverT("vocabulary.quizRequired"),
-      400,
-      "QUIZ_REQUIRED",
-    );
-  }
+  // Defterdeki kelime "Kelimeyi biliyorum" ile doğrudan bilinenlere geçebilir;
+  // bu, defterden çıkarır ve öğrenme hakkını geri verir.
+  const learningToKnown = status === "KNOWN" && wasLearning;
 
-  if (periodLocked && (status === "KNOWN" || wasLearning)) {
+  if (periodLocked && !learningToKnown && (status === "KNOWN" || wasLearning)) {
     throw new AppError(
       serverT("vocabulary.learnPeriodLocked"),
       400,
@@ -464,38 +478,29 @@ export async function setVocabularyWordStatus(
       wordId,
       status,
       statusSetAt: now,
-      studyStartedAt: null,
+      studyStartedAt: status === "LEARNING" ? now : null,
       passedMultipleChoice: false,
       passedFillBlank: false,
       passedTrueFalse: false,
       passedListening: false,
+      practiceCorrectCount: 0,
     },
     update: {
       status,
       statusSetAt: now,
       ...(enteringLearning
         ? {
-            studyStartedAt: null,
+            studyStartedAt: now,
             passedMultipleChoice: false,
             passedFillBlank: false,
             passedListening: false,
+            practiceCorrectCount: 0,
           }
         : {}),
     },
   });
 
   let xpAwarded: number | undefined;
-  if (enteringLearning) {
-    const xpResult = await awardPoints(
-      userId,
-      "VOCABULARY_LEARN",
-      `vocab:learn:${wordId}`,
-    );
-    if (xpResult.awarded) {
-      xpAwarded = xpResult.amount;
-    }
-  }
-
   if (status === "KNOWN") {
     const sectionXp = await awardVocabularySectionIfComplete(
       userId,

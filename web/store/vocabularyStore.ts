@@ -13,7 +13,6 @@ import type {
   StudiedTodayVocabularyWordsPayload,
   VocabularyQuizAnswerBody,
   VocabularyQuizAnswerPayload,
-  VocabularyQuizCompletePayload,
   VocabularyQuizPayload,
   VocabularyStatusPayload,
   VocabularyWordStatusValue,
@@ -52,7 +51,6 @@ type VocabularyState = {
   studiedToday: QueryEntry<StudiedTodayVocabularyWordsPayload>;
   quiz: QueryEntry<VocabularyQuizPayload>;
   isAnsweringQuiz: boolean;
-  isCompletingQuiz: boolean;
   isSettingWordStatus: boolean;
   isStartingTimer: boolean;
   isCancellingTimer: boolean;
@@ -70,9 +68,6 @@ type VocabularyState = {
   answerQuiz: (
     body: VocabularyQuizAnswerBody,
   ) => Promise<VocabularyQuizAnswerPayload>;
-  completeQuiz: (body: {
-    wordIds: string[];
-  }) => Promise<{ knownCount: number }>;
   setWordStatus: (
     body: SetVocabularyWordStatusBody & { categoryId: string },
   ) => Promise<VocabularyStatusPayload>;
@@ -128,7 +123,6 @@ const initialState = {
   studiedToday: idleEntry<StudiedTodayVocabularyWordsPayload>(),
   quiz: idleEntry<VocabularyQuizPayload>(),
   isAnsweringQuiz: false,
-  isCompletingQuiz: false,
   isSettingWordStatus: false,
   isStartingTimer: false,
   isCancellingTimer: false,
@@ -467,33 +461,6 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
       return data;
     } finally {
       set({ isAnsweringQuiz: false });
-    }
-  },
-
-  completeQuiz: async (body) => {
-    set({ isCompletingQuiz: true });
-    try {
-      const data = await apiRequest<VocabularyQuizCompletePayload>(
-        "/vocabulary/quiz/complete",
-        {
-          method: "POST",
-          body,
-          accessToken: authToken(),
-        },
-      );
-      get().invalidate(["all"]);
-      void get().refetchInvalidated();
-      const { useStreakStore } = await import("@/store/streakStore");
-      void useStreakStore.getState().fetchStreak({ force: true });
-      if (data.xpAwarded) {
-        const { showXpReward } = await import("@/lib/points/showXpReward");
-        showXpReward(data.xpAwarded);
-        const { usePointsStore } = await import("@/store/pointsStore");
-        void usePointsStore.getState().fetchPoints({ force: true });
-      }
-      return data;
-    } finally {
-      set({ isCompletingQuiz: false });
     }
   },
 
