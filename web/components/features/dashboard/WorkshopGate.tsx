@@ -6,7 +6,6 @@ import { DashboardHomeLoading } from "@/components/features/dashboard/DashboardH
 import { VocabularySectionSkeleton } from "@/components/features/dashboard/VocabularySectionSkeleton";
 import { WorkshopLoading } from "@/components/features/dashboard/WorkshopLoading";
 import { LearnMissedDayNotificationWatcher } from "@/components/features/dashboard/LearnMissedDayNotificationWatcher";
-import { QuizReadyNotificationWatcher } from "@/components/features/dashboard/QuizReadyNotificationWatcher";
 import { useSessionHint } from "@/components/providers/SessionHintProvider";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { AUTH_ACCOUNT_PATH, WORKSHOP_PATH } from "@/lib/appPaths";
@@ -52,7 +51,6 @@ export function WorkshopGate({ children }: WorkshopGateProps) {
 
   return (
     <>
-      <QuizReadyNotificationWatcher />
       <LearnMissedDayNotificationWatcher />
       {children}
     </>

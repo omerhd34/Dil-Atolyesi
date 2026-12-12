@@ -4,14 +4,7 @@ import { Button } from "@/components/ui/Button";
 
 import { useEffect, useState, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
-import {
-  Bell,
-  BookOpen,
-  Check,
-  ClipboardCheck,
-  Mail,
-  MonitorSmartphone,
-} from "lucide-react";
+import { Bell, BookOpen, Check, Mail, MonitorSmartphone } from "lucide-react";
 import { SettingsSection } from "@/components/features/settings/SettingsSection";
 import { useNotificationPreferences } from "@/hooks/useNotificationPreferences";
 import { requestBrowserNotificationPermission } from "@/lib/browserNotification";
@@ -174,16 +167,6 @@ export function NotificationSettingsSection() {
           ariaLabel={t("notificationsRemindersTitle")}
         >
           <NotificationRow
-            title={t("notificationsQuizReady")}
-            description={t("notificationsQuizReadyHint")}
-            icon={<ClipboardCheck className="size-3.5" aria-hidden />}
-            checked={preferences.quizReady}
-            onCheckedChange={(checked) =>
-              patchPreferences({ quizReady: checked })
-            }
-          />
-
-          <NotificationRow
             title={t("notificationsLearnMissed")}
             description={t("notificationsLearnMissedHint")}
             icon={<BookOpen className="size-3.5" aria-hidden />}
@@ -227,11 +210,19 @@ export function NotificationSettingsSection() {
             extra={
               pushHint === "unsupported" ? (
                 <span className="block text-xs text-amber-700 dark:text-amber-300">
-                  {<BoldMessageText text={t("notificationsBrowserPushUnsupported")} />}
+                  {
+                    <BoldMessageText
+                      text={t("notificationsBrowserPushUnsupported")}
+                    />
+                  }
                 </span>
               ) : pushHint === "denied" ? (
                 <span className="block text-xs text-amber-700 dark:text-amber-300">
-                  {<BoldMessageText text={t("notificationsBrowserPushDenied")} />}
+                  {
+                    <BoldMessageText
+                      text={t("notificationsBrowserPushDenied")}
+                    />
+                  }
                 </span>
               ) : null
             }

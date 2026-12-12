@@ -8,7 +8,6 @@ import {
 } from "@/lib/reminderEmailSchedule";
 import { getPrisma } from "@/lib/server/prisma";
 import { sendUserReminderEmail } from "@/lib/server/notifications/sendReminderEmail";
-import { getVocabularyQuizForUser } from "@/lib/server/vocabulary/quizService";
 
 export async function GET(request: Request) {
   if (
@@ -53,7 +52,6 @@ export async function GET(request: Request) {
   });
 
   let sentLearnMissed = 0;
-  let sentQuizReady = 0;
 
   for (const u of users) {
     try {
@@ -95,25 +93,6 @@ export async function GET(request: Request) {
           }
         }
       }
-
-      if (u.notifyQuizReady) {
-        const quiz = await getVocabularyQuizForUser(u.id);
-        if (quiz.dueCount > 0) {
-          const result = await sendUserReminderEmail(
-            u.id,
-            {
-              kind: "quiz_ready",
-              notificationId: `quiz-ready-${dateKey}-${slot.id}`,
-              wordCount: quiz.dueCount,
-            },
-            origin,
-            dispatch,
-          );
-          if (result.delivered) {
-            sentQuizReady++;
-          }
-        }
-      }
     } catch (error) {
       console.error("reminder failed", u.id, error);
     }
@@ -123,6 +102,5 @@ export async function GET(request: Request) {
     ok: true,
     slot: slot.id,
     sentLearnMissed,
-    sentQuizReady,
   });
 }
