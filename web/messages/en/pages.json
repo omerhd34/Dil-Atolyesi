@@ -1,0 +1,54 @@
+{
+  "benefits": {
+    "title": "Kazanımlar",
+    "description": "Dağınık kaynaklar arasında vakit kaybetmeden tek bir yolda çalışırsın. Her oturumun somut bir karşılığı olur: **kelime hazneni** büyütür, **dil bilgisi** kalıplarını oturtur ve dört beceriyi birlikte geliştirirsin.",
+    "items": {
+      "vocabulary": {
+        "title": "Kalıcı kelime hazinesi",
+        "body": "Seçtiğin kelimeler sınavlar ve aralıklı tekrarla günlük kullanıma geçer. Öğrendiğini unutmadan konuşma ve yazmaya taşırsın."
+      },
+      "grammar": {
+        "title": "Net dil bilgisi",
+        "body": "Bölüm anlatımını hemen alıştırmayla destekleyerek kuralı ezberlemek yerine kullanırken öğreneceksin; kalıplar zamanla kendiliğinden oturur."
+      },
+      "skills": {
+        "title": "Dört beceri bir arada",
+        "body": "**Dinleme** ve **okumada anlama**, **yazmada mesaj kurma**, **konuşmada oyunlaştırılmış etkinlikler** aynı yolda birbirini destekler."
+      },
+      "confidence": {
+        "title": "Ölçülebilir gelişim",
+        "body": "Seviyene uygun hedeflerle nerede olduğunu ve ne kadar ilerlediğini görür, bir üst seviyeye ne zaman hazır olduğunu bilirsin."
+      }
+    }
+  },
+  "packages": {
+    "title": "Paketler",
+    "description": "Ücretsiz başlangıçla hemen öğrenmeye başla; gelişmiş paket seçenekleri yakında.",
+    "items": {
+      "starter": {
+        "name": "Başlangıç",
+        "price": "Ücretsiz",
+        "badge": "Şu an aktif",
+        "body": "Hesap oluştur, seviye sınavına gir ve atölyedeki dersler, kelime çalışması ile yapay zeka alıştırmalarına eriş."
+      },
+      "pro": {
+        "name": "Gelişmiş",
+        "price": "Yakında",
+        "badge": "Hazırlanıyor",
+        "body": "Ek içerik, derinlemesine pratik ve genişletilmiş ilerleme araçları için gelişmiş paket üzerinde çalışıyoruz."
+      }
+    }
+  },
+  "sss": {
+    "title": "Sık Sorulan Sorular",
+    "titleEn": "FAQ(Frequently Asked Questions)",
+    "description": "Atölyeye başlamadan önce en çok sorulan konuları burada topladık. **Hesap oluşturma**, **seviye sınavı** ve seviye seçimi, **ücretsiz başlangıç**, **yapay zeka destekli alıştırmaların** işleyişi, günlük pratik için **ne kadar süre** ayırman gerektiği ve **yardım** için kime ulaşabileceğin gibi sorulara kısa ve net yanıtlar bulabilirsin."
+  },
+  "contact": {
+    "title": "İletişim",
+    "description": "Soruların, önerilerin veya iş birliği taleplerin için bize yazabilirsin.",
+    "email": "admin@dilatolyesi.com",
+    "emailLabel": "E-posta",
+    "responseNote": "Genelde bir iş günü içinde dönüş yaparız. Acil teknik sorunlarda mümkün olduğunca kısa sürede yanıtlamaya çalışırız."
+  }
+}

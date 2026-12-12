@@ -1,0 +1,17 @@
+{
+  "title": "Seviye Belirleme Testi",
+  "titleEn": "Level Assessment Test",
+  "subtitle": "Seviyeni bilmiyorsan kısa teste gir. Sonuç, dil bilgisi, kelime, okuma, dinleme, yazma ve konuşmada o seviyeye kadar olan bölümleri açar.",
+  "start": "Teste başla",
+  "retake": "Testi yeniden çöz",
+  "savedResult": "Kayıtlı sonucun: **{level} — {name}**",
+  "questionProgress": "Soru {current} / {total} · {level}",
+  "promptLead": "Doğru seçeneği işaretle.",
+  "next": "Sonraki soru",
+  "seeResult": "Sonucu gör",
+  "correct": "Doğru.",
+  "incorrect": "Yanlış. Doğru cevap: **{answer}**",
+  "resultTitle": "Seviyen: {level} — {name}",
+  "resultBody": "Çalışmaya **{level}** seviyesinden başlayabilirsin. Bu seviye ve altındaki bölümler açıldı. Bir üst seviye, bu seviyenin sınavını geçince açılır.",
+  "openLevel": "{level} dil bilgisine git"
+}
