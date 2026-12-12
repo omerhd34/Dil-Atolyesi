@@ -33,7 +33,7 @@ export function useContinueActivityLabels() {
   return {
     vocabularyQuiz: t("quickContinueKindQuiz"),
     vocabularyReferenceTitles: {
-      "today-worked": tNav("vocabularyStudiedToday"),
+      "word-notebook": tNav("vocabularyStudiedToday"),
       "known-words": tNav("vocabularyKnown"),
       verbs: tNav("vocabularyVerbs"),
       "false-friends": tNav("vocabularyFalseFriends"),

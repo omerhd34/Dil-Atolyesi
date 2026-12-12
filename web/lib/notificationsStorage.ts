@@ -26,7 +26,7 @@ export const NOTIFICATIONS_CHANGED_EVENT = clientStorageEvent(
 );
 
 const NOTIFICATION_HREF_BY_TYPE: Record<AppNotificationType, string> = {
-  quiz_ready: "/vocabulary/today-worked",
+  quiz_ready: "/vocabulary/word-notebook",
   learn_missed_day: WORKSHOP_VOCABULARY_PATH,
 };
 

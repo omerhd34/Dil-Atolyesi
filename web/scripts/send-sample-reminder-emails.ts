@@ -15,7 +15,7 @@ async function main(): Promise<void> {
   const quizEmail = buildReminderEmail({
     name: null,
     kind: "quiz_ready",
-    actionUrl: `${origin}/vocabulary/today-worked`,
+    actionUrl: `${origin}/vocabulary/word-notebook`,
     wordCount: 3,
   });
 

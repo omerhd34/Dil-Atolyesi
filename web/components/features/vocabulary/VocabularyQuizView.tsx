@@ -171,7 +171,7 @@ export function VocabularyQuizView() {
           {<BoldMessageText text={t("quizFinishedHint")} />}
         </p>
         <div className="flex flex-wrap justify-center gap-2">
-          <ButtonLink href="/vocabulary/today-worked" variant="outline">
+          <ButtonLink href="/vocabulary/word-notebook" variant="outline">
             {<BoldMessageText text={t("quizBackToStudied")} />}
           </ButtonLink>
           <ButtonLink
@@ -241,7 +241,11 @@ export function VocabularyQuizView() {
   return (
     <div className="mx-auto max-w-2xl space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <ButtonLink href="/vocabulary/today-worked" variant="outline" size="sm">
+        <ButtonLink
+          href="/vocabulary/word-notebook"
+          variant="outline"
+          size="sm"
+        >
           <ArrowLeft className="size-4" aria-hidden />
           {<BoldMessageText text={t("quizBackToStudied")} />}
         </ButtonLink>

@@ -10,7 +10,7 @@ import type { SendNotificationEmailBody } from "@/validators/notifications.schem
 import { serverT } from "@/lib/server/serverMessages";
 
 const REMINDER_PATHS: Record<SendNotificationEmailBody["kind"], string> = {
-  quiz_ready: "/vocabulary/today-worked",
+  quiz_ready: "/vocabulary/word-notebook",
   learn_missed_day: "/vocabulary",
 };
 

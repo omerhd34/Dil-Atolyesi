@@ -103,7 +103,7 @@ export function parseContinueActivityFromPath(
     path = path
       .replace(/\/sinav$/, "/exam")
       .replace(/\/bilinen$/, "/known-words")
-      .replace(/\/bugun-calisilan$/, "/today-worked");
+      .replace(/\/bugun-calisilan$/, "/word-notebook");
   }
 
   if (path === "/vocabulary/exam") {
@@ -299,7 +299,7 @@ export type ContinueActivityDisplay = {
 };
 
 type VocabularyReferenceTitles = Record<
-  "today-worked" | "known-words" | "verbs" | "false-friends",
+  "word-notebook" | "known-words" | "verbs" | "false-friends",
   string
 >;
 

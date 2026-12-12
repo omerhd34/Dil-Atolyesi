@@ -57,7 +57,7 @@ export function QuizReadyNotificationWatcher() {
       type: "quiz_ready" as const,
       title: t("quizReadyNotificationTitle"),
       body: t("quizReadyNotificationBody", { count: unseen.length }),
-      href: "/vocabulary/today-worked",
+      href: "/vocabulary/word-notebook",
       createdAt: new Date().toISOString(),
       read: false,
     };

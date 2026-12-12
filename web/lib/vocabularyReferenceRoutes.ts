@@ -1,5 +1,5 @@
 export const VOCABULARY_REFERENCE_IDS = [
-  "today-worked",
+  "word-notebook",
   "known-words",
   "verbs",
   "false-friends",
