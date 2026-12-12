@@ -31,7 +31,7 @@ export const vocabularyPlacementQuestions: readonly PlacementMultipleChoiceQuest
     vocabularyChoice(
       "v32",
       "A2",
-      "Hello, this is Ömer. Could I ______ to Vildan, please?",
+      "Hello, this is Ömer. Could I ______ to Nisa, please?",
       ["say", "tell", "call", "speak"],
       3,
     ),

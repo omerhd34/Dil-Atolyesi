@@ -143,7 +143,7 @@ export const grammarPlacementQuestions: readonly PlacementMultipleChoiceQuestion
     grammarChoice(
       "g18",
       "B1",
-      "A: I wasn't interested in the performance very much.\nB: ______.",
+      "Ömer: I wasn't interested in the performance very much.\nNisa: ______.",
       ["I didn't, too.", "Neither was I.", "Nor I did.", "So I wasn't."],
       1,
     ),
