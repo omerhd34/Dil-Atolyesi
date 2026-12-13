@@ -4,6 +4,7 @@ import {
   migrateLocalStorageKey,
 } from "@/lib/clientStorageKeys";
 import { getVocabularyCategoryById } from "@/data/vocabulary";
+import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
 import { awardPointsActivityAsync } from "@/lib/points/award";
 import {
   minutesToMs,
@@ -83,6 +84,10 @@ export function getVocabularyWordsViewRemainingMs(categoryId: string): number {
 
 export function isVocabularyWordsTimeEarned(categoryId: string): boolean {
   return getVocabularyWordsViewRemainingMs(categoryId) <= 0;
+}
+
+export function canOpenVocabularyExercises(categoryId: string): boolean {
+  return UNLOCK_ALL_CONTENT || isVocabularyWordsTimeEarned(categoryId);
 }
 
 export type VocabularyWordsTimeTickResult = {

@@ -3,6 +3,10 @@
 import { useEffect, useMemo } from "react";
 import { useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
+import { BookOpen, Clock } from "lucide-react";
+import { Button } from "@/components/ui/Button";
+import { useVocabularyWordsTimeDone } from "@/hooks/useVocabularyWordsTimeDone";
+import { getVocabularyWordsRequiredMs } from "@/lib/vocabularyWordsTimeStorage";
 import type { VocabularyWord } from "@/data/vocabulary";
 import { useRouter } from "@/i18n/navigation";
 import {
@@ -82,6 +86,8 @@ export function VocabularyCategoryView({
     ? getRequiredVocabularyLevelToUnlock(level)
     : null;
 
+  const wordsTimeDone = useVocabularyWordsTimeDone(categoryId);
+
   const exercises = useMemo(
     () => generateVocabularyExercises(words, categoryId),
     [words, categoryId],
@@ -112,12 +118,36 @@ export function VocabularyCategoryView({
 
   return (
     <div className="space-y-8">
-      <VocabularyCategoryTabs activeTab={tab} onChange={handleTabChange} />
+      <VocabularyCategoryTabs
+        activeTab={tab}
+        onChange={handleTabChange}
+        exercisesLocked={wordsTimeDone === false}
+      />
 
       {tab === "words" ? (
         <div className="space-y-4">
           <VocabularyWordsTimeTracker categoryId={categoryId} />
           <VocabularyWordList categoryId={categoryId} words={words} />
+        </div>
+      ) : wordsTimeDone === null ? null : !wordsTimeDone ? (
+        <div className="workshop-card mx-auto max-w-lg space-y-4 text-center">
+          <span className="mx-auto inline-flex size-12 items-center justify-center rounded-full bg-sky-500/15 text-sky-600 dark:text-sky-300">
+            <Clock className="size-5" aria-hidden />
+          </span>
+          <h2 className="section-title">{t("exercisesLockedTitle")}</h2>
+          <p className="page-subtitle mt-0">
+            <BoldMessageText
+              text={t("exercisesLockedBody", {
+                minutes: Math.ceil(
+                  getVocabularyWordsRequiredMs(categoryId) / 60_000,
+                ),
+              })}
+            />
+          </p>
+          <Button type="button" onClick={() => handleTabChange("words")}>
+            <BookOpen className="size-4" aria-hidden />
+            {t("exercisesLockedCta")}
+          </Button>
         </div>
       ) : (
         <TopicExercisesView

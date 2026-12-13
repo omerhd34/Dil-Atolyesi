@@ -7,6 +7,7 @@ import {
 } from "@/data/vocabulary";
 import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
 import { isLevelWithinPlacement } from "@/lib/placementStorage";
+import { vocabularySectionPercent } from "@/lib/vocabularySectionProgress";
 
 export const ACTIVE_VOCABULARY_WINDOW = 3;
 
@@ -143,10 +144,11 @@ export function getUnlockedVocabularyCategoryCountInLevel(
   }
 
   const categories = getVocabularyCategoriesForLevel(level);
-  const completed = countCompletedVocabularyCategoriesInLevel(
-    level,
-    knownWordIds,
-  );
+  const completed = categories.filter(
+    (category) =>
+      isVocabularyCategoryComplete(category, knownWordIds) ||
+      vocabularySectionPercent(category, knownWordIds) >= 100,
+  ).length;
   return Math.min(categories.length, ACTIVE_VOCABULARY_WINDOW + completed);
 }
 

@@ -12,7 +12,15 @@ import { isCombinedExerciseComplete } from "@/lib/combinedExerciseProgress";
 import { canAccessTenseInGroupSequence } from "@/lib/grammar/tenseSequenceAccess";
 import { isTenseTopicId } from "@/lib/grammar/tenseAccess";
 import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
-import { computeDisplayedTopicProgress } from "@/lib/topicCardProgress";
+import {
+  areTopicExercisesComplete,
+  computeDisplayedTopicProgress,
+} from "@/lib/topicCardProgress";
+import {
+  getTopicLessonViewRemainingMs,
+  isLessonWaitWaivedByExam,
+  isTopicExamPassed,
+} from "@/lib/topicProgressStorage";
 
 export { TOPIC_BATCH_INTERVAL };
 
@@ -119,8 +127,7 @@ export function canAccessCombinedExercise(combinedId: string): boolean {
     return true;
   }
 
-  const batchIndex = combined.index - 1;
-  return batchIndex < getUnlockedTopicBatchCount(combined.level);
+  return combined.topicIds.every((topicId) => isTopicComplete(topicId));
 }
 
 export function canAccessLevelProficiencyExam(level: CefrLevel): boolean {
@@ -159,4 +166,29 @@ export function canAccessGrammarTopicOrExam(topicId: string): boolean {
   }
 
   return canAccessGrammarTopic(topicId);
+}
+
+export function isGrammarLessonTimeComplete(topicId: string): boolean {
+  if (UNLOCK_ALL_CONTENT) {
+    return true;
+  }
+  const topic = getDashboardTopicById(topicId);
+  if (!topic || topic.isExam) {
+    return true;
+  }
+  return (
+    getTopicLessonViewRemainingMs(topicId) <= 0 ||
+    isLessonWaitWaivedByExam(topicId)
+  );
+}
+
+export function areGrammarTopicExercisesDone(topicId: string): boolean {
+  if (UNLOCK_ALL_CONTENT) {
+    return true;
+  }
+  const topic = getDashboardTopicById(topicId);
+  if (!topic || topic.isExam) {
+    return true;
+  }
+  return areTopicExercisesComplete(topicId) || isTopicExamPassed(topicId);
 }
