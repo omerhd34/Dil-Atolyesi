@@ -73,7 +73,7 @@ export function ReadingSection({ activeLevel }: ReadingSectionProps) {
             : tReading("dashboardSubtitle")
         }
         icon={BookOpen}
-        iconClassName="border-indigo-500/30 bg-indigo-500/12 text-indigo-800 dark:text-indigo-200"
+        iconClassName="border-blue-500/30 bg-blue-500/12 text-blue-800 dark:text-blue-200"
         action={
           levelOpen && activeLevel ? (
             <SkillLevelBackLink href="/reading" />

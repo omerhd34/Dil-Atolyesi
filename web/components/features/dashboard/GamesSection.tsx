@@ -25,7 +25,7 @@ export function GamesSection() {
           titleEn={tSkills("games.en")}
           subtitle={tGames("dashboardSubtitle")}
           icon={Gamepad2}
-          iconClassName="border-sky-500/30 bg-sky-500/12 text-sky-800 dark:text-sky-200"
+          iconClassName="border-red-500/30 bg-red-500/12 text-red-800 dark:text-red-200"
         />
         <GameSkillCategoryNav />
       </div>
