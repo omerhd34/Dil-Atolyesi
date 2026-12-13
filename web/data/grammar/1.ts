@@ -14,7 +14,7 @@ export const topicContent1: TopicContent = {
   quizQuestionCount: 30,
   quizOptionCount: 6,
   quizIntro:
-    "Geçmek için **en az yüzde 85 başarılı** cevap gerekir. Çoktan seçmeli soru alfabe, ses kuralları ve ders örneklerinden gelir. Seslendirmede işaretleri aklında tutarak yanıtla.",
+    "Geçmek için **en az yüzde 90 başarılı** cevap gerekir. Çoktan seçmeli soru alfabe, ses kuralları ve ders örneklerinden gelir. Seslendirmede işaretleri aklında tutarak yanıtla.",
   lesson: {
     parts: [
       {
