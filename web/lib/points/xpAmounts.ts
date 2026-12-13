@@ -16,7 +16,6 @@ export const LISTENING_LESSON_TIME_MINUTES = 10;
 export const LISTENING_LESSON_TIME_XP = STUDY_TIME_XP;
 export const WRITING_LESSON_TIME_MINUTES = 10;
 export const WRITING_LESSON_TIME_XP = STUDY_TIME_XP;
-export const SPEAKING_LESSON_TIME_MINUTES = 10;
 export const SPEAKING_LESSON_TIME_XP = STUDY_TIME_XP;
 
 /** Kelime sekmesinde `viewMinutes` yoksa kullanılacak süre ve XP */

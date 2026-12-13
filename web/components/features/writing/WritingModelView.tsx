@@ -160,14 +160,9 @@ export function WritingModelView({ section }: WritingModelViewProps) {
             {speaking ? t("listenStop") : t("listenAll")}
           </Button>
         </div>
-        {!complete ? (
-          <p className="text-sm text-brand-600 dark:text-brand-400">
-            {<BoldMessageText text={t("modelHint")} />}
-          </p>
-        ) : null}
       </div>
 
-      <div className="max-w-2xl space-y-2.5 border-b border-border pb-5">
+      <div className="max-w-2xl space-y-0.5 border-b border-border pb-5">
         <p className="text-base leading-7 text-brand-800 dark:text-brand-200">
           {section.summaryTr ?? t("modelIntro")}
         </p>

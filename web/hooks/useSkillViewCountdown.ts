@@ -28,9 +28,7 @@ export function useSkillViewCountdown(
   useEffect(() => {
     onReachedRef.current = onReached;
   }, [onReached]);
-  const [remainingMs, setRemainingMs] = useState(() =>
-    getSkillViewRemainingMs(storageKey, requiredMs),
-  );
+  const [remainingMs, setRemainingMs] = useState(requiredMs);
 
   useEffect(() => {
     setRemainingMs(getSkillViewRemainingMs(storageKey, requiredMs));

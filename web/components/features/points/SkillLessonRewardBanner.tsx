@@ -16,8 +16,8 @@ type SkillLessonRewardBannerProps = {
   body: string;
   doneTitle: string;
   doneBody: string;
-  remainingTime: string;
-  remainingLabel: string;
+  remainingTime?: string;
+  remainingLabel?: string;
   xpLabel: string;
 };
 
