@@ -58,12 +58,15 @@ export function StudiedTodayWords({ words }: StudiedTodayWordsProps) {
       if (current && groups.some((group) => group.categoryId === current)) {
         return current;
       }
-      return groups[0]?.categoryId ?? null;
+      return null;
     });
   }, [groups]);
 
   return (
-    <ul className="space-y-2" aria-label={t("studiedTodayListAria")}>
+    <ul
+      className="grid grid-cols-1 items-start gap-2 md:grid-cols-2"
+      aria-label={t("studiedTodayListAria")}
+    >
       {groups.map((group) => {
         const isOpen = openCategoryId === group.categoryId;
 
