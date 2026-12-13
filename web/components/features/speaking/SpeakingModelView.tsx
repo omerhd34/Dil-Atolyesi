@@ -173,11 +173,6 @@ export function SpeakingModelView({ section }: SpeakingModelViewProps) {
             {<BoldMessageText text={t("resetDialogue")} />}
           </Button>
         </div>
-        {!modelViewed ? (
-          <p className="text-sm text-brand-600 dark:text-brand-400">
-            {<BoldMessageText text={t("modelHint")} />}
-          </p>
-        ) : null}
       </div>
 
       <SpeakingChatThread
