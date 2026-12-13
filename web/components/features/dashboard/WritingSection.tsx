@@ -77,7 +77,7 @@ export function WritingSection({ activeLevel }: WritingSectionProps) {
             : tWriting("dashboardSubtitle")
         }
         icon={PenLine}
-        iconClassName="border-amber-500/30 bg-amber-500/12 text-amber-800 dark:text-amber-200"
+        iconClassName="border-fuchsia-500/30 bg-fuchsia-500/12 text-fuchsia-800 dark:text-fuchsia-200"
         action={
           levelOpen && activeLevel ? (
             <SkillLevelBackLink href="/writing" />

@@ -200,7 +200,7 @@ export function PlacementTestSection() {
         titleEn={t("titleEn")}
         subtitle={t("subtitle")}
         icon={ClipboardCheck}
-        iconClassName="border-sky-500/30 bg-sky-500/12 text-sky-800 dark:text-sky-200"
+        iconClassName="border-amber-500/30 bg-amber-500/12 text-amber-700 dark:text-amber-200"
       />
 
       {phase === "intro" ? (
