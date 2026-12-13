@@ -100,32 +100,18 @@ export function AppSidebar() {
     return renderLink(item);
   }
 
-  const primaryNavLinks = appNavLinks.filter(
-    (item) => item.labelKey !== "help",
-  );
-
-  const homeLinks = primaryNavLinks.filter((item) => item.labelKey === "home");
-  const practiceLinks = primaryNavLinks.filter(
-    (item) => item.labelKey === "games",
-  );
+  const homeLinks = appNavLinks.filter((item) => item.labelKey === "home");
+  const practiceLinks = appNavLinks.filter((item) => item.labelKey === "games");
   const progressNavOrder = ["placement", "rankings", "achievements"] as const;
   const progressLinks = progressNavOrder
-    .map((labelKey) =>
-      primaryNavLinks.find((item) => item.labelKey === labelKey),
-    )
+    .map((labelKey) => appNavLinks.find((item) => item.labelKey === labelKey))
     .filter((item): item is AppNavLink => item != null);
-  const skillLinks = primaryNavLinks.filter(
+  const skillLinks = appNavLinks.filter(
     (item) =>
-      ![
-        "home",
-        "games",
-        "placement",
-        "rankings",
-        "achievements",
-        "faq",
-      ].includes(item.labelKey),
+      !["home", "games", "placement", "rankings", "achievements"].includes(
+        item.labelKey,
+      ),
   );
-  const faqLinks = primaryNavLinks.filter((item) => item.labelKey === "faq");
 
   return (
     <Sidebar collapsible="icon" variant="floating">
@@ -179,11 +165,6 @@ export function AppSidebar() {
               </p>
               <SidebarMenu className="gap-1">
                 {progressLinks.map((item) => renderNavEntry(item))}
-              </SidebarMenu>
-
-              <SidebarSeparator className="mx-0 my-2 bg-(--glass-line) group-data-[collapsible=icon]:mx-1" />
-              <SidebarMenu className="gap-1">
-                {faqLinks.map((item) => renderNavEntry(item))}
               </SidebarMenu>
 
               <div className="md:hidden">

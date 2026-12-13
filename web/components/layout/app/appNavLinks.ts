@@ -5,7 +5,6 @@ import {
   Notebook,
   CircleCheck,
   ClipboardCheck,
-  CircleHelp,
   Clock3,
   Gamepad2,
   Headphones,
@@ -15,7 +14,6 @@ import {
   Mic,
   PenLine,
   SpellCheck2,
-  MessageCircleQuestion,
   Medal,
   Trophy,
 } from "lucide-react";
@@ -27,13 +25,11 @@ import {
   WORKSHOP_RANKINGS_PATH,
   WORKSHOP_GRAMMAR_PATH,
   WORKSHOP_GRAMMAR_VERBS_PATH,
-  WORKSHOP_HELP_PATH,
   WORKSHOP_LISTENING_PATH,
   WORKSHOP_READING_PATH,
   WORKSHOP_SPEAKING_PATH,
   WORKSHOP_VOCABULARY_PATH,
   WORKSHOP_WRITING_PATH,
-  WORKSHOP_FAQ_PATH,
 } from "@/lib/workshopSectionRoutes";
 
 export type AppNavTooltipKey = `${AppNavLabelKey}Tooltip`;
@@ -61,9 +57,7 @@ export type AppNavLabelKey =
   | "placement"
   | "achievements"
   | "reading"
-  | "exercises"
-  | "help"
-  | "faq";
+  | "exercises";
 
 export type AppNavLink = {
   href: string;
@@ -184,15 +178,5 @@ export const appNavLinks: AppNavLink[] = [
     href: WORKSHOP_ACHIEVEMENTS_PATH,
     labelKey: "achievements",
     Icon: Medal,
-  },
-  {
-    href: WORKSHOP_HELP_PATH,
-    labelKey: "help",
-    Icon: CircleHelp,
-  },
-  {
-    href: WORKSHOP_FAQ_PATH,
-    labelKey: "faq",
-    Icon: MessageCircleQuestion,
   },
 ];
