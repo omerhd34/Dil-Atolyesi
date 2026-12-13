@@ -13,7 +13,6 @@ export const WORKSHOP_GAMES_PATH = "/games";
 export const WORKSHOP_PLACEMENT_PATH = "/placement";
 export const WORKSHOP_RANKINGS_PATH = "/rankings";
 export const WORKSHOP_ACHIEVEMENTS_PATH = "/achievements";
-export const WORKSHOP_HELP_PATH = "/help";
 export const WORKSHOP_NOTIFICATIONS_PATH = "/notifications";
 export const WORKSHOP_SETTINGS_PATH = "/settings";
 export const WORKSHOP_FAQ_PATH = "/faq";
@@ -27,7 +26,7 @@ export const LEGACY_WORKSHOP_HASH_TO_SEGMENT: Record<string, string> = {
   speaking: "speaking",
   games: "games",
   progress: "dashboard",
-  help: "help",
+  help: "faq",
 };
 
 const SEGMENT_TO_SKILL: Record<string, ContinueActivitySkill> = {

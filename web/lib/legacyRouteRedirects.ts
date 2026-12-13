@@ -32,6 +32,16 @@ export function getLegacyRouteRedirects() {
       permanent: true,
     },
     {
+      source: "/help",
+      destination: "/faq",
+      permanent: true,
+    },
+    {
+      source: "/:locale/help",
+      destination: "/:locale/faq",
+      permanent: true,
+    },
+    {
       source: "/progress",
       destination: WORKSHOP_PATH,
       permanent: true,

@@ -76,7 +76,7 @@ export function UserMenu({ user, isLoggingOut, onLogout }: UserMenuProps) {
       shortcut: ["⌘", ","],
     },
     { key: "billing", href: "/packages", icon: CreditCard },
-    { key: "helpCenter", href: "/#sss", icon: HelpCircle },
+    { key: "helpCenter", href: "/faq", icon: HelpCircle },
     {
       key: "whatsNew",
       href: "/#announcements",

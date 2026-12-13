@@ -13,15 +13,14 @@ import { SidebarTrigger, useSidebar } from "@/components/ui/sidebar";
 import { Link, usePathname } from "@/i18n/navigation";
 import { WORKSHOP_PATH } from "@/lib/appPaths";
 import { cn } from "@/lib/utils";
-import { WORKSHOP_HELP_PATH } from "@/lib/workshopSectionRoutes";
+import { WORKSHOP_FAQ_PATH } from "@/lib/workshopSectionRoutes";
 import type { AuthUser } from "@/types/api";
 import { NrgStatus } from "@/components/features/nrg/NrgStatus";
 
 const iconButtonClassName =
   "nav-icon-button inline-flex size-9 shrink-0 cursor-pointer items-center justify-center rounded-xl text-sidebar-foreground/80 outline-none hover:bg-sidebar-accent hover:text-sky-700 focus-visible:ring-2 focus-visible:ring-ring/50 disabled:cursor-not-allowed disabled:opacity-60 dark:hover:text-sky-300";
 
-const activeIconButtonClassName =
-  "bg-sky-500/10 text-sky-600 dark:bg-sky-400/12 dark:text-sky-300";
+const activeIconButtonClassName = "text-sky-600 dark:text-sky-300";
 
 const subscribe = () => () => {};
 
@@ -67,9 +66,9 @@ export function AppHeader({ user, isLoggingOut, onLogout }: AppHeaderProps) {
   const tNav = useTranslations("Nav");
   const pathname = usePathname();
   const { openMobile } = useSidebar();
-  const helpActive =
-    pathname === WORKSHOP_HELP_PATH ||
-    pathname.startsWith(`${WORKSHOP_HELP_PATH}/`);
+  const faqActive =
+    pathname === WORKSHOP_FAQ_PATH ||
+    pathname.startsWith(`${WORKSHOP_FAQ_PATH}/`);
 
   return (
     <header className="sticky top-0 z-30 mx-auto w-full min-w-0 max-w-7xl px-3 pt-3 pb-3 2xs:px-4 sm:px-6 lg:top-4 lg:px-7 lg:pt-0">
@@ -92,14 +91,14 @@ export function AppHeader({ user, isLoggingOut, onLogout }: AppHeaderProps) {
         <div className="flex shrink-0 items-center gap-0.5 sm:gap-1.5">
           <NotificationsMenu triggerClassName={iconButtonClassName} />
           <Link
-            href={WORKSHOP_HELP_PATH}
+            href={WORKSHOP_FAQ_PATH}
             className={cn(
               iconButtonClassName,
-              helpActive && activeIconButtonClassName,
+              faqActive && activeIconButtonClassName,
             )}
-            aria-label={t("help")}
-            aria-current={helpActive ? "page" : undefined}
-            title={t("help")}
+            aria-label={t("faq")}
+            aria-current={faqActive ? "page" : undefined}
+            title={t("faq")}
           >
             <CircleHelp className="size-4.5" strokeWidth={1.75} aria-hidden />
           </Link>
