@@ -2,6 +2,7 @@ export const instant = false;
 
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { NotificationsPanel } from "@/components/features/dashboard/NotificationsPanel";
+import { WorkshopSectionShell } from "@/components/features/dashboard/WorkshopSectionShell";
 
 type PageProps = {
   params: Promise<{ locale: string }>;
@@ -22,8 +23,8 @@ export default async function NotificationsPage({ params }: PageProps) {
   setRequestLocale(locale);
 
   return (
-    <div className="page-shell page-shell--stats-first">
+    <WorkshopSectionShell showStatsBar={false}>
       <NotificationsPanel layout="page" showPageLink={false} />
-    </div>
+    </WorkshopSectionShell>
   );
 }

@@ -1,5 +1,4 @@
 export type NotificationPreferences = {
-  quizReady: boolean;
   learnMissedDay: boolean;
   emailNotify: boolean;
   browserPush: boolean;
@@ -16,7 +15,6 @@ export const NOTIFICATION_PREFERENCES_CHANGED_EVENT = clientStorageEvent(
 );
 
 export const DEFAULT_NOTIFICATION_PREFERENCES: NotificationPreferences = {
-  quizReady: true,
   learnMissedDay: true,
   emailNotify: true,
   browserPush: true,
@@ -41,7 +39,6 @@ function mergeNotificationPreferences(
   partial: Record<string, unknown>,
 ): NotificationPreferences | null {
   if (
-    typeof partial.quizReady !== "boolean" ||
     typeof partial.learnMissedDay !== "boolean" ||
     typeof partial.browserPush !== "boolean"
   ) {
@@ -49,7 +46,6 @@ function mergeNotificationPreferences(
   }
 
   return {
-    quizReady: partial.quizReady,
     learnMissedDay: partial.learnMissedDay,
     browserPush: partial.browserPush,
     emailNotify:
@@ -67,7 +63,6 @@ function isNotificationPreferences(
   }
   const item = value as Record<string, unknown>;
   return (
-    typeof item.quizReady === "boolean" &&
     typeof item.learnMissedDay === "boolean" &&
     typeof item.emailNotify === "boolean" &&
     typeof item.browserPush === "boolean"

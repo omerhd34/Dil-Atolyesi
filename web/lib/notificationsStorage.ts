@@ -7,7 +7,7 @@ import {
   WORKSHOP_VOCABULARY_PATH,
 } from "@/lib/workshopSectionRoutes";
 
-export type AppNotificationType = "quiz_ready" | "learn_missed_day";
+export type AppNotificationType = "learn_missed_day";
 
 export type AppNotification = {
   id: string;
@@ -26,7 +26,6 @@ export const NOTIFICATIONS_CHANGED_EVENT = clientStorageEvent(
 );
 
 const NOTIFICATION_HREF_BY_TYPE: Record<AppNotificationType, string> = {
-  quiz_ready: "/vocabulary/word-notebook",
   learn_missed_day: WORKSHOP_VOCABULARY_PATH,
 };
 
@@ -85,7 +84,7 @@ function isAppNotification(value: unknown): value is AppNotification {
   const item = value as Record<string, unknown>;
   return (
     typeof item.id === "string" &&
-    (item.type === "quiz_ready" || item.type === "learn_missed_day") &&
+    item.type === "learn_missed_day" &&
     typeof item.title === "string" &&
     typeof item.body === "string" &&
     typeof item.href === "string" &&

@@ -88,27 +88,21 @@ export function buildVerificationEmail(params: {
   return { subject, html, text };
 }
 
-export type ReminderEmailKind = "quiz_ready" | "learn_missed_day";
+export type ReminderEmailKind = "learn_missed_day";
 
 export function buildReminderEmail(params: {
   name: string | null;
   kind: ReminderEmailKind;
   actionUrl: string;
-  wordCount?: number;
 }): { subject: string; html: string; text: string } {
   const greeting = mailGreeting(params.name);
   const settingsHint = serverT("mail.reminder.settingsHint");
 
-  const isQuizReady = params.kind === "quiz_ready";
-  const key = isQuizReady
-    ? "mail.reminder.quizReady"
-    : "mail.reminder.learnMissedDay";
+  const key = "mail.reminder.learnMissedDay";
 
   const subject = serverT(`${key}.subject`, { brand: BRAND_NAME });
   const heading = serverT(`${key}.heading`);
-  const lead = isQuizReady
-    ? serverT(`${key}.lead`, { count: params.wordCount ?? 1 })
-    : serverT(`${key}.lead`);
+  const lead = serverT(`${key}.lead`);
   const buttonLabel = serverT(`${key}.button`);
 
   const text = [greeting, "", lead, params.actionUrl, "", settingsHint].join(
