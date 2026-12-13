@@ -1,6 +1,6 @@
 "use client";
 
-import { BookOpen, ClipboardCheck, X } from "lucide-react";
+import { BookOpen, X } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
@@ -28,10 +28,8 @@ export function NotificationItem({
   onOpen,
   onDismiss,
 }: NotificationItemProps) {
-  const Icon = item.type === "quiz_ready" ? ClipboardCheck : BookOpen;
   const href = resolveNotificationHref(item.type, item.href);
   const isPage = layout === "page";
-  const isQuiz = item.type === "quiz_ready";
 
   function handleOpen() {
     onOpen();
@@ -54,13 +52,11 @@ export function NotificationItem({
           className={cn(
             "relative inline-flex shrink-0 items-center justify-center rounded-xl",
             isPage ? "size-11" : "size-9",
-            isQuiz
-              ? "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300"
-              : "bg-amber-500/15 text-amber-700 dark:text-amber-300",
+            "bg-amber-500/15 text-amber-700 dark:text-amber-300",
           )}
           aria-hidden
         >
-          <Icon className={isPage ? "size-5" : "size-4"} strokeWidth={1.75} />
+          <BookOpen className={isPage ? "size-5" : "size-4"} strokeWidth={1.75} />
           {!item.read ? (
             <span className="absolute -top-0.5 -right-0.5 size-2.5 rounded-full bg-sky-500 ring-2 ring-background" />
           ) : null}
@@ -75,9 +71,7 @@ export function NotificationItem({
               <span
                 className={cn(
                   "inline-flex items-center rounded-full px-2 py-0.5 font-medium",
-                  isQuiz
-                    ? "bg-emerald-500/12 text-emerald-800 dark:text-emerald-200"
-                    : "bg-amber-500/12 text-amber-800 dark:text-amber-200",
+                  "bg-amber-500/12 text-amber-800 dark:text-amber-200",
                 )}
               >
                 {typeLabel}

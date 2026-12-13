@@ -2,32 +2,21 @@
 
 import { Button } from "@/components/ui/Button";
 
-import { useMemo, useState, type ReactNode } from "react";
+import { useMemo, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
 import { Bell, CheckCheck, ChevronRight, Settings, Trash2 } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { NotificationFeaturedAlert } from "@/components/features/dashboard/NotificationFeaturedAlert";
 import { NotificationItem } from "@/components/features/dashboard/NotificationItem";
 import { useAppNotifications } from "@/hooks/useAppNotifications";
 import { formatNotificationTime } from "@/lib/notificationsPanelUtils";
-import type {
-  AppNotification,
-  AppNotificationType,
-} from "@/lib/notificationsStorage";
+import type { AppNotification } from "@/lib/notificationsStorage";
 import { WORKSHOP_NOTIFICATIONS_PATH } from "@/lib/workshopSectionRoutes";
 import { cn } from "@/lib/utils";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
-type NotificationFilter = "all" | AppNotificationType;
-
 const notificationWorkshopButtonClassName =
   "cursor-pointer rounded-md outline-none focus-visible:ring-2 focus-visible:ring-ring/50";
-
-const notificationWorkshopTabClassName = cn(
-  notificationWorkshopButtonClassName,
-  "notification-filter-tab inline-flex shrink-0 items-center gap-1.5 rounded-xl border px-2.5 py-1.5 text-xs font-medium transition-none",
-);
 
 type NotificationsPanelProps = {
   layout: "popover" | "page";
@@ -51,46 +40,11 @@ export function NotificationsPanel({
     dismiss,
     dismissAll,
   } = useAppNotifications();
-  const [filter, setFilter] = useState<NotificationFilter>("all");
   const isPage = layout === "page";
-
-  const counts = useMemo(() => {
-    const quiz = notifications.filter((item) => item.type === "quiz_ready");
-    const study = notifications.filter(
-      (item) => item.type === "learn_missed_day",
-    );
-    return {
-      all: notifications.length,
-      quiz_ready: quiz.length,
-      learn_missed_day: study.length,
-    };
-  }, [notifications]);
-
-  const featured = useMemo(
-    () =>
-      notifications.find((item) => item.type === "quiz_ready" && !item.read) ??
-      null,
-    [notifications],
-  );
-
-  const showFeatured = Boolean(featured) && filter !== "learn_missed_day";
-
-  const filtered = useMemo(() => {
-    const byType =
-      filter === "all"
-        ? notifications
-        : notifications.filter((item) => item.type === filter);
-
-    if (!showFeatured || !featured) {
-      return byType;
-    }
-
-    return byType.filter((item) => item.id !== featured.id);
-  }, [featured, filter, notifications, showFeatured]);
 
   const { today, earlier } = useMemo(() => {
     const now = new Date();
-    const todayItems = filtered.filter((item) => {
+    const todayItems = notifications.filter((item) => {
       const created = new Date(item.createdAt);
       return (
         created.getFullYear() === now.getFullYear() &&
@@ -98,7 +52,7 @@ export function NotificationsPanel({
         created.getDate() === now.getDate()
       );
     });
-    const earlierItems = filtered.filter((item) => {
+    const earlierItems = notifications.filter((item) => {
       const created = new Date(item.createdAt);
       return !(
         created.getFullYear() === now.getFullYear() &&
@@ -107,30 +61,10 @@ export function NotificationsPanel({
       );
     });
     return { today: todayItems, earlier: earlierItems };
-  }, [filtered]);
-
-  const filters: { id: NotificationFilter; label: string; count: number }[] = [
-    { id: "all", label: t("notificationsFilterAll"), count: counts.all },
-    {
-      id: "quiz_ready",
-      label: t("notificationsFilterQuiz"),
-      count: counts.quiz_ready,
-    },
-    {
-      id: "learn_missed_day",
-      label: t("notificationsFilterStudy"),
-      count: counts.learn_missed_day,
-    },
-  ];
+  }, [notifications]);
 
   const isCompletelyEmpty = notifications.length === 0;
-
-  function typeLabel(type: AppNotificationType): string | undefined {
-    if (type === "quiz_ready") {
-      return t("notificationsTypeQuiz");
-    }
-    return isPage ? t("notificationsTypeStudy") : undefined;
-  }
+  const typeLabel = isPage ? t("notificationsTypeStudy") : undefined;
 
   function renderGroup(label: string, items: AppNotification[]): ReactNode {
     if (items.length === 0) {
@@ -148,7 +82,7 @@ export function NotificationsPanel({
               key={item.id}
               item={item}
               layout={layout}
-              typeLabel={typeLabel(item.type)}
+              typeLabel={typeLabel}
               timeLabel={formatNotificationTime(item.createdAt)}
               dismissLabel={t("notificationsDismiss")}
               onOpen={() => {
@@ -208,47 +142,6 @@ export function NotificationsPanel({
     </div>
   );
 
-  const filterTabs = (
-    <div
-      className={cn("flex gap-1.5 overflow-x-auto", isPage && "min-w-0 flex-1")}
-      role="tablist"
-      aria-label={t("notifications")}
-    >
-      {filters.map((item) => {
-        const active = filter === item.id;
-        return (
-          <Button
-            variant="unstyled"
-            key={item.id}
-            type="button"
-            role="tab"
-            aria-selected={active}
-            data-btn-motion="off"
-            className={cn(
-              notificationWorkshopTabClassName,
-              active
-                ? "border-sky-600/40 bg-sky-500/15 font-semibold text-sky-950 dark:border-sky-400/50 dark:bg-sky-500/20 dark:text-sky-50"
-                : "border-transparent bg-muted/50 text-brand-700 hover:bg-muted hover:text-brand-950 dark:bg-white/5 dark:text-brand-300 dark:hover:bg-white/10 dark:hover:text-brand-50",
-            )}
-            onClick={() => setFilter(item.id)}
-          >
-            {item.label}
-            <span
-              className={cn(
-                "inline-flex min-w-5 items-center justify-center rounded-full px-1.5 py-0.5 text-[0.65rem] font-semibold transition-none",
-                active
-                  ? "bg-sky-600 text-white dark:bg-sky-400 dark:text-sky-950"
-                  : "bg-background/80 text-brand-600 dark:bg-white/10 dark:text-brand-300",
-              )}
-            >
-              {item.count}
-            </span>
-          </Button>
-        );
-      })}
-    </div>
-  );
-
   const listBody = (
     <div
       className={cn(
@@ -257,22 +150,10 @@ export function NotificationsPanel({
         isPage ? "max-h-none flex-1" : "max-h-80 px-2 py-2",
       )}
     >
-      {showFeatured && featured ? (
-        <NotificationFeaturedAlert
-          item={featured}
-          reviewLabel={t("notificationsReview")}
-          onOpen={() => {
-            markRead(featured.id);
-            onItemOpen?.();
-          }}
-        />
-      ) : null}
-
-      {filtered.length === 0 && !showFeatured ? (
+      {isCompletelyEmpty ? (
         <div
           className={cn(
-            "flex flex-col items-center gap-3 text-center",
-            isCompletelyEmpty ? "py-8" : "py-10",
+            "flex flex-col items-center gap-3 py-8 text-center",
           )}
         >
           <span
@@ -372,10 +253,7 @@ export function NotificationsPanel({
 
         <div className="workshop-card space-y-4 p-4 sm:p-5">
           {!isCompletelyEmpty ? (
-            <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
-              {filterTabs}
-              {actionButtons}
-            </div>
+            <div className="flex justify-end">{actionButtons}</div>
           ) : null}
           {listBody}
           {footer}
@@ -389,12 +267,6 @@ export function NotificationsPanel({
       {!isCompletelyEmpty ? (
         <div className="flex shrink-0 items-center justify-between gap-2 border-b border-border py-2 pr-2 pl-3">
           {actionButtons}
-        </div>
-      ) : null}
-
-      {!isCompletelyEmpty ? (
-        <div className="shrink-0 border-b border-border px-2 py-2">
-          {filterTabs}
         </div>
       ) : null}
 

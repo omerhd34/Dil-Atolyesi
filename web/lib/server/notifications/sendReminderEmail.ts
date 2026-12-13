@@ -10,7 +10,6 @@ import type { SendNotificationEmailBody } from "@/validators/notifications.schem
 import { serverT } from "@/lib/server/serverMessages";
 
 const REMINDER_PATHS: Record<SendNotificationEmailBody["kind"], string> = {
-  quiz_ready: "/vocabulary/word-notebook",
   learn_missed_day: "/vocabulary",
 };
 
@@ -34,7 +33,6 @@ export async function sendUserReminderEmail(
       emailVerifiedAt: true,
       notifyEmail: true,
       notifyLearnMissedDay: true,
-      notifyQuizReady: true,
     },
   });
 
@@ -66,14 +64,6 @@ export async function sendUserReminderEmail(
     );
   }
 
-  if (input.kind === "quiz_ready" && !user.notifyQuizReady) {
-    throw new AppError(
-      serverT("notifications.emailDisabled"),
-      403,
-      "EMAIL_DISABLED",
-    );
-  }
-
   if (
     await wasReminderEmailDelivered(
       userId,
@@ -90,7 +80,6 @@ export async function sendUserReminderEmail(
     name: user.name,
     kind: input.kind,
     actionUrl,
-    wordCount: input.wordCount,
   });
 
   await sendMail({

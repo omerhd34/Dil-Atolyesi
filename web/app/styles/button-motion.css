@@ -292,14 +292,6 @@
     transform: none;
   }
 
-  .notification-filter-tab,
-  .notification-filter-tab:hover,
-  .notification-filter-tab:active,
-  .notification-filter-tab * {
-    transition: none;
-    transform: none;
-  }
-
   .notification-list-item,
   .quick-continue-row-link,
   .quick-continue-row-link .quick-continue-row-icon,

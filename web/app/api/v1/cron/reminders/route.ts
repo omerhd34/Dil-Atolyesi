@@ -44,7 +44,6 @@ export async function GET(request: Request) {
       id: true,
       createdAt: true,
       notifyLearnMissedDay: true,
-      notifyQuizReady: true,
       vocabularyLearnLastSelectedAt: true,
       vocabularyLearnLastUnlockedAt: true,
       vocabularyLearnLockedUntil: true,

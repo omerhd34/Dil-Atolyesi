@@ -10,13 +10,11 @@ export async function GET(request: Request) {
       where: { id: payload.sub },
       select: {
         notifyLearnMissedDay: true,
-        notifyQuizReady: true,
         notifyEmail: true,
       },
     });
     return jsonSuccess({
       learnMissedDay: user?.notifyLearnMissedDay ?? true,
-      quizReady: user?.notifyQuizReady ?? true,
       emailNotify: user?.notifyEmail ?? true,
     });
   } catch (error) {
@@ -35,9 +33,6 @@ export async function PUT(request: Request) {
       data: {
         ...(input.learnMissedDay !== undefined && {
           notifyLearnMissedDay: input.learnMissedDay,
-        }),
-        ...(input.quizReady !== undefined && {
-          notifyQuizReady: input.quizReady,
         }),
         ...(input.emailNotify !== undefined && {
           notifyEmail: input.emailNotify,
