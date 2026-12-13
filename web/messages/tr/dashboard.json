@@ -12,7 +12,7 @@
   "homeContinueHeroInfo": "Her beceri alanında kaldığın son bölüm veya başlangıç noktası. Satıra dokunarak doğrudan o bölüme gidersin.",
   "homeContinueSkillNotStarted": "Başlanmadı",
   "myPoints": "XP",
-  "myPointsInfo": "Grammar'da bölüm süresi, alıştırma, quiz ve yeterlilik sınavı; Genel Tekrar; Vocabulary'de kelime sekmesi süresi ve alıştırma; kelime sınavı; Reading, Listening, Writing ve Speaking alıştırmalarından kazandığın XP burada toplanır. Aynı etkinliği tekrarlamak ek XP getirmez.",
+  "myPointsInfo": "Dil bilgisinde bölüm süresi, alıştırma, test ve yeterlilik sınavı; Genel Tekrar; Kelime Bilgisi'nde kelime sekmesi süresi ve alıştırma; kelime sınavı; Okuma, Dinleme, Yazma ve Konuşma alıştırmalarından kazandığın XP burada toplanır. Aynı etkinliği tekrarlamak ek XP getirmez.",
   "myPointsDailyHint": "Bugün kazandığın XP",
   "myPointsWeeklyHint": "Bu hafta kazandığın XP",
   "myPointsMonthlyHint": "Bu ay kazandığın XP",
@@ -24,8 +24,7 @@
   "myPointsTotalCardHint": "Toplam XP",
   "levelStatus": "Seviye durumu",
   "levelStatusInfo": "Aktif CEFR seviyendeki birleşik ilerleme. Yüzde, **Dil Bilgisi**, **Kelime Bilgisi**, **Okuma**, **Dinleme**, **Yazma** ve **Konuşma** tamamlanmalarının ortak özetidir.",
-
-  "levelStatusHint": "Grammar, Vocabulary, Reading, Listening, Writing ve Speaking için ayrı yüzdeler.",
+  "levelStatusHint": "Dil Bilgisi, Kelime Bilgisi, Okuma, Dinleme, Yazma ve Konuşma için ayrı yüzdeler.",
   "levelStatusOverviewHint": "Tüm çalışma alanlarının birleşik ilerlemesi.",
   "levelStatusComplete": "{level} seviyesi tamamlandı.",
   "levelStatusProgressAria": "{level} — tüm çalışma alanlarında birleşik ilerleme %{percent}",
@@ -57,18 +56,11 @@
   "notificationsMarkAllRead": "Tümünü okundu say",
   "notificationsDismissAll": "Tümünü sil",
   "notificationsDismiss": "Bildirimi sil",
-  "notificationsFilterAll": "Tümü",
-  "notificationsFilterQuiz": "EXAM",
-  "notificationsFilterStudy": "Çalışma",
-  "notificationsTypeQuiz": "Kelime alıştırması",
   "notificationsTypeStudy": "Öğrenme",
   "notificationsToday": "Bugün",
   "notificationsEarlier": "Daha önce",
-  "notificationsReview": "İncele",
   "notificationsSettings": "Bildirim ayarları",
   "notificationsOpenPage": "Tüm bildirimler",
-  "quizReadyNotificationTitle": "Süre doldu, sınav hazır.",
-  "quizReadyNotificationBody": "{count} kelimenin çalışma süresi bitti. Sınava girebilirsin.",
   "learnMissedNotificationTitle": "Bir gündür kelime seçilmedi.",
   "learnMissedNotificationBody": "Yeni kelime seçmeden bir gün geçti. Çalışmaya devam etmek için kelime seç.",
   "topicsSubtitle": "Seviyeni seç ve konuları sırayla çalış. Bir seviyenin sınavını geçince bir sonraki seviye açılır.",
@@ -139,7 +131,7 @@
       "blurb": "İleri Zaman ve Görünüş, Karmaşık Perfect Yapıları, İleri Gelecek Zaman, İleri Modal Perfect, Modal Çıkarım, Devrik Koşul, Örtük Koşul, Subjunctive, Mandative Subjunctive, İleri Edilgen, Edilgen Infinitive ve Gerund, Perfect Edilgen, Karmaşık Aktarım, İleri Ettirgen, İleri İlgi Cümlecikleri, Participle Cümlecikleri, Bağımsız Participle, Kısaltılmış Zarf Cümlecikleri, İleri Infinitive, Perfect Gerund ve Infinitive, Fiil Tamamlama, Devrik Yapılar, Cleft Cümleleri, Ellipsis ve Substitution, Dislocation, Fronting, İsimleştirme, İsim Cümlecikleri, Zarf Cümlecikleri, Taviz Yapıları, İleri Bağlaçlar, Edat Öbekleri, Belirleyiciler, Artikel, Bağdaşıklık, Noktalama"
     },
     "C2": {
-      "blurb": "Kapsamlı Grammar Hâkimiyeti, Zaman ve Görünüş İncelikleri, Modal Fiillerin İnce Anlam Farkları, İleri Subjunctive, Karmaşık Koşul, Üslupsal Devrik Yapılar, Öne Taşıma ve Odaklama, Vurgu Cümleleri, İç İçe Cümlecikler, Cümlecik Kısaltmaları, Karmaşık Participle, Bağımsız Yapılar, İsimleştirme ve Fiilleştirme, Karmaşık Sözdizimi, Bilgi Yapısı, Edimbilimsel Anlam, İma ve Önvarsayım, Anlam Belirsizliği, Söylem Yapıları, Dil Düzeyi ve Üslup, Retorik, İroni ve Hiciv, Deyimsel Dil, Eşdizim Kalıpları, Sözcüksel Hassasiyet, Noktalama ve Üslup"
+      "blurb": "Kapsamlı Dil Bilgisi Hâkimiyeti, Zaman ve Görünüş İncelikleri, Modal Fiillerin İnce Anlam Farkları, İleri Subjunctive, Karmaşık Koşul, Üslupsal Devrik Yapılar, Öne Taşıma ve Odaklama, Vurgu Cümleleri, İç İçe Cümlecikler, Cümlecik Kısaltmaları, Karmaşık Participle, Bağımsız Yapılar, İsimleştirme ve Fiilleştirme, Karmaşık Sözdizimi, Bilgi Yapısı, Edimbilimsel Anlam, İma ve Önvarsayım, Anlam Belirsizliği, Söylem Yapıları, Dil Düzeyi ve Üslup, Retorik, İroni ve Hiciv, Deyimsel Dil, Eşdizim Kalıpları, Sözcüksel Hassasiyet, Noktalama ve Üslup"
     }
   },
   "readingLevels": {
@@ -322,47 +314,6 @@
   "studiedTodayDueNow": "Sınav zamanı geldi",
   "quizCardReady": "{count} kelime alıştırmaya hazır.",
   "quizCardCta": "Alıştırma yap",
-  "helpTitle": "Yardım",
-  "helpTitleEn": "Help",
-  "helpSubtitle": "Dil Atölyesi'nde nasıl ilerleyeceğini, seviye ve kelime kurallarını ve günlük çalışma akışını burada bulursun.",
-  "helpRulesTitle": "Kurallar",
-  "helpRulesSubtitle": "Seviye kilidi, dil bilgisi sırası ve kelime çalışma döngüsünün temel kuralları.",
-  "helpRules": {
-    "levelProgression": "Bir üst CEFR seviyesini ancak alt seviyenin yeterlilik sınavını geçerek açarsın; kilitli seviyedeki içeriklere giremezsin.",
-    "grammarSequence": "Grammar'da her bölüm için önce bölüm anlatımı, sonra alıştırma ve bölüm sınavı vardır; sıradaki bölüm ancak öncekileri tamamlayınca açılır.",
-    "vocabularyWindow": "Kelimelerde aynı seviyede aynı anda en fazla {window} bölüm açıktır; açık bölümlerden birini bitirince sıradaki bölüm açılır.",
-    "studyTimer": "Kelime defterinde en az 10 kelime olunca alıştırma açılır. Bir kelimeyi alıştırmalarda 5 kez doğru bilince kelime bilinenlere eklenir ve defterden çıkar.",
-    "wordQuota": "Kelime defterine aynı anda en fazla {limit} kelime ekleyebilirsin; bir kelime bilinenlere geçince yeni kelime ekleme hakkın açılır.",
-    "skillsCompletion": "Reading, Listening, Writing ve Speaking bölümlerinde içeriği dinleyip veya okuyup alıştırmaları tamamlamadan bölüm tamamlanmış sayılmaz."
-  },
-  "helpStepsTitle": "Neler yapılmalıdır?",
-  "helpStepsSubtitle": "Günlük oturumda izlemen önerilen sıra; üst kartlardan kaldığın yere hızlı dönebilirsin.",
-  "helpSteps": {
-    "overview": {
-      "title": "Atölyeni kontrol et",
-      "body": "Üstteki kartlardan seviye ilerlemeni ve hızlı devam bağlantılarını gözden geçir; kaldığın yere oradan dönebilirsin."
-    },
-    "grammar": {
-      "title": "Grammar ile devam et",
-      "body": "Seviyene uygun bölüme gir; bölüm anlatımını oku, alıştırmayı bitir ve bölüm sınavını geç. Gerekirse birleşik alıştırmalarla pekiştir."
-    },
-    "vocabulary": {
-      "title": "Kelime çalış",
-      "body": "Kelimeler bölümünden öğrenmek istediğin kelimeleri deftere ekle ve kelime defterinden alıştırma yap. Aynı anda en fazla {limit} kelime seçilir (hedef: {quizTarget} kelime)."
-    },
-    "skills": {
-      "title": "Beceri bölümlerini tamamla",
-      "body": "Reading, Listening, Writing ve Speaking'de sırayla ilerle; her bölümde metni oku veya dinle, alıştırmaları bitir."
-    },
-    "levelExam": {
-      "title": "Yeterlilik sınavına gir",
-      "body": "Seviyendeki dil bilgisi bölümlerini ve alıştırmaları bitirdikten sonra o seviyenin yeterlilik sınavına gir; geçince bir üst seviye açılır."
-    },
-    "progress": {
-      "title": "İlerlemeni takip et",
-      "body": "Dashboard'dan XP'ni, seviye durumunu ve bilinen kelimelerini izle; düzenli kısa oturumlarla devam et."
-    }
-  },
   "skillSectionSubtitle": "Bu bölüm henüz hazır değil.",
   "myNrgInfo": "Her cevap 1 güç harcar. Uygulamada aktifken 10 dakika dolunca Topla butonu ile +100 güç alırsın; süre topladıktan sonra yeniden başlar, bekleyen hak birikmez. Günde en fazla 100 toplama yapılır ve en fazla 1000 güç biriktirebilirsin.",
   "myJetonInfo": "Jeton; 1000 gücü 1 Jeton'a çevirerek veya seri ödülleriyle kazanılır.",

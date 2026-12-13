@@ -21,7 +21,7 @@
     "generalAll": "Toplam birikmiş XP"
   },
   "playerCount": "{count} oyuncu",
-  "levelShort": "Level: {level}",
+  "levelShort": "Seviye: {level}",
   "rankLabel": "#{rank}",
   "scoreXp": "{score} XP",
   "meYou": "Sen",

@@ -3,7 +3,7 @@
   "documentTitlePractice": "Dil Atölyesi - {title} - Alıştırmalar",
   "dashboardSubtitle": "Kaydı dikkatle dinle, ardından alıştırmaları tamamla. Duyduğunu sorularla pekiştirince bölümü geçersin.",
   "levelLockedTitle": "{level} seviyesi kilitli",
-  "levelLockedHint": "{level} Listening bölümlerini açmak için önce {requiredLevel} seviyesindeki tüm bölümlerde kaydı dinleyip alıştırmaları tamamlamalısın.",
+  "levelLockedHint": "{level} Dinleme bölümlerini açmak için önce {requiredLevel} seviyesindeki tüm bölümlerde kaydı dinleyip alıştırmaları tamamlamalısın.",
   "sectionLabel": "{index}. BÖLÜM",
   "sectionProgressAria": "Bölüm ilerlemesi %{progress}",
   "openAudio": "Dinle",

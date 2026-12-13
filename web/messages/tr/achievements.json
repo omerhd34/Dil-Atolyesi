@@ -7,7 +7,7 @@
     "all": "Tümü",
     "learning": "Öğrenme",
     "tenses": "Zamanlar",
-    "vocabulary": "Kelime",
+    "vocabulary": "Kelime Bilgisi",
     "streak": "Seri",
     "energy": "Güç",
     "economy": "Ekonomi",
@@ -33,28 +33,28 @@
   "goToTenseMap": "Zaman Haritası",
   "definitions": {
     "correct_grammar_questions": {
-      "title": "Doğru Cevaplanan Grammar Soruları",
-      "description": "Grammar alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
+      "title": "Doğru Cevaplanan Dil Bilgisi Soruları",
+      "description": "Dil Bilgisi alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
     },
     "correct_vocabulary_questions": {
-      "title": "Doğru Cevaplanan Vocabulary Soruları",
-      "description": "Vocabulary alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
+      "title": "Doğru Cevaplanan Kelime Soruları",
+      "description": "Kelime alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
     },
     "correct_reading_questions": {
-      "title": "Doğru Cevaplanan Reading Soruları",
-      "description": "Reading alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
+      "title": "Doğru Cevaplanan Okuma Soruları",
+      "description": "Okuma alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
     },
     "correct_listening_questions": {
-      "title": "Doğru Cevaplanan Listening Soruları",
-      "description": "Listening alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
+      "title": "Doğru Cevaplanan Dinleme Soruları",
+      "description": "Dinleme alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
     },
     "correct_writing_questions": {
-      "title": "Doğru Cevaplanan Writing Soruları",
-      "description": "Writing alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
+      "title": "Doğru Cevaplanan Yazma Soruları",
+      "description": "Yazma alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
     },
     "correct_speaking_questions": {
-      "title": "Doğru Cevaplanan Speaking Soruları",
-      "description": "Speaking alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
+      "title": "Doğru Cevaplanan Konuşma Soruları",
+      "description": "Konuşma alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
     },
     "perfectionist": {
       "title": "Mükemmeliyetçi",

@@ -89,8 +89,6 @@
   "notificationsHint": "Hatırlatmaları ve bildirim kanallarını yönet.",
   "notificationsRemindersTitle": "Hatırlatmalar",
   "notificationsChannelsTitle": "Bildirim kanalları",
-  "notificationsQuizReady": "Sınav hazır",
-  "notificationsQuizReadyHint": "Kelime çalışma süresi bitince panoda bildir; e-posta 10:00 ve 22:00'de gider.",
   "notificationsLearnMissed": "Kelime seçilmedi",
   "notificationsLearnMissedHint": "Bir gündür kelime seçilmezse her gün 10:00 ve 22:00'de e-posta hatırlatması gider.",
   "notificationsEmail": "E-posta bildirimi",
@@ -166,28 +164,28 @@
   "progressResetSuccessClose": "Tamam",
   "progressResetScope": {
     "grammar": {
-      "confirm": "Grammar öğrenim kayıtların silinecek.",
-      "success": "Grammar öğrenimi sıfırlandı."
+      "confirm": "Dil Bilgisi öğrenim kayıtların silinecek.",
+      "success": "Dil Bilgisi öğrenimi sıfırlandı."
     },
     "vocabulary": {
       "confirm": "Tüm kelime ilerlemelerin silinecek.",
-      "success": "Vocabulary öğrenimi sıfırlandı."
+      "success": "Kelime Bilgisi öğrenimi sıfırlandı."
     },
     "reading": {
-      "confirm": "Reading ilerlemen silinecek.",
-      "success": "Reading öğrenimi sıfırlandı."
+      "confirm": "Okuma ilerlemen silinecek.",
+      "success": "Okuma öğrenimi sıfırlandı."
     },
     "listening": {
-      "confirm": "Listening ilerlemen silinecek.",
-      "success": "Listening öğrenimi sıfırlandı."
+      "confirm": "Dinleme ilerlemen silinecek.",
+      "success": "Dinleme öğrenimi sıfırlandı."
     },
     "writing": {
-      "confirm": "Writing ilerlemen silinecek.",
-      "success": "Writing öğrenimi sıfırlandı."
+      "confirm": "Yazma ilerlemen silinecek.",
+      "success": "Yazma öğrenimi sıfırlandı."
     },
     "speaking": {
-      "confirm": "Speaking ilerlemen silinecek.",
-      "success": "Speaking öğrenimi sıfırlandı."
+      "confirm": "Konuşma ilerlemen silinecek.",
+      "success": "Konuşma öğrenimi sıfırlandı."
     },
     "all": {
       "title": "Hepsi",
