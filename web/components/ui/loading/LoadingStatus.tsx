@@ -14,7 +14,7 @@ export function LoadingStatus({
 }: LoadingStatusProps) {
   return (
     <div
-      className={cn(className)}
+      className={cn("loading-status", className)}
       role="status"
       aria-live="polite"
       aria-busy="true"

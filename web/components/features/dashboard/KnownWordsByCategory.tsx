@@ -45,7 +45,10 @@ export function KnownWordsByCategory({ words }: KnownWordsByCategoryProps) {
   const [openCategoryId, setOpenCategoryId] = useState<string | null>(null);
 
   return (
-    <ul className="space-y-2" aria-label={t("knownWordsListAria")}>
+    <ul
+      className="grid grid-cols-1 items-start gap-2 md:grid-cols-2"
+      aria-label={t("knownWordsListAria")}
+    >
       {groups.map((group) => {
         const isOpen = openCategoryId === group.categoryId;
 

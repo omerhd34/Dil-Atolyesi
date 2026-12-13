@@ -8,7 +8,7 @@ import {
   StudiedTodayWords,
   type StudiedTodayListWord,
 } from "@/components/features/dashboard/StudiedTodayWords";
-import { StudiedTodayLoadingSkeleton } from "@/components/features/dashboard/StudiedTodayLoadingSkeleton";
+import { WordGroupsLoadingSkeleton } from "@/components/features/dashboard/WordGroupsLoadingSkeleton";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { getVocabularyWordById } from "@/data/vocabulary";
 import {
@@ -174,7 +174,7 @@ export function StudiedTodaySection() {
       ) : null}
 
       {isLoading ? (
-        <StudiedTodayLoadingSkeleton label={t("studiedTodayLoading")} />
+        <WordGroupsLoadingSkeleton label={t("studiedTodayLoading")} />
       ) : null}
 
       {isError ? (

@@ -6,7 +6,7 @@ function Skeleton({ className, ...props }: ComponentProps<"div">) {
     <div
       data-slot="skeleton"
       className={cn(
-        "animate-pulse rounded-md bg-brand-100 dark:bg-brand-800",
+        "skeleton-shimmer rounded-md",
         className,
       )}
       {...props}

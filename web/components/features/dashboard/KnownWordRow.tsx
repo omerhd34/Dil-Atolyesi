@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
-import { BookPlus } from "lucide-react";
+import { ArrowUpRight, BookPlus } from "lucide-react";
 import type { KnownVocabularyWord } from "@/types/api";
 import { useVocabularyStore } from "@/store/vocabularyStore";
 import { Button } from "@/components/ui/Button";
@@ -47,7 +47,7 @@ export function KnownWordRow({ word, compact = false }: KnownWordRowProps) {
   }
 
   return (
-    <article className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-emerald-500/20 bg-emerald-500/6 px-3 py-2.5 dark:border-emerald-400/15 dark:bg-emerald-400/8">
+    <article className="flex h-full flex-wrap items-center justify-between gap-3 rounded-xl border border-emerald-500/20 bg-emerald-500/6 px-3 py-2.5 dark:border-emerald-400/15 dark:bg-emerald-400/8">
       <div className="min-w-0">
         <h3 className="font-display text-base font-semibold tracking-tight text-brand-950 dark:text-brand-100">
           {word.en}
@@ -67,9 +67,7 @@ export function KnownWordRow({ word, compact = false }: KnownWordRowProps) {
           size="sm"
           variant="outline"
           disabled={relearnDisabled}
-          title={
-            quotaLocked ? t("knownWordsRelearnLocked") : t("knownWordsRelearn")
-          }
+          title={quotaLocked ? t("knownWordsRelearnLocked") : undefined}
           className={cn(quotaLocked && lockedButtonClassName)}
           onClick={() => {
             void handleRelearn();
@@ -84,6 +82,7 @@ export function KnownWordRow({ word, compact = false }: KnownWordRowProps) {
           variant="outline"
         >
           {<BoldMessageText text={t("knownWordsOpenCategory")} />}
+          <ArrowUpRight className="size-3.5" aria-hidden />
         </ButtonLink>
       </div>
     </article>

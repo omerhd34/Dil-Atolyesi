@@ -5,6 +5,7 @@ import { SectionPageHeading } from "@/components/features/dashboard/SectionPageH
 import { BookMarked } from "lucide-react";
 import { KnownWordsByCategory } from "@/components/features/dashboard/KnownWordsByCategory";
 import { useKnownVocabularyWordsQuery } from "@/store/api";
+import { WordGroupsLoadingSkeleton } from "@/components/features/dashboard/WordGroupsLoadingSkeleton";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export function KnownWordsSection() {
@@ -34,9 +35,7 @@ export function KnownWordsSection() {
       </div>
 
       {isLoading ? (
-        <p className="page-subtitle mt-0">
-          {<BoldMessageText text={t("knownWordsLoading")} />}
-        </p>
+        <WordGroupsLoadingSkeleton label={t("knownWordsLoading")} />
       ) : null}
 
       {isError ? (

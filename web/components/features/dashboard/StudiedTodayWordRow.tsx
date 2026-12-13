@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { ArrowRight, BookOpen } from "lucide-react";
+import { ArrowUpRight, BookOpen } from "lucide-react";
 import type { StudiedTodayVocabularyWord } from "@/store/api";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { useCountdown } from "@/hooks/useCountdown";
@@ -33,10 +33,10 @@ export function StudiedTodayWordRow({
     <article
       className={
         examReady
-          ? "flex flex-wrap items-center justify-between gap-3 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3 py-2.5 dark:border-emerald-400/25 dark:bg-emerald-400/10"
+          ? "flex h-full flex-wrap items-center justify-between gap-3 rounded-xl border border-sky-500/30 bg-sky-500/10 px-3 py-2.5 dark:border-sky-400/25 dark:bg-sky-400/10"
           : waitingForTimer
-            ? "flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-500/25 bg-amber-500/8 px-3 py-2.5 dark:border-amber-400/20 dark:bg-amber-400/10"
-            : "flex flex-wrap items-center justify-between gap-3 rounded-xl border border-sky-500/25 bg-sky-500/8 px-3 py-2.5 dark:border-sky-400/20 dark:bg-sky-400/10"
+            ? "flex h-full flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-500/25 bg-amber-500/8 px-3 py-2.5 dark:border-amber-400/20 dark:bg-amber-400/10"
+            : "flex h-full flex-wrap items-center justify-between gap-3 rounded-xl border border-sky-500/25 bg-sky-500/8 px-3 py-2.5 dark:border-sky-400/20 dark:bg-sky-400/10"
       }
     >
       <div className="min-w-0">
@@ -85,7 +85,7 @@ export function StudiedTodayWordRow({
           variant="outline"
         >
           {<BoldMessageText text={t("knownWordsOpenCategory")} />}
-          <ArrowRight className="size-4" aria-hidden />
+          <ArrowUpRight className="size-4" aria-hidden />
         </ButtonLink>
       </div>
     </article>
