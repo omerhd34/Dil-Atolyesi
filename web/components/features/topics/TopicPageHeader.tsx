@@ -7,6 +7,7 @@ import {
   ChevronDown,
   ChevronLeft,
   ClipboardCheck,
+  Lock,
   PencilLine,
 } from "lucide-react";
 import type { CefrLevel } from "@/data/grammar/dashboardTopics";
@@ -24,6 +25,13 @@ import {
   getGrammarTopicWorkshopHref,
 } from "@/lib/topicNavigation";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import {
+  useGrammarExercisesDone,
+  useGrammarLessonComplete,
+} from "@/hooks/useGrammarLessonComplete";
+
+const lockedTabClassName =
+  "inline-flex cursor-not-allowed items-center gap-1.5 border-b-2 border-transparent px-3 py-2 text-sm font-medium text-brand-400/70 dark:text-brand-500";
 
 export type TopicSectionNavItem = {
   id: string;
@@ -82,6 +90,9 @@ export function TopicPageHeader({
   const examHref = `/grammar/${topicId}/exam`;
   const showSectionNav = activeTab === "lesson" && sections.length > 1;
   const showTopicExamTab = !isExam;
+  const practiceLocked = useGrammarLessonComplete(topicId) === false;
+  const exercisesDone = useGrammarExercisesDone(topicId);
+  const examLocked = practiceLocked || exercisesDone === false;
   const { previous: previousTopic } = getAdjacentGrammarTopics(topicId);
   const previousTopicHref = previousTopic
     ? getGrammarTopicWorkshopHref(previousTopic, activeTab)
@@ -164,20 +175,44 @@ export function TopicPageHeader({
               <BookOpen className="size-4" aria-hidden />
               {<BoldMessageText text={t("lesson")} />}
             </Link>
-            <Link
-              href={exercisesHref}
-              className={cn(
-                "inline-flex items-center gap-1.5 border-b-2 px-3 py-2 text-sm font-medium transition-colors",
-                activeTab === "exercises"
-                  ? "border-sky-500 text-brand-950 dark:text-brand-100"
-                  : "border-transparent text-brand-500 hover:text-brand-950 dark:text-brand-400 dark:hover:text-brand-100",
-              )}
-              aria-current={activeTab === "exercises" ? "page" : undefined}
-            >
-              <PencilLine className="size-4" aria-hidden />
-              {<BoldMessageText text={t("exercises")} />}
-            </Link>
-            {showTopicExamTab ? (
+            {practiceLocked ? (
+              <span
+                className={lockedTabClassName}
+                aria-disabled="true"
+                title={t("lessonLockedTitle")}
+              >
+                <Lock className="size-4" aria-hidden />
+                {<BoldMessageText text={t("exercises")} />}
+              </span>
+            ) : (
+              <Link
+                href={exercisesHref}
+                className={cn(
+                  "inline-flex items-center gap-1.5 border-b-2 px-3 py-2 text-sm font-medium transition-colors",
+                  activeTab === "exercises"
+                    ? "border-sky-500 text-brand-950 dark:text-brand-100"
+                    : "border-transparent text-brand-500 hover:text-brand-950 dark:text-brand-400 dark:hover:text-brand-100",
+                )}
+                aria-current={activeTab === "exercises" ? "page" : undefined}
+              >
+                <PencilLine className="size-4" aria-hidden />
+                {<BoldMessageText text={t("exercises")} />}
+              </Link>
+            )}
+            {showTopicExamTab && examLocked ? (
+              <span
+                className={lockedTabClassName}
+                aria-disabled="true"
+                title={
+                  practiceLocked
+                    ? t("lessonLockedTitle")
+                    : t("exercisesLockedTitle")
+                }
+              >
+                <Lock className="size-4" aria-hidden />
+                {<BoldMessageText text={t("topicExamTab")} />}
+              </span>
+            ) : showTopicExamTab ? (
               <Link
                 href={examHref}
                 className={cn(

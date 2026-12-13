@@ -6,7 +6,10 @@ import { AppError } from "@/lib/server/AppError";
 import { getPrisma } from "@/lib/server/prisma";
 import { awardPoints } from "@/lib/server/points/service";
 import { recordStreakActivity } from "@/lib/server/streak/service";
-import { canAccessVocabularyCategory } from "@/lib/vocabularyAccess";
+import {
+  canAccessVocabularyLevel,
+  getVocabularyCategoryLevel,
+} from "@/lib/vocabularyAccess";
 import {
   ALLOW_EARLY_VOCABULARY_QUIZ,
   BYPASS_LEARN_WORD_LOCK,
@@ -166,6 +169,21 @@ async function getLearnQuotaState(userId: string): Promise<LearnQuotaState> {
       },
       { selectedCount: 0, lockedUntil: null },
     );
+  }
+
+  if (
+    lockedUntil &&
+    user.vocabularyLearnSelectedCount < LEARN_WORD_PERIOD_LIMIT
+  ) {
+    await prisma.user.update({
+      where: { id: userId },
+      data: { vocabularyLearnLockedUntil: null },
+    });
+
+    return attachLearnActivity(userId, activity, {
+      selectedCount: user.vocabularyLearnSelectedCount,
+      lockedUntil: null,
+    });
   }
 
   return attachLearnActivity(userId, activity, {
@@ -395,7 +413,8 @@ export async function assertVocabularyCategoryAccess(
   });
 
   const knownWordIds = new Set(rows.map((row) => row.wordId));
-  if (!canAccessVocabularyCategory(categoryId, knownWordIds)) {
+  const level = getVocabularyCategoryLevel(categoryId);
+  if (!level || !canAccessVocabularyLevel(level, knownWordIds)) {
     throw new AppError(
       serverT("vocabulary.categoryLocked"),
       403,

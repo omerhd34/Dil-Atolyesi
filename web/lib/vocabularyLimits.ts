@@ -1,6 +1,6 @@
 export { BYPASS_LEARN_WORD_LOCK } from "@/lib/contentLocks";
 
-export const LEARN_WORD_PERIOD_LIMIT = 12;
+export const LEARN_WORD_PERIOD_LIMIT = 100;
 
 export const LEARN_WORD_LOCK_MS = 24 * 60 * 60 * 1000;
 

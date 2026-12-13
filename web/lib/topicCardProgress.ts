@@ -186,4 +186,18 @@ export function computeDisplayedTopicProgress(topicId: string): number {
   return Math.min(100, Math.max(0, Math.round(total)));
 }
 
+export function areTopicExercisesComplete(topicId: string): boolean {
+  const content = getTopicContent(topicId);
+  const types = availableExerciseTypes(topicId);
+  if (!content || types.length === 0) {
+    return true;
+  }
+  const typeProgress = computeExerciseTypeProgress({
+    topicId,
+    exercises: getTopicPracticeExercises(content),
+    completedTypes: getTopicProgressRecord(topicId).completedTypes ?? [],
+  });
+  return types.every((type) => (typeProgress[type] ?? 0) >= 100);
+}
+
 setGrammarTopicProgressReader(computeDisplayedTopicProgress);

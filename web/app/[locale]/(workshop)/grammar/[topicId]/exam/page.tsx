@@ -135,6 +135,8 @@ export default async function TopicExamPage({ params }: PageProps) {
           topicId={topic.id}
           lockedKind="topic"
           displayIndex={index}
+          requireLessonTime
+          requireExercises
         >
           <TopicExamView
             topicId={topic.id}

@@ -1,13 +1,14 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { BookOpen, PencilLine } from "lucide-react";
+import { BookOpen, Lock, PencilLine } from "lucide-react";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { CardFooter } from "@/components/ui/Card";
 import type { VocabularyCategory } from "@/data/vocabulary";
 import { useVocabularySectionPercent } from "@/hooks/useVocabularySectionPercent";
+import { useVocabularyWordsTimeDone } from "@/hooks/useVocabularyWordsTimeDone";
 import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
 import { EnglishUiHint } from "@/components/ui/EnglishUiHint";
 import {
@@ -36,6 +37,7 @@ export function VocabularyCategoryCard({
   const t = useTranslations("Dashboard");
   const titleEn = getDistinctSecondaryTitle(category.title, category.titleEn);
   const percent = useVocabularySectionPercent(category, knownWordIds);
+  const exercisesLocked = useVocabularyWordsTimeDone(category.id) === false;
 
   return (
     <DashboardProgressCard
@@ -96,14 +98,21 @@ export function VocabularyCategoryCard({
               hint={t("vocabularyOpenExercisesHint")}
               wrapperClassName="w-full"
             >
-              <ButtonLink
-                href={`/vocabulary/${category.id}?tab=exercises`}
-                variant="outline"
-                size="sm"
-              >
-                <PencilLine className="text-current" aria-hidden />
-                {<BoldMessageText text={t("vocabularyOpenExercises")} />}
-              </ButtonLink>
+              {exercisesLocked ? (
+                <Button type="button" variant="outline" size="sm" disabled>
+                  <Lock className="text-current" aria-hidden />
+                  {<BoldMessageText text={t("vocabularyOpenExercises")} />}
+                </Button>
+              ) : (
+                <ButtonLink
+                  href={`/vocabulary/${category.id}?tab=exercises`}
+                  variant="outline"
+                  size="sm"
+                >
+                  <PencilLine className="text-current" aria-hidden />
+                  {<BoldMessageText text={t("vocabularyOpenExercises")} />}
+                </ButtonLink>
+              )}
             </EnglishUiHint>
           </>
         )}
