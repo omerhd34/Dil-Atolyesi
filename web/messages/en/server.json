@@ -82,13 +82,6 @@
     },
     "reminder": {
       "settingsHint": "Bildirim ayarlarını hesap ayarlarından kapatabilirsin.",
-      "quizReady": {
-        "subject": "{brand} — Süre doldu, sınav hazır",
-        "heading": "Süre doldu, sınav hazır",
-        "lead": "{count} kelimenin çalışma süresi bitti. Sınava girebilirsin.",
-        "eyebrow": "Kelime sınavı",
-        "button": "Sınava git"
-      },
       "learnMissedDay": {
         "subject": "{brand} — Bir gündür kelime seçilmedi.",
         "heading": "Bir gündür kelime seçilmedi.",
