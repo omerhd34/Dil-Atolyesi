@@ -8,6 +8,7 @@ import { SectionPageHeading } from "@/components/features/dashboard/SectionPageH
 import { SpeakingSectionCard } from "@/components/features/dashboard/SpeakingSectionCard";
 import {
   SkillLevelBackLink,
+  SkillLevelNextLink,
   SkillLevelPicker,
 } from "@/components/features/dashboard/SkillLevelPicker";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
@@ -103,6 +104,13 @@ export function SpeakingSection({ activeLevel }: SpeakingSectionProps) {
               ))}
             </div>
           )}
+          <SkillLevelNextLink
+            basePath="/speaking"
+            level={activeLevel}
+            order={SPEAKING_LEVEL_ORDER}
+            isUnlocked={isUnlocked}
+            onLocked={setLockedLevel}
+          />
         </>
       ) : (
         <SkillLevelPicker

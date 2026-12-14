@@ -8,6 +8,7 @@ import { SectionPageHeading } from "@/components/features/dashboard/SectionPageH
 import { ReadingSectionCard } from "@/components/features/dashboard/ReadingSectionCard";
 import {
   SkillLevelBackLink,
+  SkillLevelNextLink,
   SkillLevelPicker,
 } from "@/components/features/dashboard/SkillLevelPicker";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
@@ -99,6 +100,13 @@ export function ReadingSection({ activeLevel }: ReadingSectionProps) {
               ))}
             </div>
           )}
+          <SkillLevelNextLink
+            basePath="/reading"
+            level={activeLevel}
+            order={READING_LEVEL_ORDER}
+            isUnlocked={isUnlocked}
+            onLocked={setLockedLevel}
+          />
         </>
       ) : (
         <SkillLevelPicker

@@ -8,6 +8,7 @@ import { SectionPageHeading } from "@/components/features/dashboard/SectionPageH
 import { ListeningSectionCard } from "@/components/features/dashboard/ListeningSectionCard";
 import {
   SkillLevelBackLink,
+  SkillLevelNextLink,
   SkillLevelPicker,
 } from "@/components/features/dashboard/SkillLevelPicker";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
@@ -103,6 +104,13 @@ export function ListeningSection({ activeLevel }: ListeningSectionProps) {
               ))}
             </div>
           )}
+          <SkillLevelNextLink
+            basePath="/listening"
+            level={activeLevel}
+            order={LISTENING_LEVEL_ORDER}
+            isUnlocked={isUnlocked}
+            onLocked={setLockedLevel}
+          />
         </>
       ) : (
         <SkillLevelPicker

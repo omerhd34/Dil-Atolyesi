@@ -35,6 +35,21 @@ export function getReadingSectionIndexInLevel(sectionId: string): number {
   return levelSections.findIndex((item) => item.id === sectionId) + 1;
 }
 
+export function getNextReadingSection(
+  sectionId: string,
+): ReadingSection | null {
+  const section = getReadingSectionById(sectionId);
+  if (!section) {
+    return null;
+  }
+  const levelSections = getReadingSectionsByLevel(section.level);
+  const index = levelSections.findIndex((item) => item.id === sectionId);
+  if (index < 0 || index >= levelSections.length - 1) {
+    return null;
+  }
+  return levelSections[index + 1];
+}
+
 export function getReadingSpeakText(section: ReadingSection): string {
   const parts: string[] = [];
   if (section.body.intro) {

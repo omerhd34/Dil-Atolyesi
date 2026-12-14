@@ -8,6 +8,7 @@ import { SectionPageHeading } from "@/components/features/dashboard/SectionPageH
 import { WritingSectionCard } from "@/components/features/dashboard/WritingSectionCard";
 import {
   SkillLevelBackLink,
+  SkillLevelNextLink,
   SkillLevelPicker,
 } from "@/components/features/dashboard/SkillLevelPicker";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
@@ -103,6 +104,13 @@ export function WritingSection({ activeLevel }: WritingSectionProps) {
               ))}
             </div>
           )}
+          <SkillLevelNextLink
+            basePath="/writing"
+            level={activeLevel}
+            order={WRITING_LEVEL_ORDER}
+            isUnlocked={isUnlocked}
+            onLocked={setLockedLevel}
+          />
         </>
       ) : (
         <SkillLevelPicker

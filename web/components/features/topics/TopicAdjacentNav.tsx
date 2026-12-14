@@ -1,8 +1,10 @@
 "use client";
 
-import { ChevronRight } from "lucide-react";
+import { ArrowDownLeft, ArrowDownRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { ButtonLink } from "@/components/ui/ButtonLink";
+import { getDashboardTopicById } from "@/data/grammar/dashboardTopics";
+import { skillLevelPath } from "@/lib/cefrPaths";
 import {
   getAdjacentGrammarTopics,
   getGrammarTopicWorkshopHref,
@@ -11,36 +13,55 @@ import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type TopicAdjacentNavProps = {
   topicId: string;
-  activeTab: "lesson" | "exercises" | "exam";
 };
 
-export function TopicAdjacentNav({
-  topicId,
-  activeTab,
-}: TopicAdjacentNavProps) {
+export function TopicAdjacentNav({ topicId }: TopicAdjacentNavProps) {
   const t = useTranslations("Topic");
-  const { next } = getAdjacentGrammarTopics(topicId);
+  const { previous, next } = getAdjacentGrammarTopics(topicId);
+  const current = getDashboardTopicById(topicId);
+  const backHref = current ? skillLevelPath("/grammar", current.level) : null;
 
-  if (!next) {
+  if (!next && !previous && !backHref) {
     return null;
   }
-
-  const href = getGrammarTopicWorkshopHref(next, activeTab);
 
   return (
     <nav
       aria-label={t("topicAdjacentNavAria")}
-      className="flex justify-end border-t border-border pt-6"
+      className="flex flex-wrap items-center justify-between gap-2 border-t border-border pt-6"
     >
-      <ButtonLink
-        href={href}
-        variant="outline"
-        className="gap-2"
-        aria-label={`${(<BoldMessageText text={t("nextTopic")} />)}: ${next.title}`}
-      >
-        {<BoldMessageText text={t("nextTopic")} />}
-        <ChevronRight className="size-4" aria-hidden />
-      </ButtonLink>
+      <div className="flex flex-wrap items-center gap-2">
+        {backHref ? (
+          <ButtonLink href={backHref} variant="outline" className="gap-2">
+            <ArrowDownLeft className="size-4" aria-hidden />
+            {<BoldMessageText text={t("backToTopics")} />}
+          </ButtonLink>
+        ) : null}
+        {previous ? (
+          <ButtonLink
+            href={getGrammarTopicWorkshopHref(previous, "lesson")}
+            variant="outline"
+            size="sm"
+            className="gap-1.5"
+            aria-label={`${t("previousTopic")}: ${previous.title}`}
+          >
+            <ArrowDownLeft className="size-4" aria-hidden />
+            {<BoldMessageText text={t("previousTopic")} />}
+          </ButtonLink>
+        ) : null}
+      </div>
+      {next ? (
+        <ButtonLink
+          href={getGrammarTopicWorkshopHref(next, "lesson")}
+          variant="outline"
+          size="sm"
+          className="gap-1.5"
+          aria-label={`${t("nextTopic")}: ${next.title}`}
+        >
+          {<BoldMessageText text={t("nextTopic")} />}
+          <ArrowDownRight className="size-4" aria-hidden />
+        </ButtonLink>
+      ) : null}
     </nav>
   );
 }

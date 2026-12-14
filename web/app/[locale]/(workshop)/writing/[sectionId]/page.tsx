@@ -2,12 +2,14 @@ export const instant = false;
 
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
+import { NextSectionNav } from "@/components/features/topics/NextSectionNav";
 import { WritingLevelLocked } from "@/components/features/writing/WritingLevelLocked";
 import { WritingPageHeader } from "@/components/features/writing/WritingPageHeader";
 import { WritingSectionView } from "@/components/features/writing/WritingSectionView";
 import {
   getWritingSectionById,
   getWritingSectionIndexInLevel,
+  getNextWritingSection,
   writingSections,
 } from "@/lib/writingContent";
 import {
@@ -63,6 +65,7 @@ export default async function WritingSectionPage({
   void tab;
 
   const index = getWritingSectionIndexInLevel(sectionId);
+  const nextSection = getNextWritingSection(sectionId);
   const unlocked = canAccessWritingLevel(section.level);
   const requiredLevel = getRequiredWritingLevelToUnlock(section.level);
 
@@ -83,6 +86,13 @@ export default async function WritingSectionPage({
       ) : (
         <WritingSectionView section={section} />
       )}
+      <NextSectionNav
+        next={
+          nextSection
+            ? { href: `/writing/${nextSection.id}`, title: nextSection.title }
+            : null
+        }
+      />
     </div>
   );
 }

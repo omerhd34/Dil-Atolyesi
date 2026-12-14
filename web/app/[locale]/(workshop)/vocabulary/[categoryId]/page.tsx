@@ -2,6 +2,7 @@ export const instant = false;
 import { Suspense } from "react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
+import { VocabularyAdjacentNav } from "@/components/features/vocabulary/VocabularyAdjacentNav";
 import { VocabularyCategoryHeader } from "@/components/features/vocabulary/VocabularyCategoryHeader";
 import { VocabularyCategoryView } from "@/components/features/vocabulary/VocabularyCategoryView";
 import { VocabularyCategoryViewSkeleton } from "@/components/features/vocabulary/skeletons/VocabularyLoadingSkeletons";
@@ -64,6 +65,7 @@ export default async function VocabularyCategoryPage({ params }: PageProps) {
         index={index}
         wordCount={category.words.length}
         level={category.level}
+        categoryId={category.id}
       />
       <Suspense
         fallback={<VocabularyCategoryViewSkeleton label={t("statusLoading")} />}
@@ -71,6 +73,7 @@ export default async function VocabularyCategoryPage({ params }: PageProps) {
         <VocabularyCategoryView
           categoryId={category.id}
           words={category.words}
+          exercisesFooter={<VocabularyAdjacentNav categoryId={category.id} />}
         />
       </Suspense>
     </div>

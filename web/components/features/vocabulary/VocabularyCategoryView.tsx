@@ -1,9 +1,17 @@
 "use client";
 
-import { useEffect, useMemo } from "react";
+import { useEffect, useMemo, type ReactNode } from "react";
 import { useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
-import { BookOpen, Clock } from "lucide-react";
+import {
+  ArrowDownLeft,
+  ArrowDownRight,
+  BookOpen,
+  Clock,
+  Lock,
+} from "lucide-react";
+import { ButtonLink } from "@/components/ui/ButtonLink";
+import { vocabularyLevelPath } from "@/lib/vocabularyPaths";
 import { Button } from "@/components/ui/Button";
 import { useVocabularyWordsTimeDone } from "@/hooks/useVocabularyWordsTimeDone";
 import { getVocabularyWordsRequiredMs } from "@/lib/vocabularyWordsTimeStorage";
@@ -34,11 +42,13 @@ import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 type VocabularyCategoryViewProps = {
   categoryId: string;
   words: VocabularyWord[];
+  exercisesFooter?: ReactNode;
 };
 
 export function VocabularyCategoryView({
   categoryId,
   words,
+  exercisesFooter,
 }: VocabularyCategoryViewProps) {
   const t = useTranslations("Vocabulary");
   const router = useRouter();
@@ -128,6 +138,36 @@ export function VocabularyCategoryView({
         <div className="space-y-4">
           <VocabularyWordsTimeTracker categoryId={categoryId} />
           <VocabularyWordList categoryId={categoryId} words={words} />
+          <div className="flex flex-wrap items-center justify-between gap-2 pt-4">
+            <ButtonLink
+              href={level ? vocabularyLevelPath(level) : "/vocabulary"}
+              variant="outline"
+              size="sm"
+              className="gap-1.5"
+            >
+              <ArrowDownLeft className="size-4" aria-hidden />
+              {<BoldMessageText text={t("backToVocabulary")} />}
+            </ButtonLink>
+            <Button
+              type="button"
+              variant="outline"
+              size="sm"
+              className="gap-1.5"
+              disabled={wordsTimeDone === false}
+              title={
+                wordsTimeDone === false ? t("exercisesLockedTitle") : undefined
+              }
+              onClick={() =>
+                router.push(`/vocabulary/${categoryId}?tab=exercises`)
+              }
+            >
+              {wordsTimeDone === false ? (
+                <Lock className="size-4" aria-hidden />
+              ) : null}
+              {<BoldMessageText text={t("backToExercises")} />}
+              <ArrowDownRight className="size-4" aria-hidden />
+            </Button>
+          </div>
         </div>
       ) : wordsTimeDone === null ? null : !wordsTimeDone ? (
         <div className="workshop-card mx-auto max-w-lg space-y-4 text-center">
@@ -155,6 +195,7 @@ export function VocabularyCategoryView({
           exercises={exercises}
         />
       )}
+      {tab === "exercises" ? exercisesFooter : null}
     </div>
   );
 }
