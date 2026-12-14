@@ -46,12 +46,18 @@
 
 .progress-cefr-roadmap {
   display: grid !important;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.5rem;
   width: 100%;
   margin: 0;
   padding: 0;
   list-style: none;
+}
+
+@media (min-width: 40rem) {
+  .progress-cefr-roadmap {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
 }
 
 .progress-cefr-roadmap > * {

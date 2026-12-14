@@ -102,9 +102,7 @@ export const SpeakingChatThread = forwardRef<
   const [lineSpeakWordIndex, setLineSpeakWordIndex] = useState<number | null>(
     null,
   );
-  const [passedIds, setPassedIds] = useState<string[]>(() =>
-    getSpeakingRecordedMessageIds(sectionId),
-  );
+  const [passedIds, setPassedIds] = useState<string[]>([]);
   const [failedIds, setFailedIds] = useState<Set<string>>(() => new Set());
   const [listeningMessageId, setListeningMessageId] = useState<string | null>(
     null,
