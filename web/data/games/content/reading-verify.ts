@@ -1119,7 +1119,7 @@ export const readingVerifyByLevel = buildMcByLevel({
     ),
     mc(
       "rv-b1-2",
-      "**While renovating their kitchen, the Yılmaz family lived on simple meals for six weeks. They ordered takeaway only twice because they wanted to save money for new tiles.**\n\nAile yemek siparişini ne sıklıkla verdi?",
+      "**While renovating their kitchen, the Demir family lived on simple meals for six weeks. They ordered takeaway only twice because they wanted to save money for new tiles.**\n\nAile yemek siparişini ne sıklıkla verdi?",
       [
         "They ordered takeaway only twice in six weeks.",
         "They ordered takeaway every night.",

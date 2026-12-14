@@ -379,20 +379,20 @@ export const vocabularyCategory2: VocabularyCategory = {
           en: "mister",
           tr: "bay",
           example: {
-            en: "Mister Smith is our teacher.",
-            tr: "Bay Smith öğretmenimiz.",
+            en: "Mister Demir is our teacher.",
+            tr: "Bay Demir öğretmenimiz.",
           },
         },
       ],
       examples: [
         {
-          en: "Mr Smith is our English teacher.",
-          tr: "Bay Smith İngilizce öğretmenimiz.",
+          en: "Mr Demir is our English teacher.",
+          tr: "Bay Demir İngilizce öğretmenimiz.",
         },
-        { en: "Good morning, Mr Brown.", tr: "Günaydın, Bay Brown." },
+        { en: "Good morning, Mr Demir.", tr: "Günaydın, Bay Demir." },
         {
-          en: "Mr Lee works in the office next door.",
-          tr: "Bay Lee yan ofiste çalışıyor.",
+          en: "Mr Demir works in the office next door.",
+          tr: "Bay Demir yan ofiste çalışıyor.",
         },
       ],
     },
@@ -412,16 +412,16 @@ export const vocabularyCategory2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "Mrs Davis lives on the second floor.",
-          tr: "Bayan Davis ikinci katta yaşıyor.",
+          en: "Mrs Demir lives on the second floor.",
+          tr: "Bayan Demir ikinci katta yaşıyor.",
         },
         {
-          en: "Please ask Mrs Wilson for help.",
-          tr: "Lütfen yardım için Bayan Wilson'a sorun.",
+          en: "Please ask Mrs Demir for help.",
+          tr: "Lütfen yardım için Bayan Demir'e sorun.",
         },
         {
-          en: "Mrs Khan opened the shop early.",
-          tr: "Bayan Khan dükkanı erken açtı.",
+          en: "Mrs Demir opened the shop early.",
+          tr: "Bayan Demir dükkanı erken açtı.",
         },
       ],
     },
@@ -431,16 +431,16 @@ export const vocabularyCategory2: VocabularyCategory = {
       tr: "Kız (evlenmemiş)",
       examples: [
         {
-          en: "Miss Taylor teaches math.",
-          tr: "Miss Taylor matematik öğretiyor.",
+          en: "Miss Demir teaches math.",
+          tr: "Miss Demir matematik öğretiyor.",
         },
         {
           en: "Excuse me, Miss, you dropped this.",
           tr: "Affedersiniz Miss, bunu düşürdünüz.",
         },
         {
-          en: "Miss Green is new at our school.",
-          tr: "Miss Green okulumuzda yeni.",
+          en: "Miss Demir is new at our school.",
+          tr: "Miss Demir okulumuzda yeni.",
         },
       ],
     },
