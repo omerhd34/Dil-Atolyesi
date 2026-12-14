@@ -1,19 +1,19 @@
 import { handleRouteError, jsonSuccess } from "@/lib/server/apiResponse";
 import { getAccessTokenPayload } from "@/lib/server/auth/request";
-import { answerVocabularyQuizQuestion } from "@/lib/server/vocabulary/quizService";
-import { vocabularyQuizAnswerSchema } from "@/validators/vocabulary.schema";
+import { answerVocabularyTestQuestion } from "@/lib/server/vocabulary/testService";
+import { vocabularyTestAnswerSchema } from "@/validators/vocabulary.schema";
 
 export async function POST(request: Request) {
   try {
     const payload = getAccessTokenPayload(request);
     const body: unknown = await request.json();
-    const input = vocabularyQuizAnswerSchema.parse(body);
+    const input = vocabularyTestAnswerSchema.parse(body);
 
-    const data = await answerVocabularyQuizQuestion(
+    const data = await answerVocabularyTestQuestion(
       payload.sub,
       input.wordId,
       input.answer,
-      input.quizType,
+      input.testType,
     );
     return jsonSuccess(data);
   } catch (error) {

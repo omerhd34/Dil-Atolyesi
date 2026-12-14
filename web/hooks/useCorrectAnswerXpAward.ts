@@ -4,5 +4,5 @@ export type ExercisePointsScope = {
   topicId?: string;
   vocabularyCategoryId?: string;
   exerciseType: ExerciseType;
-  topicQuizPart?: string;
+  topicTestPart?: string;
 };

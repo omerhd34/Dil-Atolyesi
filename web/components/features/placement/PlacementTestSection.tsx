@@ -28,7 +28,7 @@ import { writePlacementLevel } from "@/lib/placementStorage";
 import { CEFR_LEVEL_BADGE_CLASS, CEFR_LEVEL_ORDER } from "@/lib/topicAccess";
 import { cn } from "@/lib/utils";
 
-type Phase = "intro" | "quiz" | "result";
+type Phase = "intro" | "test" | "result";
 
 const OPTION_MARKS = ["A", "B", "C", "D", "E"] as const;
 const UNKNOWN_CHOICE_INDEX = 4;
@@ -127,11 +127,11 @@ export function PlacementTestSection() {
     setRevealed(false);
     setDeadline(Date.now() + PLACEMENT_DURATION_MS);
     setRemainingMs(PLACEMENT_DURATION_MS);
-    setPhase("quiz");
+    setPhase("test");
   }
 
   useEffect(() => {
-    if (phase !== "quiz" || deadline === null) {
+    if (phase !== "test" || deadline === null) {
       return;
     }
     const tick = () => {
@@ -166,7 +166,7 @@ export function PlacementTestSection() {
     setAnswers((current) => ({ ...current, [question.id]: answer }));
   }
 
-  function continueQuiz() {
+  function continueTest() {
     if (!question || !revealed) {
       return;
     }
@@ -179,11 +179,11 @@ export function PlacementTestSection() {
     setRevealed(false);
   }
 
-  const continueRef = useRef(continueQuiz);
-  continueRef.current = continueQuiz;
+  const continueRef = useRef(continueTest);
+  continueRef.current = continueTest;
 
   useEffect(() => {
-    if (phase !== "quiz" || !revealed) {
+    if (phase !== "test" || !revealed) {
       return;
     }
     const id = window.setTimeout(() => {
@@ -288,7 +288,7 @@ export function PlacementTestSection() {
         </div>
       ) : null}
 
-      {phase === "quiz" && question ? (
+      {phase === "test" && question ? (
         <Card className="mx-auto w-full max-w-3xl">
           <CardContent className="flex flex-col gap-5">
             <div className="flex flex-col gap-2">

@@ -11,11 +11,11 @@ import {
   getVocabularyCategoryLevel,
 } from "@/lib/vocabularyAccess";
 import {
-  ALLOW_EARLY_VOCABULARY_QUIZ,
+  ALLOW_EARLY_VOCABULARY_TEST,
   BYPASS_LEARN_WORD_LOCK,
   LEARN_WORD_LOCK_MS,
   LEARN_WORD_PERIOD_LIMIT,
-  VOCABULARY_QUIZ_DUE_MS,
+  VOCABULARY_TEST_DUE_MS,
 } from "@/lib/vocabularyLimits";
 import { serverT } from "@/lib/server/serverMessages";
 
@@ -330,14 +330,14 @@ export async function getKnownVocabularyWordsForUser(
 export async function getStudiedTodayVocabularyWordsForUser(
   userId: string,
 ): Promise<StudiedTodayVocabularyWordsPayload> {
-  if (ALLOW_EARLY_VOCABULARY_QUIZ) {
+  if (ALLOW_EARLY_VOCABULARY_TEST) {
     return { words: [], count: 0, cancellableCount: 0 };
   }
 
   await startPendingNotebookStudy(userId);
 
   const prisma = getPrisma();
-  const threshold = new Date(Date.now() - VOCABULARY_QUIZ_DUE_MS);
+  const threshold = new Date(Date.now() - VOCABULARY_TEST_DUE_MS);
   const rows = await prisma.userVocabularyWord.findMany({
     where: {
       userId,
@@ -378,7 +378,7 @@ export async function getStudiedTodayVocabularyWordsForUser(
       statusSetAt: row.statusSetAt.toISOString(),
       status: "LEARNING",
       dueAt: new Date(
-        startedAt.getTime() + VOCABULARY_QUIZ_DUE_MS,
+        startedAt.getTime() + VOCABULARY_TEST_DUE_MS,
       ).toISOString(),
     });
 
@@ -619,7 +619,7 @@ export async function cancelVocabularyStudyTimer(
   userId: string,
 ): Promise<{ cancelledCount: number }> {
   const prisma = getPrisma();
-  const threshold = new Date(Date.now() - VOCABULARY_QUIZ_DUE_MS);
+  const threshold = new Date(Date.now() - VOCABULARY_TEST_DUE_MS);
   const result = await prisma.userVocabularyWord.updateMany({
     where: {
       userId,

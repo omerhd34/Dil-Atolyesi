@@ -21,7 +21,7 @@ import { MultipleChoiceExercises } from "@/components/features/topics/MultipleCh
 import { ErrorCorrectionExercises } from "@/components/features/topics/ErrorCorrectionExercises";
 import { ListeningExercises } from "@/components/features/topics/ListeningExercises";
 import { LessonBoldText } from "@/components/features/topics/LessonBoldText";
-import { TopicMixedQuizExercises } from "@/components/features/topics/TopicMixedQuizExercises";
+import { TopicMixedTestExercises } from "@/components/features/topics/TopicMixedTestExercises";
 import type {
   CrosswordExercise,
   ErrorCorrectionExercise,
@@ -29,7 +29,7 @@ import type {
   FillBlankExercise,
   ListeningExercise,
   MultipleChoiceExercise,
-  TopicQuizExercise,
+  TopicTestExercise,
 } from "@/data/grammar/types";
 import { isLevelExamTopicId } from "@/data/grammar/levelExamTopicIds";
 import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
@@ -47,30 +47,31 @@ import {
   writeTopicExamDraft,
   type TopicExamDraft,
   type TopicExamPartDraft,
-  type TopicQuizPart,
+  type TopicTestPart,
 } from "@/lib/topicExamDraftStorage";
 import {
   isTopicExamPassed,
   markTopicExamPassed,
 } from "@/lib/topicProgressStorage";
 import {
-  isQuizSessionOrder,
+  isTestSessionOrder,
   orderItemsByIds,
-  quizPartProgressPercent,
-  quizPartSessionStarted,
-  resolveQuizSessionOrderIds,
-} from "@/lib/topicQuizOrder";
+  testPartProgressPercent,
+  testPartSessionStarted,
+  resolveTestSessionOrderIds,
+} from "@/lib/topicTestOrder";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import { TopicExamIntroSkeleton } from "@/components/features/topics/TopicExamIntroSkeleton";
 
 type TopicExamViewProps = {
   topicId: string;
   multipleChoice: MultipleChoiceExercise[];
   fillBlanks: FillBlankExercise[];
   crosswords: CrosswordExercise[];
-  mixedQuiz?: TopicQuizExercise[];
-  listeningQuiz?: ListeningExercise[];
-  errorCorrectionQuiz?: ErrorCorrectionExercise[];
-  quizIntro?: string;
+  mixedTest?: TopicTestExercise[];
+  listeningTest?: ListeningExercise[];
+  errorCorrectionTest?: ErrorCorrectionExercise[];
+  testIntro?: string;
 };
 
 type PartOutcome = "passed" | "failed";
@@ -82,7 +83,7 @@ type PartSession = {
   slots: TopicExamPartDraft["slots"];
 };
 
-function topicQuizPartToExerciseType(part: TopicQuizPart): ExerciseType {
+function topicTestPartToExerciseType(part: TopicTestPart): ExerciseType {
   switch (part) {
     case "error_correction":
       return "fill_blank";
@@ -99,11 +100,11 @@ function topicQuizPartToExerciseType(part: TopicQuizPart): ExerciseType {
   }
 }
 
-function defaultQuizPart(
+function defaultTestPart(
   multipleChoice: MultipleChoiceExercise[],
   fillBlanks: FillBlankExercise[],
   crosswords: CrosswordExercise[],
-): TopicQuizPart {
+): TopicTestPart {
   if (multipleChoice.length > 0) {
     return "multiple_choice";
   }
@@ -118,27 +119,27 @@ export function TopicExamView({
   multipleChoice,
   fillBlanks,
   crosswords,
-  mixedQuiz = [],
-  listeningQuiz = [],
-  errorCorrectionQuiz = [],
-  quizIntro,
+  mixedTest = [],
+  listeningTest = [],
+  errorCorrectionTest = [],
+  testIntro,
 }: TopicExamViewProps) {
   const t = useTranslations("Topic");
   const examCrosswordDraftKey = `topic:${topicId}:exam:crossword`;
-  const isMixedQuiz = mixedQuiz.length > 0;
-  const isListeningQuiz = listeningQuiz.length > 0;
-  const isErrorCorrectionQuiz = errorCorrectionQuiz.length > 0;
-  const requiredParts = useMemo<TopicQuizPart[]>(() => {
-    if (isListeningQuiz) {
+  const isMixedTest = mixedTest.length > 0;
+  const isListeningTest = listeningTest.length > 0;
+  const isErrorCorrectionTest = errorCorrectionTest.length > 0;
+  const requiredParts = useMemo<TopicTestPart[]>(() => {
+    if (isListeningTest) {
       return ["listening"];
     }
-    if (isErrorCorrectionQuiz) {
+    if (isErrorCorrectionTest) {
       return ["error_correction"];
     }
-    if (isMixedQuiz) {
+    if (isMixedTest) {
       return ["mixed"];
     }
-    const parts: TopicQuizPart[] = [];
+    const parts: TopicTestPart[] = [];
     if (multipleChoice.length > 0) {
       parts.push("multiple_choice");
     }
@@ -151,49 +152,49 @@ export function TopicExamView({
     return parts;
   }, [
     crosswords.length,
-    errorCorrectionQuiz.length,
+    errorCorrectionTest.length,
     fillBlanks.length,
-    isErrorCorrectionQuiz,
-    isListeningQuiz,
-    isMixedQuiz,
+    isErrorCorrectionTest,
+    isListeningTest,
+    isMixedTest,
     multipleChoice.length,
   ]);
   const [ready, setReady] = useState(false);
-  const [quizStarted, setQuizStarted] = useState(false);
+  const [testStarted, setTestStarted] = useState(false);
   const [draft, setDraft] = useState<TopicExamDraft>(emptyTopicExamDraft());
   const [examPointsEarned, setExamPointsEarned] = useState<number | null>(null);
   const [examPointsAlreadyCounted, setExamPointsAlreadyCounted] =
     useState(false);
-  const [selected, setSelected] = useState<TopicQuizPart | null>(null);
+  const [selected, setSelected] = useState<TopicTestPart | null>(null);
   const [partOutcome, setPartOutcome] = useState<PartOutcome | null>(null);
-  const [quizDraw, setQuizDraw] = useState(0);
+  const [testDraw, setTestDraw] = useState(0);
 
-  const resolvedActivePart = useMemo<TopicQuizPart>(() => {
-    if (isListeningQuiz) {
+  const resolvedActivePart = useMemo<TopicTestPart>(() => {
+    if (isListeningTest) {
       return "listening";
     }
-    if (isErrorCorrectionQuiz) {
+    if (isErrorCorrectionTest) {
       return "error_correction";
     }
-    if (isMixedQuiz) {
+    if (isMixedTest) {
       return "mixed";
     }
-    return selected ?? defaultQuizPart(multipleChoice, fillBlanks, crosswords);
+    return selected ?? defaultTestPart(multipleChoice, fillBlanks, crosswords);
   }, [
     crosswords,
     fillBlanks,
-    isErrorCorrectionQuiz,
-    isListeningQuiz,
-    isMixedQuiz,
+    isErrorCorrectionTest,
+    isListeningTest,
+    isMixedTest,
     multipleChoice,
     selected,
   ]);
 
-  const quizPointsScope = useMemo((): ExercisePointsScope => {
+  const testPointsScope = useMemo((): ExercisePointsScope => {
     return {
       topicId,
-      exerciseType: topicQuizPartToExerciseType(resolvedActivePart),
-      topicQuizPart: resolvedActivePart,
+      exerciseType: topicTestPartToExerciseType(resolvedActivePart),
+      topicTestPart: resolvedActivePart,
     };
   }, [resolvedActivePart, topicId]);
   const freshMixedOrderRef = useRef<string[] | null>(null);
@@ -202,98 +203,98 @@ export function TopicExamView({
   const freshMultipleChoiceOrderRef = useRef<string[] | null>(null);
 
   const mixedSessionStarted = useMemo(
-    () => quizPartSessionStarted("mixed", draft.parts.mixed),
+    () => testPartSessionStarted("mixed", draft.parts.mixed),
     [draft.parts.mixed],
   );
 
   const multipleChoiceSessionStarted = useMemo(
     () =>
-      quizPartSessionStarted("multiple_choice", draft.parts.multiple_choice),
+      testPartSessionStarted("multiple_choice", draft.parts.multiple_choice),
     [draft.parts.multiple_choice],
   );
 
   const mixedOrderIds = useMemo(
     () =>
-      resolveQuizSessionOrderIds(
-        mixedQuiz,
-        draft.quizOrderByPart?.mixed,
+      resolveTestSessionOrderIds(
+        mixedTest,
+        draft.testOrderByPart?.mixed,
         mixedSessionStarted,
         freshMixedOrderRef,
       ),
-    [draft.quizOrderByPart?.mixed, mixedQuiz, mixedSessionStarted, quizDraw],
+    [draft.testOrderByPart?.mixed, mixedTest, mixedSessionStarted, testDraw],
   );
 
-  const orderedMixedQuiz = useMemo(
-    () => orderItemsByIds(mixedQuiz, mixedOrderIds),
-    [mixedOrderIds, mixedQuiz],
+  const orderedMixedTest = useMemo(
+    () => orderItemsByIds(mixedTest, mixedOrderIds),
+    [mixedOrderIds, mixedTest],
   );
 
   const listeningSessionStarted = useMemo(
-    () => quizPartSessionStarted("listening", draft.parts.listening),
+    () => testPartSessionStarted("listening", draft.parts.listening),
     [draft.parts.listening],
   );
 
   const listeningOrderIds = useMemo(
     () =>
-      resolveQuizSessionOrderIds(
-        listeningQuiz,
-        draft.quizOrderByPart?.listening,
+      resolveTestSessionOrderIds(
+        listeningTest,
+        draft.testOrderByPart?.listening,
         listeningSessionStarted,
         freshListeningOrderRef,
       ),
     [
-      draft.quizOrderByPart?.listening,
-      listeningQuiz,
+      draft.testOrderByPart?.listening,
+      listeningTest,
       listeningSessionStarted,
-      quizDraw,
+      testDraw,
     ],
   );
 
-  const orderedListeningQuiz = useMemo(
-    () => orderItemsByIds(listeningQuiz, listeningOrderIds),
-    [listeningOrderIds, listeningQuiz],
+  const orderedListeningTest = useMemo(
+    () => orderItemsByIds(listeningTest, listeningOrderIds),
+    [listeningOrderIds, listeningTest],
   );
 
   const errorCorrectionSessionStarted = useMemo(
     () =>
-      quizPartSessionStarted("error_correction", draft.parts.error_correction),
+      testPartSessionStarted("error_correction", draft.parts.error_correction),
     [draft.parts.error_correction],
   );
 
   const errorCorrectionOrderIds = useMemo(
     () =>
-      resolveQuizSessionOrderIds(
-        errorCorrectionQuiz,
-        draft.quizOrderByPart?.error_correction,
+      resolveTestSessionOrderIds(
+        errorCorrectionTest,
+        draft.testOrderByPart?.error_correction,
         errorCorrectionSessionStarted,
         freshErrorCorrectionOrderRef,
       ),
     [
-      draft.quizOrderByPart?.error_correction,
-      errorCorrectionQuiz,
+      draft.testOrderByPart?.error_correction,
+      errorCorrectionTest,
       errorCorrectionSessionStarted,
-      quizDraw,
+      testDraw,
     ],
   );
 
-  const orderedErrorCorrectionQuiz = useMemo(
-    () => orderItemsByIds(errorCorrectionQuiz, errorCorrectionOrderIds),
-    [errorCorrectionOrderIds, errorCorrectionQuiz],
+  const orderedErrorCorrectionTest = useMemo(
+    () => orderItemsByIds(errorCorrectionTest, errorCorrectionOrderIds),
+    [errorCorrectionOrderIds, errorCorrectionTest],
   );
 
   const multipleChoiceOrderIds = useMemo(
     () =>
-      resolveQuizSessionOrderIds(
+      resolveTestSessionOrderIds(
         multipleChoice,
-        draft.quizOrderByPart?.multiple_choice,
+        draft.testOrderByPart?.multiple_choice,
         multipleChoiceSessionStarted,
         freshMultipleChoiceOrderRef,
       ),
     [
-      draft.quizOrderByPart?.multiple_choice,
+      draft.testOrderByPart?.multiple_choice,
       multipleChoice,
       multipleChoiceSessionStarted,
-      quizDraw,
+      testDraw,
     ],
   );
 
@@ -307,7 +308,7 @@ export function TopicExamView({
     freshListeningOrderRef.current = null;
     freshErrorCorrectionOrderRef.current = null;
     freshMultipleChoiceOrderRef.current = null;
-    setQuizStarted(false);
+    setTestStarted(false);
   }, [topicId]);
 
   useEffect(() => {
@@ -345,15 +346,15 @@ export function TopicExamView({
 
   const handleSessionChange = useCallback(
     (
-      part: TopicQuizPart,
+      part: TopicTestPart,
       session: PartSession,
       lockOrderIds?: readonly string[],
     ) => {
       const current = readTopicExamDraft(topicId) ?? emptyTopicExamDraft();
       const hasProgress =
         session.index > 0 || session.slots.some((slot) => slot.checked);
-      const quizOrderByPart = { ...current.quizOrderByPart };
-      const savedOrder = quizOrderByPart[part];
+      const testOrderByPart = { ...current.testOrderByPart };
+      const savedOrder = testOrderByPart[part];
       const orderMatchesSession =
         lockOrderIds !== undefined &&
         savedOrder?.length === lockOrderIds.length &&
@@ -364,7 +365,7 @@ export function TopicExamView({
         lockOrderIds.length > 0 &&
         !orderMatchesSession
       ) {
-        quizOrderByPart[part] = [...lockOrderIds];
+        testOrderByPart[part] = [...lockOrderIds];
       }
 
       const partDraft = {
@@ -379,14 +380,14 @@ export function TopicExamView({
       const next: TopicExamDraft = {
         ...current,
         requiredParts,
-        quizOrderByPart,
+        testOrderByPart,
         parts: nextParts,
       };
 
       const prevPart = current.parts[part];
       const orderUnchanged =
-        quizOrderByPart[part]?.join("|") ===
-        current.quizOrderByPart?.[part]?.join("|");
+        testOrderByPart[part]?.join("|") ===
+        current.testOrderByPart?.[part]?.join("|");
       const partUnchanged =
         prevPart?.index === partDraft.index &&
         prevPart.correct === partDraft.correct &&
@@ -453,7 +454,7 @@ export function TopicExamView({
     [handleSessionChange],
   );
 
-  const handleMixedQuizSession = useCallback(
+  const handleMixedTestSession = useCallback(
     (session: {
       index: number;
       correct: number;
@@ -570,7 +571,7 @@ export function TopicExamView({
   );
 
   const clearPartPass = useCallback(
-    (part: TopicQuizPart) => {
+    (part: TopicTestPart) => {
       if (part === "crossword") {
         clearCrosswordDraft(examCrosswordDraftKey);
       }
@@ -587,8 +588,8 @@ export function TopicExamView({
         freshMultipleChoiceOrderRef.current = null;
       }
       const current = readTopicExamDraft(topicId) ?? emptyTopicExamDraft();
-      const quizOrderByPart = { ...current.quizOrderByPart };
-      delete quizOrderByPart[part];
+      const testOrderByPart = { ...current.testOrderByPart };
+      delete testOrderByPart[part];
       saveDraft({
         ...current,
         passedParts: current.passedParts.filter((item) => item !== part),
@@ -596,20 +597,20 @@ export function TopicExamView({
           ...current.parts,
           [part]: undefined,
         },
-        quizOrderByPart,
+        testOrderByPart,
       });
     },
     [examCrosswordDraftKey, saveDraft, topicId],
   );
 
   if (!ready) {
-    return null;
+    return <TopicExamIntroSkeleton />;
   }
 
   if (
-    !isMixedQuiz &&
-    !isListeningQuiz &&
-    !isErrorCorrectionQuiz &&
+    !isMixedTest &&
+    !isListeningTest &&
+    !isErrorCorrectionTest &&
     multipleChoice.length === 0 &&
     fillBlanks.length === 0 &&
     crosswords.length === 0
@@ -622,7 +623,7 @@ export function TopicExamView({
   }
 
   function handleComplete(
-    part: TopicQuizPart,
+    part: TopicTestPart,
     result: { correct: number; total: number },
   ) {
     const current = readTopicExamDraft(topicId) ?? draft;
@@ -731,28 +732,28 @@ export function TopicExamView({
           completedTypes={draft.passedParts.filter(
             (
               part,
-            ): part is Exclude<TopicQuizPart, "mixed" | "error_correction"> =>
+            ): part is Exclude<TopicTestPart, "mixed" | "error_correction"> =>
               part !== "mixed" && part !== "error_correction",
           )}
           progressPercents={{
-            multiple_choice: quizPartProgressPercent(
+            multiple_choice: testPartProgressPercent(
               "multiple_choice",
               draft.parts.multiple_choice,
               draft.passedParts.includes("multiple_choice"),
             ),
-            fill_blank: quizPartProgressPercent(
+            fill_blank: testPartProgressPercent(
               "fill_blank",
               draft.parts.fill_blank,
               draft.passedParts.includes("fill_blank"),
             ),
-            crossword: quizPartProgressPercent(
+            crossword: testPartProgressPercent(
               "crossword",
               draft.parts.crossword,
               draft.passedParts.includes("crossword"),
             ),
           }}
-          title={t("quizChooseTitle")}
-          subtitle={t("quizChooseSubtitle", examPassCopy)}
+          title={t("testChooseTitle")}
+          subtitle={t("testChooseSubtitle", examPassCopy)}
           onSelect={(type) => {
             if (
               type !== "multiple_choice" &&
@@ -773,43 +774,43 @@ export function TopicExamView({
   const partDraft = draft.parts[activePart];
   const activePartItems =
     activePart === "listening"
-      ? listeningQuiz
+      ? listeningTest
       : activePart === "error_correction"
-        ? errorCorrectionQuiz
+        ? errorCorrectionTest
         : activePart === "mixed"
-          ? mixedQuiz
+          ? mixedTest
           : activePart === "multiple_choice"
             ? multipleChoice
             : [];
   const sessionOrderReady =
     activePart === "fill_blank" ||
     activePart === "crossword" ||
-    isQuizSessionOrder(draft.quizOrderByPart?.[activePart], activePartItems);
+    isTestSessionOrder(draft.testOrderByPart?.[activePart], activePartItems);
   const sessionInProgress =
-    quizPartSessionStarted(activePart, partDraft) && sessionOrderReady;
-  const quizQuestionTotal = isListeningQuiz
-    ? orderedListeningQuiz.length
-    : isErrorCorrectionQuiz
-      ? orderedErrorCorrectionQuiz.length
-      : isMixedQuiz
-        ? orderedMixedQuiz.length
+    testPartSessionStarted(activePart, partDraft) && sessionOrderReady;
+  const testQuestionTotal = isListeningTest
+    ? orderedListeningTest.length
+    : isErrorCorrectionTest
+      ? orderedErrorCorrectionTest.length
+      : isMixedTest
+        ? orderedMixedTest.length
         : activePart === "fill_blank"
           ? fillBlanks.length
           : activePart === "crossword"
             ? totalCrosswordClueCount(crosswords)
             : orderedMultipleChoice.length;
 
-  if (!showPicker && !quizStarted) {
+  if (!showPicker && !testStarted) {
     const examXp = isLevelExamTopicId(topicId)
       ? GRAMMAR_LEVEL_EXAM_XP
       : GRAMMAR_TOPIC_EXAM_COMPLETE_XP;
 
     return (
-      <div className="workshop-card relative mx-auto max-w-lg text-center">
+      <div className="workshop-card relative mx-auto max-w-2xl text-center">
         <p className="absolute top-5 right-5 text-sm font-medium text-muted-foreground sm:top-6 sm:right-6">
           {
             <BoldMessageText
-              text={t("questionCount", { count: quizQuestionTotal })}
+              text={t("questionCount", { count: testQuestionTotal })}
             />
           }
         </p>
@@ -817,16 +818,16 @@ export function TopicExamView({
           <Sparkles className="size-3.5" aria-hidden />
           {<BoldMessageText text={t("typeXpReward", { count: examXp })} />}
         </span>
-        <div className="space-y-4 px-10 pt-1 pb-6 sm:px-14">
+        <div className="space-y-4 px-10 pt-1 pb-6 sm:px-16">
           <span className="mx-auto inline-flex size-12 items-center justify-center rounded-full bg-sky-500/15 text-sky-700 dark:bg-sky-400/15 dark:text-sky-300">
             <Play className="size-5" aria-hidden />
           </span>
           <h2 className="section-title">
-            {<BoldMessageText text={t("quizStartTitle")} />}
+            {<BoldMessageText text={t("testStartTitle")} />}
           </h2>
           <p className="page-subtitle mt-0">
             <LessonBoldText
-              text={quizIntro ?? t("quizSingleIntro", examPassCopy)}
+              text={testIntro ?? t("testSingleIntro", examPassCopy)}
             />
           </p>
           {allPassed && !sessionInProgress ? (
@@ -848,17 +849,17 @@ export function TopicExamView({
                   } else if (activePart === "multiple_choice") {
                     freshMultipleChoiceOrderRef.current = null;
                   }
-                  setQuizDraw((value) => value + 1);
+                  setTestDraw((value) => value + 1);
                 }
-                setQuizStarted(true);
+                setTestStarted(true);
               }}
             >
               <Play className="size-4" aria-hidden />
               {sessionInProgress
-                ? t("quizResume")
+                ? t("testResume")
                 : allPassed
                   ? t("retry")
-                  : t("quizStart")}
+                  : t("testStart")}
             </Button>
             {sessionInProgress ? (
               <Button
@@ -867,7 +868,7 @@ export function TopicExamView({
                 onClick={() => {
                   clearPartPass(activePart);
                   setPartOutcome(null);
-                  setQuizStarted(true);
+                  setTestStarted(true);
                 }}
               >
                 <RotateCcw className="size-4" aria-hidden />
@@ -893,12 +894,12 @@ export function TopicExamView({
           }}
         >
           <ArrowLeft className="size-4" aria-hidden />
-          {<BoldMessageText text={t("quizBackToParts")} />}
+          {<BoldMessageText text={t("testBackToParts")} />}
         </Button>
       ) : (
         <p className="page-subtitle mt-0">
           <LessonBoldText
-            text={quizIntro ?? t("quizSingleIntro", examPassCopy)}
+            text={testIntro ?? t("testSingleIntro", examPassCopy)}
           />
         </p>
       )}
@@ -918,13 +919,13 @@ export function TopicExamView({
         <Alert className="border-emerald-500/40 bg-emerald-500/10">
           <CheckCircle2 className="text-emerald-600 dark:text-emerald-400" />
           <AlertTitle>
-            {allPassed ? t("topicExamPassedTitle") : t("quizPartPassedTitle")}
+            {allPassed ? t("topicExamPassedTitle") : t("testPartPassedTitle")}
           </AlertTitle>
           <AlertDescription className="space-y-2">
             <p>
               {allPassed
                 ? t("topicExamPassedBody")
-                : t("quizPartPassedBody", examPassCopy)}
+                : t("testPartPassedBody", examPassCopy)}
             </p>
             {allPassed &&
             isLevelExamTopicId(topicId) &&
@@ -957,19 +958,19 @@ export function TopicExamView({
         )
       ) : activePart === "listening" ? (
         <ListeningExercises
-          key={`listening-quiz-${listeningOrderIds.join("|")}`}
-          exercises={orderedListeningQuiz}
+          key={`listening-test-${listeningOrderIds.join("|")}`}
+          exercises={orderedListeningTest}
           initialIndex={
             listeningSessionStarted &&
             partDraft &&
-            partDraft.slots.length === orderedListeningQuiz.length
+            partDraft.slots.length === orderedListeningTest.length
               ? partDraft.index
               : 0
           }
           initialSlots={
             listeningSessionStarted &&
             partDraft &&
-            partDraft.slots.length === orderedListeningQuiz.length
+            partDraft.slots.length === orderedListeningTest.length
               ? partDraft.slots.map((slot) => ({
                   englishSelected:
                     slot.englishSelected ?? slot.selected ?? null,
@@ -987,25 +988,25 @@ export function TopicExamView({
           onSessionChange={handleListeningSession}
           onRestart={() => clearPartPass("listening")}
           onComplete={(result) => handleComplete("listening", result)}
-          pointsScope={quizPointsScope}
+          pointsScope={testPointsScope}
         />
       ) : activePart === "error_correction" ? (
         <ErrorCorrectionExercises
           key={`error-correction-${errorCorrectionOrderIds.join("|")}`}
-          exercises={orderedErrorCorrectionQuiz}
+          exercises={orderedErrorCorrectionTest}
           showHint={false}
           liveProgressPercent={false}
           initialIndex={
             errorCorrectionSessionStarted &&
             partDraft &&
-            partDraft.slots.length === orderedErrorCorrectionQuiz.length
+            partDraft.slots.length === orderedErrorCorrectionTest.length
               ? partDraft.index
               : 0
           }
           initialSlots={
             errorCorrectionSessionStarted &&
             partDraft &&
-            partDraft.slots.length === orderedErrorCorrectionQuiz.length
+            partDraft.slots.length === orderedErrorCorrectionTest.length
               ? partDraft.slots.map((slot) => ({
                   selected: slot.selected,
                   answer: slot.answer,
@@ -1016,25 +1017,25 @@ export function TopicExamView({
           onSessionChange={handleErrorCorrectionSession}
           onRestart={() => clearPartPass("error_correction")}
           onComplete={(result) => handleComplete("error_correction", result)}
-          pointsScope={quizPointsScope}
+          pointsScope={testPointsScope}
         />
       ) : activePart === "mixed" ? (
-        <TopicMixedQuizExercises
-          key={`mixed-quiz-${mixedOrderIds.join("|")}`}
-          exercises={orderedMixedQuiz}
+        <TopicMixedTestExercises
+          key={`mixed-test-${mixedOrderIds.join("|")}`}
+          exercises={orderedMixedTest}
           showHint={false}
           liveProgressPercent={false}
           initialIndex={
             mixedSessionStarted &&
             partDraft &&
-            partDraft.slots.length === orderedMixedQuiz.length
+            partDraft.slots.length === orderedMixedTest.length
               ? partDraft.index
               : 0
           }
           initialSlots={
             mixedSessionStarted &&
             partDraft &&
-            partDraft.slots.length === orderedMixedQuiz.length
+            partDraft.slots.length === orderedMixedTest.length
               ? partDraft.slots.map((slot) => {
                   const assignments: Record<number, number> = {};
                   if (slot.matchingAssignments) {
@@ -1070,10 +1071,10 @@ export function TopicExamView({
                 })
               : undefined
           }
-          onSessionChange={handleMixedQuizSession}
+          onSessionChange={handleMixedTestSession}
           onRestart={() => clearPartPass("mixed")}
           onComplete={(result) => handleComplete("mixed", result)}
-          pointsScope={quizPointsScope}
+          pointsScope={testPointsScope}
         />
       ) : activePart === "crossword" ? (
         <CrosswordExerciseView
@@ -1084,7 +1085,7 @@ export function TopicExamView({
           onProgress={handleCrosswordProgress}
           onRestart={() => clearPartPass("crossword")}
           onComplete={(result) => handleComplete("crossword", result)}
-          pointsScope={quizPointsScope}
+          pointsScope={testPointsScope}
         />
       ) : activePart === "fill_blank" ? (
         <FillBlankExercises
@@ -1107,7 +1108,7 @@ export function TopicExamView({
           onSessionChange={handleFillBlankSession}
           onRestart={() => clearPartPass("fill_blank")}
           onComplete={(result) => handleComplete("fill_blank", result)}
-          pointsScope={quizPointsScope}
+          pointsScope={testPointsScope}
         />
       ) : (
         <MultipleChoiceExercises
@@ -1130,7 +1131,7 @@ export function TopicExamView({
           onSessionChange={handleMultipleChoiceSession}
           onRestart={() => clearPartPass("multiple_choice")}
           onComplete={(result) => handleComplete("multiple_choice", result)}
-          pointsScope={quizPointsScope}
+          pointsScope={testPointsScope}
         />
       )}
     </div>

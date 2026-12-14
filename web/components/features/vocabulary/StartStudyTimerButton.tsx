@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/Button";
 import {
   useStudiedTodayVocabularyWordsQuery,
   useVocabularyLearnQuotaQuery,
-  useVocabularyQuizQuery,
+  useVocabularyTestQuery,
 } from "@/store/api";
 import { useVocabularyStore } from "@/store/vocabularyStore";
 import { cn } from "@/lib/utils";
@@ -15,12 +15,12 @@ import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export function useStudyCycleOpen(): { open: boolean; ready: boolean } {
   const studied = useStudiedTodayVocabularyWordsQuery();
-  const quiz = useVocabularyQuizQuery();
-  const open = (studied.data?.count ?? 0) > 0 || (quiz.data?.dueCount ?? 0) > 0;
+  const test = useVocabularyTestQuery();
+  const open = (studied.data?.count ?? 0) > 0 || (test.data?.dueCount ?? 0) > 0;
 
   return {
     open,
-    ready: studied.isSuccess && quiz.isSuccess,
+    ready: studied.isSuccess && test.isSuccess,
   };
 }
 

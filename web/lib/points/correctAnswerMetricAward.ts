@@ -16,7 +16,7 @@ function sanitizeKeyPart(value: string): string {
 export function achievementMetricReasonForScope(
   scope: ExercisePointsScope,
 ): AchievementMetricReason | null {
-  if (scope.topicId || scope.topicQuizPart) {
+  if (scope.topicId || scope.topicTestPart) {
     return "GRAMMAR_CORRECT_ANSWER";
   }
   if (scope.vocabularyCategoryId) {
@@ -30,9 +30,9 @@ export function sourceKeyForGrammarCorrectAnswer(
   exerciseId: string,
 ): string {
   const id = sanitizeKeyPart(exerciseId);
-  const { topicId, vocabularyCategoryId, exerciseType, topicQuizPart } = scope;
-  if (topicId && topicQuizPart) {
-    return `grammar:answer:${sanitizeKeyPart(topicId)}:${topicQuizPart}:${id}`;
+  const { topicId, vocabularyCategoryId, exerciseType, topicTestPart } = scope;
+  if (topicId && topicTestPart) {
+    return `grammar:answer:${sanitizeKeyPart(topicId)}:${topicTestPart}:${id}`;
   }
   if (topicId) {
     return `grammar:answer:${sanitizeKeyPart(topicId)}:${exerciseType}:${id}`;

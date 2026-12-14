@@ -8,7 +8,7 @@ import {
 const STORAGE_SUFFIX = "topic-exam-drafts";
 export const TOPIC_EXAM_DRAFT_EVENT = clientStorageEvent("topic-exam-draft");
 
-export type TopicQuizPart =
+export type TopicTestPart =
   | "multiple_choice"
   | "fill_blank"
   | "crossword"
@@ -39,15 +39,15 @@ export type TopicExamPartDraft = {
 };
 
 export type TopicExamDraft = {
-  requiredParts: TopicQuizPart[];
-  passedParts: TopicQuizPart[];
-  parts: Partial<Record<TopicQuizPart, TopicExamPartDraft>>;
-  quizOrderByPart?: Partial<Record<TopicQuizPart, string[]>>;
+  requiredParts: TopicTestPart[];
+  passedParts: TopicTestPart[];
+  parts: Partial<Record<TopicTestPart, TopicExamPartDraft>>;
+  testOrderByPart?: Partial<Record<TopicTestPart, string[]>>;
 };
 
 type TopicExamDraftMap = Record<string, TopicExamDraft>;
 
-const QUIZ_PARTS: readonly TopicQuizPart[] = [
+const TEST_PARTS: readonly TopicTestPart[] = [
   "multiple_choice",
   "fill_blank",
   "crossword",
@@ -67,7 +67,7 @@ function emitChanged(): void {
   window.dispatchEvent(new Event(TOPIC_EXAM_DRAFT_EVENT));
 }
 
-function isQuizPart(value: unknown): value is TopicQuizPart {
+function isTestPart(value: unknown): value is TopicTestPart {
   return (
     value === "multiple_choice" ||
     value === "fill_blank" ||
@@ -186,7 +186,7 @@ function normalizePart(value: TopicExamPartDraft): TopicExamPartDraft {
 }
 
 function emptyDraft(): TopicExamDraft {
-  return { requiredParts: [], passedParts: [], parts: {}, quizOrderByPart: {} };
+  return { requiredParts: [], passedParts: [], parts: {}, testOrderByPart: {} };
 }
 
 function normalizeOrderIds(value: unknown): string[] | undefined {
@@ -197,15 +197,15 @@ function normalizeOrderIds(value: unknown): string[] | undefined {
   return ids.length > 0 ? ids : undefined;
 }
 
-function normalizeQuizOrderByPart(
+function normalizeTestOrderByPart(
   value: unknown,
-): TopicExamDraft["quizOrderByPart"] {
+): TopicExamDraft["testOrderByPart"] {
   if (!value || typeof value !== "object" || Array.isArray(value)) {
     return {};
   }
   const source = value as Record<string, unknown>;
-  const next: NonNullable<TopicExamDraft["quizOrderByPart"]> = {};
-  for (const part of QUIZ_PARTS) {
+  const next: NonNullable<TopicExamDraft["testOrderByPart"]> = {};
+  for (const part of TEST_PARTS) {
     const ids = normalizeOrderIds(source[part]);
     if (ids) {
       next[part] = ids;
@@ -238,21 +238,21 @@ function normalizeDraft(value: unknown): TopicExamDraft | null {
 
   const parts: TopicExamDraft["parts"] = {};
   for (const [key, part] of Object.entries(item.parts)) {
-    if (isQuizPart(key) && isPartDraft(part)) {
+    if (isTestPart(key) && isPartDraft(part)) {
       parts[key] = normalizePart(part);
     }
   }
 
   const requiredParts = Array.isArray(item.requiredParts)
-    ? item.requiredParts.filter(isQuizPart)
+    ? item.requiredParts.filter(isTestPart)
     : [];
   const passedParts = Array.isArray(item.passedParts)
-    ? item.passedParts.filter(isQuizPart)
+    ? item.passedParts.filter(isTestPart)
     : [];
 
-  const quizOrderByPart = normalizeQuizOrderByPart(item.quizOrderByPart);
+  const testOrderByPart = normalizeTestOrderByPart(item.testOrderByPart);
 
-  return { requiredParts, passedParts, parts, quizOrderByPart };
+  return { requiredParts, passedParts, parts, testOrderByPart };
 }
 
 function readAll(): TopicExamDraftMap {
@@ -339,16 +339,16 @@ export function clearTopicExamDrafts(): void {
   emitChanged();
 }
 
-function partPercent(draft: TopicExamDraft, part: TopicQuizPart): number {
+function partPercent(draft: TopicExamDraft, part: TopicTestPart): number {
   if (draft.passedParts.includes(part)) {
     return 100;
   }
   return 0;
 }
 
-export function readTopicQuizPartPercents(
+export function readTopicTestPartPercents(
   topicId: string,
-  parts: readonly TopicQuizPart[],
+  parts: readonly TopicTestPart[],
 ): number[] {
   if (parts.length === 0) {
     return [];
@@ -377,7 +377,7 @@ export function readTopicExamPercent(topicId: string): number {
   const required =
     draft.requiredParts.length > 0
       ? draft.requiredParts
-      : QUIZ_PARTS.filter((part) => draft.parts[part]);
+      : TEST_PARTS.filter((part) => draft.parts[part]);
 
   if (required.length === 0) {
     return isTopicExamPassed(topicId) ? 100 : 0;

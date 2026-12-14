@@ -1,6 +1,6 @@
 "use client";
 
-import { ListeningPracticeQuiz } from "@/components/features/listening/ListeningPracticeQuiz";
+import { ListeningPracticeTest } from "@/components/features/listening/ListeningPracticeTest";
 import type { ListeningSection } from "@/data/listenings/types";
 import type { ListeningSectionSpeak } from "@/hooks/useListeningSectionSpeak";
 import { useListeningSectionStatus } from "@/hooks/useListeningProgress";
@@ -34,7 +34,7 @@ export function ListeningExercisesView({
   }
 
   return (
-    <ListeningPracticeQuiz
+    <ListeningPracticeTest
       sectionId={section.id}
       block={section.practice}
       listened={listened}

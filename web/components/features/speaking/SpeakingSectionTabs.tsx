@@ -3,6 +3,7 @@
 import { Button } from "@/components/ui/Button";
 
 import { useTranslations } from "next-intl";
+import { MessagesSquare, PencilLine } from "lucide-react";
 import type { SpeakingSectionTab } from "@/lib/speakingSectionTab";
 import { cn } from "@/lib/utils";
 
@@ -24,8 +25,8 @@ export function SpeakingSectionTabs({
     >
       {(
         [
-          { id: "model" as const, label: t("tabModel") },
-          { id: "practice" as const, label: t("tabPractice") },
+          { id: "model" as const, label: t("tabModel"), Icon: MessagesSquare },
+          { id: "practice" as const, label: t("tabPractice"), Icon: PencilLine },
         ] as const
       ).map((tab) => (
         <Button variant="unstyled"
@@ -33,13 +34,14 @@ export function SpeakingSectionTabs({
           type="button"
           onClick={() => onChange(tab.id)}
           className={cn(
-            "cursor-pointer border-b-2 px-3 py-2 text-sm font-medium transition-colors",
+            "interaction-motion inline-flex cursor-pointer items-center gap-1.5 px-3 py-2 text-base",
             activeTab === tab.id
-              ? "border-sky-500 text-brand-950 dark:text-brand-100"
-              : "border-transparent text-brand-500 hover:text-brand-950 dark:text-brand-400 dark:hover:text-brand-100",
+              ? "font-semibold text-sky-600 dark:text-sky-400"
+              : "font-medium text-brand-500 hover:text-sky-700 dark:text-brand-400 dark:hover:text-sky-300",
           )}
           aria-current={activeTab === tab.id ? "page" : undefined}
         >
+          <tab.Icon className="size-4" aria-hidden />
           {tab.label}
         </Button>
       ))}

@@ -11,8 +11,8 @@ import type {
   MultipleChoiceExercise,
   TopicContent,
   TopicExercise,
-  TopicQuizExercise,
-  TopicQuizItem,
+  TopicTestExercise,
+  TopicTestItem,
   ErrorCorrectionExercise,
   ListeningExercise,
   TrueFalseExercise,
@@ -26,7 +26,7 @@ import { shuffleSeeded } from "@/lib/seededRandom";
 import { isVerbFormMatchingExercise } from "@/lib/verbFormMatchingExercise";
 import { createStaticTranslator } from "@/lib/i18n/staticTranslator";
 
-const quizT = createStaticTranslator("Quiz");
+const testT = createStaticTranslator("Test");
 
 const LEVEL_EXAM_CLUES: Record<CefrLevel, CrosswordCandidate[]> = {
   A1: examA1Clues,
@@ -43,22 +43,22 @@ function getLevelExamClues(level: CefrLevel): CrosswordCandidate[] {
 
 export const TOPIC_EXAM_OPTION_COUNT = 4;
 export const TOPIC_EXAM_QUESTION_COUNT = 10;
-export const TOPIC_QUIZ_MC_COUNT = 15;
-export const TOPIC_QUIZ_FB_COUNT = 15;
-export const TOPIC_QUIZ_TF_COUNT = 10;
-export const TOPIC_QUIZ_LISTENING_COUNT = 10;
+export const TOPIC_TEST_MC_COUNT = 15;
+export const TOPIC_TEST_FB_COUNT = 15;
+export const TOPIC_TEST_TF_COUNT = 10;
+export const TOPIC_TEST_LISTENING_COUNT = 10;
 
-const TOPIC_QUIZ_STANDARD_TYPES = [
+const TOPIC_TEST_STANDARD_TYPES = [
   "multiple_choice",
   "fill_blank",
   "true_false",
   "listening",
 ] as const;
 
-type TopicQuizStandardType = (typeof TOPIC_QUIZ_STANDARD_TYPES)[number];
+type TopicTestStandardType = (typeof TOPIC_TEST_STANDARD_TYPES)[number];
 
-function isTopicQuizStandardType(type: string): type is TopicQuizStandardType {
-  return (TOPIC_QUIZ_STANDARD_TYPES as readonly string[]).includes(type);
+function isTopicTestStandardType(type: string): type is TopicTestStandardType {
+  return (TOPIC_TEST_STANDARD_TYPES as readonly string[]).includes(type);
 }
 
 export const LEVEL_EXAM_CROSSWORD_COUNT = 1;
@@ -79,7 +79,7 @@ const FALLBACK_DISTRACTOR_KEYS = [
 ] as const;
 
 const FALLBACK_DISTRACTORS = FALLBACK_DISTRACTOR_KEYS.map((key) =>
-  quizT(`distractors.${key}`),
+  testT(`distractors.${key}`),
 );
 
 function hashString(value: string): number {
@@ -156,7 +156,7 @@ export function ensureExamOptionCount(
 
   let filler = 1;
   while (options.length < targetCount) {
-    uniquePush(options, quizT("optionN", { n: filler }));
+    uniquePush(options, testT("optionN", { n: filler }));
     filler += 1;
   }
 
@@ -174,26 +174,26 @@ export function ensureExamOptionCount(
   };
 }
 
-function isTopicQuizExercise(item: TopicQuizItem): item is TopicQuizExercise {
-  return isTopicQuizStandardType(item.type);
+function isTopicTestExercise(item: TopicTestItem): item is TopicTestExercise {
+  return isTopicTestStandardType(item.type);
 }
 
-export function toTopicQuizExercises(
+export function toTopicTestExercises(
   exercises: readonly TopicExercise[],
-): TopicQuizExercise[] {
+): TopicTestExercise[] {
   return exercises.filter(
-    (item): item is TopicQuizExercise =>
-      isTopicQuizStandardType(item.type) &&
+    (item): item is TopicTestExercise =>
+      isTopicTestStandardType(item.type) &&
       !isVerbFormMatchingExercise(item as TopicExercise),
   );
 }
 
-function listQuizExercises(content: TopicContent): TopicQuizItem[] {
-  const quiz = content.quiz ?? [];
-  if (quiz.length > 0) {
-    return quiz;
+function listTestExercises(content: TopicContent): TopicTestItem[] {
+  const test = content.test ?? [];
+  if (test.length > 0) {
+    return test;
   }
-  return toTopicQuizExercises(getTopicPracticeExercises(content));
+  return toTopicTestExercises(getTopicPracticeExercises(content));
 }
 
 function practiceTrueFalse(content: TopicContent): TrueFalseExercise[] {
@@ -208,33 +208,33 @@ function practiceListening(content: TopicContent): ListeningExercise[] {
   );
 }
 
-function explicitQuizItems(content: TopicContent): TopicQuizItem[] {
-  return (content.quiz ?? []).filter(
-    (item): item is TopicQuizItem =>
+function explicitTestItems(content: TopicContent): TopicTestItem[] {
+  return (content.test ?? []).filter(
+    (item): item is TopicTestItem =>
       item.type !== "error_correction" && item.type !== "matching",
   );
 }
 
-export function topicQuizUsesErrorCorrectionFormat(
+export function topicTestUsesErrorCorrectionFormat(
   content: TopicContent,
 ): boolean {
-  const quiz = listQuizExercises(content);
+  const test = listTestExercises(content);
   return (
-    quiz.length > 0 &&
-    quiz.every(
+    test.length > 0 &&
+    test.every(
       (item): item is ErrorCorrectionExercise =>
         item.type === "error_correction",
     )
   );
 }
 
-export function resolveTopicErrorCorrectionQuiz(
+export function resolveTopicErrorCorrectionTest(
   content: TopicContent,
 ): ErrorCorrectionExercise[] {
-  if (!topicQuizUsesErrorCorrectionFormat(content)) {
+  if (!topicTestUsesErrorCorrectionFormat(content)) {
     return [];
   }
-  return listQuizExercises(content).filter(
+  return listTestExercises(content).filter(
     (item): item is ErrorCorrectionExercise => item.type === "error_correction",
   );
 }
@@ -270,39 +270,39 @@ function pushUniqueFillBlank(
   target.push(item);
 }
 
-export function topicQuizUsesListeningFormat(content: TopicContent): boolean {
-  const quiz = listQuizExercises(content);
+export function topicTestUsesListeningFormat(content: TopicContent): boolean {
+  const test = listTestExercises(content);
   return (
-    quiz.length > 0 &&
-    quiz.every((item): item is ListeningExercise => item.type === "listening")
+    test.length > 0 &&
+    test.every((item): item is ListeningExercise => item.type === "listening")
   );
 }
 
-export function resolveTopicListeningQuiz(
+export function resolveTopicListeningTest(
   content: TopicContent,
 ): ListeningExercise[] {
-  if (!topicQuizUsesListeningFormat(content)) {
+  if (!topicTestUsesListeningFormat(content)) {
     return [];
   }
-  return listQuizExercises(content).filter(
+  return listTestExercises(content).filter(
     (item): item is ListeningExercise => item.type === "listening",
   );
 }
 
-function countAvailableQuizStandardTypes(content: TopicContent): number {
+function countAvailableTestStandardTypes(content: TopicContent): number {
   const practice = getTopicPracticeExercises(content).filter(
-    (item): item is TopicQuizExercise =>
-      isTopicQuizStandardType(item.type) && !isVerbFormMatchingExercise(item),
+    (item): item is TopicTestExercise =>
+      isTopicTestStandardType(item.type) && !isVerbFormMatchingExercise(item),
   );
-  const explicit = explicitQuizItems(content).filter(isTopicQuizExercise);
-  const types = new Set<TopicQuizStandardType>();
+  const explicit = explicitTestItems(content).filter(isTopicTestExercise);
+  const types = new Set<TopicTestStandardType>();
 
   for (const item of [...explicit, ...practice]) {
     types.add(item.type);
   }
 
   if (explicit.length > 0) {
-    for (const type of TOPIC_QUIZ_STANDARD_TYPES) {
+    for (const type of TOPIC_TEST_STANDARD_TYPES) {
       if (!types.has(type) && practice.some((item) => item.type === type)) {
         types.add(type);
       }
@@ -312,14 +312,14 @@ function countAvailableQuizStandardTypes(content: TopicContent): number {
   return types.size;
 }
 
-export function topicQuizUsesMixedFormat(content: TopicContent): boolean {
+export function topicTestUsesMixedFormat(content: TopicContent): boolean {
   if (
-    topicQuizUsesListeningFormat(content) ||
-    topicQuizUsesErrorCorrectionFormat(content)
+    topicTestUsesListeningFormat(content) ||
+    topicTestUsesErrorCorrectionFormat(content)
   ) {
     return false;
   }
-  return countAvailableQuizStandardTypes(content) >= 2;
+  return countAvailableTestStandardTypes(content) >= 2;
 }
 
 function pushUniqueQuestion(
@@ -339,10 +339,10 @@ export function resolveTopicExamExercises(
   content: TopicContent,
 ): MultipleChoiceExercise[] {
   const questionCount =
-    content.quizQuestionCount && content.quizQuestionCount > 0
-      ? content.quizQuestionCount
-      : topicQuizUsesMixedFormat(content)
-        ? TOPIC_QUIZ_MC_COUNT
+    content.testQuestionCount && content.testQuestionCount > 0
+      ? content.testQuestionCount
+      : topicTestUsesMixedFormat(content)
+        ? TOPIC_TEST_MC_COUNT
         : TOPIC_EXAM_QUESTION_COUNT;
   const practice = practiceMultipleChoice(content);
   const pool = [
@@ -351,25 +351,25 @@ export function resolveTopicExamExercises(
   ];
   const seen = new Set<string>();
   const source: MultipleChoiceExercise[] = [];
-  const quizMultipleChoice = listQuizExercises(content).filter(
+  const testMultipleChoice = listTestExercises(content).filter(
     (item): item is MultipleChoiceExercise => item.type === "multiple_choice",
   );
 
-  for (const item of quizMultipleChoice) {
+  for (const item of testMultipleChoice) {
     pushUniqueQuestion(source, seen, item);
   }
-  if (quizMultipleChoice.length === 0 && source.length < questionCount) {
+  if (testMultipleChoice.length === 0 && source.length < questionCount) {
     for (const item of practice) {
       pushUniqueQuestion(source, seen, {
         ...item,
-        id: `quiz-${item.id}`,
+        id: `test-${item.id}`,
       });
     }
   }
 
   const optionCount =
-    content.quizOptionCount && content.quizOptionCount > 1
-      ? content.quizOptionCount
+    content.testOptionCount && content.testOptionCount > 1
+      ? content.testOptionCount
       : TOPIC_EXAM_OPTION_COUNT;
 
   return source
@@ -381,10 +381,10 @@ export function resolveTopicExamFillBlanks(
   content: TopicContent,
 ): FillBlankExercise[] {
   const fillCount =
-    content.quizFillBlankCount && content.quizFillBlankCount > 0
-      ? content.quizFillBlankCount
-      : topicQuizUsesMixedFormat(content)
-        ? TOPIC_QUIZ_FB_COUNT
+    content.testFillBlankCount && content.testFillBlankCount > 0
+      ? content.testFillBlankCount
+      : topicTestUsesMixedFormat(content)
+        ? TOPIC_TEST_FB_COUNT
         : 0;
   if (fillCount <= 0) {
     return [];
@@ -392,18 +392,18 @@ export function resolveTopicExamFillBlanks(
 
   const seen = new Set<string>();
   const source: FillBlankExercise[] = [];
-  const quizFillBlanks = listQuizExercises(content).filter(
+  const testFillBlanks = listTestExercises(content).filter(
     (item): item is FillBlankExercise => item.type === "fill_blank",
   );
 
-  for (const item of quizFillBlanks) {
+  for (const item of testFillBlanks) {
     pushUniqueFillBlank(source, seen, item);
   }
-  if (quizFillBlanks.length === 0) {
+  if (testFillBlanks.length === 0) {
     for (const item of practiceFillBlanks(content)) {
       pushUniqueFillBlank(source, seen, {
         ...item,
-        id: `quiz-${item.id}`,
+        id: `test-${item.id}`,
       });
     }
   } else if (source.length < fillCount) {
@@ -413,17 +413,17 @@ export function resolveTopicExamFillBlanks(
       }
       pushUniqueFillBlank(source, seen, {
         ...item,
-        id: `quiz-${item.id}`,
+        id: `test-${item.id}`,
       });
     }
   }
 
   return shuffleSeeded(
     source.slice(0, fillCount),
-    `topic:${content.topicId}:quiz-fb`,
+    `topic:${content.topicId}:test-fb`,
   ).map((item) => ({
     ...item,
-    id: item.id.startsWith("quiz-") ? item.id : `quiz-${item.id}`,
+    id: item.id.startsWith("test-") ? item.id : `test-${item.id}`,
   }));
 }
 
@@ -433,8 +433,8 @@ export function resolveTopicExamCrosswords(
   return [];
 }
 
-function mapExplicitQuizToPool(content: TopicContent): TopicQuizExercise[] {
-  const explicit = explicitQuizItems(content).filter(isTopicQuizExercise);
+function mapExplicitTestToPool(content: TopicContent): TopicTestExercise[] {
+  const explicit = explicitTestItems(content).filter(isTopicTestExercise);
   if (explicit.length === 0) {
     return [];
   }
@@ -445,8 +445,8 @@ function mapExplicitQuizToPool(content: TopicContent): TopicQuizExercise[] {
     ...FALLBACK_DISTRACTORS,
   ];
   const optionCount =
-    content.quizOptionCount && content.quizOptionCount > 1
-      ? content.quizOptionCount
+    content.testOptionCount && content.testOptionCount > 1
+      ? content.testOptionCount
       : TOPIC_EXAM_OPTION_COUNT;
 
   return explicit.map((item) =>
@@ -456,12 +456,12 @@ function mapExplicitQuizToPool(content: TopicContent): TopicQuizExercise[] {
   );
 }
 
-function supplementQuizPool(
+function supplementTestPool(
   content: TopicContent,
-  base: TopicQuizExercise[],
-): TopicQuizExercise[] {
+  base: TopicTestExercise[],
+): TopicTestExercise[] {
   const typesPresent = new Set(base.map((item) => item.type));
-  const supplements: TopicQuizExercise[] = [];
+  const supplements: TopicTestExercise[] = [];
 
   if (!typesPresent.has("multiple_choice")) {
     supplements.push(...resolveTopicExamExercises(content).slice(0, 8));
@@ -473,42 +473,42 @@ function supplementQuizPool(
     supplements.push(
       ...shuffleSeeded(
         practiceTrueFalse(content),
-        `topic:${content.topicId}:quiz-tf`,
-      ).slice(0, TOPIC_QUIZ_TF_COUNT),
+        `topic:${content.topicId}:test-tf`,
+      ).slice(0, TOPIC_TEST_TF_COUNT),
     );
   }
   if (!typesPresent.has("listening")) {
     supplements.push(
       ...shuffleSeeded(
         practiceListening(content),
-        `topic:${content.topicId}:quiz-listen`,
-      ).slice(0, TOPIC_QUIZ_LISTENING_COUNT),
+        `topic:${content.topicId}:test-listen`,
+      ).slice(0, TOPIC_TEST_LISTENING_COUNT),
     );
   }
 
   return [...base, ...supplements];
 }
 
-export function resolveMixedTopicQuizPool(
+export function resolveMixedTopicTestPool(
   content: TopicContent,
-): TopicQuizExercise[] {
-  let pool: TopicQuizExercise[];
+): TopicTestExercise[] {
+  let pool: TopicTestExercise[];
 
-  const explicit = mapExplicitQuizToPool(content);
+  const explicit = mapExplicitTestToPool(content);
   if (explicit.length > 0) {
-    pool = supplementQuizPool(content, explicit);
+    pool = supplementTestPool(content, explicit);
   } else {
     pool = [
       ...resolveTopicExamExercises(content),
       ...resolveTopicExamFillBlanks(content),
       ...shuffleSeeded(
         practiceTrueFalse(content),
-        `topic:${content.topicId}:quiz-tf`,
-      ).slice(0, TOPIC_QUIZ_TF_COUNT),
+        `topic:${content.topicId}:test-tf`,
+      ).slice(0, TOPIC_TEST_TF_COUNT),
       ...shuffleSeeded(
         practiceListening(content),
-        `topic:${content.topicId}:quiz-listen`,
-      ).slice(0, TOPIC_QUIZ_LISTENING_COUNT),
+        `topic:${content.topicId}:test-listen`,
+      ).slice(0, TOPIC_TEST_LISTENING_COUNT),
     ];
   }
 
@@ -521,13 +521,13 @@ export function resolveMixedTopicQuizPool(
     return [];
   }
 
-  return shuffleSeeded(pool, `topic:${content.topicId}:mixed-quiz`);
+  return shuffleSeeded(pool, `topic:${content.topicId}:mixed-test`);
 }
 
-export function resolveMixedTopicQuiz(
+export function resolveMixedTopicTest(
   content: TopicContent,
-): TopicQuizExercise[] {
-  return resolveMixedTopicQuizPool(content);
+): TopicTestExercise[] {
+  return resolveMixedTopicTestPool(content);
 }
 
 function shuffleCandidates(
@@ -597,7 +597,7 @@ function createLevelExamCrossword(level: CefrLevel): CrosswordExercise {
     return best;
   }
 
-  throw new Error(quizT("crosswordFailed", { level }));
+  throw new Error(testT("crosswordFailed", { level }));
 }
 
 export type LevelExamPart = "crossword" | "fill_blank";
@@ -643,7 +643,7 @@ function createLevelExamFillBlanks(level: CefrLevel): FillBlankExercise[] {
       id: `level-exam-fb-${level}-${index + 1}`,
       subtopicId: `level-exam-${level}`,
       type: "fill_blank" as const,
-      prompt: quizT("writtenInEnglish", { text: item.text }),
+      prompt: testT("writtenInEnglish", { text: item.text }),
       answer: displayAnswer,
       acceptedAnswers: [
         item.answer,

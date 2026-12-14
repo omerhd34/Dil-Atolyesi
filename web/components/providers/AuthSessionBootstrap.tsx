@@ -49,7 +49,7 @@ export function AuthSessionBootstrap({ children }: AuthSessionBootstrapProps) {
       if (!vocabularySynced.current) {
         vocabularySynced.current = true;
         const vocabulary = useVocabularyStore.getState();
-        vocabulary.invalidate(["known", "quota", "quiz", "studiedToday"]);
+        vocabulary.invalidate(["known", "quota", "test", "studiedToday"]);
         void vocabulary.refetchInvalidated();
         void useNrgStore.getState().fetchState();
       }

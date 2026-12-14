@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { ArrowLeft, Layers } from "lucide-react";
+import { ArrowUpLeft, Layers } from "lucide-react";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import type { CombinedExercise } from "@/data/combinedExercises";
 import { getCefrLevelBadgeClass } from "@/lib/topicAccess";
@@ -27,7 +27,7 @@ export function CombinedExerciseHeader({
           variant="outline"
           size="sm"
         >
-          <ArrowLeft className="size-4" aria-hidden />
+          <ArrowUpLeft className="size-4" aria-hidden />
           {<BoldMessageText text={t("backToTopics")} />}
         </ButtonLink>
 

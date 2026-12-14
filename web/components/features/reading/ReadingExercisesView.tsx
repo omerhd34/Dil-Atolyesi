@@ -1,7 +1,7 @@
 "use client";
 
 import { ReadingExerciseSection } from "@/components/features/reading/ReadingExerciseSection";
-import { ReadingMultipleChoiceQuiz } from "@/components/features/reading/ReadingMultipleChoiceQuiz";
+import { ReadingMultipleChoiceTest } from "@/components/features/reading/ReadingMultipleChoiceTest";
 import type { ReadingSection } from "@/data/readings/types";
 import { tryMarkReadingLevelPassed } from "@/lib/readingAccess";
 import { markReadingPracticeDone } from "@/lib/readingProgressStorage";
@@ -31,7 +31,7 @@ export function ReadingExercisesView({ section }: ReadingExercisesViewProps) {
 
   if (multipleChoice.length > 0) {
     return (
-      <ReadingMultipleChoiceQuiz
+      <ReadingMultipleChoiceTest
         sectionId={section.id}
         questions={multipleChoice}
         onComplete={handleComplete}

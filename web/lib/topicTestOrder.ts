@@ -1,9 +1,9 @@
-import type { TopicQuizPart } from "@/lib/topicExamDraftStorage";
+import type { TopicTestPart } from "@/lib/topicExamDraftStorage";
 import { shuffleRandom } from "@/lib/seededRandom";
 
-export const TOPIC_QUIZ_SESSION_SIZE = 33;
+export const TOPIC_TEST_SESSION_SIZE = 33;
 
-function quizItemKey(item: {
+function testItemKey(item: {
   id: string;
   type?: string;
   prompt?: string;
@@ -19,11 +19,11 @@ function quizItemKey(item: {
   return `${item.type ?? ""}|${prompt}|${answer}|${speakText}`;
 }
 
-function uniqueQuizItems<T extends { id: string }>(items: readonly T[]): T[] {
+function uniqueTestItems<T extends { id: string }>(items: readonly T[]): T[] {
   const seen = new Set<string>();
   const unique: T[] = [];
   for (const item of items) {
-    const key = quizItemKey(item);
+    const key = testItemKey(item);
     if (seen.has(item.id) || seen.has(key)) {
       continue;
     }
@@ -34,23 +34,23 @@ function uniqueQuizItems<T extends { id: string }>(items: readonly T[]): T[] {
   return unique;
 }
 
-export function quizSessionSize(
+export function testSessionSize(
   itemCount: number,
-  limit: number = TOPIC_QUIZ_SESSION_SIZE,
+  limit: number = TOPIC_TEST_SESSION_SIZE,
 ): number {
   return Math.min(limit, Math.max(itemCount, 0));
 }
 
-export function isQuizSessionOrder(
+export function isTestSessionOrder(
   ids: readonly string[] | undefined,
   items: readonly { id: string }[],
-  limit: number = TOPIC_QUIZ_SESSION_SIZE,
+  limit: number = TOPIC_TEST_SESSION_SIZE,
 ): ids is string[] {
   if (!ids || ids.length === 0) {
     return false;
   }
-  const available = uniqueQuizItems(items);
-  const target = quizSessionSize(available.length, limit);
+  const available = uniqueTestItems(items);
+  const target = testSessionSize(available.length, limit);
   if (ids.length !== target) {
     return false;
   }
@@ -65,33 +65,33 @@ export function isQuizSessionOrder(
   return true;
 }
 
-export function pickQuizSessionIds<T extends { id: string }>(
+export function pickTestSessionIds<T extends { id: string }>(
   items: readonly T[],
-  limit: number = TOPIC_QUIZ_SESSION_SIZE,
+  limit: number = TOPIC_TEST_SESSION_SIZE,
 ): string[] {
-  const unique = uniqueQuizItems(items);
-  const count = quizSessionSize(unique.length, limit);
+  const unique = uniqueTestItems(items);
+  const count = testSessionSize(unique.length, limit);
   return shuffleRandom(unique)
     .slice(0, count)
     .map((item) => item.id);
 }
 
-export function resolveQuizSessionOrderIds<T extends { id: string }>(
+export function resolveTestSessionOrderIds<T extends { id: string }>(
   items: readonly T[],
   saved: readonly string[] | undefined,
   sessionStarted: boolean,
   freshOrder: { current: string[] | null },
-  limit: number = TOPIC_QUIZ_SESSION_SIZE,
+  limit: number = TOPIC_TEST_SESSION_SIZE,
 ): string[] {
   if (items.length === 0) {
     return [];
   }
-  if (sessionStarted && isQuizSessionOrder(saved, items, limit)) {
+  if (sessionStarted && isTestSessionOrder(saved, items, limit)) {
     return [...saved];
   }
   const current = freshOrder.current;
-  if (!current || !isQuizSessionOrder(current, items, limit)) {
-    freshOrder.current = pickQuizSessionIds(items, limit);
+  if (!current || !isTestSessionOrder(current, items, limit)) {
+    freshOrder.current = pickTestSessionIds(items, limit);
   }
   return freshOrder.current ? [...freshOrder.current] : [];
 }
@@ -114,7 +114,7 @@ export function orderItemsByIds<T extends { id: string }>(
   return ordered.length === ids.length ? ordered : [...items];
 }
 
-type QuizPartDraftLike =
+type TestPartDraftLike =
   | {
       active: boolean;
       index: number;
@@ -124,9 +124,9 @@ type QuizPartDraftLike =
     }
   | undefined;
 
-export function quizPartSessionStarted(
-  part: TopicQuizPart,
-  partDraft: QuizPartDraftLike,
+export function testPartSessionStarted(
+  part: TopicTestPart,
+  partDraft: TestPartDraftLike,
 ): boolean {
   if (!partDraft?.active) {
     return false;
@@ -140,9 +140,9 @@ export function quizPartSessionStarted(
   return partDraft.slots.some((slot) => slot.checked);
 }
 
-export function quizPartProgressPercent(
-  _part: TopicQuizPart,
-  _partDraft: QuizPartDraftLike,
+export function testPartProgressPercent(
+  _part: TopicTestPart,
+  _partDraft: TestPartDraftLike,
   passed: boolean,
 ): number {
   return passed ? 100 : 0;

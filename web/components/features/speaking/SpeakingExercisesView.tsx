@@ -1,6 +1,6 @@
 "use client";
 
-import { SpeakingPracticeQuiz } from "@/components/features/speaking/SpeakingPracticeQuiz";
+import { SpeakingPracticeTest } from "@/components/features/speaking/SpeakingPracticeTest";
 import type { SpeakingSection } from "@/data/speakings/types";
 import { useSpeakingSectionStatus } from "@/hooks/useSpeakingProgress";
 import { tryMarkSpeakingLevelPassed } from "@/lib/speakingAccess";
@@ -34,7 +34,7 @@ export function SpeakingExercisesView({ section }: SpeakingExercisesViewProps) {
   }
 
   return (
-    <SpeakingPracticeQuiz
+    <SpeakingPracticeTest
       sectionId={section.id}
       block={section.practice}
       modelViewed={modelViewed}

@@ -10,10 +10,10 @@ import {
   RotateCcw,
   Volume2,
 } from "lucide-react";
-import { useVocabularyQuizQuery } from "@/store/api";
+import { useVocabularyTestQuery } from "@/store/api";
 import { useVocabularyStore } from "@/store/vocabularyStore";
-import type { VocabularyQuizWord } from "@/types/api";
-import { VocabularyQuizViewSkeleton } from "@/components/features/vocabulary/skeletons/VocabularyLoadingSkeletons";
+import type { VocabularyTestWord } from "@/types/api";
+import { VocabularyTestViewSkeleton } from "@/components/features/vocabulary/skeletons/VocabularyLoadingSkeletons";
 import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
 import { Button } from "@/components/ui/Button";
 import { ButtonLink } from "@/components/ui/ButtonLink";
@@ -24,21 +24,21 @@ import { formatDurationHms } from "@/lib/formatDuration";
 import { speakIconButtonClasses } from "@/lib/speakIconButton";
 import { speakText, stopSpeaking } from "@/lib/speakText";
 import {
-  generateMixedQuizItems,
-  type VocabularyQuizItem,
-} from "@/lib/vocabulary/generateQuizQuestions";
-import { writeLastVocabularyQuizResult } from "@/lib/vocabularyQuizResultStorage";
+  generateMixedTestItems,
+  type VocabularyTestItem,
+} from "@/lib/vocabulary/generateTestQuestions";
+import { writeLastVocabularyTestResult } from "@/lib/vocabularyTestResultStorage";
 import { cn } from "@/lib/utils";
 import { trySpendNrg } from "@/store/nrgStore";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
-export function VocabularyQuizView() {
+export function VocabularyTestView() {
   const t = useTranslations("Vocabulary");
-  const { data, isLoading, isError, refetch } = useVocabularyQuizQuery();
-  const answerQuiz = useVocabularyStore((state) => state.answerQuiz);
-  const isSubmitting = useVocabularyStore((state) => state.isAnsweringQuiz);
+  const { data, isLoading, isError, refetch } = useVocabularyTestQuery();
+  const answerTest = useVocabularyStore((state) => state.answerTest);
+  const isSubmitting = useVocabularyStore((state) => state.isAnsweringTest);
 
-  const [items, setItems] = useState<VocabularyQuizItem[]>([]);
+  const [items, setItems] = useState<VocabularyTestItem[]>([]);
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<string | null>(null);
   const [textAnswer, setTextAnswer] = useState("");
@@ -52,7 +52,7 @@ export function VocabularyQuizView() {
   const [resultOpen, setResultOpen] = useState(false);
 
   const remainingMs = useCountdown(data?.nextDueAt);
-  const words: VocabularyQuizWord[] = data?.words ?? [];
+  const words: VocabularyTestWord[] = data?.words ?? [];
   const wordKey = words.map((word) => word.id).join("|");
   const question = items[index];
 
@@ -76,7 +76,7 @@ export function VocabularyQuizView() {
       return;
     }
 
-    setItems(generateMixedQuizItems(words));
+    setItems(generateMixedTestItems(words));
     setIndex(0);
     setSelected(null);
     setTextAnswer("");
@@ -99,10 +99,10 @@ export function VocabularyQuizView() {
     }
 
     try {
-      const result = await answerQuiz({
+      const result = await answerTest({
         wordId: question.wordId,
         answer,
-        quizType: question.type,
+        testType: question.type,
       });
 
       setChecked(true);
@@ -138,7 +138,7 @@ export function VocabularyQuizView() {
     if (index >= items.length - 1) {
       const total = items.length;
       const score = total > 0 ? Math.round((correctCount / total) * 100) : 0;
-      writeLastVocabularyQuizResult({
+      writeLastVocabularyTestResult({
         score,
         correct: correctCount,
         total,
@@ -166,11 +166,11 @@ export function VocabularyQuizView() {
     return (
       <div className="workshop-card mx-auto max-w-lg space-y-5 text-center">
         <h2 className="page-title">
-          {<BoldMessageText text={t("quizFinishedTitle")} />}
+          {<BoldMessageText text={t("testFinishedTitle")} />}
         </h2>
         <p
           className="font-display text-5xl font-semibold tabular-nums tracking-tight text-brand-950 dark:text-brand-100"
-          aria-label={t("quizFinishedScorePercent", { score: scorePercent })}
+          aria-label={t("testFinishedScorePercent", { score: scorePercent })}
         >
           {scorePercent}
           <span className="ml-1 text-2xl font-medium text-brand-500 dark:text-brand-400">
@@ -180,7 +180,7 @@ export function VocabularyQuizView() {
         <p className="page-subtitle mt-0">
           {
             <BoldMessageText
-              text={t("quizFinishedScoreDetail", {
+              text={t("testFinishedScoreDetail", {
                 correct: correctCount,
                 total: totalQuestions,
               })}
@@ -190,7 +190,7 @@ export function VocabularyQuizView() {
         <p className="page-subtitle mt-0">
           {
             <BoldMessageText
-              text={t("quizFinishedHint", { threshold: knownThreshold })}
+              text={t("testFinishedHint", { threshold: knownThreshold })}
             />
           }
         </p>
@@ -204,12 +204,12 @@ export function VocabularyQuizView() {
               }}
             >
               <RotateCcw className="size-4" aria-hidden />
-              {<BoldMessageText text={t("quizPracticeAgain")} />}
+              {<BoldMessageText text={t("testPracticeAgain")} />}
             </Button>
           ) : null}
           <ButtonLink href="/vocabulary/word-notebook" variant="outline">
             <Notebook className="size-4" aria-hidden />
-            {<BoldMessageText text={t("quizBackToStudied")} />}
+            {<BoldMessageText text={t("testBackToStudied")} />}
           </ButtonLink>
           <ButtonLink
             href="/dashboard"
@@ -225,30 +225,30 @@ export function VocabularyQuizView() {
     );
   }
 
-  const quizInProgress = totalQuestions > 0;
+  const testInProgress = totalQuestions > 0;
 
-  if (!quizInProgress && isLoading && words.length === 0) {
-    return <VocabularyQuizViewSkeleton label={t("quizLoading")} />;
+  if (!testInProgress && isLoading && words.length === 0) {
+    return <VocabularyTestViewSkeleton label={t("testLoading")} />;
   }
 
-  if (!quizInProgress && isError && words.length === 0) {
+  if (!testInProgress && isError && words.length === 0) {
     return (
       <p className="text-sm text-destructive" role="alert">
-        {<BoldMessageText text={t("quizError")} />}
+        {<BoldMessageText text={t("testError")} />}
       </p>
     );
   }
 
-  if (!quizInProgress && words.length > 0 && !practiceAvailable) {
+  if (!testInProgress && words.length > 0 && !practiceAvailable) {
     return (
       <div className="workshop-card mx-auto max-w-lg space-y-4 text-center">
         <h2 className="page-title">
-          {<BoldMessageText text={t("quizLockedTitle")} />}
+          {<BoldMessageText text={t("testLockedTitle")} />}
         </h2>
         <p className="page-subtitle mt-0">
           {
             <BoldMessageText
-              text={t("quizLockedBody", {
+              text={t("testLockedBody", {
                 count: words.length,
                 min: practiceMinWords,
               })}
@@ -258,7 +258,7 @@ export function VocabularyQuizView() {
         <div className="flex flex-wrap justify-center gap-2">
           <ButtonLink href="/vocabulary" size="sm">
             <Plus className="size-4" aria-hidden />
-            {<BoldMessageText text={t("quizLockedAddWords")} />}
+            {<BoldMessageText text={t("testLockedAddWords")} />}
           </ButtonLink>
           <ButtonLink
             href="/vocabulary/word-notebook"
@@ -266,27 +266,27 @@ export function VocabularyQuizView() {
             size="sm"
           >
             <ArrowLeft className="size-4" aria-hidden />
-            {<BoldMessageText text={t("quizBackToStudied")} />}
+            {<BoldMessageText text={t("testBackToStudied")} />}
           </ButtonLink>
         </div>
       </div>
     );
   }
 
-  if (!quizInProgress && words.length === 0) {
+  if (!testInProgress && words.length === 0) {
     return (
       <div className="workshop-card mx-auto max-w-lg space-y-4 text-center">
         <h2 className="page-title">
-          {<BoldMessageText text={t("quizEmptyTitle")} />}
+          {<BoldMessageText text={t("testEmptyTitle")} />}
         </h2>
         <p className="page-subtitle mt-0">
-          {<BoldMessageText text={t("quizEmptyBody")} />}
+          {<BoldMessageText text={t("testEmptyBody")} />}
         </p>
         {data?.nextDueAt && remainingMs > 0 ? (
           <p className="font-mono text-sm font-semibold tabular-nums text-amber-800 dark:text-amber-200">
             {
               <BoldMessageText
-                text={t("quizNextDue", {
+                text={t("testNextDue", {
                   time: formatDurationHms(remainingMs),
                 })}
               />
@@ -302,7 +302,7 @@ export function VocabularyQuizView() {
   }
 
   if (!question) {
-    return <VocabularyQuizViewSkeleton label={t("quizLoading")} />;
+    return <VocabularyTestViewSkeleton label={t("testLoading")} />;
   }
 
   const canCheck =
@@ -319,13 +319,13 @@ export function VocabularyQuizView() {
           size="sm"
         >
           <ArrowLeft className="size-4" aria-hidden />
-          {<BoldMessageText text={t("quizBackToStudied")} />}
+          {<BoldMessageText text={t("testBackToStudied")} />}
         </ButtonLink>
 
         <p className="text-sm text-brand-500 dark:text-brand-400">
           {
             <BoldMessageText
-              text={t("quizProgress", {
+              text={t("testProgress", {
                 current: index + 1,
                 total: items.length,
               })}
@@ -348,7 +348,7 @@ export function VocabularyQuizView() {
                 onClick={() => speakText(question.speakText!)}
               >
                 <Volume2 className="size-4" aria-hidden />
-                {<BoldMessageText text={t("quizPlayAudio")} />}
+                {<BoldMessageText text={t("testPlayAudio")} />}
               </Button>
             ) : null
           }
@@ -367,15 +367,15 @@ export function VocabularyQuizView() {
               }
             }}
             className="h-11 w-full rounded-xl border border-border bg-background px-3 text-sm outline-none focus-visible:ring-2 focus-visible:ring-sky-500/40"
-            placeholder={t("quizFillPlaceholder")}
+            placeholder={t("testFillPlaceholder")}
             autoComplete="off"
-            aria-label={t("quizFillPlaceholder")}
+            aria-label={t("testFillPlaceholder")}
           />
         ) : (
           <ul
             className="space-y-2"
             role="listbox"
-            aria-label={t("quizOptionsAria")}
+            aria-label={t("testOptionsAria")}
           >
             {(question.options ?? []).map((option) => {
               const isSelected = selected === option;
@@ -426,7 +426,7 @@ export function VocabularyQuizView() {
                 void handleCheck();
               }}
             >
-              {<BoldMessageText text={t("quizCheck")} />}
+              {<BoldMessageText text={t("testCheck")} />}
             </ExerciseCheckButton>
           ) : !resultOpen ? (
             <Button
@@ -435,7 +435,7 @@ export function VocabularyQuizView() {
                 void handleNext();
               }}
             >
-              {index >= items.length - 1 ? t("quizFinish") : t("quizNext")}
+              {index >= items.length - 1 ? t("testFinish") : t("testNext")}
             </Button>
           ) : null}
         </div>
@@ -447,8 +447,8 @@ export function VocabularyQuizView() {
         title={
           lastCorrect
             ? lastNewlyKnown
-              ? t("quizCorrectFeedback")
-              : t("quizCorrectPartialFeedback", {
+              ? t("testCorrectFeedback")
+              : t("testCorrectPartialFeedback", {
                   count: lastWordCorrectCount,
                   total: knownThreshold,
                 })
@@ -457,7 +457,7 @@ export function VocabularyQuizView() {
         explanation={
           lastCorrect
             ? null
-            : t("quizWrongFeedbackWithAnswer", {
+            : t("testWrongFeedbackWithAnswer", {
                 answer: expected ?? "",
               })
         }
@@ -466,7 +466,7 @@ export function VocabularyQuizView() {
           void handleNext();
         }}
         continueLabel={
-          index >= items.length - 1 ? t("quizFinish") : t("quizNext")
+          index >= items.length - 1 ? t("testFinish") : t("testNext")
         }
       />
     </div>

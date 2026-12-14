@@ -62,9 +62,9 @@ export function InstantMultipleChoiceOptions({
               "flex w-full min-h-12 cursor-pointer items-center gap-3 rounded-full border px-3 py-2.5 text-left text-sm",
               "disabled:cursor-default",
               showCorrect &&
-                "reading-quiz-pop border-emerald-500/50 bg-emerald-500/10 text-emerald-900 motion-safe:animate-[reading-option-pop_0.45s_ease-out] dark:text-emerald-100",
+                "reading-test-pop border-emerald-500/50 bg-emerald-500/10 text-emerald-900 motion-safe:animate-[reading-option-pop_0.45s_ease-out] dark:text-emerald-100",
               showWrong &&
-                "reading-quiz-shake border-red-500/40 bg-red-500/10 text-red-900 motion-safe:animate-[reading-option-shake_0.45s_ease-in-out] dark:text-red-100",
+                "reading-test-shake border-red-500/40 bg-red-500/10 text-red-900 motion-safe:animate-[reading-option-shake_0.45s_ease-in-out] dark:text-red-100",
               revealed &&
                 showCorrect &&
                 !isSelected &&
@@ -83,7 +83,7 @@ export function InstantMultipleChoiceOptions({
                 showCorrect && "bg-emerald-600 text-white",
                 showWrong && "bg-red-800 text-white",
                 (showCorrect || showWrong) &&
-                  "reading-quiz-icon-pop motion-safe:animate-[reading-icon-pop_0.35s_ease-out]",
+                  "reading-test-icon-pop motion-safe:animate-[reading-icon-pop_0.35s_ease-out]",
                 !revealed &&
                   isSelected &&
                   "bg-brand-800 text-white dark:bg-brand-400 dark:text-brand-950",

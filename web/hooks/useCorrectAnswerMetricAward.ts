@@ -23,7 +23,7 @@ export function useCorrectAnswerMetricAward({
     if (!active || !isCorrect || !scope || !exerciseId) {
       return;
     }
-    const key = `${scope.topicId ?? ""}:${scope.vocabularyCategoryId ?? ""}:${scope.exerciseType}:${scope.topicQuizPart ?? ""}:${exerciseId}`;
+    const key = `${scope.topicId ?? ""}:${scope.vocabularyCategoryId ?? ""}:${scope.exerciseType}:${scope.topicTestPart ?? ""}:${exerciseId}`;
     if (inflightRef.current === key) {
       return;
     }

@@ -579,9 +579,9 @@ function matchPillSurfaceClass(
       !wrong &&
       "listening-match-paired z-10 border-sky-400/70",
     correct &&
-      "reading-quiz-pop z-20 border-emerald-500/60 bg-emerald-500/15 text-emerald-900 shadow-[0_4px_20px_rgba(16,185,129,0.15)] motion-safe:animate-[reading-option-pop_0.45s_ease-out] dark:text-emerald-100",
+      "reading-test-pop z-20 border-emerald-500/60 bg-emerald-500/15 text-emerald-900 shadow-[0_4px_20px_rgba(16,185,129,0.15)] motion-safe:animate-[reading-option-pop_0.45s_ease-out] dark:text-emerald-100",
     wrong &&
-      "reading-quiz-shake z-20 border-red-500/50 bg-red-500/12 text-red-900 shadow-[0_4px_16px_rgba(239,68,68,0.12)] motion-safe:animate-[reading-option-shake_0.45s_ease-in-out] dark:text-red-100",
+      "reading-test-shake z-20 border-red-500/50 bg-red-500/12 text-red-900 shadow-[0_4px_16px_rgba(239,68,68,0.12)] motion-safe:animate-[reading-option-shake_0.45s_ease-in-out] dark:text-red-100",
     dimmed && !disabled && "opacity-[0.42] saturate-[0.85]",
     !disabled &&
       !correct &&

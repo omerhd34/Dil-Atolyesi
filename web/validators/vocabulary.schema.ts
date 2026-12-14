@@ -11,15 +11,15 @@ export const vocabularyStatusQuerySchema = z.object({
   categoryId: z.string().min(1).max(32).optional(),
 });
 
-export const vocabularyQuizTypeSchema = z.enum([
+export const vocabularyTestTypeSchema = z.enum([
   "multiple_choice",
   "fill_blank",
   "true_false",
   "listening",
 ]);
 
-export const vocabularyQuizAnswerSchema = z.object({
+export const vocabularyTestAnswerSchema = z.object({
   wordId: z.string().min(1).max(64),
   answer: z.string().min(1).max(200),
-  quizType: vocabularyQuizTypeSchema,
+  testType: vocabularyTestTypeSchema,
 });

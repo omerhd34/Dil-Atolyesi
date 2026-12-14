@@ -107,7 +107,7 @@ export function VocabularyCategoryViewSkeleton({
   );
 }
 
-export function VocabularyQuizViewSkeleton({ label }: { label: string }) {
+export function VocabularyTestViewSkeleton({ label }: { label: string }) {
   return (
     <LoadingStatus label={label} className="mx-auto max-w-2xl space-y-4">
       <div

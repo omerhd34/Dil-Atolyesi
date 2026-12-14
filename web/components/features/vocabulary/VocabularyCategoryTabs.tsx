@@ -3,7 +3,7 @@
 import { Button } from "@/components/ui/Button";
 
 import { useTranslations } from "next-intl";
-import { Lock } from "lucide-react";
+import { BookA, Lock, PencilLine } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 export type VocabularyCategoryTab = "words" | "exercises";
@@ -28,8 +28,8 @@ export function VocabularyCategoryTabs({
     >
       {(
         [
-          { id: "words", label: t("tabWords") },
-          { id: "exercises", label: t("tabExercises") },
+          { id: "words", label: t("tabWords"), Icon: BookA },
+          { id: "exercises", label: t("tabExercises"), Icon: PencilLine },
         ] as const
       ).map((tab) => {
         const locked = tab.id === "exercises" && exercisesLocked;
@@ -51,7 +51,11 @@ export function VocabularyCategoryTabs({
             )}
             aria-current={activeTab === tab.id ? "page" : undefined}
           >
-            {locked ? <Lock className="size-4" aria-hidden /> : null}
+            {locked ? (
+              <Lock className="size-4" aria-hidden />
+            ) : (
+              <tab.Icon className="size-4" aria-hidden />
+            )}
             {tab.label}
           </Button>
         );

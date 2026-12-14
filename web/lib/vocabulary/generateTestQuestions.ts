@@ -1,13 +1,13 @@
 import {
-  vocabularyQuizTrueFalseAnswer,
-  vocabularyQuizTrueFalseUsesCorrectMeaning,
-} from "@/lib/vocabulary/vocabularyQuizTrueFalse";
+  vocabularyTestTrueFalseAnswer,
+  vocabularyTestTrueFalseUsesCorrectMeaning,
+} from "@/lib/vocabulary/vocabularyTestTrueFalse";
 import { createStaticTranslator } from "@/lib/i18n/staticTranslator";
 import { vocabularyCategories } from "@/data/vocabulary";
 
-const quizT = createStaticTranslator("Quiz");
+const testT = createStaticTranslator("Test");
 
-export type VocabularyQuizWordInput = {
+export type VocabularyTestWordInput = {
   id: string;
   en: string;
   tr: string;
@@ -19,15 +19,15 @@ export type VocabularyQuizWordInput = {
   };
 };
 
-export type VocabularyQuizType =
+export type VocabularyTestType =
   | "multiple_choice"
   | "fill_blank"
   | "true_false"
   | "listening";
 
-export type VocabularyQuizItem = {
+export type VocabularyTestItem = {
   id: string;
-  type: VocabularyQuizType;
+  type: VocabularyTestType;
   wordId: string;
   prompt: string;
   speakText?: string;
@@ -60,7 +60,7 @@ function allVocabularyWords(): { id: string; en: string; tr: string }[] {
 }
 
 function distractors(
-  words: VocabularyQuizWordInput[],
+  words: VocabularyTestWordInput[],
   excludeId: string,
   field: "en" | "tr",
   count: number,
@@ -94,32 +94,32 @@ function distractors(
     );
   }
   while (picked.length < count) {
-    picked.push(quizT("optionN", { n: picked.length + 1 }));
+    picked.push(testT("optionN", { n: picked.length + 1 }));
   }
   return picked;
 }
 
-export function generateMixedQuizItems(
-  words: VocabularyQuizWordInput[],
-): VocabularyQuizItem[] {
+export function generateMixedTestItems(
+  words: VocabularyTestWordInput[],
+): VocabularyTestItem[] {
   if (words.length === 0) {
     return [];
   }
 
   const pool = [
-    ...generateQuizItemsByType(words, "multiple_choice"),
-    ...generateQuizItemsByType(words, "fill_blank"),
-    ...generateQuizItemsByType(words, "true_false"),
-    ...generateQuizItemsByType(words, "listening"),
+    ...generateTestItemsByType(words, "multiple_choice"),
+    ...generateTestItemsByType(words, "fill_blank"),
+    ...generateTestItemsByType(words, "true_false"),
+    ...generateTestItemsByType(words, "listening"),
   ];
 
   return shuffle(pool);
 }
 
-export function generateQuizItemsByType(
-  words: VocabularyQuizWordInput[],
-  type: VocabularyQuizType,
-): VocabularyQuizItem[] {
+export function generateTestItemsByType(
+  words: VocabularyTestWordInput[],
+  type: VocabularyTestType,
+): VocabularyTestItem[] {
   if (words.length === 0) {
     return [];
   }
@@ -134,7 +134,7 @@ export function generateQuizItemsByType(
         id: `mc-${word.id}`,
         type,
         wordId: word.id,
-        prompt: quizT("translateWord", { word: word.tr }),
+        prompt: testT("translateWord", { word: word.tr }),
         options,
         inputMode: "choice" as const,
         answerValue: word.en,
@@ -148,7 +148,7 @@ export function generateQuizItemsByType(
       id: `fb-${word.id}`,
       type,
       wordId: word.id,
-      prompt: quizT("translateWord", { word: word.tr }),
+      prompt: testT("translateWord", { word: word.tr }),
       inputMode: "text" as const,
       answerValue: word.en,
       expectedDisplay: word.en,
@@ -159,19 +159,19 @@ export function generateQuizItemsByType(
     return words.map((word) => {
       const wrongTr =
         distractors(words, word.id, "tr", 1)[0] ??
-        quizT("notMeaning", { word: word.tr });
-      const statementCorrect = vocabularyQuizTrueFalseUsesCorrectMeaning(
+        testT("notMeaning", { word: word.tr });
+      const statementCorrect = vocabularyTestTrueFalseUsesCorrectMeaning(
         word.id,
       );
       const displayedTr = statementCorrect ? word.tr : wrongTr;
-      const answerValue = vocabularyQuizTrueFalseAnswer(word.id);
+      const answerValue = vocabularyTestTrueFalseAnswer(word.id);
 
       return {
         id: `tf-${word.id}`,
         type,
         wordId: word.id,
-        prompt: quizT("meaningStatement", { en: word.en, tr: displayedTr }),
-        options: [quizT("true"), quizT("false")],
+        prompt: testT("meaningStatement", { en: word.en, tr: displayedTr }),
+        options: [testT("true"), testT("false")],
         inputMode: "choice" as const,
         answerValue,
         expectedDisplay: answerValue,
@@ -183,7 +183,7 @@ export function generateQuizItemsByType(
     id: `listen-${word.id}`,
     type,
     wordId: word.id,
-    prompt: quizT("listenWord"),
+    prompt: testT("listenWord"),
     speakText: word.en,
     inputMode: "text" as const,
     answerValue: word.en,
@@ -191,7 +191,7 @@ export function generateQuizItemsByType(
   }));
 }
 
-export function countQuizTypes(words: VocabularyQuizWordInput[]) {
+export function countTestTypes(words: VocabularyTestWordInput[]) {
   return {
     multiple_choice: words.filter(
       (word) => !word.passed || !word.passed.multiple_choice,
@@ -205,9 +205,9 @@ export function countQuizTypes(words: VocabularyQuizWordInput[]) {
   };
 }
 
-export function wordsForQuizType(
-  words: VocabularyQuizWordInput[],
-  type: VocabularyQuizType,
-): VocabularyQuizWordInput[] {
+export function wordsForTestType(
+  words: VocabularyTestWordInput[],
+  type: VocabularyTestType,
+): VocabularyTestWordInput[] {
   return words.filter((word) => !word.passed || !word.passed[type]);
 }

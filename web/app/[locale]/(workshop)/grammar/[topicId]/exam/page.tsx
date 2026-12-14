@@ -3,6 +3,7 @@ import { cookies } from "next/headers";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { TopicContentMissing } from "@/components/features/topics/TopicContentMissing";
+import { TopicExamIntroSkeleton } from "@/components/features/topics/TopicExamIntroSkeleton";
 import { TopicExamView } from "@/components/features/topics/TopicExamView";
 import { TopicGrammarAccessGate } from "@/components/features/topics/TopicGrammarAccessGate";
 import { TopicLevelLocked } from "@/components/features/topics/TopicLevelLocked";
@@ -19,15 +20,15 @@ import {
   readPassedLevelExamsFromCookieValues,
 } from "@/lib/levelExamStorage";
 import {
-  resolveMixedTopicQuiz,
-  resolveTopicErrorCorrectionQuiz,
-  resolveTopicListeningQuiz,
+  resolveMixedTopicTest,
+  resolveTopicErrorCorrectionTest,
+  resolveTopicListeningTest,
   resolveTopicExamCrosswords,
   resolveTopicExamExercises,
   resolveTopicExamFillBlanks,
-  topicQuizUsesErrorCorrectionFormat,
-  topicQuizUsesListeningFormat,
-  topicQuizUsesMixedFormat,
+  topicTestUsesErrorCorrectionFormat,
+  topicTestUsesListeningFormat,
+  topicTestUsesMixedFormat,
 } from "@/lib/topicExam";
 import { canAccessLevel, getRequiredLevelToUnlock } from "@/lib/topicAccess";
 
@@ -78,35 +79,35 @@ export default async function TopicExamPage({ params }: PageProps) {
   );
   const unlocked = canAccessLevel(topic.level, passedExams);
   const requiredLevel = getRequiredLevelToUnlock(topic.level);
-  const listeningQuiz =
-    content && topicQuizUsesListeningFormat(content)
-      ? resolveTopicListeningQuiz(content)
+  const listeningTest =
+    content && topicTestUsesListeningFormat(content)
+      ? resolveTopicListeningTest(content)
       : [];
-  const errorCorrectionQuiz =
+  const errorCorrectionTest =
     content &&
-    listeningQuiz.length === 0 &&
-    topicQuizUsesErrorCorrectionFormat(content)
-      ? resolveTopicErrorCorrectionQuiz(content)
+    listeningTest.length === 0 &&
+    topicTestUsesErrorCorrectionFormat(content)
+      ? resolveTopicErrorCorrectionTest(content)
       : [];
-  const mixedQuiz =
+  const mixedTest =
     content &&
-    listeningQuiz.length === 0 &&
-    errorCorrectionQuiz.length === 0 &&
-    topicQuizUsesMixedFormat(content)
-      ? resolveMixedTopicQuiz(content)
+    listeningTest.length === 0 &&
+    errorCorrectionTest.length === 0 &&
+    topicTestUsesMixedFormat(content)
+      ? resolveMixedTopicTest(content)
       : [];
-  const quizExercises =
+  const testExercises =
     content &&
-    listeningQuiz.length === 0 &&
-    mixedQuiz.length === 0 &&
-    errorCorrectionQuiz.length === 0
+    listeningTest.length === 0 &&
+    mixedTest.length === 0 &&
+    errorCorrectionTest.length === 0
       ? resolveTopicExamExercises(content)
       : [];
   const examFillBlanks =
     content &&
-    listeningQuiz.length === 0 &&
-    mixedQuiz.length === 0 &&
-    errorCorrectionQuiz.length === 0
+    listeningTest.length === 0 &&
+    mixedTest.length === 0 &&
+    errorCorrectionTest.length === 0
       ? resolveTopicExamFillBlanks(content)
       : [];
   const examCrosswords = content ? resolveTopicExamCrosswords(content) : [];
@@ -125,10 +126,10 @@ export default async function TopicExamPage({ params }: PageProps) {
       {!unlocked && requiredLevel ? (
         <TopicLevelLocked level={topic.level} requiredLevel={requiredLevel} />
       ) : content &&
-        (listeningQuiz.length > 0 ||
-          errorCorrectionQuiz.length > 0 ||
-          mixedQuiz.length > 0 ||
-          quizExercises.length > 0 ||
+        (listeningTest.length > 0 ||
+          errorCorrectionTest.length > 0 ||
+          mixedTest.length > 0 ||
+          testExercises.length > 0 ||
           examFillBlanks.length > 0 ||
           examCrosswords.length > 0) ? (
         <TopicGrammarAccessGate
@@ -137,22 +138,23 @@ export default async function TopicExamPage({ params }: PageProps) {
           displayIndex={index}
           requireLessonTime
           requireExercises
+          fallback={<TopicExamIntroSkeleton />}
         >
           <TopicExamView
             topicId={topic.id}
-            multipleChoice={quizExercises}
+            multipleChoice={testExercises}
             fillBlanks={examFillBlanks}
             crosswords={examCrosswords}
-            mixedQuiz={mixedQuiz}
-            listeningQuiz={listeningQuiz}
-            errorCorrectionQuiz={errorCorrectionQuiz}
-            quizIntro={content.quizIntro}
+            mixedTest={mixedTest}
+            listeningTest={listeningTest}
+            errorCorrectionTest={errorCorrectionTest}
+            testIntro={content.testIntro}
           />
         </TopicGrammarAccessGate>
       ) : (
         <TopicContentMissing />
       )}
-      <TopicAdjacentNav topicId={topic.id} activeTab="exam" />
+      <TopicAdjacentNav topicId={topic.id} />
     </div>
   );
 }

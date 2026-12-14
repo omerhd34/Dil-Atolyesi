@@ -31,7 +31,7 @@ function legacyCorrectAnswersFromAmount(
   amount: number,
   sourceKey: string,
 ): number {
-  if (reason === "VOCABULARY_QUIZ_ANSWER" && amount > 0) {
+  if (reason === "VOCABULARY_TEST_ANSWER" && amount > 0) {
     return amount;
   }
   if (
@@ -43,7 +43,7 @@ function legacyCorrectAnswersFromAmount(
     reason === "LISTENING_PRACTICE" ||
     reason === "WRITING_PRACTICE" ||
     reason === "SPEAKING_PRACTICE" ||
-    reason === "VOCABULARY_QUIZ_COMPLETE"
+    reason === "VOCABULARY_TEST_COMPLETE"
   ) {
     const metric = metricCorrectCountFromSourceKey(sourceKey);
     if (metric !== null) {

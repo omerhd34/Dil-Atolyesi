@@ -13,7 +13,7 @@ import { FillBlankExercises } from "@/components/features/topics/FillBlankExerci
 import { ListeningExercises } from "@/components/features/topics/ListeningExercises";
 import { MatchingExercises } from "@/components/features/topics/MatchingExercises";
 import { MultipleChoiceExercises } from "@/components/features/topics/MultipleChoiceExercises";
-import { TopicMixedQuizExercises } from "@/components/features/topics/TopicMixedQuizExercises";
+import { TopicMixedTestExercises } from "@/components/features/topics/TopicMixedTestExercises";
 import { getTopicContent } from "@/data/grammar";
 import type { CefrLevel } from "@/data/grammar/dashboardTopics";
 import type {
@@ -25,7 +25,7 @@ import type {
   MultipleChoiceExercise,
   TrueFalseExercise,
   TopicExercise,
-  TopicQuizExercise,
+  TopicTestExercise,
 } from "@/data/grammar/types";
 import { examPassCopy } from "@/lib/examPassThreshold";
 import {
@@ -79,7 +79,7 @@ import {
   crosswordDraftKey,
   totalCrosswordClueCount,
 } from "@/lib/exerciseTypeProgress";
-import { toTopicQuizExercises } from "@/lib/topicExam";
+import { toTopicTestExercises } from "@/lib/topicExam";
 import { shuffleSeeded } from "@/lib/seededRandom";
 import { getNextLevel } from "@/lib/topicAccess";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
@@ -242,7 +242,7 @@ export function TopicExercisesView({
     mixedPractice ??
     Boolean(topicId && getTopicContent(topicId)?.practiceMixed);
   const mixedPracticeExercises = useMemo(
-    () => toTopicQuizExercises(exercises),
+    () => toTopicTestExercises(exercises),
     [exercises],
   );
   const matchingPracticeExercises = useMemo(
@@ -827,7 +827,7 @@ export function TopicExercisesView({
       return orderExercisesByIds(
         mixedPracticeExercises,
         order,
-      ) as TopicQuizExercise[];
+      ) as TopicTestExercise[];
     }
     return mixedPracticeExercises;
   }, [
@@ -1240,7 +1240,7 @@ export function TopicExercisesView({
 
         {selectedType === "mixed" && mixedPracticeExercises.length > 0 ? (
           <>
-            <TopicMixedQuizExercises
+            <TopicMixedTestExercises
               key={`mixed-practice-${sessionNonce}-${orderedMixedPractice.map((item) => item.id).join("|")}`}
               exercises={orderedMixedPractice}
               showHint={showHints}

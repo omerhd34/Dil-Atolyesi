@@ -9,76 +9,76 @@ import {
   TextCursorInput,
   ToggleRight,
 } from "lucide-react";
-import type { VocabularyQuizType } from "@/lib/vocabulary/generateQuizQuestions";
+import type { VocabularyTestType } from "@/lib/vocabulary/generateTestQuestions";
 import { cn } from "@/lib/utils";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
-type VocabularyQuizTypePickerProps = {
-  counts: Record<VocabularyQuizType, number>;
-  onSelect: (type: VocabularyQuizType) => void;
+type VocabularyTestTypePickerProps = {
+  counts: Record<VocabularyTestType, number>;
+  onSelect: (type: VocabularyTestType) => void;
 };
 
 const TYPE_ITEMS: {
-  type: VocabularyQuizType;
+  type: VocabularyTestType;
   titleKey:
-    | "quizTypeMultipleChoice"
-    | "quizTypeFillBlank"
-    | "quizTypeTrueFalse"
-    | "quizTypeListening";
+    | "testTypeMultipleChoice"
+    | "testTypeFillBlank"
+    | "testTypeTrueFalse"
+    | "testTypeListening";
   descKey:
-    | "quizTypeMultipleChoiceDesc"
-    | "quizTypeFillBlankDesc"
-    | "quizTypeTrueFalseDesc"
-    | "quizTypeListeningDesc";
+    | "testTypeMultipleChoiceDesc"
+    | "testTypeFillBlankDesc"
+    | "testTypeTrueFalseDesc"
+    | "testTypeListeningDesc";
   Icon: typeof CircleHelp;
 }[] = [
   {
     type: "multiple_choice",
-    titleKey: "quizTypeMultipleChoice",
-    descKey: "quizTypeMultipleChoiceDesc",
+    titleKey: "testTypeMultipleChoice",
+    descKey: "testTypeMultipleChoiceDesc",
     Icon: CircleHelp,
   },
   {
     type: "fill_blank",
-    titleKey: "quizTypeFillBlank",
-    descKey: "quizTypeFillBlankDesc",
+    titleKey: "testTypeFillBlank",
+    descKey: "testTypeFillBlankDesc",
     Icon: TextCursorInput,
   },
   {
     type: "true_false",
-    titleKey: "quizTypeTrueFalse",
-    descKey: "quizTypeTrueFalseDesc",
+    titleKey: "testTypeTrueFalse",
+    descKey: "testTypeTrueFalseDesc",
     Icon: ToggleRight,
   },
   {
     type: "listening",
-    titleKey: "quizTypeListening",
-    descKey: "quizTypeListeningDesc",
+    titleKey: "testTypeListening",
+    descKey: "testTypeListeningDesc",
     Icon: Headphones,
   },
 ];
 
-export function VocabularyQuizTypePicker({
+export function VocabularyTestTypePicker({
   counts,
   onSelect,
-}: VocabularyQuizTypePickerProps) {
+}: VocabularyTestTypePickerProps) {
   const t = useTranslations("Vocabulary");
 
   return (
     <div className="w-full space-y-4">
       <div className="space-y-1">
         <h2 className="section-title">
-          {<BoldMessageText text={t("quizChooseTypeTitle")} />}
+          {<BoldMessageText text={t("testChooseTypeTitle")} />}
         </h2>
         <p className="page-subtitle mt-0">
-          {<BoldMessageText text={t("quizChooseTypeSubtitle")} />}
+          {<BoldMessageText text={t("testChooseTypeSubtitle")} />}
         </p>
       </div>
 
       <ul
         className="grid gap-3 sm:grid-cols-3"
         role="list"
-        aria-label={t("quizTypesAria")}
+        aria-label={t("testTypesAria")}
       >
         {TYPE_ITEMS.map(({ type, titleKey, descKey, Icon }) => {
           const count = counts[type];
@@ -111,8 +111,8 @@ export function VocabularyQuizTypePicker({
                   </span>
                   <span className="block text-xs text-brand-500">
                     {disabled
-                      ? t("quizTypeComplete")
-                      : t("quizQuestionCount", { count })}
+                      ? t("testTypeComplete")
+                      : t("testQuestionCount", { count })}
                   </span>
                 </span>
               </Button>
