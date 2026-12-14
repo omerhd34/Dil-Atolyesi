@@ -24,7 +24,7 @@ export function SettingsSection({
     <section
       id={id}
       className={cn(
-        "workshop-card flex h-full flex-col gap-4 p-5 sm:p-6",
+        "workshop-card @container flex h-full min-w-0 flex-col gap-4 p-5 sm:p-6",
         className,
       )}
       aria-labelledby={titleId}

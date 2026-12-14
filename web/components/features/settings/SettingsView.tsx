@@ -33,7 +33,7 @@ export function SettingsView() {
         </p>
       </header>
 
-      <div className="grid gap-5 sm:gap-6 lg:grid-cols-2 lg:items-stretch">
+      <div className="grid grid-cols-1 gap-5 sm:gap-6 xl:grid-cols-2 xl:items-stretch">
         <ProfileSetting />
         <NotificationSettingsSection />
       </div>
@@ -47,21 +47,21 @@ export function SettingsView() {
       >
         <div className="flex min-w-0 flex-col gap-4">
           <SpeechBrowserVoiceHint />
-          <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.5fr)] lg:items-start">
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.5fr)] xl:items-stretch">
             <SpeechSettingsPanel>
               <SpeechVoiceControl variant="settings" />
             </SpeechSettingsPanel>
             <SpeechSettingsPanel>
               <SpeechAccentControl variant="settings" />
             </SpeechSettingsPanel>
-            <SpeechSettingsPanel>
+            <SpeechSettingsPanel className="md:col-span-2 xl:col-span-1">
               <SpeechRateControl variant="settings" />
             </SpeechSettingsPanel>
           </div>
         </div>
       </SettingsSection>
 
-      <div className="grid gap-5 sm:gap-6 lg:grid-cols-2 lg:items-stretch">
+      <div className="grid grid-cols-1 gap-5 sm:gap-6 xl:grid-cols-2 xl:items-stretch">
         <ChangePasswordSection />
         <ProgressResetSection />
       </div>

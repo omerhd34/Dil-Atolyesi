@@ -232,7 +232,6 @@ export function ProfileSpeechSettings() {
 
   return (
     <div className="flex flex-col gap-3 border-t border-border px-4 py-3.5">
-      <p className="text-sm font-semibold">Seslendirme</p>
       <OptionGroup
         label={t("speechVoiceGenderLabel")}
         columns="grid-cols-2"

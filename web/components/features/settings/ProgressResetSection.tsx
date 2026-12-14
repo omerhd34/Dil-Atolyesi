@@ -62,11 +62,11 @@ export function ProgressResetSection() {
       description={t("progressResetSubtitle")}
       icon={<RotateCcw className="size-5" aria-hidden />}
     >
-      <ul className="grid grid-cols-2 gap-3">
+      <ul className="grid grid-cols-1 gap-3 @xs:grid-cols-2">
         {SCOPES.map((scope) => (
           <li
             key={scope}
-            className={scope === "all" ? "col-span-2" : undefined}
+            className={scope === "all" ? "@xs:col-span-2" : "min-w-0"}
           >
             <Button
               variant="unstyled"
