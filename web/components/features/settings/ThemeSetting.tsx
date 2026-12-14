@@ -51,7 +51,8 @@ export function ThemeSetting({ iconsOnly = false }: ThemeSettingProps) {
     >
       {options.map((option) => (
         <li key={option.id} className={cn("min-w-0", iconsOnly && "flex-1")}>
-          <Button variant="unstyled"
+          <Button
+            variant="unstyled"
             type="button"
             aria-pressed={option.selected}
             aria-label={option.title}

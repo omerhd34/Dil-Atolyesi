@@ -208,12 +208,12 @@ export function ProfileSetting() {
       icon={<UserRound className="size-5" aria-hidden />}
     >
       <form
-        className="flex min-w-0 flex-col gap-4"
+        className="@container flex min-w-0 flex-col gap-4"
         onSubmit={handleSubmit}
         noValidate
       >
         <div className="flex flex-col gap-4">
-          <div className="grid min-w-0 items-start gap-4 sm:grid-cols-2">
+          <div className="grid min-w-0 grid-cols-1 items-start gap-4 @lg:grid-cols-2">
             <Input
               name="fullName"
               type="text"
@@ -241,7 +241,7 @@ export function ProfileSetting() {
               }}
             />
           </div>
-          <div className="grid min-w-0 items-start gap-4 sm:grid-cols-2">
+          <div className="grid min-w-0 grid-cols-1 items-start gap-4 @lg:grid-cols-2">
             <Input
               name="email"
               type="email"
@@ -263,14 +263,14 @@ export function ProfileSetting() {
         </div>
 
         <div className="rounded-2xl border border-brand-200/80 bg-surface-muted/60 p-4 dark:border-brand-700/70 dark:bg-brand-950/40">
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center gap-4">
             <ProfileAvatar
               name={user.name}
               email={user.email}
               avatarUrl={user.avatarUrl}
               previewSrc={previewSrc}
               shape="rounded"
-              className="aspect-square size-24 ring-1 ring-brand-900/10 sm:size-28 dark:ring-white/10"
+              className="aspect-square size-24 shrink-0 ring-1 ring-brand-900/10 sm:size-28 dark:ring-white/10"
               fallbackClassName="text-lg"
               editable
               uploading={isSaving}
@@ -278,45 +278,47 @@ export function ProfileSetting() {
               label={t("profilePhotoChange")}
             />
 
-            <div className="flex min-w-0 flex-1 flex-wrap items-center gap-2">
-              <Button
-                type="button"
-                variant="outline"
-                size="sm"
-                className="h-9 bg-background"
-                disabled={isSaving}
-                onClick={() => {
-                  const input = document.createElement("input");
-                  input.type = "file";
-                  input.accept = "image/jpeg,image/png,image/webp,image/*";
-                  input.onchange = () => {
-                    const file = input.files?.[0];
-                    if (file) {
-                      void handlePickFile(file);
-                    }
-                  };
-                  input.click();
-                }}
-              >
-                <ImagePlus aria-hidden />
-                {<BoldMessageText text={t("profilePhotoChange")} />}
-              </Button>
-              {canRemovePhoto ? (
+            <div className="flex min-w-fit flex-1 flex-wrap items-center gap-2">
+              <div className="inline-grid grid-cols-[1fr] gap-2">
                 <Button
                   type="button"
-                  variant="destructive"
+                  variant="outline"
                   size="sm"
-                  className="h-9"
+                  className="h-9 w-full bg-background"
                   disabled={isSaving}
                   onClick={() => {
-                    setAvatarError(null);
-                    setPendingAvatar({ type: "remove" });
+                    const input = document.createElement("input");
+                    input.type = "file";
+                    input.accept = "image/jpeg,image/png,image/webp,image/*";
+                    input.onchange = () => {
+                      const file = input.files?.[0];
+                      if (file) {
+                        void handlePickFile(file);
+                      }
+                    };
+                    input.click();
                   }}
                 >
-                  <Trash2 className="size-3.5" aria-hidden />
-                  {<BoldMessageText text={t("profilePhotoRemove")} />}
+                  <ImagePlus aria-hidden />
+                  {<BoldMessageText text={t("profilePhotoChange")} />}
                 </Button>
-              ) : null}
+                {canRemovePhoto ? (
+                  <Button
+                    type="button"
+                    variant="destructive"
+                    size="sm"
+                    className="h-9 w-full"
+                    disabled={isSaving}
+                    onClick={() => {
+                      setAvatarError(null);
+                      setPendingAvatar({ type: "remove" });
+                    }}
+                  >
+                    <Trash2 className="size-3.5" aria-hidden />
+                    {<BoldMessageText text={t("profilePhotoRemove")} />}
+                  </Button>
+                ) : null}
+              </div>
 
               {avatarError ? (
                 <p
