@@ -16,7 +16,7 @@ import nav from "./nav.json";
 import nrg from "./nrg.json";
 import pages from "./pages.json";
 import placement from "./placement.json";
-import quiz from "./quiz.json";
+import test from "./test.json";
 import ranking from "./ranking.json";
 import reading from "./reading.json";
 import server from "./server.json";
@@ -47,7 +47,7 @@ const trMessages = {
   NRG: nrg,
   Pages: pages,
   Placement: placement,
-  Quiz: quiz,
+  Test: test,
   Rankings: ranking,
   Reading: reading,
   Server: server,

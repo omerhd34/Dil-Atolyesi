@@ -56,14 +56,14 @@
     "categoryNotFound": "Kelime kategorisi bulunamadı.",
     "categoryLocked": "Kelime kategorisi kilitli.",
     "wordNotFound": "Kelime bulunamadı.",
-    "quizRequired": "Öğrenilmekte olan kelimeler yalnızca sınav ile bilinen kelimeye dönüşebilir.",
+    "testRequired": "Öğrenilmekte olan kelimeler yalnızca sınav ile bilinen kelimeye dönüşebilir.",
     "learnPeriodLocked": "Kelime öğrenme süresi kilitli.",
     "learnPeriodLimit": "Kelime öğrenme süresi sınırına ulaşıldı.",
     "studyCycleOpen": "Yeni bir sayaç başlatmadan önce mevcut çalışma turu bitirilip sınavı yapılmalıdır.",
     "noPendingStudyWords": "Çalışma sayacını bekleyen kelime yok.",
-    "notInQuiz": "Kelime öğrenme sınavında değil.",
+    "notInTest": "Kelime öğrenme sınavında değil.",
     "notDue": "Kelimenin sınav zamanı henüz gelmedi.",
-    "quizPrompt": "\"{word}\" kelimesinin İngilizcesi nedir?"
+    "testPrompt": "\"{word}\" kelimesinin İngilizcesi nedir?"
   },
   "mail": {
     "greeting": "Merhaba,",

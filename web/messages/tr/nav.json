@@ -23,5 +23,6 @@
   "helpCenter": "Yardım merkezi",
   "whatsNew": "Yenilikler",
   "newBadge": "Yeni",
-  "unreadMessages": "{count} okunmamış mesaj"
+  "unreadMessages": "{count} okunmamış mesaj",
+  "scrollToTop": "Yukarı çık"
 }
