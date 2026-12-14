@@ -8,9 +8,9 @@ export const topicContent3: TopicContent = {
   titleEx: "Am, Is, Are",
   intro:
     "Bu bölümde **\\Am\\**, **\\Is\\**, **\\Are\\** yardımcı fiillerini kullanarak kim olduğunu, nasıl hissettiğini ve nerede bulunduğunu ifade etmeyi; olumlu, olumsuz ve soru cümleleri kurmayı öğreneceksin.",
-  viewMinutes: 8,
-  quizIntro:
-    "Bu quiz **\\To Be\\** çekimlerini ölçer: olumlu, olumsuz, soru ve kısaltmalar. Özneye göre doğru **\\Am\\**, **\\Is\\**, **\\Are\\** seçimine dikkat et.",
+  viewMinutes: 15,
+  testIntro:
+    "Bu test, **Olmak – Olumlu, Olumsuz ve Soru Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **19 soru** var: **Çoktan Seçmeli** (9), **Boşluk Doldurma** (5), **Doğru / Yanlış** (4) ve **Dinleme** (1). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {
@@ -26,7 +26,10 @@ export const topicContent3: TopicContent = {
         examplesTitle: "Olumlu örnekler",
         examplesLayout: "columns",
         examplesPerRow: 2,
-        exampleHeaders: { en: "İngilizce", tr: "Türkçe" },
+        exampleHeaders: {
+          en: "İngilizce",
+          tr: "Türkçe",
+        },
         examples: [
           {
             en: "I am a police officer.",
@@ -38,11 +41,31 @@ export const topicContent3: TopicContent = {
             tr: "Sen benim arkadaşınsın.",
             note: "you → are",
           },
-          { en: "He is a doctor.", tr: "O bir doktordur.", note: "he → is" },
-          { en: "She is happy.", tr: "O mutludur.", note: "she → is" },
-          { en: "It is a cat.", tr: "O bir kedidir.", note: "it → is" },
-          { en: "We are ready.", tr: "Biz hazırız.", note: "we → are" },
-          { en: "They are at home.", tr: "Onlar evdedir.", note: "they → are" },
+          {
+            en: "He is a doctor.",
+            tr: "O bir doktordur.",
+            note: "he → is",
+          },
+          {
+            en: "She is happy.",
+            tr: "O mutludur.",
+            note: "she → is",
+          },
+          {
+            en: "It is a cat.",
+            tr: "O bir kedidir.",
+            note: "it → is",
+          },
+          {
+            en: "We are ready.",
+            tr: "Biz hazırız.",
+            note: "we → are",
+          },
+          {
+            en: "They are at home.",
+            tr: "Onlar evdedir.",
+            note: "they → are",
+          },
         ],
       },
       {
@@ -57,7 +80,10 @@ export const topicContent3: TopicContent = {
         examplesTitle: "Olumsuz örnekler",
         examplesLayout: "columns",
         examplesPerRow: 2,
-        exampleHeaders: { en: "İngilizce", tr: "Türkçe" },
+        exampleHeaders: {
+          en: "İngilizce",
+          tr: "Türkçe",
+        },
         examples: [
           {
             en: "I \\am not\\ a teacher.",
@@ -108,7 +134,10 @@ export const topicContent3: TopicContent = {
         examplesTitle: "Soru ve kısa cevaplar",
         examplesLayout: "columns",
         examplesPerRow: 2,
-        exampleHeaders: { en: "İngilizce", tr: "Türkçe" },
+        exampleHeaders: {
+          en: "İngilizce",
+          tr: "Türkçe",
+        },
         examples: [
           {
             en: "\\Am\\ I late?",
@@ -166,7 +195,10 @@ export const topicContent3: TopicContent = {
         examplesTitle: "Kısaltma örnekleri",
         examplesLayout: "columns",
         examplesPerRow: 2,
-        exampleHeaders: { en: "Tam biçim", tr: "Kısaltma" },
+        exampleHeaders: {
+          en: "Tam biçim",
+          tr: "Kısaltma",
+        },
         examples: [
           {
             en: "I am",
@@ -518,9 +550,18 @@ export const topicContent3: TopicContent = {
       type: "matching",
       prompt: "Özneleri doğru 'to be' biçimleriyle eşleştir.",
       pairs: [
-        { left: "I", right: "am" },
-        { left: "he / she / it", right: "is" },
-        { left: "you / we / they", right: "are" },
+        {
+          left: "I",
+          right: "am",
+        },
+        {
+          left: "he / she / it",
+          right: "is",
+        },
+        {
+          left: "you / we / they",
+          right: "are",
+        },
       ],
     },
     {
@@ -529,11 +570,26 @@ export const topicContent3: TopicContent = {
       type: "matching",
       prompt: "Tam biçimleri kısaltmalarıyla eşleştir.",
       pairs: [
-        { left: "I am", right: "I'm" },
-        { left: "you are", right: "you're" },
-        { left: "he is", right: "he's" },
-        { left: "we are", right: "we're" },
-        { left: "they are", right: "they're" },
+        {
+          left: "I am",
+          right: "I'm",
+        },
+        {
+          left: "you are",
+          right: "you're",
+        },
+        {
+          left: "he is",
+          right: "he's",
+        },
+        {
+          left: "we are",
+          right: "we're",
+        },
+        {
+          left: "they are",
+          right: "they're",
+        },
       ],
     },
     {
@@ -542,11 +598,26 @@ export const topicContent3: TopicContent = {
       type: "matching",
       prompt: "Olumsuz İngilizce cümleleri Türkçe karşılıklarıyla eşleştir.",
       pairs: [
-        { left: "I'm not hungry.", right: "Aç değilim." },
-        { left: "She isn't ready.", right: "O hazır değil." },
-        { left: "We aren't late.", right: "Geç kalmadık." },
-        { left: "They aren't here.", right: "Onlar burada değil." },
-        { left: "It is not cold.", right: "Hava soğuk değil." },
+        {
+          left: "I'm not hungry.",
+          right: "Aç değilim.",
+        },
+        {
+          left: "She isn't ready.",
+          right: "O hazır değil.",
+        },
+        {
+          left: "We aren't late.",
+          right: "Geç kalmadık.",
+        },
+        {
+          left: "They aren't here.",
+          right: "Onlar burada değil.",
+        },
+        {
+          left: "It is not cold.",
+          right: "Hava soğuk değil.",
+        },
       ],
     },
     {
@@ -555,10 +626,22 @@ export const topicContent3: TopicContent = {
       type: "matching",
       prompt: "Soruları uygun kısa cevaplarla eşleştir.",
       pairs: [
-        { left: "Are you a student?", right: "Yes, I am." },
-        { left: "Is he your brother?", right: "No, he isn't." },
-        { left: "Am I late?", right: "Yes, you are." },
-        { left: "Are they at home?", right: "No, they aren't." },
+        {
+          left: "Are you a student?",
+          right: "Yes, I am.",
+        },
+        {
+          left: "Is he your brother?",
+          right: "No, he isn't.",
+        },
+        {
+          left: "Am I late?",
+          right: "Yes, you are.",
+        },
+        {
+          left: "Are they at home?",
+          right: "No, they aren't.",
+        },
       ],
     },
     {
@@ -567,11 +650,26 @@ export const topicContent3: TopicContent = {
       type: "matching",
       prompt: "Olumlu İngilizce cümleleri Türkçe anlamlarıyla eşleştir.",
       pairs: [
-        { left: "I am a student.", right: "Ben bir öğrenciyim." },
-        { left: "You are my friend.", right: "Sen benim arkadaşınsın." },
-        { left: "He is a doctor.", right: "O bir doktordur." },
-        { left: "She is happy.", right: "O mutludur." },
-        { left: "We are ready.", right: "Biz hazırız." },
+        {
+          left: "I am a student.",
+          right: "Ben bir öğrenciyim.",
+        },
+        {
+          left: "You are my friend.",
+          right: "Sen benim arkadaşınsın.",
+        },
+        {
+          left: "He is a doctor.",
+          right: "O bir doktordur.",
+        },
+        {
+          left: "She is happy.",
+          right: "O mutludur.",
+        },
+        {
+          left: "We are ready.",
+          right: "Biz hazırız.",
+        },
       ],
     },
     {
@@ -580,11 +678,26 @@ export const topicContent3: TopicContent = {
       type: "matching",
       prompt: "Olumlu yapıları olumsuz karşılıklarıyla eşleştir.",
       pairs: [
-        { left: "I am", right: "I'm not" },
-        { left: "he is", right: "he isn't" },
-        { left: "she is", right: "she isn't" },
-        { left: "we are", right: "we aren't" },
-        { left: "they are", right: "they aren't" },
+        {
+          left: "I am",
+          right: "I'm not",
+        },
+        {
+          left: "he is",
+          right: "he isn't",
+        },
+        {
+          left: "she is",
+          right: "she isn't",
+        },
+        {
+          left: "we are",
+          right: "we aren't",
+        },
+        {
+          left: "they are",
+          right: "they aren't",
+        },
       ],
     },
     {
@@ -593,11 +706,26 @@ export const topicContent3: TopicContent = {
       type: "matching",
       prompt: "Kısaltmalı cümleleri Türkçe karşılıklarıyla eşleştir.",
       pairs: [
-        { left: "I'm fine.", right: "İyiyim." },
-        { left: "You're right.", right: "Haklısın." },
-        { left: "He's tall.", right: "O uzun boylu." },
-        { left: "She's a nurse.", right: "O bir hemşire." },
-        { left: "It's sunny.", right: "Hava güneşli." },
+        {
+          left: "I'm fine.",
+          right: "İyiyim.",
+        },
+        {
+          left: "You're right.",
+          right: "Haklısın.",
+        },
+        {
+          left: "He's tall.",
+          right: "O uzun boylu.",
+        },
+        {
+          left: "She's a nurse.",
+          right: "O bir hemşire.",
+        },
+        {
+          left: "It's sunny.",
+          right: "Hava güneşli.",
+        },
       ],
     },
     {
@@ -606,11 +734,26 @@ export const topicContent3: TopicContent = {
       type: "matching",
       prompt: "Soru cümlelerini Türkçe anlamlarıyla eşleştir.",
       pairs: [
-        { left: "Am I late?", right: "Geç mi kaldım?" },
-        { left: "Are you a student?", right: "Sen öğrenci misin?" },
-        { left: "Is he your brother?", right: "O senin kardeşin mi?" },
-        { left: "Is it your bag?", right: "Bu senin çantan mı?" },
-        { left: "Are they at home?", right: "Onlar evde mi?" },
+        {
+          left: "Am I late?",
+          right: "Geç mi kaldım?",
+        },
+        {
+          left: "Are you a student?",
+          right: "Sen öğrenci misin?",
+        },
+        {
+          left: "Is he your brother?",
+          right: "O senin kardeşin mi?",
+        },
+        {
+          left: "Is it your bag?",
+          right: "Bu senin çantan mı?",
+        },
+        {
+          left: "Are they at home?",
+          right: "Onlar evde mi?",
+        },
       ],
     },
     {
@@ -619,10 +762,22 @@ export const topicContent3: TopicContent = {
       type: "matching",
       prompt: "Cümle başlangıçlarını uygun devamlarıyla eşleştir.",
       pairs: [
-        { left: "I am", right: "from Turkey." },
-        { left: "It is", right: "a cat." },
-        { left: "They are", right: "at home." },
-        { left: "You are", right: "not alone." },
+        {
+          left: "I am",
+          right: "from Turkey.",
+        },
+        {
+          left: "It is",
+          right: "a cat.",
+        },
+        {
+          left: "They are",
+          right: "at home.",
+        },
+        {
+          left: "You are",
+          right: "not alone.",
+        },
       ],
     },
     {
@@ -631,10 +786,22 @@ export const topicContent3: TopicContent = {
       type: "matching",
       prompt: "Kısaltmaları açık yazılışlarıyla eşleştir.",
       pairs: [
-        { left: "she's", right: "she is" },
-        { left: "it's", right: "it is" },
-        { left: "isn't", right: "is not" },
-        { left: "aren't", right: "are not" },
+        {
+          left: "she's",
+          right: "she is",
+        },
+        {
+          left: "it's",
+          right: "it is",
+        },
+        {
+          left: "isn't",
+          right: "is not",
+        },
+        {
+          left: "aren't",
+          right: "are not",
+        },
       ],
     },
   ],
@@ -780,9 +947,9 @@ export const topicContent3: TopicContent = {
       acceptedAnswers: ["is"],
     },
   ],
-  quiz: [
+  test: [
     {
-      id: "quiz-3-1",
+      id: "test-3-1",
       subtopicId: "3-1",
       type: "multiple_choice",
       prompt: '"She _____ a doctor." boşluğa ne gelir?',
@@ -791,7 +958,7 @@ export const topicContent3: TopicContent = {
       explanation: "She ile 'is' gelir.",
     },
     {
-      id: "quiz-3-2",
+      id: "test-3-2",
       subtopicId: "3-1",
       type: "multiple_choice",
       prompt: '"We are ready." ne demektir?',
@@ -805,7 +972,7 @@ export const topicContent3: TopicContent = {
       explanation: "We = biz, are ready = hazırız.",
     },
     {
-      id: "quiz-3-3",
+      id: "test-3-3",
       subtopicId: "3-2",
       type: "multiple_choice",
       prompt: '"They aren\'t here." cümlesinin anlamı nedir?',
@@ -819,7 +986,7 @@ export const topicContent3: TopicContent = {
       explanation: "aren't = are not → olumsuz.",
     },
     {
-      id: "quiz-3-4",
+      id: "test-3-4",
       subtopicId: "3-3",
       type: "multiple_choice",
       prompt: '"Is he your brother?" sorusuna olumsuz kısa cevap hangisidir?',
@@ -833,7 +1000,7 @@ export const topicContent3: TopicContent = {
       explanation: "He ile olumsuz kısa cevap: No, he isn't.",
     },
     {
-      id: "quiz-3-5",
+      id: "test-3-5",
       subtopicId: "3-4",
       type: "multiple_choice",
       prompt: '"you are" kısaltması hangisidir?',
@@ -842,7 +1009,7 @@ export const topicContent3: TopicContent = {
       explanation: "you are → you're.",
     },
     {
-      id: "quiz-3-6",
+      id: "test-3-6",
       subtopicId: "3-1",
       type: "fill_blank",
       prompt: "I _____ a student.",
@@ -850,7 +1017,7 @@ export const topicContent3: TopicContent = {
       explanation: "I ile 'am' kullanılır.",
     },
     {
-      id: "quiz-3-7",
+      id: "test-3-7",
       subtopicId: "3-3",
       type: "fill_blank",
       prompt: "_____ you from Turkey?",
@@ -859,7 +1026,7 @@ export const topicContent3: TopicContent = {
       explanation: "You ile soruda 'Are' öne gelir.",
     },
     {
-      id: "quiz-3-8",
+      id: "test-3-8",
       subtopicId: "3-1",
       type: "multiple_choice",
       prompt: '"It _____ a cat." cümlesindeki boşluğa hangi biçim gelmelidir?',
@@ -868,7 +1035,7 @@ export const topicContent3: TopicContent = {
       explanation: "Tekil nesne ve hayvan öznesi 'it' ile 'is' kullanılır.",
     },
     {
-      id: "quiz-3-9",
+      id: "test-3-9",
       subtopicId: "3-2",
       type: "multiple_choice",
       prompt: "Aşağıdaki olumsuz kullanımlardan hangisi yanlıştır?",
@@ -883,7 +1050,7 @@ export const topicContent3: TopicContent = {
         "İngilizcede 'amn't' diye bir kısaltma yoktur; doğrusu 'I'm not' olmalıdır.",
     },
     {
-      id: "quiz-3-10",
+      id: "test-3-10",
       subtopicId: "3-3",
       type: "multiple_choice",
       prompt:
@@ -894,7 +1061,7 @@ export const topicContent3: TopicContent = {
         "Olumlu kısa cevaplarda 'I am' kısaltılmadan yazılır: Yes, I am.",
     },
     {
-      id: "quiz-3-11",
+      id: "test-3-11",
       subtopicId: "3-4",
       type: "multiple_choice",
       prompt:
@@ -909,7 +1076,7 @@ export const topicContent3: TopicContent = {
       explanation: "We're = We are.",
     },
     {
-      id: "quiz-3-12",
+      id: "test-3-12",
       subtopicId: "3-2",
       type: "fill_blank",
       prompt: "He _____ not at school. (is)",
@@ -917,7 +1084,7 @@ export const topicContent3: TopicContent = {
       explanation: "'He' öznesiyle olumsuz yapıda 'is not' kullanılır.",
     },
     {
-      id: "quiz-3-13",
+      id: "test-3-13",
       subtopicId: "3-4",
       type: "fill_blank",
       prompt: "they are → _____",
@@ -926,7 +1093,7 @@ export const topicContent3: TopicContent = {
       explanation: "they are → they're şeklinde kısaltılır.",
     },
     {
-      id: "quiz-3-14",
+      id: "test-3-14",
       subtopicId: "3-3",
       type: "fill_blank",
       prompt: "_____ it your bag? (Bu senin çantan mı?)",
@@ -935,7 +1102,7 @@ export const topicContent3: TopicContent = {
       explanation: "'It' öznesiyle soru cümlesi kurarken 'Is' başa gelir.",
     },
     {
-      id: "quiz-3-15",
+      id: "test-3-15",
       subtopicId: "3-1",
       type: "true_false",
       prompt:
@@ -945,7 +1112,7 @@ export const topicContent3: TopicContent = {
       explanation: "You = sen, are = -sın/-sin, my friend = benim arkadaşım.",
     },
     {
-      id: "quiz-3-16",
+      id: "test-3-16",
       subtopicId: "3-2",
       type: "true_false",
       prompt: '"She isn\'t a teacher." cümlesi olumlu bir cümledir.',
@@ -955,7 +1122,7 @@ export const topicContent3: TopicContent = {
         "'isn't' (is not) olumsuzluk bildirir; cümle 'O bir öğretmen değil.' anlamındadır.",
     },
     {
-      id: "quiz-3-17",
+      id: "test-3-17",
       subtopicId: "3-3",
       type: "true_false",
       prompt:
@@ -966,7 +1133,7 @@ export const topicContent3: TopicContent = {
         "'Yes, she is.' veya 'No, we aren't.' demek yeterlidir; tamamlayıcı tekrarlanmaz.",
     },
     {
-      id: "quiz-3-18",
+      id: "test-3-18",
       subtopicId: "3-4",
       type: "true_false",
       prompt: "'He's tall.' cümlesindeki 'he's' ifadesi 'he is' demektir.",
@@ -975,28 +1142,55 @@ export const topicContent3: TopicContent = {
       explanation: "he is → he's.",
     },
     {
-      id: "quiz-3-19",
+      id: "test-3-19",
       subtopicId: "3-1",
       type: "matching",
       prompt: "Özne ve 'to be' eşleşmelerini doğru şekilde birleştir.",
       pairs: [
-        { left: "I", right: "am from Turkey." },
-        { left: "She", right: "is a nurse." },
-        { left: "They", right: "are teachers." },
-        { left: "It", right: "is cold." },
+        {
+          left: "I",
+          right: "am from Turkey.",
+        },
+        {
+          left: "She",
+          right: "is a nurse.",
+        },
+        {
+          left: "They",
+          right: "are teachers.",
+        },
+        {
+          left: "It",
+          right: "is cold.",
+        },
       ],
     },
     {
-      id: "quiz-3-20",
+      id: "test-3-20",
       subtopicId: "3-2",
       type: "matching",
       prompt: "İngilizce ifadeleri Türkçe anlamlarıyla eşleştir.",
       pairs: [
-        { left: "I'm not hungry.", right: "Aç değilim." },
-        { left: "You are not alone.", right: "Yalnız değilsin." },
-        { left: "He isn't here.", right: "O burada değil." },
-        { left: "We aren't late.", right: "Geç kalmadık." },
-        { left: "They're friends.", right: "Onlar arkadaş." },
+        {
+          left: "I'm not hungry.",
+          right: "Aç değilim.",
+        },
+        {
+          left: "You are not alone.",
+          right: "Yalnız değilsin.",
+        },
+        {
+          left: "He isn't here.",
+          right: "O burada değil.",
+        },
+        {
+          left: "We aren't late.",
+          right: "Geç kalmadık.",
+        },
+        {
+          left: "They're friends.",
+          right: "Onlar arkadaş.",
+        },
       ],
     },
   ],

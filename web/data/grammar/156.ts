@@ -8,6 +8,9 @@ export const topicContent156: TopicContent = {
   titleEx: "Have Done, Get Done, Causative Patterns",
   intro:
     "Bu bölümde **İleri Ettirgen Yapılar** bölümünde **\\Have Done\\**, **\\Get Done\\**, **\\Causative Patterns\\** kullanarak edilgen ve ettirgen yapıları öğreneceksin.",
+  viewMinutes: 4,
+  testIntro:
+    "Bu test, **İleri Ettirgen Yapılar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {
@@ -15,7 +18,7 @@ export const topicContent156: TopicContent = {
         title: "İleri Ettirgen Yapılar",
         titleEn: "Advanced Causative Structures",
         paragraphs: [
-          "**İleri Ettirgen Yapılar** ****\\Have Done\\**, **\\Get Done\\**, **\\Causative Patterns\\**** özneyi eylemden çok sürece taşır.",
+          "**İleri Ettirgen Yapılar** **\\Have Done\\**, **\\Get Done\\**, **\\Causative Patterns\\** özneyi eylemden çok sürece taşır.",
           "**\\Advanced Passive\\** / **\\Impersonal Passive\\** (ör. **\\It is said that…\\**) raporlarda sıktır. **\\To Be Done\\**, **\\Being Done\\**, **\\Passive -ing\\** tamamlama kalıplarıdır.",
           "**\\Has Been Done\\** / **\\Had Been Built\\** perfect pasif zinciri kurar. **\\Have Done\\** / **\\Get Done\\** ettirgen varyantlardır.",
           "Haber cümlesi: aktifi pasife çevir; **\\Have Done\\** ile özne bilinmiyorsa impersonel kullan.",
@@ -29,32 +32,32 @@ export const topicContent156: TopicContent = {
         },
         examples: [
           {
-            en: "\\Have Done\\ — I had the mechanic check the brakes.",
+            en: "I had the mechanic check the brakes.",
             tr: "Frenleri kontrol ettirmek için tamirciye verdim.",
             note: "causative",
           },
           {
-            en: "\\Have Done\\ — We will have the documents translated by Friday.",
+            en: "We will have the documents translated by Friday.",
             tr: "Belgeleri Cuma'ya kadar çevirtiriz.",
             note: "Have Done",
           },
           {
-            en: "\\Get Done\\ — I need to get my hair done before the interview.",
+            en: "I need to get my hair done before the interview.",
             tr: "Görüşmeden önce saçımı yaptırmam lazım.",
             note: "Get Done",
           },
           {
-            en: "\\Get Done\\ — They got the roof repaired after the hail.",
+            en: "They got the roof repaired after the hail.",
             tr: "Dolu sonrası çatıyı onarttılar.",
             note: "Get Done",
           },
           {
-            en: "\\Causative Patterns\\ — She made him rewrite the whole paragraph.",
+            en: "She made him rewrite the whole paragraph.",
             tr: "Tüm paragrafı yeniden yazmasını sağladı.",
             note: "Causative Patterns",
           },
           {
-            en: "\\Causative Patterns\\ — Let me have them send the invoice again.",
+            en: "Let me have them send the invoice again.",
             tr: "Faturayı yeniden göndermelerini sağlayayım.",
             note: "Causative Patterns",
           },
@@ -68,388 +71,186 @@ export const topicContent156: TopicContent = {
       subtopicId: "156-1",
       type: "multiple_choice",
       prompt:
-        '"Frenleri kontrol ettirmek için tamirciye verdim." ifadesinin İngilizcesi hangisidir?',
+        '"Tüm paragrafı yeniden yazmasını sağladı." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Get Done — They got the roof repaired after the hail.",
-        "Have Done — We will have the documents translated by Friday.",
-        "Get Done — I need to get my hair done before the interview.",
-        "Have Done — I had the mechanic check the brakes.",
+        "She made him rewrite the whole paragraph.",
+        "She maked him rewrite the whole paragraph.",
+        "I need to get my hair done before the interview.",
+        "She making him rewrite the whole paragraph.",
       ],
-      correctIndex: 3,
+      correctIndex: 0,
       explanation:
-        "Doğru İngilizce: Have Done — I had the mechanic check the brakes..",
+        "Doğru cümle: **She made him rewrite the whole paragraph.** (Causative Patterns)",
     },
     {
       id: "156-mc-2",
       subtopicId: "156-1",
       type: "multiple_choice",
       prompt:
-        '"Belgeleri Cuma\'ya kadar çevirtiriz." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Get Done — I need to get my hair done before the interview.",
-        "Get Done — They got the roof repaired after the hail.",
-        "Have Done — I had the mechanic check the brakes.",
-        "Have Done — We will have the documents translated by Friday.",
-      ],
-      correctIndex: 3,
+        'Boşluğa hangisi gelmelidir? **They _____ the roof repaired after the hail.** ("Dolu sonrası çatıyı onarttılar.")',
+      options: ["get", "got", "getting", "getted"],
+      correctIndex: 1,
       explanation:
-        "Doğru İngilizce: Have Done — We will have the documents translated by Friday..",
+        "Doğru cevap **got**: They got the roof repaired after the hail. (Get Done)",
+      speakText: "They got the roof repaired after the hail.",
     },
     {
       id: "156-mc-3",
       subtopicId: "156-1",
       type: "multiple_choice",
       prompt:
-        '"Görüşmeden önce saçımı yaptırmam lazım." ifadesinin İngilizcesi hangisidir?',
+        '"Görüşmeden önce saçımı yaptırmam lazım." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Get Done — They got the roof repaired after the hail.",
-        "Have Done — I had the mechanic check the brakes.",
-        "Get Done — I need to get my hair done before the interview.",
-        "Have Done — We will have the documents translated by Friday.",
+        "I need to get my hair done before the interview.",
+        "I needs to get my hair done before the interview.",
+        "I needing to get my hair done before the interview.",
+        "They got the roof repaired after the hail.",
       ],
-      correctIndex: 2,
+      correctIndex: 0,
       explanation:
-        "Doğru İngilizce: Get Done — I need to get my hair done before the interview..",
+        "Doğru cümle: **I need to get my hair done before the interview.** (Get Done)",
     },
     {
       id: "156-mc-4",
       subtopicId: "156-1",
       type: "multiple_choice",
       prompt:
-        '"Dolu sonrası çatıyı onarttılar." ifadesinin İngilizcesi hangisidir?',
+        '"I need to get my hair done before the interview." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Get Done — I need to get my hair done before the interview.",
-        "Get Done — They got the roof repaired after the hail.",
-        "Have Done — We will have the documents translated by Friday.",
-        "Have Done — I had the mechanic check the brakes.",
+        "Görüşmeden önce saçımı yaptırmam lazım.",
+        "Frenleri kontrol ettirmek için tamirciye verdim.",
+        "Dolu sonrası çatıyı onarttılar.",
+        "Belgeleri Cuma'ya kadar çevirtiriz.",
       ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: Get Done — They got the roof repaired after the hail..",
+      correctIndex: 0,
+      explanation: "Doğru çeviri: **Görüşmeden önce saçımı yaptırmam lazım.**",
+      speakText: "I need to get my hair done before the interview.",
     },
     {
       id: "156-mc-5",
       subtopicId: "156-1",
       type: "multiple_choice",
       prompt:
-        '"Tüm paragrafı yeniden yazmasını sağladı." ifadesinin İngilizcesi hangisidir?',
+        '"I had the mechanic check the brakes." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Get Done — I need to get my hair done before the interview.",
-        "Causative Patterns — She made him rewrite the whole paragraph.",
-        "Have Done — We will have the documents translated by Friday.",
-        "Have Done — I had the mechanic check the brakes.",
+        "Dolu sonrası çatıyı onarttılar.",
+        "Tüm paragrafı yeniden yazmasını sağladı.",
+        "Belgeleri Cuma'ya kadar çevirtiriz.",
+        "Frenleri kontrol ettirmek için tamirciye verdim.",
       ],
-      correctIndex: 1,
+      correctIndex: 3,
       explanation:
-        "Doğru İngilizce: Causative Patterns — She made him rewrite the whole paragraph..",
+        "Doğru çeviri: **Frenleri kontrol ettirmek için tamirciye verdim.**",
+      speakText: "I had the mechanic check the brakes.",
     },
     {
       id: "156-mc-6",
       subtopicId: "156-1",
       type: "multiple_choice",
       prompt:
-        '"Faturayı yeniden göndermelerini sağlayayım." ifadesinin İngilizcesi hangisidir?',
+        '"We will have the documents translated by Friday." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Get Done — I need to get my hair done before the interview.",
-        "Have Done — We will have the documents translated by Friday.",
-        "Have Done — I had the mechanic check the brakes.",
-        "Causative Patterns — Let me have them send the invoice again.",
+        "Tüm paragrafı yeniden yazmasını sağladı.",
+        "Belgeleri Cuma'ya kadar çevirtiriz.",
+        "Frenleri kontrol ettirmek için tamirciye verdim.",
+        "Görüşmeden önce saçımı yaptırmam lazım.",
       ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: Causative Patterns — Let me have them send the invoice again..",
+      correctIndex: 1,
+      explanation: "Doğru çeviri: **Belgeleri Cuma'ya kadar çevirtiriz.**",
+      speakText: "We will have the documents translated by Friday.",
     },
     {
       id: "156-mc-7",
       subtopicId: "156-1",
       type: "multiple_choice",
-      prompt: '"Have Done — I had the mechanic check the brakes." ne demektir?',
-      options: [
-        "Belgeleri Cuma'ya kadar çevirtiriz.",
-        "Görüşmeden önce saçımı yaptırmam lazım.",
-        "Frenleri kontrol ettirmek için tamirciye verdim.",
-        "Dolu sonrası çatıyı onarttılar.",
-      ],
+      prompt:
+        'Boşluğa hangisi gelmelidir? **We _____ have the documents translated by Friday.** ("Belgeleri Cuma\'ya kadar çevirtiriz.")',
+      options: ["does will", "wills", "will", "will to"],
       correctIndex: 2,
       explanation:
-        "Doğru Türkçe: Frenleri kontrol ettirmek için tamirciye verdim..",
+        "Doğru cevap **will**: We will have the documents translated by Friday. (Have Done)",
+      speakText: "We will have the documents translated by Friday.",
     },
     {
       id: "156-mc-8",
       subtopicId: "156-1",
       type: "multiple_choice",
       prompt:
-        '"Have Done — We will have the documents translated by Friday." ne demektir?',
+        '"Let me have them send the invoice again." ifadesinin Türkçesi hangisidir?',
       options: [
+        "Belgeleri Cuma'ya kadar çevirtiriz.",
+        "Faturayı yeniden göndermelerini sağlayayım.",
         "Dolu sonrası çatıyı onarttılar.",
         "Frenleri kontrol ettirmek için tamirciye verdim.",
-        "Belgeleri Cuma'ya kadar çevirtiriz.",
-        "Görüşmeden önce saçımı yaptırmam lazım.",
       ],
-      correctIndex: 2,
-      explanation: "Doğru Türkçe: Belgeleri Cuma'ya kadar çevirtiriz..",
+      correctIndex: 1,
+      explanation:
+        "Doğru çeviri: **Faturayı yeniden göndermelerini sağlayayım.**",
+      speakText: "Let me have them send the invoice again.",
     },
     {
       id: "156-mc-9",
       subtopicId: "156-1",
       type: "multiple_choice",
       prompt:
-        '"Get Done — I need to get my hair done before the interview." ne demektir?',
+        '"Belgeleri Cuma\'ya kadar çevirtiriz." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Görüşmeden önce saçımı yaptırmam lazım.",
-        "Belgeleri Cuma'ya kadar çevirtiriz.",
-        "Frenleri kontrol ettirmek için tamirciye verdim.",
-        "Dolu sonrası çatıyı onarttılar.",
+        "We wills have the documents translated by Friday.",
+        "We will have the documents translated by Friday.",
+        "She made him rewrite the whole paragraph.",
+        "We will to have the documents translated by Friday.",
       ],
-      correctIndex: 0,
-      explanation: "Doğru Türkçe: Görüşmeden önce saçımı yaptırmam lazım..",
+      correctIndex: 1,
+      explanation:
+        "Doğru cümle: **We will have the documents translated by Friday.** (Have Done)",
     },
     {
       id: "156-mc-10",
       subtopicId: "156-1",
       type: "multiple_choice",
       prompt:
-        '"Get Done — They got the roof repaired after the hail." ne demektir?',
+        '"They got the roof repaired after the hail." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Frenleri kontrol ettirmek için tamirciye verdim.",
+        "Belgeleri Cuma'ya kadar çevirtiriz.",
         "Görüşmeden önce saçımı yaptırmam lazım.",
         "Dolu sonrası çatıyı onarttılar.",
-        "Belgeleri Cuma'ya kadar çevirtiriz.",
+        "Tüm paragrafı yeniden yazmasını sağladı.",
       ],
       correctIndex: 2,
-      explanation: "Doğru Türkçe: Dolu sonrası çatıyı onarttılar..",
+      explanation: "Doğru çeviri: **Dolu sonrası çatıyı onarttılar.**",
+      speakText: "They got the roof repaired after the hail.",
     },
     {
       id: "156-mc-11",
       subtopicId: "156-1",
       type: "multiple_choice",
       prompt:
-        '"Causative Patterns — She made him rewrite the whole paragraph." ne demektir?',
+        '"She made him rewrite the whole paragraph." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Belgeleri Cuma'ya kadar çevirtiriz.",
-        "Frenleri kontrol ettirmek için tamirciye verdim.",
-        "Görüşmeden önce saçımı yaptırmam lazım.",
         "Tüm paragrafı yeniden yazmasını sağladı.",
+        "Görüşmeden önce saçımı yaptırmam lazım.",
+        "Dolu sonrası çatıyı onarttılar.",
+        "Frenleri kontrol ettirmek için tamirciye verdim.",
       ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Tüm paragrafı yeniden yazmasını sağladı..",
+      correctIndex: 0,
+      explanation: "Doğru çeviri: **Tüm paragrafı yeniden yazmasını sağladı.**",
+      speakText: "She made him rewrite the whole paragraph.",
     },
     {
       id: "156-mc-12",
       subtopicId: "156-1",
       type: "multiple_choice",
       prompt:
-        '"Causative Patterns — Let me have them send the invoice again." ne demektir?',
+        '"Faturayı yeniden göndermelerini sağlayayım." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Belgeleri Cuma'ya kadar çevirtiriz.",
-        "Faturayı yeniden göndermelerini sağlayayım.",
-        "Görüşmeden önce saçımı yaptırmam lazım.",
-        "Frenleri kontrol ettirmek için tamirciye verdim.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: Faturayı yeniden göndermelerini sağlayayım..",
-    },
-    {
-      id: "156-mc-13",
-      subtopicId: "156-1",
-      type: "multiple_choice",
-      prompt:
-        '"Frenleri kontrol ettirmek için tamirciye verdim." için doğru İngilizce hangisi?',
-      options: [
-        "Have Done — I had the mechanic check the brakes.",
-        "Get Done — I need to get my hair done before the interview.",
-        "Get Done — They got the roof repaired after the hail.",
-        "Have Done — We will have the documents translated by Friday.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: Have Done — I had the mechanic check the brakes..",
-    },
-    {
-      id: "156-mc-14",
-      subtopicId: "156-1",
-      type: "multiple_choice",
-      prompt:
-        '"Belgeleri Cuma\'ya kadar çevirtiriz." için doğru İngilizce hangisi?',
-      options: [
-        "Have Done — I had the mechanic check the brakes.",
-        "Have Done — We will have the documents translated by Friday.",
-        "Get Done — They got the roof repaired after the hail.",
-        "Get Done — I need to get my hair done before the interview.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: Have Done — We will have the documents translated by Friday..",
-    },
-    {
-      id: "156-mc-15",
-      subtopicId: "156-1",
-      type: "multiple_choice",
-      prompt:
-        '"Görüşmeden önce saçımı yaptırmam lazım." için doğru İngilizce hangisi?',
-      options: [
-        "Have Done — We will have the documents translated by Friday.",
-        "Have Done — I had the mechanic check the brakes.",
-        "Get Done — They got the roof repaired after the hail.",
-        "Get Done — I need to get my hair done before the interview.",
+        "Let me having them send the invoice again.",
+        "Let me has them send the invoice again.",
+        "I had the mechanic check the brakes.",
+        "Let me have them send the invoice again.",
       ],
       correctIndex: 3,
       explanation:
-        "Doğru İngilizce: Get Done — I need to get my hair done before the interview..",
-    },
-    {
-      id: "156-mc-16",
-      subtopicId: "156-1",
-      type: "multiple_choice",
-      prompt: '"Dolu sonrası çatıyı onarttılar." için doğru İngilizce hangisi?',
-      options: [
-        "Have Done — We will have the documents translated by Friday.",
-        "Get Done — They got the roof repaired after the hail.",
-        "Get Done — I need to get my hair done before the interview.",
-        "Have Done — I had the mechanic check the brakes.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: Get Done — They got the roof repaired after the hail..",
-    },
-    {
-      id: "156-mc-17",
-      subtopicId: "156-1",
-      type: "multiple_choice",
-      prompt:
-        '"Tüm paragrafı yeniden yazmasını sağladı." için doğru İngilizce hangisi?',
-      options: [
-        "Causative Patterns — She made him rewrite the whole paragraph.",
-        "Have Done — I had the mechanic check the brakes.",
-        "Get Done — I need to get my hair done before the interview.",
-        "Have Done — We will have the documents translated by Friday.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: Causative Patterns — She made him rewrite the whole paragraph..",
-    },
-    {
-      id: "156-mc-18",
-      subtopicId: "156-1",
-      type: "multiple_choice",
-      prompt:
-        '"Faturayı yeniden göndermelerini sağlayayım." için doğru İngilizce hangisi?',
-      options: [
-        "Have Done — I had the mechanic check the brakes.",
-        "Causative Patterns — Let me have them send the invoice again.",
-        "Have Done — We will have the documents translated by Friday.",
-        "Get Done — I need to get my hair done before the interview.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: Causative Patterns — Let me have them send the invoice again..",
-    },
-    {
-      id: "156-mc-19",
-      subtopicId: "156-1",
-      type: "multiple_choice",
-      prompt:
-        '"Have Done — I had the mechanic check the brakes." için Türkçesi hangisidir?',
-      options: [
-        "Frenleri kontrol ettirmek için tamirciye verdim.",
-        "Görüşmeden önce saçımı yaptırmam lazım.",
-        "Dolu sonrası çatıyı onarttılar.",
-        "Belgeleri Cuma'ya kadar çevirtiriz.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru Türkçe: Frenleri kontrol ettirmek için tamirciye verdim..",
-    },
-    {
-      id: "156-mc-20",
-      subtopicId: "156-1",
-      type: "multiple_choice",
-      prompt:
-        '"Have Done — We will have the documents translated by Friday." için Türkçesi hangisidir?',
-      options: [
-        "Frenleri kontrol ettirmek için tamirciye verdim.",
-        "Belgeleri Cuma'ya kadar çevirtiriz.",
-        "Dolu sonrası çatıyı onarttılar.",
-        "Görüşmeden önce saçımı yaptırmam lazım.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: Belgeleri Cuma'ya kadar çevirtiriz..",
-    },
-    {
-      id: "156-mc-21",
-      subtopicId: "156-1",
-      type: "multiple_choice",
-      prompt:
-        '"Get Done — I need to get my hair done before the interview." için Türkçesi hangisidir?',
-      options: [
-        "Görüşmeden önce saçımı yaptırmam lazım.",
-        "Frenleri kontrol ettirmek için tamirciye verdim.",
-        "Dolu sonrası çatıyı onarttılar.",
-        "Belgeleri Cuma'ya kadar çevirtiriz.",
-      ],
-      correctIndex: 0,
-      explanation: "Doğru Türkçe: Görüşmeden önce saçımı yaptırmam lazım..",
-    },
-    {
-      id: "156-mc-22",
-      subtopicId: "156-1",
-      type: "multiple_choice",
-      prompt:
-        '"Get Done — They got the roof repaired after the hail." için Türkçesi hangisidir?',
-      options: [
-        "Belgeleri Cuma'ya kadar çevirtiriz.",
-        "Dolu sonrası çatıyı onarttılar.",
-        "Görüşmeden önce saçımı yaptırmam lazım.",
-        "Frenleri kontrol ettirmek için tamirciye verdim.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: Dolu sonrası çatıyı onarttılar..",
-    },
-    {
-      id: "156-mc-23",
-      subtopicId: "156-1",
-      type: "multiple_choice",
-      prompt:
-        '"Causative Patterns — She made him rewrite the whole paragraph." için Türkçesi hangisidir?',
-      options: [
-        "Belgeleri Cuma'ya kadar çevirtiriz.",
-        "Frenleri kontrol ettirmek için tamirciye verdim.",
-        "Görüşmeden önce saçımı yaptırmam lazım.",
-        "Tüm paragrafı yeniden yazmasını sağladı.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Tüm paragrafı yeniden yazmasını sağladı..",
-    },
-    {
-      id: "156-mc-24",
-      subtopicId: "156-1",
-      type: "multiple_choice",
-      prompt:
-        '"Causative Patterns — Let me have them send the invoice again." için Türkçesi hangisidir?',
-      options: [
-        "Frenleri kontrol ettirmek için tamirciye verdim.",
-        "Faturayı yeniden göndermelerini sağlayayım.",
-        "Belgeleri Cuma'ya kadar çevirtiriz.",
-        "Görüşmeden önce saçımı yaptırmam lazım.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: Faturayı yeniden göndermelerini sağlayayım..",
-    },
-    {
-      id: "156-mc-25",
-      subtopicId: "156-1",
-      type: "multiple_choice",
-      prompt:
-        '"Frenleri kontrol ettirmek için tamirciye verdim." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Have Done — We will have the documents translated by Friday.",
-        "Have Done — I had the mechanic check the brakes.",
-        "Get Done — I need to get my hair done before the interview.",
-        "Get Done — They got the roof repaired after the hail.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: Have Done — I had the mechanic check the brakes..",
+        "Doğru cümle: **Let me have them send the invoice again.** (Causative Patterns)",
     },
   ],
   exercisesFillBlank: [
@@ -457,258 +258,49 @@ export const topicContent156: TopicContent = {
       id: "156-fb-1",
       subtopicId: "156-1",
       type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Have _____",
-      answer: "Done",
-      acceptedAnswers: ["Done"],
-      explanation: "Tam cümle: Have Done.",
+      prompt:
+        'Boşluğu doldur: **She _____ (make) him rewrite the whole paragraph.** ("Tüm paragrafı yeniden yazmasını sağladı.")',
+      answer: "made",
+      acceptedAnswers: ["made"],
+      explanation:
+        "Doğru cevap **made**: She made him rewrite the whole paragraph. (Causative Patterns)",
+      speakText: "She made him rewrite the whole paragraph.",
     },
     {
       id: "156-fb-2",
       subtopicId: "156-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: Have Done — I had the _____ check the brakes.",
-      answer: "mechanic",
-      acceptedAnswers: ["mechanic", "MECHANIC"],
+        'Boşluğu doldur: **We _____ have the documents translated by Friday.** ("Belgeleri Cuma\'ya kadar çevirtiriz.")',
+      answer: "will",
+      acceptedAnswers: ["will"],
       explanation:
-        "Tam cümle: Have Done — I had the mechanic check the brakes..",
+        "Doğru cevap **will**: We will have the documents translated by Friday. (Have Done)",
+      speakText: "We will have the documents translated by Friday.",
     },
     {
       id: "156-fb-3",
       subtopicId: "156-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: Get Done — They _____ the roof repaired after the hail.",
+        'Boşluğu doldur: **They _____ (get) the roof repaired after the hail.** ("Dolu sonrası çatıyı onarttılar.")',
       answer: "got",
       acceptedAnswers: ["got"],
       explanation:
-        "Tam cümle: Get Done — They got the roof repaired after the hail..",
+        "Doğru cevap **got**: They got the roof repaired after the hail. (Get Done)",
+      speakText: "They got the roof repaired after the hail.",
     },
     {
       id: "156-fb-4",
       subtopicId: "156-1",
       type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Get _____",
-      answer: "Done",
-      acceptedAnswers: ["Done"],
-      explanation: "Tam cümle: Get Done.",
-    },
-    {
-      id: "156-fb-5",
-      subtopicId: "156-1",
-      type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: Causative Patterns — She made him _____ the whole paragraph.",
-      answer: "rewrite",
-      acceptedAnswers: ["rewrite", "REWRITE"],
+        'Boşluğu doldur: **I _____ to get my hair done before the interview.** ("Görüşmeden önce saçımı yaptırmam lazım.")',
+      answer: "need",
+      acceptedAnswers: ["need"],
       explanation:
-        "Tam cümle: Causative Patterns — She made him rewrite the whole paragraph..",
-    },
-    {
-      id: "156-fb-6",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Causative Patterns — Let me have them send the invoice _____.",
-      answer: "again",
-      acceptedAnswers: ["again", "AGAIN"],
-      explanation:
-        "Tam cümle: Causative Patterns — Let me have them send the invoice again..",
-    },
-    {
-      id: "156-fb-7",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Have _____",
-      answer: "Done",
-      acceptedAnswers: ["Done"],
-      explanation: "Tam cümle: Have Done.",
-    },
-    {
-      id: "156-fb-8",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Have Done — I had the mechanic check the _____.",
-      answer: "brakes",
-      acceptedAnswers: ["brakes"],
-      explanation:
-        "Tam cümle: Have Done — I had the mechanic check the brakes..",
-    },
-    {
-      id: "156-fb-9",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Get _____ — They got the roof repaired after the hail.",
-      answer: "Done",
-      acceptedAnswers: ["Done"],
-      explanation:
-        "Tam cümle: Get Done — They got the roof repaired after the hail..",
-    },
-    {
-      id: "156-fb-10",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Get _____",
-      answer: "Done",
-      acceptedAnswers: ["Done"],
-      explanation: "Tam cümle: Get Done.",
-    },
-    {
-      id: "156-fb-11",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Causative Patterns — She made _____ rewrite the whole paragraph.",
-      answer: "him",
-      acceptedAnswers: ["him", "HIM"],
-      explanation:
-        "Tam cümle: Causative Patterns — She made him rewrite the whole paragraph..",
-    },
-    {
-      id: "156-fb-12",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Causative Patterns — Let me have them send the invoice _____.",
-      answer: "again",
-      acceptedAnswers: ["again", "AGAIN"],
-      explanation:
-        "Tam cümle: Causative Patterns — Let me have them send the invoice again..",
-    },
-    {
-      id: "156-fb-13",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Have _____",
-      answer: "Done",
-      acceptedAnswers: ["Done"],
-      explanation: "Tam cümle: Have Done.",
-    },
-    {
-      id: "156-fb-14",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Have Done — I had the _____ check the brakes.",
-      answer: "mechanic",
-      acceptedAnswers: ["mechanic", "MECHANIC"],
-      explanation:
-        "Tam cümle: Have Done — I had the mechanic check the brakes..",
-    },
-    {
-      id: "156-fb-15",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ Done — They got the roof repaired after the hail.",
-      answer: "Get",
-      acceptedAnswers: ["Get"],
-      explanation:
-        "Tam cümle: Get Done — They got the roof repaired after the hail..",
-    },
-    {
-      id: "156-fb-16",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Get _____",
-      answer: "Done",
-      acceptedAnswers: ["Done"],
-      explanation: "Tam cümle: Get Done.",
-    },
-    {
-      id: "156-fb-17",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Causative Patterns — She _____ him rewrite the whole paragraph.",
-      answer: "made",
-      acceptedAnswers: ["made"],
-      explanation:
-        "Tam cümle: Causative Patterns — She made him rewrite the whole paragraph..",
-    },
-    {
-      id: "156-fb-18",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Causative Patterns — Let me have them send the invoice _____.",
-      answer: "again",
-      acceptedAnswers: ["again", "AGAIN"],
-      explanation:
-        "Tam cümle: Causative Patterns — Let me have them send the invoice again..",
-    },
-    {
-      id: "156-fb-19",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Have _____",
-      answer: "Done",
-      acceptedAnswers: ["Done"],
-      explanation: "Tam cümle: Have Done.",
-    },
-    {
-      id: "156-fb-20",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Have Done — I had the mechanic check the _____.",
-      answer: "brakes",
-      acceptedAnswers: ["brakes"],
-      explanation:
-        "Tam cümle: Have Done — I had the mechanic check the brakes..",
-    },
-    {
-      id: "156-fb-21",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Get Done — They got the roof repaired after the _____.",
-      answer: "hail",
-      acceptedAnswers: ["hail", "HAIL"],
-      explanation:
-        "Tam cümle: Get Done — They got the roof repaired after the hail..",
-    },
-    {
-      id: "156-fb-22",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Get _____",
-      answer: "Done",
-      acceptedAnswers: ["Done"],
-      explanation: "Tam cümle: Get Done.",
-    },
-    {
-      id: "156-fb-23",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Causative _____ — She made him rewrite the whole paragraph.",
-      answer: "Patterns",
-      acceptedAnswers: ["Patterns"],
-      explanation:
-        "Tam cümle: Causative Patterns — She made him rewrite the whole paragraph..",
-    },
-    {
-      id: "156-fb-24",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Causative Patterns — Let me have them send the invoice _____.",
-      answer: "again",
-      acceptedAnswers: ["again", "AGAIN"],
-      explanation:
-        "Tam cümle: Causative Patterns — Let me have them send the invoice again..",
-    },
-    {
-      id: "156-fb-25",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Have _____",
-      answer: "Done",
-      acceptedAnswers: ["Done"],
-      explanation: "Tam cümle: Have Done.",
+        "Doğru cevap **need**: I need to get my hair done before the interview. (Get Done)",
+      speakText: "I need to get my hair done before the interview.",
     },
   ],
   exercisesTrueFalse: [
@@ -717,263 +309,91 @@ export const topicContent156: TopicContent = {
       subtopicId: "156-1",
       type: "true_false",
       prompt:
-        '"Have Done — I had the mechanic check the brakes." ifadesinin Türkçesi "Frenleri kontrol ettirmek için tamirciye verdim.".',
+        '"Let me has them send the invoice again." cümlesi ("Faturayı yeniden göndermelerini sağlayayım.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
+      correctIndex: 1,
       explanation:
-        "Bu eşleşme doğru: Frenleri kontrol ettirmek için tamirciye verdim..",
+        "Yanlış. **has** yerine **have** gelmeli: Let me have them send the invoice again.",
     },
     {
       id: "156-tf-2",
       subtopicId: "156-1",
       type: "true_false",
       prompt:
-        '"Have Done — We will have the documents translated by Friday." ifadesinin Türkçesi "Frenleri kontrol ettirmek için tamirciye verdim.".',
+        '"They getted the roof repaired after the hail." cümlesi ("Dolu sonrası çatıyı onarttılar.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
-      explanation: 'Doğru Türkçe "Belgeleri Cuma\'ya kadar çevirtiriz.".',
+      explanation:
+        "Yanlış. **getted** yerine **got** gelmeli: They got the roof repaired after the hail.",
     },
     {
       id: "156-tf-3",
       subtopicId: "156-1",
       type: "true_false",
       prompt:
-        '"Get Done — I need to get my hair done before the interview." ifadesinin Türkçesi "Görüşmeden önce saçımı yaptırmam lazım.".',
+        '"Let me have them send the invoice again." cümlesi ("Faturayı yeniden göndermelerini sağlayayım.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Görüşmeden önce saçımı yaptırmam lazım..",
+      explanation:
+        "Doğru: **Let me have them send the invoice again.** (Causative Patterns)",
+      speakText: "Let me have them send the invoice again.",
     },
     {
       id: "156-tf-4",
       subtopicId: "156-1",
       type: "true_false",
       prompt:
-        '"Get Done — They got the roof repaired after the hail." ifadesinin Türkçesi "Frenleri kontrol ettirmek için tamirciye verdim.".',
+        '"We will have the documents translated by Friday." cümlesi ("Belgeleri Cuma\'ya kadar çevirtiriz.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Dolu sonrası çatıyı onarttılar.".',
+      correctIndex: 0,
+      explanation:
+        "Doğru: **We will have the documents translated by Friday.** (Have Done)",
+      speakText: "We will have the documents translated by Friday.",
     },
     {
       id: "156-tf-5",
       subtopicId: "156-1",
       type: "true_false",
       prompt:
-        '"Causative Patterns — She made him rewrite the whole paragraph." ifadesinin Türkçesi "Tüm paragrafı yeniden yazmasını sağladı.".',
+        '"I has the mechanic check the brakes." cümlesi ("Frenleri kontrol ettirmek için tamirciye verdim.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
+      correctIndex: 1,
       explanation:
-        "Bu eşleşme doğru: Tüm paragrafı yeniden yazmasını sağladı..",
+        "Yanlış. **has** yerine **had** gelmeli: I had the mechanic check the brakes.",
     },
     {
       id: "156-tf-6",
       subtopicId: "156-1",
       type: "true_false",
       prompt:
-        '"Causative Patterns — Let me have them send the invoice again." ifadesinin Türkçesi "Frenleri kontrol ettirmek için tamirciye verdim.".',
+        '"I needs to get my hair done before the interview." cümlesi ("Görüşmeden önce saçımı yaptırmam lazım.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
       explanation:
-        'Doğru Türkçe "Faturayı yeniden göndermelerini sağlayayım.".',
+        "Yanlış. **needs** yerine **need** gelmeli: I need to get my hair done before the interview.",
     },
     {
       id: "156-tf-7",
       subtopicId: "156-1",
       type: "true_false",
       prompt:
-        '"Have Done — I had the mechanic check the brakes." ifadesinin Türkçesi "Frenleri kontrol ettirmek için tamirciye verdim.".',
+        '"I need to get my hair done before the interview." cümlesi ("Görüşmeden önce saçımı yaptırmam lazım.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Frenleri kontrol ettirmek için tamirciye verdim..",
+        "Doğru: **I need to get my hair done before the interview.** (Get Done)",
+      speakText: "I need to get my hair done before the interview.",
     },
     {
       id: "156-tf-8",
       subtopicId: "156-1",
       type: "true_false",
       prompt:
-        '"Have Done — We will have the documents translated by Friday." ifadesinin Türkçesi "Frenleri kontrol ettirmek için tamirciye verdim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Belgeleri Cuma\'ya kadar çevirtiriz.".',
-    },
-    {
-      id: "156-tf-9",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Get Done — I need to get my hair done before the interview." ifadesinin Türkçesi "Görüşmeden önce saçımı yaptırmam lazım.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Görüşmeden önce saçımı yaptırmam lazım..",
-    },
-    {
-      id: "156-tf-10",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Get Done — They got the roof repaired after the hail." ifadesinin Türkçesi "Frenleri kontrol ettirmek için tamirciye verdim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Dolu sonrası çatıyı onarttılar.".',
-    },
-    {
-      id: "156-tf-11",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Causative Patterns — She made him rewrite the whole paragraph." ifadesinin Türkçesi "Tüm paragrafı yeniden yazmasını sağladı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Tüm paragrafı yeniden yazmasını sağladı..",
-    },
-    {
-      id: "156-tf-12",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Causative Patterns — Let me have them send the invoice again." ifadesinin Türkçesi "Frenleri kontrol ettirmek için tamirciye verdim.".',
+        '"We wills have the documents translated by Friday." cümlesi ("Belgeleri Cuma\'ya kadar çevirtiriz.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
       explanation:
-        'Doğru Türkçe "Faturayı yeniden göndermelerini sağlayayım.".',
-    },
-    {
-      id: "156-tf-13",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Have Done — I had the mechanic check the brakes." ifadesinin Türkçesi "Frenleri kontrol ettirmek için tamirciye verdim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Frenleri kontrol ettirmek için tamirciye verdim..",
-    },
-    {
-      id: "156-tf-14",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Have Done — We will have the documents translated by Friday." ifadesinin Türkçesi "Frenleri kontrol ettirmek için tamirciye verdim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Belgeleri Cuma\'ya kadar çevirtiriz.".',
-    },
-    {
-      id: "156-tf-15",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Get Done — I need to get my hair done before the interview." ifadesinin Türkçesi "Görüşmeden önce saçımı yaptırmam lazım.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Görüşmeden önce saçımı yaptırmam lazım..",
-    },
-    {
-      id: "156-tf-16",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Get Done — They got the roof repaired after the hail." ifadesinin Türkçesi "Frenleri kontrol ettirmek için tamirciye verdim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Dolu sonrası çatıyı onarttılar.".',
-    },
-    {
-      id: "156-tf-17",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Causative Patterns — She made him rewrite the whole paragraph." ifadesinin Türkçesi "Tüm paragrafı yeniden yazmasını sağladı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Tüm paragrafı yeniden yazmasını sağladı..",
-    },
-    {
-      id: "156-tf-18",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Causative Patterns — Let me have them send the invoice again." ifadesinin Türkçesi "Frenleri kontrol ettirmek için tamirciye verdim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Faturayı yeniden göndermelerini sağlayayım.".',
-    },
-    {
-      id: "156-tf-19",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Have Done — I had the mechanic check the brakes." ifadesinin Türkçesi "Frenleri kontrol ettirmek için tamirciye verdim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Frenleri kontrol ettirmek için tamirciye verdim..",
-    },
-    {
-      id: "156-tf-20",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Have Done — We will have the documents translated by Friday." ifadesinin Türkçesi "Frenleri kontrol ettirmek için tamirciye verdim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Belgeleri Cuma\'ya kadar çevirtiriz.".',
-    },
-    {
-      id: "156-tf-21",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Get Done — I need to get my hair done before the interview." ifadesinin Türkçesi "Görüşmeden önce saçımı yaptırmam lazım.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Görüşmeden önce saçımı yaptırmam lazım..",
-    },
-    {
-      id: "156-tf-22",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Get Done — They got the roof repaired after the hail." ifadesinin Türkçesi "Frenleri kontrol ettirmek için tamirciye verdim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Dolu sonrası çatıyı onarttılar.".',
-    },
-    {
-      id: "156-tf-23",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Causative Patterns — She made him rewrite the whole paragraph." ifadesinin Türkçesi "Tüm paragrafı yeniden yazmasını sağladı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Tüm paragrafı yeniden yazmasını sağladı..",
-    },
-    {
-      id: "156-tf-24",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Causative Patterns — Let me have them send the invoice again." ifadesinin Türkçesi "Frenleri kontrol ettirmek için tamirciye verdim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Faturayı yeniden göndermelerini sağlayayım.".',
-    },
-    {
-      id: "156-tf-25",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Have Done — I had the mechanic check the brakes." ifadesinin Türkçesi "Frenleri kontrol ettirmek için tamirciye verdim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Frenleri kontrol ettirmek için tamirciye verdim..",
+        "Yanlış. **wills** yerine **will** gelmeli: We will have the documents translated by Friday.",
     },
   ],
   exercisesMatching: [
@@ -984,20 +404,20 @@ export const topicContent156: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Have Done — I had the mechanic check the brakes.",
-          right: "Frenleri kontrol ettirmek için tamirciye verdim.",
-        },
-        {
-          left: "Have Done",
+          left: "We will have the documents translated by Friday.",
           right: "Belgeleri Cuma'ya kadar çevirtiriz.",
         },
         {
-          left: "Get Done — I need to get my hair done before the interview.",
-          right: "Görüşmeden önce saçımı yaptırmam lazım.",
+          left: "They got the roof repaired after the hail.",
+          right: "Dolu sonrası çatıyı onarttılar.",
         },
         {
-          left: "Get Done",
-          right: "Dolu sonrası çatıyı onarttılar.",
+          left: "She made him rewrite the whole paragraph.",
+          right: "Tüm paragrafı yeniden yazmasını sağladı.",
+        },
+        {
+          left: "I need to get my hair done before the interview.",
+          right: "Görüşmeden önce saçımı yaptırmam lazım.",
         },
       ],
     },
@@ -1005,23 +425,23 @@ export const topicContent156: TopicContent = {
       id: "156-match-2",
       subtopicId: "156-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "Have Done — We will have the documents translated by Friday.",
-          right: "Belgeleri Cuma'ya kadar çevirtiriz.",
+          left: "She made him rewrite the whole paragraph.",
+          right: "Tüm paragrafı yeniden yazmasını sağladı.",
         },
         {
-          left: "Get Done",
-          right: "Görüşmeden önce saçımı yaptırmam lazım.",
-        },
-        {
-          left: "Get Done — They got the roof repaired after the hail.",
+          left: "They got the roof repaired after the hail.",
           right: "Dolu sonrası çatıyı onarttılar.",
         },
         {
-          left: "Causative Patterns",
-          right: "Tüm paragrafı yeniden yazmasını sağladı.",
+          left: "I need to get my hair done before the interview.",
+          right: "Görüşmeden önce saçımı yaptırmam lazım.",
+        },
+        {
+          left: "I had the mechanic check the brakes.",
+          right: "Frenleri kontrol ettirmek için tamirciye verdim.",
         },
       ],
     },
@@ -1032,20 +452,20 @@ export const topicContent156: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Get Done — I need to get my hair done before the interview.",
-          right: "Görüşmeden önce saçımı yaptırmam lazım.",
+          left: "We will have the documents translated by Friday.",
+          right: "Belgeleri Cuma'ya kadar çevirtiriz.",
         },
         {
-          left: "Get Done",
-          right: "Dolu sonrası çatıyı onarttılar.",
-        },
-        {
-          left: "Causative Patterns — She made him rewrite the whole paragraph.",
+          left: "She made him rewrite the whole paragraph.",
           right: "Tüm paragrafı yeniden yazmasını sağladı.",
         },
         {
-          left: "Causative Patterns",
-          right: "Faturayı yeniden göndermelerini sağlayayım.",
+          left: "I had the mechanic check the brakes.",
+          right: "Frenleri kontrol ettirmek için tamirciye verdim.",
+        },
+        {
+          left: "I need to get my hair done before the interview.",
+          right: "Görüşmeden önce saçımı yaptırmam lazım.",
         },
       ],
     },
@@ -1056,19 +476,19 @@ export const topicContent156: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Get Done — They got the roof repaired after the hail.",
+          left: "We will have the documents translated by Friday.",
+          right: "Belgeleri Cuma'ya kadar çevirtiriz.",
+        },
+        {
+          left: "They got the roof repaired after the hail.",
           right: "Dolu sonrası çatıyı onarttılar.",
         },
         {
-          left: "Causative Patterns",
-          right: "Tüm paragrafı yeniden yazmasını sağladı.",
+          left: "I need to get my hair done before the interview.",
+          right: "Görüşmeden önce saçımı yaptırmam lazım.",
         },
         {
-          left: "Causative Patterns — Let me have them send the invoice again.",
-          right: "Faturayı yeniden göndermelerini sağlayayım.",
-        },
-        {
-          left: "Have Done",
+          left: "I had the mechanic check the brakes.",
           right: "Frenleri kontrol ettirmek için tamirciye verdim.",
         },
       ],
@@ -1077,23 +497,23 @@ export const topicContent156: TopicContent = {
       id: "156-match-5",
       subtopicId: "156-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "Causative Patterns — She made him rewrite the whole paragraph.",
-          right: "Tüm paragrafı yeniden yazmasını sağladı.",
-        },
-        {
-          left: "Causative Patterns",
+          left: "Let me have them send the invoice again.",
           right: "Faturayı yeniden göndermelerini sağlayayım.",
         },
         {
-          left: "Have Done — I had the mechanic check the brakes.",
-          right: "Frenleri kontrol ettirmek için tamirciye verdim.",
+          left: "They got the roof repaired after the hail.",
+          right: "Dolu sonrası çatıyı onarttılar.",
         },
         {
-          left: "Have Done",
-          right: "Belgeleri Cuma'ya kadar çevirtiriz.",
+          left: "She made him rewrite the whole paragraph.",
+          right: "Tüm paragrafı yeniden yazmasını sağladı.",
+        },
+        {
+          left: "I need to get my hair done before the interview.",
+          right: "Görüşmeden önce saçımı yaptırmam lazım.",
         },
       ],
     },
@@ -1104,20 +524,20 @@ export const topicContent156: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Causative Patterns — Let me have them send the invoice again.",
-          right: "Faturayı yeniden göndermelerini sağlayayım.",
-        },
-        {
-          left: "Have Done",
-          right: "Frenleri kontrol ettirmek için tamirciye verdim.",
-        },
-        {
-          left: "Have Done — We will have the documents translated by Friday.",
+          left: "We will have the documents translated by Friday.",
           right: "Belgeleri Cuma'ya kadar çevirtiriz.",
         },
         {
-          left: "Get Done",
-          right: "Görüşmeden önce saçımı yaptırmam lazım.",
+          left: "They got the roof repaired after the hail.",
+          right: "Dolu sonrası çatıyı onarttılar.",
+        },
+        {
+          left: "She made him rewrite the whole paragraph.",
+          right: "Tüm paragrafı yeniden yazmasını sağladı.",
+        },
+        {
+          left: "I had the mechanic check the brakes.",
+          right: "Frenleri kontrol ettirmek için tamirciye verdim.",
         },
       ],
     },
@@ -1128,20 +548,20 @@ export const topicContent156: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Have Done — I had the mechanic check the brakes.",
-          right: "Frenleri kontrol ettirmek için tamirciye verdim.",
+          left: "Let me have them send the invoice again.",
+          right: "Faturayı yeniden göndermelerini sağlayayım.",
         },
         {
-          left: "Have Done",
+          left: "We will have the documents translated by Friday.",
           right: "Belgeleri Cuma'ya kadar çevirtiriz.",
         },
         {
-          left: "Get Done — I need to get my hair done before the interview.",
-          right: "Görüşmeden önce saçımı yaptırmam lazım.",
+          left: "I had the mechanic check the brakes.",
+          right: "Frenleri kontrol ettirmek için tamirciye verdim.",
         },
         {
-          left: "Get Done",
-          right: "Dolu sonrası çatıyı onarttılar.",
+          left: "I need to get my hair done before the interview.",
+          right: "Görüşmeden önce saçımı yaptırmam lazım.",
         },
       ],
     },
@@ -1149,22 +569,22 @@ export const topicContent156: TopicContent = {
       id: "156-match-8",
       subtopicId: "156-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "Have Done — We will have the documents translated by Friday.",
-          right: "Belgeleri Cuma'ya kadar çevirtiriz.",
+          left: "Let me have them send the invoice again.",
+          right: "Faturayı yeniden göndermelerini sağlayayım.",
         },
         {
-          left: "Get Done",
-          right: "Görüşmeden önce saçımı yaptırmam lazım.",
-        },
-        {
-          left: "Get Done — They got the roof repaired after the hail.",
+          left: "They got the roof repaired after the hail.",
           right: "Dolu sonrası çatıyı onarttılar.",
         },
         {
-          left: "Causative Patterns",
+          left: "I had the mechanic check the brakes.",
+          right: "Frenleri kontrol ettirmek için tamirciye verdim.",
+        },
+        {
+          left: "She made him rewrite the whole paragraph.",
           right: "Tüm paragrafı yeniden yazmasını sağladı.",
         },
       ],
@@ -1176,19 +596,19 @@ export const topicContent156: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Get Done — I need to get my hair done before the interview.",
-          right: "Görüşmeden önce saçımı yaptırmam lazım.",
+          left: "I had the mechanic check the brakes.",
+          right: "Frenleri kontrol ettirmek için tamirciye verdim.",
         },
         {
-          left: "Get Done",
-          right: "Dolu sonrası çatıyı onarttılar.",
+          left: "We will have the documents translated by Friday.",
+          right: "Belgeleri Cuma'ya kadar çevirtiriz.",
         },
         {
-          left: "Causative Patterns — She made him rewrite the whole paragraph.",
+          left: "She made him rewrite the whole paragraph.",
           right: "Tüm paragrafı yeniden yazmasını sağladı.",
         },
         {
-          left: "Causative Patterns",
+          left: "Let me have them send the invoice again.",
           right: "Faturayı yeniden göndermelerini sağlayayım.",
         },
       ],
@@ -1200,20 +620,20 @@ export const topicContent156: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Get Done — They got the roof repaired after the hail.",
-          right: "Dolu sonrası çatıyı onarttılar.",
+          left: "I had the mechanic check the brakes.",
+          right: "Frenleri kontrol ettirmek için tamirciye verdim.",
         },
         {
-          left: "Causative Patterns",
+          left: "She made him rewrite the whole paragraph.",
           right: "Tüm paragrafı yeniden yazmasını sağladı.",
         },
         {
-          left: "Causative Patterns — Let me have them send the invoice again.",
+          left: "Let me have them send the invoice again.",
           right: "Faturayı yeniden göndermelerini sağlayayım.",
         },
         {
-          left: "Have Done",
-          right: "Frenleri kontrol ettirmek için tamirciye verdim.",
+          left: "I need to get my hair done before the interview.",
+          right: "Görüşmeden önce saçımı yaptırmam lazım.",
         },
       ],
     },
@@ -1221,23 +641,23 @@ export const topicContent156: TopicContent = {
       id: "156-match-11",
       subtopicId: "156-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "Causative Patterns — She made him rewrite the whole paragraph.",
-          right: "Tüm paragrafı yeniden yazmasını sağladı.",
-        },
-        {
-          left: "Causative Patterns",
+          left: "Let me have them send the invoice again.",
           right: "Faturayı yeniden göndermelerini sağlayayım.",
         },
         {
-          left: "Have Done — I had the mechanic check the brakes.",
-          right: "Frenleri kontrol ettirmek için tamirciye verdim.",
+          left: "We will have the documents translated by Friday.",
+          right: "Belgeleri Cuma'ya kadar çevirtiriz.",
         },
         {
-          left: "Have Done",
-          right: "Belgeleri Cuma'ya kadar çevirtiriz.",
+          left: "They got the roof repaired after the hail.",
+          right: "Dolu sonrası çatıyı onarttılar.",
+        },
+        {
+          left: "She made him rewrite the whole paragraph.",
+          right: "Tüm paragrafı yeniden yazmasını sağladı.",
         },
       ],
     },
@@ -1248,19 +668,19 @@ export const topicContent156: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Causative Patterns — Let me have them send the invoice again.",
-          right: "Faturayı yeniden göndermelerini sağlayayım.",
-        },
-        {
-          left: "Have Done",
-          right: "Frenleri kontrol ettirmek için tamirciye verdim.",
-        },
-        {
-          left: "Have Done — We will have the documents translated by Friday.",
+          left: "We will have the documents translated by Friday.",
           right: "Belgeleri Cuma'ya kadar çevirtiriz.",
         },
         {
-          left: "Get Done",
+          left: "Let me have them send the invoice again.",
+          right: "Faturayı yeniden göndermelerini sağlayayım.",
+        },
+        {
+          left: "She made him rewrite the whole paragraph.",
+          right: "Tüm paragrafı yeniden yazmasını sağladı.",
+        },
+        {
+          left: "I need to get my hair done before the interview.",
           right: "Görüşmeden önce saçımı yaptırmam lazım.",
         },
       ],
@@ -1272,20 +692,20 @@ export const topicContent156: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Have Done — I had the mechanic check the brakes.",
+          left: "I had the mechanic check the brakes.",
           right: "Frenleri kontrol ettirmek için tamirciye verdim.",
         },
         {
-          left: "Have Done",
-          right: "Belgeleri Cuma'ya kadar çevirtiriz.",
-        },
-        {
-          left: "Get Done — I need to get my hair done before the interview.",
-          right: "Görüşmeden önce saçımı yaptırmam lazım.",
-        },
-        {
-          left: "Get Done",
+          left: "They got the roof repaired after the hail.",
           right: "Dolu sonrası çatıyı onarttılar.",
+        },
+        {
+          left: "Let me have them send the invoice again.",
+          right: "Faturayı yeniden göndermelerini sağlayayım.",
+        },
+        {
+          left: "We will have the documents translated by Friday.",
+          right: "Belgeleri Cuma'ya kadar çevirtiriz.",
         },
       ],
     },
@@ -1293,23 +713,23 @@ export const topicContent156: TopicContent = {
       id: "156-match-14",
       subtopicId: "156-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "Have Done — We will have the documents translated by Friday.",
-          right: "Belgeleri Cuma'ya kadar çevirtiriz.",
+          left: "I had the mechanic check the brakes.",
+          right: "Frenleri kontrol ettirmek için tamirciye verdim.",
         },
         {
-          left: "Get Done",
-          right: "Görüşmeden önce saçımı yaptırmam lazım.",
+          left: "Let me have them send the invoice again.",
+          right: "Faturayı yeniden göndermelerini sağlayayım.",
         },
         {
-          left: "Get Done — They got the roof repaired after the hail.",
+          left: "They got the roof repaired after the hail.",
           right: "Dolu sonrası çatıyı onarttılar.",
         },
         {
-          left: "Causative Patterns",
-          right: "Tüm paragrafı yeniden yazmasını sağladı.",
+          left: "I need to get my hair done before the interview.",
+          right: "Görüşmeden önce saçımı yaptırmam lazım.",
         },
       ],
     },
@@ -1320,20 +740,20 @@ export const topicContent156: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Get Done — I need to get my hair done before the interview.",
+          left: "I need to get my hair done before the interview.",
           right: "Görüşmeden önce saçımı yaptırmam lazım.",
         },
         {
-          left: "Get Done",
-          right: "Dolu sonrası çatıyı onarttılar.",
+          left: "We will have the documents translated by Friday.",
+          right: "Belgeleri Cuma'ya kadar çevirtiriz.",
         },
         {
-          left: "Causative Patterns — She made him rewrite the whole paragraph.",
-          right: "Tüm paragrafı yeniden yazmasını sağladı.",
-        },
-        {
-          left: "Causative Patterns",
+          left: "Let me have them send the invoice again.",
           right: "Faturayı yeniden göndermelerini sağlayayım.",
+        },
+        {
+          left: "They got the roof repaired after the hail.",
+          right: "Dolu sonrası çatıyı onarttılar.",
         },
       ],
     },
@@ -1343,127 +763,55 @@ export const topicContent156: TopicContent = {
       id: "156-cw-1",
       subtopicId: "156-1",
       type: "crossword",
-      rows: 15,
-      cols: 10,
+      rows: 6,
+      cols: 5,
       clues: [
         {
           number: 1,
           direction: "across",
-          text: '"Frenleri kontrol ettirmek için tamirciye verdim." karşılığındaki kelime',
-          answer: "DONE",
+          text: 'We _____ have the documents translated by Friday. ("Belgeleri Cuma\'ya kadar çevirtiriz.")',
+          answer: "WILL",
           row: 0,
           col: 0,
         },
         {
           number: 2,
           direction: "across",
-          text: '"Frenleri kontrol ettirmek için tamirciye verdim." karşılığındaki kelime',
-          answer: "MECHANIC",
+          text: 'She _____ (make) him rewrite the whole paragraph. ("Tüm paragrafı yeniden yazmasını sağladı.")',
+          answer: "MADE",
           row: 1,
           col: 0,
         },
         {
           number: 3,
           direction: "across",
-          text: '"Frenleri kontrol ettirmek için tamirciye verdim." karşılığındaki kelime',
-          answer: "CHECK",
+          text: 'Let me _____ them send the invoice again. ("Faturayı yeniden göndermelerini sağlayayım.")',
+          answer: "HAVE",
           row: 2,
           col: 0,
         },
         {
           number: 4,
           direction: "across",
-          text: '"Frenleri kontrol ettirmek için tamirciye verdim." karşılığındaki kelime',
-          answer: "BRAKES",
+          text: 'They _____ (get) the roof repaired after the hail. ("Dolu sonrası çatıyı onarttılar.")',
+          answer: "GOT",
           row: 3,
           col: 0,
         },
         {
           number: 5,
           direction: "across",
-          text: '"Frenleri kontrol ettirmek için tamirciye verdim." karşılığındaki kelime',
-          answer: "HAVEDONE",
+          text: 'I _____ to get my hair done before the interview. ("Görüşmeden önce saçımı yaptırmam lazım.")',
+          answer: "NEED",
           row: 4,
           col: 0,
         },
         {
           number: 6,
           direction: "across",
-          text: '"Belgeleri Cuma\'ya kadar çevirtiriz." karşılığındaki kelime',
-          answer: "DOCUMENTS",
+          text: 'I _____ the mechanic check the brakes. ("Frenleri kontrol ettirmek için tamirciye verdim.")',
+          answer: "HAD",
           row: 5,
-          col: 0,
-        },
-        {
-          number: 7,
-          direction: "across",
-          text: '"Belgeleri Cuma\'ya kadar çevirtiriz." karşılığındaki kelime',
-          answer: "TRANSLATED",
-          row: 6,
-          col: 0,
-        },
-        {
-          number: 8,
-          direction: "across",
-          text: '"Belgeleri Cuma\'ya kadar çevirtiriz." karşılığındaki kelime',
-          answer: "FRIDAY",
-          row: 7,
-          col: 0,
-        },
-        {
-          number: 9,
-          direction: "across",
-          text: '"Görüşmeden önce saçımı yaptırmam lazım." karşılığındaki kelime',
-          answer: "GET",
-          row: 8,
-          col: 0,
-        },
-        {
-          number: 10,
-          direction: "across",
-          text: '"Görüşmeden önce saçımı yaptırmam lazım." karşılığındaki kelime',
-          answer: "NEED",
-          row: 9,
-          col: 0,
-        },
-        {
-          number: 11,
-          direction: "across",
-          text: '"Görüşmeden önce saçımı yaptırmam lazım." karşılığındaki kelime',
-          answer: "HAIR",
-          row: 10,
-          col: 0,
-        },
-        {
-          number: 12,
-          direction: "across",
-          text: '"Görüşmeden önce saçımı yaptırmam lazım." karşılığındaki kelime',
-          answer: "BEFORE",
-          row: 11,
-          col: 0,
-        },
-        {
-          number: 13,
-          direction: "across",
-          text: '"Görüşmeden önce saçımı yaptırmam lazım." karşılığındaki kelime',
-          answer: "INTERVIEW",
-          row: 12,
-          col: 0,
-        },
-        {
-          number: 14,
-          direction: "across",
-          text: '"Görüşmeden önce saçımı yaptırmam lazım." karşılığındaki kelime',
-          answer: "GETDONE",
-          row: 13,
-          col: 0,
-        },
-        {
-          number: 15,
-          direction: "across",
-          text: '"Dolu sonrası çatıyı onarttılar." karşılığındaki kelime',
-          answer: "GOT",
-          row: 14,
           col: 0,
         },
       ],
@@ -1474,645 +822,240 @@ export const topicContent156: TopicContent = {
       id: "156-listen-1",
       subtopicId: "156-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Have Done — I had the mechanic check the brakes.",
-      answer: "Have Done — I had the mechanic check the brakes.",
+      prompt: "Dinlediğin cümleyi yaz.",
+      speakText: "I had the mechanic check the brakes.",
+      answer: "I had the mechanic check the brakes.",
       acceptedAnswers: [
-        "Have Done — I had the mechanic check the brakes.",
-        "have done — i had the mechanic check the brakes.",
-        "Have Done — I had the mechanic check the brakes",
+        "I had the mechanic check the brakes.",
+        "I had the mechanic check the brakes",
       ],
       explanation:
-        "Duyulan ifade: Have Done — I had the mechanic check the brakes..",
+        'Duyulan cümle: **I had the mechanic check the brakes.** ("Frenleri kontrol ettirmek için tamirciye verdim.")',
     },
     {
       id: "156-listen-2",
       subtopicId: "156-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Have Done — We will have the documents translated by Friday.",
-      answer: "Have Done — We will have the documents translated by Friday.",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
+      speakText: "She made him rewrite the whole paragraph.",
+      answer: "She made him rewrite the whole paragraph.",
       acceptedAnswers: [
-        "Have Done — We will have the documents translated by Friday.",
-        "Have Done — We will have the documents translated by Friday",
+        "She made him rewrite the whole paragraph.",
+        "She made him rewrite the whole paragraph",
       ],
       explanation:
-        "Duyulan ifade: Have Done — We will have the documents translated by Friday..",
+        'Duyulan cümle: **She made him rewrite the whole paragraph.** ("Tüm paragrafı yeniden yazmasını sağladı.")',
     },
     {
       id: "156-listen-3",
       subtopicId: "156-1",
       type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Get Done",
-      answer: "Get Done",
-      acceptedAnswers: ["Get Done"],
-      explanation: "Duyulan ifade: Get Done.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
+      speakText: "I need to get my hair done before the interview.",
+      answer: "I need to get my hair done before the interview.",
+      acceptedAnswers: [
+        "I need to get my hair done before the interview.",
+        "I need to get my hair done before the interview",
+      ],
+      explanation:
+        'Duyulan cümle: **I need to get my hair done before the interview.** ("Görüşmeden önce saçımı yaptırmam lazım.")',
     },
     {
       id: "156-listen-4",
       subtopicId: "156-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Get Done — They got the roof repaired after the hail.",
-      answer: "Get Done — They got the roof repaired after the hail.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
+      speakText: "Let me have them send the invoice again.",
+      answer: "Let me have them send the invoice again.",
       acceptedAnswers: [
-        "Get Done — They got the roof repaired after the hail.",
-        "Get Done — They got the roof repaired after the hail",
+        "Let me have them send the invoice again.",
+        "Let me have them send the invoice again",
       ],
       explanation:
-        "Duyulan ifade: Get Done — They got the roof repaired after the hail..",
-    },
-    {
-      id: "156-listen-5",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Causative Patterns — She made him rewrite the whole paragraph.",
-      answer: "Causative Patterns — She made him rewrite the whole paragraph.",
-      acceptedAnswers: [
-        "Causative Patterns — She made him rewrite the whole paragraph.",
-        "Causative Patterns — She made him rewrite the whole paragraph",
-      ],
-      explanation:
-        "Duyulan ifade: Causative Patterns — She made him rewrite the whole paragraph..",
-    },
-    {
-      id: "156-listen-6",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Causative Patterns",
-      answer: "Causative Patterns",
-      acceptedAnswers: ["Causative Patterns"],
-      explanation: "Duyulan ifade: Causative Patterns.",
-    },
-    {
-      id: "156-listen-7",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Have Done — I had the mechanic check the brakes.",
-      answer: "Have Done — I had the mechanic check the brakes.",
-      acceptedAnswers: [
-        "Have Done — I had the mechanic check the brakes.",
-        "have done — i had the mechanic check the brakes.",
-        "Have Done — I had the mechanic check the brakes",
-      ],
-      explanation:
-        "Duyulan ifade: Have Done — I had the mechanic check the brakes..",
-    },
-    {
-      id: "156-listen-8",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Have Done — We will have the documents translated by Friday.",
-      answer: "Have Done — We will have the documents translated by Friday.",
-      acceptedAnswers: [
-        "Have Done — We will have the documents translated by Friday.",
-        "Have Done — We will have the documents translated by Friday",
-      ],
-      explanation:
-        "Duyulan ifade: Have Done — We will have the documents translated by Friday..",
-    },
-    {
-      id: "156-listen-9",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Get Done",
-      answer: "Get Done",
-      acceptedAnswers: ["Get Done"],
-      explanation: "Duyulan ifade: Get Done.",
-    },
-    {
-      id: "156-listen-10",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Get Done — They got the roof repaired after the hail.",
-      answer: "Get Done — They got the roof repaired after the hail.",
-      acceptedAnswers: [
-        "Get Done — They got the roof repaired after the hail.",
-        "Get Done — They got the roof repaired after the hail",
-      ],
-      explanation:
-        "Duyulan ifade: Get Done — They got the roof repaired after the hail..",
-    },
-    {
-      id: "156-listen-11",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Causative Patterns — She made him rewrite the whole paragraph.",
-      answer: "Causative Patterns — She made him rewrite the whole paragraph.",
-      acceptedAnswers: [
-        "Causative Patterns — She made him rewrite the whole paragraph.",
-        "Causative Patterns — She made him rewrite the whole paragraph",
-      ],
-      explanation:
-        "Duyulan ifade: Causative Patterns — She made him rewrite the whole paragraph..",
-    },
-    {
-      id: "156-listen-12",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Causative Patterns",
-      answer: "Causative Patterns",
-      acceptedAnswers: ["Causative Patterns"],
-      explanation: "Duyulan ifade: Causative Patterns.",
-    },
-    {
-      id: "156-listen-13",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Have Done — I had the mechanic check the brakes.",
-      answer: "Have Done — I had the mechanic check the brakes.",
-      acceptedAnswers: [
-        "Have Done — I had the mechanic check the brakes.",
-        "have done — i had the mechanic check the brakes.",
-        "Have Done — I had the mechanic check the brakes",
-      ],
-      explanation:
-        "Duyulan ifade: Have Done — I had the mechanic check the brakes..",
-    },
-    {
-      id: "156-listen-14",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Have Done — We will have the documents translated by Friday.",
-      answer: "Have Done — We will have the documents translated by Friday.",
-      acceptedAnswers: [
-        "Have Done — We will have the documents translated by Friday.",
-        "Have Done — We will have the documents translated by Friday",
-      ],
-      explanation:
-        "Duyulan ifade: Have Done — We will have the documents translated by Friday..",
-    },
-    {
-      id: "156-listen-15",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Get Done",
-      answer: "Get Done",
-      acceptedAnswers: ["Get Done"],
-      explanation: "Duyulan ifade: Get Done.",
-    },
-    {
-      id: "156-listen-16",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Get Done — They got the roof repaired after the hail.",
-      answer: "Get Done — They got the roof repaired after the hail.",
-      acceptedAnswers: [
-        "Get Done — They got the roof repaired after the hail.",
-        "Get Done — They got the roof repaired after the hail",
-      ],
-      explanation:
-        "Duyulan ifade: Get Done — They got the roof repaired after the hail..",
-    },
-    {
-      id: "156-listen-17",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Causative Patterns — She made him rewrite the whole paragraph.",
-      answer: "Causative Patterns — She made him rewrite the whole paragraph.",
-      acceptedAnswers: [
-        "Causative Patterns — She made him rewrite the whole paragraph.",
-        "Causative Patterns — She made him rewrite the whole paragraph",
-      ],
-      explanation:
-        "Duyulan ifade: Causative Patterns — She made him rewrite the whole paragraph..",
-    },
-    {
-      id: "156-listen-18",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Causative Patterns",
-      answer: "Causative Patterns",
-      acceptedAnswers: ["Causative Patterns"],
-      explanation: "Duyulan ifade: Causative Patterns.",
-    },
-    {
-      id: "156-listen-19",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Have Done — I had the mechanic check the brakes.",
-      answer: "Have Done — I had the mechanic check the brakes.",
-      acceptedAnswers: [
-        "Have Done — I had the mechanic check the brakes.",
-        "have done — i had the mechanic check the brakes.",
-        "Have Done — I had the mechanic check the brakes",
-      ],
-      explanation:
-        "Duyulan ifade: Have Done — I had the mechanic check the brakes..",
-    },
-    {
-      id: "156-listen-20",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Have Done — We will have the documents translated by Friday.",
-      answer: "Have Done — We will have the documents translated by Friday.",
-      acceptedAnswers: [
-        "Have Done — We will have the documents translated by Friday.",
-        "Have Done — We will have the documents translated by Friday",
-      ],
-      explanation:
-        "Duyulan ifade: Have Done — We will have the documents translated by Friday..",
-    },
-    {
-      id: "156-listen-21",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Get Done",
-      answer: "Get Done",
-      acceptedAnswers: ["Get Done"],
-      explanation: "Duyulan ifade: Get Done.",
-    },
-    {
-      id: "156-listen-22",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Get Done — They got the roof repaired after the hail.",
-      answer: "Get Done — They got the roof repaired after the hail.",
-      acceptedAnswers: [
-        "Get Done — They got the roof repaired after the hail.",
-        "Get Done — They got the roof repaired after the hail",
-      ],
-      explanation:
-        "Duyulan ifade: Get Done — They got the roof repaired after the hail..",
-    },
-    {
-      id: "156-listen-23",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Causative Patterns — She made him rewrite the whole paragraph.",
-      answer: "Causative Patterns — She made him rewrite the whole paragraph.",
-      acceptedAnswers: [
-        "Causative Patterns — She made him rewrite the whole paragraph.",
-        "Causative Patterns — She made him rewrite the whole paragraph",
-      ],
-      explanation:
-        "Duyulan ifade: Causative Patterns — She made him rewrite the whole paragraph..",
-    },
-    {
-      id: "156-listen-24",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Causative Patterns",
-      answer: "Causative Patterns",
-      acceptedAnswers: ["Causative Patterns"],
-      explanation: "Duyulan ifade: Causative Patterns.",
-    },
-    {
-      id: "156-listen-25",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Have Done — I had the mechanic check the brakes.",
-      answer: "Have Done — I had the mechanic check the brakes.",
-      acceptedAnswers: [
-        "Have Done — I had the mechanic check the brakes.",
-        "have done — i had the mechanic check the brakes.",
-        "Have Done — I had the mechanic check the brakes",
-      ],
-      explanation:
-        "Duyulan ifade: Have Done — I had the mechanic check the brakes..",
+        'Duyulan cümle: **Let me have them send the invoice again.** ("Faturayı yeniden göndermelerini sağlayayım.")',
     },
   ],
-  quiz: [
+  test: [
     {
-      id: "quiz-156-mc-1",
+      id: "test-156-mc-1",
       subtopicId: "156-1",
       type: "multiple_choice",
       prompt:
-        '"Dolu sonrası çatıyı onarttılar." ifadesinin İngilizcesi hangisidir?',
+        '"Dolu sonrası çatıyı onarttılar." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Have Done — I had the mechanic check the brakes.",
-        "Get Done — They got the roof repaired after the hail.",
-        "Causative Patterns — She made him rewrite the whole paragraph.",
-        "Causative Patterns — Let me have them send the invoice again.",
+        "They getted the roof repaired after the hail.",
+        "They got the roof repaired after the hail.",
+        "I need to get my hair done before the interview.",
+        "They getting the roof repaired after the hail.",
       ],
       correctIndex: 1,
       explanation:
-        "Doğru İngilizce: Get Done — They got the roof repaired after the hail..",
+        "Doğru cümle: **They got the roof repaired after the hail.** (Get Done)",
     },
     {
-      id: "quiz-156-mc-2",
+      id: "test-156-mc-2",
       subtopicId: "156-1",
       type: "multiple_choice",
       prompt:
-        '"Tüm paragrafı yeniden yazmasını sağladı." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Causative Patterns — Let me have them send the invoice again.",
-        "Have Done — I had the mechanic check the brakes.",
-        "Causative Patterns — She made him rewrite the whole paragraph.",
-        "Get Done — They got the roof repaired after the hail.",
-      ],
-      correctIndex: 2,
+        'Boşluğa hangisi gelmelidir? **I _____ the mechanic check the brakes.** ("Frenleri kontrol ettirmek için tamirciye verdim.")',
+      options: ["having", "had", "has", "have"],
+      correctIndex: 1,
       explanation:
-        "Doğru İngilizce: Causative Patterns — She made him rewrite the whole paragraph..",
+        "Doğru cevap **had**: I had the mechanic check the brakes. (causative)",
+      speakText: "I had the mechanic check the brakes.",
     },
     {
-      id: "quiz-156-mc-3",
+      id: "test-156-mc-3",
       subtopicId: "156-1",
       type: "multiple_choice",
       prompt:
-        '"Faturayı yeniden göndermelerini sağlayayım." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Get Done — They got the roof repaired after the hail.",
-        "Have Done — I had the mechanic check the brakes.",
-        "Causative Patterns — She made him rewrite the whole paragraph.",
-        "Causative Patterns — Let me have them send the invoice again.",
-      ],
+        'Boşluğa hangisi gelmelidir? **I _____ to get my hair done before the interview.** ("Görüşmeden önce saçımı yaptırmam lazım.")',
+      options: ["to need", "needs", "needing", "need"],
       correctIndex: 3,
       explanation:
-        "Doğru İngilizce: Causative Patterns — Let me have them send the invoice again..",
+        "Doğru cevap **need**: I need to get my hair done before the interview. (Get Done)",
+      speakText: "I need to get my hair done before the interview.",
     },
     {
-      id: "quiz-156-mc-4",
+      id: "test-156-mc-4",
       subtopicId: "156-1",
       type: "multiple_choice",
       prompt:
-        '"Frenleri kontrol ettirmek için tamirciye verdim." ifadesinin İngilizcesi hangisidir?',
+        '"Frenleri kontrol ettirmek için tamirciye verdim." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Have Done — I had the mechanic check the brakes.",
-        "Get Done — They got the roof repaired after the hail.",
-        "Causative Patterns — She made him rewrite the whole paragraph.",
-        "Causative Patterns — Let me have them send the invoice again.",
+        "I had the mechanic check the brakes.",
+        "I has the mechanic check the brakes.",
+        "We will have the documents translated by Friday.",
+        "I have the mechanic check the brakes.",
       ],
       correctIndex: 0,
       explanation:
-        "Doğru İngilizce: Have Done — I had the mechanic check the brakes..",
+        "Doğru cümle: **I had the mechanic check the brakes.** (causative)",
     },
     {
-      id: "quiz-156-mc-5",
+      id: "test-156-mc-5",
       subtopicId: "156-1",
       type: "multiple_choice",
       prompt:
-        '"Belgeleri Cuma\'ya kadar çevirtiriz." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Causative Patterns — Let me have them send the invoice again.",
-        "Have Done — We will have the documents translated by Friday.",
-        "Get Done — They got the roof repaired after the hail.",
-        "Causative Patterns — She made him rewrite the whole paragraph.",
-      ],
+        'Boşluğa hangisi gelmelidir? **Let me _____ them send the invoice again.** ("Faturayı yeniden göndermelerini sağlayayım.")',
+      options: ["has", "have", "having", "is"],
       correctIndex: 1,
       explanation:
-        "Doğru İngilizce: Have Done — We will have the documents translated by Friday..",
+        "Doğru cevap **have**: Let me have them send the invoice again. (Causative Patterns)",
+      speakText: "Let me have them send the invoice again.",
     },
     {
-      id: "quiz-156-mc-6",
+      id: "test-156-mc-6",
       subtopicId: "156-1",
       type: "multiple_choice",
       prompt:
-        '"Görüşmeden önce saçımı yaptırmam lazım." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Get Done — I need to get my hair done before the interview.",
-        "Causative Patterns — Let me have them send the invoice again.",
-        "Get Done — They got the roof repaired after the hail.",
-        "Causative Patterns — She made him rewrite the whole paragraph.",
-      ],
+        'Boşluğa hangisi gelmelidir? **She _____ him rewrite the whole paragraph.** ("Tüm paragrafı yeniden yazmasını sağladı.")',
+      options: ["made", "maked", "making", "make"],
       correctIndex: 0,
       explanation:
-        "Doğru İngilizce: Get Done — I need to get my hair done before the interview..",
+        "Doğru cevap **made**: She made him rewrite the whole paragraph. (Causative Patterns)",
+      speakText: "She made him rewrite the whole paragraph.",
     },
     {
-      id: "quiz-156-mc-7",
-      subtopicId: "156-1",
-      type: "multiple_choice",
-      prompt:
-        '"Get Done — They got the roof repaired after the hail." ne demektir?',
-      options: [
-        "Faturayı yeniden göndermelerini sağlayayım.",
-        "Frenleri kontrol ettirmek için tamirciye verdim.",
-        "Dolu sonrası çatıyı onarttılar.",
-        "Tüm paragrafı yeniden yazmasını sağladı.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru Türkçe: Dolu sonrası çatıyı onarttılar..",
-    },
-    {
-      id: "quiz-156-fb-1",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Done",
-      answer: "Get",
-      acceptedAnswers: ["Get"],
-      explanation: "Tam cümle: Get Done.",
-    },
-    {
-      id: "quiz-156-fb-2",
+      id: "test-156-fb-1",
       subtopicId: "156-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: Causative _____ — She made him rewrite the whole paragraph.",
-      answer: "Patterns",
-      acceptedAnswers: ["Patterns"],
+        'Boşluğu doldur: **Let me _____ them send the invoice again.** ("Faturayı yeniden göndermelerini sağlayayım.")',
+      answer: "have",
+      acceptedAnswers: ["have"],
       explanation:
-        "Tam cümle: Causative Patterns — She made him rewrite the whole paragraph..",
+        "Doğru cevap **have**: Let me have them send the invoice again. (Causative Patterns)",
+      speakText: "Let me have them send the invoice again.",
     },
     {
-      id: "quiz-156-fb-3",
+      id: "test-156-fb-2",
       subtopicId: "156-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: Causative Patterns — _____ me have them send the invoice again.",
-      answer: "Let",
-      acceptedAnswers: ["Let"],
+        'Boşluğu doldur: **I _____ the mechanic check the brakes.** ("Frenleri kontrol ettirmek için tamirciye verdim.")',
+      answer: "had",
+      acceptedAnswers: ["had"],
       explanation:
-        "Tam cümle: Causative Patterns — Let me have them send the invoice again..",
+        "Doğru cevap **had**: I had the mechanic check the brakes. (causative)",
+      speakText: "I had the mechanic check the brakes.",
     },
     {
-      id: "quiz-156-fb-4",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Have _____",
-      answer: "Done",
-      acceptedAnswers: ["Done"],
-      explanation: "Tam cümle: Have Done.",
-    },
-    {
-      id: "quiz-156-fb-5",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Have _____ — I had the mechanic check the brakes.",
-      answer: "Done",
-      acceptedAnswers: ["Done"],
-      explanation:
-        "Tam cümle: Have Done — I had the mechanic check the brakes..",
-    },
-    {
-      id: "quiz-156-fb-6",
-      subtopicId: "156-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Get Done — They got the roof repaired _____ the hail.",
-      answer: "after",
-      acceptedAnswers: ["after"],
-      explanation:
-        "Tam cümle: Get Done — They got the roof repaired after the hail..",
-    },
-    {
-      id: "quiz-156-tf-1",
+      id: "test-156-tf-1",
       subtopicId: "156-1",
       type: "true_false",
       prompt:
-        '"Get Done — They got the roof repaired after the hail." ifadesinin Türkçesi "Dolu sonrası çatıyı onarttılar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Dolu sonrası çatıyı onarttılar..",
-    },
-    {
-      id: "quiz-156-tf-2",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Causative Patterns — She made him rewrite the whole paragraph." ifadesinin Türkçesi "Dolu sonrası çatıyı onarttılar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Tüm paragrafı yeniden yazmasını sağladı.".',
-    },
-    {
-      id: "quiz-156-tf-3",
-      subtopicId: "156-1",
-      type: "true_false",
-      prompt:
-        '"Causative Patterns — Let me have them send the invoice again." ifadesinin Türkçesi "Faturayı yeniden göndermelerini sağlayayım.".',
+        '"They got the roof repaired after the hail." cümlesi ("Dolu sonrası çatıyı onarttılar.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Faturayı yeniden göndermelerini sağlayayım..",
+        "Doğru: **They got the roof repaired after the hail.** (Get Done)",
+      speakText: "They got the roof repaired after the hail.",
     },
     {
-      id: "quiz-156-tf-4",
+      id: "test-156-tf-2",
       subtopicId: "156-1",
       type: "true_false",
       prompt:
-        '"Have Done — I had the mechanic check the brakes." ifadesinin Türkçesi "Dolu sonrası çatıyı onarttılar.".',
+        '"She maked him rewrite the whole paragraph." cümlesi ("Tüm paragrafı yeniden yazmasını sağladı.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
       explanation:
-        'Doğru Türkçe "Frenleri kontrol ettirmek için tamirciye verdim.".',
+        "Yanlış. **maked** yerine **made** gelmeli: She made him rewrite the whole paragraph.",
     },
     {
-      id: "quiz-156-tf-5",
+      id: "test-156-tf-3",
       subtopicId: "156-1",
       type: "true_false",
       prompt:
-        '"Have Done — We will have the documents translated by Friday." ifadesinin Türkçesi "Belgeleri Cuma\'ya kadar çevirtiriz.".',
+        '"I had the mechanic check the brakes." cümlesi ("Frenleri kontrol ettirmek için tamirciye verdim.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Belgeleri Cuma'ya kadar çevirtiriz..",
+      explanation:
+        "Doğru: **I had the mechanic check the brakes.** (causative)",
+      speakText: "I had the mechanic check the brakes.",
     },
     {
-      id: "quiz-156-tf-6",
+      id: "test-156-tf-4",
       subtopicId: "156-1",
       type: "true_false",
       prompt:
-        '"Get Done — I need to get my hair done before the interview." ifadesinin Türkçesi "Dolu sonrası çatıyı onarttılar.".',
+        '"She made him rewrite the whole paragraph." cümlesi ("Tüm paragrafı yeniden yazmasını sağladı.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Görüşmeden önce saçımı yaptırmam lazım.".',
+      correctIndex: 0,
+      explanation:
+        "Doğru: **She made him rewrite the whole paragraph.** (Causative Patterns)",
+      speakText: "She made him rewrite the whole paragraph.",
     },
     {
-      id: "quiz-156-listen-1",
+      id: "test-156-listen-1",
       subtopicId: "156-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Get Done — They got the roof repaired after the hail.",
-      answer: "Get Done — They got the roof repaired after the hail.",
+      prompt: "Dinlediğin cümleyi yaz.",
+      speakText: "They got the roof repaired after the hail.",
+      answer: "They got the roof repaired after the hail.",
       acceptedAnswers: [
-        "Get Done — They got the roof repaired after the hail.",
-        "Get Done — They got the roof repaired after the hail",
+        "They got the roof repaired after the hail.",
+        "They got the roof repaired after the hail",
       ],
       explanation:
-        "Duyulan ifade: Get Done — They got the roof repaired after the hail..",
+        'Duyulan cümle: **They got the roof repaired after the hail.** ("Dolu sonrası çatıyı onarttılar.")',
     },
     {
-      id: "quiz-156-listen-2",
+      id: "test-156-listen-2",
       subtopicId: "156-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Causative Patterns — She made him rewrite the whole paragraph.",
-      answer: "Causative Patterns — She made him rewrite the whole paragraph.",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
+      speakText: "We will have the documents translated by Friday.",
+      answer: "We will have the documents translated by Friday.",
       acceptedAnswers: [
-        "Causative Patterns — She made him rewrite the whole paragraph.",
-        "Causative Patterns — She made him rewrite the whole paragraph",
+        "We will have the documents translated by Friday.",
+        "We will have the documents translated by Friday",
+        "We'll have the documents translated by Friday.",
+        "We'll have the documents translated by Friday",
       ],
       explanation:
-        "Duyulan ifade: Causative Patterns — She made him rewrite the whole paragraph..",
-    },
-    {
-      id: "quiz-156-listen-3",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Causative Patterns",
-      answer: "Causative Patterns",
-      acceptedAnswers: ["Causative Patterns"],
-      explanation: "Duyulan ifade: Causative Patterns.",
-    },
-    {
-      id: "quiz-156-listen-4",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Have Done — I had the mechanic check the brakes.",
-      answer: "Have Done — I had the mechanic check the brakes.",
-      acceptedAnswers: [
-        "Have Done — I had the mechanic check the brakes.",
-        "have done — i had the mechanic check the brakes.",
-        "Have Done — I had the mechanic check the brakes",
-      ],
-      explanation:
-        "Duyulan ifade: Have Done — I had the mechanic check the brakes..",
-    },
-    {
-      id: "quiz-156-listen-5",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Have Done — We will have the documents translated by Friday.",
-      answer: "Have Done — We will have the documents translated by Friday.",
-      acceptedAnswers: [
-        "Have Done — We will have the documents translated by Friday.",
-        "Have Done — We will have the documents translated by Friday",
-      ],
-      explanation:
-        "Duyulan ifade: Have Done — We will have the documents translated by Friday..",
-    },
-    {
-      id: "quiz-156-listen-6",
-      subtopicId: "156-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Get Done",
-      answer: "Get Done",
-      acceptedAnswers: ["Get Done"],
-      explanation: "Duyulan ifade: Get Done.",
+        'Duyulan cümle: **We will have the documents translated by Friday.** ("Belgeleri Cuma\'ya kadar çevirtiriz.")',
     },
   ],
-  viewMinutes: 10,
-  quizIntro: "İleri Ettirgen Yapılar bölümünü pekiştiren quiz. Başarılar.",
 };

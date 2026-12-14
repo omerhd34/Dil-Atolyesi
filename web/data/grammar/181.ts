@@ -8,6 +8,9 @@ export const topicContent181: TopicContent = {
   titleEx: "Semicolon, Colon, Dash, Parentheses",
   intro:
     "Bu bölümde **İleri Noktalama** bölümünde **\\Semicolon\\**, **\\Colon\\**, **\\Dash\\** ve **\\Parentheses\\** yapılarını kullanarak noktalama ile anlam ve ritmi öğreneceksin.",
+  viewMinutes: 3,
+  testIntro:
+    "Bu test, **İleri Noktalama** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {
@@ -15,7 +18,7 @@ export const topicContent181: TopicContent = {
         title: "İleri Noktalama",
         titleEn: "Advanced Punctuation",
         paragraphs: [
-          "**İleri Noktalama** ****\\Semicolon\\**, **\\Colon\\**, **\\Dash\\**, **\\Parentheses\\**** anlamı netleştiren işaretlerle cümle ritmini kurar.",
+          "**İleri Noktalama** **\\Semicolon\\**, **\\Colon\\**, **\\Dash\\**, **\\Parentheses\\** anlamı netleştiren işaretlerle cümle ritmini kurar.",
           "**\\Semicolon\\** yakın cümleleri bağlar. **\\Colon\\** liste ve açıklama açar. **\\Dash\\** ara düşünce ekler.",
           "**\\Parentheses\\** yan bilgi verir. **\\Typography\\** ve **\\Style\\** yazı tipi ile birlikte okunabilirliği etkiler.",
           "Aynı paragrafı üç kez düzenle: biri **\\Semicolon\\**, biri **\\colon\\**, biri **\\dash\\** ile.",
@@ -29,32 +32,32 @@ export const topicContent181: TopicContent = {
         },
         examples: [
           {
-            en: "\\Semicolon\\ — The results were mixed; however, we proceeded.",
+            en: "The results were mixed; however, we proceeded.",
             tr: "Sonuçlar karışıktı; yine de devam ettik.",
             note: "Semicolon",
           },
           {
-            en: "\\Semicolon\\ — Bring apples; she will bring bread.",
+            en: "Bring apples; she will bring bread.",
             tr: "Sen elma getir; o ekmek getirecek.",
             note: "Semicolon",
           },
           {
-            en: "\\Colon\\ — One goal remains: finish on time.",
+            en: "One goal remains: finish on time.",
             tr: "Tek hedef kaldı: zamanında bitirmek.",
             note: "Colon",
           },
           {
-            en: "\\Colon\\ — She bought three items: milk, rice, and tea.",
+            en: "She bought three items: milk, rice, and tea.",
             tr: "Üç şey aldı: süt, pirinç ve çay.",
             note: "Colon",
           },
           {
-            en: "\\Dash\\ — The answer—if you can call it that—was vague.",
+            en: "The answer—if you can call it that—was vague.",
             tr: "Cevap—buna cevap denebilirse—belirsizdi.",
             note: "Dash",
           },
           {
-            en: "\\Dash\\ — We need one thing—honesty.",
+            en: "We need one thing—honesty.",
             tr: "Bir şeye ihtiyacımız var—dürüstlük.",
             note: "Dash",
           },
@@ -68,382 +71,147 @@ export const topicContent181: TopicContent = {
       subtopicId: "181-1",
       type: "multiple_choice",
       prompt:
-        '"Sonuçlar karışıktı; yine de devam ettik." ifadesinin İngilizcesi hangisidir?',
+        '"Bring apples; she will bring bread." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Colon — She bought three items: milk, rice, and tea.",
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Semicolon — Bring apples; she will bring bread.",
-        "Colon — One goal remains: finish on time.",
+        "Üç şey aldı: süt, pirinç ve çay.",
+        "Cevap—buna cevap denebilirse—belirsizdi.",
+        "Sonuçlar karışıktı; yine de devam ettik.",
+        "Sen elma getir; o ekmek getirecek.",
       ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: Semicolon — The results were mixed; however, we proceeded..",
+      correctIndex: 3,
+      explanation: "Doğru çeviri: **Sen elma getir; o ekmek getirecek.**",
+      speakText: "Bring apples; she will bring bread.",
     },
     {
       id: "181-mc-2",
       subtopicId: "181-1",
       type: "multiple_choice",
       prompt:
-        '"Sen elma getir; o ekmek getirecek." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Colon — One goal remains: finish on time.",
-        "Colon — She bought three items: milk, rice, and tea.",
-        "Semicolon — Bring apples; she will bring bread.",
-        "Semicolon — The results were mixed; however, we proceeded.",
-      ],
-      correctIndex: 2,
+        'Boşluğa hangisi gelmelidir? **Bring apples; she _____ bring bread.** ("Sen elma getir; o ekmek getirecek.")',
+      options: ["will to", "does will", "wills", "will"],
+      correctIndex: 3,
       explanation:
-        "Doğru İngilizce: Semicolon — Bring apples; she will bring bread..",
+        "Doğru cevap **will**: Bring apples; she will bring bread. (Semicolon)",
+      speakText: "Bring apples; she will bring bread.",
     },
     {
       id: "181-mc-3",
       subtopicId: "181-1",
       type: "multiple_choice",
-      prompt:
-        '"Tek hedef kaldı: zamanında bitirmek." ifadesinin İngilizcesi hangisidir?',
+      prompt: '"We need one thing—honesty." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Colon — She bought three items: milk, rice, and tea.",
-        "Semicolon — Bring apples; she will bring bread.",
-        "Colon — One goal remains: finish on time.",
+        "Üç şey aldı: süt, pirinç ve çay.",
+        "Bir şeye ihtiyacımız var—dürüstlük.",
+        "Sonuçlar karışıktı; yine de devam ettik.",
+        "Cevap—buna cevap denebilirse—belirsizdi.",
       ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: Colon — One goal remains: finish on time..",
+      correctIndex: 1,
+      explanation: "Doğru çeviri: **Bir şeye ihtiyacımız var—dürüstlük.**",
+      speakText: "We need one thing—honesty.",
     },
     {
       id: "181-mc-4",
       subtopicId: "181-1",
       type: "multiple_choice",
       prompt:
-        '"Üç şey aldı: süt, pirinç ve çay." ifadesinin İngilizcesi hangisidir?',
+        '"One goal remains: finish on time." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Colon — She bought three items: milk, rice, and tea.",
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Semicolon — Bring apples; she will bring bread.",
-        "Colon — One goal remains: finish on time.",
+        "Tek hedef kaldı: zamanında bitirmek.",
+        "Sonuçlar karışıktı; yine de devam ettik.",
+        "Sen elma getir; o ekmek getirecek.",
+        "Cevap—buna cevap denebilirse—belirsizdi.",
       ],
       correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: Colon — She bought three items: milk, rice, and tea..",
+      explanation: "Doğru çeviri: **Tek hedef kaldı: zamanında bitirmek.**",
+      speakText: "One goal remains: finish on time.",
     },
     {
       id: "181-mc-5",
       subtopicId: "181-1",
       type: "multiple_choice",
       prompt:
-        '"Cevap—buna cevap denebilirse—belirsizdi." ifadesinin İngilizcesi hangisidir?',
+        '"The results were mixed; however, we proceeded." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Semicolon — Bring apples; she will bring bread.",
-        "Dash — The answer—if you can call it that—was vague.",
-        "Colon — One goal remains: finish on time.",
-        "Semicolon — The results were mixed; however, we proceeded.",
+        "Cevap—buna cevap denebilirse—belirsizdi.",
+        "Üç şey aldı: süt, pirinç ve çay.",
+        "Tek hedef kaldı: zamanında bitirmek.",
+        "Sonuçlar karışıktı; yine de devam ettik.",
       ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: Dash — The answer—if you can call it that—was vague..",
+      correctIndex: 3,
+      explanation: "Doğru çeviri: **Sonuçlar karışıktı; yine de devam ettik.**",
+      speakText: "The results were mixed; however, we proceeded.",
     },
     {
       id: "181-mc-6",
       subtopicId: "181-1",
       type: "multiple_choice",
       prompt:
-        '"Bir şeye ihtiyacımız var—dürüstlük." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Semicolon — Bring apples; she will bring bread.",
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Colon — One goal remains: finish on time.",
-        "Dash — We need one thing—honesty.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru İngilizce: Dash — We need one thing—honesty..",
+        'Boşluğa hangisi gelmelidir? **She _____ three items: milk, rice, and tea.** ("Üç şey aldı: süt, pirinç ve çay.")',
+      options: ["buyed", "bought", "buy", "buying"],
+      correctIndex: 1,
+      explanation:
+        "Doğru cevap **bought**: She bought three items: milk, rice, and tea. (Colon)",
+      speakText: "She bought three items: milk, rice, and tea.",
     },
     {
       id: "181-mc-7",
       subtopicId: "181-1",
       type: "multiple_choice",
       prompt:
-        '"Semicolon — The results were mixed; however, we proceeded." ne demektir?',
+        '"She bought three items: milk, rice, and tea." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Sen elma getir; o ekmek getirecek.",
-        "Sonuçlar karışıktı; yine de devam ettik.",
-        "Tek hedef kaldı: zamanında bitirmek.",
+        "Bir şeye ihtiyacımız var—dürüstlük.",
         "Üç şey aldı: süt, pirinç ve çay.",
+        "Sonuçlar karışıktı; yine de devam ettik.",
+        "Sen elma getir; o ekmek getirecek.",
       ],
       correctIndex: 1,
-      explanation: "Doğru Türkçe: Sonuçlar karışıktı; yine de devam ettik..",
+      explanation: "Doğru çeviri: **Üç şey aldı: süt, pirinç ve çay.**",
+      speakText: "She bought three items: milk, rice, and tea.",
     },
     {
       id: "181-mc-8",
       subtopicId: "181-1",
       type: "multiple_choice",
-      prompt: '"Semicolon — Bring apples; she will bring bread." ne demektir?',
+      prompt:
+        '"Sen elma getir; o ekmek getirecek." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Sen elma getir; o ekmek getirecek.",
-        "Üç şey aldı: süt, pirinç ve çay.",
-        "Sonuçlar karışıktı; yine de devam ettik.",
-        "Tek hedef kaldı: zamanında bitirmek.",
+        "Bring apples; she will bring bread.",
+        "Bring apples; she wills bring bread.",
+        "The results were mixed; however, we proceeded.",
+        "Bring apples; she will to bring bread.",
       ],
       correctIndex: 0,
-      explanation: "Doğru Türkçe: Sen elma getir; o ekmek getirecek..",
+      explanation:
+        "Doğru cümle: **Bring apples; she will bring bread.** (Semicolon)",
     },
     {
       id: "181-mc-9",
       subtopicId: "181-1",
       type: "multiple_choice",
-      prompt: '"Colon — One goal remains: finish on time." ne demektir?',
-      options: [
-        "Üç şey aldı: süt, pirinç ve çay.",
-        "Sen elma getir; o ekmek getirecek.",
-        "Tek hedef kaldı: zamanında bitirmek.",
-        "Sonuçlar karışıktı; yine de devam ettik.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru Türkçe: Tek hedef kaldı: zamanında bitirmek..",
+      prompt:
+        'Boşluğa hangisi gelmelidir? **The results _____ mixed; however, we proceeded.** ("Sonuçlar karışıktı; yine de devam ettik.")',
+      options: ["were", "was", "been", "be"],
+      correctIndex: 0,
+      explanation:
+        "Doğru cevap **were**: The results were mixed; however, we proceeded. (Semicolon)",
+      speakText: "The results were mixed; however, we proceeded.",
     },
     {
       id: "181-mc-10",
       subtopicId: "181-1",
       type: "multiple_choice",
       prompt:
-        '"Colon — She bought three items: milk, rice, and tea." ne demektir?',
+        '"The answer—if you can call it that—was vague." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Sen elma getir; o ekmek getirecek.",
-        "Sonuçlar karışıktı; yine de devam ettik.",
-        "Tek hedef kaldı: zamanında bitirmek.",
         "Üç şey aldı: süt, pirinç ve çay.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Üç şey aldı: süt, pirinç ve çay..",
-    },
-    {
-      id: "181-mc-11",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt:
-        '"Dash — The answer—if you can call it that—was vague." ne demektir?',
-      options: [
-        "Sonuçlar karışıktı; yine de devam ettik.",
-        "Cevap—buna cevap denebilirse—belirsizdi.",
-        "Sen elma getir; o ekmek getirecek.",
-        "Tek hedef kaldı: zamanında bitirmek.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: Cevap—buna cevap denebilirse—belirsizdi..",
-    },
-    {
-      id: "181-mc-12",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt: '"Dash — We need one thing—honesty." ne demektir?',
-      options: [
-        "Sen elma getir; o ekmek getirecek.",
-        "Sonuçlar karışıktı; yine de devam ettik.",
         "Tek hedef kaldı: zamanında bitirmek.",
         "Bir şeye ihtiyacımız var—dürüstlük.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Bir şeye ihtiyacımız var—dürüstlük..",
-    },
-    {
-      id: "181-mc-13",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt:
-        '"Sonuçlar karışıktı; yine de devam ettik." için doğru İngilizce hangisi?',
-      options: [
-        "Colon — She bought three items: milk, rice, and tea.",
-        "Colon — One goal remains: finish on time.",
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Semicolon — Bring apples; she will bring bread.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Semicolon — The results were mixed; however, we proceeded..",
-    },
-    {
-      id: "181-mc-14",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt:
-        '"Sen elma getir; o ekmek getirecek." için doğru İngilizce hangisi?',
-      options: [
-        "Semicolon — Bring apples; she will bring bread.",
-        "Colon — She bought three items: milk, rice, and tea.",
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Colon — One goal remains: finish on time.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: Semicolon — Bring apples; she will bring bread..",
-    },
-    {
-      id: "181-mc-15",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt:
-        '"Tek hedef kaldı: zamanında bitirmek." için doğru İngilizce hangisi?',
-      options: [
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Colon — One goal remains: finish on time.",
-        "Semicolon — Bring apples; she will bring bread.",
-        "Colon — She bought three items: milk, rice, and tea.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: Colon — One goal remains: finish on time..",
-    },
-    {
-      id: "181-mc-16",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt:
-        '"Üç şey aldı: süt, pirinç ve çay." için doğru İngilizce hangisi?',
-      options: [
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Colon — One goal remains: finish on time.",
-        "Semicolon — Bring apples; she will bring bread.",
-        "Colon — She bought three items: milk, rice, and tea.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: Colon — She bought three items: milk, rice, and tea..",
-    },
-    {
-      id: "181-mc-17",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt:
-        '"Cevap—buna cevap denebilirse—belirsizdi." için doğru İngilizce hangisi?',
-      options: [
-        "Semicolon — Bring apples; she will bring bread.",
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Colon — One goal remains: finish on time.",
-        "Dash — The answer—if you can call it that—was vague.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: Dash — The answer—if you can call it that—was vague..",
-    },
-    {
-      id: "181-mc-18",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt:
-        '"Bir şeye ihtiyacımız var—dürüstlük." için doğru İngilizce hangisi?',
-      options: [
-        "Colon — One goal remains: finish on time.",
-        "Semicolon — Bring apples; she will bring bread.",
-        "Dash — We need one thing—honesty.",
-        "Semicolon — The results were mixed; however, we proceeded.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru İngilizce: Dash — We need one thing—honesty..",
-    },
-    {
-      id: "181-mc-19",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt:
-        '"Semicolon — The results were mixed; however, we proceeded." için Türkçesi hangisidir?',
-      options: [
-        "Sonuçlar karışıktı; yine de devam ettik.",
-        "Üç şey aldı: süt, pirinç ve çay.",
-        "Sen elma getir; o ekmek getirecek.",
-        "Tek hedef kaldı: zamanında bitirmek.",
-      ],
-      correctIndex: 0,
-      explanation: "Doğru Türkçe: Sonuçlar karışıktı; yine de devam ettik..",
-    },
-    {
-      id: "181-mc-20",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt:
-        '"Semicolon — Bring apples; she will bring bread." için Türkçesi hangisidir?',
-      options: [
-        "Sonuçlar karışıktı; yine de devam ettik.",
-        "Sen elma getir; o ekmek getirecek.",
-        "Tek hedef kaldı: zamanında bitirmek.",
-        "Üç şey aldı: süt, pirinç ve çay.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: Sen elma getir; o ekmek getirecek..",
-    },
-    {
-      id: "181-mc-21",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt:
-        '"Colon — One goal remains: finish on time." için Türkçesi hangisidir?',
-      options: [
-        "Sonuçlar karışıktı; yine de devam ettik.",
-        "Tek hedef kaldı: zamanında bitirmek.",
-        "Üç şey aldı: süt, pirinç ve çay.",
-        "Sen elma getir; o ekmek getirecek.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: Tek hedef kaldı: zamanında bitirmek..",
-    },
-    {
-      id: "181-mc-22",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt:
-        '"Colon — She bought three items: milk, rice, and tea." için Türkçesi hangisidir?',
-      options: [
-        "Üç şey aldı: süt, pirinç ve çay.",
-        "Tek hedef kaldı: zamanında bitirmek.",
-        "Sonuçlar karışıktı; yine de devam ettik.",
-        "Sen elma getir; o ekmek getirecek.",
-      ],
-      correctIndex: 0,
-      explanation: "Doğru Türkçe: Üç şey aldı: süt, pirinç ve çay..",
-    },
-    {
-      id: "181-mc-23",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt:
-        '"Dash — The answer—if you can call it that—was vague." için Türkçesi hangisidir?',
-      options: [
-        "Sonuçlar karışıktı; yine de devam ettik.",
-        "Sen elma getir; o ekmek getirecek.",
-        "Tek hedef kaldı: zamanında bitirmek.",
         "Cevap—buna cevap denebilirse—belirsizdi.",
       ],
       correctIndex: 3,
-      explanation: "Doğru Türkçe: Cevap—buna cevap denebilirse—belirsizdi..",
-    },
-    {
-      id: "181-mc-24",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt: '"Dash — We need one thing—honesty." için Türkçesi hangisidir?',
-      options: [
-        "Sen elma getir; o ekmek getirecek.",
-        "Sonuçlar karışıktı; yine de devam ettik.",
-        "Bir şeye ihtiyacımız var—dürüstlük.",
-        "Tek hedef kaldı: zamanında bitirmek.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru Türkçe: Bir şeye ihtiyacımız var—dürüstlük..",
-    },
-    {
-      id: "181-mc-25",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt:
-        '"Sonuçlar karışıktı; yine de devam ettik." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Semicolon — Bring apples; she will bring bread.",
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Colon — She bought three items: milk, rice, and tea.",
-        "Colon — One goal remains: finish on time.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: Semicolon — The results were mixed; however, we proceeded..",
+      explanation: "Doğru çeviri: **Cevap—buna cevap denebilirse—belirsizdi.**",
+      speakText: "The answer—if you can call it that—was vague.",
     },
   ],
   exercisesFillBlank: [
@@ -452,263 +220,47 @@ export const topicContent181: TopicContent = {
       subtopicId: "181-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: _____ — The results were mixed; however, we proceeded.",
-      answer: "Semicolon",
-      acceptedAnswers: ["Semicolon", "SEMICOLON"],
-      explanation:
-        "Tam cümle: Semicolon — The results were mixed; however, we proceeded..",
+        'Boşluğu doldur: **We _____ one thing—honesty.** ("Bir şeye ihtiyacımız var—dürüstlük.")',
+      answer: "need",
+      acceptedAnswers: ["need"],
+      explanation: "Doğru cevap **need**: We need one thing—honesty. (Dash)",
+      speakText: "We need one thing—honesty.",
     },
     {
       id: "181-fb-2",
       subtopicId: "181-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: _____ — Bring apples; she will bring bread.",
-      answer: "Semicolon",
-      acceptedAnswers: ["Semicolon", "SEMICOLON"],
+        'Boşluğu doldur: **The results _____ (be) mixed; however, we proceeded.** ("Sonuçlar karışıktı; yine de devam ettik.")',
+      answer: "were",
+      acceptedAnswers: ["were"],
       explanation:
-        "Tam cümle: Semicolon — Bring apples; she will bring bread..",
+        "Doğru cevap **were**: The results were mixed; however, we proceeded. (Semicolon)",
+      speakText: "The results were mixed; however, we proceeded.",
     },
     {
       id: "181-fb-3",
       subtopicId: "181-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: _____ — One goal remains: finish on time.",
-      answer: "Colon",
-      acceptedAnswers: ["Colon"],
-      explanation: "Tam cümle: Colon — One goal remains: finish on time..",
+        'Boşluğu doldur: **She _____ (buy) three items: milk, rice, and tea.** ("Üç şey aldı: süt, pirinç ve çay.")',
+      answer: "bought",
+      acceptedAnswers: ["bought"],
+      explanation:
+        "Doğru cevap **bought**: She bought three items: milk, rice, and tea. (Colon)",
+      speakText: "She bought three items: milk, rice, and tea.",
     },
     {
       id: "181-fb-4",
       subtopicId: "181-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: _____ — She bought three items: milk, rice, and tea.",
-      answer: "Colon",
-      acceptedAnswers: ["Colon"],
+        'Boşluğu doldur: **Bring apples; she _____ bring bread.** ("Sen elma getir; o ekmek getirecek.")',
+      answer: "will",
+      acceptedAnswers: ["will"],
       explanation:
-        "Tam cümle: Colon — She bought three items: milk, rice, and tea..",
-    },
-    {
-      id: "181-fb-5",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — The answer—if you can call it that—was vague.",
-      answer: "Dash",
-      acceptedAnswers: ["Dash"],
-      explanation:
-        "Tam cümle: Dash — The answer—if you can call it that—was vague..",
-    },
-    {
-      id: "181-fb-6",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ — We need one thing—honesty.",
-      answer: "Dash",
-      acceptedAnswers: ["Dash"],
-      explanation: "Tam cümle: Dash — We need one thing—honesty..",
-    },
-    {
-      id: "181-fb-7",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — The results were mixed; however, we proceeded.",
-      answer: "Semicolon",
-      acceptedAnswers: ["Semicolon", "SEMICOLON"],
-      explanation:
-        "Tam cümle: Semicolon — The results were mixed; however, we proceeded..",
-    },
-    {
-      id: "181-fb-8",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Bring apples; she will bring bread.",
-      answer: "Semicolon",
-      acceptedAnswers: ["Semicolon", "SEMICOLON"],
-      explanation:
-        "Tam cümle: Semicolon — Bring apples; she will bring bread..",
-    },
-    {
-      id: "181-fb-9",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — One goal remains: finish on time.",
-      answer: "Colon",
-      acceptedAnswers: ["Colon"],
-      explanation: "Tam cümle: Colon — One goal remains: finish on time..",
-    },
-    {
-      id: "181-fb-10",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — She bought three items: milk, rice, and tea.",
-      answer: "Colon",
-      acceptedAnswers: ["Colon"],
-      explanation:
-        "Tam cümle: Colon — She bought three items: milk, rice, and tea..",
-    },
-    {
-      id: "181-fb-11",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — The answer—if you can call it that—was vague.",
-      answer: "Dash",
-      acceptedAnswers: ["Dash"],
-      explanation:
-        "Tam cümle: Dash — The answer—if you can call it that—was vague..",
-    },
-    {
-      id: "181-fb-12",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ — We need one thing—honesty.",
-      answer: "Dash",
-      acceptedAnswers: ["Dash"],
-      explanation: "Tam cümle: Dash — We need one thing—honesty..",
-    },
-    {
-      id: "181-fb-13",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — The results were mixed; however, we proceeded.",
-      answer: "Semicolon",
-      acceptedAnswers: ["Semicolon", "SEMICOLON"],
-      explanation:
-        "Tam cümle: Semicolon — The results were mixed; however, we proceeded..",
-    },
-    {
-      id: "181-fb-14",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Bring apples; she will bring bread.",
-      answer: "Semicolon",
-      acceptedAnswers: ["Semicolon", "SEMICOLON"],
-      explanation:
-        "Tam cümle: Semicolon — Bring apples; she will bring bread..",
-    },
-    {
-      id: "181-fb-15",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — One goal remains: finish on time.",
-      answer: "Colon",
-      acceptedAnswers: ["Colon"],
-      explanation: "Tam cümle: Colon — One goal remains: finish on time..",
-    },
-    {
-      id: "181-fb-16",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — She bought three items: milk, rice, and tea.",
-      answer: "Colon",
-      acceptedAnswers: ["Colon"],
-      explanation:
-        "Tam cümle: Colon — She bought three items: milk, rice, and tea..",
-    },
-    {
-      id: "181-fb-17",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — The answer—if you can call it that—was vague.",
-      answer: "Dash",
-      acceptedAnswers: ["Dash"],
-      explanation:
-        "Tam cümle: Dash — The answer—if you can call it that—was vague..",
-    },
-    {
-      id: "181-fb-18",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ — We need one thing—honesty.",
-      answer: "Dash",
-      acceptedAnswers: ["Dash"],
-      explanation: "Tam cümle: Dash — We need one thing—honesty..",
-    },
-    {
-      id: "181-fb-19",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — The results were mixed; however, we proceeded.",
-      answer: "Semicolon",
-      acceptedAnswers: ["Semicolon", "SEMICOLON"],
-      explanation:
-        "Tam cümle: Semicolon — The results were mixed; however, we proceeded..",
-    },
-    {
-      id: "181-fb-20",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Bring apples; she will bring bread.",
-      answer: "Semicolon",
-      acceptedAnswers: ["Semicolon", "SEMICOLON"],
-      explanation:
-        "Tam cümle: Semicolon — Bring apples; she will bring bread..",
-    },
-    {
-      id: "181-fb-21",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — One goal remains: finish on time.",
-      answer: "Colon",
-      acceptedAnswers: ["Colon"],
-      explanation: "Tam cümle: Colon — One goal remains: finish on time..",
-    },
-    {
-      id: "181-fb-22",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — She bought three items: milk, rice, and tea.",
-      answer: "Colon",
-      acceptedAnswers: ["Colon"],
-      explanation:
-        "Tam cümle: Colon — She bought three items: milk, rice, and tea..",
-    },
-    {
-      id: "181-fb-23",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — The answer—if you can call it that—was vague.",
-      answer: "Dash",
-      acceptedAnswers: ["Dash"],
-      explanation:
-        "Tam cümle: Dash — The answer—if you can call it that—was vague..",
-    },
-    {
-      id: "181-fb-24",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ — We need one thing—honesty.",
-      answer: "Dash",
-      acceptedAnswers: ["Dash"],
-      explanation: "Tam cümle: Dash — We need one thing—honesty..",
-    },
-    {
-      id: "181-fb-25",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — The results were mixed; however, we proceeded.",
-      answer: "Semicolon",
-      acceptedAnswers: ["Semicolon", "SEMICOLON"],
-      explanation:
-        "Tam cümle: Semicolon — The results were mixed; however, we proceeded..",
+        "Doğru cevap **will**: Bring apples; she will bring bread. (Semicolon)",
+      speakText: "Bring apples; she will bring bread.",
     },
   ],
   exercisesTrueFalse: [
@@ -717,259 +269,78 @@ export const topicContent181: TopicContent = {
       subtopicId: "181-1",
       type: "true_false",
       prompt:
-        '"Semicolon — The results were mixed; however, we proceeded." ifadesinin Türkçesi "Sonuçlar karışıktı; yine de devam ettik.".',
+        '"Bring apples; she will bring bread." cümlesi ("Sen elma getir; o ekmek getirecek.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Sonuçlar karışıktı; yine de devam ettik..",
+      explanation: "Doğru: **Bring apples; she will bring bread.** (Semicolon)",
+      speakText: "Bring apples; she will bring bread.",
     },
     {
       id: "181-tf-2",
       subtopicId: "181-1",
       type: "true_false",
       prompt:
-        '"Semicolon — Bring apples; she will bring bread." ifadesinin Türkçesi "Sonuçlar karışıktı; yine de devam ettik.".',
+        '"The results were mixed; however, we proceeded." cümlesi ("Sonuçlar karışıktı; yine de devam ettik.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Sen elma getir; o ekmek getirecek.".',
+      correctIndex: 0,
+      explanation:
+        "Doğru: **The results were mixed; however, we proceeded.** (Semicolon)",
+      speakText: "The results were mixed; however, we proceeded.",
     },
     {
       id: "181-tf-3",
       subtopicId: "181-1",
       type: "true_false",
       prompt:
-        '"Colon — One goal remains: finish on time." ifadesinin Türkçesi "Tek hedef kaldı: zamanında bitirmek.".',
+        '"The results was mixed; however, we proceeded." cümlesi ("Sonuçlar karışıktı; yine de devam ettik.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Tek hedef kaldı: zamanında bitirmek..",
+      correctIndex: 1,
+      explanation:
+        "Yanlış. **was** yerine **were** gelmeli: The results were mixed; however, we proceeded.",
     },
     {
       id: "181-tf-4",
       subtopicId: "181-1",
       type: "true_false",
       prompt:
-        '"Colon — She bought three items: milk, rice, and tea." ifadesinin Türkçesi "Sonuçlar karışıktı; yine de devam ettik.".',
+        '"One goal remains: finish on time." cümlesi ("Tek hedef kaldı: zamanında bitirmek.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Üç şey aldı: süt, pirinç ve çay.".',
+      correctIndex: 0,
+      explanation: "Doğru: **One goal remains: finish on time.** (Colon)",
+      speakText: "One goal remains: finish on time.",
     },
     {
       id: "181-tf-5",
       subtopicId: "181-1",
       type: "true_false",
       prompt:
-        '"Dash — The answer—if you can call it that—was vague." ifadesinin Türkçesi "Cevap—buna cevap denebilirse—belirsizdi.".',
+        '"We need one thing—honesty." cümlesi ("Bir şeye ihtiyacımız var—dürüstlük.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Cevap—buna cevap denebilirse—belirsizdi..",
+      explanation: "Doğru: **We need one thing—honesty.** (Dash)",
+      speakText: "We need one thing—honesty.",
     },
     {
       id: "181-tf-6",
       subtopicId: "181-1",
       type: "true_false",
       prompt:
-        '"Dash — We need one thing—honesty." ifadesinin Türkçesi "Sonuçlar karışıktı; yine de devam ettik.".',
+        '"She buyed three items: milk, rice, and tea." cümlesi ("Üç şey aldı: süt, pirinç ve çay.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
-      explanation: 'Doğru Türkçe "Bir şeye ihtiyacımız var—dürüstlük.".',
+      explanation:
+        "Yanlış. **buyed** yerine **bought** gelmeli: She bought three items: milk, rice, and tea.",
     },
     {
       id: "181-tf-7",
       subtopicId: "181-1",
       type: "true_false",
       prompt:
-        '"Semicolon — The results were mixed; however, we proceeded." ifadesinin Türkçesi "Sonuçlar karışıktı; yine de devam ettik.".',
+        '"We needs one thing—honesty." cümlesi ("Bir şeye ihtiyacımız var—dürüstlük.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
+      correctIndex: 1,
       explanation:
-        "Bu eşleşme doğru: Sonuçlar karışıktı; yine de devam ettik..",
-    },
-    {
-      id: "181-tf-8",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Semicolon — Bring apples; she will bring bread." ifadesinin Türkçesi "Sonuçlar karışıktı; yine de devam ettik.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Sen elma getir; o ekmek getirecek.".',
-    },
-    {
-      id: "181-tf-9",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Colon — One goal remains: finish on time." ifadesinin Türkçesi "Tek hedef kaldı: zamanında bitirmek.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Tek hedef kaldı: zamanında bitirmek..",
-    },
-    {
-      id: "181-tf-10",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Colon — She bought three items: milk, rice, and tea." ifadesinin Türkçesi "Sonuçlar karışıktı; yine de devam ettik.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Üç şey aldı: süt, pirinç ve çay.".',
-    },
-    {
-      id: "181-tf-11",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Dash — The answer—if you can call it that—was vague." ifadesinin Türkçesi "Cevap—buna cevap denebilirse—belirsizdi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Cevap—buna cevap denebilirse—belirsizdi..",
-    },
-    {
-      id: "181-tf-12",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Dash — We need one thing—honesty." ifadesinin Türkçesi "Sonuçlar karışıktı; yine de devam ettik.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Bir şeye ihtiyacımız var—dürüstlük.".',
-    },
-    {
-      id: "181-tf-13",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Semicolon — The results were mixed; however, we proceeded." ifadesinin Türkçesi "Sonuçlar karışıktı; yine de devam ettik.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Sonuçlar karışıktı; yine de devam ettik..",
-    },
-    {
-      id: "181-tf-14",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Semicolon — Bring apples; she will bring bread." ifadesinin Türkçesi "Sonuçlar karışıktı; yine de devam ettik.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Sen elma getir; o ekmek getirecek.".',
-    },
-    {
-      id: "181-tf-15",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Colon — One goal remains: finish on time." ifadesinin Türkçesi "Tek hedef kaldı: zamanında bitirmek.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Tek hedef kaldı: zamanında bitirmek..",
-    },
-    {
-      id: "181-tf-16",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Colon — She bought three items: milk, rice, and tea." ifadesinin Türkçesi "Sonuçlar karışıktı; yine de devam ettik.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Üç şey aldı: süt, pirinç ve çay.".',
-    },
-    {
-      id: "181-tf-17",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Dash — The answer—if you can call it that—was vague." ifadesinin Türkçesi "Cevap—buna cevap denebilirse—belirsizdi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Cevap—buna cevap denebilirse—belirsizdi..",
-    },
-    {
-      id: "181-tf-18",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Dash — We need one thing—honesty." ifadesinin Türkçesi "Sonuçlar karışıktı; yine de devam ettik.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Bir şeye ihtiyacımız var—dürüstlük.".',
-    },
-    {
-      id: "181-tf-19",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Semicolon — The results were mixed; however, we proceeded." ifadesinin Türkçesi "Sonuçlar karışıktı; yine de devam ettik.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Sonuçlar karışıktı; yine de devam ettik..",
-    },
-    {
-      id: "181-tf-20",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Semicolon — Bring apples; she will bring bread." ifadesinin Türkçesi "Sonuçlar karışıktı; yine de devam ettik.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Sen elma getir; o ekmek getirecek.".',
-    },
-    {
-      id: "181-tf-21",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Colon — One goal remains: finish on time." ifadesinin Türkçesi "Tek hedef kaldı: zamanında bitirmek.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Tek hedef kaldı: zamanında bitirmek..",
-    },
-    {
-      id: "181-tf-22",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Colon — She bought three items: milk, rice, and tea." ifadesinin Türkçesi "Sonuçlar karışıktı; yine de devam ettik.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Üç şey aldı: süt, pirinç ve çay.".',
-    },
-    {
-      id: "181-tf-23",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Dash — The answer—if you can call it that—was vague." ifadesinin Türkçesi "Cevap—buna cevap denebilirse—belirsizdi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Cevap—buna cevap denebilirse—belirsizdi..",
-    },
-    {
-      id: "181-tf-24",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Dash — We need one thing—honesty." ifadesinin Türkçesi "Sonuçlar karışıktı; yine de devam ettik.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Bir şeye ihtiyacımız var—dürüstlük.".',
-    },
-    {
-      id: "181-tf-25",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Semicolon — The results were mixed; however, we proceeded." ifadesinin Türkçesi "Sonuçlar karışıktı; yine de devam ettik.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Sonuçlar karışıktı; yine de devam ettik..",
+        "Yanlış. **needs** yerine **need** gelmeli: We need one thing—honesty.",
     },
   ],
   exercisesMatching: [
@@ -980,20 +351,20 @@ export const topicContent181: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Semicolon — The results were mixed; however, we proceeded.",
+          left: "She bought three items: milk, rice, and tea.",
+          right: "Üç şey aldı: süt, pirinç ve çay.",
+        },
+        {
+          left: "The results were mixed; however, we proceeded.",
           right: "Sonuçlar karışıktı; yine de devam ettik.",
         },
         {
-          left: "Semicolon",
-          right: "Sen elma getir; o ekmek getirecek.",
-        },
-        {
-          left: "Colon — One goal remains: finish on time.",
+          left: "One goal remains: finish on time.",
           right: "Tek hedef kaldı: zamanında bitirmek.",
         },
         {
-          left: "Colon",
-          right: "Üç şey aldı: süt, pirinç ve çay.",
+          left: "Bring apples; she will bring bread.",
+          right: "Sen elma getir; o ekmek getirecek.",
         },
       ],
     },
@@ -1001,23 +372,23 @@ export const topicContent181: TopicContent = {
       id: "181-match-2",
       subtopicId: "181-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "Semicolon — Bring apples; she will bring bread.",
-          right: "Sen elma getir; o ekmek getirecek.",
-        },
-        {
-          left: "Colon",
+          left: "One goal remains: finish on time.",
           right: "Tek hedef kaldı: zamanında bitirmek.",
         },
         {
-          left: "Colon — She bought three items: milk, rice, and tea.",
-          right: "Üç şey aldı: süt, pirinç ve çay.",
+          left: "The answer—if you can call it that—was vague.",
+          right: "Cevap—buna cevap denebilirse—belirsizdi.",
         },
         {
-          left: "Dash",
-          right: "Cevap—buna cevap denebilirse—belirsizdi.",
+          left: "Bring apples; she will bring bread.",
+          right: "Sen elma getir; o ekmek getirecek.",
+        },
+        {
+          left: "She bought three items: milk, rice, and tea.",
+          right: "Üç şey aldı: süt, pirinç ve çay.",
         },
       ],
     },
@@ -1028,20 +399,20 @@ export const topicContent181: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Colon — One goal remains: finish on time.",
-          right: "Tek hedef kaldı: zamanında bitirmek.",
+          left: "We need one thing—honesty.",
+          right: "Bir şeye ihtiyacımız var—dürüstlük.",
         },
         {
-          left: "Colon",
-          right: "Üç şey aldı: süt, pirinç ve çay.",
+          left: "The results were mixed; however, we proceeded.",
+          right: "Sonuçlar karışıktı; yine de devam ettik.",
         },
         {
-          left: "Dash — The answer—if you can call it that—was vague.",
+          left: "The answer—if you can call it that—was vague.",
           right: "Cevap—buna cevap denebilirse—belirsizdi.",
         },
         {
-          left: "Dash",
-          right: "Bir şeye ihtiyacımız var—dürüstlük.",
+          left: "Bring apples; she will bring bread.",
+          right: "Sen elma getir; o ekmek getirecek.",
         },
       ],
     },
@@ -1052,20 +423,20 @@ export const topicContent181: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Colon — She bought three items: milk, rice, and tea.",
-          right: "Üç şey aldı: süt, pirinç ve çay.",
+          left: "One goal remains: finish on time.",
+          right: "Tek hedef kaldı: zamanında bitirmek.",
         },
         {
-          left: "Dash",
-          right: "Cevap—buna cevap denebilirse—belirsizdi.",
-        },
-        {
-          left: "Dash — We need one thing—honesty.",
-          right: "Bir şeye ihtiyacımız var—dürüstlük.",
-        },
-        {
-          left: "Semicolon",
+          left: "The results were mixed; however, we proceeded.",
           right: "Sonuçlar karışıktı; yine de devam ettik.",
+        },
+        {
+          left: "Bring apples; she will bring bread.",
+          right: "Sen elma getir; o ekmek getirecek.",
+        },
+        {
+          left: "We need one thing—honesty.",
+          right: "Bir şeye ihtiyacımız var—dürüstlük.",
         },
       ],
     },
@@ -1073,23 +444,23 @@ export const topicContent181: TopicContent = {
       id: "181-match-5",
       subtopicId: "181-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "Dash — The answer—if you can call it that—was vague.",
-          right: "Cevap—buna cevap denebilirse—belirsizdi.",
+          left: "One goal remains: finish on time.",
+          right: "Tek hedef kaldı: zamanında bitirmek.",
         },
         {
-          left: "Dash",
-          right: "Bir şeye ihtiyacımız var—dürüstlük.",
-        },
-        {
-          left: "Semicolon — The results were mixed; however, we proceeded.",
+          left: "The results were mixed; however, we proceeded.",
           right: "Sonuçlar karışıktı; yine de devam ettik.",
         },
         {
-          left: "Semicolon",
-          right: "Sen elma getir; o ekmek getirecek.",
+          left: "The answer—if you can call it that—was vague.",
+          right: "Cevap—buna cevap denebilirse—belirsizdi.",
+        },
+        {
+          left: "She bought three items: milk, rice, and tea.",
+          right: "Üç şey aldı: süt, pirinç ve çay.",
         },
       ],
     },
@@ -1100,20 +471,20 @@ export const topicContent181: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Dash — We need one thing—honesty.",
+          left: "One goal remains: finish on time.",
+          right: "Tek hedef kaldı: zamanında bitirmek.",
+        },
+        {
+          left: "We need one thing—honesty.",
           right: "Bir şeye ihtiyacımız var—dürüstlük.",
         },
         {
-          left: "Semicolon",
-          right: "Sonuçlar karışıktı; yine de devam ettik.",
+          left: "She bought three items: milk, rice, and tea.",
+          right: "Üç şey aldı: süt, pirinç ve çay.",
         },
         {
-          left: "Semicolon — Bring apples; she will bring bread.",
-          right: "Sen elma getir; o ekmek getirecek.",
-        },
-        {
-          left: "Colon",
-          right: "Tek hedef kaldı: zamanında bitirmek.",
+          left: "The answer—if you can call it that—was vague.",
+          right: "Cevap—buna cevap denebilirse—belirsizdi.",
         },
       ],
     },
@@ -1124,20 +495,20 @@ export const topicContent181: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Semicolon — The results were mixed; however, we proceeded.",
+          left: "The results were mixed; however, we proceeded.",
           right: "Sonuçlar karışıktı; yine de devam ettik.",
         },
         {
-          left: "Semicolon",
+          left: "She bought three items: milk, rice, and tea.",
+          right: "Üç şey aldı: süt, pirinç ve çay.",
+        },
+        {
+          left: "Bring apples; she will bring bread.",
           right: "Sen elma getir; o ekmek getirecek.",
         },
         {
-          left: "Colon — One goal remains: finish on time.",
-          right: "Tek hedef kaldı: zamanında bitirmek.",
-        },
-        {
-          left: "Colon",
-          right: "Üç şey aldı: süt, pirinç ve çay.",
+          left: "The answer—if you can call it that—was vague.",
+          right: "Cevap—buna cevap denebilirse—belirsizdi.",
         },
       ],
     },
@@ -1145,23 +516,23 @@ export const topicContent181: TopicContent = {
       id: "181-match-8",
       subtopicId: "181-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "Semicolon — Bring apples; she will bring bread.",
+          left: "We need one thing—honesty.",
+          right: "Bir şeye ihtiyacımız var—dürüstlük.",
+        },
+        {
+          left: "Bring apples; she will bring bread.",
           right: "Sen elma getir; o ekmek getirecek.",
         },
         {
-          left: "Colon",
-          right: "Tek hedef kaldı: zamanında bitirmek.",
-        },
-        {
-          left: "Colon — She bought three items: milk, rice, and tea.",
+          left: "She bought three items: milk, rice, and tea.",
           right: "Üç şey aldı: süt, pirinç ve çay.",
         },
         {
-          left: "Dash",
-          right: "Cevap—buna cevap denebilirse—belirsizdi.",
+          left: "One goal remains: finish on time.",
+          right: "Tek hedef kaldı: zamanında bitirmek.",
         },
       ],
     },
@@ -1172,20 +543,20 @@ export const topicContent181: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Colon — One goal remains: finish on time.",
+          left: "One goal remains: finish on time.",
           right: "Tek hedef kaldı: zamanında bitirmek.",
         },
         {
-          left: "Colon",
-          right: "Üç şey aldı: süt, pirinç ve çay.",
+          left: "Bring apples; she will bring bread.",
+          right: "Sen elma getir; o ekmek getirecek.",
         },
         {
-          left: "Dash — The answer—if you can call it that—was vague.",
+          left: "The results were mixed; however, we proceeded.",
+          right: "Sonuçlar karışıktı; yine de devam ettik.",
+        },
+        {
+          left: "The answer—if you can call it that—was vague.",
           right: "Cevap—buna cevap denebilirse—belirsizdi.",
-        },
-        {
-          left: "Dash",
-          right: "Bir şeye ihtiyacımız var—dürüstlük.",
         },
       ],
     },
@@ -1196,20 +567,20 @@ export const topicContent181: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Colon — She bought three items: milk, rice, and tea.",
+          left: "She bought three items: milk, rice, and tea.",
           right: "Üç şey aldı: süt, pirinç ve çay.",
         },
         {
-          left: "Dash",
-          right: "Cevap—buna cevap denebilirse—belirsizdi.",
-        },
-        {
-          left: "Dash — We need one thing—honesty.",
+          left: "We need one thing—honesty.",
           right: "Bir şeye ihtiyacımız var—dürüstlük.",
         },
         {
-          left: "Semicolon",
+          left: "The results were mixed; however, we proceeded.",
           right: "Sonuçlar karışıktı; yine de devam ettik.",
+        },
+        {
+          left: "The answer—if you can call it that—was vague.",
+          right: "Cevap—buna cevap denebilirse—belirsizdi.",
         },
       ],
     },
@@ -1217,23 +588,23 @@ export const topicContent181: TopicContent = {
       id: "181-match-11",
       subtopicId: "181-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "Dash — The answer—if you can call it that—was vague.",
-          right: "Cevap—buna cevap denebilirse—belirsizdi.",
-        },
-        {
-          left: "Dash",
+          left: "We need one thing—honesty.",
           right: "Bir şeye ihtiyacımız var—dürüstlük.",
         },
         {
-          left: "Semicolon — The results were mixed; however, we proceeded.",
+          left: "The results were mixed; however, we proceeded.",
           right: "Sonuçlar karışıktı; yine de devam ettik.",
         },
         {
-          left: "Semicolon",
+          left: "Bring apples; she will bring bread.",
           right: "Sen elma getir; o ekmek getirecek.",
+        },
+        {
+          left: "She bought three items: milk, rice, and tea.",
+          right: "Üç şey aldı: süt, pirinç ve çay.",
         },
       ],
     },
@@ -1244,20 +615,20 @@ export const topicContent181: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Dash — We need one thing—honesty.",
+          left: "One goal remains: finish on time.",
+          right: "Tek hedef kaldı: zamanında bitirmek.",
+        },
+        {
+          left: "We need one thing—honesty.",
           right: "Bir şeye ihtiyacımız var—dürüstlük.",
         },
         {
-          left: "Semicolon",
+          left: "She bought three items: milk, rice, and tea.",
+          right: "Üç şey aldı: süt, pirinç ve çay.",
+        },
+        {
+          left: "The results were mixed; however, we proceeded.",
           right: "Sonuçlar karışıktı; yine de devam ettik.",
-        },
-        {
-          left: "Semicolon — Bring apples; she will bring bread.",
-          right: "Sen elma getir; o ekmek getirecek.",
-        },
-        {
-          left: "Colon",
-          right: "Tek hedef kaldı: zamanında bitirmek.",
         },
       ],
     },
@@ -1268,20 +639,20 @@ export const topicContent181: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Semicolon — The results were mixed; however, we proceeded.",
-          right: "Sonuçlar karışıktı; yine de devam ettik.",
+          left: "We need one thing—honesty.",
+          right: "Bir şeye ihtiyacımız var—dürüstlük.",
         },
         {
-          left: "Semicolon",
+          left: "Bring apples; she will bring bread.",
           right: "Sen elma getir; o ekmek getirecek.",
         },
         {
-          left: "Colon — One goal remains: finish on time.",
-          right: "Tek hedef kaldı: zamanında bitirmek.",
+          left: "The answer—if you can call it that—was vague.",
+          right: "Cevap—buna cevap denebilirse—belirsizdi.",
         },
         {
-          left: "Colon",
-          right: "Üç şey aldı: süt, pirinç ve çay.",
+          left: "One goal remains: finish on time.",
+          right: "Tek hedef kaldı: zamanında bitirmek.",
         },
       ],
     },
@@ -1289,23 +660,23 @@ export const topicContent181: TopicContent = {
       id: "181-match-14",
       subtopicId: "181-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "Semicolon — Bring apples; she will bring bread.",
-          right: "Sen elma getir; o ekmek getirecek.",
-        },
-        {
-          left: "Colon",
+          left: "One goal remains: finish on time.",
           right: "Tek hedef kaldı: zamanında bitirmek.",
         },
         {
-          left: "Colon — She bought three items: milk, rice, and tea.",
-          right: "Üç şey aldı: süt, pirinç ve çay.",
+          left: "The answer—if you can call it that—was vague.",
+          right: "Cevap—buna cevap denebilirse—belirsizdi.",
         },
         {
-          left: "Dash",
-          right: "Cevap—buna cevap denebilirse—belirsizdi.",
+          left: "We need one thing—honesty.",
+          right: "Bir şeye ihtiyacımız var—dürüstlük.",
+        },
+        {
+          left: "The results were mixed; however, we proceeded.",
+          right: "Sonuçlar karışıktı; yine de devam ettik.",
         },
       ],
     },
@@ -1316,19 +687,19 @@ export const topicContent181: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Colon — One goal remains: finish on time.",
-          right: "Tek hedef kaldı: zamanında bitirmek.",
-        },
-        {
-          left: "Colon",
-          right: "Üç şey aldı: süt, pirinç ve çay.",
-        },
-        {
-          left: "Dash — The answer—if you can call it that—was vague.",
+          left: "The answer—if you can call it that—was vague.",
           right: "Cevap—buna cevap denebilirse—belirsizdi.",
         },
         {
-          left: "Dash",
+          left: "Bring apples; she will bring bread.",
+          right: "Sen elma getir; o ekmek getirecek.",
+        },
+        {
+          left: "She bought three items: milk, rice, and tea.",
+          right: "Üç şey aldı: süt, pirinç ve çay.",
+        },
+        {
+          left: "We need one thing—honesty.",
           right: "Bir şeye ihtiyacımız var—dürüstlük.",
         },
       ],
@@ -1339,127 +710,55 @@ export const topicContent181: TopicContent = {
       id: "181-cw-1",
       subtopicId: "181-1",
       type: "crossword",
-      rows: 15,
-      cols: 9,
+      rows: 6,
+      cols: 6,
       clues: [
         {
           number: 1,
           direction: "across",
-          text: '"Sonuçlar karışıktı; yine de devam ettik." karşılığındaki kelime',
-          answer: "SEMICOLON",
+          text: 'The _____—if you can call it that—was vague. ("Cevap—buna cevap denebilirse—belirsizdi.")',
+          answer: "ANSWER",
           row: 0,
           col: 0,
         },
         {
           number: 2,
           direction: "across",
-          text: '"Sonuçlar karışıktı; yine de devam ettik." karşılığındaki kelime',
-          answer: "RESULTS",
+          text: 'The results _____ (be) mixed; however, we proceeded. ("Sonuçlar karışıktı; yine de devam ettik.")',
+          answer: "WERE",
           row: 1,
           col: 0,
         },
         {
           number: 3,
           direction: "across",
-          text: '"Sonuçlar karışıktı; yine de devam ettik." karşılığındaki kelime',
-          answer: "MIXED",
+          text: 'Bring apples; she _____ bring bread. ("Sen elma getir; o ekmek getirecek.")',
+          answer: "WILL",
           row: 2,
           col: 0,
         },
         {
           number: 4,
           direction: "across",
-          text: '"Sonuçlar karışıktı; yine de devam ettik." karşılığındaki kelime',
-          answer: "HOWEVER",
+          text: 'She _____ (buy) three items: milk, rice, and tea. ("Üç şey aldı: süt, pirinç ve çay.")',
+          answer: "BOUGHT",
           row: 3,
           col: 0,
         },
         {
           number: 5,
           direction: "across",
-          text: '"Sonuçlar karışıktı; yine de devam ettik." karşılığındaki kelime',
-          answer: "PROCEEDED",
+          text: 'One goal remains: _____ on time. ("Tek hedef kaldı: zamanında bitirmek.")',
+          answer: "FINISH",
           row: 4,
           col: 0,
         },
         {
           number: 6,
           direction: "across",
-          text: '"Sen elma getir; o ekmek getirecek." karşılığındaki kelime',
-          answer: "BRING",
+          text: 'We _____ one thing—honesty. ("Bir şeye ihtiyacımız var—dürüstlük.")',
+          answer: "NEED",
           row: 5,
-          col: 0,
-        },
-        {
-          number: 7,
-          direction: "across",
-          text: '"Sen elma getir; o ekmek getirecek." karşılığındaki kelime',
-          answer: "APPLES",
-          row: 6,
-          col: 0,
-        },
-        {
-          number: 8,
-          direction: "across",
-          text: '"Sen elma getir; o ekmek getirecek." karşılığındaki kelime',
-          answer: "BREAD",
-          row: 7,
-          col: 0,
-        },
-        {
-          number: 9,
-          direction: "across",
-          text: '"Tek hedef kaldı: zamanında bitirmek." karşılığındaki kelime',
-          answer: "COLON",
-          row: 8,
-          col: 0,
-        },
-        {
-          number: 10,
-          direction: "across",
-          text: '"Tek hedef kaldı: zamanında bitirmek." karşılığındaki kelime',
-          answer: "ONE",
-          row: 9,
-          col: 0,
-        },
-        {
-          number: 11,
-          direction: "across",
-          text: '"Tek hedef kaldı: zamanında bitirmek." karşılığındaki kelime',
-          answer: "GOAL",
-          row: 10,
-          col: 0,
-        },
-        {
-          number: 12,
-          direction: "across",
-          text: '"Tek hedef kaldı: zamanında bitirmek." karşılığındaki kelime',
-          answer: "REMAINS",
-          row: 11,
-          col: 0,
-        },
-        {
-          number: 13,
-          direction: "across",
-          text: '"Tek hedef kaldı: zamanında bitirmek." karşılığındaki kelime',
-          answer: "FINISH",
-          row: 12,
-          col: 0,
-        },
-        {
-          number: 14,
-          direction: "across",
-          text: '"Tek hedef kaldı: zamanında bitirmek." karşılığındaki kelime',
-          answer: "TIME",
-          row: 13,
-          col: 0,
-        },
-        {
-          number: 15,
-          direction: "across",
-          text: '"Üç şey aldı: süt, pirinç ve çay." karşılığındaki kelime',
-          answer: "BOUGHT",
-          row: 14,
           col: 0,
         },
       ],
@@ -1470,632 +769,211 @@ export const topicContent181: TopicContent = {
       id: "181-listen-1",
       subtopicId: "181-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Semicolon — The results were mixed; however, we proceeded.",
-      answer: "Semicolon — The results were mixed; however, we proceeded.",
+      prompt: "Dinlediğin cümleyi yaz.",
+      speakText: "The results were mixed; however, we proceeded.",
+      answer: "The results were mixed; however, we proceeded.",
       acceptedAnswers: [
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Semicolon — The results were mixed; however, we proceeded",
+        "The results were mixed; however, we proceeded.",
+        "The results were mixed however we proceeded.",
+        "The results were mixed; however, we proceeded",
       ],
       explanation:
-        "Duyulan ifade: Semicolon — The results were mixed; however, we proceeded..",
+        'Duyulan cümle: **The results were mixed; however, we proceeded.** ("Sonuçlar karışıktı; yine de devam ettik.")',
     },
     {
       id: "181-listen-2",
       subtopicId: "181-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Semicolon — Bring apples; she will bring bread.",
-      answer: "Semicolon — Bring apples; she will bring bread.",
+      prompt: "Dinlediğin cümleyi yaz.",
+      speakText: "She bought three items: milk, rice, and tea.",
+      answer: "She bought three items: milk, rice, and tea.",
       acceptedAnswers: [
-        "Semicolon — Bring apples; she will bring bread.",
-        "Semicolon — Bring apples; she will bring bread",
+        "She bought three items: milk, rice, and tea.",
+        "She bought three items milk rice and tea.",
+        "She bought three items: milk, rice, and tea",
       ],
       explanation:
-        "Duyulan ifade: Semicolon — Bring apples; she will bring bread..",
+        'Duyulan cümle: **She bought three items: milk, rice, and tea.** ("Üç şey aldı: süt, pirinç ve çay.")',
     },
     {
       id: "181-listen-3",
       subtopicId: "181-1",
       type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Colon",
-      answer: "Colon",
-      acceptedAnswers: ["Colon"],
-      explanation: "Duyulan ifade: Colon.",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
+      speakText: "Bring apples; she will bring bread.",
+      answer: "Bring apples; she will bring bread.",
+      acceptedAnswers: [
+        "Bring apples; she will bring bread.",
+        "Bring apples she will bring bread.",
+        "Bring apples; she will bring bread",
+        "Bring apples; she'll bring bread.",
+        "Bring apples she'll bring bread.",
+        "Bring apples; she'll bring bread",
+      ],
+      explanation:
+        'Duyulan cümle: **Bring apples; she will bring bread.** ("Sen elma getir; o ekmek getirecek.")',
     },
     {
       id: "181-listen-4",
       subtopicId: "181-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Colon — She bought three items: milk, rice, and tea.",
-      answer: "Colon — She bought three items: milk, rice, and tea.",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
+      speakText: "The answer—if you can call it that—was vague.",
+      answer: "The answer—if you can call it that—was vague.",
       acceptedAnswers: [
-        "Colon — She bought three items: milk, rice, and tea.",
-        "Colon — She bought three items: milk, rice, and tea",
+        "The answer—if you can call it that—was vague.",
+        "The answer—if you can call it that—was vague",
       ],
       explanation:
-        "Duyulan ifade: Colon — She bought three items: milk, rice, and tea..",
-    },
-    {
-      id: "181-listen-5",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Dash — The answer—if you can call it that—was vague.",
-      answer: "Dash — The answer—if you can call it that—was vague.",
-      acceptedAnswers: [
-        "Dash — The answer—if you can call it that—was vague.",
-        "Dash — The answer—if you can call it that—was vague",
-      ],
-      explanation:
-        "Duyulan ifade: Dash — The answer—if you can call it that—was vague..",
-    },
-    {
-      id: "181-listen-6",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Dash",
-      answer: "Dash",
-      acceptedAnswers: ["Dash"],
-      explanation: "Duyulan ifade: Dash.",
-    },
-    {
-      id: "181-listen-7",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Semicolon — The results were mixed; however, we proceeded.",
-      answer: "Semicolon — The results were mixed; however, we proceeded.",
-      acceptedAnswers: [
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Semicolon — The results were mixed; however, we proceeded",
-      ],
-      explanation:
-        "Duyulan ifade: Semicolon — The results were mixed; however, we proceeded..",
-    },
-    {
-      id: "181-listen-8",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Semicolon — Bring apples; she will bring bread.",
-      answer: "Semicolon — Bring apples; she will bring bread.",
-      acceptedAnswers: [
-        "Semicolon — Bring apples; she will bring bread.",
-        "Semicolon — Bring apples; she will bring bread",
-      ],
-      explanation:
-        "Duyulan ifade: Semicolon — Bring apples; she will bring bread..",
-    },
-    {
-      id: "181-listen-9",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Colon",
-      answer: "Colon",
-      acceptedAnswers: ["Colon"],
-      explanation: "Duyulan ifade: Colon.",
-    },
-    {
-      id: "181-listen-10",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Colon — She bought three items: milk, rice, and tea.",
-      answer: "Colon — She bought three items: milk, rice, and tea.",
-      acceptedAnswers: [
-        "Colon — She bought three items: milk, rice, and tea.",
-        "Colon — She bought three items: milk, rice, and tea",
-      ],
-      explanation:
-        "Duyulan ifade: Colon — She bought three items: milk, rice, and tea..",
-    },
-    {
-      id: "181-listen-11",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Dash — The answer—if you can call it that—was vague.",
-      answer: "Dash — The answer—if you can call it that—was vague.",
-      acceptedAnswers: [
-        "Dash — The answer—if you can call it that—was vague.",
-        "Dash — The answer—if you can call it that—was vague",
-      ],
-      explanation:
-        "Duyulan ifade: Dash — The answer—if you can call it that—was vague..",
-    },
-    {
-      id: "181-listen-12",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Dash",
-      answer: "Dash",
-      acceptedAnswers: ["Dash"],
-      explanation: "Duyulan ifade: Dash.",
-    },
-    {
-      id: "181-listen-13",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Semicolon — The results were mixed; however, we proceeded.",
-      answer: "Semicolon — The results were mixed; however, we proceeded.",
-      acceptedAnswers: [
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Semicolon — The results were mixed; however, we proceeded",
-      ],
-      explanation:
-        "Duyulan ifade: Semicolon — The results were mixed; however, we proceeded..",
-    },
-    {
-      id: "181-listen-14",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Semicolon — Bring apples; she will bring bread.",
-      answer: "Semicolon — Bring apples; she will bring bread.",
-      acceptedAnswers: [
-        "Semicolon — Bring apples; she will bring bread.",
-        "Semicolon — Bring apples; she will bring bread",
-      ],
-      explanation:
-        "Duyulan ifade: Semicolon — Bring apples; she will bring bread..",
-    },
-    {
-      id: "181-listen-15",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Colon",
-      answer: "Colon",
-      acceptedAnswers: ["Colon"],
-      explanation: "Duyulan ifade: Colon.",
-    },
-    {
-      id: "181-listen-16",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Colon — She bought three items: milk, rice, and tea.",
-      answer: "Colon — She bought three items: milk, rice, and tea.",
-      acceptedAnswers: [
-        "Colon — She bought three items: milk, rice, and tea.",
-        "Colon — She bought three items: milk, rice, and tea",
-      ],
-      explanation:
-        "Duyulan ifade: Colon — She bought three items: milk, rice, and tea..",
-    },
-    {
-      id: "181-listen-17",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Dash — The answer—if you can call it that—was vague.",
-      answer: "Dash — The answer—if you can call it that—was vague.",
-      acceptedAnswers: [
-        "Dash — The answer—if you can call it that—was vague.",
-        "Dash — The answer—if you can call it that—was vague",
-      ],
-      explanation:
-        "Duyulan ifade: Dash — The answer—if you can call it that—was vague..",
-    },
-    {
-      id: "181-listen-18",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Dash",
-      answer: "Dash",
-      acceptedAnswers: ["Dash"],
-      explanation: "Duyulan ifade: Dash.",
-    },
-    {
-      id: "181-listen-19",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Semicolon — The results were mixed; however, we proceeded.",
-      answer: "Semicolon — The results were mixed; however, we proceeded.",
-      acceptedAnswers: [
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Semicolon — The results were mixed; however, we proceeded",
-      ],
-      explanation:
-        "Duyulan ifade: Semicolon — The results were mixed; however, we proceeded..",
-    },
-    {
-      id: "181-listen-20",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Semicolon — Bring apples; she will bring bread.",
-      answer: "Semicolon — Bring apples; she will bring bread.",
-      acceptedAnswers: [
-        "Semicolon — Bring apples; she will bring bread.",
-        "Semicolon — Bring apples; she will bring bread",
-      ],
-      explanation:
-        "Duyulan ifade: Semicolon — Bring apples; she will bring bread..",
-    },
-    {
-      id: "181-listen-21",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Colon",
-      answer: "Colon",
-      acceptedAnswers: ["Colon"],
-      explanation: "Duyulan ifade: Colon.",
-    },
-    {
-      id: "181-listen-22",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Colon — She bought three items: milk, rice, and tea.",
-      answer: "Colon — She bought three items: milk, rice, and tea.",
-      acceptedAnswers: [
-        "Colon — She bought three items: milk, rice, and tea.",
-        "Colon — She bought three items: milk, rice, and tea",
-      ],
-      explanation:
-        "Duyulan ifade: Colon — She bought three items: milk, rice, and tea..",
-    },
-    {
-      id: "181-listen-23",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Dash — The answer—if you can call it that—was vague.",
-      answer: "Dash — The answer—if you can call it that—was vague.",
-      acceptedAnswers: [
-        "Dash — The answer—if you can call it that—was vague.",
-        "Dash — The answer—if you can call it that—was vague",
-      ],
-      explanation:
-        "Duyulan ifade: Dash — The answer—if you can call it that—was vague..",
-    },
-    {
-      id: "181-listen-24",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Dash",
-      answer: "Dash",
-      acceptedAnswers: ["Dash"],
-      explanation: "Duyulan ifade: Dash.",
-    },
-    {
-      id: "181-listen-25",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Semicolon — The results were mixed; however, we proceeded.",
-      answer: "Semicolon — The results were mixed; however, we proceeded.",
-      acceptedAnswers: [
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Semicolon — The results were mixed; however, we proceeded",
-      ],
-      explanation:
-        "Duyulan ifade: Semicolon — The results were mixed; however, we proceeded..",
+        'Duyulan cümle: **The answer—if you can call it that—was vague.** ("Cevap—buna cevap denebilirse—belirsizdi.")',
     },
   ],
-  quiz: [
+  test: [
     {
-      id: "quiz-181-mc-1",
+      id: "test-181-mc-1",
       subtopicId: "181-1",
       type: "multiple_choice",
       prompt:
-        '"Üç şey aldı: süt, pirinç ve çay." ifadesinin İngilizcesi hangisidir?',
+        'Boşluğa hangisi gelmelidir? **We _____ one thing—honesty.** ("Bir şeye ihtiyacımız var—dürüstlük.")',
+      options: ["needs", "to need", "need", "needing"],
+      correctIndex: 2,
+      explanation: "Doğru cevap **need**: We need one thing—honesty. (Dash)",
+      speakText: "We need one thing—honesty.",
+    },
+    {
+      id: "test-181-mc-2",
+      subtopicId: "181-1",
+      type: "multiple_choice",
+      prompt:
+        '"Üç şey aldı: süt, pirinç ve çay." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Dash — We need one thing—honesty.",
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Colon — She bought three items: milk, rice, and tea.",
-        "Dash — The answer—if you can call it that—was vague.",
+        "She buying three items: milk, rice, and tea.",
+        "She buyed three items: milk, rice, and tea.",
+        "She bought three items: milk, rice, and tea.",
+        "The results were mixed; however, we proceeded.",
       ],
       correctIndex: 2,
       explanation:
-        "Doğru İngilizce: Colon — She bought three items: milk, rice, and tea..",
+        "Doğru cümle: **She bought three items: milk, rice, and tea.** (Colon)",
     },
     {
-      id: "quiz-181-mc-2",
+      id: "test-181-mc-3",
       subtopicId: "181-1",
       type: "multiple_choice",
       prompt:
-        '"Cevap—buna cevap denebilirse—belirsizdi." ifadesinin İngilizcesi hangisidir?',
+        '"Sonuçlar karışıktı; yine de devam ettik." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Colon — She bought three items: milk, rice, and tea.",
-        "Dash — We need one thing—honesty.",
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Dash — The answer—if you can call it that—was vague.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: Dash — The answer—if you can call it that—was vague..",
-    },
-    {
-      id: "quiz-181-mc-3",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt:
-        '"Bir şeye ihtiyacımız var—dürüstlük." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Dash — We need one thing—honesty.",
-        "Colon — She bought three items: milk, rice, and tea.",
-        "Dash — The answer—if you can call it that—was vague.",
-        "Semicolon — The results were mixed; however, we proceeded.",
-      ],
-      correctIndex: 0,
-      explanation: "Doğru İngilizce: Dash — We need one thing—honesty..",
-    },
-    {
-      id: "quiz-181-mc-4",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt:
-        '"Sonuçlar karışıktı; yine de devam ettik." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Dash — We need one thing—honesty.",
-        "Colon — She bought three items: milk, rice, and tea.",
-        "Dash — The answer—if you can call it that—was vague.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: Semicolon — The results were mixed; however, we proceeded..",
-    },
-    {
-      id: "quiz-181-mc-5",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt:
-        '"Sen elma getir; o ekmek getirecek." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Dash — The answer—if you can call it that—was vague.",
-        "Semicolon — Bring apples; she will bring bread.",
-        "Dash — We need one thing—honesty.",
-        "Colon — She bought three items: milk, rice, and tea.",
+        "The results was mixed; however, we proceeded.",
+        "The results were mixed; however, we proceeded.",
+        "The results be mixed; however, we proceeded.",
+        "Bring apples; she will bring bread.",
       ],
       correctIndex: 1,
       explanation:
-        "Doğru İngilizce: Semicolon — Bring apples; she will bring bread..",
+        "Doğru cümle: **The results were mixed; however, we proceeded.** (Semicolon)",
     },
     {
-      id: "quiz-181-mc-6",
+      id: "test-181-mc-4",
       subtopicId: "181-1",
       type: "multiple_choice",
       prompt:
-        '"Tek hedef kaldı: zamanında bitirmek." ifadesinin İngilizcesi hangisidir?',
+        '"Bir şeye ihtiyacımız var—dürüstlük." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Dash — The answer—if you can call it that—was vague.",
-        "Dash — We need one thing—honesty.",
-        "Colon — One goal remains: finish on time.",
-        "Colon — She bought three items: milk, rice, and tea.",
+        "We need one thing—honesty.",
+        "We needs one thing—honesty.",
+        "Bring apples; she will bring bread.",
+        "We needing one thing—honesty.",
       ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Colon — One goal remains: finish on time..",
-    },
-    {
-      id: "quiz-181-mc-7",
-      subtopicId: "181-1",
-      type: "multiple_choice",
-      prompt:
-        '"Colon — She bought three items: milk, rice, and tea." ne demektir?',
-      options: [
-        "Cevap—buna cevap denebilirse—belirsizdi.",
-        "Sonuçlar karışıktı; yine de devam ettik.",
-        "Bir şeye ihtiyacımız var—dürüstlük.",
-        "Üç şey aldı: süt, pirinç ve çay.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Üç şey aldı: süt, pirinç ve çay..",
-    },
-    {
-      id: "quiz-181-fb-1",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — One goal remains: finish on time.",
-      answer: "Colon",
-      acceptedAnswers: ["Colon"],
-      explanation: "Tam cümle: Colon — One goal remains: finish on time..",
-    },
-    {
-      id: "quiz-181-fb-2",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ — We need one thing—honesty.",
-      answer: "Dash",
-      acceptedAnswers: ["Dash"],
-      explanation: "Tam cümle: Dash — We need one thing—honesty..",
-    },
-    {
-      id: "quiz-181-fb-3",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — The answer—if you can call it that—was vague.",
-      answer: "Dash",
-      acceptedAnswers: ["Dash"],
-      explanation:
-        "Tam cümle: Dash — The answer—if you can call it that—was vague..",
-    },
-    {
-      id: "quiz-181-fb-4",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Bring apples; she will bring bread.",
-      answer: "Semicolon",
-      acceptedAnswers: ["Semicolon", "SEMICOLON"],
-      explanation:
-        "Tam cümle: Semicolon — Bring apples; she will bring bread..",
-    },
-    {
-      id: "quiz-181-fb-5",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — The results were mixed; however, we proceeded.",
-      answer: "Semicolon",
-      acceptedAnswers: ["Semicolon", "SEMICOLON"],
-      explanation:
-        "Tam cümle: Semicolon — The results were mixed; however, we proceeded..",
-    },
-    {
-      id: "quiz-181-fb-6",
-      subtopicId: "181-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — She bought three items: milk, rice, and tea.",
-      answer: "Colon",
-      acceptedAnswers: ["Colon"],
-      explanation:
-        "Tam cümle: Colon — She bought three items: milk, rice, and tea..",
-    },
-    {
-      id: "quiz-181-tf-1",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Colon — She bought three items: milk, rice, and tea." ifadesinin Türkçesi "Üç şey aldı: süt, pirinç ve çay.".',
-      options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Üç şey aldı: süt, pirinç ve çay..",
+      explanation: "Doğru cümle: **We need one thing—honesty.** (Dash)",
     },
     {
-      id: "quiz-181-tf-2",
+      id: "test-181-fb-1",
+      subtopicId: "181-1",
+      type: "fill_blank",
+      prompt:
+        'Boşluğu doldur: **The _____—if you can call it that—was vague.** ("Cevap—buna cevap denebilirse—belirsizdi.")',
+      answer: "answer",
+      acceptedAnswers: ["answer"],
+      explanation:
+        "Doğru cevap **answer**: The answer—if you can call it that—was vague. (Dash)",
+      speakText: "The answer—if you can call it that—was vague.",
+    },
+    {
+      id: "test-181-fb-2",
+      subtopicId: "181-1",
+      type: "fill_blank",
+      prompt:
+        'Boşluğu doldur: **One goal remains: _____ on time.** ("Tek hedef kaldı: zamanında bitirmek.")',
+      answer: "finish",
+      acceptedAnswers: ["finish"],
+      explanation:
+        "Doğru cevap **finish**: One goal remains: finish on time. (Colon)",
+      speakText: "One goal remains: finish on time.",
+    },
+    {
+      id: "test-181-tf-1",
       subtopicId: "181-1",
       type: "true_false",
       prompt:
-        '"Dash — The answer—if you can call it that—was vague." ifadesinin Türkçesi "Üç şey aldı: süt, pirinç ve çay.".',
+        '"Bring apples; she wills bring bread." cümlesi ("Sen elma getir; o ekmek getirecek.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
-      explanation: 'Doğru Türkçe "Cevap—buna cevap denebilirse—belirsizdi.".',
+      explanation:
+        "Yanlış. **wills** yerine **will** gelmeli: Bring apples; she will bring bread.",
     },
     {
-      id: "quiz-181-tf-3",
+      id: "test-181-tf-2",
       subtopicId: "181-1",
       type: "true_false",
       prompt:
-        '"Dash — We need one thing—honesty." ifadesinin Türkçesi "Bir şeye ihtiyacımız var—dürüstlük.".',
+        '"She bought three items: milk, rice, and tea." cümlesi ("Üç şey aldı: süt, pirinç ve çay.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Bir şeye ihtiyacımız var—dürüstlük..",
+      explanation:
+        "Doğru: **She bought three items: milk, rice, and tea.** (Colon)",
+      speakText: "She bought three items: milk, rice, and tea.",
     },
     {
-      id: "quiz-181-tf-4",
+      id: "test-181-tf-3",
       subtopicId: "181-1",
       type: "true_false",
       prompt:
-        '"Semicolon — The results were mixed; however, we proceeded." ifadesinin Türkçesi "Üç şey aldı: süt, pirinç ve çay.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Sonuçlar karışıktı; yine de devam ettik.".',
-    },
-    {
-      id: "quiz-181-tf-5",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Semicolon — Bring apples; she will bring bread." ifadesinin Türkçesi "Sen elma getir; o ekmek getirecek.".',
+        '"The answer—if you can call it that—was vague." cümlesi ("Cevap—buna cevap denebilirse—belirsizdi.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Sen elma getir; o ekmek getirecek..",
+      explanation:
+        "Doğru: **The answer—if you can call it that—was vague.** (Dash)",
+      speakText: "The answer—if you can call it that—was vague.",
     },
     {
-      id: "quiz-181-tf-6",
-      subtopicId: "181-1",
-      type: "true_false",
-      prompt:
-        '"Colon — One goal remains: finish on time." ifadesinin Türkçesi "Üç şey aldı: süt, pirinç ve çay.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Tek hedef kaldı: zamanında bitirmek.".',
-    },
-    {
-      id: "quiz-181-listen-1",
+      id: "test-181-listen-1",
       subtopicId: "181-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Colon — She bought three items: milk, rice, and tea.",
-      answer: "Colon — She bought three items: milk, rice, and tea.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
+      speakText: "One goal remains: finish on time.",
+      answer: "One goal remains: finish on time.",
       acceptedAnswers: [
-        "Colon — She bought three items: milk, rice, and tea.",
-        "Colon — She bought three items: milk, rice, and tea",
+        "One goal remains: finish on time.",
+        "One goal remains finish on time.",
+        "One goal remains: finish on time",
       ],
       explanation:
-        "Duyulan ifade: Colon — She bought three items: milk, rice, and tea..",
+        'Duyulan cümle: **One goal remains: finish on time.** ("Tek hedef kaldı: zamanında bitirmek.")',
     },
     {
-      id: "quiz-181-listen-2",
+      id: "test-181-listen-2",
       subtopicId: "181-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Dash — The answer—if you can call it that—was vague.",
-      answer: "Dash — The answer—if you can call it that—was vague.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
+      speakText: "We need one thing—honesty.",
+      answer: "We need one thing—honesty.",
       acceptedAnswers: [
-        "Dash — The answer—if you can call it that—was vague.",
-        "Dash — The answer—if you can call it that—was vague",
+        "We need one thing—honesty.",
+        "We need one thing—honesty",
       ],
       explanation:
-        "Duyulan ifade: Dash — The answer—if you can call it that—was vague..",
-    },
-    {
-      id: "quiz-181-listen-3",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Dash",
-      answer: "Dash",
-      acceptedAnswers: ["Dash"],
-      explanation: "Duyulan ifade: Dash.",
-    },
-    {
-      id: "quiz-181-listen-4",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Semicolon — The results were mixed; however, we proceeded.",
-      answer: "Semicolon — The results were mixed; however, we proceeded.",
-      acceptedAnswers: [
-        "Semicolon — The results were mixed; however, we proceeded.",
-        "Semicolon — The results were mixed; however, we proceeded",
-      ],
-      explanation:
-        "Duyulan ifade: Semicolon — The results were mixed; however, we proceeded..",
-    },
-    {
-      id: "quiz-181-listen-5",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Semicolon — Bring apples; she will bring bread.",
-      answer: "Semicolon — Bring apples; she will bring bread.",
-      acceptedAnswers: [
-        "Semicolon — Bring apples; she will bring bread.",
-        "Semicolon — Bring apples; she will bring bread",
-      ],
-      explanation:
-        "Duyulan ifade: Semicolon — Bring apples; she will bring bread..",
-    },
-    {
-      id: "quiz-181-listen-6",
-      subtopicId: "181-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Colon",
-      answer: "Colon",
-      acceptedAnswers: ["Colon"],
-      explanation: "Duyulan ifade: Colon.",
+        'Duyulan cümle: **We need one thing—honesty.** ("Bir şeye ihtiyacımız var—dürüstlük.")',
     },
   ],
-  viewMinutes: 10,
-  quizIntro: "İleri Noktalama bölümünü pekiştiren quiz. Başarılar.",
 };

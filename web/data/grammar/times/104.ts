@@ -8,6 +8,9 @@ export const topicContent104: TopicContent = {
   titleEx: "Will Have Been + V-ing, For Ten Years",
   intro:
     "Bu bölümde **\\will have been\\** + **\\-ing\\** ile gelecekte bir ana kadar süregelen eylemi (**\\Future Perfect Continuous\\**) öğreneceksin.",
+  viewMinutes: 4,
+  testIntro:
+    "Bu test, **Gelecekte Süreklilik Bildiren Zaman** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **16 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (3), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {
@@ -68,390 +71,259 @@ export const topicContent104: TopicContent = {
       subtopicId: "104-1",
       type: "multiple_choice",
       prompt:
-        '"Temmuza kadar üç yıldır İngilizce öğreniyor olacağım." ifadesinin İngilizcesi hangisidir?',
+        '"Gelecek bahar on yıldır Berlin\'de yaşıyor olacak." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
+        "He will have been living in Berlin since a decade next spring.",
         "He will have been living in Berlin for a decade next spring.",
-        "By July, I will have been studying English for three years.",
-        "They will have been travelling for a month by Christmas.",
-        "She will have been waiting for two hours by then.",
+        "He will have been live in Berlin for a decade next spring.",
+        "He will have been living in Berlin for an decade next spring.",
       ],
       correctIndex: 1,
       explanation:
-        "Doğru İngilizce: By July, I will have been studying English for three years..",
+        "Doğru cümle: **He will have been living in Berlin for a decade next spring.** (decade)",
     },
     {
       id: "104-mc-2",
       subtopicId: "104-1",
       type: "multiple_choice",
       prompt:
-        '"O zamana kadar iki saattir bekliyor olacak." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "He will have been living in Berlin for a decade next spring.",
-        "They will have been travelling for a month by Christmas.",
-        "By July, I will have been studying English for three years.",
-        "She will have been waiting for two hours by then.",
-      ],
-      correctIndex: 3,
+        'Boşluğa hangisi gelmelidir? **He will have been living in Berlin _____ next spring.** ("Gelecek bahar on yıldır Berlin\'de yaşıyor olacak.")',
+      options: ["since a decade", "for a decade", "for an decade"],
+      correctIndex: 1,
       explanation:
-        "Doğru İngilizce: She will have been waiting for two hours by then..",
+        "Doğru cevap **for a decade**: He will have been living in Berlin for a decade next spring. (decade)",
+      speakText: "He will have been living in Berlin for a decade next spring.",
     },
     {
       id: "104-mc-3",
       subtopicId: "104-1",
       type: "multiple_choice",
       prompt:
-        '"Noel\'e kadar bir aydır seyahat ediyor olacaklar." ifadesinin İngilizcesi hangisidir?',
+        '"We will have been repairing the roof all week." ifadesinin Türkçesi hangisidir?',
       options: [
-        "By July, I will have been studying English for three years.",
-        "He will have been living in Berlin for a decade next spring.",
-        "They will have been travelling for a month by Christmas.",
-        "She will have been waiting for two hours by then.",
+        "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
+        "O zamana kadar iki saattir bekliyor olacak.",
+        "Bütün hafta çatıyı onarıyor olacağız.",
+        "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
       ],
       correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: They will have been travelling for a month by Christmas..",
+      explanation: "Doğru çeviri: **Bütün hafta çatıyı onarıyor olacağız.**",
+      speakText: "We will have been repairing the roof all week.",
     },
     {
       id: "104-mc-4",
       subtopicId: "104-1",
       type: "multiple_choice",
       prompt:
-        '"Gelecek bahar on yıldır Berlin\'de yaşıyor olacak." ifadesinin İngilizcesi hangisidir?',
+        '"How long will you have been working by retirement?" ifadesinin Türkçesi hangisidir?',
       options: [
-        "He will have been living in Berlin for a decade next spring.",
-        "By July, I will have been studying English for three years.",
-        "They will have been travelling for a month by Christmas.",
-        "She will have been waiting for two hours by then.",
+        "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
+        "O zamana kadar iki saattir bekliyor olacak.",
+        "Bütün hafta çatıyı onarıyor olacağız.",
+        "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
       ],
       correctIndex: 0,
       explanation:
-        "Doğru İngilizce: He will have been living in Berlin for a decade next spring..",
+        "Doğru çeviri: **Emekli olana kadar ne kadar süre çalışmış olacaksın?**",
+      speakText: "How long will you have been working by retirement?",
     },
     {
       id: "104-mc-5",
       subtopicId: "104-1",
       type: "multiple_choice",
       prompt:
-        '"Bütün hafta çatıyı onarıyor olacağız." ifadesinin İngilizcesi hangisidir?',
+        '"O zamana kadar iki saattir bekliyor olacak." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "They will have been travelling for a month by Christmas.",
-        "We will have been repairing the roof all week.",
+        "She will have been waits for two hours by then.",
+        "She will have been waiting for two hour by then.",
         "She will have been waiting for two hours by then.",
-        "By July, I will have been studying English for three years.",
+        "She will have been wait for two hours by then.",
       ],
-      correctIndex: 1,
+      correctIndex: 2,
       explanation:
-        "Doğru İngilizce: We will have been repairing the roof all week..",
+        "Doğru cümle: **She will have been waiting for two hours by then.** (süre)",
     },
     {
       id: "104-mc-6",
       subtopicId: "104-1",
       type: "multiple_choice",
       prompt:
-        '"Emekli olana kadar ne kadar süre çalışmış olacaksın?" ifadesinin İngilizcesi hangisidir?',
+        'Boşluğa hangisi gelmelidir? **She will have been waiting _____ by then.** ("O zamana kadar iki saattir bekliyor olacak.")',
       options: [
-        "She will have been waiting for two hours by then.",
-        "How long will you have been working by retirement?",
-        "They will have been travelling for a month by Christmas.",
-        "By July, I will have been studying English for three years.",
+        "since two hours",
+        "for two hours",
+        "for two houres",
+        "for two hour",
       ],
       correctIndex: 1,
       explanation:
-        "Doğru İngilizce: How long will you have been working by retirement?.",
+        "Doğru cevap **for two hours**: She will have been waiting for two hours by then. (süre)",
+      speakText: "She will have been waiting for two hours by then.",
     },
     {
       id: "104-mc-7",
       subtopicId: "104-1",
       type: "multiple_choice",
-      prompt: '"By next year" ifadesinin İngilizcesi hangisidir?',
+      prompt:
+        'Boşluğa hangisi gelmelidir? **She _____ for two hours by then.** ("O zamana kadar iki saattir bekliyor olacak.")',
       options: [
-        "By July, I will have been studying English for three years.",
-        "She will have been waiting for two hours by then.",
-        "Will have been + V-ing",
-        "They will have been travelling for a month by Christmas.",
+        "will have been waits",
+        "will have been wait",
+        "will have been waiting",
+        "wills have been waiting",
       ],
       correctIndex: 2,
-      explanation: "Doğru İngilizce: Will have been + V-ing.",
+      explanation:
+        "Doğru cevap **will have been waiting**: She will have been waiting for two hours by then. (süre)",
+      speakText: "She will have been waiting for two hours by then.",
     },
     {
       id: "104-mc-8",
       subtopicId: "104-1",
       type: "multiple_choice",
       prompt:
-        '"By July, I will have been studying English for three years." ne demektir?',
+        'Boşluğa hangisi gelmelidir? **We _____ the roof all week.** ("Bütün hafta çatıyı onarıyor olacağız.")',
       options: [
-        "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
-        "O zamana kadar iki saattir bekliyor olacak.",
-        "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
-        "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
+        "will have been repairing",
+        "will have been repair",
+        "will have been repairs",
+        "wills have been repairing",
       ],
-      correctIndex: 2,
+      correctIndex: 0,
       explanation:
-        "Doğru Türkçe: Temmuza kadar üç yıldır İngilizce öğreniyor olacağım..",
+        "Doğru cevap **will have been repairing**: We will have been repairing the roof all week. (all week)",
+      speakText: "We will have been repairing the roof all week.",
     },
     {
       id: "104-mc-9",
       subtopicId: "104-1",
       type: "multiple_choice",
       prompt:
-        '"She will have been waiting for two hours by then." ne demektir?',
-      options: [
-        "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
-        "O zamana kadar iki saattir bekliyor olacak.",
-        "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
-        "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: O zamana kadar iki saattir bekliyor olacak..",
+        'Boşluğa hangisi gelmelidir? **They will have been travelling _____ by Christmas.** ("Noel\'e kadar bir aydır seyahat ediyor olacaklar.")',
+      options: ["for an month", "since a month", "for a month"],
+      correctIndex: 2,
+      explanation:
+        "Doğru cevap **for a month**: They will have been travelling for a month by Christmas. (by Christmas)",
+      speakText: "They will have been travelling for a month by Christmas.",
     },
     {
       id: "104-mc-10",
       subtopicId: "104-1",
       type: "multiple_choice",
       prompt:
-        '"They will have been travelling for a month by Christmas." ne demektir?',
+        'Boşluğa hangisi gelmelidir? **How long will you _____ by retirement?** ("Emekli olana kadar ne kadar süre çalışmış olacaksın?")',
       options: [
-        "O zamana kadar iki saattir bekliyor olacak.",
-        "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
-        "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
-        "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
+        "have been working",
+        "have been works",
+        "have been work",
+        "has been working",
       ],
-      correctIndex: 2,
+      correctIndex: 0,
       explanation:
-        "Doğru Türkçe: Noel'e kadar bir aydır seyahat ediyor olacaklar..",
+        "Doğru cevap **have been working**: How long will you have been working by retirement? (soru)",
+      speakText: "How long will you have been working by retirement?",
     },
     {
       id: "104-mc-11",
       subtopicId: "104-1",
       type: "multiple_choice",
       prompt:
-        '"He will have been living in Berlin for a decade next spring." ne demektir?',
+        '"By July, I will have been studying English for three years." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
-        "O zamana kadar iki saattir bekliyor olacak.",
-        "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
+        "Bütün hafta çatıyı onarıyor olacağız.",
         "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
+        "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
+        "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
       ],
-      correctIndex: 3,
+      correctIndex: 2,
       explanation:
-        "Doğru Türkçe: Gelecek bahar on yıldır Berlin'de yaşıyor olacak..",
+        "Doğru çeviri: **Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.**",
+      speakText: "By July, I will have been studying English for three years.",
     },
     {
       id: "104-mc-12",
       subtopicId: "104-1",
       type: "multiple_choice",
-      prompt: '"We will have been repairing the roof all week." ne demektir?',
+      prompt:
+        '"She will have been waiting for two hours by then." ifadesinin Türkçesi hangisidir?',
       options: [
+        "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
         "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
         "O zamana kadar iki saattir bekliyor olacak.",
-        "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
-        "Bütün hafta çatıyı onarıyor olacağız.",
+        "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
       ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Bütün hafta çatıyı onarıyor olacağız..",
+      correctIndex: 2,
+      explanation:
+        "Doğru çeviri: **O zamana kadar iki saattir bekliyor olacak.**",
+      speakText: "She will have been waiting for two hours by then.",
     },
     {
       id: "104-mc-13",
       subtopicId: "104-1",
       type: "multiple_choice",
       prompt:
-        '"How long will you have been working by retirement?" ne demektir?',
+        'Boşluğa hangisi gelmelidir? **By July, I _____ English for three years.** ("Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.")',
       options: [
-        "O zamana kadar iki saattir bekliyor olacak.",
-        "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
-        "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
-        "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
+        "will have been studies",
+        "will have been studying",
+        "wills have been studying",
+        "will have been study",
       ],
       correctIndex: 1,
       explanation:
-        "Doğru Türkçe: Emekli olana kadar ne kadar süre çalışmış olacaksın?.",
+        "Doğru cevap **will have been studying**: By July, I will have been studying English for three years. (for + by)",
+      speakText: "By July, I will have been studying English for three years.",
     },
     {
       id: "104-mc-14",
       subtopicId: "104-1",
       type: "multiple_choice",
-      prompt: '"Will have been + V-ing" ne demektir?',
+      prompt:
+        '"They will have been travelling for a month by Christmas." ifadesinin Türkçesi hangisidir?',
       options: [
-        "By next year",
-        "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
+        "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
         "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
-        "O zamana kadar iki saattir bekliyor olacak.",
+        "Bütün hafta çatıyı onarıyor olacağız.",
+        "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
       ],
-      correctIndex: 0,
-      explanation: "Doğru Türkçe: By next year.",
+      correctIndex: 1,
+      explanation:
+        "Doğru çeviri: **Noel'e kadar bir aydır seyahat ediyor olacaklar.**",
+      speakText: "They will have been travelling for a month by Christmas.",
     },
     {
       id: "104-mc-15",
       subtopicId: "104-1",
       type: "multiple_choice",
       prompt:
-        '"Temmuza kadar üç yıldır İngilizce öğreniyor olacağım." için doğru İngilizce hangisi?',
+        '"He will have been living in Berlin for a decade next spring." ifadesinin Türkçesi hangisidir?',
       options: [
-        "She will have been waiting for two hours by then.",
-        "They will have been travelling for a month by Christmas.",
-        "He will have been living in Berlin for a decade next spring.",
-        "By July, I will have been studying English for three years.",
+        "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
+        "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
+        "Bütün hafta çatıyı onarıyor olacağız.",
+        "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
       ],
       correctIndex: 3,
       explanation:
-        "Doğru İngilizce: By July, I will have been studying English for three years..",
+        "Doğru çeviri: **Gelecek bahar on yıldır Berlin'de yaşıyor olacak.**",
+      speakText: "He will have been living in Berlin for a decade next spring.",
     },
     {
       id: "104-mc-16",
       subtopicId: "104-1",
       type: "multiple_choice",
       prompt:
-        '"O zamana kadar iki saattir bekliyor olacak." için doğru İngilizce hangisi?',
+        'Boşluğa hangisi gelmelidir? **They _____ for a month by Christmas.** ("Noel\'e kadar bir aydır seyahat ediyor olacaklar.")',
       options: [
-        "She will have been waiting for two hours by then.",
-        "They will have been travelling for a month by Christmas.",
-        "He will have been living in Berlin for a decade next spring.",
-        "By July, I will have been studying English for three years.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: She will have been waiting for two hours by then..",
-    },
-    {
-      id: "104-mc-17",
-      subtopicId: "104-1",
-      type: "multiple_choice",
-      prompt:
-        '"Noel\'e kadar bir aydır seyahat ediyor olacaklar." için doğru İngilizce hangisi?',
-      options: [
-        "By July, I will have been studying English for three years.",
-        "They will have been travelling for a month by Christmas.",
-        "He will have been living in Berlin for a decade next spring.",
-        "She will have been waiting for two hours by then.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: They will have been travelling for a month by Christmas..",
-    },
-    {
-      id: "104-mc-18",
-      subtopicId: "104-1",
-      type: "multiple_choice",
-      prompt:
-        '"Gelecek bahar on yıldır Berlin\'de yaşıyor olacak." için doğru İngilizce hangisi?',
-      options: [
-        "He will have been living in Berlin for a decade next spring.",
-        "By July, I will have been studying English for three years.",
-        "She will have been waiting for two hours by then.",
-        "They will have been travelling for a month by Christmas.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: He will have been living in Berlin for a decade next spring..",
-    },
-    {
-      id: "104-mc-19",
-      subtopicId: "104-1",
-      type: "multiple_choice",
-      prompt:
-        '"Bütün hafta çatıyı onarıyor olacağız." için doğru İngilizce hangisi?',
-      options: [
-        "She will have been waiting for two hours by then.",
-        "We will have been repairing the roof all week.",
-        "They will have been travelling for a month by Christmas.",
-        "By July, I will have been studying English for three years.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: We will have been repairing the roof all week..",
-    },
-    {
-      id: "104-mc-20",
-      subtopicId: "104-1",
-      type: "multiple_choice",
-      prompt:
-        '"Emekli olana kadar ne kadar süre çalışmış olacaksın?" için doğru İngilizce hangisi?',
-      options: [
-        "How long will you have been working by retirement?",
-        "By July, I will have been studying English for three years.",
-        "They will have been travelling for a month by Christmas.",
-        "She will have been waiting for two hours by then.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: How long will you have been working by retirement?.",
-    },
-    {
-      id: "104-mc-21",
-      subtopicId: "104-1",
-      type: "multiple_choice",
-      prompt: '"By next year" için doğru İngilizce hangisi?',
-      options: [
-        "By July, I will have been studying English for three years.",
-        "Will have been + V-ing",
-        "They will have been travelling for a month by Christmas.",
-        "She will have been waiting for two hours by then.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru İngilizce: Will have been + V-ing.",
-    },
-    {
-      id: "104-mc-22",
-      subtopicId: "104-1",
-      type: "multiple_choice",
-      prompt:
-        '"By July, I will have been studying English for three years." için Türkçesi hangisidir?',
-      options: [
-        "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
-        "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
-        "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
-        "O zamana kadar iki saattir bekliyor olacak.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru Türkçe: Temmuza kadar üç yıldır İngilizce öğreniyor olacağım..",
-    },
-    {
-      id: "104-mc-23",
-      subtopicId: "104-1",
-      type: "multiple_choice",
-      prompt:
-        '"She will have been waiting for two hours by then." için Türkçesi hangisidir?',
-      options: [
-        "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
-        "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
-        "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
-        "O zamana kadar iki saattir bekliyor olacak.",
+        "will to have been travelling",
+        "will has been travelling",
+        "wills have been travelling",
+        "will have been travelling",
       ],
       correctIndex: 3,
-      explanation: "Doğru Türkçe: O zamana kadar iki saattir bekliyor olacak..",
-    },
-    {
-      id: "104-mc-24",
-      subtopicId: "104-1",
-      type: "multiple_choice",
-      prompt:
-        '"They will have been travelling for a month by Christmas." için Türkçesi hangisidir?',
-      options: [
-        "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
-        "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
-        "O zamana kadar iki saattir bekliyor olacak.",
-        "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
-      ],
-      correctIndex: 0,
       explanation:
-        "Doğru Türkçe: Noel'e kadar bir aydır seyahat ediyor olacaklar..",
-    },
-    {
-      id: "104-mc-25",
-      subtopicId: "104-1",
-      type: "multiple_choice",
-      prompt:
-        '"He will have been living in Berlin for a decade next spring." için Türkçesi hangisidir?',
-      options: [
-        "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
-        "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
-        "O zamana kadar iki saattir bekliyor olacak.",
-        "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru Türkçe: Gelecek bahar on yıldır Berlin'de yaşıyor olacak..",
+        "Doğru cevap **will have been travelling**: They will have been travelling for a month by Christmas. (by Christmas)",
+      speakText: "They will have been travelling for a month by Christmas.",
     },
   ],
   exercisesFillBlank: [
@@ -460,266 +332,96 @@ export const topicContent104: TopicContent = {
       subtopicId: "104-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: By _____, I will have been studying English for three years.",
-      answer: "July",
-      acceptedAnswers: ["July"],
+        'Boşluğu doldur: **By July, I will have been studying English _____.** ("Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.")',
+      answer: "for three years",
+      acceptedAnswers: ["for three years"],
       explanation:
-        "Tam cümle: By July, I will have been studying English for three years..",
+        "Doğru cevap **for three years**: By July, I will have been studying English for three years. (for + by)",
+      speakText: "By July, I will have been studying English for three years.",
     },
     {
       id: "104-fb-2",
       subtopicId: "104-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: She will have been _____ for two hours by then.",
-      answer: "waiting",
-      acceptedAnswers: ["waiting", "WAITING"],
+        'Boşluğu doldur: **How long will you have been working _____ retirement?** ("Emekli olana kadar ne kadar süre çalışmış olacaksın?")',
+      answer: "by",
+      acceptedAnswers: ["by"],
       explanation:
-        "Tam cümle: She will have been waiting for two hours by then..",
+        "Doğru cevap **by**: How long will you have been working by retirement? (soru)",
+      speakText: "How long will you have been working by retirement?",
     },
     {
       id: "104-fb-3",
       subtopicId: "104-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: They will have been travelling for a _____ by Christmas.",
-      answer: "month",
-      acceptedAnswers: ["month"],
+        'Boşluğu doldur: **They will have been travelling for a month _____.** ("Noel\'e kadar bir aydır seyahat ediyor olacaklar.")',
+      answer: "by Christmas",
+      acceptedAnswers: ["by Christmas"],
       explanation:
-        "Tam cümle: They will have been travelling for a month by Christmas..",
+        "Doğru cevap **by Christmas**: They will have been travelling for a month by Christmas. (by Christmas)",
+      speakText: "They will have been travelling for a month by Christmas.",
     },
     {
       id: "104-fb-4",
       subtopicId: "104-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: He will have been living in Berlin for a _____ next spring.",
-      answer: "decade",
-      acceptedAnswers: ["decade"],
+        'Boşluğu doldur: **How long will you _____ (work) by retirement?** ("Emekli olana kadar ne kadar süre çalışmış olacaksın?")',
+      answer: "have been working",
+      acceptedAnswers: ["have been working"],
       explanation:
-        "Tam cümle: He will have been living in Berlin for a decade next spring..",
+        "Doğru cevap **have been working**: How long will you have been working by retirement? (soru)",
+      speakText: "How long will you have been working by retirement?",
     },
     {
       id: "104-fb-5",
       subtopicId: "104-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: We will have been repairing the roof all _____.",
-      answer: "week",
-      acceptedAnswers: ["week"],
-      explanation: "Tam cümle: We will have been repairing the roof all week..",
+        'Boşluğu doldur: **She will have been waiting _____ by then.** ("O zamana kadar iki saattir bekliyor olacak.")',
+      answer: "for two hours",
+      acceptedAnswers: ["for two hours"],
+      explanation:
+        "Doğru cevap **for two hours**: She will have been waiting for two hours by then. (süre)",
+      speakText: "She will have been waiting for two hours by then.",
     },
     {
       id: "104-fb-6",
       subtopicId: "104-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: How long will you have _____ working by retirement?",
-      answer: "been",
-      acceptedAnswers: ["been"],
+        'Boşluğu doldur: **We will have been repairing the roof _____.** ("Bütün hafta çatıyı onarıyor olacağız.")',
+      answer: "all week",
+      acceptedAnswers: ["all week"],
       explanation:
-        "Tam cümle: How long will you have been working by retirement?.",
+        "Doğru cevap **all week**: We will have been repairing the roof all week. (all week)",
+      speakText: "We will have been repairing the roof all week.",
     },
     {
       id: "104-fb-7",
       subtopicId: "104-1",
       type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Will have _____ + V-ing",
-      answer: "been",
-      acceptedAnswers: ["been"],
-      explanation: "Tam cümle: Will have been + V-ing.",
+      prompt:
+        'Boşluğu doldur: **_____ will you have been working by retirement?** ("Emekli olana kadar ne kadar süre çalışmış olacaksın?")',
+      answer: "How long",
+      acceptedAnswers: ["How long"],
+      explanation:
+        "Doğru cevap **How long**: How long will you have been working by retirement? (soru)",
+      speakText: "How long will you have been working by retirement?",
     },
     {
       id: "104-fb-8",
       subtopicId: "104-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: By July, I will have _____ studying English for three years.",
-      answer: "been",
-      acceptedAnswers: ["been"],
+        'Boşluğu doldur: **They will have been travelling _____ by Christmas.** ("Noel\'e kadar bir aydır seyahat ediyor olacaklar.")',
+      answer: "for a month",
+      acceptedAnswers: ["for a month"],
       explanation:
-        "Tam cümle: By July, I will have been studying English for three years..",
-    },
-    {
-      id: "104-fb-9",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: She will have been waiting for two _____ by then.",
-      answer: "hours",
-      acceptedAnswers: ["hours"],
-      explanation:
-        "Tam cümle: She will have been waiting for two hours by then..",
-    },
-    {
-      id: "104-fb-10",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: They will have been _____ for a month by Christmas.",
-      answer: "travelling",
-      acceptedAnswers: ["travelling", "TRAVELLING"],
-      explanation:
-        "Tam cümle: They will have been travelling for a month by Christmas..",
-    },
-    {
-      id: "104-fb-11",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: He will have been living in Berlin for a decade _____ spring.",
-      answer: "next",
-      acceptedAnswers: ["next"],
-      explanation:
-        "Tam cümle: He will have been living in Berlin for a decade next spring..",
-    },
-    {
-      id: "104-fb-12",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: We will have been _____ the roof all week.",
-      answer: "repairing",
-      acceptedAnswers: ["repairing", "REPAIRING"],
-      explanation: "Tam cümle: We will have been repairing the roof all week..",
-    },
-    {
-      id: "104-fb-13",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: How _____ will you have been working by retirement?",
-      answer: "long",
-      acceptedAnswers: ["long"],
-      explanation:
-        "Tam cümle: How long will you have been working by retirement?.",
-    },
-    {
-      id: "104-fb-14",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Will have been + _____",
-      answer: "V-ing",
-      acceptedAnswers: ["V-ing", "V-ING"],
-      explanation: "Tam cümle: Will have been + V-ing.",
-    },
-    {
-      id: "104-fb-15",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: By July, I will have been _____ English for three years.",
-      answer: "studying",
-      acceptedAnswers: ["studying", "STUDYING"],
-      explanation:
-        "Tam cümle: By July, I will have been studying English for three years..",
-    },
-    {
-      id: "104-fb-16",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: She will have _____ waiting for two hours by then.",
-      answer: "been",
-      acceptedAnswers: ["been"],
-      explanation:
-        "Tam cümle: She will have been waiting for two hours by then..",
-    },
-    {
-      id: "104-fb-17",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: They will have _____ travelling for a month by Christmas.",
-      answer: "been",
-      acceptedAnswers: ["been"],
-      explanation:
-        "Tam cümle: They will have been travelling for a month by Christmas..",
-    },
-    {
-      id: "104-fb-18",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: He will have been living in Berlin for a decade next _____.",
-      answer: "spring",
-      acceptedAnswers: ["spring", "SPRING"],
-      explanation:
-        "Tam cümle: He will have been living in Berlin for a decade next spring..",
-    },
-    {
-      id: "104-fb-19",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: We will have been repairing the roof _____ week.",
-      answer: "all",
-      acceptedAnswers: ["all"],
-      explanation: "Tam cümle: We will have been repairing the roof all week..",
-    },
-    {
-      id: "104-fb-20",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: How long will you have been working by _____?",
-      answer: "retirement",
-      acceptedAnswers: ["retirement", "RETIREMENT"],
-      explanation:
-        "Tam cümle: How long will you have been working by retirement?.",
-    },
-    {
-      id: "104-fb-21",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Will have _____ + V-ing",
-      answer: "been",
-      acceptedAnswers: ["been"],
-      explanation: "Tam cümle: Will have been + V-ing.",
-    },
-    {
-      id: "104-fb-22",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: By July, I will have been studying _____ for three years.",
-      answer: "English",
-      acceptedAnswers: ["English", "ENGLISH"],
-      explanation:
-        "Tam cümle: By July, I will have been studying English for three years..",
-    },
-    {
-      id: "104-fb-23",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: She will have been waiting for _____ hours by then.",
-      answer: "two",
-      acceptedAnswers: ["two"],
-      explanation:
-        "Tam cümle: She will have been waiting for two hours by then..",
-    },
-    {
-      id: "104-fb-24",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: They will have been travelling for a month by _____.",
-      answer: "Christmas",
-      acceptedAnswers: ["Christmas", "CHRISTMAS"],
-      explanation:
-        "Tam cümle: They will have been travelling for a month by Christmas..",
-    },
-    {
-      id: "104-fb-25",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: He will have _____ living in Berlin for a decade next spring.",
-      answer: "been",
-      acceptedAnswers: ["been"],
-      explanation:
-        "Tam cümle: He will have been living in Berlin for a decade next spring..",
+        "Doğru cevap **for a month**: They will have been travelling for a month by Christmas. (by Christmas)",
+      speakText: "They will have been travelling for a month by Christmas.",
     },
   ],
   exercisesTrueFalse: [
@@ -728,267 +430,92 @@ export const topicContent104: TopicContent = {
       subtopicId: "104-1",
       type: "true_false",
       prompt:
-        '"By July, I will have been studying English for three years." ifadesinin Türkçesi "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.".',
+        '"We will have been repairing the roof all week." cümlesi ("Bütün hafta çatıyı onarıyor olacağız.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Temmuza kadar üç yıldır İngilizce öğreniyor olacağım..",
+        "Doğru: **We will have been repairing the roof all week.** (all week)",
+      speakText: "We will have been repairing the roof all week.",
     },
     {
       id: "104-tf-2",
       subtopicId: "104-1",
       type: "true_false",
       prompt:
-        '"She will have been waiting for two hours by then." ifadesinin Türkçesi "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.".',
+        '"They will have been travelling for a month by Christmas." cümlesi ("Noel\'e kadar bir aydır seyahat ediyor olacaklar.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
+      correctIndex: 0,
       explanation:
-        'Doğru Türkçe "O zamana kadar iki saattir bekliyor olacak.".',
+        "Doğru: **They will have been travelling for a month by Christmas.** (by Christmas)",
+      speakText: "They will have been travelling for a month by Christmas.",
     },
     {
       id: "104-tf-3",
       subtopicId: "104-1",
       type: "true_false",
       prompt:
-        '"They will have been travelling for a month by Christmas." ifadesinin Türkçesi "Noel\'e kadar bir aydır seyahat ediyor olacaklar.".',
+        '"By July, I will have been studying English for three year." cümlesi ("Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
+      correctIndex: 1,
       explanation:
-        "Bu eşleşme doğru: Noel'e kadar bir aydır seyahat ediyor olacaklar..",
+        "Yanlış. **for three year** yerine **for three years** gelmeli: By July, I will have been studying English for three years.",
     },
     {
       id: "104-tf-4",
       subtopicId: "104-1",
       type: "true_false",
       prompt:
-        '"He will have been living in Berlin for a decade next spring." ifadesinin Türkçesi "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.".',
+        '"By July, I will have been studying English for three years." cümlesi ("Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
+      correctIndex: 0,
       explanation:
-        'Doğru Türkçe "Gelecek bahar on yıldır Berlin\'de yaşıyor olacak.".',
+        "Doğru: **By July, I will have been studying English for three years.** (for + by)",
+      speakText: "By July, I will have been studying English for three years.",
     },
     {
       id: "104-tf-5",
       subtopicId: "104-1",
       type: "true_false",
       prompt:
-        '"We will have been repairing the roof all week." ifadesinin Türkçesi "Bütün hafta çatıyı onarıyor olacağız.".',
+        '"How long will you have been working by retirement?" cümlesi ("Emekli olana kadar ne kadar süre çalışmış olacaksın?") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Bütün hafta çatıyı onarıyor olacağız..",
+      explanation:
+        "Doğru: **How long will you have been working by retirement?** (soru)",
+      speakText: "How long will you have been working by retirement?",
     },
     {
       id: "104-tf-6",
       subtopicId: "104-1",
       type: "true_false",
       prompt:
-        '"How long will you have been working by retirement?" ifadesinin Türkçesi "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.".',
+        '"We will have been repair the roof all week." cümlesi ("Bütün hafta çatıyı onarıyor olacağız.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
       explanation:
-        'Doğru Türkçe "Emekli olana kadar ne kadar süre çalışmış olacaksın?".',
+        "Yanlış. **will have been repair** yerine **will have been repairing** gelmeli: We will have been repairing the roof all week.",
     },
     {
       id: "104-tf-7",
       subtopicId: "104-1",
       type: "true_false",
-      prompt: '"Will have been + V-ing" ifadesinin Türkçesi "By next year".',
+      prompt:
+        '"She will have been wait for two hours by then." cümlesi ("O zamana kadar iki saattir bekliyor olacak.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: By next year.",
+      correctIndex: 1,
+      explanation:
+        "Yanlış. **will have been wait** yerine **will have been waiting** gelmeli: She will have been waiting for two hours by then.",
     },
     {
       id: "104-tf-8",
       subtopicId: "104-1",
       type: "true_false",
       prompt:
-        '"By July, I will have been studying English for three years." ifadesinin Türkçesi "O zamana kadar iki saattir bekliyor olacak.".',
+        '"They wills have been travelling for a month by Christmas." cümlesi ("Noel\'e kadar bir aydır seyahat ediyor olacaklar.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
       explanation:
-        'Doğru Türkçe "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.".',
-    },
-    {
-      id: "104-tf-9",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"She will have been waiting for two hours by then." ifadesinin Türkçesi "O zamana kadar iki saattir bekliyor olacak.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: O zamana kadar iki saattir bekliyor olacak..",
-    },
-    {
-      id: "104-tf-10",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"They will have been travelling for a month by Christmas." ifadesinin Türkçesi "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Noel\'e kadar bir aydır seyahat ediyor olacaklar.".',
-    },
-    {
-      id: "104-tf-11",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"He will have been living in Berlin for a decade next spring." ifadesinin Türkçesi "Gelecek bahar on yıldır Berlin\'de yaşıyor olacak.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Gelecek bahar on yıldır Berlin'de yaşıyor olacak..",
-    },
-    {
-      id: "104-tf-12",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"We will have been repairing the roof all week." ifadesinin Türkçesi "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Bütün hafta çatıyı onarıyor olacağız.".',
-    },
-    {
-      id: "104-tf-13",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"How long will you have been working by retirement?" ifadesinin Türkçesi "Emekli olana kadar ne kadar süre çalışmış olacaksın?".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Emekli olana kadar ne kadar süre çalışmış olacaksın?.",
-    },
-    {
-      id: "104-tf-14",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"Will have been + V-ing" ifadesinin Türkçesi "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "By next year".',
-    },
-    {
-      id: "104-tf-15",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"By July, I will have been studying English for three years." ifadesinin Türkçesi "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Temmuza kadar üç yıldır İngilizce öğreniyor olacağım..",
-    },
-    {
-      id: "104-tf-16",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"She will have been waiting for two hours by then." ifadesinin Türkçesi "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "O zamana kadar iki saattir bekliyor olacak.".',
-    },
-    {
-      id: "104-tf-17",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"They will have been travelling for a month by Christmas." ifadesinin Türkçesi "Noel\'e kadar bir aydır seyahat ediyor olacaklar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Noel'e kadar bir aydır seyahat ediyor olacaklar..",
-    },
-    {
-      id: "104-tf-18",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"He will have been living in Berlin for a decade next spring." ifadesinin Türkçesi "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Gelecek bahar on yıldır Berlin\'de yaşıyor olacak.".',
-    },
-    {
-      id: "104-tf-19",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"We will have been repairing the roof all week." ifadesinin Türkçesi "Bütün hafta çatıyı onarıyor olacağız.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Bütün hafta çatıyı onarıyor olacağız..",
-    },
-    {
-      id: "104-tf-20",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"How long will you have been working by retirement?" ifadesinin Türkçesi "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Emekli olana kadar ne kadar süre çalışmış olacaksın?".',
-    },
-    {
-      id: "104-tf-21",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt: '"Will have been + V-ing" ifadesinin Türkçesi "By next year".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: By next year.",
-    },
-    {
-      id: "104-tf-22",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"By July, I will have been studying English for three years." ifadesinin Türkçesi "O zamana kadar iki saattir bekliyor olacak.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.".',
-    },
-    {
-      id: "104-tf-23",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"She will have been waiting for two hours by then." ifadesinin Türkçesi "O zamana kadar iki saattir bekliyor olacak.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: O zamana kadar iki saattir bekliyor olacak..",
-    },
-    {
-      id: "104-tf-24",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"They will have been travelling for a month by Christmas." ifadesinin Türkçesi "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Noel\'e kadar bir aydır seyahat ediyor olacaklar.".',
-    },
-    {
-      id: "104-tf-25",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"He will have been living in Berlin for a decade next spring." ifadesinin Türkçesi "Gelecek bahar on yıldır Berlin\'de yaşıyor olacak.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Gelecek bahar on yıldır Berlin'de yaşıyor olacak..",
+        "Yanlış. **wills have been travelling** yerine **will have been travelling** gelmeli: They will have been travelling for a month by Christmas.",
     },
   ],
   exercisesMatching: [
@@ -999,20 +526,20 @@ export const topicContent104: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "By July, I will have been studying English for three years.",
-          right: "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
+          left: "How long will you have been working by retirement?",
+          right: "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
         },
         {
-          left: "will have been waiting",
+          left: "We will have been repairing the roof all week.",
+          right: "Bütün hafta çatıyı onarıyor olacağız.",
+        },
+        {
+          left: "She will have been waiting for two hours by then.",
           right: "O zamana kadar iki saattir bekliyor olacak.",
         },
         {
-          left: "They will have been travelling for a month by Christmas.",
-          right: "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
-        },
-        {
-          left: "will have been living",
-          right: "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
+          left: "By July, I will have been studying English for three years.",
+          right: "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
         },
       ],
     },
@@ -1020,22 +547,22 @@ export const topicContent104: TopicContent = {
       id: "104-match-2",
       subtopicId: "104-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "She will have been waiting for two hours by then.",
-          right: "O zamana kadar iki saattir bekliyor olacak.",
-        },
-        {
-          left: "will have been travelling",
-          right: "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
+          left: "How long will you have been working by retirement?",
+          right: "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
         },
         {
           left: "He will have been living in Berlin for a decade next spring.",
           right: "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
         },
         {
-          left: "will have been repairing",
+          left: "By July, I will have been studying English for three years.",
+          right: "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
+        },
+        {
+          left: "We will have been repairing the roof all week.",
           right: "Bütün hafta çatıyı onarıyor olacağız.",
         },
       ],
@@ -1051,7 +578,7 @@ export const topicContent104: TopicContent = {
           right: "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
         },
         {
-          left: "will have been living",
+          left: "He will have been living in Berlin for a decade next spring.",
           right: "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
         },
         {
@@ -1059,7 +586,7 @@ export const topicContent104: TopicContent = {
           right: "Bütün hafta çatıyı onarıyor olacağız.",
         },
         {
-          left: "How long",
+          left: "How long will you have been working by retirement?",
           right: "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
         },
       ],
@@ -1071,20 +598,20 @@ export const topicContent104: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
+          left: "She will have been waiting for two hours by then.",
+          right: "O zamana kadar iki saattir bekliyor olacak.",
+        },
+        {
           left: "He will have been living in Berlin for a decade next spring.",
           right: "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
         },
         {
-          left: "will have been repairing",
+          left: "We will have been repairing the roof all week.",
           right: "Bütün hafta çatıyı onarıyor olacağız.",
         },
         {
-          left: "How long will you have been working by retirement?",
-          right: "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
-        },
-        {
-          left: "Will have been + V-ing",
-          right: "By next year",
+          left: "They will have been travelling for a month by Christmas.",
+          right: "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
         },
       ],
     },
@@ -1092,22 +619,22 @@ export const topicContent104: TopicContent = {
       id: "104-match-5",
       subtopicId: "104-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "We will have been repairing the roof all week.",
-          right: "Bütün hafta çatıyı onarıyor olacağız.",
+          left: "They will have been travelling for a month by Christmas.",
+          right: "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
         },
         {
-          left: "How long",
+          left: "How long will you have been working by retirement?",
           right: "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
         },
         {
-          left: "Will have been + V-ing",
-          right: "By next year",
+          left: "She will have been waiting for two hours by then.",
+          right: "O zamana kadar iki saattir bekliyor olacak.",
         },
         {
-          left: "By July",
+          left: "By July, I will have been studying English for three years.",
           right: "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
         },
       ],
@@ -1119,20 +646,20 @@ export const topicContent104: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "How long will you have been working by retirement?",
-          right: "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
+          left: "He will have been living in Berlin for a decade next spring.",
+          right: "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
         },
         {
-          left: "Will have been + V-ing",
-          right: "By next year",
+          left: "We will have been repairing the roof all week.",
+          right: "Bütün hafta çatıyı onarıyor olacağız.",
+        },
+        {
+          left: "They will have been travelling for a month by Christmas.",
+          right: "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
         },
         {
           left: "By July, I will have been studying English for three years.",
           right: "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
-        },
-        {
-          left: "will have been waiting",
-          right: "O zamana kadar iki saattir bekliyor olacak.",
         },
       ],
     },
@@ -1143,20 +670,20 @@ export const topicContent104: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Will have been + V-ing",
-          right: "By next year",
-        },
-        {
-          left: "By July",
-          right: "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
+          left: "They will have been travelling for a month by Christmas.",
+          right: "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
         },
         {
           left: "She will have been waiting for two hours by then.",
           right: "O zamana kadar iki saattir bekliyor olacak.",
         },
         {
-          left: "will have been travelling",
-          right: "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
+          left: "He will have been living in Berlin for a decade next spring.",
+          right: "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
+        },
+        {
+          left: "How long will you have been working by retirement?",
+          right: "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
         },
       ],
     },
@@ -1164,23 +691,23 @@ export const topicContent104: TopicContent = {
       id: "104-match-8",
       subtopicId: "104-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
           left: "By July, I will have been studying English for three years.",
           right: "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
         },
         {
-          left: "will have been waiting",
+          left: "She will have been waiting for two hours by then.",
           right: "O zamana kadar iki saattir bekliyor olacak.",
         },
         {
-          left: "They will have been travelling for a month by Christmas.",
-          right: "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
+          left: "He will have been living in Berlin for a decade next spring.",
+          right: "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
         },
         {
-          left: "will have been living",
-          right: "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
+          left: "We will have been repairing the roof all week.",
+          right: "Bütün hafta çatıyı onarıyor olacağız.",
         },
       ],
     },
@@ -1191,20 +718,20 @@ export const topicContent104: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "She will have been waiting for two hours by then.",
-          right: "O zamana kadar iki saattir bekliyor olacak.",
-        },
-        {
-          left: "will have been travelling",
+          left: "They will have been travelling for a month by Christmas.",
           right: "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
         },
         {
-          left: "He will have been living in Berlin for a decade next spring.",
-          right: "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
+          left: "How long will you have been working by retirement?",
+          right: "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
         },
         {
-          left: "will have been repairing",
+          left: "We will have been repairing the roof all week.",
           right: "Bütün hafta çatıyı onarıyor olacağız.",
+        },
+        {
+          left: "By July, I will have been studying English for three years.",
+          right: "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
         },
       ],
     },
@@ -1215,19 +742,19 @@ export const topicContent104: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "They will have been travelling for a month by Christmas.",
-          right: "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
+          left: "By July, I will have been studying English for three years.",
+          right: "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
         },
         {
-          left: "will have been living",
+          left: "She will have been waiting for two hours by then.",
+          right: "O zamana kadar iki saattir bekliyor olacak.",
+        },
+        {
+          left: "He will have been living in Berlin for a decade next spring.",
           right: "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
         },
         {
-          left: "We will have been repairing the roof all week.",
-          right: "Bütün hafta çatıyı onarıyor olacağız.",
-        },
-        {
-          left: "How long",
+          left: "How long will you have been working by retirement?",
           right: "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
         },
       ],
@@ -1236,23 +763,23 @@ export const topicContent104: TopicContent = {
       id: "104-match-11",
       subtopicId: "104-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "He will have been living in Berlin for a decade next spring.",
-          right: "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
-        },
-        {
-          left: "will have been repairing",
-          right: "Bütün hafta çatıyı onarıyor olacağız.",
+          left: "They will have been travelling for a month by Christmas.",
+          right: "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
         },
         {
           left: "How long will you have been working by retirement?",
           right: "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
         },
         {
-          left: "Will have been + V-ing",
-          right: "By next year",
+          left: "We will have been repairing the roof all week.",
+          right: "Bütün hafta çatıyı onarıyor olacağız.",
+        },
+        {
+          left: "She will have been waiting for two hours by then.",
+          right: "O zamana kadar iki saattir bekliyor olacak.",
         },
       ],
     },
@@ -1263,20 +790,20 @@ export const topicContent104: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "We will have been repairing the roof all week.",
-          right: "Bütün hafta çatıyı onarıyor olacağız.",
+          left: "By July, I will have been studying English for three years.",
+          right: "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
         },
         {
-          left: "How long",
+          left: "How long will you have been working by retirement?",
           right: "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
         },
         {
-          left: "Will have been + V-ing",
-          right: "By next year",
+          left: "They will have been travelling for a month by Christmas.",
+          right: "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
         },
         {
-          left: "By July",
-          right: "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
+          left: "He will have been living in Berlin for a decade next spring.",
+          right: "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
         },
       ],
     },
@@ -1287,20 +814,20 @@ export const topicContent104: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
+          left: "He will have been living in Berlin for a decade next spring.",
+          right: "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
+        },
+        {
+          left: "We will have been repairing the roof all week.",
+          right: "Bütün hafta çatıyı onarıyor olacağız.",
+        },
+        {
+          left: "She will have been waiting for two hours by then.",
+          right: "O zamana kadar iki saattir bekliyor olacak.",
+        },
+        {
           left: "How long will you have been working by retirement?",
           right: "Emekli olana kadar ne kadar süre çalışmış olacaksın?",
-        },
-        {
-          left: "Will have been + V-ing",
-          right: "By next year",
-        },
-        {
-          left: "By July, I will have been studying English for three years.",
-          right: "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
-        },
-        {
-          left: "will have been waiting",
-          right: "O zamana kadar iki saattir bekliyor olacak.",
         },
       ],
     },
@@ -1308,23 +835,23 @@ export const topicContent104: TopicContent = {
       id: "104-match-14",
       subtopicId: "104-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "Will have been + V-ing",
-          right: "By next year",
+          left: "They will have been travelling for a month by Christmas.",
+          right: "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
         },
         {
-          left: "By July",
+          left: "By July, I will have been studying English for three years.",
           right: "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
+        },
+        {
+          left: "We will have been repairing the roof all week.",
+          right: "Bütün hafta çatıyı onarıyor olacağız.",
         },
         {
           left: "She will have been waiting for two hours by then.",
           right: "O zamana kadar iki saattir bekliyor olacak.",
-        },
-        {
-          left: "will have been travelling",
-          right: "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
         },
       ],
     },
@@ -1335,11 +862,7 @@ export const topicContent104: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "By July, I will have been studying English for three years.",
-          right: "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
-        },
-        {
-          left: "will have been waiting",
+          left: "She will have been waiting for two hours by then.",
           right: "O zamana kadar iki saattir bekliyor olacak.",
         },
         {
@@ -1347,771 +870,309 @@ export const topicContent104: TopicContent = {
           right: "Noel'e kadar bir aydır seyahat ediyor olacaklar.",
         },
         {
-          left: "will have been living",
+          left: "He will have been living in Berlin for a decade next spring.",
           right: "Gelecek bahar on yıldır Berlin'de yaşıyor olacak.",
         },
-      ],
-    },
-  ],
-  exercisesCrossword: [
-    {
-      id: "104-cw-1",
-      subtopicId: "104-1",
-      type: "crossword",
-      rows: 15,
-      cols: 10,
-      clues: [
         {
-          number: 1,
-          direction: "across",
-          text: '"Temmuza kadar üç yıldır İngilizce öğreniyor olacağım." karşılığındaki kelime',
-          answer: "JULY",
-          row: 0,
-          col: 0,
-        },
-        {
-          number: 2,
-          direction: "across",
-          text: '"Temmuza kadar üç yıldır İngilizce öğreniyor olacağım." karşılığındaki kelime',
-          answer: "BEEN",
-          row: 1,
-          col: 0,
-        },
-        {
-          number: 3,
-          direction: "across",
-          text: '"Temmuza kadar üç yıldır İngilizce öğreniyor olacağım." karşılığındaki kelime',
-          answer: "STUDYING",
-          row: 2,
-          col: 0,
-        },
-        {
-          number: 4,
-          direction: "across",
-          text: '"Temmuza kadar üç yıldır İngilizce öğreniyor olacağım." karşılığındaki kelime',
-          answer: "ENGLISH",
-          row: 3,
-          col: 0,
-        },
-        {
-          number: 5,
-          direction: "across",
-          text: '"Temmuza kadar üç yıldır İngilizce öğreniyor olacağım." karşılığındaki kelime',
-          answer: "THREE",
-          row: 4,
-          col: 0,
-        },
-        {
-          number: 6,
-          direction: "across",
-          text: '"Temmuza kadar üç yıldır İngilizce öğreniyor olacağım." karşılığındaki kelime',
-          answer: "YEARS",
-          row: 5,
-          col: 0,
-        },
-        {
-          number: 7,
-          direction: "across",
-          text: '"Temmuza kadar üç yıldır İngilizce öğreniyor olacağım." karşılığındaki kelime',
-          answer: "BYJULY",
-          row: 6,
-          col: 0,
-        },
-        {
-          number: 8,
-          direction: "across",
-          text: '"O zamana kadar iki saattir bekliyor olacak." karşılığındaki kelime',
-          answer: "WAITING",
-          row: 7,
-          col: 0,
-        },
-        {
-          number: 9,
-          direction: "across",
-          text: '"O zamana kadar iki saattir bekliyor olacak." karşılığındaki kelime',
-          answer: "TWO",
-          row: 8,
-          col: 0,
-        },
-        {
-          number: 10,
-          direction: "across",
-          text: '"O zamana kadar iki saattir bekliyor olacak." karşılığındaki kelime',
-          answer: "HOURS",
-          row: 9,
-          col: 0,
-        },
-        {
-          number: 11,
-          direction: "across",
-          text: '"O zamana kadar iki saattir bekliyor olacak." karşılığındaki kelime',
-          answer: "THEN",
-          row: 10,
-          col: 0,
-        },
-        {
-          number: 12,
-          direction: "across",
-          text: '"Noel\'e kadar bir aydır seyahat ediyor olacaklar." karşılığındaki kelime',
-          answer: "TRAVELLING",
-          row: 11,
-          col: 0,
-        },
-        {
-          number: 13,
-          direction: "across",
-          text: '"Noel\'e kadar bir aydır seyahat ediyor olacaklar." karşılığındaki kelime',
-          answer: "MONTH",
-          row: 12,
-          col: 0,
-        },
-        {
-          number: 14,
-          direction: "across",
-          text: '"Noel\'e kadar bir aydır seyahat ediyor olacaklar." karşılığındaki kelime',
-          answer: "CHRISTMAS",
-          row: 13,
-          col: 0,
-        },
-        {
-          number: 15,
-          direction: "across",
-          text: '"Gelecek bahar on yıldır Berlin\'de yaşıyor olacak." karşılığındaki kelime',
-          answer: "LIVING",
-          row: 14,
-          col: 0,
+          left: "By July, I will have been studying English for three years.",
+          right: "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.",
         },
       ],
     },
   ],
+  exercisesCrossword: [],
   exercisesListening: [
     {
       id: "104-listen-1",
       subtopicId: "104-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "By July, I will have been studying English for three years.",
-      answer: "By July, I will have been studying English for three years.",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
+      speakText: "She will have been waiting for two hours by then.",
+      answer: "She will have been waiting for two hours by then.",
       acceptedAnswers: [
-        "By July, I will have been studying English for three years.",
-        "by july, i will have been studying english for three years.",
-        "By July, I will have been studying English for three years",
+        "She will have been waiting for two hours by then.",
+        "She will have been waiting for two hours by then",
+        "She'll have been waiting for two hours by then.",
+        "She'll have been waiting for two hours by then",
       ],
       explanation:
-        "Duyulan ifade: By July, I will have been studying English for three years..",
+        'Duyulan cümle: **She will have been waiting for two hours by then.** ("O zamana kadar iki saattir bekliyor olacak.")',
     },
     {
       id: "104-listen-2",
       subtopicId: "104-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "She will have been waiting for two hours by then.",
-      answer: "She will have been waiting for two hours by then.",
+      prompt: "Dinlediğin cümleyi yaz.",
+      speakText: "By July, I will have been studying English for three years.",
+      answer: "By July, I will have been studying English for three years.",
       acceptedAnswers: [
-        "She will have been waiting for two hours by then.",
-        "She will have been waiting for two hours by then",
+        "By July, I will have been studying English for three years.",
+        "By July I will have been studying English for three years.",
+        "By July, I will have been studying English for three years",
+        "By July, I'll have been studying English for three years.",
+        "By July I'll have been studying English for three years.",
+        "By July, I'll have been studying English for three years",
       ],
       explanation:
-        "Duyulan ifade: She will have been waiting for two hours by then..",
+        'Duyulan cümle: **By July, I will have been studying English for three years.** ("Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.")',
     },
     {
       id: "104-listen-3",
       subtopicId: "104-1",
       type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "will have been travelling",
-      answer: "will have been travelling",
-      acceptedAnswers: ["will have been travelling"],
-      explanation: "Duyulan ifade: will have been travelling.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
+      speakText: "How long will you have been working by retirement?",
+      answer: "How long will you have been working by retirement?",
+      acceptedAnswers: [
+        "How long will you have been working by retirement?",
+        "How long will you have been working by retirement",
+        "How long will you've been working by retirement?",
+        "How long will you've been working by retirement",
+      ],
+      explanation:
+        'Duyulan cümle: **How long will you have been working by retirement?** ("Emekli olana kadar ne kadar süre çalışmış olacaksın?")',
     },
     {
       id: "104-listen-4",
       subtopicId: "104-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "He will have been living in Berlin for a decade next spring.",
-      answer: "He will have been living in Berlin for a decade next spring.",
-      acceptedAnswers: [
-        "He will have been living in Berlin for a decade next spring.",
-        "He will have been living in Berlin for a decade next spring",
-      ],
-      explanation:
-        "Duyulan ifade: He will have been living in Berlin for a decade next spring..",
-    },
-    {
-      id: "104-listen-5",
-      subtopicId: "104-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
       speakText: "We will have been repairing the roof all week.",
       answer: "We will have been repairing the roof all week.",
       acceptedAnswers: [
         "We will have been repairing the roof all week.",
         "We will have been repairing the roof all week",
+        "We'll have been repairing the roof all week.",
+        "We'll have been repairing the roof all week",
       ],
       explanation:
-        "Duyulan ifade: We will have been repairing the roof all week..",
+        'Duyulan cümle: **We will have been repairing the roof all week.** ("Bütün hafta çatıyı onarıyor olacağız.")',
     },
+  ],
+  test: [
     {
-      id: "104-listen-6",
+      id: "test-104-mc-1",
       subtopicId: "104-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "How long",
-      answer: "How long",
-      acceptedAnswers: ["How long"],
-      explanation: "Duyulan ifade: How long.",
-    },
-    {
-      id: "104-listen-7",
-      subtopicId: "104-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Will have been + V-ing",
-      answer: "Will have been + V-ing",
-      acceptedAnswers: ["Will have been + V-ing"],
-      explanation: "Duyulan ifade: Will have been + V-ing.",
-    },
-    {
-      id: "104-listen-8",
-      subtopicId: "104-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
+      type: "multiple_choice",
+      prompt:
+        'Boşluğa hangisi gelmelidir? **By July, I will have been studying English _____.** ("Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.")',
+      options: [
+        "for three years",
+        "for three year",
+        "since three years",
+        "for three yeares",
+      ],
+      correctIndex: 0,
+      explanation:
+        "Doğru cevap **for three years**: By July, I will have been studying English for three years. (for + by)",
       speakText: "By July, I will have been studying English for three years.",
-      answer: "By July, I will have been studying English for three years.",
-      acceptedAnswers: [
-        "By July, I will have been studying English for three years.",
-        "by july, i will have been studying english for three years.",
-        "By July, I will have been studying English for three years",
-      ],
-      explanation:
-        "Duyulan ifade: By July, I will have been studying English for three years..",
     },
     {
-      id: "104-listen-9",
+      id: "test-104-mc-2",
       subtopicId: "104-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "will have been waiting",
-      answer: "will have been waiting",
-      acceptedAnswers: ["will have been waiting"],
-      explanation: "Duyulan ifade: will have been waiting.",
-    },
-    {
-      id: "104-listen-10",
-      subtopicId: "104-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "They will have been travelling for a month by Christmas.",
-      answer: "They will have been travelling for a month by Christmas.",
-      acceptedAnswers: [
+      type: "multiple_choice",
+      prompt:
+        '"Noel\'e kadar bir aydır seyahat ediyor olacaklar." cümlesinin doğru İngilizcesi hangisidir?',
+      options: [
+        "They will has been travelling for a month by Christmas.",
+        "They will have been travelling since a month by Christmas.",
+        "They will have been travelling for an month by Christmas.",
         "They will have been travelling for a month by Christmas.",
-        "They will have been travelling for a month by Christmas",
       ],
+      correctIndex: 3,
       explanation:
-        "Duyulan ifade: They will have been travelling for a month by Christmas..",
+        "Doğru cümle: **They will have been travelling for a month by Christmas.** (by Christmas)",
     },
     {
-      id: "104-listen-11",
+      id: "test-104-mc-3",
       subtopicId: "104-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "He will have been living in Berlin for a decade next spring.",
-      answer: "He will have been living in Berlin for a decade next spring.",
-      acceptedAnswers: [
-        "He will have been living in Berlin for a decade next spring.",
-        "He will have been living in Berlin for a decade next spring",
+      type: "multiple_choice",
+      prompt:
+        '"Bütün hafta çatıyı onarıyor olacağız." cümlesinin doğru İngilizcesi hangisidir?',
+      options: [
+        "We will have been repair the roof all week.",
+        "We will have been repairs the roof all week.",
+        "We will have been repairing the roof all week.",
+        "They will have been travelling for a month by Christmas.",
       ],
+      correctIndex: 2,
       explanation:
-        "Duyulan ifade: He will have been living in Berlin for a decade next spring..",
+        "Doğru cümle: **We will have been repairing the roof all week.** (all week)",
     },
     {
-      id: "104-listen-12",
+      id: "test-104-mc-4",
       subtopicId: "104-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "will have been repairing",
-      answer: "will have been repairing",
-      acceptedAnswers: ["will have been repairing"],
-      explanation: "Duyulan ifade: will have been repairing.",
+      type: "multiple_choice",
+      prompt:
+        '"Temmuza kadar üç yıldır İngilizce öğreniyor olacağım." cümlesinin doğru İngilizcesi hangisidir?',
+      options: [
+        "By July, I will have been studies English for three years.",
+        "By July, I will have been study English for three years.",
+        "By July, I will have been studying English for three years.",
+        "By July, I will have been studying English for three yeares.",
+      ],
+      correctIndex: 2,
+      explanation:
+        "Doğru cümle: **By July, I will have been studying English for three years.** (for + by)",
     },
     {
-      id: "104-listen-13",
+      id: "test-104-mc-5",
       subtopicId: "104-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
+      type: "multiple_choice",
+      prompt:
+        'Boşluğa hangisi gelmelidir? **_____ will you have been working by retirement?** ("Emekli olana kadar ne kadar süre çalışmış olacaksın?")',
+      options: ["What long", "How long", "Which long"],
+      correctIndex: 1,
+      explanation:
+        "Doğru cevap **How long**: How long will you have been working by retirement? (soru)",
       speakText: "How long will you have been working by retirement?",
-      answer: "How long will you have been working by retirement?",
-      acceptedAnswers: [
-        "How long will you have been working by retirement?",
-        "How long will you have been working by retirement",
+    },
+    {
+      id: "test-104-mc-6",
+      subtopicId: "104-1",
+      type: "multiple_choice",
+      prompt:
+        'Boşluğa hangisi gelmelidir? **He _____ in Berlin for a decade next spring.** ("Gelecek bahar on yıldır Berlin\'de yaşıyor olacak.")',
+      options: [
+        "wills have been living",
+        "will have been living",
+        "will have been lives",
+        "will have been live",
       ],
+      correctIndex: 1,
       explanation:
-        "Duyulan ifade: How long will you have been working by retirement?.",
+        "Doğru cevap **will have been living**: He will have been living in Berlin for a decade next spring. (decade)",
+      speakText: "He will have been living in Berlin for a decade next spring.",
     },
     {
-      id: "104-listen-14",
+      id: "test-104-mc-7",
       subtopicId: "104-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Will have been + V-ing",
-      answer: "Will have been + V-ing",
-      acceptedAnswers: ["Will have been + V-ing"],
-      explanation: "Duyulan ifade: Will have been + V-ing.",
+      type: "multiple_choice",
+      prompt:
+        '"Emekli olana kadar ne kadar süre çalışmış olacaksın?" cümlesinin doğru İngilizcesi hangisidir?',
+      options: [
+        "Which long will you have been working by retirement?",
+        "How long will you have been work by retirement?",
+        "How long will you have been works by retirement?",
+        "How long will you have been working by retirement?",
+      ],
+      correctIndex: 3,
+      explanation:
+        "Doğru cümle: **How long will you have been working by retirement?** (soru)",
     },
     {
-      id: "104-listen-15",
+      id: "test-104-fb-1",
       subtopicId: "104-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "By July",
+      type: "fill_blank",
+      prompt:
+        'Boşluğu doldur: **She will have been waiting for two hours _____.** ("O zamana kadar iki saattir bekliyor olacak.")',
+      answer: "by then",
+      acceptedAnswers: ["by then"],
+      explanation:
+        "Doğru cevap **by then**: She will have been waiting for two hours by then. (süre)",
+      speakText: "She will have been waiting for two hours by then.",
+    },
+    {
+      id: "test-104-fb-2",
+      subtopicId: "104-1",
+      type: "fill_blank",
+      prompt:
+        'Boşluğu doldur: **_____, I will have been studying English for three years.** ("Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.")',
       answer: "By July",
       acceptedAnswers: ["By July"],
-      explanation: "Duyulan ifade: By July.",
-    },
-    {
-      id: "104-listen-16",
-      subtopicId: "104-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "She will have been waiting for two hours by then.",
-      answer: "She will have been waiting for two hours by then.",
-      acceptedAnswers: [
-        "She will have been waiting for two hours by then.",
-        "She will have been waiting for two hours by then",
-      ],
       explanation:
-        "Duyulan ifade: She will have been waiting for two hours by then..",
+        "Doğru cevap **By July**: By July, I will have been studying English for three years. (for + by)",
+      speakText: "By July, I will have been studying English for three years.",
     },
     {
-      id: "104-listen-17",
+      id: "test-104-fb-3",
+      subtopicId: "104-1",
+      type: "fill_blank",
+      prompt:
+        'Boşluğu doldur: **He will have been living in Berlin _____ next spring.** ("Gelecek bahar on yıldır Berlin\'de yaşıyor olacak.")',
+      answer: "for a decade",
+      acceptedAnswers: ["for a decade"],
+      explanation:
+        "Doğru cevap **for a decade**: He will have been living in Berlin for a decade next spring. (decade)",
+      speakText: "He will have been living in Berlin for a decade next spring.",
+    },
+    {
+      id: "test-104-tf-1",
+      subtopicId: "104-1",
+      type: "true_false",
+      prompt:
+        '"What long will you have been working by retirement?" cümlesi ("Emekli olana kadar ne kadar süre çalışmış olacaksın?") dilbilgisi açısından doğrudur.',
+      options: ["Doğru", "Yanlış"],
+      correctIndex: 1,
+      explanation:
+        "Yanlış. **What long** yerine **How long** gelmeli: How long will you have been working by retirement?",
+    },
+    {
+      id: "test-104-tf-2",
+      subtopicId: "104-1",
+      type: "true_false",
+      prompt:
+        '"She will have been waiting for two hours by then." cümlesi ("O zamana kadar iki saattir bekliyor olacak.") dilbilgisi açısından doğrudur.',
+      options: ["Doğru", "Yanlış"],
+      correctIndex: 0,
+      explanation:
+        "Doğru: **She will have been waiting for two hours by then.** (süre)",
+      speakText: "She will have been waiting for two hours by then.",
+    },
+    {
+      id: "test-104-tf-3",
+      subtopicId: "104-1",
+      type: "true_false",
+      prompt:
+        '"He will have been living in Berlin since a decade next spring." cümlesi ("Gelecek bahar on yıldır Berlin\'de yaşıyor olacak.") dilbilgisi açısından doğrudur.',
+      options: ["Doğru", "Yanlış"],
+      correctIndex: 1,
+      explanation:
+        "Yanlış. **since a decade** yerine **for a decade** gelmeli: He will have been living in Berlin for a decade next spring.",
+    },
+    {
+      id: "test-104-tf-4",
+      subtopicId: "104-1",
+      type: "true_false",
+      prompt:
+        '"He will have been living in Berlin for a decade next spring." cümlesi ("Gelecek bahar on yıldır Berlin\'de yaşıyor olacak.") dilbilgisi açısından doğrudur.',
+      options: ["Doğru", "Yanlış"],
+      correctIndex: 0,
+      explanation:
+        "Doğru: **He will have been living in Berlin for a decade next spring.** (decade)",
+      speakText: "He will have been living in Berlin for a decade next spring.",
+    },
+    {
+      id: "test-104-listen-1",
       subtopicId: "104-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
       speakText: "They will have been travelling for a month by Christmas.",
       answer: "They will have been travelling for a month by Christmas.",
       acceptedAnswers: [
         "They will have been travelling for a month by Christmas.",
         "They will have been travelling for a month by Christmas",
+        "They'll have been travelling for a month by Christmas.",
+        "They'll have been travelling for a month by Christmas",
       ],
       explanation:
-        "Duyulan ifade: They will have been travelling for a month by Christmas..",
+        'Duyulan cümle: **They will have been travelling for a month by Christmas.** ("Noel\'e kadar bir aydır seyahat ediyor olacaklar.")',
     },
     {
-      id: "104-listen-18",
+      id: "test-104-listen-2",
       subtopicId: "104-1",
       type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "will have been living",
-      answer: "will have been living",
-      acceptedAnswers: ["will have been living"],
-      explanation: "Duyulan ifade: will have been living.",
-    },
-    {
-      id: "104-listen-19",
-      subtopicId: "104-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "We will have been repairing the roof all week.",
-      answer: "We will have been repairing the roof all week.",
-      acceptedAnswers: [
-        "We will have been repairing the roof all week.",
-        "We will have been repairing the roof all week",
-      ],
-      explanation:
-        "Duyulan ifade: We will have been repairing the roof all week..",
-    },
-    {
-      id: "104-listen-20",
-      subtopicId: "104-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "How long will you have been working by retirement?",
-      answer: "How long will you have been working by retirement?",
-      acceptedAnswers: [
-        "How long will you have been working by retirement?",
-        "How long will you have been working by retirement",
-      ],
-      explanation:
-        "Duyulan ifade: How long will you have been working by retirement?.",
-    },
-    {
-      id: "104-listen-21",
-      subtopicId: "104-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Will have been + V-ing",
-      answer: "Will have been + V-ing",
-      acceptedAnswers: ["Will have been + V-ing"],
-      explanation: "Duyulan ifade: Will have been + V-ing.",
-    },
-    {
-      id: "104-listen-22",
-      subtopicId: "104-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "By July, I will have been studying English for three years.",
-      answer: "By July, I will have been studying English for three years.",
-      acceptedAnswers: [
-        "By July, I will have been studying English for three years.",
-        "by july, i will have been studying english for three years.",
-        "By July, I will have been studying English for three years",
-      ],
-      explanation:
-        "Duyulan ifade: By July, I will have been studying English for three years..",
-    },
-    {
-      id: "104-listen-23",
-      subtopicId: "104-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "She will have been waiting for two hours by then.",
-      answer: "She will have been waiting for two hours by then.",
-      acceptedAnswers: [
-        "She will have been waiting for two hours by then.",
-        "She will have been waiting for two hours by then",
-      ],
-      explanation:
-        "Duyulan ifade: She will have been waiting for two hours by then..",
-    },
-    {
-      id: "104-listen-24",
-      subtopicId: "104-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "will have been travelling",
-      answer: "will have been travelling",
-      acceptedAnswers: ["will have been travelling"],
-      explanation: "Duyulan ifade: will have been travelling.",
-    },
-    {
-      id: "104-listen-25",
-      subtopicId: "104-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
+      prompt: "Dinlediğin cümleyi yaz.",
       speakText: "He will have been living in Berlin for a decade next spring.",
       answer: "He will have been living in Berlin for a decade next spring.",
       acceptedAnswers: [
         "He will have been living in Berlin for a decade next spring.",
         "He will have been living in Berlin for a decade next spring",
+        "He'll have been living in Berlin for a decade next spring.",
+        "He'll have been living in Berlin for a decade next spring",
       ],
       explanation:
-        "Duyulan ifade: He will have been living in Berlin for a decade next spring..",
+        'Duyulan cümle: **He will have been living in Berlin for a decade next spring.** ("Gelecek bahar on yıldır Berlin\'de yaşıyor olacak.")',
     },
   ],
-  quiz: [
-    {
-      id: "quiz-104-mc-1",
-      subtopicId: "104-1",
-      type: "multiple_choice",
-      prompt:
-        '"Gelecek bahar on yıldır Berlin\'de yaşıyor olacak." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "We will have been repairing the roof all week.",
-        "How long will you have been working by retirement?",
-        "He will have been living in Berlin for a decade next spring.",
-        "Will have been + V-ing",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: He will have been living in Berlin for a decade next spring..",
-    },
-    {
-      id: "quiz-104-mc-2",
-      subtopicId: "104-1",
-      type: "multiple_choice",
-      prompt:
-        '"Bütün hafta çatıyı onarıyor olacağız." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Will have been + V-ing",
-        "He will have been living in Berlin for a decade next spring.",
-        "We will have been repairing the roof all week.",
-        "How long will you have been working by retirement?",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: We will have been repairing the roof all week..",
-    },
-    {
-      id: "quiz-104-mc-3",
-      subtopicId: "104-1",
-      type: "multiple_choice",
-      prompt:
-        '"Emekli olana kadar ne kadar süre çalışmış olacaksın?" ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Will have been + V-ing",
-        "How long will you have been working by retirement?",
-        "We will have been repairing the roof all week.",
-        "He will have been living in Berlin for a decade next spring.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: How long will you have been working by retirement?.",
-    },
-    {
-      id: "quiz-104-mc-4",
-      subtopicId: "104-1",
-      type: "multiple_choice",
-      prompt: '"By next year" ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "How long will you have been working by retirement?",
-        "We will have been repairing the roof all week.",
-        "He will have been living in Berlin for a decade next spring.",
-        "Will have been + V-ing",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru İngilizce: Will have been + V-ing.",
-    },
-    {
-      id: "quiz-104-mc-5",
-      subtopicId: "104-1",
-      type: "multiple_choice",
-      prompt:
-        '"Temmuza kadar üç yıldır İngilizce öğreniyor olacağım." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "He will have been living in Berlin for a decade next spring.",
-        "How long will you have been working by retirement?",
-        "By July, I will have been studying English for three years.",
-        "We will have been repairing the roof all week.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: By July, I will have been studying English for three years..",
-    },
-    {
-      id: "quiz-104-mc-6",
-      subtopicId: "104-1",
-      type: "multiple_choice",
-      prompt:
-        '"O zamana kadar iki saattir bekliyor olacak." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "She will have been waiting for two hours by then.",
-        "He will have been living in Berlin for a decade next spring.",
-        "How long will you have been working by retirement?",
-        "We will have been repairing the roof all week.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: She will have been waiting for two hours by then..",
-    },
-    {
-      id: "quiz-104-mc-7",
-      subtopicId: "104-1",
-      type: "multiple_choice",
-      prompt:
-        '"Noel\'e kadar bir aydır seyahat ediyor olacaklar." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "We will have been repairing the roof all week.",
-        "How long will you have been working by retirement?",
-        "He will have been living in Berlin for a decade next spring.",
-        "They will have been travelling for a month by Christmas.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: They will have been travelling for a month by Christmas..",
-    },
-    {
-      id: "quiz-104-fb-1",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: He will have _____ living in Berlin for a decade next spring.",
-      answer: "been",
-      acceptedAnswers: ["been"],
-      explanation:
-        "Tam cümle: He will have been living in Berlin for a decade next spring..",
-    },
-    {
-      id: "quiz-104-fb-2",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: We will have been _____ the roof all week.",
-      answer: "repairing",
-      acceptedAnswers: ["repairing", "REPAIRING"],
-      explanation: "Tam cümle: We will have been repairing the roof all week..",
-    },
-    {
-      id: "quiz-104-fb-3",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: How long will you have been _____ by retirement?",
-      answer: "working",
-      acceptedAnswers: ["working", "WORKING"],
-      explanation:
-        "Tam cümle: How long will you have been working by retirement?.",
-    },
-    {
-      id: "quiz-104-fb-4",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Will have been + _____",
-      answer: "V-ing",
-      acceptedAnswers: ["V-ing", "V-ING"],
-      explanation: "Tam cümle: Will have been + V-ing.",
-    },
-    {
-      id: "quiz-104-fb-5",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: By July, I will have been studying English for _____ years.",
-      answer: "three",
-      acceptedAnswers: ["three"],
-      explanation:
-        "Tam cümle: By July, I will have been studying English for three years..",
-    },
-    {
-      id: "quiz-104-fb-6",
-      subtopicId: "104-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: She will have _____ waiting for two hours by then.",
-      answer: "been",
-      acceptedAnswers: ["been"],
-      explanation:
-        "Tam cümle: She will have been waiting for two hours by then..",
-    },
-    {
-      id: "quiz-104-tf-1",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"He will have been living in Berlin for a decade next spring." ifadesinin Türkçesi "Gelecek bahar on yıldır Berlin\'de yaşıyor olacak.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Gelecek bahar on yıldır Berlin'de yaşıyor olacak..",
-    },
-    {
-      id: "quiz-104-tf-2",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"We will have been repairing the roof all week." ifadesinin Türkçesi "Gelecek bahar on yıldır Berlin\'de yaşıyor olacak.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Bütün hafta çatıyı onarıyor olacağız.".',
-    },
-    {
-      id: "quiz-104-tf-3",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"How long will you have been working by retirement?" ifadesinin Türkçesi "Emekli olana kadar ne kadar süre çalışmış olacaksın?".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Emekli olana kadar ne kadar süre çalışmış olacaksın?.",
-    },
-    {
-      id: "quiz-104-tf-4",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"Will have been + V-ing" ifadesinin Türkçesi "Gelecek bahar on yıldır Berlin\'de yaşıyor olacak.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "By next year".',
-    },
-    {
-      id: "quiz-104-tf-5",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"By July, I will have been studying English for three years." ifadesinin Türkçesi "Temmuza kadar üç yıldır İngilizce öğreniyor olacağım.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Temmuza kadar üç yıldır İngilizce öğreniyor olacağım..",
-    },
-    {
-      id: "quiz-104-tf-6",
-      subtopicId: "104-1",
-      type: "true_false",
-      prompt:
-        '"She will have been waiting for two hours by then." ifadesinin Türkçesi "Gelecek bahar on yıldır Berlin\'de yaşıyor olacak.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "O zamana kadar iki saattir bekliyor olacak.".',
-    },
-    {
-      id: "quiz-104-listen-1",
-      subtopicId: "104-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "He will have been living in Berlin for a decade next spring.",
-      answer: "He will have been living in Berlin for a decade next spring.",
-      acceptedAnswers: [
-        "He will have been living in Berlin for a decade next spring.",
-        "He will have been living in Berlin for a decade next spring",
-      ],
-      explanation:
-        "Duyulan ifade: He will have been living in Berlin for a decade next spring..",
-    },
-    {
-      id: "quiz-104-listen-2",
-      subtopicId: "104-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "We will have been repairing the roof all week.",
-      answer: "We will have been repairing the roof all week.",
-      acceptedAnswers: [
-        "We will have been repairing the roof all week.",
-        "We will have been repairing the roof all week",
-      ],
-      explanation:
-        "Duyulan ifade: We will have been repairing the roof all week..",
-    },
-    {
-      id: "quiz-104-listen-3",
-      subtopicId: "104-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "How long",
-      answer: "How long",
-      acceptedAnswers: ["How long"],
-      explanation: "Duyulan ifade: How long.",
-    },
-    {
-      id: "quiz-104-listen-4",
-      subtopicId: "104-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Will have been + V-ing",
-      answer: "Will have been + V-ing",
-      acceptedAnswers: ["Will have been + V-ing"],
-      explanation: "Duyulan ifade: Will have been + V-ing.",
-    },
-    {
-      id: "quiz-104-listen-5",
-      subtopicId: "104-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "By July, I will have been studying English for three years.",
-      answer: "By July, I will have been studying English for three years.",
-      acceptedAnswers: [
-        "By July, I will have been studying English for three years.",
-        "by july, i will have been studying english for three years.",
-        "By July, I will have been studying English for three years",
-      ],
-      explanation:
-        "Duyulan ifade: By July, I will have been studying English for three years..",
-    },
-    {
-      id: "quiz-104-listen-6",
-      subtopicId: "104-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "will have been waiting",
-      answer: "will have been waiting",
-      acceptedAnswers: ["will have been waiting"],
-      explanation: "Duyulan ifade: will have been waiting.",
-    },
-  ],
-  viewMinutes: 10,
-  quizIntro:
-    "Gelecekte Süreklilik Bildiren Zaman bölümünü pekiştiren quiz. Başarılar.",
 };

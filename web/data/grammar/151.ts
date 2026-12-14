@@ -8,6 +8,9 @@ export const topicContent151: TopicContent = {
   titleEx: "Suggest That He Be, Insist That She Go",
   intro:
     "Bu bölümde **Mandative Subjunctive** bölümünde **\\Suggest That He Be\\**, **\\Insist That She Go\\** kullanarak subjunctive ile öneri, istek ve resmî ifadeyi öğreneceksin.",
+  viewMinutes: 3,
+  testIntro:
+    "Bu test, **Mandative Subjunctive** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {
@@ -15,7 +18,7 @@ export const topicContent151: TopicContent = {
         title: "Mandative Subjunctive",
         titleEn: "Mandative Subjunctive",
         paragraphs: [
-          "**Mandative Subjunctive** ****\\Suggest That He Be\\**, **\\Insist That She Go\\**** resmî istek, öneri ve sabit kalıplarda kullanılır.",
+          "**Mandative Subjunctive** **\\Suggest That He Be\\**, **\\Insist That She Go\\** resmî istek, öneri ve sabit kalıplarda kullanılır.",
           "**\\Subjunctive\\** özellikle **\\that\\** yan cümlesinde **yalın fiil** ister. **\\Were\\** ve **\\Be\\** hayali durumlarda görülür.",
           "**\\Suggest That He Be\\** / **\\Insist That She Go\\** mandative örnekleridir. **\\Fixed Subjunctive\\** deyimsel kalıplarda kalır.",
           "Toplantı notu yaz: bir **\\Suggest That He Be\\** önerisi ve bir **\\were\\** hayali cümle ekle.",
@@ -34,12 +37,12 @@ export const topicContent151: TopicContent = {
             note: "Suggest That He Be",
           },
           {
-            en: "\\Suggest That He Be\\ — They suggested that he be transferred to the Madrid office.",
+            en: "They suggested that he be transferred to the Madrid office.",
             tr: "Madrid ofisine atanmasını önerdiler.",
             note: "Suggest That He Be",
           },
           {
-            en: "\\Insist That She Go\\ — The doctor insisted that she go home and rest.",
+            en: "The doctor insisted that she go home and rest.",
             tr: "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
             note: "Insist That She Go",
           },
@@ -58,387 +61,127 @@ export const topicContent151: TopicContent = {
       subtopicId: "151-1",
       type: "multiple_choice",
       prompt:
-        '"Toplantıya dahil edilmesini öneririm." ifadesinin İngilizcesi hangisidir?',
+        '"The doctor insisted that she go home and rest." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-        "I suggest that he be included in the meeting.",
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-        "We insist that she go with a colleague.",
+        "Madrid ofisine atanmasını önerdiler.",
+        "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
+        "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
+        "Toplantıya dahil edilmesini öneririm.",
       ],
       correctIndex: 1,
       explanation:
-        "Doğru İngilizce: I suggest that he be included in the meeting..",
+        "Doğru çeviri: **Doktor eve gidip dinlenmesi konusunda ısrar etti.**",
+      speakText: "The doctor insisted that she go home and rest.",
     },
     {
       id: "151-mc-2",
       subtopicId: "151-1",
       type: "multiple_choice",
       prompt:
-        '"Madrid ofisine atanmasını önerdiler." ifadesinin İngilizcesi hangisidir?',
+        '"Doktor eve gidip dinlenmesi konusunda ısrar etti." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
+        "The doctor insisted that she go home and rest.",
+        "The doctor insisting that she go home and rest.",
         "I suggest that he be included in the meeting.",
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-        "We insist that she go with a colleague.",
+        "The doctor insist that she go home and rest.",
       ],
       correctIndex: 0,
       explanation:
-        "Doğru İngilizce: Suggest That He Be — They suggested that he be transferred to the Madrid office..",
+        "Doğru cümle: **The doctor insisted that she go home and rest.** (Insist That She Go)",
     },
     {
       id: "151-mc-3",
       subtopicId: "151-1",
       type: "multiple_choice",
       prompt:
-        '"Doktor eve gidip dinlenmesi konusunda ısrar etti." ifadesinin İngilizcesi hangisidir?',
+        '"I suggest that he be included in the meeting." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-        "We insist that she go with a colleague.",
-        "I suggest that he be included in the meeting.",
+        "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
+        "Madrid ofisine atanmasını önerdiler.",
+        "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
+        "Toplantıya dahil edilmesini öneririm.",
       ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: Insist That She Go — The doctor insisted that she go home and rest..",
+      correctIndex: 3,
+      explanation: "Doğru çeviri: **Toplantıya dahil edilmesini öneririm.**",
+      speakText: "I suggest that he be included in the meeting.",
     },
     {
       id: "151-mc-4",
       subtopicId: "151-1",
       type: "multiple_choice",
       prompt:
-        '"Bir meslektaşıyla gitmesinde ısrar ediyoruz." ifadesinin İngilizcesi hangisidir?',
+        '"We insist that she go with a colleague." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-        "I suggest that he be included in the meeting.",
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-        "We insist that she go with a colleague.",
+        "Toplantıya dahil edilmesini öneririm.",
+        "Madrid ofisine atanmasını önerdiler.",
+        "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
+        "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
       ],
-      correctIndex: 3,
-      explanation: "Doğru İngilizce: We insist that she go with a colleague..",
+      correctIndex: 2,
+      explanation:
+        "Doğru çeviri: **Bir meslektaşıyla gitmesinde ısrar ediyoruz.**",
+      speakText: "We insist that she go with a colleague.",
     },
     {
       id: "151-mc-5",
       subtopicId: "151-1",
       type: "multiple_choice",
-      prompt: '"I suggest that he be included in the meeting." ne demektir?',
+      prompt:
+        '"They suggested that he be transferred to the Madrid office." ifadesinin Türkçesi hangisidir?',
       options: [
         "Madrid ofisine atanmasını önerdiler.",
-        "Toplantıya dahil edilmesini öneririm.",
         "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
+        "Toplantıya dahil edilmesini öneririm.",
         "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
       ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: Toplantıya dahil edilmesini öneririm..",
+      correctIndex: 0,
+      explanation: "Doğru çeviri: **Madrid ofisine atanmasını önerdiler.**",
+      speakText: "They suggested that he be transferred to the Madrid office.",
     },
     {
       id: "151-mc-6",
       subtopicId: "151-1",
       type: "multiple_choice",
       prompt:
-        '"Suggest That He Be — They suggested that he be transferred to the Madrid office." ne demektir?',
+        'Boşluğa hangisi gelmelidir? **I _____ included in the meeting.** ("Toplantıya dahil edilmesini öneririm.")',
       options: [
-        "Madrid ofisine atanmasını önerdiler.",
-        "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        "Toplantıya dahil edilmesini öneririm.",
-        "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
+        "suggest that he be",
+        "suggest what he be",
+        "suggests that he be",
+        "suggest that him be",
       ],
       correctIndex: 0,
-      explanation: "Doğru Türkçe: Madrid ofisine atanmasını önerdiler..",
+      explanation:
+        "Doğru cevap **suggest that he be**: I suggest that he be included in the meeting. (Suggest That He Be)",
+      speakText: "I suggest that he be included in the meeting.",
     },
     {
       id: "151-mc-7",
       subtopicId: "151-1",
       type: "multiple_choice",
       prompt:
-        '"Insist That She Go — The doctor insisted that she go home and rest." ne demektir?',
+        '"Madrid ofisine atanmasını önerdiler." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Toplantıya dahil edilmesini öneririm.",
-        "Madrid ofisine atanmasını önerdiler.",
-        "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
+        "They suggesting that he be transferred to the Madrid office.",
+        "The doctor insisted that she go home and rest.",
+        "They suggest that he be transferred to the Madrid office.",
+        "They suggested that he be transferred to the Madrid office.",
       ],
       correctIndex: 3,
       explanation:
-        "Doğru Türkçe: Doktor eve gidip dinlenmesi konusunda ısrar etti..",
+        "Doğru cümle: **They suggested that he be transferred to the Madrid office.** (Suggest That He Be)",
     },
     {
       id: "151-mc-8",
       subtopicId: "151-1",
       type: "multiple_choice",
-      prompt: '"We insist that she go with a colleague." ne demektir?',
-      options: [
-        "Madrid ofisine atanmasını önerdiler.",
-        "Toplantıya dahil edilmesini öneririm.",
-        "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru Türkçe: Bir meslektaşıyla gitmesinde ısrar ediyoruz..",
-    },
-    {
-      id: "151-mc-9",
-      subtopicId: "151-1",
-      type: "multiple_choice",
       prompt:
-        '"Toplantıya dahil edilmesini öneririm." için doğru İngilizce hangisi?',
-      options: [
-        "We insist that she go with a colleague.",
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-        "I suggest that he be included in the meeting.",
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: I suggest that he be included in the meeting..",
-    },
-    {
-      id: "151-mc-10",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt:
-        '"Madrid ofisine atanmasını önerdiler." için doğru İngilizce hangisi?',
-      options: [
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-        "I suggest that he be included in the meeting.",
-        "We insist that she go with a colleague.",
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: Suggest That He Be — They suggested that he be transferred to the Madrid office..",
-    },
-    {
-      id: "151-mc-11",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt:
-        '"Doktor eve gidip dinlenmesi konusunda ısrar etti." için doğru İngilizce hangisi?',
-      options: [
-        "I suggest that he be included in the meeting.",
-        "We insist that she go with a colleague.",
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: Insist That She Go — The doctor insisted that she go home and rest..",
-    },
-    {
-      id: "151-mc-12",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt:
-        '"Bir meslektaşıyla gitmesinde ısrar ediyoruz." için doğru İngilizce hangisi?',
-      options: [
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-        "We insist that she go with a colleague.",
-        "I suggest that he be included in the meeting.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru İngilizce: We insist that she go with a colleague..",
-    },
-    {
-      id: "151-mc-13",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt:
-        '"I suggest that he be included in the meeting." için Türkçesi hangisidir?',
-      options: [
-        "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        "Toplantıya dahil edilmesini öneririm.",
-        "Madrid ofisine atanmasını önerdiler.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru Türkçe: Toplantıya dahil edilmesini öneririm..",
-    },
-    {
-      id: "151-mc-14",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt:
-        '"Suggest That He Be — They suggested that he be transferred to the Madrid office." için Türkçesi hangisidir?',
-      options: [
-        "Madrid ofisine atanmasını önerdiler.",
-        "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        "Toplantıya dahil edilmesini öneririm.",
-        "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-      ],
-      correctIndex: 0,
-      explanation: "Doğru Türkçe: Madrid ofisine atanmasını önerdiler..",
-    },
-    {
-      id: "151-mc-15",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt:
-        '"Insist That She Go — The doctor insisted that she go home and rest." için Türkçesi hangisidir?',
-      options: [
-        "Madrid ofisine atanmasını önerdiler.",
-        "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        "Toplantıya dahil edilmesini öneririm.",
-        "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-      ],
+        'Boşluğa hangisi gelmelidir? **The doctor _____ that she go home and rest.** ("Doktor eve gidip dinlenmesi konusunda ısrar etti.")',
+      options: ["insist", "insisted", "insisting"],
       correctIndex: 1,
       explanation:
-        "Doğru Türkçe: Doktor eve gidip dinlenmesi konusunda ısrar etti..",
-    },
-    {
-      id: "151-mc-16",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt:
-        '"We insist that she go with a colleague." için Türkçesi hangisidir?',
-      options: [
-        "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        "Toplantıya dahil edilmesini öneririm.",
-        "Madrid ofisine atanmasını önerdiler.",
-        "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru Türkçe: Bir meslektaşıyla gitmesinde ısrar ediyoruz..",
-    },
-    {
-      id: "151-mc-17",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt:
-        '"Toplantıya dahil edilmesini öneririm." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "We insist that she go with a colleague.",
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-        "I suggest that he be included in the meeting.",
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: I suggest that he be included in the meeting..",
-    },
-    {
-      id: "151-mc-18",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt:
-        '"Madrid ofisine atanmasını önerdiler." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "We insist that she go with a colleague.",
-        "I suggest that he be included in the meeting.",
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Suggest That He Be — They suggested that he be transferred to the Madrid office..",
-    },
-    {
-      id: "151-mc-19",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt:
-        '"Doktor eve gidip dinlenmesi konusunda ısrar etti." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-        "We insist that she go with a colleague.",
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-        "I suggest that he be included in the meeting.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Insist That She Go — The doctor insisted that she go home and rest..",
-    },
-    {
-      id: "151-mc-20",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt:
-        '"Bir meslektaşıyla gitmesinde ısrar ediyoruz." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "I suggest that he be included in the meeting.",
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-        "We insist that she go with a colleague.",
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru İngilizce: We insist that she go with a colleague..",
-    },
-    {
-      id: "151-mc-21",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt: '"I suggest that he be included in the meeting." ne demektir?',
-      options: [
-        "Toplantıya dahil edilmesini öneririm.",
-        "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        "Madrid ofisine atanmasını önerdiler.",
-        "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-      ],
-      correctIndex: 0,
-      explanation: "Doğru Türkçe: Toplantıya dahil edilmesini öneririm..",
-    },
-    {
-      id: "151-mc-22",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt:
-        '"Suggest That He Be — They suggested that he be transferred to the Madrid office." ne demektir?',
-      options: [
-        "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        "Madrid ofisine atanmasını önerdiler.",
-        "Toplantıya dahil edilmesini öneririm.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru Türkçe: Madrid ofisine atanmasını önerdiler..",
-    },
-    {
-      id: "151-mc-23",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt:
-        '"Insist That She Go — The doctor insisted that she go home and rest." ne demektir?',
-      options: [
-        "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        "Toplantıya dahil edilmesini öneririm.",
-        "Madrid ofisine atanmasını önerdiler.",
-        "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru Türkçe: Doktor eve gidip dinlenmesi konusunda ısrar etti..",
-    },
-    {
-      id: "151-mc-24",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt: '"We insist that she go with a colleague." ne demektir?',
-      options: [
-        "Madrid ofisine atanmasını önerdiler.",
-        "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        "Toplantıya dahil edilmesini öneririm.",
-        "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru Türkçe: Bir meslektaşıyla gitmesinde ısrar ediyoruz..",
-    },
-    {
-      id: "151-mc-25",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt:
-        '"Toplantıya dahil edilmesini öneririm." için doğru İngilizce hangisi?',
-      options: [
-        "We insist that she go with a colleague.",
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-        "I suggest that he be included in the meeting.",
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: I suggest that he be included in the meeting..",
+        "Doğru cevap **insisted**: The doctor insisted that she go home and rest. (Insist That She Go)",
+      speakText: "The doctor insisted that she go home and rest.",
     },
   ],
   exercisesFillBlank: [
@@ -446,246 +189,25 @@ export const topicContent151: TopicContent = {
       id: "151-fb-1",
       subtopicId: "151-1",
       type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ That He Be",
-      answer: "Suggest",
-      acceptedAnswers: ["Suggest"],
-      explanation: "Tam cümle: Suggest That He Be.",
+      prompt:
+        'Boşluğu doldur: **The doctor _____ (insist) that she go home and rest.** ("Doktor eve gidip dinlenmesi konusunda ısrar etti.")',
+      answer: "insisted",
+      acceptedAnswers: ["insisted"],
+      explanation:
+        "Doğru cevap **insisted**: The doctor insisted that she go home and rest. (Insist That She Go)",
+      speakText: "The doctor insisted that she go home and rest.",
     },
     {
       id: "151-fb-2",
       subtopicId: "151-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: I suggest that he be _____ in the meeting.",
-      answer: "included",
-      acceptedAnswers: ["included", "INCLUDED"],
-      explanation: "Tam cümle: I suggest that he be included in the meeting..",
-    },
-    {
-      id: "151-fb-3",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: We insist that she go with a _____.",
-      answer: "colleague",
-      acceptedAnswers: ["colleague"],
-      explanation: "Tam cümle: We insist that she go with a colleague..",
-    },
-    {
-      id: "151-fb-4",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Insist That She _____",
-      answer: "Go",
-      acceptedAnswers: ["Go"],
-      explanation: "Tam cümle: Insist That She Go.",
-    },
-    {
-      id: "151-fb-5",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: I suggest that he be _____ in the meeting.",
-      answer: "included",
-      acceptedAnswers: ["included", "INCLUDED"],
-      explanation: "Tam cümle: I suggest that he be included in the meeting..",
-    },
-    {
-      id: "151-fb-6",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ That He Be — They suggested that he be transferred to the Madrid office.",
-      answer: "Suggest",
-      acceptedAnswers: ["Suggest"],
+        'Boşluğu doldur: **They _____ (suggest) that he be transferred to the Madrid office.** ("Madrid ofisine atanmasını önerdiler.")',
+      answer: "suggested",
+      acceptedAnswers: ["suggested"],
       explanation:
-        "Tam cümle: Suggest That He Be — They suggested that he be transferred to the Madrid office..",
-    },
-    {
-      id: "151-fb-7",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ That She Go",
-      answer: "Insist",
-      acceptedAnswers: ["Insist", "insist", "INSIST"],
-      explanation: "Tam cümle: Insist That She Go.",
-    },
-    {
-      id: "151-fb-8",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ That She Go — The doctor insisted that she go home and rest.",
-      answer: "Insist",
-      acceptedAnswers: ["Insist", "insist", "INSIST"],
-      explanation:
-        "Tam cümle: Insist That She Go — The doctor insisted that she go home and rest..",
-    },
-    {
-      id: "151-fb-9",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Suggest That He Be — They suggested that he be transferred to the _____ office.",
-      answer: "Madrid",
-      acceptedAnswers: ["Madrid", "MADRID"],
-      explanation:
-        "Tam cümle: Suggest That He Be — They suggested that he be transferred to the Madrid office..",
-    },
-    {
-      id: "151-fb-10",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ That He Be",
-      answer: "Suggest",
-      acceptedAnswers: ["Suggest"],
-      explanation: "Tam cümle: Suggest That He Be.",
-    },
-    {
-      id: "151-fb-11",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Insist That She Go — The doctor _____ that she go home and rest.",
-      answer: "insisted",
-      acceptedAnswers: ["insisted", "INSISTED"],
-      explanation:
-        "Tam cümle: Insist That She Go — The doctor insisted that she go home and rest..",
-    },
-    {
-      id: "151-fb-12",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: We insist that she go with a _____.",
-      answer: "colleague",
-      acceptedAnswers: ["colleague"],
-      explanation: "Tam cümle: We insist that she go with a colleague..",
-    },
-    {
-      id: "151-fb-13",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ That He Be",
-      answer: "Suggest",
-      acceptedAnswers: ["Suggest"],
-      explanation: "Tam cümle: Suggest That He Be.",
-    },
-    {
-      id: "151-fb-14",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: I suggest that he be _____ in the meeting.",
-      answer: "included",
-      acceptedAnswers: ["included", "INCLUDED"],
-      explanation: "Tam cümle: I suggest that he be included in the meeting..",
-    },
-    {
-      id: "151-fb-15",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: We insist that she go with a _____.",
-      answer: "colleague",
-      acceptedAnswers: ["colleague"],
-      explanation: "Tam cümle: We insist that she go with a colleague..",
-    },
-    {
-      id: "151-fb-16",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Insist That She _____",
-      answer: "Go",
-      acceptedAnswers: ["Go"],
-      explanation: "Tam cümle: Insist That She Go.",
-    },
-    {
-      id: "151-fb-17",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: I suggest that he be _____ in the meeting.",
-      answer: "included",
-      acceptedAnswers: ["included", "INCLUDED"],
-      explanation: "Tam cümle: I suggest that he be included in the meeting..",
-    },
-    {
-      id: "151-fb-18",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Suggest That He Be — They suggested that he be _____ to the Madrid office.",
-      answer: "transferred",
-      acceptedAnswers: ["transferred"],
-      explanation:
-        "Tam cümle: Suggest That He Be — They suggested that he be transferred to the Madrid office..",
-    },
-    {
-      id: "151-fb-19",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ That She Go",
-      answer: "Insist",
-      acceptedAnswers: ["Insist", "insist", "INSIST"],
-      explanation: "Tam cümle: Insist That She Go.",
-    },
-    {
-      id: "151-fb-20",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Insist That She Go — The doctor insisted that she go _____ and rest.",
-      answer: "home",
-      acceptedAnswers: ["home"],
-      explanation:
-        "Tam cümle: Insist That She Go — The doctor insisted that she go home and rest..",
-    },
-    {
-      id: "151-fb-21",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ That He Be — They suggested that he be transferred to the Madrid office.",
-      answer: "Suggest",
-      acceptedAnswers: ["Suggest"],
-      explanation:
-        "Tam cümle: Suggest That He Be — They suggested that he be transferred to the Madrid office..",
-    },
-    {
-      id: "151-fb-22",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ That He Be",
-      answer: "Suggest",
-      acceptedAnswers: ["Suggest"],
-      explanation: "Tam cümle: Suggest That He Be.",
-    },
-    {
-      id: "151-fb-23",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Insist That She _____ — The doctor insisted that she go home and rest.",
-      answer: "Go",
-      acceptedAnswers: ["Go"],
-      explanation:
-        "Tam cümle: Insist That She Go — The doctor insisted that she go home and rest..",
-    },
-    {
-      id: "151-fb-24",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: We insist that she go with a _____.",
-      answer: "colleague",
-      acceptedAnswers: ["colleague"],
-      explanation: "Tam cümle: We insist that she go with a colleague..",
-    },
-    {
-      id: "151-fb-25",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ That He Be",
-      answer: "Suggest",
-      acceptedAnswers: ["Suggest"],
-      explanation: "Tam cümle: Suggest That He Be.",
+        "Doğru cevap **suggested**: They suggested that he be transferred to the Madrid office. (Suggest That He Be)",
+      speakText: "They suggested that he be transferred to the Madrid office.",
     },
   ],
   exercisesTrueFalse: [
@@ -694,262 +216,69 @@ export const topicContent151: TopicContent = {
       subtopicId: "151-1",
       type: "true_false",
       prompt:
-        '"I suggest that he be included in the meeting." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
+        '"I suggests that he be included in the meeting." cümlesi ("Toplantıya dahil edilmesini öneririm.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Toplantıya dahil edilmesini öneririm..",
+      correctIndex: 1,
+      explanation:
+        "Yanlış. **suggests that he be** yerine **suggest that he be** gelmeli: I suggest that he be included in the meeting.",
     },
     {
       id: "151-tf-2",
       subtopicId: "151-1",
       type: "true_false",
       prompt:
-        '"Suggest That He Be — They suggested that he be transferred to the Madrid office." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
+        '"We insists that she go with a colleague." cümlesi ("Bir meslektaşıyla gitmesinde ısrar ediyoruz.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
-      explanation: 'Doğru Türkçe "Madrid ofisine atanmasını önerdiler.".',
+      explanation:
+        "Yanlış. **insists that she go** yerine **insist that she go** gelmeli: We insist that she go with a colleague.",
     },
     {
       id: "151-tf-3",
       subtopicId: "151-1",
       type: "true_false",
       prompt:
-        '"Insist That She Go — The doctor insisted that she go home and rest." ifadesinin Türkçesi "Doktor eve gidip dinlenmesi konusunda ısrar etti.".',
+        '"We insist that she go with a colleague." cümlesi ("Bir meslektaşıyla gitmesinde ısrar ediyoruz.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Doktor eve gidip dinlenmesi konusunda ısrar etti..",
+        "Doğru: **We insist that she go with a colleague.** (Insist That She Go)",
+      speakText: "We insist that she go with a colleague.",
     },
     {
       id: "151-tf-4",
       subtopicId: "151-1",
       type: "true_false",
       prompt:
-        '"We insist that she go with a colleague." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
+        '"They suggested that he be transferred to the Madrid office." cümlesi ("Madrid ofisine atanmasını önerdiler.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
+      correctIndex: 0,
       explanation:
-        'Doğru Türkçe "Bir meslektaşıyla gitmesinde ısrar ediyoruz.".',
+        "Doğru: **They suggested that he be transferred to the Madrid office.** (Suggest That He Be)",
+      speakText: "They suggested that he be transferred to the Madrid office.",
     },
     {
       id: "151-tf-5",
       subtopicId: "151-1",
       type: "true_false",
       prompt:
-        '"I suggest that he be included in the meeting." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
+        '"I suggest that he be included in the meeting." cümlesi ("Toplantıya dahil edilmesini öneririm.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Toplantıya dahil edilmesini öneririm..",
+      explanation:
+        "Doğru: **I suggest that he be included in the meeting.** (Suggest That He Be)",
+      speakText: "I suggest that he be included in the meeting.",
     },
     {
       id: "151-tf-6",
       subtopicId: "151-1",
       type: "true_false",
       prompt:
-        '"Suggest That He Be — They suggested that he be transferred to the Madrid office." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Madrid ofisine atanmasını önerdiler.".',
-    },
-    {
-      id: "151-tf-7",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"Insist That She Go — The doctor insisted that she go home and rest." ifadesinin Türkçesi "Doktor eve gidip dinlenmesi konusunda ısrar etti.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Doktor eve gidip dinlenmesi konusunda ısrar etti..",
-    },
-    {
-      id: "151-tf-8",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"We insist that she go with a colleague." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
+        '"The doctor insisting that she go home and rest." cümlesi ("Doktor eve gidip dinlenmesi konusunda ısrar etti.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
       explanation:
-        'Doğru Türkçe "Bir meslektaşıyla gitmesinde ısrar ediyoruz.".',
-    },
-    {
-      id: "151-tf-9",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"I suggest that he be included in the meeting." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Toplantıya dahil edilmesini öneririm..",
-    },
-    {
-      id: "151-tf-10",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"Suggest That He Be — They suggested that he be transferred to the Madrid office." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Madrid ofisine atanmasını önerdiler.".',
-    },
-    {
-      id: "151-tf-11",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"Insist That She Go — The doctor insisted that she go home and rest." ifadesinin Türkçesi "Doktor eve gidip dinlenmesi konusunda ısrar etti.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Doktor eve gidip dinlenmesi konusunda ısrar etti..",
-    },
-    {
-      id: "151-tf-12",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"We insist that she go with a colleague." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Bir meslektaşıyla gitmesinde ısrar ediyoruz.".',
-    },
-    {
-      id: "151-tf-13",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"I suggest that he be included in the meeting." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Toplantıya dahil edilmesini öneririm..",
-    },
-    {
-      id: "151-tf-14",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"Suggest That He Be — They suggested that he be transferred to the Madrid office." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Madrid ofisine atanmasını önerdiler.".',
-    },
-    {
-      id: "151-tf-15",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"Insist That She Go — The doctor insisted that she go home and rest." ifadesinin Türkçesi "Doktor eve gidip dinlenmesi konusunda ısrar etti.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Doktor eve gidip dinlenmesi konusunda ısrar etti..",
-    },
-    {
-      id: "151-tf-16",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"We insist that she go with a colleague." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Bir meslektaşıyla gitmesinde ısrar ediyoruz.".',
-    },
-    {
-      id: "151-tf-17",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"I suggest that he be included in the meeting." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Toplantıya dahil edilmesini öneririm..",
-    },
-    {
-      id: "151-tf-18",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"Suggest That He Be — They suggested that he be transferred to the Madrid office." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Madrid ofisine atanmasını önerdiler.".',
-    },
-    {
-      id: "151-tf-19",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"Insist That She Go — The doctor insisted that she go home and rest." ifadesinin Türkçesi "Doktor eve gidip dinlenmesi konusunda ısrar etti.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Doktor eve gidip dinlenmesi konusunda ısrar etti..",
-    },
-    {
-      id: "151-tf-20",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"We insist that she go with a colleague." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Bir meslektaşıyla gitmesinde ısrar ediyoruz.".',
-    },
-    {
-      id: "151-tf-21",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"I suggest that he be included in the meeting." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Toplantıya dahil edilmesini öneririm..",
-    },
-    {
-      id: "151-tf-22",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"Suggest That He Be — They suggested that he be transferred to the Madrid office." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Madrid ofisine atanmasını önerdiler.".',
-    },
-    {
-      id: "151-tf-23",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"Insist That She Go — The doctor insisted that she go home and rest." ifadesinin Türkçesi "Doktor eve gidip dinlenmesi konusunda ısrar etti.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Doktor eve gidip dinlenmesi konusunda ısrar etti..",
-    },
-    {
-      id: "151-tf-24",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"We insist that she go with a colleague." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Bir meslektaşıyla gitmesinde ısrar ediyoruz.".',
-    },
-    {
-      id: "151-tf-25",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"I suggest that he be included in the meeting." ifadesinin Türkçesi "Toplantıya dahil edilmesini öneririm.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Toplantıya dahil edilmesini öneririm..",
+        "Yanlış. **insisting** yerine **insisted** gelmeli: The doctor insisted that she go home and rest.",
     },
   ],
   exercisesMatching: [
@@ -960,1143 +289,167 @@ export const topicContent151: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "I suggest that he be included in the meeting.",
-          right: "Toplantıya dahil edilmesini öneririm.",
-        },
-        {
-          left: "Suggest That He Be",
-          right: "Madrid ofisine atanmasını önerdiler.",
-        },
-        {
-          left: "Insist That She Go — The doctor insisted that she go home and rest.",
+          left: "The doctor insisted that she go home and rest.",
           right: "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
         },
         {
-          left: "insist that she go",
-          right: "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        },
-      ],
-    },
-    {
-      id: "151-match-2",
-      subtopicId: "151-1",
-      type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
-      pairs: [
-        {
-          left: "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
+          left: "They suggested that he be transferred to the Madrid office.",
           right: "Madrid ofisine atanmasını önerdiler.",
-        },
-        {
-          left: "Insist That She Go",
-          right: "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
         },
         {
           left: "We insist that she go with a colleague.",
           right: "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
         },
         {
-          left: "suggest that he be",
-          right: "Toplantıya dahil edilmesini öneririm.",
-        },
-      ],
-    },
-    {
-      id: "151-match-3",
-      subtopicId: "151-1",
-      type: "matching",
-      prompt: "Örnekleri doğru çevirileriyle eşleştir.",
-      pairs: [
-        {
-          left: "Insist That She Go — The doctor insisted that she go home and rest.",
-          right: "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        },
-        {
-          left: "insist that she go",
-          right: "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        },
-        {
           left: "I suggest that he be included in the meeting.",
           right: "Toplantıya dahil edilmesini öneririm.",
-        },
-        {
-          left: "Suggest That He Be",
-          right: "Madrid ofisine atanmasını önerdiler.",
-        },
-      ],
-    },
-    {
-      id: "151-match-4",
-      subtopicId: "151-1",
-      type: "matching",
-      prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
-      pairs: [
-        {
-          left: "We insist that she go with a colleague.",
-          right: "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        },
-        {
-          left: "suggest that he be",
-          right: "Toplantıya dahil edilmesini öneririm.",
-        },
-        {
-          left: "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-          right: "Madrid ofisine atanmasını önerdiler.",
-        },
-        {
-          left: "Insist That She Go",
-          right: "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        },
-      ],
-    },
-    {
-      id: "151-match-5",
-      subtopicId: "151-1",
-      type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
-      pairs: [
-        {
-          left: "I suggest that he be included in the meeting.",
-          right: "Toplantıya dahil edilmesini öneririm.",
-        },
-        {
-          left: "Suggest That He Be",
-          right: "Madrid ofisine atanmasını önerdiler.",
-        },
-        {
-          left: "Insist That She Go — The doctor insisted that she go home and rest.",
-          right: "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        },
-        {
-          left: "insist that she go",
-          right: "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        },
-      ],
-    },
-    {
-      id: "151-match-6",
-      subtopicId: "151-1",
-      type: "matching",
-      prompt: "Örnekleri doğru çevirileriyle eşleştir.",
-      pairs: [
-        {
-          left: "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-          right: "Madrid ofisine atanmasını önerdiler.",
-        },
-        {
-          left: "Insist That She Go",
-          right: "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        },
-        {
-          left: "We insist that she go with a colleague.",
-          right: "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        },
-        {
-          left: "suggest that he be",
-          right: "Toplantıya dahil edilmesini öneririm.",
-        },
-      ],
-    },
-    {
-      id: "151-match-7",
-      subtopicId: "151-1",
-      type: "matching",
-      prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
-      pairs: [
-        {
-          left: "Insist That She Go — The doctor insisted that she go home and rest.",
-          right: "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        },
-        {
-          left: "insist that she go",
-          right: "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        },
-        {
-          left: "I suggest that he be included in the meeting.",
-          right: "Toplantıya dahil edilmesini öneririm.",
-        },
-        {
-          left: "Suggest That He Be",
-          right: "Madrid ofisine atanmasını önerdiler.",
-        },
-      ],
-    },
-    {
-      id: "151-match-8",
-      subtopicId: "151-1",
-      type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
-      pairs: [
-        {
-          left: "We insist that she go with a colleague.",
-          right: "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        },
-        {
-          left: "suggest that he be",
-          right: "Toplantıya dahil edilmesini öneririm.",
-        },
-        {
-          left: "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-          right: "Madrid ofisine atanmasını önerdiler.",
-        },
-        {
-          left: "Insist That She Go",
-          right: "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        },
-      ],
-    },
-    {
-      id: "151-match-9",
-      subtopicId: "151-1",
-      type: "matching",
-      prompt: "Örnekleri doğru çevirileriyle eşleştir.",
-      pairs: [
-        {
-          left: "I suggest that he be included in the meeting.",
-          right: "Toplantıya dahil edilmesini öneririm.",
-        },
-        {
-          left: "Suggest That He Be",
-          right: "Madrid ofisine atanmasını önerdiler.",
-        },
-        {
-          left: "Insist That She Go — The doctor insisted that she go home and rest.",
-          right: "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        },
-        {
-          left: "insist that she go",
-          right: "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        },
-      ],
-    },
-    {
-      id: "151-match-10",
-      subtopicId: "151-1",
-      type: "matching",
-      prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
-      pairs: [
-        {
-          left: "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-          right: "Madrid ofisine atanmasını önerdiler.",
-        },
-        {
-          left: "Insist That She Go",
-          right: "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        },
-        {
-          left: "We insist that she go with a colleague.",
-          right: "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        },
-        {
-          left: "suggest that he be",
-          right: "Toplantıya dahil edilmesini öneririm.",
-        },
-      ],
-    },
-    {
-      id: "151-match-11",
-      subtopicId: "151-1",
-      type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
-      pairs: [
-        {
-          left: "Insist That She Go — The doctor insisted that she go home and rest.",
-          right: "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        },
-        {
-          left: "insist that she go",
-          right: "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        },
-        {
-          left: "I suggest that he be included in the meeting.",
-          right: "Toplantıya dahil edilmesini öneririm.",
-        },
-        {
-          left: "Suggest That He Be",
-          right: "Madrid ofisine atanmasını önerdiler.",
-        },
-      ],
-    },
-    {
-      id: "151-match-12",
-      subtopicId: "151-1",
-      type: "matching",
-      prompt: "Örnekleri doğru çevirileriyle eşleştir.",
-      pairs: [
-        {
-          left: "We insist that she go with a colleague.",
-          right: "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        },
-        {
-          left: "suggest that he be",
-          right: "Toplantıya dahil edilmesini öneririm.",
-        },
-        {
-          left: "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-          right: "Madrid ofisine atanmasını önerdiler.",
-        },
-        {
-          left: "Insist That She Go",
-          right: "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        },
-      ],
-    },
-    {
-      id: "151-match-13",
-      subtopicId: "151-1",
-      type: "matching",
-      prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
-      pairs: [
-        {
-          left: "I suggest that he be included in the meeting.",
-          right: "Toplantıya dahil edilmesini öneririm.",
-        },
-        {
-          left: "Suggest That He Be",
-          right: "Madrid ofisine atanmasını önerdiler.",
-        },
-        {
-          left: "Insist That She Go — The doctor insisted that she go home and rest.",
-          right: "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        },
-        {
-          left: "insist that she go",
-          right: "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        },
-      ],
-    },
-    {
-      id: "151-match-14",
-      subtopicId: "151-1",
-      type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
-      pairs: [
-        {
-          left: "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-          right: "Madrid ofisine atanmasını önerdiler.",
-        },
-        {
-          left: "Insist That She Go",
-          right: "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        },
-        {
-          left: "We insist that she go with a colleague.",
-          right: "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        },
-        {
-          left: "suggest that he be",
-          right: "Toplantıya dahil edilmesini öneririm.",
-        },
-      ],
-    },
-    {
-      id: "151-match-15",
-      subtopicId: "151-1",
-      type: "matching",
-      prompt: "Örnekleri doğru çevirileriyle eşleştir.",
-      pairs: [
-        {
-          left: "Insist That She Go — The doctor insisted that she go home and rest.",
-          right: "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        },
-        {
-          left: "insist that she go",
-          right: "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        },
-        {
-          left: "I suggest that he be included in the meeting.",
-          right: "Toplantıya dahil edilmesini öneririm.",
-        },
-        {
-          left: "Suggest That He Be",
-          right: "Madrid ofisine atanmasını önerdiler.",
         },
       ],
     },
   ],
-  exercisesCrossword: [
-    {
-      id: "151-cw-1",
-      subtopicId: "151-1",
-      type: "crossword",
-      rows: 15,
-      cols: 11,
-      clues: [
-        {
-          number: 1,
-          direction: "across",
-          text: '"Toplantıya dahil edilmesini öneririm." karşılığındaki kelime',
-          answer: "SUGGEST",
-          row: 0,
-          col: 0,
-        },
-        {
-          number: 2,
-          direction: "across",
-          text: '"Toplantıya dahil edilmesini öneririm." karşılığındaki kelime',
-          answer: "INCLUDED",
-          row: 1,
-          col: 0,
-        },
-        {
-          number: 3,
-          direction: "across",
-          text: '"Toplantıya dahil edilmesini öneririm." karşılığındaki kelime',
-          answer: "MEETING",
-          row: 2,
-          col: 0,
-        },
-        {
-          number: 4,
-          direction: "across",
-          text: '"Madrid ofisine atanmasını önerdiler." karşılığındaki kelime',
-          answer: "SUGGESTED",
-          row: 3,
-          col: 0,
-        },
-        {
-          number: 5,
-          direction: "across",
-          text: '"Madrid ofisine atanmasını önerdiler." karşılığındaki kelime',
-          answer: "TRANSFERRED",
-          row: 4,
-          col: 0,
-        },
-        {
-          number: 6,
-          direction: "across",
-          text: '"Madrid ofisine atanmasını önerdiler." karşılığındaki kelime',
-          answer: "MADRID",
-          row: 5,
-          col: 0,
-        },
-        {
-          number: 7,
-          direction: "across",
-          text: '"Madrid ofisine atanmasını önerdiler." karşılığındaki kelime',
-          answer: "OFFICE",
-          row: 6,
-          col: 0,
-        },
-        {
-          number: 8,
-          direction: "across",
-          text: '"Doktor eve gidip dinlenmesi konusunda ısrar etti." karşılığındaki kelime',
-          answer: "INSIST",
-          row: 7,
-          col: 0,
-        },
-        {
-          number: 9,
-          direction: "across",
-          text: '"Doktor eve gidip dinlenmesi konusunda ısrar etti." karşılığındaki kelime',
-          answer: "GO",
-          row: 8,
-          col: 0,
-        },
-        {
-          number: 10,
-          direction: "across",
-          text: '"Doktor eve gidip dinlenmesi konusunda ısrar etti." karşılığındaki kelime',
-          answer: "DOCTOR",
-          row: 9,
-          col: 0,
-        },
-        {
-          number: 11,
-          direction: "across",
-          text: '"Doktor eve gidip dinlenmesi konusunda ısrar etti." karşılığındaki kelime',
-          answer: "INSISTED",
-          row: 10,
-          col: 0,
-        },
-        {
-          number: 12,
-          direction: "across",
-          text: '"Doktor eve gidip dinlenmesi konusunda ısrar etti." karşılığındaki kelime',
-          answer: "HOME",
-          row: 11,
-          col: 0,
-        },
-        {
-          number: 13,
-          direction: "across",
-          text: '"Doktor eve gidip dinlenmesi konusunda ısrar etti." karşılığındaki kelime',
-          answer: "REST",
-          row: 12,
-          col: 0,
-        },
-        {
-          number: 14,
-          direction: "across",
-          text: '"Bir meslektaşıyla gitmesinde ısrar ediyoruz." karşılığındaki kelime',
-          answer: "COLLEAGUE",
-          row: 13,
-          col: 0,
-        },
-        {
-          number: 15,
-          direction: "across",
-          text: "Mandative Subjunctive bölümünde geçen kelime",
-          answer: "MANDATIVE",
-          row: 14,
-          col: 0,
-        },
-      ],
-    },
-  ],
+  exercisesCrossword: [],
   exercisesListening: [
     {
       id: "151-listen-1",
       subtopicId: "151-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "I suggest that he be included in the meeting.",
-      answer: "I suggest that he be included in the meeting.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
+      speakText: "The doctor insisted that she go home and rest.",
+      answer: "The doctor insisted that she go home and rest.",
       acceptedAnswers: [
-        "I suggest that he be included in the meeting.",
-        "i suggest that he be included in the meeting.",
-        "I suggest that he be included in the meeting",
+        "The doctor insisted that she go home and rest.",
+        "The doctor insisted that she go home and rest",
       ],
       explanation:
-        "Duyulan ifade: I suggest that he be included in the meeting..",
+        'Duyulan cümle: **The doctor insisted that she go home and rest.** ("Doktor eve gidip dinlenmesi konusunda ısrar etti.")',
     },
     {
       id: "151-listen-2",
       subtopicId: "151-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-      answer:
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-      acceptedAnswers: [
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office",
-      ],
-      explanation:
-        "Duyulan ifade: Suggest That He Be — They suggested that he be transferred to the Madrid office..",
-    },
-    {
-      id: "151-listen-3",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Insist That She Go",
-      answer: "Insist That She Go",
-      acceptedAnswers: ["Insist That She Go", "insist that she go"],
-      explanation: "Duyulan ifade: Insist That She Go.",
-    },
-    {
-      id: "151-listen-4",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "We insist that she go with a colleague.",
-      answer: "We insist that she go with a colleague.",
-      acceptedAnswers: [
-        "We insist that she go with a colleague.",
-        "We insist that she go with a colleague",
-      ],
-      explanation: "Duyulan ifade: We insist that she go with a colleague..",
-    },
-    {
-      id: "151-listen-5",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
+      prompt: "Dinlediğin cümleyi yaz.",
       speakText: "I suggest that he be included in the meeting.",
       answer: "I suggest that he be included in the meeting.",
       acceptedAnswers: [
         "I suggest that he be included in the meeting.",
-        "i suggest that he be included in the meeting.",
         "I suggest that he be included in the meeting",
       ],
       explanation:
-        "Duyulan ifade: I suggest that he be included in the meeting..",
-    },
-    {
-      id: "151-listen-6",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Suggest That He Be",
-      answer: "Suggest That He Be",
-      acceptedAnswers: ["Suggest That He Be"],
-      explanation: "Duyulan ifade: Suggest That He Be.",
-    },
-    {
-      id: "151-listen-7",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-      answer:
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-      acceptedAnswers: [
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-        "insist that she go — the doctor insisted that she go home and rest.",
-        "Insist That She Go — The doctor insisted that she go home and rest",
-      ],
-      explanation:
-        "Duyulan ifade: Insist That She Go — The doctor insisted that she go home and rest..",
-    },
-    {
-      id: "151-listen-8",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "We insist that she go with a colleague.",
-      answer: "We insist that she go with a colleague.",
-      acceptedAnswers: [
-        "We insist that she go with a colleague.",
-        "We insist that she go with a colleague",
-      ],
-      explanation: "Duyulan ifade: We insist that she go with a colleague..",
-    },
-    {
-      id: "151-listen-9",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "suggest that he be",
-      answer: "suggest that he be",
-      acceptedAnswers: ["suggest that he be"],
-      explanation: "Duyulan ifade: suggest that he be.",
-    },
-    {
-      id: "151-listen-10",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-      answer:
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-      acceptedAnswers: [
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office",
-      ],
-      explanation:
-        "Duyulan ifade: Suggest That He Be — They suggested that he be transferred to the Madrid office..",
-    },
-    {
-      id: "151-listen-11",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-      answer:
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-      acceptedAnswers: [
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-        "insist that she go — the doctor insisted that she go home and rest.",
-        "Insist That She Go — The doctor insisted that she go home and rest",
-      ],
-      explanation:
-        "Duyulan ifade: Insist That She Go — The doctor insisted that she go home and rest..",
-    },
-    {
-      id: "151-listen-12",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "insist that she go",
-      answer: "insist that she go",
-      acceptedAnswers: ["insist that she go"],
-      explanation: "Duyulan ifade: insist that she go.",
-    },
-    {
-      id: "151-listen-13",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "I suggest that he be included in the meeting.",
-      answer: "I suggest that he be included in the meeting.",
-      acceptedAnswers: [
-        "I suggest that he be included in the meeting.",
-        "i suggest that he be included in the meeting.",
-        "I suggest that he be included in the meeting",
-      ],
-      explanation:
-        "Duyulan ifade: I suggest that he be included in the meeting..",
-    },
-    {
-      id: "151-listen-14",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-      answer:
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-      acceptedAnswers: [
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office",
-      ],
-      explanation:
-        "Duyulan ifade: Suggest That He Be — They suggested that he be transferred to the Madrid office..",
-    },
-    {
-      id: "151-listen-15",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Insist That She Go",
-      answer: "Insist That She Go",
-      acceptedAnswers: ["Insist That She Go", "insist that she go"],
-      explanation: "Duyulan ifade: Insist That She Go.",
-    },
-    {
-      id: "151-listen-16",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "We insist that she go with a colleague.",
-      answer: "We insist that she go with a colleague.",
-      acceptedAnswers: [
-        "We insist that she go with a colleague.",
-        "We insist that she go with a colleague",
-      ],
-      explanation: "Duyulan ifade: We insist that she go with a colleague..",
-    },
-    {
-      id: "151-listen-17",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "I suggest that he be included in the meeting.",
-      answer: "I suggest that he be included in the meeting.",
-      acceptedAnswers: [
-        "I suggest that he be included in the meeting.",
-        "i suggest that he be included in the meeting.",
-        "I suggest that he be included in the meeting",
-      ],
-      explanation:
-        "Duyulan ifade: I suggest that he be included in the meeting..",
-    },
-    {
-      id: "151-listen-18",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Suggest That He Be",
-      answer: "Suggest That He Be",
-      acceptedAnswers: ["Suggest That He Be"],
-      explanation: "Duyulan ifade: Suggest That He Be.",
-    },
-    {
-      id: "151-listen-19",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-      answer:
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-      acceptedAnswers: [
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-        "insist that she go — the doctor insisted that she go home and rest.",
-        "Insist That She Go — The doctor insisted that she go home and rest",
-      ],
-      explanation:
-        "Duyulan ifade: Insist That She Go — The doctor insisted that she go home and rest..",
-    },
-    {
-      id: "151-listen-20",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "We insist that she go with a colleague.",
-      answer: "We insist that she go with a colleague.",
-      acceptedAnswers: [
-        "We insist that she go with a colleague.",
-        "We insist that she go with a colleague",
-      ],
-      explanation: "Duyulan ifade: We insist that she go with a colleague..",
-    },
-    {
-      id: "151-listen-21",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "suggest that he be",
-      answer: "suggest that he be",
-      acceptedAnswers: ["suggest that he be"],
-      explanation: "Duyulan ifade: suggest that he be.",
-    },
-    {
-      id: "151-listen-22",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-      answer:
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-      acceptedAnswers: [
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office",
-      ],
-      explanation:
-        "Duyulan ifade: Suggest That He Be — They suggested that he be transferred to the Madrid office..",
-    },
-    {
-      id: "151-listen-23",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-      answer:
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-      acceptedAnswers: [
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-        "insist that she go — the doctor insisted that she go home and rest.",
-        "Insist That She Go — The doctor insisted that she go home and rest",
-      ],
-      explanation:
-        "Duyulan ifade: Insist That She Go — The doctor insisted that she go home and rest..",
-    },
-    {
-      id: "151-listen-24",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "insist that she go",
-      answer: "insist that she go",
-      acceptedAnswers: ["insist that she go"],
-      explanation: "Duyulan ifade: insist that she go.",
-    },
-    {
-      id: "151-listen-25",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "I suggest that he be included in the meeting.",
-      answer: "I suggest that he be included in the meeting.",
-      acceptedAnswers: [
-        "I suggest that he be included in the meeting.",
-        "i suggest that he be included in the meeting.",
-        "I suggest that he be included in the meeting",
-      ],
-      explanation:
-        "Duyulan ifade: I suggest that he be included in the meeting..",
+        'Duyulan cümle: **I suggest that he be included in the meeting.** ("Toplantıya dahil edilmesini öneririm.")',
     },
   ],
-  quiz: [
+  test: [
     {
-      id: "quiz-151-mc-1",
+      id: "test-151-mc-1",
       subtopicId: "151-1",
       type: "multiple_choice",
       prompt:
-        '"Bir meslektaşıyla gitmesinde ısrar ediyoruz." ifadesinin İngilizcesi hangisidir?',
+        '"Bir meslektaşıyla gitmesinde ısrar ediyoruz." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-        "I suggest that he be included in the meeting.",
+        "We insists that she go with a colleague.",
+        "We insist what she go with a colleague.",
         "We insist that she go with a colleague.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru İngilizce: We insist that she go with a colleague..",
-    },
-    {
-      id: "quiz-151-mc-2",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt:
-        '"Toplantıya dahil edilmesini öneririm." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-        "We insist that she go with a colleague.",
-        "I suggest that he be included in the meeting.",
-        "Insist That She Go — The doctor insisted that she go home and rest.",
+        "They suggested that he be transferred to the Madrid office.",
       ],
       correctIndex: 2,
       explanation:
-        "Doğru İngilizce: I suggest that he be included in the meeting..",
+        "Doğru cümle: **We insist that she go with a colleague.** (Insist That She Go)",
     },
     {
-      id: "quiz-151-mc-3",
+      id: "test-151-mc-2",
       subtopicId: "151-1",
       type: "multiple_choice",
       prompt:
-        '"Madrid ofisine atanmasını önerdiler." ifadesinin İngilizcesi hangisidir?',
+        'Boşluğa hangisi gelmelidir? **We _____ with a colleague.** ("Bir meslektaşıyla gitmesinde ısrar ediyoruz.")',
       options: [
-        "We insist that she go with a colleague.",
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-        "I suggest that he be included in the meeting.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: Suggest That He Be — They suggested that he be transferred to the Madrid office..",
-    },
-    {
-      id: "quiz-151-mc-4",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt:
-        '"Doktor eve gidip dinlenmesi konusunda ısrar etti." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-        "I suggest that he be included in the meeting.",
-        "Suggest That He Be — They suggested that he be transferred to the Madrid office.",
-        "We insist that she go with a colleague.",
+        "insist that she go",
+        "insist what she go",
+        "insists that she go",
+        "insist that her go",
       ],
       correctIndex: 0,
       explanation:
-        "Doğru İngilizce: Insist That She Go — The doctor insisted that she go home and rest..",
+        "Doğru cevap **insist that she go**: We insist that she go with a colleague. (Insist That She Go)",
+      speakText: "We insist that she go with a colleague.",
     },
     {
-      id: "quiz-151-mc-5",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt: '"We insist that she go with a colleague." ne demektir?',
-      options: [
-        "Madrid ofisine atanmasını önerdiler.",
-        "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        "Toplantıya dahil edilmesini öneririm.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru Türkçe: Bir meslektaşıyla gitmesinde ısrar ediyoruz..",
-    },
-    {
-      id: "quiz-151-mc-6",
-      subtopicId: "151-1",
-      type: "multiple_choice",
-      prompt: '"I suggest that he be included in the meeting." ne demektir?',
-      options: [
-        "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
-        "Madrid ofisine atanmasını önerdiler.",
-        "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        "Toplantıya dahil edilmesini öneririm.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Toplantıya dahil edilmesini öneririm..",
-    },
-    {
-      id: "quiz-151-mc-7",
+      id: "test-151-mc-3",
       subtopicId: "151-1",
       type: "multiple_choice",
       prompt:
-        '"Suggest That He Be — They suggested that he be transferred to the Madrid office." ne demektir?',
+        '"Toplantıya dahil edilmesini öneririm." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Bir meslektaşıyla gitmesinde ısrar ediyoruz.",
-        "Toplantıya dahil edilmesini öneririm.",
-        "Madrid ofisine atanmasını önerdiler.",
-        "Doktor eve gidip dinlenmesi konusunda ısrar etti.",
+        "I suggest what he be included in the meeting.",
+        "I suggests that he be included in the meeting.",
+        "I suggest that he be included in the meeting.",
+        "We insist that she go with a colleague.",
       ],
       correctIndex: 2,
-      explanation: "Doğru Türkçe: Madrid ofisine atanmasını önerdiler..",
-    },
-    {
-      id: "quiz-151-fb-1",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ That She Go",
-      answer: "Insist",
-      acceptedAnswers: ["Insist", "insist", "INSIST"],
-      explanation: "Tam cümle: Insist That She Go.",
-    },
-    {
-      id: "quiz-151-fb-2",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: I suggest that he be _____ in the meeting.",
-      answer: "included",
-      acceptedAnswers: ["included", "INCLUDED"],
-      explanation: "Tam cümle: I suggest that he be included in the meeting..",
-    },
-    {
-      id: "quiz-151-fb-3",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Suggest That He Be — They suggested that he be _____ to the Madrid office.",
-      answer: "transferred",
-      acceptedAnswers: ["transferred"],
       explanation:
-        "Tam cümle: Suggest That He Be — They suggested that he be transferred to the Madrid office..",
+        "Doğru cümle: **I suggest that he be included in the meeting.** (Suggest That He Be)",
     },
     {
-      id: "quiz-151-fb-4",
+      id: "test-151-mc-4",
       subtopicId: "151-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Insist That She _____",
-      answer: "Go",
-      acceptedAnswers: ["Go"],
-      explanation: "Tam cümle: Insist That She Go.",
-    },
-    {
-      id: "quiz-151-fb-5",
-      subtopicId: "151-1",
-      type: "fill_blank",
+      type: "multiple_choice",
       prompt:
-        "Cümledeki boşluğu tamamla: Insist That She Go — The doctor insisted that she _____ home and rest.",
-      answer: "go",
-      acceptedAnswers: ["go"],
+        'Boşluğa hangisi gelmelidir? **They _____ that he be transferred to the Madrid office.** ("Madrid ofisine atanmasını önerdiler.")',
+      options: ["suggested", "suggest", "suggesting"],
+      correctIndex: 0,
       explanation:
-        "Tam cümle: Insist That She Go — The doctor insisted that she go home and rest..",
+        "Doğru cevap **suggested**: They suggested that he be transferred to the Madrid office. (Suggest That He Be)",
+      speakText: "They suggested that he be transferred to the Madrid office.",
     },
     {
-      id: "quiz-151-fb-6",
-      subtopicId: "151-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ That He Be — They suggested that he be transferred to the Madrid office.",
-      answer: "Suggest",
-      acceptedAnswers: ["Suggest"],
-      explanation:
-        "Tam cümle: Suggest That He Be — They suggested that he be transferred to the Madrid office..",
-    },
-    {
-      id: "quiz-151-tf-1",
+      id: "test-151-tf-1",
       subtopicId: "151-1",
       type: "true_false",
       prompt:
-        '"We insist that she go with a colleague." ifadesinin Türkçesi "Bir meslektaşıyla gitmesinde ısrar ediyoruz.".',
+        '"The doctor insisted that she go home and rest." cümlesi ("Doktor eve gidip dinlenmesi konusunda ısrar etti.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Bir meslektaşıyla gitmesinde ısrar ediyoruz..",
+        "Doğru: **The doctor insisted that she go home and rest.** (Insist That She Go)",
+      speakText: "The doctor insisted that she go home and rest.",
     },
     {
-      id: "quiz-151-tf-2",
+      id: "test-151-tf-2",
       subtopicId: "151-1",
       type: "true_false",
       prompt:
-        '"I suggest that he be included in the meeting." ifadesinin Türkçesi "Bir meslektaşıyla gitmesinde ısrar ediyoruz.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Toplantıya dahil edilmesini öneririm.".',
-    },
-    {
-      id: "quiz-151-tf-3",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"Suggest That He Be — They suggested that he be transferred to the Madrid office." ifadesinin Türkçesi "Madrid ofisine atanmasını önerdiler.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Madrid ofisine atanmasını önerdiler..",
-    },
-    {
-      id: "quiz-151-tf-4",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"Insist That She Go — The doctor insisted that she go home and rest." ifadesinin Türkçesi "Bir meslektaşıyla gitmesinde ısrar ediyoruz.".',
+        '"They suggesting that he be transferred to the Madrid office." cümlesi ("Madrid ofisine atanmasını önerdiler.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
       explanation:
-        'Doğru Türkçe "Doktor eve gidip dinlenmesi konusunda ısrar etti.".',
+        "Yanlış. **suggesting** yerine **suggested** gelmeli: They suggested that he be transferred to the Madrid office.",
     },
     {
-      id: "quiz-151-tf-5",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"We insist that she go with a colleague." ifadesinin Türkçesi "Bir meslektaşıyla gitmesinde ısrar ediyoruz.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Bir meslektaşıyla gitmesinde ısrar ediyoruz..",
-    },
-    {
-      id: "quiz-151-tf-6",
-      subtopicId: "151-1",
-      type: "true_false",
-      prompt:
-        '"I suggest that he be included in the meeting." ifadesinin Türkçesi "Bir meslektaşıyla gitmesinde ısrar ediyoruz.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Toplantıya dahil edilmesini öneririm.".',
-    },
-    {
-      id: "quiz-151-listen-1",
+      id: "test-151-listen-1",
       subtopicId: "151-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
+      prompt: "Dinlediğin cümleyi yaz.",
       speakText: "We insist that she go with a colleague.",
       answer: "We insist that she go with a colleague.",
       acceptedAnswers: [
         "We insist that she go with a colleague.",
         "We insist that she go with a colleague",
       ],
-      explanation: "Duyulan ifade: We insist that she go with a colleague..",
+      explanation:
+        'Duyulan cümle: **We insist that she go with a colleague.** ("Bir meslektaşıyla gitmesinde ısrar ediyoruz.")',
     },
     {
-      id: "quiz-151-listen-2",
+      id: "test-151-listen-2",
       subtopicId: "151-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "I suggest that he be included in the meeting.",
-      answer: "I suggest that he be included in the meeting.",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
+      speakText: "They suggested that he be transferred to the Madrid office.",
+      answer: "They suggested that he be transferred to the Madrid office.",
       acceptedAnswers: [
-        "I suggest that he be included in the meeting.",
-        "i suggest that he be included in the meeting.",
-        "I suggest that he be included in the meeting",
+        "They suggested that he be transferred to the Madrid office.",
+        "They suggested that he be transferred to the Madrid office",
       ],
       explanation:
-        "Duyulan ifade: I suggest that he be included in the meeting..",
-    },
-    {
-      id: "quiz-151-listen-3",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Suggest That He Be",
-      answer: "Suggest That He Be",
-      acceptedAnswers: ["Suggest That He Be"],
-      explanation: "Duyulan ifade: Suggest That He Be.",
-    },
-    {
-      id: "quiz-151-listen-4",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-      answer:
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-      acceptedAnswers: [
-        "Insist That She Go — The doctor insisted that she go home and rest.",
-        "insist that she go — the doctor insisted that she go home and rest.",
-        "Insist That She Go — The doctor insisted that she go home and rest",
-      ],
-      explanation:
-        "Duyulan ifade: Insist That She Go — The doctor insisted that she go home and rest..",
-    },
-    {
-      id: "quiz-151-listen-5",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "We insist that she go with a colleague.",
-      answer: "We insist that she go with a colleague.",
-      acceptedAnswers: [
-        "We insist that she go with a colleague.",
-        "We insist that she go with a colleague",
-      ],
-      explanation: "Duyulan ifade: We insist that she go with a colleague..",
-    },
-    {
-      id: "quiz-151-listen-6",
-      subtopicId: "151-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "suggest that he be",
-      answer: "suggest that he be",
-      acceptedAnswers: ["suggest that he be"],
-      explanation: "Duyulan ifade: suggest that he be.",
+        'Duyulan cümle: **They suggested that he be transferred to the Madrid office.** ("Madrid ofisine atanmasını önerdiler.")',
     },
   ],
-  viewMinutes: 10,
-  quizIntro: "Mandative Subjunctive bölümünü pekiştiren quiz. Başarılar.",
 };

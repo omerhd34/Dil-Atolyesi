@@ -8,6 +8,9 @@ export const topicContent155: TopicContent = {
   titleEx: "Reported Speech, Patterns, That-Clause",
   intro:
     "Bu bölümde **Karmaşık Aktarım Yapıları** bölümünde **\\Reported Speech\\**, **\\Patterns\\**, **\\That-Clause\\** kullanarak dolaylı anlatımda zaman uyumunu öğreneceksin.",
+  viewMinutes: 4,
+  testIntro:
+    "Bu test, **Karmaşık Aktarım Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {
@@ -15,7 +18,7 @@ export const topicContent155: TopicContent = {
         title: "Karmaşık Aktarım Yapıları",
         titleEn: "Complex Reporting Structures",
         paragraphs: [
-          "**Karmaşık Aktarım Yapıları** ****\\Reported Speech\\**, **\\Patterns\\**, **\\That-Clause\\**** başkasının sözünü aktarırken zaman ve deiksi kaydırır.",
+          "**Karmaşık Aktarım Yapıları** **\\Reported Speech\\**, **\\Patterns\\**, **\\That-Clause\\** başkasının sözünü aktarırken zaman ve deiksi kaydırır.",
           "**\\Reported Speech\\** giriş fiili geçmişteyse zaman bir adım geri gider. **\\That-Clause\\** içerik taşır.",
           "**\\Patterns\\** sabit aktarım kalıplarıdır (advise + to, suggest + -ing). Liste halinde öğrenmek hatayı azaltır.",
           "Doğrudan alıntıyı rapora çevir; **\\Reported Speech\\** ile bir **\\that\\** yan cümlesi kullan.",
@@ -29,17 +32,17 @@ export const topicContent155: TopicContent = {
         },
         examples: [
           {
-            en: "\\Reported Speech\\ — She said she was tired and wanted to leave.",
+            en: "She said she was tired and wanted to leave.",
             tr: "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
             note: "Reported Speech",
           },
           {
-            en: "\\Reported Speech\\ — He asked whether we had finished the report.",
+            en: "He asked whether we had finished the report.",
             tr: "Raporu bitirip bitirmediğimizi sordu.",
             note: "Reported Speech",
           },
           {
-            en: "\\Patterns\\ — This verb pattern takes a gerund, not an infinitive.",
+            en: "This verb pattern takes a gerund, not an infinitive.",
             tr: "Bu fiil kalıbı infinitive değil gerund alır.",
             note: "Patterns",
           },
@@ -49,12 +52,12 @@ export const topicContent155: TopicContent = {
             note: "Patterns",
           },
           {
-            en: "\\That-Clause\\ — The fact that she resigned surprised everyone.",
+            en: "The fact that she resigned surprised everyone.",
             tr: "İstifa ettiği gerçeği herkesi şaşırttı.",
             note: "That-Clause",
           },
           {
-            en: "\\That-Clause\\ — I hope that you will reconsider.",
+            en: "I hope that you will reconsider.",
             tr: "Yeniden düşünmeni umuyorum.",
             note: "That-Clause",
           },
@@ -68,392 +71,159 @@ export const topicContent155: TopicContent = {
       subtopicId: "155-1",
       type: "multiple_choice",
       prompt:
-        '"Yorgun olduğunu ve ayrılmak istediğini söyledi." ifadesinin İngilizcesi hangisidir?',
+        '"Raporu bitirip bitirmediğimizi sordu." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Patterns — This verb pattern takes a gerund, not an infinitive.",
-        "Memorise common patterns to avoid careless mistakes.",
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "Reported Speech — He asked whether we had finished the report.",
+        "He asking whether we had finished the report.",
+        "He ask whether we had finished the report.",
+        "He asked whether we had finished the report.",
+        "I hope that you will reconsider.",
       ],
       correctIndex: 2,
       explanation:
-        "Doğru İngilizce: Reported Speech — She said she was tired and wanted to leave..",
+        "Doğru cümle: **He asked whether we had finished the report.** (Reported Speech)",
     },
     {
       id: "155-mc-2",
       subtopicId: "155-1",
       type: "multiple_choice",
       prompt:
-        '"Raporu bitirip bitirmediğimizi sordu." ifadesinin İngilizcesi hangisidir?',
+        '"I hope that you will reconsider." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "Patterns — This verb pattern takes a gerund, not an infinitive.",
-        "Memorise common patterns to avoid careless mistakes.",
-        "Reported Speech — He asked whether we had finished the report.",
+        "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
+        "İstifa ettiği gerçeği herkesi şaşırttı.",
+        "Yeniden düşünmeni umuyorum.",
+        "Bu fiil kalıbı infinitive değil gerund alır.",
       ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: Reported Speech — He asked whether we had finished the report..",
+      correctIndex: 2,
+      explanation: "Doğru çeviri: **Yeniden düşünmeni umuyorum.**",
+      speakText: "I hope that you will reconsider.",
     },
     {
       id: "155-mc-3",
       subtopicId: "155-1",
       type: "multiple_choice",
       prompt:
-        '"Bu fiil kalıbı infinitive değil gerund alır." ifadesinin İngilizcesi hangisidir?',
+        '"Bu fiil kalıbı infinitive değil gerund alır." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Patterns — This verb pattern takes a gerund, not an infinitive.",
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "Reported Speech — He asked whether we had finished the report.",
-        "Memorise common patterns to avoid careless mistakes.",
+        "The fact that she resigned surprised everyone.",
+        "This verb pattern take a gerund, not an infinitive.",
+        "This verb pattern taking a gerund, not an infinitive.",
+        "This verb pattern takes a gerund, not an infinitive.",
       ],
-      correctIndex: 0,
+      correctIndex: 3,
       explanation:
-        "Doğru İngilizce: Patterns — This verb pattern takes a gerund, not an infinitive..",
+        "Doğru cümle: **This verb pattern takes a gerund, not an infinitive.** (Patterns)",
     },
     {
       id: "155-mc-4",
       subtopicId: "155-1",
       type: "multiple_choice",
       prompt:
-        '"Dikkatsiz hataları önlemek için yaygın kalıpları ezberle." ifadesinin İngilizcesi hangisidir?',
+        '"Yeniden düşünmeni umuyorum." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Patterns — This verb pattern takes a gerund, not an infinitive.",
-        "Memorise common patterns to avoid careless mistakes.",
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "Reported Speech — He asked whether we had finished the report.",
+        "I hopes that you will reconsider.",
+        "I hoping that you will reconsider.",
+        "I hope that you will reconsider.",
+        "This verb pattern takes a gerund, not an infinitive.",
       ],
-      correctIndex: 1,
+      correctIndex: 2,
       explanation:
-        "Doğru İngilizce: Memorise common patterns to avoid careless mistakes..",
+        "Doğru cümle: **I hope that you will reconsider.** (That-Clause)",
     },
     {
       id: "155-mc-5",
       subtopicId: "155-1",
       type: "multiple_choice",
       prompt:
-        '"İstifa ettiği gerçeği herkesi şaşırttı." ifadesinin İngilizcesi hangisidir?',
+        '"Memorise common patterns to avoid careless mistakes." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Reported Speech — He asked whether we had finished the report.",
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "Patterns — This verb pattern takes a gerund, not an infinitive.",
-        "That-Clause — The fact that she resigned surprised everyone.",
+        "Bu fiil kalıbı infinitive değil gerund alır.",
+        "Raporu bitirip bitirmediğimizi sordu.",
+        "Yeniden düşünmeni umuyorum.",
+        "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
       ],
       correctIndex: 3,
       explanation:
-        "Doğru İngilizce: That-Clause — The fact that she resigned surprised everyone..",
+        "Doğru çeviri: **Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.**",
+      speakText: "Memorise common patterns to avoid careless mistakes.",
     },
     {
       id: "155-mc-6",
       subtopicId: "155-1",
       type: "multiple_choice",
       prompt:
-        '"Yeniden düşünmeni umuyorum." ifadesinin İngilizcesi hangisidir?',
+        '"This verb pattern takes a gerund, not an infinitive." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "Patterns — This verb pattern takes a gerund, not an infinitive.",
-        "Reported Speech — He asked whether we had finished the report.",
-        "That-Clause — I hope that you will reconsider.",
+        "Bu fiil kalıbı infinitive değil gerund alır.",
+        "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
+        "Yeniden düşünmeni umuyorum.",
+        "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
       ],
-      correctIndex: 3,
+      correctIndex: 0,
       explanation:
-        "Doğru İngilizce: That-Clause — I hope that you will reconsider..",
+        "Doğru çeviri: **Bu fiil kalıbı infinitive değil gerund alır.**",
+      speakText: "This verb pattern takes a gerund, not an infinitive.",
     },
     {
       id: "155-mc-7",
       subtopicId: "155-1",
       type: "multiple_choice",
       prompt:
-        '"Reported Speech — She said she was tired and wanted to leave." ne demektir?',
+        '"She said she was tired and wanted to leave." ifadesinin Türkçesi hangisidir?',
       options: [
         "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
         "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
         "Raporu bitirip bitirmediğimizi sordu.",
-        "Bu fiil kalıbı infinitive değil gerund alır.",
+        "Yeniden düşünmeni umuyorum.",
       ],
       correctIndex: 0,
       explanation:
-        "Doğru Türkçe: Yorgun olduğunu ve ayrılmak istediğini söyledi..",
+        "Doğru çeviri: **Yorgun olduğunu ve ayrılmak istediğini söyledi.**",
+      speakText: "She said she was tired and wanted to leave.",
     },
     {
       id: "155-mc-8",
       subtopicId: "155-1",
       type: "multiple_choice",
       prompt:
-        '"Reported Speech — He asked whether we had finished the report." ne demektir?',
+        '"The fact that she resigned surprised everyone." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Bu fiil kalıbı infinitive değil gerund alır.",
-        "Raporu bitirip bitirmediğimizi sordu.",
-        "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
         "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
+        "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
+        "İstifa ettiği gerçeği herkesi şaşırttı.",
+        "Yeniden düşünmeni umuyorum.",
       ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: Raporu bitirip bitirmediğimizi sordu..",
+      correctIndex: 2,
+      explanation: "Doğru çeviri: **İstifa ettiği gerçeği herkesi şaşırttı.**",
+      speakText: "The fact that she resigned surprised everyone.",
     },
     {
       id: "155-mc-9",
       subtopicId: "155-1",
       type: "multiple_choice",
       prompt:
-        '"Patterns — This verb pattern takes a gerund, not an infinitive." ne demektir?',
+        '"He asked whether we had finished the report." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
         "Bu fiil kalıbı infinitive değil gerund alır.",
-        "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
+        "İstifa ettiği gerçeği herkesi şaşırttı.",
         "Raporu bitirip bitirmediğimizi sordu.",
+        "Yeniden düşünmeni umuyorum.",
       ],
-      correctIndex: 1,
-      explanation:
-        "Doğru Türkçe: Bu fiil kalıbı infinitive değil gerund alır..",
+      correctIndex: 2,
+      explanation: "Doğru çeviri: **Raporu bitirip bitirmediğimizi sordu.**",
+      speakText: "He asked whether we had finished the report.",
     },
     {
       id: "155-mc-10",
       subtopicId: "155-1",
       type: "multiple_choice",
       prompt:
-        '"Memorise common patterns to avoid careless mistakes." ne demektir?',
-      options: [
-        "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
-        "Bu fiil kalıbı infinitive değil gerund alır.",
-        "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
-        "Raporu bitirip bitirmediğimizi sordu.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru Türkçe: Dikkatsiz hataları önlemek için yaygın kalıpları ezberle..",
-    },
-    {
-      id: "155-mc-11",
-      subtopicId: "155-1",
-      type: "multiple_choice",
-      prompt:
-        '"That-Clause — The fact that she resigned surprised everyone." ne demektir?',
-      options: [
-        "Bu fiil kalıbı infinitive değil gerund alır.",
-        "Raporu bitirip bitirmediğimizi sordu.",
-        "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
-        "İstifa ettiği gerçeği herkesi şaşırttı.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: İstifa ettiği gerçeği herkesi şaşırttı..",
-    },
-    {
-      id: "155-mc-12",
-      subtopicId: "155-1",
-      type: "multiple_choice",
-      prompt: '"That-Clause — I hope that you will reconsider." ne demektir?',
-      options: [
-        "Bu fiil kalıbı infinitive değil gerund alır.",
-        "Yeniden düşünmeni umuyorum.",
-        "Raporu bitirip bitirmediğimizi sordu.",
-        "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: Yeniden düşünmeni umuyorum..",
-    },
-    {
-      id: "155-mc-13",
-      subtopicId: "155-1",
-      type: "multiple_choice",
-      prompt:
-        '"Yorgun olduğunu ve ayrılmak istediğini söyledi." için doğru İngilizce hangisi?',
-      options: [
-        "Memorise common patterns to avoid careless mistakes.",
-        "Reported Speech — He asked whether we had finished the report.",
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "Patterns — This verb pattern takes a gerund, not an infinitive.",
-      ],
+        'Boşluğa hangisi gelmelidir? **She _____ she was tired and wanted to leave.** ("Yorgun olduğunu ve ayrılmak istediğini söyledi.")',
+      options: ["sayed", "say", "said", "saying"],
       correctIndex: 2,
       explanation:
-        "Doğru İngilizce: Reported Speech — She said she was tired and wanted to leave..",
-    },
-    {
-      id: "155-mc-14",
-      subtopicId: "155-1",
-      type: "multiple_choice",
-      prompt:
-        '"Raporu bitirip bitirmediğimizi sordu." için doğru İngilizce hangisi?',
-      options: [
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "Patterns — This verb pattern takes a gerund, not an infinitive.",
-        "Reported Speech — He asked whether we had finished the report.",
-        "Memorise common patterns to avoid careless mistakes.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Reported Speech — He asked whether we had finished the report..",
-    },
-    {
-      id: "155-mc-15",
-      subtopicId: "155-1",
-      type: "multiple_choice",
-      prompt:
-        '"Bu fiil kalıbı infinitive değil gerund alır." için doğru İngilizce hangisi?',
-      options: [
-        "Memorise common patterns to avoid careless mistakes.",
-        "Reported Speech — He asked whether we had finished the report.",
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "Patterns — This verb pattern takes a gerund, not an infinitive.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: Patterns — This verb pattern takes a gerund, not an infinitive..",
-    },
-    {
-      id: "155-mc-16",
-      subtopicId: "155-1",
-      type: "multiple_choice",
-      prompt:
-        '"Dikkatsiz hataları önlemek için yaygın kalıpları ezberle." için doğru İngilizce hangisi?',
-      options: [
-        "Patterns — This verb pattern takes a gerund, not an infinitive.",
-        "Memorise common patterns to avoid careless mistakes.",
-        "Reported Speech — He asked whether we had finished the report.",
-        "Reported Speech — She said she was tired and wanted to leave.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: Memorise common patterns to avoid careless mistakes..",
-    },
-    {
-      id: "155-mc-17",
-      subtopicId: "155-1",
-      type: "multiple_choice",
-      prompt:
-        '"İstifa ettiği gerçeği herkesi şaşırttı." için doğru İngilizce hangisi?',
-      options: [
-        "That-Clause — The fact that she resigned surprised everyone.",
-        "Patterns — This verb pattern takes a gerund, not an infinitive.",
-        "Reported Speech — He asked whether we had finished the report.",
-        "Reported Speech — She said she was tired and wanted to leave.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: That-Clause — The fact that she resigned surprised everyone..",
-    },
-    {
-      id: "155-mc-18",
-      subtopicId: "155-1",
-      type: "multiple_choice",
-      prompt: '"Yeniden düşünmeni umuyorum." için doğru İngilizce hangisi?',
-      options: [
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "Patterns — This verb pattern takes a gerund, not an infinitive.",
-        "That-Clause — I hope that you will reconsider.",
-        "Reported Speech — He asked whether we had finished the report.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: That-Clause — I hope that you will reconsider..",
-    },
-    {
-      id: "155-mc-19",
-      subtopicId: "155-1",
-      type: "multiple_choice",
-      prompt:
-        '"Reported Speech — She said she was tired and wanted to leave." için Türkçesi hangisidir?',
-      options: [
-        "Raporu bitirip bitirmediğimizi sordu.",
-        "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
-        "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
-        "Bu fiil kalıbı infinitive değil gerund alır.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru Türkçe: Yorgun olduğunu ve ayrılmak istediğini söyledi..",
-    },
-    {
-      id: "155-mc-20",
-      subtopicId: "155-1",
-      type: "multiple_choice",
-      prompt:
-        '"Reported Speech — He asked whether we had finished the report." için Türkçesi hangisidir?',
-      options: [
-        "Bu fiil kalıbı infinitive değil gerund alır.",
-        "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
-        "Raporu bitirip bitirmediğimizi sordu.",
-        "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru Türkçe: Raporu bitirip bitirmediğimizi sordu..",
-    },
-    {
-      id: "155-mc-21",
-      subtopicId: "155-1",
-      type: "multiple_choice",
-      prompt:
-        '"Patterns — This verb pattern takes a gerund, not an infinitive." için Türkçesi hangisidir?',
-      options: [
-        "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
-        "Raporu bitirip bitirmediğimizi sordu.",
-        "Bu fiil kalıbı infinitive değil gerund alır.",
-        "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru Türkçe: Bu fiil kalıbı infinitive değil gerund alır..",
-    },
-    {
-      id: "155-mc-22",
-      subtopicId: "155-1",
-      type: "multiple_choice",
-      prompt:
-        '"Memorise common patterns to avoid careless mistakes." için Türkçesi hangisidir?',
-      options: [
-        "Bu fiil kalıbı infinitive değil gerund alır.",
-        "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
-        "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
-        "Raporu bitirip bitirmediğimizi sordu.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru Türkçe: Dikkatsiz hataları önlemek için yaygın kalıpları ezberle..",
-    },
-    {
-      id: "155-mc-23",
-      subtopicId: "155-1",
-      type: "multiple_choice",
-      prompt:
-        '"That-Clause — The fact that she resigned surprised everyone." için Türkçesi hangisidir?',
-      options: [
-        "Raporu bitirip bitirmediğimizi sordu.",
-        "İstifa ettiği gerçeği herkesi şaşırttı.",
-        "Bu fiil kalıbı infinitive değil gerund alır.",
-        "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: İstifa ettiği gerçeği herkesi şaşırttı..",
-    },
-    {
-      id: "155-mc-24",
-      subtopicId: "155-1",
-      type: "multiple_choice",
-      prompt:
-        '"That-Clause — I hope that you will reconsider." için Türkçesi hangisidir?',
-      options: [
-        "Bu fiil kalıbı infinitive değil gerund alır.",
-        "Raporu bitirip bitirmediğimizi sordu.",
-        "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
-        "Yeniden düşünmeni umuyorum.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Yeniden düşünmeni umuyorum..",
-    },
-    {
-      id: "155-mc-25",
-      subtopicId: "155-1",
-      type: "multiple_choice",
-      prompt:
-        '"Yorgun olduğunu ve ayrılmak istediğini söyledi." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Reported Speech — He asked whether we had finished the report.",
-        "Memorise common patterns to avoid careless mistakes.",
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "Patterns — This verb pattern takes a gerund, not an infinitive.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Reported Speech — She said she was tired and wanted to leave..",
+        "Doğru cevap **said**: She said she was tired and wanted to leave. (Reported Speech)",
+      speakText: "She said she was tired and wanted to leave.",
     },
   ],
   exercisesFillBlank: [
@@ -461,262 +231,37 @@ export const topicContent155: TopicContent = {
       id: "155-fb-1",
       subtopicId: "155-1",
       type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Speech",
-      answer: "Reported",
-      acceptedAnswers: ["Reported"],
-      explanation: "Tam cümle: Reported Speech.",
+      prompt:
+        'Boşluğu doldur: **Memorise common _____ to avoid careless mistakes.** ("Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.")',
+      answer: "patterns",
+      acceptedAnswers: ["patterns"],
+      explanation:
+        "Doğru cevap **patterns**: Memorise common patterns to avoid careless mistakes. (Patterns)",
+      speakText: "Memorise common patterns to avoid careless mistakes.",
     },
     {
       id: "155-fb-2",
       subtopicId: "155-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: Reported _____ — She said she was tired and wanted to leave.",
-      answer: "Speech",
-      acceptedAnswers: ["Speech"],
+        'Boşluğu doldur: **I _____ that you will reconsider.** ("Yeniden düşünmeni umuyorum.")',
+      answer: "hope",
+      acceptedAnswers: ["hope"],
       explanation:
-        "Tam cümle: Reported Speech — She said she was tired and wanted to leave..",
+        "Doğru cevap **hope**: I hope that you will reconsider. (That-Clause)",
+      speakText: "I hope that you will reconsider.",
     },
     {
       id: "155-fb-3",
       subtopicId: "155-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: _____ — This verb pattern takes a gerund, not an infinitive.",
-      answer: "Patterns",
-      acceptedAnswers: ["Patterns"],
+        'Boşluğu doldur: **This verb pattern _____ (take) a gerund, not an infinitive.** ("Bu fiil kalıbı infinitive değil gerund alır.")',
+      answer: "takes",
+      acceptedAnswers: ["takes"],
       explanation:
-        "Tam cümle: Patterns — This verb pattern takes a gerund, not an infinitive..",
-    },
-    {
-      id: "155-fb-4",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Memorise common _____ to avoid careless mistakes.",
-      answer: "patterns",
-      acceptedAnswers: ["patterns"],
-      explanation:
-        "Tam cümle: Memorise common patterns to avoid careless mistakes..",
-    },
-    {
-      id: "155-fb-5",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — The fact that she resigned surprised everyone.",
-      answer: "That-Clause",
-      acceptedAnswers: ["That-Clause"],
-      explanation:
-        "Tam cümle: That-Clause — The fact that she resigned surprised everyone..",
-    },
-    {
-      id: "155-fb-6",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — I hope that you will reconsider.",
-      answer: "That-Clause",
-      acceptedAnswers: ["That-Clause"],
-      explanation: "Tam cümle: That-Clause — I hope that you will reconsider..",
-    },
-    {
-      id: "155-fb-7",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Speech",
-      answer: "Reported",
-      acceptedAnswers: ["Reported"],
-      explanation: "Tam cümle: Reported Speech.",
-    },
-    {
-      id: "155-fb-8",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Reported _____ — She said she was tired and wanted to leave.",
-      answer: "Speech",
-      acceptedAnswers: ["Speech"],
-      explanation:
-        "Tam cümle: Reported Speech — She said she was tired and wanted to leave..",
-    },
-    {
-      id: "155-fb-9",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — This verb pattern takes a gerund, not an infinitive.",
-      answer: "Patterns",
-      acceptedAnswers: ["Patterns"],
-      explanation:
-        "Tam cümle: Patterns — This verb pattern takes a gerund, not an infinitive..",
-    },
-    {
-      id: "155-fb-10",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Memorise common _____ to avoid careless mistakes.",
-      answer: "patterns",
-      acceptedAnswers: ["patterns"],
-      explanation:
-        "Tam cümle: Memorise common patterns to avoid careless mistakes..",
-    },
-    {
-      id: "155-fb-11",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — The fact that she resigned surprised everyone.",
-      answer: "That-Clause",
-      acceptedAnswers: ["That-Clause"],
-      explanation:
-        "Tam cümle: That-Clause — The fact that she resigned surprised everyone..",
-    },
-    {
-      id: "155-fb-12",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — I hope that you will reconsider.",
-      answer: "That-Clause",
-      acceptedAnswers: ["That-Clause"],
-      explanation: "Tam cümle: That-Clause — I hope that you will reconsider..",
-    },
-    {
-      id: "155-fb-13",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Speech",
-      answer: "Reported",
-      acceptedAnswers: ["Reported"],
-      explanation: "Tam cümle: Reported Speech.",
-    },
-    {
-      id: "155-fb-14",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Reported _____ — She said she was tired and wanted to leave.",
-      answer: "Speech",
-      acceptedAnswers: ["Speech"],
-      explanation:
-        "Tam cümle: Reported Speech — She said she was tired and wanted to leave..",
-    },
-    {
-      id: "155-fb-15",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — This verb pattern takes a gerund, not an infinitive.",
-      answer: "Patterns",
-      acceptedAnswers: ["Patterns"],
-      explanation:
-        "Tam cümle: Patterns — This verb pattern takes a gerund, not an infinitive..",
-    },
-    {
-      id: "155-fb-16",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Memorise common _____ to avoid careless mistakes.",
-      answer: "patterns",
-      acceptedAnswers: ["patterns"],
-      explanation:
-        "Tam cümle: Memorise common patterns to avoid careless mistakes..",
-    },
-    {
-      id: "155-fb-17",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — The fact that she resigned surprised everyone.",
-      answer: "That-Clause",
-      acceptedAnswers: ["That-Clause"],
-      explanation:
-        "Tam cümle: That-Clause — The fact that she resigned surprised everyone..",
-    },
-    {
-      id: "155-fb-18",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — I hope that you will reconsider.",
-      answer: "That-Clause",
-      acceptedAnswers: ["That-Clause"],
-      explanation: "Tam cümle: That-Clause — I hope that you will reconsider..",
-    },
-    {
-      id: "155-fb-19",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Speech",
-      answer: "Reported",
-      acceptedAnswers: ["Reported"],
-      explanation: "Tam cümle: Reported Speech.",
-    },
-    {
-      id: "155-fb-20",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Reported _____ — She said she was tired and wanted to leave.",
-      answer: "Speech",
-      acceptedAnswers: ["Speech"],
-      explanation:
-        "Tam cümle: Reported Speech — She said she was tired and wanted to leave..",
-    },
-    {
-      id: "155-fb-21",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — This verb pattern takes a gerund, not an infinitive.",
-      answer: "Patterns",
-      acceptedAnswers: ["Patterns"],
-      explanation:
-        "Tam cümle: Patterns — This verb pattern takes a gerund, not an infinitive..",
-    },
-    {
-      id: "155-fb-22",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Memorise common _____ to avoid careless mistakes.",
-      answer: "patterns",
-      acceptedAnswers: ["patterns"],
-      explanation:
-        "Tam cümle: Memorise common patterns to avoid careless mistakes..",
-    },
-    {
-      id: "155-fb-23",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — The fact that she resigned surprised everyone.",
-      answer: "That-Clause",
-      acceptedAnswers: ["That-Clause"],
-      explanation:
-        "Tam cümle: That-Clause — The fact that she resigned surprised everyone..",
-    },
-    {
-      id: "155-fb-24",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — I hope that you will reconsider.",
-      answer: "That-Clause",
-      acceptedAnswers: ["That-Clause"],
-      explanation: "Tam cümle: That-Clause — I hope that you will reconsider..",
-    },
-    {
-      id: "155-fb-25",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Speech",
-      answer: "Reported",
-      acceptedAnswers: ["Reported"],
-      explanation: "Tam cümle: Reported Speech.",
+        "Doğru cevap **takes**: This verb pattern takes a gerund, not an infinitive. (Patterns)",
+      speakText: "This verb pattern takes a gerund, not an infinitive.",
     },
   ],
   exercisesTrueFalse: [
@@ -725,263 +270,80 @@ export const topicContent155: TopicContent = {
       subtopicId: "155-1",
       type: "true_false",
       prompt:
-        '"Reported Speech — She said she was tired and wanted to leave." ifadesinin Türkçesi "Yorgun olduğunu ve ayrılmak istediğini söyledi.".',
+        '"She sayed she was tired and wanted to leave." cümlesi ("Yorgun olduğunu ve ayrılmak istediğini söyledi.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
+      correctIndex: 1,
       explanation:
-        "Bu eşleşme doğru: Yorgun olduğunu ve ayrılmak istediğini söyledi..",
+        "Yanlış. **sayed** yerine **said** gelmeli: She said she was tired and wanted to leave.",
     },
     {
       id: "155-tf-2",
       subtopicId: "155-1",
       type: "true_false",
       prompt:
-        '"Reported Speech — He asked whether we had finished the report." ifadesinin Türkçesi "Yorgun olduğunu ve ayrılmak istediğini söyledi.".',
+        '"I hopes that you will reconsider." cümlesi ("Yeniden düşünmeni umuyorum.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
-      explanation: 'Doğru Türkçe "Raporu bitirip bitirmediğimizi sordu.".',
+      explanation:
+        "Yanlış. **hopes** yerine **hope** gelmeli: I hope that you will reconsider.",
     },
     {
       id: "155-tf-3",
       subtopicId: "155-1",
       type: "true_false",
       prompt:
-        '"Patterns — This verb pattern takes a gerund, not an infinitive." ifadesinin Türkçesi "Bu fiil kalıbı infinitive değil gerund alır.".',
+        '"This verb pattern takes a gerund, not an infinitive." cümlesi ("Bu fiil kalıbı infinitive değil gerund alır.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Bu fiil kalıbı infinitive değil gerund alır..",
+        "Doğru: **This verb pattern takes a gerund, not an infinitive.** (Patterns)",
+      speakText: "This verb pattern takes a gerund, not an infinitive.",
     },
     {
       id: "155-tf-4",
       subtopicId: "155-1",
       type: "true_false",
       prompt:
-        '"Memorise common patterns to avoid careless mistakes." ifadesinin Türkçesi "Yorgun olduğunu ve ayrılmak istediğini söyledi.".',
+        '"I hope that you will reconsider." cümlesi ("Yeniden düşünmeni umuyorum.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.".',
+      correctIndex: 0,
+      explanation: "Doğru: **I hope that you will reconsider.** (That-Clause)",
+      speakText: "I hope that you will reconsider.",
     },
     {
       id: "155-tf-5",
       subtopicId: "155-1",
       type: "true_false",
       prompt:
-        '"That-Clause — The fact that she resigned surprised everyone." ifadesinin Türkçesi "İstifa ettiği gerçeği herkesi şaşırttı.".',
+        '"She said she was tired and wanted to leave." cümlesi ("Yorgun olduğunu ve ayrılmak istediğini söyledi.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu eşleşme doğru: İstifa ettiği gerçeği herkesi şaşırttı..",
+      explanation:
+        "Doğru: **She said she was tired and wanted to leave.** (Reported Speech)",
+      speakText: "She said she was tired and wanted to leave.",
     },
     {
       id: "155-tf-6",
       subtopicId: "155-1",
       type: "true_false",
       prompt:
-        '"That-Clause — I hope that you will reconsider." ifadesinin Türkçesi "Yorgun olduğunu ve ayrılmak istediğini söyledi.".',
+        '"He asked whether we had finished the report." cümlesi ("Raporu bitirip bitirmediğimizi sordu.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Yeniden düşünmeni umuyorum.".',
+      correctIndex: 0,
+      explanation:
+        "Doğru: **He asked whether we had finished the report.** (Reported Speech)",
+      speakText: "He asked whether we had finished the report.",
     },
     {
       id: "155-tf-7",
       subtopicId: "155-1",
       type: "true_false",
       prompt:
-        '"Reported Speech — She said she was tired and wanted to leave." ifadesinin Türkçesi "Yorgun olduğunu ve ayrılmak istediğini söyledi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Yorgun olduğunu ve ayrılmak istediğini söyledi..",
-    },
-    {
-      id: "155-tf-8",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"Reported Speech — He asked whether we had finished the report." ifadesinin Türkçesi "Yorgun olduğunu ve ayrılmak istediğini söyledi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Raporu bitirip bitirmediğimizi sordu.".',
-    },
-    {
-      id: "155-tf-9",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"Patterns — This verb pattern takes a gerund, not an infinitive." ifadesinin Türkçesi "Bu fiil kalıbı infinitive değil gerund alır.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Bu fiil kalıbı infinitive değil gerund alır..",
-    },
-    {
-      id: "155-tf-10",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"Memorise common patterns to avoid careless mistakes." ifadesinin Türkçesi "Yorgun olduğunu ve ayrılmak istediğini söyledi.".',
+        '"This verb pattern take a gerund, not an infinitive." cümlesi ("Bu fiil kalıbı infinitive değil gerund alır.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
       explanation:
-        'Doğru Türkçe "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.".',
-    },
-    {
-      id: "155-tf-11",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"That-Clause — The fact that she resigned surprised everyone." ifadesinin Türkçesi "İstifa ettiği gerçeği herkesi şaşırttı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: İstifa ettiği gerçeği herkesi şaşırttı..",
-    },
-    {
-      id: "155-tf-12",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"That-Clause — I hope that you will reconsider." ifadesinin Türkçesi "Yorgun olduğunu ve ayrılmak istediğini söyledi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Yeniden düşünmeni umuyorum.".',
-    },
-    {
-      id: "155-tf-13",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"Reported Speech — She said she was tired and wanted to leave." ifadesinin Türkçesi "Yorgun olduğunu ve ayrılmak istediğini söyledi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Yorgun olduğunu ve ayrılmak istediğini söyledi..",
-    },
-    {
-      id: "155-tf-14",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"Reported Speech — He asked whether we had finished the report." ifadesinin Türkçesi "Yorgun olduğunu ve ayrılmak istediğini söyledi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Raporu bitirip bitirmediğimizi sordu.".',
-    },
-    {
-      id: "155-tf-15",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"Patterns — This verb pattern takes a gerund, not an infinitive." ifadesinin Türkçesi "Bu fiil kalıbı infinitive değil gerund alır.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Bu fiil kalıbı infinitive değil gerund alır..",
-    },
-    {
-      id: "155-tf-16",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"Memorise common patterns to avoid careless mistakes." ifadesinin Türkçesi "Yorgun olduğunu ve ayrılmak istediğini söyledi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.".',
-    },
-    {
-      id: "155-tf-17",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"That-Clause — The fact that she resigned surprised everyone." ifadesinin Türkçesi "İstifa ettiği gerçeği herkesi şaşırttı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: İstifa ettiği gerçeği herkesi şaşırttı..",
-    },
-    {
-      id: "155-tf-18",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"That-Clause — I hope that you will reconsider." ifadesinin Türkçesi "Yorgun olduğunu ve ayrılmak istediğini söyledi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Yeniden düşünmeni umuyorum.".',
-    },
-    {
-      id: "155-tf-19",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"Reported Speech — She said she was tired and wanted to leave." ifadesinin Türkçesi "Yorgun olduğunu ve ayrılmak istediğini söyledi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Yorgun olduğunu ve ayrılmak istediğini söyledi..",
-    },
-    {
-      id: "155-tf-20",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"Reported Speech — He asked whether we had finished the report." ifadesinin Türkçesi "Yorgun olduğunu ve ayrılmak istediğini söyledi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Raporu bitirip bitirmediğimizi sordu.".',
-    },
-    {
-      id: "155-tf-21",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"Patterns — This verb pattern takes a gerund, not an infinitive." ifadesinin Türkçesi "Bu fiil kalıbı infinitive değil gerund alır.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Bu fiil kalıbı infinitive değil gerund alır..",
-    },
-    {
-      id: "155-tf-22",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"Memorise common patterns to avoid careless mistakes." ifadesinin Türkçesi "Yorgun olduğunu ve ayrılmak istediğini söyledi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.".',
-    },
-    {
-      id: "155-tf-23",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"That-Clause — The fact that she resigned surprised everyone." ifadesinin Türkçesi "İstifa ettiği gerçeği herkesi şaşırttı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: İstifa ettiği gerçeği herkesi şaşırttı..",
-    },
-    {
-      id: "155-tf-24",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"That-Clause — I hope that you will reconsider." ifadesinin Türkçesi "Yorgun olduğunu ve ayrılmak istediğini söyledi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Yeniden düşünmeni umuyorum.".',
-    },
-    {
-      id: "155-tf-25",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"Reported Speech — She said she was tired and wanted to leave." ifadesinin Türkçesi "Yorgun olduğunu ve ayrılmak istediğini söyledi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Yorgun olduğunu ve ayrılmak istediğini söyledi..",
+        "Yanlış. **take** yerine **takes** gelmeli: This verb pattern takes a gerund, not an infinitive.",
     },
   ],
   exercisesMatching: [
@@ -992,19 +354,19 @@ export const topicContent155: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Reported Speech — She said she was tired and wanted to leave.",
-          right: "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
-        },
-        {
-          left: "Reported Speech",
+          left: "He asked whether we had finished the report.",
           right: "Raporu bitirip bitirmediğimizi sordu.",
         },
         {
-          left: "Patterns — This verb pattern takes a gerund, not an infinitive.",
-          right: "Bu fiil kalıbı infinitive değil gerund alır.",
+          left: "I hope that you will reconsider.",
+          right: "Yeniden düşünmeni umuyorum.",
         },
         {
-          left: "patterns",
+          left: "The fact that she resigned surprised everyone.",
+          right: "İstifa ettiği gerçeği herkesi şaşırttı.",
+        },
+        {
+          left: "Memorise common patterns to avoid careless mistakes.",
           right: "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
         },
       ],
@@ -1013,14 +375,10 @@ export const topicContent155: TopicContent = {
       id: "155-match-2",
       subtopicId: "155-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "Reported Speech — He asked whether we had finished the report.",
-          right: "Raporu bitirip bitirmediğimizi sordu.",
-        },
-        {
-          left: "Patterns",
+          left: "This verb pattern takes a gerund, not an infinitive.",
           right: "Bu fiil kalıbı infinitive değil gerund alır.",
         },
         {
@@ -1028,7 +386,11 @@ export const topicContent155: TopicContent = {
           right: "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
         },
         {
-          left: "That-Clause",
+          left: "He asked whether we had finished the report.",
+          right: "Raporu bitirip bitirmediğimizi sordu.",
+        },
+        {
+          left: "The fact that she resigned surprised everyone.",
           right: "İstifa ettiği gerçeği herkesi şaşırttı.",
         },
       ],
@@ -1040,19 +402,19 @@ export const topicContent155: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Patterns — This verb pattern takes a gerund, not an infinitive.",
+          left: "He asked whether we had finished the report.",
+          right: "Raporu bitirip bitirmediğimizi sordu.",
+        },
+        {
+          left: "She said she was tired and wanted to leave.",
+          right: "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
+        },
+        {
+          left: "This verb pattern takes a gerund, not an infinitive.",
           right: "Bu fiil kalıbı infinitive değil gerund alır.",
         },
         {
-          left: "patterns",
-          right: "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
-        },
-        {
-          left: "That-Clause — The fact that she resigned surprised everyone.",
-          right: "İstifa ettiği gerçeği herkesi şaşırttı.",
-        },
-        {
-          left: "That-Clause",
+          left: "I hope that you will reconsider.",
           right: "Yeniden düşünmeni umuyorum.",
         },
       ],
@@ -1064,20 +426,20 @@ export const topicContent155: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Memorise common patterns to avoid careless mistakes.",
-          right: "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
-        },
-        {
-          left: "That-Clause",
-          right: "İstifa ettiği gerçeği herkesi şaşırttı.",
-        },
-        {
-          left: "That-Clause — I hope that you will reconsider.",
+          left: "I hope that you will reconsider.",
           right: "Yeniden düşünmeni umuyorum.",
         },
         {
-          left: "Reported Speech",
+          left: "She said she was tired and wanted to leave.",
           right: "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
+        },
+        {
+          left: "The fact that she resigned surprised everyone.",
+          right: "İstifa ettiği gerçeği herkesi şaşırttı.",
+        },
+        {
+          left: "He asked whether we had finished the report.",
+          right: "Raporu bitirip bitirmediğimizi sordu.",
         },
       ],
     },
@@ -1085,23 +447,23 @@ export const topicContent155: TopicContent = {
       id: "155-match-5",
       subtopicId: "155-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "That-Clause — The fact that she resigned surprised everyone.",
+          left: "The fact that she resigned surprised everyone.",
           right: "İstifa ettiği gerçeği herkesi şaşırttı.",
         },
         {
-          left: "That-Clause",
-          right: "Yeniden düşünmeni umuyorum.",
-        },
-        {
-          left: "Reported Speech — She said she was tired and wanted to leave.",
+          left: "She said she was tired and wanted to leave.",
           right: "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
         },
         {
-          left: "Reported Speech",
-          right: "Raporu bitirip bitirmediğimizi sordu.",
+          left: "This verb pattern takes a gerund, not an infinitive.",
+          right: "Bu fiil kalıbı infinitive değil gerund alır.",
+        },
+        {
+          left: "Memorise common patterns to avoid careless mistakes.",
+          right: "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
         },
       ],
     },
@@ -1112,20 +474,20 @@ export const topicContent155: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "That-Clause — I hope that you will reconsider.",
+          left: "This verb pattern takes a gerund, not an infinitive.",
+          right: "Bu fiil kalıbı infinitive değil gerund alır.",
+        },
+        {
+          left: "I hope that you will reconsider.",
           right: "Yeniden düşünmeni umuyorum.",
         },
         {
-          left: "Reported Speech",
-          right: "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
+          left: "Memorise common patterns to avoid careless mistakes.",
+          right: "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
         },
         {
-          left: "Reported Speech — He asked whether we had finished the report.",
+          left: "He asked whether we had finished the report.",
           right: "Raporu bitirip bitirmediğimizi sordu.",
-        },
-        {
-          left: "Patterns",
-          right: "Bu fiil kalıbı infinitive değil gerund alır.",
         },
       ],
     },
@@ -1136,20 +498,20 @@ export const topicContent155: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Reported Speech — She said she was tired and wanted to leave.",
-          right: "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
+          left: "The fact that she resigned surprised everyone.",
+          right: "İstifa ettiği gerçeği herkesi şaşırttı.",
         },
         {
-          left: "Reported Speech",
-          right: "Raporu bitirip bitirmediğimizi sordu.",
-        },
-        {
-          left: "Patterns — This verb pattern takes a gerund, not an infinitive.",
+          left: "This verb pattern takes a gerund, not an infinitive.",
           right: "Bu fiil kalıbı infinitive değil gerund alır.",
         },
         {
-          left: "patterns",
-          right: "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
+          left: "She said she was tired and wanted to leave.",
+          right: "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
+        },
+        {
+          left: "I hope that you will reconsider.",
+          right: "Yeniden düşünmeni umuyorum.",
         },
       ],
     },
@@ -1157,23 +519,23 @@ export const topicContent155: TopicContent = {
       id: "155-match-8",
       subtopicId: "155-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "Reported Speech — He asked whether we had finished the report.",
+          left: "She said she was tired and wanted to leave.",
+          right: "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
+        },
+        {
+          left: "He asked whether we had finished the report.",
           right: "Raporu bitirip bitirmediğimizi sordu.",
         },
         {
-          left: "Patterns",
-          right: "Bu fiil kalıbı infinitive değil gerund alır.",
+          left: "I hope that you will reconsider.",
+          right: "Yeniden düşünmeni umuyorum.",
         },
         {
           left: "Memorise common patterns to avoid careless mistakes.",
           right: "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
-        },
-        {
-          left: "That-Clause",
-          right: "İstifa ettiği gerçeği herkesi şaşırttı.",
         },
       ],
     },
@@ -1184,20 +546,20 @@ export const topicContent155: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Patterns — This verb pattern takes a gerund, not an infinitive.",
+          left: "This verb pattern takes a gerund, not an infinitive.",
           right: "Bu fiil kalıbı infinitive değil gerund alır.",
         },
         {
-          left: "patterns",
-          right: "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
+          left: "I hope that you will reconsider.",
+          right: "Yeniden düşünmeni umuyorum.",
         },
         {
-          left: "That-Clause — The fact that she resigned surprised everyone.",
+          left: "The fact that she resigned surprised everyone.",
           right: "İstifa ettiği gerçeği herkesi şaşırttı.",
         },
         {
-          left: "That-Clause",
-          right: "Yeniden düşünmeni umuyorum.",
+          left: "He asked whether we had finished the report.",
+          right: "Raporu bitirip bitirmediğimizi sordu.",
         },
       ],
     },
@@ -1208,19 +570,19 @@ export const topicContent155: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
+          left: "I hope that you will reconsider.",
+          right: "Yeniden düşünmeni umuyorum.",
+        },
+        {
+          left: "This verb pattern takes a gerund, not an infinitive.",
+          right: "Bu fiil kalıbı infinitive değil gerund alır.",
+        },
+        {
           left: "Memorise common patterns to avoid careless mistakes.",
           right: "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
         },
         {
-          left: "That-Clause",
-          right: "İstifa ettiği gerçeği herkesi şaşırttı.",
-        },
-        {
-          left: "That-Clause — I hope that you will reconsider.",
-          right: "Yeniden düşünmeni umuyorum.",
-        },
-        {
-          left: "Reported Speech",
+          left: "She said she was tired and wanted to leave.",
           right: "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
         },
       ],
@@ -1229,23 +591,23 @@ export const topicContent155: TopicContent = {
       id: "155-match-11",
       subtopicId: "155-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "That-Clause — The fact that she resigned surprised everyone.",
-          right: "İstifa ettiği gerçeği herkesi şaşırttı.",
+          left: "Memorise common patterns to avoid careless mistakes.",
+          right: "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
         },
         {
-          left: "That-Clause",
-          right: "Yeniden düşünmeni umuyorum.",
-        },
-        {
-          left: "Reported Speech — She said she was tired and wanted to leave.",
+          left: "She said she was tired and wanted to leave.",
           right: "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
         },
         {
-          left: "Reported Speech",
+          left: "He asked whether we had finished the report.",
           right: "Raporu bitirip bitirmediğimizi sordu.",
+        },
+        {
+          left: "The fact that she resigned surprised everyone.",
+          right: "İstifa ettiği gerçeği herkesi şaşırttı.",
         },
       ],
     },
@@ -1256,20 +618,20 @@ export const topicContent155: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "That-Clause — I hope that you will reconsider.",
-          right: "Yeniden düşünmeni umuyorum.",
+          left: "The fact that she resigned surprised everyone.",
+          right: "İstifa ettiği gerçeği herkesi şaşırttı.",
         },
         {
-          left: "Reported Speech",
-          right: "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
-        },
-        {
-          left: "Reported Speech — He asked whether we had finished the report.",
+          left: "He asked whether we had finished the report.",
           right: "Raporu bitirip bitirmediğimizi sordu.",
         },
         {
-          left: "Patterns",
+          left: "This verb pattern takes a gerund, not an infinitive.",
           right: "Bu fiil kalıbı infinitive değil gerund alır.",
+        },
+        {
+          left: "She said she was tired and wanted to leave.",
+          right: "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
         },
       ],
     },
@@ -1280,20 +642,20 @@ export const topicContent155: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Reported Speech — She said she was tired and wanted to leave.",
-          right: "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
+          left: "I hope that you will reconsider.",
+          right: "Yeniden düşünmeni umuyorum.",
         },
         {
-          left: "Reported Speech",
-          right: "Raporu bitirip bitirmediğimizi sordu.",
+          left: "The fact that she resigned surprised everyone.",
+          right: "İstifa ettiği gerçeği herkesi şaşırttı.",
         },
         {
-          left: "Patterns — This verb pattern takes a gerund, not an infinitive.",
-          right: "Bu fiil kalıbı infinitive değil gerund alır.",
-        },
-        {
-          left: "patterns",
+          left: "Memorise common patterns to avoid careless mistakes.",
           right: "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
+        },
+        {
+          left: "This verb pattern takes a gerund, not an infinitive.",
+          right: "Bu fiil kalıbı infinitive değil gerund alır.",
         },
       ],
     },
@@ -1301,23 +663,23 @@ export const topicContent155: TopicContent = {
       id: "155-match-14",
       subtopicId: "155-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "Reported Speech — He asked whether we had finished the report.",
-          right: "Raporu bitirip bitirmediğimizi sordu.",
+          left: "I hope that you will reconsider.",
+          right: "Yeniden düşünmeni umuyorum.",
         },
         {
-          left: "Patterns",
-          right: "Bu fiil kalıbı infinitive değil gerund alır.",
+          left: "The fact that she resigned surprised everyone.",
+          right: "İstifa ettiği gerçeği herkesi şaşırttı.",
         },
         {
           left: "Memorise common patterns to avoid careless mistakes.",
           right: "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
         },
         {
-          left: "That-Clause",
-          right: "İstifa ettiği gerçeği herkesi şaşırttı.",
+          left: "She said she was tired and wanted to leave.",
+          right: "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
         },
       ],
     },
@@ -1328,20 +690,20 @@ export const topicContent155: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Patterns — This verb pattern takes a gerund, not an infinitive.",
+          left: "This verb pattern takes a gerund, not an infinitive.",
           right: "Bu fiil kalıbı infinitive değil gerund alır.",
         },
         {
-          left: "patterns",
+          left: "He asked whether we had finished the report.",
+          right: "Raporu bitirip bitirmediğimizi sordu.",
+        },
+        {
+          left: "Memorise common patterns to avoid careless mistakes.",
           right: "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
         },
         {
-          left: "That-Clause — The fact that she resigned surprised everyone.",
-          right: "İstifa ettiği gerçeği herkesi şaşırttı.",
-        },
-        {
-          left: "That-Clause",
-          right: "Yeniden düşünmeni umuyorum.",
+          left: "She said she was tired and wanted to leave.",
+          right: "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
         },
       ],
     },
@@ -1351,29 +713,29 @@ export const topicContent155: TopicContent = {
       id: "155-cw-1",
       subtopicId: "155-1",
       type: "crossword",
-      rows: 15,
-      cols: 14,
+      rows: 5,
+      cols: 8,
       clues: [
         {
           number: 1,
           direction: "across",
-          text: '"Yorgun olduğunu ve ayrılmak istediğini söyledi." karşılığındaki kelime',
-          answer: "REPORTED",
+          text: 'He _____ (ask) whether we had finished the report. ("Raporu bitirip bitirmediğimizi sordu.")',
+          answer: "ASKED",
           row: 0,
           col: 0,
         },
         {
           number: 2,
           direction: "across",
-          text: '"Yorgun olduğunu ve ayrılmak istediğini söyledi." karşılığındaki kelime',
-          answer: "SPEECH",
+          text: 'Memorise common _____ to avoid careless mistakes. ("Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.")',
+          answer: "PATTERNS",
           row: 1,
           col: 0,
         },
         {
           number: 3,
           direction: "across",
-          text: '"Yorgun olduğunu ve ayrılmak istediğini söyledi." karşılığındaki kelime',
+          text: 'She _____ (say) she was tired and wanted to leave. ("Yorgun olduğunu ve ayrılmak istediğini söyledi.")',
           answer: "SAID",
           row: 2,
           col: 0,
@@ -1381,97 +743,17 @@ export const topicContent155: TopicContent = {
         {
           number: 4,
           direction: "across",
-          text: '"Yorgun olduğunu ve ayrılmak istediğini söyledi." karşılığındaki kelime',
-          answer: "TIRED",
+          text: 'This verb pattern _____ (take) a gerund, not an infinitive. ("Bu fiil kalıbı infinitive değil gerund alır.")',
+          answer: "TAKES",
           row: 3,
           col: 0,
         },
         {
           number: 5,
           direction: "across",
-          text: '"Yorgun olduğunu ve ayrılmak istediğini söyledi." karşılığındaki kelime',
-          answer: "WANTED",
+          text: 'I _____ that you will reconsider. ("Yeniden düşünmeni umuyorum.")',
+          answer: "HOPE",
           row: 4,
-          col: 0,
-        },
-        {
-          number: 6,
-          direction: "across",
-          text: '"Yorgun olduğunu ve ayrılmak istediğini söyledi." karşılığındaki kelime',
-          answer: "LEAVE",
-          row: 5,
-          col: 0,
-        },
-        {
-          number: 7,
-          direction: "across",
-          text: '"Yorgun olduğunu ve ayrılmak istediğini söyledi." karşılığındaki kelime',
-          answer: "REPORTEDSPEECH",
-          row: 6,
-          col: 0,
-        },
-        {
-          number: 8,
-          direction: "across",
-          text: '"Raporu bitirip bitirmediğimizi sordu." karşılığındaki kelime',
-          answer: "ASKED",
-          row: 7,
-          col: 0,
-        },
-        {
-          number: 9,
-          direction: "across",
-          text: '"Raporu bitirip bitirmediğimizi sordu." karşılığındaki kelime',
-          answer: "WHETHER",
-          row: 8,
-          col: 0,
-        },
-        {
-          number: 10,
-          direction: "across",
-          text: '"Raporu bitirip bitirmediğimizi sordu." karşılığındaki kelime',
-          answer: "FINISHED",
-          row: 9,
-          col: 0,
-        },
-        {
-          number: 11,
-          direction: "across",
-          text: '"Raporu bitirip bitirmediğimizi sordu." karşılığındaki kelime',
-          answer: "REPORT",
-          row: 10,
-          col: 0,
-        },
-        {
-          number: 12,
-          direction: "across",
-          text: '"Bu fiil kalıbı infinitive değil gerund alır." karşılığındaki kelime',
-          answer: "PATTERNS",
-          row: 11,
-          col: 0,
-        },
-        {
-          number: 13,
-          direction: "across",
-          text: '"Bu fiil kalıbı infinitive değil gerund alır." karşılığındaki kelime',
-          answer: "VERB",
-          row: 12,
-          col: 0,
-        },
-        {
-          number: 14,
-          direction: "across",
-          text: '"Bu fiil kalıbı infinitive değil gerund alır." karşılığındaki kelime',
-          answer: "PATTERN",
-          row: 13,
-          col: 0,
-        },
-        {
-          number: 15,
-          direction: "across",
-          text: '"Bu fiil kalıbı infinitive değil gerund alır." karşılığındaki kelime',
-          answer: "TAKES",
-          row: 14,
           col: 0,
         },
       ],
@@ -1482,574 +764,179 @@ export const topicContent155: TopicContent = {
       id: "155-listen-1",
       subtopicId: "155-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Reported Speech — She said she was tired and wanted to leave.",
-      answer: "Reported Speech — She said she was tired and wanted to leave.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
+      speakText: "I hope that you will reconsider.",
+      answer: "I hope that you will reconsider.",
       acceptedAnswers: [
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "Reported Speech — She said she was tired and wanted to leave",
+        "I hope that you will reconsider.",
+        "I hope that you will reconsider",
+        "I hope that you'll reconsider.",
+        "I hope that you'll reconsider",
       ],
       explanation:
-        "Duyulan ifade: Reported Speech — She said she was tired and wanted to leave..",
+        'Duyulan cümle: **I hope that you will reconsider.** ("Yeniden düşünmeni umuyorum.")',
     },
     {
       id: "155-listen-2",
       subtopicId: "155-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Reported Speech — He asked whether we had finished the report.",
-      answer: "Reported Speech — He asked whether we had finished the report.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
+      speakText: "This verb pattern takes a gerund, not an infinitive.",
+      answer: "This verb pattern takes a gerund, not an infinitive.",
       acceptedAnswers: [
-        "Reported Speech — He asked whether we had finished the report.",
-        "Reported Speech — He asked whether we had finished the report",
+        "This verb pattern takes a gerund, not an infinitive.",
+        "This verb pattern takes a gerund not an infinitive.",
+        "This verb pattern takes a gerund, not an infinitive",
       ],
       explanation:
-        "Duyulan ifade: Reported Speech — He asked whether we had finished the report..",
+        'Duyulan cümle: **This verb pattern takes a gerund, not an infinitive.** ("Bu fiil kalıbı infinitive değil gerund alır.")',
     },
     {
       id: "155-listen-3",
       subtopicId: "155-1",
       type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Patterns",
-      answer: "Patterns",
-      acceptedAnswers: ["Patterns"],
-      explanation: "Duyulan ifade: Patterns.",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
+      speakText: "The fact that she resigned surprised everyone.",
+      answer: "The fact that she resigned surprised everyone.",
+      acceptedAnswers: [
+        "The fact that she resigned surprised everyone.",
+        "The fact that she resigned surprised everyone",
+      ],
+      explanation:
+        'Duyulan cümle: **The fact that she resigned surprised everyone.** ("İstifa ettiği gerçeği herkesi şaşırttı.")',
     },
     {
       id: "155-listen-4",
       subtopicId: "155-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Memorise common patterns to avoid careless mistakes.",
-      answer: "Memorise common patterns to avoid careless mistakes.",
+      prompt: "Dinlediğin cümleyi yaz.",
+      speakText: "She said she was tired and wanted to leave.",
+      answer: "She said she was tired and wanted to leave.",
       acceptedAnswers: [
-        "Memorise common patterns to avoid careless mistakes.",
-        "Memorise common patterns to avoid careless mistakes",
+        "She said she was tired and wanted to leave.",
+        "She said she was tired and wanted to leave",
       ],
       explanation:
-        "Duyulan ifade: Memorise common patterns to avoid careless mistakes..",
-    },
-    {
-      id: "155-listen-5",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "That-Clause — The fact that she resigned surprised everyone.",
-      answer: "That-Clause — The fact that she resigned surprised everyone.",
-      acceptedAnswers: [
-        "That-Clause — The fact that she resigned surprised everyone.",
-        "That-Clause — The fact that she resigned surprised everyone",
-      ],
-      explanation:
-        "Duyulan ifade: That-Clause — The fact that she resigned surprised everyone..",
-    },
-    {
-      id: "155-listen-6",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "That-Clause",
-      answer: "That-Clause",
-      acceptedAnswers: ["That-Clause"],
-      explanation: "Duyulan ifade: That-Clause.",
-    },
-    {
-      id: "155-listen-7",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Reported Speech — She said she was tired and wanted to leave.",
-      answer: "Reported Speech — She said she was tired and wanted to leave.",
-      acceptedAnswers: [
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "Reported Speech — She said she was tired and wanted to leave",
-      ],
-      explanation:
-        "Duyulan ifade: Reported Speech — She said she was tired and wanted to leave..",
-    },
-    {
-      id: "155-listen-8",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Reported Speech — He asked whether we had finished the report.",
-      answer: "Reported Speech — He asked whether we had finished the report.",
-      acceptedAnswers: [
-        "Reported Speech — He asked whether we had finished the report.",
-        "Reported Speech — He asked whether we had finished the report",
-      ],
-      explanation:
-        "Duyulan ifade: Reported Speech — He asked whether we had finished the report..",
-    },
-    {
-      id: "155-listen-9",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Patterns",
-      answer: "Patterns",
-      acceptedAnswers: ["Patterns"],
-      explanation: "Duyulan ifade: Patterns.",
-    },
-    {
-      id: "155-listen-10",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Memorise common patterns to avoid careless mistakes.",
-      answer: "Memorise common patterns to avoid careless mistakes.",
-      acceptedAnswers: [
-        "Memorise common patterns to avoid careless mistakes.",
-        "Memorise common patterns to avoid careless mistakes",
-      ],
-      explanation:
-        "Duyulan ifade: Memorise common patterns to avoid careless mistakes..",
-    },
-    {
-      id: "155-listen-11",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "That-Clause — The fact that she resigned surprised everyone.",
-      answer: "That-Clause — The fact that she resigned surprised everyone.",
-      acceptedAnswers: [
-        "That-Clause — The fact that she resigned surprised everyone.",
-        "That-Clause — The fact that she resigned surprised everyone",
-      ],
-      explanation:
-        "Duyulan ifade: That-Clause — The fact that she resigned surprised everyone..",
-    },
-    {
-      id: "155-listen-12",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "That-Clause",
-      answer: "That-Clause",
-      acceptedAnswers: ["That-Clause"],
-      explanation: "Duyulan ifade: That-Clause.",
-    },
-    {
-      id: "155-listen-13",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Reported Speech — She said she was tired and wanted to leave.",
-      answer: "Reported Speech — She said she was tired and wanted to leave.",
-      acceptedAnswers: [
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "Reported Speech — She said she was tired and wanted to leave",
-      ],
-      explanation:
-        "Duyulan ifade: Reported Speech — She said she was tired and wanted to leave..",
-    },
-    {
-      id: "155-listen-14",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Reported Speech — He asked whether we had finished the report.",
-      answer: "Reported Speech — He asked whether we had finished the report.",
-      acceptedAnswers: [
-        "Reported Speech — He asked whether we had finished the report.",
-        "Reported Speech — He asked whether we had finished the report",
-      ],
-      explanation:
-        "Duyulan ifade: Reported Speech — He asked whether we had finished the report..",
-    },
-    {
-      id: "155-listen-15",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Patterns",
-      answer: "Patterns",
-      acceptedAnswers: ["Patterns"],
-      explanation: "Duyulan ifade: Patterns.",
-    },
-    {
-      id: "155-listen-16",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Memorise common patterns to avoid careless mistakes.",
-      answer: "Memorise common patterns to avoid careless mistakes.",
-      acceptedAnswers: [
-        "Memorise common patterns to avoid careless mistakes.",
-        "Memorise common patterns to avoid careless mistakes",
-      ],
-      explanation:
-        "Duyulan ifade: Memorise common patterns to avoid careless mistakes..",
-    },
-    {
-      id: "155-listen-17",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "That-Clause — The fact that she resigned surprised everyone.",
-      answer: "That-Clause — The fact that she resigned surprised everyone.",
-      acceptedAnswers: [
-        "That-Clause — The fact that she resigned surprised everyone.",
-        "That-Clause — The fact that she resigned surprised everyone",
-      ],
-      explanation:
-        "Duyulan ifade: That-Clause — The fact that she resigned surprised everyone..",
-    },
-    {
-      id: "155-listen-18",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "That-Clause",
-      answer: "That-Clause",
-      acceptedAnswers: ["That-Clause"],
-      explanation: "Duyulan ifade: That-Clause.",
-    },
-    {
-      id: "155-listen-19",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Reported Speech — She said she was tired and wanted to leave.",
-      answer: "Reported Speech — She said she was tired and wanted to leave.",
-      acceptedAnswers: [
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "Reported Speech — She said she was tired and wanted to leave",
-      ],
-      explanation:
-        "Duyulan ifade: Reported Speech — She said she was tired and wanted to leave..",
-    },
-    {
-      id: "155-listen-20",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Reported Speech — He asked whether we had finished the report.",
-      answer: "Reported Speech — He asked whether we had finished the report.",
-      acceptedAnswers: [
-        "Reported Speech — He asked whether we had finished the report.",
-        "Reported Speech — He asked whether we had finished the report",
-      ],
-      explanation:
-        "Duyulan ifade: Reported Speech — He asked whether we had finished the report..",
-    },
-    {
-      id: "155-listen-21",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Patterns",
-      answer: "Patterns",
-      acceptedAnswers: ["Patterns"],
-      explanation: "Duyulan ifade: Patterns.",
-    },
-    {
-      id: "155-listen-22",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Memorise common patterns to avoid careless mistakes.",
-      answer: "Memorise common patterns to avoid careless mistakes.",
-      acceptedAnswers: [
-        "Memorise common patterns to avoid careless mistakes.",
-        "Memorise common patterns to avoid careless mistakes",
-      ],
-      explanation:
-        "Duyulan ifade: Memorise common patterns to avoid careless mistakes..",
-    },
-    {
-      id: "155-listen-23",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "That-Clause — The fact that she resigned surprised everyone.",
-      answer: "That-Clause — The fact that she resigned surprised everyone.",
-      acceptedAnswers: [
-        "That-Clause — The fact that she resigned surprised everyone.",
-        "That-Clause — The fact that she resigned surprised everyone",
-      ],
-      explanation:
-        "Duyulan ifade: That-Clause — The fact that she resigned surprised everyone..",
-    },
-    {
-      id: "155-listen-24",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "That-Clause",
-      answer: "That-Clause",
-      acceptedAnswers: ["That-Clause"],
-      explanation: "Duyulan ifade: That-Clause.",
-    },
-    {
-      id: "155-listen-25",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Reported Speech — She said she was tired and wanted to leave.",
-      answer: "Reported Speech — She said she was tired and wanted to leave.",
-      acceptedAnswers: [
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "Reported Speech — She said she was tired and wanted to leave",
-      ],
-      explanation:
-        "Duyulan ifade: Reported Speech — She said she was tired and wanted to leave..",
+        'Duyulan cümle: **She said she was tired and wanted to leave.** ("Yorgun olduğunu ve ayrılmak istediğini söyledi.")',
     },
   ],
-  quiz: [
+  test: [
     {
-      id: "quiz-155-mc-1",
+      id: "test-155-mc-1",
       subtopicId: "155-1",
       type: "multiple_choice",
       prompt:
-        '"Dikkatsiz hataları önlemek için yaygın kalıpları ezberle." ifadesinin İngilizcesi hangisidir?',
+        '"Yorgun olduğunu ve ayrılmak istediğini söyledi." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "That-Clause — I hope that you will reconsider.",
-        "That-Clause — The fact that she resigned surprised everyone.",
-        "Memorise common patterns to avoid careless mistakes.",
+        "She said she was tired and wanted to leave.",
+        "She sayed she was tired and wanted to leave.",
+        "I hope that you will reconsider.",
+        "She saying she was tired and wanted to leave.",
       ],
-      correctIndex: 3,
+      correctIndex: 0,
       explanation:
-        "Doğru İngilizce: Memorise common patterns to avoid careless mistakes..",
+        "Doğru cümle: **She said she was tired and wanted to leave.** (Reported Speech)",
     },
     {
-      id: "quiz-155-mc-2",
+      id: "test-155-mc-2",
       subtopicId: "155-1",
       type: "multiple_choice",
       prompt:
-        '"İstifa ettiği gerçeği herkesi şaşırttı." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Memorise common patterns to avoid careless mistakes.",
-        "That-Clause — I hope that you will reconsider.",
-        "That-Clause — The fact that she resigned surprised everyone.",
-        "Reported Speech — She said she was tired and wanted to leave.",
-      ],
+        'Boşluğa hangisi gelmelidir? **He _____ whether we had finished the report.** ("Raporu bitirip bitirmediğimizi sordu.")',
+      options: ["ask", "asking", "asked"],
       correctIndex: 2,
       explanation:
-        "Doğru İngilizce: That-Clause — The fact that she resigned surprised everyone..",
+        "Doğru cevap **asked**: He asked whether we had finished the report. (Reported Speech)",
+      speakText: "He asked whether we had finished the report.",
     },
     {
-      id: "quiz-155-mc-3",
+      id: "test-155-mc-3",
       subtopicId: "155-1",
       type: "multiple_choice",
       prompt:
-        '"Yeniden düşünmeni umuyorum." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "That-Clause — I hope that you will reconsider.",
-        "Memorise common patterns to avoid careless mistakes.",
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "That-Clause — The fact that she resigned surprised everyone.",
-      ],
+        'Boşluğa hangisi gelmelidir? **I _____ that you will reconsider.** ("Yeniden düşünmeni umuyorum.")',
+      options: ["hope", "hoping", "to hope", "hopes"],
       correctIndex: 0,
       explanation:
-        "Doğru İngilizce: That-Clause — I hope that you will reconsider..",
+        "Doğru cevap **hope**: I hope that you will reconsider. (That-Clause)",
+      speakText: "I hope that you will reconsider.",
     },
     {
-      id: "quiz-155-mc-4",
+      id: "test-155-mc-4",
       subtopicId: "155-1",
       type: "multiple_choice",
       prompt:
-        '"Yorgun olduğunu ve ayrılmak istediğini söyledi." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "That-Clause — The fact that she resigned surprised everyone.",
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "That-Clause — I hope that you will reconsider.",
-        "Memorise common patterns to avoid careless mistakes.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: Reported Speech — She said she was tired and wanted to leave..",
-    },
-    {
-      id: "quiz-155-mc-5",
-      subtopicId: "155-1",
-      type: "multiple_choice",
-      prompt:
-        '"Raporu bitirip bitirmediğimizi sordu." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Reported Speech — He asked whether we had finished the report.",
-        "That-Clause — The fact that she resigned surprised everyone.",
-        "That-Clause — I hope that you will reconsider.",
-        "Memorise common patterns to avoid careless mistakes.",
-      ],
+        'Boşluğa hangisi gelmelidir? **This verb pattern _____ a gerund, not an infinitive.** ("Bu fiil kalıbı infinitive değil gerund alır.")',
+      options: ["takes", "is take", "take", "taking"],
       correctIndex: 0,
       explanation:
-        "Doğru İngilizce: Reported Speech — He asked whether we had finished the report..",
+        "Doğru cevap **takes**: This verb pattern takes a gerund, not an infinitive. (Patterns)",
+      speakText: "This verb pattern takes a gerund, not an infinitive.",
     },
     {
-      id: "quiz-155-mc-6",
-      subtopicId: "155-1",
-      type: "multiple_choice",
-      prompt:
-        '"Bu fiil kalıbı infinitive değil gerund alır." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "That-Clause — The fact that she resigned surprised everyone.",
-        "That-Clause — I hope that you will reconsider.",
-        "Memorise common patterns to avoid careless mistakes.",
-        "Patterns — This verb pattern takes a gerund, not an infinitive.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: Patterns — This verb pattern takes a gerund, not an infinitive..",
-    },
-    {
-      id: "quiz-155-mc-7",
-      subtopicId: "155-1",
-      type: "multiple_choice",
-      prompt:
-        '"Memorise common patterns to avoid careless mistakes." ne demektir?',
-      options: [
-        "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.",
-        "İstifa ettiği gerçeği herkesi şaşırttı.",
-        "Yorgun olduğunu ve ayrılmak istediğini söyledi.",
-        "Yeniden düşünmeni umuyorum.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru Türkçe: Dikkatsiz hataları önlemek için yaygın kalıpları ezberle..",
-    },
-    {
-      id: "quiz-155-fb-1",
+      id: "test-155-fb-1",
       subtopicId: "155-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: _____ — This verb pattern takes a gerund, not an infinitive.",
-      answer: "Patterns",
-      acceptedAnswers: ["Patterns"],
+        'Boşluğu doldur: **She _____ (say) she was tired and wanted to leave.** ("Yorgun olduğunu ve ayrılmak istediğini söyledi.")',
+      answer: "said",
+      acceptedAnswers: ["said"],
       explanation:
-        "Tam cümle: Patterns — This verb pattern takes a gerund, not an infinitive..",
+        "Doğru cevap **said**: She said she was tired and wanted to leave. (Reported Speech)",
+      speakText: "She said she was tired and wanted to leave.",
     },
     {
-      id: "quiz-155-fb-2",
+      id: "test-155-fb-2",
       subtopicId: "155-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: _____ — I hope that you will reconsider.",
-      answer: "That-Clause",
-      acceptedAnswers: ["That-Clause"],
-      explanation: "Tam cümle: That-Clause — I hope that you will reconsider..",
-    },
-    {
-      id: "quiz-155-fb-3",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — The fact that she resigned surprised everyone.",
-      answer: "That-Clause",
-      acceptedAnswers: ["That-Clause"],
+        'Boşluğu doldur: **He _____ (ask) whether we had finished the report.** ("Raporu bitirip bitirmediğimizi sordu.")',
+      answer: "asked",
+      acceptedAnswers: ["asked"],
       explanation:
-        "Tam cümle: That-Clause — The fact that she resigned surprised everyone..",
+        "Doğru cevap **asked**: He asked whether we had finished the report. (Reported Speech)",
+      speakText: "He asked whether we had finished the report.",
     },
     {
-      id: "quiz-155-fb-4",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Reported _____",
-      answer: "Speech",
-      acceptedAnswers: ["Speech"],
-      explanation: "Tam cümle: Reported Speech.",
-    },
-    {
-      id: "quiz-155-fb-5",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Reported Speech — She said she was tired and _____ to leave.",
-      answer: "wanted",
-      acceptedAnswers: ["wanted"],
-      explanation:
-        "Tam cümle: Reported Speech — She said she was tired and wanted to leave..",
-    },
-    {
-      id: "quiz-155-fb-6",
-      subtopicId: "155-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Memorise common _____ to avoid careless mistakes.",
-      answer: "patterns",
-      acceptedAnswers: ["patterns"],
-      explanation:
-        "Tam cümle: Memorise common patterns to avoid careless mistakes..",
-    },
-    {
-      id: "quiz-155-tf-1",
+      id: "test-155-tf-1",
       subtopicId: "155-1",
       type: "true_false",
       prompt:
-        '"Memorise common patterns to avoid careless mistakes." ifadesinin Türkçesi "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.".',
+        '"The fact that she resigned surprised everyone." cümlesi ("İstifa ettiği gerçeği herkesi şaşırttı.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Dikkatsiz hataları önlemek için yaygın kalıpları ezberle..",
+        "Doğru: **The fact that she resigned surprised everyone.** (That-Clause)",
+      speakText: "The fact that she resigned surprised everyone.",
     },
     {
-      id: "quiz-155-tf-2",
+      id: "test-155-tf-2",
       subtopicId: "155-1",
       type: "true_false",
       prompt:
-        '"That-Clause — The fact that she resigned surprised everyone." ifadesinin Türkçesi "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "İstifa ettiği gerçeği herkesi şaşırttı.".',
-    },
-    {
-      id: "quiz-155-tf-3",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"That-Clause — I hope that you will reconsider." ifadesinin Türkçesi "Yeniden düşünmeni umuyorum.".',
+        '"Memorise common patterns to avoid careless mistakes." cümlesi ("Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Yeniden düşünmeni umuyorum..",
+      explanation:
+        "Doğru: **Memorise common patterns to avoid careless mistakes.** (Patterns)",
+      speakText: "Memorise common patterns to avoid careless mistakes.",
     },
     {
-      id: "quiz-155-tf-4",
+      id: "test-155-tf-3",
       subtopicId: "155-1",
       type: "true_false",
       prompt:
-        '"Reported Speech — She said she was tired and wanted to leave." ifadesinin Türkçesi "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.".',
+        '"He asking whether we had finished the report." cümlesi ("Raporu bitirip bitirmediğimizi sordu.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
       explanation:
-        'Doğru Türkçe "Yorgun olduğunu ve ayrılmak istediğini söyledi.".',
+        "Yanlış. **asking** yerine **asked** gelmeli: He asked whether we had finished the report.",
     },
     {
-      id: "quiz-155-tf-5",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"Reported Speech — He asked whether we had finished the report." ifadesinin Türkçesi "Raporu bitirip bitirmediğimizi sordu.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Raporu bitirip bitirmediğimizi sordu..",
-    },
-    {
-      id: "quiz-155-tf-6",
-      subtopicId: "155-1",
-      type: "true_false",
-      prompt:
-        '"Patterns — This verb pattern takes a gerund, not an infinitive." ifadesinin Türkçesi "Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Bu fiil kalıbı infinitive değil gerund alır.".',
-    },
-    {
-      id: "quiz-155-listen-1",
+      id: "test-155-listen-1",
       subtopicId: "155-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
+      prompt: "Dinlediğin cümleyi yaz.",
       speakText: "Memorise common patterns to avoid careless mistakes.",
       answer: "Memorise common patterns to avoid careless mistakes.",
       acceptedAnswers: [
@@ -2057,73 +944,21 @@ export const topicContent155: TopicContent = {
         "Memorise common patterns to avoid careless mistakes",
       ],
       explanation:
-        "Duyulan ifade: Memorise common patterns to avoid careless mistakes..",
+        'Duyulan cümle: **Memorise common patterns to avoid careless mistakes.** ("Dikkatsiz hataları önlemek için yaygın kalıpları ezberle.")',
     },
     {
-      id: "quiz-155-listen-2",
+      id: "test-155-listen-2",
       subtopicId: "155-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "That-Clause — The fact that she resigned surprised everyone.",
-      answer: "That-Clause — The fact that she resigned surprised everyone.",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
+      speakText: "He asked whether we had finished the report.",
+      answer: "He asked whether we had finished the report.",
       acceptedAnswers: [
-        "That-Clause — The fact that she resigned surprised everyone.",
-        "That-Clause — The fact that she resigned surprised everyone",
+        "He asked whether we had finished the report.",
+        "He asked whether we had finished the report",
       ],
       explanation:
-        "Duyulan ifade: That-Clause — The fact that she resigned surprised everyone..",
-    },
-    {
-      id: "quiz-155-listen-3",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "That-Clause",
-      answer: "That-Clause",
-      acceptedAnswers: ["That-Clause"],
-      explanation: "Duyulan ifade: That-Clause.",
-    },
-    {
-      id: "quiz-155-listen-4",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Reported Speech — She said she was tired and wanted to leave.",
-      answer: "Reported Speech — She said she was tired and wanted to leave.",
-      acceptedAnswers: [
-        "Reported Speech — She said she was tired and wanted to leave.",
-        "Reported Speech — She said she was tired and wanted to leave",
-      ],
-      explanation:
-        "Duyulan ifade: Reported Speech — She said she was tired and wanted to leave..",
-    },
-    {
-      id: "quiz-155-listen-5",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Reported Speech — He asked whether we had finished the report.",
-      answer: "Reported Speech — He asked whether we had finished the report.",
-      acceptedAnswers: [
-        "Reported Speech — He asked whether we had finished the report.",
-        "Reported Speech — He asked whether we had finished the report",
-      ],
-      explanation:
-        "Duyulan ifade: Reported Speech — He asked whether we had finished the report..",
-    },
-    {
-      id: "quiz-155-listen-6",
-      subtopicId: "155-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Patterns",
-      answer: "Patterns",
-      acceptedAnswers: ["Patterns"],
-      explanation: "Duyulan ifade: Patterns.",
+        'Duyulan cümle: **He asked whether we had finished the report.** ("Raporu bitirip bitirmediğimizi sordu.")',
     },
   ],
-  viewMinutes: 10,
-  quizIntro: "Karmaşık Aktarım Yapıları bölümünü pekiştiren quiz. Başarılar.",
 };

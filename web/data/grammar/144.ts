@@ -8,6 +8,9 @@ export const topicContent144: TopicContent = {
   titleEx: "Complex Perfect, Layered Tenses",
   intro:
     "Bu bölümde **Karmaşık Perfect Yapıları** bölümünde **\\Complex Perfect\\**, **\\Layered Tenses\\** kullanarak zaman ve görünüş ince ayrımlarını öğreneceksin.",
+  viewMinutes: 3,
+  testIntro:
+    "Bu test, **Karmaşık Perfect Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {
@@ -15,7 +18,7 @@ export const topicContent144: TopicContent = {
         title: "Karmaşık Perfect Yapıları",
         titleEn: "Complex Perfect Structures",
         paragraphs: [
-          "**Karmaşık Perfect Yapıları** ****\\Complex Perfect\\**, **\\Layered Tenses\\**** eylemin sürekliliği, tamamlanması ve alışkanlığı arasındaki ince farkları işler.",
+          "**Karmaşık Perfect Yapıları** **\\Complex Perfect\\**, **\\Layered Tenses\\** eylemin sürekliliği, tamamlanması ve alışkanlığı arasındaki ince farkları işler.",
           "**\\Aspect\\** biçimle «devam eden / bitmiş» anlamı birleştirir. **\\Ongoing\\** ve **\\Completed\\** anlatıda farklı his verir.",
           "**\\Complex Perfect\\** / **\\Layered Tenses\\** geçmişteki geçmişi katmanlar. **\\Habitual\\** düzenli eylemi gösterir.",
           "Aynı olayı iki cümleyle anlat: biri **\\Complex Perfect\\** sürekliliğinde, diğeri tamamlanmış.",
@@ -29,22 +32,22 @@ export const topicContent144: TopicContent = {
         },
         examples: [
           {
-            en: "\\Complex Perfect\\ — By noon she had had enough of the noise.",
+            en: "By noon she had had enough of the noise.",
             tr: "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
             note: "past perfect + have",
           },
           {
-            en: "\\Complex Perfect\\ — They had been waiting for hours before help arrived.",
+            en: "They had been waiting for hours before help arrived.",
             tr: "Yardım gelmeden önce saatlerce bekliyorlardı.",
             note: "Complex Perfect",
           },
           {
-            en: "\\Layered Tenses\\ — He said he would call when he had finished.",
+            en: "He said he would call when he had finished.",
             tr: "Bitirince arayacağını söyledi.",
             note: "reported + perfect",
           },
           {
-            en: "\\Layered Tenses\\ — She knew they had been living abroad for years.",
+            en: "She knew they had been living abroad for years.",
             tr: "Yıllardır yurtdışında yaşadıklarını biliyordu.",
             note: "Layered Tenses",
           },
@@ -58,396 +61,123 @@ export const topicContent144: TopicContent = {
       subtopicId: "144-1",
       type: "multiple_choice",
       prompt:
-        '"Öğlene kadar gürültüden fazlasıyla bıkmıştı." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-        "Layered Tenses — He said he would call when he had finished.",
-        "Layered Tenses — She knew they had been living abroad for years.",
-      ],
-      correctIndex: 0,
+        'Boşluğa hangisi gelmelidir? **He _____ he would call when he had finished.** ("Bitirince arayacağını söyledi.")',
+      options: ["sayed", "say", "said", "saying"],
+      correctIndex: 2,
       explanation:
-        "Doğru İngilizce: Complex Perfect — By noon she had had enough of the noise..",
+        "Doğru cevap **said**: He said he would call when he had finished. (reported + perfect)",
+      speakText: "He said he would call when he had finished.",
     },
     {
       id: "144-mc-2",
       subtopicId: "144-1",
       type: "multiple_choice",
       prompt:
-        '"Yardım gelmeden önce saatlerce bekliyorlardı." ifadesinin İngilizcesi hangisidir?',
+        '"They had been waiting for hours before help arrived." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Layered Tenses — She knew they had been living abroad for years.",
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Layered Tenses — He said he would call when he had finished.",
+        "Yıllardır yurtdışında yaşadıklarını biliyordu.",
+        "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
+        "Bitirince arayacağını söyledi.",
+        "Yardım gelmeden önce saatlerce bekliyorlardı.",
       ],
-      correctIndex: 1,
+      correctIndex: 3,
       explanation:
-        "Doğru İngilizce: Complex Perfect — They had been waiting for hours before help arrived..",
+        "Doğru çeviri: **Yardım gelmeden önce saatlerce bekliyorlardı.**",
+      speakText: "They had been waiting for hours before help arrived.",
     },
     {
       id: "144-mc-3",
       subtopicId: "144-1",
       type: "multiple_choice",
       prompt:
-        '"Bitirince arayacağını söyledi." ifadesinin İngilizcesi hangisidir?',
+        '"He said he would call when he had finished." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-        "Layered Tenses — She knew they had been living abroad for years.",
-        "Layered Tenses — He said he would call when he had finished.",
-        "Complex Perfect — By noon she had had enough of the noise.",
+        "Yardım gelmeden önce saatlerce bekliyorlardı.",
+        "Yıllardır yurtdışında yaşadıklarını biliyordu.",
+        "Bitirince arayacağını söyledi.",
+        "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
       ],
       correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Layered Tenses — He said he would call when he had finished..",
+      explanation: "Doğru çeviri: **Bitirince arayacağını söyledi.**",
+      speakText: "He said he would call when he had finished.",
     },
     {
       id: "144-mc-4",
       subtopicId: "144-1",
       type: "multiple_choice",
       prompt:
-        '"Yıllardır yurtdışında yaşadıklarını biliyordu." ifadesinin İngilizcesi hangisidir?',
+        '"She knew they had been living abroad for years." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-        "Layered Tenses — He said he would call when he had finished.",
-        "Layered Tenses — She knew they had been living abroad for years.",
+        "Yardım gelmeden önce saatlerce bekliyorlardı.",
+        "Yıllardır yurtdışında yaşadıklarını biliyordu.",
+        "Bitirince arayacağını söyledi.",
+        "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
       ],
-      correctIndex: 3,
+      correctIndex: 1,
       explanation:
-        "Doğru İngilizce: Layered Tenses — She knew they had been living abroad for years..",
+        "Doğru çeviri: **Yıllardır yurtdışında yaşadıklarını biliyordu.**",
+      speakText: "She knew they had been living abroad for years.",
     },
     {
       id: "144-mc-5",
       subtopicId: "144-1",
       type: "multiple_choice",
       prompt:
-        '"Complex Perfect — By noon she had had enough of the noise." ne demektir?',
-      options: [
-        "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        "Bitirince arayacağını söyledi.",
-        "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-      ],
-      correctIndex: 3,
+        'Boşluğa hangisi gelmelidir? **They _____ been waiting for hours before help arrived.** ("Yardım gelmeden önce saatlerce bekliyorlardı.")',
+      options: ["has", "having", "had", "have"],
+      correctIndex: 2,
       explanation:
-        "Doğru Türkçe: Öğlene kadar gürültüden fazlasıyla bıkmıştı..",
+        "Doğru cevap **had**: They had been waiting for hours before help arrived. (Complex Perfect)",
+      speakText: "They had been waiting for hours before help arrived.",
     },
     {
       id: "144-mc-6",
       subtopicId: "144-1",
       type: "multiple_choice",
       prompt:
-        '"Complex Perfect — They had been waiting for hours before help arrived." ne demektir?',
+        '"Bitirince arayacağını söyledi." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        "Bitirince arayacağını söyledi.",
-        "Yıllardır yurtdışında yaşadıklarını biliyordu.",
+        "He said he would call when he had finished.",
+        "He saying he would call when he had finished.",
+        "He sayed he would call when he had finished.",
+        "She knew they had been living abroad for years.",
       ],
-      correctIndex: 1,
+      correctIndex: 0,
       explanation:
-        "Doğru Türkçe: Yardım gelmeden önce saatlerce bekliyorlardı..",
+        "Doğru cümle: **He said he would call when he had finished.** (reported + perfect)",
     },
     {
       id: "144-mc-7",
       subtopicId: "144-1",
       type: "multiple_choice",
       prompt:
-        '"Layered Tenses — He said he would call when he had finished." ne demektir?',
+        '"Yardım gelmeden önce saatlerce bekliyorlardı." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Bitirince arayacağını söyledi.",
-        "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        "Yardım gelmeden önce saatlerce bekliyorlardı.",
+        "By noon she had had enough of the noise.",
+        "They had been waiting for hours before help arrived.",
+        "They has been waiting for hours before help arrived.",
+        "They have been waiting for hours before help arrived.",
       ],
-      correctIndex: 0,
-      explanation: "Doğru Türkçe: Bitirince arayacağını söyledi..",
+      correctIndex: 1,
+      explanation:
+        "Doğru cümle: **They had been waiting for hours before help arrived.** (Complex Perfect)",
     },
     {
       id: "144-mc-8",
       subtopicId: "144-1",
       type: "multiple_choice",
       prompt:
-        '"Layered Tenses — She knew they had been living abroad for years." ne demektir?',
-      options: [
-        "Bitirince arayacağını söyledi.",
-        "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru Türkçe: Yıllardır yurtdışında yaşadıklarını biliyordu..",
-    },
-    {
-      id: "144-mc-9",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Öğlene kadar gürültüden fazlasıyla bıkmıştı." için doğru İngilizce hangisi?',
-      options: [
-        "Layered Tenses — He said he would call when he had finished.",
-        "Layered Tenses — She knew they had been living abroad for years.",
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Complex Perfect — By noon she had had enough of the noise..",
-    },
-    {
-      id: "144-mc-10",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Yardım gelmeden önce saatlerce bekliyorlardı." için doğru İngilizce hangisi?',
-      options: [
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Layered Tenses — She knew they had been living abroad for years.",
-        "Layered Tenses — He said he would call when he had finished.",
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: Complex Perfect — They had been waiting for hours before help arrived..",
-    },
-    {
-      id: "144-mc-11",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt: '"Bitirince arayacağını söyledi." için doğru İngilizce hangisi?',
-      options: [
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-        "Layered Tenses — He said he would call when he had finished.",
-        "Layered Tenses — She knew they had been living abroad for years.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Layered Tenses — He said he would call when he had finished..",
-    },
-    {
-      id: "144-mc-12",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Yıllardır yurtdışında yaşadıklarını biliyordu." için doğru İngilizce hangisi?',
-      options: [
-        "Layered Tenses — He said he would call when he had finished.",
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Layered Tenses — She knew they had been living abroad for years.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: Layered Tenses — She knew they had been living abroad for years..",
-    },
-    {
-      id: "144-mc-13",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Complex Perfect — By noon she had had enough of the noise." için Türkçesi hangisidir?',
-      options: [
-        "Bitirince arayacağını söyledi.",
-        "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        "Yardım gelmeden önce saatlerce bekliyorlardı.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru Türkçe: Öğlene kadar gürültüden fazlasıyla bıkmıştı..",
-    },
-    {
-      id: "144-mc-14",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Complex Perfect — They had been waiting for hours before help arrived." için Türkçesi hangisidir?',
+        '"By noon she had had enough of the noise." ifadesinin Türkçesi hangisidir?',
       options: [
         "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        "Bitirince arayacağını söyledi.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru Türkçe: Yardım gelmeden önce saatlerce bekliyorlardı..",
-    },
-    {
-      id: "144-mc-15",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Layered Tenses — He said he would call when he had finished." için Türkçesi hangisidir?',
-      options: [
-        "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        "Bitirince arayacağını söyledi.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Bitirince arayacağını söyledi..",
-    },
-    {
-      id: "144-mc-16",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Layered Tenses — She knew they had been living abroad for years." için Türkçesi hangisidir?',
-      options: [
-        "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        "Bitirince arayacağını söyledi.",
-        "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru Türkçe: Yıllardır yurtdışında yaşadıklarını biliyordu..",
-    },
-    {
-      id: "144-mc-17",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Öğlene kadar gürültüden fazlasıyla bıkmıştı." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-        "Layered Tenses — She knew they had been living abroad for years.",
-        "Layered Tenses — He said he would call when he had finished.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: Complex Perfect — By noon she had had enough of the noise..",
-    },
-    {
-      id: "144-mc-18",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Yardım gelmeden önce saatlerce bekliyorlardı." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Layered Tenses — He said he would call when he had finished.",
-        "Layered Tenses — She knew they had been living abroad for years.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: Complex Perfect — They had been waiting for hours before help arrived..",
-    },
-    {
-      id: "144-mc-19",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Bitirince arayacağını söyledi." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Layered Tenses — He said he would call when he had finished.",
-        "Layered Tenses — She knew they had been living abroad for years.",
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: Layered Tenses — He said he would call when he had finished..",
-    },
-    {
-      id: "144-mc-20",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Yıllardır yurtdışında yaşadıklarını biliyordu." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Layered Tenses — She knew they had been living abroad for years.",
-        "Layered Tenses — He said he would call when he had finished.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Layered Tenses — She knew they had been living abroad for years..",
-    },
-    {
-      id: "144-mc-21",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Complex Perfect — By noon she had had enough of the noise." ne demektir?',
-      options: [
         "Bitirince arayacağını söyledi.",
         "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        "Yardım gelmeden önce saatlerce bekliyorlardı.",
         "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
       ],
       correctIndex: 3,
       explanation:
-        "Doğru Türkçe: Öğlene kadar gürültüden fazlasıyla bıkmıştı..",
-    },
-    {
-      id: "144-mc-22",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Complex Perfect — They had been waiting for hours before help arrived." ne demektir?',
-      options: [
-        "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        "Bitirince arayacağını söyledi.",
-        "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru Türkçe: Yardım gelmeden önce saatlerce bekliyorlardı..",
-    },
-    {
-      id: "144-mc-23",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Layered Tenses — He said he would call when he had finished." ne demektir?',
-      options: [
-        "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        "Bitirince arayacağını söyledi.",
-        "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        "Yardım gelmeden önce saatlerce bekliyorlardı.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: Bitirince arayacağını söyledi..",
-    },
-    {
-      id: "144-mc-24",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Layered Tenses — She knew they had been living abroad for years." ne demektir?',
-      options: [
-        "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        "Bitirince arayacağını söyledi.",
-        "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru Türkçe: Yıllardır yurtdışında yaşadıklarını biliyordu..",
-    },
-    {
-      id: "144-mc-25",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Öğlene kadar gürültüden fazlasıyla bıkmıştı." için doğru İngilizce hangisi?',
-      options: [
-        "Layered Tenses — She knew they had been living abroad for years.",
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Layered Tenses — He said he would call when he had finished.",
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: Complex Perfect — By noon she had had enough of the noise..",
+        "Doğru çeviri: **Öğlene kadar gürültüden fazlasıyla bıkmıştı.**",
+      speakText: "By noon she had had enough of the noise.",
     },
   ],
   exercisesFillBlank: [
@@ -455,258 +185,25 @@ export const topicContent144: TopicContent = {
       id: "144-fb-1",
       subtopicId: "144-1",
       type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Perfect",
-      answer: "Complex",
-      acceptedAnswers: ["Complex"],
-      explanation: "Tam cümle: Complex Perfect.",
+      prompt:
+        'Boşluğu doldur: **They _____ been waiting for hours before help arrived.** ("Yardım gelmeden önce saatlerce bekliyorlardı.")',
+      answer: "had",
+      acceptedAnswers: ["had"],
+      explanation:
+        "Doğru cevap **had**: They had been waiting for hours before help arrived. (Complex Perfect)",
+      speakText: "They had been waiting for hours before help arrived.",
     },
     {
       id: "144-fb-2",
       subtopicId: "144-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: Complex _____ — By noon she had had enough of the noise.",
-      answer: "Perfect",
-      acceptedAnswers: ["Perfect"],
-      explanation:
-        "Tam cümle: Complex Perfect — By noon she had had enough of the noise..",
-    },
-    {
-      id: "144-fb-3",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Layered Tenses — She _____ they had been living abroad for years.",
+        'Boşluğu doldur: **She _____ (know) they had been living abroad for years.** ("Yıllardır yurtdışında yaşadıklarını biliyordu.")',
       answer: "knew",
       acceptedAnswers: ["knew"],
       explanation:
-        "Tam cümle: Layered Tenses — She knew they had been living abroad for years..",
-    },
-    {
-      id: "144-fb-4",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Layered _____",
-      answer: "Tenses",
-      acceptedAnswers: ["Tenses"],
-      explanation: "Tam cümle: Layered Tenses.",
-    },
-    {
-      id: "144-fb-5",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Complex Perfect — By noon she had had enough of the _____.",
-      answer: "noise",
-      acceptedAnswers: ["noise", "NOISE"],
-      explanation:
-        "Tam cümle: Complex Perfect — By noon she had had enough of the noise..",
-    },
-    {
-      id: "144-fb-6",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Complex Perfect — They had been waiting for hours _____ help arrived.",
-      answer: "before",
-      acceptedAnswers: ["before"],
-      explanation:
-        "Tam cümle: Complex Perfect — They had been waiting for hours before help arrived..",
-    },
-    {
-      id: "144-fb-7",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Tenses",
-      answer: "Layered",
-      acceptedAnswers: ["Layered"],
-      explanation: "Tam cümle: Layered Tenses.",
-    },
-    {
-      id: "144-fb-8",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Layered _____ — He said he would call when he had finished.",
-      answer: "Tenses",
-      acceptedAnswers: ["Tenses"],
-      explanation:
-        "Tam cümle: Layered Tenses — He said he would call when he had finished..",
-    },
-    {
-      id: "144-fb-9",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ Perfect — They had been waiting for hours before help arrived.",
-      answer: "Complex",
-      acceptedAnswers: ["Complex"],
-      explanation:
-        "Tam cümle: Complex Perfect — They had been waiting for hours before help arrived..",
-    },
-    {
-      id: "144-fb-10",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Complex _____",
-      answer: "Perfect",
-      acceptedAnswers: ["Perfect"],
-      explanation: "Tam cümle: Complex Perfect.",
-    },
-    {
-      id: "144-fb-11",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Layered Tenses — He said he would _____ when he had finished.",
-      answer: "call",
-      acceptedAnswers: ["call"],
-      explanation:
-        "Tam cümle: Layered Tenses — He said he would call when he had finished..",
-    },
-    {
-      id: "144-fb-12",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Layered Tenses — She knew they had been _____ abroad for years.",
-      answer: "living",
-      acceptedAnswers: ["living", "LIVING"],
-      explanation:
-        "Tam cümle: Layered Tenses — She knew they had been living abroad for years..",
-    },
-    {
-      id: "144-fb-13",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Perfect",
-      answer: "Complex",
-      acceptedAnswers: ["Complex"],
-      explanation: "Tam cümle: Complex Perfect.",
-    },
-    {
-      id: "144-fb-14",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Complex Perfect — By noon she had had _____ of the noise.",
-      answer: "enough",
-      acceptedAnswers: ["enough"],
-      explanation:
-        "Tam cümle: Complex Perfect — By noon she had had enough of the noise..",
-    },
-    {
-      id: "144-fb-15",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ Tenses — She knew they had been living abroad for years.",
-      answer: "Layered",
-      acceptedAnswers: ["Layered"],
-      explanation:
-        "Tam cümle: Layered Tenses — She knew they had been living abroad for years..",
-    },
-    {
-      id: "144-fb-16",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Layered _____",
-      answer: "Tenses",
-      acceptedAnswers: ["Tenses"],
-      explanation: "Tam cümle: Layered Tenses.",
-    },
-    {
-      id: "144-fb-17",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Complex _____ — By noon she had had enough of the noise.",
-      answer: "Perfect",
-      acceptedAnswers: ["Perfect"],
-      explanation:
-        "Tam cümle: Complex Perfect — By noon she had had enough of the noise..",
-    },
-    {
-      id: "144-fb-18",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Complex _____ — They had been waiting for hours before help arrived.",
-      answer: "Perfect",
-      acceptedAnswers: ["Perfect"],
-      explanation:
-        "Tam cümle: Complex Perfect — They had been waiting for hours before help arrived..",
-    },
-    {
-      id: "144-fb-19",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Tenses",
-      answer: "Layered",
-      acceptedAnswers: ["Layered"],
-      explanation: "Tam cümle: Layered Tenses.",
-    },
-    {
-      id: "144-fb-20",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Layered _____ — He said he would call when he had finished.",
-      answer: "Tenses",
-      acceptedAnswers: ["Tenses"],
-      explanation:
-        "Tam cümle: Layered Tenses — He said he would call when he had finished..",
-    },
-    {
-      id: "144-fb-21",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Complex Perfect — They had been waiting for _____ before help arrived.",
-      answer: "hours",
-      acceptedAnswers: ["hours"],
-      explanation:
-        "Tam cümle: Complex Perfect — They had been waiting for hours before help arrived..",
-    },
-    {
-      id: "144-fb-22",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Complex _____",
-      answer: "Perfect",
-      acceptedAnswers: ["Perfect"],
-      explanation: "Tam cümle: Complex Perfect.",
-    },
-    {
-      id: "144-fb-23",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Layered Tenses — He said he would _____ when he had finished.",
-      answer: "call",
-      acceptedAnswers: ["call"],
-      explanation:
-        "Tam cümle: Layered Tenses — He said he would call when he had finished..",
-    },
-    {
-      id: "144-fb-24",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Layered Tenses — She _____ they had been living abroad for years.",
-      answer: "knew",
-      acceptedAnswers: ["knew"],
-      explanation:
-        "Tam cümle: Layered Tenses — She knew they had been living abroad for years..",
-    },
-    {
-      id: "144-fb-25",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Perfect",
-      answer: "Complex",
-      acceptedAnswers: ["Complex"],
-      explanation: "Tam cümle: Complex Perfect.",
+        "Doğru cevap **knew**: She knew they had been living abroad for years. (Layered Tenses)",
+      speakText: "She knew they had been living abroad for years.",
     },
   ],
   exercisesTrueFalse: [
@@ -715,269 +212,69 @@ export const topicContent144: TopicContent = {
       subtopicId: "144-1",
       type: "true_false",
       prompt:
-        '"Complex Perfect — By noon she had had enough of the noise." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
+        '"By noon she has had enough of the noise." cümlesi ("Öğlene kadar gürültüden fazlasıyla bıkmıştı.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
+      correctIndex: 1,
       explanation:
-        "Bu eşleşme doğru: Öğlene kadar gürültüden fazlasıyla bıkmıştı..",
+        "Yanlış. **has** yerine **had** gelmeli: By noon she had had enough of the noise.",
     },
     {
       id: "144-tf-2",
       subtopicId: "144-1",
       type: "true_false",
       prompt:
-        '"Complex Perfect — They had been waiting for hours before help arrived." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
+        '"She knew they had been living abroad for years." cümlesi ("Yıllardır yurtdışında yaşadıklarını biliyordu.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
+      correctIndex: 0,
       explanation:
-        'Doğru Türkçe "Yardım gelmeden önce saatlerce bekliyorlardı.".',
+        "Doğru: **She knew they had been living abroad for years.** (Layered Tenses)",
+      speakText: "She knew they had been living abroad for years.",
     },
     {
       id: "144-tf-3",
       subtopicId: "144-1",
       type: "true_false",
       prompt:
-        '"Layered Tenses — He said he would call when he had finished." ifadesinin Türkçesi "Bitirince arayacağını söyledi.".',
+        '"She knowed they had been living abroad for years." cümlesi ("Yıllardır yurtdışında yaşadıklarını biliyordu.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Bitirince arayacağını söyledi..",
+      correctIndex: 1,
+      explanation:
+        "Yanlış. **knowed** yerine **knew** gelmeli: She knew they had been living abroad for years.",
     },
     {
       id: "144-tf-4",
       subtopicId: "144-1",
       type: "true_false",
       prompt:
-        '"Layered Tenses — She knew they had been living abroad for years." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
+        '"He said he would call when he had finished." cümlesi ("Bitirince arayacağını söyledi.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
+      correctIndex: 0,
       explanation:
-        'Doğru Türkçe "Yıllardır yurtdışında yaşadıklarını biliyordu.".',
+        "Doğru: **He said he would call when he had finished.** (reported + perfect)",
+      speakText: "He said he would call when he had finished.",
     },
     {
       id: "144-tf-5",
       subtopicId: "144-1",
       type: "true_false",
       prompt:
-        '"Complex Perfect — By noon she had had enough of the noise." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
+        '"They has been waiting for hours before help arrived." cümlesi ("Yardım gelmeden önce saatlerce bekliyorlardı.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
+      correctIndex: 1,
       explanation:
-        "Bu eşleşme doğru: Öğlene kadar gürültüden fazlasıyla bıkmıştı..",
+        "Yanlış. **has** yerine **had** gelmeli: They had been waiting for hours before help arrived.",
     },
     {
       id: "144-tf-6",
       subtopicId: "144-1",
       type: "true_false",
       prompt:
-        '"Complex Perfect — They had been waiting for hours before help arrived." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Yardım gelmeden önce saatlerce bekliyorlardı.".',
-    },
-    {
-      id: "144-tf-7",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Layered Tenses — He said he would call when he had finished." ifadesinin Türkçesi "Bitirince arayacağını söyledi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Bitirince arayacağını söyledi..",
-    },
-    {
-      id: "144-tf-8",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Layered Tenses — She knew they had been living abroad for years." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Yıllardır yurtdışında yaşadıklarını biliyordu.".',
-    },
-    {
-      id: "144-tf-9",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Complex Perfect — By noon she had had enough of the noise." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
+        '"They had been waiting for hours before help arrived." cümlesi ("Yardım gelmeden önce saatlerce bekliyorlardı.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Öğlene kadar gürültüden fazlasıyla bıkmıştı..",
-    },
-    {
-      id: "144-tf-10",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Complex Perfect — They had been waiting for hours before help arrived." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Yardım gelmeden önce saatlerce bekliyorlardı.".',
-    },
-    {
-      id: "144-tf-11",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Layered Tenses — He said he would call when he had finished." ifadesinin Türkçesi "Bitirince arayacağını söyledi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Bitirince arayacağını söyledi..",
-    },
-    {
-      id: "144-tf-12",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Layered Tenses — She knew they had been living abroad for years." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Yıllardır yurtdışında yaşadıklarını biliyordu.".',
-    },
-    {
-      id: "144-tf-13",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Complex Perfect — By noon she had had enough of the noise." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Öğlene kadar gürültüden fazlasıyla bıkmıştı..",
-    },
-    {
-      id: "144-tf-14",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Complex Perfect — They had been waiting for hours before help arrived." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Yardım gelmeden önce saatlerce bekliyorlardı.".',
-    },
-    {
-      id: "144-tf-15",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Layered Tenses — He said he would call when he had finished." ifadesinin Türkçesi "Bitirince arayacağını söyledi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Bitirince arayacağını söyledi..",
-    },
-    {
-      id: "144-tf-16",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Layered Tenses — She knew they had been living abroad for years." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Yıllardır yurtdışında yaşadıklarını biliyordu.".',
-    },
-    {
-      id: "144-tf-17",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Complex Perfect — By noon she had had enough of the noise." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Öğlene kadar gürültüden fazlasıyla bıkmıştı..",
-    },
-    {
-      id: "144-tf-18",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Complex Perfect — They had been waiting for hours before help arrived." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Yardım gelmeden önce saatlerce bekliyorlardı.".',
-    },
-    {
-      id: "144-tf-19",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Layered Tenses — He said he would call when he had finished." ifadesinin Türkçesi "Bitirince arayacağını söyledi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Bitirince arayacağını söyledi..",
-    },
-    {
-      id: "144-tf-20",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Layered Tenses — She knew they had been living abroad for years." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Yıllardır yurtdışında yaşadıklarını biliyordu.".',
-    },
-    {
-      id: "144-tf-21",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Complex Perfect — By noon she had had enough of the noise." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Öğlene kadar gürültüden fazlasıyla bıkmıştı..",
-    },
-    {
-      id: "144-tf-22",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Complex Perfect — They had been waiting for hours before help arrived." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Yardım gelmeden önce saatlerce bekliyorlardı.".',
-    },
-    {
-      id: "144-tf-23",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Layered Tenses — He said he would call when he had finished." ifadesinin Türkçesi "Bitirince arayacağını söyledi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Bitirince arayacağını söyledi..",
-    },
-    {
-      id: "144-tf-24",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Layered Tenses — She knew they had been living abroad for years." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Yıllardır yurtdışında yaşadıklarını biliyordu.".',
-    },
-    {
-      id: "144-tf-25",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Complex Perfect — By noon she had had enough of the noise." ifadesinin Türkçesi "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Öğlene kadar gürültüden fazlasıyla bıkmıştı..",
+        "Doğru: **They had been waiting for hours before help arrived.** (Complex Perfect)",
+      speakText: "They had been waiting for hours before help arrived.",
     },
   ],
   exercisesMatching: [
@@ -988,356 +285,20 @@ export const topicContent144: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Complex Perfect — By noon she had had enough of the noise.",
-          right: "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        },
-        {
-          left: "Complex Perfect",
-          right: "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        },
-        {
-          left: "Layered Tenses — He said he would call when he had finished.",
-          right: "Bitirince arayacağını söyledi.",
-        },
-        {
-          left: "Layered Tenses",
-          right: "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        },
-      ],
-    },
-    {
-      id: "144-match-2",
-      subtopicId: "144-1",
-      type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
-      pairs: [
-        {
-          left: "Complex Perfect — They had been waiting for hours before help arrived.",
-          right: "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        },
-        {
-          left: "Layered Tenses",
-          right: "Bitirince arayacağını söyledi.",
-        },
-        {
-          left: "Layered Tenses — She knew they had been living abroad for years.",
+          left: "She knew they had been living abroad for years.",
           right: "Yıllardır yurtdışında yaşadıklarını biliyordu.",
         },
         {
-          left: "Complex Perfect",
-          right: "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        },
-      ],
-    },
-    {
-      id: "144-match-3",
-      subtopicId: "144-1",
-      type: "matching",
-      prompt: "Örnekleri doğru çevirileriyle eşleştir.",
-      pairs: [
-        {
-          left: "Layered Tenses — He said he would call when he had finished.",
-          right: "Bitirince arayacağını söyledi.",
-        },
-        {
-          left: "Layered Tenses",
-          right: "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        },
-        {
-          left: "Complex Perfect — By noon she had had enough of the noise.",
-          right: "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        },
-        {
-          left: "Complex Perfect",
-          right: "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        },
-      ],
-    },
-    {
-      id: "144-match-4",
-      subtopicId: "144-1",
-      type: "matching",
-      prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
-      pairs: [
-        {
-          left: "Layered Tenses — She knew they had been living abroad for years.",
-          right: "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        },
-        {
-          left: "Complex Perfect",
-          right: "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        },
-        {
-          left: "Complex Perfect — They had been waiting for hours before help arrived.",
+          left: "They had been waiting for hours before help arrived.",
           right: "Yardım gelmeden önce saatlerce bekliyorlardı.",
         },
         {
-          left: "Layered Tenses",
+          left: "He said he would call when he had finished.",
           right: "Bitirince arayacağını söyledi.",
         },
-      ],
-    },
-    {
-      id: "144-match-5",
-      subtopicId: "144-1",
-      type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
-      pairs: [
         {
-          left: "Complex Perfect — By noon she had had enough of the noise.",
+          left: "By noon she had had enough of the noise.",
           right: "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        },
-        {
-          left: "Complex Perfect",
-          right: "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        },
-        {
-          left: "Layered Tenses — He said he would call when he had finished.",
-          right: "Bitirince arayacağını söyledi.",
-        },
-        {
-          left: "Layered Tenses",
-          right: "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        },
-      ],
-    },
-    {
-      id: "144-match-6",
-      subtopicId: "144-1",
-      type: "matching",
-      prompt: "Örnekleri doğru çevirileriyle eşleştir.",
-      pairs: [
-        {
-          left: "Complex Perfect — They had been waiting for hours before help arrived.",
-          right: "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        },
-        {
-          left: "Layered Tenses",
-          right: "Bitirince arayacağını söyledi.",
-        },
-        {
-          left: "Layered Tenses — She knew they had been living abroad for years.",
-          right: "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        },
-        {
-          left: "Complex Perfect",
-          right: "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        },
-      ],
-    },
-    {
-      id: "144-match-7",
-      subtopicId: "144-1",
-      type: "matching",
-      prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
-      pairs: [
-        {
-          left: "Layered Tenses — He said he would call when he had finished.",
-          right: "Bitirince arayacağını söyledi.",
-        },
-        {
-          left: "Layered Tenses",
-          right: "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        },
-        {
-          left: "Complex Perfect — By noon she had had enough of the noise.",
-          right: "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        },
-        {
-          left: "Complex Perfect",
-          right: "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        },
-      ],
-    },
-    {
-      id: "144-match-8",
-      subtopicId: "144-1",
-      type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
-      pairs: [
-        {
-          left: "Layered Tenses — She knew they had been living abroad for years.",
-          right: "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        },
-        {
-          left: "Complex Perfect",
-          right: "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        },
-        {
-          left: "Complex Perfect — They had been waiting for hours before help arrived.",
-          right: "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        },
-        {
-          left: "Layered Tenses",
-          right: "Bitirince arayacağını söyledi.",
-        },
-      ],
-    },
-    {
-      id: "144-match-9",
-      subtopicId: "144-1",
-      type: "matching",
-      prompt: "Örnekleri doğru çevirileriyle eşleştir.",
-      pairs: [
-        {
-          left: "Complex Perfect — By noon she had had enough of the noise.",
-          right: "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        },
-        {
-          left: "Complex Perfect",
-          right: "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        },
-        {
-          left: "Layered Tenses — He said he would call when he had finished.",
-          right: "Bitirince arayacağını söyledi.",
-        },
-        {
-          left: "Layered Tenses",
-          right: "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        },
-      ],
-    },
-    {
-      id: "144-match-10",
-      subtopicId: "144-1",
-      type: "matching",
-      prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
-      pairs: [
-        {
-          left: "Complex Perfect — They had been waiting for hours before help arrived.",
-          right: "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        },
-        {
-          left: "Layered Tenses",
-          right: "Bitirince arayacağını söyledi.",
-        },
-        {
-          left: "Layered Tenses — She knew they had been living abroad for years.",
-          right: "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        },
-        {
-          left: "Complex Perfect",
-          right: "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        },
-      ],
-    },
-    {
-      id: "144-match-11",
-      subtopicId: "144-1",
-      type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
-      pairs: [
-        {
-          left: "Layered Tenses — He said he would call when he had finished.",
-          right: "Bitirince arayacağını söyledi.",
-        },
-        {
-          left: "Layered Tenses",
-          right: "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        },
-        {
-          left: "Complex Perfect — By noon she had had enough of the noise.",
-          right: "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        },
-        {
-          left: "Complex Perfect",
-          right: "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        },
-      ],
-    },
-    {
-      id: "144-match-12",
-      subtopicId: "144-1",
-      type: "matching",
-      prompt: "Örnekleri doğru çevirileriyle eşleştir.",
-      pairs: [
-        {
-          left: "Layered Tenses — She knew they had been living abroad for years.",
-          right: "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        },
-        {
-          left: "Complex Perfect",
-          right: "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        },
-        {
-          left: "Complex Perfect — They had been waiting for hours before help arrived.",
-          right: "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        },
-        {
-          left: "Layered Tenses",
-          right: "Bitirince arayacağını söyledi.",
-        },
-      ],
-    },
-    {
-      id: "144-match-13",
-      subtopicId: "144-1",
-      type: "matching",
-      prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
-      pairs: [
-        {
-          left: "Complex Perfect — By noon she had had enough of the noise.",
-          right: "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        },
-        {
-          left: "Complex Perfect",
-          right: "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        },
-        {
-          left: "Layered Tenses — He said he would call when he had finished.",
-          right: "Bitirince arayacağını söyledi.",
-        },
-        {
-          left: "Layered Tenses",
-          right: "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        },
-      ],
-    },
-    {
-      id: "144-match-14",
-      subtopicId: "144-1",
-      type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
-      pairs: [
-        {
-          left: "Complex Perfect — They had been waiting for hours before help arrived.",
-          right: "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        },
-        {
-          left: "Layered Tenses",
-          right: "Bitirince arayacağını söyledi.",
-        },
-        {
-          left: "Layered Tenses — She knew they had been living abroad for years.",
-          right: "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        },
-        {
-          left: "Complex Perfect",
-          right: "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        },
-      ],
-    },
-    {
-      id: "144-match-15",
-      subtopicId: "144-1",
-      type: "matching",
-      prompt: "Örnekleri doğru çevirileriyle eşleştir.",
-      pairs: [
-        {
-          left: "Layered Tenses — He said he would call when he had finished.",
-          right: "Bitirince arayacağını söyledi.",
-        },
-        {
-          left: "Layered Tenses",
-          right: "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        },
-        {
-          left: "Complex Perfect — By noon she had had enough of the noise.",
-          right: "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        },
-        {
-          left: "Complex Perfect",
-          right: "Yardım gelmeden önce saatlerce bekliyorlardı.",
         },
       ],
     },
@@ -1347,127 +308,31 @@ export const topicContent144: TopicContent = {
       id: "144-cw-1",
       subtopicId: "144-1",
       type: "crossword",
-      rows: 15,
-      cols: 14,
+      rows: 3,
+      cols: 5,
       clues: [
         {
           number: 1,
           direction: "across",
-          text: '"Öğlene kadar gürültüden fazlasıyla bıkmıştı." karşılığındaki kelime',
-          answer: "COMPLEX",
+          text: 'He _____ (say) he would call when he had finished. ("Bitirince arayacağını söyledi.")',
+          answer: "SAID",
           row: 0,
           col: 0,
         },
         {
           number: 2,
           direction: "across",
-          text: '"Öğlene kadar gürültüden fazlasıyla bıkmıştı." karşılığındaki kelime',
-          answer: "PERFECT",
+          text: 'She _____ (know) they had been living abroad for years. ("Yıllardır yurtdışında yaşadıklarını biliyordu.")',
+          answer: "KNEW",
           row: 1,
           col: 0,
         },
         {
           number: 3,
           direction: "across",
-          text: '"Öğlene kadar gürültüden fazlasıyla bıkmıştı." karşılığındaki kelime',
-          answer: "NOON",
+          text: 'By noon she _____ had enough of the noise. ("Öğlene kadar gürültüden fazlasıyla bıkmıştı.")',
+          answer: "HAD",
           row: 2,
-          col: 0,
-        },
-        {
-          number: 4,
-          direction: "across",
-          text: '"Öğlene kadar gürültüden fazlasıyla bıkmıştı." karşılığındaki kelime',
-          answer: "ENOUGH",
-          row: 3,
-          col: 0,
-        },
-        {
-          number: 5,
-          direction: "across",
-          text: '"Öğlene kadar gürültüden fazlasıyla bıkmıştı." karşılığındaki kelime',
-          answer: "NOISE",
-          row: 4,
-          col: 0,
-        },
-        {
-          number: 6,
-          direction: "across",
-          text: '"Öğlene kadar gürültüden fazlasıyla bıkmıştı." karşılığındaki kelime',
-          answer: "COMPLEXPERFECT",
-          row: 5,
-          col: 0,
-        },
-        {
-          number: 7,
-          direction: "across",
-          text: '"Yardım gelmeden önce saatlerce bekliyorlardı." karşılığındaki kelime',
-          answer: "BEEN",
-          row: 6,
-          col: 0,
-        },
-        {
-          number: 8,
-          direction: "across",
-          text: '"Yardım gelmeden önce saatlerce bekliyorlardı." karşılığındaki kelime',
-          answer: "WAITING",
-          row: 7,
-          col: 0,
-        },
-        {
-          number: 9,
-          direction: "across",
-          text: '"Yardım gelmeden önce saatlerce bekliyorlardı." karşılığındaki kelime',
-          answer: "HOURS",
-          row: 8,
-          col: 0,
-        },
-        {
-          number: 10,
-          direction: "across",
-          text: '"Yardım gelmeden önce saatlerce bekliyorlardı." karşılığındaki kelime',
-          answer: "BEFORE",
-          row: 9,
-          col: 0,
-        },
-        {
-          number: 11,
-          direction: "across",
-          text: '"Yardım gelmeden önce saatlerce bekliyorlardı." karşılığındaki kelime',
-          answer: "HELP",
-          row: 10,
-          col: 0,
-        },
-        {
-          number: 12,
-          direction: "across",
-          text: '"Yardım gelmeden önce saatlerce bekliyorlardı." karşılığındaki kelime',
-          answer: "ARRIVED",
-          row: 11,
-          col: 0,
-        },
-        {
-          number: 13,
-          direction: "across",
-          text: '"Bitirince arayacağını söyledi." karşılığındaki kelime',
-          answer: "LAYERED",
-          row: 12,
-          col: 0,
-        },
-        {
-          number: 14,
-          direction: "across",
-          text: '"Bitirince arayacağını söyledi." karşılığındaki kelime',
-          answer: "TENSES",
-          row: 13,
-          col: 0,
-        },
-        {
-          number: 15,
-          direction: "across",
-          text: '"Bitirince arayacağını söyledi." karşılığındaki kelime',
-          answer: "SAID",
-          row: 14,
           col: 0,
         },
       ],
@@ -1478,658 +343,162 @@ export const topicContent144: TopicContent = {
       id: "144-listen-1",
       subtopicId: "144-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Complex Perfect — By noon she had had enough of the noise.",
-      answer: "Complex Perfect — By noon she had had enough of the noise.",
+      prompt: "Dinlediğin cümleyi yaz.",
+      speakText: "By noon she had had enough of the noise.",
+      answer: "By noon she had had enough of the noise.",
       acceptedAnswers: [
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Complex Perfect — By noon she had had enough of the noise",
+        "By noon she had had enough of the noise.",
+        "By noon she had had enough of the noise",
       ],
       explanation:
-        "Duyulan ifade: Complex Perfect — By noon she had had enough of the noise..",
+        'Duyulan cümle: **By noon she had had enough of the noise.** ("Öğlene kadar gürültüden fazlasıyla bıkmıştı.")',
     },
     {
       id: "144-listen-2",
       subtopicId: "144-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-      answer:
-        "Complex Perfect — They had been waiting for hours before help arrived.",
+      prompt: "Dinlediğin cümleyi yaz.",
+      speakText: "She knew they had been living abroad for years.",
+      answer: "She knew they had been living abroad for years.",
       acceptedAnswers: [
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-        "Complex Perfect — They had been waiting for hours before help arrived",
+        "She knew they had been living abroad for years.",
+        "She knew they had been living abroad for years",
       ],
       explanation:
-        "Duyulan ifade: Complex Perfect — They had been waiting for hours before help arrived..",
-    },
-    {
-      id: "144-listen-3",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Layered Tenses",
-      answer: "Layered Tenses",
-      acceptedAnswers: ["Layered Tenses"],
-      explanation: "Duyulan ifade: Layered Tenses.",
-    },
-    {
-      id: "144-listen-4",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Layered Tenses — She knew they had been living abroad for years.",
-      answer:
-        "Layered Tenses — She knew they had been living abroad for years.",
-      acceptedAnswers: [
-        "Layered Tenses — She knew they had been living abroad for years.",
-        "Layered Tenses — She knew they had been living abroad for years",
-      ],
-      explanation:
-        "Duyulan ifade: Layered Tenses — She knew they had been living abroad for years..",
-    },
-    {
-      id: "144-listen-5",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Complex Perfect — By noon she had had enough of the noise.",
-      answer: "Complex Perfect — By noon she had had enough of the noise.",
-      acceptedAnswers: [
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Complex Perfect — By noon she had had enough of the noise",
-      ],
-      explanation:
-        "Duyulan ifade: Complex Perfect — By noon she had had enough of the noise..",
-    },
-    {
-      id: "144-listen-6",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Complex Perfect",
-      answer: "Complex Perfect",
-      acceptedAnswers: ["Complex Perfect"],
-      explanation: "Duyulan ifade: Complex Perfect.",
-    },
-    {
-      id: "144-listen-7",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Layered Tenses — He said he would call when he had finished.",
-      answer: "Layered Tenses — He said he would call when he had finished.",
-      acceptedAnswers: [
-        "Layered Tenses — He said he would call when he had finished.",
-        "Layered Tenses — He said he would call when he had finished",
-      ],
-      explanation:
-        "Duyulan ifade: Layered Tenses — He said he would call when he had finished..",
-    },
-    {
-      id: "144-listen-8",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Layered Tenses — She knew they had been living abroad for years.",
-      answer:
-        "Layered Tenses — She knew they had been living abroad for years.",
-      acceptedAnswers: [
-        "Layered Tenses — She knew they had been living abroad for years.",
-        "Layered Tenses — She knew they had been living abroad for years",
-      ],
-      explanation:
-        "Duyulan ifade: Layered Tenses — She knew they had been living abroad for years..",
-    },
-    {
-      id: "144-listen-9",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Complex Perfect",
-      answer: "Complex Perfect",
-      acceptedAnswers: ["Complex Perfect"],
-      explanation: "Duyulan ifade: Complex Perfect.",
-    },
-    {
-      id: "144-listen-10",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-      answer:
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-      acceptedAnswers: [
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-        "Complex Perfect — They had been waiting for hours before help arrived",
-      ],
-      explanation:
-        "Duyulan ifade: Complex Perfect — They had been waiting for hours before help arrived..",
-    },
-    {
-      id: "144-listen-11",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Layered Tenses — He said he would call when he had finished.",
-      answer: "Layered Tenses — He said he would call when he had finished.",
-      acceptedAnswers: [
-        "Layered Tenses — He said he would call when he had finished.",
-        "Layered Tenses — He said he would call when he had finished",
-      ],
-      explanation:
-        "Duyulan ifade: Layered Tenses — He said he would call when he had finished..",
-    },
-    {
-      id: "144-listen-12",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Layered Tenses",
-      answer: "Layered Tenses",
-      acceptedAnswers: ["Layered Tenses"],
-      explanation: "Duyulan ifade: Layered Tenses.",
-    },
-    {
-      id: "144-listen-13",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Complex Perfect — By noon she had had enough of the noise.",
-      answer: "Complex Perfect — By noon she had had enough of the noise.",
-      acceptedAnswers: [
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Complex Perfect — By noon she had had enough of the noise",
-      ],
-      explanation:
-        "Duyulan ifade: Complex Perfect — By noon she had had enough of the noise..",
-    },
-    {
-      id: "144-listen-14",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-      answer:
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-      acceptedAnswers: [
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-        "Complex Perfect — They had been waiting for hours before help arrived",
-      ],
-      explanation:
-        "Duyulan ifade: Complex Perfect — They had been waiting for hours before help arrived..",
-    },
-    {
-      id: "144-listen-15",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Layered Tenses",
-      answer: "Layered Tenses",
-      acceptedAnswers: ["Layered Tenses"],
-      explanation: "Duyulan ifade: Layered Tenses.",
-    },
-    {
-      id: "144-listen-16",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Layered Tenses — She knew they had been living abroad for years.",
-      answer:
-        "Layered Tenses — She knew they had been living abroad for years.",
-      acceptedAnswers: [
-        "Layered Tenses — She knew they had been living abroad for years.",
-        "Layered Tenses — She knew they had been living abroad for years",
-      ],
-      explanation:
-        "Duyulan ifade: Layered Tenses — She knew they had been living abroad for years..",
-    },
-    {
-      id: "144-listen-17",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Complex Perfect — By noon she had had enough of the noise.",
-      answer: "Complex Perfect — By noon she had had enough of the noise.",
-      acceptedAnswers: [
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Complex Perfect — By noon she had had enough of the noise",
-      ],
-      explanation:
-        "Duyulan ifade: Complex Perfect — By noon she had had enough of the noise..",
-    },
-    {
-      id: "144-listen-18",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Complex Perfect",
-      answer: "Complex Perfect",
-      acceptedAnswers: ["Complex Perfect"],
-      explanation: "Duyulan ifade: Complex Perfect.",
-    },
-    {
-      id: "144-listen-19",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Layered Tenses — He said he would call when he had finished.",
-      answer: "Layered Tenses — He said he would call when he had finished.",
-      acceptedAnswers: [
-        "Layered Tenses — He said he would call when he had finished.",
-        "Layered Tenses — He said he would call when he had finished",
-      ],
-      explanation:
-        "Duyulan ifade: Layered Tenses — He said he would call when he had finished..",
-    },
-    {
-      id: "144-listen-20",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Layered Tenses — She knew they had been living abroad for years.",
-      answer:
-        "Layered Tenses — She knew they had been living abroad for years.",
-      acceptedAnswers: [
-        "Layered Tenses — She knew they had been living abroad for years.",
-        "Layered Tenses — She knew they had been living abroad for years",
-      ],
-      explanation:
-        "Duyulan ifade: Layered Tenses — She knew they had been living abroad for years..",
-    },
-    {
-      id: "144-listen-21",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Complex Perfect",
-      answer: "Complex Perfect",
-      acceptedAnswers: ["Complex Perfect"],
-      explanation: "Duyulan ifade: Complex Perfect.",
-    },
-    {
-      id: "144-listen-22",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-      answer:
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-      acceptedAnswers: [
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-        "Complex Perfect — They had been waiting for hours before help arrived",
-      ],
-      explanation:
-        "Duyulan ifade: Complex Perfect — They had been waiting for hours before help arrived..",
-    },
-    {
-      id: "144-listen-23",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Layered Tenses — He said he would call when he had finished.",
-      answer: "Layered Tenses — He said he would call when he had finished.",
-      acceptedAnswers: [
-        "Layered Tenses — He said he would call when he had finished.",
-        "Layered Tenses — He said he would call when he had finished",
-      ],
-      explanation:
-        "Duyulan ifade: Layered Tenses — He said he would call when he had finished..",
-    },
-    {
-      id: "144-listen-24",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Layered Tenses",
-      answer: "Layered Tenses",
-      acceptedAnswers: ["Layered Tenses"],
-      explanation: "Duyulan ifade: Layered Tenses.",
-    },
-    {
-      id: "144-listen-25",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Complex Perfect — By noon she had had enough of the noise.",
-      answer: "Complex Perfect — By noon she had had enough of the noise.",
-      acceptedAnswers: [
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Complex Perfect — By noon she had had enough of the noise",
-      ],
-      explanation:
-        "Duyulan ifade: Complex Perfect — By noon she had had enough of the noise..",
+        'Duyulan cümle: **She knew they had been living abroad for years.** ("Yıllardır yurtdışında yaşadıklarını biliyordu.")',
     },
   ],
-  quiz: [
+  test: [
     {
-      id: "quiz-144-mc-1",
+      id: "test-144-mc-1",
       subtopicId: "144-1",
       type: "multiple_choice",
       prompt:
-        '"Yıllardır yurtdışında yaşadıklarını biliyordu." ifadesinin İngilizcesi hangisidir?',
+        '"Öğlene kadar gürültüden fazlasıyla bıkmıştı." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Layered Tenses — She knew they had been living abroad for years.",
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-        "Layered Tenses — He said he would call when he had finished.",
-        "Complex Perfect — By noon she had had enough of the noise.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: Layered Tenses — She knew they had been living abroad for years..",
-    },
-    {
-      id: "quiz-144-mc-2",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Öğlene kadar gürültüden fazlasıyla bıkmıştı." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Layered Tenses — She knew they had been living abroad for years.",
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-        "Layered Tenses — He said he would call when he had finished.",
-        "Complex Perfect — By noon she had had enough of the noise.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: Complex Perfect — By noon she had had enough of the noise..",
-    },
-    {
-      id: "quiz-144-mc-3",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Yardım gelmeden önce saatlerce bekliyorlardı." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-        "Layered Tenses — She knew they had been living abroad for years.",
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Layered Tenses — He said he would call when he had finished.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: Complex Perfect — They had been waiting for hours before help arrived..",
-    },
-    {
-      id: "quiz-144-mc-4",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Bitirince arayacağını söyledi." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Complex Perfect — They had been waiting for hours before help arrived.",
-        "Layered Tenses — He said he would call when he had finished.",
-        "Layered Tenses — She knew they had been living abroad for years.",
-        "Complex Perfect — By noon she had had enough of the noise.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: Layered Tenses — He said he would call when he had finished..",
-    },
-    {
-      id: "quiz-144-mc-5",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Layered Tenses — She knew they had been living abroad for years." ne demektir?',
-      options: [
-        "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        "Bitirince arayacağını söyledi.",
-        "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru Türkçe: Yıllardır yurtdışında yaşadıklarını biliyordu..",
-    },
-    {
-      id: "quiz-144-mc-6",
-      subtopicId: "144-1",
-      type: "multiple_choice",
-      prompt:
-        '"Complex Perfect — By noon she had had enough of the noise." ne demektir?',
-      options: [
-        "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
-        "Bitirince arayacağını söyledi.",
+        "By noon she has had enough of the noise.",
+        "He said he would call when he had finished.",
+        "By noon she had had enough of the noise.",
+        "By noon she have had enough of the noise.",
       ],
       correctIndex: 2,
       explanation:
-        "Doğru Türkçe: Öğlene kadar gürültüden fazlasıyla bıkmıştı..",
+        "Doğru cümle: **By noon she had had enough of the noise.** (past perfect + have)",
     },
     {
-      id: "quiz-144-mc-7",
+      id: "test-144-mc-2",
       subtopicId: "144-1",
       type: "multiple_choice",
       prompt:
-        '"Complex Perfect — They had been waiting for hours before help arrived." ne demektir?',
+        '"Yıllardır yurtdışında yaşadıklarını biliyordu." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Yardım gelmeden önce saatlerce bekliyorlardı.",
-        "Yıllardır yurtdışında yaşadıklarını biliyordu.",
-        "Bitirince arayacağını söyledi.",
-        "Öğlene kadar gürültüden fazlasıyla bıkmıştı.",
+        "She known they had been living abroad for years.",
+        "By noon she had had enough of the noise.",
+        "She knowed they had been living abroad for years.",
+        "She knew they had been living abroad for years.",
       ],
-      correctIndex: 0,
+      correctIndex: 3,
       explanation:
-        "Doğru Türkçe: Yardım gelmeden önce saatlerce bekliyorlardı..",
+        "Doğru cümle: **She knew they had been living abroad for years.** (Layered Tenses)",
     },
     {
-      id: "quiz-144-fb-1",
+      id: "test-144-mc-3",
       subtopicId: "144-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Tenses",
-      answer: "Layered",
-      acceptedAnswers: ["Layered"],
-      explanation: "Tam cümle: Layered Tenses.",
+      type: "multiple_choice",
+      prompt:
+        'Boşluğa hangisi gelmelidir? **She _____ they had been living abroad for years.** ("Yıllardır yurtdışında yaşadıklarını biliyordu.")',
+      options: ["knowed", "knew", "known", "knowing"],
+      correctIndex: 1,
+      explanation:
+        "Doğru cevap **knew**: She knew they had been living abroad for years. (Layered Tenses)",
+      speakText: "She knew they had been living abroad for years.",
     },
     {
-      id: "quiz-144-fb-2",
+      id: "test-144-mc-4",
+      subtopicId: "144-1",
+      type: "multiple_choice",
+      prompt:
+        'Boşluğa hangisi gelmelidir? **By noon she _____ had enough of the noise.** ("Öğlene kadar gürültüden fazlasıyla bıkmıştı.")',
+      options: ["has", "having", "had", "have"],
+      correctIndex: 2,
+      explanation:
+        "Doğru cevap **had**: By noon she had had enough of the noise. (past perfect + have)",
+      speakText: "By noon she had had enough of the noise.",
+    },
+    {
+      id: "test-144-fb-1",
       subtopicId: "144-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: Complex _____ — By noon she had had enough of the noise.",
-      answer: "Perfect",
-      acceptedAnswers: ["Perfect"],
+        'Boşluğu doldur: **By noon she _____ had enough of the noise.** ("Öğlene kadar gürültüden fazlasıyla bıkmıştı.")',
+      answer: "had",
+      acceptedAnswers: ["had"],
       explanation:
-        "Tam cümle: Complex Perfect — By noon she had had enough of the noise..",
+        "Doğru cevap **had**: By noon she had had enough of the noise. (past perfect + have)",
+      speakText: "By noon she had had enough of the noise.",
     },
     {
-      id: "quiz-144-fb-3",
+      id: "test-144-fb-2",
       subtopicId: "144-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: Complex Perfect — They had _____ waiting for hours before help arrived.",
-      answer: "been",
-      acceptedAnswers: ["been"],
+        'Boşluğu doldur: **He _____ (say) he would call when he had finished.** ("Bitirince arayacağını söyledi.")',
+      answer: "said",
+      acceptedAnswers: ["said"],
       explanation:
-        "Tam cümle: Complex Perfect — They had been waiting for hours before help arrived..",
+        "Doğru cevap **said**: He said he would call when he had finished. (reported + perfect)",
+      speakText: "He said he would call when he had finished.",
     },
     {
-      id: "quiz-144-fb-4",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Layered _____",
-      answer: "Tenses",
-      acceptedAnswers: ["Tenses"],
-      explanation: "Tam cümle: Layered Tenses.",
-    },
-    {
-      id: "quiz-144-fb-5",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Layered Tenses — He said he would _____ when he had finished.",
-      answer: "call",
-      acceptedAnswers: ["call"],
-      explanation:
-        "Tam cümle: Layered Tenses — He said he would call when he had finished..",
-    },
-    {
-      id: "quiz-144-fb-6",
-      subtopicId: "144-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Complex Perfect — They had been waiting for hours _____ help arrived.",
-      answer: "before",
-      acceptedAnswers: ["before"],
-      explanation:
-        "Tam cümle: Complex Perfect — They had been waiting for hours before help arrived..",
-    },
-    {
-      id: "quiz-144-tf-1",
+      id: "test-144-tf-1",
       subtopicId: "144-1",
       type: "true_false",
       prompt:
-        '"Layered Tenses — She knew they had been living abroad for years." ifadesinin Türkçesi "Yıllardır yurtdışında yaşadıklarını biliyordu.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Yıllardır yurtdışında yaşadıklarını biliyordu..",
-    },
-    {
-      id: "quiz-144-tf-2",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Complex Perfect — By noon she had had enough of the noise." ifadesinin Türkçesi "Yıllardır yurtdışında yaşadıklarını biliyordu.".',
+        '"He sayed he would call when he had finished." cümlesi ("Bitirince arayacağını söyledi.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
       explanation:
-        'Doğru Türkçe "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
+        "Yanlış. **sayed** yerine **said** gelmeli: He said he would call when he had finished.",
     },
     {
-      id: "quiz-144-tf-3",
+      id: "test-144-tf-2",
       subtopicId: "144-1",
       type: "true_false",
       prompt:
-        '"Complex Perfect — They had been waiting for hours before help arrived." ifadesinin Türkçesi "Yardım gelmeden önce saatlerce bekliyorlardı.".',
+        '"By noon she had had enough of the noise." cümlesi ("Öğlene kadar gürültüden fazlasıyla bıkmıştı.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Yardım gelmeden önce saatlerce bekliyorlardı..",
+        "Doğru: **By noon she had had enough of the noise.** (past perfect + have)",
+      speakText: "By noon she had had enough of the noise.",
     },
     {
-      id: "quiz-144-tf-4",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Layered Tenses — He said he would call when he had finished." ifadesinin Türkçesi "Yıllardır yurtdışında yaşadıklarını biliyordu.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Bitirince arayacağını söyledi.".',
-    },
-    {
-      id: "quiz-144-tf-5",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Layered Tenses — She knew they had been living abroad for years." ifadesinin Türkçesi "Yıllardır yurtdışında yaşadıklarını biliyordu.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Yıllardır yurtdışında yaşadıklarını biliyordu..",
-    },
-    {
-      id: "quiz-144-tf-6",
-      subtopicId: "144-1",
-      type: "true_false",
-      prompt:
-        '"Complex Perfect — By noon she had had enough of the noise." ifadesinin Türkçesi "Yıllardır yurtdışında yaşadıklarını biliyordu.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Öğlene kadar gürültüden fazlasıyla bıkmıştı.".',
-    },
-    {
-      id: "quiz-144-listen-1",
+      id: "test-144-listen-1",
       subtopicId: "144-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Layered Tenses — She knew they had been living abroad for years.",
-      answer:
-        "Layered Tenses — She knew they had been living abroad for years.",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
+      speakText: "They had been waiting for hours before help arrived.",
+      answer: "They had been waiting for hours before help arrived.",
       acceptedAnswers: [
-        "Layered Tenses — She knew they had been living abroad for years.",
-        "Layered Tenses — She knew they had been living abroad for years",
+        "They had been waiting for hours before help arrived.",
+        "They had been waiting for hours before help arrived",
       ],
       explanation:
-        "Duyulan ifade: Layered Tenses — She knew they had been living abroad for years..",
+        'Duyulan cümle: **They had been waiting for hours before help arrived.** ("Yardım gelmeden önce saatlerce bekliyorlardı.")',
     },
     {
-      id: "quiz-144-listen-2",
+      id: "test-144-listen-2",
       subtopicId: "144-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Complex Perfect — By noon she had had enough of the noise.",
-      answer: "Complex Perfect — By noon she had had enough of the noise.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
+      speakText: "He said he would call when he had finished.",
+      answer: "He said he would call when he had finished.",
       acceptedAnswers: [
-        "Complex Perfect — By noon she had had enough of the noise.",
-        "Complex Perfect — By noon she had had enough of the noise",
+        "He said he would call when he had finished.",
+        "He said he would call when he had finished",
       ],
       explanation:
-        "Duyulan ifade: Complex Perfect — By noon she had had enough of the noise..",
-    },
-    {
-      id: "quiz-144-listen-3",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Complex Perfect",
-      answer: "Complex Perfect",
-      acceptedAnswers: ["Complex Perfect"],
-      explanation: "Duyulan ifade: Complex Perfect.",
-    },
-    {
-      id: "quiz-144-listen-4",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Layered Tenses — He said he would call when he had finished.",
-      answer: "Layered Tenses — He said he would call when he had finished.",
-      acceptedAnswers: [
-        "Layered Tenses — He said he would call when he had finished.",
-        "Layered Tenses — He said he would call when he had finished",
-      ],
-      explanation:
-        "Duyulan ifade: Layered Tenses — He said he would call when he had finished..",
-    },
-    {
-      id: "quiz-144-listen-5",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText:
-        "Layered Tenses — She knew they had been living abroad for years.",
-      answer:
-        "Layered Tenses — She knew they had been living abroad for years.",
-      acceptedAnswers: [
-        "Layered Tenses — She knew they had been living abroad for years.",
-        "Layered Tenses — She knew they had been living abroad for years",
-      ],
-      explanation:
-        "Duyulan ifade: Layered Tenses — She knew they had been living abroad for years..",
-    },
-    {
-      id: "quiz-144-listen-6",
-      subtopicId: "144-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Complex Perfect",
-      answer: "Complex Perfect",
-      acceptedAnswers: ["Complex Perfect"],
-      explanation: "Duyulan ifade: Complex Perfect.",
+        'Duyulan cümle: **He said he would call when he had finished.** ("Bitirince arayacağını söyledi.")',
     },
   ],
-  viewMinutes: 10,
-  quizIntro: "Karmaşık Perfect Yapıları bölümünü pekiştiren quiz. Başarılar.",
 };

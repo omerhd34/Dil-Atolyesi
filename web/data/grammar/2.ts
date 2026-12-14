@@ -8,9 +8,9 @@ export const topicContent2: TopicContent = {
   titleEx: "I, You, He, She, It, We, They",
   intro:
     "İngilizcedeki **7 özne zamirini** (**\\I, You, He, She, It, We, They\\**), Türkçe karşılıklarını ve cümlede kimin ya da neyin özne olduğunu nasıl belirttiklerini öğreneceksin.",
-  viewMinutes: 8,
-  quizIntro:
-    "Bu quiz yedi özne zamirini ve Türkçe karşılıklarını ölçer. **\\He\\**, **\\She\\** ve **\\It\\** ayrımına özellikle dikkat et.",
+  viewMinutes: 10,
+  testIntro:
+    "Bu test, **Özne Zamirleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **19 soru** var: **Çoktan Seçmeli** (9), **Boşluk Doldurma** (5), **Doğru / Yanlış** (4) ve **Dinleme** (1). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {
@@ -26,15 +26,44 @@ export const topicContent2: TopicContent = {
         examplesTitle: "Özne zamirleri",
         examplesLayout: "columns",
         examplesPerRow: 2,
-        exampleHeaders: { en: "Zamir", tr: "Anlam" },
+        exampleHeaders: {
+          en: "Zamir",
+          tr: "Anlam",
+        },
         examples: [
-          { en: "I", tr: "Ben", note: "Her zaman büyük harfle yazılır." },
-          { en: "You", tr: "Sen & Siz" },
-          { en: "He", tr: "O (erkek)", note: "Ömer" },
-          { en: "She", tr: "O (kadın)", note: "Nisa" },
-          { en: "It", tr: "O (nesne / hayvan)" },
-          { en: "We", tr: "Biz", note: "Ben ve Ömer" },
-          { en: "They", tr: "Onlar", note: "Ömer ve Nisa" },
+          {
+            en: "I",
+            tr: "Ben",
+            note: "Her zaman büyük harfle yazılır.",
+          },
+          {
+            en: "You",
+            tr: "Sen & Siz",
+          },
+          {
+            en: "He",
+            tr: "O (erkek)",
+            note: "Ömer",
+          },
+          {
+            en: "She",
+            tr: "O (kadın)",
+            note: "Nisa",
+          },
+          {
+            en: "It",
+            tr: "O (nesne / hayvan)",
+          },
+          {
+            en: "We",
+            tr: "Biz",
+            note: "Ben ve Ömer",
+          },
+          {
+            en: "They",
+            tr: "Onlar",
+            note: "Ömer ve Nisa",
+          },
         ],
       },
     ],
@@ -209,7 +238,7 @@ export const topicContent2: TopicContent = {
       subtopicId: "2-1",
       type: "fill_blank",
       prompt:
-        "'Mrs. Yılmaz' kadın bir kişiyi ifade ettiği için yerine _____ zamiri gelir.",
+        "'Mrs. Demir' kadın bir kişiyi ifade ettiği için yerine _____ zamiri gelir.",
       answer: "she",
       explanation: "Kadın isim ve unvanlarının yerine 'she' zamiri kullanılır.",
     },
@@ -358,12 +387,30 @@ export const topicContent2: TopicContent = {
       type: "matching",
       prompt: "Özne zamirlerini Türkçe karşılıklarıyla eşleştir.",
       pairs: [
-        { left: "I", right: "ben" },
-        { left: "he", right: "o (erkek)" },
-        { left: "she", right: "o (kadın)" },
-        { left: "it", right: "o (nesne)" },
-        { left: "we", right: "biz" },
-        { left: "they", right: "onlar" },
+        {
+          left: "I",
+          right: "ben",
+        },
+        {
+          left: "he",
+          right: "o (erkek)",
+        },
+        {
+          left: "she",
+          right: "o (kadın)",
+        },
+        {
+          left: "it",
+          right: "o (nesne)",
+        },
+        {
+          left: "we",
+          right: "biz",
+        },
+        {
+          left: "they",
+          right: "onlar",
+        },
       ],
     },
     {
@@ -372,12 +419,30 @@ export const topicContent2: TopicContent = {
       type: "matching",
       prompt: "Verilen isim ve ifadeleri uygun özne zamirleriyle eşleştir.",
       pairs: [
-        { left: "Mehmet", right: "he" },
-        { left: "Elif", right: "she" },
-        { left: "a computer (bir bilgisayar)", right: "it" },
-        { left: "Ali and I (Ali ve ben)", right: "we" },
-        { left: "Selin and Mert", right: "they" },
-        { left: "you and your friend", right: "you" },
+        {
+          left: "Mehmet",
+          right: "he",
+        },
+        {
+          left: "Elif",
+          right: "she",
+        },
+        {
+          left: "a computer (bir bilgisayar)",
+          right: "it",
+        },
+        {
+          left: "Ali and I (Ali ve ben)",
+          right: "we",
+        },
+        {
+          left: "Selin and Mert",
+          right: "they",
+        },
+        {
+          left: "you and your friend",
+          right: "you",
+        },
       ],
     },
     {
@@ -386,11 +451,26 @@ export const topicContent2: TopicContent = {
       type: "matching",
       prompt: "Aile bireylerini uygun özne zamirleriyle eşleştir.",
       pairs: [
-        { left: "my father (babam)", right: "he" },
-        { left: "my mother (annem)", right: "she" },
-        { left: "my parents (ebeveynlerim)", right: "they" },
-        { left: "my sister and I", right: "we" },
-        { left: "our house (evimiz)", right: "it" },
+        {
+          left: "my father (babam)",
+          right: "he",
+        },
+        {
+          left: "my mother (annem)",
+          right: "she",
+        },
+        {
+          left: "my parents (ebeveynlerim)",
+          right: "they",
+        },
+        {
+          left: "my sister and I",
+          right: "we",
+        },
+        {
+          left: "our house (evimiz)",
+          right: "it",
+        },
       ],
     },
     {
@@ -399,10 +479,22 @@ export const topicContent2: TopicContent = {
       type: "matching",
       prompt: "Tekil ve çoğul nesneleri doğru zamirlerle eşleştir.",
       pairs: [
-        { left: "a book (bir kitap)", right: "it" },
-        { left: "books (kitaplar)", right: "they" },
-        { left: "the sun (güneş)", right: "it" },
-        { left: "the stars (yıldızlar)", right: "they" },
+        {
+          left: "a book (bir kitap)",
+          right: "it",
+        },
+        {
+          left: "books (kitaplar)",
+          right: "they",
+        },
+        {
+          left: "the sun (güneş)",
+          right: "it",
+        },
+        {
+          left: "the stars (yıldızlar)",
+          right: "they",
+        },
       ],
     },
     {
@@ -411,11 +503,26 @@ export const topicContent2: TopicContent = {
       type: "matching",
       prompt: "Özne zamirlerini kullanım alanlarıyla eşleştir.",
       pairs: [
-        { left: "I", right: "Konuşan kişi" },
-        { left: "you", right: "Karşıdaki kişi veya kişiler" },
-        { left: "he", right: "Tekil erkek kişi" },
-        { left: "she", right: "Tekil kadın kişi" },
-        { left: "it", right: "Tekil nesne, hayvan veya durum" },
+        {
+          left: "I",
+          right: "Konuşan kişi",
+        },
+        {
+          left: "you",
+          right: "Karşıdaki kişi veya kişiler",
+        },
+        {
+          left: "he",
+          right: "Tekil erkek kişi",
+        },
+        {
+          left: "she",
+          right: "Tekil kadın kişi",
+        },
+        {
+          left: "it",
+          right: "Tekil nesne, hayvan veya durum",
+        },
       ],
     },
     {
@@ -424,11 +531,26 @@ export const topicContent2: TopicContent = {
       type: "matching",
       prompt: "Kişi gruplarını karşılık gelen zamirlerle eşleştir.",
       pairs: [
-        { left: "You and I (Sen ve ben)", right: "we" },
-        { left: "You and Can (Sen ve Can)", right: "you" },
-        { left: "Can and Ece (Can ve Ece)", right: "they" },
-        { left: "Only Can (Sadece Can)", right: "he" },
-        { left: "Only Ece (Sadece Ece)", right: "she" },
+        {
+          left: "You and I (Sen ve ben)",
+          right: "we",
+        },
+        {
+          left: "You and Can (Sen ve Can)",
+          right: "you",
+        },
+        {
+          left: "Can and Ece (Can ve Ece)",
+          right: "they",
+        },
+        {
+          left: "Only Can (Sadece Can)",
+          right: "he",
+        },
+        {
+          left: "Only Ece (Sadece Ece)",
+          right: "she",
+        },
       ],
     },
     {
@@ -437,10 +559,22 @@ export const topicContent2: TopicContent = {
       type: "matching",
       prompt: "Hayvan ve doğa ifadelerini uygun zamirlerle eşleştir.",
       pairs: [
-        { left: "a bird (bir kuş)", right: "it" },
-        { left: "two birds (iki kuş)", right: "they" },
-        { left: "the rain (yağmur)", right: "it" },
-        { left: "the trees (ağaçlar)", right: "they" },
+        {
+          left: "a bird (bir kuş)",
+          right: "it",
+        },
+        {
+          left: "two birds (iki kuş)",
+          right: "they",
+        },
+        {
+          left: "the rain (yağmur)",
+          right: "it",
+        },
+        {
+          left: "the trees (ağaçlar)",
+          right: "they",
+        },
       ],
     },
     {
@@ -449,10 +583,22 @@ export const topicContent2: TopicContent = {
       type: "matching",
       prompt: "Meslek sahibi kişileri uygun özne zamirleriyle eşleştir.",
       pairs: [
-        { left: "Mr. Kaya (erkek öğretmen)", right: "he" },
-        { left: "Ms. Aydın (kadın doktor)", right: "she" },
-        { left: "the doctors (doktorlar)", right: "they" },
-        { left: "the hospital (hastane)", right: "it" },
+        {
+          left: "Mr. Demir (erkek öğretmen)",
+          right: "he",
+        },
+        {
+          left: "Ms. Demir (kadın doktor)",
+          right: "she",
+        },
+        {
+          left: "the doctors (doktorlar)",
+          right: "they",
+        },
+        {
+          left: "the hospital (hastane)",
+          right: "it",
+        },
       ],
     },
     {
@@ -461,10 +607,22 @@ export const topicContent2: TopicContent = {
       type: "matching",
       prompt: "Türkçe özne ifadelerini İngilizce karşılıklarıyla eşleştir.",
       pairs: [
-        { left: "ben", right: "I" },
-        { left: "sen / siz", right: "you" },
-        { left: "biz", right: "we" },
-        { left: "onlar", right: "they" },
+        {
+          left: "ben",
+          right: "I",
+        },
+        {
+          left: "sen / siz",
+          right: "you",
+        },
+        {
+          left: "biz",
+          right: "we",
+        },
+        {
+          left: "onlar",
+          right: "they",
+        },
       ],
     },
     {
@@ -474,11 +632,26 @@ export const topicContent2: TopicContent = {
       prompt:
         "Cümle başındaki özneleri yerlerine geçebilecek zamirlerle eşleştir.",
       pairs: [
-        { left: "İstanbul", right: "it" },
-        { left: "Ahmet", right: "he" },
-        { left: "Zeynep", right: "she" },
-        { left: "Ahmet, Zeynep and I", right: "we" },
-        { left: "İstanbul and Ankara", right: "they" },
+        {
+          left: "İstanbul",
+          right: "it",
+        },
+        {
+          left: "Ahmet",
+          right: "he",
+        },
+        {
+          left: "Zeynep",
+          right: "she",
+        },
+        {
+          left: "Ahmet, Zeynep and I",
+          right: "we",
+        },
+        {
+          left: "İstanbul and Ankara",
+          right: "they",
+        },
       ],
     },
   ],
@@ -624,9 +797,9 @@ export const topicContent2: TopicContent = {
       acceptedAnswers: ["it"],
     },
   ],
-  quiz: [
+  test: [
     {
-      id: "quiz-2-1",
+      id: "test-2-1",
       subtopicId: "2-1",
       type: "multiple_choice",
       prompt: "Hayvan veya eşya için hangi zamir kullanılır?",
@@ -635,7 +808,7 @@ export const topicContent2: TopicContent = {
       explanation: "Hayvan, eşya ve durum için 'it' kullanılır.",
     },
     {
-      id: "quiz-2-2",
+      id: "test-2-2",
       subtopicId: "2-1",
       type: "multiple_choice",
       prompt:
@@ -644,14 +817,14 @@ export const topicContent2: TopicContent = {
         "My sister and my mother",
         "You and I",
         "The cat and the dog",
-        "Mr. Yılmaz",
+        "Mr. Demir",
       ],
       correctIndex: 1,
       explanation:
         "'You and I' (Sen ve ben) ifadesi konuşanı da kapsadığı için 'we' (biz) zamirine karşılık gelir.",
     },
     {
-      id: "quiz-2-3",
+      id: "test-2-3",
       subtopicId: "2-1",
       type: "multiple_choice",
       prompt:
@@ -662,7 +835,7 @@ export const topicContent2: TopicContent = {
         "'My father' (babam) erkek bir kişi olduğu için yerine 'He' zamiri kullanılır.",
     },
     {
-      id: "quiz-2-4",
+      id: "test-2-4",
       subtopicId: "2-1",
       type: "multiple_choice",
       prompt:
@@ -673,7 +846,7 @@ export const topicContent2: TopicContent = {
         "'The apples' (elmalar) çoğul bir nesne grubudur; bu nedenle 'it' değil 'They' kullanılır.",
     },
     {
-      id: "quiz-2-5",
+      id: "test-2-5",
       subtopicId: "2-1",
       type: "fill_blank",
       prompt:
@@ -683,7 +856,7 @@ export const topicContent2: TopicContent = {
         "'My sister' (kız kardeşim) kadın olduğu için cümle başında 'She' zamiri kullanılır.",
     },
     {
-      id: "quiz-2-6",
+      id: "test-2-6",
       subtopicId: "2-1",
       type: "fill_blank",
       prompt:
@@ -693,7 +866,7 @@ export const topicContent2: TopicContent = {
         "'That car' (şu araba) tekil bir nesne olduğu için 'It' zamiri kullanılır.",
     },
     {
-      id: "quiz-2-7",
+      id: "test-2-7",
       subtopicId: "2-1",
       type: "true_false",
       prompt:
@@ -704,7 +877,7 @@ export const topicContent2: TopicContent = {
         "Türkçede tek bir 'o' zamiri bulunurken İngilizcede bu anlam cinsiyet ve canlılığa göre 'he', 'she' ve 'it' olarak üçe ayrılır.",
     },
     {
-      id: "quiz-2-8",
+      id: "test-2-8",
       subtopicId: "2-1",
       type: "true_false",
       prompt:
@@ -715,7 +888,7 @@ export const topicContent2: TopicContent = {
         "'You' hem 'sen' (tekil) hem de 'siz' (çoğul) için kullanılır; 'they' ise konuşma dışındaki üçüncü şahıslar (onlar) içindir.",
     },
     {
-      id: "quiz-2-9",
+      id: "test-2-9",
       subtopicId: "2-1",
       type: "multiple_choice",
       prompt:
@@ -731,21 +904,36 @@ export const topicContent2: TopicContent = {
         "İngilizcedeki 7 özne zamiri sırasıyla: I, you, he, she, it, we ve they'dir.",
     },
     {
-      id: "quiz-2-10",
+      id: "test-2-10",
       subtopicId: "2-1",
       type: "matching",
       prompt:
         "Cümlelerdeki özne ifadelerini karşılık gelen zamirlerle eşleştir.",
       pairs: [
-        { left: "The weather (Hava)", right: "it" },
-        { left: "My brother and I", right: "we" },
-        { left: "Mrs. Kaya", right: "she" },
-        { left: "Mr. Demir", right: "he" },
-        { left: "The students", right: "they" },
+        {
+          left: "The weather (Hava)",
+          right: "it",
+        },
+        {
+          left: "My brother and I",
+          right: "we",
+        },
+        {
+          left: "Mrs. Demir",
+          right: "she",
+        },
+        {
+          left: "Mr. Demir",
+          right: "he",
+        },
+        {
+          left: "The students",
+          right: "they",
+        },
       ],
     },
     {
-      id: "quiz-2-11",
+      id: "test-2-11",
       subtopicId: "2-1",
       type: "multiple_choice",
       prompt:
@@ -756,7 +944,7 @@ export const topicContent2: TopicContent = {
         "Konuşan kişiyi ('I') içeren çoğul özneler için 'We' zamiri kullanılır.",
     },
     {
-      id: "quiz-2-12",
+      id: "test-2-12",
       subtopicId: "2-1",
       type: "multiple_choice",
       prompt:
@@ -767,7 +955,7 @@ export const topicContent2: TopicContent = {
         "'My bag' (çantam) tekil bir eşya olduğu için yerine 'It' kullanılır.",
     },
     {
-      id: "quiz-2-13",
+      id: "test-2-13",
       subtopicId: "2-1",
       type: "fill_blank",
       prompt:
@@ -777,7 +965,7 @@ export const topicContent2: TopicContent = {
         "Kişi kendisinden bahsederken her zaman büyük harfle yazılan 'I' zamirini kullanır.",
     },
     {
-      id: "quiz-2-14",
+      id: "test-2-14",
       subtopicId: "2-1",
       type: "fill_blank",
       prompt:
@@ -787,7 +975,7 @@ export const topicContent2: TopicContent = {
         "Ali ve Veli (onlar) üçüncü çoğul şahıs olduğu için 'They' kullanılır.",
     },
     {
-      id: "quiz-2-15",
+      id: "test-2-15",
       subtopicId: "2-1",
       type: "true_false",
       prompt:
@@ -798,7 +986,7 @@ export const topicContent2: TopicContent = {
         "'She' zamiri tekil kadın özneleri ifade etmek için kullanılır.",
     },
     {
-      id: "quiz-2-16",
+      id: "test-2-16",
       subtopicId: "2-1",
       type: "true_false",
       prompt:
@@ -809,7 +997,7 @@ export const topicContent2: TopicContent = {
         "İki ayrı eşyadan (telefonum ve dizüstü bilgisayarım) bahsedildiği için özne çoğuldur ve 'they' kullanılmalıdır.",
     },
     {
-      id: "quiz-2-17",
+      id: "test-2-17",
       subtopicId: "2-1",
       type: "multiple_choice",
       prompt:
@@ -820,7 +1008,7 @@ export const topicContent2: TopicContent = {
         "Ayşe kadın ismi olduğu için özne zamiri olarak 'She' kullanılır.",
     },
     {
-      id: "quiz-2-18",
+      id: "test-2-18",
       subtopicId: "2-1",
       type: "multiple_choice",
       prompt: "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
@@ -835,7 +1023,7 @@ export const topicContent2: TopicContent = {
         "'My grandmother' (büyükannem) kadın olduğu için 'he' değil 'she' ile eşleşmelidir.",
     },
     {
-      id: "quiz-2-19",
+      id: "test-2-19",
       subtopicId: "2-1",
       type: "fill_blank",
       prompt:
@@ -845,18 +1033,39 @@ export const topicContent2: TopicContent = {
         "Ahmet erkek ismi olduğu için cümlenin devamında yerine 'He' zamiri kullanılır.",
     },
     {
-      id: "quiz-2-20",
+      id: "test-2-20",
       subtopicId: "2-1",
       type: "matching",
       prompt: "İngilizce zamirleri Türkçe anlamlarıyla son kez eşleştir.",
       pairs: [
-        { left: "I", right: "ben" },
-        { left: "you", right: "sen / siz" },
-        { left: "he", right: "o (erkek)" },
-        { left: "she", right: "o (kadın)" },
-        { left: "it", right: "o (nesne / hayvan)" },
-        { left: "we", right: "biz" },
-        { left: "they", right: "onlar" },
+        {
+          left: "I",
+          right: "ben",
+        },
+        {
+          left: "you",
+          right: "sen / siz",
+        },
+        {
+          left: "he",
+          right: "o (erkek)",
+        },
+        {
+          left: "she",
+          right: "o (kadın)",
+        },
+        {
+          left: "it",
+          right: "o (nesne / hayvan)",
+        },
+        {
+          left: "we",
+          right: "biz",
+        },
+        {
+          left: "they",
+          right: "onlar",
+        },
       ],
     },
   ],

@@ -8,6 +8,9 @@ export const topicContent164: TopicContent = {
   titleEx: "Inversion, Fronting, Emphasis",
   intro:
     "Bu bölümde **İleri Devrik Yapılar** bölümünde **\\Inversion\\**, **\\Fronting\\**, **\\Emphasis\\** kullanarak ögeyi öne taşıyarak vurgu ve devrik düzen kurmayı öğreneceksin.",
+  viewMinutes: 4,
+  testIntro:
+    "Bu test, **İleri Devrik Yapılar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {
@@ -15,7 +18,7 @@ export const topicContent164: TopicContent = {
         title: "İleri Devrik Yapılar",
         titleEn: "Advanced Inversion",
         paragraphs: [
-          "**İleri Devrik Yapılar** (Advanced Inversion) C1 düzeyinde ****\\Inversion\\**, **\\Fronting\\**, **\\Emphasis\\**** ile cümlenin başına taşınan ögeye vurgu kazandırır; dinleyici önce konuyu, sonra yorumu duyar.",
+          "**İleri Devrik Yapılar** (Advanced Inversion) C1 düzeyinde **\\Inversion\\**, **\\Fronting\\**, **\\Emphasis\\** ile cümlenin başına taşınan ögeye vurgu kazandırır; dinleyici önce konuyu, sonra yorumu duyar.",
           "**\\Fronting\\** yer zarfı, nesne veya tamamlayıcıyı öne alır; fiil bazen özneden önce gelir (**\\Down the road came a car.\\**). **\\Topicalisation\\** konuyu konuşmanın merkezine çeker.",
           "**\\Here Comes\\** / **\\There Goes\\** kalıpları sahne anlatımında yaygındır; fiil özneden önce gelir ve dikkati olaya çeker.",
           "Yazılı metinde aşırı devrik yapıdan kaçın; konuşmada kısa bir **\\Inversion\\** cümlesi doğal vurgu verir. Örnekleri taklit ederek ritmi yakala.",
@@ -29,12 +32,12 @@ export const topicContent164: TopicContent = {
         },
         examples: [
           {
-            en: "\\Inversion\\ — Never have I seen such a crowded station.",
+            en: "Never have I seen such a crowded station.",
             tr: "Hiç bu kadar kalabalık bir istasyon görmedim.",
             note: "Inversion",
           },
           {
-            en: "\\Inversion\\ — Little did they know what awaited them.",
+            en: "Little did they know what awaited them.",
             tr: "Onları neyin beklediğini pek bilmiyorlardı.",
             note: "Inversion",
           },
@@ -68,383 +71,130 @@ export const topicContent164: TopicContent = {
       subtopicId: "164-1",
       type: "multiple_choice",
       prompt:
-        '"Hiç bu kadar kalabalık bir istasyon görmedim." ifadesinin İngilizcesi hangisidir?',
+        '"What we need is emphasis on clarity, not length." ifadesinin Türkçesi hangisidir?',
       options: [
-        "This problem I cannot solve alone.",
-        "Inversion — Little did they know what awaited them.",
-        "Down the hill came the children.",
-        "Inversion — Never have I seen such a crowded station.",
+        "İhtiyacımız olan uzunluk değil açıklığa vurgu.",
+        "Bu sorunu tek başıma çözemem. (nesne önde)",
+        "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
+        "Hiç bu kadar kalabalık bir istasyon görmedim.",
       ],
-      correctIndex: 3,
+      correctIndex: 0,
       explanation:
-        "Doğru İngilizce: Inversion — Never have I seen such a crowded station..",
+        "Doğru çeviri: **İhtiyacımız olan uzunluk değil açıklığa vurgu.**",
+      speakText: "What we need is emphasis on clarity, not length.",
     },
     {
       id: "164-mc-2",
       subtopicId: "164-1",
       type: "multiple_choice",
       prompt:
-        '"Onları neyin beklediğini pek bilmiyorlardı." ifadesinin İngilizcesi hangisidir?',
+        '"Down the hill came the children." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Down the hill came the children.",
-        "Inversion — Little did they know what awaited them.",
-        "Inversion — Never have I seen such a crowded station.",
-        "This problem I cannot solve alone.",
+        "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
+        "Bu sorunu tek başıma çözemem. (nesne önde)",
+        "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
+        "Onları neyin beklediğini pek bilmiyorlardı.",
       ],
-      correctIndex: 1,
+      correctIndex: 2,
       explanation:
-        "Doğru İngilizce: Inversion — Little did they know what awaited them..",
+        "Doğru çeviri: **Çocuklar tepeden aşağı geldi. (yer zarfı önde)**",
+      speakText: "Down the hill came the children.",
     },
     {
       id: "164-mc-3",
       subtopicId: "164-1",
       type: "multiple_choice",
       prompt:
-        '"Çocuklar tepeden aşağı geldi. (yer zarfı önde)" ifadesinin İngilizcesi hangisidir?',
+        '"I do want to help, emphasis on do." ifadesinin Türkçesi hangisidir?',
       options: [
-        "This problem I cannot solve alone.",
-        "Inversion — Never have I seen such a crowded station.",
-        "Down the hill came the children.",
-        "Inversion — Little did they know what awaited them.",
+        "Onları neyin beklediğini pek bilmiyorlardı.",
+        "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
+        "Bu sorunu tek başıma çözemem. (nesne önde)",
+        "Hiç bu kadar kalabalık bir istasyon görmedim.",
       ],
-      correctIndex: 2,
-      explanation: "Doğru İngilizce: Down the hill came the children..",
+      correctIndex: 1,
+      explanation:
+        "Doğru çeviri: **Gerçekten yardım etmek istiyorum; vurgu do üzerinde.**",
+      speakText: "I do want to help, emphasis on do.",
     },
     {
       id: "164-mc-4",
       subtopicId: "164-1",
       type: "multiple_choice",
       prompt:
-        '"Bu sorunu tek başıma çözemem. (nesne önde)" ifadesinin İngilizcesi hangisidir?',
+        '"Çocuklar tepeden aşağı geldi. (yer zarfı önde)" cümlesinin doğru İngilizcesi hangisidir?',
       options: [
+        "Down an hill came the children.",
         "Down the hill came the children.",
-        "This problem I cannot solve alone.",
-        "Inversion — Little did they know what awaited them.",
-        "Inversion — Never have I seen such a crowded station.",
+        "I do want to help, emphasis on do.",
+        "Little did they know what awaited them.",
       ],
       correctIndex: 1,
-      explanation: "Doğru İngilizce: This problem I cannot solve alone..",
+      explanation:
+        "Doğru cümle: **Down the hill came the children.** (yer zarfı devriği)",
     },
     {
       id: "164-mc-5",
       subtopicId: "164-1",
       type: "multiple_choice",
       prompt:
-        '"Gerçekten yardım etmek istiyorum; vurgu do üzerinde." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Inversion — Little did they know what awaited them.",
-        "I do want to help, emphasis on do.",
-        "Inversion — Never have I seen such a crowded station.",
-        "Down the hill came the children.",
-      ],
+        'Boşluğa hangisi gelmelidir? **_____ came the children.** ("Çocuklar tepeden aşağı geldi. (yer zarfı önde)")',
+      options: ["Down an hill", "Down the hill"],
       correctIndex: 1,
-      explanation: "Doğru İngilizce: I do want to help, emphasis on do..",
+      explanation:
+        "Doğru cevap **Down the hill**: Down the hill came the children. (yer zarfı devriği)",
+      speakText: "Down the hill came the children.",
     },
     {
       id: "164-mc-6",
       subtopicId: "164-1",
       type: "multiple_choice",
       prompt:
-        '"İhtiyacımız olan uzunluk değil açıklığa vurgu." ifadesinin İngilizcesi hangisidir?',
+        '"Never have I seen such a crowded station." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Inversion — Never have I seen such a crowded station.",
-        "Inversion — Little did they know what awaited them.",
-        "What we need is emphasis on clarity, not length.",
-        "Down the hill came the children.",
+        "Bu sorunu tek başıma çözemem. (nesne önde)",
+        "Hiç bu kadar kalabalık bir istasyon görmedim.",
+        "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
+        "Onları neyin beklediğini pek bilmiyorlardı.",
       ],
-      correctIndex: 2,
+      correctIndex: 1,
       explanation:
-        "Doğru İngilizce: What we need is emphasis on clarity, not length..",
+        "Doğru çeviri: **Hiç bu kadar kalabalık bir istasyon görmedim.**",
+      speakText: "Never have I seen such a crowded station.",
     },
     {
       id: "164-mc-7",
       subtopicId: "164-1",
       type: "multiple_choice",
       prompt:
-        '"Inversion — Never have I seen such a crowded station." ne demektir?',
+        '"This problem I cannot solve alone." ifadesinin Türkçesi hangisidir?',
       options: [
         "Bu sorunu tek başıma çözemem. (nesne önde)",
-        "Hiç bu kadar kalabalık bir istasyon görmedim.",
-        "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
         "Onları neyin beklediğini pek bilmiyorlardı.",
+        "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
+        "Hiç bu kadar kalabalık bir istasyon görmedim.",
       ],
-      correctIndex: 1,
+      correctIndex: 0,
       explanation:
-        "Doğru Türkçe: Hiç bu kadar kalabalık bir istasyon görmedim..",
+        "Doğru çeviri: **Bu sorunu tek başıma çözemem. (nesne önde)**",
+      speakText: "This problem I cannot solve alone.",
     },
     {
       id: "164-mc-8",
       subtopicId: "164-1",
       type: "multiple_choice",
       prompt:
-        '"Inversion — Little did they know what awaited them." ne demektir?',
+        '"Little did they know what awaited them." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Bu sorunu tek başıma çözemem. (nesne önde)",
-        "Hiç bu kadar kalabalık bir istasyon görmedim.",
-        "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
-        "Onları neyin beklediğini pek bilmiyorlardı.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Onları neyin beklediğini pek bilmiyorlardı..",
-    },
-    {
-      id: "164-mc-9",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt: '"Down the hill came the children." ne demektir?',
-      options: [
-        "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
-        "Bu sorunu tek başıma çözemem. (nesne önde)",
-        "Onları neyin beklediğini pek bilmiyorlardı.",
-        "Hiç bu kadar kalabalık bir istasyon görmedim.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru Türkçe: Çocuklar tepeden aşağı geldi. (yer zarfı önde).",
-    },
-    {
-      id: "164-mc-10",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt: '"This problem I cannot solve alone." ne demektir?',
-      options: [
-        "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
-        "Bu sorunu tek başıma çözemem. (nesne önde)",
-        "Onları neyin beklediğini pek bilmiyorlardı.",
-        "Hiç bu kadar kalabalık bir istasyon görmedim.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: Bu sorunu tek başıma çözemem. (nesne önde).",
-    },
-    {
-      id: "164-mc-11",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt: '"I do want to help, emphasis on do." ne demektir?',
-      options: [
-        "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
-        "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
-        "Onları neyin beklediğini pek bilmiyorlardı.",
-        "Hiç bu kadar kalabalık bir istasyon görmedim.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru Türkçe: Gerçekten yardım etmek istiyorum; vurgu do üzerinde..",
-    },
-    {
-      id: "164-mc-12",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt: '"What we need is emphasis on clarity, not length." ne demektir?',
-      options: [
-        "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
-        "Hiç bu kadar kalabalık bir istasyon görmedim.",
         "İhtiyacımız olan uzunluk değil açıklığa vurgu.",
-        "Onları neyin beklediğini pek bilmiyorlardı.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru Türkçe: İhtiyacımız olan uzunluk değil açıklığa vurgu..",
-    },
-    {
-      id: "164-mc-13",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt:
-        '"Hiç bu kadar kalabalık bir istasyon görmedim." için doğru İngilizce hangisi?',
-      options: [
-        "Inversion — Little did they know what awaited them.",
-        "Down the hill came the children.",
-        "Inversion — Never have I seen such a crowded station.",
-        "This problem I cannot solve alone.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Inversion — Never have I seen such a crowded station..",
-    },
-    {
-      id: "164-mc-14",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt:
-        '"Onları neyin beklediğini pek bilmiyorlardı." için doğru İngilizce hangisi?',
-      options: [
-        "This problem I cannot solve alone.",
-        "Down the hill came the children.",
-        "Inversion — Never have I seen such a crowded station.",
-        "Inversion — Little did they know what awaited them.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: Inversion — Little did they know what awaited them..",
-    },
-    {
-      id: "164-mc-15",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt:
-        '"Çocuklar tepeden aşağı geldi. (yer zarfı önde)" için doğru İngilizce hangisi?',
-      options: [
-        "Inversion — Never have I seen such a crowded station.",
-        "This problem I cannot solve alone.",
-        "Inversion — Little did they know what awaited them.",
-        "Down the hill came the children.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru İngilizce: Down the hill came the children..",
-    },
-    {
-      id: "164-mc-16",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt:
-        '"Bu sorunu tek başıma çözemem. (nesne önde)" için doğru İngilizce hangisi?',
-      options: [
-        "This problem I cannot solve alone.",
-        "Down the hill came the children.",
-        "Inversion — Little did they know what awaited them.",
-        "Inversion — Never have I seen such a crowded station.",
-      ],
-      correctIndex: 0,
-      explanation: "Doğru İngilizce: This problem I cannot solve alone..",
-    },
-    {
-      id: "164-mc-17",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt:
-        '"Gerçekten yardım etmek istiyorum; vurgu do üzerinde." için doğru İngilizce hangisi?',
-      options: [
-        "Inversion — Never have I seen such a crowded station.",
-        "Down the hill came the children.",
-        "I do want to help, emphasis on do.",
-        "Inversion — Little did they know what awaited them.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru İngilizce: I do want to help, emphasis on do..",
-    },
-    {
-      id: "164-mc-18",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt:
-        '"İhtiyacımız olan uzunluk değil açıklığa vurgu." için doğru İngilizce hangisi?',
-      options: [
-        "Inversion — Little did they know what awaited them.",
-        "Inversion — Never have I seen such a crowded station.",
-        "What we need is emphasis on clarity, not length.",
-        "Down the hill came the children.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: What we need is emphasis on clarity, not length..",
-    },
-    {
-      id: "164-mc-19",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt:
-        '"Inversion — Never have I seen such a crowded station." için Türkçesi hangisidir?',
-      options: [
-        "Onları neyin beklediğini pek bilmiyorlardı.",
-        "Bu sorunu tek başıma çözemem. (nesne önde)",
-        "Hiç bu kadar kalabalık bir istasyon görmedim.",
-        "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru Türkçe: Hiç bu kadar kalabalık bir istasyon görmedim..",
-    },
-    {
-      id: "164-mc-20",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt:
-        '"Inversion — Little did they know what awaited them." için Türkçesi hangisidir?',
-      options: [
-        "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
-        "Hiç bu kadar kalabalık bir istasyon görmedim.",
-        "Onları neyin beklediğini pek bilmiyorlardı.",
-        "Bu sorunu tek başıma çözemem. (nesne önde)",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru Türkçe: Onları neyin beklediğini pek bilmiyorlardı..",
-    },
-    {
-      id: "164-mc-21",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt: '"Down the hill came the children." için Türkçesi hangisidir?',
-      options: [
-        "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
-        "Onları neyin beklediğini pek bilmiyorlardı.",
-        "Hiç bu kadar kalabalık bir istasyon görmedim.",
-        "Bu sorunu tek başıma çözemem. (nesne önde)",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru Türkçe: Çocuklar tepeden aşağı geldi. (yer zarfı önde).",
-    },
-    {
-      id: "164-mc-22",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt: '"This problem I cannot solve alone." için Türkçesi hangisidir?',
-      options: [
-        "Hiç bu kadar kalabalık bir istasyon görmedim.",
-        "Onları neyin beklediğini pek bilmiyorlardı.",
-        "Bu sorunu tek başıma çözemem. (nesne önde)",
-        "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru Türkçe: Bu sorunu tek başıma çözemem. (nesne önde).",
-    },
-    {
-      id: "164-mc-23",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt: '"I do want to help, emphasis on do." için Türkçesi hangisidir?',
-      options: [
-        "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
         "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
+        "Bu sorunu tek başıma çözemem. (nesne önde)",
         "Onları neyin beklediğini pek bilmiyorlardı.",
-        "Hiç bu kadar kalabalık bir istasyon görmedim.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru Türkçe: Gerçekten yardım etmek istiyorum; vurgu do üzerinde..",
-    },
-    {
-      id: "164-mc-24",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt:
-        '"What we need is emphasis on clarity, not length." için Türkçesi hangisidir?',
-      options: [
-        "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
-        "Onları neyin beklediğini pek bilmiyorlardı.",
-        "Hiç bu kadar kalabalık bir istasyon görmedim.",
-        "İhtiyacımız olan uzunluk değil açıklığa vurgu.",
       ],
       correctIndex: 3,
       explanation:
-        "Doğru Türkçe: İhtiyacımız olan uzunluk değil açıklığa vurgu..",
-    },
-    {
-      id: "164-mc-25",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt:
-        '"Hiç bu kadar kalabalık bir istasyon görmedim." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Inversion — Little did they know what awaited them.",
-        "Down the hill came the children.",
-        "Inversion — Never have I seen such a crowded station.",
-        "This problem I cannot solve alone.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Inversion — Never have I seen such a crowded station..",
+        "Doğru çeviri: **Onları neyin beklediğini pek bilmiyorlardı.**",
+      speakText: "Little did they know what awaited them.",
     },
   ],
   exercisesFillBlank: [
@@ -453,251 +203,48 @@ export const topicContent164: TopicContent = {
       subtopicId: "164-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: _____ — Never have I seen such a crowded station.",
-      answer: "Inversion",
-      acceptedAnswers: ["Inversion", "inversion", "INVERSION"],
+        'Boşluğu doldur: **I do want to help, _____ on do.** ("Gerçekten yardım etmek istiyorum; vurgu do üzerinde.")',
+      answer: "emphasis",
+      acceptedAnswers: ["emphasis"],
       explanation:
-        "Tam cümle: Inversion — Never have I seen such a crowded station..",
+        "Doğru cevap **emphasis**: I do want to help, emphasis on do. (Emphasis)",
+      speakText: "I do want to help, emphasis on do.",
     },
     {
       id: "164-fb-2",
       subtopicId: "164-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: _____ — Little did they know what awaited them.",
-      answer: "Inversion",
-      acceptedAnswers: ["Inversion", "inversion", "INVERSION"],
+        'Boşluğu doldur: **Never _____ I seen such a crowded station.** ("Hiç bu kadar kalabalık bir istasyon görmedim.")',
+      answer: "have",
+      acceptedAnswers: ["have"],
       explanation:
-        "Tam cümle: Inversion — Little did they know what awaited them..",
+        "Doğru cevap **have**: Never have I seen such a crowded station. (Inversion)",
+      speakText: "Never have I seen such a crowded station.",
     },
     {
       id: "164-fb-3",
       subtopicId: "164-1",
       type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Down the hill _____ the children.",
-      answer: "came",
-      acceptedAnswers: ["came"],
-      explanation: "Tam cümle: Down the hill came the children..",
+      prompt:
+        'Boşluğu doldur: **_____ I cannot solve alone.** ("Bu sorunu tek başıma çözemem. (nesne önde)")',
+      answer: "This problem",
+      acceptedAnswers: ["This problem"],
+      explanation:
+        "Doğru cevap **This problem**: This problem I cannot solve alone. (nesne öne alma)",
+      speakText: "This problem I cannot solve alone.",
     },
     {
       id: "164-fb-4",
       subtopicId: "164-1",
       type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: This problem I cannot solve _____.",
-      answer: "alone",
-      acceptedAnswers: ["alone"],
-      explanation: "Tam cümle: This problem I cannot solve alone..",
-    },
-    {
-      id: "164-fb-5",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: I do want to help, _____ on do.",
-      answer: "emphasis",
-      acceptedAnswers: ["emphasis", "EMPHASIS"],
-      explanation: "Tam cümle: I do want to help, emphasis on do..",
-    },
-    {
-      id: "164-fb-6",
-      subtopicId: "164-1",
-      type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: What we need is _____ on clarity, not length.",
-      answer: "emphasis",
-      acceptedAnswers: ["emphasis", "EMPHASIS"],
+        'Boşluğu doldur: **Little _____ they know what awaited them.** ("Onları neyin beklediğini pek bilmiyorlardı.")',
+      answer: "did",
+      acceptedAnswers: ["did"],
       explanation:
-        "Tam cümle: What we need is emphasis on clarity, not length..",
-    },
-    {
-      id: "164-fb-7",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Never have I seen such a crowded station.",
-      answer: "Inversion",
-      acceptedAnswers: ["Inversion", "inversion", "INVERSION"],
-      explanation:
-        "Tam cümle: Inversion — Never have I seen such a crowded station..",
-    },
-    {
-      id: "164-fb-8",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Little did they know what awaited them.",
-      answer: "Inversion",
-      acceptedAnswers: ["Inversion", "inversion", "INVERSION"],
-      explanation:
-        "Tam cümle: Inversion — Little did they know what awaited them..",
-    },
-    {
-      id: "164-fb-9",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ the hill came the children.",
-      answer: "Down",
-      acceptedAnswers: ["Down"],
-      explanation: "Tam cümle: Down the hill came the children..",
-    },
-    {
-      id: "164-fb-10",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: This problem I _____ solve alone.",
-      answer: "cannot",
-      acceptedAnswers: ["cannot"],
-      explanation: "Tam cümle: This problem I cannot solve alone..",
-    },
-    {
-      id: "164-fb-11",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: I do want to help, _____ on do.",
-      answer: "emphasis",
-      acceptedAnswers: ["emphasis", "EMPHASIS"],
-      explanation: "Tam cümle: I do want to help, emphasis on do..",
-    },
-    {
-      id: "164-fb-12",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: What we need is _____ on clarity, not length.",
-      answer: "emphasis",
-      acceptedAnswers: ["emphasis", "EMPHASIS"],
-      explanation:
-        "Tam cümle: What we need is emphasis on clarity, not length..",
-    },
-    {
-      id: "164-fb-13",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Never have I seen such a crowded station.",
-      answer: "Inversion",
-      acceptedAnswers: ["Inversion", "inversion", "INVERSION"],
-      explanation:
-        "Tam cümle: Inversion — Never have I seen such a crowded station..",
-    },
-    {
-      id: "164-fb-14",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Little did they know what awaited them.",
-      answer: "Inversion",
-      acceptedAnswers: ["Inversion", "inversion", "INVERSION"],
-      explanation:
-        "Tam cümle: Inversion — Little did they know what awaited them..",
-    },
-    {
-      id: "164-fb-15",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Down the hill _____ the children.",
-      answer: "came",
-      acceptedAnswers: ["came"],
-      explanation: "Tam cümle: Down the hill came the children..",
-    },
-    {
-      id: "164-fb-16",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: This problem I cannot solve _____.",
-      answer: "alone",
-      acceptedAnswers: ["alone"],
-      explanation: "Tam cümle: This problem I cannot solve alone..",
-    },
-    {
-      id: "164-fb-17",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: I do want to help, _____ on do.",
-      answer: "emphasis",
-      acceptedAnswers: ["emphasis", "EMPHASIS"],
-      explanation: "Tam cümle: I do want to help, emphasis on do..",
-    },
-    {
-      id: "164-fb-18",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: What we need is _____ on clarity, not length.",
-      answer: "emphasis",
-      acceptedAnswers: ["emphasis", "EMPHASIS"],
-      explanation:
-        "Tam cümle: What we need is emphasis on clarity, not length..",
-    },
-    {
-      id: "164-fb-19",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Never have I seen such a crowded station.",
-      answer: "Inversion",
-      acceptedAnswers: ["Inversion", "inversion", "INVERSION"],
-      explanation:
-        "Tam cümle: Inversion — Never have I seen such a crowded station..",
-    },
-    {
-      id: "164-fb-20",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Little did they know what awaited them.",
-      answer: "Inversion",
-      acceptedAnswers: ["Inversion", "inversion", "INVERSION"],
-      explanation:
-        "Tam cümle: Inversion — Little did they know what awaited them..",
-    },
-    {
-      id: "164-fb-21",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ the hill came the children.",
-      answer: "Down",
-      acceptedAnswers: ["Down"],
-      explanation: "Tam cümle: Down the hill came the children..",
-    },
-    {
-      id: "164-fb-22",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: This problem I _____ solve alone.",
-      answer: "cannot",
-      acceptedAnswers: ["cannot"],
-      explanation: "Tam cümle: This problem I cannot solve alone..",
-    },
-    {
-      id: "164-fb-23",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: I do want to help, _____ on do.",
-      answer: "emphasis",
-      acceptedAnswers: ["emphasis", "EMPHASIS"],
-      explanation: "Tam cümle: I do want to help, emphasis on do..",
-    },
-    {
-      id: "164-fb-24",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: What we need is _____ on clarity, not length.",
-      answer: "emphasis",
-      acceptedAnswers: ["emphasis", "EMPHASIS"],
-      explanation:
-        "Tam cümle: What we need is emphasis on clarity, not length..",
-    },
-    {
-      id: "164-fb-25",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Never have I seen such a crowded station.",
-      answer: "Inversion",
-      acceptedAnswers: ["Inversion", "inversion", "INVERSION"],
-      explanation:
-        "Tam cümle: Inversion — Never have I seen such a crowded station..",
+        "Doğru cevap **did**: Little did they know what awaited them. (Inversion)",
+      speakText: "Little did they know what awaited them.",
     },
   ],
   exercisesTrueFalse: [
@@ -706,271 +253,69 @@ export const topicContent164: TopicContent = {
       subtopicId: "164-1",
       type: "true_false",
       prompt:
-        '"Inversion — Never have I seen such a crowded station." ifadesinin Türkçesi "Hiç bu kadar kalabalık bir istasyon görmedim.".',
+        '"Little did they know what awaited them." cümlesi ("Onları neyin beklediğini pek bilmiyorlardı.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Hiç bu kadar kalabalık bir istasyon görmedim..",
+        "Doğru: **Little did they know what awaited them.** (Inversion)",
+      speakText: "Little did they know what awaited them.",
     },
     {
       id: "164-tf-2",
       subtopicId: "164-1",
       type: "true_false",
       prompt:
-        '"Inversion — Little did they know what awaited them." ifadesinin Türkçesi "Hiç bu kadar kalabalık bir istasyon görmedim.".',
+        '"Down an hill came the children." cümlesi ("Çocuklar tepeden aşağı geldi. (yer zarfı önde)") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
       explanation:
-        'Doğru Türkçe "Onları neyin beklediğini pek bilmiyorlardı.".',
+        "Yanlış. **Down an hill** yerine **Down the hill** gelmeli: Down the hill came the children.",
     },
     {
       id: "164-tf-3",
       subtopicId: "164-1",
       type: "true_false",
       prompt:
-        '"Down the hill came the children." ifadesinin Türkçesi "Çocuklar tepeden aşağı geldi. (yer zarfı önde)".',
+        '"Never have I seen such a crowded station." cümlesi ("Hiç bu kadar kalabalık bir istasyon görmedim.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Çocuklar tepeden aşağı geldi. (yer zarfı önde).",
+        "Doğru: **Never have I seen such a crowded station.** (Inversion)",
+      speakText: "Never have I seen such a crowded station.",
     },
     {
       id: "164-tf-4",
       subtopicId: "164-1",
       type: "true_false",
       prompt:
-        '"This problem I cannot solve alone." ifadesinin Türkçesi "Hiç bu kadar kalabalık bir istasyon görmedim.".',
+        '"I do want to help, emphasis on do." cümlesi ("Gerçekten yardım etmek istiyorum; vurgu do üzerinde.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Bu sorunu tek başıma çözemem. (nesne önde)".',
+      correctIndex: 0,
+      explanation: "Doğru: **I do want to help, emphasis on do.** (Emphasis)",
+      speakText: "I do want to help, emphasis on do.",
     },
     {
       id: "164-tf-5",
       subtopicId: "164-1",
       type: "true_false",
       prompt:
-        '"I do want to help, emphasis on do." ifadesinin Türkçesi "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.".',
+        '"This problem I cannot solve alone." cümlesi ("Bu sorunu tek başıma çözemem. (nesne önde)") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Gerçekten yardım etmek istiyorum; vurgu do üzerinde..",
+        "Doğru: **This problem I cannot solve alone.** (nesne öne alma)",
+      speakText: "This problem I cannot solve alone.",
     },
     {
       id: "164-tf-6",
       subtopicId: "164-1",
       type: "true_false",
       prompt:
-        '"What we need is emphasis on clarity, not length." ifadesinin Türkçesi "Hiç bu kadar kalabalık bir istasyon görmedim.".',
+        '"Never has I seen such a crowded station." cümlesi ("Hiç bu kadar kalabalık bir istasyon görmedim.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
       explanation:
-        'Doğru Türkçe "İhtiyacımız olan uzunluk değil açıklığa vurgu.".',
-    },
-    {
-      id: "164-tf-7",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"Inversion — Never have I seen such a crowded station." ifadesinin Türkçesi "Hiç bu kadar kalabalık bir istasyon görmedim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Hiç bu kadar kalabalık bir istasyon görmedim..",
-    },
-    {
-      id: "164-tf-8",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"Inversion — Little did they know what awaited them." ifadesinin Türkçesi "Hiç bu kadar kalabalık bir istasyon görmedim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Onları neyin beklediğini pek bilmiyorlardı.".',
-    },
-    {
-      id: "164-tf-9",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"Down the hill came the children." ifadesinin Türkçesi "Çocuklar tepeden aşağı geldi. (yer zarfı önde)".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Çocuklar tepeden aşağı geldi. (yer zarfı önde).",
-    },
-    {
-      id: "164-tf-10",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"This problem I cannot solve alone." ifadesinin Türkçesi "Hiç bu kadar kalabalık bir istasyon görmedim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Bu sorunu tek başıma çözemem. (nesne önde)".',
-    },
-    {
-      id: "164-tf-11",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"I do want to help, emphasis on do." ifadesinin Türkçesi "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Gerçekten yardım etmek istiyorum; vurgu do üzerinde..",
-    },
-    {
-      id: "164-tf-12",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"What we need is emphasis on clarity, not length." ifadesinin Türkçesi "Hiç bu kadar kalabalık bir istasyon görmedim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "İhtiyacımız olan uzunluk değil açıklığa vurgu.".',
-    },
-    {
-      id: "164-tf-13",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"Inversion — Never have I seen such a crowded station." ifadesinin Türkçesi "Hiç bu kadar kalabalık bir istasyon görmedim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Hiç bu kadar kalabalık bir istasyon görmedim..",
-    },
-    {
-      id: "164-tf-14",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"Inversion — Little did they know what awaited them." ifadesinin Türkçesi "Hiç bu kadar kalabalık bir istasyon görmedim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Onları neyin beklediğini pek bilmiyorlardı.".',
-    },
-    {
-      id: "164-tf-15",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"Down the hill came the children." ifadesinin Türkçesi "Çocuklar tepeden aşağı geldi. (yer zarfı önde)".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Çocuklar tepeden aşağı geldi. (yer zarfı önde).",
-    },
-    {
-      id: "164-tf-16",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"This problem I cannot solve alone." ifadesinin Türkçesi "Hiç bu kadar kalabalık bir istasyon görmedim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Bu sorunu tek başıma çözemem. (nesne önde)".',
-    },
-    {
-      id: "164-tf-17",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"I do want to help, emphasis on do." ifadesinin Türkçesi "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Gerçekten yardım etmek istiyorum; vurgu do üzerinde..",
-    },
-    {
-      id: "164-tf-18",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"What we need is emphasis on clarity, not length." ifadesinin Türkçesi "Hiç bu kadar kalabalık bir istasyon görmedim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "İhtiyacımız olan uzunluk değil açıklığa vurgu.".',
-    },
-    {
-      id: "164-tf-19",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"Inversion — Never have I seen such a crowded station." ifadesinin Türkçesi "Hiç bu kadar kalabalık bir istasyon görmedim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Hiç bu kadar kalabalık bir istasyon görmedim..",
-    },
-    {
-      id: "164-tf-20",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"Inversion — Little did they know what awaited them." ifadesinin Türkçesi "Hiç bu kadar kalabalık bir istasyon görmedim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Onları neyin beklediğini pek bilmiyorlardı.".',
-    },
-    {
-      id: "164-tf-21",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"Down the hill came the children." ifadesinin Türkçesi "Çocuklar tepeden aşağı geldi. (yer zarfı önde)".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Çocuklar tepeden aşağı geldi. (yer zarfı önde).",
-    },
-    {
-      id: "164-tf-22",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"This problem I cannot solve alone." ifadesinin Türkçesi "Hiç bu kadar kalabalık bir istasyon görmedim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Bu sorunu tek başıma çözemem. (nesne önde)".',
-    },
-    {
-      id: "164-tf-23",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"I do want to help, emphasis on do." ifadesinin Türkçesi "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Gerçekten yardım etmek istiyorum; vurgu do üzerinde..",
-    },
-    {
-      id: "164-tf-24",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"What we need is emphasis on clarity, not length." ifadesinin Türkçesi "Hiç bu kadar kalabalık bir istasyon görmedim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "İhtiyacımız olan uzunluk değil açıklığa vurgu.".',
-    },
-    {
-      id: "164-tf-25",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"Inversion — Never have I seen such a crowded station." ifadesinin Türkçesi "Hiç bu kadar kalabalık bir istasyon görmedim.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Hiç bu kadar kalabalık bir istasyon görmedim..",
+        "Yanlış. **has** yerine **have** gelmeli: Never have I seen such a crowded station.",
     },
   ],
   exercisesMatching: [
@@ -981,20 +326,20 @@ export const topicContent164: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Inversion — Never have I seen such a crowded station.",
-          right: "Hiç bu kadar kalabalık bir istasyon görmedim.",
-        },
-        {
-          left: "Inversion",
-          right: "Onları neyin beklediğini pek bilmiyorlardı.",
-        },
-        {
           left: "Down the hill came the children.",
           right: "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
         },
         {
-          left: "This problem",
-          right: "Bu sorunu tek başıma çözemem. (nesne önde)",
+          left: "Never have I seen such a crowded station.",
+          right: "Hiç bu kadar kalabalık bir istasyon görmedim.",
+        },
+        {
+          left: "Little did they know what awaited them.",
+          right: "Onları neyin beklediğini pek bilmiyorlardı.",
+        },
+        {
+          left: "I do want to help, emphasis on do.",
+          right: "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
         },
       ],
     },
@@ -1002,23 +347,23 @@ export const topicContent164: TopicContent = {
       id: "164-match-2",
       subtopicId: "164-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
-        {
-          left: "Inversion — Little did they know what awaited them.",
-          right: "Onları neyin beklediğini pek bilmiyorlardı.",
-        },
-        {
-          left: "Down the hill",
-          right: "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
-        },
         {
           left: "This problem I cannot solve alone.",
           right: "Bu sorunu tek başıma çözemem. (nesne önde)",
         },
         {
-          left: "emphasis",
+          left: "Never have I seen such a crowded station.",
+          right: "Hiç bu kadar kalabalık bir istasyon görmedim.",
+        },
+        {
+          left: "I do want to help, emphasis on do.",
           right: "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
+        },
+        {
+          left: "Little did they know what awaited them.",
+          right: "Onları neyin beklediğini pek bilmiyorlardı.",
         },
       ],
     },
@@ -1033,16 +378,16 @@ export const topicContent164: TopicContent = {
           right: "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
         },
         {
-          left: "This problem",
-          right: "Bu sorunu tek başıma çözemem. (nesne önde)",
-        },
-        {
           left: "I do want to help, emphasis on do.",
           right: "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
         },
         {
-          left: "emphasis",
-          right: "İhtiyacımız olan uzunluk değil açıklığa vurgu.",
+          left: "Little did they know what awaited them.",
+          right: "Onları neyin beklediğini pek bilmiyorlardı.",
+        },
+        {
+          left: "This problem I cannot solve alone.",
+          right: "Bu sorunu tek başıma çözemem. (nesne önde)",
         },
       ],
     },
@@ -1057,16 +402,16 @@ export const topicContent164: TopicContent = {
           right: "Bu sorunu tek başıma çözemem. (nesne önde)",
         },
         {
-          left: "emphasis",
-          right: "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
-        },
-        {
-          left: "What we need is emphasis on clarity, not length.",
-          right: "İhtiyacımız olan uzunluk değil açıklığa vurgu.",
-        },
-        {
-          left: "Inversion",
+          left: "Never have I seen such a crowded station.",
           right: "Hiç bu kadar kalabalık bir istasyon görmedim.",
+        },
+        {
+          left: "Down the hill came the children.",
+          right: "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
+        },
+        {
+          left: "Little did they know what awaited them.",
+          right: "Onları neyin beklediğini pek bilmiyorlardı.",
         },
       ],
     },
@@ -1074,23 +419,23 @@ export const topicContent164: TopicContent = {
       id: "164-match-5",
       subtopicId: "164-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "I do want to help, emphasis on do.",
-          right: "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
-        },
-        {
-          left: "emphasis",
+          left: "What we need is emphasis on clarity, not length.",
           right: "İhtiyacımız olan uzunluk değil açıklığa vurgu.",
         },
         {
-          left: "Inversion — Never have I seen such a crowded station.",
+          left: "Never have I seen such a crowded station.",
           right: "Hiç bu kadar kalabalık bir istasyon görmedim.",
         },
         {
-          left: "Inversion",
+          left: "Little did they know what awaited them.",
           right: "Onları neyin beklediğini pek bilmiyorlardı.",
+        },
+        {
+          left: "Down the hill came the children.",
+          right: "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
         },
       ],
     },
@@ -1101,20 +446,20 @@ export const topicContent164: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
+          left: "Little did they know what awaited them.",
+          right: "Onları neyin beklediğini pek bilmiyorlardı.",
+        },
+        {
           left: "What we need is emphasis on clarity, not length.",
           right: "İhtiyacımız olan uzunluk değil açıklığa vurgu.",
         },
         {
-          left: "Inversion",
+          left: "I do want to help, emphasis on do.",
+          right: "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
+        },
+        {
+          left: "Never have I seen such a crowded station.",
           right: "Hiç bu kadar kalabalık bir istasyon görmedim.",
-        },
-        {
-          left: "Inversion — Little did they know what awaited them.",
-          right: "Onları neyin beklediğini pek bilmiyorlardı.",
-        },
-        {
-          left: "Down the hill",
-          right: "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
         },
       ],
     },
@@ -1125,19 +470,19 @@ export const topicContent164: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Inversion — Never have I seen such a crowded station.",
-          right: "Hiç bu kadar kalabalık bir istasyon görmedim.",
-        },
-        {
-          left: "Inversion",
-          right: "Onları neyin beklediğini pek bilmiyorlardı.",
-        },
-        {
           left: "Down the hill came the children.",
           right: "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
         },
         {
-          left: "This problem",
+          left: "What we need is emphasis on clarity, not length.",
+          right: "İhtiyacımız olan uzunluk değil açıklığa vurgu.",
+        },
+        {
+          left: "I do want to help, emphasis on do.",
+          right: "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
+        },
+        {
+          left: "This problem I cannot solve alone.",
           right: "Bu sorunu tek başıma çözemem. (nesne önde)",
         },
       ],
@@ -1146,23 +491,23 @@ export const topicContent164: TopicContent = {
       id: "164-match-8",
       subtopicId: "164-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "Inversion — Little did they know what awaited them.",
-          right: "Onları neyin beklediğini pek bilmiyorlardı.",
+          left: "Never have I seen such a crowded station.",
+          right: "Hiç bu kadar kalabalık bir istasyon görmedim.",
         },
         {
-          left: "Down the hill",
+          left: "I do want to help, emphasis on do.",
+          right: "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
+        },
+        {
+          left: "Down the hill came the children.",
           right: "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
         },
         {
           left: "This problem I cannot solve alone.",
           right: "Bu sorunu tek başıma çözemem. (nesne önde)",
-        },
-        {
-          left: "emphasis",
-          right: "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
         },
       ],
     },
@@ -1173,20 +518,20 @@ export const topicContent164: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Down the hill came the children.",
-          right: "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
+          left: "Never have I seen such a crowded station.",
+          right: "Hiç bu kadar kalabalık bir istasyon görmedim.",
         },
         {
-          left: "This problem",
-          right: "Bu sorunu tek başıma çözemem. (nesne önde)",
+          left: "What we need is emphasis on clarity, not length.",
+          right: "İhtiyacımız olan uzunluk değil açıklığa vurgu.",
         },
         {
           left: "I do want to help, emphasis on do.",
           right: "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
         },
         {
-          left: "emphasis",
-          right: "İhtiyacımız olan uzunluk değil açıklığa vurgu.",
+          left: "This problem I cannot solve alone.",
+          right: "Bu sorunu tek başıma çözemem. (nesne önde)",
         },
       ],
     },
@@ -1197,20 +542,20 @@ export const topicContent164: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
+          left: "Little did they know what awaited them.",
+          right: "Onları neyin beklediğini pek bilmiyorlardı.",
+        },
+        {
+          left: "Down the hill came the children.",
+          right: "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
+        },
+        {
           left: "This problem I cannot solve alone.",
           right: "Bu sorunu tek başıma çözemem. (nesne önde)",
         },
         {
-          left: "emphasis",
-          right: "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
-        },
-        {
           left: "What we need is emphasis on clarity, not length.",
           right: "İhtiyacımız olan uzunluk değil açıklığa vurgu.",
-        },
-        {
-          left: "Inversion",
-          right: "Hiç bu kadar kalabalık bir istasyon görmedim.",
         },
       ],
     },
@@ -1218,23 +563,23 @@ export const topicContent164: TopicContent = {
       id: "164-match-11",
       subtopicId: "164-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "I do want to help, emphasis on do.",
-          right: "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
+          left: "This problem I cannot solve alone.",
+          right: "Bu sorunu tek başıma çözemem. (nesne önde)",
         },
         {
-          left: "emphasis",
+          left: "Little did they know what awaited them.",
+          right: "Onları neyin beklediğini pek bilmiyorlardı.",
+        },
+        {
+          left: "What we need is emphasis on clarity, not length.",
           right: "İhtiyacımız olan uzunluk değil açıklığa vurgu.",
         },
         {
-          left: "Inversion — Never have I seen such a crowded station.",
-          right: "Hiç bu kadar kalabalık bir istasyon görmedim.",
-        },
-        {
-          left: "Inversion",
-          right: "Onları neyin beklediğini pek bilmiyorlardı.",
+          left: "I do want to help, emphasis on do.",
+          right: "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
         },
       ],
     },
@@ -1245,20 +590,20 @@ export const topicContent164: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
+          left: "This problem I cannot solve alone.",
+          right: "Bu sorunu tek başıma çözemem. (nesne önde)",
+        },
+        {
+          left: "Down the hill came the children.",
+          right: "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
+        },
+        {
           left: "What we need is emphasis on clarity, not length.",
           right: "İhtiyacımız olan uzunluk değil açıklığa vurgu.",
         },
         {
-          left: "Inversion",
+          left: "Never have I seen such a crowded station.",
           right: "Hiç bu kadar kalabalık bir istasyon görmedim.",
-        },
-        {
-          left: "Inversion — Little did they know what awaited them.",
-          right: "Onları neyin beklediğini pek bilmiyorlardı.",
-        },
-        {
-          left: "Down the hill",
-          right: "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
         },
       ],
     },
@@ -1269,20 +614,20 @@ export const topicContent164: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Inversion — Never have I seen such a crowded station.",
-          right: "Hiç bu kadar kalabalık bir istasyon görmedim.",
+          left: "What we need is emphasis on clarity, not length.",
+          right: "İhtiyacımız olan uzunluk değil açıklığa vurgu.",
         },
         {
-          left: "Inversion",
+          left: "Little did they know what awaited them.",
           right: "Onları neyin beklediğini pek bilmiyorlardı.",
+        },
+        {
+          left: "I do want to help, emphasis on do.",
+          right: "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
         },
         {
           left: "Down the hill came the children.",
           right: "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
-        },
-        {
-          left: "This problem",
-          right: "Bu sorunu tek başıma çözemem. (nesne önde)",
         },
       ],
     },
@@ -1290,23 +635,23 @@ export const topicContent164: TopicContent = {
       id: "164-match-14",
       subtopicId: "164-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "Inversion — Little did they know what awaited them.",
-          right: "Onları neyin beklediğini pek bilmiyorlardı.",
-        },
-        {
-          left: "Down the hill",
-          right: "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
-        },
-        {
-          left: "This problem I cannot solve alone.",
-          right: "Bu sorunu tek başıma çözemem. (nesne önde)",
-        },
-        {
-          left: "emphasis",
+          left: "I do want to help, emphasis on do.",
           right: "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
+        },
+        {
+          left: "What we need is emphasis on clarity, not length.",
+          right: "İhtiyacımız olan uzunluk değil açıklığa vurgu.",
+        },
+        {
+          left: "Never have I seen such a crowded station.",
+          right: "Hiç bu kadar kalabalık bir istasyon görmedim.",
+        },
+        {
+          left: "Down the hill came the children.",
+          right: "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
         },
       ],
     },
@@ -1317,20 +662,20 @@ export const topicContent164: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Down the hill came the children.",
-          right: "Çocuklar tepeden aşağı geldi. (yer zarfı önde)",
-        },
-        {
-          left: "This problem",
+          left: "This problem I cannot solve alone.",
           right: "Bu sorunu tek başıma çözemem. (nesne önde)",
         },
         {
-          left: "I do want to help, emphasis on do.",
-          right: "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
+          left: "Little did they know what awaited them.",
+          right: "Onları neyin beklediğini pek bilmiyorlardı.",
         },
         {
-          left: "emphasis",
+          left: "What we need is emphasis on clarity, not length.",
           right: "İhtiyacımız olan uzunluk değil açıklığa vurgu.",
+        },
+        {
+          left: "Never have I seen such a crowded station.",
+          right: "Hiç bu kadar kalabalık bir istasyon görmedim.",
         },
       ],
     },
@@ -1340,127 +685,31 @@ export const topicContent164: TopicContent = {
       id: "164-cw-1",
       subtopicId: "164-1",
       type: "crossword",
-      rows: 15,
-      cols: 11,
+      rows: 3,
+      cols: 8,
       clues: [
         {
           number: 1,
           direction: "across",
-          text: '"Hiç bu kadar kalabalık bir istasyon görmedim." karşılığındaki kelime',
-          answer: "INVERSION",
+          text: 'I do want to help, _____ on do. ("Gerçekten yardım etmek istiyorum; vurgu do üzerinde.")',
+          answer: "EMPHASIS",
           row: 0,
           col: 0,
         },
         {
           number: 2,
           direction: "across",
-          text: '"Hiç bu kadar kalabalık bir istasyon görmedim." karşılığındaki kelime',
-          answer: "NEVER",
+          text: 'Never _____ I seen such a crowded station. ("Hiç bu kadar kalabalık bir istasyon görmedim.")',
+          answer: "HAVE",
           row: 1,
           col: 0,
         },
         {
           number: 3,
           direction: "across",
-          text: '"Hiç bu kadar kalabalık bir istasyon görmedim." karşılığındaki kelime',
-          answer: "SEEN",
-          row: 2,
-          col: 0,
-        },
-        {
-          number: 4,
-          direction: "across",
-          text: '"Hiç bu kadar kalabalık bir istasyon görmedim." karşılığındaki kelime',
-          answer: "SUCH",
-          row: 3,
-          col: 0,
-        },
-        {
-          number: 5,
-          direction: "across",
-          text: '"Hiç bu kadar kalabalık bir istasyon görmedim." karşılığındaki kelime',
-          answer: "CROWDED",
-          row: 4,
-          col: 0,
-        },
-        {
-          number: 6,
-          direction: "across",
-          text: '"Hiç bu kadar kalabalık bir istasyon görmedim." karşılığındaki kelime',
-          answer: "STATION",
-          row: 5,
-          col: 0,
-        },
-        {
-          number: 7,
-          direction: "across",
-          text: '"Onları neyin beklediğini pek bilmiyorlardı." karşılığındaki kelime',
-          answer: "LITTLE",
-          row: 6,
-          col: 0,
-        },
-        {
-          number: 8,
-          direction: "across",
-          text: '"Onları neyin beklediğini pek bilmiyorlardı." karşılığındaki kelime',
+          text: 'Little _____ they know what awaited them. ("Onları neyin beklediğini pek bilmiyorlardı.")',
           answer: "DID",
-          row: 7,
-          col: 0,
-        },
-        {
-          number: 9,
-          direction: "across",
-          text: '"Onları neyin beklediğini pek bilmiyorlardı." karşılığındaki kelime',
-          answer: "KNOW",
-          row: 8,
-          col: 0,
-        },
-        {
-          number: 10,
-          direction: "across",
-          text: '"Onları neyin beklediğini pek bilmiyorlardı." karşılığındaki kelime',
-          answer: "AWAITED",
-          row: 9,
-          col: 0,
-        },
-        {
-          number: 11,
-          direction: "across",
-          text: '"Çocuklar tepeden aşağı geldi. (yer zarfı önde)" karşılığındaki kelime',
-          answer: "DOWN",
-          row: 10,
-          col: 0,
-        },
-        {
-          number: 12,
-          direction: "across",
-          text: '"Çocuklar tepeden aşağı geldi. (yer zarfı önde)" karşılığındaki kelime',
-          answer: "HILL",
-          row: 11,
-          col: 0,
-        },
-        {
-          number: 13,
-          direction: "across",
-          text: '"Çocuklar tepeden aşağı geldi. (yer zarfı önde)" karşılığındaki kelime',
-          answer: "CAME",
-          row: 12,
-          col: 0,
-        },
-        {
-          number: 14,
-          direction: "across",
-          text: '"Çocuklar tepeden aşağı geldi. (yer zarfı önde)" karşılığındaki kelime',
-          answer: "CHILDREN",
-          row: 13,
-          col: 0,
-        },
-        {
-          number: 15,
-          direction: "across",
-          text: '"Çocuklar tepeden aşağı geldi. (yer zarfı önde)" karşılığındaki kelime',
-          answer: "DOWNTHEHILL",
-          row: 14,
+          row: 2,
           col: 0,
         },
       ],
@@ -1471,643 +720,206 @@ export const topicContent164: TopicContent = {
       id: "164-listen-1",
       subtopicId: "164-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Inversion — Never have I seen such a crowded station.",
-      answer: "Inversion — Never have I seen such a crowded station.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
+      speakText: "Down the hill came the children.",
+      answer: "Down the hill came the children.",
       acceptedAnswers: [
-        "Inversion — Never have I seen such a crowded station.",
-        "inversion — never have i seen such a crowded station.",
-        "Inversion — Never have I seen such a crowded station",
+        "Down the hill came the children.",
+        "Down the hill came the children",
       ],
       explanation:
-        "Duyulan ifade: Inversion — Never have I seen such a crowded station..",
+        'Duyulan cümle: **Down the hill came the children.** ("Çocuklar tepeden aşağı geldi. (yer zarfı önde)")',
     },
     {
       id: "164-listen-2",
       subtopicId: "164-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Inversion — Little did they know what awaited them.",
-      answer: "Inversion — Little did they know what awaited them.",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
+      speakText: "I do want to help, emphasis on do.",
+      answer: "I do want to help, emphasis on do.",
       acceptedAnswers: [
-        "Inversion — Little did they know what awaited them.",
-        "inversion — little did they know what awaited them.",
-        "Inversion — Little did they know what awaited them",
+        "I do want to help, emphasis on do.",
+        "I do want to help emphasis on do.",
+        "I do want to help, emphasis on do",
       ],
       explanation:
-        "Duyulan ifade: Inversion — Little did they know what awaited them..",
+        'Duyulan cümle: **I do want to help, emphasis on do.** ("Gerçekten yardım etmek istiyorum; vurgu do üzerinde.")',
     },
     {
       id: "164-listen-3",
       subtopicId: "164-1",
       type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Down the hill",
-      answer: "Down the hill",
-      acceptedAnswers: ["Down the hill"],
-      explanation: "Duyulan ifade: Down the hill.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
+      speakText: "What we need is emphasis on clarity, not length.",
+      answer: "What we need is emphasis on clarity, not length.",
+      acceptedAnswers: [
+        "What we need is emphasis on clarity, not length.",
+        "What we need is emphasis on clarity not length.",
+        "What we need is emphasis on clarity, not length",
+      ],
+      explanation:
+        'Duyulan cümle: **What we need is emphasis on clarity, not length.** ("İhtiyacımız olan uzunluk değil açıklığa vurgu.")',
     },
     {
       id: "164-listen-4",
       subtopicId: "164-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
+      prompt: "Dinlediğin cümleyi yaz.",
       speakText: "This problem I cannot solve alone.",
       answer: "This problem I cannot solve alone.",
       acceptedAnswers: [
         "This problem I cannot solve alone.",
-        "this problem i cannot solve alone.",
         "This problem I cannot solve alone",
-      ],
-      explanation: "Duyulan ifade: This problem I cannot solve alone..",
-    },
-    {
-      id: "164-listen-5",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "I do want to help, emphasis on do.",
-      answer: "I do want to help, emphasis on do.",
-      acceptedAnswers: [
-        "I do want to help, emphasis on do.",
-        "i do want to help, emphasis on do.",
-        "I do want to help, emphasis on do",
-      ],
-      explanation: "Duyulan ifade: I do want to help, emphasis on do..",
-    },
-    {
-      id: "164-listen-6",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "emphasis",
-      answer: "emphasis",
-      acceptedAnswers: ["emphasis"],
-      explanation: "Duyulan ifade: emphasis.",
-    },
-    {
-      id: "164-listen-7",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Inversion — Never have I seen such a crowded station.",
-      answer: "Inversion — Never have I seen such a crowded station.",
-      acceptedAnswers: [
-        "Inversion — Never have I seen such a crowded station.",
-        "inversion — never have i seen such a crowded station.",
-        "Inversion — Never have I seen such a crowded station",
+        "This problem I can't solve alone.",
+        "This problem I can't solve alone",
       ],
       explanation:
-        "Duyulan ifade: Inversion — Never have I seen such a crowded station..",
-    },
-    {
-      id: "164-listen-8",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Inversion — Little did they know what awaited them.",
-      answer: "Inversion — Little did they know what awaited them.",
-      acceptedAnswers: [
-        "Inversion — Little did they know what awaited them.",
-        "inversion — little did they know what awaited them.",
-        "Inversion — Little did they know what awaited them",
-      ],
-      explanation:
-        "Duyulan ifade: Inversion — Little did they know what awaited them..",
-    },
-    {
-      id: "164-listen-9",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Down the hill",
-      answer: "Down the hill",
-      acceptedAnswers: ["Down the hill"],
-      explanation: "Duyulan ifade: Down the hill.",
-    },
-    {
-      id: "164-listen-10",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "This problem I cannot solve alone.",
-      answer: "This problem I cannot solve alone.",
-      acceptedAnswers: [
-        "This problem I cannot solve alone.",
-        "this problem i cannot solve alone.",
-        "This problem I cannot solve alone",
-      ],
-      explanation: "Duyulan ifade: This problem I cannot solve alone..",
-    },
-    {
-      id: "164-listen-11",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "I do want to help, emphasis on do.",
-      answer: "I do want to help, emphasis on do.",
-      acceptedAnswers: [
-        "I do want to help, emphasis on do.",
-        "i do want to help, emphasis on do.",
-        "I do want to help, emphasis on do",
-      ],
-      explanation: "Duyulan ifade: I do want to help, emphasis on do..",
-    },
-    {
-      id: "164-listen-12",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "emphasis",
-      answer: "emphasis",
-      acceptedAnswers: ["emphasis"],
-      explanation: "Duyulan ifade: emphasis.",
-    },
-    {
-      id: "164-listen-13",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Inversion — Never have I seen such a crowded station.",
-      answer: "Inversion — Never have I seen such a crowded station.",
-      acceptedAnswers: [
-        "Inversion — Never have I seen such a crowded station.",
-        "inversion — never have i seen such a crowded station.",
-        "Inversion — Never have I seen such a crowded station",
-      ],
-      explanation:
-        "Duyulan ifade: Inversion — Never have I seen such a crowded station..",
-    },
-    {
-      id: "164-listen-14",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Inversion — Little did they know what awaited them.",
-      answer: "Inversion — Little did they know what awaited them.",
-      acceptedAnswers: [
-        "Inversion — Little did they know what awaited them.",
-        "inversion — little did they know what awaited them.",
-        "Inversion — Little did they know what awaited them",
-      ],
-      explanation:
-        "Duyulan ifade: Inversion — Little did they know what awaited them..",
-    },
-    {
-      id: "164-listen-15",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Down the hill",
-      answer: "Down the hill",
-      acceptedAnswers: ["Down the hill"],
-      explanation: "Duyulan ifade: Down the hill.",
-    },
-    {
-      id: "164-listen-16",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "This problem I cannot solve alone.",
-      answer: "This problem I cannot solve alone.",
-      acceptedAnswers: [
-        "This problem I cannot solve alone.",
-        "this problem i cannot solve alone.",
-        "This problem I cannot solve alone",
-      ],
-      explanation: "Duyulan ifade: This problem I cannot solve alone..",
-    },
-    {
-      id: "164-listen-17",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "I do want to help, emphasis on do.",
-      answer: "I do want to help, emphasis on do.",
-      acceptedAnswers: [
-        "I do want to help, emphasis on do.",
-        "i do want to help, emphasis on do.",
-        "I do want to help, emphasis on do",
-      ],
-      explanation: "Duyulan ifade: I do want to help, emphasis on do..",
-    },
-    {
-      id: "164-listen-18",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "emphasis",
-      answer: "emphasis",
-      acceptedAnswers: ["emphasis"],
-      explanation: "Duyulan ifade: emphasis.",
-    },
-    {
-      id: "164-listen-19",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Inversion — Never have I seen such a crowded station.",
-      answer: "Inversion — Never have I seen such a crowded station.",
-      acceptedAnswers: [
-        "Inversion — Never have I seen such a crowded station.",
-        "inversion — never have i seen such a crowded station.",
-        "Inversion — Never have I seen such a crowded station",
-      ],
-      explanation:
-        "Duyulan ifade: Inversion — Never have I seen such a crowded station..",
-    },
-    {
-      id: "164-listen-20",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Inversion — Little did they know what awaited them.",
-      answer: "Inversion — Little did they know what awaited them.",
-      acceptedAnswers: [
-        "Inversion — Little did they know what awaited them.",
-        "inversion — little did they know what awaited them.",
-        "Inversion — Little did they know what awaited them",
-      ],
-      explanation:
-        "Duyulan ifade: Inversion — Little did they know what awaited them..",
-    },
-    {
-      id: "164-listen-21",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Down the hill",
-      answer: "Down the hill",
-      acceptedAnswers: ["Down the hill"],
-      explanation: "Duyulan ifade: Down the hill.",
-    },
-    {
-      id: "164-listen-22",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "This problem I cannot solve alone.",
-      answer: "This problem I cannot solve alone.",
-      acceptedAnswers: [
-        "This problem I cannot solve alone.",
-        "this problem i cannot solve alone.",
-        "This problem I cannot solve alone",
-      ],
-      explanation: "Duyulan ifade: This problem I cannot solve alone..",
-    },
-    {
-      id: "164-listen-23",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "I do want to help, emphasis on do.",
-      answer: "I do want to help, emphasis on do.",
-      acceptedAnswers: [
-        "I do want to help, emphasis on do.",
-        "i do want to help, emphasis on do.",
-        "I do want to help, emphasis on do",
-      ],
-      explanation: "Duyulan ifade: I do want to help, emphasis on do..",
-    },
-    {
-      id: "164-listen-24",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "emphasis",
-      answer: "emphasis",
-      acceptedAnswers: ["emphasis"],
-      explanation: "Duyulan ifade: emphasis.",
-    },
-    {
-      id: "164-listen-25",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Inversion — Never have I seen such a crowded station.",
-      answer: "Inversion — Never have I seen such a crowded station.",
-      acceptedAnswers: [
-        "Inversion — Never have I seen such a crowded station.",
-        "inversion — never have i seen such a crowded station.",
-        "Inversion — Never have I seen such a crowded station",
-      ],
-      explanation:
-        "Duyulan ifade: Inversion — Never have I seen such a crowded station..",
+        'Duyulan cümle: **This problem I cannot solve alone.** ("Bu sorunu tek başıma çözemem. (nesne önde)")',
     },
   ],
-  quiz: [
+  test: [
     {
-      id: "quiz-164-mc-1",
+      id: "test-164-mc-1",
       subtopicId: "164-1",
       type: "multiple_choice",
       prompt:
-        '"Bu sorunu tek başıma çözemem. (nesne önde)" ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Inversion — Never have I seen such a crowded station.",
-        "What we need is emphasis on clarity, not length.",
-        "This problem I cannot solve alone.",
-        "I do want to help, emphasis on do.",
-      ],
+        'Boşluğa hangisi gelmelidir? **Little _____ they know what awaited them.** ("Onları neyin beklediğini pek bilmiyorlardı.")',
+      options: ["was", "does", "did", "do"],
       correctIndex: 2,
-      explanation: "Doğru İngilizce: This problem I cannot solve alone..",
+      explanation:
+        "Doğru cevap **did**: Little did they know what awaited them. (Inversion)",
+      speakText: "Little did they know what awaited them.",
     },
     {
-      id: "quiz-164-mc-2",
+      id: "test-164-mc-2",
       subtopicId: "164-1",
       type: "multiple_choice",
       prompt:
-        '"Gerçekten yardım etmek istiyorum; vurgu do üzerinde." ifadesinin İngilizcesi hangisidir?',
+        '"Onları neyin beklediğini pek bilmiyorlardı." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Inversion — Never have I seen such a crowded station.",
-        "This problem I cannot solve alone.",
+        "Little did they know what awaited them.",
+        "Little does they know what awaited them.",
         "What we need is emphasis on clarity, not length.",
-        "I do want to help, emphasis on do.",
+        "Little do they know what awaited them.",
       ],
+      correctIndex: 0,
+      explanation:
+        "Doğru cümle: **Little did they know what awaited them.** (Inversion)",
+    },
+    {
+      id: "test-164-mc-3",
+      subtopicId: "164-1",
+      type: "multiple_choice",
+      prompt:
+        'Boşluğa hangisi gelmelidir? **Never _____ I seen such a crowded station.** ("Hiç bu kadar kalabalık bir istasyon görmedim.")',
+      options: ["having", "has", "is", "have"],
       correctIndex: 3,
-      explanation: "Doğru İngilizce: I do want to help, emphasis on do..",
-    },
-    {
-      id: "quiz-164-mc-3",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt:
-        '"İhtiyacımız olan uzunluk değil açıklığa vurgu." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "I do want to help, emphasis on do.",
-        "What we need is emphasis on clarity, not length.",
-        "This problem I cannot solve alone.",
-        "Inversion — Never have I seen such a crowded station.",
-      ],
-      correctIndex: 1,
       explanation:
-        "Doğru İngilizce: What we need is emphasis on clarity, not length..",
+        "Doğru cevap **have**: Never have I seen such a crowded station. (Inversion)",
+      speakText: "Never have I seen such a crowded station.",
     },
     {
-      id: "quiz-164-mc-4",
+      id: "test-164-mc-4",
       subtopicId: "164-1",
       type: "multiple_choice",
       prompt:
-        '"Hiç bu kadar kalabalık bir istasyon görmedim." ifadesinin İngilizcesi hangisidir?',
+        '"Hiç bu kadar kalabalık bir istasyon görmedim." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "What we need is emphasis on clarity, not length.",
-        "This problem I cannot solve alone.",
-        "Inversion — Never have I seen such a crowded station.",
         "I do want to help, emphasis on do.",
+        "Never has I seen such a crowded station.",
+        "Never have I seen such a crowded station.",
+        "Never having I seen such a crowded station.",
       ],
       correctIndex: 2,
       explanation:
-        "Doğru İngilizce: Inversion — Never have I seen such a crowded station..",
+        "Doğru cümle: **Never have I seen such a crowded station.** (Inversion)",
     },
     {
-      id: "quiz-164-mc-5",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt:
-        '"Onları neyin beklediğini pek bilmiyorlardı." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "This problem I cannot solve alone.",
-        "What we need is emphasis on clarity, not length.",
-        "Inversion — Little did they know what awaited them.",
-        "I do want to help, emphasis on do.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Inversion — Little did they know what awaited them..",
-    },
-    {
-      id: "quiz-164-mc-6",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt:
-        '"Çocuklar tepeden aşağı geldi. (yer zarfı önde)" ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Down the hill came the children.",
-        "What we need is emphasis on clarity, not length.",
-        "I do want to help, emphasis on do.",
-        "This problem I cannot solve alone.",
-      ],
-      correctIndex: 0,
-      explanation: "Doğru İngilizce: Down the hill came the children..",
-    },
-    {
-      id: "quiz-164-mc-7",
-      subtopicId: "164-1",
-      type: "multiple_choice",
-      prompt: '"This problem I cannot solve alone." ne demektir?',
-      options: [
-        "İhtiyacımız olan uzunluk değil açıklığa vurgu.",
-        "Hiç bu kadar kalabalık bir istasyon görmedim.",
-        "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.",
-        "Bu sorunu tek başıma çözemem. (nesne önde)",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Bu sorunu tek başıma çözemem. (nesne önde).",
-    },
-    {
-      id: "quiz-164-fb-1",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: This _____ I cannot solve alone.",
-      answer: "problem",
-      acceptedAnswers: ["problem"],
-      explanation: "Tam cümle: This problem I cannot solve alone..",
-    },
-    {
-      id: "quiz-164-fb-2",
+      id: "test-164-fb-1",
       subtopicId: "164-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: What we need is _____ on clarity, not length.",
-      answer: "emphasis",
-      acceptedAnswers: ["emphasis", "EMPHASIS"],
-      explanation:
-        "Tam cümle: What we need is emphasis on clarity, not length..",
-    },
-    {
-      id: "quiz-164-fb-3",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: I do want to help, _____ on do.",
-      answer: "emphasis",
-      acceptedAnswers: ["emphasis", "EMPHASIS"],
-      explanation: "Tam cümle: I do want to help, emphasis on do..",
-    },
-    {
-      id: "quiz-164-fb-4",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Little did they know what awaited them.",
-      answer: "Inversion",
-      acceptedAnswers: ["Inversion", "inversion", "INVERSION"],
-      explanation:
-        "Tam cümle: Inversion — Little did they know what awaited them..",
-    },
-    {
-      id: "quiz-164-fb-5",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Never have I seen such a crowded station.",
-      answer: "Inversion",
-      acceptedAnswers: ["Inversion", "inversion", "INVERSION"],
-      explanation:
-        "Tam cümle: Inversion — Never have I seen such a crowded station..",
-    },
-    {
-      id: "quiz-164-fb-6",
-      subtopicId: "164-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Down the _____ came the children.",
-      answer: "hill",
-      acceptedAnswers: ["hill", "HILL"],
-      explanation: "Tam cümle: Down the hill came the children..",
-    },
-    {
-      id: "quiz-164-tf-1",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"This problem I cannot solve alone." ifadesinin Türkçesi "Bu sorunu tek başıma çözemem. (nesne önde)".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Bu sorunu tek başıma çözemem. (nesne önde).",
-    },
-    {
-      id: "quiz-164-tf-2",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"I do want to help, emphasis on do." ifadesinin Türkçesi "Bu sorunu tek başıma çözemem. (nesne önde)".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Gerçekten yardım etmek istiyorum; vurgu do üzerinde.".',
-    },
-    {
-      id: "quiz-164-tf-3",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"What we need is emphasis on clarity, not length." ifadesinin Türkçesi "İhtiyacımız olan uzunluk değil açıklığa vurgu.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: İhtiyacımız olan uzunluk değil açıklığa vurgu..",
-    },
-    {
-      id: "quiz-164-tf-4",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"Inversion — Never have I seen such a crowded station." ifadesinin Türkçesi "Bu sorunu tek başıma çözemem. (nesne önde)".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Hiç bu kadar kalabalık bir istasyon görmedim.".',
-    },
-    {
-      id: "quiz-164-tf-5",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"Inversion — Little did they know what awaited them." ifadesinin Türkçesi "Onları neyin beklediğini pek bilmiyorlardı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Onları neyin beklediğini pek bilmiyorlardı..",
-    },
-    {
-      id: "quiz-164-tf-6",
-      subtopicId: "164-1",
-      type: "true_false",
-      prompt:
-        '"Down the hill came the children." ifadesinin Türkçesi "Bu sorunu tek başıma çözemem. (nesne önde)".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Çocuklar tepeden aşağı geldi. (yer zarfı önde)".',
-    },
-    {
-      id: "quiz-164-listen-1",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "This problem I cannot solve alone.",
-      answer: "This problem I cannot solve alone.",
-      acceptedAnswers: [
-        "This problem I cannot solve alone.",
-        "this problem i cannot solve alone.",
-        "This problem I cannot solve alone",
-      ],
-      explanation: "Duyulan ifade: This problem I cannot solve alone..",
-    },
-    {
-      id: "quiz-164-listen-2",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "I do want to help, emphasis on do.",
-      answer: "I do want to help, emphasis on do.",
-      acceptedAnswers: [
-        "I do want to help, emphasis on do.",
-        "i do want to help, emphasis on do.",
-        "I do want to help, emphasis on do",
-      ],
-      explanation: "Duyulan ifade: I do want to help, emphasis on do..",
-    },
-    {
-      id: "quiz-164-listen-3",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "emphasis",
+        'Boşluğu doldur: **What we need is _____ on clarity, not length.** ("İhtiyacımız olan uzunluk değil açıklığa vurgu.")',
       answer: "emphasis",
       acceptedAnswers: ["emphasis"],
-      explanation: "Duyulan ifade: emphasis.",
-    },
-    {
-      id: "quiz-164-listen-4",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Inversion — Never have I seen such a crowded station.",
-      answer: "Inversion — Never have I seen such a crowded station.",
-      acceptedAnswers: [
-        "Inversion — Never have I seen such a crowded station.",
-        "inversion — never have i seen such a crowded station.",
-        "Inversion — Never have I seen such a crowded station",
-      ],
       explanation:
-        "Duyulan ifade: Inversion — Never have I seen such a crowded station..",
+        "Doğru cevap **emphasis**: What we need is emphasis on clarity, not length. (Emphasis)",
+      speakText: "What we need is emphasis on clarity, not length.",
     },
     {
-      id: "quiz-164-listen-5",
+      id: "test-164-fb-2",
       subtopicId: "164-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Inversion — Little did they know what awaited them.",
-      answer: "Inversion — Little did they know what awaited them.",
-      acceptedAnswers: [
-        "Inversion — Little did they know what awaited them.",
-        "inversion — little did they know what awaited them.",
-        "Inversion — Little did they know what awaited them",
-      ],
-      explanation:
-        "Duyulan ifade: Inversion — Little did they know what awaited them..",
-    },
-    {
-      id: "quiz-164-listen-6",
-      subtopicId: "164-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Down the hill",
+      type: "fill_blank",
+      prompt:
+        'Boşluğu doldur: **_____ came the children.** ("Çocuklar tepeden aşağı geldi. (yer zarfı önde)")',
       answer: "Down the hill",
       acceptedAnswers: ["Down the hill"],
-      explanation: "Duyulan ifade: Down the hill.",
+      explanation:
+        "Doğru cevap **Down the hill**: Down the hill came the children. (yer zarfı devriği)",
+      speakText: "Down the hill came the children.",
+    },
+    {
+      id: "test-164-tf-1",
+      subtopicId: "164-1",
+      type: "true_false",
+      prompt:
+        '"Down the hill came the children." cümlesi ("Çocuklar tepeden aşağı geldi. (yer zarfı önde)") dilbilgisi açısından doğrudur.',
+      options: ["Doğru", "Yanlış"],
+      correctIndex: 0,
+      explanation:
+        "Doğru: **Down the hill came the children.** (yer zarfı devriği)",
+      speakText: "Down the hill came the children.",
+    },
+    {
+      id: "test-164-tf-2",
+      subtopicId: "164-1",
+      type: "true_false",
+      prompt:
+        '"What we need is emphasis on clarity, not length." cümlesi ("İhtiyacımız olan uzunluk değil açıklığa vurgu.") dilbilgisi açısından doğrudur.',
+      options: ["Doğru", "Yanlış"],
+      correctIndex: 0,
+      explanation:
+        "Doğru: **What we need is emphasis on clarity, not length.** (Emphasis)",
+      speakText: "What we need is emphasis on clarity, not length.",
+    },
+    {
+      id: "test-164-tf-3",
+      subtopicId: "164-1",
+      type: "true_false",
+      prompt:
+        '"Little does they know what awaited them." cümlesi ("Onları neyin beklediğini pek bilmiyorlardı.") dilbilgisi açısından doğrudur.',
+      options: ["Doğru", "Yanlış"],
+      correctIndex: 1,
+      explanation:
+        "Yanlış. **does** yerine **did** gelmeli: Little did they know what awaited them.",
+    },
+    {
+      id: "test-164-listen-1",
+      subtopicId: "164-1",
+      type: "listening",
+      prompt: "Dinlediğin cümleyi yaz.",
+      speakText: "Never have I seen such a crowded station.",
+      answer: "Never have I seen such a crowded station.",
+      acceptedAnswers: [
+        "Never have I seen such a crowded station.",
+        "Never have I seen such a crowded station",
+      ],
+      explanation:
+        'Duyulan cümle: **Never have I seen such a crowded station.** ("Hiç bu kadar kalabalık bir istasyon görmedim.")',
+    },
+    {
+      id: "test-164-listen-2",
+      subtopicId: "164-1",
+      type: "listening",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
+      speakText: "Little did they know what awaited them.",
+      answer: "Little did they know what awaited them.",
+      acceptedAnswers: [
+        "Little did they know what awaited them.",
+        "Little did they know what awaited them",
+      ],
+      explanation:
+        'Duyulan cümle: **Little did they know what awaited them.** ("Onları neyin beklediğini pek bilmiyorlardı.")',
     },
   ],
-  viewMinutes: 10,
-  quizIntro: "İleri Devrik Yapılar bölümünü pekiştiren quiz. Başarılar.",
 };
