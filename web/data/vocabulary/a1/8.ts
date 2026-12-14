@@ -62,7 +62,7 @@ export const vocabularyCategory8: VocabularyCategory = {
           en: "Please spell your last name.",
           tr: "Lütfen soyadınızı harf harf söyleyin.",
         },
-        { en: "My last name is Yilmaz.", tr: "Soyadım Yılmaz." },
+        { en: "My last name is Demir.", tr: "Soyadım Demir." },
         {
           en: "The teacher called my last name.",
           tr: "Öğretmen soyadımı söyledi.",

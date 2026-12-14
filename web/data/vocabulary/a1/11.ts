@@ -2198,7 +2198,7 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "unprepared",
           tr: "hazırlıksız",
           example: {
-            en: "I was unprepared for the quiz.",
+            en: "I was unprepared for the test.",
             tr: "Sınava hazırlıksızdım.",
           },
         },

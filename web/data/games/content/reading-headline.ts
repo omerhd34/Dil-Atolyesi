@@ -955,7 +955,7 @@ export const readingHeadlineByLevel = buildMcByLevel({
     ),
     mc(
       "rh-a2-37",
-      "**Vildan and Nisa started a small study group to prepare for their driving theory test. They quiz each other on traffic signs and road rules every evening after dinner.**",
+      "**Vildan and Nisa started a small study group to prepare for their driving theory test. They test each other on traffic signs and road rules every evening after dinner.**",
       [
         "Preparing together for the driving test",
         "Buying a used car from a dealer",

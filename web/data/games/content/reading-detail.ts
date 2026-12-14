@@ -700,7 +700,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-b1-2",
-      "**While renovating their kitchen, the Yılmaz family lived on simple meals for six weeks. They ordered takeaway only twice because they wanted to save money for new tiles.**\n\nAile yemek siparişini ne sıklıkla verdi?",
+      "**While renovating their kitchen, the Demir family lived on simple meals for six weeks. They ordered takeaway only twice because they wanted to save money for new tiles.**\n\nAile yemek siparişini ne sıklıkla verdi?",
       ["Only twice in six weeks", "Every day", "Every evening", "Never"],
       0,
     ),
