@@ -46,11 +46,6 @@ export function ProgressCefrRoadmapStrip({
       <div
         role="list"
         className="progress-cefr-roadmap m-0 w-full p-0"
-        style={{
-          display: "grid",
-          gridTemplateColumns: "repeat(6, minmax(0, 1fr))",
-          gap: "0.5rem",
-        }}
       >
         {CEFR_LEVEL_ORDER.map((level) => {
           const state = stepState(level, activeLevel, passedExams);
