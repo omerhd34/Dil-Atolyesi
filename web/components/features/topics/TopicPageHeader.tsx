@@ -2,10 +2,10 @@
 
 import { useTranslations } from "next-intl";
 import {
-  ArrowLeft,
+  ArrowUpLeft,
+  ArrowUpRight,
   BookOpen,
   ChevronDown,
-  ChevronLeft,
   ClipboardCheck,
   Lock,
   PencilLine,
@@ -31,7 +31,16 @@ import {
 } from "@/hooks/useGrammarLessonComplete";
 
 const lockedTabClassName =
-  "inline-flex cursor-not-allowed items-center gap-1.5 border-b-2 border-transparent px-3 py-2 text-sm font-medium text-brand-400/70 dark:text-brand-500";
+  "inline-flex cursor-not-allowed items-center gap-1.5 px-3 py-2 text-base font-medium text-brand-400/70 dark:text-brand-500";
+
+function tabClassName(active: boolean): string {
+  return cn(
+    "interaction-motion inline-flex cursor-pointer items-center gap-1.5 px-3 py-2 text-base",
+    active
+      ? "font-semibold text-sky-600 dark:text-sky-400"
+      : "font-medium text-brand-500 hover:text-sky-700 dark:text-brand-400 dark:hover:text-sky-300",
+  );
+}
 
 export type TopicSectionNavItem = {
   id: string;
@@ -93,9 +102,13 @@ export function TopicPageHeader({
   const practiceLocked = useGrammarLessonComplete(topicId) === false;
   const exercisesDone = useGrammarExercisesDone(topicId);
   const examLocked = practiceLocked || exercisesDone === false;
-  const { previous: previousTopic } = getAdjacentGrammarTopics(topicId);
+  const { previous: previousTopic, next: nextTopic } =
+    getAdjacentGrammarTopics(topicId);
   const previousTopicHref = previousTopic
     ? getGrammarTopicWorkshopHref(previousTopic, activeTab)
+    : null;
+  const nextTopicHref = nextTopic
+    ? getGrammarTopicWorkshopHref(nextTopic, "lesson")
     : null;
 
   return (
@@ -106,8 +119,9 @@ export function TopicPageHeader({
             href={skillLevelPath("/grammar", level)}
             variant="outline"
             size="sm"
+            className="gap-1.5"
           >
-            <ArrowLeft className="size-4" aria-hidden />
+            <ArrowUpLeft className="size-4" aria-hidden />
             {<BoldMessageText text={t("backToTopics")} />}
           </ButtonLink>
           {previousTopic && previousTopicHref ? (
@@ -118,28 +132,48 @@ export function TopicPageHeader({
               className="gap-1.5"
               aria-label={`${(<BoldMessageText text={t("previousTopic")} />)}: ${previousTopic.title}`}
             >
-              <ChevronLeft className="size-4 shrink-0" aria-hidden />
+              <ArrowUpLeft className="size-4 shrink-0" aria-hidden />
               <span className="truncate">
                 {<BoldMessageText text={t("previousTopic")} />}
               </span>
             </ButtonLink>
           ) : null}
         </div>
-        <TopicProgressBadge topicId={topicId} />
+        <div className="flex shrink-0 items-center gap-2">
+          {nextTopic && nextTopicHref ? (
+            <ButtonLink
+              href={nextTopicHref}
+              variant="outline"
+              size="sm"
+              className="gap-1.5"
+              aria-label={`${t("nextTopic")}: ${nextTopic.title}`}
+            >
+              <span className="truncate">
+                {<BoldMessageText text={t("nextTopic")} />}
+              </span>
+              <ArrowUpRight className="size-4 shrink-0" aria-hidden />
+            </ButtonLink>
+          ) : null}
+        </div>
       </div>
 
-      <div className="flex flex-wrap items-center gap-2">
-        <p
-          className={cn(
-            "inline-flex w-fit rounded-md px-2 py-1 text-[11px] font-semibold tracking-wide uppercase",
-            getCefrLevelBadgeClass(level),
-          )}
-        >
-          {level}
-        </p>
-        <p className="inline-flex w-fit rounded-md bg-zinc-500/15 px-2 py-1 text-[11px] font-semibold tracking-wide text-zinc-700 uppercase dark:bg-zinc-400/15 dark:text-zinc-300">
-          {isExam ? t("examLabel") : t("topicLabel", { index })}
-        </p>
+      <div className="flex items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <p
+            className={cn(
+              "inline-flex w-fit rounded-md px-2 py-1 text-[11px] font-semibold tracking-wide uppercase",
+              getCefrLevelBadgeClass(level),
+            )}
+          >
+            {level}
+          </p>
+          <p className="inline-flex w-fit rounded-md bg-zinc-500/15 px-2 py-1 text-[11px] font-semibold tracking-wide text-zinc-700 uppercase dark:bg-zinc-400/15 dark:text-zinc-300">
+            {isExam ? t("examLabel") : t("topicLabel", { index })}
+          </p>
+        </div>
+        <div className="-my-3 shrink-0">
+          <TopicProgressBadge topicId={topicId} />
+        </div>
       </div>
 
       <div className="space-y-1">
@@ -164,12 +198,8 @@ export function TopicPageHeader({
           >
             <Link
               href={lessonHref}
-              className={cn(
-                "inline-flex items-center gap-1.5 border-b-2 px-3 py-2 text-sm font-medium transition-colors",
-                activeTab === "lesson"
-                  ? "border-sky-500 text-brand-950 dark:text-brand-100"
-                  : "border-transparent text-brand-500 hover:text-brand-950 dark:text-brand-400 dark:hover:text-brand-100",
-              )}
+              data-slot="button"
+              className={tabClassName(activeTab === "lesson")}
               aria-current={activeTab === "lesson" ? "page" : undefined}
             >
               <BookOpen className="size-4" aria-hidden />
@@ -187,12 +217,8 @@ export function TopicPageHeader({
             ) : (
               <Link
                 href={exercisesHref}
-                className={cn(
-                  "inline-flex items-center gap-1.5 border-b-2 px-3 py-2 text-sm font-medium transition-colors",
-                  activeTab === "exercises"
-                    ? "border-sky-500 text-brand-950 dark:text-brand-100"
-                    : "border-transparent text-brand-500 hover:text-brand-950 dark:text-brand-400 dark:hover:text-brand-100",
-                )}
+                data-slot="button"
+                className={tabClassName(activeTab === "exercises")}
                 aria-current={activeTab === "exercises" ? "page" : undefined}
               >
                 <PencilLine className="size-4" aria-hidden />
@@ -215,12 +241,8 @@ export function TopicPageHeader({
             ) : showTopicExamTab ? (
               <Link
                 href={examHref}
-                className={cn(
-                  "inline-flex items-center gap-1.5 border-b-2 px-3 py-2 text-sm font-medium transition-colors",
-                  activeTab === "exam"
-                    ? "border-sky-500 text-brand-950 dark:text-brand-100"
-                    : "border-transparent text-brand-500 hover:text-brand-950 dark:text-brand-400 dark:hover:text-brand-100",
-                )}
+                data-slot="button"
+                className={tabClassName(activeTab === "exam")}
                 aria-current={activeTab === "exam" ? "page" : undefined}
               >
                 <ClipboardCheck className="size-4" aria-hidden />

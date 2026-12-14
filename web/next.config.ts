@@ -13,6 +13,9 @@ const nextConfig: NextConfig = {
     hideLogsAfterAbort: true,
     turbopackFileSystemCacheForDev: false,
   },
+  devIndicators: {
+    position: "bottom-left",
+  },
   cacheComponents: true,
   images: {
     qualities: [75, 92],

@@ -30,13 +30,13 @@ type QuestionSlot = {
   revealed: boolean;
 };
 
-type SkillQuizNamespace = "Reading" | "Listening";
+type SkillTestNamespace = "Reading" | "Listening";
 
-type ReadingMultipleChoiceQuizProps = {
+type ReadingMultipleChoiceTestProps = {
   sectionId: string;
   questions: ReadingMultipleChoiceQuestion[];
   onComplete?: (passed: boolean, percent: number, correctCount: number) => void;
-  messageNamespace?: SkillQuizNamespace;
+  messageNamespace?: SkillTestNamespace;
 };
 
 function scoreFromSlots(
@@ -56,12 +56,12 @@ function scoreFromSlots(
   return { correct, percent };
 }
 
-export function ReadingMultipleChoiceQuiz({
+export function ReadingMultipleChoiceTest({
   sectionId,
   questions,
   onComplete,
   messageNamespace = "Reading",
-}: ReadingMultipleChoiceQuizProps) {
+}: ReadingMultipleChoiceTestProps) {
   const t = useTranslations(messageNamespace);
   const completionSentRef = useRef(false);
   const [summaryOpen, setSummaryOpen] = useState(false);
@@ -233,7 +233,7 @@ function ReadingChoiceQuestion({
   number: number;
   selected: number | null;
   revealed: boolean;
-  messageNamespace?: SkillQuizNamespace;
+  messageNamespace?: SkillTestNamespace;
   onSelect: (optionIndex: number) => void;
 }) {
   const t = useTranslations(messageNamespace);

@@ -121,31 +121,31 @@ export type StudiedTodayVocabularyWordsPayload = {
   cancellableCount: number;
 };
 
-export type VocabularyQuizTypeProgress = {
+export type VocabularyTestTypeProgress = {
   multiple_choice: boolean;
   fill_blank: boolean;
   true_false: boolean;
   listening: boolean;
 };
 
-export type VocabularyQuizWord = {
+export type VocabularyTestWord = {
   id: string;
   en: string;
   tr: string;
-  passed: VocabularyQuizTypeProgress;
+  passed: VocabularyTestTypeProgress;
   correctCount: number;
 };
 
-export type VocabularyQuizQuestion = {
+export type VocabularyTestQuestion = {
   wordId: string;
   prompt: string;
   options: string[];
 };
 
-export type VocabularyQuizPayload = {
+export type VocabularyTestPayload = {
   dueCount: number;
-  words: VocabularyQuizWord[];
-  questions: VocabularyQuizQuestion[];
+  words: VocabularyTestWord[];
+  questions: VocabularyTestQuestion[];
   nextDueAt: string | null;
   earlyAccess: boolean;
   typeCounts: {
@@ -158,10 +158,10 @@ export type VocabularyQuizPayload = {
   practiceMinWords: number;
 };
 
-export type VocabularyQuizAnswerBody = {
+export type VocabularyTestAnswerBody = {
   wordId: string;
   answer: string;
-  quizType: "multiple_choice" | "fill_blank" | "true_false" | "listening";
+  testType: "multiple_choice" | "fill_blank" | "true_false" | "listening";
 };
 
 export type StartVocabularyStudyTimerPayload = {
@@ -172,13 +172,13 @@ export type CancelVocabularyStudyTimerPayload = {
   cancelledCount: number;
 };
 
-export type VocabularyQuizAnswerPayload = {
+export type VocabularyTestAnswerPayload = {
   correct: boolean;
   expected: string;
   status: VocabularyWordStatusValue;
   dueCount: number;
   newlyKnown: boolean;
-  passed: VocabularyQuizTypeProgress;
+  passed: VocabularyTestTypeProgress;
   correctCount: number;
   knownThreshold: number;
   xpAwarded?: number;

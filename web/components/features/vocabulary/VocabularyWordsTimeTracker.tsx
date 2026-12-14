@@ -18,7 +18,6 @@ import {
   addVocabularyWordsViewMs,
   awardVocabularyWordsTimePoints,
   getVocabularyWordsViewMs,
-  getVocabularyWordsViewRemainingMs,
   isVocabularyWordsTimeEarned,
 } from "@/lib/vocabularyWordsTimeStorage";
 import { useAuthStore } from "@/store/authStore";
@@ -43,19 +42,13 @@ export function VocabularyWordsTimeTracker({
 }: VocabularyWordsTimeTrackerProps) {
   const t = useTranslations("Vocabulary");
   const requiredMs = getVocabularyWordsRequiredMs(categoryId);
-  const [earned, setEarned] = useState(() =>
-    isVocabularyWordsTimeEarned(categoryId),
-  );
-  const [spentMs, setSpentMs] = useState(() =>
-    getVocabularyWordsViewMs(categoryId),
-  );
+  const [earned, setEarned] = useState(false);
+  const [spentMs, setSpentMs] = useState(0);
   const [pointsEarned, setPointsEarned] = useState<number | null>(null);
   const pointsRequestedRef = useRef(false);
   const completedThisSessionRef = useRef(false);
   const accessToken = useAuthStore((state) => state.accessToken);
-  const remainingMs = earned
-    ? 0
-    : Math.max(0, getVocabularyWordsViewRemainingMs(categoryId));
+  const remainingMs = earned ? 0 : Math.max(0, requiredMs - spentMs);
 
   const requestWordsTimePoints = useCallback(async () => {
     if (pointsRequestedRef.current) {

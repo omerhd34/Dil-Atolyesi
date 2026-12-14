@@ -14,7 +14,7 @@ import { getVocabularyWordById } from "@/data/vocabulary";
 import {
   useStudiedTodayVocabularyWordsQuery,
   useVocabularyLearnQuotaQuery,
-  useVocabularyQuizQuery,
+  useVocabularyTestQuery,
 } from "@/store/api";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
@@ -26,7 +26,7 @@ export function StudiedTodaySection() {
     isError,
     refetch: refetchStudied,
   } = useStudiedTodayVocabularyWordsQuery();
-  const { data: quiz, refetch: refetchQuiz } = useVocabularyQuizQuery();
+  const { data: test, refetch: refetchTest } = useVocabularyTestQuery();
   const { data: quota } = useVocabularyLearnQuotaQuery();
   const pendingWords = useMemo(() => {
     const words: StudiedTodayListWord[] = [];
@@ -47,7 +47,7 @@ export function StudiedTodaySection() {
   }, [quota?.pendingStudyWordIds]);
   const dueWords = useMemo(() => {
     const words: StudiedTodayListWord[] = [];
-    for (const word of quiz?.words ?? []) {
+    for (const word of test?.words ?? []) {
       const found = getVocabularyWordById(word.id);
       if (!found) {
         continue;
@@ -61,12 +61,12 @@ export function StudiedTodaySection() {
         examReady: true,
         practiceProgress: {
           correct: word.correctCount,
-          total: quiz?.knownThreshold ?? 5,
+          total: test?.knownThreshold ?? 5,
         },
       });
     }
     return words;
-  }, [quiz?.words, quiz?.knownThreshold]);
+  }, [test?.words, test?.knownThreshold]);
   const visibleWords = useMemo(() => {
     const byId = new Map<string, StudiedTodayListWord>();
     for (const word of dueWords) {
@@ -84,8 +84,8 @@ export function StudiedTodaySection() {
     }
     return [...byId.values()];
   }, [dueWords, pendingWords, studied?.words]);
-  const dueCount = quiz?.dueCount ?? dueWords.length;
-  const practiceMinWords = quiz?.practiceMinWords ?? 10;
+  const dueCount = test?.dueCount ?? dueWords.length;
+  const practiceMinWords = test?.practiceMinWords ?? 10;
   const practiceAvailable = dueCount >= practiceMinWords;
   const nextStudiedDueAt = useMemo(() => {
     const words = studied?.words ?? [];
@@ -111,18 +111,18 @@ export function StudiedTodaySection() {
       }
       refreshedDueAtRef.current = nextStudiedDueAt;
       void refetchStudied();
-      void refetchQuiz();
+      void refetchTest();
       return;
     }
 
     const timeoutId = window.setTimeout(() => {
       refreshedDueAtRef.current = nextStudiedDueAt;
       void refetchStudied();
-      void refetchQuiz();
+      void refetchTest();
     }, remaining + 250);
 
     return () => window.clearTimeout(timeoutId);
-  }, [nextStudiedDueAt, refetchQuiz, refetchStudied]);
+  }, [nextStudiedDueAt, refetchTest, refetchStudied]);
 
   return (
     <section aria-labelledby="studied-today-heading" className="space-y-4">
@@ -139,10 +139,10 @@ export function StudiedTodaySection() {
         <div className="flex min-h-12 flex-wrap items-center justify-between gap-3 rounded-2xl border border-brand-200/70 bg-brand-50/50 px-4 py-3 dark:border-brand-800/70 dark:bg-brand-900/40">
           <p className="text-sm font-medium text-brand-800 dark:text-brand-200">
             {practiceAvailable ? (
-              <BoldMessageText text={t("quizCardReady", { count: dueCount })} />
+              <BoldMessageText text={t("testCardReady", { count: dueCount })} />
             ) : (
               <BoldMessageText
-                text={t("quizCardLocked", {
+                text={t("testCardLocked", {
                   count: dueCount,
                   min: practiceMinWords,
                   remaining: practiceMinWords - dueCount,
@@ -157,7 +157,7 @@ export function StudiedTodaySection() {
               className="shrink-0"
             >
               <Dumbbell className="size-3.5" aria-hidden />
-              {<BoldMessageText text={t("quizCardCta")} />}
+              {<BoldMessageText text={t("testCardCta")} />}
             </ButtonLink>
           ) : (
             <ButtonLink

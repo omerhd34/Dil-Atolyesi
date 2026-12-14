@@ -14,7 +14,7 @@ const USER_COLUMNS: Array<[string, string]> = [
   ["vocabularyLearnLockedUntil", "DATETIME(3) NULL"],
   ["vocabularyLearnLastSelectedAt", "DATETIME(3) NULL"],
   ["vocabularyLearnLastUnlockedAt", "DATETIME(3) NULL"],
-  ["notifyQuizReady", "BOOLEAN NOT NULL DEFAULT true"],
+  ["notifyTestReady", "BOOLEAN NOT NULL DEFAULT true"],
 ];
 
 const VOCABULARY_WORD_COLUMNS: Array<[string, string]> = [

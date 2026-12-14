@@ -12,7 +12,7 @@ import type {
 import { shuffleSeeded } from "@/lib/seededRandom";
 import { createStaticTranslator } from "@/lib/i18n/staticTranslator";
 
-const quizT = createStaticTranslator("Quiz");
+const testT = createStaticTranslator("Test");
 
 function pickDistractors(
   words: VocabularyWord[],
@@ -58,7 +58,7 @@ export function generateMultipleChoiceExercises(
       id: `vocab-mc-${categoryId}-${word.id}`,
       subtopicId: categoryId,
       type: "multiple_choice",
-      prompt: quizT("translateWord", { word: word.tr }),
+      prompt: testT("translateWord", { word: word.tr }),
       options,
       correctIndex,
     };
@@ -73,7 +73,7 @@ export function generateFillBlankExercises(
     id: `vocab-fb-${categoryId}-${word.id}`,
     subtopicId: categoryId,
     type: "fill_blank",
-    prompt: quizT("translateWord", { word: word.tr }),
+    prompt: testT("translateWord", { word: word.tr }),
     answer: word.en,
     acceptedAnswers: [word.en.toLowerCase()],
   }));
@@ -91,7 +91,7 @@ export function generateListeningExercises(
     id: `vocab-listen-${categoryId}-${word.id}`,
     subtopicId: categoryId,
     type: "listening",
-    prompt: quizT("listenWord"),
+    prompt: testT("listenWord"),
     speakText: word.en,
     answer: word.en,
     acceptedAnswers: [word.en.toLowerCase()],
@@ -328,7 +328,7 @@ export function generateVocabularyMatchingExercise(
     id: `vocab-match-${categoryId}`,
     subtopicId: categoryId,
     type: "matching",
-    prompt: quizT("matchWords"),
+    prompt: testT("matchWords"),
     pairs: selected.map((word) => ({ left: word.en, right: word.tr })),
   };
 }
@@ -349,7 +349,7 @@ export function generateVocabularyTrueFalseExercises(
       "tr",
       `${categoryId}:${word.id}:tf-tr`,
     )[0];
-    const incorrectTr = distractor ?? quizT("notMeaning", { word: word.tr });
+    const incorrectTr = distractor ?? testT("notMeaning", { word: word.tr });
     const useCorrectMeaning = word.id.length % 2 === 0;
     const displayedTr = useCorrectMeaning ? word.tr : incorrectTr;
 
@@ -357,8 +357,8 @@ export function generateVocabularyTrueFalseExercises(
       id: `vocab-tf-${categoryId}-${word.id}`,
       subtopicId: categoryId,
       type: "true_false",
-      prompt: quizT("meaningStatement", { en: word.en, tr: displayedTr }),
-      options: [quizT("true"), quizT("false")],
+      prompt: testT("meaningStatement", { en: word.en, tr: displayedTr }),
+      options: [testT("true"), testT("false")],
       correctIndex: useCorrectMeaning ? 0 : 1,
     };
   });

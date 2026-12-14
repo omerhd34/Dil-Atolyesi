@@ -111,13 +111,13 @@ export function useStudiedTodayVocabularyWordsQuery() {
   };
 }
 
-export function useVocabularyQuizQuery() {
-  const entry = useVocabularyStore((state) => state.quiz);
-  const fetchQuiz = useVocabularyStore((state) => state.fetchQuiz);
+export function useVocabularyTestQuery() {
+  const entry = useVocabularyStore((state) => state.test);
+  const fetchTest = useVocabularyStore((state) => state.fetchTest);
 
-  useAuthenticatedVocabularyFetch(fetchQuiz);
+  useAuthenticatedVocabularyFetch(fetchTest);
 
-  const refetch = useCallback(() => fetchQuiz({ force: true }), [fetchQuiz]);
+  const refetch = useCallback(() => fetchTest({ force: true }), [fetchTest]);
 
   return {
     ...queryFlags(entry),

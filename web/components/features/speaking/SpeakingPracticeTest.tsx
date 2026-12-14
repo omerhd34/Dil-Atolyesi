@@ -43,7 +43,7 @@ import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
 
-type SpeakingPracticeQuizProps = {
+type SpeakingPracticeTestProps = {
   sectionId: string;
   block: SpeakingExerciseBlock;
   modelViewed?: boolean;
@@ -63,13 +63,13 @@ function totalGradableItems(block: SpeakingExerciseBlock): number {
   return wheel + box + cards + anagram;
 }
 
-export function SpeakingPracticeQuiz({
+export function SpeakingPracticeTest({
   sectionId,
   block,
   modelViewed = false,
   onAllTasksComplete,
   onPracticeReset,
-}: SpeakingPracticeQuizProps) {
+}: SpeakingPracticeTestProps) {
   const t = useTranslations("Speaking");
   const router = useRouter();
   const pathname = usePathname();

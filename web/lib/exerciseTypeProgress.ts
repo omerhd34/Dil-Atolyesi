@@ -6,7 +6,7 @@ import type {
   TopicExercise,
 } from "@/data/grammar/types";
 import {
-  toTopicQuizExercises,
+  toTopicTestExercises,
   topicPracticeUsesMixedFormat,
 } from "@/lib/topicExam";
 
@@ -134,7 +134,7 @@ export function computeExerciseTypeProgress(options: {
         completed.has("multiple_choice") &&
         completed.has("fill_blank"));
 
-    if (toTopicQuizExercises(options.exercises).length > 0) {
+    if (toTopicTestExercises(options.exercises).length > 0) {
       progress.mixed = mixedComplete ? 100 : base;
     }
     const crosswords = options.exercises.filter(

@@ -78,23 +78,15 @@ export function TopicLessonProgressTracker({
 }: TopicLessonProgressTrackerProps) {
   const t = useTranslations("Topic");
   const requiredMs = getLessonViewRequiredMs(topicId);
-  const [earned, setEarned] = useState(
-    () => readLessonTrackerSnapshot(topicId).earned,
-  );
-  const [waivedByExam, setWaivedByExam] = useState(
-    () => readLessonTrackerSnapshot(topicId).waivedByExam,
-  );
-  const [spentMs, setSpentMs] = useState(
-    () => readLessonTrackerSnapshot(topicId).spentMs,
-  );
+  const [earned, setEarned] = useState(false);
+  const [waivedByExam, setWaivedByExam] = useState(false);
+  const [spentMs, setSpentMs] = useState(0);
   const [pointsEarned, setPointsEarned] = useState<number | null>(null);
   const [pointsAlreadyCounted, setPointsAlreadyCounted] = useState(false);
   const pointsRequestedRef = useRef(false);
   const completedThisSessionRef = useRef(false);
   const accessToken = useAuthStore((state) => state.accessToken);
-  const remainingMs = earned
-    ? 0
-    : Math.max(0, getTopicLessonViewRemainingMs(topicId));
+  const remainingMs = earned ? 0 : Math.max(0, requiredMs - spentMs);
 
   const requestLessonTimePoints = useCallback(
     async (skipIfWaived = false) => {

@@ -10,7 +10,7 @@ export function prefetchWorkshopDashboardData(): void {
   void Promise.all([
     vocabulary.fetchKnownWords({ force: true }),
     vocabulary.fetchLearnQuota({ force: true }),
-    vocabulary.fetchQuiz({ force: true }),
+    vocabulary.fetchTest({ force: true }),
     streak.fetchStreak({ force: true }),
     nrg.fetchState(),
   ]);

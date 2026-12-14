@@ -26,6 +26,7 @@ type TopicGrammarAccessGateProps = {
   displayIndex?: number;
   requireLessonTime?: boolean;
   requireExercises?: boolean;
+  fallback?: ReactNode;
 };
 
 export function TopicGrammarAccessGate({
@@ -36,6 +37,7 @@ export function TopicGrammarAccessGate({
   displayIndex,
   requireLessonTime = false,
   requireExercises = false,
+  fallback = null,
 }: TopicGrammarAccessGateProps) {
   const accessVersion = useTopicItemAccessVersion();
   const lessonComplete = useGrammarLessonComplete(topicId ?? "");
@@ -65,7 +67,7 @@ export function TopicGrammarAccessGate({
 
   if (requireLessonTime && topicId) {
     if (lessonComplete === null) {
-      return null;
+      return fallback;
     }
     if (!lessonComplete) {
       return <TopicItemLocked kind="lesson" topicId={topicId} />;
@@ -74,7 +76,7 @@ export function TopicGrammarAccessGate({
 
   if (requireExercises && topicId) {
     if (exercisesDone === null) {
-      return null;
+      return fallback;
     }
     if (!exercisesDone) {
       return <TopicItemLocked kind="exercises" topicId={topicId} />;

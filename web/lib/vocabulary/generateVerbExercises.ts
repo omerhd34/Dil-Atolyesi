@@ -25,7 +25,7 @@ export const VERB_LISTENING_BATCH_SIZE = 8;
 
 export const VERB_LISTENING_EXERCISE_LIMIT = 5;
 
-const quizT = createStaticTranslator("Quiz");
+const testT = createStaticTranslator("Test");
 
 export type VerbExerciseSessionSeeds = {
   multiple_choice: string;
@@ -414,7 +414,7 @@ function generateVerbTripleListeningExercises(
     id: `verb-listen-${categoryId}-${verb.id}`,
     subtopicId: categoryId,
     type: "listening",
-    prompt: quizT("listenVerb"),
+    prompt: testT("listenVerb"),
     speakText: verb.infinitive,
     answer: verb.infinitive,
     acceptedAnswers: acceptedForms(verb.infinitive),
@@ -433,8 +433,8 @@ function generateVerbTrueFalseExercises(
       id: `verb-tf-${categoryId}-${verb.id}`,
       subtopicId: categoryId,
       type: "true_false",
-      prompt: quizT("regularVerbStatement", { verb: verb.infinitive }),
-      options: [quizT("true"), quizT("false")],
+      prompt: testT("regularVerbStatement", { verb: verb.infinitive }),
+      options: [testT("true"), testT("false")],
       correctIndex: statedRegular === verb.regular ? 0 : 1,
     };
   });

@@ -11,7 +11,7 @@ CREATE TABLE `ReminderEmailDelivery` (
     PRIMARY KEY (`id`)
 ) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 
-ALTER TABLE `User` ADD COLUMN `notifyQuizReady` BOOLEAN NOT NULL DEFAULT true;
+ALTER TABLE `User` ADD COLUMN `notifyTestReady` BOOLEAN NOT NULL DEFAULT true;
 
 ALTER TABLE `User` DROP COLUMN `learnMissedEmailLastSentAt`;
 

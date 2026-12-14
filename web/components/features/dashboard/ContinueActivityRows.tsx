@@ -31,7 +31,7 @@ export function useContinueActivityLabels() {
   const tGameItems = useTranslations("Games.items");
 
   return {
-    vocabularyQuiz: t("quickContinueKindQuiz"),
+    vocabularyTest: t("quickContinueKindTest"),
     vocabularyReferenceTitles: {
       "word-notebook": tNav("vocabularyStudiedToday"),
       "known-words": tNav("vocabularyKnown"),
@@ -60,7 +60,7 @@ export type ContinueActivityLabelBundle = ReturnType<
 
 function continueActivityIcon(activity: ContinueActivity): LucideIcon {
   switch (activity.kind) {
-    case "vocabulary_quiz":
+    case "vocabulary_test":
     case "topic_exam":
       return ClipboardCheck;
     case "vocabulary_exercises":

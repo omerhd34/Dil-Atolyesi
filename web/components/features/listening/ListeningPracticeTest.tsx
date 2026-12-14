@@ -44,7 +44,7 @@ const OPTION_LETTERS = ["A", "B", "C", "D", "E", "F"] as const;
 type ClipSlot = { selected: number; revealed: boolean };
 type TrueFalseSlot = { answer: boolean | null; revealed: boolean };
 
-type ListeningPracticeQuizProps = {
+type ListeningPracticeTestProps = {
   sectionId: string;
   block: ListeningExerciseBlock;
   speak: ListeningSectionSpeak;
@@ -71,13 +71,13 @@ function totalGradableItems(block: ListeningExerciseBlock): number {
   );
 }
 
-export function ListeningPracticeQuiz({
+export function ListeningPracticeTest({
   sectionId,
   block,
   speak,
   listened = false,
   onComplete,
-}: ListeningPracticeQuizProps) {
+}: ListeningPracticeTestProps) {
   const t = useTranslations("Listening");
   const listenChoice = block.listenChoice ?? [];
   const trueFalse = block.trueFalse ?? [];
@@ -494,9 +494,9 @@ function ListeningClipQuestion({
                 "flex w-full min-h-12 cursor-pointer items-center gap-3 rounded-full border px-3 py-2.5 text-left text-sm transition-colors duration-200",
                 "disabled:cursor-default",
                 showCorrect &&
-                  "reading-quiz-pop border-emerald-500/50 bg-emerald-500/10 text-emerald-900 motion-safe:animate-[reading-option-pop_0.45s_ease-out] dark:text-emerald-100",
+                  "reading-test-pop border-emerald-500/50 bg-emerald-500/10 text-emerald-900 motion-safe:animate-[reading-option-pop_0.45s_ease-out] dark:text-emerald-100",
                 showWrong &&
-                  "reading-quiz-shake border-red-500/40 bg-red-500/10 text-red-900 motion-safe:animate-[reading-option-shake_0.45s_ease-in-out] dark:text-red-100",
+                  "reading-test-shake border-red-500/40 bg-red-500/10 text-red-900 motion-safe:animate-[reading-option-shake_0.45s_ease-in-out] dark:text-red-100",
                 !revealed &&
                   !isSelected &&
                   "border-border bg-background/60 text-brand-800 hover:border-brand-400 dark:bg-brand-950/30 dark:text-brand-200",

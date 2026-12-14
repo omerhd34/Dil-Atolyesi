@@ -1,6 +1,6 @@
 "use client";
 
-import { WritingPracticeQuiz } from "@/components/features/writing/WritingPracticeQuiz";
+import { WritingPracticeTest } from "@/components/features/writing/WritingPracticeTest";
 import type { WritingSection } from "@/data/writings/types";
 import { tryMarkWritingLevelPassed } from "@/lib/writingAccess";
 import {
@@ -31,7 +31,7 @@ export function WritingExercisesView({ section }: WritingExercisesViewProps) {
   }
 
   return (
-    <WritingPracticeQuiz
+    <WritingPracticeTest
       sectionId={section.id}
       block={section.practice}
       onAllTasksComplete={handleAllTasksComplete}

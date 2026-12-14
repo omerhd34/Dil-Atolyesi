@@ -10,7 +10,7 @@ export type ContinueActivityKind =
   | "vocabulary_exercises"
   | "vocabulary_reference"
   | "vocabulary_reference_exercises"
-  | "vocabulary_quiz"
+  | "vocabulary_test"
   | "topic_lesson"
   | "topic_exercises"
   | "topic_exam"
@@ -62,7 +62,7 @@ const CONTINUE_ACTIVITY_KINDS: readonly ContinueActivityKind[] = [
   "vocabulary_exercises",
   "vocabulary_reference",
   "vocabulary_reference_exercises",
-  "vocabulary_quiz",
+  "vocabulary_test",
   "topic_lesson",
   "topic_exercises",
   "topic_exam",
@@ -136,7 +136,7 @@ export function activitySkill(
     case "vocabulary_exercises":
     case "vocabulary_reference":
     case "vocabulary_reference_exercises":
-    case "vocabulary_quiz":
+    case "vocabulary_test":
       return "vocabulary";
     case "topic_lesson":
     case "topic_exercises":

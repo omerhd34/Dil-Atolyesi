@@ -60,7 +60,7 @@ export function AchievementCard({ item, onOpen }: AchievementCardProps) {
               CATEGORY_CARD_ACCENT[category],
             )
           : isCompetitionLocked
-            ? "border-orange-500/20 bg-orange-500/12 text-muted-foreground"
+            ? "border-(--glass-line) bg-(--glass-2)/40 text-muted-foreground"
             : "border-(--glass-line) bg-(--glass-2)/40 hover:bg-(--glass-2)/60",
       )}
     >

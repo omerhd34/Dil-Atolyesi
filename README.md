@@ -177,9 +177,9 @@ Hata durumunda `success: false` ve `error` mesajı döner. Korunan uçlar geçer
 | `PUT`             | `/vocabulary/status`        | Kelime durumu güncelleme                                                                   |
 | `GET`             | `/vocabulary/known`         | Bilinen kelimeler                                                                          |
 | `GET`             | `/vocabulary/studied-today` | Bugün çalışılan kelimeler                                                                  |
-| `GET`             | `/vocabulary/quiz`          | Aktif kelime sınavı                                                                        |
-| `POST`            | `/vocabulary/quiz/answer`   | Sınav cevabı                                                                               |
-| `POST`            | `/vocabulary/quiz/complete` | Sınavı tamamlama                                                                           |
+| `GET`             | `/vocabulary/test`          | Aktif kelime sınavı                                                                        |
+| `POST`            | `/vocabulary/test/answer`   | Sınav cevabı                                                                               |
+| `POST`            | `/vocabulary/test/complete` | Sınavı tamamlama                                                                           |
 | `POST` / `DELETE` | `/vocabulary/study-timer`   | Çalışma zamanlayıcısı                                                                      |
 | `GET`             | `/streak`                   | Günlük seri okuma (kayıt sunucuda: çalışma puanları + kelime zamanlayıcısı; oyunlar hariç) |
 | `GET`             | `/energy`                   | Güç, Jeton ve günlük cevap sayısı                                                          |

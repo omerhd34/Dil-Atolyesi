@@ -21,7 +21,7 @@ import type {
   FillBlankExercise,
   ListeningExercise,
   MatchingExercise,
-  TopicQuizExercise,
+  TopicTestExercise,
 } from "@/data/grammar/types";
 import { speakText, stopSpeaking } from "@/lib/speakText";
 import type { ListeningMatchingQuestion } from "@/data/listenings/types";
@@ -66,8 +66,8 @@ type MixedSlot = {
   dictationAttempts?: number;
 };
 
-type TopicMixedQuizExercisesProps = {
-  exercises: (TopicQuizExercise | MatchingExercise)[];
+type TopicMixedTestExercisesProps = {
+  exercises: (TopicTestExercise | MatchingExercise)[];
   onComplete?: ExerciseOnComplete;
   onRestart?: () => void;
   initialIndex?: number;
@@ -109,8 +109,8 @@ function isFillBlankCorrect(exercise: FillBlankExercise, value: string) {
 }
 
 function isChoiceExercise(
-  exercise: TopicQuizExercise | MatchingExercise,
-): exercise is TopicQuizExercise & {
+  exercise: TopicTestExercise | MatchingExercise,
+): exercise is TopicTestExercise & {
   type: "multiple_choice" | "true_false";
   options: string[];
   correctIndex: number;
@@ -119,13 +119,13 @@ function isChoiceExercise(
 }
 
 function isListeningExercise(
-  exercise: TopicQuizExercise | MatchingExercise,
+  exercise: TopicTestExercise | MatchingExercise,
 ): exercise is ListeningExercise {
   return exercise.type === "listening";
 }
 
 function isSlotCorrect(
-  exercise: TopicQuizExercise | MatchingExercise,
+  exercise: TopicTestExercise | MatchingExercise,
   slot: MixedSlot,
 ): boolean {
   if (!slot.checked) {
@@ -147,7 +147,7 @@ function isSlotCorrect(
 }
 
 function countCorrect(
-  exercises: (TopicQuizExercise | MatchingExercise)[],
+  exercises: (TopicTestExercise | MatchingExercise)[],
   slots: MixedSlot[],
 ): number {
   return exercises.reduce((count, exercise, exerciseIndex) => {
@@ -188,7 +188,7 @@ function toListeningQuestion(
   };
 }
 
-export function TopicMixedQuizExercises({
+export function TopicMixedTestExercises({
   exercises,
   onComplete,
   onRestart,
@@ -198,7 +198,7 @@ export function TopicMixedQuizExercises({
   showHint = false,
   liveProgressPercent = true,
   pointsScope,
-}: TopicMixedQuizExercisesProps) {
+}: TopicMixedTestExercisesProps) {
   const t = useTranslations("Topic");
   const skipSessionSave = useRef(true);
   const {

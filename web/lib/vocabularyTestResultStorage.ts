@@ -1,4 +1,4 @@
-export type LastVocabularyQuizResult = {
+export type LastVocabularyTestResult = {
   score: number;
   correct: number;
   total: number;
@@ -10,9 +10,9 @@ import {
   migrateLocalStorageKey,
 } from "@/lib/clientStorageKeys";
 
-const STORAGE_SUFFIX = "last-vocabulary-quiz";
-export const QUIZ_RESULT_CHANGED_EVENT = clientStorageEvent(
-  "quiz-result-changed",
+const STORAGE_SUFFIX = "last-vocabulary-test";
+export const TEST_RESULT_CHANGED_EVENT = clientStorageEvent(
+  "test-result-changed",
 );
 
 function canUseStorage(): boolean {
@@ -23,12 +23,12 @@ function emitChanged(): void {
   if (!canUseStorage()) {
     return;
   }
-  window.dispatchEvent(new Event(QUIZ_RESULT_CHANGED_EVENT));
+  window.dispatchEvent(new Event(TEST_RESULT_CHANGED_EVENT));
 }
 
-function isLastVocabularyQuizResult(
+function isLastVocabularyTestResult(
   value: unknown,
-): value is LastVocabularyQuizResult {
+): value is LastVocabularyTestResult {
   if (typeof value !== "object" || value === null) {
     return false;
   }
@@ -41,7 +41,7 @@ function isLastVocabularyQuizResult(
   );
 }
 
-export function readLastVocabularyQuizResult(): LastVocabularyQuizResult | null {
+export function readLastVocabularyTestResult(): LastVocabularyTestResult | null {
   if (!canUseStorage()) {
     return null;
   }
@@ -54,14 +54,14 @@ export function readLastVocabularyQuizResult(): LastVocabularyQuizResult | null 
       return null;
     }
     const parsed: unknown = JSON.parse(raw);
-    return isLastVocabularyQuizResult(parsed) ? parsed : null;
+    return isLastVocabularyTestResult(parsed) ? parsed : null;
   } catch {
     return null;
   }
 }
 
-export function writeLastVocabularyQuizResult(
-  result: LastVocabularyQuizResult,
+export function writeLastVocabularyTestResult(
+  result: LastVocabularyTestResult,
 ): void {
   if (!canUseStorage()) {
     return;
@@ -73,7 +73,7 @@ export function writeLastVocabularyQuizResult(
   emitChanged();
 }
 
-export function clearLastVocabularyQuizResult(): void {
+export function clearLastVocabularyTestResult(): void {
   if (!canUseStorage()) {
     return;
   }

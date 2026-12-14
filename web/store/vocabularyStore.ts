@@ -11,9 +11,9 @@ import type {
   SetVocabularyWordStatusBody,
   StartVocabularyStudyTimerPayload,
   StudiedTodayVocabularyWordsPayload,
-  VocabularyQuizAnswerBody,
-  VocabularyQuizAnswerPayload,
-  VocabularyQuizPayload,
+  VocabularyTestAnswerBody,
+  VocabularyTestAnswerPayload,
+  VocabularyTestPayload,
   VocabularyStatusPayload,
   VocabularyWordStatusValue,
 } from "@/types/api";
@@ -41,7 +41,7 @@ type InvalidateTarget =
   | "quota"
   | "known"
   | "studiedToday"
-  | "quiz"
+  | "test"
   | "all";
 
 type VocabularyState = {
@@ -49,8 +49,8 @@ type VocabularyState = {
   learnQuota: QueryEntry<VocabularyStatusPayload>;
   knownWords: QueryEntry<KnownVocabularyWordsPayload>;
   studiedToday: QueryEntry<StudiedTodayVocabularyWordsPayload>;
-  quiz: QueryEntry<VocabularyQuizPayload>;
-  isAnsweringQuiz: boolean;
+  test: QueryEntry<VocabularyTestPayload>;
+  isAnsweringTest: boolean;
   isSettingWordStatus: boolean;
   isStartingTimer: boolean;
   isCancellingTimer: boolean;
@@ -62,12 +62,12 @@ type VocabularyState = {
   fetchLearnQuota: (options?: { force?: boolean }) => Promise<void>;
   fetchKnownWords: (options?: { force?: boolean }) => Promise<void>;
   fetchStudiedToday: (options?: { force?: boolean }) => Promise<void>;
-  fetchQuiz: (options?: { force?: boolean }) => Promise<void>;
+  fetchTest: (options?: { force?: boolean }) => Promise<void>;
   invalidate: (targets: InvalidateTarget[]) => void;
   refetchInvalidated: () => Promise<void>;
-  answerQuiz: (
-    body: VocabularyQuizAnswerBody,
-  ) => Promise<VocabularyQuizAnswerPayload>;
+  answerTest: (
+    body: VocabularyTestAnswerBody,
+  ) => Promise<VocabularyTestAnswerPayload>;
   setWordStatus: (
     body: SetVocabularyWordStatusBody & { categoryId: string },
   ) => Promise<VocabularyStatusPayload>;
@@ -121,8 +121,8 @@ const initialState = {
   learnQuota: idleEntry<VocabularyStatusPayload>(),
   knownWords: idleEntry<KnownVocabularyWordsPayload>(),
   studiedToday: idleEntry<StudiedTodayVocabularyWordsPayload>(),
-  quiz: idleEntry<VocabularyQuizPayload>(),
-  isAnsweringQuiz: false,
+  test: idleEntry<VocabularyTestPayload>(),
+  isAnsweringTest: false,
   isSettingWordStatus: false,
   isStartingTimer: false,
   isCancellingTimer: false,
@@ -321,8 +321,8 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
     }
   },
 
-  fetchQuiz: async (options) => {
-    const existing = get().quiz;
+  fetchTest: async (options) => {
+    const existing = get().test;
     if (
       !options?.force &&
       (existing.status === "loading" || existing.status === "success")
@@ -331,7 +331,7 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
     }
 
     set({
-      quiz: {
+      test: {
         data: existing.data,
         status: "loading",
         error: null,
@@ -340,11 +340,11 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
     });
 
     try {
-      const data = await apiRequest<VocabularyQuizPayload>("/vocabulary/quiz", {
+      const data = await apiRequest<VocabularyTestPayload>("/vocabulary/test", {
         accessToken: authToken(),
       });
       set({
-        quiz: {
+        test: {
           data,
           status: "success",
           error: null,
@@ -353,7 +353,7 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
       });
     } catch (error) {
       set({
-        quiz: {
+        test: {
           data: existing.data,
           status: "error",
           error: error instanceof Error ? error.message : "error",
@@ -394,8 +394,8 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
         next.studiedToday = { ...state.studiedToday, status: "idle" };
       }
 
-      if (all || targets.includes("quiz")) {
-        next.quiz = { ...state.quiz, status: "idle" };
+      if (all || targets.includes("test")) {
+        next.test = { ...state.test, status: "idle" };
       }
 
       return next;
@@ -430,18 +430,18 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
     ) {
       tasks.push(state.fetchStudiedToday({ force: true }));
     }
-    if (state.quiz.status === "idle" && state.quiz.fetchedAt !== null) {
-      tasks.push(state.fetchQuiz({ force: true }));
+    if (state.test.status === "idle" && state.test.fetchedAt !== null) {
+      tasks.push(state.fetchTest({ force: true }));
     }
 
     await Promise.all(tasks);
   },
 
-  answerQuiz: async (body) => {
-    set({ isAnsweringQuiz: true });
+  answerTest: async (body) => {
+    set({ isAnsweringTest: true });
     try {
-      const data = await apiRequest<VocabularyQuizAnswerPayload>(
-        "/vocabulary/quiz/answer",
+      const data = await apiRequest<VocabularyTestAnswerPayload>(
+        "/vocabulary/test/answer",
         {
           method: "POST",
           body,
@@ -460,7 +460,7 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
       }
       return data;
     } finally {
-      set({ isAnsweringQuiz: false });
+      set({ isAnsweringTest: false });
     }
   },
 
@@ -509,7 +509,7 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
         },
       }));
 
-      get().invalidate(["known", "studiedToday", "quiz"]);
+      get().invalidate(["known", "studiedToday", "test"]);
       void get().refetchInvalidated();
       if (data.xpAwarded) {
         const { showXpReward } = await import("@/lib/points/showXpReward");
@@ -547,7 +547,7 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
           accessToken: authToken(),
         },
       );
-      get().invalidate(["status", "quota", "studiedToday", "quiz"]);
+      get().invalidate(["status", "quota", "studiedToday", "test"]);
       void get().refetchInvalidated();
       const { useStreakStore } = await import("@/store/streakStore");
       void useStreakStore.getState().fetchStreak({ force: true });
@@ -567,7 +567,7 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
           accessToken: authToken(),
         },
       );
-      get().invalidate(["status", "quota", "studiedToday", "quiz"]);
+      get().invalidate(["status", "quota", "studiedToday", "test"]);
       void get().refetchInvalidated();
       return data;
     } finally {

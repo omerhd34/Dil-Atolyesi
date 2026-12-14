@@ -111,7 +111,7 @@ export function parseContinueActivityFromPath(
     path === "/vocabulary/word-notebook/practice"
   ) {
     return {
-      kind: "vocabulary_quiz",
+      kind: "vocabulary_test",
       href: "/vocabulary/word-notebook/practice",
     };
   }
@@ -307,7 +307,7 @@ type VocabularyReferenceTitles = Record<
 >;
 
 type ContinueActivityLabels = {
-  vocabularyQuiz: string;
+  vocabularyTest: string;
   vocabularyReferenceTitles: VocabularyReferenceTitles;
   combinedExercise: string;
   skillReading: string;
@@ -364,9 +364,9 @@ export function resolveContinueActivityDisplay(
   const sectionLabel = mainSectionLabel(activitySkill(activity), labels);
 
   switch (activity.kind) {
-    case "vocabulary_quiz":
+    case "vocabulary_test":
       return {
-        title: labels.vocabularyQuiz,
+        title: labels.vocabularyTest,
         kindLabel: sectionLabel,
       };
     case "vocabulary_reference":

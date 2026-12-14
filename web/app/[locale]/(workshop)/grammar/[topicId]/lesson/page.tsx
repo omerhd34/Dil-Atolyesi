@@ -127,7 +127,7 @@ export default async function TopicLessonPage({ params }: PageProps) {
       ) : (
         <TopicContentMissing />
       )}
-      <TopicAdjacentNav topicId={topic.id} activeTab="lesson" />
+      <TopicAdjacentNav topicId={topic.id} />
     </div>
   );
 }

@@ -111,10 +111,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .reading-quiz-pop,
-  .reading-quiz-shake,
-  .reading-quiz-feedback,
-  .reading-quiz-icon-pop,
+  .reading-test-pop,
+  .reading-test-shake,
+  .reading-test-feedback,
+  .reading-test-icon-pop,
   .exercise-result-wrong-halo,
   .exercise-result-wrong-badge,
   .exercise-result-wrong-badge-pulse,

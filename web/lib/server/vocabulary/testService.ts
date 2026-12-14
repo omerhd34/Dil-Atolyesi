@@ -10,56 +10,56 @@ import {
   startPendingNotebookStudy,
 } from "@/lib/server/vocabulary/service";
 import {
-  ALLOW_EARLY_VOCABULARY_QUIZ,
+  ALLOW_EARLY_VOCABULARY_TEST,
   VOCABULARY_PRACTICE_KNOWN_THRESHOLD,
   VOCABULARY_PRACTICE_MIN_WORDS,
-  VOCABULARY_QUIZ_DUE_MS,
+  VOCABULARY_TEST_DUE_MS,
 } from "@/lib/vocabularyLimits";
-import type { VocabularyQuizType } from "@/lib/vocabulary/generateQuizQuestions";
-import { vocabularyQuizTrueFalseAnswer } from "@/lib/vocabulary/vocabularyQuizTrueFalse";
+import type { VocabularyTestType } from "@/lib/vocabulary/generateTestQuestions";
+import { vocabularyTestTrueFalseAnswer } from "@/lib/vocabulary/vocabularyTestTrueFalse";
 import { serverT } from "@/lib/server/serverMessages";
 
-export type { VocabularyQuizType };
+export type { VocabularyTestType };
 
-export type VocabularyQuizTypeProgress = {
+export type VocabularyTestTypeProgress = {
   multiple_choice: boolean;
   fill_blank: boolean;
   true_false: boolean;
   listening: boolean;
 };
 
-export type VocabularyQuizWord = {
+export type VocabularyTestWord = {
   id: string;
   en: string;
   tr: string;
-  passed: VocabularyQuizTypeProgress;
+  passed: VocabularyTestTypeProgress;
   correctCount: number;
 };
 
-export type VocabularyQuizQuestion = {
+export type VocabularyTestQuestion = {
   wordId: string;
   prompt: string;
   options: string[];
 };
 
-export type VocabularyQuizPayload = {
+export type VocabularyTestPayload = {
   dueCount: number;
-  words: VocabularyQuizWord[];
-  questions: VocabularyQuizQuestion[];
+  words: VocabularyTestWord[];
+  questions: VocabularyTestQuestion[];
   nextDueAt: string | null;
   earlyAccess: boolean;
-  typeCounts: Record<VocabularyQuizType, number>;
+  typeCounts: Record<VocabularyTestType, number>;
   knownThreshold: number;
   practiceMinWords: number;
 };
 
-export type VocabularyQuizAnswerPayload = {
+export type VocabularyTestAnswerPayload = {
   correct: boolean;
   expected: string;
   status: "KNOWN" | "LEARNING";
   dueCount: number;
   newlyKnown: boolean;
-  passed: VocabularyQuizTypeProgress;
+  passed: VocabularyTestTypeProgress;
   correctCount: number;
   knownThreshold: number;
   xpAwarded?: number;
@@ -77,7 +77,7 @@ function shuffle<T>(items: T[]): T[] {
 }
 
 function dueThreshold(now = new Date()): Date {
-  return new Date(now.getTime() - VOCABULARY_QUIZ_DUE_MS);
+  return new Date(now.getTime() - VOCABULARY_TEST_DUE_MS);
 }
 
 function allEnglishPool(): string[] {
@@ -94,15 +94,15 @@ function normalizeEnglishAnswer(value: string): string {
   return value.replace(/[^a-zA-Z]/g, "").toLowerCase();
 }
 
-export function isVocabularyQuizAnswerCorrect(
+export function isVocabularyTestAnswerCorrect(
   word: Pick<VocabularyWord, "id" | "en" | "tr">,
   answer: string,
-  quizType: VocabularyQuizType,
+  testType: VocabularyTestType,
 ): boolean {
   const normalized = normalizeComparable(answer);
 
-  if (quizType === "true_false") {
-    const expected = vocabularyQuizTrueFalseAnswer(word.id);
+  if (testType === "true_false") {
+    const expected = vocabularyTestTrueFalseAnswer(word.id);
     return normalized === normalizeComparable(expected);
   }
 
@@ -120,7 +120,7 @@ function toPassed(row: {
   passedFillBlank?: boolean | null;
   passedTrueFalse?: boolean | null;
   passedListening?: boolean | null;
-}): VocabularyQuizTypeProgress {
+}): VocabularyTestTypeProgress {
   return {
     multiple_choice: Boolean(row.passedMultipleChoice),
     fill_blank: Boolean(row.passedFillBlank),
@@ -130,8 +130,8 @@ function toPassed(row: {
 }
 
 function countRemainingByType(
-  words: VocabularyQuizWord[],
-): Record<VocabularyQuizType, number> {
+  words: VocabularyTestWord[],
+): Record<VocabularyTestType, number> {
   return {
     multiple_choice: words.filter((word) => !word.passed.multiple_choice)
       .length,
@@ -141,13 +141,13 @@ function countRemainingByType(
   };
 }
 
-export async function getVocabularyQuizForUser(
+export async function getVocabularyTestForUser(
   userId: string,
-): Promise<VocabularyQuizPayload> {
+): Promise<VocabularyTestPayload> {
   await startPendingNotebookStudy(userId);
   const prisma = getPrisma();
   const threshold = dueThreshold();
-  const earlyAccess = ALLOW_EARLY_VOCABULARY_QUIZ;
+  const earlyAccess = ALLOW_EARLY_VOCABULARY_TEST;
 
   const dueRows = await prisma.userVocabularyWord.findMany({
     where: {
@@ -180,8 +180,8 @@ export async function getVocabularyQuizForUser(
       });
 
   const pool = allEnglishPool();
-  const words: VocabularyQuizWord[] = [];
-  const questions: VocabularyQuizQuestion[] = [];
+  const words: VocabularyTestWord[] = [];
+  const questions: VocabularyTestQuestion[] = [];
 
   for (const row of dueRows) {
     const found = getVocabularyWordById(row.wordId);
@@ -210,7 +210,7 @@ export async function getVocabularyQuizForUser(
 
     questions.push({
       wordId: found.word.id,
-      prompt: serverT("vocabulary.quizPrompt", { word: found.word.tr }),
+      prompt: serverT("vocabulary.testPrompt", { word: found.word.tr }),
       options,
     });
   }
@@ -218,7 +218,7 @@ export async function getVocabularyQuizForUser(
   const nextDueAt =
     waiting?.studyStartedAt != null
       ? new Date(
-          waiting.studyStartedAt.getTime() + VOCABULARY_QUIZ_DUE_MS,
+          waiting.studyStartedAt.getTime() + VOCABULARY_TEST_DUE_MS,
         ).toISOString()
       : null;
 
@@ -234,12 +234,12 @@ export async function getVocabularyQuizForUser(
   };
 }
 
-export async function answerVocabularyQuizQuestion(
+export async function answerVocabularyTestQuestion(
   userId: string,
   wordId: string,
   answer: string,
-  quizType: VocabularyQuizType,
-): Promise<VocabularyQuizAnswerPayload> {
+  testType: VocabularyTestType,
+): Promise<VocabularyTestAnswerPayload> {
   const found = getVocabularyWordById(wordId);
   if (!found) {
     throw new AppError(serverT("vocabulary.wordNotFound"), 404, "NOT_FOUND");
@@ -263,10 +263,10 @@ export async function answerVocabularyQuizQuestion(
   });
 
   if (!existing || existing.status !== "LEARNING") {
-    throw new AppError(serverT("vocabulary.notInQuiz"), 400, "NOT_IN_QUIZ");
+    throw new AppError(serverT("vocabulary.notInTest"), 400, "NOT_IN_TEST");
   }
 
-  if (!ALLOW_EARLY_VOCABULARY_QUIZ) {
+  if (!ALLOW_EARLY_VOCABULARY_TEST) {
     const threshold = dueThreshold();
     if (
       !existing.studyStartedAt ||
@@ -278,7 +278,7 @@ export async function answerVocabularyQuizQuestion(
     throw new AppError(serverT("vocabulary.notDue"), 400, "NOT_DUE");
   }
 
-  const correct = isVocabularyQuizAnswerCorrect(found.word, answer, quizType);
+  const correct = isVocabularyTestAnswerCorrect(found.word, answer, testType);
   let passed = toPassed(existing);
   let newlyKnown = false;
   let status: "KNOWN" | "LEARNING" = "LEARNING";
@@ -289,7 +289,7 @@ export async function answerVocabularyQuizQuestion(
   if (correct) {
     passed = {
       ...passed,
-      [quizType]: true,
+      [testType]: true,
     };
     correctCount += 1;
     newlyKnown = correctCount >= VOCABULARY_PRACTICE_KNOWN_THRESHOLD;
@@ -298,7 +298,7 @@ export async function answerVocabularyQuizQuestion(
     await awardPoints(
       userId,
       "VOCABULARY_CORRECT_ANSWER",
-      `vocab:answer:${wordId}:${quizType}`,
+      `vocab:answer:${wordId}:${testType}`,
     );
 
     await prisma.userVocabularyWord.update({
@@ -319,20 +319,20 @@ export async function answerVocabularyQuizQuestion(
     }
   }
 
-  const quiz = await getVocabularyQuizForUser(userId);
+  const test = await getVocabularyTestForUser(userId);
 
-  if (quiz.dueCount === 0 && quiz.words.length > 0) {
-    const batchKey = `vocab:quiz-complete:${quiz.words
+  if (test.dueCount === 0 && test.words.length > 0) {
+    const batchKey = `vocab:test-complete:${test.words
       .map((word) => word.id)
       .sort()
       .join(",")}`.slice(0, 191);
-    const totalCorrectTypes = quiz.words.reduce((sum, word) => {
+    const totalCorrectTypes = test.words.reduce((sum, word) => {
       const passedTypes = Object.values(word.passed).filter(Boolean).length;
       return sum + passedTypes;
     }, 0);
     const xpResult = await awardPoints(
       userId,
-      "VOCABULARY_QUIZ_COMPLETE",
+      "VOCABULARY_TEST_COMPLETE",
       withMetricCorrectCount(batchKey, totalCorrectTypes),
     );
     if (xpResult.awarded) {
@@ -343,11 +343,11 @@ export async function answerVocabularyQuizQuestion(
   return {
     correct,
     expected:
-      quizType === "true_false"
-        ? vocabularyQuizTrueFalseAnswer(wordId)
+      testType === "true_false"
+        ? vocabularyTestTrueFalseAnswer(wordId)
         : found.word.en,
     status,
-    dueCount: quiz.dueCount,
+    dueCount: test.dueCount,
     newlyKnown,
     passed,
     correctCount,

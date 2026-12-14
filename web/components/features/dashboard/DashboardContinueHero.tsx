@@ -50,7 +50,7 @@ export function DashboardContinueHero({ className }: { className?: string }) {
         </p>
       </DashboardStatHeader>
 
-      <ul className="mt-2 grid grid-cols-1 gap-2 2xs:grid-cols-2 sm:gap-2.5">
+      <ul className="mt-2 grid grid-cols-1 gap-2 sm:grid-cols-2 sm:gap-2.5">
         {slots.map(({ skill, activity }) => {
           const meta = progressSkillMetaByKey(levelSkillKeyForContinue(skill));
           if (!meta) {
