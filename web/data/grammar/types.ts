@@ -190,14 +190,14 @@ export type ErrorCorrectionExercise = {
   speakText?: string;
 };
 
-export type TopicQuizExercise =
+export type TopicTestExercise =
   | MultipleChoiceExercise
   | TrueFalseExercise
   | FillBlankExercise
   | ListeningExercise;
 
-export type TopicQuizItem =
-  | TopicQuizExercise
+export type TopicTestItem =
+  | TopicTestExercise
   | MatchingExercise
   | ErrorCorrectionExercise
   | ListeningExercise;
@@ -215,11 +215,11 @@ export type TopicContent = {
   titleEx: string;
   intro?: GrammarIntro;
   viewMinutes?: number;
-  quizQuestionCount?: number;
-  quizFillBlankCount?: number;
-  quizOptionCount?: number;
+  testQuestionCount?: number;
+  testFillBlankCount?: number;
+  testOptionCount?: number;
   practiceMixed?: boolean;
-  quizIntro?: string;
+  testIntro?: string;
   lesson: TopicLesson;
   exercises?: TopicExercise[];
   exercisesMultipleChoice?: MultipleChoiceExercise[];
@@ -228,5 +228,5 @@ export type TopicContent = {
   exercisesMatching?: MatchingExercise[];
   exercisesCrossword?: CrosswordExercise[];
   exercisesListening?: ListeningExercise[];
-  quiz?: TopicQuizItem[];
+  test?: TopicTestItem[];
 };

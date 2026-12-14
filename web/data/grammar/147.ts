@@ -8,6 +8,9 @@ export const topicContent147: TopicContent = {
   titleEx: "Must Have, Can't Have, Deduction",
   intro:
     "Bu bölümde **İleri Modal Çıkarım Yapıları** bölümünde **\\Must Have\\**, **\\Can't Have\\**, **\\Deduction\\** kullanarak modal perfect ile geçmişe yönelik çıkarımı öğreneceksin.",
+  viewMinutes: 4,
+  testIntro:
+    "Bu test, **İleri Modal Çıkarım Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {
@@ -15,7 +18,7 @@ export const topicContent147: TopicContent = {
         title: "İleri Modal Çıkarım Yapıları",
         titleEn: "Advanced Modal Deduction",
         paragraphs: [
-          "**İleri Modal Çıkarım Yapıları** ****\\Must Have\\**, **\\Can't Have\\**, **\\Deduction\\**** geçmişe dönük olasılık ve çıkarım kurar.",
+          "**İleri Modal Çıkarım Yapıları** **\\Must Have\\**, **\\Can't Have\\**, **\\Deduction\\** geçmişe dönük olasılık ve çıkarım kurar.",
           "**\\Could Have Been\\** / **\\Might Have Been\\** düşük kesinlikli geçmiş olasılık verir.",
           "**\\Must Have\\** güçlü çıkarım, **\\Can't Have\\** imkânsızlık bildirir. **\\Deduction\\** bağlam kanıtıyla güçlenir.",
           "Olay anlat: izlerden **\\Must Have\\** ile kesin, **\\Can't Have\\** ile elenen yorum yap.",
@@ -68,387 +71,158 @@ export const topicContent147: TopicContent = {
       subtopicId: "147-1",
       type: "multiple_choice",
       prompt:
-        '"Çantanı otobüste bırakmış olmalısın." ifadesinin İngilizcesi hangisidir?',
+        '"Unutmuş olamaz; yazmıştı." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "She must have studied hard to score that high.",
         "He can't have forgotten; he wrote it down.",
-        "You must have left your bag on the bus.",
-        "They can't have arrived yet; the flight landed ten minutes ago.",
+        "He can't has forgotten; he wrote it down.",
+        "He can't having forgotten; he wrote it down.",
+        "From muddy footprints, deduction pointed to the garden path.",
       ],
-      correctIndex: 2,
-      explanation: "Doğru İngilizce: You must have left your bag on the bus..",
+      correctIndex: 0,
+      explanation:
+        "Doğru cümle: **He can't have forgotten; he wrote it down.** (Can't Have)",
     },
     {
       id: "147-mc-2",
       subtopicId: "147-1",
       type: "multiple_choice",
       prompt:
-        '"Bu kadar yüksek almak için çok çalışmış olmalı." ifadesinin İngilizcesi hangisidir?',
+        '"Logical deduction often beats wild guessing." ifadesinin Türkçesi hangisidir?',
       options: [
-        "You must have left your bag on the bus.",
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-        "She must have studied hard to score that high.",
-        "He can't have forgotten; he wrote it down.",
+        "Çantanı otobüste bırakmış olmalısın.",
+        "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
+        "Unutmuş olamaz; yazmıştı.",
+        "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
       ],
-      correctIndex: 2,
+      correctIndex: 1,
       explanation:
-        "Doğru İngilizce: She must have studied hard to score that high..",
+        "Doğru çeviri: **Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.**",
+      speakText: "Logical deduction often beats wild guessing.",
     },
     {
       id: "147-mc-3",
       subtopicId: "147-1",
       type: "multiple_choice",
-      prompt: '"Unutmuş olamaz; yazmıştı." ifadesinin İngilizcesi hangisidir?',
+      prompt:
+        '"She must have studied hard to score that high." ifadesinin Türkçesi hangisidir?',
       options: [
-        "You must have left your bag on the bus.",
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-        "She must have studied hard to score that high.",
-        "He can't have forgotten; he wrote it down.",
+        "Unutmuş olamaz; yazmıştı.",
+        "Bu kadar yüksek almak için çok çalışmış olmalı.",
+        "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
+        "Çantanı otobüste bırakmış olmalısın.",
       ],
-      correctIndex: 3,
+      correctIndex: 1,
       explanation:
-        "Doğru İngilizce: He can't have forgotten; he wrote it down..",
+        "Doğru çeviri: **Bu kadar yüksek almak için çok çalışmış olmalı.**",
+      speakText: "She must have studied hard to score that high.",
     },
     {
       id: "147-mc-4",
       subtopicId: "147-1",
       type: "multiple_choice",
       prompt:
-        '"Henüz varmış olamazlar; uçak on dakika önce indi." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-        "She must have studied hard to score that high.",
-        "You must have left your bag on the bus.",
-        "He can't have forgotten; he wrote it down.",
-      ],
+        'Boşluğa hangisi gelmelidir? **She _____ studied hard to score that high.** ("Bu kadar yüksek almak için çok çalışmış olmalı.")',
+      options: ["must have", "must having", "must has", "must is"],
       correctIndex: 0,
       explanation:
-        "Doğru İngilizce: They can't have arrived yet; the flight landed ten minutes ago..",
+        "Doğru cevap **must have**: She must have studied hard to score that high. (Must Have)",
+      speakText: "She must have studied hard to score that high.",
     },
     {
       id: "147-mc-5",
       subtopicId: "147-1",
       type: "multiple_choice",
       prompt:
-        '"Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi." ifadesinin İngilizcesi hangisidir?',
+        '"Bu kadar yüksek almak için çok çalışmış olmalı." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
+        "She must having studied hard to score that high.",
+        "She must has studied hard to score that high.",
         "You must have left your bag on the bus.",
-        "He can't have forgotten; he wrote it down.",
-        "From muddy footprints, deduction pointed to the garden path.",
         "She must have studied hard to score that high.",
       ],
-      correctIndex: 2,
+      correctIndex: 3,
       explanation:
-        "Doğru İngilizce: From muddy footprints, deduction pointed to the garden path..",
+        "Doğru cümle: **She must have studied hard to score that high.** (Must Have)",
     },
     {
       id: "147-mc-6",
       subtopicId: "147-1",
       type: "multiple_choice",
       prompt:
-        '"Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir." ifadesinin İngilizcesi hangisidir?',
+        '"From muddy footprints, deduction pointed to the garden path." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Logical deduction often beats wild guessing.",
-        "He can't have forgotten; he wrote it down.",
-        "She must have studied hard to score that high.",
-        "You must have left your bag on the bus.",
+        "Henüz varmış olamazlar; uçak on dakika önce indi.",
+        "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
+        "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
+        "Çantanı otobüste bırakmış olmalısın.",
       ],
-      correctIndex: 0,
+      correctIndex: 2,
       explanation:
-        "Doğru İngilizce: Logical deduction often beats wild guessing..",
+        "Doğru çeviri: **Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.**",
+      speakText: "From muddy footprints, deduction pointed to the garden path.",
     },
     {
       id: "147-mc-7",
       subtopicId: "147-1",
       type: "multiple_choice",
-      prompt: '"You must have left your bag on the bus." ne demektir?',
+      prompt:
+        '"He can\'t have forgotten; he wrote it down." ifadesinin Türkçesi hangisidir?',
       options: [
+        "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
         "Unutmuş olamaz; yazmıştı.",
-        "Henüz varmış olamazlar; uçak on dakika önce indi.",
-        "Bu kadar yüksek almak için çok çalışmış olmalı.",
         "Çantanı otobüste bırakmış olmalısın.",
+        "Henüz varmış olamazlar; uçak on dakika önce indi.",
       ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Çantanı otobüste bırakmış olmalısın..",
+      correctIndex: 1,
+      explanation: "Doğru çeviri: **Unutmuş olamaz; yazmıştı.**",
+      speakText: "He can't have forgotten; he wrote it down.",
     },
     {
       id: "147-mc-8",
       subtopicId: "147-1",
       type: "multiple_choice",
-      prompt: '"She must have studied hard to score that high." ne demektir?',
+      prompt:
+        '"You must have left your bag on the bus." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Bu kadar yüksek almak için çok çalışmış olmalı.",
-        "Unutmuş olamaz; yazmıştı.",
+        "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
         "Çantanı otobüste bırakmış olmalısın.",
         "Henüz varmış olamazlar; uçak on dakika önce indi.",
+        "Bu kadar yüksek almak için çok çalışmış olmalı.",
       ],
-      correctIndex: 0,
-      explanation:
-        "Doğru Türkçe: Bu kadar yüksek almak için çok çalışmış olmalı..",
+      correctIndex: 1,
+      explanation: "Doğru çeviri: **Çantanı otobüste bırakmış olmalısın.**",
+      speakText: "You must have left your bag on the bus.",
     },
     {
       id: "147-mc-9",
       subtopicId: "147-1",
       type: "multiple_choice",
-      prompt: '"He can\'t have forgotten; he wrote it down." ne demektir?',
-      options: [
-        "Henüz varmış olamazlar; uçak on dakika önce indi.",
-        "Bu kadar yüksek almak için çok çalışmış olmalı.",
-        "Unutmuş olamaz; yazmıştı.",
-        "Çantanı otobüste bırakmış olmalısın.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru Türkçe: Unutmuş olamaz; yazmıştı..",
+      prompt:
+        'Boşluğa hangisi gelmelidir? **They _____ arrived yet; the flight landed ten minutes ago.** ("Henüz varmış olamazlar; uçak on dakika önce indi.")',
+      options: ["can't have", "can't having", "can't has", "can't is"],
+      correctIndex: 0,
+      explanation:
+        "Doğru cevap **can't have**: They can't have arrived yet; the flight landed ten minutes ago. (Can't Have)",
+      speakText:
+        "They can't have arrived yet; the flight landed ten minutes ago.",
     },
     {
       id: "147-mc-10",
       subtopicId: "147-1",
       type: "multiple_choice",
       prompt:
-        '"They can\'t have arrived yet; the flight landed ten minutes ago." ne demektir?',
+        '"They can\'t have arrived yet; the flight landed ten minutes ago." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Unutmuş olamaz; yazmıştı.",
-        "Çantanı otobüste bırakmış olmalısın.",
-        "Bu kadar yüksek almak için çok çalışmış olmalı.",
-        "Henüz varmış olamazlar; uçak on dakika önce indi.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru Türkçe: Henüz varmış olamazlar; uçak on dakika önce indi..",
-    },
-    {
-      id: "147-mc-11",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt:
-        '"From muddy footprints, deduction pointed to the garden path." ne demektir?',
-      options: [
-        "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
-        "Bu kadar yüksek almak için çok çalışmış olmalı.",
-        "Çantanı otobüste bırakmış olmalısın.",
-        "Unutmuş olamaz; yazmıştı.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru Türkçe: Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi..",
-    },
-    {
-      id: "147-mc-12",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt: '"Logical deduction often beats wild guessing." ne demektir?',
-      options: [
-        "Çantanı otobüste bırakmış olmalısın.",
-        "Unutmuş olamaz; yazmıştı.",
         "Bu kadar yüksek almak için çok çalışmış olmalı.",
         "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru Türkçe: Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir..",
-    },
-    {
-      id: "147-mc-13",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt:
-        '"Çantanı otobüste bırakmış olmalısın." için doğru İngilizce hangisi?',
-      options: [
-        "You must have left your bag on the bus.",
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-        "He can't have forgotten; he wrote it down.",
-        "She must have studied hard to score that high.",
-      ],
-      correctIndex: 0,
-      explanation: "Doğru İngilizce: You must have left your bag on the bus..",
-    },
-    {
-      id: "147-mc-14",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt:
-        '"Bu kadar yüksek almak için çok çalışmış olmalı." için doğru İngilizce hangisi?',
-      options: [
-        "You must have left your bag on the bus.",
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-        "She must have studied hard to score that high.",
-        "He can't have forgotten; he wrote it down.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: She must have studied hard to score that high..",
-    },
-    {
-      id: "147-mc-15",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt: '"Unutmuş olamaz; yazmıştı." için doğru İngilizce hangisi?',
-      options: [
-        "She must have studied hard to score that high.",
-        "He can't have forgotten; he wrote it down.",
-        "You must have left your bag on the bus.",
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: He can't have forgotten; he wrote it down..",
-    },
-    {
-      id: "147-mc-16",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt:
-        '"Henüz varmış olamazlar; uçak on dakika önce indi." için doğru İngilizce hangisi?',
-      options: [
-        "He can't have forgotten; he wrote it down.",
-        "She must have studied hard to score that high.",
-        "You must have left your bag on the bus.",
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: They can't have arrived yet; the flight landed ten minutes ago..",
-    },
-    {
-      id: "147-mc-17",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt:
-        '"Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi." için doğru İngilizce hangisi?',
-      options: [
-        "You must have left your bag on the bus.",
-        "He can't have forgotten; he wrote it down.",
-        "She must have studied hard to score that high.",
-        "From muddy footprints, deduction pointed to the garden path.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: From muddy footprints, deduction pointed to the garden path..",
-    },
-    {
-      id: "147-mc-18",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt:
-        '"Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir." için doğru İngilizce hangisi?',
-      options: [
-        "She must have studied hard to score that high.",
-        "He can't have forgotten; he wrote it down.",
-        "Logical deduction often beats wild guessing.",
-        "You must have left your bag on the bus.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Logical deduction often beats wild guessing..",
-    },
-    {
-      id: "147-mc-19",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt:
-        '"You must have left your bag on the bus." için Türkçesi hangisidir?',
-      options: [
-        "Bu kadar yüksek almak için çok çalışmış olmalı.",
         "Henüz varmış olamazlar; uçak on dakika önce indi.",
-        "Çantanı otobüste bırakmış olmalısın.",
-        "Unutmuş olamaz; yazmıştı.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru Türkçe: Çantanı otobüste bırakmış olmalısın..",
-    },
-    {
-      id: "147-mc-20",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt:
-        '"She must have studied hard to score that high." için Türkçesi hangisidir?',
-      options: [
-        "Bu kadar yüksek almak için çok çalışmış olmalı.",
-        "Unutmuş olamaz; yazmıştı.",
-        "Çantanı otobüste bırakmış olmalısın.",
-        "Henüz varmış olamazlar; uçak on dakika önce indi.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru Türkçe: Bu kadar yüksek almak için çok çalışmış olmalı..",
-    },
-    {
-      id: "147-mc-21",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt:
-        '"He can\'t have forgotten; he wrote it down." için Türkçesi hangisidir?',
-      options: [
-        "Çantanı otobüste bırakmış olmalısın.",
-        "Henüz varmış olamazlar; uçak on dakika önce indi.",
-        "Bu kadar yüksek almak için çok çalışmış olmalı.",
-        "Unutmuş olamaz; yazmıştı.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Unutmuş olamaz; yazmıştı..",
-    },
-    {
-      id: "147-mc-22",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt:
-        '"They can\'t have arrived yet; the flight landed ten minutes ago." için Türkçesi hangisidir?',
-      options: [
-        "Unutmuş olamaz; yazmıştı.",
-        "Çantanı otobüste bırakmış olmalısın.",
-        "Bu kadar yüksek almak için çok çalışmış olmalı.",
-        "Henüz varmış olamazlar; uçak on dakika önce indi.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru Türkçe: Henüz varmış olamazlar; uçak on dakika önce indi..",
-    },
-    {
-      id: "147-mc-23",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt:
-        '"From muddy footprints, deduction pointed to the garden path." için Türkçesi hangisidir?',
-      options: [
-        "Unutmuş olamaz; yazmıştı.",
         "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
-        "Çantanı otobüste bırakmış olmalısın.",
-        "Bu kadar yüksek almak için çok çalışmış olmalı.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru Türkçe: Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi..",
-    },
-    {
-      id: "147-mc-24",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt:
-        '"Logical deduction often beats wild guessing." için Türkçesi hangisidir?',
-      options: [
-        "Bu kadar yüksek almak için çok çalışmış olmalı.",
-        "Unutmuş olamaz; yazmıştı.",
-        "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
-        "Çantanı otobüste bırakmış olmalısın.",
       ],
       correctIndex: 2,
       explanation:
-        "Doğru Türkçe: Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir..",
-    },
-    {
-      id: "147-mc-25",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt:
-        '"Çantanı otobüste bırakmış olmalısın." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "She must have studied hard to score that high.",
+        "Doğru çeviri: **Henüz varmış olamazlar; uçak on dakika önce indi.**",
+      speakText:
         "They can't have arrived yet; the flight landed ten minutes ago.",
-        "He can't have forgotten; he wrote it down.",
-        "You must have left your bag on the bus.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru İngilizce: You must have left your bag on the bus..",
     },
   ],
   exercisesFillBlank: [
@@ -456,250 +230,50 @@ export const topicContent147: TopicContent = {
       id: "147-fb-1",
       subtopicId: "147-1",
       type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Have",
-      answer: "Must",
-      acceptedAnswers: ["Must"],
-      explanation: "Tam cümle: Must Have.",
+      prompt:
+        'Boşluğu doldur: **He _____ forgotten; he wrote it down.** ("Unutmuş olamaz; yazmıştı.")',
+      answer: "can't have",
+      acceptedAnswers: ["can't have", "cannot have"],
+      explanation:
+        "Doğru cevap **can't have**: He can't have forgotten; he wrote it down. (Can't Have)",
+      speakText: "He can't have forgotten; he wrote it down.",
     },
     {
       id: "147-fb-2",
       subtopicId: "147-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: You must have _____ your bag on the bus.",
-      answer: "left",
-      acceptedAnswers: ["left"],
-      explanation: "Tam cümle: You must have left your bag on the bus..",
+        'Boşluğu doldur: **From muddy footprints, _____ pointed to the garden path.** ("Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.")',
+      answer: "deduction",
+      acceptedAnswers: ["deduction"],
+      explanation:
+        "Doğru cevap **deduction**: From muddy footprints, deduction pointed to the garden path. (Deduction)",
+      speakText: "From muddy footprints, deduction pointed to the garden path.",
     },
     {
       id: "147-fb-3",
       subtopicId: "147-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: They can't have arrived _____; the flight landed ten minutes ago.",
-      answer: "yet",
-      acceptedAnswers: ["yet"],
+        'Boşluğu doldur: **Logical _____ often beats wild guessing.** ("Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.")',
+      answer: "deduction",
+      acceptedAnswers: ["deduction"],
       explanation:
-        "Tam cümle: They can't have arrived yet; the flight landed ten minutes ago..",
+        "Doğru cevap **deduction**: Logical deduction often beats wild guessing. (Deduction)",
+      speakText: "Logical deduction often beats wild guessing.",
     },
     {
       id: "147-fb-4",
       subtopicId: "147-1",
       type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Have",
-      answer: "Can't",
-      acceptedAnswers: ["Can't"],
-      explanation: "Tam cümle: Can't Have.",
-    },
-    {
-      id: "147-fb-5",
-      subtopicId: "147-1",
-      type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: From muddy footprints, _____ pointed to the garden path.",
-      answer: "deduction",
-      acceptedAnswers: ["deduction", "DEDUCTION"],
+        'Boşluğu doldur: **They _____ arrived yet; the flight landed ten minutes ago.** ("Henüz varmış olamazlar; uçak on dakika önce indi.")',
+      answer: "can't have",
+      acceptedAnswers: ["can't have", "cannot have"],
       explanation:
-        "Tam cümle: From muddy footprints, deduction pointed to the garden path..",
-    },
-    {
-      id: "147-fb-6",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Logical _____ often beats wild guessing.",
-      answer: "deduction",
-      acceptedAnswers: ["deduction", "DEDUCTION"],
-      explanation: "Tam cümle: Logical deduction often beats wild guessing..",
-    },
-    {
-      id: "147-fb-7",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Have",
-      answer: "Must",
-      acceptedAnswers: ["Must"],
-      explanation: "Tam cümle: Must Have.",
-    },
-    {
-      id: "147-fb-8",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: You must have left your bag on the _____.",
-      answer: "bus",
-      acceptedAnswers: ["bus"],
-      explanation: "Tam cümle: You must have left your bag on the bus..",
-    },
-    {
-      id: "147-fb-9",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: They _____ have arrived yet; the flight landed ten minutes ago.",
-      answer: "can't",
-      acceptedAnswers: ["can't"],
-      explanation:
-        "Tam cümle: They can't have arrived yet; the flight landed ten minutes ago..",
-    },
-    {
-      id: "147-fb-10",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Have",
-      answer: "Can't",
-      acceptedAnswers: ["Can't"],
-      explanation: "Tam cümle: Can't Have.",
-    },
-    {
-      id: "147-fb-11",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: From muddy footprints, _____ pointed to the garden path.",
-      answer: "deduction",
-      acceptedAnswers: ["deduction", "DEDUCTION"],
-      explanation:
-        "Tam cümle: From muddy footprints, deduction pointed to the garden path..",
-    },
-    {
-      id: "147-fb-12",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Logical _____ often beats wild guessing.",
-      answer: "deduction",
-      acceptedAnswers: ["deduction", "DEDUCTION"],
-      explanation: "Tam cümle: Logical deduction often beats wild guessing..",
-    },
-    {
-      id: "147-fb-13",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Have",
-      answer: "Must",
-      acceptedAnswers: ["Must"],
-      explanation: "Tam cümle: Must Have.",
-    },
-    {
-      id: "147-fb-14",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: You must have _____ your bag on the bus.",
-      answer: "left",
-      acceptedAnswers: ["left"],
-      explanation: "Tam cümle: You must have left your bag on the bus..",
-    },
-    {
-      id: "147-fb-15",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: They can't have arrived yet; the flight landed ten _____ ago.",
-      answer: "minutes",
-      acceptedAnswers: ["minutes", "MINUTES"],
-      explanation:
-        "Tam cümle: They can't have arrived yet; the flight landed ten minutes ago..",
-    },
-    {
-      id: "147-fb-16",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Have",
-      answer: "Can't",
-      acceptedAnswers: ["Can't"],
-      explanation: "Tam cümle: Can't Have.",
-    },
-    {
-      id: "147-fb-17",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: From muddy footprints, _____ pointed to the garden path.",
-      answer: "deduction",
-      acceptedAnswers: ["deduction", "DEDUCTION"],
-      explanation:
-        "Tam cümle: From muddy footprints, deduction pointed to the garden path..",
-    },
-    {
-      id: "147-fb-18",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Logical _____ often beats wild guessing.",
-      answer: "deduction",
-      acceptedAnswers: ["deduction", "DEDUCTION"],
-      explanation: "Tam cümle: Logical deduction often beats wild guessing..",
-    },
-    {
-      id: "147-fb-19",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Have",
-      answer: "Must",
-      acceptedAnswers: ["Must"],
-      explanation: "Tam cümle: Must Have.",
-    },
-    {
-      id: "147-fb-20",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: You must have left your bag on the _____.",
-      answer: "bus",
-      acceptedAnswers: ["bus"],
-      explanation: "Tam cümle: You must have left your bag on the bus..",
-    },
-    {
-      id: "147-fb-21",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: They can't have arrived yet; the flight _____ ten minutes ago.",
-      answer: "landed",
-      acceptedAnswers: ["landed"],
-      explanation:
-        "Tam cümle: They can't have arrived yet; the flight landed ten minutes ago..",
-    },
-    {
-      id: "147-fb-22",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Have",
-      answer: "Can't",
-      acceptedAnswers: ["Can't"],
-      explanation: "Tam cümle: Can't Have.",
-    },
-    {
-      id: "147-fb-23",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: From muddy footprints, _____ pointed to the garden path.",
-      answer: "deduction",
-      acceptedAnswers: ["deduction", "DEDUCTION"],
-      explanation:
-        "Tam cümle: From muddy footprints, deduction pointed to the garden path..",
-    },
-    {
-      id: "147-fb-24",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Logical _____ often beats wild guessing.",
-      answer: "deduction",
-      acceptedAnswers: ["deduction", "DEDUCTION"],
-      explanation: "Tam cümle: Logical deduction often beats wild guessing..",
-    },
-    {
-      id: "147-fb-25",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Have",
-      answer: "Must",
-      acceptedAnswers: ["Must"],
-      explanation: "Tam cümle: Must Have.",
+        "Doğru cevap **can't have**: They can't have arrived yet; the flight landed ten minutes ago. (Can't Have)",
+      speakText:
+        "They can't have arrived yet; the flight landed ten minutes ago.",
     },
   ],
   exercisesTrueFalse: [
@@ -708,266 +282,82 @@ export const topicContent147: TopicContent = {
       subtopicId: "147-1",
       type: "true_false",
       prompt:
-        '"You must have left your bag on the bus." ifadesinin Türkçesi "Çantanı otobüste bırakmış olmalısın.".',
+        '"You must have left your bag on the bus." cümlesi ("Çantanı otobüste bırakmış olmalısın.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Çantanı otobüste bırakmış olmalısın..",
+      explanation:
+        "Doğru: **You must have left your bag on the bus.** (Must Have)",
+      speakText: "You must have left your bag on the bus.",
     },
     {
       id: "147-tf-2",
       subtopicId: "147-1",
       type: "true_false",
       prompt:
-        '"She must have studied hard to score that high." ifadesinin Türkçesi "Çantanı otobüste bırakmış olmalısın.".',
+        '"They can\'t has arrived yet; the flight landed ten minutes ago." cümlesi ("Henüz varmış olamazlar; uçak on dakika önce indi.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
       explanation:
-        'Doğru Türkçe "Bu kadar yüksek almak için çok çalışmış olmalı.".',
+        "Yanlış. **can't has** yerine **can't have** gelmeli: They can't have arrived yet; the flight landed ten minutes ago.",
     },
     {
       id: "147-tf-3",
       subtopicId: "147-1",
       type: "true_false",
       prompt:
-        '"He can\'t have forgotten; he wrote it down." ifadesinin Türkçesi "Unutmuş olamaz; yazmıştı.".',
+        '"He can\'t has forgotten; he wrote it down." cümlesi ("Unutmuş olamaz; yazmıştı.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Unutmuş olamaz; yazmıştı..",
+      correctIndex: 1,
+      explanation:
+        "Yanlış. **can't has** yerine **can't have** gelmeli: He can't have forgotten; he wrote it down.",
     },
     {
       id: "147-tf-4",
       subtopicId: "147-1",
       type: "true_false",
       prompt:
-        '"They can\'t have arrived yet; the flight landed ten minutes ago." ifadesinin Türkçesi "Çantanı otobüste bırakmış olmalısın.".',
+        '"From muddy footprints, deduction pointed to the garden path." cümlesi ("Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
+      correctIndex: 0,
       explanation:
-        'Doğru Türkçe "Henüz varmış olamazlar; uçak on dakika önce indi.".',
+        "Doğru: **From muddy footprints, deduction pointed to the garden path.** (Deduction)",
+      speakText: "From muddy footprints, deduction pointed to the garden path.",
     },
     {
       id: "147-tf-5",
       subtopicId: "147-1",
       type: "true_false",
       prompt:
-        '"From muddy footprints, deduction pointed to the garden path." ifadesinin Türkçesi "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.".',
+        '"She must has studied hard to score that high." cümlesi ("Bu kadar yüksek almak için çok çalışmış olmalı.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
+      correctIndex: 1,
       explanation:
-        "Bu eşleşme doğru: Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi..",
+        "Yanlış. **must has** yerine **must have** gelmeli: She must have studied hard to score that high.",
     },
     {
       id: "147-tf-6",
       subtopicId: "147-1",
       type: "true_false",
       prompt:
-        '"Logical deduction often beats wild guessing." ifadesinin Türkçesi "Çantanı otobüste bırakmış olmalısın.".',
+        '"They can\'t have arrived yet; the flight landed ten minutes ago." cümlesi ("Henüz varmış olamazlar; uçak on dakika önce indi.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
+      correctIndex: 0,
       explanation:
-        'Doğru Türkçe "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.".',
+        "Doğru: **They can't have arrived yet; the flight landed ten minutes ago.** (Can't Have)",
+      speakText:
+        "They can't have arrived yet; the flight landed ten minutes ago.",
     },
     {
       id: "147-tf-7",
       subtopicId: "147-1",
       type: "true_false",
       prompt:
-        '"You must have left your bag on the bus." ifadesinin Türkçesi "Çantanı otobüste bırakmış olmalısın.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Çantanı otobüste bırakmış olmalısın..",
-    },
-    {
-      id: "147-tf-8",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"She must have studied hard to score that high." ifadesinin Türkçesi "Çantanı otobüste bırakmış olmalısın.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Bu kadar yüksek almak için çok çalışmış olmalı.".',
-    },
-    {
-      id: "147-tf-9",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"He can\'t have forgotten; he wrote it down." ifadesinin Türkçesi "Unutmuş olamaz; yazmıştı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Unutmuş olamaz; yazmıştı..",
-    },
-    {
-      id: "147-tf-10",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"They can\'t have arrived yet; the flight landed ten minutes ago." ifadesinin Türkçesi "Çantanı otobüste bırakmış olmalısın.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Henüz varmış olamazlar; uçak on dakika önce indi.".',
-    },
-    {
-      id: "147-tf-11",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"From muddy footprints, deduction pointed to the garden path." ifadesinin Türkçesi "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.".',
+        '"She must have studied hard to score that high." cümlesi ("Bu kadar yüksek almak için çok çalışmış olmalı.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi..",
-    },
-    {
-      id: "147-tf-12",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"Logical deduction often beats wild guessing." ifadesinin Türkçesi "Çantanı otobüste bırakmış olmalısın.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.".',
-    },
-    {
-      id: "147-tf-13",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"You must have left your bag on the bus." ifadesinin Türkçesi "Çantanı otobüste bırakmış olmalısın.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Çantanı otobüste bırakmış olmalısın..",
-    },
-    {
-      id: "147-tf-14",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"She must have studied hard to score that high." ifadesinin Türkçesi "Çantanı otobüste bırakmış olmalısın.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Bu kadar yüksek almak için çok çalışmış olmalı.".',
-    },
-    {
-      id: "147-tf-15",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"He can\'t have forgotten; he wrote it down." ifadesinin Türkçesi "Unutmuş olamaz; yazmıştı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Unutmuş olamaz; yazmıştı..",
-    },
-    {
-      id: "147-tf-16",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"They can\'t have arrived yet; the flight landed ten minutes ago." ifadesinin Türkçesi "Çantanı otobüste bırakmış olmalısın.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Henüz varmış olamazlar; uçak on dakika önce indi.".',
-    },
-    {
-      id: "147-tf-17",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"From muddy footprints, deduction pointed to the garden path." ifadesinin Türkçesi "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi..",
-    },
-    {
-      id: "147-tf-18",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"Logical deduction often beats wild guessing." ifadesinin Türkçesi "Çantanı otobüste bırakmış olmalısın.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.".',
-    },
-    {
-      id: "147-tf-19",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"You must have left your bag on the bus." ifadesinin Türkçesi "Çantanı otobüste bırakmış olmalısın.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Çantanı otobüste bırakmış olmalısın..",
-    },
-    {
-      id: "147-tf-20",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"She must have studied hard to score that high." ifadesinin Türkçesi "Çantanı otobüste bırakmış olmalısın.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Bu kadar yüksek almak için çok çalışmış olmalı.".',
-    },
-    {
-      id: "147-tf-21",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"He can\'t have forgotten; he wrote it down." ifadesinin Türkçesi "Unutmuş olamaz; yazmıştı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Unutmuş olamaz; yazmıştı..",
-    },
-    {
-      id: "147-tf-22",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"They can\'t have arrived yet; the flight landed ten minutes ago." ifadesinin Türkçesi "Çantanı otobüste bırakmış olmalısın.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Henüz varmış olamazlar; uçak on dakika önce indi.".',
-    },
-    {
-      id: "147-tf-23",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"From muddy footprints, deduction pointed to the garden path." ifadesinin Türkçesi "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi..",
-    },
-    {
-      id: "147-tf-24",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"Logical deduction often beats wild guessing." ifadesinin Türkçesi "Çantanı otobüste bırakmış olmalısın.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.".',
-    },
-    {
-      id: "147-tf-25",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"You must have left your bag on the bus." ifadesinin Türkçesi "Çantanı otobüste bırakmış olmalısın.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Çantanı otobüste bırakmış olmalısın..",
+        "Doğru: **She must have studied hard to score that high.** (Must Have)",
+      speakText: "She must have studied hard to score that high.",
     },
   ],
   exercisesMatching: [
@@ -978,20 +368,20 @@ export const topicContent147: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
+          left: "Logical deduction often beats wild guessing.",
+          right: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
+        },
+        {
+          left: "She must have studied hard to score that high.",
+          right: "Bu kadar yüksek almak için çok çalışmış olmalı.",
+        },
+        {
           left: "You must have left your bag on the bus.",
           right: "Çantanı otobüste bırakmış olmalısın.",
         },
         {
-          left: "must have",
-          right: "Bu kadar yüksek almak için çok çalışmış olmalı.",
-        },
-        {
           left: "He can't have forgotten; he wrote it down.",
           right: "Unutmuş olamaz; yazmıştı.",
-        },
-        {
-          left: "can't have",
-          right: "Henüz varmış olamazlar; uçak on dakika önce indi.",
         },
       ],
     },
@@ -999,23 +389,23 @@ export const topicContent147: TopicContent = {
       id: "147-match-2",
       subtopicId: "147-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
-        {
-          left: "She must have studied hard to score that high.",
-          right: "Bu kadar yüksek almak için çok çalışmış olmalı.",
-        },
-        {
-          left: "can't have",
-          right: "Unutmuş olamaz; yazmıştı.",
-        },
         {
           left: "They can't have arrived yet; the flight landed ten minutes ago.",
           right: "Henüz varmış olamazlar; uçak on dakika önce indi.",
         },
         {
-          left: "deduction",
-          right: "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
+          left: "He can't have forgotten; he wrote it down.",
+          right: "Unutmuş olamaz; yazmıştı.",
+        },
+        {
+          left: "She must have studied hard to score that high.",
+          right: "Bu kadar yüksek almak için çok çalışmış olmalı.",
+        },
+        {
+          left: "You must have left your bag on the bus.",
+          right: "Çantanı otobüste bırakmış olmalısın.",
         },
       ],
     },
@@ -1026,20 +416,20 @@ export const topicContent147: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "He can't have forgotten; he wrote it down.",
-          right: "Unutmuş olamaz; yazmıştı.",
+          left: "They can't have arrived yet; the flight landed ten minutes ago.",
+          right: "Henüz varmış olamazlar; uçak on dakika önce indi.",
         },
         {
-          left: "can't have",
-          right: "Henüz varmış olamazlar; uçak on dakika önce indi.",
+          left: "She must have studied hard to score that high.",
+          right: "Bu kadar yüksek almak için çok çalışmış olmalı.",
         },
         {
           left: "From muddy footprints, deduction pointed to the garden path.",
           right: "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
         },
         {
-          left: "deduction",
-          right: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
+          left: "He can't have forgotten; he wrote it down.",
+          right: "Unutmuş olamaz; yazmıştı.",
         },
       ],
     },
@@ -1054,15 +444,15 @@ export const topicContent147: TopicContent = {
           right: "Henüz varmış olamazlar; uçak on dakika önce indi.",
         },
         {
-          left: "deduction",
+          left: "From muddy footprints, deduction pointed to the garden path.",
           right: "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
         },
         {
-          left: "Logical deduction often beats wild guessing.",
-          right: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
+          left: "She must have studied hard to score that high.",
+          right: "Bu kadar yüksek almak için çok çalışmış olmalı.",
         },
         {
-          left: "must have",
+          left: "You must have left your bag on the bus.",
           right: "Çantanı otobüste bırakmış olmalısın.",
         },
       ],
@@ -1071,23 +461,23 @@ export const topicContent147: TopicContent = {
       id: "147-match-5",
       subtopicId: "147-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "From muddy footprints, deduction pointed to the garden path.",
-          right: "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
+          left: "They can't have arrived yet; the flight landed ten minutes ago.",
+          right: "Henüz varmış olamazlar; uçak on dakika önce indi.",
         },
         {
-          left: "deduction",
-          right: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
+          left: "He can't have forgotten; he wrote it down.",
+          right: "Unutmuş olamaz; yazmıştı.",
         },
         {
           left: "You must have left your bag on the bus.",
           right: "Çantanı otobüste bırakmış olmalısın.",
         },
         {
-          left: "must have",
-          right: "Bu kadar yüksek almak için çok çalışmış olmalı.",
+          left: "From muddy footprints, deduction pointed to the garden path.",
+          right: "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
         },
       ],
     },
@@ -1098,20 +488,20 @@ export const topicContent147: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Logical deduction often beats wild guessing.",
-          right: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
+          left: "From muddy footprints, deduction pointed to the garden path.",
+          right: "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
         },
         {
-          left: "must have",
-          right: "Çantanı otobüste bırakmış olmalısın.",
+          left: "Logical deduction often beats wild guessing.",
+          right: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
         },
         {
           left: "She must have studied hard to score that high.",
           right: "Bu kadar yüksek almak için çok çalışmış olmalı.",
         },
         {
-          left: "can't have",
-          right: "Unutmuş olamaz; yazmıştı.",
+          left: "You must have left your bag on the bus.",
+          right: "Çantanı otobüste bırakmış olmalısın.",
         },
       ],
     },
@@ -1122,20 +512,20 @@ export const topicContent147: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "You must have left your bag on the bus.",
-          right: "Çantanı otobüste bırakmış olmalısın.",
-        },
-        {
-          left: "must have",
-          right: "Bu kadar yüksek almak için çok çalışmış olmalı.",
+          left: "From muddy footprints, deduction pointed to the garden path.",
+          right: "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
         },
         {
           left: "He can't have forgotten; he wrote it down.",
           right: "Unutmuş olamaz; yazmıştı.",
         },
         {
-          left: "can't have",
-          right: "Henüz varmış olamazlar; uçak on dakika önce indi.",
+          left: "She must have studied hard to score that high.",
+          right: "Bu kadar yüksek almak için çok çalışmış olmalı.",
+        },
+        {
+          left: "You must have left your bag on the bus.",
+          right: "Çantanı otobüste bırakmış olmalısın.",
         },
       ],
     },
@@ -1143,23 +533,23 @@ export const topicContent147: TopicContent = {
       id: "147-match-8",
       subtopicId: "147-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
+        {
+          left: "Logical deduction often beats wild guessing.",
+          right: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
+        },
+        {
+          left: "From muddy footprints, deduction pointed to the garden path.",
+          right: "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
+        },
         {
           left: "She must have studied hard to score that high.",
           right: "Bu kadar yüksek almak için çok çalışmış olmalı.",
         },
         {
-          left: "can't have",
+          left: "He can't have forgotten; he wrote it down.",
           right: "Unutmuş olamaz; yazmıştı.",
-        },
-        {
-          left: "They can't have arrived yet; the flight landed ten minutes ago.",
-          right: "Henüz varmış olamazlar; uçak on dakika önce indi.",
-        },
-        {
-          left: "deduction",
-          right: "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
         },
       ],
     },
@@ -1170,20 +560,20 @@ export const topicContent147: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "He can't have forgotten; he wrote it down.",
-          right: "Unutmuş olamaz; yazmıştı.",
+          left: "She must have studied hard to score that high.",
+          right: "Bu kadar yüksek almak için çok çalışmış olmalı.",
         },
         {
-          left: "can't have",
+          left: "They can't have arrived yet; the flight landed ten minutes ago.",
           right: "Henüz varmış olamazlar; uçak on dakika önce indi.",
         },
         {
-          left: "From muddy footprints, deduction pointed to the garden path.",
-          right: "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
+          left: "Logical deduction often beats wild guessing.",
+          right: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
         },
         {
-          left: "deduction",
-          right: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
+          left: "You must have left your bag on the bus.",
+          right: "Çantanı otobüste bırakmış olmalısın.",
         },
       ],
     },
@@ -1194,20 +584,20 @@ export const topicContent147: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "They can't have arrived yet; the flight landed ten minutes ago.",
-          right: "Henüz varmış olamazlar; uçak on dakika önce indi.",
+          left: "He can't have forgotten; he wrote it down.",
+          right: "Unutmuş olamaz; yazmıştı.",
         },
         {
-          left: "deduction",
+          left: "You must have left your bag on the bus.",
+          right: "Çantanı otobüste bırakmış olmalısın.",
+        },
+        {
+          left: "From muddy footprints, deduction pointed to the garden path.",
           right: "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
         },
         {
           left: "Logical deduction often beats wild guessing.",
           right: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
-        },
-        {
-          left: "must have",
-          right: "Çantanı otobüste bırakmış olmalısın.",
         },
       ],
     },
@@ -1215,23 +605,23 @@ export const topicContent147: TopicContent = {
       id: "147-match-11",
       subtopicId: "147-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "From muddy footprints, deduction pointed to the garden path.",
-          right: "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
-        },
-        {
-          left: "deduction",
-          right: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
+          left: "He can't have forgotten; he wrote it down.",
+          right: "Unutmuş olamaz; yazmıştı.",
         },
         {
           left: "You must have left your bag on the bus.",
           right: "Çantanı otobüste bırakmış olmalısın.",
         },
         {
-          left: "must have",
-          right: "Bu kadar yüksek almak için çok çalışmış olmalı.",
+          left: "They can't have arrived yet; the flight landed ten minutes ago.",
+          right: "Henüz varmış olamazlar; uçak on dakika önce indi.",
+        },
+        {
+          left: "Logical deduction often beats wild guessing.",
+          right: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
         },
       ],
     },
@@ -1242,20 +632,20 @@ export const topicContent147: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Logical deduction often beats wild guessing.",
-          right: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
-        },
-        {
-          left: "must have",
-          right: "Çantanı otobüste bırakmış olmalısın.",
-        },
-        {
           left: "She must have studied hard to score that high.",
           right: "Bu kadar yüksek almak için çok çalışmış olmalı.",
         },
         {
-          left: "can't have",
-          right: "Unutmuş olamaz; yazmıştı.",
+          left: "They can't have arrived yet; the flight landed ten minutes ago.",
+          right: "Henüz varmış olamazlar; uçak on dakika önce indi.",
+        },
+        {
+          left: "Logical deduction often beats wild guessing.",
+          right: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
+        },
+        {
+          left: "From muddy footprints, deduction pointed to the garden path.",
+          right: "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
         },
       ],
     },
@@ -1266,11 +656,7 @@ export const topicContent147: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "You must have left your bag on the bus.",
-          right: "Çantanı otobüste bırakmış olmalısın.",
-        },
-        {
-          left: "must have",
+          left: "She must have studied hard to score that high.",
           right: "Bu kadar yüksek almak için çok çalışmış olmalı.",
         },
         {
@@ -1278,8 +664,12 @@ export const topicContent147: TopicContent = {
           right: "Unutmuş olamaz; yazmıştı.",
         },
         {
-          left: "can't have",
+          left: "They can't have arrived yet; the flight landed ten minutes ago.",
           right: "Henüz varmış olamazlar; uçak on dakika önce indi.",
+        },
+        {
+          left: "Logical deduction often beats wild guessing.",
+          right: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
         },
       ],
     },
@@ -1287,23 +677,23 @@ export const topicContent147: TopicContent = {
       id: "147-match-14",
       subtopicId: "147-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "She must have studied hard to score that high.",
-          right: "Bu kadar yüksek almak için çok çalışmış olmalı.",
+          left: "Logical deduction often beats wild guessing.",
+          right: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
         },
         {
-          left: "can't have",
-          right: "Unutmuş olamaz; yazmıştı.",
+          left: "From muddy footprints, deduction pointed to the garden path.",
+          right: "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
         },
         {
           left: "They can't have arrived yet; the flight landed ten minutes ago.",
           right: "Henüz varmış olamazlar; uçak on dakika önce indi.",
         },
         {
-          left: "deduction",
-          right: "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
+          left: "You must have left your bag on the bus.",
+          right: "Çantanı otobüste bırakmış olmalısın.",
         },
       ],
     },
@@ -1314,250 +704,78 @@ export const topicContent147: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
+          left: "They can't have arrived yet; the flight landed ten minutes ago.",
+          right: "Henüz varmış olamazlar; uçak on dakika önce indi.",
+        },
+        {
           left: "He can't have forgotten; he wrote it down.",
           right: "Unutmuş olamaz; yazmıştı.",
         },
         {
-          left: "can't have",
-          right: "Henüz varmış olamazlar; uçak on dakika önce indi.",
+          left: "Logical deduction often beats wild guessing.",
+          right: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
         },
         {
           left: "From muddy footprints, deduction pointed to the garden path.",
           right: "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
         },
-        {
-          left: "deduction",
-          right: "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
-        },
       ],
     },
   ],
-  exercisesCrossword: [
-    {
-      id: "147-cw-1",
-      subtopicId: "147-1",
-      type: "crossword",
-      rows: 15,
-      cols: 9,
-      clues: [
-        {
-          number: 1,
-          direction: "across",
-          text: '"Çantanı otobüste bırakmış olmalısın." karşılığındaki kelime',
-          answer: "MUST",
-          row: 0,
-          col: 0,
-        },
-        {
-          number: 2,
-          direction: "across",
-          text: '"Çantanı otobüste bırakmış olmalısın." karşılığındaki kelime',
-          answer: "LEFT",
-          row: 1,
-          col: 0,
-        },
-        {
-          number: 3,
-          direction: "across",
-          text: '"Çantanı otobüste bırakmış olmalısın." karşılığındaki kelime',
-          answer: "BAG",
-          row: 2,
-          col: 0,
-        },
-        {
-          number: 4,
-          direction: "across",
-          text: '"Çantanı otobüste bırakmış olmalısın." karşılığındaki kelime',
-          answer: "BUS",
-          row: 3,
-          col: 0,
-        },
-        {
-          number: 5,
-          direction: "across",
-          text: '"Çantanı otobüste bırakmış olmalısın." karşılığındaki kelime',
-          answer: "MUSTHAVE",
-          row: 4,
-          col: 0,
-        },
-        {
-          number: 6,
-          direction: "across",
-          text: '"Bu kadar yüksek almak için çok çalışmış olmalı." karşılığındaki kelime',
-          answer: "STUDIED",
-          row: 5,
-          col: 0,
-        },
-        {
-          number: 7,
-          direction: "across",
-          text: '"Bu kadar yüksek almak için çok çalışmış olmalı." karşılığındaki kelime',
-          answer: "HARD",
-          row: 6,
-          col: 0,
-        },
-        {
-          number: 8,
-          direction: "across",
-          text: '"Bu kadar yüksek almak için çok çalışmış olmalı." karşılığındaki kelime',
-          answer: "SCORE",
-          row: 7,
-          col: 0,
-        },
-        {
-          number: 9,
-          direction: "across",
-          text: '"Bu kadar yüksek almak için çok çalışmış olmalı." karşılığındaki kelime',
-          answer: "HIGH",
-          row: 8,
-          col: 0,
-        },
-        {
-          number: 10,
-          direction: "across",
-          text: '"Unutmuş olamaz; yazmıştı." karşılığındaki kelime',
-          answer: "CANT",
-          row: 9,
-          col: 0,
-        },
-        {
-          number: 11,
-          direction: "across",
-          text: '"Unutmuş olamaz; yazmıştı." karşılığındaki kelime',
-          answer: "FORGOTTEN",
-          row: 10,
-          col: 0,
-        },
-        {
-          number: 12,
-          direction: "across",
-          text: '"Unutmuş olamaz; yazmıştı." karşılığındaki kelime',
-          answer: "WROTE",
-          row: 11,
-          col: 0,
-        },
-        {
-          number: 13,
-          direction: "across",
-          text: '"Unutmuş olamaz; yazmıştı." karşılığındaki kelime',
-          answer: "DOWN",
-          row: 12,
-          col: 0,
-        },
-        {
-          number: 14,
-          direction: "across",
-          text: '"Unutmuş olamaz; yazmıştı." karşılığındaki kelime',
-          answer: "CANTHAVE",
-          row: 13,
-          col: 0,
-        },
-        {
-          number: 15,
-          direction: "across",
-          text: '"Henüz varmış olamazlar; uçak on dakika önce indi." karşılığındaki kelime',
-          answer: "ARRIVED",
-          row: 14,
-          col: 0,
-        },
-      ],
-    },
-  ],
+  exercisesCrossword: [],
   exercisesListening: [
     {
       id: "147-listen-1",
       subtopicId: "147-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "You must have left your bag on the bus.",
-      answer: "You must have left your bag on the bus.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
+      speakText: "Logical deduction often beats wild guessing.",
+      answer: "Logical deduction often beats wild guessing.",
       acceptedAnswers: [
-        "You must have left your bag on the bus.",
-        "You must have left your bag on the bus",
+        "Logical deduction often beats wild guessing.",
+        "Logical deduction often beats wild guessing",
       ],
-      explanation: "Duyulan ifade: You must have left your bag on the bus..",
+      explanation:
+        'Duyulan cümle: **Logical deduction often beats wild guessing.** ("Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.")',
     },
     {
       id: "147-listen-2",
       subtopicId: "147-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "She must have studied hard to score that high.",
-      answer: "She must have studied hard to score that high.",
+      prompt: "Dinlediğin cümleyi yaz.",
+      speakText: "You must have left your bag on the bus.",
+      answer: "You must have left your bag on the bus.",
       acceptedAnswers: [
-        "She must have studied hard to score that high.",
-        "She must have studied hard to score that high",
+        "You must have left your bag on the bus.",
+        "You must have left your bag on the bus",
       ],
       explanation:
-        "Duyulan ifade: She must have studied hard to score that high..",
+        'Duyulan cümle: **You must have left your bag on the bus.** ("Çantanı otobüste bırakmış olmalısın.")',
     },
     {
       id: "147-listen-3",
       subtopicId: "147-1",
       type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "can't have",
-      answer: "can't have",
-      acceptedAnswers: ["can't have"],
-      explanation: "Duyulan ifade: can't have.",
+      prompt: "Dinlediğin cümleyi yaz.",
+      speakText:
+        "They can't have arrived yet; the flight landed ten minutes ago.",
+      answer: "They can't have arrived yet; the flight landed ten minutes ago.",
+      acceptedAnswers: [
+        "They can't have arrived yet; the flight landed ten minutes ago.",
+        "They can't have arrived yet the flight landed ten minutes ago.",
+        "They can't have arrived yet; the flight landed ten minutes ago",
+        "They cannot have arrived yet; the flight landed ten minutes ago.",
+        "They cannot have arrived yet the flight landed ten minutes ago.",
+        "They cannot have arrived yet; the flight landed ten minutes ago",
+      ],
+      explanation:
+        'Duyulan cümle: **They can\'t have arrived yet; the flight landed ten minutes ago.** ("Henüz varmış olamazlar; uçak on dakika önce indi.")',
     },
     {
       id: "147-listen-4",
       subtopicId: "147-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-      answer: "They can't have arrived yet; the flight landed ten minutes ago.",
-      acceptedAnswers: [
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-        "They can't have arrived yet; the flight landed ten minutes ago",
-      ],
-      explanation:
-        "Duyulan ifade: They can't have arrived yet; the flight landed ten minutes ago..",
-    },
-    {
-      id: "147-listen-5",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "From muddy footprints, deduction pointed to the garden path.",
-      answer: "From muddy footprints, deduction pointed to the garden path.",
-      acceptedAnswers: [
-        "From muddy footprints, deduction pointed to the garden path.",
-        "From muddy footprints, deduction pointed to the garden path",
-      ],
-      explanation:
-        "Duyulan ifade: From muddy footprints, deduction pointed to the garden path..",
-    },
-    {
-      id: "147-listen-6",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "deduction",
-      answer: "deduction",
-      acceptedAnswers: ["deduction"],
-      explanation: "Duyulan ifade: deduction.",
-    },
-    {
-      id: "147-listen-7",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "You must have left your bag on the bus.",
-      answer: "You must have left your bag on the bus.",
-      acceptedAnswers: [
-        "You must have left your bag on the bus.",
-        "You must have left your bag on the bus",
-      ],
-      explanation: "Duyulan ifade: You must have left your bag on the bus..",
-    },
-    {
-      id: "147-listen-8",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
       speakText: "She must have studied hard to score that high.",
       answer: "She must have studied hard to score that high.",
       acceptedAnswers: [
@@ -1565,536 +783,157 @@ export const topicContent147: TopicContent = {
         "She must have studied hard to score that high",
       ],
       explanation:
-        "Duyulan ifade: She must have studied hard to score that high..",
-    },
-    {
-      id: "147-listen-9",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "can't have",
-      answer: "can't have",
-      acceptedAnswers: ["can't have"],
-      explanation: "Duyulan ifade: can't have.",
-    },
-    {
-      id: "147-listen-10",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-      answer: "They can't have arrived yet; the flight landed ten minutes ago.",
-      acceptedAnswers: [
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-        "They can't have arrived yet; the flight landed ten minutes ago",
-      ],
-      explanation:
-        "Duyulan ifade: They can't have arrived yet; the flight landed ten minutes ago..",
-    },
-    {
-      id: "147-listen-11",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "From muddy footprints, deduction pointed to the garden path.",
-      answer: "From muddy footprints, deduction pointed to the garden path.",
-      acceptedAnswers: [
-        "From muddy footprints, deduction pointed to the garden path.",
-        "From muddy footprints, deduction pointed to the garden path",
-      ],
-      explanation:
-        "Duyulan ifade: From muddy footprints, deduction pointed to the garden path..",
-    },
-    {
-      id: "147-listen-12",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "deduction",
-      answer: "deduction",
-      acceptedAnswers: ["deduction"],
-      explanation: "Duyulan ifade: deduction.",
-    },
-    {
-      id: "147-listen-13",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "You must have left your bag on the bus.",
-      answer: "You must have left your bag on the bus.",
-      acceptedAnswers: [
-        "You must have left your bag on the bus.",
-        "You must have left your bag on the bus",
-      ],
-      explanation: "Duyulan ifade: You must have left your bag on the bus..",
-    },
-    {
-      id: "147-listen-14",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "She must have studied hard to score that high.",
-      answer: "She must have studied hard to score that high.",
-      acceptedAnswers: [
-        "She must have studied hard to score that high.",
-        "She must have studied hard to score that high",
-      ],
-      explanation:
-        "Duyulan ifade: She must have studied hard to score that high..",
-    },
-    {
-      id: "147-listen-15",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "can't have",
-      answer: "can't have",
-      acceptedAnswers: ["can't have"],
-      explanation: "Duyulan ifade: can't have.",
-    },
-    {
-      id: "147-listen-16",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-      answer: "They can't have arrived yet; the flight landed ten minutes ago.",
-      acceptedAnswers: [
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-        "They can't have arrived yet; the flight landed ten minutes ago",
-      ],
-      explanation:
-        "Duyulan ifade: They can't have arrived yet; the flight landed ten minutes ago..",
-    },
-    {
-      id: "147-listen-17",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "From muddy footprints, deduction pointed to the garden path.",
-      answer: "From muddy footprints, deduction pointed to the garden path.",
-      acceptedAnswers: [
-        "From muddy footprints, deduction pointed to the garden path.",
-        "From muddy footprints, deduction pointed to the garden path",
-      ],
-      explanation:
-        "Duyulan ifade: From muddy footprints, deduction pointed to the garden path..",
-    },
-    {
-      id: "147-listen-18",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "deduction",
-      answer: "deduction",
-      acceptedAnswers: ["deduction"],
-      explanation: "Duyulan ifade: deduction.",
-    },
-    {
-      id: "147-listen-19",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "You must have left your bag on the bus.",
-      answer: "You must have left your bag on the bus.",
-      acceptedAnswers: [
-        "You must have left your bag on the bus.",
-        "You must have left your bag on the bus",
-      ],
-      explanation: "Duyulan ifade: You must have left your bag on the bus..",
-    },
-    {
-      id: "147-listen-20",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "She must have studied hard to score that high.",
-      answer: "She must have studied hard to score that high.",
-      acceptedAnswers: [
-        "She must have studied hard to score that high.",
-        "She must have studied hard to score that high",
-      ],
-      explanation:
-        "Duyulan ifade: She must have studied hard to score that high..",
-    },
-    {
-      id: "147-listen-21",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "can't have",
-      answer: "can't have",
-      acceptedAnswers: ["can't have"],
-      explanation: "Duyulan ifade: can't have.",
-    },
-    {
-      id: "147-listen-22",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-      answer: "They can't have arrived yet; the flight landed ten minutes ago.",
-      acceptedAnswers: [
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-        "They can't have arrived yet; the flight landed ten minutes ago",
-      ],
-      explanation:
-        "Duyulan ifade: They can't have arrived yet; the flight landed ten minutes ago..",
-    },
-    {
-      id: "147-listen-23",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "From muddy footprints, deduction pointed to the garden path.",
-      answer: "From muddy footprints, deduction pointed to the garden path.",
-      acceptedAnswers: [
-        "From muddy footprints, deduction pointed to the garden path.",
-        "From muddy footprints, deduction pointed to the garden path",
-      ],
-      explanation:
-        "Duyulan ifade: From muddy footprints, deduction pointed to the garden path..",
-    },
-    {
-      id: "147-listen-24",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "deduction",
-      answer: "deduction",
-      acceptedAnswers: ["deduction"],
-      explanation: "Duyulan ifade: deduction.",
-    },
-    {
-      id: "147-listen-25",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "You must have left your bag on the bus.",
-      answer: "You must have left your bag on the bus.",
-      acceptedAnswers: [
-        "You must have left your bag on the bus.",
-        "You must have left your bag on the bus",
-      ],
-      explanation: "Duyulan ifade: You must have left your bag on the bus..",
+        'Duyulan cümle: **She must have studied hard to score that high.** ("Bu kadar yüksek almak için çok çalışmış olmalı.")',
     },
   ],
-  quiz: [
+  test: [
     {
-      id: "quiz-147-mc-1",
+      id: "test-147-mc-1",
       subtopicId: "147-1",
       type: "multiple_choice",
       prompt:
-        '"Henüz varmış olamazlar; uçak on dakika önce indi." ifadesinin İngilizcesi hangisidir?',
+        'Boşluğa hangisi gelmelidir? **He _____ forgotten; he wrote it down.** ("Unutmuş olamaz; yazmıştı.")',
+      options: ["can't have", "can't having", "can't has", "can't is"],
+      correctIndex: 0,
+      explanation:
+        "Doğru cevap **can't have**: He can't have forgotten; he wrote it down. (Can't Have)",
+      speakText: "He can't have forgotten; he wrote it down.",
+    },
+    {
+      id: "test-147-mc-2",
+      subtopicId: "147-1",
+      type: "multiple_choice",
+      prompt:
+        '"Çantanı otobüste bırakmış olmalısın." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
+        "He can't have forgotten; he wrote it down.",
+        "You must has left your bag on the bus.",
         "You must have left your bag on the bus.",
-        "Logical deduction often beats wild guessing.",
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-        "From muddy footprints, deduction pointed to the garden path.",
+        "You must having left your bag on the bus.",
       ],
       correctIndex: 2,
       explanation:
-        "Doğru İngilizce: They can't have arrived yet; the flight landed ten minutes ago..",
+        "Doğru cümle: **You must have left your bag on the bus.** (Must Have)",
     },
     {
-      id: "quiz-147-mc-2",
+      id: "test-147-mc-3",
       subtopicId: "147-1",
       type: "multiple_choice",
       prompt:
-        '"Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi." ifadesinin İngilizcesi hangisidir?',
+        '"Henüz varmış olamazlar; uçak on dakika önce indi." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
         "You must have left your bag on the bus.",
         "They can't have arrived yet; the flight landed ten minutes ago.",
-        "Logical deduction often beats wild guessing.",
-        "From muddy footprints, deduction pointed to the garden path.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: From muddy footprints, deduction pointed to the garden path..",
-    },
-    {
-      id: "quiz-147-mc-3",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt:
-        '"Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-        "Logical deduction often beats wild guessing.",
-        "From muddy footprints, deduction pointed to the garden path.",
-        "You must have left your bag on the bus.",
+        "They can't has arrived yet; the flight landed ten minutes ago.",
+        "They can't having arrived yet; the flight landed ten minutes ago.",
       ],
       correctIndex: 1,
       explanation:
-        "Doğru İngilizce: Logical deduction often beats wild guessing..",
+        "Doğru cümle: **They can't have arrived yet; the flight landed ten minutes ago.** (Can't Have)",
     },
     {
-      id: "quiz-147-mc-4",
+      id: "test-147-mc-4",
       subtopicId: "147-1",
       type: "multiple_choice",
       prompt:
-        '"Çantanı otobüste bırakmış olmalısın." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "You must have left your bag on the bus.",
-        "From muddy footprints, deduction pointed to the garden path.",
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-        "Logical deduction often beats wild guessing.",
-      ],
-      correctIndex: 0,
-      explanation: "Doğru İngilizce: You must have left your bag on the bus..",
-    },
-    {
-      id: "quiz-147-mc-5",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt:
-        '"Bu kadar yüksek almak için çok çalışmış olmalı." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-        "From muddy footprints, deduction pointed to the garden path.",
-        "Logical deduction often beats wild guessing.",
-        "She must have studied hard to score that high.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: She must have studied hard to score that high..",
-    },
-    {
-      id: "quiz-147-mc-6",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt: '"Unutmuş olamaz; yazmıştı." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Logical deduction often beats wild guessing.",
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-        "From muddy footprints, deduction pointed to the garden path.",
-        "He can't have forgotten; he wrote it down.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: He can't have forgotten; he wrote it down..",
-    },
-    {
-      id: "quiz-147-mc-7",
-      subtopicId: "147-1",
-      type: "multiple_choice",
-      prompt:
-        '"They can\'t have arrived yet; the flight landed ten minutes ago." ne demektir?',
-      options: [
-        "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.",
-        "Henüz varmış olamazlar; uçak on dakika önce indi.",
-        "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.",
-        "Çantanı otobüste bırakmış olmalısın.",
-      ],
+        'Boşluğa hangisi gelmelidir? **You _____ left your bag on the bus.** ("Çantanı otobüste bırakmış olmalısın.")',
+      options: ["must is", "must have", "must has", "must having"],
       correctIndex: 1,
       explanation:
-        "Doğru Türkçe: Henüz varmış olamazlar; uçak on dakika önce indi..",
+        "Doğru cevap **must have**: You must have left your bag on the bus. (Must Have)",
+      speakText: "You must have left your bag on the bus.",
     },
     {
-      id: "quiz-147-fb-1",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Have",
-      answer: "Can't",
-      acceptedAnswers: ["Can't"],
-      explanation: "Tam cümle: Can't Have.",
-    },
-    {
-      id: "quiz-147-fb-2",
+      id: "test-147-fb-1",
       subtopicId: "147-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: Logical _____ often beats wild guessing.",
-      answer: "deduction",
-      acceptedAnswers: ["deduction", "DEDUCTION"],
-      explanation: "Tam cümle: Logical deduction often beats wild guessing..",
-    },
-    {
-      id: "quiz-147-fb-3",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: From muddy footprints, _____ pointed to the garden path.",
-      answer: "deduction",
-      acceptedAnswers: ["deduction", "DEDUCTION"],
+        'Boşluğu doldur: **You _____ left your bag on the bus.** ("Çantanı otobüste bırakmış olmalısın.")',
+      answer: "must have",
+      acceptedAnswers: ["must have"],
       explanation:
-        "Tam cümle: From muddy footprints, deduction pointed to the garden path..",
+        "Doğru cevap **must have**: You must have left your bag on the bus. (Must Have)",
+      speakText: "You must have left your bag on the bus.",
     },
     {
-      id: "quiz-147-fb-4",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Have",
-      answer: "Must",
-      acceptedAnswers: ["Must"],
-      explanation: "Tam cümle: Must Have.",
-    },
-    {
-      id: "quiz-147-fb-5",
+      id: "test-147-fb-2",
       subtopicId: "147-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: You _____ have left your bag on the bus.",
-      answer: "must",
-      acceptedAnswers: ["must"],
-      explanation: "Tam cümle: You must have left your bag on the bus..",
-    },
-    {
-      id: "quiz-147-fb-6",
-      subtopicId: "147-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: They can't have arrived yet; the flight landed _____ minutes ago.",
-      answer: "ten",
-      acceptedAnswers: ["ten"],
+        'Boşluğu doldur: **She _____ studied hard to score that high.** ("Bu kadar yüksek almak için çok çalışmış olmalı.")',
+      answer: "must have",
+      acceptedAnswers: ["must have"],
       explanation:
-        "Tam cümle: They can't have arrived yet; the flight landed ten minutes ago..",
+        "Doğru cevap **must have**: She must have studied hard to score that high. (Must Have)",
+      speakText: "She must have studied hard to score that high.",
     },
     {
-      id: "quiz-147-tf-1",
+      id: "test-147-tf-1",
       subtopicId: "147-1",
       type: "true_false",
       prompt:
-        '"They can\'t have arrived yet; the flight landed ten minutes ago." ifadesinin Türkçesi "Henüz varmış olamazlar; uçak on dakika önce indi.".',
+        '"Logical deduction often beats wild guessing." cümlesi ("Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Henüz varmış olamazlar; uçak on dakika önce indi..",
+        "Doğru: **Logical deduction often beats wild guessing.** (Deduction)",
+      speakText: "Logical deduction often beats wild guessing.",
     },
     {
-      id: "quiz-147-tf-2",
+      id: "test-147-tf-2",
       subtopicId: "147-1",
       type: "true_false",
       prompt:
-        '"From muddy footprints, deduction pointed to the garden path." ifadesinin Türkçesi "Henüz varmış olamazlar; uçak on dakika önce indi.".',
+        '"You must has left your bag on the bus." cümlesi ("Çantanı otobüste bırakmış olmalısın.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
       explanation:
-        'Doğru Türkçe "Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.".',
+        "Yanlış. **must has** yerine **must have** gelmeli: You must have left your bag on the bus.",
     },
     {
-      id: "quiz-147-tf-3",
+      id: "test-147-tf-3",
       subtopicId: "147-1",
       type: "true_false",
       prompt:
-        '"Logical deduction often beats wild guessing." ifadesinin Türkçesi "Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir.".',
+        '"He can\'t have forgotten; he wrote it down." cümlesi ("Unutmuş olamaz; yazmıştı.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Mantıksal çıkarım çoğu zaman rastgele tahminden iyidir..",
+        "Doğru: **He can't have forgotten; he wrote it down.** (Can't Have)",
+      speakText: "He can't have forgotten; he wrote it down.",
     },
     {
-      id: "quiz-147-tf-4",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"You must have left your bag on the bus." ifadesinin Türkçesi "Henüz varmış olamazlar; uçak on dakika önce indi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Çantanı otobüste bırakmış olmalısın.".',
-    },
-    {
-      id: "quiz-147-tf-5",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"She must have studied hard to score that high." ifadesinin Türkçesi "Bu kadar yüksek almak için çok çalışmış olmalı.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Bu kadar yüksek almak için çok çalışmış olmalı..",
-    },
-    {
-      id: "quiz-147-tf-6",
-      subtopicId: "147-1",
-      type: "true_false",
-      prompt:
-        '"He can\'t have forgotten; he wrote it down." ifadesinin Türkçesi "Henüz varmış olamazlar; uçak on dakika önce indi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Unutmuş olamaz; yazmıştı.".',
-    },
-    {
-      id: "quiz-147-listen-1",
+      id: "test-147-listen-1",
       subtopicId: "147-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-      answer: "They can't have arrived yet; the flight landed ten minutes ago.",
-      acceptedAnswers: [
-        "They can't have arrived yet; the flight landed ten minutes ago.",
-        "They can't have arrived yet; the flight landed ten minutes ago",
-      ],
-      explanation:
-        "Duyulan ifade: They can't have arrived yet; the flight landed ten minutes ago..",
-    },
-    {
-      id: "quiz-147-listen-2",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
       speakText: "From muddy footprints, deduction pointed to the garden path.",
       answer: "From muddy footprints, deduction pointed to the garden path.",
       acceptedAnswers: [
         "From muddy footprints, deduction pointed to the garden path.",
+        "From muddy footprints deduction pointed to the garden path.",
         "From muddy footprints, deduction pointed to the garden path",
       ],
       explanation:
-        "Duyulan ifade: From muddy footprints, deduction pointed to the garden path..",
+        'Duyulan cümle: **From muddy footprints, deduction pointed to the garden path.** ("Çamurlu ayak izlerinden çıkarım bahçe yolunu gösterdi.")',
     },
     {
-      id: "quiz-147-listen-3",
+      id: "test-147-listen-2",
       subtopicId: "147-1",
       type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "deduction",
-      answer: "deduction",
-      acceptedAnswers: ["deduction"],
-      explanation: "Duyulan ifade: deduction.",
-    },
-    {
-      id: "quiz-147-listen-4",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "You must have left your bag on the bus.",
-      answer: "You must have left your bag on the bus.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
+      speakText: "He can't have forgotten; he wrote it down.",
+      answer: "He can't have forgotten; he wrote it down.",
       acceptedAnswers: [
-        "You must have left your bag on the bus.",
-        "You must have left your bag on the bus",
-      ],
-      explanation: "Duyulan ifade: You must have left your bag on the bus..",
-    },
-    {
-      id: "quiz-147-listen-5",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "She must have studied hard to score that high.",
-      answer: "She must have studied hard to score that high.",
-      acceptedAnswers: [
-        "She must have studied hard to score that high.",
-        "She must have studied hard to score that high",
+        "He can't have forgotten; he wrote it down.",
+        "He can't have forgotten he wrote it down.",
+        "He can't have forgotten; he wrote it down",
+        "He cannot have forgotten; he wrote it down.",
+        "He cannot have forgotten he wrote it down.",
+        "He cannot have forgotten; he wrote it down",
       ],
       explanation:
-        "Duyulan ifade: She must have studied hard to score that high..",
-    },
-    {
-      id: "quiz-147-listen-6",
-      subtopicId: "147-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "can't have",
-      answer: "can't have",
-      acceptedAnswers: ["can't have"],
-      explanation: "Duyulan ifade: can't have.",
+        'Duyulan cümle: **He can\'t have forgotten; he wrote it down.** ("Unutmuş olamaz; yazmıştı.")',
     },
   ],
-  viewMinutes: 10,
-  quizIntro:
-    "İleri Modal Çıkarım Yapıları bölümünü pekiştiren quiz. Başarılar.",
 };

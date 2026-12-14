@@ -9,12 +9,12 @@ export const topicContent1: TopicContent = {
     "A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z",
   intro:
     "Bu bölümde İngiliz alfabesinin **26 harfini**, harflerin **Türkçe okunuşlarını**, kelime içindeki temel **ses değişimlerini** ve **SH**, **CH**, **TH**, **PH** gibi ikili harflerin telaffuz kurallarını öğreneceksin.",
-  viewMinutes: 10,
+  viewMinutes: 12,
   practiceMixed: false,
-  quizQuestionCount: 30,
-  quizOptionCount: 6,
-  quizIntro:
-    "Geçmek için **en az yüzde 90 başarılı** cevap gerekir. Çoktan seçmeli soru alfabe, ses kuralları ve ders örneklerinden gelir. Seslendirmede işaretleri aklında tutarak yanıtla.",
+  testQuestionCount: 30,
+  testOptionCount: 6,
+  testIntro:
+    "Bu test, **Alfabe & Ses Bilgisi** konusunda öğrendiklerini farklı soru türleriyle ölçer. Testte **Çoktan Seçmeli**, **Boşluk Doldurma**, **Doğru / Yanlış** ve **Dinleme** türlerinden toplam **33 soru** bulunmaktadır. Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {
@@ -22,41 +22,169 @@ export const topicContent1: TopicContent = {
         title: "Alfabe & Temel Ses Bilgisi",
         titleEn: "Alphabet & Basic Phonics",
         paragraphs: [
-          "Bu bölümde her harfi **adıyla** okumayı öğreneceksin. Tabloda solda **İngilizce harf**, yanında **Türkçe okunuş** ve küçük bir **örnek kelime** vardır. Önce harf adını söyle, ardından örnek kelimenin ilk sesinin o harfle uyumlu olup olmadığına kulak ver.",
-          "Büyük harf (**A, B, C…**) ile küçük harf (**a, b, c…**) aynı harftir; okunuş değişmez. **\\I\\** harfi cümlede **her zaman büyük** yazılır; alfabede ise diğer harfler gibi **\\ay\\** diye adlandırılır. Seslendirme düğmesiyle paragrafları ve örnekleri dinleyerek telaffuzu pekiştirebilirsin.",
+          "Bu bölümde her harfi **adıyla** okumayı öğreneceksin. Harfler kısmında önce **İngilizce harf**, altında **Türkçe okunuş** ve arkasında bir **örnek kelime** vardır. Önce harf adını söyle, ardından örnek kelimenin ilk sesinin o harfle uyumlu olup olmadığına kulak ver.",
+          "Büyük harf (**A, B, C…**) ile küçük harf (**a, b, c…**) aynı harftir; okunuş değişmez. **I** harfi cümlede **her zaman büyük** yazılır; alfabede ise **\\ay\\** diye adlandırılır. ",
           "Örnek kelimeler (**\\apple\\**, **\\book\\**, **\\cat\\** gibi) henüz harfin **kelime içindeki** tüm ses değişimlerini göstermez; sadece başlangıç sesi için hatırlatma görevi görür. **\\W\\** (**\\dablyu\\**) ve **\\Z\\** (**\\zed\\** / **\\zi\\**) gibi harflerde İngiliz ve Amerikan telaffuzu farklı olabilir — ikisini de duymak faydalıdır.",
           "Aşağıdaki kartlarda harfleri sırayla çalış. Önce okunuşu yüksek sesle tekrarla, sonra örnek kelimeyi dene. Sonraki alt başlıkta **\\C\\**, **\\G\\** ve **\\Y\\** harflerinin kelime içinde nasıl değiştiğini; ondan sonra da **\\sh\\**, **\\ch\\**, **\\th\\** ikililerini işleyeceğiz.",
         ],
         examplesTitle: "Harfler",
         examplesLayout: "columns",
         examplesPerRow: 2,
-        exampleHeaders: { en: "Harf", tr: "Okunuş" },
+        exampleHeaders: {
+          en: "Harf",
+          tr: "Okunuş",
+        },
         examples: [
-          { en: "A", tr: "ey", exampleEn: "apple", exampleTr: "elma" },
-          { en: "B", tr: "bi", exampleEn: "book", exampleTr: "kitap" },
-          { en: "C", tr: "si", exampleEn: "cat", exampleTr: "kedi" },
-          { en: "D", tr: "di", exampleEn: "dog", exampleTr: "köpek" },
-          { en: "E", tr: "i", exampleEn: "egg", exampleTr: "yumurta" },
-          { en: "F", tr: "ef", exampleEn: "fish", exampleTr: "balık" },
-          { en: "G", tr: "ci", exampleEn: "girl", exampleTr: "kız" },
-          { en: "H", tr: "eyç", exampleEn: "hat", exampleTr: "şapka" },
-          { en: "I", tr: "ay", exampleEn: "ink", exampleTr: "mürekkep" },
-          { en: "J", tr: "cey", exampleEn: "juice", exampleTr: "meyve suyu" },
-          { en: "K", tr: "key", exampleEn: "key", exampleTr: "anahtar" },
-          { en: "L", tr: "el", exampleEn: "lamp", exampleTr: "lamba" },
-          { en: "M", tr: "em", exampleEn: "milk", exampleTr: "süt" },
-          { en: "N", tr: "en", exampleEn: "nose", exampleTr: "burun" },
-          { en: "O", tr: "o", exampleEn: "orange", exampleTr: "portakal" },
-          { en: "P", tr: "pi", exampleEn: "pen", exampleTr: "kalem" },
-          { en: "Q", tr: "kyu", exampleEn: "queen", exampleTr: "kraliçe" },
-          { en: "R", tr: "ar", exampleEn: "rain", exampleTr: "yağmur" },
-          { en: "S", tr: "es", exampleEn: "sun", exampleTr: "güneş" },
-          { en: "T", tr: "ti", exampleEn: "tree", exampleTr: "ağaç" },
-          { en: "U", tr: "yu", exampleEn: "umbrella", exampleTr: "şemsiye" },
-          { en: "V", tr: "vi", exampleEn: "van", exampleTr: "kamyonet" },
-          { en: "W", tr: "dablyu", exampleEn: "water", exampleTr: "su" },
-          { en: "X", tr: "eks", exampleEn: "box", exampleTr: "kutu" },
-          { en: "Y", tr: "vay", exampleEn: "yellow", exampleTr: "sarı" },
+          {
+            en: "A",
+            tr: "ey",
+            exampleEn: "apple",
+            exampleTr: "elma",
+          },
+          {
+            en: "B",
+            tr: "bi",
+            exampleEn: "book",
+            exampleTr: "kitap",
+          },
+          {
+            en: "C",
+            tr: "si",
+            exampleEn: "cat",
+            exampleTr: "kedi",
+          },
+          {
+            en: "D",
+            tr: "di",
+            exampleEn: "dog",
+            exampleTr: "köpek",
+          },
+          {
+            en: "E",
+            tr: "i",
+            exampleEn: "egg",
+            exampleTr: "yumurta",
+          },
+          {
+            en: "F",
+            tr: "ef",
+            exampleEn: "fish",
+            exampleTr: "balık",
+          },
+          {
+            en: "G",
+            tr: "ci",
+            exampleEn: "girl",
+            exampleTr: "kız",
+          },
+          {
+            en: "H",
+            tr: "eyç",
+            exampleEn: "hat",
+            exampleTr: "şapka",
+          },
+          {
+            en: "I",
+            tr: "ay",
+            exampleEn: "ink",
+            exampleTr: "mürekkep",
+          },
+          {
+            en: "J",
+            tr: "cey",
+            exampleEn: "juice",
+            exampleTr: "meyve suyu",
+          },
+          {
+            en: "K",
+            tr: "key",
+            exampleEn: "key",
+            exampleTr: "anahtar",
+          },
+          {
+            en: "L",
+            tr: "el",
+            exampleEn: "lamp",
+            exampleTr: "lamba",
+          },
+          {
+            en: "M",
+            tr: "em",
+            exampleEn: "milk",
+            exampleTr: "süt",
+          },
+          {
+            en: "N",
+            tr: "en",
+            exampleEn: "nose",
+            exampleTr: "burun",
+          },
+          {
+            en: "O",
+            tr: "o",
+            exampleEn: "orange",
+            exampleTr: "portakal",
+          },
+          {
+            en: "P",
+            tr: "pi",
+            exampleEn: "pen",
+            exampleTr: "kalem",
+          },
+          {
+            en: "Q",
+            tr: "kyu",
+            exampleEn: "queen",
+            exampleTr: "kraliçe",
+          },
+          {
+            en: "R",
+            tr: "ar",
+            exampleEn: "rain",
+            exampleTr: "yağmur",
+          },
+          {
+            en: "S",
+            tr: "es",
+            exampleEn: "sun",
+            exampleTr: "güneş",
+          },
+          {
+            en: "T",
+            tr: "ti",
+            exampleEn: "tree",
+            exampleTr: "ağaç",
+          },
+          {
+            en: "U",
+            tr: "yu",
+            exampleEn: "umbrella",
+            exampleTr: "şemsiye",
+          },
+          {
+            en: "V",
+            tr: "vi",
+            exampleEn: "van",
+            exampleTr: "kamyonet",
+          },
+          {
+            en: "W",
+            tr: "dablyu",
+            exampleEn: "water",
+            exampleTr: "su",
+          },
+          {
+            en: "X",
+            tr: "eks",
+            exampleEn: "box",
+            exampleTr: "kutu",
+          },
+          {
+            en: "Y",
+            tr: "vay",
+            exampleEn: "yellow",
+            exampleTr: "sarı",
+          },
           {
             en: "Z",
             tr: "zed / zi",
@@ -71,30 +199,78 @@ export const topicContent1: TopicContent = {
         titleEn: "Basic Letter–Sound Patterns",
         paragraphs: [
           "Alfabede öğrendiğin harf adı ile kelimenin içinde duyduğun ses her zaman aynı değildir. Bir harfin nasıl okunacağı çoğu zaman hemen yanındaki harfe bağlıdır. Bu bölümde en sık karşına çıkacak üç harfe bakıyoruz: **C**, **G** ve **Y**.",
-
           "**C** harfinin iki yüzü vardır. Sesli harflerden **a**, **o** veya **u** önünde sert bir **/k/** sesi verir; örneğin **\\cat\\**, **\\car\\**, **\\cold\\** kelimelerinde olduğu gibi. Buna karşılık **e**, **i** veya **y** önünde yumuşar ve **/s/** gibi okunur; **\\city\\**, **\\center\\**, **\\cell\\** bu duruma güzel örneklerdir.",
-
           "**G** harfi de aynı mantıkla çalışır. **a**, **o** veya **u** önünde sert **/g/** sesini duyarsın; **\\go\\**, **\\game\\**, **\\gum\\** gibi. Öte yandan **e**, **i** veya **y** önünde çoğu zaman yumuşak bir ses çıkar; **\\giant\\**, **\\gentle\\**, **\\gym\\** bunun örnekleridir. Her kuralda olduğu gibi burada da istisnalar var, ama merak etme; örnekleri duydukça kulağın kendiliğinden alışacak.",
-
           "**Y** harfi ise bulunduğu yere göre değişir. Kelimenin başında **/y/** sesi verir: **\\yes\\**, **\\yellow\\**, **\\you\\**. Kısa kelimelerin sonunda çoğunlukla **/ay/** gibi okunur: **\\my\\**, **\\fly\\**, **\\sky\\**. Daha uzun kelimelerin sonunda ise genellikle kısa bir **/i/** sesine dönüşür: **\\happy\\**, **\\baby\\**, **\\sunny\\**.",
         ],
         examplesTitle: "Sesin değiştiği kelimeler",
         examplesLayout: "columns",
         examplesPerRow: 2,
-        exampleHeaders: { en: "Kelime", tr: "Anlam" },
+        exampleHeaders: {
+          en: "Kelime",
+          tr: "Anlam",
+        },
         examples: [
-          { en: "cat", tr: "kedi", note: "c → /k/" },
-          { en: "car", tr: "araba", note: "c → /k/" },
-          { en: "cold", tr: "soğuk", note: "c → /k/" },
-          { en: "city", tr: "şehir", note: "c → /s/" },
-          { en: "center", tr: "merkez", note: "c → /s/" },
-          { en: "cell", tr: "hücre", note: "c → /s/" },
-          { en: "go", tr: "gitmek", note: "g → /g/" },
-          { en: "game", tr: "oyun", note: "g → /g/" },
-          { en: "giant", tr: "dev", note: "g → /c/" },
-          { en: "yes", tr: "evet", note: "y başta → /y/" },
-          { en: "happy", tr: "mutlu", note: "y sonda → /i/" },
-          { en: "my", tr: "benim", note: "y sonda → /ay/" },
+          {
+            en: "cat",
+            tr: "kedi",
+            note: "c → /k/",
+          },
+          {
+            en: "car",
+            tr: "araba",
+            note: "c → /k/",
+          },
+          {
+            en: "cold",
+            tr: "soğuk",
+            note: "c → /k/",
+          },
+          {
+            en: "city",
+            tr: "şehir",
+            note: "c → /s/",
+          },
+          {
+            en: "center",
+            tr: "merkez",
+            note: "c → /s/",
+          },
+          {
+            en: "cell",
+            tr: "hücre",
+            note: "c → /s/",
+          },
+          {
+            en: "go",
+            tr: "gitmek",
+            note: "g → /g/",
+          },
+          {
+            en: "game",
+            tr: "oyun",
+            note: "g → /g/",
+          },
+          {
+            en: "giant",
+            tr: "dev",
+            note: "g → /c/",
+          },
+          {
+            en: "yes",
+            tr: "evet",
+            note: "y başta → /y/",
+          },
+          {
+            en: "happy",
+            tr: "mutlu",
+            note: "y sonda → /i/",
+          },
+          {
+            en: "my",
+            tr: "benim",
+            note: "y sonda → /ay/",
+          },
         ],
       },
       {
@@ -110,20 +286,71 @@ export const topicContent1: TopicContent = {
         examplesTitle: "İkili harfler",
         examplesLayout: "columns",
         examplesPerRow: 2,
-        exampleHeaders: { en: "Kelime", tr: "Anlam" },
+        exampleHeaders: {
+          en: "Kelime",
+          tr: "Anlam",
+        },
         examples: [
-          { en: "shoe", tr: "ayakkabı", note: "sh → /ş/" },
-          { en: "ship", tr: "gemi", note: "sh → /ş/" },
-          { en: "shop", tr: "dükkân", note: "sh → /ş/" },
-          { en: "chair", tr: "sandalye", note: "ch → /ç/" },
-          { en: "chat", tr: "sohbet", note: "ch → /ç/" },
-          { en: "cheese", tr: "peynir", note: "ch → /ç/" },
-          { en: "thanks", tr: "teşekkürler", note: "th → peltek, nefesli" },
-          { en: "three", tr: "üç", note: "th → peltek, nefesli" },
-          { en: "this", tr: "bu", note: "th → titreşimli" },
-          { en: "that", tr: "şu", note: "th → titreşimli" },
-          { en: "phone", tr: "telefon", note: "ph → /f/" },
-          { en: "photo", tr: "fotoğraf", note: "ph → /f/" },
+          {
+            en: "shoe",
+            tr: "ayakkabı",
+            note: "sh → /ş/",
+          },
+          {
+            en: "ship",
+            tr: "gemi",
+            note: "sh → /ş/",
+          },
+          {
+            en: "shop",
+            tr: "dükkân",
+            note: "sh → /ş/",
+          },
+          {
+            en: "chair",
+            tr: "sandalye",
+            note: "ch → /ç/",
+          },
+          {
+            en: "chat",
+            tr: "sohbet",
+            note: "ch → /ç/",
+          },
+          {
+            en: "cheese",
+            tr: "peynir",
+            note: "ch → /ç/",
+          },
+          {
+            en: "thanks",
+            tr: "teşekkürler",
+            note: "th → peltek, nefesli",
+          },
+          {
+            en: "three",
+            tr: "üç",
+            note: "th → peltek, nefesli",
+          },
+          {
+            en: "this",
+            tr: "bu",
+            note: "th → titreşimli",
+          },
+          {
+            en: "that",
+            tr: "şu",
+            note: "th → titreşimli",
+          },
+          {
+            en: "phone",
+            tr: "telefon",
+            note: "ph → /f/",
+          },
+          {
+            en: "photo",
+            tr: "fotoğraf",
+            note: "ph → /f/",
+          },
         ],
       },
     ],
@@ -1181,32 +1408,110 @@ export const topicContent1: TopicContent = {
       prompt: "Harfleri İngilizce adlarıyla eşleştir.",
       hint: "Kelime içindeki sesleri değil, alfabeyi sayarken bu harflere verdiğimiz isimleri düşün.",
       pairs: [
-        { left: "A", right: "ey" },
-        { left: "B", right: "bi" },
-        { left: "C", right: "si" },
-        { left: "D", right: "di" },
-        { left: "E", right: "i" },
-        { left: "F", right: "ef" },
-        { left: "G", right: "ci" },
-        { left: "H", right: "eyç" },
-        { left: "I", right: "ay" },
-        { left: "J", right: "cey" },
-        { left: "K", right: "key" },
-        { left: "L", right: "el" },
-        { left: "M", right: "em" },
-        { left: "N", right: "en" },
-        { left: "O", right: "o" },
-        { left: "P", right: "pi" },
-        { left: "Q", right: "kyu" },
-        { left: "R", right: "ar" },
-        { left: "S", right: "es" },
-        { left: "T", right: "ti" },
-        { left: "U", right: "yu" },
-        { left: "V", right: "vi" },
-        { left: "W", right: "dablyu" },
-        { left: "X", right: "eks" },
-        { left: "Y", right: "vay" },
-        { left: "Z", right: "zed / zi" },
+        {
+          left: "A",
+          right: "ey",
+        },
+        {
+          left: "B",
+          right: "bi",
+        },
+        {
+          left: "C",
+          right: "si",
+        },
+        {
+          left: "D",
+          right: "di",
+        },
+        {
+          left: "E",
+          right: "i",
+        },
+        {
+          left: "F",
+          right: "ef",
+        },
+        {
+          left: "G",
+          right: "ci",
+        },
+        {
+          left: "H",
+          right: "eyç",
+        },
+        {
+          left: "I",
+          right: "ay",
+        },
+        {
+          left: "J",
+          right: "cey",
+        },
+        {
+          left: "K",
+          right: "key",
+        },
+        {
+          left: "L",
+          right: "el",
+        },
+        {
+          left: "M",
+          right: "em",
+        },
+        {
+          left: "N",
+          right: "en",
+        },
+        {
+          left: "O",
+          right: "o",
+        },
+        {
+          left: "P",
+          right: "pi",
+        },
+        {
+          left: "Q",
+          right: "kyu",
+        },
+        {
+          left: "R",
+          right: "ar",
+        },
+        {
+          left: "S",
+          right: "es",
+        },
+        {
+          left: "T",
+          right: "ti",
+        },
+        {
+          left: "U",
+          right: "yu",
+        },
+        {
+          left: "V",
+          right: "vi",
+        },
+        {
+          left: "W",
+          right: "dablyu",
+        },
+        {
+          left: "X",
+          right: "eks",
+        },
+        {
+          left: "Y",
+          right: "vay",
+        },
+        {
+          left: "Z",
+          right: "zed / zi",
+        },
       ],
     },
     {
@@ -1216,30 +1521,102 @@ export const topicContent1: TopicContent = {
       prompt: "Kelimeyi ikili harfin verdiği Türkçe sese eşleştir.",
       hint: "**\\sh\\**, **\\ch\\** ve **\\ph\\** tek ses verir. **\\y\\** yere göre **\\/y/\\**, **\\/i/\\** veya **\\/ay/\\** olur; **\\too\\** ve **\\moon\\** içindeki **\\oo\\** uzun **\\/u/\\** verir.",
       pairs: [
-        { left: "ship", right: "/ş/" },
-        { left: "chair", right: "/ç/" },
-        { left: "phone", right: "/f/" },
-        { left: "chat", right: "/ç/" },
-        { left: "photo", right: "/f/" },
-        { left: "cheese", right: "/ç/" },
-        { left: "shoe", right: "/ş/" },
-        { left: "shop", right: "/ş/" },
-        { left: "fish", right: "/ş/" },
-        { left: "elephant", right: "/f/" },
-        { left: "cat", right: "/k/" },
-        { left: "city", right: "/s/" },
-        { left: "go", right: "/g/" },
-        { left: "giant", right: "/c/" },
-        { left: "cold", right: "/k/" },
-        { left: "gym", right: "/c/" },
-        { left: "yes", right: "/y/" },
-        { left: "yellow", right: "/y/" },
-        { left: "happy", right: "/i/" },
-        { left: "baby", right: "/i/" },
-        { left: "my", right: "/ay/" },
-        { left: "sky", right: "/ay/" },
-        { left: "too", right: "/u/" },
-        { left: "moon", right: "/u/" },
+        {
+          left: "ship",
+          right: "/ş/",
+        },
+        {
+          left: "chair",
+          right: "/ç/",
+        },
+        {
+          left: "phone",
+          right: "/f/",
+        },
+        {
+          left: "chat",
+          right: "/ç/",
+        },
+        {
+          left: "photo",
+          right: "/f/",
+        },
+        {
+          left: "cheese",
+          right: "/ç/",
+        },
+        {
+          left: "shoe",
+          right: "/ş/",
+        },
+        {
+          left: "shop",
+          right: "/ş/",
+        },
+        {
+          left: "fish",
+          right: "/ş/",
+        },
+        {
+          left: "elephant",
+          right: "/f/",
+        },
+        {
+          left: "cat",
+          right: "/k/",
+        },
+        {
+          left: "city",
+          right: "/s/",
+        },
+        {
+          left: "go",
+          right: "/g/",
+        },
+        {
+          left: "giant",
+          right: "/c/",
+        },
+        {
+          left: "cold",
+          right: "/k/",
+        },
+        {
+          left: "gym",
+          right: "/c/",
+        },
+        {
+          left: "yes",
+          right: "/y/",
+        },
+        {
+          left: "yellow",
+          right: "/y/",
+        },
+        {
+          left: "happy",
+          right: "/i/",
+        },
+        {
+          left: "baby",
+          right: "/i/",
+        },
+        {
+          left: "my",
+          right: "/ay/",
+        },
+        {
+          left: "sky",
+          right: "/ay/",
+        },
+        {
+          left: "too",
+          right: "/u/",
+        },
+        {
+          left: "moon",
+          right: "/u/",
+        },
       ],
     },
   ],
@@ -1605,9 +1982,9 @@ export const topicContent1: TopicContent = {
       answer: "queen",
     },
   ],
-  quiz: [
+  test: [
     {
-      id: "1-quiz-1",
+      id: "1-test-1",
       subtopicId: "1-1",
       type: "multiple_choice",
       prompt: "H harfinin İngilizce okunuşu hangisidir?",
@@ -1617,7 +1994,7 @@ export const topicContent1: TopicContent = {
       explanation: "H harfi eyç diye okunur.",
     },
     {
-      id: "1-quiz-2",
+      id: "1-test-2",
       subtopicId: "1-1",
       type: "multiple_choice",
       prompt: "W harfinin İngilizce okunuşu hangisidir?",
@@ -1627,7 +2004,7 @@ export const topicContent1: TopicContent = {
       explanation: "W harfi dablyu (double u) diye okunur.",
     },
     {
-      id: "1-quiz-3",
+      id: "1-test-3",
       subtopicId: "1-1",
       type: "multiple_choice",
       prompt: "J harfinin İngilizce okunuşu hangisidir?",
@@ -1637,7 +2014,7 @@ export const topicContent1: TopicContent = {
       explanation: "J harfi cey (juice örneği) diye okunur.",
     },
     {
-      id: "1-quiz-4",
+      id: "1-test-4",
       subtopicId: "1-1",
       type: "multiple_choice",
       prompt: "Q harfinin İngilizce okunuşu hangisidir?",
@@ -1648,7 +2025,7 @@ export const topicContent1: TopicContent = {
         "Q harfinin İngilizce okunuşu kyu; queen örneğiyle ilişkilidir.",
     },
     {
-      id: "1-quiz-5",
+      id: "1-test-5",
       subtopicId: "1-1",
       type: "multiple_choice",
       prompt: "C harfinin İngilizce okunuşu hangisine en yakındır?",
@@ -1658,7 +2035,7 @@ export const topicContent1: TopicContent = {
       explanation: "C harfinin İngilizce okunuşu si (see / si) şeklindedir.",
     },
     {
-      id: "1-quiz-6",
+      id: "1-test-6",
       subtopicId: "1-2",
       type: "multiple_choice",
       prompt: "'cat' kelimesinde c harfi hangi sese en yakındır?",
@@ -1668,7 +2045,7 @@ export const topicContent1: TopicContent = {
       explanation: "C + a/o/u sonrası genellikle /k/: cat, car, cold.",
     },
     {
-      id: "1-quiz-7",
+      id: "1-test-7",
       subtopicId: "1-2",
       type: "multiple_choice",
       prompt: "'city' kelimesinde c harfi hangi sese en yakındır?",
@@ -1678,7 +2055,7 @@ export const topicContent1: TopicContent = {
       explanation: "C + e/i/y sonrası genellikle /s/: city, center, cell.",
     },
     {
-      id: "1-quiz-8",
+      id: "1-test-8",
       subtopicId: "1-2",
       type: "multiple_choice",
       prompt: "'cold' kelimesinde c harfi hangi sese en yakındır?",
@@ -1688,7 +2065,7 @@ export const topicContent1: TopicContent = {
       explanation: "cold, cat ve car ile aynı kural: c → /k/.",
     },
     {
-      id: "1-quiz-9",
+      id: "1-test-9",
       subtopicId: "1-2",
       type: "multiple_choice",
       prompt: "'center' kelimesinde c harfi hangi sese en yakındır?",
@@ -1698,7 +2075,7 @@ export const topicContent1: TopicContent = {
       explanation: "center ve cell örneklerinde c + e → /s/.",
     },
     {
-      id: "1-quiz-10",
+      id: "1-test-10",
       subtopicId: "1-2",
       type: "multiple_choice",
       prompt: "'giant' kelimesinde g harfi nasıl okunur?",
@@ -1708,7 +2085,7 @@ export const topicContent1: TopicContent = {
       explanation: "G + e/i/y sonrası yumuşak /c/: giant, gym.",
     },
     {
-      id: "1-quiz-11",
+      id: "1-test-11",
       subtopicId: "1-2",
       type: "multiple_choice",
       prompt: "'go' kelimesinde g harfi nasıl okunur?",
@@ -1718,7 +2095,7 @@ export const topicContent1: TopicContent = {
       explanation: "go ve game örneklerinde sert /g/ duyulur.",
     },
     {
-      id: "1-quiz-12",
+      id: "1-test-12",
       subtopicId: "1-2",
       type: "multiple_choice",
       prompt:
@@ -1729,7 +2106,7 @@ export const topicContent1: TopicContent = {
       explanation: "Uzun kelimelerin sonunda y çoğu zaman /i/: happy, baby.",
     },
     {
-      id: "1-quiz-13",
+      id: "1-test-13",
       subtopicId: "1-2",
       type: "multiple_choice",
       prompt:
@@ -1740,7 +2117,7 @@ export const topicContent1: TopicContent = {
       explanation: "Kısa kelimelerin sonunda y çoğu zaman /ay/: my, fly.",
     },
     {
-      id: "1-quiz-14",
+      id: "1-test-14",
       subtopicId: "1-3",
       type: "multiple_choice",
       prompt: "'shoe' kelimesindeki sh hangi Türkçe sese en yakındır?",
@@ -1750,7 +2127,7 @@ export const topicContent1: TopicContent = {
       explanation: "sh = /ş/: shoe, ship, shop.",
     },
     {
-      id: "1-quiz-15",
+      id: "1-test-15",
       subtopicId: "1-3",
       type: "multiple_choice",
       prompt: "'cheese' kelimesindeki ch hangi sesi verir?",
@@ -1760,7 +2137,7 @@ export const topicContent1: TopicContent = {
       explanation: "ch = /ç/: cheese, chair, chat.",
     },
     {
-      id: "1-quiz-16",
+      id: "1-test-16",
       subtopicId: "1-3",
       type: "multiple_choice",
       prompt: "'phone' kelimesindeki ph nasıl okunur?",
@@ -1770,7 +2147,7 @@ export const topicContent1: TopicContent = {
       explanation: "ph = /f/: phone, photo.",
     },
     {
-      id: "1-quiz-17",
+      id: "1-test-17",
       subtopicId: "1-3",
       type: "multiple_choice",
       prompt: "'ship' kelimesindeki sh hangi Türkçe sese karşılık gelir?",
@@ -1780,7 +2157,7 @@ export const topicContent1: TopicContent = {
       explanation: "ship, shoe ve shop aynı sh = /ş/ kuralını paylaşır.",
     },
     {
-      id: "1-quiz-18",
+      id: "1-test-18",
       subtopicId: "1-3",
       type: "multiple_choice",
       prompt: "'chair' kelimesindeki ch hangi Türkçe sese en yakındır?",
@@ -1790,7 +2167,7 @@ export const topicContent1: TopicContent = {
       explanation: "chair, chat ve cheese aynı /ç/ sesini kullanır.",
     },
     {
-      id: "1-quiz-19",
+      id: "1-test-19",
       subtopicId: "1-5",
       type: "multiple_choice",
       prompt: "'need' kelimesinde ee ile duyulan ses hangisidir?",
@@ -1800,7 +2177,7 @@ export const topicContent1: TopicContent = {
       explanation: "ee çoğu zaman uzun /i/: need, tree, see.",
     },
     {
-      id: "1-quiz-20",
+      id: "1-test-20",
       subtopicId: "1-5",
       type: "multiple_choice",
       prompt: "'book' kelimesindeki oo hangi ünlü tipine daha yakındır?",
@@ -1810,7 +2187,7 @@ export const topicContent1: TopicContent = {
       explanation: "book, put ve hook örneklerinde oo kısa /ʊ/.",
     },
     {
-      id: "1-quiz-21",
+      id: "1-test-21",
       subtopicId: "1-5",
       type: "multiple_choice",
       prompt: "'room' kelimesindeki oo hangi ünlü tipine daha yakındır?",
@@ -1820,7 +2197,7 @@ export const topicContent1: TopicContent = {
       explanation: "room, moon ve too örneklerinde oo uzun /u/.",
     },
     {
-      id: "1-quiz-22",
+      id: "1-test-22",
       subtopicId: "1-5",
       type: "multiple_choice",
       prompt: "'said' kelimesinde ai ile duyulan ses hangisidir?",
@@ -1830,7 +2207,7 @@ export const topicContent1: TopicContent = {
       explanation: "ai burada kısa /e/ (ɛ): said, bed, red.",
     },
     {
-      id: "1-quiz-23",
+      id: "1-test-23",
       subtopicId: "1-2",
       type: "multiple_choice",
       prompt: "Aşağıdaki kelimelerden hangisinde c harfi /s/ sesi verir?",
@@ -1840,7 +2217,7 @@ export const topicContent1: TopicContent = {
       explanation: "city, center ve cell'de c → /s/; diğerleri c → /k/.",
     },
     {
-      id: "1-quiz-24",
+      id: "1-test-24",
       subtopicId: "1-2",
       type: "multiple_choice",
       prompt:
@@ -1851,7 +2228,7 @@ export const topicContent1: TopicContent = {
       explanation: "giant ve gym: g + i/e/y sonrası yumuşak g.",
     },
     {
-      id: "1-quiz-25",
+      id: "1-test-25",
       subtopicId: "1-3",
       type: "multiple_choice",
       prompt: "Aşağıdaki kelimelerden hangisinde sh harfleri /ş/ sesi verir?",
@@ -1861,7 +2238,7 @@ export const topicContent1: TopicContent = {
       explanation: "shop, ship ve shoe örneklerinde sh = /ş/.",
     },
     {
-      id: "1-quiz-26",
+      id: "1-test-26",
       subtopicId: "1-3",
       type: "multiple_choice",
       prompt: "Aşağıdaki kelimelerden hangisinde ch harfleri /ç/ sesi verir?",
@@ -1871,7 +2248,7 @@ export const topicContent1: TopicContent = {
       explanation: "chat, chair ve cheese örneklerinde ch = /ç/.",
     },
     {
-      id: "1-quiz-27",
+      id: "1-test-27",
       subtopicId: "1-3",
       type: "multiple_choice",
       prompt: "Aşağıdaki kelimelerden hangisinde ph harfleri /f/ sesi verir?",
@@ -1881,7 +2258,7 @@ export const topicContent1: TopicContent = {
       explanation: "phone, photo ve elephant örneklerinde ph = /f/.",
     },
     {
-      id: "1-quiz-28",
+      id: "1-test-28",
       subtopicId: "1-5",
       type: "multiple_choice",
       prompt: "Aşağıdaki kelimelerden hangisinde oo uzun /u/ sesi duyulur?",
@@ -1891,7 +2268,7 @@ export const topicContent1: TopicContent = {
       explanation: "moon, room ve too örneklerinde oo uzun /u/ sesidir.",
     },
     {
-      id: "1-quiz-29",
+      id: "1-test-29",
       subtopicId: "1-5",
       type: "multiple_choice",
       prompt:
@@ -1902,7 +2279,7 @@ export const topicContent1: TopicContent = {
       explanation: "book, put ve hook örneklerinde oo kısa /ʊ/ benzeridir.",
     },
     {
-      id: "1-quiz-30",
+      id: "1-test-30",
       subtopicId: "1-2",
       type: "multiple_choice",
       prompt: "Aşağıdaki kelimelerden hangisinde c harfi /k/ sesi verir?",

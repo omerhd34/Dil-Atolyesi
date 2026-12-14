@@ -8,6 +8,9 @@ export const topicContent191: TopicContent = {
   titleEx: "Clause Reduction, Ellipsis in Clauses",
   intro:
     "Bu bölümde **İleri Cümlecik Kısaltmaları** bölümünde **\\Clause Reduction\\**, **\\Ellipsis in Clauses\\** kullanarak bağlamda anlaşılan kısımları atlayarak doğal akış oluşturmayı öğreneceksin.",
+  viewMinutes: 3,
+  testIntro:
+    "Bu test, **İleri Cümlecik Kısaltmaları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {
@@ -15,7 +18,7 @@ export const topicContent191: TopicContent = {
         title: "İleri Cümlecik Kısaltmaları",
         titleEn: "Advanced Clause Reduction",
         paragraphs: [
-          "**İleri Cümlecik Kısaltmaları** (Advanced Clause Reduction) bağlamda anlaşılan sözcükleri bilinçli atar; ****\\Clause Reduction\\**, **\\Ellipsis in Clauses\\**** tekrarı azaltır.",
+          "**İleri Cümlecik Kısaltmaları** (Advanced Clause Reduction) bağlamda anlaşılan sözcükleri bilinçli atar; **\\Clause Reduction\\**, **\\Ellipsis in Clauses\\** tekrarı azaltır.",
           "**\\Omission\\** cevaplarda tam fiil öbeğini değil yalnızca yardımcıyı bırakır: **\\— Are you ready? — I am.\\** **\\So Do I\\** önceki cümleye katılımı kısaltır.",
           "**\\Auxiliary Ellipsis\\** koordinasyonda tekrar eden yardımcıyı düşürür: **\\She can swim and he can too.\\** Anlam kaybı olmamalıdır.",
           "Kısa diyalog yaz: üç cümlede **\\Clause Reduction\\** kullan; atlanan parçayı Türkçe çeviride parantezle göster.",
@@ -58,383 +61,34 @@ export const topicContent191: TopicContent = {
       subtopicId: "191-1",
       type: "multiple_choice",
       prompt:
-        '"Cümlecik kısaltma gereksiz sözcükleri atar." ifadesinin İngilizcesi hangisidir?',
+        '"Clause reduction trims redundant words." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "Clause reduction trims redundant words.",
-        "Ellipsis in clauses is fine when the verb is obvious.",
-        "After clause reduction, check the subject.",
+        "Fiil açıksa cümlecikte ellipsis uygundur.",
+        "Cümlecik kısaltma gereksiz sözcükleri atar.",
+        "Kısaltmadan sonra özneyi kontrol et.",
+        "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
       ],
       correctIndex: 1,
-      explanation: "Doğru İngilizce: Clause reduction trims redundant words..",
+      explanation:
+        "Doğru çeviri: **Cümlecik kısaltma gereksiz sözcükleri atar.**",
+      speakText: "Clause reduction trims redundant words.",
     },
     {
       id: "191-mc-2",
       subtopicId: "191-1",
       type: "multiple_choice",
       prompt:
-        '"Kısaltmadan sonra özneyi kontrol et." ifadesinin İngilizcesi hangisidir?',
+        '"Coordinate clauses often allow ellipsis in clauses." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "Ellipsis in clauses is fine when the verb is obvious.",
-        "Clause reduction trims redundant words.",
-        "After clause reduction, check the subject.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: After clause reduction, check the subject..",
-    },
-    {
-      id: "191-mc-3",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Fiil açıksa cümlecikte ellipsis uygundur." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "After clause reduction, check the subject.",
-        "Clause reduction trims redundant words.",
-        "Ellipsis in clauses is fine when the verb is obvious.",
-        "Coordinate clauses often allow ellipsis in clauses.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Ellipsis in clauses is fine when the verb is obvious..",
-    },
-    {
-      id: "191-mc-4",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Eşgüdümlü cümlecikler sık ellipsis kabul eder." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "Clause reduction trims redundant words.",
-        "Ellipsis in clauses is fine when the verb is obvious.",
-        "After clause reduction, check the subject.",
+        "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
+        "Cümlecik kısaltma gereksiz sözcükleri atar.",
+        "Kısaltmadan sonra özneyi kontrol et.",
+        "Fiil açıksa cümlecikte ellipsis uygundur.",
       ],
       correctIndex: 0,
       explanation:
-        "Doğru İngilizce: Coordinate clauses often allow ellipsis in clauses..",
-    },
-    {
-      id: "191-mc-5",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt: '"Clause reduction trims redundant words." ne demektir?',
-      options: [
-        "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        "Fiil açıksa cümlecikte ellipsis uygundur.",
-        "Kısaltmadan sonra özneyi kontrol et.",
-        "Cümlecik kısaltma gereksiz sözcükleri atar.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Cümlecik kısaltma gereksiz sözcükleri atar..",
-    },
-    {
-      id: "191-mc-6",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt: '"After clause reduction, check the subject." ne demektir?',
-      options: [
-        "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        "Fiil açıksa cümlecikte ellipsis uygundur.",
-        "Kısaltmadan sonra özneyi kontrol et.",
-        "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru Türkçe: Kısaltmadan sonra özneyi kontrol et..",
-    },
-    {
-      id: "191-mc-7",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Ellipsis in clauses is fine when the verb is obvious." ne demektir?',
-      options: [
-        "Fiil açıksa cümlecikte ellipsis uygundur.",
-        "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        "Kısaltmadan sonra özneyi kontrol et.",
-      ],
-      correctIndex: 0,
-      explanation: "Doğru Türkçe: Fiil açıksa cümlecikte ellipsis uygundur..",
-    },
-    {
-      id: "191-mc-8",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Coordinate clauses often allow ellipsis in clauses." ne demektir?',
-      options: [
-        "Fiil açıksa cümlecikte ellipsis uygundur.",
-        "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        "Kısaltmadan sonra özneyi kontrol et.",
-        "Cümlecik kısaltma gereksiz sözcükleri atar.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru Türkçe: Eşgüdümlü cümlecikler sık ellipsis kabul eder..",
-    },
-    {
-      id: "191-mc-9",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Cümlecik kısaltma gereksiz sözcükleri atar." için doğru İngilizce hangisi?',
-      options: [
-        "Clause reduction trims redundant words.",
-        "Ellipsis in clauses is fine when the verb is obvious.",
-        "After clause reduction, check the subject.",
-        "Coordinate clauses often allow ellipsis in clauses.",
-      ],
-      correctIndex: 0,
-      explanation: "Doğru İngilizce: Clause reduction trims redundant words..",
-    },
-    {
-      id: "191-mc-10",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Kısaltmadan sonra özneyi kontrol et." için doğru İngilizce hangisi?',
-      options: [
-        "Clause reduction trims redundant words.",
-        "Ellipsis in clauses is fine when the verb is obvious.",
-        "After clause reduction, check the subject.",
-        "Coordinate clauses often allow ellipsis in clauses.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: After clause reduction, check the subject..",
-    },
-    {
-      id: "191-mc-11",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Fiil açıksa cümlecikte ellipsis uygundur." için doğru İngilizce hangisi?',
-      options: [
-        "Clause reduction trims redundant words.",
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "Ellipsis in clauses is fine when the verb is obvious.",
-        "After clause reduction, check the subject.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Ellipsis in clauses is fine when the verb is obvious..",
-    },
-    {
-      id: "191-mc-12",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Eşgüdümlü cümlecikler sık ellipsis kabul eder." için doğru İngilizce hangisi?',
-      options: [
-        "After clause reduction, check the subject.",
-        "Clause reduction trims redundant words.",
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "Ellipsis in clauses is fine when the verb is obvious.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Coordinate clauses often allow ellipsis in clauses..",
-    },
-    {
-      id: "191-mc-13",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Clause reduction trims redundant words." için Türkçesi hangisidir?',
-      options: [
-        "Fiil açıksa cümlecikte ellipsis uygundur.",
-        "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        "Kısaltmadan sonra özneyi kontrol et.",
-        "Cümlecik kısaltma gereksiz sözcükleri atar.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Cümlecik kısaltma gereksiz sözcükleri atar..",
-    },
-    {
-      id: "191-mc-14",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"After clause reduction, check the subject." için Türkçesi hangisidir?',
-      options: [
-        "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        "Fiil açıksa cümlecikte ellipsis uygundur.",
-        "Kısaltmadan sonra özneyi kontrol et.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Kısaltmadan sonra özneyi kontrol et..",
-    },
-    {
-      id: "191-mc-15",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Ellipsis in clauses is fine when the verb is obvious." için Türkçesi hangisidir?',
-      options: [
-        "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        "Fiil açıksa cümlecikte ellipsis uygundur.",
-        "Kısaltmadan sonra özneyi kontrol et.",
-        "Cümlecik kısaltma gereksiz sözcükleri atar.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: Fiil açıksa cümlecikte ellipsis uygundur..",
-    },
-    {
-      id: "191-mc-16",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Coordinate clauses often allow ellipsis in clauses." için Türkçesi hangisidir?',
-      options: [
-        "Fiil açıksa cümlecikte ellipsis uygundur.",
-        "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        "Kısaltmadan sonra özneyi kontrol et.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru Türkçe: Eşgüdümlü cümlecikler sık ellipsis kabul eder..",
-    },
-    {
-      id: "191-mc-17",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Cümlecik kısaltma gereksiz sözcükleri atar." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "After clause reduction, check the subject.",
-        "Ellipsis in clauses is fine when the verb is obvious.",
-        "Clause reduction trims redundant words.",
-        "Coordinate clauses often allow ellipsis in clauses.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru İngilizce: Clause reduction trims redundant words..",
-    },
-    {
-      id: "191-mc-18",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Kısaltmadan sonra özneyi kontrol et." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "Ellipsis in clauses is fine when the verb is obvious.",
-        "Clause reduction trims redundant words.",
-        "After clause reduction, check the subject.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: After clause reduction, check the subject..",
-    },
-    {
-      id: "191-mc-19",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Fiil açıksa cümlecikte ellipsis uygundur." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "Ellipsis in clauses is fine when the verb is obvious.",
-        "After clause reduction, check the subject.",
-        "Clause reduction trims redundant words.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: Ellipsis in clauses is fine when the verb is obvious..",
-    },
-    {
-      id: "191-mc-20",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Eşgüdümlü cümlecikler sık ellipsis kabul eder." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "Ellipsis in clauses is fine when the verb is obvious.",
-        "After clause reduction, check the subject.",
-        "Clause reduction trims redundant words.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: Coordinate clauses often allow ellipsis in clauses..",
-    },
-    {
-      id: "191-mc-21",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt: '"Clause reduction trims redundant words." ne demektir?',
-      options: [
-        "Fiil açıksa cümlecikte ellipsis uygundur.",
-        "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        "Kısaltmadan sonra özneyi kontrol et.",
-        "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: Cümlecik kısaltma gereksiz sözcükleri atar..",
-    },
-    {
-      id: "191-mc-22",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt: '"After clause reduction, check the subject." ne demektir?',
-      options: [
-        "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        "Kısaltmadan sonra özneyi kontrol et.",
-        "Fiil açıksa cümlecikte ellipsis uygundur.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru Türkçe: Kısaltmadan sonra özneyi kontrol et..",
-    },
-    {
-      id: "191-mc-23",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Ellipsis in clauses is fine when the verb is obvious." ne demektir?',
-      options: [
-        "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        "Fiil açıksa cümlecikte ellipsis uygundur.",
-        "Kısaltmadan sonra özneyi kontrol et.",
-        "Cümlecik kısaltma gereksiz sözcükleri atar.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: Fiil açıksa cümlecikte ellipsis uygundur..",
-    },
-    {
-      id: "191-mc-24",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Coordinate clauses often allow ellipsis in clauses." ne demektir?',
-      options: [
-        "Fiil açıksa cümlecikte ellipsis uygundur.",
-        "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        "Kısaltmadan sonra özneyi kontrol et.",
-        "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru Türkçe: Eşgüdümlü cümlecikler sık ellipsis kabul eder..",
-    },
-    {
-      id: "191-mc-25",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Cümlecik kısaltma gereksiz sözcükleri atar." için doğru İngilizce hangisi?',
-      options: [
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "After clause reduction, check the subject.",
-        "Clause reduction trims redundant words.",
-        "Ellipsis in clauses is fine when the verb is obvious.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru İngilizce: Clause reduction trims redundant words..",
+        "Doğru çeviri: **Eşgüdümlü cümlecikler sık ellipsis kabul eder.**",
+      speakText: "Coordinate clauses often allow ellipsis in clauses.",
     },
   ],
   exercisesFillBlank: [
@@ -442,247 +96,25 @@ export const topicContent191: TopicContent = {
       id: "191-fb-1",
       subtopicId: "191-1",
       type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Reduction",
-      answer: "Clause",
-      acceptedAnswers: ["Clause"],
-      explanation: "Tam cümle: Clause Reduction.",
+      prompt:
+        'Boşluğu doldur: **_____ is fine when the verb is obvious.** ("Fiil açıksa cümlecikte ellipsis uygundur.")',
+      answer: "Ellipsis in clauses",
+      acceptedAnswers: ["Ellipsis in clauses"],
+      explanation:
+        "Doğru cevap **Ellipsis in clauses**: Ellipsis in clauses is fine when the verb is obvious. (Ellipsis in Clauses)",
+      speakText: "Ellipsis in clauses is fine when the verb is obvious.",
     },
     {
       id: "191-fb-2",
       subtopicId: "191-1",
       type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Clause _____ trims redundant words.",
-      answer: "reduction",
-      acceptedAnswers: ["reduction", "REDUCTION"],
-      explanation: "Tam cümle: Clause reduction trims redundant words..",
-    },
-    {
-      id: "191-fb-3",
-      subtopicId: "191-1",
-      type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: Coordinate clauses _____ allow ellipsis in clauses.",
-      answer: "often",
-      acceptedAnswers: ["often"],
+        'Boşluğu doldur: **After _____, check the subject.** ("Kısaltmadan sonra özneyi kontrol et.")',
+      answer: "clause reduction",
+      acceptedAnswers: ["clause reduction"],
       explanation:
-        "Tam cümle: Coordinate clauses often allow ellipsis in clauses..",
-    },
-    {
-      id: "191-fb-4",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Ellipsis in _____",
-      answer: "Clauses",
-      acceptedAnswers: ["Clauses"],
-      explanation: "Tam cümle: Ellipsis in Clauses.",
-    },
-    {
-      id: "191-fb-5",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Clause reduction trims redundant _____.",
-      answer: "words",
-      acceptedAnswers: ["words"],
-      explanation: "Tam cümle: Clause reduction trims redundant words..",
-    },
-    {
-      id: "191-fb-6",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ clause reduction, check the subject.",
-      answer: "After",
-      acceptedAnswers: ["After"],
-      explanation: "Tam cümle: After clause reduction, check the subject..",
-    },
-    {
-      id: "191-fb-7",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ in Clauses",
-      answer: "Ellipsis",
-      acceptedAnswers: ["Ellipsis", "ELLIPSIS"],
-      explanation: "Tam cümle: Ellipsis in Clauses.",
-    },
-    {
-      id: "191-fb-8",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Ellipsis in clauses is _____ when the verb is obvious.",
-      answer: "fine",
-      acceptedAnswers: ["fine", "FINE"],
-      explanation:
-        "Tam cümle: Ellipsis in clauses is fine when the verb is obvious..",
-    },
-    {
-      id: "191-fb-9",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: After clause reduction, _____ the subject.",
-      answer: "check",
-      acceptedAnswers: ["check"],
-      explanation: "Tam cümle: After clause reduction, check the subject..",
-    },
-    {
-      id: "191-fb-10",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Clause _____",
-      answer: "Reduction",
-      acceptedAnswers: ["Reduction", "REDUCTION"],
-      explanation: "Tam cümle: Clause Reduction.",
-    },
-    {
-      id: "191-fb-11",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ in clauses is fine when the verb is obvious.",
-      answer: "Ellipsis",
-      acceptedAnswers: ["Ellipsis", "ELLIPSIS"],
-      explanation:
-        "Tam cümle: Ellipsis in clauses is fine when the verb is obvious..",
-    },
-    {
-      id: "191-fb-12",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Coordinate clauses often allow ellipsis in _____.",
-      answer: "clauses",
-      acceptedAnswers: ["clauses"],
-      explanation:
-        "Tam cümle: Coordinate clauses often allow ellipsis in clauses..",
-    },
-    {
-      id: "191-fb-13",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Reduction",
-      answer: "Clause",
-      acceptedAnswers: ["Clause"],
-      explanation: "Tam cümle: Clause Reduction.",
-    },
-    {
-      id: "191-fb-14",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Clause reduction trims _____ words.",
-      answer: "redundant",
-      acceptedAnswers: ["redundant"],
-      explanation: "Tam cümle: Clause reduction trims redundant words..",
-    },
-    {
-      id: "191-fb-15",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Coordinate clauses _____ allow ellipsis in clauses.",
-      answer: "often",
-      acceptedAnswers: ["often"],
-      explanation:
-        "Tam cümle: Coordinate clauses often allow ellipsis in clauses..",
-    },
-    {
-      id: "191-fb-16",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Ellipsis in _____",
-      answer: "Clauses",
-      acceptedAnswers: ["Clauses"],
-      explanation: "Tam cümle: Ellipsis in Clauses.",
-    },
-    {
-      id: "191-fb-17",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Clause _____ trims redundant words.",
-      answer: "reduction",
-      acceptedAnswers: ["reduction", "REDUCTION"],
-      explanation: "Tam cümle: Clause reduction trims redundant words..",
-    },
-    {
-      id: "191-fb-18",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: After clause _____, check the subject.",
-      answer: "reduction",
-      acceptedAnswers: ["reduction", "REDUCTION"],
-      explanation: "Tam cümle: After clause reduction, check the subject..",
-    },
-    {
-      id: "191-fb-19",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ in Clauses",
-      answer: "Ellipsis",
-      acceptedAnswers: ["Ellipsis", "ELLIPSIS"],
-      explanation: "Tam cümle: Ellipsis in Clauses.",
-    },
-    {
-      id: "191-fb-20",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Ellipsis in clauses is fine when the verb is _____.",
-      answer: "obvious",
-      acceptedAnswers: ["obvious", "OBVIOUS"],
-      explanation:
-        "Tam cümle: Ellipsis in clauses is fine when the verb is obvious..",
-    },
-    {
-      id: "191-fb-21",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ clause reduction, check the subject.",
-      answer: "After",
-      acceptedAnswers: ["After"],
-      explanation: "Tam cümle: After clause reduction, check the subject..",
-    },
-    {
-      id: "191-fb-22",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Clause _____",
-      answer: "Reduction",
-      acceptedAnswers: ["Reduction", "REDUCTION"],
-      explanation: "Tam cümle: Clause Reduction.",
-    },
-    {
-      id: "191-fb-23",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Ellipsis in clauses is _____ when the verb is obvious.",
-      answer: "fine",
-      acceptedAnswers: ["fine", "FINE"],
-      explanation:
-        "Tam cümle: Ellipsis in clauses is fine when the verb is obvious..",
-    },
-    {
-      id: "191-fb-24",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Coordinate clauses often allow ellipsis in _____.",
-      answer: "clauses",
-      acceptedAnswers: ["clauses"],
-      explanation:
-        "Tam cümle: Coordinate clauses often allow ellipsis in clauses..",
-    },
-    {
-      id: "191-fb-25",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ Reduction",
-      answer: "Clause",
-      acceptedAnswers: ["Clause"],
-      explanation: "Tam cümle: Clause Reduction.",
+        "Doğru cevap **clause reduction**: After clause reduction, check the subject. (Clause Reduction)",
+      speakText: "After clause reduction, check the subject.",
     },
   ],
   exercisesTrueFalse: [
@@ -691,269 +123,24 @@ export const topicContent191: TopicContent = {
       subtopicId: "191-1",
       type: "true_false",
       prompt:
-        '"Clause reduction trims redundant words." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
+        '"After clause reduction, check the subject." cümlesi ("Kısaltmadan sonra özneyi kontrol et.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Cümlecik kısaltma gereksiz sözcükleri atar..",
+        "Doğru: **After clause reduction, check the subject.** (Clause Reduction)",
+      speakText: "After clause reduction, check the subject.",
     },
     {
       id: "191-tf-2",
       subtopicId: "191-1",
       type: "true_false",
       prompt:
-        '"After clause reduction, check the subject." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Kısaltmadan sonra özneyi kontrol et.".',
-    },
-    {
-      id: "191-tf-3",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Ellipsis in clauses is fine when the verb is obvious." ifadesinin Türkçesi "Fiil açıksa cümlecikte ellipsis uygundur.".',
+        '"Ellipsis in clauses is fine when the verb is obvious." cümlesi ("Fiil açıksa cümlecikte ellipsis uygundur.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Fiil açıksa cümlecikte ellipsis uygundur..",
-    },
-    {
-      id: "191-tf-4",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Coordinate clauses often allow ellipsis in clauses." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Eşgüdümlü cümlecikler sık ellipsis kabul eder.".',
-    },
-    {
-      id: "191-tf-5",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Clause reduction trims redundant words." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Cümlecik kısaltma gereksiz sözcükleri atar..",
-    },
-    {
-      id: "191-tf-6",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"After clause reduction, check the subject." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Kısaltmadan sonra özneyi kontrol et.".',
-    },
-    {
-      id: "191-tf-7",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Ellipsis in clauses is fine when the verb is obvious." ifadesinin Türkçesi "Fiil açıksa cümlecikte ellipsis uygundur.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Fiil açıksa cümlecikte ellipsis uygundur..",
-    },
-    {
-      id: "191-tf-8",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Coordinate clauses often allow ellipsis in clauses." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Eşgüdümlü cümlecikler sık ellipsis kabul eder.".',
-    },
-    {
-      id: "191-tf-9",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Clause reduction trims redundant words." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Cümlecik kısaltma gereksiz sözcükleri atar..",
-    },
-    {
-      id: "191-tf-10",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"After clause reduction, check the subject." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Kısaltmadan sonra özneyi kontrol et.".',
-    },
-    {
-      id: "191-tf-11",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Ellipsis in clauses is fine when the verb is obvious." ifadesinin Türkçesi "Fiil açıksa cümlecikte ellipsis uygundur.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Fiil açıksa cümlecikte ellipsis uygundur..",
-    },
-    {
-      id: "191-tf-12",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Coordinate clauses often allow ellipsis in clauses." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Eşgüdümlü cümlecikler sık ellipsis kabul eder.".',
-    },
-    {
-      id: "191-tf-13",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Clause reduction trims redundant words." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Cümlecik kısaltma gereksiz sözcükleri atar..",
-    },
-    {
-      id: "191-tf-14",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"After clause reduction, check the subject." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Kısaltmadan sonra özneyi kontrol et.".',
-    },
-    {
-      id: "191-tf-15",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Ellipsis in clauses is fine when the verb is obvious." ifadesinin Türkçesi "Fiil açıksa cümlecikte ellipsis uygundur.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Fiil açıksa cümlecikte ellipsis uygundur..",
-    },
-    {
-      id: "191-tf-16",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Coordinate clauses often allow ellipsis in clauses." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Eşgüdümlü cümlecikler sık ellipsis kabul eder.".',
-    },
-    {
-      id: "191-tf-17",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Clause reduction trims redundant words." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Cümlecik kısaltma gereksiz sözcükleri atar..",
-    },
-    {
-      id: "191-tf-18",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"After clause reduction, check the subject." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Kısaltmadan sonra özneyi kontrol et.".',
-    },
-    {
-      id: "191-tf-19",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Ellipsis in clauses is fine when the verb is obvious." ifadesinin Türkçesi "Fiil açıksa cümlecikte ellipsis uygundur.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Fiil açıksa cümlecikte ellipsis uygundur..",
-    },
-    {
-      id: "191-tf-20",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Coordinate clauses often allow ellipsis in clauses." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Eşgüdümlü cümlecikler sık ellipsis kabul eder.".',
-    },
-    {
-      id: "191-tf-21",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Clause reduction trims redundant words." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Cümlecik kısaltma gereksiz sözcükleri atar..",
-    },
-    {
-      id: "191-tf-22",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"After clause reduction, check the subject." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Kısaltmadan sonra özneyi kontrol et.".',
-    },
-    {
-      id: "191-tf-23",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Ellipsis in clauses is fine when the verb is obvious." ifadesinin Türkçesi "Fiil açıksa cümlecikte ellipsis uygundur.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Fiil açıksa cümlecikte ellipsis uygundur..",
-    },
-    {
-      id: "191-tf-24",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Coordinate clauses often allow ellipsis in clauses." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Eşgüdümlü cümlecikler sık ellipsis kabul eder.".',
-    },
-    {
-      id: "191-tf-25",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Clause reduction trims redundant words." ifadesinin Türkçesi "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Cümlecik kısaltma gereksiz sözcükleri atar..",
+        "Doğru: **Ellipsis in clauses is fine when the verb is obvious.** (Ellipsis in Clauses)",
+      speakText: "Ellipsis in clauses is fine when the verb is obvious.",
     },
   ],
   exercisesMatching: [
@@ -964,1074 +151,142 @@ export const topicContent191: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Clause reduction trims redundant words.",
-          right: "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        },
-        {
-          left: "clause reduction",
-          right: "Kısaltmadan sonra özneyi kontrol et.",
-        },
-        {
           left: "Ellipsis in clauses is fine when the verb is obvious.",
           right: "Fiil açıksa cümlecikte ellipsis uygundur.",
         },
         {
-          left: "ellipsis in clauses",
-          right: "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        },
-      ],
-    },
-    {
-      id: "191-match-2",
-      subtopicId: "191-1",
-      type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
-      pairs: [
-        {
-          left: "After clause reduction, check the subject.",
-          right: "Kısaltmadan sonra özneyi kontrol et.",
-        },
-        {
-          left: "Ellipsis in clauses",
-          right: "Fiil açıksa cümlecikte ellipsis uygundur.",
+          left: "Clause reduction trims redundant words.",
+          right: "Cümlecik kısaltma gereksiz sözcükleri atar.",
         },
         {
           left: "Coordinate clauses often allow ellipsis in clauses.",
           right: "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
         },
         {
-          left: "Clause reduction",
-          right: "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        },
-      ],
-    },
-    {
-      id: "191-match-3",
-      subtopicId: "191-1",
-      type: "matching",
-      prompt: "Örnekleri doğru çevirileriyle eşleştir.",
-      pairs: [
-        {
-          left: "Ellipsis in clauses is fine when the verb is obvious.",
-          right: "Fiil açıksa cümlecikte ellipsis uygundur.",
-        },
-        {
-          left: "ellipsis in clauses",
-          right: "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        },
-        {
-          left: "Clause reduction trims redundant words.",
-          right: "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        },
-        {
-          left: "clause reduction",
-          right: "Kısaltmadan sonra özneyi kontrol et.",
-        },
-      ],
-    },
-    {
-      id: "191-match-4",
-      subtopicId: "191-1",
-      type: "matching",
-      prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
-      pairs: [
-        {
-          left: "Coordinate clauses often allow ellipsis in clauses.",
-          right: "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        },
-        {
-          left: "Clause reduction",
-          right: "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        },
-        {
           left: "After clause reduction, check the subject.",
-          right: "Kısaltmadan sonra özneyi kontrol et.",
-        },
-        {
-          left: "Ellipsis in clauses",
-          right: "Fiil açıksa cümlecikte ellipsis uygundur.",
-        },
-      ],
-    },
-    {
-      id: "191-match-5",
-      subtopicId: "191-1",
-      type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
-      pairs: [
-        {
-          left: "Clause reduction trims redundant words.",
-          right: "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        },
-        {
-          left: "clause reduction",
-          right: "Kısaltmadan sonra özneyi kontrol et.",
-        },
-        {
-          left: "Ellipsis in clauses is fine when the verb is obvious.",
-          right: "Fiil açıksa cümlecikte ellipsis uygundur.",
-        },
-        {
-          left: "ellipsis in clauses",
-          right: "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        },
-      ],
-    },
-    {
-      id: "191-match-6",
-      subtopicId: "191-1",
-      type: "matching",
-      prompt: "Örnekleri doğru çevirileriyle eşleştir.",
-      pairs: [
-        {
-          left: "After clause reduction, check the subject.",
-          right: "Kısaltmadan sonra özneyi kontrol et.",
-        },
-        {
-          left: "Ellipsis in clauses",
-          right: "Fiil açıksa cümlecikte ellipsis uygundur.",
-        },
-        {
-          left: "Coordinate clauses often allow ellipsis in clauses.",
-          right: "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        },
-        {
-          left: "Clause reduction",
-          right: "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        },
-      ],
-    },
-    {
-      id: "191-match-7",
-      subtopicId: "191-1",
-      type: "matching",
-      prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
-      pairs: [
-        {
-          left: "Ellipsis in clauses is fine when the verb is obvious.",
-          right: "Fiil açıksa cümlecikte ellipsis uygundur.",
-        },
-        {
-          left: "ellipsis in clauses",
-          right: "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        },
-        {
-          left: "Clause reduction trims redundant words.",
-          right: "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        },
-        {
-          left: "clause reduction",
-          right: "Kısaltmadan sonra özneyi kontrol et.",
-        },
-      ],
-    },
-    {
-      id: "191-match-8",
-      subtopicId: "191-1",
-      type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
-      pairs: [
-        {
-          left: "Coordinate clauses often allow ellipsis in clauses.",
-          right: "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        },
-        {
-          left: "Clause reduction",
-          right: "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        },
-        {
-          left: "After clause reduction, check the subject.",
-          right: "Kısaltmadan sonra özneyi kontrol et.",
-        },
-        {
-          left: "Ellipsis in clauses",
-          right: "Fiil açıksa cümlecikte ellipsis uygundur.",
-        },
-      ],
-    },
-    {
-      id: "191-match-9",
-      subtopicId: "191-1",
-      type: "matching",
-      prompt: "Örnekleri doğru çevirileriyle eşleştir.",
-      pairs: [
-        {
-          left: "Clause reduction trims redundant words.",
-          right: "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        },
-        {
-          left: "clause reduction",
-          right: "Kısaltmadan sonra özneyi kontrol et.",
-        },
-        {
-          left: "Ellipsis in clauses is fine when the verb is obvious.",
-          right: "Fiil açıksa cümlecikte ellipsis uygundur.",
-        },
-        {
-          left: "ellipsis in clauses",
-          right: "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        },
-      ],
-    },
-    {
-      id: "191-match-10",
-      subtopicId: "191-1",
-      type: "matching",
-      prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
-      pairs: [
-        {
-          left: "After clause reduction, check the subject.",
-          right: "Kısaltmadan sonra özneyi kontrol et.",
-        },
-        {
-          left: "Ellipsis in clauses",
-          right: "Fiil açıksa cümlecikte ellipsis uygundur.",
-        },
-        {
-          left: "Coordinate clauses often allow ellipsis in clauses.",
-          right: "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        },
-        {
-          left: "Clause reduction",
-          right: "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        },
-      ],
-    },
-    {
-      id: "191-match-11",
-      subtopicId: "191-1",
-      type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
-      pairs: [
-        {
-          left: "Ellipsis in clauses is fine when the verb is obvious.",
-          right: "Fiil açıksa cümlecikte ellipsis uygundur.",
-        },
-        {
-          left: "ellipsis in clauses",
-          right: "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        },
-        {
-          left: "Clause reduction trims redundant words.",
-          right: "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        },
-        {
-          left: "clause reduction",
-          right: "Kısaltmadan sonra özneyi kontrol et.",
-        },
-      ],
-    },
-    {
-      id: "191-match-12",
-      subtopicId: "191-1",
-      type: "matching",
-      prompt: "Örnekleri doğru çevirileriyle eşleştir.",
-      pairs: [
-        {
-          left: "Coordinate clauses often allow ellipsis in clauses.",
-          right: "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        },
-        {
-          left: "Clause reduction",
-          right: "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        },
-        {
-          left: "After clause reduction, check the subject.",
-          right: "Kısaltmadan sonra özneyi kontrol et.",
-        },
-        {
-          left: "Ellipsis in clauses",
-          right: "Fiil açıksa cümlecikte ellipsis uygundur.",
-        },
-      ],
-    },
-    {
-      id: "191-match-13",
-      subtopicId: "191-1",
-      type: "matching",
-      prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
-      pairs: [
-        {
-          left: "Clause reduction trims redundant words.",
-          right: "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        },
-        {
-          left: "clause reduction",
-          right: "Kısaltmadan sonra özneyi kontrol et.",
-        },
-        {
-          left: "Ellipsis in clauses is fine when the verb is obvious.",
-          right: "Fiil açıksa cümlecikte ellipsis uygundur.",
-        },
-        {
-          left: "ellipsis in clauses",
-          right: "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        },
-      ],
-    },
-    {
-      id: "191-match-14",
-      subtopicId: "191-1",
-      type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
-      pairs: [
-        {
-          left: "After clause reduction, check the subject.",
-          right: "Kısaltmadan sonra özneyi kontrol et.",
-        },
-        {
-          left: "Ellipsis in clauses",
-          right: "Fiil açıksa cümlecikte ellipsis uygundur.",
-        },
-        {
-          left: "Coordinate clauses often allow ellipsis in clauses.",
-          right: "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        },
-        {
-          left: "Clause reduction",
-          right: "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        },
-      ],
-    },
-    {
-      id: "191-match-15",
-      subtopicId: "191-1",
-      type: "matching",
-      prompt: "Örnekleri doğru çevirileriyle eşleştir.",
-      pairs: [
-        {
-          left: "Ellipsis in clauses is fine when the verb is obvious.",
-          right: "Fiil açıksa cümlecikte ellipsis uygundur.",
-        },
-        {
-          left: "ellipsis in clauses",
-          right: "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        },
-        {
-          left: "Clause reduction trims redundant words.",
-          right: "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        },
-        {
-          left: "clause reduction",
           right: "Kısaltmadan sonra özneyi kontrol et.",
         },
       ],
     },
   ],
-  exercisesCrossword: [
-    {
-      id: "191-cw-1",
-      subtopicId: "191-1",
-      type: "crossword",
-      rows: 15,
-      cols: 10,
-      clues: [
-        {
-          number: 1,
-          direction: "across",
-          text: '"Cümlecik kısaltma gereksiz sözcükleri atar." karşılığındaki kelime',
-          answer: "CLAUSE",
-          row: 0,
-          col: 0,
-        },
-        {
-          number: 2,
-          direction: "across",
-          text: '"Cümlecik kısaltma gereksiz sözcükleri atar." karşılığındaki kelime',
-          answer: "REDUCTION",
-          row: 1,
-          col: 0,
-        },
-        {
-          number: 3,
-          direction: "across",
-          text: '"Cümlecik kısaltma gereksiz sözcükleri atar." karşılığındaki kelime',
-          answer: "TRIMS",
-          row: 2,
-          col: 0,
-        },
-        {
-          number: 4,
-          direction: "across",
-          text: '"Cümlecik kısaltma gereksiz sözcükleri atar." karşılığındaki kelime',
-          answer: "REDUNDANT",
-          row: 3,
-          col: 0,
-        },
-        {
-          number: 5,
-          direction: "across",
-          text: '"Cümlecik kısaltma gereksiz sözcükleri atar." karşılığındaki kelime',
-          answer: "WORDS",
-          row: 4,
-          col: 0,
-        },
-        {
-          number: 6,
-          direction: "across",
-          text: '"Kısaltmadan sonra özneyi kontrol et." karşılığındaki kelime',
-          answer: "AFTER",
-          row: 5,
-          col: 0,
-        },
-        {
-          number: 7,
-          direction: "across",
-          text: '"Kısaltmadan sonra özneyi kontrol et." karşılığındaki kelime',
-          answer: "CHECK",
-          row: 6,
-          col: 0,
-        },
-        {
-          number: 8,
-          direction: "across",
-          text: '"Kısaltmadan sonra özneyi kontrol et." karşılığındaki kelime',
-          answer: "SUBJECT",
-          row: 7,
-          col: 0,
-        },
-        {
-          number: 9,
-          direction: "across",
-          text: '"Fiil açıksa cümlecikte ellipsis uygundur." karşılığındaki kelime',
-          answer: "ELLIPSIS",
-          row: 8,
-          col: 0,
-        },
-        {
-          number: 10,
-          direction: "across",
-          text: '"Fiil açıksa cümlecikte ellipsis uygundur." karşılığındaki kelime',
-          answer: "CLAUSES",
-          row: 9,
-          col: 0,
-        },
-        {
-          number: 11,
-          direction: "across",
-          text: '"Fiil açıksa cümlecikte ellipsis uygundur." karşılığındaki kelime',
-          answer: "FINE",
-          row: 10,
-          col: 0,
-        },
-        {
-          number: 12,
-          direction: "across",
-          text: '"Fiil açıksa cümlecikte ellipsis uygundur." karşılığındaki kelime',
-          answer: "VERB",
-          row: 11,
-          col: 0,
-        },
-        {
-          number: 13,
-          direction: "across",
-          text: '"Fiil açıksa cümlecikte ellipsis uygundur." karşılığındaki kelime',
-          answer: "OBVIOUS",
-          row: 12,
-          col: 0,
-        },
-        {
-          number: 14,
-          direction: "across",
-          text: '"Eşgüdümlü cümlecikler sık ellipsis kabul eder." karşılığındaki kelime',
-          answer: "COORDINATE",
-          row: 13,
-          col: 0,
-        },
-        {
-          number: 15,
-          direction: "across",
-          text: '"Eşgüdümlü cümlecikler sık ellipsis kabul eder." karşılığındaki kelime',
-          answer: "OFTEN",
-          row: 14,
-          col: 0,
-        },
-      ],
-    },
-  ],
+  exercisesCrossword: [],
   exercisesListening: [
     {
       id: "191-listen-1",
       subtopicId: "191-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Clause reduction trims redundant words.",
-      answer: "Clause reduction trims redundant words.",
+      prompt: "Dinlediğin cümleyi yaz.",
+      speakText: "Coordinate clauses often allow ellipsis in clauses.",
+      answer: "Coordinate clauses often allow ellipsis in clauses.",
       acceptedAnswers: [
-        "Clause reduction trims redundant words.",
-        "Clause reduction trims redundant words",
+        "Coordinate clauses often allow ellipsis in clauses.",
+        "Coordinate clauses often allow ellipsis in clauses",
       ],
-      explanation: "Duyulan ifade: Clause reduction trims redundant words..",
+      explanation:
+        'Duyulan cümle: **Coordinate clauses often allow ellipsis in clauses.** ("Eşgüdümlü cümlecikler sık ellipsis kabul eder.")',
     },
     {
       id: "191-listen-2",
       subtopicId: "191-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "After clause reduction, check the subject.",
-      answer: "After clause reduction, check the subject.",
-      acceptedAnswers: [
-        "After clause reduction, check the subject.",
-        "After clause reduction, check the subject",
-      ],
-      explanation: "Duyulan ifade: After clause reduction, check the subject..",
-    },
-    {
-      id: "191-listen-3",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Ellipsis in clauses",
-      answer: "Ellipsis in clauses",
-      acceptedAnswers: ["Ellipsis in clauses"],
-      explanation: "Duyulan ifade: Ellipsis in clauses.",
-    },
-    {
-      id: "191-listen-4",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Coordinate clauses often allow ellipsis in clauses.",
-      answer: "Coordinate clauses often allow ellipsis in clauses.",
-      acceptedAnswers: [
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "Coordinate clauses often allow ellipsis in clauses",
-      ],
-      explanation:
-        "Duyulan ifade: Coordinate clauses often allow ellipsis in clauses..",
-    },
-    {
-      id: "191-listen-5",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
+      prompt: "Dinlediğin cümleyi yaz.",
       speakText: "Clause reduction trims redundant words.",
       answer: "Clause reduction trims redundant words.",
       acceptedAnswers: [
         "Clause reduction trims redundant words.",
         "Clause reduction trims redundant words",
       ],
-      explanation: "Duyulan ifade: Clause reduction trims redundant words..",
-    },
-    {
-      id: "191-listen-6",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "clause reduction",
-      answer: "clause reduction",
-      acceptedAnswers: ["clause reduction"],
-      explanation: "Duyulan ifade: clause reduction.",
-    },
-    {
-      id: "191-listen-7",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Ellipsis in clauses is fine when the verb is obvious.",
-      answer: "Ellipsis in clauses is fine when the verb is obvious.",
-      acceptedAnswers: [
-        "Ellipsis in clauses is fine when the verb is obvious.",
-        "Ellipsis in clauses is fine when the verb is obvious",
-      ],
       explanation:
-        "Duyulan ifade: Ellipsis in clauses is fine when the verb is obvious..",
-    },
-    {
-      id: "191-listen-8",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Coordinate clauses often allow ellipsis in clauses.",
-      answer: "Coordinate clauses often allow ellipsis in clauses.",
-      acceptedAnswers: [
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "Coordinate clauses often allow ellipsis in clauses",
-      ],
-      explanation:
-        "Duyulan ifade: Coordinate clauses often allow ellipsis in clauses..",
-    },
-    {
-      id: "191-listen-9",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Clause reduction",
-      answer: "Clause reduction",
-      acceptedAnswers: ["Clause reduction"],
-      explanation: "Duyulan ifade: Clause reduction.",
-    },
-    {
-      id: "191-listen-10",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "After clause reduction, check the subject.",
-      answer: "After clause reduction, check the subject.",
-      acceptedAnswers: [
-        "After clause reduction, check the subject.",
-        "After clause reduction, check the subject",
-      ],
-      explanation: "Duyulan ifade: After clause reduction, check the subject..",
-    },
-    {
-      id: "191-listen-11",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Ellipsis in clauses is fine when the verb is obvious.",
-      answer: "Ellipsis in clauses is fine when the verb is obvious.",
-      acceptedAnswers: [
-        "Ellipsis in clauses is fine when the verb is obvious.",
-        "Ellipsis in clauses is fine when the verb is obvious",
-      ],
-      explanation:
-        "Duyulan ifade: Ellipsis in clauses is fine when the verb is obvious..",
-    },
-    {
-      id: "191-listen-12",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "ellipsis in clauses",
-      answer: "ellipsis in clauses",
-      acceptedAnswers: ["ellipsis in clauses"],
-      explanation: "Duyulan ifade: ellipsis in clauses.",
-    },
-    {
-      id: "191-listen-13",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Clause reduction trims redundant words.",
-      answer: "Clause reduction trims redundant words.",
-      acceptedAnswers: [
-        "Clause reduction trims redundant words.",
-        "Clause reduction trims redundant words",
-      ],
-      explanation: "Duyulan ifade: Clause reduction trims redundant words..",
-    },
-    {
-      id: "191-listen-14",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "After clause reduction, check the subject.",
-      answer: "After clause reduction, check the subject.",
-      acceptedAnswers: [
-        "After clause reduction, check the subject.",
-        "After clause reduction, check the subject",
-      ],
-      explanation: "Duyulan ifade: After clause reduction, check the subject..",
-    },
-    {
-      id: "191-listen-15",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Ellipsis in clauses",
-      answer: "Ellipsis in clauses",
-      acceptedAnswers: ["Ellipsis in clauses"],
-      explanation: "Duyulan ifade: Ellipsis in clauses.",
-    },
-    {
-      id: "191-listen-16",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Coordinate clauses often allow ellipsis in clauses.",
-      answer: "Coordinate clauses often allow ellipsis in clauses.",
-      acceptedAnswers: [
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "Coordinate clauses often allow ellipsis in clauses",
-      ],
-      explanation:
-        "Duyulan ifade: Coordinate clauses often allow ellipsis in clauses..",
-    },
-    {
-      id: "191-listen-17",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Clause reduction trims redundant words.",
-      answer: "Clause reduction trims redundant words.",
-      acceptedAnswers: [
-        "Clause reduction trims redundant words.",
-        "Clause reduction trims redundant words",
-      ],
-      explanation: "Duyulan ifade: Clause reduction trims redundant words..",
-    },
-    {
-      id: "191-listen-18",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "clause reduction",
-      answer: "clause reduction",
-      acceptedAnswers: ["clause reduction"],
-      explanation: "Duyulan ifade: clause reduction.",
-    },
-    {
-      id: "191-listen-19",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Ellipsis in clauses is fine when the verb is obvious.",
-      answer: "Ellipsis in clauses is fine when the verb is obvious.",
-      acceptedAnswers: [
-        "Ellipsis in clauses is fine when the verb is obvious.",
-        "Ellipsis in clauses is fine when the verb is obvious",
-      ],
-      explanation:
-        "Duyulan ifade: Ellipsis in clauses is fine when the verb is obvious..",
-    },
-    {
-      id: "191-listen-20",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Coordinate clauses often allow ellipsis in clauses.",
-      answer: "Coordinate clauses often allow ellipsis in clauses.",
-      acceptedAnswers: [
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "Coordinate clauses often allow ellipsis in clauses",
-      ],
-      explanation:
-        "Duyulan ifade: Coordinate clauses often allow ellipsis in clauses..",
-    },
-    {
-      id: "191-listen-21",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Clause reduction",
-      answer: "Clause reduction",
-      acceptedAnswers: ["Clause reduction"],
-      explanation: "Duyulan ifade: Clause reduction.",
-    },
-    {
-      id: "191-listen-22",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "After clause reduction, check the subject.",
-      answer: "After clause reduction, check the subject.",
-      acceptedAnswers: [
-        "After clause reduction, check the subject.",
-        "After clause reduction, check the subject",
-      ],
-      explanation: "Duyulan ifade: After clause reduction, check the subject..",
-    },
-    {
-      id: "191-listen-23",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Ellipsis in clauses is fine when the verb is obvious.",
-      answer: "Ellipsis in clauses is fine when the verb is obvious.",
-      acceptedAnswers: [
-        "Ellipsis in clauses is fine when the verb is obvious.",
-        "Ellipsis in clauses is fine when the verb is obvious",
-      ],
-      explanation:
-        "Duyulan ifade: Ellipsis in clauses is fine when the verb is obvious..",
-    },
-    {
-      id: "191-listen-24",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "ellipsis in clauses",
-      answer: "ellipsis in clauses",
-      acceptedAnswers: ["ellipsis in clauses"],
-      explanation: "Duyulan ifade: ellipsis in clauses.",
-    },
-    {
-      id: "191-listen-25",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Clause reduction trims redundant words.",
-      answer: "Clause reduction trims redundant words.",
-      acceptedAnswers: [
-        "Clause reduction trims redundant words.",
-        "Clause reduction trims redundant words",
-      ],
-      explanation: "Duyulan ifade: Clause reduction trims redundant words..",
+        'Duyulan cümle: **Clause reduction trims redundant words.** ("Cümlecik kısaltma gereksiz sözcükleri atar.")',
     },
   ],
-  quiz: [
+  test: [
     {
-      id: "quiz-191-mc-1",
+      id: "test-191-mc-1",
       subtopicId: "191-1",
       type: "multiple_choice",
       prompt:
-        '"Eşgüdümlü cümlecikler sık ellipsis kabul eder." ifadesinin İngilizcesi hangisidir?',
+        '"Ellipsis in clauses is fine when the verb is obvious." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "Clause reduction trims redundant words.",
-        "After clause reduction, check the subject.",
-        "Ellipsis in clauses is fine when the verb is obvious.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: Coordinate clauses often allow ellipsis in clauses..",
-    },
-    {
-      id: "quiz-191-mc-2",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Cümlecik kısaltma gereksiz sözcükleri atar." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Ellipsis in clauses is fine when the verb is obvious.",
-        "Clause reduction trims redundant words.",
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "After clause reduction, check the subject.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru İngilizce: Clause reduction trims redundant words..",
-    },
-    {
-      id: "quiz-191-mc-3",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Kısaltmadan sonra özneyi kontrol et." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Clause reduction trims redundant words.",
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "Ellipsis in clauses is fine when the verb is obvious.",
-        "After clause reduction, check the subject.",
+        "Kısaltmadan sonra özneyi kontrol et.",
+        "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
+        "Cümlecik kısaltma gereksiz sözcükleri atar.",
+        "Fiil açıksa cümlecikte ellipsis uygundur.",
       ],
       correctIndex: 3,
       explanation:
-        "Doğru İngilizce: After clause reduction, check the subject..",
+        "Doğru çeviri: **Fiil açıksa cümlecikte ellipsis uygundur.**",
+      speakText: "Ellipsis in clauses is fine when the verb is obvious.",
     },
     {
-      id: "quiz-191-mc-4",
+      id: "test-191-mc-2",
       subtopicId: "191-1",
       type: "multiple_choice",
       prompt:
-        '"Fiil açıksa cümlecikte ellipsis uygundur." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "After clause reduction, check the subject.",
-        "Clause reduction trims redundant words.",
-        "Ellipsis in clauses is fine when the verb is obvious.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: Ellipsis in clauses is fine when the verb is obvious..",
-    },
-    {
-      id: "quiz-191-mc-5",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt:
-        '"Coordinate clauses often allow ellipsis in clauses." ne demektir?',
+        '"After clause reduction, check the subject." ifadesinin Türkçesi hangisidir?',
       options: [
         "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
         "Cümlecik kısaltma gereksiz sözcükleri atar.",
         "Kısaltmadan sonra özneyi kontrol et.",
         "Fiil açıksa cümlecikte ellipsis uygundur.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru Türkçe: Eşgüdümlü cümlecikler sık ellipsis kabul eder..",
-    },
-    {
-      id: "quiz-191-mc-6",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt: '"Clause reduction trims redundant words." ne demektir?',
-      options: [
-        "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
-        "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        "Kısaltmadan sonra özneyi kontrol et.",
-        "Fiil açıksa cümlecikte ellipsis uygundur.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: Cümlecik kısaltma gereksiz sözcükleri atar..",
-    },
-    {
-      id: "quiz-191-mc-7",
-      subtopicId: "191-1",
-      type: "multiple_choice",
-      prompt: '"After clause reduction, check the subject." ne demektir?',
-      options: [
-        "Cümlecik kısaltma gereksiz sözcükleri atar.",
-        "Fiil açıksa cümlecikte ellipsis uygundur.",
-        "Kısaltmadan sonra özneyi kontrol et.",
-        "Eşgüdümlü cümlecikler sık ellipsis kabul eder.",
       ],
       correctIndex: 2,
-      explanation: "Doğru Türkçe: Kısaltmadan sonra özneyi kontrol et..",
+      explanation: "Doğru çeviri: **Kısaltmadan sonra özneyi kontrol et.**",
+      speakText: "After clause reduction, check the subject.",
     },
     {
-      id: "quiz-191-fb-1",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: _____ in Clauses",
-      answer: "Ellipsis",
-      acceptedAnswers: ["Ellipsis", "ELLIPSIS"],
-      explanation: "Tam cümle: Ellipsis in Clauses.",
-    },
-    {
-      id: "quiz-191-fb-2",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Clause _____ trims redundant words.",
-      answer: "reduction",
-      acceptedAnswers: ["reduction", "REDUCTION"],
-      explanation: "Tam cümle: Clause reduction trims redundant words..",
-    },
-    {
-      id: "quiz-191-fb-3",
+      id: "test-191-fb-1",
       subtopicId: "191-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: After clause _____, check the subject.",
-      answer: "reduction",
-      acceptedAnswers: ["reduction", "REDUCTION"],
-      explanation: "Tam cümle: After clause reduction, check the subject..",
-    },
-    {
-      id: "quiz-191-fb-4",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Ellipsis in _____",
-      answer: "Clauses",
-      acceptedAnswers: ["Clauses"],
-      explanation: "Tam cümle: Ellipsis in Clauses.",
-    },
-    {
-      id: "quiz-191-fb-5",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Ellipsis in clauses is fine when the verb is _____.",
-      answer: "obvious",
-      acceptedAnswers: ["obvious", "OBVIOUS"],
+        'Boşluğu doldur: **Coordinate clauses often allow _____.** ("Eşgüdümlü cümlecikler sık ellipsis kabul eder.")',
+      answer: "ellipsis in clauses",
+      acceptedAnswers: ["ellipsis in clauses"],
       explanation:
-        "Tam cümle: Ellipsis in clauses is fine when the verb is obvious..",
-    },
-    {
-      id: "quiz-191-fb-6",
-      subtopicId: "191-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ clause reduction, check the subject.",
-      answer: "After",
-      acceptedAnswers: ["After"],
-      explanation: "Tam cümle: After clause reduction, check the subject..",
-    },
-    {
-      id: "quiz-191-tf-1",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Coordinate clauses often allow ellipsis in clauses." ifadesinin Türkçesi "Eşgüdümlü cümlecikler sık ellipsis kabul eder.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Eşgüdümlü cümlecikler sık ellipsis kabul eder..",
-    },
-    {
-      id: "quiz-191-tf-2",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Clause reduction trims redundant words." ifadesinin Türkçesi "Eşgüdümlü cümlecikler sık ellipsis kabul eder.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-    },
-    {
-      id: "quiz-191-tf-3",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"After clause reduction, check the subject." ifadesinin Türkçesi "Kısaltmadan sonra özneyi kontrol et.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Kısaltmadan sonra özneyi kontrol et..",
-    },
-    {
-      id: "quiz-191-tf-4",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Ellipsis in clauses is fine when the verb is obvious." ifadesinin Türkçesi "Eşgüdümlü cümlecikler sık ellipsis kabul eder.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Fiil açıksa cümlecikte ellipsis uygundur.".',
-    },
-    {
-      id: "quiz-191-tf-5",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Coordinate clauses often allow ellipsis in clauses." ifadesinin Türkçesi "Eşgüdümlü cümlecikler sık ellipsis kabul eder.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Eşgüdümlü cümlecikler sık ellipsis kabul eder..",
-    },
-    {
-      id: "quiz-191-tf-6",
-      subtopicId: "191-1",
-      type: "true_false",
-      prompt:
-        '"Clause reduction trims redundant words." ifadesinin Türkçesi "Eşgüdümlü cümlecikler sık ellipsis kabul eder.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Cümlecik kısaltma gereksiz sözcükleri atar.".',
-    },
-    {
-      id: "quiz-191-listen-1",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
+        "Doğru cevap **ellipsis in clauses**: Coordinate clauses often allow ellipsis in clauses. (Ellipsis in Clauses)",
       speakText: "Coordinate clauses often allow ellipsis in clauses.",
-      answer: "Coordinate clauses often allow ellipsis in clauses.",
-      acceptedAnswers: [
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "Coordinate clauses often allow ellipsis in clauses",
-      ],
+    },
+    {
+      id: "test-191-fb-2",
+      subtopicId: "191-1",
+      type: "fill_blank",
+      prompt:
+        'Boşluğu doldur: **_____ trims redundant words.** ("Cümlecik kısaltma gereksiz sözcükleri atar.")',
+      answer: "Clause reduction",
+      acceptedAnswers: ["Clause reduction"],
       explanation:
-        "Duyulan ifade: Coordinate clauses often allow ellipsis in clauses..",
-    },
-    {
-      id: "quiz-191-listen-2",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
+        "Doğru cevap **Clause reduction**: Clause reduction trims redundant words. (Clause Reduction)",
       speakText: "Clause reduction trims redundant words.",
-      answer: "Clause reduction trims redundant words.",
-      acceptedAnswers: [
-        "Clause reduction trims redundant words.",
-        "Clause reduction trims redundant words",
-      ],
-      explanation: "Duyulan ifade: Clause reduction trims redundant words..",
     },
     {
-      id: "quiz-191-listen-3",
+      id: "test-191-tf-1",
       subtopicId: "191-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "clause reduction",
-      answer: "clause reduction",
-      acceptedAnswers: ["clause reduction"],
-      explanation: "Duyulan ifade: clause reduction.",
+      type: "true_false",
+      prompt:
+        '"Coordinate clauses often allow ellipsis in clauses." cümlesi ("Eşgüdümlü cümlecikler sık ellipsis kabul eder.") dilbilgisi açısından doğrudur.',
+      options: ["Doğru", "Yanlış"],
+      correctIndex: 0,
+      explanation:
+        "Doğru: **Coordinate clauses often allow ellipsis in clauses.** (Ellipsis in Clauses)",
+      speakText: "Coordinate clauses often allow ellipsis in clauses.",
     },
     {
-      id: "quiz-191-listen-4",
+      id: "test-191-tf-2",
+      subtopicId: "191-1",
+      type: "true_false",
+      prompt:
+        '"Clause reduction trims redundant words." cümlesi ("Cümlecik kısaltma gereksiz sözcükleri atar.") dilbilgisi açısından doğrudur.',
+      options: ["Doğru", "Yanlış"],
+      correctIndex: 0,
+      explanation:
+        "Doğru: **Clause reduction trims redundant words.** (Clause Reduction)",
+      speakText: "Clause reduction trims redundant words.",
+    },
+    {
+      id: "test-191-listen-1",
       subtopicId: "191-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
       speakText: "Ellipsis in clauses is fine when the verb is obvious.",
       answer: "Ellipsis in clauses is fine when the verb is obvious.",
       acceptedAnswers: [
@@ -2039,33 +294,22 @@ export const topicContent191: TopicContent = {
         "Ellipsis in clauses is fine when the verb is obvious",
       ],
       explanation:
-        "Duyulan ifade: Ellipsis in clauses is fine when the verb is obvious..",
+        'Duyulan cümle: **Ellipsis in clauses is fine when the verb is obvious.** ("Fiil açıksa cümlecikte ellipsis uygundur.")',
     },
     {
-      id: "quiz-191-listen-5",
+      id: "test-191-listen-2",
       subtopicId: "191-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Coordinate clauses often allow ellipsis in clauses.",
-      answer: "Coordinate clauses often allow ellipsis in clauses.",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
+      speakText: "After clause reduction, check the subject.",
+      answer: "After clause reduction, check the subject.",
       acceptedAnswers: [
-        "Coordinate clauses often allow ellipsis in clauses.",
-        "Coordinate clauses often allow ellipsis in clauses",
+        "After clause reduction, check the subject.",
+        "After clause reduction check the subject.",
+        "After clause reduction, check the subject",
       ],
       explanation:
-        "Duyulan ifade: Coordinate clauses often allow ellipsis in clauses..",
-    },
-    {
-      id: "quiz-191-listen-6",
-      subtopicId: "191-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Clause reduction",
-      answer: "Clause reduction",
-      acceptedAnswers: ["Clause reduction"],
-      explanation: "Duyulan ifade: Clause reduction.",
+        'Duyulan cümle: **After clause reduction, check the subject.** ("Kısaltmadan sonra özneyi kontrol et.")',
     },
   ],
-  viewMinutes: 10,
-  quizIntro: "İleri Cümlecik Kısaltmaları bölümünü pekiştiren quiz. Başarılar.",
 };

@@ -151,7 +151,7 @@ export function buildPracticeExercises(
             { left: "Practice", right: "Alıştırma" },
             { left: "Example", right: "Örnek" },
             { left: "Lesson", right: "Konu anlatımı" },
-            { left: "Quiz", right: "Quiz" },
+            { left: "Test", right: "Test" },
           ];
 
     exercises.push({
@@ -213,7 +213,7 @@ function buildExercises(topic: DashboardTopic): TopicExercise[] {
   return buildPracticeExercises(topic);
 }
 
-function buildQuizExercises(topic: DashboardTopic): MultipleChoiceExercise[] {
+function buildTestExercises(topic: DashboardTopic): MultipleChoiceExercise[] {
   const pool = [
     topic.title,
     "Tamamen farklı bir konu",
@@ -232,7 +232,7 @@ function buildQuizExercises(topic: DashboardTopic): MultipleChoiceExercise[] {
   const built = topic.subtopics.flatMap((subtopic, index) => {
     const base: MultipleChoiceExercise[] = [
       {
-        id: `quiz-${topic.id}-${subtopic.id}-1`,
+        id: `test-${topic.id}-${subtopic.id}-1`,
         subtopicId: subtopic.id,
         type: "multiple_choice",
         prompt: `"${subtopic.title}" alt konusu hangi ana konuya aittir?`,
@@ -246,7 +246,7 @@ function buildQuizExercises(topic: DashboardTopic): MultipleChoiceExercise[] {
         explanation: `Bu alt konu "${topic.title}" başlığı altındadır.`,
       },
       {
-        id: `quiz-${topic.id}-${subtopic.id}-2`,
+        id: `test-${topic.id}-${subtopic.id}-2`,
         subtopicId: subtopic.id,
         type: "multiple_choice",
         prompt: `${topic.level} seviyesindeki "${subtopic.title}" için doğru yaklaşım hangisidir?`,
@@ -260,7 +260,7 @@ function buildQuizExercises(topic: DashboardTopic): MultipleChoiceExercise[] {
         explanation: "Örnek + kısa pratik, kalıcı öğrenmeye yardımcı olur.",
       },
       {
-        id: `quiz-${topic.id}-${subtopic.id}-3`,
+        id: `test-${topic.id}-${subtopic.id}-3`,
         subtopicId: subtopic.id,
         type: "multiple_choice",
         prompt: `"${subtopic.title}" çalışırken hangisi doğrudur?`,
@@ -277,7 +277,7 @@ function buildQuizExercises(topic: DashboardTopic): MultipleChoiceExercise[] {
 
     if (index === 0) {
       base.push({
-        id: `quiz-${topic.id}-level`,
+        id: `test-${topic.id}-level`,
         subtopicId: subtopic.id,
         type: "multiple_choice",
         prompt: `"${topic.title}" konusu hangi seviyeye aittir?`,
@@ -321,7 +321,7 @@ export function createTopicContent(topic: DashboardTopic): TopicContent {
       })),
     },
     exercises,
-    quiz: topic.isExam ? undefined : buildQuizExercises(topic),
+    test: topic.isExam ? undefined : buildTestExercises(topic),
   };
 }
 
@@ -441,7 +441,7 @@ export function createTopicContentFromSeed(
     titleEx: seed.titleEx,
     intro: `**${seed.title.trim()}** (${seed.titleEng.trim()}) konusuna giriş;.`,
     viewMinutes: GRAMMAR_LESSON_TIME_MINUTES,
-    quizIntro: `${seed.title} bölümünü pekiştiren quiz. Başarılar.`,
+    testIntro: `${seed.title} bölümünü pekiştiren test. Başarılar.`,
     lesson: {
       parts: [
         {

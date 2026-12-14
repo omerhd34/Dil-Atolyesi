@@ -113,8 +113,8 @@ export const topicContentExamB1: TopicContent = {
           right: "Konu anlatımı",
         },
         {
-          left: "Quiz",
-          right: "Quiz",
+          left: "Test",
+          right: "Test",
         },
       ],
     },

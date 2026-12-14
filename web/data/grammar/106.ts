@@ -8,6 +8,9 @@ export const topicContent106: TopicContent = {
   titleEx: "If I Had, I Would Be, Mixed Types",
   intro:
     "Bu bölümde farklı koşul türlerinin karıştığı **karma koşul cümlelerini** öğreneceksin.",
+  viewMinutes: 4,
+  testIntro:
+    "Bu test, **Karma Koşul Cümleleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **16 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (3), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {
@@ -35,7 +38,7 @@ export const topicContent106: TopicContent = {
           },
           {
             en: "\\If I were\\ better at maths, I \\would have passed\\.",
-            tr: "Matematikte daha iyi olsaydım geçerdin.",
+            tr: "Matematikte daha iyi olsaydım geçerdim.",
             note: "present → past",
           },
           {
@@ -68,387 +71,261 @@ export const topicContent106: TopicContent = {
       subtopicId: "106-1",
       type: "multiple_choice",
       prompt:
-        '"İşi kabul etmiş olsaydım şimdi daha zengin olurdum." ifadesinin İngilizcesi hangisidir?',
+        '"If I had taken the job, I would be richer now." ifadesinin Türkçesi hangisidir?',
       options: [
-        "If I spoke French, I would have understood.",
-        "If she hadn't missed the train, she would be here.",
-        "If I were better at maths, I would have passed.",
-        "If I had taken the job, I would be richer now.",
+        "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
+        "Fransızca konuşsaydım anlardım.",
+        "Treni kaçırmasaydı burada olurdu.",
+        "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
       ],
       correctIndex: 3,
       explanation:
-        "Doğru İngilizce: If I had taken the job, I would be richer now..",
+        "Doğru çeviri: **İşi kabul etmiş olsaydım şimdi daha zengin olurdum.**",
+      speakText: "If I had taken the job, I would be richer now.",
     },
     {
       id: "106-mc-2",
       subtopicId: "106-1",
       type: "multiple_choice",
       prompt:
-        '"Matematikte daha iyi olsaydım geçerdin." ifadesinin İngilizcesi hangisidir?',
+        '"Treni kaçırmasaydı burada olurdu." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "If I had taken the job, I would be richer now.",
         "If she hadn't missed the train, she would be here.",
-        "If I were better at maths, I would have passed.",
-        "If I spoke French, I would have understood.",
+        "If she hadn't missing the train, she would be here.",
+        "If she hadn't miss the train, she would be here.",
+        "If she hadn't missed the train, she would to be here.",
       ],
-      correctIndex: 2,
+      correctIndex: 0,
       explanation:
-        "Doğru İngilizce: If I were better at maths, I would have passed..",
+        "Doğru cümle: **If she hadn't missed the train, she would be here.** (karma)",
     },
     {
       id: "106-mc-3",
       subtopicId: "106-1",
       type: "multiple_choice",
       prompt:
-        '"Treni kaçırmasaydı burada olurdu." ifadesinin İngilizcesi hangisidir?',
+        '"If I were better at maths, I would have passed." ifadesinin Türkçesi hangisidir?',
       options: [
-        "If she hadn't missed the train, she would be here.",
-        "If I spoke French, I would have understood.",
-        "If I were better at maths, I would have passed.",
-        "If I had taken the job, I would be richer now.",
+        "Fransızca konuşsaydım anlardım.",
+        "Matematikte daha iyi olsaydım geçerdim.",
+        "Treni kaçırmasaydı burada olurdu.",
+        "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
       ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: If she hadn't missed the train, she would be here..",
+      correctIndex: 1,
+      explanation: "Doğru çeviri: **Matematikte daha iyi olsaydım geçerdim.**",
+      speakText: "If I were better at maths, I would have passed.",
     },
     {
       id: "106-mc-4",
       subtopicId: "106-1",
       type: "multiple_choice",
       prompt:
-        '"Fransızca konuşsaydım anlardım." ifadesinin İngilizcesi hangisidir?',
+        '"Daha dikkatli olsalardı kaybetmezlerdi." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "If I were better at maths, I would have passed.",
-        "If I spoke French, I would have understood.",
-        "If she hadn't missed the train, she would be here.",
-        "If I had taken the job, I would be richer now.",
+        "If they be more careful, they wouldn't have lost it.",
+        "If they were more careful, they wouldn't have lose it.",
+        "If they were more careful, they wouldn't have losing it.",
+        "If they were more careful, they wouldn't have lost it.",
       ],
-      correctIndex: 1,
+      correctIndex: 3,
       explanation:
-        "Doğru İngilizce: If I spoke French, I would have understood..",
+        "Doğru cümle: **If they were more careful, they wouldn't have lost it.** (karma zıtlık)",
     },
     {
       id: "106-mc-5",
       subtopicId: "106-1",
       type: "multiple_choice",
       prompt:
-        '"Para biriktirmiş olsaydı şimdi araba alabilirdi." ifadesinin İngilizcesi hangisidir?',
+        'Boşluğa hangisi gelmelidir? **_____ the job, I would be richer now.** ("İşi kabul etmiş olsaydım şimdi daha zengin olurdum.")',
       options: [
-        "If she hadn't missed the train, she would be here.",
-        "If I were better at maths, I would have passed.",
-        "If I had taken the job, I would be richer now.",
-        "If he had saved money, he could buy a car now.",
+        "If I had take",
+        "If I had taken",
+        "If I had taking",
+        "If I had took",
       ],
-      correctIndex: 3,
+      correctIndex: 1,
       explanation:
-        "Doğru İngilizce: If he had saved money, he could buy a car now..",
+        "Doğru cevap **If I had taken**: If I had taken the job, I would be richer now. (past → present)",
+      speakText: "If I had taken the job, I would be richer now.",
     },
     {
       id: "106-mc-6",
       subtopicId: "106-1",
       type: "multiple_choice",
       prompt:
-        '"Daha dikkatli olsalardı kaybetmezlerdi." ifadesinin İngilizcesi hangisidir?',
+        '"If she hadn\'t missed the train, she would be here." ifadesinin Türkçesi hangisidir?',
       options: [
-        "If I were better at maths, I would have passed.",
-        "If she hadn't missed the train, she would be here.",
-        "If I had taken the job, I would be richer now.",
-        "If they were more careful, they wouldn't have lost it.",
+        "Treni kaçırmasaydı burada olurdu.",
+        "Matematikte daha iyi olsaydım geçerdim.",
+        "Daha dikkatli olsalardı kaybetmezlerdi.",
+        "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
       ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: If they were more careful, they wouldn't have lost it..",
+      correctIndex: 0,
+      explanation: "Doğru çeviri: **Treni kaçırmasaydı burada olurdu.**",
+      speakText: "If she hadn't missed the train, she would be here.",
     },
     {
       id: "106-mc-7",
       subtopicId: "106-1",
       type: "multiple_choice",
-      prompt: '"If I had taken the job, I would be richer now." ne demektir?',
+      prompt:
+        'Boşluğa hangisi gelmelidir? **_____ the train, she would be here.** ("Treni kaçırmasaydı burada olurdu.")',
       options: [
-        "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
-        "Matematikte daha iyi olsaydım geçerdin.",
-        "Fransızca konuşsaydım anlardım.",
-        "Treni kaçırmasaydı burada olurdu.",
+        "If she hadn't missing",
+        "If her hadn't missed",
+        "If she hadn't miss",
+        "If she hadn't missed",
       ],
-      correctIndex: 0,
+      correctIndex: 3,
       explanation:
-        "Doğru Türkçe: İşi kabul etmiş olsaydım şimdi daha zengin olurdum..",
+        "Doğru cevap **If she hadn't missed**: If she hadn't missed the train, she would be here. (karma)",
+      speakText: "If she hadn't missed the train, she would be here.",
     },
     {
       id: "106-mc-8",
       subtopicId: "106-1",
       type: "multiple_choice",
-      prompt: '"If I were better at maths, I would have passed." ne demektir?',
-      options: [
-        "Fransızca konuşsaydım anlardım.",
-        "Matematikte daha iyi olsaydım geçerdin.",
-        "Treni kaçırmasaydı burada olurdu.",
-        "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
-      ],
+      prompt:
+        'Boşluğa hangisi gelmelidir? **_____ more careful, they wouldn\'t have lost it.** ("Daha dikkatli olsalardı kaybetmezlerdi.")',
+      options: ["If they been", "If they were", "If they are", "If they be"],
       correctIndex: 1,
-      explanation: "Doğru Türkçe: Matematikte daha iyi olsaydım geçerdin..",
+      explanation:
+        "Doğru cevap **If they were**: If they were more careful, they wouldn't have lost it. (karma zıtlık)",
+      speakText: "If they were more careful, they wouldn't have lost it.",
     },
     {
       id: "106-mc-9",
       subtopicId: "106-1",
       type: "multiple_choice",
       prompt:
-        '"If she hadn\'t missed the train, she would be here." ne demektir?',
+        '"İşi kabul etmiş olsaydım şimdi daha zengin olurdum." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Treni kaçırmasaydı burada olurdu.",
-        "Fransızca konuşsaydım anlardım.",
-        "Matematikte daha iyi olsaydım geçerdin.",
-        "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
+        "If I had taken the job, I woulds be richer now.",
+        "If I had taken the job, I would to be richer now.",
+        "If I had take the job, I would be richer now.",
+        "If I had taken the job, I would be richer now.",
       ],
-      correctIndex: 0,
-      explanation: "Doğru Türkçe: Treni kaçırmasaydı burada olurdu..",
+      correctIndex: 3,
+      explanation:
+        "Doğru cümle: **If I had taken the job, I would be richer now.** (past → present)",
     },
     {
       id: "106-mc-10",
       subtopicId: "106-1",
       type: "multiple_choice",
-      prompt: '"If I spoke French, I would have understood." ne demektir?',
-      options: [
-        "Matematikte daha iyi olsaydım geçerdin.",
-        "Treni kaçırmasaydı burada olurdu.",
-        "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
-        "Fransızca konuşsaydım anlardım.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Fransızca konuşsaydım anlardım..",
+      prompt:
+        'Boşluğa hangisi gelmelidir? **_____ better at maths, I would have passed.** ("Matematikte daha iyi olsaydım geçerdim.")',
+      options: ["If I were", "If I are", "If I been", "If I be"],
+      correctIndex: 0,
+      explanation:
+        "Doğru cevap **If I were**: If I were better at maths, I would have passed. (present → past)",
+      speakText: "If I were better at maths, I would have passed.",
     },
     {
       id: "106-mc-11",
       subtopicId: "106-1",
       type: "multiple_choice",
-      prompt: '"If he had saved money, he could buy a car now." ne demektir?',
-      options: [
-        "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
-        "Treni kaçırmasaydı burada olurdu.",
-        "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
-        "Matematikte daha iyi olsaydım geçerdin.",
-      ],
-      correctIndex: 2,
+      prompt:
+        'Boşluğa hangisi gelmelidir? **If he had saved money, he _____ a car now.** ("Para biriktirmiş olsaydı şimdi araba alabilirdi.")',
+      options: ["could buying", "could to buy", "could buys", "could buy"],
+      correctIndex: 3,
       explanation:
-        "Doğru Türkçe: Para biriktirmiş olsaydı şimdi araba alabilirdi..",
+        "Doğru cevap **could buy**: If he had saved money, he could buy a car now. (could)",
+      speakText: "If he had saved money, he could buy a car now.",
     },
     {
       id: "106-mc-12",
       subtopicId: "106-1",
       type: "multiple_choice",
       prompt:
-        '"If they were more careful, they wouldn\'t have lost it." ne demektir?',
-      options: [
-        "Matematikte daha iyi olsaydım geçerdin.",
-        "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
-        "Daha dikkatli olsalardı kaybetmezlerdi.",
-        "Treni kaçırmasaydı burada olurdu.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru Türkçe: Daha dikkatli olsalardı kaybetmezlerdi..",
+        'Boşluğa hangisi gelmelidir? **_____ French, I would have understood.** ("Fransızca konuşsaydım anlardım.")',
+      options: ["If I spoke", "If I speaking", "If I spoken", "If I speaked"],
+      correctIndex: 0,
+      explanation:
+        "Doğru cevap **If I spoke**: If I spoke French, I would have understood. (second + third sonuç)",
+      speakText: "If I spoke French, I would have understood.",
     },
     {
       id: "106-mc-13",
       subtopicId: "106-1",
       type: "multiple_choice",
       prompt:
-        '"İşi kabul etmiş olsaydım şimdi daha zengin olurdum." için doğru İngilizce hangisi?',
+        '"If he had saved money, he could buy a car now." ifadesinin Türkçesi hangisidir?',
       options: [
-        "If she hadn't missed the train, she would be here.",
-        "If I had taken the job, I would be richer now.",
-        "If I were better at maths, I would have passed.",
-        "If I spoke French, I would have understood.",
+        "Fransızca konuşsaydım anlardım.",
+        "Daha dikkatli olsalardı kaybetmezlerdi.",
+        "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
+        "Treni kaçırmasaydı burada olurdu.",
       ],
-      correctIndex: 1,
+      correctIndex: 2,
       explanation:
-        "Doğru İngilizce: If I had taken the job, I would be richer now..",
+        "Doğru çeviri: **Para biriktirmiş olsaydı şimdi araba alabilirdi.**",
+      speakText: "If he had saved money, he could buy a car now.",
     },
     {
       id: "106-mc-14",
       subtopicId: "106-1",
       type: "multiple_choice",
       prompt:
-        '"Matematikte daha iyi olsaydım geçerdin." için doğru İngilizce hangisi?',
+        '"If they were more careful, they wouldn\'t have lost it." ifadesinin Türkçesi hangisidir?',
       options: [
-        "If I spoke French, I would have understood.",
-        "If she hadn't missed the train, she would be here.",
-        "If I had taken the job, I would be richer now.",
-        "If I were better at maths, I would have passed.",
+        "Matematikte daha iyi olsaydım geçerdim.",
+        "Fransızca konuşsaydım anlardım.",
+        "Treni kaçırmasaydı burada olurdu.",
+        "Daha dikkatli olsalardı kaybetmezlerdi.",
       ],
       correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: If I were better at maths, I would have passed..",
+      explanation: "Doğru çeviri: **Daha dikkatli olsalardı kaybetmezlerdi.**",
+      speakText: "If they were more careful, they wouldn't have lost it.",
     },
     {
       id: "106-mc-15",
       subtopicId: "106-1",
       type: "multiple_choice",
       prompt:
-        '"Treni kaçırmasaydı burada olurdu." için doğru İngilizce hangisi?',
+        '"Para biriktirmiş olsaydı şimdi araba alabilirdi." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "If I had taken the job, I would be richer now.",
-        "If I spoke French, I would have understood.",
-        "If she hadn't missed the train, she would be here.",
-        "If I were better at maths, I would have passed.",
+        "If he had saved money, he could buy a car now.",
+        "If he had save money, he could buy a car now.",
+        "If he had saving money, he could buy a car now.",
+        "If he had saved money, he could to buy a car now.",
       ],
-      correctIndex: 2,
+      correctIndex: 0,
       explanation:
-        "Doğru İngilizce: If she hadn't missed the train, she would be here..",
+        "Doğru cümle: **If he had saved money, he could buy a car now.** (could)",
     },
     {
       id: "106-mc-16",
       subtopicId: "106-1",
       type: "multiple_choice",
-      prompt: '"Fransızca konuşsaydım anlardım." için doğru İngilizce hangisi?',
+      prompt:
+        '"If I spoke French, I would have understood." ifadesinin Türkçesi hangisidir?',
       options: [
-        "If I spoke French, I would have understood.",
-        "If I were better at maths, I would have passed.",
-        "If I had taken the job, I would be richer now.",
-        "If she hadn't missed the train, she would be here.",
+        "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
+        "Fransızca konuşsaydım anlardım.",
+        "Daha dikkatli olsalardı kaybetmezlerdi.",
+        "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
       ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: If I spoke French, I would have understood..",
+      correctIndex: 1,
+      explanation: "Doğru çeviri: **Fransızca konuşsaydım anlardım.**",
+      speakText: "If I spoke French, I would have understood.",
     },
     {
       id: "106-mc-17",
       subtopicId: "106-1",
       type: "multiple_choice",
       prompt:
-        '"Para biriktirmiş olsaydı şimdi araba alabilirdi." için doğru İngilizce hangisi?',
+        'Boşluğa hangisi gelmelidir? **If I spoke French, I _____.** ("Fransızca konuşsaydım anlardım.")',
       options: [
-        "If I were better at maths, I would have passed.",
-        "If she hadn't missed the train, she would be here.",
-        "If I had taken the job, I would be richer now.",
-        "If he had saved money, he could buy a car now.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: If he had saved money, he could buy a car now..",
-    },
-    {
-      id: "106-mc-18",
-      subtopicId: "106-1",
-      type: "multiple_choice",
-      prompt:
-        '"Daha dikkatli olsalardı kaybetmezlerdi." için doğru İngilizce hangisi?',
-      options: [
-        "If they were more careful, they wouldn't have lost it.",
-        "If she hadn't missed the train, she would be here.",
-        "If I were better at maths, I would have passed.",
-        "If I had taken the job, I would be richer now.",
+        "would have understood",
+        "would have understand",
+        "would have understanding",
+        "would have understanded",
       ],
       correctIndex: 0,
       explanation:
-        "Doğru İngilizce: If they were more careful, they wouldn't have lost it..",
-    },
-    {
-      id: "106-mc-19",
-      subtopicId: "106-1",
-      type: "multiple_choice",
-      prompt:
-        '"If I had taken the job, I would be richer now." için Türkçesi hangisidir?',
-      options: [
-        "Matematikte daha iyi olsaydım geçerdin.",
-        "Fransızca konuşsaydım anlardım.",
-        "Treni kaçırmasaydı burada olurdu.",
-        "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru Türkçe: İşi kabul etmiş olsaydım şimdi daha zengin olurdum..",
-    },
-    {
-      id: "106-mc-20",
-      subtopicId: "106-1",
-      type: "multiple_choice",
-      prompt:
-        '"If I were better at maths, I would have passed." için Türkçesi hangisidir?',
-      options: [
-        "Fransızca konuşsaydım anlardım.",
-        "Matematikte daha iyi olsaydım geçerdin.",
-        "Treni kaçırmasaydı burada olurdu.",
-        "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: Matematikte daha iyi olsaydım geçerdin..",
-    },
-    {
-      id: "106-mc-21",
-      subtopicId: "106-1",
-      type: "multiple_choice",
-      prompt:
-        '"If she hadn\'t missed the train, she would be here." için Türkçesi hangisidir?',
-      options: [
-        "Treni kaçırmasaydı burada olurdu.",
-        "Matematikte daha iyi olsaydım geçerdin.",
-        "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
-        "Fransızca konuşsaydım anlardım.",
-      ],
-      correctIndex: 0,
-      explanation: "Doğru Türkçe: Treni kaçırmasaydı burada olurdu..",
-    },
-    {
-      id: "106-mc-22",
-      subtopicId: "106-1",
-      type: "multiple_choice",
-      prompt:
-        '"If I spoke French, I would have understood." için Türkçesi hangisidir?',
-      options: [
-        "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
-        "Treni kaçırmasaydı burada olurdu.",
-        "Fransızca konuşsaydım anlardım.",
-        "Matematikte daha iyi olsaydım geçerdin.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru Türkçe: Fransızca konuşsaydım anlardım..",
-    },
-    {
-      id: "106-mc-23",
-      subtopicId: "106-1",
-      type: "multiple_choice",
-      prompt:
-        '"If he had saved money, he could buy a car now." için Türkçesi hangisidir?',
-      options: [
-        "Treni kaçırmasaydı burada olurdu.",
-        "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
-        "Matematikte daha iyi olsaydım geçerdin.",
-        "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru Türkçe: Para biriktirmiş olsaydı şimdi araba alabilirdi..",
-    },
-    {
-      id: "106-mc-24",
-      subtopicId: "106-1",
-      type: "multiple_choice",
-      prompt:
-        '"If they were more careful, they wouldn\'t have lost it." için Türkçesi hangisidir?',
-      options: [
-        "Matematikte daha iyi olsaydım geçerdin.",
-        "Daha dikkatli olsalardı kaybetmezlerdi.",
-        "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
-        "Treni kaçırmasaydı burada olurdu.",
-      ],
-      correctIndex: 1,
-      explanation: "Doğru Türkçe: Daha dikkatli olsalardı kaybetmezlerdi..",
-    },
-    {
-      id: "106-mc-25",
-      subtopicId: "106-1",
-      type: "multiple_choice",
-      prompt:
-        '"İşi kabul etmiş olsaydım şimdi daha zengin olurdum." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "If I had taken the job, I would be richer now.",
-        "If she hadn't missed the train, she would be here.",
-        "If I were better at maths, I would have passed.",
-        "If I spoke French, I would have understood.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: If I had taken the job, I would be richer now..",
+        "Doğru cevap **would have understood**: If I spoke French, I would have understood. (second + third sonuç)",
+      speakText: "If I spoke French, I would have understood.",
     },
   ],
   exercisesFillBlank: [
@@ -457,262 +334,72 @@ export const topicContent106: TopicContent = {
       subtopicId: "106-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: _____ I had taken the job, I would be richer now.",
-      answer: "If",
-      acceptedAnswers: ["If", "if"],
-      explanation: "Tam cümle: If I had taken the job, I would be richer now..",
+        'Boşluğu doldur: **If I spoke French, I _____ (understand).** ("Fransızca konuşsaydım anlardım.")',
+      answer: "would have understood",
+      acceptedAnswers: ["would have understood"],
+      explanation:
+        "Doğru cevap **would have understood**: If I spoke French, I would have understood. (second + third sonuç)",
+      speakText: "If I spoke French, I would have understood.",
     },
     {
       id: "106-fb-2",
       subtopicId: "106-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: If I were _____ at maths, I would have passed.",
-      answer: "better",
-      acceptedAnswers: ["better"],
+        'Boşluğu doldur: **_____ more careful, they wouldn\'t have lost it.** ("Daha dikkatli olsalardı kaybetmezlerdi.")',
+      answer: "If they were",
+      acceptedAnswers: ["If they were"],
       explanation:
-        "Tam cümle: If I were better at maths, I would have passed..",
+        "Doğru cevap **If they were**: If they were more careful, they wouldn't have lost it. (karma zıtlık)",
+      speakText: "If they were more careful, they wouldn't have lost it.",
     },
     {
       id: "106-fb-3",
       subtopicId: "106-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: If she hadn't _____ the train, she would be here.",
-      answer: "missed",
-      acceptedAnswers: ["missed", "MISSED"],
+        'Boşluğu doldur: **If he had saved money, he _____ (buy) a car now.** ("Para biriktirmiş olsaydı şimdi araba alabilirdi.")',
+      answer: "could buy",
+      acceptedAnswers: ["could buy"],
       explanation:
-        "Tam cümle: If she hadn't missed the train, she would be here..",
+        "Doğru cevap **could buy**: If he had saved money, he could buy a car now. (could)",
+      speakText: "If he had saved money, he could buy a car now.",
     },
     {
       id: "106-fb-4",
       subtopicId: "106-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: If I spoke French, I _____ have understood.",
-      answer: "would",
-      acceptedAnswers: ["would"],
-      explanation: "Tam cümle: If I spoke French, I would have understood..",
+        'Boşluğu doldur: **If they were more careful, they _____ (lose) it.** ("Daha dikkatli olsalardı kaybetmezlerdi.")',
+      answer: "wouldn't have lost",
+      acceptedAnswers: ["wouldn't have lost", "would not have lost"],
+      explanation:
+        "Doğru cevap **wouldn't have lost**: If they were more careful, they wouldn't have lost it. (karma zıtlık)",
+      speakText: "If they were more careful, they wouldn't have lost it.",
     },
     {
       id: "106-fb-5",
       subtopicId: "106-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: If he had saved money, he could _____ a car now.",
-      answer: "buy",
-      acceptedAnswers: ["buy"],
-      explanation: "Tam cümle: If he had saved money, he could buy a car now..",
+        'Boşluğu doldur: **_____ better at maths, I would have passed.** ("Matematikte daha iyi olsaydım geçerdim.")',
+      answer: "If I were",
+      acceptedAnswers: ["If I were"],
+      explanation:
+        "Doğru cevap **If I were**: If I were better at maths, I would have passed. (present → past)",
+      speakText: "If I were better at maths, I would have passed.",
     },
     {
       id: "106-fb-6",
       subtopicId: "106-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: _____ they were more careful, they wouldn't have lost it.",
-      answer: "If",
-      acceptedAnswers: ["If", "if"],
+        'Boşluğu doldur: **If I were better at maths, I _____ (pass).** ("Matematikte daha iyi olsaydım geçerdim.")',
+      answer: "would have passed",
+      acceptedAnswers: ["would have passed"],
       explanation:
-        "Tam cümle: If they were more careful, they wouldn't have lost it..",
-    },
-    {
-      id: "106-fb-7",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ I had taken the job, I would be richer now.",
-      answer: "If",
-      acceptedAnswers: ["If", "if"],
-      explanation: "Tam cümle: If I had taken the job, I would be richer now..",
-    },
-    {
-      id: "106-fb-8",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If I were better at _____, I would have passed.",
-      answer: "maths",
-      acceptedAnswers: ["maths"],
-      explanation:
-        "Tam cümle: If I were better at maths, I would have passed..",
-    },
-    {
-      id: "106-fb-9",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If she hadn't _____ the train, she would be here.",
-      answer: "missed",
-      acceptedAnswers: ["missed", "MISSED"],
-      explanation:
-        "Tam cümle: If she hadn't missed the train, she would be here..",
-    },
-    {
-      id: "106-fb-10",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If I spoke French, I would have _____.",
-      answer: "understood",
-      acceptedAnswers: ["understood"],
-      explanation: "Tam cümle: If I spoke French, I would have understood..",
-    },
-    {
-      id: "106-fb-11",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If he had saved money, he _____ buy a car now.",
-      answer: "could",
-      acceptedAnswers: ["could"],
-      explanation: "Tam cümle: If he had saved money, he could buy a car now..",
-    },
-    {
-      id: "106-fb-12",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If they were _____ careful, they wouldn't have lost it.",
-      answer: "more",
-      acceptedAnswers: ["more"],
-      explanation:
-        "Tam cümle: If they were more careful, they wouldn't have lost it..",
-    },
-    {
-      id: "106-fb-13",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ I had taken the job, I would be richer now.",
-      answer: "If",
-      acceptedAnswers: ["If", "if"],
-      explanation: "Tam cümle: If I had taken the job, I would be richer now..",
-    },
-    {
-      id: "106-fb-14",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If I were better at maths, I _____ have passed.",
-      answer: "would",
-      acceptedAnswers: ["would"],
-      explanation:
-        "Tam cümle: If I were better at maths, I would have passed..",
-    },
-    {
-      id: "106-fb-15",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If she hadn't _____ the train, she would be here.",
-      answer: "missed",
-      acceptedAnswers: ["missed", "MISSED"],
-      explanation:
-        "Tam cümle: If she hadn't missed the train, she would be here..",
-    },
-    {
-      id: "106-fb-16",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ I spoke French, I would have understood.",
-      answer: "If",
-      acceptedAnswers: ["If", "if"],
-      explanation: "Tam cümle: If I spoke French, I would have understood..",
-    },
-    {
-      id: "106-fb-17",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If he had saved _____, he could buy a car now.",
-      answer: "money",
-      acceptedAnswers: ["money"],
-      explanation: "Tam cümle: If he had saved money, he could buy a car now..",
-    },
-    {
-      id: "106-fb-18",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If they were more _____, they wouldn't have lost it.",
-      answer: "careful",
-      acceptedAnswers: ["careful"],
-      explanation:
-        "Tam cümle: If they were more careful, they wouldn't have lost it..",
-    },
-    {
-      id: "106-fb-19",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ I had taken the job, I would be richer now.",
-      answer: "If",
-      acceptedAnswers: ["If", "if"],
-      explanation: "Tam cümle: If I had taken the job, I would be richer now..",
-    },
-    {
-      id: "106-fb-20",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If I were better at maths, I would have _____.",
-      answer: "passed",
-      acceptedAnswers: ["passed"],
-      explanation:
-        "Tam cümle: If I were better at maths, I would have passed..",
-    },
-    {
-      id: "106-fb-21",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If she hadn't _____ the train, she would be here.",
-      answer: "missed",
-      acceptedAnswers: ["missed", "MISSED"],
-      explanation:
-        "Tam cümle: If she hadn't missed the train, she would be here..",
-    },
-    {
-      id: "106-fb-22",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If I _____ French, I would have understood.",
-      answer: "spoke",
-      acceptedAnswers: ["spoke"],
-      explanation: "Tam cümle: If I spoke French, I would have understood..",
-    },
-    {
-      id: "106-fb-23",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If he had _____ money, he could buy a car now.",
-      answer: "saved",
-      acceptedAnswers: ["saved"],
-      explanation: "Tam cümle: If he had saved money, he could buy a car now..",
-    },
-    {
-      id: "106-fb-24",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If they were more careful, they _____ have lost it.",
-      answer: "wouldn't",
-      acceptedAnswers: ["wouldn't"],
-      explanation:
-        "Tam cümle: If they were more careful, they wouldn't have lost it..",
-    },
-    {
-      id: "106-fb-25",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ I had taken the job, I would be richer now.",
-      answer: "If",
-      acceptedAnswers: ["If", "if"],
-      explanation: "Tam cümle: If I had taken the job, I would be richer now..",
+        "Doğru cevap **would have passed**: If I were better at maths, I would have passed. (present → past)",
+      speakText: "If I were better at maths, I would have passed.",
     },
   ],
   exercisesTrueFalse: [
@@ -721,259 +408,93 @@ export const topicContent106: TopicContent = {
       subtopicId: "106-1",
       type: "true_false",
       prompt:
-        '"If I had taken the job, I would be richer now." ifadesinin Türkçesi "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.".',
+        '"If I had taken the job, I would be richer now." cümlesi ("İşi kabul etmiş olsaydım şimdi daha zengin olurdum.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: İşi kabul etmiş olsaydım şimdi daha zengin olurdum..",
+        "Doğru: **If I had taken the job, I would be richer now.** (past → present)",
+      speakText: "If I had taken the job, I would be richer now.",
     },
     {
       id: "106-tf-2",
       subtopicId: "106-1",
       type: "true_false",
       prompt:
-        '"If I were better at maths, I would have passed." ifadesinin Türkçesi "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.".',
+        '"If I are better at maths, I would have passed." cümlesi ("Matematikte daha iyi olsaydım geçerdim.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
-      explanation: 'Doğru Türkçe "Matematikte daha iyi olsaydım geçerdin.".',
+      explanation:
+        "Yanlış. **If I are** yerine **If I were** gelmeli: If I were better at maths, I would have passed.",
     },
     {
       id: "106-tf-3",
       subtopicId: "106-1",
       type: "true_false",
       prompt:
-        '"If she hadn\'t missed the train, she would be here." ifadesinin Türkçesi "Treni kaçırmasaydı burada olurdu.".',
+        '"If I spoke French, I would have understood." cümlesi ("Fransızca konuşsaydım anlardım.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Treni kaçırmasaydı burada olurdu..",
+      explanation:
+        "Doğru: **If I spoke French, I would have understood.** (second + third sonuç)",
+      speakText: "If I spoke French, I would have understood.",
     },
     {
       id: "106-tf-4",
       subtopicId: "106-1",
       type: "true_false",
       prompt:
-        '"If I spoke French, I would have understood." ifadesinin Türkçesi "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.".',
+        '"If I were better at maths, I would have passed." cümlesi ("Matematikte daha iyi olsaydım geçerdim.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Fransızca konuşsaydım anlardım.".',
+      correctIndex: 0,
+      explanation:
+        "Doğru: **If I were better at maths, I would have passed.** (present → past)",
+      speakText: "If I were better at maths, I would have passed.",
     },
     {
       id: "106-tf-5",
       subtopicId: "106-1",
       type: "true_false",
       prompt:
-        '"If he had saved money, he could buy a car now." ifadesinin Türkçesi "Para biriktirmiş olsaydı şimdi araba alabilirdi.".',
+        '"If I had took the job, I would be richer now." cümlesi ("İşi kabul etmiş olsaydım şimdi daha zengin olurdum.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
+      correctIndex: 1,
       explanation:
-        "Bu eşleşme doğru: Para biriktirmiş olsaydı şimdi araba alabilirdi..",
+        "Yanlış. **If I had took** yerine **If I had taken** gelmeli: If I had taken the job, I would be richer now.",
     },
     {
       id: "106-tf-6",
       subtopicId: "106-1",
       type: "true_false",
       prompt:
-        '"If they were more careful, they wouldn\'t have lost it." ifadesinin Türkçesi "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.".',
+        '"If he had saved money, he could buy a car now." cümlesi ("Para biriktirmiş olsaydı şimdi araba alabilirdi.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Daha dikkatli olsalardı kaybetmezlerdi.".',
+      correctIndex: 0,
+      explanation:
+        "Doğru: **If he had saved money, he could buy a car now.** (could)",
+      speakText: "If he had saved money, he could buy a car now.",
     },
     {
       id: "106-tf-7",
       subtopicId: "106-1",
       type: "true_false",
       prompt:
-        '"If I had taken the job, I would be richer now." ifadesinin Türkçesi "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.".',
+        '"If they were more careful, they wouldn\'t have lost it." cümlesi ("Daha dikkatli olsalardı kaybetmezlerdi.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: İşi kabul etmiş olsaydım şimdi daha zengin olurdum..",
+        "Doğru: **If they were more careful, they wouldn't have lost it.** (karma zıtlık)",
+      speakText: "If they were more careful, they wouldn't have lost it.",
     },
     {
       id: "106-tf-8",
       subtopicId: "106-1",
       type: "true_false",
       prompt:
-        '"If I were better at maths, I would have passed." ifadesinin Türkçesi "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.".',
+        '"If he had saved money, he could to buy a car now." cümlesi ("Para biriktirmiş olsaydı şimdi araba alabilirdi.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
-      explanation: 'Doğru Türkçe "Matematikte daha iyi olsaydım geçerdin.".',
-    },
-    {
-      id: "106-tf-9",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If she hadn\'t missed the train, she would be here." ifadesinin Türkçesi "Treni kaçırmasaydı burada olurdu.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Treni kaçırmasaydı burada olurdu..",
-    },
-    {
-      id: "106-tf-10",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If I spoke French, I would have understood." ifadesinin Türkçesi "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Fransızca konuşsaydım anlardım.".',
-    },
-    {
-      id: "106-tf-11",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If he had saved money, he could buy a car now." ifadesinin Türkçesi "Para biriktirmiş olsaydı şimdi araba alabilirdi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Para biriktirmiş olsaydı şimdi araba alabilirdi..",
-    },
-    {
-      id: "106-tf-12",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If they were more careful, they wouldn\'t have lost it." ifadesinin Türkçesi "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Daha dikkatli olsalardı kaybetmezlerdi.".',
-    },
-    {
-      id: "106-tf-13",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If I had taken the job, I would be richer now." ifadesinin Türkçesi "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: İşi kabul etmiş olsaydım şimdi daha zengin olurdum..",
-    },
-    {
-      id: "106-tf-14",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If I were better at maths, I would have passed." ifadesinin Türkçesi "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Matematikte daha iyi olsaydım geçerdin.".',
-    },
-    {
-      id: "106-tf-15",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If she hadn\'t missed the train, she would be here." ifadesinin Türkçesi "Treni kaçırmasaydı burada olurdu.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Treni kaçırmasaydı burada olurdu..",
-    },
-    {
-      id: "106-tf-16",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If I spoke French, I would have understood." ifadesinin Türkçesi "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Fransızca konuşsaydım anlardım.".',
-    },
-    {
-      id: "106-tf-17",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If he had saved money, he could buy a car now." ifadesinin Türkçesi "Para biriktirmiş olsaydı şimdi araba alabilirdi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Para biriktirmiş olsaydı şimdi araba alabilirdi..",
-    },
-    {
-      id: "106-tf-18",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If they were more careful, they wouldn\'t have lost it." ifadesinin Türkçesi "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Daha dikkatli olsalardı kaybetmezlerdi.".',
-    },
-    {
-      id: "106-tf-19",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If I had taken the job, I would be richer now." ifadesinin Türkçesi "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: İşi kabul etmiş olsaydım şimdi daha zengin olurdum..",
-    },
-    {
-      id: "106-tf-20",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If I were better at maths, I would have passed." ifadesinin Türkçesi "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Matematikte daha iyi olsaydım geçerdin.".',
-    },
-    {
-      id: "106-tf-21",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If she hadn\'t missed the train, she would be here." ifadesinin Türkçesi "Treni kaçırmasaydı burada olurdu.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Treni kaçırmasaydı burada olurdu..",
-    },
-    {
-      id: "106-tf-22",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If I spoke French, I would have understood." ifadesinin Türkçesi "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Fransızca konuşsaydım anlardım.".',
-    },
-    {
-      id: "106-tf-23",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If he had saved money, he could buy a car now." ifadesinin Türkçesi "Para biriktirmiş olsaydı şimdi araba alabilirdi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Para biriktirmiş olsaydı şimdi araba alabilirdi..",
-    },
-    {
-      id: "106-tf-24",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If they were more careful, they wouldn\'t have lost it." ifadesinin Türkçesi "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Daha dikkatli olsalardı kaybetmezlerdi.".',
-    },
-    {
-      id: "106-tf-25",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If I had taken the job, I would be richer now." ifadesinin Türkçesi "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: İşi kabul etmiş olsaydım şimdi daha zengin olurdum..",
+        "Yanlış. **could to buy** yerine **could buy** gelmeli: If he had saved money, he could buy a car now.",
     },
   ],
   exercisesMatching: [
@@ -984,20 +505,20 @@ export const topicContent106: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "If I had taken the job, I would be richer now.",
-          right: "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
-        },
-        {
-          left: "If I were",
-          right: "Matematikte daha iyi olsaydım geçerdin.",
+          left: "If they were more careful, they wouldn't have lost it.",
+          right: "Daha dikkatli olsalardı kaybetmezlerdi.",
         },
         {
           left: "If she hadn't missed the train, she would be here.",
           right: "Treni kaçırmasaydı burada olurdu.",
         },
         {
-          left: "If I spoke",
-          right: "Fransızca konuşsaydım anlardım.",
+          left: "If he had saved money, he could buy a car now.",
+          right: "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
+        },
+        {
+          left: "If I had taken the job, I would be richer now.",
+          right: "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
         },
       ],
     },
@@ -1005,22 +526,22 @@ export const topicContent106: TopicContent = {
       id: "106-match-2",
       subtopicId: "106-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
-        {
-          left: "If I were better at maths, I would have passed.",
-          right: "Matematikte daha iyi olsaydım geçerdin.",
-        },
-        {
-          left: "If she hadn't missed",
-          right: "Treni kaçırmasaydı burada olurdu.",
-        },
         {
           left: "If I spoke French, I would have understood.",
           right: "Fransızca konuşsaydım anlardım.",
         },
         {
-          left: "If he had saved",
+          left: "If they were more careful, they wouldn't have lost it.",
+          right: "Daha dikkatli olsalardı kaybetmezlerdi.",
+        },
+        {
+          left: "If I were better at maths, I would have passed.",
+          right: "Matematikte daha iyi olsaydım geçerdim.",
+        },
+        {
+          left: "If he had saved money, he could buy a car now.",
           right: "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
         },
       ],
@@ -1036,16 +557,16 @@ export const topicContent106: TopicContent = {
           right: "Treni kaçırmasaydı burada olurdu.",
         },
         {
-          left: "If I spoke",
-          right: "Fransızca konuşsaydım anlardım.",
+          left: "If I were better at maths, I would have passed.",
+          right: "Matematikte daha iyi olsaydım geçerdim.",
+        },
+        {
+          left: "If they were more careful, they wouldn't have lost it.",
+          right: "Daha dikkatli olsalardı kaybetmezlerdi.",
         },
         {
           left: "If he had saved money, he could buy a car now.",
           right: "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
-        },
-        {
-          left: "If they were",
-          right: "Daha dikkatli olsalardı kaybetmezlerdi.",
         },
       ],
     },
@@ -1056,20 +577,20 @@ export const topicContent106: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
+          left: "If I had taken the job, I would be richer now.",
+          right: "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
+        },
+        {
           left: "If I spoke French, I would have understood.",
           right: "Fransızca konuşsaydım anlardım.",
         },
         {
-          left: "If he had saved",
-          right: "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
+          left: "If I were better at maths, I would have passed.",
+          right: "Matematikte daha iyi olsaydım geçerdim.",
         },
         {
           left: "If they were more careful, they wouldn't have lost it.",
           right: "Daha dikkatli olsalardı kaybetmezlerdi.",
-        },
-        {
-          left: "If I had taken",
-          right: "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
         },
       ],
     },
@@ -1077,23 +598,23 @@ export const topicContent106: TopicContent = {
       id: "106-match-5",
       subtopicId: "106-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "If he had saved money, he could buy a car now.",
-          right: "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
+          left: "If they were more careful, they wouldn't have lost it.",
+          right: "Daha dikkatli olsalardı kaybetmezlerdi.",
         },
         {
-          left: "If they were",
-          right: "Daha dikkatli olsalardı kaybetmezlerdi.",
+          left: "If she hadn't missed the train, she would be here.",
+          right: "Treni kaçırmasaydı burada olurdu.",
+        },
+        {
+          left: "If I spoke French, I would have understood.",
+          right: "Fransızca konuşsaydım anlardım.",
         },
         {
           left: "If I had taken the job, I would be richer now.",
           right: "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
-        },
-        {
-          left: "If I were",
-          right: "Matematikte daha iyi olsaydım geçerdin.",
         },
       ],
     },
@@ -1104,20 +625,20 @@ export const topicContent106: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "If they were more careful, they wouldn't have lost it.",
-          right: "Daha dikkatli olsalardı kaybetmezlerdi.",
+          left: "If she hadn't missed the train, she would be here.",
+          right: "Treni kaçırmasaydı burada olurdu.",
         },
         {
-          left: "If I had taken",
+          left: "If I spoke French, I would have understood.",
+          right: "Fransızca konuşsaydım anlardım.",
+        },
+        {
+          left: "If I had taken the job, I would be richer now.",
           right: "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
         },
         {
-          left: "If I were better at maths, I would have passed.",
-          right: "Matematikte daha iyi olsaydım geçerdin.",
-        },
-        {
-          left: "If she hadn't missed",
-          right: "Treni kaçırmasaydı burada olurdu.",
+          left: "If he had saved money, he could buy a car now.",
+          right: "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
         },
       ],
     },
@@ -1128,19 +649,19 @@ export const topicContent106: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "If I had taken the job, I would be richer now.",
-          right: "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
-        },
-        {
-          left: "If I were",
-          right: "Matematikte daha iyi olsaydım geçerdin.",
+          left: "If they were more careful, they wouldn't have lost it.",
+          right: "Daha dikkatli olsalardı kaybetmezlerdi.",
         },
         {
           left: "If she hadn't missed the train, she would be here.",
           right: "Treni kaçırmasaydı burada olurdu.",
         },
         {
-          left: "If I spoke",
+          left: "If I were better at maths, I would have passed.",
+          right: "Matematikte daha iyi olsaydım geçerdim.",
+        },
+        {
+          left: "If I spoke French, I would have understood.",
           right: "Fransızca konuşsaydım anlardım.",
         },
       ],
@@ -1149,23 +670,23 @@ export const topicContent106: TopicContent = {
       id: "106-match-8",
       subtopicId: "106-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "If I were better at maths, I would have passed.",
-          right: "Matematikte daha iyi olsaydım geçerdin.",
+          left: "If they were more careful, they wouldn't have lost it.",
+          right: "Daha dikkatli olsalardı kaybetmezlerdi.",
         },
         {
-          left: "If she hadn't missed",
-          right: "Treni kaçırmasaydı burada olurdu.",
-        },
-        {
-          left: "If I spoke French, I would have understood.",
-          right: "Fransızca konuşsaydım anlardım.",
-        },
-        {
-          left: "If he had saved",
+          left: "If he had saved money, he could buy a car now.",
           right: "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
+        },
+        {
+          left: "If I were better at maths, I would have passed.",
+          right: "Matematikte daha iyi olsaydım geçerdim.",
+        },
+        {
+          left: "If I had taken the job, I would be richer now.",
+          right: "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
         },
       ],
     },
@@ -1176,20 +697,20 @@ export const topicContent106: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
+          left: "If I had taken the job, I would be richer now.",
+          right: "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
+        },
+        {
+          left: "If I were better at maths, I would have passed.",
+          right: "Matematikte daha iyi olsaydım geçerdim.",
+        },
+        {
+          left: "If they were more careful, they wouldn't have lost it.",
+          right: "Daha dikkatli olsalardı kaybetmezlerdi.",
+        },
+        {
           left: "If she hadn't missed the train, she would be here.",
           right: "Treni kaçırmasaydı burada olurdu.",
-        },
-        {
-          left: "If I spoke",
-          right: "Fransızca konuşsaydım anlardım.",
-        },
-        {
-          left: "If he had saved money, he could buy a car now.",
-          right: "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
-        },
-        {
-          left: "If they were",
-          right: "Daha dikkatli olsalardı kaybetmezlerdi.",
         },
       ],
     },
@@ -1204,15 +725,15 @@ export const topicContent106: TopicContent = {
           right: "Fransızca konuşsaydım anlardım.",
         },
         {
-          left: "If he had saved",
-          right: "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
+          left: "If she hadn't missed the train, she would be here.",
+          right: "Treni kaçırmasaydı burada olurdu.",
         },
         {
-          left: "If they were more careful, they wouldn't have lost it.",
-          right: "Daha dikkatli olsalardı kaybetmezlerdi.",
+          left: "If I were better at maths, I would have passed.",
+          right: "Matematikte daha iyi olsaydım geçerdim.",
         },
         {
-          left: "If I had taken",
+          left: "If I had taken the job, I would be richer now.",
           right: "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
         },
       ],
@@ -1221,23 +742,23 @@ export const topicContent106: TopicContent = {
       id: "106-match-11",
       subtopicId: "106-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "If he had saved money, he could buy a car now.",
-          right: "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
+          left: "If I were better at maths, I would have passed.",
+          right: "Matematikte daha iyi olsaydım geçerdim.",
         },
         {
-          left: "If they were",
-          right: "Daha dikkatli olsalardı kaybetmezlerdi.",
+          left: "If I spoke French, I would have understood.",
+          right: "Fransızca konuşsaydım anlardım.",
         },
         {
           left: "If I had taken the job, I would be richer now.",
           right: "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
         },
         {
-          left: "If I were",
-          right: "Matematikte daha iyi olsaydım geçerdin.",
+          left: "If he had saved money, he could buy a car now.",
+          right: "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
         },
       ],
     },
@@ -1248,20 +769,20 @@ export const topicContent106: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "If they were more careful, they wouldn't have lost it.",
-          right: "Daha dikkatli olsalardı kaybetmezlerdi.",
+          left: "If I spoke French, I would have understood.",
+          right: "Fransızca konuşsaydım anlardım.",
         },
         {
-          left: "If I had taken",
-          right: "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
+          left: "If she hadn't missed the train, she would be here.",
+          right: "Treni kaçırmasaydı burada olurdu.",
         },
         {
           left: "If I were better at maths, I would have passed.",
-          right: "Matematikte daha iyi olsaydım geçerdin.",
+          right: "Matematikte daha iyi olsaydım geçerdim.",
         },
         {
-          left: "If she hadn't missed",
-          right: "Treni kaçırmasaydı burada olurdu.",
+          left: "If he had saved money, he could buy a car now.",
+          right: "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
         },
       ],
     },
@@ -1272,20 +793,20 @@ export const topicContent106: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "If I had taken the job, I would be richer now.",
-          right: "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
-        },
-        {
-          left: "If I were",
-          right: "Matematikte daha iyi olsaydım geçerdin.",
-        },
-        {
           left: "If she hadn't missed the train, she would be here.",
           right: "Treni kaçırmasaydı burada olurdu.",
         },
         {
-          left: "If I spoke",
-          right: "Fransızca konuşsaydım anlardım.",
+          left: "If I had taken the job, I would be richer now.",
+          right: "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
+        },
+        {
+          left: "If I were better at maths, I would have passed.",
+          right: "Matematikte daha iyi olsaydım geçerdim.",
+        },
+        {
+          left: "If he had saved money, he could buy a car now.",
+          right: "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
         },
       ],
     },
@@ -1293,22 +814,22 @@ export const topicContent106: TopicContent = {
       id: "106-match-14",
       subtopicId: "106-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "If I were better at maths, I would have passed.",
-          right: "Matematikte daha iyi olsaydım geçerdin.",
-        },
-        {
-          left: "If she hadn't missed",
-          right: "Treni kaçırmasaydı burada olurdu.",
+          left: "If I had taken the job, I would be richer now.",
+          right: "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
         },
         {
           left: "If I spoke French, I would have understood.",
           right: "Fransızca konuşsaydım anlardım.",
         },
         {
-          left: "If he had saved",
+          left: "If they were more careful, they wouldn't have lost it.",
+          right: "Daha dikkatli olsalardı kaybetmezlerdi.",
+        },
+        {
+          left: "If he had saved money, he could buy a car now.",
           right: "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
         },
       ],
@@ -1320,808 +841,320 @@ export const topicContent106: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
+          left: "If they were more careful, they wouldn't have lost it.",
+          right: "Daha dikkatli olsalardı kaybetmezlerdi.",
+        },
+        {
           left: "If she hadn't missed the train, she would be here.",
           right: "Treni kaçırmasaydı burada olurdu.",
         },
         {
-          left: "If I spoke",
+          left: "If I spoke French, I would have understood.",
           right: "Fransızca konuşsaydım anlardım.",
         },
         {
           left: "If he had saved money, he could buy a car now.",
           right: "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
         },
-        {
-          left: "If they were",
-          right: "Daha dikkatli olsalardı kaybetmezlerdi.",
-        },
       ],
     },
   ],
-  exercisesCrossword: [
-    {
-      id: "106-cw-1",
-      subtopicId: "106-1",
-      type: "crossword",
-      rows: 15,
-      cols: 11,
-      clues: [
-        {
-          number: 1,
-          direction: "across",
-          text: '"İşi kabul etmiş olsaydım şimdi daha zengin olurdum." karşılığındaki kelime',
-          answer: "IF",
-          row: 0,
-          col: 0,
-        },
-        {
-          number: 2,
-          direction: "across",
-          text: '"İşi kabul etmiş olsaydım şimdi daha zengin olurdum." karşılığındaki kelime',
-          answer: "TAKEN",
-          row: 1,
-          col: 0,
-        },
-        {
-          number: 3,
-          direction: "across",
-          text: '"İşi kabul etmiş olsaydım şimdi daha zengin olurdum." karşılığındaki kelime',
-          answer: "JOB",
-          row: 2,
-          col: 0,
-        },
-        {
-          number: 4,
-          direction: "across",
-          text: '"İşi kabul etmiş olsaydım şimdi daha zengin olurdum." karşılığındaki kelime',
-          answer: "WOULD",
-          row: 3,
-          col: 0,
-        },
-        {
-          number: 5,
-          direction: "across",
-          text: '"İşi kabul etmiş olsaydım şimdi daha zengin olurdum." karşılığındaki kelime',
-          answer: "RICHER",
-          row: 4,
-          col: 0,
-        },
-        {
-          number: 6,
-          direction: "across",
-          text: '"İşi kabul etmiş olsaydım şimdi daha zengin olurdum." karşılığındaki kelime',
-          answer: "NOW",
-          row: 5,
-          col: 0,
-        },
-        {
-          number: 7,
-          direction: "across",
-          text: '"İşi kabul etmiş olsaydım şimdi daha zengin olurdum." karşılığındaki kelime',
-          answer: "IFIHADTAKEN",
-          row: 6,
-          col: 0,
-        },
-        {
-          number: 8,
-          direction: "across",
-          text: '"Matematikte daha iyi olsaydım geçerdin." karşılığındaki kelime',
-          answer: "BETTER",
-          row: 7,
-          col: 0,
-        },
-        {
-          number: 9,
-          direction: "across",
-          text: '"Matematikte daha iyi olsaydım geçerdin." karşılığındaki kelime',
-          answer: "MATHS",
-          row: 8,
-          col: 0,
-        },
-        {
-          number: 10,
-          direction: "across",
-          text: '"Matematikte daha iyi olsaydım geçerdin." karşılığındaki kelime',
-          answer: "PASSED",
-          row: 9,
-          col: 0,
-        },
-        {
-          number: 11,
-          direction: "across",
-          text: '"Matematikte daha iyi olsaydım geçerdin." karşılığındaki kelime',
-          answer: "IFIWERE",
-          row: 10,
-          col: 0,
-        },
-        {
-          number: 12,
-          direction: "across",
-          text: '"Treni kaçırmasaydı burada olurdu." karşılığındaki kelime',
-          answer: "HADNT",
-          row: 11,
-          col: 0,
-        },
-        {
-          number: 13,
-          direction: "across",
-          text: '"Treni kaçırmasaydı burada olurdu." karşılığındaki kelime',
-          answer: "MISSED",
-          row: 12,
-          col: 0,
-        },
-        {
-          number: 14,
-          direction: "across",
-          text: '"Treni kaçırmasaydı burada olurdu." karşılığındaki kelime',
-          answer: "TRAIN",
-          row: 13,
-          col: 0,
-        },
-        {
-          number: 15,
-          direction: "across",
-          text: '"Treni kaçırmasaydı burada olurdu." karşılığındaki kelime',
-          answer: "HERE",
-          row: 14,
-          col: 0,
-        },
-      ],
-    },
-  ],
+  exercisesCrossword: [],
   exercisesListening: [
     {
       id: "106-listen-1",
       subtopicId: "106-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "If I had taken the job, I would be richer now.",
-      answer: "If I had taken the job, I would be richer now.",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
+      speakText: "If he had saved money, he could buy a car now.",
+      answer: "If he had saved money, he could buy a car now.",
       acceptedAnswers: [
-        "If I had taken the job, I would be richer now.",
-        "if i had taken the job, i would be richer now.",
-        "If I had taken the job, I would be richer now",
+        "If he had saved money, he could buy a car now.",
+        "If he had saved money he could buy a car now.",
+        "If he had saved money, he could buy a car now",
       ],
       explanation:
-        "Duyulan ifade: If I had taken the job, I would be richer now..",
+        'Duyulan cümle: **If he had saved money, he could buy a car now.** ("Para biriktirmiş olsaydı şimdi araba alabilirdi.")',
     },
     {
       id: "106-listen-2",
       subtopicId: "106-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "If I were better at maths, I would have passed.",
-      answer: "If I were better at maths, I would have passed.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
+      speakText: "If she hadn't missed the train, she would be here.",
+      answer: "If she hadn't missed the train, she would be here.",
       acceptedAnswers: [
-        "If I were better at maths, I would have passed.",
-        "if i were better at maths, i would have passed.",
-        "If I were better at maths, I would have passed",
+        "If she hadn't missed the train, she would be here.",
+        "If she hadn't missed the train she would be here.",
+        "If she hadn't missed the train, she would be here",
+        "If she had not missed the train, she would be here.",
+        "If she had not missed the train she would be here.",
+        "If she had not missed the train, she would be here",
       ],
       explanation:
-        "Duyulan ifade: If I were better at maths, I would have passed..",
+        'Duyulan cümle: **If she hadn\'t missed the train, she would be here.** ("Treni kaçırmasaydı burada olurdu.")',
     },
     {
       id: "106-listen-3",
       subtopicId: "106-1",
       type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "If she hadn't missed",
-      answer: "If she hadn't missed",
-      acceptedAnswers: ["If she hadn't missed", "if she hadn't missed"],
-      explanation: "Duyulan ifade: If she hadn't missed.",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
+      speakText: "If I were better at maths, I would have passed.",
+      answer: "If I were better at maths, I would have passed.",
+      acceptedAnswers: [
+        "If I were better at maths, I would have passed.",
+        "If I were better at maths I would have passed.",
+        "If I were better at maths, I would have passed",
+        "If I were better at maths, I'd have passed.",
+        "If I were better at maths I'd have passed.",
+        "If I were better at maths, I'd have passed",
+      ],
+      explanation:
+        'Duyulan cümle: **If I were better at maths, I would have passed.** ("Matematikte daha iyi olsaydım geçerdim.")',
     },
     {
       id: "106-listen-4",
       subtopicId: "106-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
+      prompt: "Dinlediğin cümleyi yaz.",
       speakText: "If I spoke French, I would have understood.",
       answer: "If I spoke French, I would have understood.",
       acceptedAnswers: [
         "If I spoke French, I would have understood.",
-        "if i spoke french, i would have understood.",
+        "If I spoke French I would have understood.",
         "If I spoke French, I would have understood",
+        "If I spoke French, I'd have understood.",
+        "If I spoke French I'd have understood.",
+        "If I spoke French, I'd have understood",
       ],
       explanation:
-        "Duyulan ifade: If I spoke French, I would have understood..",
-    },
-    {
-      id: "106-listen-5",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "If he had saved money, he could buy a car now.",
-      answer: "If he had saved money, he could buy a car now.",
-      acceptedAnswers: [
-        "If he had saved money, he could buy a car now.",
-        "if he had saved money, he could buy a car now.",
-        "If he had saved money, he could buy a car now",
-      ],
-      explanation:
-        "Duyulan ifade: If he had saved money, he could buy a car now..",
-    },
-    {
-      id: "106-listen-6",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "If they were",
-      answer: "If they were",
-      acceptedAnswers: ["If they were", "if they were"],
-      explanation: "Duyulan ifade: If they were.",
-    },
-    {
-      id: "106-listen-7",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "If I had taken the job, I would be richer now.",
-      answer: "If I had taken the job, I would be richer now.",
-      acceptedAnswers: [
-        "If I had taken the job, I would be richer now.",
-        "if i had taken the job, i would be richer now.",
-        "If I had taken the job, I would be richer now",
-      ],
-      explanation:
-        "Duyulan ifade: If I had taken the job, I would be richer now..",
-    },
-    {
-      id: "106-listen-8",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "If I were better at maths, I would have passed.",
-      answer: "If I were better at maths, I would have passed.",
-      acceptedAnswers: [
-        "If I were better at maths, I would have passed.",
-        "if i were better at maths, i would have passed.",
-        "If I were better at maths, I would have passed",
-      ],
-      explanation:
-        "Duyulan ifade: If I were better at maths, I would have passed..",
-    },
-    {
-      id: "106-listen-9",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "If she hadn't missed",
-      answer: "If she hadn't missed",
-      acceptedAnswers: ["If she hadn't missed", "if she hadn't missed"],
-      explanation: "Duyulan ifade: If she hadn't missed.",
-    },
-    {
-      id: "106-listen-10",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "If I spoke French, I would have understood.",
-      answer: "If I spoke French, I would have understood.",
-      acceptedAnswers: [
-        "If I spoke French, I would have understood.",
-        "if i spoke french, i would have understood.",
-        "If I spoke French, I would have understood",
-      ],
-      explanation:
-        "Duyulan ifade: If I spoke French, I would have understood..",
-    },
-    {
-      id: "106-listen-11",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "If he had saved money, he could buy a car now.",
-      answer: "If he had saved money, he could buy a car now.",
-      acceptedAnswers: [
-        "If he had saved money, he could buy a car now.",
-        "if he had saved money, he could buy a car now.",
-        "If he had saved money, he could buy a car now",
-      ],
-      explanation:
-        "Duyulan ifade: If he had saved money, he could buy a car now..",
-    },
-    {
-      id: "106-listen-12",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "If they were",
-      answer: "If they were",
-      acceptedAnswers: ["If they were", "if they were"],
-      explanation: "Duyulan ifade: If they were.",
-    },
-    {
-      id: "106-listen-13",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "If I had taken the job, I would be richer now.",
-      answer: "If I had taken the job, I would be richer now.",
-      acceptedAnswers: [
-        "If I had taken the job, I would be richer now.",
-        "if i had taken the job, i would be richer now.",
-        "If I had taken the job, I would be richer now",
-      ],
-      explanation:
-        "Duyulan ifade: If I had taken the job, I would be richer now..",
-    },
-    {
-      id: "106-listen-14",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "If I were better at maths, I would have passed.",
-      answer: "If I were better at maths, I would have passed.",
-      acceptedAnswers: [
-        "If I were better at maths, I would have passed.",
-        "if i were better at maths, i would have passed.",
-        "If I were better at maths, I would have passed",
-      ],
-      explanation:
-        "Duyulan ifade: If I were better at maths, I would have passed..",
-    },
-    {
-      id: "106-listen-15",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "If she hadn't missed",
-      answer: "If she hadn't missed",
-      acceptedAnswers: ["If she hadn't missed", "if she hadn't missed"],
-      explanation: "Duyulan ifade: If she hadn't missed.",
-    },
-    {
-      id: "106-listen-16",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "If I spoke French, I would have understood.",
-      answer: "If I spoke French, I would have understood.",
-      acceptedAnswers: [
-        "If I spoke French, I would have understood.",
-        "if i spoke french, i would have understood.",
-        "If I spoke French, I would have understood",
-      ],
-      explanation:
-        "Duyulan ifade: If I spoke French, I would have understood..",
-    },
-    {
-      id: "106-listen-17",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "If he had saved money, he could buy a car now.",
-      answer: "If he had saved money, he could buy a car now.",
-      acceptedAnswers: [
-        "If he had saved money, he could buy a car now.",
-        "if he had saved money, he could buy a car now.",
-        "If he had saved money, he could buy a car now",
-      ],
-      explanation:
-        "Duyulan ifade: If he had saved money, he could buy a car now..",
-    },
-    {
-      id: "106-listen-18",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "If they were",
-      answer: "If they were",
-      acceptedAnswers: ["If they were", "if they were"],
-      explanation: "Duyulan ifade: If they were.",
-    },
-    {
-      id: "106-listen-19",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "If I had taken the job, I would be richer now.",
-      answer: "If I had taken the job, I would be richer now.",
-      acceptedAnswers: [
-        "If I had taken the job, I would be richer now.",
-        "if i had taken the job, i would be richer now.",
-        "If I had taken the job, I would be richer now",
-      ],
-      explanation:
-        "Duyulan ifade: If I had taken the job, I would be richer now..",
-    },
-    {
-      id: "106-listen-20",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "If I were better at maths, I would have passed.",
-      answer: "If I were better at maths, I would have passed.",
-      acceptedAnswers: [
-        "If I were better at maths, I would have passed.",
-        "if i were better at maths, i would have passed.",
-        "If I were better at maths, I would have passed",
-      ],
-      explanation:
-        "Duyulan ifade: If I were better at maths, I would have passed..",
-    },
-    {
-      id: "106-listen-21",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "If she hadn't missed",
-      answer: "If she hadn't missed",
-      acceptedAnswers: ["If she hadn't missed", "if she hadn't missed"],
-      explanation: "Duyulan ifade: If she hadn't missed.",
-    },
-    {
-      id: "106-listen-22",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "If I spoke French, I would have understood.",
-      answer: "If I spoke French, I would have understood.",
-      acceptedAnswers: [
-        "If I spoke French, I would have understood.",
-        "if i spoke french, i would have understood.",
-        "If I spoke French, I would have understood",
-      ],
-      explanation:
-        "Duyulan ifade: If I spoke French, I would have understood..",
-    },
-    {
-      id: "106-listen-23",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "If he had saved money, he could buy a car now.",
-      answer: "If he had saved money, he could buy a car now.",
-      acceptedAnswers: [
-        "If he had saved money, he could buy a car now.",
-        "if he had saved money, he could buy a car now.",
-        "If he had saved money, he could buy a car now",
-      ],
-      explanation:
-        "Duyulan ifade: If he had saved money, he could buy a car now..",
-    },
-    {
-      id: "106-listen-24",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "If they were",
-      answer: "If they were",
-      acceptedAnswers: ["If they were", "if they were"],
-      explanation: "Duyulan ifade: If they were.",
-    },
-    {
-      id: "106-listen-25",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "If I had taken the job, I would be richer now.",
-      answer: "If I had taken the job, I would be richer now.",
-      acceptedAnswers: [
-        "If I had taken the job, I would be richer now.",
-        "if i had taken the job, i would be richer now.",
-        "If I had taken the job, I would be richer now",
-      ],
-      explanation:
-        "Duyulan ifade: If I had taken the job, I would be richer now..",
+        'Duyulan cümle: **If I spoke French, I would have understood.** ("Fransızca konuşsaydım anlardım.")',
     },
   ],
-  quiz: [
+  test: [
     {
-      id: "quiz-106-mc-1",
+      id: "test-106-mc-1",
       subtopicId: "106-1",
       type: "multiple_choice",
       prompt:
-        '"Fransızca konuşsaydım anlardım." ifadesinin İngilizcesi hangisidir?',
+        'Boşluğa hangisi gelmelidir? **If they were more careful, they _____ it.** ("Daha dikkatli olsalardı kaybetmezlerdi.")',
       options: [
-        "If they were more careful, they wouldn't have lost it.",
+        "wouldn't have lost",
+        "wouldn't have losing",
+        "wouldn't have losed",
+        "wouldn't have lose",
+      ],
+      correctIndex: 0,
+      explanation:
+        "Doğru cevap **wouldn't have lost**: If they were more careful, they wouldn't have lost it. (karma zıtlık)",
+      speakText: "If they were more careful, they wouldn't have lost it.",
+    },
+    {
+      id: "test-106-mc-2",
+      subtopicId: "106-1",
+      type: "multiple_choice",
+      prompt:
+        'Boşluğa hangisi gelmelidir? **If she hadn\'t missed the train, she _____ here.** ("Treni kaçırmasaydı burada olurdu.")',
+      options: ["would to be", "woulds be", "would be", "does would be"],
+      correctIndex: 2,
+      explanation:
+        "Doğru cevap **would be**: If she hadn't missed the train, she would be here. (karma)",
+      speakText: "If she hadn't missed the train, she would be here.",
+    },
+    {
+      id: "test-106-mc-3",
+      subtopicId: "106-1",
+      type: "multiple_choice",
+      prompt:
+        '"Fransızca konuşsaydım anlardım." cümlesinin doğru İngilizcesi hangisidir?',
+      options: [
+        "If I spoken French, I would have understood.",
         "If I spoke French, I would have understood.",
-        "If he had saved money, he could buy a car now.",
-        "If I had taken the job, I would be richer now.",
+        "If I speaked French, I would have understood.",
+        "If I spoke French, I would have understand.",
       ],
       correctIndex: 1,
       explanation:
-        "Doğru İngilizce: If I spoke French, I would have understood..",
+        "Doğru cümle: **If I spoke French, I would have understood.** (second + third sonuç)",
     },
     {
-      id: "quiz-106-mc-2",
+      id: "test-106-mc-4",
       subtopicId: "106-1",
       type: "multiple_choice",
       prompt:
-        '"Para biriktirmiş olsaydı şimdi araba alabilirdi." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "If he had saved money, he could buy a car now.",
-        "If I had taken the job, I would be richer now.",
-        "If I spoke French, I would have understood.",
-        "If they were more careful, they wouldn't have lost it.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: If he had saved money, he could buy a car now..",
-    },
-    {
-      id: "quiz-106-mc-3",
-      subtopicId: "106-1",
-      type: "multiple_choice",
-      prompt:
-        '"Daha dikkatli olsalardı kaybetmezlerdi." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "If he had saved money, he could buy a car now.",
-        "If I spoke French, I would have understood.",
-        "If I had taken the job, I would be richer now.",
-        "If they were more careful, they wouldn't have lost it.",
-      ],
+        'Boşluğa hangisi gelmelidir? **If I had taken the job, I _____ richer now.** ("İşi kabul etmiş olsaydım şimdi daha zengin olurdum.")',
+      options: ["would to be", "woulds be", "does would be", "would be"],
       correctIndex: 3,
       explanation:
-        "Doğru İngilizce: If they were more careful, they wouldn't have lost it..",
+        "Doğru cevap **would be**: If I had taken the job, I would be richer now. (past → present)",
+      speakText: "If I had taken the job, I would be richer now.",
     },
     {
-      id: "quiz-106-mc-4",
+      id: "test-106-mc-5",
       subtopicId: "106-1",
       type: "multiple_choice",
       prompt:
-        '"İşi kabul etmiş olsaydım şimdi daha zengin olurdum." ifadesinin İngilizcesi hangisidir?',
+        '"Matematikte daha iyi olsaydım geçerdim." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "If I spoke French, I would have understood.",
-        "If they were more careful, they wouldn't have lost it.",
-        "If he had saved money, he could buy a car now.",
-        "If I had taken the job, I would be richer now.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: If I had taken the job, I would be richer now..",
-    },
-    {
-      id: "quiz-106-mc-5",
-      subtopicId: "106-1",
-      type: "multiple_choice",
-      prompt:
-        '"Matematikte daha iyi olsaydım geçerdin." ifadesinin İngilizcesi hangisidir?',
-      options: [
+        "If I are better at maths, I would have passed.",
+        "If I were better at maths, I would have pass.",
         "If I were better at maths, I would have passed.",
-        "If they were more careful, they wouldn't have lost it.",
-        "If I spoke French, I would have understood.",
-        "If he had saved money, he could buy a car now.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: If I were better at maths, I would have passed..",
-    },
-    {
-      id: "quiz-106-mc-6",
-      subtopicId: "106-1",
-      type: "multiple_choice",
-      prompt:
-        '"Treni kaçırmasaydı burada olurdu." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "If they were more careful, they wouldn't have lost it.",
-        "If he had saved money, he could buy a car now.",
-        "If she hadn't missed the train, she would be here.",
-        "If I spoke French, I would have understood.",
+        "If I were better at maths, I would have passing.",
       ],
       correctIndex: 2,
       explanation:
-        "Doğru İngilizce: If she hadn't missed the train, she would be here..",
+        "Doğru cümle: **If I were better at maths, I would have passed.** (present → past)",
     },
     {
-      id: "quiz-106-mc-7",
+      id: "test-106-mc-6",
       subtopicId: "106-1",
       type: "multiple_choice",
-      prompt: '"If I spoke French, I would have understood." ne demektir?',
+      prompt:
+        'Boşluğa hangisi gelmelidir? **If I were better at maths, I _____.** ("Matematikte daha iyi olsaydım geçerdim.")',
       options: [
-        "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.",
-        "Para biriktirmiş olsaydı şimdi araba alabilirdi.",
-        "Daha dikkatli olsalardı kaybetmezlerdi.",
-        "Fransızca konuşsaydım anlardım.",
+        "woulds have passed",
+        "would have passed",
+        "would have passing",
+        "would have pass",
       ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Fransızca konuşsaydım anlardım..",
-    },
-    {
-      id: "quiz-106-fb-1",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ I spoke French, I would have understood.",
-      answer: "If",
-      acceptedAnswers: ["If", "if"],
-      explanation: "Tam cümle: If I spoke French, I would have understood..",
-    },
-    {
-      id: "quiz-106-fb-2",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If he had _____ money, he could buy a car now.",
-      answer: "saved",
-      acceptedAnswers: ["saved"],
-      explanation: "Tam cümle: If he had saved money, he could buy a car now..",
-    },
-    {
-      id: "quiz-106-fb-3",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If they were more _____, they wouldn't have lost it.",
-      answer: "careful",
-      acceptedAnswers: ["careful"],
-      explanation:
-        "Tam cümle: If they were more careful, they wouldn't have lost it..",
-    },
-    {
-      id: "quiz-106-fb-4",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If I had taken the job, I _____ be richer now.",
-      answer: "would",
-      acceptedAnswers: ["would"],
-      explanation: "Tam cümle: If I had taken the job, I would be richer now..",
-    },
-    {
-      id: "quiz-106-fb-5",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If I were braver, I would have asked her _____.",
-      answer: "out",
-      acceptedAnswers: ["out"],
-      explanation: "Tam cümle: If I were braver, I would have asked her out..",
-    },
-    {
-      id: "quiz-106-fb-6",
-      subtopicId: "106-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: If she hadn't missed the train, she would be _____.",
-      answer: "here",
-      acceptedAnswers: ["here"],
-      explanation:
-        "Tam cümle: If she hadn't missed the train, she would be here..",
-    },
-    {
-      id: "quiz-106-tf-1",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If I spoke French, I would have understood." ifadesinin Türkçesi "Fransızca konuşsaydım anlardım.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Fransızca konuşsaydım anlardım..",
-    },
-    {
-      id: "quiz-106-tf-2",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If he had saved money, he could buy a car now." ifadesinin Türkçesi "Fransızca konuşsaydım anlardım.".',
-      options: ["Doğru", "Yanlış"],
       correctIndex: 1,
       explanation:
-        'Doğru Türkçe "Para biriktirmiş olsaydı şimdi araba alabilirdi.".',
+        "Doğru cevap **would have passed**: If I were better at maths, I would have passed. (present → past)",
+      speakText: "If I were better at maths, I would have passed.",
     },
     {
-      id: "quiz-106-tf-3",
+      id: "test-106-mc-7",
       subtopicId: "106-1",
-      type: "true_false",
+      type: "multiple_choice",
       prompt:
-        '"If they were more careful, they wouldn\'t have lost it." ifadesinin Türkçesi "Daha dikkatli olsalardı kaybetmezlerdi.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Daha dikkatli olsalardı kaybetmezlerdi..",
-    },
-    {
-      id: "quiz-106-tf-4",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If I had taken the job, I would be richer now." ifadesinin Türkçesi "Fransızca konuşsaydım anlardım.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "İşi kabul etmiş olsaydım şimdi daha zengin olurdum.".',
-    },
-    {
-      id: "quiz-106-tf-5",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If I were better at maths, I would have passed." ifadesinin Türkçesi "Matematikte daha iyi olsaydım geçerdin.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Matematikte daha iyi olsaydım geçerdin..",
-    },
-    {
-      id: "quiz-106-tf-6",
-      subtopicId: "106-1",
-      type: "true_false",
-      prompt:
-        '"If she hadn\'t missed the train, she would be here." ifadesinin Türkçesi "Fransızca konuşsaydım anlardım.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Treni kaçırmasaydı burada olurdu.".',
-    },
-    {
-      id: "quiz-106-listen-1",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "If I spoke French, I would have understood.",
-      answer: "If I spoke French, I would have understood.",
-      acceptedAnswers: [
-        "If I spoke French, I would have understood.",
-        "if i spoke french, i would have understood.",
-        "If I spoke French, I would have understood",
+        'Boşluğa hangisi gelmelidir? **_____ money, he could buy a car now.** ("Para biriktirmiş olsaydı şimdi araba alabilirdi.")',
+      options: [
+        "If him had saved",
+        "If he had saved",
+        "If he had save",
+        "If he had saving",
       ],
+      correctIndex: 1,
       explanation:
-        "Duyulan ifade: If I spoke French, I would have understood..",
-    },
-    {
-      id: "quiz-106-listen-2",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
+        "Doğru cevap **If he had saved**: If he had saved money, he could buy a car now. (could)",
       speakText: "If he had saved money, he could buy a car now.",
-      answer: "If he had saved money, he could buy a car now.",
-      acceptedAnswers: [
-        "If he had saved money, he could buy a car now.",
-        "if he had saved money, he could buy a car now.",
-        "If he had saved money, he could buy a car now",
-      ],
+    },
+    {
+      id: "test-106-fb-1",
+      subtopicId: "106-1",
+      type: "fill_blank",
+      prompt:
+        'Boşluğu doldur: **If she hadn\'t missed the train, she _____ here.** ("Treni kaçırmasaydı burada olurdu.")',
+      answer: "would be",
+      acceptedAnswers: ["would be"],
       explanation:
-        "Duyulan ifade: If he had saved money, he could buy a car now..",
+        "Doğru cevap **would be**: If she hadn't missed the train, she would be here. (karma)",
+      speakText: "If she hadn't missed the train, she would be here.",
     },
     {
-      id: "quiz-106-listen-3",
+      id: "test-106-fb-2",
       subtopicId: "106-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "If they were",
-      answer: "If they were",
-      acceptedAnswers: ["If they were", "if they were"],
-      explanation: "Duyulan ifade: If they were.",
+      type: "fill_blank",
+      prompt:
+        'Boşluğu doldur: **_____ (speak) French, I would have understood.** ("Fransızca konuşsaydım anlardım.")',
+      answer: "If I spoke",
+      acceptedAnswers: ["If I spoke"],
+      explanation:
+        "Doğru cevap **If I spoke**: If I spoke French, I would have understood. (second + third sonuç)",
+      speakText: "If I spoke French, I would have understood.",
     },
     {
-      id: "quiz-106-listen-4",
+      id: "test-106-fb-3",
+      subtopicId: "106-1",
+      type: "fill_blank",
+      prompt:
+        'Boşluğu doldur: **If I had taken the job, I _____ richer now.** ("İşi kabul etmiş olsaydım şimdi daha zengin olurdum.")',
+      answer: "would be",
+      acceptedAnswers: ["would be"],
+      explanation:
+        "Doğru cevap **would be**: If I had taken the job, I would be richer now. (past → present)",
+      speakText: "If I had taken the job, I would be richer now.",
+    },
+    {
+      id: "test-106-tf-1",
+      subtopicId: "106-1",
+      type: "true_false",
+      prompt:
+        '"If she hadn\'t missed the train, she woulds be here." cümlesi ("Treni kaçırmasaydı burada olurdu.") dilbilgisi açısından doğrudur.',
+      options: ["Doğru", "Yanlış"],
+      correctIndex: 1,
+      explanation:
+        "Yanlış. **woulds be** yerine **would be** gelmeli: If she hadn't missed the train, she would be here.",
+    },
+    {
+      id: "test-106-tf-2",
+      subtopicId: "106-1",
+      type: "true_false",
+      prompt:
+        '"If I spoke French, I would have understand." cümlesi ("Fransızca konuşsaydım anlardım.") dilbilgisi açısından doğrudur.',
+      options: ["Doğru", "Yanlış"],
+      correctIndex: 1,
+      explanation:
+        "Yanlış. **would have understand** yerine **would have understood** gelmeli: If I spoke French, I would have understood.",
+    },
+    {
+      id: "test-106-tf-3",
+      subtopicId: "106-1",
+      type: "true_false",
+      prompt:
+        '"If they are more careful, they wouldn\'t have lost it." cümlesi ("Daha dikkatli olsalardı kaybetmezlerdi.") dilbilgisi açısından doğrudur.',
+      options: ["Doğru", "Yanlış"],
+      correctIndex: 1,
+      explanation:
+        "Yanlış. **If they are** yerine **If they were** gelmeli: If they were more careful, they wouldn't have lost it.",
+    },
+    {
+      id: "test-106-tf-4",
+      subtopicId: "106-1",
+      type: "true_false",
+      prompt:
+        '"If she hadn\'t missed the train, she would be here." cümlesi ("Treni kaçırmasaydı burada olurdu.") dilbilgisi açısından doğrudur.',
+      options: ["Doğru", "Yanlış"],
+      correctIndex: 0,
+      explanation:
+        "Doğru: **If she hadn't missed the train, she would be here.** (karma)",
+      speakText: "If she hadn't missed the train, she would be here.",
+    },
+    {
+      id: "test-106-listen-1",
       subtopicId: "106-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
+      prompt: "Dinlediğin cümleyi yaz.",
       speakText: "If I had taken the job, I would be richer now.",
       answer: "If I had taken the job, I would be richer now.",
       acceptedAnswers: [
         "If I had taken the job, I would be richer now.",
-        "if i had taken the job, i would be richer now.",
+        "If I had taken the job I would be richer now.",
         "If I had taken the job, I would be richer now",
+        "If I had taken the job, I'd be richer now.",
+        "If I had taken the job I'd be richer now.",
+        "If I had taken the job, I'd be richer now",
       ],
       explanation:
-        "Duyulan ifade: If I had taken the job, I would be richer now..",
+        'Duyulan cümle: **If I had taken the job, I would be richer now.** ("İşi kabul etmiş olsaydım şimdi daha zengin olurdum.")',
     },
     {
-      id: "quiz-106-listen-5",
+      id: "test-106-listen-2",
       subtopicId: "106-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "If I were better at maths, I would have passed.",
-      answer: "If I were better at maths, I would have passed.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
+      speakText: "If they were more careful, they wouldn't have lost it.",
+      answer: "If they were more careful, they wouldn't have lost it.",
       acceptedAnswers: [
-        "If I were better at maths, I would have passed.",
-        "if i were better at maths, i would have passed.",
-        "If I were better at maths, I would have passed",
+        "If they were more careful, they wouldn't have lost it.",
+        "If they were more careful they wouldn't have lost it.",
+        "If they were more careful, they wouldn't have lost it",
+        "If they were more careful, they would not have lost it.",
+        "If they were more careful they would not have lost it.",
+        "If they were more careful, they would not have lost it",
       ],
       explanation:
-        "Duyulan ifade: If I were better at maths, I would have passed..",
-    },
-    {
-      id: "quiz-106-listen-6",
-      subtopicId: "106-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "If she hadn't missed",
-      answer: "If she hadn't missed",
-      acceptedAnswers: ["If she hadn't missed", "if she hadn't missed"],
-      explanation: "Duyulan ifade: If she hadn't missed.",
+        'Duyulan cümle: **If they were more careful, they wouldn\'t have lost it.** ("Daha dikkatli olsalardı kaybetmezlerdi.")',
     },
   ],
-  viewMinutes: 10,
-  quizIntro: "Karma Koşul Cümleleri bölümünü pekiştiren quiz. Başarılar.",
 };

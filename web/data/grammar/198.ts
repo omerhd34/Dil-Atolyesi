@@ -8,6 +8,9 @@ export const topicContent198: TopicContent = {
   titleEx: "Implicature, Presupposition, Grice",
   intro:
     "Bu bölümde **İma ve Önvarsayım** bölümünde **\\Implicature\\**, **\\Presupposition\\**, **\\Grice\\** kullanarak bağlama göre anlam ve üslup seçimini öğreneceksin.",
+  viewMinutes: 3,
+  testIntro:
+    "Bu test, **İma ve Önvarsayım** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {
@@ -15,7 +18,7 @@ export const topicContent198: TopicContent = {
         title: "İma ve Önvarsayım",
         titleEn: "Implicature and Presupposition",
         paragraphs: [
-          "**İma ve Önvarsayım** ****\\Implicature\\**, **\\Presupposition\\**, **\\Grice\\**** sözcüğün bağlamdaki gerçek işlevini inceler; sözlük anlamı yetmez.",
+          "**İma ve Önvarsayım** **\\Implicature\\**, **\\Presupposition\\**, **\\Grice\\** sözcüğün bağlamdaki gerçek işlevini inceler; sözlük anlamı yetmez.",
           "**\\Pragmatics\\** ve **\\Context\\** konuşmacı niyetini belirler. **\\Speaker Meaning\\** bazen kelime kelime çeviriden farklıdır.",
           "**\\Implicature\\**, **\\Presupposition\\**, **\\Grice\\** ima teorisiyle ilişkilidir. **\\Register\\**, **\\Irony\\**, **\\Collocations\\** üslup seçimini etkiler.",
           "Kısa diyalog yaz: bir cümlede **\\Implicature\\**, birinde **\\Grice\\** farkını hissettir.",
@@ -29,7 +32,7 @@ export const topicContent198: TopicContent = {
         },
         examples: [
           {
-            en: "\\Implicature\\ — Saying 'Some students passed' implicates not all did.",
+            en: "Saying 'Some students passed' implicates not all did.",
             tr: "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
             note: "Implicature",
           },
@@ -39,7 +42,7 @@ export const topicContent198: TopicContent = {
             note: "Implicature",
           },
           {
-            en: "\\Presupposition\\ — Again presupposes something happened before.",
+            en: "Again presupposes something happened before.",
             tr: "Again bir şeyin daha önce olduğunu varsayar.",
             note: "Presupposition",
           },
@@ -68,393 +71,113 @@ export const topicContent198: TopicContent = {
       subtopicId: "198-1",
       type: "multiple_choice",
       prompt:
-        "\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\" ifadesinin İngilizcesi hangisidir?",
+        '"Grice\'s maxims explain cooperative conversation." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Presupposition — Again presupposes something happened before.",
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "Questions can smuggle presupposition in.",
-        "Conversational implicature fills gaps politely.",
+        "Grice ilkesini ihlal etmek mizah yaratabilir.",
+        "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
+        "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
+        "Sorular varsayımı içeri sızdırabilir.",
       ],
       correctIndex: 1,
       explanation:
-        "Doğru İngilizce: Implicature — Saying 'Some students passed' implicates not all did..",
+        "Doğru çeviri: **Grice ilkeleri işbirlikçi konuşmayı açıklar.**",
+      speakText: "Grice's maxims explain cooperative conversation.",
     },
     {
       id: "198-mc-2",
       subtopicId: "198-1",
       type: "multiple_choice",
       prompt:
-        '"Söylem içi implicature boşlukları kibarca doldurur." ifadesinin İngilizcesi hangisidir?',
+        '"Questions can smuggle presupposition in." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Presupposition — Again presupposes something happened before.",
-        "Questions can smuggle presupposition in.",
-        "Conversational implicature fills gaps politely.",
-        "Implicature — Saying 'Some students passed' implicates not all did.",
+        "Grice ilkesini ihlal etmek mizah yaratabilir.",
+        "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
+        "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
+        "Sorular varsayımı içeri sızdırabilir.",
       ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Conversational implicature fills gaps politely..",
+      correctIndex: 3,
+      explanation: "Doğru çeviri: **Sorular varsayımı içeri sızdırabilir.**",
+      speakText: "Questions can smuggle presupposition in.",
     },
     {
       id: "198-mc-3",
       subtopicId: "198-1",
       type: "multiple_choice",
       prompt:
-        '"Again bir şeyin daha önce olduğunu varsayar." ifadesinin İngilizcesi hangisidir?',
+        '"Conversational implicature fills gaps politely." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "Presupposition — Again presupposes something happened before.",
-        "Conversational implicature fills gaps politely.",
-        "Questions can smuggle presupposition in.",
+        "Again bir şeyin daha önce olduğunu varsayar.",
+        "Sorular varsayımı içeri sızdırabilir.",
+        "Söylem içi implicature boşlukları kibarca doldurur.",
+        "Grice ilkesini ihlal etmek mizah yaratabilir.",
       ],
-      correctIndex: 1,
+      correctIndex: 2,
       explanation:
-        "Doğru İngilizce: Presupposition — Again presupposes something happened before..",
+        "Doğru çeviri: **Söylem içi implicature boşlukları kibarca doldurur.**",
+      speakText: "Conversational implicature fills gaps politely.",
     },
     {
       id: "198-mc-4",
       subtopicId: "198-1",
       type: "multiple_choice",
       prompt:
-        '"Sorular varsayımı içeri sızdırabilir." ifadesinin İngilizcesi hangisidir?',
+        "\"Saying 'Some students passed' implicates not all did.\" ifadesinin Türkçesi hangisidir?",
       options: [
-        "Questions can smuggle presupposition in.",
-        "Presupposition — Again presupposes something happened before.",
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "Conversational implicature fills gaps politely.",
+        "Söylem içi implicature boşlukları kibarca doldurur.",
+        "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
+        "Again bir şeyin daha önce olduğunu varsayar.",
+        "Grice ilkesini ihlal etmek mizah yaratabilir.",
       ],
-      correctIndex: 0,
-      explanation: "Doğru İngilizce: Questions can smuggle presupposition in..",
+      correctIndex: 1,
+      explanation:
+        "Doğru çeviri: **'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.**",
+      speakText: "Saying 'Some students passed' implicates not all did.",
     },
     {
       id: "198-mc-5",
       subtopicId: "198-1",
       type: "multiple_choice",
       prompt:
-        '"Grice ilkeleri işbirlikçi konuşmayı açıklar." ifadesinin İngilizcesi hangisidir?',
+        '"Flouting a Grice maxim can create humour." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Presupposition — Again presupposes something happened before.",
-        "Conversational implicature fills gaps politely.",
-        "Grice's maxims explain cooperative conversation.",
-        "Implicature — Saying 'Some students passed' implicates not all did.",
+        "Grice ilkesini ihlal etmek mizah yaratabilir.",
+        "Söylem içi implicature boşlukları kibarca doldurur.",
+        "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
+        "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
       ],
-      correctIndex: 2,
+      correctIndex: 0,
       explanation:
-        "Doğru İngilizce: Grice's maxims explain cooperative conversation..",
+        "Doğru çeviri: **Grice ilkesini ihlal etmek mizah yaratabilir.**",
+      speakText: "Flouting a Grice maxim can create humour.",
     },
     {
       id: "198-mc-6",
       subtopicId: "198-1",
       type: "multiple_choice",
       prompt:
-        '"Grice ilkesini ihlal etmek mizah yaratabilir." ifadesinin İngilizcesi hangisidir?',
+        '"Again presupposes something happened before." ifadesinin Türkçesi hangisidir?',
       options: [
-        "Conversational implicature fills gaps politely.",
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "Presupposition — Again presupposes something happened before.",
-        "Flouting a Grice maxim can create humour.",
+        "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
+        "Grice ilkesini ihlal etmek mizah yaratabilir.",
+        "Sorular varsayımı içeri sızdırabilir.",
+        "Again bir şeyin daha önce olduğunu varsayar.",
       ],
       correctIndex: 3,
       explanation:
-        "Doğru İngilizce: Flouting a Grice maxim can create humour..",
+        "Doğru çeviri: **Again bir şeyin daha önce olduğunu varsayar.**",
+      speakText: "Again presupposes something happened before.",
     },
     {
       id: "198-mc-7",
       subtopicId: "198-1",
       type: "multiple_choice",
       prompt:
-        "\"Implicature — Saying 'Some students passed' implicates not all did.\" ne demektir?",
-      options: [
-        "Sorular varsayımı içeri sızdırabilir.",
-        "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
-        "Söylem içi implicature boşlukları kibarca doldurur.",
-        "Again bir şeyin daha önce olduğunu varsayar.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru Türkçe: 'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar..",
-    },
-    {
-      id: "198-mc-8",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt: '"Conversational implicature fills gaps politely." ne demektir?',
-      options: [
-        "Söylem içi implicature boşlukları kibarca doldurur.",
-        "Sorular varsayımı içeri sızdırabilir.",
-        "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
-        "Again bir şeyin daha önce olduğunu varsayar.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru Türkçe: Söylem içi implicature boşlukları kibarca doldurur..",
-    },
-    {
-      id: "198-mc-9",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt:
-        '"Presupposition — Again presupposes something happened before." ne demektir?',
-      options: [
-        "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
-        "Söylem içi implicature boşlukları kibarca doldurur.",
-        "Sorular varsayımı içeri sızdırabilir.",
-        "Again bir şeyin daha önce olduğunu varsayar.",
-      ],
+        "Boşluğa hangisi gelmelidir? **Saying 'Some students passed' implicates not all _____.** (\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\")",
+      options: ["do", "does", "was", "did"],
       correctIndex: 3,
       explanation:
-        "Doğru Türkçe: Again bir şeyin daha önce olduğunu varsayar..",
-    },
-    {
-      id: "198-mc-10",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt: '"Questions can smuggle presupposition in." ne demektir?',
-      options: [
-        "Sorular varsayımı içeri sızdırabilir.",
-        "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
-        "Söylem içi implicature boşlukları kibarca doldurur.",
-        "Again bir şeyin daha önce olduğunu varsayar.",
-      ],
-      correctIndex: 0,
-      explanation: "Doğru Türkçe: Sorular varsayımı içeri sızdırabilir..",
-    },
-    {
-      id: "198-mc-11",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt:
-        '"Grice\'s maxims explain cooperative conversation." ne demektir?',
-      options: [
-        "Again bir şeyin daha önce olduğunu varsayar.",
-        "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
-        "Söylem içi implicature boşlukları kibarca doldurur.",
-        "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru Türkçe: Grice ilkeleri işbirlikçi konuşmayı açıklar..",
-    },
-    {
-      id: "198-mc-12",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt: '"Flouting a Grice maxim can create humour." ne demektir?',
-      options: [
-        "Again bir şeyin daha önce olduğunu varsayar.",
-        "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
-        "Grice ilkesini ihlal etmek mizah yaratabilir.",
-        "Söylem içi implicature boşlukları kibarca doldurur.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru Türkçe: Grice ilkesini ihlal etmek mizah yaratabilir..",
-    },
-    {
-      id: "198-mc-13",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt:
-        "\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\" için doğru İngilizce hangisi?",
-      options: [
-        "Conversational implicature fills gaps politely.",
-        "Presupposition — Again presupposes something happened before.",
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "Questions can smuggle presupposition in.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Implicature — Saying 'Some students passed' implicates not all did..",
-    },
-    {
-      id: "198-mc-14",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt:
-        '"Söylem içi implicature boşlukları kibarca doldurur." için doğru İngilizce hangisi?',
-      options: [
-        "Conversational implicature fills gaps politely.",
-        "Presupposition — Again presupposes something happened before.",
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "Questions can smuggle presupposition in.",
-      ],
-      correctIndex: 0,
-      explanation:
-        "Doğru İngilizce: Conversational implicature fills gaps politely..",
-    },
-    {
-      id: "198-mc-15",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt:
-        '"Again bir şeyin daha önce olduğunu varsayar." için doğru İngilizce hangisi?',
-      options: [
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "Questions can smuggle presupposition in.",
-        "Conversational implicature fills gaps politely.",
-        "Presupposition — Again presupposes something happened before.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru İngilizce: Presupposition — Again presupposes something happened before..",
-    },
-    {
-      id: "198-mc-16",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt:
-        '"Sorular varsayımı içeri sızdırabilir." için doğru İngilizce hangisi?',
-      options: [
-        "Questions can smuggle presupposition in.",
-        "Presupposition — Again presupposes something happened before.",
-        "Conversational implicature fills gaps politely.",
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-      ],
-      correctIndex: 0,
-      explanation: "Doğru İngilizce: Questions can smuggle presupposition in..",
-    },
-    {
-      id: "198-mc-17",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt:
-        '"Grice ilkeleri işbirlikçi konuşmayı açıklar." için doğru İngilizce hangisi?',
-      options: [
-        "Presupposition — Again presupposes something happened before.",
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "Grice's maxims explain cooperative conversation.",
-        "Conversational implicature fills gaps politely.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Grice's maxims explain cooperative conversation..",
-    },
-    {
-      id: "198-mc-18",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt:
-        '"Grice ilkesini ihlal etmek mizah yaratabilir." için doğru İngilizce hangisi?',
-      options: [
-        "Conversational implicature fills gaps politely.",
-        "Flouting a Grice maxim can create humour.",
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "Presupposition — Again presupposes something happened before.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru İngilizce: Flouting a Grice maxim can create humour..",
-    },
-    {
-      id: "198-mc-19",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt:
-        "\"Implicature — Saying 'Some students passed' implicates not all did.\" için Türkçesi hangisidir?",
-      options: [
-        "Sorular varsayımı içeri sızdırabilir.",
-        "Again bir şeyin daha önce olduğunu varsayar.",
-        "Söylem içi implicature boşlukları kibarca doldurur.",
-        "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru Türkçe: 'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar..",
-    },
-    {
-      id: "198-mc-20",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt:
-        '"Conversational implicature fills gaps politely." için Türkçesi hangisidir?',
-      options: [
-        "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
-        "Sorular varsayımı içeri sızdırabilir.",
-        "Again bir şeyin daha önce olduğunu varsayar.",
-        "Söylem içi implicature boşlukları kibarca doldurur.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru Türkçe: Söylem içi implicature boşlukları kibarca doldurur..",
-    },
-    {
-      id: "198-mc-21",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt:
-        '"Presupposition — Again presupposes something happened before." için Türkçesi hangisidir?',
-      options: [
-        "Sorular varsayımı içeri sızdırabilir.",
-        "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
-        "Again bir şeyin daha önce olduğunu varsayar.",
-        "Söylem içi implicature boşlukları kibarca doldurur.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru Türkçe: Again bir şeyin daha önce olduğunu varsayar..",
-    },
-    {
-      id: "198-mc-22",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt:
-        '"Questions can smuggle presupposition in." için Türkçesi hangisidir?',
-      options: [
-        "Again bir şeyin daha önce olduğunu varsayar.",
-        "Söylem içi implicature boşlukları kibarca doldurur.",
-        "Sorular varsayımı içeri sızdırabilir.",
-        "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru Türkçe: Sorular varsayımı içeri sızdırabilir..",
-    },
-    {
-      id: "198-mc-23",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt:
-        '"Grice\'s maxims explain cooperative conversation." için Türkçesi hangisidir?',
-      options: [
-        "Again bir şeyin daha önce olduğunu varsayar.",
-        "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
-        "Söylem içi implicature boşlukları kibarca doldurur.",
-        "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
-      ],
-      correctIndex: 3,
-      explanation:
-        "Doğru Türkçe: Grice ilkeleri işbirlikçi konuşmayı açıklar..",
-    },
-    {
-      id: "198-mc-24",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt:
-        '"Flouting a Grice maxim can create humour." için Türkçesi hangisidir?',
-      options: [
-        "Söylem içi implicature boşlukları kibarca doldurur.",
-        "Grice ilkesini ihlal etmek mizah yaratabilir.",
-        "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
-        "Again bir şeyin daha önce olduğunu varsayar.",
-      ],
-      correctIndex: 1,
-      explanation:
-        "Doğru Türkçe: Grice ilkesini ihlal etmek mizah yaratabilir..",
-    },
-    {
-      id: "198-mc-25",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt:
-        "\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\" ifadesinin İngilizcesi hangisidir?",
-      options: [
-        "Presupposition — Again presupposes something happened before.",
-        "Questions can smuggle presupposition in.",
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "Conversational implicature fills gaps politely.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Implicature — Saying 'Some students passed' implicates not all did..",
+        "Doğru cevap **did**: Saying 'Some students passed' implicates not all did. (Implicature)",
+      speakText: "Saying 'Some students passed' implicates not all did.",
     },
   ],
   exercisesFillBlank: [
@@ -463,263 +186,48 @@ export const topicContent198: TopicContent = {
       subtopicId: "198-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: _____ — Saying 'Some students passed' implicates not all did.",
-      answer: "Implicature",
-      acceptedAnswers: ["Implicature", "implicature", "IMPLICATURE"],
+        'Boşluğu doldur: **Questions can smuggle _____ in.** ("Sorular varsayımı içeri sızdırabilir.")',
+      answer: "presupposition",
+      acceptedAnswers: ["presupposition"],
       explanation:
-        "Tam cümle: Implicature — Saying 'Some students passed' implicates not all did..",
+        "Doğru cevap **presupposition**: Questions can smuggle presupposition in. (Presupposition)",
+      speakText: "Questions can smuggle presupposition in.",
     },
     {
       id: "198-fb-2",
       subtopicId: "198-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: Conversational _____ fills gaps politely.",
-      answer: "implicature",
-      acceptedAnswers: ["implicature", "IMPLICATURE"],
+        'Boşluğu doldur: **_____\'s maxims explain cooperative conversation.** ("Grice ilkeleri işbirlikçi konuşmayı açıklar.")',
+      answer: "Grice",
+      acceptedAnswers: ["Grice"],
       explanation:
-        "Tam cümle: Conversational implicature fills gaps politely..",
+        "Doğru cevap **Grice**: Grice's maxims explain cooperative conversation. (Grice)",
+      speakText: "Grice's maxims explain cooperative conversation.",
     },
     {
       id: "198-fb-3",
       subtopicId: "198-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: _____ — Again presupposes something happened before.",
-      answer: "Presupposition",
-      acceptedAnswers: ["Presupposition", "PRESUPPOSITION"],
+        "Boşluğu doldur: **Saying 'Some students passed' implicates not all _____.** (\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\")",
+      answer: "did",
+      acceptedAnswers: ["did"],
       explanation:
-        "Tam cümle: Presupposition — Again presupposes something happened before..",
+        "Doğru cevap **did**: Saying 'Some students passed' implicates not all did. (Implicature)",
+      speakText: "Saying 'Some students passed' implicates not all did.",
     },
     {
       id: "198-fb-4",
       subtopicId: "198-1",
       type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Questions can smuggle _____ in.",
-      answer: "presupposition",
-      acceptedAnswers: ["presupposition", "PRESUPPOSITION"],
-      explanation: "Tam cümle: Questions can smuggle presupposition in..",
-    },
-    {
-      id: "198-fb-5",
-      subtopicId: "198-1",
-      type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: Grice's maxims explain cooperative _____.",
-      answer: "conversation",
-      acceptedAnswers: ["conversation", "CONVERSATION"],
-      explanation:
-        "Tam cümle: Grice's maxims explain cooperative conversation..",
-    },
-    {
-      id: "198-fb-6",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Flouting a _____ maxim can create humour.",
-      answer: "Grice",
-      acceptedAnswers: ["Grice", "GRICE"],
-      explanation: "Tam cümle: Flouting a Grice maxim can create humour..",
-    },
-    {
-      id: "198-fb-7",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Saying 'Some students passed' implicates not all did.",
-      answer: "Implicature",
-      acceptedAnswers: ["Implicature", "implicature", "IMPLICATURE"],
-      explanation:
-        "Tam cümle: Implicature — Saying 'Some students passed' implicates not all did..",
-    },
-    {
-      id: "198-fb-8",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Conversational _____ fills gaps politely.",
+        'Boşluğu doldur: **Conversational _____ fills gaps politely.** ("Söylem içi implicature boşlukları kibarca doldurur.")',
       answer: "implicature",
-      acceptedAnswers: ["implicature", "IMPLICATURE"],
+      acceptedAnswers: ["implicature"],
       explanation:
-        "Tam cümle: Conversational implicature fills gaps politely..",
-    },
-    {
-      id: "198-fb-9",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Again presupposes something happened before.",
-      answer: "Presupposition",
-      acceptedAnswers: ["Presupposition", "PRESUPPOSITION"],
-      explanation:
-        "Tam cümle: Presupposition — Again presupposes something happened before..",
-    },
-    {
-      id: "198-fb-10",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Questions can smuggle _____ in.",
-      answer: "presupposition",
-      acceptedAnswers: ["presupposition", "PRESUPPOSITION"],
-      explanation: "Tam cümle: Questions can smuggle presupposition in..",
-    },
-    {
-      id: "198-fb-11",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ maxims explain cooperative conversation.",
-      answer: "Grice's",
-      acceptedAnswers: ["Grice's", "GRICE'S"],
-      explanation:
-        "Tam cümle: Grice's maxims explain cooperative conversation..",
-    },
-    {
-      id: "198-fb-12",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Flouting a _____ maxim can create humour.",
-      answer: "Grice",
-      acceptedAnswers: ["Grice", "GRICE"],
-      explanation: "Tam cümle: Flouting a Grice maxim can create humour..",
-    },
-    {
-      id: "198-fb-13",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Saying 'Some students passed' implicates not all did.",
-      answer: "Implicature",
-      acceptedAnswers: ["Implicature", "implicature", "IMPLICATURE"],
-      explanation:
-        "Tam cümle: Implicature — Saying 'Some students passed' implicates not all did..",
-    },
-    {
-      id: "198-fb-14",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Conversational _____ fills gaps politely.",
-      answer: "implicature",
-      acceptedAnswers: ["implicature", "IMPLICATURE"],
-      explanation:
-        "Tam cümle: Conversational implicature fills gaps politely..",
-    },
-    {
-      id: "198-fb-15",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Again presupposes something happened before.",
-      answer: "Presupposition",
-      acceptedAnswers: ["Presupposition", "PRESUPPOSITION"],
-      explanation:
-        "Tam cümle: Presupposition — Again presupposes something happened before..",
-    },
-    {
-      id: "198-fb-16",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Questions can smuggle _____ in.",
-      answer: "presupposition",
-      acceptedAnswers: ["presupposition", "PRESUPPOSITION"],
-      explanation: "Tam cümle: Questions can smuggle presupposition in..",
-    },
-    {
-      id: "198-fb-17",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Grice's _____ explain cooperative conversation.",
-      answer: "maxims",
-      acceptedAnswers: ["maxims", "MAXIMS"],
-      explanation:
-        "Tam cümle: Grice's maxims explain cooperative conversation..",
-    },
-    {
-      id: "198-fb-18",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Flouting a _____ maxim can create humour.",
-      answer: "Grice",
-      acceptedAnswers: ["Grice", "GRICE"],
-      explanation: "Tam cümle: Flouting a Grice maxim can create humour..",
-    },
-    {
-      id: "198-fb-19",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Saying 'Some students passed' implicates not all did.",
-      answer: "Implicature",
-      acceptedAnswers: ["Implicature", "implicature", "IMPLICATURE"],
-      explanation:
-        "Tam cümle: Implicature — Saying 'Some students passed' implicates not all did..",
-    },
-    {
-      id: "198-fb-20",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Conversational _____ fills gaps politely.",
-      answer: "implicature",
-      acceptedAnswers: ["implicature", "IMPLICATURE"],
-      explanation:
-        "Tam cümle: Conversational implicature fills gaps politely..",
-    },
-    {
-      id: "198-fb-21",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Again presupposes something happened before.",
-      answer: "Presupposition",
-      acceptedAnswers: ["Presupposition", "PRESUPPOSITION"],
-      explanation:
-        "Tam cümle: Presupposition — Again presupposes something happened before..",
-    },
-    {
-      id: "198-fb-22",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Questions can smuggle _____ in.",
-      answer: "presupposition",
-      acceptedAnswers: ["presupposition", "PRESUPPOSITION"],
-      explanation: "Tam cümle: Questions can smuggle presupposition in..",
-    },
-    {
-      id: "198-fb-23",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Grice's maxims _____ cooperative conversation.",
-      answer: "explain",
-      acceptedAnswers: ["explain", "EXPLAIN"],
-      explanation:
-        "Tam cümle: Grice's maxims explain cooperative conversation..",
-    },
-    {
-      id: "198-fb-24",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Flouting a _____ maxim can create humour.",
-      answer: "Grice",
-      acceptedAnswers: ["Grice", "GRICE"],
-      explanation: "Tam cümle: Flouting a Grice maxim can create humour..",
-    },
-    {
-      id: "198-fb-25",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Saying 'Some students passed' implicates not all did.",
-      answer: "Implicature",
-      acceptedAnswers: ["Implicature", "implicature", "IMPLICATURE"],
-      explanation:
-        "Tam cümle: Implicature — Saying 'Some students passed' implicates not all did..",
+        "Doğru cevap **implicature**: Conversational implicature fills gaps politely. (Implicature)",
+      speakText: "Conversational implicature fills gaps politely.",
     },
   ],
   exercisesTrueFalse: [
@@ -728,271 +236,70 @@ export const topicContent198: TopicContent = {
       subtopicId: "198-1",
       type: "true_false",
       prompt:
-        "\"Implicature — Saying 'Some students passed' implicates not all did.\" ifadesinin Türkçesi \"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\".",
+        '"Again presupposes something happened before." cümlesi ("Again bir şeyin daha önce olduğunu varsayar.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: 'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar..",
+        "Doğru: **Again presupposes something happened before.** (Presupposition)",
+      speakText: "Again presupposes something happened before.",
     },
     {
       id: "198-tf-2",
       subtopicId: "198-1",
       type: "true_false",
       prompt:
-        '"Conversational implicature fills gaps politely." ifadesinin Türkçesi "\'Bazı öğrenciler geçti\' demek hepsinin geçmediğini implicature yapar.".',
+        "\"Saying 'Some students passed' implicates not all did.\" cümlesi (\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\") dilbilgisi açısından doğrudur.",
       options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
+      correctIndex: 0,
       explanation:
-        'Doğru Türkçe "Söylem içi implicature boşlukları kibarca doldurur.".',
+        "Doğru: **Saying 'Some students passed' implicates not all did.** (Implicature)",
+      speakText: "Saying 'Some students passed' implicates not all did.",
     },
     {
       id: "198-tf-3",
       subtopicId: "198-1",
       type: "true_false",
       prompt:
-        '"Presupposition — Again presupposes something happened before." ifadesinin Türkçesi "Again bir şeyin daha önce olduğunu varsayar.".',
+        "\"Saying 'Some students passed' implicates not all does.\" cümlesi (\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\") dilbilgisi açısından doğrudur.",
       options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
+      correctIndex: 1,
       explanation:
-        "Bu eşleşme doğru: Again bir şeyin daha önce olduğunu varsayar..",
+        "Yanlış. **does** yerine **did** gelmeli: Saying 'Some students passed' implicates not all did.",
     },
     {
       id: "198-tf-4",
       subtopicId: "198-1",
       type: "true_false",
       prompt:
-        '"Questions can smuggle presupposition in." ifadesinin Türkçesi "\'Bazı öğrenciler geçti\' demek hepsinin geçmediğini implicature yapar.".',
+        '"Conversational implicature fills gaps politely." cümlesi ("Söylem içi implicature boşlukları kibarca doldurur.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Sorular varsayımı içeri sızdırabilir.".',
+      correctIndex: 0,
+      explanation:
+        "Doğru: **Conversational implicature fills gaps politely.** (Implicature)",
+      speakText: "Conversational implicature fills gaps politely.",
     },
     {
       id: "198-tf-5",
       subtopicId: "198-1",
       type: "true_false",
       prompt:
-        '"Grice\'s maxims explain cooperative conversation." ifadesinin Türkçesi "Grice ilkeleri işbirlikçi konuşmayı açıklar.".',
+        '"Grice\'s maxims explain cooperative conversation." cümlesi ("Grice ilkeleri işbirlikçi konuşmayı açıklar.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Grice ilkeleri işbirlikçi konuşmayı açıklar..",
+        "Doğru: **Grice's maxims explain cooperative conversation.** (Grice)",
+      speakText: "Grice's maxims explain cooperative conversation.",
     },
     {
       id: "198-tf-6",
       subtopicId: "198-1",
       type: "true_false",
       prompt:
-        '"Flouting a Grice maxim can create humour." ifadesinin Türkçesi "\'Bazı öğrenciler geçti\' demek hepsinin geçmediğini implicature yapar.".',
+        '"Again presupposes something happening before." cümlesi ("Again bir şeyin daha önce olduğunu varsayar.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 1,
       explanation:
-        'Doğru Türkçe "Grice ilkesini ihlal etmek mizah yaratabilir.".',
-    },
-    {
-      id: "198-tf-7",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        "\"Implicature — Saying 'Some students passed' implicates not all did.\" ifadesinin Türkçesi \"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\".",
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: 'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar..",
-    },
-    {
-      id: "198-tf-8",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Conversational implicature fills gaps politely." ifadesinin Türkçesi "\'Bazı öğrenciler geçti\' demek hepsinin geçmediğini implicature yapar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Söylem içi implicature boşlukları kibarca doldurur.".',
-    },
-    {
-      id: "198-tf-9",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Presupposition — Again presupposes something happened before." ifadesinin Türkçesi "Again bir şeyin daha önce olduğunu varsayar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Again bir şeyin daha önce olduğunu varsayar..",
-    },
-    {
-      id: "198-tf-10",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Questions can smuggle presupposition in." ifadesinin Türkçesi "\'Bazı öğrenciler geçti\' demek hepsinin geçmediğini implicature yapar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Sorular varsayımı içeri sızdırabilir.".',
-    },
-    {
-      id: "198-tf-11",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Grice\'s maxims explain cooperative conversation." ifadesinin Türkçesi "Grice ilkeleri işbirlikçi konuşmayı açıklar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Grice ilkeleri işbirlikçi konuşmayı açıklar..",
-    },
-    {
-      id: "198-tf-12",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Flouting a Grice maxim can create humour." ifadesinin Türkçesi "\'Bazı öğrenciler geçti\' demek hepsinin geçmediğini implicature yapar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Grice ilkesini ihlal etmek mizah yaratabilir.".',
-    },
-    {
-      id: "198-tf-13",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        "\"Implicature — Saying 'Some students passed' implicates not all did.\" ifadesinin Türkçesi \"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\".",
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: 'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar..",
-    },
-    {
-      id: "198-tf-14",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Conversational implicature fills gaps politely." ifadesinin Türkçesi "\'Bazı öğrenciler geçti\' demek hepsinin geçmediğini implicature yapar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Söylem içi implicature boşlukları kibarca doldurur.".',
-    },
-    {
-      id: "198-tf-15",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Presupposition — Again presupposes something happened before." ifadesinin Türkçesi "Again bir şeyin daha önce olduğunu varsayar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Again bir şeyin daha önce olduğunu varsayar..",
-    },
-    {
-      id: "198-tf-16",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Questions can smuggle presupposition in." ifadesinin Türkçesi "\'Bazı öğrenciler geçti\' demek hepsinin geçmediğini implicature yapar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Sorular varsayımı içeri sızdırabilir.".',
-    },
-    {
-      id: "198-tf-17",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Grice\'s maxims explain cooperative conversation." ifadesinin Türkçesi "Grice ilkeleri işbirlikçi konuşmayı açıklar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Grice ilkeleri işbirlikçi konuşmayı açıklar..",
-    },
-    {
-      id: "198-tf-18",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Flouting a Grice maxim can create humour." ifadesinin Türkçesi "\'Bazı öğrenciler geçti\' demek hepsinin geçmediğini implicature yapar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Grice ilkesini ihlal etmek mizah yaratabilir.".',
-    },
-    {
-      id: "198-tf-19",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        "\"Implicature — Saying 'Some students passed' implicates not all did.\" ifadesinin Türkçesi \"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\".",
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: 'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar..",
-    },
-    {
-      id: "198-tf-20",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Conversational implicature fills gaps politely." ifadesinin Türkçesi "\'Bazı öğrenciler geçti\' demek hepsinin geçmediğini implicature yapar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Söylem içi implicature boşlukları kibarca doldurur.".',
-    },
-    {
-      id: "198-tf-21",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Presupposition — Again presupposes something happened before." ifadesinin Türkçesi "Again bir şeyin daha önce olduğunu varsayar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Again bir şeyin daha önce olduğunu varsayar..",
-    },
-    {
-      id: "198-tf-22",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Questions can smuggle presupposition in." ifadesinin Türkçesi "\'Bazı öğrenciler geçti\' demek hepsinin geçmediğini implicature yapar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation: 'Doğru Türkçe "Sorular varsayımı içeri sızdırabilir.".',
-    },
-    {
-      id: "198-tf-23",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Grice\'s maxims explain cooperative conversation." ifadesinin Türkçesi "Grice ilkeleri işbirlikçi konuşmayı açıklar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: Grice ilkeleri işbirlikçi konuşmayı açıklar..",
-    },
-    {
-      id: "198-tf-24",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Flouting a Grice maxim can create humour." ifadesinin Türkçesi "\'Bazı öğrenciler geçti\' demek hepsinin geçmediğini implicature yapar.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Grice ilkesini ihlal etmek mizah yaratabilir.".',
-    },
-    {
-      id: "198-tf-25",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        "\"Implicature — Saying 'Some students passed' implicates not all did.\" ifadesinin Türkçesi \"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\".",
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation:
-        "Bu eşleşme doğru: 'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar..",
+        "Yanlış. **happening** yerine **happened** gelmeli: Again presupposes something happened before.",
     },
   ],
   exercisesMatching: [
@@ -1003,21 +310,21 @@ export const topicContent198: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Implicature — Saying 'Some students passed' implicates not all did.",
+          left: "Conversational implicature fills gaps politely.",
+          right: "Söylem içi implicature boşlukları kibarca doldurur.",
+        },
+        {
+          left: "Grice's maxims explain cooperative conversation.",
+          right: "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
+        },
+        {
+          left: "Saying 'Some students passed' implicates not all did.",
           right:
             "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
         },
         {
-          left: "implicature",
-          right: "Söylem içi implicature boşlukları kibarca doldurur.",
-        },
-        {
-          left: "Presupposition — Again presupposes something happened before.",
+          left: "Again presupposes something happened before.",
           right: "Again bir şeyin daha önce olduğunu varsayar.",
-        },
-        {
-          left: "presupposition",
-          right: "Sorular varsayımı içeri sızdırabilir.",
         },
       ],
     },
@@ -1025,14 +332,10 @@ export const topicContent198: TopicContent = {
       id: "198-match-2",
       subtopicId: "198-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "Conversational implicature fills gaps politely.",
-          right: "Söylem içi implicature boşlukları kibarca doldurur.",
-        },
-        {
-          left: "Presupposition",
+          left: "Again presupposes something happened before.",
           right: "Again bir şeyin daha önce olduğunu varsayar.",
         },
         {
@@ -1040,8 +343,12 @@ export const topicContent198: TopicContent = {
           right: "Sorular varsayımı içeri sızdırabilir.",
         },
         {
-          left: "Grice",
-          right: "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
+          left: "Conversational implicature fills gaps politely.",
+          right: "Söylem içi implicature boşlukları kibarca doldurur.",
+        },
+        {
+          left: "Flouting a Grice maxim can create humour.",
+          right: "Grice ilkesini ihlal etmek mizah yaratabilir.",
         },
       ],
     },
@@ -1052,11 +359,11 @@ export const topicContent198: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Presupposition — Again presupposes something happened before.",
-          right: "Again bir şeyin daha önce olduğunu varsayar.",
+          left: "Flouting a Grice maxim can create humour.",
+          right: "Grice ilkesini ihlal etmek mizah yaratabilir.",
         },
         {
-          left: "presupposition",
+          left: "Questions can smuggle presupposition in.",
           right: "Sorular varsayımı içeri sızdırabilir.",
         },
         {
@@ -1064,8 +371,8 @@ export const topicContent198: TopicContent = {
           right: "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
         },
         {
-          left: "Grice",
-          right: "Grice ilkesini ihlal etmek mizah yaratabilir.",
+          left: "Again presupposes something happened before.",
+          right: "Again bir şeyin daha önce olduğunu varsayar.",
         },
       ],
     },
@@ -1076,19 +383,19 @@ export const topicContent198: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Questions can smuggle presupposition in.",
-          right: "Sorular varsayımı içeri sızdırabilir.",
-        },
-        {
-          left: "Grice",
-          right: "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
+          left: "Again presupposes something happened before.",
+          right: "Again bir şeyin daha önce olduğunu varsayar.",
         },
         {
           left: "Flouting a Grice maxim can create humour.",
           right: "Grice ilkesini ihlal etmek mizah yaratabilir.",
         },
         {
-          left: "Implicature",
+          left: "Grice's maxims explain cooperative conversation.",
+          right: "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
+        },
+        {
+          left: "Saying 'Some students passed' implicates not all did.",
           right:
             "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
         },
@@ -1098,24 +405,24 @@ export const topicContent198: TopicContent = {
       id: "198-match-5",
       subtopicId: "198-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
           left: "Grice's maxims explain cooperative conversation.",
           right: "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
         },
         {
-          left: "Grice",
-          right: "Grice ilkesini ihlal etmek mizah yaratabilir.",
+          left: "Questions can smuggle presupposition in.",
+          right: "Sorular varsayımı içeri sızdırabilir.",
         },
         {
-          left: "Implicature — Saying 'Some students passed' implicates not all did.",
+          left: "Saying 'Some students passed' implicates not all did.",
           right:
             "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
         },
         {
-          left: "implicature",
-          right: "Söylem içi implicature boşlukları kibarca doldurur.",
+          left: "Flouting a Grice maxim can create humour.",
+          right: "Grice ilkesini ihlal etmek mizah yaratabilir.",
         },
       ],
     },
@@ -1130,17 +437,17 @@ export const topicContent198: TopicContent = {
           right: "Grice ilkesini ihlal etmek mizah yaratabilir.",
         },
         {
-          left: "Implicature",
-          right:
-            "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
+          left: "Questions can smuggle presupposition in.",
+          right: "Sorular varsayımı içeri sızdırabilir.",
         },
         {
           left: "Conversational implicature fills gaps politely.",
           right: "Söylem içi implicature boşlukları kibarca doldurur.",
         },
         {
-          left: "Presupposition",
-          right: "Again bir şeyin daha önce olduğunu varsayar.",
+          left: "Saying 'Some students passed' implicates not all did.",
+          right:
+            "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
         },
       ],
     },
@@ -1151,21 +458,21 @@ export const topicContent198: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Implicature — Saying 'Some students passed' implicates not all did.",
+          left: "Questions can smuggle presupposition in.",
+          right: "Sorular varsayımı içeri sızdırabilir.",
+        },
+        {
+          left: "Flouting a Grice maxim can create humour.",
+          right: "Grice ilkesini ihlal etmek mizah yaratabilir.",
+        },
+        {
+          left: "Saying 'Some students passed' implicates not all did.",
           right:
             "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
         },
         {
-          left: "implicature",
-          right: "Söylem içi implicature boşlukları kibarca doldurur.",
-        },
-        {
-          left: "Presupposition — Again presupposes something happened before.",
+          left: "Again presupposes something happened before.",
           right: "Again bir şeyin daha önce olduğunu varsayar.",
-        },
-        {
-          left: "presupposition",
-          right: "Sorular varsayımı içeri sızdırabilir.",
         },
       ],
     },
@@ -1173,22 +480,22 @@ export const topicContent198: TopicContent = {
       id: "198-match-8",
       subtopicId: "198-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
-        {
-          left: "Conversational implicature fills gaps politely.",
-          right: "Söylem içi implicature boşlukları kibarca doldurur.",
-        },
-        {
-          left: "Presupposition",
-          right: "Again bir şeyin daha önce olduğunu varsayar.",
-        },
         {
           left: "Questions can smuggle presupposition in.",
           right: "Sorular varsayımı içeri sızdırabilir.",
         },
         {
-          left: "Grice",
+          left: "Conversational implicature fills gaps politely.",
+          right: "Söylem içi implicature boşlukları kibarca doldurur.",
+        },
+        {
+          left: "Flouting a Grice maxim can create humour.",
+          right: "Grice ilkesini ihlal etmek mizah yaratabilir.",
+        },
+        {
+          left: "Grice's maxims explain cooperative conversation.",
           right: "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
         },
       ],
@@ -1200,20 +507,20 @@ export const topicContent198: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Presupposition — Again presupposes something happened before.",
-          right: "Again bir şeyin daha önce olduğunu varsayar.",
-        },
-        {
-          left: "presupposition",
-          right: "Sorular varsayımı içeri sızdırabilir.",
+          left: "Flouting a Grice maxim can create humour.",
+          right: "Grice ilkesini ihlal etmek mizah yaratabilir.",
         },
         {
           left: "Grice's maxims explain cooperative conversation.",
           right: "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
         },
         {
-          left: "Grice",
-          right: "Grice ilkesini ihlal etmek mizah yaratabilir.",
+          left: "Again presupposes something happened before.",
+          right: "Again bir şeyin daha önce olduğunu varsayar.",
+        },
+        {
+          left: "Conversational implicature fills gaps politely.",
+          right: "Söylem içi implicature boşlukları kibarca doldurur.",
         },
       ],
     },
@@ -1224,21 +531,21 @@ export const topicContent198: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Questions can smuggle presupposition in.",
-          right: "Sorular varsayımı içeri sızdırabilir.",
-        },
-        {
-          left: "Grice",
-          right: "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
+          left: "Saying 'Some students passed' implicates not all did.",
+          right:
+            "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
         },
         {
           left: "Flouting a Grice maxim can create humour.",
           right: "Grice ilkesini ihlal etmek mizah yaratabilir.",
         },
         {
-          left: "Implicature",
-          right:
-            "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
+          left: "Again presupposes something happened before.",
+          right: "Again bir şeyin daha önce olduğunu varsayar.",
+        },
+        {
+          left: "Conversational implicature fills gaps politely.",
+          right: "Söylem içi implicature boşlukları kibarca doldurur.",
         },
       ],
     },
@@ -1246,24 +553,24 @@ export const topicContent198: TopicContent = {
       id: "198-match-11",
       subtopicId: "198-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
+        {
+          left: "Saying 'Some students passed' implicates not all did.",
+          right:
+            "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
+        },
         {
           left: "Grice's maxims explain cooperative conversation.",
           right: "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
         },
         {
-          left: "Grice",
-          right: "Grice ilkesini ihlal etmek mizah yaratabilir.",
-        },
-        {
-          left: "Implicature — Saying 'Some students passed' implicates not all did.",
-          right:
-            "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
-        },
-        {
-          left: "implicature",
+          left: "Conversational implicature fills gaps politely.",
           right: "Söylem içi implicature boşlukları kibarca doldurur.",
+        },
+        {
+          left: "Flouting a Grice maxim can create humour.",
+          right: "Grice ilkesini ihlal etmek mizah yaratabilir.",
         },
       ],
     },
@@ -1274,21 +581,20 @@ export const topicContent198: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Flouting a Grice maxim can create humour.",
-          right: "Grice ilkesini ihlal etmek mizah yaratabilir.",
+          left: "Grice's maxims explain cooperative conversation.",
+          right: "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
         },
         {
-          left: "Implicature",
-          right:
-            "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
+          left: "Questions can smuggle presupposition in.",
+          right: "Sorular varsayımı içeri sızdırabilir.",
+        },
+        {
+          left: "Again presupposes something happened before.",
+          right: "Again bir şeyin daha önce olduğunu varsayar.",
         },
         {
           left: "Conversational implicature fills gaps politely.",
           right: "Söylem içi implicature boşlukları kibarca doldurur.",
-        },
-        {
-          left: "Presupposition",
-          right: "Again bir şeyin daha önce olduğunu varsayar.",
         },
       ],
     },
@@ -1299,20 +605,20 @@ export const topicContent198: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "Implicature — Saying 'Some students passed' implicates not all did.",
+          left: "Saying 'Some students passed' implicates not all did.",
           right:
             "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
         },
         {
-          left: "implicature",
-          right: "Söylem içi implicature boşlukları kibarca doldurur.",
-        },
-        {
-          left: "Presupposition — Again presupposes something happened before.",
+          left: "Again presupposes something happened before.",
           right: "Again bir şeyin daha önce olduğunu varsayar.",
         },
         {
-          left: "presupposition",
+          left: "Conversational implicature fills gaps politely.",
+          right: "Söylem içi implicature boşlukları kibarca doldurur.",
+        },
+        {
+          left: "Questions can smuggle presupposition in.",
           right: "Sorular varsayımı içeri sızdırabilir.",
         },
       ],
@@ -1321,22 +627,23 @@ export const topicContent198: TopicContent = {
       id: "198-match-14",
       subtopicId: "198-1",
       type: "matching",
-      prompt: "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
+      prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
           left: "Conversational implicature fills gaps politely.",
           right: "Söylem içi implicature boşlukları kibarca doldurur.",
         },
         {
-          left: "Presupposition",
-          right: "Again bir şeyin daha önce olduğunu varsayar.",
-        },
-        {
           left: "Questions can smuggle presupposition in.",
           right: "Sorular varsayımı içeri sızdırabilir.",
         },
         {
-          left: "Grice",
+          left: "Saying 'Some students passed' implicates not all did.",
+          right:
+            "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
+        },
+        {
+          left: "Grice's maxims explain cooperative conversation.",
           right: "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
         },
       ],
@@ -1348,20 +655,21 @@ export const topicContent198: TopicContent = {
       prompt: "Örnekleri doğru çevirileriyle eşleştir.",
       pairs: [
         {
-          left: "Presupposition — Again presupposes something happened before.",
-          right: "Again bir şeyin daha önce olduğunu varsayar.",
+          left: "Questions can smuggle presupposition in.",
+          right: "Sorular varsayımı içeri sızdırabilir.",
         },
         {
-          left: "presupposition",
-          right: "Sorular varsayımı içeri sızdırabilir.",
+          left: "Saying 'Some students passed' implicates not all did.",
+          right:
+            "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
         },
         {
           left: "Grice's maxims explain cooperative conversation.",
           right: "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
         },
         {
-          left: "Grice",
-          right: "Grice ilkesini ihlal etmek mizah yaratabilir.",
+          left: "Again presupposes something happened before.",
+          right: "Again bir şeyin daha önce olduğunu varsayar.",
         },
       ],
     },
@@ -1371,13 +679,13 @@ export const topicContent198: TopicContent = {
       id: "198-cw-1",
       subtopicId: "198-1",
       type: "crossword",
-      rows: 15,
+      rows: 5,
       cols: 14,
       clues: [
         {
           number: 1,
           direction: "across",
-          text: "\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\" karşılığındaki kelime",
+          text: 'Conversational _____ fills gaps politely. ("Söylem içi implicature boşlukları kibarca doldurur.")',
           answer: "IMPLICATURE",
           row: 0,
           col: 0,
@@ -1385,113 +693,33 @@ export const topicContent198: TopicContent = {
         {
           number: 2,
           direction: "across",
-          text: "\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\" karşılığındaki kelime",
-          answer: "SAYING",
+          text: 'Questions can smuggle _____ in. ("Sorular varsayımı içeri sızdırabilir.")',
+          answer: "PRESUPPOSITION",
           row: 1,
           col: 0,
         },
         {
           number: 3,
           direction: "across",
-          text: "\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\" karşılığındaki kelime",
-          answer: "SOME",
+          text: 'Again presupposes something _____ (happen) before. ("Again bir şeyin daha önce olduğunu varsayar.")',
+          answer: "HAPPENED",
           row: 2,
           col: 0,
         },
         {
           number: 4,
           direction: "across",
-          text: "\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\" karşılığındaki kelime",
-          answer: "STUDENTS",
+          text: '_____\'s maxims explain cooperative conversation. ("Grice ilkeleri işbirlikçi konuşmayı açıklar.")',
+          answer: "GRICE",
           row: 3,
           col: 0,
         },
         {
           number: 5,
           direction: "across",
-          text: "\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\" karşılığındaki kelime",
-          answer: "PASSED",
-          row: 4,
-          col: 0,
-        },
-        {
-          number: 6,
-          direction: "across",
-          text: "\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\" karşılığındaki kelime",
-          answer: "IMPLICATES",
-          row: 5,
-          col: 0,
-        },
-        {
-          number: 7,
-          direction: "across",
-          text: "\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\" karşılığındaki kelime",
-          answer: "ALL",
-          row: 6,
-          col: 0,
-        },
-        {
-          number: 8,
-          direction: "across",
-          text: "\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\" karşılığındaki kelime",
+          text: "Saying 'Some students passed' implicates not all _____. (\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\")",
           answer: "DID",
-          row: 7,
-          col: 0,
-        },
-        {
-          number: 9,
-          direction: "across",
-          text: '"Söylem içi implicature boşlukları kibarca doldurur." karşılığındaki kelime',
-          answer: "CONVERSATIONAL",
-          row: 8,
-          col: 0,
-        },
-        {
-          number: 10,
-          direction: "across",
-          text: '"Söylem içi implicature boşlukları kibarca doldurur." karşılığındaki kelime',
-          answer: "FILLS",
-          row: 9,
-          col: 0,
-        },
-        {
-          number: 11,
-          direction: "across",
-          text: '"Söylem içi implicature boşlukları kibarca doldurur." karşılığındaki kelime',
-          answer: "GAPS",
-          row: 10,
-          col: 0,
-        },
-        {
-          number: 12,
-          direction: "across",
-          text: '"Söylem içi implicature boşlukları kibarca doldurur." karşılığındaki kelime',
-          answer: "POLITELY",
-          row: 11,
-          col: 0,
-        },
-        {
-          number: 13,
-          direction: "across",
-          text: '"Again bir şeyin daha önce olduğunu varsayar." karşılığındaki kelime',
-          answer: "PRESUPPOSITION",
-          row: 12,
-          col: 0,
-        },
-        {
-          number: 14,
-          direction: "across",
-          text: '"Again bir şeyin daha önce olduğunu varsayar." karşılığındaki kelime',
-          answer: "AGAIN",
-          row: 13,
-          col: 0,
-        },
-        {
-          number: 15,
-          direction: "across",
-          text: '"Again bir şeyin daha önce olduğunu varsayar." karşılığındaki kelime',
-          answer: "PRESUPPOSES",
-          row: 14,
+          row: 4,
           col: 0,
         },
       ],
@@ -1502,61 +730,49 @@ export const topicContent198: TopicContent = {
       id: "198-listen-1",
       subtopicId: "198-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-      answer:
-        "Implicature — Saying 'Some students passed' implicates not all did.",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
+      speakText: "Conversational implicature fills gaps politely.",
+      answer: "Conversational implicature fills gaps politely.",
       acceptedAnswers: [
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "implicature — saying 'some students passed' implicates not all did.",
-        "Implicature — Saying 'Some students passed' implicates not all did",
+        "Conversational implicature fills gaps politely.",
+        "Conversational implicature fills gaps politely",
       ],
       explanation:
-        "Duyulan ifade: Implicature — Saying 'Some students passed' implicates not all did..",
+        'Duyulan cümle: **Conversational implicature fills gaps politely.** ("Söylem içi implicature boşlukları kibarca doldurur.")',
     },
     {
       id: "198-listen-2",
       subtopicId: "198-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Conversational implicature fills gaps politely.",
-      answer: "Conversational implicature fills gaps politely.",
+      prompt: "Dinlediğin cümleyi yaz.",
+      speakText: "Saying 'Some students passed' implicates not all did.",
+      answer: "Saying 'Some students passed' implicates not all did.",
       acceptedAnswers: [
-        "Conversational implicature fills gaps politely.",
-        "Conversational implicature fills gaps politely",
+        "Saying 'Some students passed' implicates not all did.",
+        "Saying 'Some students passed' implicates not all did",
       ],
       explanation:
-        "Duyulan ifade: Conversational implicature fills gaps politely..",
+        "Duyulan cümle: **Saying 'Some students passed' implicates not all did.** (\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\")",
     },
     {
       id: "198-listen-3",
       subtopicId: "198-1",
       type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Presupposition",
-      answer: "Presupposition",
-      acceptedAnswers: ["Presupposition"],
-      explanation: "Duyulan ifade: Presupposition.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
+      speakText: "Flouting a Grice maxim can create humour.",
+      answer: "Flouting a Grice maxim can create humour.",
+      acceptedAnswers: [
+        "Flouting a Grice maxim can create humour.",
+        "Flouting a Grice maxim can create humour",
+      ],
+      explanation:
+        'Duyulan cümle: **Flouting a Grice maxim can create humour.** ("Grice ilkesini ihlal etmek mizah yaratabilir.")',
     },
     {
       id: "198-listen-4",
       subtopicId: "198-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Questions can smuggle presupposition in.",
-      answer: "Questions can smuggle presupposition in.",
-      acceptedAnswers: [
-        "Questions can smuggle presupposition in.",
-        "Questions can smuggle presupposition in",
-      ],
-      explanation: "Duyulan ifade: Questions can smuggle presupposition in..",
-    },
-    {
-      id: "198-listen-5",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
+      prompt: "Duyduğun İngilizce cümleyi yaz.",
       speakText: "Grice's maxims explain cooperative conversation.",
       answer: "Grice's maxims explain cooperative conversation.",
       acceptedAnswers: [
@@ -1564,587 +780,129 @@ export const topicContent198: TopicContent = {
         "Grice's maxims explain cooperative conversation",
       ],
       explanation:
-        "Duyulan ifade: Grice's maxims explain cooperative conversation..",
-    },
-    {
-      id: "198-listen-6",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Grice",
-      answer: "Grice",
-      acceptedAnswers: ["Grice"],
-      explanation: "Duyulan ifade: Grice.",
-    },
-    {
-      id: "198-listen-7",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-      answer:
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-      acceptedAnswers: [
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "implicature — saying 'some students passed' implicates not all did.",
-        "Implicature — Saying 'Some students passed' implicates not all did",
-      ],
-      explanation:
-        "Duyulan ifade: Implicature — Saying 'Some students passed' implicates not all did..",
-    },
-    {
-      id: "198-listen-8",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Conversational implicature fills gaps politely.",
-      answer: "Conversational implicature fills gaps politely.",
-      acceptedAnswers: [
-        "Conversational implicature fills gaps politely.",
-        "Conversational implicature fills gaps politely",
-      ],
-      explanation:
-        "Duyulan ifade: Conversational implicature fills gaps politely..",
-    },
-    {
-      id: "198-listen-9",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Presupposition",
-      answer: "Presupposition",
-      acceptedAnswers: ["Presupposition"],
-      explanation: "Duyulan ifade: Presupposition.",
-    },
-    {
-      id: "198-listen-10",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Questions can smuggle presupposition in.",
-      answer: "Questions can smuggle presupposition in.",
-      acceptedAnswers: [
-        "Questions can smuggle presupposition in.",
-        "Questions can smuggle presupposition in",
-      ],
-      explanation: "Duyulan ifade: Questions can smuggle presupposition in..",
-    },
-    {
-      id: "198-listen-11",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Grice's maxims explain cooperative conversation.",
-      answer: "Grice's maxims explain cooperative conversation.",
-      acceptedAnswers: [
-        "Grice's maxims explain cooperative conversation.",
-        "Grice's maxims explain cooperative conversation",
-      ],
-      explanation:
-        "Duyulan ifade: Grice's maxims explain cooperative conversation..",
-    },
-    {
-      id: "198-listen-12",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Grice",
-      answer: "Grice",
-      acceptedAnswers: ["Grice"],
-      explanation: "Duyulan ifade: Grice.",
-    },
-    {
-      id: "198-listen-13",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-      answer:
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-      acceptedAnswers: [
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "implicature — saying 'some students passed' implicates not all did.",
-        "Implicature — Saying 'Some students passed' implicates not all did",
-      ],
-      explanation:
-        "Duyulan ifade: Implicature — Saying 'Some students passed' implicates not all did..",
-    },
-    {
-      id: "198-listen-14",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Conversational implicature fills gaps politely.",
-      answer: "Conversational implicature fills gaps politely.",
-      acceptedAnswers: [
-        "Conversational implicature fills gaps politely.",
-        "Conversational implicature fills gaps politely",
-      ],
-      explanation:
-        "Duyulan ifade: Conversational implicature fills gaps politely..",
-    },
-    {
-      id: "198-listen-15",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Presupposition",
-      answer: "Presupposition",
-      acceptedAnswers: ["Presupposition"],
-      explanation: "Duyulan ifade: Presupposition.",
-    },
-    {
-      id: "198-listen-16",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Questions can smuggle presupposition in.",
-      answer: "Questions can smuggle presupposition in.",
-      acceptedAnswers: [
-        "Questions can smuggle presupposition in.",
-        "Questions can smuggle presupposition in",
-      ],
-      explanation: "Duyulan ifade: Questions can smuggle presupposition in..",
-    },
-    {
-      id: "198-listen-17",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Grice's maxims explain cooperative conversation.",
-      answer: "Grice's maxims explain cooperative conversation.",
-      acceptedAnswers: [
-        "Grice's maxims explain cooperative conversation.",
-        "Grice's maxims explain cooperative conversation",
-      ],
-      explanation:
-        "Duyulan ifade: Grice's maxims explain cooperative conversation..",
-    },
-    {
-      id: "198-listen-18",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Grice",
-      answer: "Grice",
-      acceptedAnswers: ["Grice"],
-      explanation: "Duyulan ifade: Grice.",
-    },
-    {
-      id: "198-listen-19",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-      answer:
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-      acceptedAnswers: [
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "implicature — saying 'some students passed' implicates not all did.",
-        "Implicature — Saying 'Some students passed' implicates not all did",
-      ],
-      explanation:
-        "Duyulan ifade: Implicature — Saying 'Some students passed' implicates not all did..",
-    },
-    {
-      id: "198-listen-20",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Conversational implicature fills gaps politely.",
-      answer: "Conversational implicature fills gaps politely.",
-      acceptedAnswers: [
-        "Conversational implicature fills gaps politely.",
-        "Conversational implicature fills gaps politely",
-      ],
-      explanation:
-        "Duyulan ifade: Conversational implicature fills gaps politely..",
-    },
-    {
-      id: "198-listen-21",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Presupposition",
-      answer: "Presupposition",
-      acceptedAnswers: ["Presupposition"],
-      explanation: "Duyulan ifade: Presupposition.",
-    },
-    {
-      id: "198-listen-22",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText: "Questions can smuggle presupposition in.",
-      answer: "Questions can smuggle presupposition in.",
-      acceptedAnswers: [
-        "Questions can smuggle presupposition in.",
-        "Questions can smuggle presupposition in",
-      ],
-      explanation: "Duyulan ifade: Questions can smuggle presupposition in..",
-    },
-    {
-      id: "198-listen-23",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Grice's maxims explain cooperative conversation.",
-      answer: "Grice's maxims explain cooperative conversation.",
-      acceptedAnswers: [
-        "Grice's maxims explain cooperative conversation.",
-        "Grice's maxims explain cooperative conversation",
-      ],
-      explanation:
-        "Duyulan ifade: Grice's maxims explain cooperative conversation..",
-    },
-    {
-      id: "198-listen-24",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Grice",
-      answer: "Grice",
-      acceptedAnswers: ["Grice"],
-      explanation: "Duyulan ifade: Grice.",
-    },
-    {
-      id: "198-listen-25",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-      answer:
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-      acceptedAnswers: [
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "implicature — saying 'some students passed' implicates not all did.",
-        "Implicature — Saying 'Some students passed' implicates not all did",
-      ],
-      explanation:
-        "Duyulan ifade: Implicature — Saying 'Some students passed' implicates not all did..",
+        'Duyulan cümle: **Grice\'s maxims explain cooperative conversation.** ("Grice ilkeleri işbirlikçi konuşmayı açıklar.")',
     },
   ],
-  quiz: [
+  test: [
     {
-      id: "quiz-198-mc-1",
+      id: "test-198-mc-1",
       subtopicId: "198-1",
       type: "multiple_choice",
       prompt:
-        '"Sorular varsayımı içeri sızdırabilir." ifadesinin İngilizcesi hangisidir?',
+        '"Again bir şeyin daha önce olduğunu varsayar." cümlesinin doğru İngilizcesi hangisidir?',
       options: [
-        "Flouting a Grice maxim can create humour.",
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "Questions can smuggle presupposition in.",
-        "Grice's maxims explain cooperative conversation.",
-      ],
-      correctIndex: 2,
-      explanation: "Doğru İngilizce: Questions can smuggle presupposition in..",
-    },
-    {
-      id: "quiz-198-mc-2",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt:
-        '"Grice ilkeleri işbirlikçi konuşmayı açıklar." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "Flouting a Grice maxim can create humour.",
-        "Grice's maxims explain cooperative conversation.",
-        "Questions can smuggle presupposition in.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Grice's maxims explain cooperative conversation..",
-    },
-    {
-      id: "quiz-198-mc-3",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt:
-        '"Grice ilkesini ihlal etmek mizah yaratabilir." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "Questions can smuggle presupposition in.",
-        "Grice's maxims explain cooperative conversation.",
-        "Flouting a Grice maxim can create humour.",
+        "Conversational implicature fills gaps politely.",
+        "Again presupposes something happen before.",
+        "Again presupposes something happening before.",
+        "Again presupposes something happened before.",
       ],
       correctIndex: 3,
       explanation:
-        "Doğru İngilizce: Flouting a Grice maxim can create humour..",
+        "Doğru cümle: **Again presupposes something happened before.** (Presupposition)",
     },
     {
-      id: "quiz-198-mc-4",
+      id: "test-198-mc-2",
       subtopicId: "198-1",
       type: "multiple_choice",
       prompt:
-        "\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\" ifadesinin İngilizcesi hangisidir?",
-      options: [
-        "Grice's maxims explain cooperative conversation.",
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "Questions can smuggle presupposition in.",
-        "Flouting a Grice maxim can create humour.",
-      ],
+        'Boşluğa hangisi gelmelidir? **Again presupposes something _____ before.** ("Again bir şeyin daha önce olduğunu varsayar.")',
+      options: ["happen", "happened", "happening"],
       correctIndex: 1,
       explanation:
-        "Doğru İngilizce: Implicature — Saying 'Some students passed' implicates not all did..",
+        "Doğru cevap **happened**: Again presupposes something happened before. (Presupposition)",
+      speakText: "Again presupposes something happened before.",
     },
     {
-      id: "quiz-198-mc-5",
+      id: "test-198-mc-3",
       subtopicId: "198-1",
       type: "multiple_choice",
       prompt:
-        '"Söylem içi implicature boşlukları kibarca doldurur." ifadesinin İngilizcesi hangisidir?',
+        "\"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\" cümlesinin doğru İngilizcesi hangisidir?",
       options: [
-        "Conversational implicature fills gaps politely.",
-        "Flouting a Grice maxim can create humour.",
-        "Questions can smuggle presupposition in.",
+        "Saying 'Some students passed' implicates not all did.",
         "Grice's maxims explain cooperative conversation.",
+        "Saying 'Some students passed' implicates not all does.",
+        "Saying 'Some students passed' implicates not all do.",
       ],
       correctIndex: 0,
       explanation:
-        "Doğru İngilizce: Conversational implicature fills gaps politely..",
+        "Doğru cümle: **Saying 'Some students passed' implicates not all did.** (Implicature)",
     },
     {
-      id: "quiz-198-mc-6",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt:
-        '"Again bir şeyin daha önce olduğunu varsayar." ifadesinin İngilizcesi hangisidir?',
-      options: [
-        "Flouting a Grice maxim can create humour.",
-        "Grice's maxims explain cooperative conversation.",
-        "Presupposition — Again presupposes something happened before.",
-        "Questions can smuggle presupposition in.",
-      ],
-      correctIndex: 2,
-      explanation:
-        "Doğru İngilizce: Presupposition — Again presupposes something happened before..",
-    },
-    {
-      id: "quiz-198-mc-7",
-      subtopicId: "198-1",
-      type: "multiple_choice",
-      prompt: '"Questions can smuggle presupposition in." ne demektir?',
-      options: [
-        "'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.",
-        "Grice ilkeleri işbirlikçi konuşmayı açıklar.",
-        "Grice ilkesini ihlal etmek mizah yaratabilir.",
-        "Sorular varsayımı içeri sızdırabilir.",
-      ],
-      correctIndex: 3,
-      explanation: "Doğru Türkçe: Sorular varsayımı içeri sızdırabilir..",
-    },
-    {
-      id: "quiz-198-fb-1",
+      id: "test-198-fb-1",
       subtopicId: "198-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: _____ — Again presupposes something happened before.",
-      answer: "Presupposition",
-      acceptedAnswers: ["Presupposition", "PRESUPPOSITION"],
-      explanation:
-        "Tam cümle: Presupposition — Again presupposes something happened before..",
-    },
-    {
-      id: "quiz-198-fb-2",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Flouting a _____ maxim can create humour.",
+        'Boşluğu doldur: **Flouting a _____ maxim can create humour.** ("Grice ilkesini ihlal etmek mizah yaratabilir.")',
       answer: "Grice",
-      acceptedAnswers: ["Grice", "GRICE"],
-      explanation: "Tam cümle: Flouting a Grice maxim can create humour..",
+      acceptedAnswers: ["Grice"],
+      explanation:
+        "Doğru cevap **Grice**: Flouting a Grice maxim can create humour. (Grice)",
+      speakText: "Flouting a Grice maxim can create humour.",
     },
     {
-      id: "quiz-198-fb-3",
+      id: "test-198-fb-2",
       subtopicId: "198-1",
       type: "fill_blank",
       prompt:
-        "Cümledeki boşluğu tamamla: Grice's maxims _____ cooperative conversation.",
-      answer: "explain",
-      acceptedAnswers: ["explain", "EXPLAIN"],
+        'Boşluğu doldur: **Again presupposes something _____ (happen) before.** ("Again bir şeyin daha önce olduğunu varsayar.")',
+      answer: "happened",
+      acceptedAnswers: ["happened"],
       explanation:
-        "Tam cümle: Grice's maxims explain cooperative conversation..",
+        "Doğru cevap **happened**: Again presupposes something happened before. (Presupposition)",
+      speakText: "Again presupposes something happened before.",
     },
     {
-      id: "quiz-198-fb-4",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: Conversational _____ fills gaps politely.",
-      answer: "implicature",
-      acceptedAnswers: ["implicature", "IMPLICATURE"],
-      explanation:
-        "Tam cümle: Conversational implicature fills gaps politely..",
-    },
-    {
-      id: "quiz-198-fb-5",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt:
-        "Cümledeki boşluğu tamamla: _____ — Saying 'Some students passed' implicates not all did.",
-      answer: "Implicature",
-      acceptedAnswers: ["Implicature", "implicature", "IMPLICATURE"],
-      explanation:
-        "Tam cümle: Implicature — Saying 'Some students passed' implicates not all did..",
-    },
-    {
-      id: "quiz-198-fb-6",
-      subtopicId: "198-1",
-      type: "fill_blank",
-      prompt: "Cümledeki boşluğu tamamla: Questions can smuggle _____ in.",
-      answer: "presupposition",
-      acceptedAnswers: ["presupposition", "PRESUPPOSITION"],
-      explanation: "Tam cümle: Questions can smuggle presupposition in..",
-    },
-    {
-      id: "quiz-198-tf-1",
+      id: "test-198-tf-1",
       subtopicId: "198-1",
       type: "true_false",
       prompt:
-        '"Questions can smuggle presupposition in." ifadesinin Türkçesi "Sorular varsayımı içeri sızdırabilir.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 0,
-      explanation: "Bu eşleşme doğru: Sorular varsayımı içeri sızdırabilir..",
-    },
-    {
-      id: "quiz-198-tf-2",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Grice\'s maxims explain cooperative conversation." ifadesinin Türkçesi "Sorular varsayımı içeri sızdırabilir.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Grice ilkeleri işbirlikçi konuşmayı açıklar.".',
-    },
-    {
-      id: "quiz-198-tf-3",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Flouting a Grice maxim can create humour." ifadesinin Türkçesi "Grice ilkesini ihlal etmek mizah yaratabilir.".',
+        '"Flouting a Grice maxim can create humour." cümlesi ("Grice ilkesini ihlal etmek mizah yaratabilir.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Grice ilkesini ihlal etmek mizah yaratabilir..",
+        "Doğru: **Flouting a Grice maxim can create humour.** (Grice)",
+      speakText: "Flouting a Grice maxim can create humour.",
     },
     {
-      id: "quiz-198-tf-4",
+      id: "test-198-tf-2",
       subtopicId: "198-1",
       type: "true_false",
       prompt:
-        '"Implicature — Saying \'Some students passed\' implicates not all did." ifadesinin Türkçesi "Sorular varsayımı içeri sızdırabilir.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        "Doğru Türkçe \"'Bazı öğrenciler geçti' demek hepsinin geçmediğini implicature yapar.\".",
-    },
-    {
-      id: "quiz-198-tf-5",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Conversational implicature fills gaps politely." ifadesinin Türkçesi "Söylem içi implicature boşlukları kibarca doldurur.".',
+        '"Questions can smuggle presupposition in." cümlesi ("Sorular varsayımı içeri sızdırabilir.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Bu eşleşme doğru: Söylem içi implicature boşlukları kibarca doldurur..",
+        "Doğru: **Questions can smuggle presupposition in.** (Presupposition)",
+      speakText: "Questions can smuggle presupposition in.",
     },
     {
-      id: "quiz-198-tf-6",
-      subtopicId: "198-1",
-      type: "true_false",
-      prompt:
-        '"Presupposition — Again presupposes something happened before." ifadesinin Türkçesi "Sorular varsayımı içeri sızdırabilir.".',
-      options: ["Doğru", "Yanlış"],
-      correctIndex: 1,
-      explanation:
-        'Doğru Türkçe "Again bir şeyin daha önce olduğunu varsayar.".',
-    },
-    {
-      id: "quiz-198-listen-1",
+      id: "test-198-listen-1",
       subtopicId: "198-1",
       type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
+      prompt: "Dinlediğin cümleyi yaz.",
       speakText: "Questions can smuggle presupposition in.",
       answer: "Questions can smuggle presupposition in.",
       acceptedAnswers: [
         "Questions can smuggle presupposition in.",
         "Questions can smuggle presupposition in",
       ],
-      explanation: "Duyulan ifade: Questions can smuggle presupposition in..",
+      explanation:
+        'Duyulan cümle: **Questions can smuggle presupposition in.** ("Sorular varsayımı içeri sızdırabilir.")',
     },
     {
-      id: "quiz-198-listen-2",
+      id: "test-198-listen-2",
       subtopicId: "198-1",
       type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Grice's maxims explain cooperative conversation.",
-      answer: "Grice's maxims explain cooperative conversation.",
+      prompt: "Ses kaydındaki cümleyi yaz.",
+      speakText: "Again presupposes something happened before.",
+      answer: "Again presupposes something happened before.",
       acceptedAnswers: [
-        "Grice's maxims explain cooperative conversation.",
-        "Grice's maxims explain cooperative conversation",
+        "Again presupposes something happened before.",
+        "Again presupposes something happened before",
       ],
       explanation:
-        "Duyulan ifade: Grice's maxims explain cooperative conversation..",
-    },
-    {
-      id: "quiz-198-listen-3",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Grice",
-      answer: "Grice",
-      acceptedAnswers: ["Grice"],
-      explanation: "Duyulan ifade: Grice.",
-    },
-    {
-      id: "quiz-198-listen-4",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Dinlediğini İngilizce yaz.",
-      speakText:
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-      answer:
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-      acceptedAnswers: [
-        "Implicature — Saying 'Some students passed' implicates not all did.",
-        "implicature — saying 'some students passed' implicates not all did.",
-        "Implicature — Saying 'Some students passed' implicates not all did",
-      ],
-      explanation:
-        "Duyulan ifade: Implicature — Saying 'Some students passed' implicates not all did..",
-    },
-    {
-      id: "quiz-198-listen-5",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Duyduğun ifadeyi yaz.",
-      speakText: "Conversational implicature fills gaps politely.",
-      answer: "Conversational implicature fills gaps politely.",
-      acceptedAnswers: [
-        "Conversational implicature fills gaps politely.",
-        "Conversational implicature fills gaps politely",
-      ],
-      explanation:
-        "Duyulan ifade: Conversational implicature fills gaps politely..",
-    },
-    {
-      id: "quiz-198-listen-6",
-      subtopicId: "198-1",
-      type: "listening",
-      prompt: "Ses kaydındaki İngilizceyi yaz.",
-      speakText: "Presupposition",
-      answer: "Presupposition",
-      acceptedAnswers: ["Presupposition"],
-      explanation: "Duyulan ifade: Presupposition.",
+        'Duyulan cümle: **Again presupposes something happened before.** ("Again bir şeyin daha önce olduğunu varsayar.")',
     },
   ],
-  viewMinutes: 10,
-  quizIntro: "İma ve Önvarsayım bölümünü pekiştiren quiz. Başarılar.",
 };

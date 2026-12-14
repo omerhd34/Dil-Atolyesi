@@ -5,93 +5,74 @@ import type {
   MatchingExercise,
   MultipleChoiceExercise,
   TopicContent,
-  TopicExercise,
   TopicLesson,
   TopicLessonPart,
-  TopicQuizItem,
+  TopicTestItem,
   TrueFalseExercise,
 } from "@/data/grammar/types";
+import {
+  contractionAlternatives,
+  lookupVerb,
+  segmentLemmaClue,
+  segmentVariants,
+  sentenceWithSegment,
+} from "@/lib/grammar/formVariants";
 import { shuffleSeeded } from "@/lib/seededRandom";
 
 export const PRACTICE_QUESTION_COUNT = 25;
 export const PRACTICE_MATCHING_COUNT = 15;
 export const PRACTICE_CROSSWORD_CLUE_COUNT = 15;
-export const QUIZ_QUESTION_COUNT = 25;
 export const MATCHING_PAIRS_PER_EXERCISE = 4;
+const MAX_PER_ANSWER = 3;
+const MIN_NON_GRAMMAR = 6;
 
-const STOPWORDS = new Set([
-  "THE",
-  "AND",
-  "FOR",
-  "YOU",
-  "ARE",
-  "WAS",
-  "WERE",
-  "HIS",
-  "HER",
-  "ITS",
-  "OUR",
-  "YOUR",
-  "THIS",
-  "THAT",
-  "WITH",
-  "FROM",
-  "HAVE",
-  "HAS",
-  "HAD",
-  "NOT",
-  "BUT",
-  "CAN",
-  "WILL",
-  "SHE",
-  "THEY",
-  "THEM",
-  "THEIR",
-  "WHAT",
-  "WHEN",
-  "WHERE",
-  "WHO",
-  "HOW",
-  "WHY",
-  "WHICH",
-  "A",
-  "AN",
-  "OF",
-  "TO",
-  "IN",
-  "ON",
-  "IS",
-  "IT",
-  "BE",
-  "OR",
-  "AS",
-  "AT",
-  "BY",
-  "WE",
-  "HE",
-  "MY",
-  "ME",
+const TEST_TARGET = {
+  multiple_choice: 7,
+  fill_blank: 6,
+  true_false: 6,
+  listening: 6,
+} as const;
+
+const NON_TRANSLATION_HEADERS = new Set([
+  "çoğul",
+  "kısaltma",
+  "örnek cümle",
+  "s / v / o",
+  "okunuş",
+  "v2",
 ]);
 
-type LessonPair = {
+type Segment = {
+  start: number;
+  end: number;
+  text: string;
+  variants: string[];
+  clue: string | null;
+};
+
+type LessonItem = {
+  key: string;
+  subtopicId: string;
   en: string;
   tr: string;
-  token: string;
+  note: string;
+  sentence: boolean;
+  segments: Segment[];
 };
 
-type LessonBank = {
-  subtopicId: string;
-  pairs: LessonPair[];
-  sentences: string[];
-  words: Array<{ answer: string; text: string }>;
+type Candidate<T> = {
+  key: string;
+  answer: string;
+  grammar: boolean;
+  build: (id: string) => T;
 };
+
+function stripMarks(value: string): string {
+  return value.replace(/\*\*/g, "").replace(/\s+/g, " ").trim();
+}
 
 function plain(value: string): string {
-  return value
-    .replace(/\\/g, "")
-    .replace(/\*\*/g, "")
-    .replace(/\s+/g, " ")
-    .trim();
+  return stripMarks(value).replace(/\\/g, "").replace(/\s+/g, " ").trim();
 }
 
 function sameText(left: string, right: string): boolean {
@@ -100,538 +81,698 @@ function sameText(left: string, right: string): boolean {
   );
 }
 
-function highlighted(value: string): string {
-  const match = value.match(/\\([^\\]+)\\/);
-  return plain(match?.[1] ?? value);
+function looksTurkish(value: string): boolean {
+  if (/[çğıöşüÇĞİÖŞÜ]/.test(value)) {
+    return true;
+  }
+  if (
+    /\b(the|is|are|was|were|have|has|you|she|he|they|to|of|will|would|said)\b/i.test(
+      value,
+    )
+  ) {
+    return false;
+  }
+  return /[a-z]/i.test(value);
 }
 
-function englishTokens(value: string): string[] {
-  return plain(value).match(/[A-Za-z][A-Za-z'-]*/g) ?? [];
+function isSentence(value: string): boolean {
+  if (/[→=+≈…]|\.\.\.|\s\/\s/.test(value)) {
+    return false;
+  }
+  const words = value.match(/[A-Za-z][A-Za-z'-]*/g) ?? [];
+  return words.length >= 2 && /^[A-ZÇĞİÖŞÜ0-9"]/.test(value);
 }
 
-function crosswordAnswer(value: string): string {
-  return value.replace(/[^A-Za-z]/g, "").toUpperCase();
+function parseSegments(raw: string): {
+  text: string;
+  spans: Array<{ start: number; end: number }>;
+} {
+  const source = stripMarks(raw);
+  let text = "";
+  const spans: Array<{ start: number; end: number }> = [];
+  let open: number | null = null;
+  for (const char of source) {
+    if (char === "\\") {
+      if (open === null) {
+        open = text.length;
+      } else {
+        if (text.length > open) {
+          spans.push({ start: open, end: text.length });
+        }
+        open = null;
+      }
+      continue;
+    }
+    text += char;
+  }
+  const trimmedStart = text.length - text.trimStart().length;
+  const cleaned = text.trim().replace(/\s+/g, " ");
+  if (cleaned !== text.slice(trimmedStart).trimEnd()) {
+    return { text: plain(raw), spans: [] };
+  }
+  return {
+    text: cleaned,
+    spans: spans
+      .map((span) => ({
+        start: span.start - trimmedStart,
+        end: span.end - trimmedStart,
+      }))
+      .map((span) => {
+        let { start, end } = span;
+        while (start < end && /\s/.test(cleaned[start] ?? "")) start += 1;
+        while (end > start && /[\s.,!?;:]/.test(cleaned[end - 1] ?? ""))
+          end -= 1;
+        return { start, end };
+      })
+      .filter((span) => span.end > span.start && span.start >= 0),
+  };
+}
+
+function autoSegment(sentence: string): Array<{ start: number; end: number }> {
+  const regex = /[A-Za-z][A-Za-z'-]*/g;
+  for (const match of sentence.matchAll(regex)) {
+    const word = match[0].toLowerCase();
+    const index = match.index ?? 0;
+    if (index === 0) {
+      continue;
+    }
+    if (
+      /^(am|is|are|was|were|do|does|did|don't|doesn't|didn't|isn't|aren't|wasn't|weren't|have|has|had|can|will|would|should|must|could)$/.test(
+        word,
+      ) ||
+      lookupVerb(word)
+    ) {
+      return [{ start: index, end: index + match[0].length }];
+    }
+  }
+  return [];
+}
+
+function buildSegments(
+  text: string,
+  spans: Array<{ start: number; end: number }>,
+): Segment[] {
+  const usable = spans.length > 0 ? spans : autoSegment(text);
+  return usable
+    .map((span) => {
+      const segText = text.slice(span.start, span.end);
+      return {
+        start: span.start,
+        end: span.end,
+        text: segText,
+        variants: segmentVariants(
+          { sentence: text, start: span.start, end: span.end },
+          3,
+        ),
+        clue: segmentLemmaClue(segText),
+      };
+    })
+    .filter((segment) => {
+      const words = segment.text.split(/\s+/).length;
+      return words <= 4 && !sameText(segment.text, text);
+    });
 }
 
 function walkLesson(
   node: TopicLesson | TopicLessonPart | undefined,
-  visit: (part: TopicLesson | TopicLessonPart) => void,
+  visit: (part: TopicLesson | TopicLessonPart, id: string | null) => void,
 ) {
   if (!node) {
     return;
   }
-  visit(node);
+  visit(node, "id" in node ? node.id : null);
   for (const child of node.parts ?? []) {
     walkLesson(child, visit);
   }
 }
 
-function looksEnglish(value: string): boolean {
-  const text = plain(value);
-  return /[A-Za-z]/.test(text) && !/[ığşçİĞŞÇ]/.test(text);
-}
-
-function pushPair(
-  target: LessonPair[],
-  en: string,
-  tr: string,
-  token?: string,
-) {
-  const english = plain(en);
-  const turkish = plain(tr).split("\\")[0]?.trim() ?? "";
-  if (!looksEnglish(english) || english.length < 1 || turkish.length < 1) {
-    return;
-  }
-  if (sameText(english, turkish)) {
-    return;
-  }
-  if (target.some((item) => sameText(item.en, english))) {
-    return;
-  }
-  target.push({
-    en: english,
-    tr: turkish,
-    token: plain(token || highlighted(en) || english),
-  });
-}
-
-function collectSentences(paragraph: string): string[] {
-  const cleaned = paragraph.replace(/\*\*/g, "");
-  const sentences: string[] = [];
-  for (const match of cleaned.matchAll(/\\([^\\]+)\\/g)) {
-    const text = plain(match[1] ?? "");
-    if (!looksEnglish(text) || englishTokens(text).length < 2) {
-      continue;
-    }
-    sentences.push(text);
-  }
-  return sentences;
-}
-
-function collectBank(content: TopicContent): LessonBank {
-  const pairs: LessonPair[] = [];
-  const sentences: string[] = [];
+function collectItems(content: TopicContent): LessonItem[] {
+  const items: LessonItem[] = [];
   let subtopicId = `${content.topicId}-1`;
-
-  walkLesson(content.lesson, (part) => {
-    if ("id" in part && part.id) {
-      subtopicId = part.id;
+  walkLesson(content.lesson, (part, id) => {
+    if (id) {
+      subtopicId = id;
+    }
+    const header = part.exampleHeaders?.tr?.trim().toLocaleLowerCase("tr");
+    if (header && NON_TRANSLATION_HEADERS.has(header)) {
+      return;
     }
     for (const example of part.examples ?? []) {
-      pushPair(pairs, example.en, example.tr, highlighted(example.en));
+      const pairs: Array<[string, string]> = [[example.en, example.tr]];
       if (example.exampleEn && example.exampleTr) {
-        pushPair(
-          pairs,
-          example.exampleEn,
-          example.exampleTr,
-          example.exampleEn,
-        );
+        pairs.push([example.exampleEn, example.exampleTr]);
       }
-    }
-    for (const paragraph of part.paragraphs ?? []) {
-      sentences.push(...collectSentences(paragraph));
-      const cleaned = paragraph.replace(/\*\*/g, "");
-      const pattern = /\\([^\\]+)\\[^*\n]{0,12}(?:=|—|–|:)\s*([^.\n]{2,90})/g;
-      for (const match of cleaned.matchAll(pattern)) {
-        const gloss = plain(match[2] ?? "")
-          .split("\\")[0]
-          ?.split(/[,;]/)[0]
-          ?.trim();
-        pushPair(pairs, match[1] ?? "", gloss ?? "", match[1]);
-      }
-    }
-  });
-
-  if (pairs.length === 0) {
-    pushPair(pairs, content.titleEng, content.title, content.titleEng);
-  }
-
-  const words: Array<{ answer: string; text: string }> = [];
-  const seenWords = new Set<string>();
-
-  function addWord(raw: string, clue: string, allowStopword: boolean) {
-    const answer = crosswordAnswer(raw);
-    if (answer.length < 2 || answer.length > 14 || seenWords.has(answer)) {
-      return;
-    }
-    if (!allowStopword && STOPWORDS.has(answer)) {
-      return;
-    }
-    seenWords.add(answer);
-    words.push({ answer, text: clue });
-  }
-
-  for (const pair of pairs) {
-    const clue = `"${pair.tr}" karşılığındaki kelime`;
-    for (const token of englishTokens(pair.en)) {
-      addWord(token, clue, false);
-    }
-    addWord(pair.token, clue, false);
-    addWord(pair.en, `"${pair.tr}"`, false);
-  }
-
-  walkLesson(content.lesson, (part) => {
-    for (const paragraph of part.paragraphs ?? []) {
-      for (const token of englishTokens(paragraph)) {
-        addWord(token, `${content.title} bölümünde geçen kelime`, false);
+      for (const [rawEn, rawTr] of pairs) {
+        const { text, spans } = parseSegments(rawEn);
+        const tr = plain(rawTr);
+        if (!text || !tr || sameText(text, tr) || !looksTurkish(tr)) {
+          continue;
+        }
+        if (items.some((item) => sameText(item.en, text))) {
+          continue;
+        }
+        const sentence = isSentence(text);
+        items.push({
+          key: `${items.length}`,
+          subtopicId,
+          en: text,
+          tr,
+          note: plain(example.note ?? ""),
+          sentence,
+          segments: sentence ? buildSegments(text, spans) : [],
+        });
       }
     }
   });
+  return items;
+}
 
-  for (const token of englishTokens(`${content.titleEng} ${content.titleEx}`)) {
-    addWord(token, `${content.titleEng} başlığındaki kelime`, false);
-  }
+function blankOut(
+  item: LessonItem,
+  segment: Segment,
+  withClue: boolean,
+): string {
+  const clue = withClue && segment.clue ? ` (${segment.clue})` : "";
+  return sentenceWithSegment(
+    item.en,
+    segment.start,
+    segment.end,
+    `_____${clue}`,
+  ).replace(/^_____/, "_____");
+}
 
-  if (words.length < PRACTICE_CROSSWORD_CLUE_COUNT) {
-    for (const pair of pairs) {
-      for (const token of englishTokens(pair.en)) {
-        addWord(token, `"${pair.tr}" karşılığındaki kelime`, true);
-      }
+function noteSuffix(item: LessonItem): string {
+  return item.note ? ` (${item.note})` : "";
+}
+
+function asciiFold(value: string): string {
+  return value
+    .replace(/Ö/g, "O")
+    .replace(/ö/g, "o")
+    .replace(/Ü/g, "U")
+    .replace(/ü/g, "u")
+    .replace(/Ş/g, "S")
+    .replace(/ş/g, "s")
+    .replace(/Ç/g, "C")
+    .replace(/ç/g, "c")
+    .replace(/Ğ/g, "G")
+    .replace(/ğ/g, "g")
+    .replace(/İ/g, "I")
+    .replace(/ı/g, "i");
+}
+
+function acceptedFor(answer: string, extraLoose = false): string[] {
+  const set = new Set<string>();
+  for (const variant of contractionAlternatives(answer)) {
+    set.add(variant);
+    set.add(asciiFold(variant));
+    if (extraLoose) {
+      const loose = variant
+        .replace(/[,;:"]/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
+      set.add(loose);
+      set.add(asciiFold(loose));
+      set.add(variant.replace(/[.!?]+$/, ""));
     }
   }
-
-  const uniqueSentences = uniqueStrings([
-    ...sentences,
-    ...pairs
-      .map((pair) => pair.en)
-      .filter((en) => englishTokens(en).length >= 2),
-  ]);
-
-  return { subtopicId, pairs, sentences: uniqueSentences, words };
+  return [...set].filter(Boolean);
 }
 
-function pick<T>(items: readonly T[], index: number): T {
-  return items[index % items.length]!;
+function meaningTokens(value: string): Set<string> {
+  return new Set(
+    value
+      .toLocaleLowerCase("tr")
+      .replace(/[^a-zçğıöşü0-9\s]/g, " ")
+      .split(/\s+/)
+      .filter((word) => word.length > 2)
+      .map((word) => word.slice(0, 5)),
+  );
 }
 
-function uniqueStrings(values: string[]): string[] {
-  const result: string[] = [];
-  for (const value of values) {
-    const trimmed = value.trim();
-    if (!trimmed) {
-      continue;
-    }
-    if (result.some((item) => sameText(item, trimmed))) {
-      continue;
-    }
-    result.push(trimmed);
+function similarMeaning(left: string, right: string): boolean {
+  const a = meaningTokens(left);
+  const b = meaningTokens(right);
+  if (a.size === 0 || b.size === 0) {
+    return false;
   }
-  return result;
+  const shared = [...a].filter((word) => b.has(word)).length;
+  return shared / Math.min(a.size, b.size) >= 0.5;
 }
 
-function corruptEnglish(value: string, variant: number): string {
-  const words = value.split(" ").filter(Boolean);
-  if (words.length >= 2 && variant % 3 === 0) {
-    return [...words].reverse().join(" ");
-  }
-  if (words.length >= 2 && variant % 3 === 1) {
-    return words
-      .slice(1)
-      .concat(words[0] ?? "")
-      .join(" ");
-  }
-  return `not ${value}`;
-}
-
-function optionsFor(
+function makeOptions(
   correct: string,
-  pool: string[],
+  wrongs: string[],
+  fallback: string[],
   seed: string,
-): {
-  options: string[];
-  correctIndex: number;
-} {
-  const wrongs: string[] = [];
-  for (const item of pool) {
-    if (wrongs.length >= 3) {
+  min = 3,
+): { options: string[]; correctIndex: number } | null {
+  const picked: string[] = [];
+  for (const item of [...wrongs, ...fallback]) {
+    if (picked.length >= 3) {
       break;
     }
-    if (!sameText(item, correct)) {
-      wrongs.push(item);
-    }
-  }
-  let variant = 0;
-  while (wrongs.length < 3 && variant < 8) {
-    const next = corruptEnglish(correct, variant);
-    variant += 1;
     if (
-      !sameText(next, correct) &&
-      !wrongs.some((item) => sameText(item, next))
+      sameText(item, correct) ||
+      picked.some((value) => sameText(value, item))
     ) {
-      wrongs.push(next);
+      continue;
     }
+    picked.push(item);
   }
-  const options = shuffleSeeded(
-    uniqueStrings([correct, ...wrongs]).slice(0, 4),
-    seed,
-  );
-  const correctIndex = options.findIndex((item) => sameText(item, correct));
-  return { options, correctIndex: correctIndex < 0 ? 0 : correctIndex };
-}
-
-function blankSentence(
-  sentence: string,
-  offset: number,
-  preferred?: string,
-): { prompt: string; answer: string } | null {
-  const tokens = sentence.match(/[A-Za-z][A-Za-z'-]*|[^A-Za-z]+/g);
-  if (!tokens) {
+  if (picked.length + 1 < min) {
     return null;
   }
-  const wordIndexes = tokens
-    .map((token, index) => ({ token, index }))
-    .filter(
-      (item) =>
-        /^[A-Za-z]/.test(item.token) && crosswordAnswer(item.token).length >= 2,
-    );
-  if (wordIndexes.length === 0) {
-    return null;
-  }
-  const contentWords = wordIndexes.filter(
-    (item) => !STOPWORDS.has(crosswordAnswer(item.token)),
-  );
-  const pool = contentWords.length > 0 ? contentWords : wordIndexes;
-  const preferredWord = pool.find(
-    (item) =>
-      preferred !== undefined &&
-      (sameText(item.token, preferred) ||
-        crosswordAnswer(item.token) === crosswordAnswer(preferred)),
-  );
-  const chosen = preferredWord ?? pick(pool, offset);
-  const answer = chosen.token.replace(/[^A-Za-z'-]/g, "");
-  const next = [...tokens];
-  next[chosen.index] = "_____";
-  return { prompt: next.join("").replace(/\s+/g, " ").trim(), answer };
+  const options = shuffleSeeded([correct, ...picked], seed);
+  return {
+    options,
+    correctIndex: options.findIndex((item) => item === correct),
+  };
 }
 
-function buildMultipleChoice(
-  bank: LessonBank,
+function mcCandidates(
+  items: LessonItem[],
   topicId: string,
-  count: number,
-  idPrefix: string,
-): MultipleChoiceExercise[] {
-  const english = bank.pairs.map((pair) => pair.en);
-  const turkish = bank.pairs.map((pair) => pair.tr);
-  return Array.from({ length: count }, (_, index) => {
-    const pair = pick(bank.pairs, index);
-    const frame = Math.floor(index / bank.pairs.length);
-    const askTurkish = frame % 2 === 0;
-    const correct = askTurkish ? pair.en : pair.tr;
-    const pool = askTurkish ? english : turkish;
-    const { options, correctIndex } = optionsFor(
-      correct,
-      pool,
-      `${topicId}:${idPrefix}:mc:${index}`,
-    );
-    const prompt = askTurkish
-      ? [
-          `"${pair.tr}" ifadesinin İngilizcesi hangisidir?`,
-          `Hangisi "${pair.tr}" anlamına gelir?`,
-          `"${pair.tr}" için doğru İngilizce hangisi?`,
-          `"${pair.tr}" çevirisini seç.`,
-        ][frame % 4]!
-      : [
-          `"${pair.en}" ifadesinin Türkçesi hangisidir?`,
-          `"${pair.en}" ne demektir?`,
-          `Hangisi "${pair.en}" cümlesinin çevirisidir?`,
-          `"${pair.en}" için Türkçesi hangisidir?`,
-        ][frame % 4]!;
-    return {
-      id: `${idPrefix}-mc-${index + 1}`,
-      subtopicId: bank.subtopicId,
-      type: "multiple_choice" as const,
-      prompt,
-      options,
-      correctIndex,
-      explanation: askTurkish
-        ? `Doğru İngilizce: ${pair.en}.`
-        : `Doğru Türkçe: ${pair.tr}.`,
-    };
-  });
-}
-
-function sentenceFor(
-  bank: LessonBank,
-  pair: LessonPair,
-  index: number,
-): string | null {
-  const token = (pair.token || pair.en).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const containing = bank.sentences.filter((sentence) =>
-    new RegExp(`\\b${token}\\b`, "i").test(sentence),
-  );
-  if (containing.length > 0) {
-    return pick(containing, index);
-  }
-  if (englishTokens(pair.en).length >= 2) {
-    return pair.en;
-  }
-  return bank.sentences.length > 0 ? pick(bank.sentences, index) : null;
-}
-
-function buildFillBlank(
-  bank: LessonBank,
-  count: number,
-  idPrefix: string,
-): FillBlankExercise[] {
-  return Array.from({ length: count }, (_, index) => {
-    const pair = pick(bank.pairs, index);
-    const sentence = sentenceFor(bank, pair, index);
-    const blank = sentence
-      ? blankSentence(sentence, index, pair.token || pair.en)
-      : null;
-    const visible =
-      blank && blank.prompt.replace(/_+/g, "").trim().length > 0 ? blank : null;
-    const prompt = visible
-      ? `Cümledeki boşluğu tamamla: ${visible.prompt}`
-      : `"${pair.tr}" karşılığı: _____`;
-    const answer = visible?.answer || pair.token || pair.en;
-    return {
-      id: `${idPrefix}-fb-${index + 1}`,
-      subtopicId: bank.subtopicId,
-      type: "fill_blank" as const,
-      prompt,
-      answer,
-      acceptedAnswers: uniqueStrings([
-        answer,
-        answer.toLowerCase(),
-        answer.toUpperCase(),
-      ]),
-      explanation: visible
-        ? `Tam cümle: ${sentence}.`
-        : `Tam ifade: ${pair.en} (${pair.tr}).`,
-    };
-  });
-}
-
-function buildTrueFalse(
-  bank: LessonBank,
-  count: number,
-  idPrefix: string,
-): TrueFalseExercise[] {
-  return Array.from({ length: count }, (_, index) => {
-    const pair = pick(bank.pairs, index);
-    const truthful = index % 2 === 0;
-    const other = bank.pairs.find((item) => !sameText(item.tr, pair.tr));
-    const shown = truthful ? pair.tr : (other?.tr ?? `yanlış: ${pair.tr}`);
-    const actuallyTrue = truthful || sameText(shown, pair.tr);
-    return {
-      id: `${idPrefix}-tf-${index + 1}`,
-      subtopicId: bank.subtopicId,
-      type: "true_false" as const,
-      prompt: `"${pair.en}" ifadesinin Türkçesi "${shown}".`,
-      options: ["Doğru", "Yanlış"],
-      correctIndex: actuallyTrue ? 0 : 1,
-      explanation: actuallyTrue
-        ? `Bu eşleşme doğru: ${pair.tr}.`
-        : `Doğru Türkçe "${pair.tr}".`,
-    };
-  });
-}
-
-function buildListening(
-  bank: LessonBank,
-  count: number,
-  idPrefix: string,
-): ListeningExercise[] {
-  const prompts = [
-    "Dinlediğini İngilizce yaz.",
-    "Duyduğun ifadeyi yaz.",
-    "Ses kaydındaki İngilizceyi yaz.",
-  ];
-  return Array.from({ length: count }, (_, index) => {
-    const pair = pick(bank.pairs, index);
-    const speakText = index % 3 === 2 ? pair.token || pair.en : pair.en;
-    return {
-      id: `${idPrefix}-listen-${index + 1}`,
-      subtopicId: bank.subtopicId,
-      type: "listening" as const,
-      prompt: pick(prompts, index),
-      speakText,
-      answer: speakText,
-      acceptedAnswers: uniqueStrings([
-        speakText,
-        speakText.toLowerCase(),
-        speakText.replace(/[.?!]+$/g, ""),
-      ]),
-      explanation: `Duyulan ifade: ${speakText}.`,
-    };
-  });
-}
-
-function buildMatching(bank: LessonBank, topicId: string): MatchingExercise[] {
-  const prompts = [
-    "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
-    "Soldaki kalıbı sağdaki anlamıyla eşleştir.",
-    "Örnekleri doğru çevirileriyle eşleştir.",
-  ];
-  return Array.from({ length: PRACTICE_MATCHING_COUNT }, (_, index) => {
-    const pairs: Array<{ left: string; right: string }> = [];
-    const usedLeft = new Set<string>();
-    const usedRight = new Set<string>();
-    let cursor = 0;
-    while (
-      pairs.length < MATCHING_PAIRS_PER_EXERCISE &&
-      cursor < bank.pairs.length * 3
-    ) {
-      const pair = pick(bank.pairs, index + cursor);
-      cursor += 1;
-      const left = pairs.length % 2 === 0 ? pair.en : pair.token || pair.en;
-      const right = pair.tr;
-      const leftKey = left.toLocaleLowerCase("tr");
-      const rightKey = right.toLocaleLowerCase("tr");
-      if (
-        usedLeft.has(leftKey) ||
-        usedRight.has(rightKey) ||
-        sameText(left, right)
-      ) {
+): Candidate<MultipleChoiceExercise>[] {
+  const out: Candidate<MultipleChoiceExercise>[] = [];
+  const sentences = items.filter((item) => item.sentence);
+  for (const item of sentences) {
+    for (const segment of item.segments) {
+      if (segment.variants.length === 0) {
         continue;
       }
-      usedLeft.add(leftKey);
-      usedRight.add(rightKey);
-      pairs.push({ left, right });
-    }
-    while (pairs.length < 2 && bank.pairs[0]) {
-      const pair = bank.pairs[0];
-      pairs.push({
-        left: `${pair.en} (${pairs.length + 1})`,
-        right: pair.tr,
+      const blanked = blankOut(item, segment, false);
+      const seed = `${topicId}:mcb:${item.key}:${segment.start}`;
+      const result = makeOptions(segment.text, segment.variants, [], seed, 2);
+      if (!result) {
+        continue;
+      }
+      out.push({
+        key: `mcb:${blanked}`,
+        answer: segment.text,
+        grammar: true,
+        build: (id) => ({
+          id,
+          subtopicId: item.subtopicId,
+          type: "multiple_choice",
+          prompt: `Boşluğa hangisi gelmelidir? **${blanked}** ("${item.tr}")`,
+          options: result.options,
+          correctIndex: result.correctIndex,
+          explanation: `Doğru cevap **${segment.text}**: ${item.en}${noteSuffix(item)}`,
+          speakText: item.en,
+        }),
       });
     }
-    return {
-      id: `${topicId}-match-${index + 1}`,
-      subtopicId: bank.subtopicId,
-      type: "matching" as const,
-      prompt: pick(prompts, index),
-      pairs,
-    };
-  });
+    const wrongSentences = item.segments.flatMap((segment) =>
+      segment.variants
+        .slice(0, 2)
+        .map((variant) =>
+          sentenceWithSegment(item.en, segment.start, segment.end, variant),
+        ),
+    );
+    if (wrongSentences.length > 0) {
+      const others = sentences
+        .filter((other) => other !== item && !similarMeaning(other.tr, item.tr))
+        .map((other) => other.en);
+      const seed = `${topicId}:mct:${item.key}`;
+      const result = makeOptions(
+        item.en,
+        shuffleSeeded(wrongSentences, seed),
+        shuffleSeeded(others, `${seed}:f`),
+        seed,
+      );
+      if (result) {
+        out.push({
+          key: `mct:${item.en}`,
+          answer: item.en,
+          grammar: true,
+          build: (id) => ({
+            id,
+            subtopicId: item.subtopicId,
+            type: "multiple_choice",
+            prompt: `"${item.tr}" cümlesinin doğru İngilizcesi hangisidir?`,
+            options: result.options,
+            correctIndex: result.correctIndex,
+            explanation: `Doğru cümle: **${item.en}**${noteSuffix(item)}`,
+          }),
+        });
+      }
+    }
+  }
+  for (const group of [
+    items.filter((item) => item.sentence),
+    items.filter((item) => !item.sentence),
+  ]) {
+    if (group.length < 4) {
+      continue;
+    }
+    for (const item of group) {
+      const sameMeaning = group.filter((other) => sameText(other.tr, item.tr));
+      if (sameMeaning.length > 1) {
+        continue;
+      }
+      const others = group
+        .filter((other) => other !== item && !similarMeaning(other.tr, item.tr))
+        .map((other) => other.tr);
+      const seed = `${topicId}:mcm:${item.key}`;
+      const result = makeOptions(
+        item.tr,
+        [],
+        shuffleSeeded(others, seed),
+        seed,
+      );
+      if (!result) {
+        continue;
+      }
+      out.push({
+        key: `mcm:${item.en}`,
+        answer: item.tr,
+        grammar: false,
+        build: (id) => ({
+          id,
+          subtopicId: item.subtopicId,
+          type: "multiple_choice",
+          prompt: `"${item.en}" ifadesinin Türkçesi hangisidir?`,
+          options: result.options,
+          correctIndex: result.correctIndex,
+          explanation: `Doğru çeviri: **${item.tr}**`,
+          speakText: item.en,
+        }),
+      });
+    }
+  }
+  return out;
 }
 
-function buildCrossword(bank: LessonBank, topicId: string): CrosswordExercise {
-  const clues = bank.words
-    .slice(0, PRACTICE_CROSSWORD_CLUE_COUNT)
-    .map((word, index) => ({
-      number: index + 1,
-      direction: "across" as const,
-      text: word.text,
-      answer: word.answer,
-      row: index,
-      col: 0,
+function fbCandidates(items: LessonItem[]): Candidate<FillBlankExercise>[] {
+  const out: Candidate<FillBlankExercise>[] = [];
+  for (const item of items.filter((value) => value.sentence)) {
+    for (const segment of item.segments) {
+      if (segment.text.split(/\s+/).length > 3) {
+        continue;
+      }
+      const blanked = blankOut(item, segment, true);
+      out.push({
+        key: `fb:${blanked}`,
+        answer: segment.text,
+        grammar: true,
+        build: (id) => ({
+          id,
+          subtopicId: item.subtopicId,
+          type: "fill_blank",
+          prompt: `Boşluğu doldur: **${blanked}** ("${item.tr}")`,
+          answer: segment.text,
+          acceptedAnswers: acceptedFor(segment.text),
+          explanation: `Doğru cevap **${segment.text}**: ${item.en}${noteSuffix(item)}`,
+          speakText: item.en,
+        }),
+      });
+    }
+  }
+  return out;
+}
+
+function tfCandidates(
+  items: LessonItem[],
+  topicId: string,
+): Candidate<TrueFalseExercise>[] {
+  const out: Candidate<TrueFalseExercise>[] = [];
+  for (const item of items.filter((value) => value.sentence)) {
+    out.push({
+      key: `tf+:${item.en}`,
+      answer: item.en,
+      grammar: true,
+      build: (id) => ({
+        id,
+        subtopicId: item.subtopicId,
+        type: "true_false",
+        prompt: `"${item.en}" cümlesi ("${item.tr}") dilbilgisi açısından doğrudur.`,
+        options: ["Doğru", "Yanlış"],
+        correctIndex: 0,
+        explanation: `Doğru: **${item.en}**${noteSuffix(item)}`,
+        speakText: item.en,
+      }),
+    });
+    const segments = shuffleSeeded(
+      item.segments.filter((segment) => segment.variants.length > 0),
+      `${topicId}:tf:${item.key}`,
+    );
+    const segment = segments[0];
+    if (!segment) {
+      continue;
+    }
+    const wrong = sentenceWithSegment(
+      item.en,
+      segment.start,
+      segment.end,
+      segment.variants[0]!,
+    );
+    out.push({
+      key: `tf-:${wrong}`,
+      answer: `${item.en}:wrong`,
+      grammar: true,
+      build: (id) => ({
+        id,
+        subtopicId: item.subtopicId,
+        type: "true_false",
+        prompt: `"${wrong}" cümlesi ("${item.tr}") dilbilgisi açısından doğrudur.`,
+        options: ["Doğru", "Yanlış"],
+        correctIndex: 1,
+        explanation: `Yanlış. **${segment.variants[0]}** yerine **${segment.text}** gelmeli: ${item.en}`,
+      }),
+    });
+  }
+  return out;
+}
+
+function listeningCandidates(
+  items: LessonItem[],
+): Candidate<ListeningExercise>[] {
+  const prompts = [
+    "Dinlediğin cümleyi yaz.",
+    "Duyduğun İngilizce cümleyi yaz.",
+    "Ses kaydındaki cümleyi yaz.",
+  ];
+  return items
+    .filter((item) => item.sentence)
+    .map((item, index) => ({
+      key: `ls:${item.en}`,
+      answer: item.en,
+      grammar: false,
+      build: (id) => ({
+        id,
+        subtopicId: item.subtopicId,
+        type: "listening",
+        prompt: prompts[index % prompts.length]!,
+        speakText: item.en,
+        answer: item.en,
+        acceptedAnswers: acceptedFor(item.en, true),
+        explanation: `Duyulan cümle: **${item.en}** ("${item.tr}")`,
+      }),
     }));
-  const cols = Math.max(5, ...clues.map((clue) => clue.answer.length));
-  return {
-    id: `${topicId}-cw-1`,
-    subtopicId: bank.subtopicId,
-    type: "crossword",
-    rows: Math.max(clues.length, 1),
-    cols,
-    clues,
-  };
 }
 
-function buildQuiz(bank: LessonBank, topicId: string): TopicQuizItem[] {
-  const prefix = `quiz-${topicId}`;
-  const shifted: LessonBank = {
-    ...bank,
-    pairs: bank.pairs.map((_, index) => pick(bank.pairs, index + 3)),
-  };
-  return [
-    ...buildMultipleChoice(shifted, topicId, 7, prefix),
-    ...buildFillBlank(shifted, 6, prefix),
-    ...buildTrueFalse(shifted, 6, prefix),
-    ...buildListening(shifted, 6, prefix),
-  ];
-}
-
-export function buildLessonPractice(content: TopicContent): {
-  exercises: TopicExercise[];
-  exercisesListening: ListeningExercise[];
-  quiz: TopicQuizItem[];
-  crosswordClues: number;
-} {
-  const bank = collectBank(content);
-  const prefix = content.topicId;
-  const exercises: TopicExercise[] = [
-    ...buildMultipleChoice(
-      bank,
-      content.topicId,
-      PRACTICE_QUESTION_COUNT,
-      prefix,
-    ),
-    ...buildFillBlank(bank, PRACTICE_QUESTION_COUNT, prefix),
-    ...buildTrueFalse(bank, PRACTICE_QUESTION_COUNT, prefix),
-    ...buildMatching(bank, content.topicId),
-    buildCrossword(bank, content.topicId),
-  ];
-  const exercisesListening = buildListening(
-    bank,
-    PRACTICE_QUESTION_COUNT,
-    prefix,
+function allocate<T>(
+  candidates: Candidate<T>[],
+  testTarget: number,
+  seed: string,
+  idPrefix: string,
+  testPrefix: string,
+): { practice: T[]; test: T[] } {
+  const seen = new Set<string>();
+  const perAnswer = new Map<string, number>();
+  const unique: Candidate<T>[] = [];
+  for (const candidate of shuffleSeeded(candidates, `${seed}:pre`)) {
+    const key = candidate.key.toLocaleLowerCase("tr");
+    const answerKey = candidate.answer.toLocaleLowerCase("tr");
+    const used = perAnswer.get(answerKey) ?? 0;
+    if (seen.has(key) || used >= MAX_PER_ANSWER) {
+      continue;
+    }
+    seen.add(key);
+    perAnswer.set(answerKey, used + 1);
+    unique.push(candidate);
+  }
+  const shuffled = shuffleSeeded(unique, seed);
+  const testCount = Math.min(
+    testTarget,
+    Math.max(unique.length >= 4 ? 2 : 0, Math.floor(unique.length * 0.35)),
+  );
+  const testPicks = [
+    ...shuffled.filter((item) => item.grammar),
+    ...shuffled.filter((item) => !item.grammar),
+  ].slice(0, testCount);
+  const testSet = new Set(testPicks);
+  const rest = shuffled.filter((item) => !testSet.has(item));
+  const restGrammar = rest.filter((item) => item.grammar);
+  const restOther = rest.filter((item) => !item.grammar);
+  const reservedOther = Math.min(MIN_NON_GRAMMAR, restOther.length);
+  const grammarTake = Math.min(
+    restGrammar.length,
+    PRACTICE_QUESTION_COUNT - reservedOther,
+  );
+  const otherTake = Math.min(
+    restOther.length,
+    PRACTICE_QUESTION_COUNT - grammarTake,
+  );
+  const practicePicks = shuffleSeeded(
+    [...restGrammar.slice(0, grammarTake), ...restOther.slice(0, otherTake)],
+    `${seed}:practice`,
   );
   return {
-    exercises,
-    exercisesListening,
-    quiz: buildQuiz(bank, content.topicId),
-    crosswordClues: bank.words.length,
+    test: testPicks.map((item, index) =>
+      item.build(`${testPrefix}-${index + 1}`),
+    ),
+    practice: practicePicks.map((item, index) =>
+      item.build(`${idPrefix}-${index + 1}`),
+    ),
+  };
+}
+
+function buildMatching(
+  items: LessonItem[],
+  topicId: string,
+): MatchingExercise[] {
+  if (items.length < 2) {
+    return [];
+  }
+  const prompts = [
+    "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
+    "Cümleleri anlamlarıyla eşleştir.",
+    "Örnekleri doğru çevirileriyle eşleştir.",
+  ];
+  const size = Math.min(MATCHING_PAIRS_PER_EXERCISE, items.length);
+  const sets: LessonItem[][] = [];
+  const seen = new Set<string>();
+  for (
+    let attempt = 0;
+    attempt < 200 && sets.length < PRACTICE_MATCHING_COUNT;
+    attempt += 1
+  ) {
+    const picked = shuffleSeeded(items, `${topicId}:match:${attempt}`).slice(
+      0,
+      size,
+    );
+    const trs = new Set(picked.map((item) => item.tr.toLocaleLowerCase("tr")));
+    if (trs.size < picked.length) {
+      continue;
+    }
+    const key = picked
+      .map((item) => item.key)
+      .sort()
+      .join(",");
+    if (seen.has(key)) {
+      continue;
+    }
+    seen.add(key);
+    sets.push(picked);
+  }
+  return sets.map((set, index) => ({
+    id: `${topicId}-match-${index + 1}`,
+    subtopicId: set[0]!.subtopicId,
+    type: "matching",
+    prompt: prompts[index % prompts.length]!,
+    pairs: set.map((item) => ({ left: item.en, right: item.tr })),
+  }));
+}
+
+function buildCrossword(
+  items: LessonItem[],
+  topicId: string,
+): CrosswordExercise[] {
+  const clues: Array<{ answer: string; text: string; subtopicId: string }> = [];
+  const used = new Set<string>();
+  for (const item of items.filter((value) => value.sentence)) {
+    for (const segment of item.segments) {
+      if (!/^[A-Za-z]{2,14}$/.test(segment.text)) {
+        continue;
+      }
+      const answer = segment.text.toUpperCase();
+      if (used.has(answer)) {
+        continue;
+      }
+      used.add(answer);
+      clues.push({
+        answer,
+        text: `${blankOut(item, segment, true)} ("${item.tr}")`,
+        subtopicId: item.subtopicId,
+      });
+    }
+  }
+  const picked = shuffleSeeded(clues, `${topicId}:cw`).slice(
+    0,
+    PRACTICE_CROSSWORD_CLUE_COUNT,
+  );
+  if (picked.length < 3) {
+    return [];
+  }
+  return [
+    {
+      id: `${topicId}-cw-1`,
+      subtopicId: picked[0]!.subtopicId,
+      type: "crossword",
+      rows: picked.length,
+      cols: Math.max(5, ...picked.map((clue) => clue.answer.length)),
+      clues: picked.map((clue, index) => ({
+        number: index + 1,
+        direction: "across",
+        text: clue.text,
+        answer: clue.answer,
+        row: index,
+        col: 0,
+      })),
+    },
+  ];
+}
+
+export type GeneratedPractice = {
+  exercisesMultipleChoice: MultipleChoiceExercise[];
+  exercisesFillBlank: FillBlankExercise[];
+  exercisesTrueFalse: TrueFalseExercise[];
+  exercisesMatching: MatchingExercise[];
+  exercisesCrossword: CrosswordExercise[];
+  exercisesListening: ListeningExercise[];
+  test: TopicTestItem[];
+};
+
+export function buildLessonPractice(content: TopicContent): GeneratedPractice {
+  const id = content.topicId;
+  const items = collectItems(content);
+  const mc = allocate(
+    mcCandidates(items, id),
+    TEST_TARGET.multiple_choice,
+    `${id}:mc`,
+    `${id}-mc`,
+    `test-${id}-mc`,
+  );
+  const fb = allocate(
+    fbCandidates(items),
+    TEST_TARGET.fill_blank,
+    `${id}:fb`,
+    `${id}-fb`,
+    `test-${id}-fb`,
+  );
+  const tf = allocate(
+    tfCandidates(items, id),
+    TEST_TARGET.true_false,
+    `${id}:tf`,
+    `${id}-tf`,
+    `test-${id}-tf`,
+  );
+  const ls = allocate(
+    listeningCandidates(items),
+    TEST_TARGET.listening,
+    `${id}:ls`,
+    `${id}-listen`,
+    `test-${id}-listen`,
+  );
+  return {
+    exercisesMultipleChoice: mc.practice,
+    exercisesFillBlank: fb.practice,
+    exercisesTrueFalse: tf.practice,
+    exercisesMatching: buildMatching(items, id),
+    exercisesCrossword: buildCrossword(items, id),
+    exercisesListening: ls.practice,
+    test: [...mc.test, ...fb.test, ...tf.test, ...ls.test],
   };
 }

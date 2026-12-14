@@ -289,7 +289,6 @@ export const topicContent4: TopicContent = {
           left: "Your",
           right: "Senin",
         },
-
         {
           left: "His",
           right: "Onun (Erkek)",
@@ -464,9 +463,9 @@ export const topicContent4: TopicContent = {
       explanation: "Duyulan ifade: Their.",
     },
   ],
-  quiz: [
+  test: [
     {
-      id: "quiz-4-mc-1",
+      id: "test-4-mc-1",
       subtopicId: "4-1",
       type: "multiple_choice",
       prompt: '"Onun (Kadın)" ifadesinin İngilizcesi hangisidir?',
@@ -475,7 +474,7 @@ export const topicContent4: TopicContent = {
       explanation: "Doğru İngilizce: Her.",
     },
     {
-      id: "quiz-4-mc-2",
+      id: "test-4-mc-2",
       subtopicId: "4-2",
       type: "multiple_choice",
       prompt: '"Onun (Eşya, hayvan vb.)" ifadesinin İngilizcesi hangisidir?',
@@ -484,7 +483,7 @@ export const topicContent4: TopicContent = {
       explanation: "Doğru İngilizce: Its.",
     },
     {
-      id: "quiz-4-mc-3",
+      id: "test-4-mc-3",
       subtopicId: "4-3",
       type: "multiple_choice",
       prompt: '"Bizim" ifadesinin İngilizcesi hangisidir?',
@@ -493,7 +492,7 @@ export const topicContent4: TopicContent = {
       explanation: "Doğru İngilizce: Our.",
     },
     {
-      id: "quiz-4-mc-4",
+      id: "test-4-mc-4",
       subtopicId: "4-4",
       type: "multiple_choice",
       prompt: '"Onların" ifadesinin İngilizcesi hangisidir?',
@@ -502,7 +501,7 @@ export const topicContent4: TopicContent = {
       explanation: "Doğru İngilizce: Their.",
     },
     {
-      id: "quiz-4-mc-5",
+      id: "test-4-mc-5",
       subtopicId: "4-5",
       type: "multiple_choice",
       prompt: '"Benim" ifadesinin İngilizcesi hangisidir?',
@@ -511,7 +510,7 @@ export const topicContent4: TopicContent = {
       explanation: "Doğru İngilizce: My.",
     },
     {
-      id: "quiz-4-mc-6",
+      id: "test-4-mc-6",
       subtopicId: "4-6",
       type: "multiple_choice",
       prompt: '"Senin" ifadesinin İngilizcesi hangisidir?',
@@ -520,7 +519,7 @@ export const topicContent4: TopicContent = {
       explanation: "Doğru İngilizce: Your.",
     },
     {
-      id: "quiz-4-mc-7",
+      id: "test-4-mc-7",
       subtopicId: "4-7",
       type: "multiple_choice",
       prompt: '"Onun (Erkek)" ifadesinin İngilizcesi hangisidir?',
@@ -529,7 +528,7 @@ export const topicContent4: TopicContent = {
       explanation: "Doğru İngilizce: His.",
     },
     {
-      id: "quiz-4-mc-8",
+      id: "test-4-mc-8",
       subtopicId: "4-8",
       type: "multiple_choice",
       prompt: '"Sizin" ifadesinin İngilizcesi hangisidir?',
@@ -538,7 +537,7 @@ export const topicContent4: TopicContent = {
       explanation: "Doğru İngilizce: Your.",
     },
     {
-      id: "quiz-4-tf-1",
+      id: "test-4-tf-1",
       subtopicId: "4-1",
       type: "true_false",
       prompt: '"Her" ifadesinin Türkçesi "Onun (Kadın)".',
@@ -547,7 +546,7 @@ export const topicContent4: TopicContent = {
       explanation: "Bu eşleşme doğru: Onun (Kadın).",
     },
     {
-      id: "quiz-4-tf-2",
+      id: "test-4-tf-2",
       subtopicId: "4-2",
       type: "true_false",
       prompt: '"Its" ifadesinin Türkçesi "Onun (Kadın)".',
@@ -556,7 +555,7 @@ export const topicContent4: TopicContent = {
       explanation: 'Doğru Türkçe "Onun (Eşya, hayvan vb.)".',
     },
     {
-      id: "quiz-4-tf-3",
+      id: "test-4-tf-3",
       subtopicId: "4-3",
       type: "true_false",
       prompt: '"Our" ifadesinin Türkçesi "Bizim".',
@@ -565,7 +564,7 @@ export const topicContent4: TopicContent = {
       explanation: "Bu eşleşme doğru: Bizim.",
     },
     {
-      id: "quiz-4-tf-4",
+      id: "test-4-tf-4",
       subtopicId: "4-4",
       type: "true_false",
       prompt: '"Their" ifadesinin Türkçesi "Onun (Kadın)".',
@@ -574,7 +573,7 @@ export const topicContent4: TopicContent = {
       explanation: 'Doğru Türkçe "Onların".',
     },
     {
-      id: "quiz-4-tf-5",
+      id: "test-4-tf-5",
       subtopicId: "4-5",
       type: "true_false",
       prompt: '"My" ifadesinin Türkçesi "Benim".',
@@ -583,7 +582,7 @@ export const topicContent4: TopicContent = {
       explanation: "Bu eşleşme doğru: Benim.",
     },
     {
-      id: "quiz-4-tf-6",
+      id: "test-4-tf-6",
       subtopicId: "4-6",
       type: "true_false",
       prompt: '"Your" ifadesinin Türkçesi "Onun (Kadın)".',
@@ -592,7 +591,7 @@ export const topicContent4: TopicContent = {
       explanation: 'Doğru Türkçe "Senin & Sizin".',
     },
     {
-      id: "quiz-4-listen-1",
+      id: "test-4-listen-1",
       subtopicId: "4-1",
       type: "listening",
       prompt: "Dinlediğini İngilizce yaz.",
@@ -602,7 +601,7 @@ export const topicContent4: TopicContent = {
       explanation: "Duyulan ifade: Her.",
     },
     {
-      id: "quiz-4-listen-2",
+      id: "test-4-listen-2",
       subtopicId: "4-1",
       type: "listening",
       prompt: "Duyduğun ifadeyi yaz.",
@@ -612,7 +611,7 @@ export const topicContent4: TopicContent = {
       explanation: "Duyulan ifade: Its.",
     },
     {
-      id: "quiz-4-listen-3",
+      id: "test-4-listen-3",
       subtopicId: "4-1",
       type: "listening",
       prompt: "Ses kaydındaki İngilizceyi yaz.",
@@ -622,7 +621,7 @@ export const topicContent4: TopicContent = {
       explanation: "Duyulan ifade: Our.",
     },
     {
-      id: "quiz-4-listen-4",
+      id: "test-4-listen-4",
       subtopicId: "4-1",
       type: "listening",
       prompt: "Dinlediğini İngilizce yaz.",
@@ -632,7 +631,7 @@ export const topicContent4: TopicContent = {
       explanation: "Duyulan ifade: Their.",
     },
     {
-      id: "quiz-4-listen-5",
+      id: "test-4-listen-5",
       subtopicId: "4-1",
       type: "listening",
       prompt: "Duyduğun ifadeyi yaz.",
@@ -642,7 +641,7 @@ export const topicContent4: TopicContent = {
       explanation: "Duyulan ifade: My.",
     },
     {
-      id: "quiz-4-listen-6",
+      id: "test-4-listen-6",
       subtopicId: "4-1",
       type: "listening",
       prompt: "Ses kaydındaki İngilizceyi yaz.",
@@ -652,6 +651,7 @@ export const topicContent4: TopicContent = {
       explanation: "Duyulan ifade: Your.",
     },
   ],
-  viewMinutes: 10,
-  quizIntro: "İyelik Sıfatları bölümünü pekiştiren quiz. Başarılar.",
+  viewMinutes: 9,
+  testIntro:
+    "Bu test, **İyelik Sıfatları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **28 soru** var: **Çoktan Seçmeli** (8), **Boşluk Doldurma** (8), **Doğru / Yanlış** (6) ve **Dinleme** (6). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
 };
