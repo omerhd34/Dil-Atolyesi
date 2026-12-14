@@ -35,6 +35,21 @@ export function getListeningSectionIndexInLevel(sectionId: string): number {
   return levelSections.findIndex((item) => item.id === sectionId) + 1;
 }
 
+export function getNextListeningSection(
+  sectionId: string,
+): ListeningSection | null {
+  const section = getListeningSectionById(sectionId);
+  if (!section) {
+    return null;
+  }
+  const levelSections = getListeningSectionsByLevel(section.level);
+  const index = levelSections.findIndex((item) => item.id === sectionId);
+  if (index < 0 || index >= levelSections.length - 1) {
+    return null;
+  }
+  return levelSections[index + 1];
+}
+
 export function getListeningSpeakText(section: ListeningSection): string {
   const parts: string[] = [];
   if (section.body.intro) {

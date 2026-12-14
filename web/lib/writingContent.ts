@@ -35,6 +35,21 @@ export function getWritingSectionIndexInLevel(sectionId: string): number {
   return levelSections.findIndex((item) => item.id === sectionId) + 1;
 }
 
+export function getNextWritingSection(
+  sectionId: string,
+): WritingSection | null {
+  const section = getWritingSectionById(sectionId);
+  if (!section) {
+    return null;
+  }
+  const levelSections = getWritingSectionsByLevel(section.level);
+  const index = levelSections.findIndex((item) => item.id === sectionId);
+  if (index < 0 || index >= levelSections.length - 1) {
+    return null;
+  }
+  return levelSections[index + 1];
+}
+
 export function getWritingSpeakText(section: WritingSection): string {
   return section.model.messages.map((message) => message.text).join(" ");
 }

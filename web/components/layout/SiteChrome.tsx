@@ -3,6 +3,7 @@
 import { useLayoutEffect } from "react";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
+import { ScrollToTopButton } from "@/components/layout/ScrollToTopButton";
 import { DashboardHomeLoading } from "@/components/features/dashboard/DashboardHomeLoading";
 import { AppShell } from "@/components/layout/app/AppShell";
 import { useRouter, usePathname } from "@/i18n/navigation";
@@ -84,5 +85,10 @@ export function SiteChrome({
     </>
   );
 
-  return <SessionHintProvider hint={initialUser}>{frame}</SessionHintProvider>;
+  return (
+    <SessionHintProvider hint={initialUser}>
+      {frame}
+      <ScrollToTopButton />
+    </SessionHintProvider>
+  );
 }

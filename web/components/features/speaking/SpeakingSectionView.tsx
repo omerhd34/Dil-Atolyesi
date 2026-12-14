@@ -2,6 +2,8 @@
 
 import { useEffect } from "react";
 import { useSearchParams } from "next/navigation";
+import { ChevronRight } from "lucide-react";
+import { Button } from "@/components/ui/Button";
 import type { SpeakingSection } from "@/data/speakings/types";
 import { SkillLessonRewardBanner } from "@/components/features/points/SkillLessonRewardBanner";
 import { SpeakingExercisesView } from "@/components/features/speaking/SpeakingExercisesView";
@@ -69,6 +71,19 @@ export function SpeakingSectionView({ section }: SpeakingSectionViewProps) {
             xpLabel={t("studyRewardXp", { count: SPEAKING_LESSON_TIME_XP })}
           />
           <SpeakingModelView section={section} />
+          <div className="flex justify-end pt-4">
+            <Button
+              type="button"
+              variant="outline"
+              className="gap-2"
+              onClick={() =>
+                router.push(speakingSectionHref(section.id, "practice"))
+              }
+            >
+              {t("goToExercisesCta")}
+              <ChevronRight className="size-4" aria-hidden />
+            </Button>
+          </div>
         </div>
       ) : (
         <SpeakingExercisesView section={section} />

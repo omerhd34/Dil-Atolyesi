@@ -34,6 +34,21 @@ export function getVocabularyCategoryIndexInLevel(categoryId: string): number {
   );
 }
 
+export function getNextVocabularyCategory(
+  categoryId: string,
+): VocabularyCategory | null {
+  const level = getVocabularyCategoryLevel(categoryId);
+  if (!level) {
+    return null;
+  }
+  const categories = getVocabularyCategoriesForLevel(level);
+  const index = categories.findIndex((category) => category.id === categoryId);
+  if (index < 0 || index >= categories.length - 1) {
+    return null;
+  }
+  return categories[index + 1];
+}
+
 export function getVocabularyCategoryDisplayIndex(categoryId: string): number {
   return getVocabularyCategoryIndexInLevel(categoryId) + 1;
 }
@@ -125,7 +140,7 @@ export function canAccessVocabularyLevel(
   level: VocabularyLevel,
   knownWordIds: ReadonlySet<string>,
 ): boolean {
-  if (isLevelWithinPlacement(level)) {
+  if (UNLOCK_ALL_CONTENT || isLevelWithinPlacement(level)) {
     return true;
   }
   const previous = getPreviousVocabularyLevel(level);

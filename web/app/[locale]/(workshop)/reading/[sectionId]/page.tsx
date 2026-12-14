@@ -2,12 +2,14 @@ export const instant = false;
 
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
+import { NextSectionNav } from "@/components/features/topics/NextSectionNav";
 import { ReadingLevelLocked } from "@/components/features/reading/ReadingLevelLocked";
 import { ReadingPageHeader } from "@/components/features/reading/ReadingPageHeader";
 import { ReadingSectionView } from "@/components/features/reading/ReadingSectionView";
 import {
   getReadingSectionById,
   getReadingSectionIndexInLevel,
+  getNextReadingSection,
   readingSections,
 } from "@/lib/readingContent";
 import {
@@ -61,6 +63,7 @@ export default async function ReadingSectionPage({
 
   const tab = parseReadingSectionTab(resolvedSearch.tab);
   const index = getReadingSectionIndexInLevel(sectionId);
+  const nextSection = getNextReadingSection(sectionId);
   const unlocked = canAccessReadingLevel(section.level);
   const requiredLevel = getRequiredReadingLevelToUnlock(section.level);
 
@@ -81,6 +84,13 @@ export default async function ReadingSectionPage({
       ) : (
         <ReadingSectionView section={section} />
       )}
+      <NextSectionNav
+        next={
+          nextSection
+            ? { href: `/reading/${nextSection.id}`, title: nextSection.title }
+            : null
+        }
+      />
     </div>
   );
 }

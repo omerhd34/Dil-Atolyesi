@@ -1,7 +1,8 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight, Lock } from "lucide-react";
+import { Button } from "@/components/ui/Button";
 import { CefrLevelCard } from "@/components/features/dashboard/CefrLevelCard";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import type { CefrLevel } from "@/data/grammar/dashboardTopics";
@@ -77,5 +78,57 @@ export function SkillLevelBackLink({ href }: { href: string }) {
       <BoldMessageText text={t("vocabularyBackToLevels")} />
       <ArrowUpRight className="size-4" aria-hidden />
     </ButtonLink>
+  );
+}
+
+type SkillLevelNextLinkProps<L extends string> = {
+  basePath: string;
+  level: L;
+  order: readonly L[];
+  isUnlocked: (level: L) => boolean;
+  onLocked: (level: L) => void;
+};
+
+export function SkillLevelNextLink<L extends string>({
+  basePath,
+  level,
+  order,
+  isUnlocked,
+  onLocked,
+}: SkillLevelNextLinkProps<L>) {
+  const t = useTranslations("Dashboard");
+  const next = order[order.indexOf(level) + 1];
+
+  if (!next) {
+    return null;
+  }
+
+  const label = <BoldMessageText text={t("skillNextLevel")} />;
+
+  return (
+    <nav className="flex justify-end border-t border-border pt-6">
+      {isUnlocked(next) ? (
+        <ButtonLink
+          href={skillLevelPath(basePath, next as unknown as CefrLevel)}
+          variant="outline"
+          size="sm"
+          className="gap-1.5"
+        >
+          {label}
+          <ArrowDownRight className="size-4" aria-hidden />
+        </ButtonLink>
+      ) : (
+        <Button
+          type="button"
+          variant="outline"
+          size="sm"
+          className="gap-1.5"
+          onClick={() => onLocked(next)}
+        >
+          <Lock className="size-4" aria-hidden />
+          {label}
+        </Button>
+      )}
+    </nav>
   );
 }

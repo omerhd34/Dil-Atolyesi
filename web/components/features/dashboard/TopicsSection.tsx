@@ -9,6 +9,7 @@ import { LevelExamCard } from "@/components/features/dashboard/LevelExamCard";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
 import {
   SkillLevelBackLink,
+  SkillLevelNextLink,
   SkillLevelPicker,
 } from "@/components/features/dashboard/SkillLevelPicker";
 import { TopicCard } from "@/components/features/dashboard/TopicCard";
@@ -175,6 +176,13 @@ export function TopicsSection({ activeLevel }: TopicsSectionProps) {
               })}
             </div>
           )}
+          <SkillLevelNextLink
+            basePath="/grammar"
+            level={activeLevel}
+            order={CEFR_LEVEL_ORDER}
+            isUnlocked={(level) => canAccessLevel(level, passedExams)}
+            onLocked={setLockedLevel}
+          />
         </>
       ) : (
         <SkillLevelPicker

@@ -9,7 +9,10 @@ import { VocabularyCategoryCard } from "@/components/features/dashboard/Vocabula
 import { VocabularyLevelCard } from "@/components/features/dashboard/VocabularyLevelCard";
 import { VocabularySectionSkeleton } from "@/components/features/dashboard/VocabularySectionSkeleton";
 import { VocabularyLearnQuotaBanner } from "@/components/features/vocabulary/VocabularyLearnQuotaBanner";
-import { SkillLevelBackLink } from "@/components/features/dashboard/SkillLevelPicker";
+import {
+  SkillLevelBackLink,
+  SkillLevelNextLink,
+} from "@/components/features/dashboard/SkillLevelPicker";
 import {
   VOCABULARY_LEVEL_ORDER,
   getVocabularyCategoriesByLevel,
@@ -102,10 +105,21 @@ export function VocabularySection({ activeLevel }: VocabularySectionProps) {
       />
 
       {levelOpen && activeLevel ? (
-        <VocabularyLevelCategories
-          level={activeLevel}
-          knownWordIds={knownWordIds}
-        />
+        <>
+          <VocabularyLevelCategories
+            level={activeLevel}
+            knownWordIds={knownWordIds}
+          />
+          <SkillLevelNextLink
+            basePath="/vocabulary"
+            level={activeLevel}
+            order={VOCABULARY_LEVEL_ORDER}
+            isUnlocked={(level) =>
+              canAccessVocabularyLevel(level, knownWordIds)
+            }
+            onLocked={setLockedLevel}
+          />
+        </>
       ) : (
         <>
           <VocabularyLearnQuotaBanner />

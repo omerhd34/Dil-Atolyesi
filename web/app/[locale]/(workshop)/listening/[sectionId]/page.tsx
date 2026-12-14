@@ -2,12 +2,14 @@ export const instant = false;
 
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
+import { NextSectionNav } from "@/components/features/topics/NextSectionNav";
 import { ListeningLevelLocked } from "@/components/features/listening/ListeningLevelLocked";
 import { ListeningPageHeader } from "@/components/features/listening/ListeningPageHeader";
 import { ListeningSectionView } from "@/components/features/listening/ListeningSectionView";
 import {
   getListeningSectionById,
   getListeningSectionIndexInLevel,
+  getNextListeningSection,
   listeningSections,
 } from "@/lib/listeningContent";
 import {
@@ -60,6 +62,7 @@ export default async function ListeningSectionPage({
   }
 
   const index = getListeningSectionIndexInLevel(sectionId);
+  const nextSection = getNextListeningSection(sectionId);
   const unlocked = canAccessListeningLevel(section.level);
   const requiredLevel = getRequiredListeningLevelToUnlock(section.level);
 
@@ -80,6 +83,13 @@ export default async function ListeningSectionPage({
       ) : (
         <ListeningSectionView section={section} />
       )}
+      <NextSectionNav
+        next={
+          nextSection
+            ? { href: `/listening/${nextSection.id}`, title: nextSection.title }
+            : null
+        }
+      />
     </div>
   );
 }
