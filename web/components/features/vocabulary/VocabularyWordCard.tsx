@@ -231,6 +231,18 @@ export function VocabularyWordCard({
                 }}
               />
             </p>
+            {word.partOfSpeech && word.partOfSpeech.length > 0 ? (
+              <span className="flex flex-wrap items-center gap-1">
+                {word.partOfSpeech.map((pos) => (
+                  <span
+                    key={pos}
+                    className="rounded-full bg-sky-500/10 px-2 py-0.5 text-xs font-medium text-sky-700 dark:bg-sky-400/15 dark:text-sky-200"
+                  >
+                    {pos}
+                  </span>
+                ))}
+              </span>
+            ) : null}
           </div>
 
           <div className="flex flex-wrap justify-end gap-2">
