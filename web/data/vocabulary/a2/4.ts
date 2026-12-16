@@ -2,799 +2,371 @@ import type { VocabularyCategory } from "@/data/vocabulary/types";
 
 export const vocabularyCategory4: VocabularyCategory = {
   id: "4",
-  title: "Bilgisayar & Bilgi",
+  title: "Kişilik ve Görünüş",
   words: [
     {
       id: "4-1",
-      en: "Computer",
-      tr: "Bilgisayar",
-      similar: [
-        {
-          en: "PC",
-          tr: "Kişisel Bilgisayar",
-          example: {
-            en: "He bought a high-performance PC.",
-            tr: "Yüksek performanslı bir kişisel bilgisayar satın aldı.",
-          },
-        },
+      en: "Attractive",
+      tr: "Çekici",
+      partOfSpeech: ["sıfat"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "çekici, alımlı; cazip, ilgi çekici" },
       ],
       examples: [
         {
-          en: "I bought a new computer yesterday.",
-          tr: "Dün yeni bir bilgisayar satın aldım.",
-        },
-        {
-          en: "Turn off the computer when you are done.",
-          tr: "İşin bittiğinde bilgisayarı kapat.",
-        },
-        {
-          en: "She works on her computer all day.",
-          tr: "Bütün gün bilgisayarında çalışıyor.",
+          en: "The hotel has an attractive garden.",
+          tr: "Otelin çekici bir bahçesi var.",
         },
       ],
     },
     {
       id: "4-2",
-      en: "Information",
-      tr: "Bilgi",
-      similar: [
-        {
-          en: "Data",
-          tr: "Veri",
-          example: {
-            en: "The system processes customer data.",
-            tr: "Sistem müşteri verilerini işler.",
-          },
-        },
-      ],
+      en: "Beard",
+      tr: "Sakal",
+      partOfSpeech: ["isim"],
       examples: [
         {
-          en: "You can find more information on our website.",
-          tr: "Web sitemizde daha fazla bilgi bulabilirsiniz.",
-        },
-        {
-          en: "Thank you for providing the information.",
-          tr: "Bilgiyi sağladığınız için teşekkür ederiz.",
-        },
-        {
-          en: "This document contains sensitive information.",
-          tr: "Bu belge hassas bilgiler içeriyor.",
+          en: "My grandfather has a long white beard.",
+          tr: "Dedemin uzun beyaz bir sakalı var.",
         },
       ],
     },
     {
       id: "4-3",
-      en: "Chat",
-      tr: "Sohbet / Sohbet Etmek",
+      en: "Blonde",
+      tr: "Sarışın",
+      partOfSpeech: ["sıfat", "isim"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "sarışın; (saç) sarı" },
+        { partOfSpeech: "isim", tr: "sarışın kadın" },
+      ],
       examples: [
         {
-          en: "We had a long chat about our future plans.",
-          tr: "Gelecek planlarımız hakkında uzun bir sohbet ettik.",
-        },
-        {
-          en: "She loves to chat with her friends online.",
-          tr: "Arkadaşlarıyla çevrim içi sohbet etmeyi seviyor.",
-        },
-        {
-          en: "Open the chat window to send a message.",
-          tr: "Mesaj göndermek için sohbet penceresini açın.",
+          en: "Her sister is blonde, but she has dark hair.",
+          tr: "Kız kardeşi sarışın ama onun saçları koyu renk.",
         },
       ],
     },
     {
       id: "4-4",
-      en: "Laptop",
-      tr: "Dizüstü Bilgisayar",
-      similar: [
-        {
-          en: "Notebook",
-          tr: "Dizüstü Bilgisayar / Notebook",
-          example: {
-            en: "She brought her notebook to the meeting.",
-            tr: "Toplantıya dizüstü bilgisayarını getirdi.",
-          },
-        },
+      en: "Brave",
+      tr: "Cesur, yürekli",
+      partOfSpeech: ["sıfat", "fiil"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "cesur, yürekli; (karar) cesurca" },
+        { partOfSpeech: "fiil", tr: "göğüs germek, karşı koymak" },
       ],
       examples: [
         {
-          en: "I carry my laptop in a leather bag.",
-          tr: "Dizüstü bilgisayarımı deri bir çantada taşıyorum.",
-        },
-        {
-          en: "The battery on my laptop is running low.",
-          tr: "Dizüstü bilgisayarımın pili bitiyor.",
-        },
-        {
-          en: "He opened his laptop to check his emails.",
-          tr: "E-postalarını kontrol etmek için dizüstü bilgisayarını açtı.",
+          en: "The brave little girl wasn't afraid of the dark.",
+          tr: "Cesur küçük kız karanlıktan korkmuyordu.",
         },
       ],
     },
     {
       id: "4-5",
-      en: "Monitor",
-      tr: "Monitör",
-      similar: [
-        {
-          en: "Display",
-          tr: "Ekran / Görüntü Birimi",
-          example: {
-            en: "The external display offers vibrant colors.",
-            tr: "Harici ekran canlı renkler sunuyor.",
-          },
-        },
+      en: "Clever",
+      tr: "Zeki, akıllı",
+      partOfSpeech: ["sıfat"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "zeki, akıllı; becerikli; zekice" },
       ],
       examples: [
         {
-          en: "My desk setup includes two monitors.",
-          tr: "Masaüstü düzenimde iki monitör bulunuyor.",
-        },
-        {
-          en: "Clean the monitor with a microfiber cloth.",
-          tr: "Monitörü mikrofiber bir bezle temizleyin.",
-        },
-        {
-          en: "The monitor displays high-resolution images.",
-          tr: "Monitör yüksek çözünürlüklü görüntüler gösterir.",
+          en: "She is a clever student who learns quickly.",
+          tr: "O, hızlı öğrenen zeki bir öğrenci.",
         },
       ],
     },
     {
       id: "4-6",
-      en: "Screen",
-      tr: "Ekran",
+      en: "Curly",
+      tr: "Kıvırcık",
+      partOfSpeech: ["sıfat"],
+      meanings: [{ partOfSpeech: "sıfat", tr: "kıvırcık; kıvrık, bukleli" }],
       examples: [
         {
-          en: "Touch the screen to unlock the phone.",
-          tr: "Telefonun kilidini açmak için ekrana dokunun.",
-        },
-        {
-          en: "The television screen is very big.",
-          tr: "Televizyon ekranı çok büyük.",
-        },
-        {
-          en: "Staring at the screen for hours hurts your eyes.",
-          tr: "Saatlerce ekrana bakmak gözlerinizi ağrıtır.",
+          en: "My sister has long curly hair.",
+          tr: "Kız kardeşimin uzun, kıvırcık saçları var.",
         },
       ],
     },
     {
       id: "4-7",
-      en: "Keyboard",
-      tr: "Klavye",
+      en: "Fat",
+      tr: "Şişman",
+      partOfSpeech: ["sıfat", "isim"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "şişman; yağlı; kalın, dolgun" },
+        { partOfSpeech: "isim", tr: "yağ; yağ dokusu" },
+      ],
       examples: [
         {
-          en: "He typed his password using the keyboard.",
-          tr: "Şifresini klavyeyi kullanarak yazdı.",
-        },
-        {
-          en: "Clean the dust between the keys on your keyboard.",
-          tr: "Klavyenizdeki tuşların arasındaki tozu temizleyin.",
-        },
-        {
-          en: "I need a wireless keyboard for my office.",
-          tr: "Ofisim için kablosuz bir klavyeye ihtiyacım var.",
+          en: "Our cat is getting fat.",
+          tr: "Kedimiz şişmanlıyor.",
         },
       ],
     },
     {
       id: "4-8",
-      en: "Mouse",
-      tr: "Fare / Mouse",
+      en: "Good-looking",
+      tr: "Yakışıklı, güzel",
+      partOfSpeech: ["sıfat"],
+      meanings: [{ partOfSpeech: "sıfat", tr: "yakışıklı, güzel, alımlı" }],
       examples: [
         {
-          en: "Move the mouse cursor to the top right corner.",
-          tr: "Fare imlecini sağ üst köşeye taşıyın.",
-        },
-        {
-          en: "I bought a comfortable ergonomic mouse.",
-          tr: "Rahat bir ergonomik fare satın aldım.",
-        },
-        {
-          en: "Double-click the icon with your mouse.",
-          tr: "Farenizle simgeye çift tıklayın.",
+          en: "Her brother is tall and good-looking.",
+          tr: "Erkek kardeşi uzun boylu ve yakışıklı.",
         },
       ],
     },
     {
       id: "4-9",
-      en: "Printer",
-      tr: "Yazıcı",
+      en: "Handsome",
+      tr: "Yakışıklı",
+      partOfSpeech: ["sıfat"],
+      meanings: [
+        {
+          partOfSpeech: "sıfat",
+          tr: "yakışıklı; gösterişli; (miktar) yüklü, epey; cömert",
+        },
+      ],
       examples: [
         {
-          en: "The printer is out of paper and ink.",
-          tr: "Yazıcının kağıdı ve mürekkebi bitti.",
-        },
-        {
-          en: "Connect your computer to the network printer.",
-          tr: "Bilgisayarınızı ağ yazıcısına bağlayın.",
-        },
-        {
-          en: "She printed three copies of the report using the printer.",
-          tr: "Yazıcıyı kullanarak raporun üç kopyasını bastı.",
+          en: "Her husband is very handsome.",
+          tr: "Kocası çok yakışıklı.",
         },
       ],
     },
     {
       id: "4-10",
-      en: "DVD",
-      tr: "DVD",
+      en: "Haircut",
+      tr: "Saç kesimi",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "saç tıraşı, saç kesimi" }],
       examples: [
         {
-          en: "We watched an old movie on DVD last night.",
-          tr: "Dün gece DVD'den eski bir film izledik.",
-        },
-        {
-          en: "Insert the DVD into the disc drive.",
-          tr: "DVD'yi disk sürücüsüne yerleştirin.",
-        },
-        {
-          en: "He has a large collection of music DVDs.",
-          tr: "Büyük bir müzik DVD koleksiyonuna sahip.",
+          en: "He went to the barber for a haircut.",
+          tr: "Saç tıraşı için berbere gitti.",
         },
       ],
     },
     {
       id: "4-11",
-      en: "Calculator",
-      tr: "Hesap Makinesi",
+      en: "Honest",
+      tr: "Dürüst",
+      partOfSpeech: ["sıfat"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "dürüst, namuslu; içten, samimi" },
+      ],
       examples: [
         {
-          en: "You can use a calculator during the math exam.",
-          tr: "Matematik sınavı sırasında hesap makinesi kullanabilirsiniz.",
-        },
-        {
-          en: "She calculated the total budget on her calculator.",
-          tr: "Toplam bütçeyi hesap makinesinde hesapladı.",
-        },
-        {
-          en: "This solar calculator doesn't need batteries.",
-          tr: "Bu güneş enerjili hesap makinesi pile ihtiyaç duymaz.",
+          en: "He is an honest boy.",
+          tr: "O dürüst bir çocuk.",
         },
       ],
     },
     {
       id: "4-12",
-      en: "Username",
-      tr: "Kullanıcı Adı",
+      en: "Lazy",
+      tr: "Tembel",
+      partOfSpeech: ["sıfat"],
+      meanings: [
+        {
+          partOfSpeech: "sıfat",
+          tr: "tembel, uyuşuk; ağır, yavaş; rahat, keyifli",
+        },
+      ],
       examples: [
         {
-          en: "Enter your username and password to log in.",
-          tr: "Giriş yapmak için kullanıcı adınızı ve şifrenizi girin.",
-        },
-        {
-          en: "That username is already taken by someone else.",
-          tr: "Bu kullanıcı adı başka biri tarafından zaten alınmış.",
-        },
-        {
-          en: "Choose a unique username for your account.",
-          tr: "Hesabınız için benzersiz bir kullanıcı adı seçin.",
+          en: "My brother is too lazy to clean his room.",
+          tr: "Erkek kardeşim odasını temizleyemeyecek kadar tembel.",
         },
       ],
     },
     {
       id: "4-13",
-      en: "Password",
-      tr: "Şifre / Parola",
-      similar: [
-        {
-          en: "Passcode",
-          tr: "Giriş Kodu / Parola",
-          example: {
-            en: "Enter your 4-digit passcode.",
-            tr: "4 haneli giriş kodunuzu girin.",
-          },
-        },
-      ],
+      en: "Polite",
+      tr: "Kibar, nazik",
+      partOfSpeech: ["sıfat"],
+      meanings: [{ partOfSpeech: "sıfat", tr: "kibar, nazik, terbiyeli" }],
       examples: [
         {
-          en: "Never share your password with anyone.",
-          tr: "Şifrenizi asla kimseyle paylaşmayın.",
-        },
-        {
-          en: "Create a strong password with letters and numbers.",
-          tr: "Harfler ve sayılar içeren güçlü bir şifre oluşturun.",
-        },
-        {
-          en: "I forgot my password and need to reset it.",
-          tr: "Şifremi unuttum ve sıfırlamam gerekiyor.",
+          en: "The waiter was very polite and friendly.",
+          tr: "Garson çok kibar ve güler yüzlüydü.",
         },
       ],
     },
     {
       id: "4-14",
-      en: "The Internet",
-      tr: "İnternet",
-      similar: [
+      en: "Rude",
+      tr: "Kaba",
+      partOfSpeech: ["sıfat"],
+      meanings: [
         {
-          en: "The Web",
-          tr: "Web / İnternet",
-          example: {
-            en: "Search the web for more information.",
-            tr: "Daha fazla bilgi için web'de arama yapın.",
-          },
+          partOfSpeech: "sıfat",
+          tr: "kaba, terbiyesiz, saygısız; (rude awakening) ani ve sert",
         },
       ],
       examples: [
         {
-          en: "You can search for information on the Internet.",
-          tr: "İnternette bilgi arayabilirsiniz.",
-        },
-        {
-          en: "The Internet connection is very slow today.",
-          tr: "Bugün internet bağlantısı çok yavaş.",
-        },
-        {
-          en: "Millions of people use the Internet every day.",
-          tr: "Milyonlarca insan her gün interneti kullanıyor.",
+          en: "Don't be rude to your teacher.",
+          tr: "Öğretmenine karşı kaba olma.",
         },
       ],
     },
     {
       id: "4-15",
-      en: "Website",
-      tr: "Web Sitesi",
+      en: "Shy",
+      tr: "Utangaç",
+      partOfSpeech: ["sıfat", "fiil"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "utangaç, çekingen, sıkılgan; ürkek" },
+        { partOfSpeech: "fiil", tr: "ürkmek; (shy away from) kaçınmak" },
+      ],
       examples: [
         {
-          en: "Visit our official website for more details.",
-          tr: "Daha fazla detay için resmi web sitemizi ziyaret edin.",
-        },
-        {
-          en: "They launched a new online shopping website.",
-          tr: "Yeni bir çevrim içi alışveriş web sitesi açtılar.",
-        },
-        {
-          en: "The website design is clean and easy to navigate.",
-          tr: "Web sitesi tasarımı sade ve gezinmesi kolay.",
+          en: "My little brother is very shy.",
+          tr: "Küçük erkek kardeşim çok utangaç.",
         },
       ],
     },
     {
       id: "4-16",
-      en: "Web page",
-      tr: "Web Sayfası",
+      en: "Silly",
+      tr: "Aptal, saçma",
+      partOfSpeech: ["sıfat"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "aptalca, saçma; budala, aptal; önemsiz" },
+      ],
       examples: [
         {
-          en: "Refresh the web page if the content doesn't load.",
-          tr: "İçerik yüklenmezse web sayfasını yenileyin.",
-        },
-        {
-          en: "Bookmark this web page for future reference.",
-          tr: "Gelecekte başvurmak için bu web sayfasını yer imlerine ekleyin.",
-        },
-        {
-          en: "The web page contains images and text.",
-          tr: "Web sayfası görseller ve metin içerir.",
+          en: "It was silly of me to forget my passport.",
+          tr: "Pasaportumu unutmam aptallıktı.",
         },
       ],
     },
     {
       id: "4-17",
-      en: "Online",
-      tr: "Çevrim İçi",
+      en: "Smart",
+      tr: "Akıllı, zeki",
+      partOfSpeech: ["sıfat", "fiil"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "akıllı, zeki; (teknoloji) akıllı; şık" },
+        {
+          partOfSpeech: "fiil",
+          tr: "acımak, yanmak, sızlamak; (söz, yenilgi) içerlemek, incinmek",
+        },
+      ],
       examples: [
         {
-          en: "She bought her dress from an online store.",
-          tr: "Elbisesini çevrim içi bir mağazadan satın aldı.",
-        },
-        {
-          en: "Is your teacher online right now?",
-          tr: "Öğretmeniniz şu anda çevrim içi mi?",
-        },
-        {
-          en: "We held an online meeting with the remote team.",
-          tr: "Uzaktaki ekiple çevrim içi bir toplantı gerçekleştirdik.",
+          en: "She is a smart girl and learns quickly.",
+          tr: "Akıllı bir kız ve hızlı öğreniyor.",
         },
       ],
     },
     {
       id: "4-18",
-      en: "Email",
-      tr: "E-posta",
-      similar: [
-        {
-          en: "Mail",
-          tr: "Posta / E-posta",
-          example: {
-            en: "Check your mail for the update.",
-            tr: "Güncelleme için postalarınızı kontrol edin.",
-          },
-        },
-      ],
+      en: "Stupid",
+      tr: "Aptal",
+      partOfSpeech: ["sıfat"],
+      meanings: [{ partOfSpeech: "sıfat", tr: "aptal, aptalca, saçma" }],
       examples: [
         {
-          en: "Send me an email when you reach the airport.",
-          tr: "Havaalanına ulaştığında bana bir e-posta gönder.",
-        },
-        {
-          en: "Check your inbox for the confirmation email.",
-          tr: "Onay e-postası için gelen kutunuzu kontrol edin.",
-        },
-        {
-          en: "He received an important email from his boss.",
-          tr: "Patronundan önemli bir e-posta aldı.",
+          en: "That was a stupid mistake.",
+          tr: "Bu aptalca bir hataydı.",
         },
       ],
     },
     {
       id: "4-19",
-      en: "Message",
-      tr: "Mesaj",
+      en: "Thin",
+      tr: "İnce, zayıf",
+      partOfSpeech: ["sıfat", "fiil"],
+      meanings: [
+        {
+          partOfSpeech: "sıfat",
+          tr: "ince; zayıf; seyrek; (sıvı) sulu, açık; (kanıt) yetersiz",
+        },
+        { partOfSpeech: "fiil", tr: "incelmek, inceltmek; seyrelmek, azalmak" },
+      ],
       examples: [
         {
-          en: "I sent you a text message a few minutes ago.",
-          tr: "Birkaç dakika önce sana bir kısa mesaj gönderdim.",
-        },
-        {
-          en: "Leave a message after the beep.",
-          tr: "Sinyal sesinden sonra mesaj bırakın.",
-        },
-        {
-          en: "She replied to my message immediately.",
-          tr: "Mesajıma hemen cevap verdi.",
+          en: "Cut the bread into thin slices.",
+          tr: "Ekmeği ince dilimler hâlinde kes.",
         },
       ],
     },
     {
       id: "4-20",
-      en: "Video",
-      tr: "Video",
+      en: "Strong",
+      tr: "Güçlü",
+      partOfSpeech: ["sıfat"],
+      meanings: [
+        {
+          partOfSpeech: "sıfat",
+          tr: "güçlü, kuvvetli; sağlam; sert; (çay, kahve) koyu",
+        },
+      ],
       examples: [
         {
-          en: "We watched a funny video on the internet.",
-          tr: "İnternette komik bir video izledik.",
-        },
-        {
-          en: "Record a short video introducing yourself.",
-          tr: "Kendinizi tanıtan kısa bir video kaydedin.",
-        },
-        {
-          en: "The video stream stopped because of bad connection.",
-          tr: "Kötü bağlantı nedeniyle video yayını durdu.",
+          en: "He is strong enough to carry the heavy box.",
+          tr: "Ağır kutuyu taşıyacak kadar güçlü.",
         },
       ],
     },
     {
       id: "4-21",
-      en: "Post",
-      tr: "Gönderi / Paylaşım",
+      en: "Weak",
+      tr: "Zayıf",
+      partOfSpeech: ["sıfat"],
+      meanings: [
+        {
+          partOfSpeech: "sıfat",
+          tr: "zayıf, güçsüz, halsiz; (kanıt) zayıf, inandırıcı olmayan; (para) değer kaybetmiş; (çay, kahve) açık",
+        },
+      ],
       examples: [
         {
-          en: "She published a new blog post this morning.",
-          tr: "Bu sabah yeni bir blog gönderisi yayınladı.",
-        },
-        {
-          en: "Like and share this post if you enjoy it.",
-          tr: "Beğendiyseniz bu gönderiyi beğenin ve paylaşın.",
-        },
-        {
-          en: "His social media post received thousands of views.",
-          tr: "Sosyal medya gönderisi binlerce görüntüleme aldı.",
+          en: "My arms are too weak to lift this box.",
+          tr: "Kollarım bu kutuyu kaldıramayacak kadar zayıf.",
         },
       ],
     },
     {
       id: "4-22",
-      en: "Comment",
-      tr: "Yorum",
+      en: "Friendly",
+      tr: "Cana yakın, arkadaş canlısı",
+      partOfSpeech: ["sıfat", "isim"],
+      meanings: [
+        {
+          partOfSpeech: "sıfat",
+          tr: "cana yakın, dost canlısı, arkadaşça, dostça; (-friendly) dostu, uyumlu",
+        },
+        { partOfSpeech: "isim", tr: "dostluk maçı, hazırlık maçı" },
+      ],
       examples: [
         {
-          en: "Write a polite comment under the article.",
-          tr: "Makalenin altına kibar bir yorum yazın.",
-        },
-        {
-          en: "The teacher left a positive comment on her essay.",
-          tr: "Öğretmen denemesine olumlu bir yorum bıraktı.",
-        },
-        {
-          en: "You can turn off comments on your video.",
-          tr: "Videolarınızdaki yorumları kapatabilirsiniz.",
+          en: "The local people were very friendly to visitors.",
+          tr: "Yerel halk ziyaretçilere karşı çok cana yakındı.",
         },
       ],
     },
     {
       id: "4-23",
-      en: "Address",
-      tr: "Adres",
-      examples: [
+      en: "Proud",
+      tr: "Gururlu",
+      partOfSpeech: ["sıfat"],
+      meanings: [
         {
-          en: "Enter your IP address in the browser bar.",
-          tr: "Tarayıcı çubuğuna IP adresinizi girin.",
-        },
-        {
-          en: "What is your email address?",
-          tr: "E-posta adresiniz nedir?",
-        },
-        {
-          en: "Please write your delivery address clearly.",
-          tr: "Lütfen teslimat adresinizi açıkça yazın.",
-        },
-      ],
-    },
-    {
-      id: "4-24",
-      en: "File",
-      tr: "Dosya",
-      examples: [
-        {
-          en: "Save the file on your local drive.",
-          tr: "Dosyayı yerel sürücünüze kaydedin.",
-        },
-        {
-          en: "The attached file is too large to send.",
-          tr: "Ekteki dosya göndermek için çok büyük.",
-        },
-        {
-          en: "Delete duplicate files to free up storage space.",
-          tr: "Depolama alanını boşaltmak için yinelenen dosyaları silin.",
-        },
-      ],
-    },
-    {
-      id: "4-25",
-      en: "Document",
-      tr: "Belge / Doküman",
-      similar: [
-        {
-          en: "File",
-          tr: "Dosya",
-          example: {
-            en: "Keep the file in a safe folder.",
-            tr: "Dosyayı güvenli bir klasörde tutun.",
-          },
+          partOfSpeech: "sıfat",
+          tr: "gururlu, gurur duyan; kibirli; onur verici",
         },
       ],
       examples: [
         {
-          en: "Please sign the official document at the bottom.",
-          tr: "Lütfen alttaki resmi belgeyi imzalayın.",
-        },
-        {
-          en: "Save your document regularly while working.",
-          tr: "Çalışırken belgenizi düzenli olarak kaydedin.",
-        },
-        {
-          en: "Print out the PDF document for the meeting.",
-          tr: "Toplantı için PDF belgesini yazdırın.",
-        },
-      ],
-    },
-    {
-      id: "4-26",
-      en: "To download",
-      tr: "İndirmek",
-      examples: [
-        {
-          en: "Download the latest version of the app.",
-          tr: "Uygulamanın son sürümünü indirin.",
-        },
-        {
-          en: "It took ten minutes to download the movie file.",
-          tr: "Film dosyasını indirmek on dakika sürdü.",
-        },
-        {
-          en: "You can download free eBooks from this site.",
-          tr: "Bu siteden ücretsiz e-kitaplar indirebilirsiniz.",
-        },
-      ],
-    },
-    {
-      id: "4-27",
-      en: "To upload",
-      tr: "Yüklemek",
-      examples: [
-        {
-          en: "Upload your profile photo to complete registration.",
-          tr: "Kaydı tamamlamak için profil fotoğrafınızı yükleyin.",
-        },
-        {
-          en: "He uploaded his vacation photos to the cloud.",
-          tr: "Tatil fotoğraflarını buluta yükledi.",
-        },
-        {
-          en: "The video will take a while to upload.",
-          tr: "Videonun yüklenmesi biraz zaman alacak.",
-        },
-      ],
-    },
-    {
-      id: "4-28",
-      en: "To click",
-      tr: "Tıklamak",
-      examples: [
-        {
-          en: "Click the link to visit the page.",
-          tr: "Sayfayı ziyaret etmek için bağlantıya tıklayın.",
-        },
-        {
-          en: "Double-click the file to open it.",
-          tr: "Açmak için dosyaya çift tıklayın.",
-        },
-        {
-          en: "Click here to accept the terms and conditions.",
-          tr: "Şartları ve koşulları kabul etmek için buraya tıklayın.",
-        },
-      ],
-    },
-    {
-      id: "4-29",
-      en: "To email",
-      tr: "E-posta Göndermek",
-      examples: [
-        {
-          en: "I will email you the contract tomorrow morning.",
-          tr: "Sözleşmeyi yarın sabah size e-posta ile göndereceğim.",
-        },
-        {
-          en: "Please email your query to customer support.",
-          tr: "Lütfen sorunuzu müşteri desteğine e-posta ile iletin.",
-        },
-        {
-          en: "She emailed the report to all team members.",
-          tr: "Raporu tüm ekip üyelerine e-posta ile gönderdi.",
-        },
-      ],
-    },
-    {
-      id: "4-30",
-      en: "To google",
-      tr: "Google'da Aramak",
-      examples: [
-        {
-          en: "If you don't know the answer, google it.",
-          tr: "Cevabı bilmiyorsan Google'da ara.",
-        },
-        {
-          en: "She googled the recipe for chocolate cake.",
-          tr: "Çikolatalı kek tarifini Google'da aradı.",
-        },
-        {
-          en: "I googled the name of the restaurant to find its location.",
-          tr: "Konumunu bulmak için restoranın adını Google'da aradım.",
-        },
-      ],
-    },
-    {
-      id: "4-31",
-      en: "To sign in",
-      tr: "Giriş Yapmak",
-      similar: [
-        {
-          en: "To log in",
-          tr: "Giriş Yapmak",
-          example: {
-            en: "Log in with your account details.",
-            tr: "Hesap bilgilerinizle giriş yapın.",
-          },
-        },
-      ],
-      examples: [
-        {
-          en: "Sign in to access your account dashboard.",
-          tr: "Hesabına giriş yaparak atölyene eriş.",
-        },
-        {
-          en: "You must sign in with your student credentials.",
-          tr: "Öğrenci bilgilerinizle giriş yapmalısınız.",
-        },
-        {
-          en: "I cannot sign in because I forgot my password.",
-          tr: "Şifremi unuttuğum için giriş yapamıyorum.",
-        },
-      ],
-    },
-    {
-      id: "4-32",
-      en: "To sign out",
-      tr: "Çıkış Yapmak",
-      similar: [
-        {
-          en: "To log out",
-          tr: "Çıkış Yapmak",
-          example: {
-            en: "Always log out after completing your work.",
-            tr: "İşinizi tamamladıktan sonra her zaman çıkış yapın.",
-          },
-        },
-      ],
-      examples: [
-        {
-          en: "Always sign out when using a public computer.",
-          tr: "Ortak bir bilgisayar kullanırken her zaman çıkış yapın.",
-        },
-        {
-          en: "Remember to sign out before closing the browser.",
-          tr: "Tarayıcıyı kapatmadan önce çıkış yapmayı unutmayın.",
-        },
-        {
-          en: "She signed out of her account to keep it safe.",
-          tr: "Güvenli tutmak için hesabından çıkış yaptı.",
-        },
-      ],
-    },
-    {
-      id: "4-33",
-      en: "Digital",
-      tr: "Dijital",
-      examples: [
-        {
-          en: "We live in a rapidly changing digital age.",
-          tr: "Hızla değişen bir dijital çağda yaşıyoruz.",
-        },
-        {
-          en: "He reads digital books on his tablet.",
-          tr: "Tableti üzerinde dijital kitaplar okuyor.",
-        },
-        {
-          en: "High-definition digital cameras take clear photos.",
-          tr: "Yüksek çözünürlüklü dijital kameralar net fotoğraflar çeker.",
-        },
-      ],
-    },
-    {
-      id: "4-34",
-      en: "News",
-      tr: "Haber / Haberler",
-      examples: [
-        {
-          en: "I read the daily news on my phone every morning.",
-          tr: "Her sabah telefonumdan günlük haberleri okurum.",
-        },
-        {
-          en: "Breaking news was reported across all websites.",
-          tr: "Tüm web sitelerinde son dakika haberi bildirildi.",
-        },
-        {
-          en: "Subscribe to our channel to get the latest tech news.",
-          tr: "En son teknoloji haberlerini almak için kanalımıza abone olun.",
-        },
-      ],
-    },
-    {
-      id: "4-35",
-      en: "Image",
-      tr: "Görüntü / Resim",
-      similar: [
-        {
-          en: "Picture",
-          tr: "Resim / Fotoğraf",
-          example: {
-            en: "Take a picture of the view.",
-            tr: "Manzaranın bir resmini çekin.",
-          },
-        },
-      ],
-      examples: [
-        {
-          en: "Right-click on the image to save it.",
-          tr: "Kaydetmek için görüntünün üzerine sağ tıklayın.",
-        },
-        {
-          en: "High-resolution images load slower on weak connections.",
-          tr: "Yüksek çözünürlüklü görüntüler zayıf bağlantılarda daha yavaş yüklenir.",
-        },
-        {
-          en: "Compress the image before attaching it to the email.",
-          tr: "E-postaya eklemeden önce resmi sıkıştırın.",
-        },
-      ],
-    },
-    {
-      id: "4-36",
-      en: "To copy",
-      tr: "Kopyalamak",
-      examples: [
-        {
-          en: "Copy the text and paste it into the document.",
-          tr: "Metni kopyalayın ve belgeye yapıştırın.",
-        },
-        {
-          en: "You can copy files to an external USB drive.",
-          tr: "Dosyaları harici bir USB sürücüsüne kopyalayabilirsiniz.",
-        },
-        {
-          en: "Press Ctrl+C to copy the selected item.",
-          tr: "Seçili öğeyi kopyalamak için Ctrl+C tuşlarına basın.",
+          en: "My parents are proud of me.",
+          tr: "Ailem benimle gurur duyuyor.",
         },
       ],
     },
