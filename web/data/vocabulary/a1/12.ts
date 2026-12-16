@@ -2,446 +2,316 @@ import type { VocabularyCategory } from "@/data/vocabulary/types";
 
 export const vocabularyCategory12: VocabularyCategory = {
   id: "12",
-  title: "Ev & Odalar",
+  title: "Vücut",
   words: [
     {
       id: "12-1",
-      en: "Building",
-      tr: "Bina",
-      similar: [
+      en: "Body",
+      tr: "Vücut, beden",
+      partOfSpeech: ["isim"],
+      meanings: [
         {
-          en: "structure",
-          tr: "yapı",
-          example: {
-            en: "The structure is very old.",
-            tr: "Yapı çok eski.",
-          },
+          partOfSpeech: "isim",
+          tr: "vücut, beden; ceset; kurum, kuruluş, heyet; (metin) ana bölüm; gövde",
         },
       ],
       examples: [
         {
-          en: "That building has twenty floors.",
-          tr: "O binanın yirmi katı var.",
+          en: "Exercise keeps the body healthy.",
+          tr: "Egzersiz vücudu sağlıklı tutar.",
         },
-        { en: "We live in an old building.", tr: "Eski bir binada yaşıyoruz." },
-        { en: "The building is near the park.", tr: "Bina parkın yakınında." },
       ],
     },
     {
       id: "12-2",
-      en: "House",
-      tr: "Ev",
-      similar: [
+      en: "Head",
+      tr: "Baş, kafa",
+      partOfSpeech: ["isim", "fiil", "sıfat"],
+      meanings: [
         {
-          en: "home",
-          tr: "ev",
-          example: {
-            en: "I feel safe at home.",
-            tr: "Evde kendimi güvende hissederim.",
-          },
+          partOfSpeech: "isim",
+          tr: "baş, kafa; başkan, yönetici, şef; akıl, zihin; (liste, sayfa) üst, baş",
         },
+        {
+          partOfSpeech: "fiil",
+          tr: "yönetmek, başında olmak; (-e doğru) gitmek, yönelmek; (futbol) kafa vurmak",
+        },
+        { partOfSpeech: "sıfat", tr: "baş, ana, en üst" },
       ],
       examples: [
-        { en: "They bought a new house.", tr: "Yeni bir ev aldılar." },
         {
-          en: "Our house has a red door.",
-          tr: "Evimizin kırmızı bir kapısı var.",
+          en: "He hit his head on the door.",
+          tr: "Başını kapıya çarptı.",
         },
-        { en: "The house is very quiet.", tr: "Ev çok sessiz." },
       ],
     },
     {
       id: "12-3",
-      en: "Home",
-      tr: "Ev",
-      similar: [
-        {
-          en: "house",
-          tr: "ev",
-          example: {
-            en: "They bought a new house.",
-            tr: "Yeni bir ev aldılar.",
-          },
-        },
-      ],
+      en: "Hair",
+      tr: "Saç",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "saç, kıl, tüy" }],
       examples: [
-        { en: "Welcome home!", tr: "Evine hoş geldin!" },
-        { en: "I feel safe at home.", tr: "Evde kendimi güvende hissederim." },
-        { en: "She went home after work.", tr: "İşten sonra eve gitti." },
+        {
+          en: "She has long black hair.",
+          tr: "Uzun siyah saçları var.",
+        },
       ],
     },
     {
       id: "12-4",
-      en: "Apartment",
-      tr: "Daire",
-      similar: [
+      en: "Face",
+      tr: "Yüz",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
         {
-          en: "flat",
-          tr: "daire",
-          example: {
-            en: "She lives in a small flat.",
-            tr: "Küçük bir dairede yaşıyor.",
-          },
+          partOfSpeech: "isim",
+          tr: "yüz, surat; ön yüz, cephe; (dağ, yüzey) yüz; itibar, saygınlık",
+        },
+        {
+          partOfSpeech: "fiil",
+          tr: "karşı karşıya olmak, yüzleşmek; -e bakmak, -e cephesi olmak; göğüs germek",
         },
       ],
       examples: [
         {
-          en: "I live in a small apartment.",
-          tr: "Küçük bir dairede yaşıyorum.",
-        },
-        {
-          en: "The apartment is on the third floor.",
-          tr: "Daire üçüncü katta.",
-        },
-        {
-          en: "We rent an apartment in the city.",
-          tr: "Şehirde bir daire kiralıyoruz.",
+          en: "Wash your face and hands before dinner.",
+          tr: "Akşam yemeğinden önce yüzünü ve ellerini yıka.",
         },
       ],
     },
     {
       id: "12-5",
-      en: "Floor",
-      tr: "Zemin",
-      similar: [
-        {
-          en: "ground",
-          tr: "zemin / toprak",
-          example: {
-            en: "Sit on the ground if you are tired.",
-            tr: "Yorgunsan yere otur.",
-          },
-        },
+      en: "Eye",
+      tr: "Göz",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "göz; bakış; görüş; (iğne) delik" },
+        { partOfSpeech: "fiil", tr: "dikkatle bakmak, süzmek; göz dikmek" },
       ],
       examples: [
-        { en: "The floor is made of wood.", tr: "Zemin ahşaptan yapılmış." },
-        { en: "Please do not sit on the floor.", tr: "Lütfen yere oturma." },
         {
-          en: "I dropped my keys on the floor.",
-          tr: "Anahtarlarımı yere düşürdüm.",
+          en: "She has beautiful green eyes.",
+          tr: "Güzel yeşil gözleri var.",
         },
       ],
     },
     {
       id: "12-6",
-      en: "Door",
-      tr: "Kapı",
+      en: "Ear",
+      tr: "Kulak",
+      partOfSpeech: ["isim"],
+      meanings: [
+        {
+          partOfSpeech: "isim",
+          tr: "kulak; (müzik, dil) kulak, duyarlılık; (tahıl) başak",
+        },
+      ],
       examples: [
-        { en: "Close the door, please.", tr: "Lütfen kapıyı kapat." },
-        { en: "Someone is at the door.", tr: "Kapıda biri var." },
-        { en: "The front door is blue.", tr: "Ön kapı mavi." },
+        {
+          en: "The rabbit has long ears.",
+          tr: "Tavşanın uzun kulakları var.",
+        },
       ],
     },
     {
       id: "12-7",
-      en: "Window",
-      tr: "Pencere",
+      en: "Nose",
+      tr: "Burun",
+      partOfSpeech: ["isim"],
+      meanings: [
+        {
+          partOfSpeech: "isim",
+          tr: "burun; koku alma duyusu; (uçak, araç) burun, ön kısım",
+        },
+      ],
       examples: [
         {
-          en: "Open the window for fresh air.",
-          tr: "Temiz hava için pencereyi aç.",
+          en: "The clown has a big red nose.",
+          tr: "Palyaçonun büyük kırmızı bir burnu var.",
         },
-        {
-          en: "There is a bird outside the window.",
-          tr: "Pencerenin dışında bir kuş var.",
-        },
-        { en: "She looked out the window.", tr: "Pencereden dışarı baktı." },
       ],
     },
     {
       id: "12-8",
-      en: "Wall",
-      tr: "Duvar",
+      en: "Mouth",
+      tr: "Ağız",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        {
+          partOfSpeech: "isim",
+          tr: "ağız; (nehir) ağız; (mağara, tünel) giriş, ağız",
+        },
+        { partOfSpeech: "fiil", tr: "dudaklarını oynatarak sessizce söylemek" },
+      ],
       examples: [
-        { en: "We hung a picture on the wall.", tr: "Duvara bir resim astık." },
-        { en: "The wall is white.", tr: "Duvar beyaz." },
-        { en: "Do not write on the wall.", tr: "Duvara yazma." },
+        {
+          en: "Don't talk with your mouth full.",
+          tr: "Ağzın doluyken konuşma.",
+        },
       ],
     },
     {
       id: "12-9",
-      en: "Room",
-      tr: "Oda",
+      en: "Tooth",
+      tr: "Diş",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "diş; (testere, tarak, dişli) diş" },
+      ],
       examples: [
-        { en: "My room is upstairs.", tr: "Odam üst katta." },
-        { en: "This room is very bright.", tr: "Bu oda çok aydınlık." },
         {
-          en: "We need one more room for guests.",
-          tr: "Misafirler için bir oda daha lazım.",
+          en: "My little sister lost her first tooth.",
+          tr: "Küçük kız kardeşimin ilk dişi düştü.",
         },
       ],
     },
     {
       id: "12-10",
-      en: "Roof",
-      tr: "Çatı",
+      en: "Teeth",
+      tr: "Dişler",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dişler (tooth kelimesinin çoğulu)" },
+      ],
       examples: [
         {
-          en: "The roof leaks when it rains.",
-          tr: "Yağmur yağınca çatı sızıyor.",
-        },
-        {
-          en: "Birds sit on the roof.",
-          tr: "Kuşlar çatının üzerinde oturuyor.",
-        },
-        {
-          en: "They fixed the roof last week.",
-          tr: "Geçen hafta çatıyı tamir ettiler.",
+          en: "Brush your teeth before you go to bed.",
+          tr: "Yatmadan önce dişlerini fırçala.",
         },
       ],
     },
     {
       id: "12-11",
-      en: "Ceiling",
-      tr: "Tavan",
+      en: "Arm",
+      tr: "Kol",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        {
+          partOfSpeech: "isim",
+          tr: "kol; (koltuk) kolu; (kuruluş) kol, birim; (çoğ.) silahlar",
+        },
+        { partOfSpeech: "fiil", tr: "silahlandırmak; donatmak" },
+      ],
       examples: [
-        { en: "The ceiling is very high.", tr: "Tavan çok yüksek." },
-        { en: "There is a lamp on the ceiling.", tr: "Tavanda bir lamba var." },
-        { en: "Paint the ceiling white.", tr: "Tavanı beyaza boya." },
+        {
+          en: "She held the baby in her arms.",
+          tr: "Bebeği kollarında tuttu.",
+        },
       ],
     },
     {
       id: "12-12",
-      en: "Living Room",
-      tr: "Oturma Odası",
-      similar: [
+      en: "Hand",
+      tr: "El",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
         {
-          en: "lounge",
-          tr: "oturma odası",
-          example: {
-            en: "We relax in the lounge.",
-            tr: "Oturma odasında dinleniriz.",
-          },
+          partOfSpeech: "isim",
+          tr: "el; yardım; (saat) akrep, yelkovan; işçi, eleman; (on the other hand) taraf, yan",
         },
+        { partOfSpeech: "fiil", tr: "vermek, uzatmak" },
       ],
       examples: [
         {
-          en: "We watch TV in the living room.",
-          tr: "Oturma odasında televizyon izleriz.",
-        },
-        {
-          en: "The living room has a big sofa.",
-          tr: "Oturma odasında büyük bir kanepe var.",
-        },
-        {
-          en: "Guests sit in the living room.",
-          tr: "Misafirler oturma odasında oturur.",
+          en: "Wash your hands before eating.",
+          tr: "Yemekten önce ellerinizi yıkayın.",
         },
       ],
     },
     {
       id: "12-13",
-      en: "Dining Room",
-      tr: "Yemek Odası",
+      en: "Finger",
+      tr: "Parmak",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "parmak" },
+        {
+          partOfSpeech: "fiil",
+          tr: "parmaklamak, elle yoklamak; (gayriresmî) ispiyonlamak",
+        },
+      ],
       examples: [
         {
-          en: "We eat dinner in the dining room.",
-          tr: "Akşam yemeğini yemek odasında yeriz.",
-        },
-        {
-          en: "The dining room table seats six.",
-          tr: "Yemek odası masası altı kişilik.",
-        },
-        {
-          en: "She set the dining room for guests.",
-          tr: "Misafirler için yemek odasını hazırladı.",
+          en: "She wears a ring on her finger.",
+          tr: "Parmağında bir yüzük takıyor.",
         },
       ],
     },
     {
       id: "12-14",
-      en: "Kitchen",
-      tr: "Mutfak",
+      en: "Leg",
+      tr: "Bacak",
+      partOfSpeech: ["isim"],
+      meanings: [
+        {
+          partOfSpeech: "isim",
+          tr: "bacak; (masa, sandalye) ayak; (yolculuk, yarış) etap, ayak; (et) but",
+        },
+      ],
       examples: [
         {
-          en: "Mom is cooking in the kitchen.",
-          tr: "Annem mutfakta yemek pişiriyor.",
-        },
-        { en: "The kitchen smells like bread.", tr: "Mutfak ekmek kokuyor." },
-        {
-          en: "Wash the dishes in the kitchen.",
-          tr: "Bulaşıkları mutfakta yıka.",
+          en: "The bird is standing on one leg.",
+          tr: "Kuş tek bacağının üzerinde duruyor.",
         },
       ],
     },
     {
       id: "12-15",
-      en: "Bathroom",
-      tr: "Banyo",
-      similar: [
+      en: "Foot",
+      tr: "Ayak",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
         {
-          en: "restroom",
-          tr: "tuvalet",
-          example: {
-            en: "Where is the restroom?",
-            tr: "Tuvalet nerede?",
-          },
+          partOfSpeech: "isim",
+          tr: "ayak; fit (30,48 cm); (dağ) etek, dip, alt kısım",
         },
         {
-          en: "washroom",
-          tr: "lavabo / tuvalet",
-          example: {
-            en: "Please use the washroom before we leave.",
-            tr: "Gitmeden önce lavaboyu kullan lütfen.",
-          },
+          partOfSpeech: "fiil",
+          tr: "(foot the bill) masrafı karşılamak, faturayı ödemek",
         },
       ],
       examples: [
         {
-          en: "The bathroom is next to the bedroom.",
-          tr: "Banyo yatak odasının yanında.",
-        },
-        { en: "I take a shower in the bathroom.", tr: "Banyoda duş alırım." },
-        {
-          en: "Please keep the bathroom clean.",
-          tr: "Lütfen banyoyu temiz tut.",
+          en: "I put my foot in the cold water.",
+          tr: "Ayağımı soğuk suya soktum.",
         },
       ],
     },
     {
       id: "12-16",
-      en: "Bedroom",
-      tr: "Yatak Odası",
+      en: "Feet",
+      tr: "Ayaklar",
+      partOfSpeech: ["isim"],
+      meanings: [
+        {
+          partOfSpeech: "isim",
+          tr: "ayaklar (foot sözcüğünün çoğulu); fit (uzunluk ölçüsü)",
+        },
+      ],
       examples: [
         {
-          en: "My bedroom is small but cozy.",
-          tr: "Yatak odam küçük ama samimi.",
-        },
-        { en: "Go to your bedroom and sleep.", tr: "Yatak odana git ve uyu." },
-        {
-          en: "The bedroom window faces the garden.",
-          tr: "Yatak odası penceresi bahçeye bakıyor.",
+          en: "My feet hurt after the long walk.",
+          tr: "Uzun yürüyüşten sonra ayaklarım ağrıyor.",
         },
       ],
     },
     {
       id: "12-17",
-      en: "Garage",
-      tr: "Garaj",
-      examples: [
-        { en: "The car is in the garage.", tr: "Araba garajda." },
+      en: "Health",
+      tr: "Sağlık, sıhhat",
+      partOfSpeech: ["isim"],
+      meanings: [
         {
-          en: "He keeps tools in the garage.",
-          tr: "Aletleri garajda tutuyor.",
-        },
-        {
-          en: "Close the garage door at night.",
-          tr: "Gece garaj kapısını kapat.",
-        },
-      ],
-    },
-    {
-      id: "12-18",
-      en: "Garden",
-      tr: "Bahçe",
-      similar: [
-        {
-          en: "yard",
-          tr: "bahçe / avlu",
-          example: {
-            en: "The kids play in the yard.",
-            tr: "Çocuklar avluda oynuyor.",
-          },
+          partOfSpeech: "isim",
+          tr: "sağlık, sıhhat; sağlık durumu; (kurum, ekonomi) durum, sağlamlık",
         },
       ],
       examples: [
         {
-          en: "We grow tomatoes in the garden.",
-          tr: "Bahçede domates yetiştiriyoruz.",
+          en: "Fruit is good for your health.",
+          tr: "Meyve sağlığın için iyidir.",
         },
-        {
-          en: "The children play in the garden.",
-          tr: "Çocuklar bahçede oynuyor.",
-        },
-        {
-          en: "Our garden is full of flowers.",
-          tr: "Bahçemiz çiçeklerle dolu.",
-        },
-      ],
-    },
-    {
-      id: "12-19",
-      en: "Balcony",
-      tr: "Balkon",
-      examples: [
-        { en: "We drink tea on the balcony.", tr: "Balkonda çay içeriz." },
-        {
-          en: "The balcony has a nice view.",
-          tr: "Balkonun güzel manzarası var.",
-        },
-        { en: "She hung clothes on the balcony.", tr: "Balkona çamaşır astı." },
-      ],
-    },
-    {
-      id: "12-20",
-      en: "Pool",
-      tr: "Havuz",
-      similar: [
-        {
-          en: "swimming pool",
-          tr: "yüzme havuzu",
-          example: {
-            en: "The hotel has a swimming pool.",
-            tr: "Otelin yüzme havuzu var.",
-          },
-        },
-      ],
-      examples: [
-        {
-          en: "The hotel has a swimming pool.",
-          tr: "Otelin yüzme havuzu var.",
-        },
-        { en: "We swim in the pool in summer.", tr: "Yazın havuzda yüzeriz." },
-        { en: "The pool water is cold today.", tr: "Bugün havuz suyu soğuk." },
-      ],
-    },
-    {
-      id: "12-21",
-      en: "Upstairs",
-      tr: "Üst Kata Doğru",
-      examples: [
-        { en: "My room is upstairs.", tr: "Odam üst katta." },
-        {
-          en: "Go upstairs and get your book.",
-          tr: "Üst kata çık ve kitabını al.",
-        },
-        {
-          en: "We heard noise from upstairs.",
-          tr: "Üst kattan gürültü duyduk.",
-        },
-      ],
-    },
-    {
-      id: "12-22",
-      en: "Downstairs",
-      tr: "Alt Kata Doğru",
-      examples: [
-        { en: "The kitchen is downstairs.", tr: "Mutfak alt katta." },
-        { en: "Come downstairs for breakfast.", tr: "Kahvaltı için aşağı in." },
-        { en: "He ran downstairs quickly.", tr: "Hızlıca alt kata indi." },
-      ],
-    },
-    {
-      id: "12-23",
-      en: "Elevator",
-      tr: "Asansör",
-      similar: [
-        {
-          en: "lift",
-          tr: "asansör",
-          example: {
-            en: "Take the lift to the top floor.",
-            tr: "En üst kata asansörle çık.",
-          },
-        },
-      ],
-      examples: [
-        {
-          en: "Take the elevator to the fifth floor.",
-          tr: "Beşinci kata asansörle çık.",
-        },
-        { en: "The elevator is out of order.", tr: "Asansör arızalı." },
-        { en: "We waited for the elevator.", tr: "Asansörü bekledik." },
       ],
     },
   ],

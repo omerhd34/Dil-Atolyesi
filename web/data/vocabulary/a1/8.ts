@@ -2,409 +2,282 @@ import type { VocabularyCategory } from "@/data/vocabulary/types";
 
 export const vocabularyCategory8: VocabularyCategory = {
   id: "8",
-  title: "Kişisel Bilgiler",
+  title: "Mevsimler ve Hava Durumu",
   words: [
     {
       id: "8-1",
-      en: "Name",
-      tr: "İsim",
-      examples: [
-        { en: "What is your name?", tr: "Adın ne?" },
-        { en: "My name is Emre.", tr: "Benim adım Emre." },
+      en: "Spring",
+      tr: "İlkbahar",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
         {
-          en: "Please write your name on the form.",
-          tr: "Lütfen formda adınızı yazın.",
+          partOfSpeech: "isim",
+          tr: "ilkbahar; kaynak, pınar; yay, zemberek; sıçrama",
+        },
+        {
+          partOfSpeech: "fiil",
+          tr: "sıçramak, fırlamak; (spring from) -den kaynaklanmak; aniden ortaya çıkmak",
+        },
+      ],
+      examples: [
+        {
+          en: "The weather is warm in spring.",
+          tr: "İlkbaharda hava ılık olur.",
         },
       ],
     },
     {
       id: "8-2",
-      en: "Surname",
-      tr: "Soyisim",
-      similar: [
-        {
-          en: "last name",
-          tr: "soyisim",
-          example: {
-            en: "Please spell your last name.",
-            tr: "Lütfen soyadınızı harf harf söyleyin.",
-          },
-        },
-      ],
+      en: "Summer",
+      tr: "Yaz",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "yaz, yaz mevsimi" }],
       examples: [
-        { en: "What is your surname?", tr: "Soyadın ne?" },
         {
-          en: "Her surname starts with a capital letter.",
-          tr: "Soyadı büyük harfle başlar.",
-        },
-        {
-          en: "I cannot remember his surname.",
-          tr: "Soyadını hatırlayamıyorum.",
+          en: "We go to the beach every summer.",
+          tr: "Her yaz plaja gideriz.",
         },
       ],
     },
     {
       id: "8-3",
-      en: "Last name",
-      tr: "Soyisim",
-      similar: [
-        {
-          en: "surname",
-          tr: "soyisim",
-          example: {
-            en: "What is your surname?",
-            tr: "Soyadın ne?",
-          },
-        },
-      ],
+      en: "Autumn",
+      tr: "Sonbahar",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "sonbahar, güz" }],
       examples: [
         {
-          en: "Please spell your last name.",
-          tr: "Lütfen soyadınızı harf harf söyleyin.",
-        },
-        { en: "My last name is Demir.", tr: "Soyadım Demir." },
-        {
-          en: "The teacher called my last name.",
-          tr: "Öğretmen soyadımı söyledi.",
+          en: "The trees lose their leaves in autumn.",
+          tr: "Ağaçlar sonbaharda yapraklarını döker.",
         },
       ],
     },
     {
       id: "8-4",
-      en: "Age",
-      tr: "Yaş",
+      en: "Winter",
+      tr: "Kış",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kış" },
+        { partOfSpeech: "fiil", tr: "kışı geçirmek, kışlamak" },
+      ],
       examples: [
-        { en: "What is your age?", tr: "Kaç yaşındasın?" },
         {
-          en: "Children under six years of age ride free.",
-          tr: "Altı yaşından küçük çocuklar ücretsiz biner.",
+          en: "It often snows here in winter.",
+          tr: "Burada kışın sık sık kar yağar.",
         },
-        { en: "Age is just a number.", tr: "Yaş sadece bir sayıdır." },
       ],
     },
     {
       id: "8-5",
-      en: "Address",
-      tr: "Adres",
-      examples: [
-        { en: "What is your home address?", tr: "Ev adresin nedir?" },
+      en: "Weather",
+      tr: "Hava",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hava, hava durumu" },
         {
-          en: "Please write your address clearly.",
-          tr: "Lütfen adresinizi okunaklı yazın.",
+          partOfSpeech: "fiil",
+          tr: "(zorluğu) atlatmak; (hava etkisiyle) aşınmak, aşındırmak",
         },
+      ],
+      examples: [
         {
-          en: "The letter was sent to the wrong address.",
-          tr: "Mektup yanlış adrese gönderildi.",
+          en: "What's the weather like today?",
+          tr: "Bugün hava nasıl?",
         },
       ],
     },
     {
       id: "8-6",
-      en: "Phone",
-      tr: "Telefon",
-      similar: [
+      en: "Rain",
+      tr: "Yağmur",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yağmur" },
         {
-          en: "mobile",
-          tr: "cep telefonu",
-          example: {
-            en: "I left my mobile at home.",
-            tr: "Cep telefonumu evde unuttum.",
-          },
-        },
-        {
-          en: "cellphone",
-          tr: "cep telefonu",
-          example: {
-            en: "Her cellphone needs a charger.",
-            tr: "Her cep telefonunun şarj cihazına ihtiyacı vardır.",
-          },
+          partOfSpeech: "fiil",
+          tr: "yağmur yağmak; (mecaz) yağmak, yağdırmak",
         },
       ],
       examples: [
-        { en: "My phone is on the table.", tr: "Telefonum masanın üzerinde." },
-        { en: "Can I use your phone?", tr: "Telefonunu kullanabilir miyim?" },
-        { en: "She left her phone at home.", tr: "Telefonunu evde unuttu." },
+        {
+          en: "We stayed at home because of the rain.",
+          tr: "Yağmur yüzünden evde kaldık.",
+        },
       ],
     },
     {
       id: "8-7",
-      en: "Phone number",
-      tr: "Telefon numarası",
+      en: "Rainy",
+      tr: "Yağmurlu",
+      partOfSpeech: ["sıfat"],
+      meanings: [{ partOfSpeech: "sıfat", tr: "yağmurlu, yağışlı" }],
       examples: [
-        { en: "What is your phone number?", tr: "Telefon numaran nedir?" },
-        { en: "I saved your phone number.", tr: "Telefon numaranı kaydettim." },
         {
-          en: "Please give me your phone number.",
-          tr: "Lütfen telefon numaranı ver.",
+          en: "It is a cold and rainy day.",
+          tr: "Soğuk ve yağmurlu bir gün.",
         },
       ],
     },
     {
       id: "8-8",
-      en: "Email",
-      tr: "E-posta",
-      similar: [
-        {
-          en: "e-mail",
-          tr: "e-posta",
-          example: {
-            en: "Send me an e-mail, please.",
-            tr: "Lütfen bana bir e-posta gönder.",
-          },
-        },
+      en: "Snow",
+      tr: "Kar",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kar" },
+        { partOfSpeech: "fiil", tr: "kar yağmak" },
       ],
       examples: [
         {
-          en: "Send me an email, please.",
-          tr: "Lütfen bana bir e-posta gönder.",
-        },
-        { en: "What is your email address?", tr: "E-posta adresin nedir?" },
-        {
-          en: "I check my email every morning.",
-          tr: "Her sabah e-postamı kontrol ederim.",
+          en: "The children played in the snow all day.",
+          tr: "Çocuklar bütün gün karda oynadı.",
         },
       ],
     },
     {
       id: "8-9",
-      en: "Country",
-      tr: "Ülke",
-      similar: [
-        {
-          en: "nation",
-          tr: "ulus / ülke",
-          example: {
-            en: "Every nation has its own culture.",
-            tr: "Her ulusun kendine özgü bir kültürü vardır.",
-          },
-        },
-      ],
+      en: "Sun",
+      tr: "Güneş",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "güneş, güneş ışığı" }],
       examples: [
         {
-          en: "Turkey is a beautiful country.",
-          tr: "Türkiye güzel bir ülkedir.",
-        },
-        { en: "Which country are you from?", tr: "Hangi ülkedensin?" },
-        {
-          en: "I want to visit another country someday.",
-          tr: "Bir gün başka bir ülkeyi ziyaret etmek istiyorum.",
+          en: "The sun is shining today.",
+          tr: "Bugün güneş parlıyor.",
         },
       ],
     },
     {
       id: "8-10",
-      en: "City",
-      tr: "Şehir",
-      similar: [
-        {
-          en: "town",
-          tr: "kasaba / şehir",
-          example: {
-            en: "I grew up in a small town.",
-            tr: "Küçük bir kasabada büyüdüm.",
-          },
-        },
+      en: "Sunny",
+      tr: "Güneşli",
+      partOfSpeech: ["sıfat"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "güneşli; neşeli, güler yüzlü, iyimser" },
       ],
       examples: [
-        { en: "Istanbul is a big city.", tr: "İstanbul büyük bir şehirdir." },
-        { en: "Which city do you live in?", tr: "Hangi şehirde yaşıyorsun?" },
-        { en: "The city is quiet at night.", tr: "Şehir gece sessizdir." },
+        {
+          en: "It is a sunny day, so let's go to the park.",
+          tr: "Güneşli bir gün, hadi parka gidelim.",
+        },
       ],
     },
     {
       id: "8-11",
-      en: "Nationality",
-      tr: "Uyruk",
-      similar: [
-        {
-          en: "citizenship",
-          tr: "vatandaşlık",
-          example: {
-            en: "She applied for citizenship last year.",
-            tr: "Geçen yıl vatandaşlık başvurusu yaptı.",
-          },
-        },
-      ],
+      en: "Sky",
+      tr: "Gökyüzü",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "gökyüzü, gök" }],
       examples: [
-        { en: "What is your nationality?", tr: "Uyruğun nedir?" },
         {
-          en: "Nationality is written on the passport.",
-          tr: "Uyruk pasaportta yazılıdır.",
+          en: "The sky is blue and clear today.",
+          tr: "Bugün gökyüzü mavi ve açık.",
         },
-        { en: "She has dual nationality.", tr: "Çifte uyruğu var." },
       ],
     },
     {
       id: "8-12",
-      en: "Job / Occupation",
-      tr: "Meslek",
-      similar: [
-        {
-          en: "job",
-          tr: "iş",
-          example: {
-            en: "He changed his job last year.",
-            tr: "Geçen yıl işini değiştirdi.",
-          },
-        },
-        {
-          en: "work",
-          tr: "iş / çalışma",
-          example: {
-            en: "She enjoys her work.",
-            tr: "İşinden hoşlanıyor.",
-          },
-        },
+      en: "Cold",
+      tr: "Soğuk",
+      partOfSpeech: ["sıfat", "isim"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "soğuk; soğuk davranan, mesafeli" },
+        { partOfSpeech: "isim", tr: "soğuk algınlığı, nezle; soğuk" },
       ],
       examples: [
-        { en: "What is your job?", tr: "Mesleğin ne?" },
         {
-          en: "Teaching is a rewarding occupation.",
-          tr: "Öğretmenlik ödüllendirici bir meslektir.",
-        },
-        {
-          en: "He changed his job last year.",
-          tr: "Geçen yıl işini değiştirdi.",
+          en: "It is very cold outside today.",
+          tr: "Bugün dışarısı çok soğuk.",
         },
       ],
     },
     {
       id: "8-13",
-      en: "Hobby",
-      tr: "Hobi",
-      similar: [
-        {
-          en: "pastime",
-          tr: "uğraşı / hobi",
-          example: {
-            en: "Reading is a relaxing pastime.",
-            tr: "Okumak rahatlatıcı bir uğraştır.",
-          },
-        },
+      en: "Hot",
+      tr: "Sıcak",
+      partOfSpeech: ["sıfat"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "sıcak; (yemek) acı; güncel, tartışmalı" },
       ],
       examples: [
         {
-          en: "Reading is my favorite hobby.",
-          tr: "Okumak en sevdiğim hobim.",
-        },
-        { en: "What hobbies do you have?", tr: "Hobilerin neler?" },
-        {
-          en: "She started a new hobby: painting.",
-          tr: "Yeni bir hobiye başladı: resim.",
+          en: "It's very hot today.",
+          tr: "Bugün hava çok sıcak.",
         },
       ],
     },
     {
       id: "8-14",
-      en: "Birthday",
-      tr: "Doğum günü",
-      similar: [
+      en: "Warm",
+      tr: "Ilık, sıcak",
+      partOfSpeech: ["sıfat", "fiil"],
+      meanings: [
         {
-          en: "birthdate",
-          tr: "doğum tarihi",
-          example: {
-            en: "Please enter your birthdate.",
-            tr: "Lütfen doğum tarihinizi girin.",
-          },
+          partOfSpeech: "sıfat",
+          tr: "ılık, sıcak; (kişi, karşılama) samimi, sıcak",
         },
+        { partOfSpeech: "fiil", tr: "ısınmak, ısıtmak" },
       ],
       examples: [
-        { en: "When is your birthday?", tr: "Doğum günün ne zaman?" },
         {
-          en: "We sang happy birthday to her.",
-          tr: "Ona doğum günü şarkısı söyledik.",
+          en: "The water in the sea is warm today.",
+          tr: "Bugün deniz suyu ılık.",
         },
-        { en: "My birthday is in May.", tr: "Doğum günüm mayısta." },
       ],
     },
     {
       id: "8-15",
-      en: "Birthdate",
-      tr: "Doğum tarihi",
-      similar: [
+      en: "Cool",
+      tr: "Serin",
+      partOfSpeech: ["sıfat", "fiil"],
+      meanings: [
         {
-          en: "birthday",
-          tr: "doğum günü",
-          example: {
-            en: "When is your birthday?",
-            tr: "Doğum günün ne zaman?",
-          },
+          partOfSpeech: "sıfat",
+          tr: "serin; soğukkanlı, sakin; mesafeli, soğuk; (gündelik) harika, havalı",
         },
+        { partOfSpeech: "fiil", tr: "soğutmak, soğumak; yatışmak" },
       ],
       examples: [
         {
-          en: "Please enter your birthdate.",
-          tr: "Lütfen doğum tarihinizi girin.",
-        },
-        {
-          en: "My birthdate is March 12, 2000.",
-          tr: "Doğum tarihim 12 Mart 2000.",
-        },
-        {
-          en: "The form asks for your birthdate.",
-          tr: "Form doğum tarihinizi soruyor.",
+          en: "It is cool in the evenings here.",
+          tr: "Burada akşamları hava serin oluyor.",
         },
       ],
     },
     {
       id: "8-16",
-      en: "Married",
-      tr: "Evli",
-      examples: [
-        { en: "Are you married?", tr: "Evli misin?" },
-        { en: "They got married last summer.", tr: "Geçen yaz evlendiler." },
+      en: "Ice",
+      tr: "Buz",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "buz" },
         {
-          en: "She is married with two children.",
-          tr: "Evli ve iki çocuğu var.",
+          partOfSpeech: "fiil",
+          tr: "(pasta) şekerle kaplamak; buzla soğutmak",
+        },
+      ],
+      examples: [
+        {
+          en: "Can I have some ice in my drink?",
+          tr: "İçeceğime biraz buz alabilir miyim?",
         },
       ],
     },
     {
       id: "8-17",
-      en: "Single",
-      tr: "Bekar",
-      similar: [
-        {
-          en: "unmarried",
-          tr: "evli olmayan / bekar",
-          example: {
-            en: "She is unmarried and lives alone.",
-            tr: "Evli değil ve yalnız yaşıyor.",
-          },
-        },
+      en: "Star",
+      tr: "Yıldız",
+      partOfSpeech: ["isim", "fiil", "sıfat"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yıldız; ünlü kişi; yıldız işareti" },
+        { partOfSpeech: "fiil", tr: "başrol oynamak; başrolde oynatmak" },
+        { partOfSpeech: "sıfat", tr: "yıldız, en iyi; ünlü" },
       ],
       examples: [
-        { en: "He is single and lives alone.", tr: "Bekar ve yalnız yaşıyor." },
-        { en: "Are you single or married?", tr: "Bekar mısın yoksa evli mi?" },
-        { en: "She enjoys being single.", tr: "Bekar olmaktan hoşlanıyor." },
-      ],
-    },
-    {
-      id: "8-18",
-      en: "Height",
-      tr: "Boy",
-      examples: [
-        { en: "What is your height?", tr: "Boyun kaç?" },
-        { en: "He is tall for his height.", tr: "Boyuna göre uzundur." },
         {
-          en: "Please write your height in centimeters.",
-          tr: "Lütfen boyunuzu santimetre olarak yazın.",
-        },
-      ],
-    },
-    {
-      id: "8-19",
-      en: "Weight",
-      tr: "Kilo",
-      examples: [
-        { en: "What is your weight?", tr: "Kilon kaç?" },
-        {
-          en: "The doctor checked my weight.",
-          tr: "Doktor kilomu kontrol etti.",
-        },
-        {
-          en: "This bag is too heavy in weight.",
-          tr: "Bu çanta kilo olarak çok ağır.",
+          en: "We can see many stars tonight.",
+          tr: "Bu gece birçok yıldız görebiliyoruz.",
         },
       ],
     },

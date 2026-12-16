@@ -2,434 +2,334 @@ import type { VocabularyCategory } from "@/data/vocabulary/types";
 
 export const vocabularyCategory24: VocabularyCategory = {
   id: "24",
-  title: "Ulaşım",
+  title: "Okul ve Sınıf",
   words: [
     {
       id: "24-1",
-      en: "car",
-      tr: "Araba",
-      similar: [
+      en: "School",
+      tr: "Okul",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
         {
-          en: "auto",
-          tr: "otomobil",
-          example: { en: "He bought a new auto last year.", tr: "Geçen yıl yeni bir otomobil aldı." },
+          partOfSpeech: "isim",
+          tr: "okul; (üniversite) fakülte, yüksekokul; (düşünce, sanat) ekol; (balık) sürü",
         },
+        { partOfSpeech: "fiil", tr: "eğitmek, yetiştirmek" },
       ],
       examples: [
-        { en: "My family has one car.", tr: "Ailemin bir arabası var." },
-        { en: "He drives his car to work.", tr: "İşe arabasıyla gider." },
         {
-          en: "The car is parked outside.",
-          tr: "Araba dışarıda park halinde.",
+          en: "Most children start school at the age of six.",
+          tr: "Çocukların çoğu altı yaşında okula başlıyor.",
         },
       ],
     },
     {
       id: "24-2",
-      en: "bus",
-      tr: "Otobüs",
-      examples: [
-        { en: "I take the bus to school.", tr: "Okula otobüsle giderim." },
+      en: "Class",
+      tr: "Sınıf",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
         {
-          en: "The bus stop is near my house.",
-          tr: "Otobüs durağı evime yakın.",
+          partOfSpeech: "isim",
+          tr: "sınıf; ders; (toplumsal) sınıf, tabaka; tür, çeşit",
         },
+        { partOfSpeech: "fiil", tr: "sınıflandırmak, sınıfına koymak; saymak" },
+      ],
+      examples: [
         {
-          en: "This bus goes to the city center.",
-          tr: "Bu otobüs şehir merkezine gider.",
+          en: "There are twenty students in my class.",
+          tr: "Sınıfımda yirmi öğrenci var.",
         },
       ],
     },
     {
       id: "24-3",
-      en: "motorcycle",
-      tr: "Motorsiklet",
-      similar: [
-        {
-          en: "motorbike",
-          tr: "motosiklet",
-          example: { en: "She rides her motorbike to work.", tr: "İşe motosikletiyle gider." },
-        },
-      ],
+      en: "Classroom",
+      tr: "Sınıf, derslik",
+      partOfSpeech: ["isim"],
       examples: [
         {
-          en: "He rides a motorcycle to save time.",
-          tr: "Zaman kazanmak için motorsiklet kullanır.",
-        },
-        { en: "Wear a helmet on a motorcycle.", tr: "Motorsiklette kask tak." },
-        {
-          en: "The motorcycle is very loud.",
-          tr: "Motorsiklet çok gürültülü.",
+          en: "Our classroom is on the second floor.",
+          tr: "Sınıfımız ikinci katta.",
         },
       ],
     },
     {
       id: "24-4",
-      en: "train",
-      tr: "Tren",
+      en: "Lesson",
+      tr: "Ders",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "ders; ibret, alınan ders" }],
       examples: [
-        { en: "The train leaves at six.", tr: "Tren altıda kalkıyor." },
         {
-          en: "We traveled by train to Ankara.",
-          tr: "Ankara'ya trenle gittik.",
-        },
-        {
-          en: "The train was full of passengers.",
-          tr: "Tren yolcularla doluydu.",
+          en: "She gives piano lessons to children on Saturdays.",
+          tr: "Cumartesi günleri çocuklara piyano dersi veriyor.",
         },
       ],
     },
     {
       id: "24-5",
-      en: "truck",
-      tr: "Kamyon",
-      similar: [
-        {
-          en: "lorry",
-          tr: "kamyon",
-          example: { en: "A lorry blocked the narrow street.", tr: "Dar sokakta bir kamyon yolu kapattı." },
-        },
+      en: "Homework",
+      tr: "Ev ödevi",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ev ödevi, ödev; (mecaz) ön hazırlık" },
       ],
       examples: [
         {
-          en: "A big truck blocked the road.",
-          tr: "Büyük bir kamyon yolu kapattı.",
-        },
-        {
-          en: "The truck delivers food to shops.",
-          tr: "Kamyon dükkânlara yiyecek taşır.",
-        },
-        {
-          en: "He works as a truck driver.",
-          tr: "Kamyon şoförü olarak çalışıyor.",
+          en: "I do my homework after dinner.",
+          tr: "Ödevimi akşam yemeğinden sonra yaparım.",
         },
       ],
     },
     {
       id: "24-6",
-      en: "taxi",
-      tr: "Taksi",
-      similar: [
-        {
-          en: "cab",
-          tr: "taksi",
-          example: { en: "We took a cab to the hotel.", tr: "Otele taksiyle gittik." },
-        },
-      ],
+      en: "Exam",
+      tr: "Sınav",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "sınav; (tıbbi) muayene" }],
       examples: [
         {
-          en: "We called a taxi at the airport.",
-          tr: "Havaalanında taksi çağırdık.",
-        },
-        {
-          en: "The taxi driver knew a short way.",
-          tr: "Taksi şoförü kısa bir yol biliyordu.",
-        },
-        {
-          en: "Taking a taxi is faster at night.",
-          tr: "Gece taksi ile gitmek daha hızlıdır.",
+          en: "I have a maths exam tomorrow.",
+          tr: "Yarın matematik sınavım var.",
         },
       ],
     },
     {
       id: "24-7",
-      en: "bicycle",
-      tr: "Bisiklet",
-      similar: [
+      en: "Test",
+      tr: "Test, sınav",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "test, sınav; deneme; tahlil" },
         {
-          en: "bike",
-          tr: "bisiklet",
-          example: { en: "My bike has a new bell.", tr: "Bisikletimin yeni bir zili var." },
+          partOfSpeech: "fiil",
+          tr: "test etmek, sınamak, denemek; tahlil etmek",
         },
       ],
       examples: [
         {
-          en: "She rides her bicycle every day.",
-          tr: "Her gün bisikletine biner.",
-        },
-        {
-          en: "My bicycle has a flat tire.",
-          tr: "Bisikletimin lastiği patlak.",
-        },
-        {
-          en: "Riding a bicycle is good for the environment.",
-          tr: "Bisiklete binmek çevre için iyidir.",
+          en: "We have a maths test on Friday.",
+          tr: "Cuma günü matematik testimiz var.",
         },
       ],
     },
     {
       id: "24-8",
-      en: "airplane",
-      tr: "Uçak",
-      similar: [
-        {
-          en: "plane",
-          tr: "uçak",
-          example: { en: "The plane took off on time.", tr: "Uçak zamanında kalktı." },
-        },
-      ],
+      en: "University",
+      tr: "Üniversite",
+      partOfSpeech: ["isim"],
       examples: [
-        { en: "The airplane landed safely.", tr: "Uçak güvenle indi." },
         {
-          en: "We saw the airplane in the sky.",
-          tr: "Gökyüzünde uçağı gördük.",
-        },
-        {
-          en: "Traveling by airplane saves time.",
-          tr: "Uçakla seyahat etmek zaman kazandırır.",
+          en: "My brother goes to university in Ankara.",
+          tr: "Ağabeyim Ankara'da üniversiteye gidiyor.",
         },
       ],
     },
     {
       id: "24-9",
-      en: "ship",
-      tr: "Gemi",
-      similar: [
-        {
-          en: "vessel",
-          tr: "gemi",
-          example: { en: "The vessel sailed into the harbor.", tr: "Gemi limana yanaştı." },
-        },
+      en: "Library",
+      tr: "Kütüphane",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kütüphane, kitaplık; arşiv, koleksiyon" },
       ],
       examples: [
         {
-          en: "The ship crossed the sea slowly.",
-          tr: "Gemi denizi yavaşça geçti.",
-        },
-        {
-          en: "Many people work on that ship.",
-          tr: "O gemide birçok insan çalışıyor.",
-        },
-        {
-          en: "We watched the ship leave the port.",
-          tr: "Geminin limandan ayrılışını izledik.",
+          en: "I borrow books from the library every week.",
+          tr: "Her hafta kütüphaneden kitap ödünç alırım.",
         },
       ],
     },
     {
       id: "24-10",
-      en: "boat",
-      tr: "Tekne",
+      en: "Dictionary",
+      tr: "Sözlük",
+      partOfSpeech: ["isim"],
       examples: [
         {
-          en: "They rented a small boat on the lake.",
-          tr: "Gölde küçük bir tekne kiraladılar.",
-        },
-        {
-          en: "The boat rocked on the waves.",
-          tr: "Tekne dalgalarda sallandı.",
-        },
-        {
-          en: "Fishing from a boat is peaceful.",
-          tr: "Tekneden balık tutmak huzurludur.",
+          en: "I always use a dictionary in English class.",
+          tr: "İngilizce dersinde hep sözlük kullanırım.",
         },
       ],
     },
     {
       id: "24-11",
-      en: "subway",
-      tr: "Metro",
-      similar: [
+      en: "Book",
+      tr: "Kitap",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
         {
-          en: "metro",
-          tr: "metro",
-          example: { en: "Take the metro to avoid traffic.", tr: "Trafikten kaçınmak için metroya bin." },
+          partOfSpeech: "isim",
+          tr: "kitap, defter; (books) hesap defterleri, kayıtlar",
         },
+        { partOfSpeech: "fiil", tr: "(yer) ayırtmak; rezervasyon yapmak" },
       ],
       examples: [
         {
-          en: "The subway is crowded in the morning.",
-          tr: "Metro sabahları kalabalıktır.",
-        },
-        {
-          en: "Take the subway to avoid traffic.",
-          tr: "Trafikten kaçınmak için metroya bin.",
-        },
-        {
-          en: "We got off at the last subway stop.",
-          tr: "Son metro durağında indik.",
+          en: "I'll book a table for 8 o'clock.",
+          tr: "Saat 8 için bir masa ayırtacağım.",
         },
       ],
     },
     {
       id: "24-12",
-      en: "metro",
-      tr: "Metro",
-      similar: [
-        {
-          en: "subway",
-          tr: "metro",
-          example: { en: "The subway is fast in the city.", tr: "Şehirde metro hızlıdır." },
-        },
+      en: "Pen",
+      tr: "Tükenmez kalem, kalem",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "(dolma, tükenmez) kalem; ağıl, kümes" },
+        { partOfSpeech: "fiil", tr: "kaleme almak, yazmak" },
       ],
       examples: [
         {
-          en: "The metro map is easy to read.",
-          tr: "Metro haritasını okumak kolay.",
-        },
-        {
-          en: "She lives near a metro station.",
-          tr: "Bir metro istasyonunun yakınında yaşıyor.",
-        },
-        {
-          en: "Metro tickets are cheap for students.",
-          tr: "Metro biletleri öğrenciler için ucuz.",
+          en: "Please fill in the form with a black pen.",
+          tr: "Lütfen formu siyah kalemle doldurun.",
         },
       ],
     },
     {
       id: "24-13",
-      en: "plane",
-      tr: "Uçak",
-      similar: [
+      en: "Pencil",
+      tr: "Kurşun kalem",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kurşun kalem" },
         {
-          en: "airplane",
-          tr: "uçak",
-          example: { en: "Our airplane landed at midnight.", tr: "Uçağımız gece yarısı indi." },
+          partOfSpeech: "fiil",
+          tr: "kurşun kalemle yazmak; (pencil in) geçici olarak not etmek, planlamak",
         },
       ],
       examples: [
         {
-          en: "Our plane was delayed by an hour.",
-          tr: "Uçağımız bir saat gecikti.",
-        },
-        { en: "I have never been on a plane.", tr: "Hiç uçağa binmedim." },
-        {
-          en: "The plane flew above the clouds.",
-          tr: "Uçak bulutların üzerinde uçtu.",
+          en: "Can I borrow your pencil?",
+          tr: "Kurşun kalemini ödünç alabilir miyim?",
         },
       ],
     },
     {
       id: "24-14",
-      en: "helicopter",
-      tr: "Helikopter",
+      en: "Paper",
+      tr: "Kâğıt",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        {
+          partOfSpeech: "isim",
+          tr: "kâğıt; gazete; (bilimsel) makale, bildiri; sınav kâğıdı; (papers) belgeler, evrak",
+        },
+        {
+          partOfSpeech: "fiil",
+          tr: "duvar kâğıdı kaplamak; (paper over) örtbas etmek",
+        },
+      ],
       examples: [
         {
-          en: "A helicopter flew over the city.",
-          tr: "Şehrin üzerinden bir helikopter uçtu.",
-        },
-        {
-          en: "Rescuers arrived by helicopter.",
-          tr: "Kurtarıcılar helikopterle geldi.",
-        },
-        {
-          en: "The helicopter landed on the roof.",
-          tr: "Helikopter çatıya indi.",
+          en: "Can I have a piece of paper?",
+          tr: "Bir parça kâğıt alabilir miyim?",
         },
       ],
     },
     {
       id: "24-15",
-      en: "ticket",
-      tr: "Bilet",
+      en: "Page",
+      tr: "Sayfa",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sayfa; (web) sayfa" },
+        {
+          partOfSpeech: "fiil",
+          tr: "anonsla çağırmak; çağrı cihazıyla aramak",
+        },
+      ],
       examples: [
         {
-          en: "I bought a ticket for the train.",
-          tr: "Tren için bir bilet aldım.",
-        },
-        {
-          en: "Show your ticket at the gate.",
-          tr: "Kapıda biletinizi gösterin.",
-        },
-        {
-          en: "The ticket price went up last month.",
-          tr: "Bilet fiyatı geçen ay arttı.",
+          en: "Please open your books to page 10.",
+          tr: "Lütfen kitaplarınızın 10. sayfasını açın.",
         },
       ],
     },
     {
       id: "24-16",
-      en: "station",
-      tr: "İstasyon",
+      en: "Subject",
+      tr: "Ders, konu",
+      partOfSpeech: ["isim", "sıfat", "fiil"],
+      meanings: [
+        {
+          partOfSpeech: "isim",
+          tr: "(hükümdarlığa tabi ülkedeki) vatandaş, reaya; konu, mevzu; (okulda) ders; kobay, denek; (dil bilgisi) özne",
+        },
+        {
+          partOfSpeech: "sıfat",
+          tr: "(subject to) -e tabi, -e bağlı, - e maruz, -e açık",
+        },
+        {
+          partOfSpeech: "fiil",
+          tr: "(subject to) -e tabi tutmak, maruz bırakmak; boyun eğdirmek",
+        },
+      ],
       examples: [
         {
-          en: "Meet me at the station at five.",
-          tr: "Saat beşte istasyonda buluşalım.",
-        },
-        {
-          en: "The station was busy with travelers.",
-          tr: "İstasyon yolcularla doluydu.",
-        },
-        {
-          en: "Which station do we get off at?",
-          tr: "Hangi istasyonda iniyoruz?",
+          en: "British subject",
+          tr: "bir Britanya vatandaşı",
         },
       ],
     },
     {
       id: "24-17",
-      en: "airport",
-      tr: "Havaalanı",
+      en: "Maths",
+      tr: "Matematik",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "(İng.) matematik" }],
       examples: [
         {
-          en: "We arrived at the airport two hours early.",
-          tr: "Havaalanına iki saat erken vardık.",
-        },
-        {
-          en: "The airport has many shops.",
-          tr: "Havaalanında birçok dükkan var.",
-        },
-        {
-          en: "My brother works at the airport.",
-          tr: "Erkek kardeşim havaalanında çalışıyor.",
+          en: "We have a maths test on Monday.",
+          tr: "Pazartesi matematik sınavımız var.",
         },
       ],
     },
     {
       id: "24-18",
-      en: "train station",
-      tr: "Tren İstasyonu",
+      en: "Science",
+      tr: "Bilim, fen",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bilim; fen, fen bilgisi; bilim dalı" },
+      ],
       examples: [
         {
-          en: "The train station is next to the hotel.",
-          tr: "Tren istasyonu otelin yanında.",
-        },
-        {
-          en: "We waited at the train station for an hour.",
-          tr: "Tren istasyonunda bir saat bekledik.",
-        },
-        {
-          en: "Information desks are at the train station.",
-          tr: "Bilgi masaları tren istasyonunda.",
+          en: "I like reading books about science.",
+          tr: "Bilimle ilgili kitaplar okumayı severim.",
         },
       ],
     },
     {
       id: "24-19",
-      en: "bus station",
-      tr: "Otobüs İstasyonu",
+      en: "History",
+      tr: "Tarih",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "tarih; geçmiş; öykü; sicil" }],
       examples: [
         {
-          en: "Buses leave from the bus station every hour.",
-          tr: "Otobüsler her saat otobüs terminalinden kalkar.",
-        },
-        {
-          en: "I lost my bag at the bus station.",
-          tr: "Otobüs terminalinde çantamı kaybettim.",
-        },
-        {
-          en: "The bus station opens at six in the morning.",
-          tr: "Otobüs terminali sabah altıda açılır.",
+          en: "We have a history lesson on Monday.",
+          tr: "Pazartesi tarih dersimiz var.",
         },
       ],
     },
     {
       id: "24-20",
-      en: "metro station",
-      tr: "Metro İstasyonu",
+      en: "Art",
+      tr: "Sanat",
+      partOfSpeech: ["isim"],
+      meanings: [
+        {
+          partOfSpeech: "isim",
+          tr: "sanat; beceri, ustalık; (arts) beşeri bilimler",
+        },
+      ],
       examples: [
         {
-          en: "Get off at the next metro station.",
-          tr: "Bir sonraki metro istasyonunda in.",
-        },
-        {
-          en: "The metro station has elevators.",
-          tr: "Metro istasyonunda asansörler var.",
-        },
-        {
-          en: "We met at the metro station entrance.",
-          tr: "Metro istasyonu girişinde buluştuk.",
+          en: "We visited the art museum on Sunday.",
+          tr: "Pazar günü sanat müzesini ziyaret ettik.",
         },
       ],
     },
