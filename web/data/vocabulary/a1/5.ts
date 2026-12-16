@@ -8,246 +8,273 @@ export const vocabularyCategory5: VocabularyCategory = {
       id: "5-1",
       en: "Color",
       tr: "Renk",
-      similar: [
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "renk; boya; ten rengi" },
         {
-          en: "colour",
-          tr: "renk",
-          example: {
-            en: "What is your favourite colour?",
-            tr: "En sevdiğin renk ne?",
-          },
+          partOfSpeech: "fiil",
+          tr: "boyamak, renklendirmek; (yargıyı) etkilemek",
         },
       ],
       examples: [
-        { en: "What is your favorite color?", tr: "En sevdiğin renk ne?" },
         {
-          en: "This room needs a bright color.",
-          tr: "Bu oda parlak bir renge ihtiyaç duyuyor.",
-        },
-        {
-          en: "Color the picture with crayons.",
-          tr: "Resmi pastel boyalarla renklendir.",
+          en: "What is your favorite color?",
+          tr: "En sevdiğin renk hangisi?",
         },
       ],
     },
     {
       id: "5-2",
-      en: "Red",
-      tr: "Kırmızı",
-      examples: [
-        { en: "She wore a red dress.", tr: "Kırmızı bir elbise giydi." },
-        { en: "Stop when the light is red.", tr: "Işık kırmızıyken dur." },
+      en: "Colour",
+      tr: "Renk",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "renk; ten rengi; canlılık, renklilik" },
         {
-          en: "The red apple looks delicious.",
-          tr: "Kırmızı elma lezzetli görünüyor.",
+          partOfSpeech: "fiil",
+          tr: "boyamak, renklendirmek; (yargı, görüş) etkilemek",
+        },
+      ],
+      examples: [
+        {
+          en: "Blue is my favourite colour.",
+          tr: "Mavi en sevdiğim renk.",
         },
       ],
     },
     {
       id: "5-3",
-      en: "Blue",
-      tr: "Mavi",
+      en: "Black",
+      tr: "Siyah, kara",
+      partOfSpeech: ["sıfat", "isim"],
+      meanings: [
+        {
+          partOfSpeech: "sıfat",
+          tr: "siyah, kara; (kahve) sütsüz, sade; karamsar, kötü; (kişi) siyahi",
+        },
+        { partOfSpeech: "isim", tr: "siyah renk, siyah; siyahi kişi" },
+      ],
       examples: [
-        { en: "The sky is blue today.", tr: "Bugün gökyüzü mavi." },
-        { en: "He bought a blue shirt.", tr: "Mavi bir gömlek aldı." },
-        { en: "Her eyes are light blue.", tr: "Gözleri açık mavi." },
+        {
+          en: "She is wearing a black dress.",
+          tr: "Siyah bir elbise giyiyor.",
+        },
       ],
     },
     {
       id: "5-4",
-      en: "Green",
-      tr: "Yeşil",
+      en: "Blue",
+      tr: "Mavi",
+      partOfSpeech: ["sıfat", "isim"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "mavi; (gündelik) üzgün, keyifsiz" },
+        { partOfSpeech: "isim", tr: "mavi renk, mavi" },
+      ],
       examples: [
         {
-          en: "The grass is green in spring.",
-          tr: "İlkbaharda çimen yeşildir.",
+          en: "The sky is clear and blue today.",
+          tr: "Bugün gökyüzü açık ve mavi.",
         },
-        { en: "I need a green marker.", tr: "Yeşil bir keçeli kalem lazım." },
-        { en: "Green tea is healthy.", tr: "Yeşil çay sağlıklıdır." },
       ],
     },
     {
       id: "5-5",
-      en: "Yellow",
-      tr: "Sarı",
+      en: "Brown",
+      tr: "Kahverengi",
+      partOfSpeech: ["sıfat", "isim"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "kahverengi, kahve rengi; esmer" },
+        { partOfSpeech: "isim", tr: "kahverengi" },
+      ],
       examples: [
         {
-          en: "The sun looks yellow at sunset.",
-          tr: "Gün batımında güneş sarı görünür.",
-        },
-        { en: "She has a yellow backpack.", tr: "Sarı bir sırt çantası var." },
-        {
-          en: "Yellow flowers grow in the garden.",
-          tr: "Bahçede sarı çiçekler büyüyor.",
+          en: "He has brown eyes and black hair.",
+          tr: "Kahverengi gözleri ve siyah saçları var.",
         },
       ],
     },
     {
       id: "5-6",
-      en: "Orange",
-      tr: "Turuncu & Portakal",
-      examples: [
-        { en: "I painted the wall orange.", tr: "Duvarı turuncuya boyadım." },
+      en: "Gray",
+      tr: "Gri",
+      partOfSpeech: ["sıfat", "isim"],
+      meanings: [
         {
-          en: "She ate an orange for breakfast.",
-          tr: "Kahvaltıda bir portakal yedi.",
+          partOfSpeech: "sıfat",
+          tr: "gri; (saç) kır, ağarmış; kasvetli, sıkıcı",
         },
+        { partOfSpeech: "isim", tr: "gri renk" },
+      ],
+      examples: [
         {
-          en: "Orange leaves fall in autumn.",
-          tr: "Sonbaharda turuncu yapraklar düşer.",
+          en: "The sky was gray and it looked like rain.",
+          tr: "Gökyüzü griydi ve yağmur yağacak gibiydi.",
         },
       ],
     },
     {
       id: "5-7",
-      en: "Purple",
-      tr: "Mor",
-      similar: [
+      en: "Grey",
+      tr: "Gri",
+      partOfSpeech: ["sıfat", "isim"],
+      meanings: [
         {
-          en: "violet",
-          tr: "menekşe rengi / mor",
-          example: {
-            en: "She wore a violet scarf.",
-            tr: "Menekşe rengi bir atkı taktı.",
-          },
+          partOfSpeech: "sıfat",
+          tr: "gri; (saç) kır; kasvetli; (grey area) belirsiz",
         },
+        { partOfSpeech: "isim", tr: "gri renk" },
       ],
       examples: [
-        { en: "Purple grapes are sweet.", tr: "Mor üzümler tatlıdır." },
-        { en: "He chose a purple tie.", tr: "Mor bir kravat seçti." },
         {
-          en: "The flowers turned purple in the sun.",
-          tr: "Çiçekler güneşte mor oldu.",
+          en: "She is wearing a grey coat.",
+          tr: "Gri bir palto giyiyor.",
         },
       ],
     },
     {
       id: "5-8",
-      en: "Pink",
-      tr: "Pembe",
-      examples: [
-        { en: "The baby room is pink.", tr: "Bebek odası pembe." },
-        { en: "She likes pink shoes.", tr: "Pembe ayakkabıları seviyor." },
+      en: "Green",
+      tr: "Yeşil",
+      partOfSpeech: ["sıfat", "isim"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "yeşil; çevreci; toy, deneyimsiz; ham" },
         {
-          en: "Pink clouds appeared at dawn.",
-          tr: "Şafakta pembe bulutlar belirdi.",
+          partOfSpeech: "isim",
+          tr: "yeşil renk; çimenlik; (greens) yeşil sebzeler",
+        },
+      ],
+      examples: [
+        {
+          en: "She has green eyes.",
+          tr: "Yeşil gözleri var.",
         },
       ],
     },
     {
       id: "5-9",
-      en: "Black",
-      tr: "Siyah",
+      en: "Pink",
+      tr: "Pembe",
+      partOfSpeech: ["sıfat", "isim"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "pembe" },
+        { partOfSpeech: "isim", tr: "pembe (renk)" },
+      ],
       examples: [
-        { en: "He wears a black jacket.", tr: "Siyah bir ceket giyiyor." },
-        { en: "The cat is black and white.", tr: "Kedi siyah beyaz." },
         {
-          en: "Write your name in black ink.",
-          tr: "Adını siyah mürekkeple yaz.",
+          en: "She is wearing a pink dress.",
+          tr: "Pembe bir elbise giyiyor.",
         },
       ],
     },
     {
       id: "5-10",
-      en: "White",
-      tr: "Beyaz",
+      en: "Purple",
+      tr: "Mor",
+      partOfSpeech: ["sıfat", "isim"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "mor" },
+        { partOfSpeech: "isim", tr: "mor (renk)" },
+      ],
       examples: [
-        { en: "Snow is white and cold.", tr: "Kar beyaz ve soğuktur." },
-        { en: "She bought white curtains.", tr: "Beyaz perdeler aldı." },
         {
-          en: "The walls are white and clean.",
-          tr: "Duvarlar beyaz ve temiz.",
+          en: "She is wearing a purple dress.",
+          tr: "Mor bir elbise giyiyor.",
         },
       ],
     },
     {
       id: "5-11",
-      en: "Gray",
-      tr: "Gri",
-      similar: [
+      en: "Red",
+      tr: "Kırmızı",
+      partOfSpeech: ["sıfat", "isim"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "kırmızı, kızıl; (yüz) kızarmış" },
         {
-          en: "grey",
-          tr: "gri",
-          example: {
-            en: "The sky is grey before rain.",
-            tr: "Yağmurdan önce gökyüzü gridir.",
-          },
+          partOfSpeech: "isim",
+          tr: "kırmızı (renk); (in the red) zararda, borçlu",
         },
       ],
       examples: [
         {
-          en: "The sky is gray before rain.",
-          tr: "Yağmurdan önce gökyüzü gridir.",
+          en: "She has a red bicycle.",
+          tr: "Kırmızı bir bisikleti var.",
         },
-        { en: "He drives a gray car.", tr: "Gri bir araba kullanıyor." },
-        { en: "My gray sweater is warm.", tr: "Gri kazağım sıcak tutuyor." },
       ],
     },
     {
       id: "5-12",
-      en: "Brown",
-      tr: "Kahverengi",
-      examples: [
-        { en: "The dog has brown fur.", tr: "Köpeğin kahverengi tüyleri var." },
-        { en: "She has brown eyes.", tr: "Kahverengi gözleri var." },
+      en: "White",
+      tr: "Beyaz",
+      partOfSpeech: ["sıfat", "isim"],
+      meanings: [
         {
-          en: "Brown bread is on the table.",
-          tr: "Masada kahverengi ekmek var.",
+          partOfSpeech: "sıfat",
+          tr: "beyaz, ak; (ten) beyaz, solgun; (kahve) sütlü",
+        },
+        { partOfSpeech: "isim", tr: "beyaz renk; (yumurta) akı; (göz) akı" },
+      ],
+      examples: [
+        {
+          en: "She is wearing a white dress.",
+          tr: "Beyaz bir elbise giyiyor.",
         },
       ],
     },
     {
       id: "5-13",
-      en: "Dark",
-      tr: "Koyu",
-      similar: [
-        {
-          en: "deep",
-          tr: "koyu / derin",
-          example: {
-            en: "She prefers deep blue jeans.",
-            tr: "Koyu mavi kot pantolonu tercih eder.",
-          },
-        },
+      en: "Yellow",
+      tr: "Sarı",
+      partOfSpeech: ["sıfat", "fiil"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "sarı; (gündelik) korkak" },
+        { partOfSpeech: "fiil", tr: "sararmak" },
       ],
       examples: [
         {
-          en: "I prefer dark blue jeans.",
-          tr: "Koyu mavi kot pantolonu tercih ederim.",
-        },
-        { en: "The room is too dark.", tr: "Oda çok karanlık." },
-        {
-          en: "Dark chocolate tastes bitter.",
-          tr: "Bitter çikolata acımsıdır.",
+          en: "She has a yellow bike.",
+          tr: "Sarı bir bisikleti var.",
         },
       ],
     },
     {
       id: "5-14",
-      en: "Light",
-      tr: "Açık (renk)",
-      similar: [
+      en: "Dark",
+      tr: "Koyu, karanlık",
+      partOfSpeech: ["sıfat", "isim"],
+      meanings: [
         {
-          en: "pale",
-          tr: "açık / soluk",
-          example: {
-            en: "He wore a pale green shirt.",
-            tr: "Açık yeşil bir gömlek giydi.",
-          },
+          partOfSpeech: "sıfat",
+          tr: "karanlık; koyu; esmer; kasvetli, kötü, uğursuz",
         },
+        { partOfSpeech: "isim", tr: "karanlık; akşam karanlığı" },
       ],
       examples: [
         {
-          en: "She painted the walls light green.",
-          tr: "Duvarları açık yeşile boyadı.",
+          en: "The room is very dark. Turn on the light.",
+          tr: "Oda çok karanlık. Işığı aç.",
+        },
+      ],
+    },
+    {
+      id: "5-15",
+      en: "Light",
+      tr: "Açık, ışık",
+      partOfSpeech: ["isim", "sıfat", "fiil"],
+      meanings: [
+        {
+          partOfSpeech: "isim",
+          tr: "ışık; lamba; aydınlık; (in a new light) bakış açısı",
         },
         {
-          en: "Light colors make rooms feel bigger.",
-          tr: "Açık renkler odaları daha geniş hissettirir.",
+          partOfSpeech: "sıfat",
+          tr: "hafif; (renk) açık; aydınlık; az, hafif (trafik, yemek)",
         },
+        { partOfSpeech: "fiil", tr: "yakmak, tutuşturmak; aydınlatmak" },
+      ],
+      examples: [
         {
-          en: "He wore a light gray suit.",
-          tr: "Açık gri bir takım elbise giydi.",
+          en: "Please turn on the light.",
+          tr: "Lütfen ışığı aç.",
         },
       ],
     },

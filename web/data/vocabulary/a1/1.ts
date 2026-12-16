@@ -2,427 +2,336 @@ import type { VocabularyCategory } from "@/data/vocabulary/types";
 
 export const vocabularyCategory1: VocabularyCategory = {
   id: "1",
-  title: "Selamlaşma & Vedalaşma",
+  title: "Selamlaşma ve Temel İfadeler",
   words: [
     {
       id: "1-1",
       en: "Hello",
-      tr: "Merhaba",
-      // image: "/vocabulary/a1/hello.webp",
-      similar: [
-        {
-          en: "hi",
-          tr: "selam",
-          example: {
-            en: "Hi! How are you?",
-            tr: "Selam! Nasılsın?",
-          },
-        },
-        {
-          en: "hey",
-          tr: "hey",
-          example: {
-            en: "Hey, wait for me!",
-            tr: "Hey, beni bekle!",
-          },
-        },
-      ],
+      tr: "Merhaba, selam",
+      partOfSpeech: ["ünlem", "isim"],
       examples: [
-        { en: "Hello! How are you today?", tr: "Merhaba! Bugün nasılsın?" },
         {
-          en: "She said hello to everyone in the room.",
-          tr: "Odadaki herkese merhaba dedi.",
+          en: "Hello, how are you?",
+          tr: "Merhaba, nasılsın?",
         },
-        { en: "Hello, my name is Anna.", tr: "Merhaba, benim adım Anna." },
       ],
     },
     {
       id: "1-2",
       en: "Hi",
-      tr: "Selam",
-      similar: [
-        {
-          en: "hello",
-          tr: "merhaba",
-          example: {
-            en: "Hello, nice to meet you.",
-            tr: "Merhaba, tanıştığımıza memnun oldum.",
-          },
-        },
-        {
-          en: "hey",
-          tr: "hey",
-          example: {
-            en: "Hey, are you ready?",
-            tr: "Hey, hazır mısın?",
-          },
-        },
-      ],
+      tr: "Merhaba, selam",
+      partOfSpeech: ["ünlem"],
       examples: [
-        { en: "Hi! Nice to see you.", tr: "Selam! Seni görmek güzel." },
         {
-          en: "Hi, are you free this evening?",
-          tr: "Selam, bu akşam müsait misin?",
+          en: "Hi, my name is Anna and I'll be your guide today.",
+          tr: "Merhaba, adım Anna ve bugün rehberiniz ben olacağım.",
         },
-        { en: "He waved and said hi.", tr: "El sallayıp selam dedi." },
       ],
     },
     {
       id: "1-3",
       en: "Good morning",
       tr: "Günaydın",
+      partOfSpeech: ["kalıp"],
       examples: [
         {
           en: "Good morning! Did you sleep well?",
           tr: "Günaydın! İyi uyudun mu?",
         },
+      ],
+    },
+    {
+      id: "1-4",
+      en: "Good afternoon",
+      tr: "Tünaydın, iyi günler",
+      partOfSpeech: ["kalıp"],
+      examples: [
         {
-          en: "I always say good morning to my neighbors.",
-          tr: "Komşularıma her zaman günaydın derim.",
+          en: "Good afternoon, how can I help you?",
+          tr: "İyi günler, size nasıl yardımcı olabilirim?",
         },
+      ],
+    },
+    {
+      id: "1-5",
+      en: "Good evening",
+      tr: "İyi akşamlar",
+      partOfSpeech: ["kalıp"],
+      examples: [
         {
-          en: "Good morning, class. Please sit down.",
-          tr: "Günaydın sınıf. Lütfen oturun.",
+          en: "Good evening, everyone. Welcome to the show.",
+          tr: "Herkese iyi akşamlar. Programa hoş geldiniz.",
         },
       ],
     },
     {
       id: "1-6",
-      en: "Good afternoon",
-      tr: "İyi günler",
+      en: "Good night",
+      tr: "İyi geceler",
+      partOfSpeech: ["kalıp"],
       examples: [
         {
-          en: "Good afternoon! How may I help you?",
-          tr: "İyi günler! Size nasıl yardımcı olabilirim?",
+          en: "Good night, Mum. See you in the morning.",
+          tr: "İyi geceler anne. Sabah görüşürüz.",
         },
-        {
-          en: "Good afternoon, I have an appointment at two.",
-          tr: "İyi günler, saat ikide randevum var.",
-        },
-        { en: "Good afternoon, everyone.", tr: "Herkese iyi günler." },
       ],
     },
     {
       id: "1-7",
-      en: "Good evening",
-      tr: "İyi akşamlar",
+      en: "Bye",
+      tr: "Hoşça kal, görüşürüz",
+      partOfSpeech: ["ünlem"],
+      meanings: [
+        { partOfSpeech: "ünlem", tr: "Hoşça kal, güle güle, görüşürüz" },
+      ],
       examples: [
         {
-          en: "Good evening! Welcome to our restaurant.",
-          tr: "İyi akşamlar! Restoranımıza hoş geldiniz.",
-        },
-        {
-          en: "Good evening, ladies and gentlemen.",
-          tr: "İyi akşamlar, bayanlar ve baylar.",
-        },
-        {
-          en: "They greeted us with a warm good evening.",
-          tr: "Bizi sıcak bir iyi akşamlar ile karşıladılar.",
+          en: "Bye, see you tomorrow!",
+          tr: "Hoşça kal, yarın görüşürüz!",
         },
       ],
     },
     {
       id: "1-8",
-      en: "Good night",
-      tr: "İyi geceler",
+      en: "Bye-bye",
+      tr: "Hoşça kal, bay bay",
+      partOfSpeech: ["ünlem"],
+      meanings: [
+        { partOfSpeech: "ünlem", tr: "Hoşça kal, güle güle, bay bay" },
+      ],
       examples: [
-        { en: "Good night! Sleep well.", tr: "İyi geceler! İyi uyu." },
         {
-          en: "She kissed her child and said good night.",
-          tr: "Çocuğunu öptü ve iyi geceler dedi.",
-        },
-        {
-          en: "Good night, see you tomorrow.",
-          tr: "İyi geceler, yarın görüşürüz.",
+          en: "The little girl waved and said bye-bye to her grandparents.",
+          tr: "Küçük kız el sallayıp büyükannesiyle büyükbabasına bay bay dedi.",
         },
       ],
     },
     {
       id: "1-9",
       en: "Goodbye",
-      tr: "Hoşça kal",
-      similar: [
-        {
-          en: "bye",
-          tr: "hoşça kal",
-          example: {
-            en: "Bye! See you tomorrow.",
-            tr: "Hoşça kal! Yarın görüşürüz.",
-          },
-        },
-        {
-          en: "see you",
-          tr: "görüşürüz",
-          example: {
-            en: "I have to go. See you!",
-            tr: "Gitmem lazım. Görüşürüz!",
-          },
-        },
+      tr: "Hoşça kal, güle güle",
+      partOfSpeech: ["ünlem", "isim"],
+      meanings: [
+        { partOfSpeech: "ünlem", tr: "hoşça kal, güle güle, elveda" },
+        { partOfSpeech: "isim", tr: "veda, vedalaşma" },
       ],
       examples: [
-        { en: "Goodbye! Have a safe trip.", tr: "Hoşça kal! İyi yolculuklar." },
         {
-          en: "They said goodbye at the station.",
-          tr: "İstasyonda hoşça kal dediler.",
+          en: "Goodbye, Mum! See you after school.",
+          tr: "Hoşça kal anne! Okuldan sonra görüşürüz.",
         },
-        { en: "Goodbye for now.", tr: "Şimdilik hoşça kal." },
       ],
     },
     {
       id: "1-10",
-      en: "Bye",
-      tr: "Hoşça kal / Güle güle",
-      similar: [
+      en: "Good-bye",
+      tr: "Hoşça kal, güle güle",
+      partOfSpeech: ["ünlem", "isim"],
+      meanings: [
         {
-          en: "goodbye",
-          tr: "hoşça kal",
-          example: {
-            en: "Goodbye, and take care.",
-            tr: "Hoşça kal, kendine iyi bak.",
-          },
+          partOfSpeech: "ünlem",
+          tr: "Hoşça kal, güle güle, Allah'a ısmarladık",
         },
-        {
-          en: "see you",
-          tr: "görüşürüz",
-          example: {
-            en: "See you at school!",
-            tr: "Okulda görüşürüz!",
-          },
-        },
+        { partOfSpeech: "isim", tr: "veda" },
       ],
       examples: [
-        { en: "Bye! Call me tonight.", tr: "Hoşça kal! Bu gece beni ara." },
         {
-          en: "She shouted bye from the car.",
-          tr: "Arabadan güle güle diye bağırdı.",
-        },
-        {
-          en: "Bye everyone, I am leaving.",
-          tr: "Herkese hoşça kal, gidiyorum.",
+          en: "Good-bye, see you next week!",
+          tr: "Hoşça kal, haftaya görüşürüz!",
         },
       ],
     },
     {
       id: "1-11",
       en: "Welcome",
-      tr: "Hoş geldin",
-      examples: [
-        { en: "Welcome to our home!", tr: "Evimize hoş geldin!" },
+      tr: "Hoş geldin, hoş geldiniz",
+      partOfSpeech: ["ünlem", "fiil", "sıfat"],
+      meanings: [
+        { partOfSpeech: "ünlem", tr: "hoş geldin, hoş geldiniz" },
         {
-          en: "You are always welcome here.",
-          tr: "Burada her zaman hoş geldin.",
+          partOfSpeech: "fiil",
+          tr: "karşılamak; memnuniyetle karşılamak, hoş karşılamak",
         },
-        { en: "Welcome back to class.", tr: "Sınıfa tekrar hoş geldin." },
+        {
+          partOfSpeech: "sıfat",
+          tr: "hoş karşılanan, memnuniyet verici; (you're welcome) rica ederim, bir şey değil",
+        },
+      ],
+      examples: [
+        {
+          en: "Welcome to our home!",
+          tr: "Evimize hoş geldiniz!",
+        },
       ],
     },
     {
       id: "1-12",
-      en: "Thank you",
-      tr: "Teşekkür ederim",
-      similar: [
+      en: "Dear",
+      tr: "Sevgili, değerli",
+      partOfSpeech: ["sıfat", "isim", "ünlem"],
+      meanings: [
         {
-          en: "thanks",
-          tr: "teşekkürler",
-          example: {
-            en: "Thanks for your help.",
-            tr: "Yardımın için teşekkürler.",
-          },
+          partOfSpeech: "sıfat",
+          tr: "sevgili, aziz, değerli; (mektupta) sayın; pahalı",
         },
+        { partOfSpeech: "isim", tr: "canım, sevgilim (hitap)" },
+        { partOfSpeech: "ünlem", tr: "(oh dear) eyvah, aman" },
       ],
       examples: [
         {
-          en: "Thank you for your help.",
-          tr: "Yardımın için teşekkür ederim.",
-        },
-        { en: "Thank you so much!", tr: "Çok teşekkür ederim!" },
-        {
-          en: "I want to say thank you to my teacher.",
-          tr: "Öğretmenime teşekkür ederim demek istiyorum.",
+          en: "Dear Emma, thank you for your letter.",
+          tr: "Sevgili Emma, mektubun için teşekkür ederim.",
         },
       ],
     },
     {
       id: "1-13",
-      en: "Thanks",
-      tr: "Teşekkürler",
-      similar: [
-        {
-          en: "thank you",
-          tr: "teşekkür ederim",
-          example: {
-            en: "Thank you for the gift.",
-            tr: "Hediye için teşekkür ederim.",
-          },
-        },
-      ],
+      en: "Mr.",
+      tr: "Bay",
+      partOfSpeech: ["isim"],
       examples: [
-        { en: "Thanks for the coffee.", tr: "Kahve için teşekkürler." },
         {
-          en: "Thanks, that was kind of you.",
-          tr: "Teşekkürler, çok naziktin.",
-        },
-        {
-          en: "Many thanks for the invitation.",
-          tr: "Davet için çok teşekkürler.",
+          en: "Mr. Brown is our new English teacher.",
+          tr: "Bay Brown yeni İngilizce öğretmenimiz.",
         },
       ],
     },
     {
       id: "1-14",
-      en: "Please",
-      tr: "Lütfen",
+      en: "Mrs.",
+      tr: "Bayan",
+      partOfSpeech: ["isim"],
       examples: [
-        { en: "Please open the window.", tr: "Lütfen pencereyi aç." },
         {
-          en: "Can you help me, please?",
-          tr: "Lütfen bana yardım edebilir misin?",
-        },
-        {
-          en: "Please wait here for a moment.",
-          tr: "Lütfen bir dakika burada bekle.",
+          en: "Mrs. Green lives next door.",
+          tr: "Bayan Green yan evde oturuyor.",
         },
       ],
     },
     {
       id: "1-15",
-      en: "OK",
-      tr: "Tamam",
-      similar: [
+      en: "Please",
+      tr: "Lütfen",
+      partOfSpeech: ["ünlem", "fiil"],
+      meanings: [
+        { partOfSpeech: "ünlem", tr: "lütfen" },
         {
-          en: "okay",
-          tr: "tamam",
-          example: {
-            en: "Okay, I understand.",
-            tr: "Tamam, anladım.",
-          },
-        },
-        {
-          en: "alright",
-          tr: "peki",
-          example: {
-            en: "Alright, let's go.",
-            tr: "Peki, gidelim.",
-          },
+          partOfSpeech: "fiil",
+          tr: "memnun etmek, hoşnut etmek; (as you please) istemek, dilemek",
         },
       ],
       examples: [
         {
-          en: "OK, I will meet you at five.",
-          tr: "Tamam, seninle saat beşte buluşacağım.",
+          en: "Please read the instructions carefully.",
+          tr: "Lütfen talimatları dikkatle okuyun.",
         },
-        { en: "Is everything OK?", tr: "Her şey tamam mı?" },
-        { en: "OK, let's start the lesson.", tr: "Tamam, derse başlayalım." },
       ],
     },
     {
       id: "1-16",
-      en: "Yes",
-      tr: "Evet",
-      similar: [
-        {
-          en: "yeah",
-          tr: "evet",
-          example: {
-            en: "Yeah, that sounds good.",
-            tr: "Evet, kulağa iyi geliyor.",
-          },
-        },
-        {
-          en: "sure",
-          tr: "tabii",
-          example: {
-            en: "Sure, I can help you.",
-            tr: "Tabii, sana yardım edebilirim.",
-          },
-        },
+      en: "Thanks",
+      tr: "Teşekkürler, sağ ol",
+      partOfSpeech: ["ünlem", "isim"],
+      meanings: [
+        { partOfSpeech: "ünlem", tr: "teşekkürler, sağ ol" },
+        { partOfSpeech: "isim", tr: "teşekkür, şükran" },
       ],
       examples: [
         {
-          en: "Yes, I understand the question.",
-          tr: "Evet, soruyu anlıyorum.",
-        },
-        { en: "Yes, she is my sister.", tr: "Evet, o benim kız kardeşim." },
-        {
-          en: "Would you like tea? Yes, please.",
-          tr: "Çay ister misin? Evet, lütfen.",
+          en: "Thanks for the lovely gift!",
+          tr: "Güzel hediye için teşekkürler!",
         },
       ],
     },
     {
       id: "1-17",
-      en: "No",
-      tr: "Hayır",
+      en: "Thank you",
+      tr: "Teşekkür ederim",
+      partOfSpeech: ["kalıp"],
       examples: [
-        { en: "No, I do not need help.", tr: "Hayır, yardıma ihtiyacım yok." },
-        { en: "No, thank you.", tr: "Hayır, teşekkürler." },
         {
-          en: "Is it raining? No, it is sunny.",
-          tr: "Yağmur yağıyor mu? Hayır, güneşli.",
+          en: "Thank you for your help.",
+          tr: "Yardımın için teşekkür ederim.",
         },
       ],
     },
     {
       id: "1-18",
       en: "Sorry",
-      tr: "Özür dilerim",
-      similar: [
-        {
-          en: "excuse me",
-          tr: "affedersiniz",
-          example: {
-            en: "Excuse me, where is the station?",
-            tr: "Affedersiniz, istasyon nerede?",
-          },
-        },
-        {
-          en: "apologies",
-          tr: "özürler",
-          example: {
-            en: "Apologies for the delay.",
-            tr: "Gecikme için özürler.",
-          },
-        },
+      tr: "Üzgün",
+      partOfSpeech: ["sıfat", "ünlem"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "üzgün; pişman; acınacak, içler acısı" },
+        { partOfSpeech: "ünlem", tr: "özür dilerim, pardon; (soru) efendim?" },
       ],
       examples: [
-        { en: "Sorry, I am late.", tr: "Özür dilerim, geç kaldım." },
-        { en: "Sorry for the mistake.", tr: "Hata için özür dilerim." },
-        { en: "I am sorry if I hurt you.", tr: "Seni üzdüysem özür dilerim." },
+        {
+          en: "She was sorry that she missed the party.",
+          tr: "Partiyi kaçırdığı için üzgündü.",
+        },
       ],
     },
     {
       id: "1-19",
-      en: "What's up?",
-      tr: "Ne haber?",
-      similar: [
-        {
-          en: "how are you",
-          tr: "nasılsın",
-          example: {
-            en: "How are you doing today?",
-            tr: "Bugün **nasılsın?**",
-          },
-        },
-        {
-          en: "hey",
-          tr: "selam",
-          example: {
-            en: "Hey! Good to see you.",
-            tr: "Selam! Seni görmek güzel.",
-          },
-        },
+      en: "Yes",
+      tr: "Evet",
+      partOfSpeech: ["zarf", "isim"],
+      meanings: [
+        { partOfSpeech: "zarf", tr: "evet" },
+        { partOfSpeech: "isim", tr: "evet yanıtı, kabul oyu" },
       ],
       examples: [
         {
-          en: "What's up? I have not seen you in weeks.",
-          tr: "Ne haber? Haftalardır görüşmedik.",
+          en: "'Do you like pizza?' 'Yes, I do.'",
+          tr: "'Pizza sever misin?' 'Evet, severim.'",
+        },
+      ],
+    },
+    {
+      id: "1-20",
+      en: "No",
+      tr: "Hayır",
+      partOfSpeech: ["zarf", "belirleyici", "isim"],
+      meanings: [
+        {
+          partOfSpeech: "zarf",
+          tr: "hayır; (karşılaştırma) hiç, hiç de ... değil",
         },
         {
-          en: "Hey, what's up with you today?",
-          tr: "Selam, bugün sende **ne var?**",
+          partOfSpeech: "belirleyici",
+          tr: "hiç, hiçbir; (No smoking vb.) yasaktır",
+        },
+        { partOfSpeech: "isim", tr: "hayır cevabı, ret oyu" },
+      ],
+      examples: [
+        {
+          en: "No, thank you. I'm not hungry.",
+          tr: "Hayır, teşekkür ederim. Aç değilim.",
+        },
+      ],
+    },
+    {
+      id: "1-21",
+      en: "OK / Okay / Okey",
+      tr: "Tamam, peki, olur",
+      partOfSpeech: ["ünlem", "sıfat", "isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "ünlem", tr: "tamam, peki, olur" },
+        {
+          partOfSpeech: "sıfat",
+          tr: "iyi, fena değil; uygun, kabul edilebilir",
+        },
+        { partOfSpeech: "isim", tr: "onay, izin" },
+        { partOfSpeech: "fiil", tr: "onaylamak" },
+      ],
+      examples: [
+        {
+          en: "OK, let's begin with the first question.",
+          tr: "Tamam, ilk soruyla başlayalım.",
         },
         {
-          en: "Not much. What's up?",
-          tr: "Pek bir şey yok. Senden ne haber?",
+          en: "Okay, see you tomorrow!",
+          tr: "Tamam, yarın görüşürüz!",
         },
       ],
     },

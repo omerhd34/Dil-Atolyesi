@@ -2,687 +2,360 @@ import type { VocabularyCategory } from "@/data/vocabulary/types";
 
 export const vocabularyCategory13: VocabularyCategory = {
   id: "13",
-  title: "Mobilya & Ev Eşyaları",
+  title: "Duygular",
   words: [
     {
       id: "13-1",
-      en: "Desk",
-      tr: "Çalışma Masası",
-      similar: [
-        {
-          en: "table",
-          tr: "masa",
-          example: {
-            en: "The books are on the table.",
-            tr: "Kitaplar masanın üzerinde.",
-          },
-        },
+      en: "Happy",
+      tr: "Mutlu",
+      partOfSpeech: ["sıfat"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "mutlu, memnun; istekli; uygun" },
       ],
       examples: [
         {
-          en: "I study at my desk every evening.",
-          tr: "Her akşam çalışma masamda ders çalışırım.",
+          en: "I'm very happy today.",
+          tr: "Bugün çok mutluyum.",
         },
-        { en: "There is a lamp on the desk.", tr: "Masada bir lamba var." },
-        { en: "Keep your desk tidy.", tr: "Masasını düzenli tut." },
       ],
     },
     {
       id: "13-2",
-      en: "Chair",
-      tr: "Sandalye",
-      similar: [
+      en: "Sad",
+      tr: "Üzgün",
+      partOfSpeech: ["sıfat"],
+      meanings: [
         {
-          en: "seat",
-          tr: "koltuk / oturak",
-          example: {
-            en: "Please take a seat.",
-            tr: "Lütfen oturun.",
-          },
+          partOfSpeech: "sıfat",
+          tr: "üzgün; üzücü, acıklı; acınası, içler acısı",
         },
       ],
       examples: [
-        { en: "Please sit on this chair.", tr: "Lütfen bu sandalyeye otur." },
-        { en: "The chair is broken.", tr: "Sandalye kırık." },
         {
-          en: "We need four chairs for dinner.",
-          tr: "Akşam yemeği için dört sandalye lazım.",
+          en: "She felt sad after leaving her hometown.",
+          tr: "Memleketinden ayrıldıktan sonra kendini üzgün hissetti.",
         },
       ],
     },
     {
       id: "13-3",
-      en: "Table",
-      tr: "Masa",
-      similar: [
+      en: "Angry",
+      tr: "Kızgın, öfkeli",
+      partOfSpeech: ["sıfat"],
+      meanings: [
         {
-          en: "desk",
-          tr: "çalışma masası",
-          example: {
-            en: "I work at my desk every day.",
-            tr: "Her gün masamda çalışırım.",
-          },
+          partOfSpeech: "sıfat",
+          tr: "kızgın, öfkeli; (yara) iltihaplı, kızarmış",
         },
       ],
       examples: [
-        { en: "The food is on the table.", tr: "Yemek masanın üzerinde." },
-        { en: "Set the table for lunch.", tr: "Öğle yemeği için masayı kur." },
-        { en: "This table is made of wood.", tr: "Bu masa ahşaptan yapılmış." },
+        {
+          en: "My father was angry because I came home late.",
+          tr: "Eve geç geldiğim için babam kızgındı.",
+        },
       ],
     },
     {
       id: "13-4",
-      en: "Sofa",
-      tr: "Kanepe / Koltuk",
-      similar: [
+      en: "Afraid",
+      tr: "Korkmuş, korkan",
+      partOfSpeech: ["sıfat"],
+      meanings: [
         {
-          en: "couch",
-          tr: "kanepe",
-          example: {
-            en: "We sat on the couch and watched TV.",
-            tr: "Kanepede oturup televizyon izledik.",
-          },
+          partOfSpeech: "sıfat",
+          tr: "korkan, korkmuş; çekinen, endişeli; (I'm afraid) maalesef, korkarım ki",
         },
       ],
       examples: [
         {
-          en: "We sit on the sofa and watch TV.",
-          tr: "Kanepede oturup televizyon izleriz.",
+          en: "My little sister is afraid of dogs.",
+          tr: "Küçük kız kardeşim köpeklerden korkuyor.",
         },
-        { en: "The sofa is very comfortable.", tr: "Kanepe çok rahat." },
-        { en: "The cat sleeps on the sofa.", tr: "Kedi kanepede uyuyor." },
       ],
     },
     {
       id: "13-5",
-      en: "Bed",
-      tr: "Yatak",
+      en: "Bored",
+      tr: "Sıkılmış",
+      partOfSpeech: ["sıfat"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "sıkılmış, canı sıkılmış; bıkmış" },
+      ],
       examples: [
-        { en: "I go to bed at ten o'clock.", tr: "Saat onda yatağa giderim." },
-        { en: "Make your bed in the morning.", tr: "Sabah yatağını topla." },
         {
-          en: "The bed is too soft for me.",
-          tr: "Yatak benim için çok yumuşak.",
+          en: "I'm bored. Let's go for a walk.",
+          tr: "Canım sıkıldı. Hadi yürüyüşe çıkalım.",
         },
       ],
     },
     {
       id: "13-6",
-      en: "Wardrobe",
-      tr: "Gardırop",
-      similar: [
-        {
-          en: "closet",
-          tr: "dolap",
-          example: {
-            en: "My shoes are in the closet.",
-            tr: "Ayakkabılarım dolapta.",
-          },
-        },
-      ],
+      en: "Boring",
+      tr: "Sıkıcı",
+      partOfSpeech: ["sıfat"],
+      meanings: [{ partOfSpeech: "sıfat", tr: "sıkıcı, usandırıcı, tekdüze" }],
       examples: [
         {
-          en: "My clothes are in the wardrobe.",
-          tr: "Kıyafetlerim gardıropta.",
-        },
-        {
-          en: "She opened the wardrobe quietly.",
-          tr: "Gardırobu sessizce açtı.",
-        },
-        {
-          en: "The wardrobe is full of coats.",
-          tr: "Gardırop montlarla dolu.",
+          en: "The film was so boring that I fell asleep.",
+          tr: "Film o kadar sıkıcıydı ki uyuyakaldım.",
         },
       ],
     },
     {
       id: "13-7",
-      en: "Cabinet",
-      tr: "Dolap",
-      similar: [
-        {
-          en: "cupboard",
-          tr: "dolap",
-          example: {
-            en: "The cups are in the cupboard.",
-            tr: "Fincanlar dolapta.",
-          },
-        },
+      en: "Excited",
+      tr: "Heyecanlı",
+      partOfSpeech: ["sıfat"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "heyecanlı, coşkulu; (fizik) uyarılmış" },
       ],
       examples: [
-        { en: "The plates are in the cabinet.", tr: "Tabaklar dolapta." },
-        { en: "Lock the medicine cabinet.", tr: "İlaç dolabını kilitle." },
         {
-          en: "He fixed the kitchen cabinet.",
-          tr: "Mutfak dolabını tamir etti.",
+          en: "The children are excited about the holiday.",
+          tr: "Çocuklar tatil için heyecanlı.",
         },
       ],
     },
     {
       id: "13-8",
-      en: "Mirror",
-      tr: "Ayna",
+      en: "Exciting",
+      tr: "Heyecan verici",
+      partOfSpeech: ["sıfat"],
+      meanings: [
+        {
+          partOfSpeech: "sıfat",
+          tr: "heyecan verici, heyecanlı; coşku uyandıran",
+        },
+      ],
       examples: [
         {
-          en: "She looked at herself in the mirror.",
-          tr: "Aynada kendine baktı.",
+          en: "The football match was very exciting.",
+          tr: "Futbol maçı çok heyecanlıydı.",
         },
-        { en: "The mirror is on the wall.", tr: "Ayna duvarda." },
-        { en: "Clean the bathroom mirror.", tr: "Banyo aynasını temizle." },
       ],
     },
     {
       id: "13-9",
-      en: "Lamp",
-      tr: "Lamba",
-      similar: [
+      en: "Tired",
+      tr: "Yorgun",
+      partOfSpeech: ["sıfat"],
+      meanings: [
         {
-          en: "light",
-          tr: "ışık",
-          example: {
-            en: "Turn on the light, please.",
-            tr: "Lütfen ışığı aç.",
-          },
+          partOfSpeech: "sıfat",
+          tr: "yorgun; (tired of) -den bıkmış, usanmış; (fikir, söz) eskimiş, basmakalıp",
         },
       ],
       examples: [
-        { en: "Turn on the lamp, please.", tr: "Lütfen lambayı aç." },
-        { en: "The lamp gives warm light.", tr: "Lamba sıcak ışık veriyor." },
-        { en: "My desk lamp is broken.", tr: "Masa lambam bozuk." },
+        {
+          en: "I'm tired, so I'm going to bed early.",
+          tr: "Yorgunum, o yüzden erken yatıyorum.",
+        },
       ],
     },
     {
       id: "13-10",
-      en: "Fan",
-      tr: "Vantilatör",
+      en: "Hungry",
+      tr: "Aç",
+      partOfSpeech: ["sıfat"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "aç; (for) -e aç, hasret; hırslı" },
+      ],
       examples: [
-        { en: "It is hot, turn on the fan.", tr: "Sıcak, vantilatörü aç." },
-        { en: "The fan spins slowly.", tr: "Vantilatör yavaş dönüyor." },
         {
-          en: "We sleep with a fan in summer.",
-          tr: "Yazın vantilatörle uyuruz.",
+          en: "I'm hungry. Let's eat something.",
+          tr: "Açım. Bir şeyler yiyelim.",
         },
       ],
     },
     {
       id: "13-11",
-      en: "Television",
-      tr: "Televizyon",
-      similar: [
+      en: "Busy",
+      tr: "Meşgul, yoğun",
+      partOfSpeech: ["sıfat"],
+      meanings: [
         {
-          en: "TV",
-          tr: "televizyon",
-          example: {
-            en: "We watch the news on TV.",
-            tr: "Televizyonda haberleri izleriz.",
-          },
+          partOfSpeech: "sıfat",
+          tr: "meşgul, yoğun; (yer) işlek, kalabalık; (telefon) meşgul",
         },
       ],
       examples: [
         {
-          en: "We watch the news on television.",
-          tr: "Televizyonda haberleri izleriz.",
-        },
-        {
-          en: "The television is in the living room.",
-          tr: "Televizyon oturma odasında.",
-        },
-        {
-          en: "Turn off the television at night.",
-          tr: "Gece televizyonu kapat.",
+          en: "I'm very busy today. Can we talk tomorrow?",
+          tr: "Bugün çok meşgulüm. Yarın konuşabilir miyiz?",
         },
       ],
     },
     {
       id: "13-12",
-      en: "Radio",
-      tr: "Radyo",
+      en: "Interested",
+      tr: "İlgili, meraklı",
+      partOfSpeech: ["sıfat"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "ilgili, meraklı; istekli; çıkarı olan" },
+      ],
       examples: [
         {
-          en: "I listen to music on the radio.",
-          tr: "Radyoda müzik dinlerim.",
+          en: "I'm interested in football.",
+          tr: "Futbolla ilgileniyorum.",
         },
-        { en: "The radio is too loud.", tr: "Radyo çok yüksek." },
-        { en: "He fixed the old radio.", tr: "Eski radyoyu tamir etti." },
       ],
     },
     {
       id: "13-13",
-      en: "Phone",
-      tr: "Telefon",
-      similar: [
-        {
-          en: "telephone",
-          tr: "telefon",
-          example: {
-            en: "The telephone is ringing.",
-            tr: "Telefon çalıyor.",
-          },
-        },
-      ],
+      en: "Interesting",
+      tr: "İlginç",
+      partOfSpeech: ["sıfat"],
+      meanings: [{ partOfSpeech: "sıfat", tr: "ilginç, ilgi çekici" }],
       examples: [
-        { en: "Answer the phone, please.", tr: "Lütfen telefona cevap ver." },
-        { en: "The phone is ringing.", tr: "Telefon çalıyor." },
         {
-          en: "I charge my phone at night.",
-          tr: "Telefonumu gece şarj ederim.",
+          en: "This is a very interesting book.",
+          tr: "Bu çok ilginç bir kitap.",
         },
       ],
     },
     {
       id: "13-14",
-      en: "Computer",
-      tr: "Bilgisayar",
-      similar: [
+      en: "Feel",
+      tr: "Hissetmek",
+      partOfSpeech: ["fiil", "isim"],
+      meanings: [
         {
-          en: "PC",
-          tr: "bilgisayar",
-          example: {
-            en: "I use my PC for work.",
-            tr: "İş için bilgisayarımı kullanırım.",
-          },
+          partOfSpeech: "fiil",
+          tr: "hissetmek; (dokunarak) yoklamak, el sürmek; düşünmek, kanısında olmak; (feel like) canı istemek",
         },
+        { partOfSpeech: "isim", tr: "his, duygu; dokunuş, doku; ortam, hava" },
       ],
       examples: [
         {
-          en: "I work on my computer at home.",
-          tr: "Evde bilgisayarımda çalışırım.",
-        },
-        { en: "The computer is very fast.", tr: "Bilgisayar çok hızlı." },
-        {
-          en: "Restart the computer, please.",
-          tr: "Lütfen bilgisayarı yeniden başlat.",
+          en: "I feel very tired today.",
+          tr: "Bugün kendimi çok yorgun hissediyorum.",
         },
       ],
     },
     {
       id: "13-15",
-      en: "Printer",
-      tr: "Yazıcı",
-      examples: [
-        { en: "The printer is out of paper.", tr: "Yazıcının kağıdı bitti." },
+      en: "Felt",
+      tr: "Hissetti",
+      partOfSpeech: ["fiil", "isim"],
+      meanings: [
         {
-          en: "I printed my homework on the printer.",
-          tr: "Ödevimi yazıcıdan çıkardım.",
+          partOfSpeech: "fiil",
+          tr: "hissetti, duydu; düşündü (feel fiilinin geçmiş zamanı)",
         },
+        { partOfSpeech: "isim", tr: "keçe" },
+      ],
+      examples: [
         {
-          en: "Connect the printer to the computer.",
-          tr: "Yazıcıyı bilgisayara bağla.",
+          en: "I felt happy when I saw my friends.",
+          tr: "Arkadaşlarımı görünce mutlu hissettim.",
         },
       ],
     },
     {
       id: "13-16",
-      en: "Refrigerator",
-      tr: "Buzdolabı",
-      similar: [
+      en: "Love",
+      tr: "Sevmek",
+      partOfSpeech: ["fiil", "isim"],
+      meanings: [
         {
-          en: "fridge",
-          tr: "buzdolabı",
-          example: {
-            en: "Put the milk in the fridge.",
-            tr: "Sütü buzdolabına koy.",
-          },
+          partOfSpeech: "fiil",
+          tr: "sevmek; âşık olmak; çok hoşlanmak, bayılmak",
+        },
+        {
+          partOfSpeech: "isim",
+          tr: "aşk, sevgi; tutku, düşkünlük; sevgili; (tenis) sıfır",
         },
       ],
       examples: [
         {
-          en: "Put the milk in the refrigerator.",
-          tr: "Sütü buzdolabına koy.",
-        },
-        {
-          en: "The refrigerator keeps food cold.",
-          tr: "Buzdolabı yiyecekleri soğuk tutar.",
-        },
-        {
-          en: "Our refrigerator is full today.",
-          tr: "Buzdolabımız bugün dolu.",
+          en: "I love my family very much.",
+          tr: "Ailemi çok seviyorum.",
         },
       ],
     },
     {
       id: "13-17",
-      en: "Microwave",
-      tr: "Mikrodalga",
+      en: "Like",
+      tr: "Sevmek, hoşlanmak",
+      partOfSpeech: ["fiil", "edat", "bağlaç"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "sevmek, hoşlanmak; (would like) istemek" },
+        { partOfSpeech: "edat", tr: "gibi, -e benzer; örneğin, ... gibi" },
+        { partOfSpeech: "bağlaç", tr: "sanki, -diği gibi" },
+      ],
       examples: [
         {
-          en: "Heat the soup in the microwave.",
-          tr: "Çorbayı mikrodalgada ısıt.",
-        },
-        {
-          en: "The microwave beeped when it finished.",
-          tr: "Bitince mikrodalga bip sesi çıkardı.",
-        },
-        {
-          en: "Do not put metal in the microwave.",
-          tr: "Mikrodalgaya metal koyma.",
+          en: "I like chocolate ice cream.",
+          tr: "Çikolatalı dondurmayı severim.",
         },
       ],
     },
     {
       id: "13-18",
-      en: "Toaster",
-      tr: "Tost Makinesi",
+      en: "Hate",
+      tr: "Nefret etmek",
+      partOfSpeech: ["fiil", "isim"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "nefret etmek, hiç sevmemek" },
+        { partOfSpeech: "isim", tr: "nefret, kin" },
+      ],
       examples: [
         {
-          en: "I make toast with the toaster.",
-          tr: "Tost makinesiyle tost yaparım.",
-        },
-        {
-          en: "The toaster is on the counter.",
-          tr: "Tost makinesi tezgahın üzerinde.",
-        },
-        {
-          en: "Wait until the toaster pops up.",
-          tr: "Tost makinesi çıkana kadar bekle.",
+          en: "I hate cold weather.",
+          tr: "Soğuk havadan nefret ederim.",
         },
       ],
     },
     {
       id: "13-19",
-      en: "Stove",
-      tr: "Ocak",
-      similar: [
+      en: "Enjoy",
+      tr: "Zevk almak, hoşlanmak",
+      partOfSpeech: ["fiil"],
+      meanings: [
         {
-          en: "cooker",
-          tr: "ocak",
-          example: {
-            en: "She boiled water on the cooker.",
-            tr: "Ocakta su kaynattı.",
-          },
+          partOfSpeech: "fiil",
+          tr: "zevk almak, hoşlanmak; keyfini çıkarmak; (enjoy yourself) iyi eğlenmek; (hak vb.) sahip olmak, yararlanmak",
         },
       ],
       examples: [
-        { en: "She cooks rice on the stove.", tr: "Ocakta pilav pişiriyor." },
         {
-          en: "Turn off the stove after cooking.",
-          tr: "Yemekten sonra ocağı kapat.",
+          en: "I really enjoy swimming in the sea.",
+          tr: "Denizde yüzmekten gerçekten zevk alırım.",
         },
-        { en: "The stove has four burners.", tr: "Ocağın dört gözü var." },
       ],
     },
     {
       id: "13-20",
-      en: "Coffee Maker",
-      tr: "Kahve Makinesi",
+      en: "Fun",
+      tr: "Eğlence, eğlenceli",
+      partOfSpeech: ["isim", "sıfat"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "eğlence, zevk, keyif" },
+        { partOfSpeech: "sıfat", tr: "eğlenceli, zevkli" },
+      ],
       examples: [
         {
-          en: "I make coffee with the coffee maker.",
-          tr: "Kahve makinesiyle kahve yaparım.",
-        },
-        {
-          en: "The coffee maker is in the kitchen.",
-          tr: "Kahve makinesi mutfakta.",
-        },
-        {
-          en: "Fill the coffee maker with water.",
-          tr: "Kahve makinesini suyla doldur.",
+          en: "The party was great fun.",
+          tr: "Parti tam bir eğlenceydi.",
         },
       ],
     },
     {
       id: "13-21",
-      en: "Dish",
-      tr: "Yemek Tabağı",
-      similar: [
+      en: "Favorite",
+      tr: "En sevilen, favori",
+      partOfSpeech: ["sıfat", "isim"],
+      meanings: [
+        { partOfSpeech: "sıfat", tr: "en sevilen, gözde, favori" },
         {
-          en: "plate",
-          tr: "tabak",
-          example: {
-            en: "Put the cake on a plate.",
-            tr: "Pastayı bir tabağa koy.",
-          },
+          partOfSpeech: "isim",
+          tr: "en sevilen şey ya da kişi, favori; kazanması beklenen",
         },
       ],
       examples: [
         {
-          en: "Wash the dishes after dinner.",
-          tr: "Akşam yemeğinden sonra bulaşıkları yıka.",
-        },
-        {
-          en: "She served pasta on a big dish.",
-          tr: "Makarnayı büyük bir tabakta servis etti.",
-        },
-        { en: "The dish is still hot.", tr: "Tabak hâlâ sıcak." },
-      ],
-    },
-    {
-      id: "13-22",
-      en: "Fork",
-      tr: "Çatal",
-      examples: [
-        {
-          en: "Use a fork to eat salad.",
-          tr: "Salata yemek için çatal kullan.",
-        },
-        { en: "The fork fell on the floor.", tr: "Çatal yere düştü." },
-        {
-          en: "Knife and fork are on the table.",
-          tr: "Bıçak ve çatal masada.",
-        },
-      ],
-    },
-    {
-      id: "13-23",
-      en: "Knife",
-      tr: "Bıçak",
-      examples: [
-        {
-          en: "Be careful with the sharp knife.",
-          tr: "Keskin bıçakla dikkatli ol.",
-        },
-        { en: "He cut the bread with a knife.", tr: "Ekmeği bıçakla kesti." },
-        { en: "Put the knife in the drawer.", tr: "Bıçağı çekmeceye koy." },
-      ],
-    },
-    {
-      id: "13-24",
-      en: "Spoon",
-      tr: "Kaşık",
-      examples: [
-        { en: "Stir the tea with a spoon.", tr: "Çayı kaşıkla karıştır." },
-        {
-          en: "The baby eats with a small spoon.",
-          tr: "Bebek küçük kaşıkla yer.",
-        },
-        {
-          en: "I need a spoon for the soup.",
-          tr: "Çorba için bir kaşığa ihtiyacım var.",
-        },
-      ],
-    },
-    {
-      id: "13-25",
-      en: "Plate",
-      tr: "Tabak",
-      similar: [
-        {
-          en: "dish",
-          tr: "tabak / yemek",
-          example: {
-            en: "This dish tastes wonderful.",
-            tr: "Bu yemek harika tadıyor.",
-          },
-        },
-      ],
-      examples: [
-        { en: "Put the cake on a plate.", tr: "Pastayı bir tabağa koy." },
-        { en: "This plate is clean.", tr: "Bu tabak temiz." },
-        {
-          en: "We bought new plates yesterday.",
-          tr: "Dün yeni tabaklar aldık.",
-        },
-      ],
-    },
-    {
-      id: "13-26",
-      en: "Cup",
-      tr: "Kupa",
-      similar: [
-        {
-          en: "mug",
-          tr: "kupa",
-          example: {
-            en: "He drank coffee from a big mug.",
-            tr: "Büyük bir kupadan kahve içti.",
-          },
-        },
-      ],
-      examples: [
-        { en: "She drank a cup of tea.", tr: "Bir fincan çay içti." },
-        { en: "The cup is on the saucer.", tr: "Fincan tabağın üzerinde." },
-        { en: "I broke my favorite cup.", tr: "En sevdiğim kupayı kırdım." },
-      ],
-    },
-    {
-      id: "13-27",
-      en: "Glass",
-      tr: "Bardak",
-      examples: [
-        { en: "Fill the glass with water.", tr: "Bardağı suyla doldur." },
-        {
-          en: "He dropped a glass and it broke.",
-          tr: "Bir bardak düşürdü ve kırıldı.",
-        },
-        {
-          en: "There are six glasses on the shelf.",
-          tr: "Rafta altı bardak var.",
-        },
-      ],
-    },
-    {
-      id: "13-28",
-      en: "Bottle",
-      tr: "Şişe",
-      examples: [
-        {
-          en: "This bottle is full of juice.",
-          tr: "Bu şişe meyve suyuyla dolu.",
-        },
-        { en: "Recycle the empty bottle.", tr: "Boş şişeyi geri dönüştür." },
-        { en: "Open the bottle carefully.", tr: "Şişeyi dikkatlice aç." },
-      ],
-    },
-    {
-      id: "13-29",
-      en: "Soap",
-      tr: "Sabun",
-      examples: [
-        { en: "Wash your hands with soap.", tr: "Ellerini sabunla yıka." },
-        { en: "The soap smells like lemon.", tr: "Sabun limon kokuyor." },
-        { en: "There is no soap in the bathroom.", tr: "Banyoda sabun yok." },
-      ],
-    },
-    {
-      id: "13-30",
-      en: "Brush",
-      tr: "Fırça",
-      examples: [
-        {
-          en: "Use a brush to clean your shoes.",
-          tr: "Ayakkabılarını temizlemek için fırça kullan.",
-        },
-        { en: "The paint brush is dry.", tr: "Boya fırçası kuru." },
-        {
-          en: "She brushed her hair with a soft brush.",
-          tr: "Saçını yumuşak bir fırçayla taradı.",
-        },
-      ],
-    },
-    {
-      id: "13-31",
-      en: "Toothbrush",
-      tr: "Diş Fırçası",
-      examples: [
-        {
-          en: "Change your toothbrush every three months.",
-          tr: "Diş fırçanı üç ayda bir değiştir.",
-        },
-        { en: "My toothbrush is blue.", tr: "Diş fırçam mavi." },
-        {
-          en: "Put the toothbrush in the cup.",
-          tr: "Diş fırçasını bardağa koy.",
-        },
-      ],
-    },
-    {
-      id: "13-32",
-      en: "Pillow",
-      tr: "Yastık",
-      similar: [
-        {
-          en: "cushion",
-          tr: "minder / yastık",
-          example: {
-            en: "She added a cushion to the chair.",
-            tr: "Sandalyeye bir minder ekledi.",
-          },
-        },
-      ],
-      examples: [
-        {
-          en: "I need a soft pillow to sleep.",
-          tr: "Uyumak için yumuşak bir yastığa ihtiyacım var.",
-        },
-        {
-          en: "Fluff the pillow before bed.",
-          tr: "Yatmadan önce yastığı kabart.",
-        },
-        {
-          en: "There are two pillows on the bed.",
-          tr: "Yatakta iki yastık var.",
-        },
-      ],
-    },
-    {
-      id: "13-33",
-      en: "Trash Can",
-      tr: "Çöp Kutusu",
-      similar: [
-        {
-          en: "bin",
-          tr: "çöp kutusu",
-          example: {
-            en: "Throw it in the bin.",
-            tr: "Çöp kutusuna at.",
-          },
-        },
-      ],
-      examples: [
-        {
-          en: "Throw the paper in the trash can.",
-          tr: "Kağıdı çöp kutusuna at.",
-        },
-        { en: "The trash can is full.", tr: "Çöp kutusu dolu." },
-        {
-          en: "Empty the trash can, please.",
-          tr: "Lütfen çöp kutusunu boşalt.",
-        },
-      ],
-    },
-    {
-      id: "13-34",
-      en: "Box",
-      tr: "Kutu",
-      similar: [
-        {
-          en: "container",
-          tr: "kap / konteyner",
-          example: {
-            en: "Store food in a clean container.",
-            tr: "Yiyeceği temiz bir kap içinde sakla.",
-          },
-        },
-      ],
-      examples: [
-        {
-          en: "The toys are in a big box.",
-          tr: "Oyuncaklar büyük bir kutuda.",
-        },
-        { en: "Open the box carefully.", tr: "Kutuyu dikkatlice aç." },
-        {
-          en: "She packed books into a box.",
-          tr: "Kitapları bir kutuya paketledi.",
+          en: "Pizza is my favorite food.",
+          tr: "Pizza en sevdiğim yemek.",
         },
       ],
     },

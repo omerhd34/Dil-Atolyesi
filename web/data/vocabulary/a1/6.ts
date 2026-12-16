@@ -2,296 +2,196 @@ import type { VocabularyCategory } from "@/data/vocabulary/types";
 
 export const vocabularyCategory6: VocabularyCategory = {
   id: "6",
-  title: "Aylar & Mevsimler",
+  title: "Günler",
   words: [
     {
       id: "6-1",
-      en: "January",
-      tr: "Ocak",
+      en: "Monday",
+      tr: "Pazartesi",
+      partOfSpeech: ["isim"],
       examples: [
         {
-          en: "January is the first month of the year.",
-          tr: "Ocak yılın ilk ayıdır.",
+          en: "We have English on Monday.",
+          tr: "Pazartesi İngilizce dersimiz var.",
         },
-        {
-          en: "It often snows in January here.",
-          tr: "Burada ocak ayında sık kar yağar.",
-        },
-        { en: "We start school in January.", tr: "Ocakta okula başlarız." },
       ],
     },
     {
       id: "6-2",
-      en: "February",
-      tr: "Şubat",
+      en: "Tuesday",
+      tr: "Salı",
+      partOfSpeech: ["isim"],
       examples: [
-        { en: "February is the shortest month.", tr: "Şubat en kısa aydır." },
         {
-          en: "Valentine's Day is in February.",
-          tr: "Sevgililer Günü şubat ayındadır.",
+          en: "We have English on Tuesday.",
+          tr: "Salı günü İngilizce dersimiz var.",
         },
-        { en: "I was born in February.", tr: "Şubat ayında doğdum." },
       ],
     },
     {
       id: "6-3",
-      en: "March",
-      tr: "Mart",
+      en: "Wednesday",
+      tr: "Çarşamba",
+      partOfSpeech: ["isim"],
       examples: [
-        { en: "Spring begins in March.", tr: "İlkbahar martta başlar." },
         {
-          en: "March weather can change quickly.",
-          tr: "Mart havası hızla değişebilir.",
-        },
-        {
-          en: "They moved house last March.",
-          tr: "Geçen mart ayında taşındılar.",
+          en: "We have music class on Wednesday.",
+          tr: "Çarşamba günü müzik dersimiz var.",
         },
       ],
     },
     {
       id: "6-4",
-      en: "April",
-      tr: "Nisan",
+      en: "Thursday",
+      tr: "Perşembe",
+      partOfSpeech: ["isim"],
       examples: [
         {
-          en: "April showers bring May flowers.",
-          tr: "Nisan yağmurları mayıs çiçeklerini getirir.",
+          en: "I have a piano lesson every Thursday.",
+          tr: "Her perşembe piyano dersim var.",
         },
-        { en: "We travel every April.", tr: "Her nisan seyahat ederiz." },
-        { en: "April is my favorite month.", tr: "Nisan en sevdiğim aydır." },
       ],
     },
     {
       id: "6-5",
-      en: "May",
-      tr: "Mayıs",
+      en: "Friday",
+      tr: "Cuma",
+      partOfSpeech: ["isim"],
       examples: [
-        { en: "May is warm and sunny.", tr: "Mayıs sıcak ve güneşlidir." },
-        { en: "School ends in late May.", tr: "Okul mayıs sonunda biter." },
-        { en: "Flowers bloom in May.", tr: "Mayısta çiçekler açar." },
+        {
+          en: "We have a test on Friday.",
+          tr: "Cuma günü sınavımız var.",
+        },
       ],
     },
     {
       id: "6-6",
-      en: "June",
-      tr: "Haziran",
+      en: "Saturday",
+      tr: "Cumartesi",
+      partOfSpeech: ["isim"],
       examples: [
-        { en: "Summer starts in June.", tr: "Yaz haziranda başlar." },
-        { en: "We go to the beach in June.", tr: "Haziranda sahile gideriz." },
-        { en: "June days are very long.", tr: "Haziran günleri çok uzundur." },
+        {
+          en: "The library is open until noon on Saturday.",
+          tr: "Kütüphane cumartesi öğlene kadar açık.",
+        },
       ],
     },
     {
       id: "6-7",
-      en: "July",
-      tr: "Temmuz",
+      en: "Sunday",
+      tr: "Pazar",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "pazar, pazar günü" }],
       examples: [
         {
-          en: "July is the hottest month here.",
-          tr: "Burada temmuz en sıcak aydır.",
-        },
-        { en: "We have a holiday in July.", tr: "Temmuzda tatilimiz var." },
-        {
-          en: "Fireworks light the sky in July.",
-          tr: "Temmuzda havai fişekler gökyüzünü aydınlatır.",
+          en: "We visit my grandparents every Sunday.",
+          tr: "Her pazar dedemle ninemi ziyaret ederiz.",
         },
       ],
     },
     {
       id: "6-8",
-      en: "August",
-      tr: "Ağustos",
+      en: "Day",
+      tr: "Gün",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gün; gündüz; (days) dönem, devir, zaman" },
+      ],
       examples: [
         {
-          en: "Many people travel in August.",
-          tr: "Çoğu insan ağustosta seyahat eder.",
-        },
-        { en: "August is still summer.", tr: "Ağustos hâlâ yazdır." },
-        {
-          en: "The festival happens every August.",
-          tr: "Festival her ağustos yapılır.",
+          en: "There are seven days in a week.",
+          tr: "Bir haftada yedi gün vardır.",
         },
       ],
     },
     {
       id: "6-9",
-      en: "September",
-      tr: "Eylül",
+      en: "Week",
+      tr: "Hafta",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hafta; çalışma haftası, hafta içi" },
+      ],
       examples: [
         {
-          en: "School starts again in September.",
-          tr: "Okul eylülde yeniden başlar.",
-        },
-        {
-          en: "September evenings get cooler.",
-          tr: "Eylül akşamları serinler.",
-        },
-        {
-          en: "Leaves begin to fall in September.",
-          tr: "Eylülde yapraklar dökülmeye başlar.",
+          en: "I go to the gym three times a week.",
+          tr: "Haftada üç kez spor salonuna giderim.",
         },
       ],
     },
     {
       id: "6-10",
-      en: "October",
-      tr: "Ekim",
+      en: "Weekend",
+      tr: "Hafta sonu",
+      partOfSpeech: ["isim"],
       examples: [
         {
-          en: "October is full of autumn colors.",
-          tr: "Ekim sonbahar renkleriyle doludur.",
-        },
-        { en: "We pick apples in October.", tr: "Ekimde elma toplarız." },
-        {
-          en: "Halloween is at the end of October.",
-          tr: "Cadılar Bayramı ekim sonundadır.",
+          en: "What did you do at the weekend?",
+          tr: "Hafta sonu ne yaptın?",
         },
       ],
     },
     {
       id: "6-11",
-      en: "November",
-      tr: "Kasım",
+      en: "Today",
+      tr: "Bugün",
+      partOfSpeech: ["zarf", "isim"],
+      meanings: [
+        { partOfSpeech: "zarf", tr: "bugün; günümüzde, bu zamanda" },
+        { partOfSpeech: "isim", tr: "bugün; günümüz" },
+      ],
       examples: [
         {
-          en: "November days are short and cold.",
-          tr: "Kasım günleri kısa ve soğuktur.",
+          en: "It's very cold today.",
+          tr: "Bugün hava çok soğuk.",
         },
-        { en: "It rains a lot in November.", tr: "Kasımda çok yağmur yağar." },
-        { en: "We wear coats in November.", tr: "Kasımda mont giyeriz." },
       ],
     },
     {
       id: "6-12",
-      en: "December",
-      tr: "Aralık",
+      en: "Tomorrow",
+      tr: "Yarın",
+      partOfSpeech: ["zarf", "isim"],
+      meanings: [
+        { partOfSpeech: "zarf", tr: "yarın" },
+        { partOfSpeech: "isim", tr: "yarın, gelecek" },
+      ],
       examples: [
         {
-          en: "December is the last month of the year.",
-          tr: "Aralık yılın son ayıdır.",
-        },
-        {
-          en: "We celebrate New Year in December.",
-          tr: "Aralıkta yılbaşını kutlarız.",
-        },
-        {
-          en: "It sometimes snows in December.",
-          tr: "Aralıkta bazen kar yağar.",
+          en: "See you tomorrow!",
+          tr: "Yarın görüşürüz!",
         },
       ],
     },
     {
       id: "6-13",
-      en: "Spring",
-      tr: "İlkbahar",
+      en: "Yesterday",
+      tr: "Dün",
+      partOfSpeech: ["zarf", "isim"],
+      meanings: [
+        { partOfSpeech: "zarf", tr: "dün" },
+        { partOfSpeech: "isim", tr: "dün; geçmiş, mazi" },
+      ],
       examples: [
         {
-          en: "Spring is my favorite season.",
-          tr: "İlkbahar en sevdiğim mevsim.",
-        },
-        { en: "Birds return in spring.", tr: "Kuşlar ilkbaharda geri döner." },
-        {
-          en: "The trees turn green in spring.",
-          tr: "Ağaçlar ilkbaharda yeşillenir.",
+          en: "I saw Ali at the market yesterday.",
+          tr: "Dün Ali'yi pazarda gördüm.",
         },
       ],
     },
     {
       id: "6-14",
-      en: "Summer",
-      tr: "Yaz",
-      examples: [
-        { en: "We swim a lot in summer.", tr: "Yazın çok yüzeriz." },
-        {
-          en: "Summer vacation starts in June.",
-          tr: "Yaz tatili haziranda başlar.",
-        },
-        {
-          en: "Summer nights are warm and long.",
-          tr: "Yaz geceleri sıcak ve uzundur.",
-        },
-      ],
-    },
-    {
-      id: "6-15",
-      en: "Autumn / Fall",
-      tr: "Sonbahar",
-      similar: [
-        {
-          en: "autumn",
-          tr: "sonbahar",
-          example: {
-            en: "Autumn leaves are red and gold.",
-            tr: "Sonbahar yaprakları kırmızı ve altın rengindedir.",
-          },
-        },
-        {
-          en: "fall",
-          tr: "sonbahar",
-          example: {
-            en: "Fall begins in September here.",
-            tr: "Burada sonbahar eylülde başlar.",
-          },
-        },
+      en: "Tonight",
+      tr: "Bu gece, bu akşam",
+      partOfSpeech: ["zarf", "isim"],
+      meanings: [
+        { partOfSpeech: "zarf", tr: "bu gece, bu akşam" },
+        { partOfSpeech: "isim", tr: "bu gece, bu akşam" },
       ],
       examples: [
         {
-          en: "Autumn leaves are red and gold.",
-          tr: "Sonbahar yaprakları kırmızı ve altın rengindedir.",
-        },
-        {
-          en: "Fall begins in September here.",
-          tr: "Burada sonbahar eylülde başlar.",
-        },
-        {
-          en: "We drink hot tea in autumn.",
-          tr: "Sonbaharda sıcak çay içeriz.",
-        },
-      ],
-    },
-    {
-      id: "6-16",
-      en: "Winter",
-      tr: "Kış",
-      examples: [
-        {
-          en: "Winter is cold in the mountains.",
-          tr: "Dağlarda kış soğuktur.",
-        },
-        { en: "We wear boots in winter.", tr: "Kışın bot giyeriz." },
-        { en: "Winter sports are fun.", tr: "Kış sporları eğlencelidir." },
-      ],
-    },
-    {
-      id: "6-17",
-      en: "Month",
-      tr: "Ay",
-      examples: [
-        { en: "Which month is your birthday?", tr: "Doğum günün hangi ay?" },
-        {
-          en: "One month has about thirty days.",
-          tr: "Bir ay yaklaşık otuz gündür.",
-        },
-        { en: "She paid rent for one month.", tr: "Bir aylık kira ödedi." },
-      ],
-    },
-    {
-      id: "6-18",
-      en: "Season",
-      tr: "Mevsim",
-      examples: [
-        {
-          en: "There are four seasons in a year.",
-          tr: "Bir yılda dört mevsim vardır.",
-        },
-        {
-          en: "Rainy season starts in April.",
-          tr: "Yağmurlu mevsim nisanda başlar.",
-        },
-        {
-          en: "Every season has its beauty.",
-          tr: "Her mevsimin bir güzelliği vardır.",
+          en: "What are you doing tonight?",
+          tr: "Bu gece ne yapıyorsun?",
         },
       ],
     },

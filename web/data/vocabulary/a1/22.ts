@@ -2,380 +2,175 @@ import type { VocabularyCategory } from "@/data/vocabulary/types";
 
 export const vocabularyCategory22: VocabularyCategory = {
   id: "22",
-  title: "Şehir",
+  title: "Ev Eşyaları",
   words: [
     {
       id: "22-1",
-      en: "City",
-      tr: "Şehir",
-      similar: [
+      en: "Bed",
+      tr: "Yatak",
+      partOfSpeech: ["isim"],
+      meanings: [
         {
-          en: "metropolis",
-          tr: "metropol",
-          example: { en: "London is a busy metropolis.", tr: "Londra kalabalık bir metropoldür." },
+          partOfSpeech: "isim",
+          tr: "yatak; (nehir) yatak; (çiçek) tarh; tabaka",
         },
       ],
       examples: [
-        { en: "I live in a big city.", tr: "Büyük bir şehirde yaşıyorum." },
-        { en: "The city has many parks.", tr: "Şehirde birçok park var." },
         {
-          en: "We visited the city last summer.",
-          tr: "Geçen yaz şehri ziyaret ettik.",
+          en: "I go to bed at ten o'clock.",
+          tr: "Saat onda yatağa girerim.",
         },
       ],
     },
     {
       id: "22-2",
-      en: "Town",
-      tr: "İlçe",
-      examples: [
-        { en: "She grew up in a small town.", tr: "Küçük bir ilçede büyüdü." },
+      en: "Chair",
+      tr: "Sandalye",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
         {
-          en: "Our town has a nice market.",
-          tr: "İlçemizde güzel bir pazar var.",
+          partOfSpeech: "isim",
+          tr: "sandalye; (toplantı, kurul) başkan; (üniversite) kürsü",
         },
-        { en: "The town is quiet at night.", tr: "İlçe geceleri sessizdir." },
+        { partOfSpeech: "fiil", tr: "başkanlık etmek, (toplantıyı) yönetmek" },
+      ],
+      examples: [
+        {
+          en: "Please sit on this chair.",
+          tr: "Lütfen bu sandalyeye oturun.",
+        },
       ],
     },
     {
       id: "22-3",
-      en: "Street",
-      tr: "Sokak",
-      similar: [
+      en: "Table",
+      tr: "Masa",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "masa, sofra; tablo, çizelge" },
         {
-          en: "road",
-          tr: "yol",
-          example: { en: "Cross the road carefully.", tr: "Yolu dikkatlice geç." },
-        },
-        {
-          en: "avenue",
-          tr: "cadde",
-          example: { en: "Trees line the wide avenue.", tr: "Geniş cadde boyunca ağaçlar var." },
+          partOfSpeech: "fiil",
+          tr: "(BrE) görüşmeye sunmak; (AmE) ertelemek, askıya almak",
         },
       ],
       examples: [
-        { en: "Our house is on this street.", tr: "Evimiz bu sokakta." },
-        { en: "Cross the street carefully.", tr: "Sokağı dikkatlice geç." },
-        { en: "The street is full of shops.", tr: "Sokak dükkanlarla dolu." },
+        {
+          en: "The keys are on the kitchen table.",
+          tr: "Anahtarlar mutfak masasının üstünde.",
+        },
       ],
     },
     {
       id: "22-4",
-      en: "Bank",
-      tr: "Bank",
+      en: "Desk",
+      tr: "Çalışma masası, sıra",
+      partOfSpeech: ["isim"],
+      meanings: [
+        {
+          partOfSpeech: "isim",
+          tr: "masa, çalışma masası, (okul) sıra; (otel, havalimanı) danışma, kontuar; (gazete, kurum) masa, servis",
+        },
+      ],
       examples: [
         {
-          en: "I need to go to the bank today.",
-          tr: "Bugün bankaya gitmem gerekiyor.",
-        },
-        { en: "The bank opens at nine.", tr: "Banka dokuzda açılır." },
-        {
-          en: "She works at a bank downtown.",
-          tr: "Şehir merkezindeki bir bankada çalışıyor.",
+          en: "My books are on my desk.",
+          tr: "Kitaplarım masamın üstünde.",
         },
       ],
     },
     {
       id: "22-5",
-      en: "Hospital",
-      tr: "Hastane",
-      similar: [
-        {
-          en: "clinic",
-          tr: "klinik",
-          example: { en: "She visited a clinic near home.", tr: "Ev yakınındaki bir kliniğe gitti." },
-        },
+      en: "Box",
+      tr: "Kutu",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kutu; kutucuk; sandık; (tiyatro) loca" },
+        { partOfSpeech: "fiil", tr: "kutulamak, kutuya koymak; boks yapmak" },
       ],
       examples: [
-        { en: "The hospital is near the park.", tr: "Hastane parka yakın." },
         {
-          en: "He took his friend to the hospital.",
-          tr: "Arkadaşını hastaneye götürdü.",
-        },
-        {
-          en: "Doctors work at the hospital.",
-          tr: "Doktorlar hastanede çalışır.",
+          en: "Put your toys back in the box.",
+          tr: "Oyuncaklarını kutuya geri koy.",
         },
       ],
     },
     {
       id: "22-6",
-      en: "Restaurant",
-      tr: "Restoran",
-      similar: [
+      en: "Key",
+      tr: "Anahtar",
+      partOfSpeech: ["isim", "sıfat", "fiil"],
+      meanings: [
         {
-          en: "café",
-          tr: "kafe",
-          example: { en: "We met at a small café.", tr: "Küçük bir kafede buluştuk." },
+          partOfSpeech: "isim",
+          tr: "anahtar; (klavye) tuş; (mecaz) çözüm, anahtar; cevap anahtarı; (müzik) ton",
         },
-        {
-          en: "diner",
-          tr: "lokanta",
-          example: { en: "The diner serves breakfast all day.", tr: "Lokanta bütün gün kahvaltı servis eder." },
-        },
+        { partOfSpeech: "sıfat", tr: "kilit, temel, en önemli, başlıca" },
+        { partOfSpeech: "fiil", tr: "(key in) girmek, (klavyeyle) yazmak" },
       ],
       examples: [
         {
-          en: "Let's eat at that restaurant.",
-          tr: "O restoranda yemek yiyelim.",
-        },
-        {
-          en: "The restaurant serves good pizza.",
-          tr: "Restoran iyi pizza servis ediyor.",
-        },
-        {
-          en: "We booked a table at the restaurant.",
-          tr: "Restoranda masa ayırttık.",
+          en: "I can't find my house key.",
+          tr: "Evimin anahtarını bulamıyorum.",
         },
       ],
     },
     {
       id: "22-7",
-      en: "Movie Theater",
-      tr: "Sinema",
-      similar: [
-        {
-          en: "cinema",
-          tr: "sinema",
-          example: { en: "We watched a film at the cinema.", tr: "Sinemada bir film izledik." },
-        },
+      en: "Knife",
+      tr: "Bıçak",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bıçak" },
+        { partOfSpeech: "fiil", tr: "bıçaklamak" },
       ],
       examples: [
         {
-          en: "We watched a film at the movie theater.",
-          tr: "Sinemada bir film izledik.",
-        },
-        {
-          en: "The movie theater is on Main Street.",
-          tr: "Sinema Ana Caddede.",
-        },
-        {
-          en: "Tickets for the movie theater are cheap on Tuesdays.",
-          tr: "Salı günleri sinema biletleri ucuz.",
+          en: "Cut the bread with this knife.",
+          tr: "Ekmeği bu bıçakla kes.",
         },
       ],
     },
     {
       id: "22-8",
-      en: "Supermarket",
-      tr: "Süpermarket",
-      similar: [
-        {
-          en: "grocery store",
-          tr: "market",
-          example: { en: "I buy milk at the grocery store.", tr: "Marketten süt alırım." },
-        },
-        {
-          en: "market",
-          tr: "pazar",
-          example: { en: "The market opens early on Sundays.", tr: "Pazar pazar günleri erken açılır." },
-        },
-      ],
+      en: "Toothbrush",
+      tr: "Diş fırçası",
+      partOfSpeech: ["isim"],
       examples: [
         {
-          en: "I buy food at the supermarket.",
-          tr: "Yiyecekleri süpermarketten alırım.",
-        },
-        {
-          en: "The supermarket closes at ten.",
-          tr: "Süpermarket onda kapanır.",
-        },
-        {
-          en: "She works part-time at a supermarket.",
-          tr: "Bir süpermarketde yarı zamanlı çalışıyor.",
+          en: "I need a new toothbrush.",
+          tr: "Yeni bir diş fırçasına ihtiyacım var.",
         },
       ],
     },
     {
       id: "22-9",
-      en: "Post Office",
-      tr: "Posta",
-      similar: [
-        {
-          en: "post",
-          tr: "posta",
-          example: { en: "I sent the letter by post.", tr: "Mektubu postayla gönderdim." },
-        },
-      ],
+      en: "Toothpaste",
+      tr: "Diş macunu",
+      partOfSpeech: ["isim"],
       examples: [
         {
-          en: "I sent a letter at the post office.",
-          tr: "Postanede bir mektup gönderdim.",
-        },
-        {
-          en: "Where is the nearest post office?",
-          tr: "En yakın postane nerede?",
-        },
-        {
-          en: "The post office opens on Saturday too.",
-          tr: "Postane cumartesi de açık.",
+          en: "We need to buy some toothpaste.",
+          tr: "Biraz diş macunu almamız gerekiyor.",
         },
       ],
     },
     {
       id: "22-10",
-      en: "Bench",
-      tr: "Sandalye",
-      similar: [
+      en: "Toy",
+      tr: "Oyuncak",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "oyuncak" },
         {
-          en: "seat",
-          tr: "oturak",
-          example: { en: "Is this seat free?", tr: "Bu oturak boş mu?" },
+          partOfSpeech: "fiil",
+          tr: "(toy with) ile oynamak; (fikri) şöyle bir düşünmek",
         },
       ],
       examples: [
         {
-          en: "We sat on a bench in the park.",
-          tr: "Parkta bir bankta oturduk.",
+          en: "The baby is playing with his toys.",
+          tr: "Bebek oyuncaklarıyla oynuyor.",
         },
-        {
-          en: "There is a bench near the bus stop.",
-          tr: "Otobüs durağının yanında bir bank var.",
-        },
-        {
-          en: "An old man was reading on the bench.",
-          tr: "Yaşlı bir adam bankta okuyordu.",
-        },
-      ],
-    },
-    {
-      id: "22-11",
-      en: "Museum",
-      tr: "Müze",
-      similar: [
-        {
-          en: "gallery",
-          tr: "galeri",
-          example: { en: "The gallery shows modern art.", tr: "Galeri modern sanat sergiliyor." },
-        },
-      ],
-      examples: [
-        {
-          en: "We visited the museum on Sunday.",
-          tr: "Pazar günü müzeyi ziyaret ettik.",
-        },
-        {
-          en: "The museum has old paintings.",
-          tr: "Müzede eski tablolar var.",
-        },
-        {
-          en: "Entry to the museum is free for students.",
-          tr: "Müzeye öğrenciler için giriş ücretsiz.",
-        },
-      ],
-    },
-    {
-      id: "22-12",
-      en: "Park",
-      tr: "Park",
-      examples: [
-        { en: "Children play in the park.", tr: "Çocuklar parkta oynar." },
-        {
-          en: "We walk our dog in the park every morning.",
-          tr: "Her sabah köpeğimizi parkta gezdiririz.",
-        },
-        {
-          en: "The park is beautiful in spring.",
-          tr: "Park ilkbaharda güzeldir.",
-        },
-      ],
-    },
-    {
-      id: "22-13",
-      en: "Hotel",
-      tr: "Otel",
-      similar: [
-        {
-          en: "inn",
-          tr: "han",
-          example: { en: "We stayed at a cozy inn.", tr: "Samimi bir handa kaldık." },
-        },
-        {
-          en: "motel",
-          tr: "motel",
-          example: { en: "The motel is near the highway.", tr: "Motel otoyola yakın." },
-        },
-      ],
-      examples: [
-        { en: "We stayed at a small hotel.", tr: "Küçük bir otelde kaldık." },
-        {
-          en: "The hotel has a swimming pool.",
-          tr: "Otelin yüzme havuzu var.",
-        },
-        {
-          en: "I booked a room at the hotel online.",
-          tr: "Otelde bir oda internetten ayırttım.",
-        },
-      ],
-    },
-    {
-      id: "22-14",
-      en: "Police Station",
-      tr: "Polis İstasyonu",
-      similar: [
-        {
-          en: "precinct",
-          tr: "karakol",
-          example: { en: "Report it at the local precinct.", tr: "Bunu yerel karakolda bildir." },
-        },
-      ],
-      examples: [
-        {
-          en: "Report the theft at the police station.",
-          tr: "Hırsızlığı polis karakolunda bildir.",
-        },
-        {
-          en: "The police station is on Oak Street.",
-          tr: "Polis karakolu Meşe Sokağında.",
-        },
-        {
-          en: "He asked for directions at the police station.",
-          tr: "Polis karakolunda yol sordu.",
-        },
-      ],
-    },
-    {
-      id: "22-15",
-      en: "Library",
-      tr: "Kütüphane",
-      examples: [
-        {
-          en: "I borrow books from the library.",
-          tr: "Kütüphaneden kitap ödünç alırım.",
-        },
-        {
-          en: "The library is quiet and cool.",
-          tr: "Kütüphane sessiz ve serindir.",
-        },
-        {
-          en: "She studies at the library after school.",
-          tr: "Okuldan sonra kütüphanede çalışır.",
-        },
-      ],
-    },
-    {
-      id: "22-16",
-      en: "Map",
-      tr: "Harita",
-      similar: [
-        {
-          en: "chart",
-          tr: "harita",
-          example: { en: "Use a chart to find the harbor.", tr: "Limanı bulmak için harita kullan." },
-        },
-        {
-          en: "atlas",
-          tr: "atlas",
-          example: { en: "The atlas shows every country.", tr: "Atlas her ülkeyi gösterir." },
-        },
-      ],
-      examples: [
-        {
-          en: "Use a map to find the museum.",
-          tr: "Müzeyi bulmak için harita kullan.",
-        },
-        { en: "He drew a map of the city.", tr: "Şehrin haritasını çizdi." },
-        { en: "I have a map on my phone.", tr: "Telefonumda bir harita var." },
       ],
     },
   ],

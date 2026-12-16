@@ -2,517 +2,399 @@ import type { VocabularyCategory } from "@/data/vocabulary/types";
 
 export const vocabularyCategory26: VocabularyCategory = {
   id: "26",
-  title: "Zarflar & Zamirler",
+  title: "Şehir ve Mekânlar",
   words: [
     {
       id: "26-1",
-      en: "Outside",
-      tr: "Dışarı",
-      similar: [
+      en: "City",
+      tr: "Şehir, kent",
+      partOfSpeech: ["isim"],
+      meanings: [
         {
-          en: "outdoors",
-          tr: "açık hava",
-          example: {
-            en: "We ate lunch outdoors in the garden.",
-            tr: "Bahçede açık havada öğle yemeği yedik.",
-          },
+          partOfSpeech: "isim",
+          tr: "şehir, kent; (the City) Londra'nın finans merkezi",
         },
       ],
       examples: [
         {
-          en: "The children are playing outside.",
-          tr: "Çocuklar dışarıda oynuyor.",
-        },
-        { en: "It is cold outside today.", tr: "Bugün dışarısı soğuk." },
-        {
-          en: "Please wait outside the door.",
-          tr: "Lütfen kapının dışında bekleyin.",
+          en: "Istanbul is a very big city.",
+          tr: "İstanbul çok büyük bir şehir.",
         },
       ],
     },
     {
       id: "26-2",
-      en: "Always",
-      tr: "Her zaman",
-      similar: [
+      en: "Town",
+      tr: "Kasaba",
+      partOfSpeech: ["isim"],
+      meanings: [
         {
-          en: "constantly",
-          tr: "sürekli",
-          example: {
-            en: "He constantly checks his phone.",
-            tr: "Sürekli telefonunu kontrol eder.",
-          },
+          partOfSpeech: "isim",
+          tr: "kasaba; şehir, ilçe; şehir merkezi, çarşı",
         },
       ],
       examples: [
         {
-          en: "She always drinks tea in the morning.",
-          tr: "Sabahları her zaman çay içer.",
-        },
-        {
-          en: "I always forget my umbrella.",
-          tr: "Her zaman şemsiyemi unuturum.",
-        },
-        {
-          en: "He is always kind to new students.",
-          tr: "Yeni öğrencilere her zaman naziktir.",
+          en: "My grandparents live in a small town.",
+          tr: "Dedemle ninem küçük bir kasabada yaşıyor.",
         },
       ],
     },
     {
       id: "26-3",
-      en: "Usually",
-      tr: "Genellikle",
-      similar: [
-        {
-          en: "normally",
-          tr: "normalde",
-          example: {
-            en: "I normally wake up at seven.",
-            tr: "Normalde saat yedide uyanırım.",
-          },
-        },
-        {
-          en: "generally",
-          tr: "genelde",
-          example: {
-            en: "The shop is generally open until nine.",
-            tr: "Dükkan genelde dokuza kadar açıktır.",
-          },
-        },
-      ],
+      en: "Village",
+      tr: "Köy",
+      partOfSpeech: ["isim"],
       examples: [
         {
-          en: "We usually eat dinner at seven.",
-          tr: "Genellikle saat yedide akşam yemeği yeriz.",
-        },
-        { en: "She usually walks to work.", tr: "Genellikle işe yürür." },
-        {
-          en: "It usually rains in April here.",
-          tr: "Burada genellikle nisan ayında yağmur yağar.",
+          en: "My grandmother lives in a small village.",
+          tr: "Ninem küçük bir köyde yaşıyor.",
         },
       ],
     },
     {
       id: "26-4",
-      en: "Often",
-      tr: "Çoğu kez",
-      similar: [
-        {
-          en: "frequently",
-          tr: "sık sık",
-          example: {
-            en: "Buses run frequently on this route.",
-            tr: "Bu güzergahta otobüsler sık sık sefer yapar.",
-          },
-        },
-      ],
+      en: "Street",
+      tr: "Sokak, cadde",
+      partOfSpeech: ["isim"],
       examples: [
         {
-          en: "I often listen to podcasts on the bus.",
-          tr: "Otobüste çoğu kez podcast dinlerim.",
-        },
-        {
-          en: "They often visit their grandparents.",
-          tr: "Büyükanne ve büyükbabalarını çoğu kez ziyaret ederler.",
-        },
-        {
-          en: "How often do you exercise?",
-          tr: "Ne sıklıkla egzersiz yaparsın?",
+          en: "My school is on this street.",
+          tr: "Okulum bu sokakta.",
         },
       ],
     },
     {
       id: "26-5",
-      en: "Sometimes",
-      tr: "Bazen",
-      similar: [
-        {
-          en: "occasionally",
-          tr: "ara sıra",
-          example: {
-            en: "We occasionally eat out on weekends.",
-            tr: "Hafta sonları ara sıra dışarıda yeriz.",
-          },
-        },
-      ],
+      en: "Road",
+      tr: "Yol",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "yol, cadde; (mecaz) yol" }],
       examples: [
-        { en: "Sometimes I work from home.", tr: "Bazen evden çalışırım." },
         {
-          en: "We sometimes go to the cinema on Fridays.",
-          tr: "Cuma günleri bazen sinemaya gideriz.",
-        },
-        {
-          en: "Sometimes life feels unfair.",
-          tr: "Bazen hayat adaletsiz gelir.",
+          en: "Be careful when you cross the road.",
+          tr: "Yolu geçerken dikkatli ol.",
         },
       ],
     },
     {
       id: "26-6",
-      en: "Never",
-      tr: "Hiçbir Zaman",
+      en: "Building",
+      tr: "Bina",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "bina, yapı; inşaat, inşa etme" }],
       examples: [
-        { en: "I never eat meat.", tr: "Hiçbir zaman et yemem." },
         {
-          en: "She never arrives late to class.",
-          tr: "Derse hiçbir zaman geç kalmaz.",
-        },
-        {
-          en: "Never open the door to strangers.",
-          tr: "Yabancılara hiçbir zaman kapıyı açma.",
+          en: "Our office is on the top floor of this building.",
+          tr: "Ofisimiz bu binanın en üst katında.",
         },
       ],
     },
     {
       id: "26-7",
-      en: "Now",
-      tr: "Şimdi",
-      similar: [
+      en: "Bank",
+      tr: "Banka",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
         {
-          en: "currently",
-          tr: "şu anda",
-          example: {
-            en: "She is currently studying abroad.",
-            tr: "Şu anda yurt dışında okuyor.",
-          },
+          partOfSpeech: "isim",
+          tr: "banka; (nehir) kıyı, kenar; (kan vb.) bankası",
         },
+        { partOfSpeech: "fiil", tr: "bankaya yatırmak; (bank on) -e güvenmek" },
       ],
       examples: [
-        { en: "We need to leave now.", tr: "Şimdi gitmemiz gerekiyor." },
-        { en: "What are you doing now?", tr: "Şimdi ne yapıyorsun?" },
-        { en: "Now I understand the lesson.", tr: "Şimdi dersi anlıyorum." },
+        {
+          en: "I need to go to the bank to get some money.",
+          tr: "Biraz para çekmek için bankaya gitmem gerek.",
+        },
       ],
     },
     {
       id: "26-8",
-      en: "Soon",
-      tr: "çok yakında",
-      similar: [
-        {
-          en: "shortly",
-          tr: "kısa süre içinde",
-          example: {
-            en: "The doctor will see you shortly.",
-            tr: "Doktor sizi kısa süre içinde görecek.",
-          },
-        },
-      ],
+      en: "Hospital",
+      tr: "Hastane",
+      partOfSpeech: ["isim"],
       examples: [
-        { en: "The bus will arrive soon.", tr: "Otobüs çok yakında gelecek." },
-        { en: "See you soon!", tr: "Çok yakında görüşürüz!" },
         {
-          en: "Summer vacation starts soon.",
-          tr: "Yaz tatili çok yakında başlıyor.",
+          en: "My mother works at a hospital.",
+          tr: "Annem bir hastanede çalışıyor.",
         },
       ],
     },
     {
       id: "26-9",
-      en: "Too",
-      tr: "-de, -da",
+      en: "Hotel",
+      tr: "Otel",
+      partOfSpeech: ["isim"],
       examples: [
         {
-          en: "I like coffee, and she does too.",
-          tr: "Ben kahve severim, o da sever.",
+          en: "We stayed at a small hotel by the sea.",
+          tr: "Deniz kenarında küçük bir otelde kaldık.",
         },
-        {
-          en: "This soup is too hot to eat.",
-          tr: "Bu çorba yemek için çok sıcak.",
-        },
-        { en: "Can I come too?", tr: "Ben de gelebilir miyim?" },
       ],
     },
     {
       id: "26-10",
-      en: "Here",
-      tr: "Burada, Burası",
+      en: "Museum",
+      tr: "Müze",
+      partOfSpeech: ["isim"],
       examples: [
-        { en: "Come here, please.", tr: "Lütfen buraya gel." },
-        { en: "Here is your book.", tr: "İşte kitabın." },
         {
-          en: "We live here in this neighborhood.",
-          tr: "Burada, bu mahallede yaşıyoruz.",
+          en: "We visited a museum in Istanbul.",
+          tr: "İstanbul'da bir müzeyi ziyaret ettik.",
         },
       ],
     },
     {
       id: "26-11",
-      en: "There",
-      tr: "Orada, Orası",
+      en: "Park",
+      tr: "Park",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "park, bahçe; alan" },
+        { partOfSpeech: "fiil", tr: "park etmek, (aracı) bırakmak" },
+      ],
       examples: [
-        { en: "There is a cat on the roof.", tr: "Çatıda bir kedi var." },
-        { en: "Put the bag over there.", tr: "Çantayı oraya koy." },
         {
-          en: "I have never been there before.",
-          tr: "Daha önce hiç orada bulunmadım.",
+          en: "We play football in the park.",
+          tr: "Parkta futbol oynarız.",
         },
       ],
     },
     {
       id: "26-12",
-      en: "Again",
-      tr: "Tekrar",
-      similar: [
-        {
-          en: "once more",
-          tr: "bir kez daha",
-          example: {
-            en: "Please read the sentence once more.",
-            tr: "Lütfen cümleyi bir kez daha oku.",
-          },
-        },
+      en: "Cinema",
+      tr: "Sinema",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sinema, sinema salonu; sinema sanatı" },
       ],
       examples: [
-        { en: "Please say that again.", tr: "Lütfen bunu tekrar söyle." },
         {
-          en: "We met again at the same cafe.",
-          tr: "Aynı kafede tekrar buluştuk.",
+          en: "Let's go to the cinema on Saturday.",
+          tr: "Cumartesi sinemaya gidelim.",
         },
-        { en: "Try again; you can do it.", tr: "Tekrar dene; yapabilirsin." },
       ],
     },
     {
       id: "26-13",
-      en: "Of course",
-      tr: "elbette, tabii ki",
-      similar: [
+      en: "Theater",
+      tr: "Tiyatro",
+      partOfSpeech: ["isim"],
+      meanings: [
         {
-          en: "certainly",
-          tr: "kesinlikle",
-          example: {
-            en: "I will certainly help you tomorrow.",
-            tr: "Yarın kesinlikle sana yardım edeceğim.",
-          },
+          partOfSpeech: "isim",
+          tr: "tiyatro; (AmE) sinema salonu; ameliyathane; (savaş) harekât alanı",
         },
       ],
       examples: [
         {
-          en: "Of course you can borrow my pen.",
-          tr: "Elbette kalemi ödünç alabilirsin.",
-        },
-        {
-          en: "Can you help me? Of course!",
-          tr: "Bana yardım edebilir misin? Tabii ki!",
-        },
-        {
-          en: "Of course, safety comes first.",
-          tr: "Elbette güvenlik önce gelir.",
+          en: "We are going to the theater tonight.",
+          tr: "Bu akşam tiyatroya gidiyoruz.",
         },
       ],
     },
     {
       id: "26-14",
-      en: "Really",
-      tr: "gerçekten",
-      similar: [
+      en: "Theatre",
+      tr: "Tiyatro",
+      partOfSpeech: ["isim"],
+      meanings: [
         {
-          en: "truly",
-          tr: "gerçekten",
-          example: {
-            en: "I am truly sorry for the mistake.",
-            tr: "Hata için gerçekten üzgünüm.",
-          },
-        },
-        {
-          en: "actually",
-          tr: "aslında",
-          example: {
-            en: "Actually, I prefer tea to coffee.",
-            tr: "Aslında kahveye göre çayı tercih ederim.",
-          },
+          partOfSpeech: "isim",
+          tr: "tiyatro; (BrE, operating theatre) ameliyathane; konferans salonu; (savaş) harekât alanı",
         },
       ],
       examples: [
-        { en: "I am really tired today.", tr: "Bugün gerçekten yorgunum." },
         {
-          en: "Did you really finish all the homework?",
-          tr: "Gerçekten tüm ödevi bitirdin mi?",
+          en: "There is a new play at the theatre.",
+          tr: "Tiyatroda yeni bir oyun var.",
         },
-        { en: "This cake is really good.", tr: "Bu kek gerçekten güzel." },
       ],
     },
     {
       id: "26-15",
-      en: "Why",
-      tr: "neden, niçin",
+      en: "Shop",
+      tr: "Dükkân, mağaza",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dükkân, mağaza; atölye" },
+        { partOfSpeech: "fiil", tr: "alışveriş yapmak" },
+      ],
       examples: [
-        { en: "Why are you late?", tr: "Neden geç kaldın?" },
-        { en: "Tell me why you are sad.", tr: "Neden üzgün olduğunu söyle." },
         {
-          en: "Why not try something new?",
-          tr: "Niçin yeni bir şey denemeyesin?",
+          en: "There is a small shop at the end of our street.",
+          tr: "Sokağımızın sonunda küçük bir dükkân var.",
         },
       ],
     },
     {
       id: "26-16",
-      en: "Where",
-      tr: "Nerede",
+      en: "Supermarket",
+      tr: "Süpermarket",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "süpermarket, market" }],
       examples: [
-        { en: "Where is the nearest pharmacy?", tr: "En yakın eczane nerede?" },
         {
-          en: "Where did you put my keys?",
-          tr: "Anahtarlarımı nereye koydun?",
-        },
-        {
-          en: "I wonder where she lives now.",
-          tr: "Şimdi nerede yaşadığını merak ediyorum.",
+          en: "I buy milk and bread at the supermarket.",
+          tr: "Süt ve ekmeği süpermarketten alırım.",
         },
       ],
     },
     {
       id: "26-17",
-      en: "When",
-      tr: "Ne zaman",
-      examples: [
-        { en: "When does the movie start?", tr: "Film ne zaman başlıyor?" },
+      en: "Station",
+      tr: "İstasyon",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
         {
-          en: "When I was young, I lived by the sea.",
-          tr: "Gençken deniz kenarında yaşıyordum.",
+          partOfSpeech: "isim",
+          tr: "istasyon, durak; merkez; karakol; (radyo, TV) kanal; santral",
         },
         {
-          en: "Tell me when you are ready.",
-          tr: "Hazır olduğunda bana söyle.",
+          partOfSpeech: "fiil",
+          tr: "konuşlandırmak, yerleştirmek, görevlendirmek",
+        },
+      ],
+      examples: [
+        {
+          en: "The train arrived at the station twenty minutes late.",
+          tr: "Tren istasyona yirmi dakika geç geldi.",
         },
       ],
     },
     {
       id: "26-18",
-      en: "Who",
-      tr: "Kim",
+      en: "Airport",
+      tr: "Havalimanı",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "havalimanı, havaalanı" }],
       examples: [
-        { en: "Who is at the door?", tr: "Kapıda kim var?" },
-        { en: "Who called you last night?", tr: "Dün gece seni kim aradı?" },
         {
-          en: "I know who stole the cookies.",
-          tr: "Kurabiyeleri kimin çaldığını biliyorum.",
+          en: "My father picked me up at the airport.",
+          tr: "Babam beni havalimanından aldı.",
         },
       ],
     },
     {
       id: "26-19",
-      en: "Which",
-      tr: "Hangisi",
-      examples: [
-        { en: "Which color do you prefer?", tr: "Hangi rengi tercih edersin?" },
+      en: "Office",
+      tr: "Ofis, büro",
+      partOfSpeech: ["isim"],
+      meanings: [
         {
-          en: "Which bus goes to the airport?",
-          tr: "Havaalanına hangi otobüs gider?",
+          partOfSpeech: "isim",
+          tr: "ofis, büro; makam, görev; daire, kurum; (sağlık) muayenehane",
         },
+      ],
+      examples: [
         {
-          en: "She asked which book I was reading.",
-          tr: "Hangi kitabı okuduğumu sordu.",
+          en: "My father works in an office.",
+          tr: "Babam bir ofiste çalışıyor.",
         },
       ],
     },
     {
       id: "26-20",
-      en: "What",
-      tr: "Ne",
-      examples: [
-        { en: "What is your name?", tr: "Adın ne?" },
-        { en: "What time is it?", tr: "Saat kaç?" },
+      en: "Club",
+      tr: "Kulüp",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
         {
-          en: "I don't know what to cook tonight.",
-          tr: "Bu gece ne pişireceğimi bilmiyorum.",
+          partOfSpeech: "isim",
+          tr: "kulüp, dernek; gece kulübü; sopa, golf sopası; sinek (iskambil)",
+        },
+        {
+          partOfSpeech: "fiil",
+          tr: "sopayla vurmak; (club together) para birleştirmek",
+        },
+      ],
+      examples: [
+        {
+          en: "My sister joined the school chess club.",
+          tr: "Kız kardeşim okulun satranç kulübüne katıldı.",
         },
       ],
     },
     {
       id: "26-21",
-      en: "How",
-      tr: "Nasıl",
+      en: "Pool",
+      tr: "Havuz",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        {
+          partOfSpeech: "isim",
+          tr: "havuz, yüzme havuzu; su birikintisi, gölcük; (ortak) kaynak, havuz",
+        },
+        {
+          partOfSpeech: "fiil",
+          tr: "bir araya getirmek, birleştirmek, ortak havuzda toplamak",
+        },
+      ],
       examples: [
         {
-          en: "How do you spell your surname?",
-          tr: "Soyadını nasıl hecelersin?",
-        },
-        { en: "How was your trip?", tr: "Seyahatin nasıldı?" },
-        {
-          en: "Show me how to use this app.",
-          tr: "Bu uygulamayı nasıl kullanacağımı göster.",
+          en: "The hotel has a large outdoor swimming pool.",
+          tr: "Otelin büyük bir açık yüzme havuzu var.",
         },
       ],
     },
     {
       id: "26-22",
-      en: "How much",
-      tr: "Ne kadar",
-      examples: [
-        { en: "How much does this shirt cost?", tr: "Bu gömlek ne kadar?" },
+      en: "Centre",
+      tr: "Merkez",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "merkez, orta; odak" },
         {
-          en: "How much water do you drink daily?",
-          tr: "Günde ne kadar su içersin?",
+          partOfSpeech: "fiil",
+          tr: "(centre on, around) -e odaklanmak, -in etrafında dönmek; ortalamak",
         },
+      ],
+      examples: [
         {
-          en: "I asked how much time we had left.",
-          tr: "Ne kadar zamanımız kaldığını sordum.",
+          en: "Our hotel is in the centre of the city.",
+          tr: "Otelimiz şehrin merkezinde.",
         },
       ],
     },
     {
       id: "26-23",
-      en: "How many",
-      tr: "Kaç tane",
-      examples: [
-        { en: "How many siblings do you have?", tr: "Kaç kardeşin var?" },
-        { en: "How many apples are in the bag?", tr: "Çantada kaç elma var?" },
+      en: "Area",
+      tr: "Bölge, alan",
+      partOfSpeech: ["isim"],
+      meanings: [
         {
-          en: "She counted how many chairs we needed.",
-          tr: "Kaç sandalyeye ihtiyacımız olduğunu saydı.",
+          partOfSpeech: "isim",
+          tr: "bölge, alan, yöre; (bilim) alan, konu; yüzölçümü",
+        },
+      ],
+      examples: [
+        {
+          en: "There are many parks in this area.",
+          tr: "Bu bölgede çok sayıda park var.",
         },
       ],
     },
     {
       id: "26-24",
-      en: "How long",
-      tr: "Ne kadar süre",
-      examples: [
-        { en: "How long is the flight?", tr: "Uçuş ne kadar sürüyor?" },
+      en: "Place",
+      tr: "Yer, mekân",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
         {
-          en: "How long have you studied English?",
-          tr: "Ne kadar süredir İngilizce çalışıyorsun?",
+          partOfSpeech: "isim",
+          tr: "yer, mekân; konum, mevki; (sıralama) derece, sıra; (kurs, okul) yer, kontenjan",
         },
         {
-          en: "Tell me how long the meeting will last.",
-          tr: "Toplantının ne kadar süreceğini söyle.",
-        },
-      ],
-    },
-    {
-      id: "26-25",
-      en: "How often",
-      tr: "Ne kadar sıklıkla",
-      examples: [
-        {
-          en: "How often do you visit your parents?",
-          tr: "Ailenizi ne sıklıkla ziyaret edersiniz?",
-        },
-        {
-          en: "How often does this bus run?",
-          tr: "Bu otobüs ne sıklıkla sefer yapar?",
-        },
-        {
-          en: "She asked how often I go running.",
-          tr: "Ne sıklıkla koşuya gittiğimi sordu.",
+          partOfSpeech: "fiil",
+          tr: "koymak, yerleştirmek; (sipariş) vermek; (önem) vermek, atfetmek; (kim olduğunu) çıkarmak",
         },
       ],
-    },
-    {
-      id: "26-26",
-      en: "Else",
-      tr: "Başka",
       examples: [
         {
-          en: "Is there anything else you need?",
-          tr: "Başka ihtiyacın olan bir şey var mı?",
+          en: "This is a nice place for a picnic.",
+          tr: "Burası piknik için güzel bir yer.",
         },
-        {
-          en: "Someone else can help you tomorrow.",
-          tr: "Yarın başka biri sana yardım edebilir.",
-        },
-        { en: "What else did she say?", tr: "Başka ne söyledi?" },
       ],
     },
   ],

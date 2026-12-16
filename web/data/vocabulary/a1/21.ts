@@ -2,472 +2,322 @@ import type { VocabularyCategory } from "@/data/vocabulary/types";
 
 export const vocabularyCategory21: VocabularyCategory = {
   id: "21",
-  title: "Okul",
+  title: "Ev ve Odalar",
   words: [
     {
       id: "21-1",
-      en: "School",
-      tr: "Okul",
-      examples: [
-        { en: "My school is near my home.", tr: "Okulum evime yakın." },
+      en: "House",
+      tr: "Ev",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
         {
-          en: "Children go to school on weekdays.",
-          tr: "Çocuklar hafta içi okula gider.",
+          partOfSpeech: "isim",
+          tr: "ev; (parlamento) meclis; firma, yayınevi; (tiyatro) salon, seyirciler",
         },
-        { en: "She likes her new school.", tr: "Yeni okulunu seviyor." },
+        {
+          partOfSpeech: "fiil",
+          tr: "barındırmak, konut sağlamak; (bina) içinde bulundurmak, yer vermek",
+        },
+      ],
+      examples: [
+        {
+          en: "The family lived in a small house near the coast.",
+          tr: "Aile kıyıya yakın küçük bir evde yaşıyordu.",
+        },
       ],
     },
     {
       id: "21-2",
-      en: "College",
-      tr: "Kolej",
-      similar: [
+      en: "Home",
+      tr: "Ev, yuva",
+      partOfSpeech: ["isim", "zarf", "sıfat"],
+      meanings: [
         {
-          en: "university",
-          tr: "üniversite",
-          example: {
-            en: "She studies at a big university.",
-            tr: "Büyük bir üniversitede okuyor.",
-          },
+          partOfSpeech: "isim",
+          tr: "ev, yuva; memleket, vatan; bakımevi, huzurevi, yurt; yaşam alanı",
+        },
+        { partOfSpeech: "zarf", tr: "eve, evde; (isabet) tam yerine" },
+        {
+          partOfSpeech: "sıfat",
+          tr: "ev, evle ilgili; iç, yurt içi; (spor) ev sahibi, iç saha",
         },
       ],
       examples: [
         {
-          en: "He will start college next year.",
-          tr: "Gelecek yıl koleje başlayacak.",
+          en: "Our home is near the school.",
+          tr: "Evimiz okulun yakınında.",
         },
-        {
-          en: "This college has a good library.",
-          tr: "Bu kolejin iyi bir kütüphanesi var.",
-        },
-        { en: "They met at college.", tr: "Kolejde tanıştılar." },
       ],
     },
     {
       id: "21-3",
-      en: "University",
-      tr: "Üniversite",
-      similar: [
-        {
-          en: "uni",
-          tr: "üniversite",
-          example: {
-            en: "He starts uni next autumn.",
-            tr: "Gelecek sonbahar üniversiteye başlayacak.",
-          },
-        },
-        {
-          en: "college",
-          tr: "kolej",
-          example: { en: "They met at college.", tr: "Kolejde tanıştılar." },
-        },
-      ],
+      en: "Apartment",
+      tr: "Daire",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "daire, apartman dairesi" }],
       examples: [
-        { en: "She studies at the university.", tr: "Üniversitede okuyor." },
         {
-          en: "The university is in the city center.",
-          tr: "Üniversite şehir merkezinde.",
-        },
-        {
-          en: "He wants to go to university after high school.",
-          tr: "Liseden sonra üniversiteye gitmek istiyor.",
+          en: "We live in a small apartment in the city centre.",
+          tr: "Şehir merkezinde küçük bir dairede yaşıyoruz.",
         },
       ],
     },
     {
       id: "21-4",
-      en: "Preschool",
-      tr: "Anaokulu",
-      similar: [
-        {
-          en: "kindergarten",
-          tr: "anaokulu",
-          example: {
-            en: "My son loves kindergarten.",
-            tr: "Oğlum anaokulunu seviyor.",
-          },
-        },
-      ],
+      en: "Room",
+      tr: "Oda",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "oda; yer, alan; olanak, imkân" }],
       examples: [
         {
-          en: "My little brother goes to preschool.",
-          tr: "Küçük erkek kardeşim anaokuluna gidiyor.",
-        },
-        {
-          en: "Preschool starts at eight in the morning.",
-          tr: "Anaokulu sabah sekizde başlar.",
-        },
-        {
-          en: "They play and learn at preschool.",
-          tr: "Anaokulunda oynayıp öğrenirler.",
+          en: "My room is small but comfortable.",
+          tr: "Odam küçük ama rahat.",
         },
       ],
     },
     {
       id: "21-5",
-      en: "Classroom",
-      tr: "Sınıf",
+      en: "Bedroom",
+      tr: "Yatak odası",
+      partOfSpeech: ["isim"],
       examples: [
         {
-          en: "Our classroom is on the second floor.",
-          tr: "Sınıfımız ikinci katta.",
-        },
-        {
-          en: "Please be quiet in the classroom.",
-          tr: "Lütfen sınıfta sessiz olun.",
-        },
-        {
-          en: "The classroom has twenty desks.",
-          tr: "Sınıfta yirmi sıra var.",
+          en: "The apartment has two bedrooms and a small balcony.",
+          tr: "Dairenin iki yatak odası ve küçük bir balkonu var.",
         },
       ],
     },
     {
       id: "21-6",
-      en: "Class",
-      tr: "Sınıf",
-      similar: [
-        {
-          en: "lesson",
-          tr: "ders",
-          example: {
-            en: "Today's lesson is about verbs.",
-            tr: "Bugünkü ders fiiller hakkında.",
-          },
-        },
-        {
-          en: "course",
-          tr: "kurs",
-          example: {
-            en: "She joined an English course.",
-            tr: "Bir İngilizce kursuna katıldı.",
-          },
-        },
-      ],
+      en: "Bathroom",
+      tr: "Banyo",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "banyo; (ABD) tuvalet" }],
       examples: [
         {
-          en: "We have English class on Monday.",
-          tr: "Pazartesi İngilizce dersimiz var.",
-        },
-        {
-          en: "The class starts at nine o'clock.",
-          tr: "Ders saat dokuzda başlar.",
-        },
-        {
-          en: "She is the best student in the class.",
-          tr: "Sınıftaki en iyi öğrenci o.",
+          en: "Our house has two bathrooms.",
+          tr: "Evimizde iki banyo var.",
         },
       ],
     },
     {
       id: "21-7",
-      en: "Book",
-      tr: "Kitap",
-      similar: [
+      en: "Bath",
+      tr: "Banyo, küvet",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
         {
-          en: "volume",
-          tr: "cilt",
-          example: {
-            en: "This volume has three hundred pages.",
-            tr: "Bu cilt üç yüz sayfa.",
-          },
+          partOfSpeech: "isim",
+          tr: "banyo, yıkanma; küvet; (baths) hamam, kaplıca",
         },
-        {
-          en: "text",
-          tr: "metin",
-          example: {
-            en: "Read the text on page five.",
-            tr: "Beşinci sayfadaki metni oku.",
-          },
-        },
+        { partOfSpeech: "fiil", tr: "(İng.) yıkamak, banyo yaptırmak" },
       ],
       examples: [
         {
-          en: "I read a book every evening.",
-          tr: "Her akşam bir kitap okurum.",
-        },
-        { en: "This book is very interesting.", tr: "Bu kitap çok ilginç." },
-        {
-          en: "Please open your book to page ten.",
-          tr: "Lütfen kitabınızı onuncu sayfaya açın.",
+          en: "I usually have a bath before bed.",
+          tr: "Genellikle yatmadan önce banyo yaparım.",
         },
       ],
     },
     {
       id: "21-8",
-      en: "Notebook",
-      tr: "Defter",
-      similar: [
-        {
-          en: "notepad",
-          tr: "not defteri",
-          example: {
-            en: "I jot ideas in a notepad.",
-            tr: "Fikirleri not defterine yazarım.",
-          },
-        },
-        {
-          en: "journal",
-          tr: "günlük",
-          example: {
-            en: "She keeps a journal every night.",
-            tr: "Her gece günlük tutar.",
-          },
-        },
-      ],
+      en: "Kitchen",
+      tr: "Mutfak",
+      partOfSpeech: ["isim"],
       examples: [
         {
-          en: "Write the homework in your notebook.",
-          tr: "Ödevi defterine yaz.",
-        },
-        { en: "I forgot my notebook at home.", tr: "Defterimi evde unuttum." },
-        {
-          en: "She has a blue notebook for math.",
-          tr: "Matematik için mavi bir defteri var.",
+          en: "Mum is cooking in the kitchen.",
+          tr: "Annem mutfakta yemek yapıyor.",
         },
       ],
     },
     {
       id: "21-9",
-      en: "Pen",
-      tr: "Tükenmez Kalem",
-      similar: [
+      en: "Garden",
+      tr: "Bahçe",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bahçe; (çoğ.) park" },
         {
-          en: "ballpoint",
-          tr: "tükenmez kalem",
-          example: {
-            en: "This ballpoint writes smoothly.",
-            tr: "Bu tükenmez kalem akıcı yazar.",
-          },
+          partOfSpeech: "fiil",
+          tr: "bahçe işleriyle uğraşmak, bahçıvanlık yapmak",
         },
       ],
       examples: [
         {
-          en: "Can I borrow your pen?",
-          tr: "Tükenmez kalemini ödünç alabilir miyim?",
-        },
-        {
-          en: "This pen writes very smoothly.",
-          tr: "Bu kalem çok akıcı yazar.",
-        },
-        {
-          en: "He lost his pen during the exam.",
-          tr: "Sınav sırasında kalemini kaybetti.",
+          en: "My grandmother grows tomatoes in her garden.",
+          tr: "Büyükannem bahçesinde domates yetiştirir.",
         },
       ],
     },
     {
       id: "21-10",
-      en: "Pencil",
-      tr: "Kalem",
-      similar: [
+      en: "Garage",
+      tr: "Garaj",
+      partOfSpeech: ["isim"],
+      meanings: [
         {
-          en: "lead pencil",
-          tr: "kurşun kalem",
-          example: {
-            en: "Draw the map with a lead pencil.",
-            tr: "Haritayı kurşun kalemle çiz.",
-          },
+          partOfSpeech: "isim",
+          tr: "garaj; oto tamirhanesi; (İng.) benzin istasyonu",
         },
       ],
       examples: [
         {
-          en: "Draw the picture with a pencil.",
-          tr: "Resmi kurşun kalemle çiz.",
-        },
-        {
-          en: "I need to sharpen my pencil.",
-          tr: "Kurşun kalemimi kalemtraşlamam gerekiyor.",
-        },
-        {
-          en: "Children use pencils in art class.",
-          tr: "Çocuklar resim dersinde kalem kullanır.",
+          en: "Dad parks the car in the garage.",
+          tr: "Babam arabayı garaja park eder.",
         },
       ],
     },
     {
       id: "21-11",
-      en: "Eraser",
-      tr: "Silgi",
-      similar: [
-        {
-          en: "rubber",
-          tr: "silgi",
-          example: {
-            en: "Use a rubber to fix the mistake.",
-            tr: "Hatayı düzeltmek için silgi kullan.",
-          },
-        },
+      en: "Door",
+      tr: "Kapı",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kapı; giriş; (mecaz) yol, fırsat" },
       ],
       examples: [
         {
-          en: "Use an eraser to fix the mistake.",
-          tr: "Hatayı düzeltmek için silgi kullan.",
+          en: "Please close the door when you leave.",
+          tr: "Çıkarken lütfen kapıyı kapat.",
         },
-        { en: "My eraser is on the desk.", tr: "Silgim masanın üstünde." },
-        { en: "She gave me a new eraser.", tr: "Bana yeni bir silgi verdi." },
       ],
     },
     {
       id: "21-12",
-      en: "Bag",
-      tr: "Çanta",
-      similar: [
+      en: "Window",
+      tr: "Pencere",
+      partOfSpeech: ["isim"],
+      meanings: [
         {
-          en: "backpack",
-          tr: "sırt çantası",
-          example: {
-            en: "His backpack is full of books.",
-            tr: "Sırt çantası kitaplarla dolu.",
-          },
-        },
-        {
-          en: "sack",
-          tr: "çuval",
-          example: {
-            en: "She carried a sack of potatoes.",
-            tr: "Bir çuval patates taşıdı.",
-          },
+          partOfSpeech: "isim",
+          tr: "pencere; (bilgisayar) pencere; fırsat aralığı, zaman aralığı",
         },
       ],
       examples: [
-        { en: "Put your books in your bag.", tr: "Kitaplarını çantana koy." },
-        { en: "His school bag is very heavy.", tr: "Okul çantası çok ağır." },
         {
-          en: "I left my bag in the classroom.",
-          tr: "Çantamı sınıfta bıraktım.",
+          en: "Can you open the window, please?",
+          tr: "Pencereyi açabilir misin lütfen?",
         },
       ],
     },
     {
       id: "21-13",
-      en: "Homework",
-      tr: "Ödev",
-      similar: [
+      en: "Wall",
+      tr: "Duvar",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "duvar; sur; (biyoloji) çeper" },
         {
-          en: "assignment",
-          tr: "ödev",
-          example: {
-            en: "The assignment is due on Friday.",
-            tr: "Ödev cuma günü teslim edilecek.",
-          },
+          partOfSpeech: "fiil",
+          tr: "(wall off/in) duvarla çevirmek, duvarla ayırmak",
         },
       ],
       examples: [
         {
-          en: "I do my homework after dinner.",
-          tr: "Akşam yemeğinden sonra ödevimi yaparım.",
+          en: "There is a clock on the wall.",
+          tr: "Duvarda bir saat var.",
         },
-        {
-          en: "The teacher gave us a lot of homework.",
-          tr: "Öğretmen bize çok ödev verdi.",
-        },
-        { en: "Have you finished your homework?", tr: "Ödevini bitirdin mi?" },
       ],
     },
     {
       id: "21-14",
-      en: "Exam",
-      tr: "Sınav",
-      similar: [
+      en: "Floor",
+      tr: "Zemin, kat",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
         {
-          en: "test",
-          tr: "sınav",
-          example: {
-            en: "We have a math test tomorrow.",
-            tr: "Yarın matematik sınavımız var.",
-          },
+          partOfSpeech: "isim",
+          tr: "yer, zemin, döşeme; kat; taban, dip; (toplantıda) söz hakkı",
         },
+        { partOfSpeech: "fiil", tr: "şaşkına çevirmek; yere sermek; döşemek" },
       ],
       examples: [
         {
-          en: "We have a math exam tomorrow.",
-          tr: "Yarın matematik sınavımız var.",
-        },
-        { en: "She studied hard for the exam.", tr: "Sınav için çok çalıştı." },
-        {
-          en: "The exam was easier than I thought.",
-          tr: "Sınav düşündüğümden daha kolaydı.",
+          en: "Don't leave your clothes on the floor.",
+          tr: "Kıyafetlerini yere bırakma.",
         },
       ],
     },
     {
       id: "21-15",
-      en: "History",
-      tr: "Tarih",
+      en: "Stairs",
+      tr: "Merdiven",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "merdiven, basamaklar" }],
       examples: [
         {
-          en: "History is my favorite subject.",
-          tr: "Tarih en sevdiğim ders.",
-        },
-        {
-          en: "We learned about ancient Rome in history class.",
-          tr: "Tarih dersinde antik Roma hakkında öğrendik.",
-        },
-        {
-          en: "She reads books about history.",
-          tr: "Tarih hakkında kitaplar okur.",
+          en: "Don't run on the stairs!",
+          tr: "Merdivenlerde koşma!",
         },
       ],
     },
     {
       id: "21-16",
-      en: "Language",
-      tr: "Dil",
+      en: "Upstairs",
+      tr: "Üst katta",
+      partOfSpeech: ["zarf", "sıfat", "isim"],
+      meanings: [
+        { partOfSpeech: "zarf", tr: "üst katta, yukarıda; üst kata, yukarıya" },
+        { partOfSpeech: "sıfat", tr: "üst kattaki" },
+        { partOfSpeech: "isim", tr: "üst kat" },
+      ],
       examples: [
         {
-          en: "English is a useful language.",
-          tr: "İngilizce faydalı bir dil.",
-        },
-        { en: "She speaks three languages.", tr: "Üç dil konuşuyor." },
-        {
-          en: "We study a new language at school.",
-          tr: "Okulda yeni bir dil öğreniyoruz.",
+          en: "My bedroom is upstairs.",
+          tr: "Yatak odam üst katta.",
         },
       ],
     },
     {
       id: "21-17",
-      en: "Science",
-      tr: "Bilim",
+      en: "Downstairs",
+      tr: "Alt katta",
+      partOfSpeech: ["zarf", "sıfat", "isim"],
+      meanings: [
+        { partOfSpeech: "zarf", tr: "alt katta, alt kata, aşağı" },
+        { partOfSpeech: "sıfat", tr: "alt kattaki" },
+        { partOfSpeech: "isim", tr: "alt kat, zemin kat" },
+      ],
       examples: [
         {
-          en: "Science class is on Wednesday.",
-          tr: "Fen bilimleri dersi çarşamba günü.",
-        },
-        {
-          en: "We did a fun experiment in science.",
-          tr: "Fen dersinde eğlenceli bir deney yaptık.",
-        },
-        {
-          en: "He wants to work in science one day.",
-          tr: "Bir gün bilim alanında çalışmak istiyor.",
+          en: "She went downstairs to answer the door.",
+          tr: "Kapıyı açmak için aşağı indi.",
         },
       ],
     },
     {
       id: "21-18",
-      en: "Math",
-      tr: "Matematik",
-      similar: [
+      en: "Toilet",
+      tr: "Tuvalet",
+      partOfSpeech: ["isim"],
+      meanings: [{ partOfSpeech: "isim", tr: "tuvalet, klozet, lavabo" }],
+      examples: [
         {
-          en: "maths",
-          tr: "matematik",
-          example: {
-            en: "Maths homework takes an hour.",
-            tr: "Matematik ödevi bir saat sürüyor.",
-          },
+          en: "Excuse me, where is the toilet?",
+          tr: "Affedersiniz, tuvalet nerede?",
+        },
+      ],
+    },
+    {
+      id: "21-19",
+      en: "Shower",
+      tr: "Duş",
+      partOfSpeech: ["isim", "fiil"],
+      meanings: [
+        {
+          partOfSpeech: "isim",
+          tr: "duş; sağanak (yağmur); (a shower of) yağmur, bolluk; (ABD) hediye partisi",
+        },
+        {
+          partOfSpeech: "fiil",
+          tr: "duş almak; (shower with) -e yağdırmak, boğmak",
         },
       ],
       examples: [
         {
-          en: "Math homework takes me an hour.",
-          tr: "Matematik ödevi bana bir saat sürüyor.",
-        },
-        { en: "She is good at math.", tr: "Matematikte iyidir." },
-        {
-          en: "We learn numbers and shapes in math.",
-          tr: "Matematikte sayılar ve şekiller öğreniriz.",
+          en: "I take a shower every morning.",
+          tr: "Her sabah duş alırım.",
         },
       ],
     },
