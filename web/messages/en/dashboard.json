@@ -218,11 +218,11 @@
   "vocabularyLevels": {
     "A1": {
       "name": "Başlangıç",
-      "blurb": "Selamlaşma ve Vedalaşma, İnsanlar, Sayılar, Aile, Renkler, Aylar ve Mevsimler, Saat ve Tarih, Kişisel Bilgiler, Vücut, Sıfatlar, Ev ve Odalar, Mobilya ve Ev Eşyaları, Meslekler, Kıyafetler ve Ayakkabılar, Hayvanlar, Temel ve Yararlı Fiiller, Yiyecekler ve Malzemeler, Hava Durumu ve Doğa, Okul, Şehir, Boş Zaman Etkinlikleri, Ulaşım, Yönler ve Kıtalar, Zarflar ve Zamirler, Edatlar ve Belirleyiciler"
+      "blurb": ""
     },
     "A2": {
       "name": "Temel",
-      "blurb": "Ev Aletleri ve Cihazlar, Kıyafetler ve Aksesuarlar, Renkler ve Şekiller, Bilgisayar ve Bilgi, Okul ve Eğitim, Hayvanlar, Görünüş, İnsan Vücudu, Bağlaçlar ve Edatlar, İletişim, Sinema ve Tiyatro"
+      "blurb": ""
     },
     "B1": {
       "name": "Orta",
