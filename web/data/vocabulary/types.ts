@@ -11,13 +11,20 @@ export type VocabularySimilarWord = {
   example: VocabularyExample;
 };
 
+export type VocabularyMeaning = {
+  partOfSpeech: string;
+  tr: string;
+};
+
 export type VocabularyWord = {
   id: string;
   en: string;
   tr: string;
+  partOfSpeech?: string[];
+  meanings?: VocabularyMeaning[];
   image?: string;
   similar?: VocabularySimilarWord[];
-  examples: [VocabularyExample, VocabularyExample, VocabularyExample];
+  examples: [VocabularyExample, ...VocabularyExample[]];
 };
 
 export type VocabularyCategory = {

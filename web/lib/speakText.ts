@@ -803,8 +803,12 @@ export function speakText(
   playback?: SpeakPlaybackOptions,
 ): void {
   const resolvedLang = resolveSpeakLang(lang);
+  const spokenText = text.replace(/\s+\/\s+/g, ", ");
   startSpeechSequence(
-    buildSpeakSequenceItems([{ text, lang: resolvedLang }], resolvedLang),
+    buildSpeakSequenceItems(
+      [{ text: spokenText, lang: resolvedLang }],
+      resolvedLang,
+    ),
     resolvedLang,
     rate,
     callbacks,
