@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
-import { CheckCircle2, RotateCcw } from "lucide-react";
+import { CheckCircle2, RotateCcw, X } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import {
   Dialog,
@@ -133,6 +133,7 @@ export function ProgressResetSection() {
                 setError(false);
               }}
             >
+              <X data-icon="inline-start" aria-hidden />
               {<BoldMessageText text={t("progressResetCancel")} />}
             </Button>
             <Button
@@ -142,6 +143,7 @@ export function ProgressResetSection() {
                 void handleConfirm();
               }}
             >
+              <RotateCcw data-icon="inline-start" aria-hidden />
               {<BoldMessageText text={t("progressResetConfirm")} />}
             </Button>
           </DialogFooter>
