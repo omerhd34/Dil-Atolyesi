@@ -1,12 +1,8 @@
 {
   "crons": [
     {
-      "path": "/api/v1/cron/reminders?slot=morning",
-      "schedule": "0 7 * * *"
-    },
-    {
-      "path": "/api/v1/cron/reminders?slot=evening",
-      "schedule": "0 19 * * *"
+      "path": "/api/v1/cron/reminders?slot=noon",
+      "schedule": "0 10 * * *"
     }
   ]
 }

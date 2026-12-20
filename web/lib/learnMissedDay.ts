@@ -7,7 +7,7 @@ import {
 import { readNotifications } from "@/lib/notificationsStorage";
 import { LEARN_WORD_LOCK_MS } from "@/lib/vocabularyLimits";
 
-export const LEARN_MISSED_NOTIFY_HOUR = 10;
+export const LEARN_MISSED_NOTIFY_HOUR = 13;
 export const LEARN_MISSED_NOTIFY_MINUTE = 0;
 
 export type LearnMissedDayInput = {

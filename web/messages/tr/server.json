@@ -50,7 +50,7 @@
   "notifications": {
     "emailNotVerified": "E-posta adresi doğrulanmamış.",
     "emailDisabled": "E-posta bildirimi kapalı.",
-    "emailScheduledOnly": "Hatırlatma e-postaları yalnızca 10:00 ve 22:00'de gönderilir."
+    "emailScheduledOnly": "Hatırlatma e-postaları yalnızca 13:00'te gönderilir."
   },
   "vocabulary": {
     "categoryNotFound": "Kelime kategorisi bulunamadı.",

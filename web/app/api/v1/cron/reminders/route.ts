@@ -24,7 +24,7 @@ export async function GET(request: Request) {
   const slotParam = new URL(request.url).searchParams.get("slot");
   if (!slotParam || !isReminderEmailSlotId(slotParam)) {
     return NextResponse.json(
-      { error: "slot query must be morning or evening" },
+      { error: "slot query must be noon" },
       { status: 400 },
     );
   }

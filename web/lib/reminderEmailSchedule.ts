@@ -1,8 +1,7 @@
 export const REMINDER_EMAIL_TIME_ZONE = "Europe/Istanbul";
 
 export const REMINDER_EMAIL_SLOTS = [
-  { id: "morning", hour: 10, minute: 0 },
-  { id: "evening", hour: 22, minute: 0 },
+  { id: "noon", hour: 13, minute: 0 },
 ] as const;
 
 export type ReminderEmailSlotId = (typeof REMINDER_EMAIL_SLOTS)[number]["id"];
