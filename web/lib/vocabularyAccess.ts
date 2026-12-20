@@ -4,6 +4,7 @@ import {
   vocabularyCategories,
   type VocabularyCategory,
   type VocabularyLevel,
+  type VocabularyWordClass,
 } from "@/data/vocabulary";
 import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
 import { isLevelWithinPlacement } from "@/lib/placementStorage";
@@ -11,25 +12,43 @@ import { vocabularySectionPercent } from "@/lib/vocabularySectionProgress";
 
 export const ACTIVE_VOCABULARY_WINDOW = 3;
 
+function findVocabularyCategory(
+  categoryId: string,
+): VocabularyCategory | undefined {
+  return vocabularyCategories.find((item) => item.id === categoryId);
+}
+
 export function getVocabularyCategoryLevel(
   categoryId: string,
 ): VocabularyLevel | null {
-  const category = vocabularyCategories.find((item) => item.id === categoryId);
-  return category?.level ?? null;
+  return findVocabularyCategory(categoryId)?.level ?? null;
+}
+
+export function getVocabularyCategoryWordClass(
+  categoryId: string,
+): VocabularyWordClass | null {
+  return findVocabularyCategory(categoryId)?.wordClass ?? null;
 }
 
 export function getVocabularyCategoriesForLevel(
   level: VocabularyLevel,
+  wordClass?: VocabularyWordClass,
 ): VocabularyCategory[] {
-  return getVocabularyCategoriesByLevel(level);
+  return getVocabularyCategoriesByLevel(level, wordClass);
+}
+
+function getVocabularyCategorySiblings(
+  categoryId: string,
+): VocabularyCategory[] {
+  const category = findVocabularyCategory(categoryId);
+  if (!category?.level) {
+    return [];
+  }
+  return getVocabularyCategoriesForLevel(category.level, category.wordClass);
 }
 
 export function getVocabularyCategoryIndexInLevel(categoryId: string): number {
-  const level = getVocabularyCategoryLevel(categoryId);
-  if (!level) {
-    return -1;
-  }
-  return getVocabularyCategoriesForLevel(level).findIndex(
+  return getVocabularyCategorySiblings(categoryId).findIndex(
     (category) => category.id === categoryId,
   );
 }
@@ -37,11 +56,7 @@ export function getVocabularyCategoryIndexInLevel(categoryId: string): number {
 export function getNextVocabularyCategory(
   categoryId: string,
 ): VocabularyCategory | null {
-  const level = getVocabularyCategoryLevel(categoryId);
-  if (!level) {
-    return null;
-  }
-  const categories = getVocabularyCategoriesForLevel(level);
+  const categories = getVocabularyCategorySiblings(categoryId);
   const index = categories.findIndex((category) => category.id === categoryId);
   if (index < 0 || index >= categories.length - 1) {
     return null;
@@ -66,24 +81,26 @@ export function isVocabularyCategoryComplete(
 export function countCompletedVocabularyCategoriesInLevel(
   level: VocabularyLevel,
   knownWordIds: ReadonlySet<string>,
+  wordClass?: VocabularyWordClass,
 ): number {
-  return getVocabularyCategoriesForLevel(level).reduce((count, category) => {
-    return isVocabularyCategoryComplete(category, knownWordIds)
-      ? count + 1
-      : count;
-  }, 0);
+  return getVocabularyCategoriesForLevel(level, wordClass).reduce(
+    (count, category) =>
+      isVocabularyCategoryComplete(category, knownWordIds) ? count + 1 : count,
+    0,
+  );
 }
 
-export function getVocabularyLevelStats(
-  level: VocabularyLevel,
-  knownWordIds: ReadonlySet<string>,
-): {
+export type VocabularyProgressStats = {
   wordCount: number;
   knownCount: number;
   sectionCount: number;
   percent: number;
-} {
-  const categories = getVocabularyCategoriesForLevel(level);
+};
+
+function computeVocabularyStats(
+  categories: VocabularyCategory[],
+  knownWordIds: ReadonlySet<string>,
+): VocabularyProgressStats {
   let wordCount = 0;
   let knownCount = 0;
 
@@ -107,13 +124,39 @@ export function getVocabularyLevelStats(
   };
 }
 
+export function getVocabularyLevelStats(
+  level: VocabularyLevel,
+  knownWordIds: ReadonlySet<string>,
+  wordClass?: VocabularyWordClass,
+): VocabularyProgressStats {
+  return computeVocabularyStats(
+    getVocabularyCategoriesForLevel(level, wordClass),
+    knownWordIds,
+  );
+}
+
+export function getVocabularyWordClassStats(
+  wordClass: VocabularyWordClass,
+  knownWordIds: ReadonlySet<string>,
+): VocabularyProgressStats & { levelCount: number } {
+  const categories = vocabularyCategories.filter(
+    (category) => category.wordClass === wordClass,
+  );
+  const levels = new Set(categories.map((category) => category.level));
+  return {
+    ...computeVocabularyStats(categories, knownWordIds),
+    levelCount: levels.size,
+  };
+}
+
 export function isVocabularyLevelComplete(
   level: VocabularyLevel,
   knownWordIds: ReadonlySet<string>,
+  wordClass?: VocabularyWordClass,
 ): boolean {
-  const categories = getVocabularyCategoriesForLevel(level);
+  const categories = getVocabularyCategoriesForLevel(level, wordClass);
   if (categories.length === 0) {
-    return false;
+    return Boolean(wordClass);
   }
   return categories.every((category) =>
     isVocabularyCategoryComplete(category, knownWordIds),
@@ -139,6 +182,7 @@ export function getRequiredVocabularyLevelToUnlock(
 export function canAccessVocabularyLevel(
   level: VocabularyLevel,
   knownWordIds: ReadonlySet<string>,
+  wordClass?: VocabularyWordClass,
 ): boolean {
   if (UNLOCK_ALL_CONTENT || isLevelWithinPlacement(level)) {
     return true;
@@ -147,18 +191,34 @@ export function canAccessVocabularyLevel(
   if (!previous) {
     return true;
   }
-  return isVocabularyLevelComplete(previous, knownWordIds);
+  return isVocabularyLevelComplete(previous, knownWordIds, wordClass);
+}
+
+export function canAccessVocabularyCategoryLevel(
+  categoryId: string,
+  knownWordIds: ReadonlySet<string>,
+): boolean {
+  const category = findVocabularyCategory(categoryId);
+  if (!category?.level) {
+    return false;
+  }
+  return canAccessVocabularyLevel(
+    category.level,
+    knownWordIds,
+    category.wordClass,
+  );
 }
 
 export function getUnlockedVocabularyCategoryCountInLevel(
   level: VocabularyLevel,
   knownWordIds: ReadonlySet<string>,
+  wordClass?: VocabularyWordClass,
 ): number {
-  if (!canAccessVocabularyLevel(level, knownWordIds)) {
+  if (!canAccessVocabularyLevel(level, knownWordIds, wordClass)) {
     return 0;
   }
 
-  const categories = getVocabularyCategoriesForLevel(level);
+  const categories = getVocabularyCategoriesForLevel(level, wordClass);
   const completed = categories.filter(
     (category) =>
       isVocabularyCategoryComplete(category, knownWordIds) ||
@@ -171,8 +231,12 @@ export function canAccessVocabularyCategory(
   categoryId: string,
   knownWordIds: ReadonlySet<string>,
 ): boolean {
-  const level = getVocabularyCategoryLevel(categoryId);
-  if (!level || !canAccessVocabularyLevel(level, knownWordIds)) {
+  const category = findVocabularyCategory(categoryId);
+  if (!category?.level) {
+    return false;
+  }
+
+  if (!canAccessVocabularyCategoryLevel(categoryId, knownWordIds)) {
     return false;
   }
 
@@ -185,5 +249,12 @@ export function canAccessVocabularyCategory(
     return false;
   }
 
-  return index < getUnlockedVocabularyCategoryCountInLevel(level, knownWordIds);
+  return (
+    index <
+    getUnlockedVocabularyCategoryCountInLevel(
+      category.level,
+      knownWordIds,
+      category.wordClass,
+    )
+  );
 }

@@ -6,10 +6,7 @@ import { AppError } from "@/lib/server/AppError";
 import { getPrisma } from "@/lib/server/prisma";
 import { awardPoints } from "@/lib/server/points/service";
 import { recordStreakActivity } from "@/lib/server/streak/service";
-import {
-  canAccessVocabularyLevel,
-  getVocabularyCategoryLevel,
-} from "@/lib/vocabularyAccess";
+import { canAccessVocabularyCategoryLevel } from "@/lib/vocabularyAccess";
 import {
   ALLOW_EARLY_VOCABULARY_TEST,
   BYPASS_LEARN_WORD_LOCK,
@@ -413,8 +410,7 @@ export async function assertVocabularyCategoryAccess(
   });
 
   const knownWordIds = new Set(rows.map((row) => row.wordId));
-  const level = getVocabularyCategoryLevel(categoryId);
-  if (!level || !canAccessVocabularyLevel(level, knownWordIds)) {
+  if (!canAccessVocabularyCategoryLevel(categoryId, knownWordIds)) {
     throw new AppError(
       serverT("vocabulary.categoryLocked"),
       403,

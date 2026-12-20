@@ -5,7 +5,7 @@ import { Lock } from "lucide-react";
 import type { VocabularyLevel } from "@/data/vocabulary";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { ACTIVE_VOCABULARY_WINDOW } from "@/lib/vocabularyAccess";
-import { vocabularyLevelPath } from "@/lib/vocabularyPaths";
+import { vocabularyCategoryParentPath } from "@/lib/vocabularyPaths";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type VocabularyCategoryLockedProps = {
@@ -13,6 +13,7 @@ type VocabularyCategoryLockedProps = {
   reason?: "level" | "window";
   requiredLevel?: string | null;
   level?: VocabularyLevel | null;
+  categoryId: string;
 };
 
 export function VocabularyCategoryLocked({
@@ -20,6 +21,7 @@ export function VocabularyCategoryLocked({
   reason = "window",
   requiredLevel,
   level,
+  categoryId,
 }: VocabularyCategoryLockedProps) {
   const t = useTranslations("Vocabulary");
 
@@ -39,7 +41,7 @@ export function VocabularyCategoryLocked({
           : t("categoryLockedBody", { window: ACTIVE_VOCABULARY_WINDOW })}
       </p>
       <ButtonLink
-        href={level ? vocabularyLevelPath(level) : "/vocabulary"}
+        href={vocabularyCategoryParentPath(categoryId)}
         variant="outline"
       >
         {<BoldMessageText text={t("backToVocabulary")} />}

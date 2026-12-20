@@ -69,7 +69,7 @@
   "tenseTopicProgressAria": "Zaman ilerlemesi %{progress}",
   "speakEnglishTitle": "{title} başlığını dinle",
   "topicProgressAria": "Bölüm ilerlemesi %{progress}",
-  "lesson": "Ders", 
+  "lesson": "Ders",
   "lessonHint": "Lesson",
   "exercises": "Alıştırmalar",
   "exercisesHint": "Exercises",
@@ -98,7 +98,7 @@
   "topicsLevelLockedCta": "Anladım",
   "levelLockedHint": "{level} bölümlerini açmak için önce {requiredLevel} seviyesinin sınavını geçmelisin.",
   "vocabularyTitle": "Kelime Bilgisi",
-  "vocabularySubtitle": "Kelimeleri **A1**’den **C2**’ye, günlük hayattaki temel sözcüklerden incelikli ve ileri anlatıma doğru ilerleterek öğren.",
+  "vocabularySubtitle": "Bir sözcük türü seç, kelimelerini **A1**’den **C2**’ye seviye seviye öğren.",
   "vocabularyLevelLockedTitle": "{level} seviyesi kilitli",
   "vocabularyLevelLockedHint": "{level} kelimelerini açmak için önce {requiredLevel} seviyesini tamamlamalısın.",
   "vocabularyLevelLockedCta": "Anladım",
@@ -112,6 +112,70 @@
   "vocabularyLevelProgress": "%{progress}",
   "vocabularyLevelProgressAria": "{level} kelime ilerlemesi %{progress}",
   "vocabularyLevelOpenAria": "{level} {name} seviyesini aç",
+  "vocabularyBackToWordClasses": "Kelime türlerine dön",
+  "vocabularyWordClassViewSubtitle": "{wordClass} ({name}) - seviye seç",
+  "vocabularyWordClassLevelSubtitle": "{wordClass} · {level} - {name}",
+  "vocabularyWordClassLevelCount": "{count} seviye",
+  "vocabularyWordClassSoon": "Yakında",
+  "vocabularyWordClassOpenAria": "{name} kelimelerini aç",
+  "vocabularyWordClassProgressAria": "{name} ilerlemesi %{progress}",
+  "vocabularyWordClasses": {
+    "verbs": {
+      "title": "Verbs",
+      "name": "Fiil",
+      "blurb": "Hareket, oluş ve durum bildiren kelimeler: ana fiiller, öbek fiiller ve kip fiilleri."
+    },
+    "nouns": {
+      "title": "Nouns",
+      "name": "İsim",
+      "blurb": "Varlıkları, kavramları, yerleri ve kişileri adlandıran kelimeler."
+    },
+    "adjectives": {
+      "title": "Adjectives",
+      "name": "Sıfat",
+      "blurb": "İsimleri niteleyen; renk, boyut, duygu ve özellik bildiren kelimeler."
+    },
+    "adverbs": {
+      "title": "Adverbs",
+      "name": "Zarf",
+      "blurb": "Fiilleri, sıfatları ve cümleleri zaman, yer, sıklık ve biçim yönünden niteleyen kelimeler."
+    },
+    "pronouns": {
+      "title": "Pronouns",
+      "name": "Zamir",
+      "blurb": "İsimlerin yerine kullanılan kişi, işaret, soru ve dönüşlü zamirler."
+    },
+    "prepositions": {
+      "title": "Prepositions",
+      "name": "Edat",
+      "blurb": "Yer, zaman ve yön ilişkilerini kuran kelimeler."
+    },
+    "conjunctions": {
+      "title": "Conjunctions",
+      "name": "Bağlaç",
+      "blurb": "Kelimeleri, öbekleri ve cümleleri birbirine bağlayan kelimeler."
+    },
+    "determiners": {
+      "title": "Determiners",
+      "name": "Belirleyici",
+      "blurb": "İsimden önce gelip miktar, sahiplik ve belirlilik bildiren kelimeler."
+    },
+    "exclamations": {
+      "title": "Exclamations",
+      "name": "Ünlem",
+      "blurb": "Duygu, şaşkınlık ve tepki bildiren kısa ifadeler."
+    },
+    "numbers": {
+      "title": "Numbers",
+      "name": "Sayı",
+      "blurb": "Asıl ve sıra sayıları, kesirler ve sayıyla ilgili kelimeler."
+    },
+    "phrases": {
+      "title": "Phrases",
+      "name": "Kalıp İfade",
+      "blurb": "Günlük konuşmada kalıp halinde kullanılan ifadeler."
+    }
+  },
   "skillLevelProgressAria": "{level} ilerlemesi %{progress}",
   "skillLevelSectionCount": "{count} bölüm",
   "skillLevelEmpty": "Bu seviyede henüz içerik yok.",
@@ -244,8 +308,8 @@
   "vocabularyCategoryLabel": "{index}. BÖLÜM",
   "vocabularyProgress": "%{progress}",
   "vocabularyProgressAria": "Bölüm ilerlemesi %{progress}",
-  "vocabularyOpenCategory": "Ders",
-  "vocabularyOpenCategoryHint": "Lesson",
+  "vocabularyOpenCategory": "Kelimeler",
+  "vocabularyOpenCategoryHint": "Words",
   "vocabularyOpenExercises": "Alıştırmalar",
   "vocabularyOpenExercisesHint": "Exercises",
   "progressStreakTitle": "Gün serisi",

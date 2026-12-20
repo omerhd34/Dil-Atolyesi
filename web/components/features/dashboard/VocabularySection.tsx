@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { BookA } from "lucide-react";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
@@ -8,6 +8,7 @@ import { SectionPageHeading } from "@/components/features/dashboard/SectionPageH
 import { VocabularyCategoryCard } from "@/components/features/dashboard/VocabularyCategoryCard";
 import { VocabularyLevelCard } from "@/components/features/dashboard/VocabularyLevelCard";
 import { VocabularySectionSkeleton } from "@/components/features/dashboard/VocabularySectionSkeleton";
+import { VocabularyWordClassCard } from "@/components/features/dashboard/VocabularyWordClassCard";
 import { VocabularyLearnQuotaBanner } from "@/components/features/vocabulary/VocabularyLearnQuotaBanner";
 import {
   SkillLevelBackLink,
@@ -15,8 +16,10 @@ import {
 } from "@/components/features/dashboard/SkillLevelPicker";
 import {
   VOCABULARY_LEVEL_ORDER,
+  VOCABULARY_WORD_CLASS_ORDER,
   getVocabularyCategoriesByLevel,
   type VocabularyLevel,
+  type VocabularyWordClass,
 } from "@/data/vocabulary";
 import { useRouter } from "@/i18n/navigation";
 import {
@@ -24,17 +27,26 @@ import {
   canAccessVocabularyLevel,
   getRequiredVocabularyLevelToUnlock,
   getVocabularyLevelStats,
+  getVocabularyWordClassStats,
 } from "@/lib/vocabularyAccess";
+import {
+  vocabularyLevelPath,
+  vocabularyWordClassPath,
+} from "@/lib/vocabularyPaths";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { usePlacementLevel } from "@/hooks/usePlacementLevel";
 import { useKnownVocabularyWordsQuery } from "@/store/api";
 import { useVocabularyUiStore } from "@/store/vocabularyUiStore";
 
 type VocabularySectionProps = {
+  activeWordClass: VocabularyWordClass | null;
   activeLevel: VocabularyLevel | null;
 };
 
-export function VocabularySection({ activeLevel }: VocabularySectionProps) {
+export function VocabularySection({
+  activeWordClass,
+  activeLevel,
+}: VocabularySectionProps) {
   const t = useTranslations("Dashboard");
   const tSkills = useTranslations("Skills");
   const router = useRouter();
@@ -50,25 +62,33 @@ export function VocabularySection({ activeLevel }: VocabularySectionProps) {
 
   const knownReady = Boolean(knownWords) || !isLoading;
   const levelOpen =
+    activeWordClass !== null &&
     activeLevel !== null &&
     knownReady &&
-    canAccessVocabularyLevel(activeLevel, knownWordIds);
+    canAccessVocabularyLevel(activeLevel, knownWordIds, activeWordClass);
 
   useEffect(() => {
-    if (!knownReady || !activeLevel) {
+    if (!knownReady || !activeLevel || !activeWordClass) {
       return;
     }
-    if (canAccessVocabularyLevel(activeLevel, knownWordIds)) {
+    if (canAccessVocabularyLevel(activeLevel, knownWordIds, activeWordClass)) {
       setSelectedLevel(activeLevel);
       return;
     }
-    router.replace("/vocabulary", { scroll: false });
-  }, [activeLevel, knownReady, knownWordIds, router, setSelectedLevel]);
+    router.replace(vocabularyWordClassPath(activeWordClass), { scroll: false });
+  }, [
+    activeLevel,
+    activeWordClass,
+    knownReady,
+    knownWordIds,
+    router,
+    setSelectedLevel,
+  ]);
 
   if (!knownReady) {
     return (
       <VocabularySectionSkeleton
-        variant={activeLevel ? "categories" : "levels"}
+        variant={activeWordClass && activeLevel ? "categories" : "levels"}
       />
     );
   }
@@ -76,6 +96,38 @@ export function VocabularySection({ activeLevel }: VocabularySectionProps) {
   const requiredLevel = lockedLevel
     ? getRequiredVocabularyLevelToUnlock(lockedLevel)
     : null;
+
+  const wordClassTitle = activeWordClass
+    ? t(`vocabularyWordClasses.${activeWordClass}.title`)
+    : "";
+  const wordClassName = activeWordClass
+    ? t(`vocabularyWordClasses.${activeWordClass}.name`)
+    : "";
+
+  let subtitle = t("vocabularySubtitle");
+  let backLink: ReactNode = null;
+
+  if (levelOpen && activeLevel && activeWordClass) {
+    subtitle = t("vocabularyWordClassLevelSubtitle", {
+      wordClass: wordClassTitle,
+      level: activeLevel,
+      name: t(`vocabularyLevels.${activeLevel}.name`),
+    });
+    backLink = (
+      <SkillLevelBackLink href={vocabularyWordClassPath(activeWordClass)} />
+    );
+  } else if (activeWordClass) {
+    subtitle = t("vocabularyWordClassViewSubtitle", {
+      wordClass: wordClassTitle,
+      name: wordClassName,
+    });
+    backLink = (
+      <SkillLevelBackLink
+        href="/vocabulary"
+        label={t("vocabularyBackToWordClasses")}
+      />
+    );
+  }
 
   return (
     <section
@@ -87,27 +139,17 @@ export function VocabularySection({ activeLevel }: VocabularySectionProps) {
         id="vocabulary-heading"
         title={t("vocabularyTitle")}
         titleEn={tSkills("vocabulary.en")}
-        subtitle={
-          levelOpen && activeLevel
-            ? t("vocabularyLevelViewSubtitle", {
-                level: activeLevel,
-                name: t(`vocabularyLevels.${activeLevel}.name`),
-              })
-            : t("vocabularySubtitle")
-        }
+        subtitle={subtitle}
         icon={BookA}
         iconClassName="border-teal-500/30 bg-teal-500/12 text-teal-800 dark:text-teal-200"
-        action={
-          levelOpen && activeLevel ? (
-            <SkillLevelBackLink href="/vocabulary" />
-          ) : null
-        }
+        action={backLink}
       />
 
-      {levelOpen && activeLevel ? (
+      {levelOpen && activeLevel && activeWordClass ? (
         <>
           <VocabularyLevelCategories
             level={activeLevel}
+            wordClass={activeWordClass}
             knownWordIds={knownWordIds}
           />
           <SkillLevelNextLink
@@ -115,26 +157,66 @@ export function VocabularySection({ activeLevel }: VocabularySectionProps) {
             level={activeLevel}
             order={VOCABULARY_LEVEL_ORDER}
             isUnlocked={(level) =>
-              canAccessVocabularyLevel(level, knownWordIds)
+              canAccessVocabularyLevel(level, knownWordIds, activeWordClass)
             }
             onLocked={setLockedLevel}
+            hrefForLevel={(level) => vocabularyLevelPath(level, activeWordClass)}
           />
         </>
-      ) : (
+      ) : activeWordClass ? (
         <>
           <VocabularyLearnQuotaBanner />
           <div className="grid gap-4 md:grid-cols-2">
             {VOCABULARY_LEVEL_ORDER.map((level) => {
-              const stats = getVocabularyLevelStats(level, knownWordIds);
+              const stats = getVocabularyLevelStats(
+                level,
+                knownWordIds,
+                activeWordClass,
+              );
+              const titles = getVocabularyCategoriesByLevel(
+                level,
+                activeWordClass,
+              ).map((category) => category.title);
               return (
                 <VocabularyLevelCard
                   key={level}
                   level={level}
-                  unlocked={canAccessVocabularyLevel(level, knownWordIds)}
+                  wordClass={activeWordClass}
+                  blurb={
+                    titles.length > 0
+                      ? titles.join(", ")
+                      : t("vocabularyLevelEmpty")
+                  }
+                  unlocked={canAccessVocabularyLevel(
+                    level,
+                    knownWordIds,
+                    activeWordClass,
+                  )}
                   wordCount={stats.wordCount}
                   sectionCount={stats.sectionCount}
                   percent={stats.percent}
                   onLocked={setLockedLevel}
+                />
+              );
+            })}
+          </div>
+        </>
+      ) : (
+        <>
+          <VocabularyLearnQuotaBanner />
+          <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+            {VOCABULARY_WORD_CLASS_ORDER.map((wordClass) => {
+              const stats = getVocabularyWordClassStats(
+                wordClass,
+                knownWordIds,
+              );
+              return (
+                <VocabularyWordClassCard
+                  key={wordClass}
+                  wordClass={wordClass}
+                  wordCount={stats.wordCount}
+                  levelCount={stats.levelCount}
+                  percent={stats.percent}
                 />
               );
             })}
@@ -170,14 +252,20 @@ export function VocabularySection({ activeLevel }: VocabularySectionProps) {
 
 function VocabularyLevelCategories({
   level,
+  wordClass,
   knownWordIds,
 }: {
   level: VocabularyLevel;
+  wordClass: VocabularyWordClass;
   knownWordIds: ReadonlySet<string>;
 }) {
   const t = useTranslations("Dashboard");
-  const categories = getVocabularyCategoriesByLevel(level);
-  const levelUnlocked = canAccessVocabularyLevel(level, knownWordIds);
+  const categories = getVocabularyCategoriesByLevel(level, wordClass);
+  const levelUnlocked = canAccessVocabularyLevel(
+    level,
+    knownWordIds,
+    wordClass,
+  );
 
   return (
     <>

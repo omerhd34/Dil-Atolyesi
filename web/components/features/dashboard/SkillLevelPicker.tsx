@@ -70,12 +70,18 @@ export function SkillLevelPicker({
   );
 }
 
-export function SkillLevelBackLink({ href }: { href: string }) {
+export function SkillLevelBackLink({
+  href,
+  label,
+}: {
+  href: string;
+  label?: string;
+}) {
   const t = useTranslations("Dashboard");
 
   return (
     <ButtonLink href={href} variant="outline" size="sm" className="w-fit">
-      <BoldMessageText text={t("vocabularyBackToLevels")} />
+      <BoldMessageText text={label ?? t("vocabularyBackToLevels")} />
       <ArrowUpRight className="size-4" aria-hidden />
     </ButtonLink>
   );
@@ -87,6 +93,7 @@ type SkillLevelNextLinkProps<L extends string> = {
   order: readonly L[];
   isUnlocked: (level: L) => boolean;
   onLocked: (level: L) => void;
+  hrefForLevel?: (level: L) => string;
 };
 
 export function SkillLevelNextLink<L extends string>({
@@ -95,6 +102,7 @@ export function SkillLevelNextLink<L extends string>({
   order,
   isUnlocked,
   onLocked,
+  hrefForLevel,
 }: SkillLevelNextLinkProps<L>) {
   const t = useTranslations("Dashboard");
   const next = order[order.indexOf(level) + 1];
@@ -109,7 +117,11 @@ export function SkillLevelNextLink<L extends string>({
     <nav className="flex justify-end border-t border-border pt-6">
       {isUnlocked(next) ? (
         <ButtonLink
-          href={skillLevelPath(basePath, next as unknown as CefrLevel)}
+          href={
+            hrefForLevel
+              ? hrefForLevel(next)
+              : skillLevelPath(basePath, next as unknown as CefrLevel)
+          }
           variant="outline"
           size="sm"
           className="gap-1.5"

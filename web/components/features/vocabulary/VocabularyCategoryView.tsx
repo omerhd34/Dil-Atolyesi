@@ -11,7 +11,7 @@ import {
   Lock,
 } from "lucide-react";
 import { ButtonLink } from "@/components/ui/ButtonLink";
-import { vocabularyLevelPath } from "@/lib/vocabularyPaths";
+import { vocabularyCategoryParentPath } from "@/lib/vocabularyPaths";
 import { Button } from "@/components/ui/Button";
 import { useVocabularyWordsTimeDone } from "@/hooks/useVocabularyWordsTimeDone";
 import { getVocabularyWordsRequiredMs } from "@/lib/vocabularyWordsTimeStorage";
@@ -28,7 +28,7 @@ import { VocabularyWordsTimeTracker } from "@/components/features/vocabulary/Voc
 import { TopicExercisesView } from "@/components/features/topics/TopicExercisesView";
 import {
   canAccessVocabularyCategory,
-  canAccessVocabularyLevel,
+  canAccessVocabularyCategoryLevel,
   getRequiredVocabularyLevelToUnlock,
   getVocabularyCategoryDisplayIndex,
   getVocabularyCategoryLevel,
@@ -88,9 +88,10 @@ export function VocabularyCategoryView({
     }
   }, [level, setSelectedLevel]);
 
-  const levelUnlocked = level
-    ? canAccessVocabularyLevel(level, knownWordIds)
-    : false;
+  const levelUnlocked = canAccessVocabularyCategoryLevel(
+    categoryId,
+    knownWordIds,
+  );
   const unlocked = canAccessVocabularyCategory(categoryId, knownWordIds);
   const requiredLevel = level
     ? getRequiredVocabularyLevelToUnlock(level)
@@ -121,6 +122,7 @@ export function VocabularyCategoryView({
         index={getVocabularyCategoryDisplayIndex(categoryId)}
         reason={!levelUnlocked ? "level" : "window"}
         level={level}
+        categoryId={categoryId}
         requiredLevel={requiredLevel}
       />
     );
@@ -140,7 +142,7 @@ export function VocabularyCategoryView({
           <VocabularyWordList categoryId={categoryId} words={words} />
           <div className="flex flex-wrap items-center justify-between gap-2 pt-4">
             <ButtonLink
-              href={level ? vocabularyLevelPath(level) : "/vocabulary"}
+              href={vocabularyCategoryParentPath(categoryId)}
               variant="outline"
               size="sm"
               className="gap-1.5"

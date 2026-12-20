@@ -7,7 +7,7 @@ import { ButtonLink } from "@/components/ui/ButtonLink";
 import type { VocabularyLevel } from "@/data/vocabulary";
 import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
 import { getCefrLevelBadgeClass } from "@/lib/topicAccess";
-import { vocabularyLevelPath } from "@/lib/vocabularyPaths";
+import { vocabularyCategoryParentPath } from "@/lib/vocabularyPaths";
 import { workshopStickyToolbarRowClassName } from "@/lib/workshopPageLayout";
 import { cn } from "@/lib/utils";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
@@ -37,7 +37,9 @@ export function VocabularyCategoryHeader({
     <header className="flex flex-col gap-4">
       <div className={workshopStickyToolbarRowClassName}>
         <ButtonLink
-          href={level ? vocabularyLevelPath(level) : "/vocabulary"}
+          href={
+            categoryId ? vocabularyCategoryParentPath(categoryId) : "/vocabulary"
+          }
           variant="outline"
           size="sm"
           className="gap-1.5"
