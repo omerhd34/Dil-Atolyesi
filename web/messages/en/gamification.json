@@ -1,7 +1,7 @@
 {
   "nrg": {
     "title": "Güç & Jeton Sistemi",
-    "subtitle": "Aktifken güç biriktir, Topla butonu ile al; **1000 gücü** **Jeton**'a çevir.",
+    "subtitle": "Aktifken güç biriktir, **Topla butonu** ile al; **1000 gücü** **Jeton**'a çevir.",
     "label": "Güç",
     "currentJeton": "Mevcut Jeton",
     "dailyCollect": "Günlük Toplama",

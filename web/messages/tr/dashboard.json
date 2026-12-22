@@ -98,7 +98,7 @@
   "topicsLevelLockedCta": "Anladım",
   "levelLockedHint": "{level} bölümlerini açmak için önce {requiredLevel} seviyesinin sınavını geçmelisin.",
   "vocabularyTitle": "Kelime Bilgisi",
-  "vocabularySubtitle": "Bir sözcük türü seç, kelimelerini **A1**’den **C2**’ye seviye seviye öğren.",
+  "vocabularySubtitle": "Fiillerden kalıp ifadelere kadar bir **sözcük türü** seç; kelimeleri seviye seviye öğren, alıştırmalarla pekiştir ve ilerlemeni adım adım takip et.",
   "vocabularyLevelLockedTitle": "{level} seviyesi kilitli",
   "vocabularyLevelLockedHint": "{level} kelimelerini açmak için önce {requiredLevel} seviyesini tamamlamalısın.",
   "vocabularyLevelLockedCta": "Anladım",
@@ -108,13 +108,36 @@
   "vocabularyLevelViewSubtitle": "{level} - {name}",
   "vocabularyLevelEmpty": "Bu seviyede henüz kelime bölümü yok.",
   "vocabularyLevelWordCount": "{count} kelime",
+  "vocabularyTotalWordCount": "Toplam **{count, number}** kelime",
+  "vocabularySearchLabel": "Kelime ara",
+  "vocabularySearchPlaceholder": "İngilizce ya da Türkçe bir kelime yaz… (ör. apple, elma)",
+  "vocabularySearchClear": "Aramayı temizle",
+  "vocabularySearchResultCount": "**{count, number}** sonuç",
+  "vocabularySearchResultLimited": "İlk **{shown, number}** sonuç gösteriliyor ({count, number} sonuç bulundu). Aramanı daraltabilirsin.",
+  "vocabularySearchEmpty": "**“{query}”** için kelime bulunamadı.",
+  "vocabularySearchLockedHint": "Bu kelimenin bulunduğu grup henüz açılmadı.",
+  "vocabularySearchResultsAria": "Kelime arama sonuçları",
+  "vocabularySearchKnown": "Biliniyor",
+  "vocabularySearchGroup": "{number}. grup",
+  "vocabularySearchOpen": "Kelimeye git",
+  "vocabularySearchShowLocked": "Kilitlileri göster",
+  "vocabularySearchLevelAll": "Tümü",
+  "vocabularySearchLevelAria": "{level} seviyesi, {count, number} sonuç",
+  "vocabularySearchLocked": "Kilitli",
+  "vocabularySearchLockedToggleOn": "Kilitli kelimeler gösteriliyor",
+  "vocabularySearchLockedToggleOff": "Kilitli kelimeler gizleniyor",
+  "vocabularySearchEmptyLevel": "Seçili seviyelerde **“{query}”** için kelime bulunamadı.",
+  "vocabularySearchClearLevels": "Seviye filtresini temizle",
+  "vocabularySearchFiltersAria": "Arama filtreleri",
+  "vocabularySearchHiddenLocked": "{count, number} kilitli sonuç gizlendi",
+  "vocabularySearchAllLocked": "**“{query}”** için **{count, number}** sonuç var ama hepsi kilitli. Görmek için **Kilitlileri göster** seçeneğini aç.",
   "vocabularyLevelSectionCount": "{count} bölüm",
   "vocabularyLevelProgress": "%{progress}",
   "vocabularyLevelProgressAria": "{level} kelime ilerlemesi %{progress}",
   "vocabularyLevelOpenAria": "{level} {name} seviyesini aç",
   "vocabularyBackToWordClasses": "Kelime türlerine dön",
-  "vocabularyWordClassViewSubtitle": "{wordClass} ({name}) - seviye seç",
-  "vocabularyWordClassLevelSubtitle": "{wordClass} · {level} - {name}",
+  "vocabularyWordClassViewSubtitle": "Seviyeni seç ve öğrenmeye başla",
+  "vocabularyWordClassLevelSubtitle": "{level} - {name}",
   "vocabularyWordClassLevelCount": "{count} seviye",
   "vocabularyWordClassSoon": "Yakında",
   "vocabularyWordClassOpenAria": "{name} kelimelerini aç",
@@ -122,58 +145,58 @@
   "vocabularyWordClasses": {
     "verbs": {
       "title": "Verbs",
-      "name": "Fiil",
-      "blurb": "Hareket, oluş ve durum bildiren kelimeler: ana fiiller, öbek fiiller ve kip fiilleri."
+      "name": "Fiiller",
+      "blurb": "Hareket, oluş ve durum bildiren kelimeler: ana fiiller, öbek fiiller (phrasal verbs) ve kip fiilleri (modals)."
     },
     "nouns": {
       "title": "Nouns",
-      "name": "İsim",
+      "name": "İsimler",
       "blurb": "Varlıkları, kavramları, yerleri ve kişileri adlandıran kelimeler."
     },
     "adjectives": {
       "title": "Adjectives",
-      "name": "Sıfat",
-      "blurb": "İsimleri niteleyen; renk, boyut, duygu ve özellik bildiren kelimeler."
+      "name": "Sıfatlar",
+      "blurb": "İsimleri niteleyerek renk, boyut, biçim, duygu gibi özellikler bildiren kelimeler."
     },
     "adverbs": {
       "title": "Adverbs",
-      "name": "Zarf",
-      "blurb": "Fiilleri, sıfatları ve cümleleri zaman, yer, sıklık ve biçim yönünden niteleyen kelimeler."
+      "name": "Zarflar",
+      "blurb": "Fiilleri, sıfatları, diğer zarfları ve cümleleri zaman, yer, sıklık, derece ve biçim yönünden niteleyen kelimeler."
     },
     "pronouns": {
       "title": "Pronouns",
-      "name": "Zamir",
-      "blurb": "İsimlerin yerine kullanılan kişi, işaret, soru ve dönüşlü zamirler."
+      "name": "Zamirler",
+      "blurb": "İsimlerin yerine kullanılan kelimeler: kişi, iyelik, işaret, soru, dönüşlü ve belirsiz zamirler."
     },
     "prepositions": {
       "title": "Prepositions",
-      "name": "Edat",
-      "blurb": "Yer, zaman ve yön ilişkilerini kuran kelimeler."
+      "name": "Edatlar",
+      "blurb": "İsim veya zamirden önce gelip yer, zaman, yön ve araç gibi ilişkileri gösteren kelimeler."
     },
     "conjunctions": {
       "title": "Conjunctions",
-      "name": "Bağlaç",
+      "name": "Bağlaçlar",
       "blurb": "Kelimeleri, öbekleri ve cümleleri birbirine bağlayan kelimeler."
     },
     "determiners": {
       "title": "Determiners",
-      "name": "Belirleyici",
-      "blurb": "İsimden önce gelip miktar, sahiplik ve belirlilik bildiren kelimeler."
+      "name": "Belirleyiciler",
+      "blurb": "İsimden önce gelip belirlilik, işaret, sahiplik ve miktar bildiren kelimeler."
     },
     "exclamations": {
       "title": "Exclamations",
-      "name": "Ünlem",
+      "name": "Ünlemler",
       "blurb": "Duygu, şaşkınlık ve tepki bildiren kısa ifadeler."
     },
     "numbers": {
       "title": "Numbers",
-      "name": "Sayı",
-      "blurb": "Asıl ve sıra sayıları, kesirler ve sayıyla ilgili kelimeler."
+      "name": "Sayılar",
+      "blurb": "Asıl sayılar, sıra sayıları, kesirler ve sayıyla ilgili diğer kelimeler."
     },
     "phrases": {
       "title": "Phrases",
-      "name": "Kalıp İfade",
-      "blurb": "Günlük konuşmada kalıp halinde kullanılan ifadeler."
+      "name": "Kalıp İfadeler",
+      "blurb": "Selamlaşma, rica, teşekkür gibi günlük konuşmada kalıp hâlinde kullanılan ifadeler."
     }
   },
   "skillLevelProgressAria": "{level} ilerlemesi %{progress}",
@@ -307,11 +330,9 @@
   },
   "vocabularyCategoryLabel": "{index}. BÖLÜM",
   "vocabularyProgress": "%{progress}",
+  "vocabularyOpenSection": "Bölümü aç",
+  "vocabularyOpenSectionAria": "{title} bölümünü aç",
   "vocabularyProgressAria": "Bölüm ilerlemesi %{progress}",
-  "vocabularyOpenCategory": "Kelimeler",
-  "vocabularyOpenCategoryHint": "Words",
-  "vocabularyOpenExercises": "Alıştırmalar",
-  "vocabularyOpenExercisesHint": "Exercises",
   "progressStreakTitle": "Gün serisi",
   "progressStreakInfo": "Gün serisi, ardışık günlerde **dil bilgisi**, **kelime bilgisi**, **okuma**, **dinleme**, **yazma** veya **konuşma**da en az bir çalışma yaptığını gösterir. Oyunlar seriye dahil değildir. Bir gün çalışmazsan **seri sıfırlanır**; şimdiye kadarki en uzun serin ayrıca kayıtlı kalır.",
   "progressStreakCurrent": "{count} gün",
@@ -383,5 +404,13 @@
   "myNrgInfo": "Her cevap 1 güç harcar. Uygulamada aktifken 10 dakika dolunca Topla butonu ile +100 güç alırsın; süre topladıktan sonra yeniden başlar, bekleyen hak birikmez. Günde en fazla 100 toplama yapılır ve en fazla 1000 güç biriktirebilirsin.",
   "myJetonInfo": "Jeton; 1000 gücü 1 Jeton'a çevirerek veya seri ödülleriyle kazanılır.",
   "studiedTodayPracticeProgress": "{correct} / {total} doğru",
-  "testCardLocked": "Kelime defterinde **{count}** kelime var. Alıştırma için **{remaining}** kelime daha eklemelisin."
+  "testCardLocked": "Kelime defterinde **{count}** kelime var. Alıştırma için **{remaining}** kelime daha eklemelisin.",
+  "knownWordsAddTitle": "Bildiğin bir kelimeyi ekle",
+  "knownWordsAddSubtitle": "Kelimeyi ara ve **Biliyorum**'a bas. **{count} sorunun hepsini** doğru yanıtlarsan kelime bilinenlere eklenir. Sadece o kelimeyi görmek için tırnak içinde yaz: **\"like\"** yazarsan yalnızca **like** gelir, **likely** gibi kelimeler gelmez.",
+  "knownWordsAddSearchLabel": "Eklenecek kelimeyi ara",
+  "knownWordsAddEmpty": "**“{query}”** için eklenebilecek kelime bulunamadı. Kelime zaten bilinenlerde olabilir.",
+  "knownWordsAddResultsAria": "Eklenebilecek kelimeler",
+  "knownWordsAddLocked": "Öğrenme kotası dolu. Süre bitince tekrar deneyebilirsin.",
+  "knownWordsAddFilterAria": "Sözcük türüne göre filtrele",
+  "knownWordsAddMore": "İlk **{shown, number}** sonuç gösteriliyor ({count, number} sonuç bulundu). Aramanı daraltabilir ya da tür seçebilirsin."
 }
