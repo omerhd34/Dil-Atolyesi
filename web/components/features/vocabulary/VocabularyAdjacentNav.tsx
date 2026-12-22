@@ -1,7 +1,8 @@
-import { ArrowDownLeft, ArrowDownRight } from "lucide-react";
+import { ArrowDownRight } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { getNextVocabularyCategory } from "@/lib/vocabularyAccess";
+import { vocabularyCategoryPath } from "@/lib/vocabularyPaths";
 
 type VocabularyAdjacentNavProps = {
   categoryId: string;
@@ -14,32 +15,25 @@ export async function VocabularyAdjacentNav({
   const tTopic = await getTranslations("Topic");
   const next = getNextVocabularyCategory(categoryId);
 
+  if (!next) {
+    return null;
+  }
+
   return (
     <nav
       aria-label={tTopic("topicAdjacentNavAria")}
-      className="flex flex-wrap items-center justify-between gap-2 border-t border-border pt-6"
+      className="flex flex-wrap items-center justify-end gap-2 border-t border-border pt-6"
     >
       <ButtonLink
-        href={`/vocabulary/${categoryId}`}
+        href={vocabularyCategoryPath(next.id)}
         variant="outline"
         size="sm"
         className="gap-1.5"
+        aria-label={`${t("nextCategory")}: ${next.title}`}
       >
-        <ArrowDownLeft className="size-4" aria-hidden />
-        {t("backToWords")}
+        {t("nextCategory")}
+        <ArrowDownRight className="size-4" aria-hidden />
       </ButtonLink>
-      {next ? (
-        <ButtonLink
-          href={`/vocabulary/${next.id}`}
-          variant="outline"
-          size="sm"
-          className="gap-1.5"
-          aria-label={`${t("nextCategory")}: ${next.title}`}
-        >
-          {t("nextCategory")}
-          <ArrowDownRight className="size-4" aria-hidden />
-        </ButtonLink>
-      ) : null}
     </nav>
   );
 }

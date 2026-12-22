@@ -19,15 +19,29 @@ import { Badge } from "@/components/ui/Badge";
 import { cn } from "@/lib/utils";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
-function VerbFormCell({ form, muted }: { form: string; muted?: boolean }) {
+function VerbFormCell({
+  form,
+  meaning,
+}: {
+  form: string;
+  meaning: string;
+}) {
   return (
-    <div className="flex items-center gap-2">
+    <div className="flex items-center gap-3">
       <VerbFormSpeakButton form={form} />
-      <span
-        className={cn("min-w-0", muted ? "text-muted-foreground" : undefined)}
-      >
-        {form}
-      </span>
+      <div className="flex min-w-0 flex-col items-start gap-1">
+        <span
+          className="text-[0.95rem] font-semibold leading-tight tracking-tight text-brand-950 dark:text-brand-50"
+        >
+          {form}
+        </span>
+        <span
+          lang="tr"
+          className="inline-flex max-w-full items-center rounded-md border border-sky-200/70 bg-sky-50/80 px-1.5 py-0.5 text-[0.7rem] font-medium leading-tight text-sky-800 dark:border-sky-400/20 dark:bg-sky-400/10 dark:text-sky-200"
+        >
+          {meaning}
+        </span>
+      </div>
     </div>
   );
 }
@@ -189,15 +203,18 @@ export function VerbsTable({
               className="interaction-motion border-b border-border/80 last:border-0 hover:bg-muted/35"
             >
               <td className="px-4 py-2.5 font-medium text-brand-950 dark:text-brand-50">
-                <VerbFormCell form={verb.infinitive} />
+                <VerbFormCell form={verb.infinitive} meaning={verb.tr} />
               </td>
               <td className="px-4 py-2.5 text-brand-800 dark:text-brand-200">
-                <VerbFormCell form={verb.pastSimple} />
+                <VerbFormCell
+                  form={verb.pastSimple}
+                  meaning={verb.trPastSimple}
+                />
               </td>
               <td className="px-4 py-2.5 text-brand-800 dark:text-brand-200">
                 <VerbFormCell
                   form={verb.pastParticiple}
-                  muted={verb.pastSimple === verb.pastParticiple}
+                  meaning={verb.trPastParticiple}
                 />
               </td>
               <td className="hidden px-4 py-2.5 sm:table-cell">

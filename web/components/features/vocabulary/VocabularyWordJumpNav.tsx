@@ -6,10 +6,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import type { VocabularyWord } from "@/data/vocabulary";
-import {
-  getVocabularyWordElementId,
-  scrollToVocabularyWord,
-} from "@/lib/vocabulary/similarWords";
+import { getVocabularyWordElementId } from "@/lib/vocabulary/similarWords";
 import { cn } from "@/lib/utils";
 
 function getPrimaryMeaning(tr: string) {
@@ -20,15 +17,19 @@ function getPrimaryMeaning(tr: string) {
 
 type VocabularyWordJumpNavProps = {
   words: VocabularyWord[];
+  activeWordId: string;
+  onSelect: (wordId: string) => void;
   className?: string;
 };
 
 export function VocabularyWordJumpNav({
   words,
+  activeWordId,
+  onSelect,
   className,
 }: VocabularyWordJumpNavProps) {
   const t = useTranslations("Vocabulary");
-  const scrollerRef = useRef<HTMLUListElement>(null);
+  const scrollerRef = useRef<HTMLDivElement>(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(false);
 
@@ -63,13 +64,33 @@ export function VocabularyWordJumpNav({
     };
   }, [updateScrollState, words.length]);
 
-  function scrollByAmount(direction: -1 | 1) {
+  useEffect(() => {
     const node = scrollerRef.current;
     if (!node) {
       return;
     }
-    const amount = Math.max(180, Math.round(node.clientWidth * 0.65));
-    node.scrollBy({ left: direction * amount, behavior: "smooth" });
+    const chip = node.querySelector<HTMLElement>(
+      `[data-word-id="${CSS.escape(activeWordId)}"]`,
+    );
+    if (!chip) {
+      return;
+    }
+    const nodeRect = node.getBoundingClientRect();
+    const chipRect = chip.getBoundingClientRect();
+    const left =
+      node.scrollLeft +
+      (chipRect.left - nodeRect.left) -
+      (node.clientWidth - chipRect.width) / 2;
+    node.scrollTo({ left, behavior: "smooth" });
+  }, [activeWordId]);
+
+  const activeIndex = words.findIndex((word) => word.id === activeWordId);
+  const canCycle = words.length > 1;
+
+  function selectByOffset(offset: -1 | 1) {
+    const base = activeIndex < 0 ? 0 : activeIndex;
+    const nextIndex = (base + offset + words.length) % words.length;
+    onSelect(words[nextIndex].id);
   }
 
   if (words.length === 0) {
@@ -84,12 +105,13 @@ export function VocabularyWordJumpNav({
       )}
       aria-label={t("wordJumpNavAria")}
     >
-      <div className="relative flex items-center gap-1 px-2">
-        <Button variant="unstyled"
+      <div className="relative flex items-center gap-3 px-4">
+        <Button
+          variant="unstyled"
           type="button"
-          onClick={() => scrollByAmount(-1)}
-          disabled={!canScrollLeft}
-          aria-label={t("wordJumpNavPrev")}
+          onClick={() => selectByOffset(-1)}
+          disabled={!canCycle}
+          aria-label={t("prevWord")}
           className={cn(
             "word-jump-nav-control inline-flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-full border border-brand-200/80 bg-white text-brand-700 shadow-sm dark:border-brand-700 dark:bg-brand-900 dark:text-brand-200",
             "hover:bg-sky-500/10 hover:text-sky-700 dark:hover:bg-sky-400/15 dark:hover:text-sky-300",
@@ -116,33 +138,54 @@ export function VocabularyWordJumpNav({
             aria-hidden
           />
 
-          <ul
+          <div
             ref={scrollerRef}
-            className="flex min-h-11 snap-x snap-mandatory flex-nowrap items-center gap-1.5 overflow-x-auto overflow-y-visible scroll-smooth px-1 py-0 scrollbar-none [&::-webkit-scrollbar]:hidden"
+            className="flex min-h-11 snap-x snap-mandatory items-center overflow-x-auto overflow-y-visible scroll-smooth scrollbar-none [&::-webkit-scrollbar]:hidden"
           >
-            {words.map((word, index) => (
-              <li key={word.id} className="shrink-0 snap-start">
-                <Button variant="unstyled"
-                  type="button"
-                  onClick={() => scrollToVocabularyWord(word.id)}
-                  className="word-jump-nav-chip inline-flex cursor-pointer items-center gap-1.5 rounded-full bg-brand-100 px-2.5 py-2 text-xs font-medium whitespace-nowrap text-brand-800 hover:bg-sky-500/15 hover:text-sky-700 dark:bg-brand-900 dark:text-brand-200 dark:hover:bg-sky-400/20 dark:hover:text-sky-300"
-                  aria-controls={getVocabularyWordElementId(word.id)}
-                >
-                  <span className="tabular-nums text-brand-500 dark:text-brand-400">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span>{getPrimaryMeaning(word.tr)}</span>
-                </Button>
-              </li>
-            ))}
-          </ul>
+            <ul className="mx-auto flex w-max flex-nowrap items-center gap-1.5 px-1 py-0">
+              {words.map((word, index) => {
+                const isActive = word.id === activeWordId;
+                return (
+                  <li key={word.id} className="shrink-0 snap-start">
+                    <Button
+                      variant="unstyled"
+                      type="button"
+                      data-word-id={word.id}
+                      onClick={() => onSelect(word.id)}
+                      className={cn(
+                        "word-jump-nav-chip inline-flex cursor-pointer items-center gap-1.5 rounded-full px-2.5 py-2 text-xs font-medium whitespace-nowrap",
+                        isActive
+                          ? "bg-sky-600 text-white dark:bg-sky-500"
+                          : "bg-brand-100 text-brand-800 hover:bg-sky-500/15 hover:text-sky-700 dark:bg-brand-900 dark:text-brand-200 dark:hover:bg-sky-400/20 dark:hover:text-sky-300",
+                      )}
+                      aria-controls={getVocabularyWordElementId(word.id)}
+                      aria-current={isActive ? "true" : undefined}
+                    >
+                      <span
+                        className={cn(
+                          "tabular-nums",
+                          isActive
+                            ? "text-white/80"
+                            : "text-brand-500 dark:text-brand-400",
+                        )}
+                      >
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                      <span>{getPrimaryMeaning(word.tr)}</span>
+                    </Button>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
         </div>
 
-        <Button variant="unstyled"
+        <Button
+          variant="unstyled"
           type="button"
-          onClick={() => scrollByAmount(1)}
-          disabled={!canScrollRight}
-          aria-label={t("wordJumpNavNext")}
+          onClick={() => selectByOffset(1)}
+          disabled={!canCycle}
+          aria-label={t("nextWord")}
           className={cn(
             "word-jump-nav-control inline-flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-full border border-brand-200/80 bg-white text-brand-700 shadow-sm dark:border-brand-700 dark:bg-brand-900 dark:text-brand-200",
             "hover:bg-sky-500/10 hover:text-sky-700 dark:hover:bg-sky-400/15 dark:hover:text-sky-300",

@@ -70,8 +70,6 @@ export function VocabularyTestView() {
   const practiceAvailable = words.length >= practiceMinWords;
 
   useEffect(() => {
-    // Oturum sürerken kelime listesi değişse de (ör. kelime bilinenlere geçti)
-    // soruları yeniden üretme.
     if (!wordKey || finished || sessionStarted || !practiceAvailable) {
       return;
     }
@@ -115,7 +113,6 @@ export function VocabularyTestView() {
         setCorrectCount((value) => value + 1);
       }
       if (result.newlyKnown) {
-        // Bilinenlere geçen kelimenin kalan sorularını oturumdan çıkar.
         const currentIndex = index;
         const learnedWordId = question.wordId;
         setItems((prev) =>

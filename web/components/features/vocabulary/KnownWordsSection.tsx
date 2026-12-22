@@ -7,10 +7,16 @@ import { KnownWordsByCategory } from "@/components/features/dashboard/KnownWords
 import { useKnownVocabularyWordsQuery } from "@/store/api";
 import { WordGroupsLoadingSkeleton } from "@/components/features/dashboard/WordGroupsLoadingSkeleton";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import { KnownWordsAddPanel } from "@/components/features/vocabulary/KnownWordsAddPanel";
+import { useMemo } from "react";
 
 export function KnownWordsSection() {
   const t = useTranslations("Dashboard");
   const { data, isLoading, isError } = useKnownVocabularyWordsQuery();
+  const knownWordIds = useMemo(
+    () => new Set((data?.words ?? []).map((word) => word.id)),
+    [data],
+  );
 
   return (
     <section aria-labelledby="known-words-heading" className="space-y-4">
@@ -33,6 +39,8 @@ export function KnownWordsSection() {
           </p>
         ) : null}
       </div>
+
+      {data ? <KnownWordsAddPanel knownWordIds={knownWordIds} /> : null}
 
       {isLoading ? (
         <WordGroupsLoadingSkeleton label={t("knownWordsLoading")} />

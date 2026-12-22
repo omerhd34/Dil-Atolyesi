@@ -1,6 +1,8 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
+import { Button } from "@/components/ui/Button";
 import { useTranslations } from "next-intl";
 import type { VocabularyWord } from "@/data/vocabulary";
 import { useVocabularyStatusQuery } from "@/store/api";
@@ -31,6 +33,10 @@ export function VocabularyWordList({
   const t = useTranslations("Vocabulary");
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [pendingWordId, setPendingWordId] = useState<string | null>(null);
+  const [activeIndex, setActiveIndex] = useState(0);
+  const cardRef = useRef<HTMLDivElement>(null);
+  const safeIndex = Math.min(activeIndex, Math.max(words.length - 1, 0));
+  const activeWord = words[safeIndex];
 
   const { data, isLoading, isError } = useVocabularyStatusQuery({
     categoryId,
@@ -53,6 +59,59 @@ export function VocabularyWordList({
     }
     markVocabularyActivities(categoryId, actionIds);
   }, [categoryId, data?.statuses]);
+
+  useEffect(() => {
+    const url = new URL(window.location.href);
+    const wordId = url.searchParams.get("word");
+    if (!wordId) {
+      return;
+    }
+    const index = words.findIndex((word) => word.id === wordId);
+    if (index >= 0) {
+      setActiveIndex(index);
+    }
+    url.searchParams.delete("word");
+    window.history.replaceState(window.history.state, "", url);
+  }, [words]);
+
+  function goTo(nextIndex: number) {
+    if (nextIndex < 0 || nextIndex >= words.length) {
+      return;
+    }
+    setActiveIndex(nextIndex);
+    const node = cardRef.current;
+    if (node && node.getBoundingClientRect().top < 0) {
+      node.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
+  function goToWord(wordId: string) {
+    const nextIndex = words.findIndex((word) => word.id === wordId);
+    goTo(nextIndex);
+  }
+
+  useEffect(() => {
+    function handleKeyDown(event: KeyboardEvent) {
+      const target = event.target as HTMLElement | null;
+      if (
+        target &&
+        (target.isContentEditable ||
+          ["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName))
+      ) {
+        return;
+      }
+      if (event.altKey || event.ctrlKey || event.metaKey) {
+        return;
+      }
+      if (event.key === "ArrowRight") {
+        setActiveIndex((current) => Math.min(current + 1, words.length - 1));
+      } else if (event.key === "ArrowLeft") {
+        setActiveIndex((current) => Math.max(current - 1, 0));
+      }
+    }
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [words.length]);
 
   async function handleSetStatus(
     wordId: string,
@@ -92,7 +151,13 @@ export function VocabularyWordList({
   return (
     <div className="space-y-4">
       <VocabularyLearnQuotaBanner />
-      <VocabularyWordJumpNav words={words} />
+      {activeWord ? (
+        <VocabularyWordJumpNav
+          words={words}
+          activeWordId={activeWord.id}
+          onSelect={goToWord}
+        />
+      ) : null}
 
       {isError || errorMessage ? (
         <p className="text-sm text-destructive" role="alert">
@@ -101,29 +166,50 @@ export function VocabularyWordList({
       ) : null}
 
       {isLoading ? (
-        <VocabularyWordListSkeleton
-          label={t("statusLoading")}
-          count={Math.min(words.length, 4)}
-        />
+        <VocabularyWordListSkeleton label={t("statusLoading")} />
       ) : (
-        <ul className="space-y-4" aria-label={t("listAria")}>
-          {words.map((word, index) => (
-            <li key={`${word.id}-${index}`}>
-              <VocabularyWordCard
-                word={word}
-                categoryId={categoryId}
-                categoryWords={words}
-                index={index + 1}
-                status={data?.statuses[word.id]}
-                learnDisabled={learnLimitReached}
-                isUpdating={pendingWordId === word.id}
-                onSetStatus={(nextStatus, activity) => {
-                  void handleSetStatus(word.id, nextStatus, activity);
-                }}
-              />
-            </li>
-          ))}
-        </ul>
+        <div ref={cardRef} className="scroll-mt-24 space-y-4">
+          <VocabularyWordCard
+            key={activeWord.id}
+            word={activeWord}
+            categoryId={categoryId}
+            categoryWords={words}
+            index={safeIndex + 1}
+            status={data?.statuses[activeWord.id]}
+            learnDisabled={learnLimitReached}
+            isUpdating={pendingWordId === activeWord.id}
+            onSetStatus={(nextStatus, activity) => {
+              void handleSetStatus(activeWord.id, nextStatus, activity);
+            }}
+            onNavigateToWord={goToWord}
+          />
+
+          <div className="flex items-center justify-between gap-3">
+            <Button
+              type="button"
+              variant="outline"
+              className="rounded-full"
+              disabled={safeIndex === 0}
+              onClick={() => goTo(safeIndex - 1)}
+            >
+              <ChevronLeft className="size-4" aria-hidden />
+              {t("prevWord")}
+            </Button>
+            <span className="text-sm font-medium tabular-nums text-brand-600 dark:text-brand-300">
+              {safeIndex + 1} / {words.length}
+            </span>
+            <Button
+              type="button"
+              variant="outline"
+              className="rounded-full"
+              disabled={safeIndex === words.length - 1}
+              onClick={() => goTo(safeIndex + 1)}
+            >
+              {t("nextWord")}
+              <ChevronRight className="size-4" aria-hidden />
+            </Button>
+          </div>
+        </div>
       )}
     </div>
   );
