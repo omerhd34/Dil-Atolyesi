@@ -1,10 +1,15 @@
 import {
   VOCABULARY_LEVEL_ORDER,
   VOCABULARY_WORD_CLASS_ORDER,
+  getVocabularyCategoriesByLevel,
   getVocabularyCategoryById,
+  type VocabularyCategory,
   type VocabularyLevel,
   type VocabularyWordClass,
 } from "@/data/vocabulary";
+
+export const VOCABULARY_BASE_PATH = "/vocabulary";
+export const VOCABULARY_EXERCISES_SEGMENT = "exercises";
 
 export function isVocabularyLevel(
   value: string | null | undefined,
@@ -28,18 +33,39 @@ export function parseVocabularyLevelParam(
   value: string | string[] | undefined,
 ): VocabularyLevel | null {
   const raw = Array.isArray(value) ? value[0] : value;
-  return isVocabularyLevel(raw) ? raw : null;
+  const normalized = raw?.toUpperCase();
+  return isVocabularyLevel(normalized) ? normalized : null;
 }
 
 export function parseVocabularyWordClassParam(
   value: string | string[] | undefined,
 ): VocabularyWordClass | null {
   const raw = Array.isArray(value) ? value[0] : value;
-  return isVocabularyWordClass(raw) ? raw : null;
+  const normalized = raw?.toLowerCase();
+  return isVocabularyWordClass(normalized) ? normalized : null;
+}
+
+export function parseVocabularyGroupParam(
+  value: string | string[] | undefined,
+): number | null {
+  const raw = Array.isArray(value) ? value[0] : value;
+  if (!raw || !/^\d+$/.test(raw)) {
+    return null;
+  }
+  const parsed = Number(raw);
+  return parsed > 0 ? parsed : null;
+}
+
+export function vocabularySectionSlug(category: VocabularyCategory): string {
+  const source = category.titleEn ?? category.title;
+  return source
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^A-Za-z0-9]+/g, "");
 }
 
 export function vocabularyWordClassPath(wordClass: VocabularyWordClass): string {
-  return `/vocabulary?class=${wordClass}`;
+  return `${VOCABULARY_BASE_PATH}/${wordClass}`;
 }
 
 export function vocabularyLevelPath(
@@ -47,15 +73,70 @@ export function vocabularyLevelPath(
   wordClass?: VocabularyWordClass | null,
 ): string {
   if (!wordClass) {
-    return `/vocabulary?level=${level}`;
+    return VOCABULARY_BASE_PATH;
   }
-  return `/vocabulary?class=${wordClass}&level=${level}`;
+  return `${vocabularyWordClassPath(wordClass)}/${level}`;
+}
+
+function categoryBasePath(category: VocabularyCategory): string | null {
+  if (!category.level || !category.wordClass) {
+    return null;
+  }
+  return `${vocabularyLevelPath(category.level, category.wordClass)}/${vocabularySectionSlug(category)}`;
+}
+
+export function vocabularyCategoryPath(categoryId: string): string {
+  const category = getVocabularyCategoryById(categoryId);
+  return (category && categoryBasePath(category)) ?? VOCABULARY_BASE_PATH;
+}
+
+export function vocabularyGroupPath(
+  categoryId: string,
+  groupNumber: number,
+): string {
+  return `${vocabularyCategoryPath(categoryId)}/${groupNumber}`;
+}
+
+export function vocabularyGroupExercisesPath(
+  categoryId: string,
+  groupNumber: number,
+): string {
+  return `${vocabularyGroupPath(categoryId, groupNumber)}/${VOCABULARY_EXERCISES_SEGMENT}`;
 }
 
 export function vocabularyCategoryParentPath(categoryId: string): string {
   const category = getVocabularyCategoryById(categoryId);
   if (!category?.level) {
-    return "/vocabulary";
+    return VOCABULARY_BASE_PATH;
   }
   return vocabularyLevelPath(category.level, category.wordClass);
+}
+
+export function findVocabularyCategoryBySlug(
+  wordClass: VocabularyWordClass,
+  level: VocabularyLevel,
+  slug: string,
+): VocabularyCategory | undefined {
+  const target = slug.toLowerCase();
+  return getVocabularyCategoriesByLevel(level, wordClass).find(
+    (category) => vocabularySectionSlug(category).toLowerCase() === target,
+  );
+}
+
+export function legacyVocabularyCategoryPath(
+  categoryId: string,
+  search: { group?: string | string[]; tab?: string | string[] },
+): string | null {
+  const category = getVocabularyCategoryById(categoryId);
+  if (!category || !categoryBasePath(category)) {
+    return null;
+  }
+  const group = parseVocabularyGroupParam(search.group);
+  const tab = Array.isArray(search.tab) ? search.tab[0] : search.tab;
+  if (!group) {
+    return vocabularyCategoryPath(categoryId);
+  }
+  return tab === "exercises"
+    ? vocabularyGroupExercisesPath(categoryId, group)
+    : vocabularyGroupPath(categoryId, group);
 }

@@ -3,7 +3,10 @@ import {
   migrateLocalStorageKey,
 } from "@/lib/clientStorageKeys";
 import { isVocabularyReferenceId } from "@/lib/vocabularyReferenceRoutes";
-import { WORKSHOP_GRAMMAR_VERBS_PATH } from "@/lib/workshopSectionRoutes";
+import {
+  LEGACY_WORKSHOP_GRAMMAR_VERBS_PATH,
+  WORKSHOP_GRAMMAR_VERBS_PATH,
+} from "@/lib/workshopSectionRoutes";
 
 export type ContinueActivityKind =
   | "vocabulary_category"
@@ -256,9 +259,17 @@ function normalizeActivity(value: unknown): ContinueActivity | null {
 
   const activity: ContinueActivity = {
     kind,
-    href: href.includes("/vocabulary/verbs")
-      ? href.replace("/vocabulary/verbs", WORKSHOP_GRAMMAR_VERBS_PATH)
-      : href,
+    href:
+      (kind === "vocabulary_reference" ||
+        kind === "vocabulary_reference_exercises") &&
+      /^\/vocabulary\/verbs(?:[?#]|$)/.test(href)
+        ? href.replace("/vocabulary/verbs", WORKSHOP_GRAMMAR_VERBS_PATH)
+        : /^\/grammar\/verbs(?:[?#]|$)/.test(href)
+          ? href.replace(
+              LEGACY_WORKSHOP_GRAMMAR_VERBS_PATH,
+              WORKSHOP_GRAMMAR_VERBS_PATH,
+            )
+          : href,
     updatedAt: record.updatedAt,
   };
 
@@ -278,6 +289,12 @@ function normalizeActivity(value: unknown): ContinueActivity | null {
       isVocabularyReferenceId(record.categoryId)
     ) {
       activity.vocabularyRefId = record.categoryId;
+      if (record.categoryId === "verbs") {
+        activity.href = activity.href.replace(
+          /^\/vocabulary\/verbs/,
+          WORKSHOP_GRAMMAR_VERBS_PATH,
+        );
+      }
       delete activity.categoryId;
       kind =
         kind === "vocabulary_exercises"

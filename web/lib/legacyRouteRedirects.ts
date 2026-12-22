@@ -6,8 +6,6 @@ import {
 } from "./appPaths";
 
 const WORKSHOP_GRAMMAR_PATH = "/grammar";
-const WORKSHOP_GRAMMAR_VERBS_PATH = "/grammar/verbs";
-const LEGACY_VOCABULARY_VERBS_PATH = "/vocabulary/verbs";
 
 export function getLegacyRouteRedirects() {
   return [
@@ -84,26 +82,6 @@ export function getLegacyRouteRedirects() {
     {
       source: `/:locale${WORKSHOP_GRAMMAR_PATH}/times`,
       destination: `/:locale${WORKSHOP_GRAMMAR_PATH}/time-map`,
-      permanent: true,
-    },
-    {
-      source: LEGACY_VOCABULARY_VERBS_PATH,
-      destination: WORKSHOP_GRAMMAR_VERBS_PATH,
-      permanent: true,
-    },
-    {
-      source: `${LEGACY_VOCABULARY_VERBS_PATH}/:path*`,
-      destination: WORKSHOP_GRAMMAR_VERBS_PATH,
-      permanent: true,
-    },
-    {
-      source: `/:locale${LEGACY_VOCABULARY_VERBS_PATH}`,
-      destination: `/:locale${WORKSHOP_GRAMMAR_VERBS_PATH}`,
-      permanent: true,
-    },
-    {
-      source: `/:locale${LEGACY_VOCABULARY_VERBS_PATH}/:path*`,
-      destination: `/:locale${WORKSHOP_GRAMMAR_VERBS_PATH}`,
       permanent: true,
     },
   ];

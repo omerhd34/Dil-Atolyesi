@@ -31,14 +31,15 @@ function pickDistractors(
 export function generateMultipleChoiceExercises(
   words: VocabularyWord[],
   categoryId: string,
+  pool: VocabularyWord[] = words,
 ): MultipleChoiceExercise[] {
-  if (words.length < 2) {
+  if (pool.length < 2 || words.length === 0) {
     return [];
   }
 
   return words.map((word) => {
     const distractors = pickDistractors(
-      words,
+      pool,
       word.id,
       3,
       "en",
@@ -336,6 +337,7 @@ export function generateVocabularyMatchingExercise(
 export function generateVocabularyTrueFalseExercises(
   words: VocabularyWord[],
   categoryId: string,
+  pool: VocabularyWord[] = words,
 ): TrueFalseExercise[] {
   if (words.length === 0) {
     return [];
@@ -343,7 +345,7 @@ export function generateVocabularyTrueFalseExercises(
 
   return words.map((word) => {
     const distractor = pickDistractors(
-      words,
+      pool,
       word.id,
       1,
       "tr",
@@ -367,12 +369,13 @@ export function generateVocabularyTrueFalseExercises(
 export function generateVocabularyExercises(
   words: VocabularyWord[],
   categoryId: string,
+  pool: VocabularyWord[] = words,
 ): TopicExercise[] {
   const exercises: TopicExercise[] = [
-    ...generateMultipleChoiceExercises(words, categoryId),
+    ...generateMultipleChoiceExercises(words, categoryId, pool),
     ...generateFillBlankExercises(words, categoryId),
     ...generateListeningExercises(words, categoryId),
-    ...generateVocabularyTrueFalseExercises(words, categoryId),
+    ...generateVocabularyTrueFalseExercises(words, categoryId, pool),
   ];
 
   const matching = generateVocabularyMatchingExercise(words, categoryId);

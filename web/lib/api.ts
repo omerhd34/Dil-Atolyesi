@@ -36,7 +36,6 @@ export function getApiBaseUrl(): string {
       return path || DEFAULT_API_BASE;
     }
   } catch {
-    // geçersiz URL
   }
 
   return DEFAULT_API_BASE;

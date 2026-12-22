@@ -32,7 +32,6 @@ export function migrateLocalStorageKey(suffix: string): string {
       }
     }
   } catch {
-    // localStorage kapalı olabilir
   }
 
   return key;

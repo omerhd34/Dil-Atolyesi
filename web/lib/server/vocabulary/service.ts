@@ -430,7 +430,9 @@ export async function setVocabularyWordStatus(
     throw new AppError(serverT("vocabulary.wordNotFound"), 404, "NOT_FOUND");
   }
 
-  await assertVocabularyCategoryAccess(userId, found.category.id);
+  if (status !== "KNOWN") {
+    await assertVocabularyCategoryAccess(userId, found.category.id);
+  }
 
   const prisma = getPrisma();
   const existing = await prisma.userVocabularyWord.findUnique({
@@ -443,8 +445,6 @@ export async function setVocabularyWordStatus(
   const quota = await getLearnQuotaState(userId);
   const periodLocked = !BYPASS_LEARN_WORD_LOCK && Boolean(quota.lockedUntil);
 
-  // Defterdeki kelime "Kelimeyi biliyorum" ile doğrudan bilinenlere geçebilir;
-  // bu, defterden çıkarır ve öğrenme hakkını geri verir.
   const learningToKnown = status === "KNOWN" && wasLearning;
 
   if (periodLocked && !learningToKnown && (status === "KNOWN" || wasLearning)) {

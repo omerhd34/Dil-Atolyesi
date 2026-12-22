@@ -6,6 +6,16 @@ import { getReadingSectionById } from "@/data/readings";
 import { getWritingSectionById } from "@/data/writings";
 import { getVocabularyCategoryById } from "@/data/vocabulary";
 import { isVocabularyReferenceId } from "@/lib/vocabularyReferenceRoutes";
+import {
+  findVocabularyCategoryBySlug,
+  isVocabularyWordClass,
+  legacyVocabularyCategoryPath,
+  parseVocabularyLevelParam,
+  parseVocabularyWordClassParam,
+  vocabularyCategoryPath,
+  vocabularyGroupExercisesPath,
+  vocabularyGroupPath,
+} from "@/lib/vocabularyPaths";
 import { getSpeakingSectionById } from "@/lib/speakingContent";
 import type {
   ContinueActivity,
@@ -116,6 +126,34 @@ export function parseContinueActivityFromPath(
     };
   }
 
+  const vocabularyCategoryMatch = path.match(
+    /^\/vocabulary\/([^/]+)\/([^/]+)\/([^/]+)(?:\/(\d+)(?:\/(exercises))?)?$/,
+  );
+  if (vocabularyCategoryMatch) {
+    const [, wordClassSegment, levelSegment, sectionSegment, group, exercises] =
+      vocabularyCategoryMatch;
+    const wordClass = parseVocabularyWordClassParam(wordClassSegment);
+    const level = parseVocabularyLevelParam(levelSegment);
+    const category =
+      wordClass && level
+        ? findVocabularyCategoryBySlug(wordClass, level, sectionSegment)
+        : undefined;
+    if (category) {
+      const groupNumber = group ? Number(group) : null;
+      const isExercises = Boolean(exercises) && groupNumber !== null;
+      return {
+        kind: isExercises ? "vocabulary_exercises" : "vocabulary_category",
+        href:
+          groupNumber === null
+            ? vocabularyCategoryPath(category.id)
+            : isExercises
+              ? vocabularyGroupExercisesPath(category.id, groupNumber)
+              : vocabularyGroupPath(category.id, groupNumber),
+        categoryId: category.id,
+      };
+    }
+  }
+
   const vocabularyMatch = path.match(/^\/vocabulary\/([^/]+)$/);
   if (vocabularyMatch) {
     const segment = vocabularyMatch[1];
@@ -124,8 +162,8 @@ export function parseContinueActivityFromPath(
     );
     const query = params.toString();
 
-    if (segment === "verbs") {
-      return parseVerbsReferenceActivity(search);
+    if (isVocabularyWordClass(segment)) {
+      return null;
     }
 
     if (isVocabularyReferenceId(segment)) {
@@ -139,14 +177,22 @@ export function parseContinueActivityFromPath(
       };
     }
 
-    const tab = params.get("tab");
-    const isExercises = tab === "exercises";
-    const href = isExercises
-      ? `/vocabulary/${segment}?tab=exercises`
-      : `/vocabulary/${segment}`;
+    if (!getVocabularyCategoryById(segment)) {
+      return null;
+    }
+
+    const isExercises = params.get("tab") === "exercises";
+    const href =
+      legacyVocabularyCategoryPath(segment, {
+        group: params.get("group") ?? undefined,
+        tab: params.get("tab") ?? undefined,
+      }) ?? vocabularyCategoryPath(segment);
 
     return {
-      kind: isExercises ? "vocabulary_exercises" : "vocabulary_category",
+      kind:
+        isExercises && params.get("group")
+          ? "vocabulary_exercises"
+          : "vocabulary_category",
       href,
       categoryId: segment,
     };

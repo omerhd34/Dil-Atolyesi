@@ -258,3 +258,53 @@ export function canAccessVocabularyCategory(
     )
   );
 }
+
+export function canAccessVocabularyLevelByProgress(
+  level: VocabularyLevel,
+  knownWordIds: ReadonlySet<string>,
+  wordClass?: VocabularyWordClass,
+): boolean {
+  if (isLevelWithinPlacement(level)) {
+    return true;
+  }
+  const previous = getPreviousVocabularyLevel(level);
+  if (!previous) {
+    return true;
+  }
+  return isVocabularyLevelComplete(previous, knownWordIds, wordClass);
+}
+
+export function canAccessVocabularyCategoryByProgress(
+  categoryId: string,
+  knownWordIds: ReadonlySet<string>,
+): boolean {
+  const category = findVocabularyCategory(categoryId);
+  if (!category?.level) {
+    return false;
+  }
+  if (
+    !canAccessVocabularyLevelByProgress(
+      category.level,
+      knownWordIds,
+      category.wordClass,
+    )
+  ) {
+    return false;
+  }
+  const categories = getVocabularyCategoriesForLevel(
+    category.level,
+    category.wordClass,
+  );
+  const index = categories.findIndex((item) => item.id === categoryId);
+  if (index < 0) {
+    return false;
+  }
+  const completed = categories.filter(
+    (item) =>
+      isVocabularyCategoryComplete(item, knownWordIds) ||
+      vocabularySectionPercent(item, knownWordIds) >= 100,
+  ).length;
+  return (
+    index < Math.min(categories.length, ACTIVE_VOCABULARY_WINDOW + completed)
+  );
+}

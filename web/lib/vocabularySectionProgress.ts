@@ -1,16 +1,44 @@
-import type { VocabularyCategory } from "@/data/vocabulary";
+import type { VocabularyCategory, VocabularyWord } from "@/data/vocabulary";
+import type { TopicExercise } from "@/data/grammar/types";
 import { computeExerciseTypeProgress } from "@/lib/exerciseTypeProgress";
 import { countVocabularyActivities } from "@/lib/vocabularyActivity";
 import { readVocabularyActivityIds } from "@/lib/vocabularyActivityStorage";
 import { getCompletedVocabularyExerciseTypes } from "@/lib/vocabularyExerciseProgressStorage";
 import { generateVocabularyExercises } from "@/lib/vocabulary/generateExercises";
 import { isVocabularyWordsTimeEarned } from "@/lib/vocabularyWordsTimeStorage";
+import { groupVocabularyWords } from "@/lib/vocabulary/wordGroups";
 
 export const VOCABULARY_WORD_SHARE = 40;
 export const VOCABULARY_EXERCISES_TOTAL_SHARE = 60;
 
 export function vocabularyExerciseProgressKey(categoryId: string): string {
   return `vocabulary:${categoryId}`;
+}
+
+export function vocabularyGroupExerciseScopeId(
+  categoryId: string,
+  groupNumber: number,
+): string {
+  return `${categoryId}:g${groupNumber}`;
+}
+
+export function vocabularyGroupExerciseWords(
+  groupWords: VocabularyWord[],
+  knownWordIds: ReadonlySet<string>,
+): VocabularyWord[] {
+  return groupWords.filter((word) => !knownWordIds.has(word.id));
+}
+
+export function generateVocabularyGroupExercises(
+  groupWords: VocabularyWord[],
+  scopeId: string,
+  knownWordIds: ReadonlySet<string>,
+): TopicExercise[] {
+  return generateVocabularyExercises(
+    vocabularyGroupExerciseWords(groupWords, knownWordIds),
+    scopeId,
+    groupWords,
+  );
 }
 
 const VOCABULARY_PROGRESS_PREFIX = "vocabulary:";
@@ -38,19 +66,37 @@ export function vocabularySectionPercent(
   }
   const wordShare = wordRatio * VOCABULARY_WORD_SHARE;
 
-  const exercises = generateVocabularyExercises(category.words, category.id);
-  const types = [...new Set(exercises.map((item) => item.type))];
-  const typeProgress = computeExerciseTypeProgress({
-    progressKey: vocabularyExerciseProgressKey(category.id),
-    exercises,
-    completedTypes: getCompletedVocabularyExerciseTypes(category.id),
+  const groups = groupVocabularyWords(category.words, category.priority);
+  const groupRatios = groups.map((group) => {
+    const scopeId = vocabularyGroupExerciseScopeId(category.id, group.number);
+    if (vocabularyGroupExerciseWords(group.words, knownWordIds).length === 0) {
+      return 1;
+    }
+    const exercises = generateVocabularyGroupExercises(
+      group.words,
+      scopeId,
+      knownWordIds,
+    );
+    const types = [...new Set(exercises.map((item) => item.type))];
+    if (types.length === 0) {
+      return 0;
+    }
+    const typeProgress = computeExerciseTypeProgress({
+      progressKey: vocabularyExerciseProgressKey(scopeId),
+      exercises,
+      completedTypes: getCompletedVocabularyExerciseTypes(scopeId),
+    });
+    const total = types.reduce(
+      (sum, type) => sum + Math.min(100, Math.max(0, typeProgress[type] ?? 0)),
+      0,
+    );
+    return total / (types.length * 100);
   });
-  const perTypeShare =
-    types.length === 0 ? 0 : VOCABULARY_EXERCISES_TOTAL_SHARE / types.length;
-  const exerciseShare = types.reduce((sum, type) => {
-    const percent = Math.min(100, Math.max(0, typeProgress[type] ?? 0));
-    return sum + (percent / 100) * perTypeShare;
-  }, 0);
+  const exerciseRatio =
+    groupRatios.length === 0
+      ? 0
+      : groupRatios.reduce((sum, ratio) => sum + ratio, 0) / groupRatios.length;
+  const exerciseShare = exerciseRatio * VOCABULARY_EXERCISES_TOTAL_SHARE;
 
   return Math.min(100, Math.round(wordShare + exerciseShare));
 }
