@@ -3980,5 +3980,140 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
       ],
     },
+    {
+      id: "1-119",
+      en: "clone",
+      tr: "klonlamak, kopyasını üretmek, birebir kopyalamak",
+      verbType: "Main Verb",
+      pronunciation: "kloon",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "klonlamak, kopyasını üretmek" },
+        { partOfSpeech: "fiil", tr: "birebir kopyalamak" },
+      ],
+      examples: [
+        {
+          en: "Scientists cloned a sheep.",
+          tr: "Bilim insanları bir koyunu klonladı.",
+        },
+        {
+          en: "Can they clone animals now?",
+          tr: "Artık hayvanları klonlayabiliyorlar mı?",
+        },
+        {
+          en: "He cloned his phone's data to a new phone.",
+          tr: "Telefonunun verilerini yeni telefona kopyaladı.",
+        },
+        {
+          en: "Some people want to clone their pets.",
+          tr: "Bazı insanlar evcil hayvanlarını klonlamak istiyor.",
+        },
+        {
+          en: "You can clone the file easily.",
+          tr: "Dosyayı kolayca kopyalayabilirsin.",
+        },
+      ],
+    },
+    {
+      id: "1-120",
+      en: "email",
+      tr: "e-posta göndermek, e-postayla iletmek",
+      verbType: "Main Verb",
+      pronunciation: "iimeyl",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "e-posta göndermek" },
+        { partOfSpeech: "fiil", tr: "e-postayla iletmek" },
+      ],
+      examples: [
+        {
+          en: "I will email you the photos.",
+          tr: "Fotoğrafları sana e-postayla göndereceğim.",
+        },
+        {
+          en: "Please email me tomorrow.",
+          tr: "Lütfen yarın bana e-posta at.",
+        },
+        {
+          en: "She emailed her teacher a question.",
+          tr: "Öğretmenine bir soru e-postaladı.",
+        },
+        {
+          en: "Can you email the file to me?",
+          tr: "Dosyayı bana e-postayla gönderebilir misin?",
+        },
+        {
+          en: "He emails his family every week.",
+          tr: "Ailesine her hafta e-posta gönderir.",
+        },
+      ],
+    },
+    {
+      id: "1-121",
+      en: "bank",
+      tr: "(paranı) bankaya yatırmak, bankada hesabı olmak",
+      verbType: "Main Verb",
+      pronunciation: "benk",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "(paranı) bankaya yatırmak" },
+        { partOfSpeech: "fiil", tr: "bankada hesabı olmak" },
+      ],
+      examples: [
+        {
+          en: "I bank my money every Friday.",
+          tr: "Paramı her cuma bankaya yatırırım.",
+        },
+        {
+          en: "Who do you bank with?",
+          tr: "Hangi bankayla çalışıyorsun?",
+        },
+        {
+          en: "She banks with a local bank.",
+          tr: "Yerel bir bankada hesabı var.",
+        },
+        {
+          en: "He banked the money from his job.",
+          tr: "İşinden aldığı parayı bankaya yatırdı.",
+        },
+        {
+          en: "Don't bank on it.",
+          tr: "Buna pek güvenme.",
+        },
+      ],
+    },
+    {
+      id: "1-122",
+      en: "tidy",
+      tr: "toplamak, düzenlemek, derleyip toplamak",
+      verbType: "Main Verb",
+      pronunciation: "taydi",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "toplamak, düzenlemek, derleyip toplamak" },
+      ],
+      examples: [
+        {
+          en: "Please tidy your room.",
+          tr: "Lütfen odanı topla.",
+        },
+        {
+          en: "I tidy the kitchen after dinner.",
+          tr: "Akşam yemeğinden sonra mutfağı toplarım.",
+        },
+        {
+          en: "She tidied her desk before work.",
+          tr: "İşten önce masasını düzenledi.",
+        },
+        {
+          en: "Can you help me tidy the house?",
+          tr: "Evi toplamama yardım eder misin?",
+        },
+        {
+          en: "He never tidies his things.",
+          tr: "Eşyalarını hiç toplamaz.",
+        },
+      ],
+    },
   ],
 };

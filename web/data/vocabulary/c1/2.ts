@@ -372,5 +372,139 @@ export const vocabularyCategory2: VocabularyCategory = {
         },
       ],
     },
+    {
+      id: "2-12",
+      en: "apt to",
+      tr: "-meye eğilimli olmak, -mesi muhtemel olmak",
+      verbType: "Phrasal Verb",
+      pronunciation: "ept tu",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "-meye eğilimli olmak, -mesi muhtemel olmak" },
+      ],
+      examples: [
+        {
+          en: "He is apt to forget names.",
+          tr: "İsimleri unutmaya eğilimli.",
+        },
+        {
+          en: "Children are apt to copy their parents.",
+          tr: "Çocuklar anne babalarını taklit etmeye eğilimlidir.",
+        },
+        {
+          en: "The road is apt to flood in winter.",
+          tr: "Yol kışın su basmaya meyilli.",
+        },
+        {
+          en: "She is apt to get angry quickly.",
+          tr: "Çabuk sinirlenmeye eğilimli.",
+        },
+        {
+          en: "Old cars are apt to break down.",
+          tr: "Eski arabaların bozulması muhtemeldir.",
+        },
+      ],
+    },
+    {
+      id: "2-13",
+      en: "bulk up",
+      tr: "kas yapmak, kilo almak, hacmini artırmak",
+      verbType: "Phrasal Verb",
+      pronunciation: "balk ap",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "kas yapmak, kilo almak" },
+        { partOfSpeech: "fiil", tr: "hacmini artırmak" },
+      ],
+      examples: [
+        {
+          en: "He wants to bulk up before the season.",
+          tr: "Sezondan önce kas yapmak istiyor.",
+        },
+        {
+          en: "She is eating more to bulk up.",
+          tr: "Kilo almak için daha çok yiyor.",
+        },
+        {
+          en: "Add beans to bulk up the soup.",
+          tr: "Çorbayı doyurucu yapmak için fasulye ekle.",
+        },
+        {
+          en: "The company bulked up its sales team.",
+          tr: "Şirket satış ekibini büyüttü.",
+        },
+        {
+          en: "Athletes bulk up in the gym.",
+          tr: "Sporcular spor salonunda kas yapar.",
+        },
+      ],
+    },
+    {
+      id: "2-14",
+      en: "pertain to",
+      tr: "ile ilgili olmak, ait olmak",
+      verbType: "Phrasal Verb",
+      pronunciation: "pırteyn tu",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "ile ilgili olmak, ait olmak" },
+      ],
+      examples: [
+        {
+          en: "These rules pertain to all students.",
+          tr: "Bu kurallar tüm öğrencileri ilgilendiriyor.",
+        },
+        {
+          en: "The documents pertain to the case.",
+          tr: "Belgeler davayla ilgili.",
+        },
+        {
+          en: "This question doesn't pertain to the topic.",
+          tr: "Bu soru konuyla ilgili değil.",
+        },
+        {
+          en: "The law pertains to small businesses.",
+          tr: "Yasa küçük işletmelerle ilgili.",
+        },
+        {
+          en: "Questions pertaining to money go to the office.",
+          tr: "Parayla ilgili sorular ofise yöneltilir.",
+        },
+      ],
+    },
+    {
+      id: "2-15",
+      en: "turn to",
+      tr: "-e başvurmak, -den yardım istemek, -e yönelmek",
+      verbType: "Phrasal Verb",
+      pronunciation: "törn tu",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "-e başvurmak, -den yardım istemek" },
+        { partOfSpeech: "fiil", tr: "-e yönelmek" },
+      ],
+      examples: [
+        {
+          en: "She has no one to turn to.",
+          tr: "Başvurabileceği kimse yok.",
+        },
+        {
+          en: "He turned to his father for advice.",
+          tr: "Tavsiye için babasına başvurdu.",
+        },
+        {
+          en: "Many people turn to religion in hard times.",
+          tr: "Birçok insan zor zamanlarda dine yönelir.",
+        },
+        {
+          en: "Turn to page 20.",
+          tr: "20. sayfayı açın.",
+        },
+        {
+          en: "She turned to writing after she retired.",
+          tr: "Emekli olduktan sonra yazmaya yöneldi.",
+        },
+      ],
+    },
   ],
 };

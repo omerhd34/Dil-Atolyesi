@@ -2,7 +2,7 @@ import type { VocabularyCategory } from "@/data/vocabulary/types";
 
 export const vocabularyCategory1: VocabularyCategory = {
   id: "1",
-  title: "Ana Fiiller",
+  title: "Ana Fiiller 1",
   wordClass: "verbs",
   words: [
     {

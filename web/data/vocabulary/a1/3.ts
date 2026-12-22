@@ -8,33 +8,31 @@ export const vocabularyCategory3: VocabularyCategory = {
     {
       id: "3-1",
       en: "can",
-      tr: "-ebilmek (yetenek), -ebilir miyim/misin? (rica, teklif), -ebilmek (olasılık), izinli olmak, cannot / can't: -amamak",
+      tr: "-ebilmek (yetenek, olasılık), -ebilir miyim/misin? (rica, teklif), izinli olmak",
       verbType: "Modal Verb",
       pronunciation: "ken",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "-ebilmek (yetenek)" },
+        { partOfSpeech: "fiil", tr: "-ebilmek (yetenek, olasılık)" },
         { partOfSpeech: "fiil", tr: "-ebilir miyim/misin? (rica, teklif)" },
-        { partOfSpeech: "fiil", tr: "-ebilmek (olasılık)" },
         { partOfSpeech: "fiil", tr: "izinli olmak" },
-        { partOfSpeech: "fiil", tr: "cannot / can't: -amamak" },
       ],
       examples: [
         {
-          en: "I can swim, but I can't dive.",
-          tr: "Yüzebiliyorum ama dalamıyorum.",
+          en: "I can swim, but I cannot dive.",
+          tr: "Yüzebilirim ama dalamam.",
         },
         {
           en: "Can I help you with your bags?",
           tr: "Çantalarınıza yardım edebilir miyim?",
         },
         {
-          en: "Can you close the window, please?",
-          tr: "Pencereyi kapatabilir misin lütfen?",
+          en: "Can't you hear the music?",
+          tr: "Müziği duyamıyor musun?",
         },
         {
-          en: "You can park here after six o'clock.",
-          tr: "Saat altıdan sonra buraya park edebilirsiniz.",
+          en: "You can't park here after six o'clock.",
+          tr: "Saat altıdan sonra buraya park edemezsin.",
         },
         {
           en: "It can be very cold here in winter.",
@@ -74,6 +72,41 @@ export const vocabularyCategory3: VocabularyCategory = {
         {
           en: "The car won't start.",
           tr: "Araba çalışmıyor.",
+        },
+      ],
+    },
+    {
+      id: "3-3",
+      en: "have to",
+      tr: "zorunda olmak, -mek gerekmek, (don't have to) gerek olmamak",
+      verbType: "Modal Verb",
+      pronunciation: "hev tu",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "zorunda olmak" },
+        { partOfSpeech: "fiil", tr: "-mek gerekmek" },
+        { partOfSpeech: "fiil", tr: "(don't have to) gerek olmamak" },
+      ],
+      examples: [
+        {
+          en: "I have to go now.",
+          tr: "Şimdi gitmem gerekiyor.",
+        },
+        {
+          en: "She has to work on Saturday.",
+          tr: "Cumartesi çalışmak zorunda.",
+        },
+        {
+          en: "Do we have to wear a uniform?",
+          tr: "Üniforma giymek zorunda mıyız?",
+        },
+        {
+          en: "You don't have to come.",
+          tr: "Gelmek zorunda değilsin.",
+        },
+        {
+          en: "He has to get up early.",
+          tr: "Erken kalkmak zorunda.",
         },
       ],
     },

@@ -75,5 +75,39 @@ export const vocabularyCategory3: VocabularyCategory = {
         },
       ],
     },
+    {
+      id: "3-3",
+      en: "used to",
+      tr: "eskiden ... -erdi, -mişti (geçmiş alışkanlık), (be used to) alışkın olmak",
+      verbType: "Modal Verb",
+      pronunciation: "yuust tu",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "eskiden ... -erdi, -mişti (geçmiş alışkanlık)" },
+        { partOfSpeech: "fiil", tr: "(be used to) alışkın olmak" },
+      ],
+      examples: [
+        {
+          en: "I used to live in Ankara.",
+          tr: "Eskiden Ankara'da yaşardım.",
+        },
+        {
+          en: "She used to play the piano.",
+          tr: "Eskiden piyano çalardı.",
+        },
+        {
+          en: "Did you use to have long hair?",
+          tr: "Eskiden uzun saçın var mıydı?",
+        },
+        {
+          en: "We didn't use to watch TV.",
+          tr: "Eskiden televizyon izlemezdik.",
+        },
+        {
+          en: "I'm used to getting up early.",
+          tr: "Erken kalkmaya alışkınım.",
+        },
+      ],
+    },
   ],
 };

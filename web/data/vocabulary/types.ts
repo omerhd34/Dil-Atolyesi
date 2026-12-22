@@ -31,11 +31,51 @@ export type VocabularyMeaning = {
 
 export type VocabularyVerbType = "Main Verb" | "Phrasal Verb" | "Modal Verb";
 
+export type VocabularyNounType =
+  | "Countable Noun"
+  | "Uncountable Noun"
+  | "Countable/Uncountable Noun"
+  | "Plural Noun"
+  | "Proper Noun";
+
+export type VocabularyAdjectiveType =
+  | "Quality Adjective"
+  | "Size/Shape Adjective"
+  | "Age Adjective"
+  | "Color Adjective"
+  | "Feeling Adjective"
+  | "Time Adjective"
+  | "Origin/Place Adjective"
+  | "Material Adjective"
+  | "Other Adjective";
+
+export type VocabularyAdverbType =
+  | "Manner Adverb"
+  | "Time Adverb"
+  | "Place Adverb"
+  | "Frequency Adverb"
+  | "Degree Adverb"
+  | "Linking Adverb"
+  | "Comment Adverb"
+  | "Other Adverb";
+
+export type VocabularyPhraseType =
+  | "Social Expression"
+  | "Fixed Expression"
+  | "Collocation"
+  | "Grammar Pattern"
+  | "Linking Phrase"
+  | "Idiom";
+
 export type VocabularyWord = {
   id: string;
   en: string;
   tr: string;
   verbType?: VocabularyVerbType;
+  nounType?: VocabularyNounType;
+  adjectiveType?: VocabularyAdjectiveType;
+  adverbType?: VocabularyAdverbType;
+  phraseType?: VocabularyPhraseType;
   pronunciation?: string;
   partOfSpeech?: string[];
   meanings?: VocabularyMeaning[];
@@ -51,5 +91,6 @@ export type VocabularyCategory = {
   wordClass: VocabularyWordClass;
   level?: VocabularyLevel;
   viewMinutes?: number;
+  priority?: string[];
   words: VocabularyWord[];
 };

@@ -2,7 +2,7 @@ import type { VocabularyCategory } from "@/data/vocabulary/types";
 
 export const vocabularyCategory1: VocabularyCategory = {
   id: "1",
-  title: "Ana Fiiller",
+  title: "Ana Fiiller 1",
   wordClass: "verbs",
   words: [
     {
@@ -9001,6 +9001,941 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "Wring the water out of your swimsuit.",
           tr: "Mayonun suyunu sık.",
+        },
+      ],
+    },
+    {
+      id: "1-271",
+      en: "ally",
+      tr: "(ally oneself with) birleşmek, ittifak kurmak, taraf olmak",
+      verbType: "Main Verb",
+      pronunciation: "ılay",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "(ally oneself with) birleşmek, ittifak kurmak, taraf olmak" },
+      ],
+      examples: [
+        {
+          en: "The small party allied itself with the government.",
+          tr: "Küçük parti hükümetle ittifak kurdu.",
+        },
+        {
+          en: "The two countries allied against their common enemy.",
+          tr: "İki ülke ortak düşmanlarına karşı birleşti.",
+        },
+        {
+          en: "He allied himself with the reformers.",
+          tr: "Reformcuların tarafını tuttu.",
+        },
+        {
+          en: "They are allied by a long history of trade.",
+          tr: "Uzun bir ticaret geçmişiyle birbirlerine bağlılar.",
+        },
+        {
+          en: "Several groups allied to oppose the plan.",
+          tr: "Birkaç grup plana karşı çıkmak için birleşti.",
+        },
+      ],
+    },
+    {
+      id: "1-272",
+      en: "deliberate",
+      tr: "uzun uzun düşünmek, tartmak, müzakere etmek",
+      verbType: "Main Verb",
+      pronunciation: "dilibıreyt",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "uzun uzun düşünmek, tartmak, müzakere etmek" },
+      ],
+      examples: [
+        {
+          en: "The jury deliberated for two days.",
+          tr: "Jüri iki gün boyunca müzakere etti.",
+        },
+        {
+          en: "She deliberated over whether to accept the job.",
+          tr: "İşi kabul edip etmemeyi uzun uzun düşündü.",
+        },
+        {
+          en: "The committee will deliberate on the matter tomorrow.",
+          tr: "Komite konuyu yarın görüşecek.",
+        },
+        {
+          en: "He deliberated for a moment before answering.",
+          tr: "Cevap vermeden önce bir an düşündü.",
+        },
+        {
+          en: "After deliberating, they chose the cheaper option.",
+          tr: "Uzun uzun düşündükten sonra daha ucuz seçeneği seçtiler.",
+        },
+      ],
+    },
+    {
+      id: "1-273",
+      en: "exact",
+      tr: "(zorla) almak, talep etmek, (intikam) almak",
+      verbType: "Main Verb",
+      pronunciation: "igzekt",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "(zorla) almak, talep etmek" },
+        { partOfSpeech: "fiil", tr: "(intikam) almak" },
+      ],
+      examples: [
+        {
+          en: "The king exacted heavy taxes from the people.",
+          tr: "Kral halktan ağır vergiler aldı.",
+        },
+        {
+          en: "He exacted revenge on his enemies.",
+          tr: "Düşmanlarından intikam aldı.",
+        },
+        {
+          en: "The job exacts a lot of patience.",
+          tr: "Bu iş çok sabır gerektiriyor.",
+        },
+        {
+          en: "The war exacted a terrible price.",
+          tr: "Savaşın bedeli çok ağır oldu.",
+        },
+        {
+          en: "They exacted a promise from him to return.",
+          tr: "Geri döneceğine dair ondan söz aldılar.",
+        },
+      ],
+    },
+    {
+      id: "1-274",
+      en: "hazard",
+      tr: "(tahmin) yürütmek, cesaret edip söylemek, tehlikeye atmak",
+      verbType: "Main Verb",
+      pronunciation: "hezırd",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "(tahmin) yürütmek, cesaret edip söylemek" },
+        { partOfSpeech: "fiil", tr: "tehlikeye atmak" },
+      ],
+      examples: [
+        {
+          en: "Can you hazard a guess at his age?",
+          tr: "Yaşı hakkında bir tahmin yürütebilir misin?",
+        },
+        {
+          en: "I would hazard that most people agree.",
+          tr: "Bence çoğu insan aynı fikirde, diyebilirim.",
+        },
+        {
+          en: "He hazarded his life to save the child.",
+          tr: "Çocuğu kurtarmak için hayatını tehlikeye attı.",
+        },
+        {
+          en: "She hazarded a comment on the plan.",
+          tr: "Plan hakkında çekinerek bir yorum yaptı.",
+        },
+        {
+          en: "Let me hazard an opinion.",
+          tr: "Bir fikir öne süreyim.",
+        },
+      ],
+    },
+    {
+      id: "1-275",
+      en: "idle",
+      tr: "(motor) rölantide çalışmak, boş vakit geçirmek, aylaklık etmek, (işsiz) bırakmak",
+      verbType: "Main Verb",
+      pronunciation: "aydıl",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "(motor) rölantide çalışmak" },
+        { partOfSpeech: "fiil", tr: "boş vakit geçirmek, aylaklık etmek" },
+        { partOfSpeech: "fiil", tr: "(işsiz) bırakmak" },
+      ],
+      examples: [
+        {
+          en: "The engine was idling outside the house.",
+          tr: "Motor evin önünde rölantide çalışıyordu.",
+        },
+        {
+          en: "He idled away the afternoon watching TV.",
+          tr: "Öğleden sonrasını televizyon izleyerek boşa geçirdi.",
+        },
+        {
+          en: "The strike idled thousands of workers.",
+          tr: "Grev binlerce işçiyi işsiz bıraktı.",
+        },
+        {
+          en: "Don't leave the car idling for too long.",
+          tr: "Arabayı çok uzun süre rölantide bırakma.",
+        },
+        {
+          en: "We idled on the beach all day.",
+          tr: "Bütün gün plajda tembellik ettik.",
+        },
+      ],
+    },
+    {
+      id: "1-276",
+      en: "posture",
+      tr: "poz kesmek, gösteriş yapmak, yapmacık davranmak",
+      verbType: "Main Verb",
+      pronunciation: "pasçır",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "poz kesmek, gösteriş yapmak, yapmacık davranmak" },
+      ],
+      examples: [
+        {
+          en: "Politicians often posture for the cameras.",
+          tr: "Politikacılar sık sık kameralara poz keser.",
+        },
+        {
+          en: "He's just posturing; he won't do anything.",
+          tr: "Sadece gösteriş yapıyor, hiçbir şey yapmayacak.",
+        },
+        {
+          en: "Stop posturing and tell us what you really think.",
+          tr: "Rol yapmayı bırak da gerçekte ne düşündüğünü söyle.",
+        },
+        {
+          en: "The two leaders postured before the talks.",
+          tr: "İki lider görüşmelerden önce güç gösterisi yaptı.",
+        },
+        {
+          en: "She postured as an expert, but knew very little.",
+          tr: "Uzman gibi davrandı ama çok az şey biliyordu.",
+        },
+      ],
+    },
+    {
+      id: "1-277",
+      en: "temper",
+      tr: "yumuşatmak, hafifletmek, dengelemek, (metal) tavlamak, su vermek",
+      verbType: "Main Verb",
+      pronunciation: "tempır",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "yumuşatmak, hafifletmek, dengelemek" },
+        { partOfSpeech: "fiil", tr: "(metal) tavlamak, su vermek" },
+      ],
+      examples: [
+        {
+          en: "He tempered his criticism with praise.",
+          tr: "Eleştirisini övgüyle yumuşattı.",
+        },
+        {
+          en: "Her joy was tempered by sadness.",
+          tr: "Sevinci hüzünle gölgelendi.",
+        },
+        {
+          en: "You should temper your expectations.",
+          tr: "Beklentilerini biraz düşürmelisin.",
+        },
+        {
+          en: "The steel is tempered to make it stronger.",
+          tr: "Çelik daha güçlü olması için tavlanıyor.",
+        },
+        {
+          en: "Justice should be tempered with mercy.",
+          tr: "Adalet merhametle dengelenmeli.",
+        },
+      ],
+    },
+    {
+      id: "1-278",
+      en: "dole out",
+      tr: "azar azar dağıtmak, paylaştırmak",
+      verbType: "Phrasal Verb",
+      pronunciation: "dool aut",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "azar azar dağıtmak, paylaştırmak" },
+      ],
+      examples: [
+        {
+          en: "The teacher doled out the sweets.",
+          tr: "Öğretmen şekerleri dağıttı.",
+        },
+        {
+          en: "She doles out advice to everyone.",
+          tr: "Herkese öğüt dağıtıyor.",
+        },
+        {
+          en: "The government doled out money to farmers.",
+          tr: "Hükümet çiftçilere para dağıttı.",
+        },
+        {
+          en: "He doled out the soup carefully.",
+          tr: "Çorbayı dikkatle paylaştırdı.",
+        },
+        {
+          en: "They doled out food to the refugees.",
+          tr: "Mültecilere yiyecek dağıttılar.",
+        },
+      ],
+    },
+    {
+      id: "1-279",
+      en: "eke out",
+      tr: "kıt kanaat geçinmek, idareli kullanmak",
+      verbType: "Phrasal Verb",
+      pronunciation: "iik aut",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "kıt kanaat geçinmek" },
+        { partOfSpeech: "fiil", tr: "idareli kullanmak" },
+      ],
+      examples: [
+        {
+          en: "They eke out a living by selling vegetables.",
+          tr: "Sebze satarak kıt kanaat geçiniyorlar.",
+        },
+        {
+          en: "We had to eke out our food supplies.",
+          tr: "Yiyecek stoklarımızı idareli kullanmak zorunda kaldık.",
+        },
+        {
+          en: "She ekes out her pension.",
+          tr: "Emekli maaşıyla zar zor geçiniyor.",
+        },
+        {
+          en: "The team eked out a narrow win.",
+          tr: "Takım zar zor kıl payı bir galibiyet aldı.",
+        },
+        {
+          en: "He eked out the money until payday.",
+          tr: "Maaş gününe kadar parayı idareli kullandı.",
+        },
+      ],
+    },
+    {
+      id: "1-280",
+      en: "glory in",
+      tr: "-den büyük zevk almak, ile övünmek",
+      verbType: "Phrasal Verb",
+      pronunciation: "glori in",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "-den büyük zevk almak, ile övünmek" },
+      ],
+      examples: [
+        {
+          en: "She gloried in her success.",
+          tr: "Başarısıyla övündü.",
+        },
+        {
+          en: "He glories in being different.",
+          tr: "Farklı olmaktan büyük zevk alıyor.",
+        },
+        {
+          en: "They gloried in the beautiful weather.",
+          tr: "Güzel havanın keyfini çıkardılar.",
+        },
+        {
+          en: "The team gloried in its victory.",
+          tr: "Takım zaferinin tadını çıkardı.",
+        },
+        {
+          en: "He glories in the attention.",
+          tr: "İlgi görmekten büyük zevk alıyor.",
+        },
+      ],
+    },
+    {
+      id: "1-281",
+      en: "mull over",
+      tr: "uzun uzun düşünmek, tartmak",
+      verbType: "Phrasal Verb",
+      pronunciation: "mal oovır",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "uzun uzun düşünmek, tartmak" },
+      ],
+      examples: [
+        {
+          en: "I need time to mull it over.",
+          tr: "Bunu uzun uzun düşünmek için zamana ihtiyacım var.",
+        },
+        {
+          en: "She mulled over the job offer.",
+          tr: "İş teklifini uzun uzun düşündü.",
+        },
+        {
+          en: "He mulled over his options.",
+          tr: "Seçeneklerini tarttı.",
+        },
+        {
+          en: "Let me mull over your idea.",
+          tr: "Fikrini biraz düşüneyim.",
+        },
+        {
+          en: "They mulled over the problem for days.",
+          tr: "Sorun üzerinde günlerce kafa yordular.",
+        },
+      ],
+    },
+    {
+      id: "1-282",
+      en: "abhor",
+      tr: "nefret etmek, iğrenmek",
+      verbType: "Main Verb",
+      pronunciation: "ıbhoor",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "nefret etmek, iğrenmek" },
+      ],
+      examples: [
+        {
+          en: "I abhor violence.",
+          tr: "Şiddetten nefret ederim.",
+        },
+        {
+          en: "She abhors lying.",
+          tr: "Yalan söylemekten iğrenir.",
+        },
+        {
+          en: "They abhor racism.",
+          tr: "Irkçılıktan nefret ediyorlar.",
+        },
+        {
+          en: "He abhors waste.",
+          tr: "İsraftan nefret eder.",
+        },
+        {
+          en: "Nature abhors a vacuum.",
+          tr: "Doğa boşluk kabul etmez.",
+        },
+      ],
+    },
+    {
+      id: "1-283",
+      en: "accrue",
+      tr: "birikmek, tahakkuk etmek",
+      verbType: "Main Verb",
+      pronunciation: "ıkruu",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "birikmek, tahakkuk etmek" },
+      ],
+      examples: [
+        {
+          en: "Interest accrues on the account.",
+          tr: "Hesapta faiz birikiyor.",
+        },
+        {
+          en: "Benefits accrue over time.",
+          tr: "Faydalar zamanla birikir.",
+        },
+        {
+          en: "He accrued a lot of debt.",
+          tr: "Çok borç biriktirdi.",
+        },
+        {
+          en: "Holiday pay accrues monthly.",
+          tr: "Tatil ücreti aylık olarak birikiyor.",
+        },
+        {
+          en: "The costs accrued quickly.",
+          tr: "Maliyetler hızla arttı.",
+        },
+      ],
+    },
+    {
+      id: "1-284",
+      en: "ad-lib",
+      tr: "doğaçlama yapmak",
+      verbType: "Main Verb",
+      pronunciation: "ed lib",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "doğaçlama yapmak" },
+      ],
+      examples: [
+        {
+          en: "She forgot her lines and had to ad-lib.",
+          tr: "Repliklerini unuttu ve doğaçlama yapmak zorunda kaldı.",
+        },
+        {
+          en: "The comedian ad-libbed for ten minutes.",
+          tr: "Komedyen on dakika doğaçlama yaptı.",
+        },
+        {
+          en: "He likes to ad-lib during speeches.",
+          tr: "Konuşmalarda doğaçlama yapmayı sever.",
+        },
+        {
+          en: "The actors ad-libbed the scene.",
+          tr: "Oyuncular sahneyi doğaçlama oynadı.",
+        },
+        {
+          en: "Don't ad-lib; follow the script.",
+          tr: "Doğaçlama yapma, metne bağlı kal.",
+        },
+      ],
+    },
+    {
+      id: "1-286",
+      en: "adulterate",
+      tr: "katkı maddesiyle bozmak, karıştırmak",
+      verbType: "Main Verb",
+      pronunciation: "ıdaltıreyt",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "katkı maddesiyle bozmak, karıştırmak" },
+      ],
+      examples: [
+        {
+          en: "The milk was adulterated with water.",
+          tr: "Süte su katılmıştı.",
+        },
+        {
+          en: "They adulterate food to make more money.",
+          tr: "Daha fazla para kazanmak için yiyeceklere hile katıyorlar.",
+        },
+        {
+          en: "The drug was adulterated.",
+          tr: "İlaca katkı maddesi karıştırılmıştı.",
+        },
+        {
+          en: "Don't adulterate the wine.",
+          tr: "Şaraba bir şey karıştırma.",
+        },
+        {
+          en: "The honey was adulterated with sugar.",
+          tr: "Bala şeker katılmıştı.",
+        },
+      ],
+    },
+    {
+      id: "1-287",
+      en: "allot",
+      tr: "tahsis etmek, ayırmak",
+      verbType: "Main Verb",
+      pronunciation: "ılat",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "tahsis etmek, ayırmak" },
+      ],
+      examples: [
+        {
+          en: "Each speaker was allotted ten minutes.",
+          tr: "Her konuşmacıya on dakika ayrıldı.",
+        },
+        {
+          en: "They allotted money for the project.",
+          tr: "Proje için para ayırdılar.",
+        },
+        {
+          en: "We were allotted seats at the back.",
+          tr: "Bize arkada koltuklar verildi.",
+        },
+        {
+          en: "She allots time for exercise every day.",
+          tr: "Her gün egzersize zaman ayırıyor.",
+        },
+        {
+          en: "The land was allotted to farmers.",
+          tr: "Arazi çiftçilere tahsis edildi.",
+        },
+      ],
+    },
+    {
+      id: "1-288",
+      en: "allude",
+      tr: "ima etmek, üstü kapalı değinmek",
+      verbType: "Main Verb",
+      pronunciation: "ıluud",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "ima etmek, üstü kapalı değinmek" },
+      ],
+      examples: [
+        {
+          en: "She alluded to her past.",
+          tr: "Geçmişine üstü kapalı değindi.",
+        },
+        {
+          en: "He didn't allude to the problem.",
+          tr: "Sorundan hiç bahsetmedi.",
+        },
+        {
+          en: "The poem alludes to the war.",
+          tr: "Şiir savaşa göndermede bulunuyor.",
+        },
+        {
+          en: "What are you alluding to?",
+          tr: "Neyi ima ediyorsun?",
+        },
+        {
+          en: "The title alludes to a famous novel.",
+          tr: "Başlık ünlü bir romana gönderme yapıyor.",
+        },
+      ],
+    },
+    {
+      id: "1-289",
+      en: "annex",
+      tr: "ilhak etmek, topraklarına katmak",
+      verbType: "Main Verb",
+      pronunciation: "ıneks",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "ilhak etmek, topraklarına katmak" },
+      ],
+      examples: [
+        {
+          en: "The country annexed the territory.",
+          tr: "Ülke bölgeyi ilhak etti.",
+        },
+        {
+          en: "The land was annexed in 1900.",
+          tr: "Arazi 1900'de topraklara katıldı.",
+        },
+        {
+          en: "They tried to annex the island.",
+          tr: "Adayı ilhak etmeye çalıştılar.",
+        },
+        {
+          en: "The city annexed nearby villages.",
+          tr: "Şehir yakındaki köyleri sınırlarına kattı.",
+        },
+        {
+          en: "The empire annexed many small states.",
+          tr: "İmparatorluk birçok küçük devleti ilhak etti.",
+        },
+      ],
+    },
+    {
+      id: "1-290",
+      en: "apprehend",
+      tr: "yakalamak, tutuklamak, kavramak",
+      verbType: "Main Verb",
+      pronunciation: "eprihend",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "yakalamak, tutuklamak" },
+        { partOfSpeech: "fiil", tr: "kavramak" },
+      ],
+      examples: [
+        {
+          en: "The police apprehended the thief.",
+          tr: "Polis hırsızı yakaladı.",
+        },
+        {
+          en: "The suspect was apprehended at the airport.",
+          tr: "Şüpheli havalimanında yakalandı.",
+        },
+        {
+          en: "They failed to apprehend the danger.",
+          tr: "Tehlikeyi kavrayamadılar.",
+        },
+        {
+          en: "He was apprehended after a long chase.",
+          tr: "Uzun bir kovalamacadan sonra yakalandı.",
+        },
+        {
+          en: "The criminals have not been apprehended.",
+          tr: "Suçlular henüz yakalanmadı.",
+        },
+      ],
+    },
+    {
+      id: "1-292",
+      en: "assimilate",
+      tr: "özümsemek, uyum sağlamak, kaynaşmak",
+      verbType: "Main Verb",
+      pronunciation: "ısimileyt",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "özümsemek" },
+        { partOfSpeech: "fiil", tr: "uyum sağlamak, kaynaşmak" },
+      ],
+      examples: [
+        {
+          en: "Immigrants assimilate into the culture.",
+          tr: "Göçmenler kültüre uyum sağlıyor.",
+        },
+        {
+          en: "It takes time to assimilate new information.",
+          tr: "Yeni bilgileri özümsemek zaman alır.",
+        },
+        {
+          en: "The body assimilates food.",
+          tr: "Vücut yiyeceği özümser.",
+        },
+        {
+          en: "They found it hard to assimilate.",
+          tr: "Uyum sağlamakta zorlandılar.",
+        },
+        {
+          en: "She quickly assimilated the rules.",
+          tr: "Kuralları hızla kavradı.",
+        },
+      ],
+    },
+    {
+      id: "1-293",
+      en: "audit",
+      tr: "denetlemek (hesap)",
+      verbType: "Main Verb",
+      pronunciation: "oodit",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "denetlemek (hesap)" },
+      ],
+      examples: [
+        {
+          en: "Accountants audited the company's books.",
+          tr: "Muhasebeciler şirketin defterlerini denetledi.",
+        },
+        {
+          en: "The accounts are audited every year.",
+          tr: "Hesaplar her yıl denetleniyor.",
+        },
+        {
+          en: "They audited the school's spending.",
+          tr: "Okulun harcamalarını denetlediler.",
+        },
+        {
+          en: "The tax office will audit his business.",
+          tr: "Vergi dairesi işletmesini denetleyecek.",
+        },
+        {
+          en: "She audited a course at the university.",
+          tr: "Üniversitede bir derse dinleyici olarak katıldı.",
+        },
+      ],
+    },
+    {
+      id: "1-294",
+      en: "automate",
+      tr: "otomatikleştirmek",
+      verbType: "Main Verb",
+      pronunciation: "ootımeyt",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "otomatikleştirmek" },
+      ],
+      examples: [
+        {
+          en: "The factory automated its production.",
+          tr: "Fabrika üretimini otomatikleştirdi.",
+        },
+        {
+          en: "Many jobs will be automated.",
+          tr: "Birçok iş otomatikleştirilecek.",
+        },
+        {
+          en: "We automated the billing process.",
+          tr: "Faturalama sürecini otomatik hale getirdik.",
+        },
+        {
+          en: "Robots automate simple tasks.",
+          tr: "Robotlar basit görevleri otomatikleştirir.",
+        },
+        {
+          en: "The system is fully automated.",
+          tr: "Sistem tamamen otomatik.",
+        },
+      ],
+    },
+    {
+      id: "1-295",
+      en: "babble",
+      tr: "gevezelik etmek, anlamsızca konuşmak, şırıldamak",
+      verbType: "Main Verb",
+      pronunciation: "bebıl",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "gevezelik etmek, anlamsızca konuşmak" },
+        { partOfSpeech: "fiil", tr: "şırıldamak" },
+      ],
+      examples: [
+        {
+          en: "The baby babbled happily.",
+          tr: "Bebek mutlu bir şekilde agucuk yaptı.",
+        },
+        {
+          en: "Stop babbling and listen.",
+          tr: "Gevezeliği bırak da dinle.",
+        },
+        {
+          en: "She babbled about her holiday.",
+          tr: "Tatili hakkında durmadan konuştu.",
+        },
+        {
+          en: "The stream babbled over the stones.",
+          tr: "Dere taşların üzerinden şırıldayarak aktı.",
+        },
+        {
+          en: "He babbled nervously.",
+          tr: "Gergin bir şekilde saçmaladı.",
+        },
+      ],
+    },
+    {
+      id: "1-296",
+      en: "blight",
+      tr: "mahvetmek, gölgelemek",
+      verbType: "Main Verb",
+      pronunciation: "blayt",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "mahvetmek, gölgelemek" },
+      ],
+      examples: [
+        {
+          en: "The disease blighted the crops.",
+          tr: "Hastalık mahsulü mahvetti.",
+        },
+        {
+          en: "His career was blighted by scandal.",
+          tr: "Kariyeri skandal yüzünden lekelendi.",
+        },
+        {
+          en: "Poverty blights many lives.",
+          tr: "Yoksulluk birçok hayatı karartır.",
+        },
+        {
+          en: "The new building blights the view.",
+          tr: "Yeni bina manzarayı berbat ediyor.",
+        },
+        {
+          en: "Injury blighted his season.",
+          tr: "Sakatlık sezonunu mahvetti.",
+        },
+      ],
+    },
+    {
+      id: "1-297",
+      en: "blitz",
+      tr: "yoğun saldırıya geçmek, hızla halletmek",
+      verbType: "Main Verb",
+      pronunciation: "blits",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "yoğun saldırıya geçmek" },
+        { partOfSpeech: "fiil", tr: "hızla halletmek" },
+      ],
+      examples: [
+        {
+          en: "The city was blitzed during the war.",
+          tr: "Şehir savaş sırasında yoğun bombardımana uğradı.",
+        },
+        {
+          en: "They blitzed the market with ads.",
+          tr: "Piyasayı reklama boğdular.",
+        },
+        {
+          en: "We blitzed the cleaning in an hour.",
+          tr: "Temizliği bir saatte hallettik.",
+        },
+        {
+          en: "The team blitzed their rivals.",
+          tr: "Takım rakiplerini ezip geçti.",
+        },
+        {
+          en: "She blitzed through her homework.",
+          tr: "Ödevlerini hızla bitirdi.",
+        },
+      ],
+    },
+    {
+      id: "1-298",
+      en: "brandish",
+      tr: "sallamak, savurmak (silah vb.)",
+      verbType: "Main Verb",
+      pronunciation: "brendiş",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "sallamak, savurmak (silah vb.)" },
+      ],
+      examples: [
+        {
+          en: "He brandished a knife.",
+          tr: "Bir bıçak salladı.",
+        },
+        {
+          en: "She brandished the letter angrily.",
+          tr: "Mektubu öfkeyle salladı.",
+        },
+        {
+          en: "The robber brandished a gun.",
+          tr: "Soyguncu silah gösterdi.",
+        },
+        {
+          en: "He brandished his umbrella at the dog.",
+          tr: "Şemsiyesini köpeğe doğru savurdu.",
+        },
+        {
+          en: "The fans brandished flags.",
+          tr: "Taraftarlar bayrak salladı.",
+        },
+      ],
+    },
+    {
+      id: "1-299",
+      en: "brim",
+      tr: "ağzına kadar dolmak, taşmak",
+      verbType: "Main Verb",
+      pronunciation: "brim",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "ağzına kadar dolmak, taşmak" },
+      ],
+      examples: [
+        {
+          en: "Her eyes brimmed with tears.",
+          tr: "Gözleri yaşla doldu.",
+        },
+        {
+          en: "The glass was brimming with water.",
+          tr: "Bardak ağzına kadar suyla doluydu.",
+        },
+        {
+          en: "He is brimming with confidence.",
+          tr: "Kendine güveni taşıyor.",
+        },
+        {
+          en: "The river brimmed after the rain.",
+          tr: "Nehir yağmurdan sonra taştı.",
+        },
+        {
+          en: "She brimmed with happiness.",
+          tr: "Mutluluktan içi içine sığmıyordu.",
+        },
+      ],
+    },
+    {
+      id: "1-300",
+      en: "buccaneer",
+      tr: "korsanlık yapmak, gözü kara iş yapmak",
+      verbType: "Main Verb",
+      pronunciation: "bakıniır",
+      partOfSpeech: ["fiil"],
+      meanings: [
+        { partOfSpeech: "fiil", tr: "korsanlık yapmak" },
+        { partOfSpeech: "fiil", tr: "gözü kara iş yapmak" },
+      ],
+      examples: [
+        {
+          en: "Pirates buccaneered in the Caribbean.",
+          tr: "Korsanlar Karayipler'de korsanlık yaptı.",
+        },
+        {
+          en: "He buccaneered his way through business.",
+          tr: "İş dünyasında gözü kara bir şekilde ilerledi.",
+        },
+        {
+          en: "They buccaneered along the coast.",
+          tr: "Kıyı boyunca korsanlık yaptılar.",
+        },
+        {
+          en: "The company buccaneered into new markets.",
+          tr: "Şirket yeni pazarlara gözü kara bir şekilde daldı.",
+        },
+        {
+          en: "In the 1600s, many ships buccaneered.",
+          tr: "1600'lerde birçok gemi korsanlık yaptı.",
         },
       ],
     },
