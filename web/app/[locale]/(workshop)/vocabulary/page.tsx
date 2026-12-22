@@ -3,9 +3,12 @@ export const instant = false;
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { VocabularySection } from "@/components/features/dashboard/VocabularySection";
 import { WorkshopSectionShell } from "@/components/features/dashboard/WorkshopSectionShell";
+import { redirect } from "@/i18n/navigation";
 import {
   parseVocabularyLevelParam,
   parseVocabularyWordClassParam,
+  vocabularyLevelPath,
+  vocabularyWordClassPath,
 } from "@/lib/vocabularyPaths";
 
 type PageProps = {
@@ -33,17 +36,21 @@ export default async function VocabularyHubPage({
   const { locale } = await params;
   const resolvedSearch = await searchParams;
   setRequestLocale(locale);
-  const activeWordClass = parseVocabularyWordClassParam(resolvedSearch.class);
-  const activeLevel = activeWordClass
-    ? parseVocabularyLevelParam(resolvedSearch.level)
-    : null;
+  const legacyWordClass = parseVocabularyWordClassParam(resolvedSearch.class);
+
+  if (legacyWordClass) {
+    const legacyLevel = parseVocabularyLevelParam(resolvedSearch.level);
+    redirect({
+      href: legacyLevel
+        ? vocabularyLevelPath(legacyLevel, legacyWordClass)
+        : vocabularyWordClassPath(legacyWordClass),
+      locale,
+    });
+  }
 
   return (
     <WorkshopSectionShell showStatsBar={false}>
-      <VocabularySection
-        activeWordClass={activeWordClass}
-        activeLevel={activeLevel}
-      />
+      <VocabularySection activeWordClass={null} activeLevel={null} />
     </WorkshopSectionShell>
   );
 }
