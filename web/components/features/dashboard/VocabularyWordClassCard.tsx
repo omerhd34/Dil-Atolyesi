@@ -24,7 +24,7 @@ import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 import { vocabularyWordClassPath } from "@/lib/vocabularyPaths";
 
-const WORD_CLASS_STYLE: Record<
+export const VOCABULARY_WORD_CLASS_STYLE: Record<
   VocabularyWordClass,
   { icon: LucideIcon; iconClass: string; ring: string }
 > = {
@@ -110,7 +110,7 @@ export function VocabularyWordClassCard({
   percent,
 }: VocabularyWordClassCardProps) {
   const t = useTranslations("Dashboard");
-  const style = WORD_CLASS_STYLE[wordClass];
+  const style = VOCABULARY_WORD_CLASS_STYLE[wordClass];
   const Icon = style.icon;
   const title = t(`vocabularyWordClasses.${wordClass}.title`);
   const name = t(`vocabularyWordClasses.${wordClass}.name`);
@@ -139,7 +139,7 @@ export function VocabularyWordClassCard({
         <div className="min-w-0 flex-1">
           <div className="flex items-start justify-between gap-2">
             <p className="text-xl font-semibold tracking-tight text-brand-950 dark:text-brand-50">
-              {title}
+              <BoldMessageText text={name} />
             </p>
             {available ? (
               <Badge variant="secondary" className="shrink-0 tabular-nums">
@@ -151,16 +151,12 @@ export function VocabularyWordClassCard({
               </Badge>
             ) : null}
           </div>
-          <p className="text-sm text-brand-600 dark:text-brand-400">
-            <BoldMessageText text={name} />
-          </p>
+          <p className="text-sm text-brand-600 dark:text-brand-400">{title}</p>
         </div>
       </div>
 
       <p className="line-clamp-3 text-sm text-brand-600 dark:text-brand-400">
-        <BoldMessageText
-          text={t(`vocabularyWordClasses.${wordClass}.blurb`)}
-        />
+        <BoldMessageText text={t(`vocabularyWordClasses.${wordClass}.blurb`)} />
       </p>
 
       <div className="mt-auto flex items-center justify-between gap-3">
@@ -179,7 +175,10 @@ export function VocabularyWordClassCard({
             </span>
           </>
         ) : (
-          <Badge variant="outline" className="text-brand-600 dark:text-brand-300">
+          <Badge
+            variant="outline"
+            className="text-brand-600 dark:text-brand-300"
+          >
             <BoldMessageText text={t("vocabularyWordClassSoon")} />
           </Badge>
         )}

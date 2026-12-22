@@ -14,7 +14,7 @@ function renderHeadingText(value: ReactNode) {
 type SectionPageHeadingProps = {
   id: string;
   title: string;
-  titleEn: string;
+  titleEn?: string;
   subtitle: ReactNode;
   subtitleClassName?: string;
   icon?: LucideIcon;
@@ -58,7 +58,9 @@ export function SectionPageHeading({
           className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1 leading-tight"
         >
           <span>{renderHeadingText(title)}</span>
-          <EnglishTitleMark>{renderHeadingText(titleEn)}</EnglishTitleMark>
+          {titleEn ? (
+            <EnglishTitleMark>{renderHeadingText(titleEn)}</EnglishTitleMark>
+          ) : null}
         </h1>
         <p
           className={cn(

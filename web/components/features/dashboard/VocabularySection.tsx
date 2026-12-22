@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { BookA } from "lucide-react";
+import { Badge } from "@/components/ui/Badge";
 import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
 import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { VocabularyCategoryCard } from "@/components/features/dashboard/VocabularyCategoryCard";
@@ -10,6 +11,10 @@ import { VocabularyLevelCard } from "@/components/features/dashboard/VocabularyL
 import { VocabularySectionSkeleton } from "@/components/features/dashboard/VocabularySectionSkeleton";
 import { VocabularyWordClassCard } from "@/components/features/dashboard/VocabularyWordClassCard";
 import { VocabularyLearnQuotaBanner } from "@/components/features/vocabulary/VocabularyLearnQuotaBanner";
+import {
+  VocabularyWordSearchInput,
+  VocabularyWordSearchResults,
+} from "@/components/features/vocabulary/VocabularyWordSearch";
 import {
   SkillLevelBackLink,
   SkillLevelNextLink,
@@ -52,12 +57,25 @@ export function VocabularySection({
   const router = useRouter();
   const setSelectedLevel = useVocabularyUiStore((s) => s.setSelectedLevel);
   const [lockedLevel, setLockedLevel] = useState<VocabularyLevel | null>(null);
+  const [searchQuery, setSearchQuery] = useState("");
   const placementLevel = usePlacementLevel();
   const { data: knownWords, isLoading } = useKnownVocabularyWordsQuery();
 
   const knownWordIds = useMemo(
     () => new Set((knownWords?.words ?? []).map((word) => word.id)),
     [knownWords],
+  );
+
+  const levelsWithWords = useMemo(
+    () =>
+      activeWordClass
+        ? VOCABULARY_LEVEL_ORDER.filter((level) =>
+            getVocabularyCategoriesByLevel(level, activeWordClass).some(
+              (category) => category.words.length > 0,
+            ),
+          )
+        : VOCABULARY_LEVEL_ORDER,
+    [activeWordClass],
   );
 
   const knownReady = Boolean(knownWords) || !isLoading;
@@ -88,7 +106,14 @@ export function VocabularySection({
   if (!knownReady) {
     return (
       <VocabularySectionSkeleton
-        variant={activeWordClass && activeLevel ? "categories" : "levels"}
+        embedded
+        variant={
+          activeWordClass && activeLevel
+            ? "categories"
+            : activeWordClass
+              ? "levels"
+              : "classes"
+        }
       />
     );
   }
@@ -104,12 +129,29 @@ export function VocabularySection({
     ? t(`vocabularyWordClasses.${activeWordClass}.name`)
     : "";
 
+  const totalWordCount = VOCABULARY_WORD_CLASS_ORDER.reduce(
+    (sum, wordClass) =>
+      sum + getVocabularyWordClassStats(wordClass, knownWordIds).wordCount,
+    0,
+  );
+
   let subtitle = t("vocabularySubtitle");
-  let backLink: ReactNode = null;
+  let backLink: ReactNode = (
+    <Badge
+      variant="secondary"
+      className="px-3 py-1 text-sm tabular-nums text-brand-800 dark:text-brand-100"
+    >
+      <span>
+        <BoldMessageText
+          text={t("vocabularyTotalWordCount", { count: totalWordCount })}
+        />
+      </span>
+    </Badge>
+  );
 
   if (levelOpen && activeLevel && activeWordClass) {
     subtitle = t("vocabularyWordClassLevelSubtitle", {
-      wordClass: wordClassTitle,
+      wordClass: wordClassName,
       level: activeLevel,
       name: t(`vocabularyLevels.${activeLevel}.name`),
     });
@@ -137,8 +179,8 @@ export function VocabularySection({
     >
       <SectionPageHeading
         id="vocabulary-heading"
-        title={t("vocabularyTitle")}
-        titleEn={tSkills("vocabulary.en")}
+        title={activeWordClass ? wordClassName : t("vocabularyTitle")}
+        titleEn={activeWordClass ? wordClassTitle : tSkills("vocabulary.en")}
         subtitle={subtitle}
         icon={BookA}
         iconClassName="border-teal-500/30 bg-teal-500/12 text-teal-800 dark:text-teal-200"
@@ -155,19 +197,21 @@ export function VocabularySection({
           <SkillLevelNextLink
             basePath="/vocabulary"
             level={activeLevel}
-            order={VOCABULARY_LEVEL_ORDER}
+            order={levelsWithWords}
             isUnlocked={(level) =>
               canAccessVocabularyLevel(level, knownWordIds, activeWordClass)
             }
             onLocked={setLockedLevel}
-            hrefForLevel={(level) => vocabularyLevelPath(level, activeWordClass)}
+            hrefForLevel={(level) =>
+              vocabularyLevelPath(level, activeWordClass)
+            }
           />
         </>
       ) : activeWordClass ? (
         <>
           <VocabularyLearnQuotaBanner />
-          <div className="grid gap-4 md:grid-cols-2">
-            {VOCABULARY_LEVEL_ORDER.map((level) => {
+          <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+            {levelsWithWords.map((level) => {
               const stats = getVocabularyLevelStats(
                 level,
                 knownWordIds,
@@ -203,24 +247,37 @@ export function VocabularySection({
         </>
       ) : (
         <>
-          <VocabularyLearnQuotaBanner />
-          <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-            {VOCABULARY_WORD_CLASS_ORDER.map((wordClass) => {
-              const stats = getVocabularyWordClassStats(
-                wordClass,
-                knownWordIds,
-              );
-              return (
-                <VocabularyWordClassCard
-                  key={wordClass}
-                  wordClass={wordClass}
-                  wordCount={stats.wordCount}
-                  levelCount={stats.levelCount}
-                  percent={stats.percent}
-                />
-              );
-            })}
-          </div>
+          <VocabularyWordSearchInput
+            value={searchQuery}
+            onChange={setSearchQuery}
+          />
+          {searchQuery.trim() ? (
+            <VocabularyWordSearchResults
+              query={searchQuery}
+              knownWordIds={knownWordIds}
+            />
+          ) : (
+            <>
+              <VocabularyLearnQuotaBanner />
+              <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+                {VOCABULARY_WORD_CLASS_ORDER.map((wordClass) => {
+                  const stats = getVocabularyWordClassStats(
+                    wordClass,
+                    knownWordIds,
+                  );
+                  return (
+                    <VocabularyWordClassCard
+                      key={wordClass}
+                      wordClass={wordClass}
+                      wordCount={stats.wordCount}
+                      levelCount={stats.levelCount}
+                      percent={stats.percent}
+                    />
+                  );
+                })}
+              </div>
+            </>
+          )}
         </>
       )}
 

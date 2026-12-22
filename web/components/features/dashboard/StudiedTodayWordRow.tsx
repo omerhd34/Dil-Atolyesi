@@ -7,6 +7,7 @@ import { ButtonLink } from "@/components/ui/ButtonLink";
 import { useCountdown } from "@/hooks/useCountdown";
 import { formatDurationHms } from "@/lib/formatDuration";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import { vocabularyCategoryPath } from "@/lib/vocabularyPaths";
 
 type StudiedTodayWordRowProps = {
   word: Pick<
@@ -80,7 +81,7 @@ export function StudiedTodayWordRow({
               : t("studiedTodayBadge")}
         </span>
         <ButtonLink
-          href={`/vocabulary/${word.categoryId}`}
+          href={vocabularyCategoryPath(word.categoryId)}
           size="sm"
           variant="outline"
         >

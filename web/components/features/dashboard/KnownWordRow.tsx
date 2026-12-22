@@ -10,6 +10,7 @@ import { ButtonLink } from "@/components/ui/ButtonLink";
 import { useVocabularyLearnLimitReached } from "@/components/features/vocabulary/VocabularyLearnQuotaBanner";
 import { cn } from "@/lib/utils";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import { vocabularyCategoryPath } from "@/lib/vocabularyPaths";
 
 type KnownWordRowProps = {
   word: KnownVocabularyWord;
@@ -77,7 +78,7 @@ export function KnownWordRow({ word, compact = false }: KnownWordRowProps) {
           {<BoldMessageText text={t("knownWordsRelearn")} />}
         </Button>
         <ButtonLink
-          href={`/vocabulary/${word.categoryId}`}
+          href={vocabularyCategoryPath(word.categoryId)}
           size="sm"
           variant="outline"
         >
