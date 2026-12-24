@@ -8,6 +8,7 @@ import { BrandHomeLink } from "@/components/brand/BrandHomeLink";
 import { NotificationsMenu } from "@/components/features/dashboard/NotificationsMenu";
 import { TotalPointsPill } from "@/components/features/points/TotalPointsPill";
 import { ProfileMenu } from "@/components/layout/app/ProfileMenu";
+import { LanguageToggle } from "@/components/layout/LanguageToggle";
 import { Button } from "@/components/ui/Button";
 import { SidebarTrigger, useSidebar } from "@/components/ui/sidebar";
 import { Link, usePathname } from "@/i18n/navigation";
@@ -102,6 +103,7 @@ export function AppHeader({ user, isLoggingOut, onLogout }: AppHeaderProps) {
           >
             <CircleHelp className="size-4.5" strokeWidth={1.75} aria-hidden />
           </Link>
+          <LanguageToggle variant="header" />
           <HeaderThemeToggle />
           <ProfileMenu
             user={user}

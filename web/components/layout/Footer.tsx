@@ -85,7 +85,7 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href={`mailto:${(<BoldMessageText text={t("email")} />)}`}
+                  href={`mailto:${t("email")}`}
                   className="inline-flex items-center gap-2 text-sm text-brand-600 transition-colors hover:text-brand-800 dark:text-brand-400 dark:hover:text-brand-100"
                 >
                   <Mail
@@ -107,7 +107,7 @@ export function Footer() {
           <div className="space-y-1">
             <p className="text-xs text-brand-600/80 dark:text-brand-400/80">
               {year
-                ? `© ${year} ${(<BoldMessageText text={tNav("brand")} />)}. ${(<BoldMessageText text={t("rights")} />)}`
+                ? `© ${year} ${tNav("brand")}. ${t("rights")}`
                 : "\u00a0"}
             </p>
             <p className="text-xs text-brand-600/70 dark:text-brand-400/70">
