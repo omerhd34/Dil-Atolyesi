@@ -1,17 +1,25 @@
 import { createTranslator, type AbstractIntlMessages } from "next-intl";
-import trMessages from "@/messages/tr";
+import { routing, type AppLocale } from "@/i18n/routing";
+
+type TranslationValues = Record<string, string | number>;
 
 export type StaticTranslator = (
+  locale: AppLocale,
   key: string,
-  values?: Record<string, string | number>,
+  values?: TranslationValues,
 ) => string;
 
-export function createStaticTranslator(namespace: string): StaticTranslator {
-  const translator = createTranslator({
-    locale: "tr",
-    messages: trMessages as unknown as AbstractIntlMessages,
-    namespace,
-  });
-  return (key, values) =>
-    (translator as unknown as StaticTranslator)(key, values);
+type KeyTranslator = (key: string, values?: TranslationValues) => string;
+
+export function createStaticTranslator(
+  messages: Record<AppLocale, AbstractIntlMessages>,
+): StaticTranslator {
+  const translators = Object.fromEntries(
+    routing.locales.map((locale) => [
+      locale,
+      createTranslator({ locale, messages: messages[locale] }),
+    ]),
+  ) as unknown as Record<AppLocale, KeyTranslator>;
+
+  return (locale, key, values) => translators[locale](key, values);
 }

@@ -9,21 +9,11 @@ import {
 
 const handleI18nRouting = createMiddleware(routing);
 
-function redirectLegacyEnglishPath(request: NextRequest): NextResponse | null {
-  const { pathname, search } = request.nextUrl;
-  if (pathname === "/en" || pathname.startsWith("/en/")) {
-    const stripped = pathname.replace(/^\/en(?=\/|$)/, "") || "/";
-    const target = new URL(`${stripped}${search}`, request.url);
-    return NextResponse.redirect(target, 308);
-  }
-  return null;
-}
-
 function redirectLegacyGrammarVerbsPath(
   request: NextRequest,
 ): NextResponse | null {
   const { pathname, search } = request.nextUrl;
-  const match = pathname.match(/^(\/tr)?(\/grammar\/verbs)\/?$/);
+  const match = pathname.match(/^(\/tr|\/en)?(\/grammar\/verbs)\/?$/);
   if (!match || match[2] !== LEGACY_WORKSHOP_GRAMMAR_VERBS_PATH) {
     return null;
   }
@@ -36,7 +26,7 @@ function redirectLegacyGrammarVerbsPath(
       const refererUrl = new URL(referer);
       fromVocabulary =
         refererUrl.origin === request.nextUrl.origin &&
-        /^(\/tr)?\/vocabulary(?:\/|$)/.test(refererUrl.pathname);
+        /^(\/tr|\/en)?\/vocabulary(?:\/|$)/.test(refererUrl.pathname);
     } catch {
       fromVocabulary = false;
     }
@@ -53,10 +43,6 @@ function redirectLegacyGrammarVerbsPath(
 }
 
 export default function proxy(request: NextRequest) {
-  const legacyRedirect = redirectLegacyEnglishPath(request);
-  if (legacyRedirect) {
-    return legacyRedirect;
-  }
   const legacyVerbsRedirect = redirectLegacyGrammarVerbsPath(request);
   if (legacyVerbsRedirect) {
     return legacyVerbsRedirect;
