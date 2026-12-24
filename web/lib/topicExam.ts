@@ -24,9 +24,8 @@ import {
 } from "@/lib/crosswordBuilder";
 import { shuffleSeeded } from "@/lib/seededRandom";
 import { isVerbFormMatchingExercise } from "@/lib/verbFormMatchingExercise";
-import { createStaticTranslator } from "@/lib/i18n/staticTranslator";
-
-const testT = createStaticTranslator("Test");
+import { testT } from "@/lib/i18n/testTranslator";
+import { routing, type AppLocale } from "@/i18n/routing";
 
 const LEVEL_EXAM_CLUES: Record<CefrLevel, CrosswordCandidate[]> = {
   A1: examA1Clues,
@@ -78,9 +77,9 @@ const FALLBACK_DISTRACTOR_KEYS = [
   "memorizeOnly",
 ] as const;
 
-const FALLBACK_DISTRACTORS = FALLBACK_DISTRACTOR_KEYS.map((key) =>
-  testT(`distractors.${key}`),
-);
+function fallbackDistractors(locale: AppLocale): string[] {
+  return FALLBACK_DISTRACTOR_KEYS.map((key) => testT(locale, `distractors.${key}`));
+}
 
 function hashString(value: string): number {
   let hash = 2166136261;
@@ -128,6 +127,7 @@ export function ensureExamOptionCount(
   exercise: MultipleChoiceExercise,
   distractorPool: string[] = [],
   count: number = TOPIC_EXAM_OPTION_COUNT,
+  locale: AppLocale = routing.defaultLocale,
 ): MultipleChoiceExercise {
   const targetCount = exercise.options.length === 2 ? 2 : count;
   const correct =
@@ -147,7 +147,7 @@ export function ensureExamOptionCount(
     }
     uniquePush(options, distractor);
   }
-  for (const distractor of FALLBACK_DISTRACTORS) {
+  for (const distractor of fallbackDistractors(locale)) {
     if (options.length >= targetCount) {
       break;
     }
@@ -156,7 +156,7 @@ export function ensureExamOptionCount(
 
   let filler = 1;
   while (options.length < targetCount) {
-    uniquePush(options, testT("optionN", { n: filler }));
+    uniquePush(options, testT(locale, "optionN", { n: filler }));
     filler += 1;
   }
 
@@ -337,6 +337,7 @@ function pushUniqueQuestion(
 
 export function resolveTopicExamExercises(
   content: TopicContent,
+  locale: AppLocale = routing.defaultLocale,
 ): MultipleChoiceExercise[] {
   const questionCount =
     content.testQuestionCount && content.testQuestionCount > 0
@@ -347,7 +348,7 @@ export function resolveTopicExamExercises(
   const practice = practiceMultipleChoice(content);
   const pool = [
     ...practice.flatMap((item) => item.options),
-    ...FALLBACK_DISTRACTORS,
+    ...fallbackDistractors(locale),
   ];
   const seen = new Set<string>();
   const source: MultipleChoiceExercise[] = [];
@@ -374,7 +375,7 @@ export function resolveTopicExamExercises(
 
   return source
     .slice(0, questionCount)
-    .map((item) => ensureExamOptionCount(item, pool, optionCount));
+    .map((item) => ensureExamOptionCount(item, pool, optionCount, locale));
 }
 
 export function resolveTopicExamFillBlanks(
@@ -433,7 +434,10 @@ export function resolveTopicExamCrosswords(
   return [];
 }
 
-function mapExplicitTestToPool(content: TopicContent): TopicTestExercise[] {
+function mapExplicitTestToPool(
+  content: TopicContent,
+  locale: AppLocale,
+): TopicTestExercise[] {
   const explicit = explicitTestItems(content).filter(isTopicTestExercise);
   if (explicit.length === 0) {
     return [];
@@ -442,7 +446,7 @@ function mapExplicitTestToPool(content: TopicContent): TopicTestExercise[] {
   const practice = practiceMultipleChoice(content);
   const optionPool = [
     ...practice.flatMap((item) => item.options),
-    ...FALLBACK_DISTRACTORS,
+    ...fallbackDistractors(locale),
   ];
   const optionCount =
     content.testOptionCount && content.testOptionCount > 1
@@ -451,7 +455,7 @@ function mapExplicitTestToPool(content: TopicContent): TopicTestExercise[] {
 
   return explicit.map((item) =>
     item.type === "multiple_choice"
-      ? ensureExamOptionCount(item, optionPool, optionCount)
+      ? ensureExamOptionCount(item, optionPool, optionCount, locale)
       : item,
   );
 }
@@ -459,12 +463,13 @@ function mapExplicitTestToPool(content: TopicContent): TopicTestExercise[] {
 function supplementTestPool(
   content: TopicContent,
   base: TopicTestExercise[],
+  locale: AppLocale,
 ): TopicTestExercise[] {
   const typesPresent = new Set(base.map((item) => item.type));
   const supplements: TopicTestExercise[] = [];
 
   if (!typesPresent.has("multiple_choice")) {
-    supplements.push(...resolveTopicExamExercises(content).slice(0, 8));
+    supplements.push(...resolveTopicExamExercises(content, locale).slice(0, 8));
   }
   if (!typesPresent.has("fill_blank")) {
     supplements.push(...resolveTopicExamFillBlanks(content).slice(0, 8));
@@ -491,15 +496,16 @@ function supplementTestPool(
 
 export function resolveMixedTopicTestPool(
   content: TopicContent,
+  locale: AppLocale = routing.defaultLocale,
 ): TopicTestExercise[] {
   let pool: TopicTestExercise[];
 
-  const explicit = mapExplicitTestToPool(content);
+  const explicit = mapExplicitTestToPool(content, locale);
   if (explicit.length > 0) {
-    pool = supplementTestPool(content, explicit);
+    pool = supplementTestPool(content, explicit, locale);
   } else {
     pool = [
-      ...resolveTopicExamExercises(content),
+      ...resolveTopicExamExercises(content, locale),
       ...resolveTopicExamFillBlanks(content),
       ...shuffleSeeded(
         practiceTrueFalse(content),
@@ -526,8 +532,9 @@ export function resolveMixedTopicTestPool(
 
 export function resolveMixedTopicTest(
   content: TopicContent,
+  locale: AppLocale = routing.defaultLocale,
 ): TopicTestExercise[] {
-  return resolveMixedTopicTestPool(content);
+  return resolveMixedTopicTestPool(content, locale);
 }
 
 function shuffleCandidates(
@@ -597,7 +604,9 @@ function createLevelExamCrossword(level: CefrLevel): CrosswordExercise {
     return best;
   }
 
-  throw new Error(testT("crosswordFailed", { level }));
+  throw new Error(
+    testT(routing.defaultLocale, "crosswordFailed", { level }),
+  );
 }
 
 export type LevelExamPart = "crossword" | "fill_blank";
@@ -632,7 +641,10 @@ function toTitleCaseAnswer(answer: string): string {
   return lower.charAt(0).toUpperCase() + lower.slice(1);
 }
 
-function createLevelExamFillBlanks(level: CefrLevel): FillBlankExercise[] {
+function createLevelExamFillBlanks(
+  level: CefrLevel,
+  locale: AppLocale,
+): FillBlankExercise[] {
   const pool = collectLevelCrosswordCandidates(level);
   const target = Math.min(LEVEL_EXAM_FILL_BLANK_COUNT, pool.length);
   const picked = shuffleCandidates(pool, `level-fb:${level}`).slice(0, target);
@@ -643,7 +655,7 @@ function createLevelExamFillBlanks(level: CefrLevel): FillBlankExercise[] {
       id: `level-exam-fb-${level}-${index + 1}`,
       subtopicId: `level-exam-${level}`,
       type: "fill_blank" as const,
-      prompt: testT("writtenInEnglish", { text: item.text }),
+      prompt: testT(locale, "writtenInEnglish", { text: item.text }),
       answer: displayAnswer,
       acceptedAnswers: [
         item.answer,
@@ -657,8 +669,9 @@ function createLevelExamFillBlanks(level: CefrLevel): FillBlankExercise[] {
 
 export function resolveLevelExamFillBlanks(
   level: CefrLevel,
+  locale: AppLocale = routing.defaultLocale,
 ): FillBlankExercise[] {
-  return createLevelExamFillBlanks(level);
+  return createLevelExamFillBlanks(level, locale);
 }
 
 export { didPassExamScore as didPassTopicExamScore } from "@/lib/examPassThreshold";

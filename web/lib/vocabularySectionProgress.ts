@@ -1,4 +1,5 @@
 import type { VocabularyCategory, VocabularyWord } from "@/data/vocabulary";
+import { routing, type AppLocale } from "@/i18n/routing";
 import type { TopicExercise } from "@/data/grammar/types";
 import { computeExerciseTypeProgress } from "@/lib/exerciseTypeProgress";
 import { countVocabularyActivities } from "@/lib/vocabularyActivity";
@@ -33,11 +34,13 @@ export function generateVocabularyGroupExercises(
   groupWords: VocabularyWord[],
   scopeId: string,
   knownWordIds: ReadonlySet<string>,
+  locale: AppLocale = routing.defaultLocale,
 ): TopicExercise[] {
   return generateVocabularyExercises(
     vocabularyGroupExerciseWords(groupWords, knownWordIds),
     scopeId,
     groupWords,
+    locale,
   );
 }
 

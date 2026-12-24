@@ -10,9 +10,8 @@ import type {
   TrueFalseExercise,
 } from "@/data/grammar/types";
 import { shuffleSeeded } from "@/lib/seededRandom";
-import { createStaticTranslator } from "@/lib/i18n/staticTranslator";
-
-const testT = createStaticTranslator("Test");
+import { testT } from "@/lib/i18n/testTranslator";
+import { routing, type AppLocale } from "@/i18n/routing";
 
 function pickDistractors(
   words: VocabularyWord[],
@@ -32,6 +31,7 @@ export function generateMultipleChoiceExercises(
   words: VocabularyWord[],
   categoryId: string,
   pool: VocabularyWord[] = words,
+  locale: AppLocale = routing.defaultLocale,
 ): MultipleChoiceExercise[] {
   if (pool.length < 2 || words.length === 0) {
     return [];
@@ -59,7 +59,7 @@ export function generateMultipleChoiceExercises(
       id: `vocab-mc-${categoryId}-${word.id}`,
       subtopicId: categoryId,
       type: "multiple_choice",
-      prompt: testT("translateWord", { word: word.tr }),
+      prompt: testT(locale, "translateWord", { word: word.tr }),
       options,
       correctIndex,
     };
@@ -69,12 +69,13 @@ export function generateMultipleChoiceExercises(
 export function generateFillBlankExercises(
   words: VocabularyWord[],
   categoryId: string,
+  locale: AppLocale = routing.defaultLocale,
 ): FillBlankExercise[] {
   return words.map((word) => ({
     id: `vocab-fb-${categoryId}-${word.id}`,
     subtopicId: categoryId,
     type: "fill_blank",
-    prompt: testT("translateWord", { word: word.tr }),
+    prompt: testT(locale, "translateWord", { word: word.tr }),
     answer: word.en,
     acceptedAnswers: [word.en.toLowerCase()],
   }));
@@ -83,6 +84,7 @@ export function generateFillBlankExercises(
 export function generateListeningExercises(
   words: VocabularyWord[],
   categoryId: string,
+  locale: AppLocale = routing.defaultLocale,
 ): ListeningExercise[] {
   if (words.length === 0) {
     return [];
@@ -92,7 +94,7 @@ export function generateListeningExercises(
     id: `vocab-listen-${categoryId}-${word.id}`,
     subtopicId: categoryId,
     type: "listening",
-    prompt: testT("listenWord"),
+    prompt: testT(locale, "listenWord"),
     speakText: word.en,
     answer: word.en,
     acceptedAnswers: [word.en.toLowerCase()],
@@ -315,6 +317,7 @@ export function generateCrosswordExercise(
 export function generateVocabularyMatchingExercise(
   words: VocabularyWord[],
   categoryId: string,
+  locale: AppLocale = routing.defaultLocale,
 ): MatchingExercise | null {
   if (words.length < 3) {
     return null;
@@ -329,7 +332,7 @@ export function generateVocabularyMatchingExercise(
     id: `vocab-match-${categoryId}`,
     subtopicId: categoryId,
     type: "matching",
-    prompt: testT("matchWords"),
+    prompt: testT(locale, "matchWords"),
     pairs: selected.map((word) => ({ left: word.en, right: word.tr })),
   };
 }
@@ -338,6 +341,7 @@ export function generateVocabularyTrueFalseExercises(
   words: VocabularyWord[],
   categoryId: string,
   pool: VocabularyWord[] = words,
+  locale: AppLocale = routing.defaultLocale,
 ): TrueFalseExercise[] {
   if (words.length === 0) {
     return [];
@@ -351,7 +355,7 @@ export function generateVocabularyTrueFalseExercises(
       "tr",
       `${categoryId}:${word.id}:tf-tr`,
     )[0];
-    const incorrectTr = distractor ?? testT("notMeaning", { word: word.tr });
+    const incorrectTr = distractor ?? testT(locale, "notMeaning", { word: word.tr });
     const useCorrectMeaning = word.id.length % 2 === 0;
     const displayedTr = useCorrectMeaning ? word.tr : incorrectTr;
 
@@ -359,8 +363,8 @@ export function generateVocabularyTrueFalseExercises(
       id: `vocab-tf-${categoryId}-${word.id}`,
       subtopicId: categoryId,
       type: "true_false",
-      prompt: testT("meaningStatement", { en: word.en, tr: displayedTr }),
-      options: [testT("true"), testT("false")],
+      prompt: testT(locale, "meaningStatement", { en: word.en, tr: displayedTr }),
+      options: [testT(locale, "true"), testT(locale, "false")],
       correctIndex: useCorrectMeaning ? 0 : 1,
     };
   });
@@ -370,15 +374,20 @@ export function generateVocabularyExercises(
   words: VocabularyWord[],
   categoryId: string,
   pool: VocabularyWord[] = words,
+  locale: AppLocale = routing.defaultLocale,
 ): TopicExercise[] {
   const exercises: TopicExercise[] = [
-    ...generateMultipleChoiceExercises(words, categoryId, pool),
-    ...generateFillBlankExercises(words, categoryId),
-    ...generateListeningExercises(words, categoryId),
-    ...generateVocabularyTrueFalseExercises(words, categoryId, pool),
+    ...generateMultipleChoiceExercises(words, categoryId, pool, locale),
+    ...generateFillBlankExercises(words, categoryId, locale),
+    ...generateListeningExercises(words, categoryId, locale),
+    ...generateVocabularyTrueFalseExercises(words, categoryId, pool, locale),
   ];
 
-  const matching = generateVocabularyMatchingExercise(words, categoryId);
+  const matching = generateVocabularyMatchingExercise(
+    words,
+    categoryId,
+    locale,
+  );
   if (matching) {
     exercises.push(matching);
   }

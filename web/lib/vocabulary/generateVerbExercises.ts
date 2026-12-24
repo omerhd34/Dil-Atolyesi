@@ -10,7 +10,8 @@ import type {
   VerbFormMatchingExercise,
   VerbListeningRow,
 } from "@/data/grammar/types";
-import { createStaticTranslator } from "@/lib/i18n/staticTranslator";
+import { testT } from "@/lib/i18n/testTranslator";
+import { routing, type AppLocale } from "@/i18n/routing";
 import {
   generateCrosswordExercise,
   type CrosswordGenerateOptions,
@@ -24,8 +25,6 @@ export const VERB_CROSSWORD_CLUE_COUNT = 12;
 export const VERB_LISTENING_BATCH_SIZE = 8;
 
 export const VERB_LISTENING_EXERCISE_LIMIT = 5;
-
-const testT = createStaticTranslator("Test");
 
 export type VerbExerciseSessionSeeds = {
   multiple_choice: string;
@@ -409,12 +408,13 @@ function buildVerbFormMatchingItem(
 function generateVerbTripleListeningExercises(
   verbs: EnglishVerb[],
   categoryId: string,
+  locale: AppLocale,
 ): ListeningExercise[] {
   return verbs.map((verb) => ({
     id: `verb-listen-${categoryId}-${verb.id}`,
     subtopicId: categoryId,
     type: "listening",
-    prompt: testT("listenVerb"),
+    prompt: testT(locale, "listenVerb"),
     speakText: verb.infinitive,
     answer: verb.infinitive,
     acceptedAnswers: acceptedForms(verb.infinitive),
@@ -424,6 +424,7 @@ function generateVerbTripleListeningExercises(
 function generateVerbTrueFalseExercises(
   verbs: EnglishVerb[],
   categoryId: string,
+  locale: AppLocale,
 ): TrueFalseExercise[] {
   return verbs.map((verb) => {
     const flip = verb.id.length % 2 === 1;
@@ -433,8 +434,8 @@ function generateVerbTrueFalseExercises(
       id: `verb-tf-${categoryId}-${verb.id}`,
       subtopicId: categoryId,
       type: "true_false",
-      prompt: testT("regularVerbStatement", { verb: verb.infinitive }),
-      options: [testT("true"), testT("false")],
+      prompt: testT(locale, "regularVerbStatement", { verb: verb.infinitive }),
+      options: [testT(locale, "true"), testT(locale, "false")],
       correctIndex: statedRegular === verb.regular ? 0 : 1,
     };
   });
@@ -551,6 +552,7 @@ export function generateVerbExercises(
   verbs: EnglishVerb[],
   categoryId: string,
   sessionSeeds: VerbExerciseSessionSeeds,
+  locale: AppLocale = routing.defaultLocale,
 ): TopicExercise[] {
   const multipleChoice = limitVerbExercises(
     [
@@ -577,14 +579,14 @@ export function generateVerbExercises(
   );
 
   const listening = limitVerbExercises(
-    generateVerbTripleListeningExercises(verbs, categoryId),
+    generateVerbTripleListeningExercises(verbs, categoryId, locale),
     categoryId,
     "listening",
     sessionSeeds.listening,
   );
 
   const trueFalse = limitVerbExercises(
-    generateVerbTrueFalseExercises(verbs, categoryId),
+    generateVerbTrueFalseExercises(verbs, categoryId, locale),
     categoryId,
     "true_false",
     sessionSeeds.true_false,

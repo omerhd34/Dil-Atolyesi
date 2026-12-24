@@ -2,10 +2,9 @@ import {
   vocabularyTestTrueFalseAnswer,
   vocabularyTestTrueFalseUsesCorrectMeaning,
 } from "@/lib/vocabulary/vocabularyTestTrueFalse";
-import { createStaticTranslator } from "@/lib/i18n/staticTranslator";
+import { testT } from "@/lib/i18n/testTranslator";
+import { routing, type AppLocale } from "@/i18n/routing";
 import { vocabularyCategories } from "@/data/vocabulary";
-
-const testT = createStaticTranslator("Test");
 
 export type VocabularyTestWordInput = {
   id: string;
@@ -64,6 +63,7 @@ function distractors(
   excludeId: string,
   field: "en" | "tr",
   count: number,
+  locale: AppLocale,
 ): string[] {
   const exclude = words.find((word) => word.id === excludeId)?.[field];
   const seen = new Set<string>(exclude ? [exclude.toLowerCase()] : []);
@@ -94,23 +94,24 @@ function distractors(
     );
   }
   while (picked.length < count) {
-    picked.push(testT("optionN", { n: picked.length + 1 }));
+    picked.push(testT(locale, "optionN", { n: picked.length + 1 }));
   }
   return picked;
 }
 
 export function generateMixedTestItems(
   words: VocabularyTestWordInput[],
+  locale: AppLocale = routing.defaultLocale,
 ): VocabularyTestItem[] {
   if (words.length === 0) {
     return [];
   }
 
   const pool = [
-    ...generateTestItemsByType(words, "multiple_choice"),
-    ...generateTestItemsByType(words, "fill_blank"),
-    ...generateTestItemsByType(words, "true_false"),
-    ...generateTestItemsByType(words, "listening"),
+    ...generateTestItemsByType(words, "multiple_choice", locale),
+    ...generateTestItemsByType(words, "fill_blank", locale),
+    ...generateTestItemsByType(words, "true_false", locale),
+    ...generateTestItemsByType(words, "listening", locale),
   ];
 
   return shuffle(pool);
@@ -119,6 +120,7 @@ export function generateMixedTestItems(
 export function generateTestItemsByType(
   words: VocabularyTestWordInput[],
   type: VocabularyTestType,
+  locale: AppLocale = routing.defaultLocale,
 ): VocabularyTestItem[] {
   if (words.length === 0) {
     return [];
@@ -128,13 +130,13 @@ export function generateTestItemsByType(
     return words.map((word) => {
       const options = shuffle([
         word.en,
-        ...distractors(words, word.id, "en", 3),
+        ...distractors(words, word.id, "en", 3, locale),
       ]);
       return {
         id: `mc-${word.id}`,
         type,
         wordId: word.id,
-        prompt: testT("translateWord", { word: word.tr }),
+        prompt: testT(locale, "translateWord", { word: word.tr }),
         options,
         inputMode: "choice" as const,
         answerValue: word.en,
@@ -148,7 +150,7 @@ export function generateTestItemsByType(
       id: `fb-${word.id}`,
       type,
       wordId: word.id,
-      prompt: testT("translateWord", { word: word.tr }),
+      prompt: testT(locale, "translateWord", { word: word.tr }),
       inputMode: "text" as const,
       answerValue: word.en,
       expectedDisplay: word.en,
@@ -158,20 +160,20 @@ export function generateTestItemsByType(
   if (type === "true_false") {
     return words.map((word) => {
       const wrongTr =
-        distractors(words, word.id, "tr", 1)[0] ??
-        testT("notMeaning", { word: word.tr });
+        distractors(words, word.id, "tr", 1, locale)[0] ??
+        testT(locale, "notMeaning", { word: word.tr });
       const statementCorrect = vocabularyTestTrueFalseUsesCorrectMeaning(
         word.id,
       );
       const displayedTr = statementCorrect ? word.tr : wrongTr;
-      const answerValue = vocabularyTestTrueFalseAnswer(word.id);
+      const answerValue = vocabularyTestTrueFalseAnswer(word.id, locale);
 
       return {
         id: `tf-${word.id}`,
         type,
         wordId: word.id,
-        prompt: testT("meaningStatement", { en: word.en, tr: displayedTr }),
-        options: [testT("true"), testT("false")],
+        prompt: testT(locale, "meaningStatement", { en: word.en, tr: displayedTr }),
+        options: [testT(locale, "true"), testT(locale, "false")],
         inputMode: "choice" as const,
         answerValue,
         expectedDisplay: answerValue,
@@ -183,7 +185,7 @@ export function generateTestItemsByType(
     id: `listen-${word.id}`,
     type,
     wordId: word.id,
-    prompt: testT("listenWord"),
+    prompt: testT(locale, "listenWord"),
     speakText: word.en,
     inputMode: "text" as const,
     answerValue: word.en,
