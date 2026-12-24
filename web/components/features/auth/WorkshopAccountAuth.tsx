@@ -33,6 +33,7 @@ import { AuthTabs } from "@/components/features/auth/AuthTabs";
 import { WorkshopAccountLoading } from "@/components/features/auth/WorkshopAccountLoading";
 import type { AuthMode } from "@/components/features/auth/auth-types";
 import { useRouter } from "@/i18n/navigation";
+import { documentLocaleHeaders } from "@/lib/i18n/appLocale";
 import { getApiErrorCode } from "@/lib/apiClient";
 import { migrateLocalStorageKey } from "@/lib/clientStorageKeys";
 import { AUTH_ACCOUNT_PATH } from "@/lib/appPaths";
@@ -334,7 +335,10 @@ export function WorkshopAccountAuth({
     try {
       const response = await fetch("/api/v1/auth/forgot-password", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          ...documentLocaleHeaders(),
+        },
         body: JSON.stringify({ email: parsed.data.email }),
       });
 
@@ -354,7 +358,7 @@ export function WorkshopAccountAuth({
         return;
       }
 
-      setForgotNotice(t("errors.forgotSent"));
+      setForgotNotice(t("forgotSent"));
       setForgotEmail("");
     } catch {
       setFormError(t("errors.networkError"));

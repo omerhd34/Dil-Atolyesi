@@ -455,7 +455,7 @@
 .auth-shell .auth-submit.auth-submit-dark,
 .split-form .auth-submit.auth-submit-dark {
   background: var(--auth-ink-strong);
-  color: #fff;
+  color: var(--auth-ink-contrast);
 }
 
 .auth-shell .auth-submit:hover,
@@ -471,7 +471,7 @@
 .split-form .auth-submit.auth-submit-dark:hover,
 .split-form .auth-submit.auth-submit-dark:focus {
   background: var(--auth-ink-hover);
-  color: #fff;
+  color: var(--auth-ink-contrast);
 }
 
 .login-form .auth-submit {

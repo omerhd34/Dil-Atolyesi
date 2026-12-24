@@ -8,6 +8,7 @@ import { AuthFormMessage } from "@/components/features/auth/AuthFormMessage";
 import { AuthPasswordToggle } from "@/components/features/auth/AuthPasswordToggle";
 import { AuthSubmitButton } from "@/components/features/auth/AuthSubmitButton";
 import { Link } from "@/i18n/navigation";
+import { documentLocaleHeaders } from "@/lib/i18n/appLocale";
 import { AUTH_ACCOUNT_PATH } from "@/lib/appPaths";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
@@ -81,7 +82,10 @@ export function ResetPasswordClient({ token }: ResetPasswordClientProps) {
     try {
       const response = await fetch("/api/v1/auth/reset-password", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          ...documentLocaleHeaders(),
+        },
         body: JSON.stringify({ token, newPassword }),
       });
 
@@ -103,7 +107,7 @@ export function ResetPasswordClient({ token }: ResetPasswordClientProps) {
   }
 
   return (
-    <form className="split-form space-y-4" onSubmit={handleSubmit} noValidate>
+    <form className="split-form is-standalone space-y-4" onSubmit={handleSubmit} noValidate>
       <AuthFloatingField
         name="newPassword"
         type={showPassword ? "text" : "password"}

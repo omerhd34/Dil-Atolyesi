@@ -103,6 +103,7 @@
   --auth-ink: #1a1f2e;
   --auth-ink-strong: #1e293b;
   --auth-ink-hover: #0f172a;
+  --auth-ink-contrast: #fff;
   --auth-muted: #64748b;
   --auth-muted-2: #8b93a3;
   --auth-muted-3: #9aa3b2;
@@ -208,6 +209,7 @@
   --auth-ink: #ededef;
   --auth-ink-strong: #f4f4f5;
   --auth-ink-hover: #fff;
+  --auth-ink-contrast: #0f172a;
   --auth-muted: color-mix(in srgb, #ededef 68%, transparent);
   --auth-muted-2: color-mix(in srgb, #ededef 55%, transparent);
   --auth-muted-3: color-mix(in srgb, #ededef 48%, transparent);

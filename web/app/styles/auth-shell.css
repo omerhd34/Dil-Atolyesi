@@ -180,6 +180,16 @@ main:has(> .auth-shell) {
   scrollbar-gutter: stable;
 }
 
+.split-form.is-standalone {
+  display: flex;
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  padding: 0;
+  overflow: visible;
+  scrollbar-gutter: auto;
+}
+
 .split-form-head {
   margin-bottom: 12px;
   text-align: center;
