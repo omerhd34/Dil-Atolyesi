@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, type ReactNode } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { resolveAppLocale } from "@/lib/i18n/appLocale";
 import { ArrowLeft, Lock } from "lucide-react";
 import type { VocabularyWord, VocabularyWordClass } from "@/data/vocabulary";
 import { ButtonLink } from "@/components/ui/ButtonLink";
@@ -69,6 +70,7 @@ export function VocabularyCategoryView({
   footer,
 }: VocabularyCategoryViewProps) {
   const t = useTranslations("Vocabulary");
+  const locale = resolveAppLocale(useLocale());
   const router = useRouter();
   const groups = useMemo(
     () => groupVocabularyWords(words, priority),
@@ -139,9 +141,10 @@ export function VocabularyCategoryView({
             activeGroup.words,
             exerciseScopeId,
             groupKnownWordIds,
+            locale,
           )
         : [],
-    [activeGroup, exerciseScopeId, groupKnownWordIds],
+    [activeGroup, exerciseScopeId, groupKnownWordIds, locale],
   );
   const allGroupWordsKnown = activeGroup
     ? vocabularyGroupExerciseWords(activeGroup.words, groupKnownWordIds)

@@ -12,6 +12,7 @@ import { Button } from "@/components/ui/Button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { useRankingsQuery } from "@/hooks/useRankingsQuery";
 import type { RankingPeriodId } from "@/lib/rankings/constants";
+import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 function listHintKey(period: RankingPeriodId): string {
@@ -52,9 +53,14 @@ export function RankingsSection() {
               className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
             >
               <span>{<BoldMessageText text={tSkills("rankings.tr")} />}</span>
-              <EnglishTitleMark>
-                {<BoldMessageText text={tSkills("rankings.en")} />}
-              </EnglishTitleMark>
+              {getDistinctSecondaryTitle(
+                tSkills("rankings.tr"),
+                tSkills("rankings.en"),
+              ) ? (
+                <EnglishTitleMark>
+                  {<BoldMessageText text={tSkills("rankings.en")} />}
+                </EnglishTitleMark>
+              ) : null}
             </h1>
             <p className="page-subtitle mt-0 max-w-2xl">
               {<BoldMessageText text={t("subtitle")} />}

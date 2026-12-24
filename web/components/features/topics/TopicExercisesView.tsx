@@ -1,6 +1,7 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { resolveAppLocale } from "@/lib/i18n/appLocale";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ArrowLeft, CheckCircle2, RotateCcw, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/Button";
@@ -237,6 +238,7 @@ export function TopicExercisesView({
   mixedPractice,
 }: TopicExercisesViewProps) {
   const t = useTranslations("Topic");
+  const locale = resolveAppLocale(useLocale());
   const selectionKey = progressKey ?? topicId ?? null;
   const practiceMixed =
     mixedPractice ??
@@ -301,12 +303,12 @@ export function TopicExercisesView({
       (part) => saved.parts[part]?.passed,
     );
     setLevelExamCrosswords(resolveLevelExamCrosswords(level));
-    setLevelExamFillBlanks(resolveLevelExamFillBlanks(level));
+    setLevelExamFillBlanks(resolveLevelExamFillBlanks(level, locale));
     setLevelExamSelected(null);
     setPassedLevelParts(restored);
     setLevelPartOutcome(null);
     setLevelExamPassed(false);
-  }, [isExam, level]);
+  }, [isExam, level, locale]);
 
   const vocabularyCategoryId = useMemo(
     () =>
@@ -766,7 +768,7 @@ export function TopicExercisesView({
       return;
     }
     clearLinearSession(`level:${level}:fill_blank`);
-    setLevelExamFillBlanks(resolveLevelExamFillBlanks(level));
+    setLevelExamFillBlanks(resolveLevelExamFillBlanks(level, locale));
     setFillBlankSessionKey((value) => value + 1);
   }
 

@@ -13,6 +13,7 @@ import { formatNotificationTime } from "@/lib/notificationsPanelUtils";
 import type { AppNotification } from "@/lib/notificationsStorage";
 import { WORKSHOP_NOTIFICATIONS_PATH } from "@/lib/workshopSectionRoutes";
 import { cn } from "@/lib/utils";
+import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const notificationWorkshopButtonClassName =
@@ -235,9 +236,14 @@ export function NotificationsPanel({
               className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
             >
               <span>{<BoldMessageText text={t("notifications")} />}</span>
-              <EnglishTitleMark>
-                {<BoldMessageText text={t("notificationsEn")} />}
-              </EnglishTitleMark>
+              {getDistinctSecondaryTitle(
+                t("notifications"),
+                t("notificationsEn"),
+              ) ? (
+                <EnglishTitleMark>
+                  {<BoldMessageText text={t("notificationsEn")} />}
+                </EnglishTitleMark>
+              ) : null}
             </h1>
             {unreadCount > 0 ? (
               <p className="page-subtitle mt-0">

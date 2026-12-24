@@ -101,9 +101,11 @@ export function DashboardItemTitleSecondary({
 }: DashboardItemTitleSecondaryProps) {
   return (
     <div className="flex min-w-0 items-center gap-0.5">
-      <CardDescription className="min-w-0 font-medium leading-tight tracking-wide text-brand-500 italic dark:text-brand-400">
-        {text}
-      </CardDescription>
+      {text ? (
+        <CardDescription className="min-w-0 font-medium leading-tight tracking-wide text-brand-500 italic dark:text-brand-400">
+          {text}
+        </CardDescription>
+      ) : null}
       <SpeakEnglishTitleButton
         text={speakText ?? text}
         className={speakButtonClassName}

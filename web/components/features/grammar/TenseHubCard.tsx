@@ -24,6 +24,7 @@ import { tenseEnglishSpeakText } from "@/lib/grammar/tenseBilingualLabels";
 import { TENSE_PROGRESS_RING_COLOR } from "@/lib/grammar/tenseTopicPresentation";
 import { canAccessLevel } from "@/lib/topicAccess";
 import { canAccessGrammarTopicOrExam } from "@/lib/topicItemAccess";
+import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
 import { cn } from "@/lib/utils";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
@@ -48,7 +49,8 @@ export function TenseHubCard({
   const locked = !levelUnlocked || !canAccessGrammarTopicOrExam(tense.topicId);
   const progress = Math.min(100, Math.max(0, useTopicProgress(tense.topicId)));
   const title = t(tense.titleKey);
-  const subtitle = t(tense.subtitleKey);
+  const subtitle =
+    getDistinctSecondaryTitle(title, t(tense.subtitleKey)) ?? "";
   const englishSpeakText = tenseEnglishSpeakText(
     tense.titleKey,
     tense.subtitleKey,

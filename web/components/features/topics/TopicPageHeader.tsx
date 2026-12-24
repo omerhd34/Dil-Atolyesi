@@ -130,7 +130,7 @@ export function TopicPageHeader({
               variant="outline"
               size="sm"
               className="gap-1.5"
-              aria-label={`${(<BoldMessageText text={t("previousTopic")} />)}: ${previousTopic.title}`}
+              aria-label={`${t("previousTopic")}: ${previousTopic.title}`}
             >
               <ArrowUpLeft className="size-4 shrink-0" aria-hidden />
               <span className="truncate">

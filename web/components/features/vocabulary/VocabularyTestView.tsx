@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { resolveAppLocale } from "@/lib/i18n/appLocale";
 import {
   ArrowLeft,
   LayoutDashboard,
@@ -34,6 +35,7 @@ import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export function VocabularyTestView() {
   const t = useTranslations("Vocabulary");
+  const locale = resolveAppLocale(useLocale());
   const { data, isLoading, isError, refetch } = useVocabularyTestQuery();
   const answerTest = useVocabularyStore((state) => state.answerTest);
   const isSubmitting = useVocabularyStore((state) => state.isAnsweringTest);
@@ -74,7 +76,7 @@ export function VocabularyTestView() {
       return;
     }
 
-    setItems(generateMixedTestItems(words));
+    setItems(generateMixedTestItems(words, locale));
     setIndex(0);
     setSelected(null);
     setTextAnswer("");
@@ -84,7 +86,7 @@ export function VocabularyTestView() {
     setExpected(null);
     setResultOpen(false);
     setCorrectCount(0);
-  }, [wordKey, finished, sessionStarted, practiceAvailable]);
+  }, [wordKey, finished, sessionStarted, practiceAvailable, locale]);
 
   async function handleCheck() {
     if (!question || checked) {

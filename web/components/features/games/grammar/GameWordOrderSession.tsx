@@ -426,7 +426,7 @@ export function GameWordOrderSession({
           <p>{<BoldMessageText text={t("wordOrderWrong")} />}</p>
           <p>
             <BoldMessageText
-              text={`${(<BoldMessageText text={t("wordOrderWrongAnswerPrefix")} />)}**${round.answer.join(" ")}**`}
+              text={`${t("wordOrderWrongAnswerPrefix")}**${round.answer.join(" ")}**`}
             />
           </p>
         </div>

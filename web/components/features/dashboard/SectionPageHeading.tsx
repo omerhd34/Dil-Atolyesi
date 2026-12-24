@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import type { LucideIcon } from "lucide-react";
+import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { badgeVariants } from "@/components/ui/Badge";
 import { cn } from "@/lib/utils";
@@ -45,6 +46,7 @@ export function SectionPageHeading({
   iconClassName,
   action,
 }: SectionPageHeadingProps) {
+  const secondaryTitle = getDistinctSecondaryTitle(title, titleEn);
   const heading = (
     <div
       className={cn(
@@ -58,8 +60,10 @@ export function SectionPageHeading({
           className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1 leading-tight"
         >
           <span>{renderHeadingText(title)}</span>
-          {titleEn ? (
-            <EnglishTitleMark>{renderHeadingText(titleEn)}</EnglishTitleMark>
+          {secondaryTitle ? (
+            <EnglishTitleMark>
+              {renderHeadingText(secondaryTitle)}
+            </EnglishTitleMark>
           ) : null}
         </h1>
         <p

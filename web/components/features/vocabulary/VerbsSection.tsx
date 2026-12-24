@@ -6,7 +6,8 @@ import { Button } from "@/components/ui/Button";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { resolveAppLocale } from "@/lib/i18n/appLocale";
 import {
   VocabularyCategoryTabs,
   type VocabularyCategoryTab,
@@ -48,6 +49,7 @@ import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export function VerbsSection() {
   const t = useTranslations("Vocabulary");
+  const locale = resolveAppLocale(useLocale());
   const router = useRouter();
   const searchParams = useSearchParams();
 
@@ -98,8 +100,13 @@ export function VerbsSection() {
 
   const exercises = useMemo(
     () =>
-      generateVerbExercises(allEnglishVerbs, VERBS_REFERENCE_ID, exerciseSeeds),
-    [exerciseSeeds],
+      generateVerbExercises(
+        allEnglishVerbs,
+        VERBS_REFERENCE_ID,
+        exerciseSeeds,
+        locale,
+      ),
+    [exerciseSeeds, locale],
   );
 
   function handleSortInfinitive() {

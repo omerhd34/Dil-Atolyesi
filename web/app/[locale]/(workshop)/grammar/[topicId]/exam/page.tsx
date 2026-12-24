@@ -14,6 +14,7 @@ import {
   getDashboardTopicById,
 } from "@/data/grammar/dashboardTopics";
 import { getTopicContent } from "@/data/grammar";
+import { resolveAppLocale } from "@/lib/i18n/appLocale";
 import {
   LEGACY_PASSED_LEVEL_EXAMS_COOKIES,
   PASSED_LEVEL_EXAMS_COOKIE,
@@ -58,6 +59,7 @@ export async function generateMetadata({ params }: PageProps) {
 export default async function TopicExamPage({ params }: PageProps) {
   const { locale, topicId } = await params;
   setRequestLocale(locale);
+  const examLocale = resolveAppLocale(locale);
 
   const topic = getDashboardTopicById(topicId);
   if (!topic || topic.isExam) {
@@ -94,14 +96,14 @@ export default async function TopicExamPage({ params }: PageProps) {
     listeningTest.length === 0 &&
     errorCorrectionTest.length === 0 &&
     topicTestUsesMixedFormat(content)
-      ? resolveMixedTopicTest(content)
+      ? resolveMixedTopicTest(content, examLocale)
       : [];
   const testExercises =
     content &&
     listeningTest.length === 0 &&
     mixedTest.length === 0 &&
     errorCorrectionTest.length === 0
-      ? resolveTopicExamExercises(content)
+      ? resolveTopicExamExercises(content, examLocale)
       : [];
   const examFillBlanks =
     content &&

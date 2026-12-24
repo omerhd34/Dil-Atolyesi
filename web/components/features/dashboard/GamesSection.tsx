@@ -1,6 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
 import { Gamepad2 } from "lucide-react";
 import {
   EnglishTitleMark,
@@ -33,7 +34,10 @@ export function GamesSection() {
       <div className="space-y-10">
         {skillGroups.map((group) => {
           const categoryLabel = tSkills(`${group.category}.tr`);
-          const categoryLabelEn = tSkills(`${group.category}.en`);
+          const categoryLabelEn = getDistinctSecondaryTitle(
+            categoryLabel,
+            tSkills(`${group.category}.en`),
+          );
           const CategoryIcon = iconForGameSkillCategory(group.category);
 
           return (
@@ -54,7 +58,9 @@ export function GamesSection() {
                 </span>
                 <span className="inline-flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1">
                   <span>{categoryLabel}</span>
-                  <EnglishTitleMark>{categoryLabelEn}</EnglishTitleMark>
+                  {categoryLabelEn ? (
+                    <EnglishTitleMark>{categoryLabelEn}</EnglishTitleMark>
+                  ) : null}
                 </span>
               </h2>
               <ul

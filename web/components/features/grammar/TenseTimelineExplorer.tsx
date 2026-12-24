@@ -23,6 +23,7 @@ import {
   SKY_OPTION_HOVER_CLASSES,
   SKY_OPTION_SELECTED_CLASSES,
 } from "@/lib/topicAccess";
+import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
 import { cn } from "@/lib/utils";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
@@ -51,7 +52,7 @@ export function TenseTimelineExplorer({
   const geometry = TENSE_TIMELINE_BY_SLUG[selected.slug];
   const description = tTimeline(geometry.descriptionKey);
   const title = t(selected.titleKey);
-  const subtitle = t(selected.subtitleKey);
+  const subtitle = getDistinctSecondaryTitle(title, t(selected.subtitleKey));
   const selectedEnglishSpeak = tenseEnglishSpeakText(
     selected.titleKey,
     selected.subtitleKey,
@@ -89,6 +90,10 @@ export function TenseTimelineExplorer({
                         locale,
                         t,
                       );
+                    const optionSecondary = getDistinctSecondaryTitle(
+                      optionEnglish,
+                      optionTurkish,
+                    );
 
                     return (
                       <div
@@ -110,19 +115,26 @@ export function TenseTimelineExplorer({
                           className="flex w-full cursor-pointer flex-col items-stretch px-2.5 pt-2 pb-2 text-left focus-visible:outline-none"
                           onClick={() => onSelectSlug(tense.slug)}
                         >
-                          <span className="block text-xs leading-snug font-medium text-foreground">
-                            {optionEnglish}
-                          </span>
                           <span
                             className={cn(
-                              "mt-1 block pe-7 text-[0.7rem] leading-snug font-medium tracking-wide italic",
-                              active
-                                ? "text-brand-500 dark:text-brand-400"
-                                : "text-brand-600/70 dark:text-brand-400/70",
+                              "block text-xs leading-snug font-medium text-foreground",
+                              !optionSecondary && "pe-7",
                             )}
                           >
-                            {optionTurkish}
+                            {optionEnglish}
                           </span>
+                          {optionSecondary ? (
+                            <span
+                              className={cn(
+                                "mt-1 block pe-7 text-[0.7rem] leading-snug font-medium tracking-wide italic",
+                                active
+                                  ? "text-brand-500 dark:text-brand-400"
+                                  : "text-brand-600/70 dark:text-brand-400/70",
+                              )}
+                            >
+                              {optionSecondary}
+                            </span>
+                          ) : null}
                         </Button>
                         <SpeakEnglishTitleButton
                           text={optionEnglish}
@@ -146,9 +158,11 @@ export function TenseTimelineExplorer({
                 {title}
               </h2>
               <div className="flex min-w-0 items-center gap-1">
-                <p className="text-sm font-medium tracking-wide text-brand-500 italic dark:text-brand-400">
-                  {subtitle}
-                </p>
+                {subtitle ? (
+                  <p className="text-sm font-medium tracking-wide text-brand-500 italic dark:text-brand-400">
+                    {subtitle}
+                  </p>
+                ) : null}
                 <SpeakEnglishTitleButton
                   text={selectedEnglishSpeak}
                   className="relative z-2 shrink-0"

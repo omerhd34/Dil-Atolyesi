@@ -14,6 +14,7 @@ import { SpeechBrowserVoiceHint } from "@/components/features/settings/SpeechBro
 import { SpeechSettingsPanel } from "@/components/features/settings/SpeechSettingsPanel";
 import { SpeechRateControl } from "@/components/features/vocabulary/SpeechRateControl";
 import { SpeechVoiceControl } from "@/components/features/vocabulary/SpeechVoiceControl";
+import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export function SettingsView() {
@@ -24,9 +25,11 @@ export function SettingsView() {
       <header className="flex flex-col gap-1.5 border-b border-(--glass-line) pb-5">
         <h1 className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1">
           <span>{<BoldMessageText text={t("title")} />}</span>
-          <EnglishTitleMark>
-            {<BoldMessageText text={t("titleEn")} />}
-          </EnglishTitleMark>
+          {getDistinctSecondaryTitle(t("title"), t("titleEn")) ? (
+            <EnglishTitleMark>
+              {<BoldMessageText text={t("titleEn")} />}
+            </EnglishTitleMark>
+          ) : null}
         </h1>
         <p className="page-subtitle mt-0 max-w-2xl">
           {<BoldMessageText text={t("description")} />}
