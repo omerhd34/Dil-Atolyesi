@@ -1,3 +1,4 @@
+import { withRequestLocale } from "@/lib/server/requestLocale";
 import { NextResponse } from "next/server";
 import { AppError } from "@/lib/server/AppError";
 import { handleRouteError } from "@/lib/server/apiResponse";
@@ -17,7 +18,7 @@ function resolveLocale(value: string | null): AppLocale {
   }
   return routing.defaultLocale;
 }
-export async function GET(request: Request) {
+export const GET = withRequestLocale(async (request: Request) => {
   try {
     if (!getGoogleOAuthEnv()) {
       throw new AppError(
@@ -43,4 +44,4 @@ export async function GET(request: Request) {
     }
     return handleRouteError(error);
   }
-}
+});

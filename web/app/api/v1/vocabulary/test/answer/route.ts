@@ -1,9 +1,10 @@
+import { withRequestLocale } from "@/lib/server/requestLocale";
 import { handleRouteError, jsonSuccess } from "@/lib/server/apiResponse";
 import { getAccessTokenPayload } from "@/lib/server/auth/request";
 import { answerVocabularyTestQuestion } from "@/lib/server/vocabulary/testService";
 import { vocabularyTestAnswerSchema } from "@/validators/vocabulary.schema";
 
-export async function POST(request: Request) {
+export const POST = withRequestLocale(async (request: Request) => {
   try {
     const payload = getAccessTokenPayload(request);
     const body: unknown = await request.json();
@@ -19,4 +20,4 @@ export async function POST(request: Request) {
   } catch (error) {
     return handleRouteError(error);
   }
-}
+});

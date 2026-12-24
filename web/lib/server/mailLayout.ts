@@ -1,4 +1,5 @@
 import { BRAND_NAME } from "@/lib/brand";
+import { getRequestLocale } from "@/lib/server/requestLocale";
 import { serverT } from "@/lib/server/serverMessages";
 
 export const BRAND_LOGO_CID = "brand-logo";
@@ -78,7 +79,7 @@ export function buildTransactionalEmailHtml(
     : "";
 
   return `<!DOCTYPE html>
-<html lang="tr">
+<html lang="${getRequestLocale()}">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />

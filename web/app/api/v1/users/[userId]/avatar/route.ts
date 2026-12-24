@@ -1,3 +1,4 @@
+import { withRequestLocale } from "@/lib/server/requestLocale";
 import { NextResponse } from "next/server";
 import { handleRouteError } from "@/lib/server/apiResponse";
 import { getUserAvatarBinary } from "@/lib/server/auth/avatar";
@@ -7,7 +8,7 @@ type RouteContext = {
   params: Promise<{ userId: string }>;
 };
 
-export async function GET(request: Request, context: RouteContext) {
+export const GET = withRequestLocale(async (request: Request, context: RouteContext) => {
   try {
     getAccessTokenPayload(request);
     const { userId } = await context.params;
@@ -24,4 +25,4 @@ export async function GET(request: Request, context: RouteContext) {
   } catch (error) {
     return handleRouteError(error);
   }
-}
+});

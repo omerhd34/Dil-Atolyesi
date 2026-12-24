@@ -1,8 +1,9 @@
+import { withRequestLocale } from "@/lib/server/requestLocale";
 import { handleRouteError, jsonSuccess } from "@/lib/server/apiResponse";
 import { getAccessTokenPayload } from "@/lib/server/auth/request";
 import { getKnownVocabularyWordsForUser } from "@/lib/server/vocabulary/service";
 
-export async function GET(request: Request) {
+export const GET = withRequestLocale(async (request: Request) => {
   try {
     const payload = getAccessTokenPayload(request);
     const data = await getKnownVocabularyWordsForUser(payload.sub);
@@ -10,4 +11,4 @@ export async function GET(request: Request) {
   } catch (error) {
     return handleRouteError(error);
   }
-}
+});

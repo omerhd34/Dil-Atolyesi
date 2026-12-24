@@ -1,3 +1,4 @@
+import { withRequestLocale } from "@/lib/server/requestLocale";
 import { handleRouteError, jsonSuccess } from "@/lib/server/apiResponse";
 import { getAccessTokenPayload } from "@/lib/server/auth/request";
 import {
@@ -5,7 +6,7 @@ import {
   startVocabularyStudyTimer,
 } from "@/lib/server/vocabulary/service";
 
-export async function POST(request: Request) {
+export const POST = withRequestLocale(async (request: Request) => {
   try {
     const payload = getAccessTokenPayload(request);
     const data = await startVocabularyStudyTimer(payload.sub);
@@ -13,9 +14,9 @@ export async function POST(request: Request) {
   } catch (error) {
     return handleRouteError(error);
   }
-}
+});
 
-export async function DELETE(request: Request) {
+export const DELETE = withRequestLocale(async (request: Request) => {
   try {
     const payload = getAccessTokenPayload(request);
     const data = await cancelVocabularyStudyTimer(payload.sub);
@@ -23,4 +24,4 @@ export async function DELETE(request: Request) {
   } catch (error) {
     return handleRouteError(error);
   }
-}
+});

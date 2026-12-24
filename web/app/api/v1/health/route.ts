@@ -1,3 +1,4 @@
+import { withRequestLocale } from "@/lib/server/requestLocale";
 import { handleRouteError, jsonSuccess } from "@/lib/server/apiResponse";
 import { isDatabaseConnectionError } from "@/lib/server/databaseConnection";
 import { getPrisma, isPrismaPoolError, withPrisma } from "@/lib/server/prisma";
@@ -22,7 +23,7 @@ function withTimeout<T>(promise: Promise<T>, ms: number): Promise<T> {
   });
 }
 
-export async function GET() {
+export const GET = withRequestLocale(async () => {
   try {
     const db = await withTimeout(
       withPrisma(async () => {
@@ -43,4 +44,4 @@ export async function GET() {
     }
     return handleRouteError(error);
   }
-}
+});

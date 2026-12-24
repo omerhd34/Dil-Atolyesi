@@ -17,6 +17,8 @@ import {
 } from "@/lib/vocabularyLimits";
 import type { VocabularyTestType } from "@/lib/vocabulary/generateTestQuestions";
 import { vocabularyTestTrueFalseAnswer } from "@/lib/vocabulary/vocabularyTestTrueFalse";
+import { routing } from "@/i18n/routing";
+import { getRequestLocale } from "@/lib/server/requestLocale";
 import { serverT } from "@/lib/server/serverMessages";
 
 export type { VocabularyTestType };
@@ -102,8 +104,11 @@ export function isVocabularyTestAnswerCorrect(
   const normalized = normalizeComparable(answer);
 
   if (testType === "true_false") {
-    const expected = vocabularyTestTrueFalseAnswer(word.id);
-    return normalized === normalizeComparable(expected);
+    return routing.locales.some(
+      (locale) =>
+        normalized ===
+        normalizeComparable(vocabularyTestTrueFalseAnswer(word.id, locale)),
+    );
   }
 
   const normalizedEn = normalizeEnglishAnswer(answer);
@@ -344,7 +349,7 @@ export async function answerVocabularyTestQuestion(
     correct,
     expected:
       testType === "true_false"
-        ? vocabularyTestTrueFalseAnswer(wordId)
+        ? vocabularyTestTrueFalseAnswer(wordId, getRequestLocale())
         : found.word.en,
     status,
     dueCount: test.dueCount,

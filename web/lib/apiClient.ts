@@ -1,5 +1,6 @@
 import type { ApiResponse } from "@/lib/api";
 import { getApiBaseUrl } from "@/lib/api";
+import { documentLocaleHeaders } from "@/lib/i18n/appLocale";
 
 export class ApiClientError extends Error {
   readonly code?: string;
@@ -69,7 +70,7 @@ export async function apiRequest<T>(
   options: ApiRequestOptions = {},
 ): Promise<T> {
   const { method = "GET", body, accessToken, retried = false } = options;
-  const headers = new Headers();
+  const headers = new Headers(documentLocaleHeaders());
 
   if (body !== undefined) {
     headers.set("content-type", "application/json");

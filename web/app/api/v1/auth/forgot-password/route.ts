@@ -1,8 +1,9 @@
+import { withRequestLocale } from "@/lib/server/requestLocale";
 import { handleRouteError, jsonSuccess } from "@/lib/server/apiResponse";
 import { requestPasswordReset } from "@/lib/server/auth/service";
 import { forgotPasswordSchema } from "@/validators/auth.schema";
 
-export async function POST(request: Request) {
+export const POST = withRequestLocale(async (request: Request) => {
   try {
     const body: unknown = await request.json();
     const input = forgotPasswordSchema.parse(body);
@@ -11,4 +12,4 @@ export async function POST(request: Request) {
   } catch (error) {
     return handleRouteError(error);
   }
-}
+});

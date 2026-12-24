@@ -1,3 +1,4 @@
+import { withRequestLocale } from "@/lib/server/requestLocale";
 import { handleRouteError, jsonSuccess } from "@/lib/server/apiResponse";
 import {
   clearRefreshCookie,
@@ -8,7 +9,7 @@ import { logoutUser } from "@/lib/server/auth/service";
 import { serverT } from "@/lib/server/serverMessages";
 import { refreshSchema } from "@/validators/auth.schema";
 
-export async function POST(request: Request) {
+export const POST = withRequestLocale(async (request: Request) => {
   try {
     const body: unknown = await request.json().catch(() => ({}));
     const input = refreshSchema.parse(body);
@@ -32,4 +33,4 @@ export async function POST(request: Request) {
     clearSessionHintCookie(response, cookieContext);
     return response;
   }
-}
+});

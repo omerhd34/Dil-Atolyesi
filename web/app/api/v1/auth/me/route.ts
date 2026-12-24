@@ -1,3 +1,4 @@
+import { withRequestLocale } from "@/lib/server/requestLocale";
 import { handleRouteError, jsonSuccess } from "@/lib/server/apiResponse";
 import { getAccessTokenPayload } from "@/lib/server/auth/request";
 import {
@@ -7,7 +8,7 @@ import {
 } from "@/lib/server/auth/service";
 import { updateProfileSchema } from "@/validators/auth.schema";
 
-export async function GET(request: Request) {
+export const GET = withRequestLocale(async (request: Request) => {
   try {
     const payload = getAccessTokenPayload(request);
     const user = await getCurrentUser(payload.sub);
@@ -15,9 +16,9 @@ export async function GET(request: Request) {
   } catch (error) {
     return handleRouteError(error);
   }
-}
+});
 
-export async function PATCH(request: Request) {
+export const PATCH = withRequestLocale(async (request: Request) => {
   try {
     const payload = getAccessTokenPayload(request);
     const body: unknown = await request.json();
@@ -27,9 +28,9 @@ export async function PATCH(request: Request) {
   } catch (error) {
     return handleRouteError(error);
   }
-}
+});
 
-export async function DELETE(request: Request) {
+export const DELETE = withRequestLocale(async (request: Request) => {
   try {
     const payload = getAccessTokenPayload(request);
     const result = await deleteUserAccount(payload.sub);
@@ -37,4 +38,4 @@ export async function DELETE(request: Request) {
   } catch (error) {
     return handleRouteError(error);
   }
-}
+});

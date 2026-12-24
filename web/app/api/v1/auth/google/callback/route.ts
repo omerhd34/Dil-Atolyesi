@@ -14,6 +14,7 @@ import {
 import { loginWithGoogle } from "@/lib/server/auth/service";
 import { isDatabaseConnectionError } from "@/lib/server/databaseConnection";
 import { withPrisma } from "@/lib/server/prisma";
+import { runWithLocale } from "@/lib/server/requestLocale";
 import { getPublicOrigin } from "@/lib/server/requestOrigin";
 import { routing, type AppLocale } from "@/i18n/routing";
 
@@ -54,8 +55,10 @@ export async function GET(request: Request) {
   const locale: AppLocale = verified.locale;
 
   try {
-    const profile = await exchangeGoogleAuthCode(code, origin);
-    const result = await withPrisma(() => loginWithGoogle(profile));
+    const result = await runWithLocale(locale, async () => {
+      const profile = await exchangeGoogleAuthCode(code, origin);
+      return withPrisma(() => loginWithGoogle(profile));
+    });
 
     const response = redirectAfterGoogleAuth(locale, origin);
     const cookieContext = { request };

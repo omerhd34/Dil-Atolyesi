@@ -1,6 +1,5 @@
 import { createHash, randomBytes } from "node:crypto";
 import { getPathname } from "@/i18n/navigation";
-import { routing } from "@/i18n/routing";
 import { AppError } from "@/lib/server/AppError";
 import {
   getRefreshTokenExpiryDate,
@@ -29,6 +28,7 @@ import type {
   UpdateProfileInput,
   VerifyEmailInput,
 } from "@/validators/auth.schema";
+import { getRequestLocale } from "@/lib/server/requestLocale";
 import { serverT } from "@/lib/server/serverMessages";
 
 const VERIFICATION_TOKEN_TTL_MS = 24 * 60 * 60 * 1000;
@@ -51,8 +51,21 @@ function hashToken(token: string): string {
   return createHash("sha256").update(token).digest("hex");
 }
 
+async function rememberUserLocale(userId: string) {
+  const locale = getRequestLocale();
+  try {
+    await getPrisma().user.updateMany({
+      where: { id: userId, NOT: { locale } },
+      data: { locale },
+    });
+  } catch (error) {
+    console.error("Failed to save user locale:", error);
+  }
+}
+
 async function issueTokens(userId: string, email: string) {
   const prisma = getPrisma();
+  await rememberUserLocale(userId);
   const accessToken = signAccessToken(userId, email);
   const refreshToken = signRefreshToken(userId);
   const tokenId = randomBytes(16).toString("hex");
@@ -93,7 +106,7 @@ async function createAndSendVerificationEmail(user: {
 
   const verifyPath = getPathname({
     href: "/verify-email",
-    locale: routing.defaultLocale,
+    locale: getRequestLocale(),
   });
   const verifyUrl = `${env.APP_URL}${verifyPath}?token=${rawToken}`;
   const email = buildVerificationEmail({
@@ -131,7 +144,11 @@ async function createAndSendPasswordResetEmail(user: {
     },
   });
 
-  const resetUrl = `${env.APP_URL}/${routing.defaultLocale}/reset-password?token=${rawToken}`;
+  const resetPath = getPathname({
+    href: "/sifirla-sifre",
+    locale: getRequestLocale(),
+  });
+  const resetUrl = `${env.APP_URL}${resetPath}?token=${rawToken}`;
   const email = buildPasswordResetEmail({
     name: user.name,
     resetUrl,

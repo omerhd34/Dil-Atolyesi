@@ -1,3 +1,5 @@
+import { getPathname } from "@/i18n/navigation";
+import { resolveAppLocale } from "@/lib/i18n/appLocale";
 import { AppError } from "@/lib/server/AppError";
 import { buildReminderEmail, sendMail } from "@/lib/server/mail";
 import {
@@ -7,6 +9,7 @@ import {
 import { getPrisma } from "@/lib/server/prisma";
 import type { ReminderEmailSlotId } from "@/lib/reminderEmailSchedule";
 import type { SendNotificationEmailBody } from "@/validators/notifications.schema";
+import { runWithLocale } from "@/lib/server/requestLocale";
 import { serverT } from "@/lib/server/serverMessages";
 
 const REMINDER_PATHS: Record<SendNotificationEmailBody["kind"], string> = {
@@ -31,6 +34,7 @@ export async function sendUserReminderEmail(
       email: true,
       name: true,
       emailVerifiedAt: true,
+      locale: true,
       notifyEmail: true,
       notifyLearnMissedDay: true,
     },
@@ -75,12 +79,16 @@ export async function sendUserReminderEmail(
     return { sent: true, delivered: false };
   }
 
-  const actionUrl = `${origin.replace(/\/$/, "")}${REMINDER_PATHS[input.kind]}`;
-  const content = buildReminderEmail({
-    name: user.name,
-    kind: input.kind,
-    actionUrl,
-  });
+  const locale = resolveAppLocale(user.locale);
+  const actionPath = getPathname({ href: REMINDER_PATHS[input.kind], locale });
+  const actionUrl = `${origin.replace(/\/$/, "")}${actionPath}`;
+  const content = runWithLocale(locale, () =>
+    buildReminderEmail({
+      name: user.name,
+      kind: input.kind,
+      actionUrl,
+    }),
+  );
 
   await sendMail({
     to: user.email,
