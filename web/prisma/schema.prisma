@@ -76,6 +76,7 @@ model User {
   notifyLearnMissedDay          Boolean                  @default(true)
   notifyTestReady               Boolean                  @default(true)
   notifyEmail                   Boolean                  @default(true)
+  locale                        String                   @default("tr") @db.VarChar(5)
   reminderEmailDeliveries       ReminderEmailDelivery[]
   nrg                           Int                      @default(50) @map("energy")
   nrgUpdatedAt                  DateTime                 @default(now()) @map("energyUpdatedAt")
