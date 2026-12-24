@@ -7,7 +7,7 @@
   "contact": "İletişim",
   "switchToLightTheme": "Açık temaya geç",
   "switchToDarkTheme": "Koyu temaya geç",
-  "enterWorkshop": "Atölyeye gir",
+  "enterWorkshop": "Atölye",
   "myWorkshop": "Atölye",
   "logout": "Çıkış yap",
   "brand": "Dil Atölyesi",
@@ -24,5 +24,7 @@
   "whatsNew": "Yenilikler",
   "newBadge": "Yeni",
   "unreadMessages": "{count} okunmamış mesaj",
-  "scrollToTop": "Yukarı çık"
+  "scrollToTop": "Yukarı çık",
+  "switchToEnglish": "İngilizceye geç",
+  "switchToTurkish": "Türkçeye geç"
 }

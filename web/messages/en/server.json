@@ -1,117 +1,117 @@
 {
   "nrg": {
-    "notEnoughJetons": "Yeterli Jeton yok.",
-    "alreadyFull": "Güç zaten dolu.",
-    "busy": "İşlem tamamlanamadı, tekrar dene."
+    "notEnoughJetons": "Not enough tokens.",
+    "alreadyFull": "Energy is already full.",
+    "busy": "The action could not be completed, try again."
   },
   "common": {
-    "userNotFound": "Kullanıcı bulunamadı.",
-    "authRequired": "Oturum açmak gerekiyor.",
-    "invalidAccessToken": "Erişim belirteci geçersiz veya süresi dolmuş.",
-    "validationFailed": "Doğrulama başarısız.",
-    "internalError": "Sunucuda beklenmeyen bir hata oluştu.",
-    "databaseUnavailable": "Veritabanı bağlantısı şu an kullanılamıyor.",
-    "databaseHostUnreachable": "Veritabanı sunucusu canlı ortamdan erişilebilir olmalı (localhost olamaz).",
-    "loggedOut": "Çıkış yapıldı."
+    "userNotFound": "User not found.",
+    "authRequired": "You need to log in.",
+    "invalidAccessToken": "The access token is invalid or has expired.",
+    "validationFailed": "Validation failed.",
+    "internalError": "An unexpected server error occurred.",
+    "databaseUnavailable": "The database connection is currently unavailable.",
+    "databaseHostUnreachable": "The database server must be reachable from production (it cannot be localhost).",
+    "loggedOut": "Logged out."
   },
   "auth": {
-    "useGoogleLogin": "Bu hesap Google ile oluşturuldu. Giriş yapmak için Google'ı kullanın.",
-    "emailExists": "Bu e-posta adresi zaten kayıtlı.",
-    "verificationEmailFailed": "Doğrulama e-postası gönderilemedi.",
-    "invalidVerificationToken": "Doğrulama bağlantısı geçersiz veya süresi dolmuş.",
-    "resetEmailFailed": "Şifre sıfırlama e-postası gönderilemedi.",
-    "invalidResetToken": "Şifre sıfırlama bağlantısı geçersiz veya süresi dolmuş.",
-    "passwordResetSuccess": "Şifreniz başarıyla güncellendi.",
-    "invalidCredentials": "E-posta, kullanıcı adı veya şifre hatalı.",
-    "emailNotVerified": "E-posta adresi doğrulanmamış.",
-    "googleAccountMismatch": "Bu Google hesabı bu kullanıcıyla eşleşmiyor.",
-    "refreshTokenRequired": "Yenileme belirteci gerekli.",
-    "invalidRefreshToken": "Yenileme belirteci geçersiz veya süresi dolmuş.",
-    "usernameTaken": "Bu kullanıcı adı zaten alınmış.",
-    "noPasswordSet": "Bu hesap için henüz bir şifre belirlenmemiş.",
-    "invalidCurrentPassword": "Mevcut şifre hatalı.",
-    "passwordUpdated": "Şifre güncellendi.",
-    "passwordAlreadySet": "Bu hesap için zaten bir şifre belirlenmiş durumda.",
-    "passwordSet": "Şifre belirlendi.",
-    "accountDeleted": "Hesap silindi."
+    "useGoogleLogin": "This account was created with Google. Use Google to sign in.",
+    "emailExists": "This email address is already registered.",
+    "verificationEmailFailed": "The verification email could not be sent.",
+    "invalidVerificationToken": "The verification link is invalid or has expired.",
+    "resetEmailFailed": "The password reset email could not be sent.",
+    "invalidResetToken": "The password reset link is invalid or has expired.",
+    "passwordResetSuccess": "Your password has been updated.",
+    "invalidCredentials": "Incorrect email, username or password.",
+    "emailNotVerified": "The email address is not verified.",
+    "googleAccountMismatch": "This Google account does not match this user.",
+    "refreshTokenRequired": "A refresh token is required.",
+    "invalidRefreshToken": "The refresh token is invalid or has expired.",
+    "usernameTaken": "This username is already taken.",
+    "noPasswordSet": "No password has been set for this account yet.",
+    "invalidCurrentPassword": "The current password is incorrect.",
+    "passwordUpdated": "Password updated.",
+    "passwordAlreadySet": "A password has already been set for this account.",
+    "passwordSet": "Password set.",
+    "accountDeleted": "Account deleted."
   },
   "google": {
-    "disabled": "Google ile giriş yapılandırılmamış.",
-    "tokenExchangeFailed": "Google oturum kodu doğrulanamadı.",
-    "profileFetchFailed": "Google profil bilgileri alınamadı.",
-    "profileIncomplete": "Google profil bilgileri eksik.",
-    "emailUnverified": "Google hesabının e-postası doğrulanmamış."
+    "disabled": "Google sign-in is not configured.",
+    "tokenExchangeFailed": "The Google sign-in code could not be verified.",
+    "profileFetchFailed": "Google profile information could not be retrieved.",
+    "profileIncomplete": "Google profile information is incomplete.",
+    "emailUnverified": "The email of the Google account is not verified."
   },
   "avatar": {
-    "invalidImage": "Geçersiz profil fotoğrafı. JPEG, PNG veya WebP kullan.",
-    "tooLarge": "Profil fotoğrafı 1 bayt ile 400 KB arasında olmalıdır.",
-    "notFound": "Profil fotoğrafı bulunamadı."
+    "invalidImage": "Invalid profile photo. Use JPEG, PNG or WebP.",
+    "tooLarge": "The profile photo must be between 1 byte and 400 KB.",
+    "notFound": "Profile photo not found."
   },
   "notifications": {
-    "emailNotVerified": "E-posta adresi doğrulanmamış.",
-    "emailDisabled": "E-posta bildirimi kapalı.",
-    "emailScheduledOnly": "Hatırlatma e-postaları yalnızca 13:00'te gönderilir."
+    "emailNotVerified": "The email address is not verified.",
+    "emailDisabled": "Email notifications are turned off.",
+    "emailScheduledOnly": "Reminder emails are only sent at 13:00."
   },
   "vocabulary": {
-    "categoryNotFound": "Kelime kategorisi bulunamadı.",
-    "categoryLocked": "Kelime kategorisi kilitli.",
-    "wordNotFound": "Kelime bulunamadı.",
-    "testRequired": "Öğrenilmekte olan kelimeler yalnızca sınav ile bilinen kelimeye dönüşebilir.",
-    "learnPeriodLocked": "Kelime öğrenme süresi kilitli.",
-    "learnPeriodLimit": "Kelime öğrenme süresi sınırına ulaşıldı.",
-    "studyCycleOpen": "Yeni bir sayaç başlatmadan önce mevcut çalışma turu bitirilip sınavı yapılmalıdır.",
-    "noPendingStudyWords": "Çalışma sayacını bekleyen kelime yok.",
-    "notInTest": "Kelime öğrenme sınavında değil.",
-    "notDue": "Kelimenin sınav zamanı henüz gelmedi.",
-    "testPrompt": "\"{word}\" kelimesinin İngilizcesi nedir?"
+    "categoryNotFound": "Vocabulary category not found.",
+    "categoryLocked": "The vocabulary category is locked.",
+    "wordNotFound": "Word not found.",
+    "testRequired": "Words you are learning can only become known words through a test.",
+    "learnPeriodLocked": "The word learning period is locked.",
+    "learnPeriodLimit": "The word learning period limit has been reached.",
+    "studyCycleOpen": "Finish the current study round and take its test before starting a new timer.",
+    "noPendingStudyWords": "There are no words waiting for a study timer.",
+    "notInTest": "The word is not in the learning test.",
+    "notDue": "It is not time to test this word yet.",
+    "testPrompt": "What is the English for \"{word}\"?"
   },
   "mail": {
-    "greeting": "Merhaba,",
-    "greetingNamed": "Merhaba {name},",
+    "greeting": "Hello,",
+    "greetingNamed": "Hello {name},",
     "verification": {
-      "subject": "{brand} — Hesabını doğrula",
-      "textIntro": "{brand} hesabını etkinleştirmek için aşağıdaki bağlantıya tıkla. Hesabın açılacak ve otomatik giriş yapılacak:",
-      "textNote": "Bu bağlantı 24 saat geçerlidir. Sen kayıt olmadıysan bu e-postayı yok sayabilirsin.",
-      "preheader": "Hesabını etkinleştirmek için doğrulama bağlantısına tıkla.",
-      "eyebrow": "Hesap doğrulama",
-      "heading": "Hesabını doğrula",
-      "paragraph": "Kayıt işlemini tamamlamak için aşağıdaki butona tıkla. Hesabın etkinleşecek ve otomatik olarak giriş yapacaksın.",
-      "button": "Hesabı etkinleştir",
-      "footerExpiry": "Bu bağlantı 24 saat geçerlidir.",
-      "footerIgnore": "Sen kayıt olmadıysan bu e-postayı yok sayabilirsin."
+      "subject": "{brand} — Verify your account",
+      "textIntro": "Click the link below to activate your {brand} account. Your account will open and you will be logged in automatically:",
+      "textNote": "This link is valid for 24 hours. If you did not sign up, you can ignore this email.",
+      "preheader": "Click the verification link to activate your account.",
+      "eyebrow": "Account verification",
+      "heading": "Verify your account",
+      "paragraph": "Click the button below to complete your registration. Your account will be activated and you will be logged in automatically.",
+      "button": "Activate account",
+      "footerExpiry": "This link is valid for 24 hours.",
+      "footerIgnore": "If you did not sign up, you can ignore this email."
     },
     "reminder": {
-      "settingsHint": "Bildirim ayarlarını hesap ayarlarından kapatabilirsin.",
+      "settingsHint": "You can turn off notifications in your account settings.",
       "learnMissedDay": {
-        "subject": "{brand} — Bir gündür kelime seçilmedi.",
-        "heading": "Bir gündür kelime seçilmedi.",
-        "lead": "Yeni kelime seçmeden bir gün geçti. Çalışmaya devam etmek için kelime seç.",
-        "eyebrow": "Öğrenme hatırlatması",
-        "button": "Kelime seç"
+        "subject": "{brand} — No words chosen for a day.",
+        "heading": "No words chosen for a day.",
+        "lead": "A day has passed without choosing new words. Choose some words to keep studying.",
+        "eyebrow": "Learning reminder",
+        "button": "Choose words"
       }
     },
     "passwordReset": {
-      "subject": "{brand} — Şifre sıfırlama bağlantısı",
-      "textIntro": "{brand} hesabının şifresini sıfırlamak için aşağıdaki bağlantıya tıkla:",
-      "textNote": "Bu bağlantı 1 saat geçerlidir. Şifre sıfırlama talebinde bulunmadıysan bu e-postayı yok sayabilirsin.",
-      "preheader": "Şifreni sıfırlamak için bağlantıya tıkla.",
-      "eyebrow": "Güvenlik",
-      "heading": "Şifreni sıfırla",
-      "paragraph": "Hesabın için şifre sıfırlama talebi aldık. Yeni şifreni belirlemek için aşağıdaki butona tıkla.",
-      "button": "Şifremi sıfırla",
-      "footerExpiry": "Bu bağlantı 1 saat geçerlidir.",
-      "footerIgnore": "Şifre sıfırlama talebinde bulunmadıysan bu e-postayı yok sayabilirsin."
+      "subject": "{brand} — Password reset link",
+      "textIntro": "Click the link below to reset the password of your {brand} account:",
+      "textNote": "This link is valid for 1 hour. If you did not request a password reset, you can ignore this email.",
+      "preheader": "Click the link to reset your password.",
+      "eyebrow": "Security",
+      "heading": "Reset your password",
+      "paragraph": "We received a password reset request for your account. Click the button below to set your new password.",
+      "button": "Reset my password",
+      "footerExpiry": "This link is valid for 1 hour.",
+      "footerIgnore": "If you did not request a password reset, you can ignore this email."
     },
     "layout": {
-      "linkFallback": "Buton çalışmazsa bu bağlantıyı tarayıcına yapıştır:",
-      "tagline": "İngilizce öğrenme atölyesi"
+      "linkFallback": "If the button does not work, paste this link into your browser:",
+      "tagline": "English learning workshop"
     }
   },
   "validation": {
-    "invalidEmail": "Geçersiz e-posta adresi.",
-    "invalidUsername": "Geçersiz kullanıcı adı.",
-    "newPasswordDifferent": "Yeni şifre, mevcut şifreden farklı olmalıdır.",
-    "lastNameSingleWord": "Soyisim tek kelime olmalıdır.",
-    "invalidPhone": "Geçersiz telefon numarası."
+    "invalidEmail": "Invalid email address.",
+    "invalidUsername": "Invalid username.",
+    "newPasswordDifferent": "The new password must be different from the current password.",
+    "lastNameSingleWord": "The last name must be a single word.",
+    "invalidPhone": "Invalid phone number."
   }
 }

@@ -1,5 +1,5 @@
 {
-  "listen": "Dinle",
-  "listenWord": "{word} kelimesini dinle",
-  "hint": "İpucu"
+  "listen": "Listen",
+  "listenWord": "Listen to {word}",
+  "hint": "Hint"
 }

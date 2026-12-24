@@ -1,10 +1,10 @@
 {
   "aiBadge": "AI",
-  "aiBadgeLabel": "Yapay zeka destekli",
-  "headline": "Dil atölyesi: tek çatı altında",
-  "subheadline": "Dersler, **kelime** ve **dil bilgisi**, **dinleme**, **okuma**, **yazma**, **konuşma** ve **yapay zeka(AI) destekli alıştırmalar** tek atölyede bir araya gelir. İlerlemen kayıt altında kalır; ne zaman çalışacağını ve ne kadar ilerleyeceğini sen belirlersin.",
-  "ctaHowItWorks": "Nasıl Çalışır?",
-  "ctaStartLearning": "Öğrenmeye Başla",
-  "levelsLabel": "Seviye yolu",
-  "levelsCaption": "Üye olduktan sonra kısa seviye sınavıyla **A1**'den **C2**'ye yerleştirilirsin. Başlangıç basamağını sen seçersin; sınavın önerdiğinden daha düşük bir seviyeden de başlayabilirsin, taban **A1**'dir. Basamaklar sırayla açılır; tamamladıkça yolun devamı önünde kalır."
+  "aiBadgeLabel": "AI-powered",
+  "headline": "Your language workshop: all under one roof",
+  "subheadline": "Lessons, **vocabulary** and **grammar**, **listening**, **reading**, **writing**, **speaking** and **AI-powered exercises** come together in one workshop. Your progress is saved; you decide when to study and how far to go.",
+  "ctaHowItWorks": "How It Works",
+  "ctaStartLearning": "Start Learning",
+  "levelsLabel": "Level path",
+  "levelsCaption": "After you sign up, a short placement test places you between **A1** and **C2**. You choose your starting step; you can also start at a lower level than the test suggests, down to **A1**. Steps unlock in order; as you complete them, the path continues ahead of you."
 }

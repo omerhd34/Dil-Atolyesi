@@ -1,312 +1,312 @@
 {
-  "title": "Başarılar",
+  "title": "Achievements",
   "titleEn": "Achievements",
-  "subtitle": "Öğrenme yolculuğunda kazandığın başarıları keşfet!",
-  "categoryNavAria": "Başarı kategorisi",
+  "subtitle": "Explore the achievements you earn on your learning journey!",
+  "categoryNavAria": "Achievement category",
   "categories": {
-    "all": "Tümü",
-    "learning": "Öğrenme",
-    "tenses": "Zamanlar",
-    "vocabulary": "Kelime Bilgisi",
-    "streak": "Seri",
-    "energy": "Güç",
-    "economy": "Ekonomi",
-    "competition": "Rekabet"
+    "all": "All",
+    "learning": "Learning",
+    "tenses": "Tenses",
+    "vocabulary": "Vocabulary",
+    "streak": "Streak",
+    "energy": "Energy",
+    "economy": "Economy",
+    "competition": "Competition"
   },
-  "summaryCount": "{completed} / {total} başarı",
+  "summaryCount": "{completed} / {total} achievements",
   "rewardXp": "+{xp} XP",
-  "gameMilestoneAria": "{wins} başarı: +{xp} XP",
-  "streakMilestoneAria": "{days} gün üst üste giriş: +{xp} XP",
-  "energyMilestoneAria": "{count} kez güç toplama: +{xp} XP",
-  "stylistMilestoneAria": "{count} farklı avatar stili: +{xp} XP",
-  "vocabWordsMilestoneAria": "{count} kelime öğrenme: +{xp} XP",
-  "wordOfDayMilestoneAria": "Günün Kelimesi ×{count}: +{xp} XP",
-  "questionsMilestoneAria": "{count} doğru cevap: +{xp} XP",
-  "dailySentenceMilestoneAria": "Günün Cümlesi ×{count}: +{xp} XP",
-  "completedBadge": "Tamamlandı",
-  "dialogProgress": "İlerleme: {progress}/{target}",
-  "dialogClose": "Kapat",
-  "loadError": "Başarılar şu an yüklenemedi.",
-  "competitionLeaderboardLockedHint": "Bu başarı, ilgili liderlik tablosunda en az **10** oyuncu olduğunda açılır.",
-  "retry": "Yeniden dene",
-  "goToLesson": "Derse git",
-  "goToTenseMap": "Zaman Haritası",
+  "gameMilestoneAria": "{wins, plural, one {# win} other {# wins}}: +{xp} XP",
+  "streakMilestoneAria": "Log in {days, plural, one {# day} other {# days}} in a row: +{xp} XP",
+  "energyMilestoneAria": "Collect energy {count, plural, one {# time} other {# times}}: +{xp} XP",
+  "stylistMilestoneAria": "{count, plural, one {# avatar style} other {# different avatar styles}}: +{xp} XP",
+  "vocabWordsMilestoneAria": "Learn {count, plural, one {# word} other {# words}}: +{xp} XP",
+  "wordOfDayMilestoneAria": "Word of the Day ×{count}: +{xp} XP",
+  "questionsMilestoneAria": "{count, plural, one {# correct answer} other {# correct answers}}: +{xp} XP",
+  "dailySentenceMilestoneAria": "Sentence of the Day ×{count}: +{xp} XP",
+  "completedBadge": "Completed",
+  "dialogProgress": "Progress: {progress}/{target}",
+  "dialogClose": "Close",
+  "loadError": "Achievements could not be loaded right now.",
+  "competitionLeaderboardLockedHint": "This achievement unlocks when the related leaderboard has at least **10** players.",
+  "retry": "Try again",
+  "goToLesson": "Go to lesson",
+  "goToTenseMap": "Time Map",
   "definitions": {
     "correct_grammar_questions": {
-      "title": "Doğru Cevaplanan Grammar Soruları",
-      "description": "Grammar alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
+      "title": "Correct Grammar Answers",
+      "description": "Give **50**, **500**, **1000** and **2000** correct answers in Grammar exercises; earn **XP** at each stage."
     },
     "correct_vocabulary_questions": {
-      "title": "Doğru Cevaplanan Vocabulary Soruları",
-      "description": "Vocabulary alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
+      "title": "Correct Vocabulary Answers",
+      "description": "Give **50**, **500**, **1000** and **2000** correct answers in Vocabulary exercises; earn **XP** at each stage."
     },
     "correct_reading_questions": {
-      "title": "Doğru Cevaplanan Reading Soruları",
-      "description": "Reading alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
+      "title": "Correct Reading Answers",
+      "description": "Give **50**, **500**, **1000** and **2000** correct answers in Reading exercises; earn **XP** at each stage."
     },
     "correct_listening_questions": {
-      "title": "Doğru Cevaplanan Listening Soruları",
-      "description": "Listening alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
+      "title": "Correct Listening Answers",
+      "description": "Give **50**, **500**, **1000** and **2000** correct answers in Listening exercises; earn **XP** at each stage."
     },
     "correct_writing_questions": {
-      "title": "Doğru Cevaplanan Writing Soruları",
-      "description": "Writing alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
+      "title": "Correct Writing Answers",
+      "description": "Give **50**, **500**, **1000** and **2000** correct answers in Writing exercises; earn **XP** at each stage."
     },
     "correct_speaking_questions": {
-      "title": "Doğru Cevaplanan Speaking Soruları",
-      "description": "Speaking alıştırmalarında **50**, **500**, **1000** ve **2000** doğru cevap ver; her aşamada **XP** kazanırsın."
+      "title": "Correct Speaking Answers",
+      "description": "Give **50**, **500**, **1000** and **2000** correct answers in Speaking exercises; earn **XP** at each stage."
     },
     "perfectionist": {
-      "title": "Mükemmeliyetçi",
-      "description": "Bir testi %100 doğrulukla bitir."
+      "title": "Perfectionist",
+      "description": "Finish a test with 100% accuracy."
     },
     "sharpshooter": {
-      "title": "Keskin Nişancı",
-      "description": "Art arda 20 doğru cevap ver."
+      "title": "Sharpshooter",
+      "description": "Give 20 correct answers in a row."
     },
     "hundred_percent": {
-      "title": "Yüzde Yüz",
-      "description": "50 testi tam puanla bitir."
+      "title": "One Hundred Percent",
+      "description": "Finish 50 tests with a perfect score."
     },
     "a1_master": {
-      "title": "A1 Ustası",
-      "description": "A1 kursunun tüm derslerini tamamla."
+      "title": "A1 Master",
+      "description": "Complete all lessons in the A1 course."
     },
     "a2_master": {
-      "title": "A2 Ustası",
-      "description": "A2 kursunun tüm derslerini tamamla."
+      "title": "A2 Master",
+      "description": "Complete all lessons in the A2 course."
     },
     "b1_master": {
-      "title": "B1 Ustası",
-      "description": "B1 kursunun tüm derslerini ve yazma görevlerini tamamla."
+      "title": "B1 Master",
+      "description": "Complete all lessons and writing tasks in the B1 course."
     },
     "b2_master": {
-      "title": "B2 Ustası",
-      "description": "B2 kursunun tüm derslerini tamamla."
+      "title": "B2 Master",
+      "description": "Complete all lessons in the B2 course."
     },
     "c1_master": {
-      "title": "C1 Ustası",
-      "description": "C1 kursunun tüm derslerini tamamla."
+      "title": "C1 Master",
+      "description": "Complete all lessons in the C1 course."
     },
     "c2_master": {
-      "title": "C2 Ustası",
-      "description": "C2 kursunun tüm derslerini tamamla."
+      "title": "C2 Master",
+      "description": "Complete all lessons in the C2 course."
     },
     "daily_sentence": {
-      "title": "Günün Cümlesi",
-      "description": "Günün Cümlesini **1**, **10** ve **50** kez tamamla; her aşamada **XP** kazanırsın."
+      "title": "Sentence of the Day",
+      "description": "Complete the Sentence of the Day **1**, **10** and **50** times; earn **XP** at each stage."
     },
     "vocab_words_learned": {
-      "title": "Öğrenilen Kelimeler",
-      "description": "Sözlükte **100**, **500**, **1000** ve **2500** kelime öğren; her aşamada **XP** kazanırsın."
+      "title": "Words Learned",
+      "description": "Learn **100**, **500**, **1000** and **2500** words in the dictionary; earn **XP** at each stage."
     },
     "vocab_a1_done": {
-      "title": "A1 Kelimeleri",
-      "description": "A1 kelime seviyesini tamamla."
+      "title": "A1 Words",
+      "description": "Complete the A1 vocabulary level."
     },
     "vocab_a2_done": {
-      "title": "A2 Kelimeleri",
-      "description": "A2 kelime seviyesini tamamla."
+      "title": "A2 Words",
+      "description": "Complete the A2 vocabulary level."
     },
     "vocab_b1_done": {
-      "title": "B1 Kelimeleri",
-      "description": "B1 kelime seviyesini tamamla."
+      "title": "B1 Words",
+      "description": "Complete the B1 vocabulary level."
     },
     "vocab_b2_done": {
-      "title": "B2 Kelimeleri",
-      "description": "B2 kelime seviyesini tamamla."
+      "title": "B2 Words",
+      "description": "Complete the B2 vocabulary level."
     },
     "vocab_c1_done": {
-      "title": "C1 Kelimeleri",
-      "description": "C1 kelime seviyesini tamamla."
+      "title": "C1 Words",
+      "description": "Complete the C1 vocabulary level."
     },
     "vocab_c2_done": {
-      "title": "C2 Kelimeleri",
-      "description": "C2 kelime seviyesini tamamla."
+      "title": "C2 Words",
+      "description": "Complete the C2 vocabulary level."
     },
     "word_of_day": {
-      "title": "Günün Kelimeleri",
-      "description": "Günün Kelimesini **10**, **50**, **100** ve **250** kez çöz; her aşamada **XP** kazanırsın."
+      "title": "Words of the Day",
+      "description": "Solve the Word of the Day **10**, **50**, **100** and **250** times; earn **XP** at each stage."
     },
     "login_streak": {
-      "title": "Giriş Serisi",
-      "description": "**3**, **7**, **15**, **30**, **90** ve **180** gün üst üste giriş yap; her aşamada **XP** kazanırsın."
+      "title": "Login Streak",
+      "description": "Log in **3**, **7**, **15**, **30**, **90** and **180** days in a row; earn **XP** at each stage."
     },
     "energy_collector": {
-      "title": "Güç Koleksiyoncusu",
-      "description": "**50**, **250** ve **500** kez güç topla; her aşamada **XP** kazanırsın."
+      "title": "Energy Collector",
+      "description": "Collect energy **50**, **250** and **500** times; earn **XP** at each stage."
     },
     "shopper": {
-      "title": "İlk Alışveriş",
-      "description": "Dükkândan ilk alışverişini yap."
+      "title": "First Purchase",
+      "description": "Make your first purchase from the Shop."
     },
     "stylist": {
-      "title": "Stil Koleksiyoncusu",
-      "description": "**3** ve **10** farklı avatar stili satın al; her aşamada **XP** kazanırsın."
+      "title": "Style Collector",
+      "description": "Buy **3** and **10** different avatar styles; earn **XP** at each stage."
     },
     "rocket": {
-      "title": "Roketçi",
-      "description": "Bir günde 500+ XP kazan."
+      "title": "Rocket",
+      "description": "Earn 500+ XP in one day."
     },
     "leader": {
-      "title": "Lider",
-      "description": "Tüm Zamanlarda Liderlik tablosunda İlk 10'a gir."
+      "title": "Leader",
+      "description": "Reach the Top 10 on the All Time leaderboard."
     },
     "champion_daily": {
-      "title": "Günlük Şampiyon",
-      "description": "Günlük liderlik tablosunda birinci ol."
+      "title": "Daily Champion",
+      "description": "Finish first on the daily leaderboard."
     },
     "champion": {
-      "title": "Haftalık Şampiyon",
-      "description": "Haftalık liderlik tablosunda birinci ol."
+      "title": "Weekly Champion",
+      "description": "Finish first on the weekly leaderboard."
     },
     "champion_monthly": {
-      "title": "Aylık Şampiyon",
-      "description": "Aylık liderlik tablosunda birinci ol."
+      "title": "Monthly Champion",
+      "description": "Finish first on the monthly leaderboard."
     },
     "champion_six_months": {
-      "title": "Altı Aylık Şampiyon",
-      "description": "Altı aylık tablosunda birinci ol."
+      "title": "Six-Month Champion",
+      "description": "Finish first on the six-month leaderboard."
     },
     "champion_yearly": {
-      "title": "Yıllık Şampiyon",
-      "description": "Yıllık liderlik tablosunda birinci ol."
+      "title": "Yearly Champion",
+      "description": "Finish first on the yearly leaderboard."
     },
     "tense_presentsimple": {
-      "title": "Geniş Zaman Ustası (Present Simple)",
-      "description": "Bölümü **%100** tamamla."
+      "title": "Present Simple Master",
+      "description": "Complete the section **100%**."
     },
     "tense_presentcontinuous": {
-      "title": "Şimdiki Zaman Ustası (Present Continuous)",
-      "description": "Bölümü **%100** tamamla."
+      "title": "Present Continuous Master",
+      "description": "Complete the section **100%**."
     },
     "tense_presentperfect": {
-      "title": "Yakın Geçmiş Zaman Ustası (Present Perfect)",
-      "description": "Bölümü **%100** tamamla."
+      "title": "Present Perfect Master",
+      "description": "Complete the section **100%**."
     },
     "tense_presentperfectcontinuous": {
-      "title": "Yakın Geçmişten Günümüze Süregelen Zaman Ustası (Present Perfect Continuous)",
-      "description": "Bölümü **%100** tamamla."
+      "title": "Present Perfect Continuous Master",
+      "description": "Complete the section **100%**."
     },
     "tense_pastsimple": {
-      "title": "Di'li Geçmiş Zaman Ustası (Past Simple)",
-      "description": "Bölümü **%100** tamamla."
+      "title": "Past Simple Master",
+      "description": "Complete the section **100%**."
     },
     "tense_pastcontinuous": {
-      "title": "Geçmişte Devam Eden Zaman Ustası (Past Continuous)",
-      "description": "Bölümü **%100** tamamla."
+      "title": "Past Continuous Master",
+      "description": "Complete the section **100%**."
     },
     "tense_pastperfect": {
-      "title": "Geçmişte Tamamlanmış Zaman Ustası (Past Perfect)",
-      "description": "Bölümü **%100** tamamla."
+      "title": "Past Perfect Master",
+      "description": "Complete the section **100%**."
     },
     "tense_pastperfectcontinuous": {
-      "title": "Geçmişte Süreklilik Bildiren Zaman Ustası (Past Perfect Continuous)",
-      "description": "Bölümü **%100** tamamla."
+      "title": "Past Perfect Continuous Master",
+      "description": "Complete the section **100%**."
     },
     "tense_futuresimple": {
-      "title": "Gelecek Zaman Ustası (Future Simple)",
-      "description": "Bölümü **%100** tamamla."
+      "title": "Future Simple Master",
+      "description": "Complete the section **100%**."
     },
     "tense_futurecontinuous": {
-      "title": "Gelecekte Devam Eden Zaman Ustası (Future Continuous)",
-      "description": "Bölümü **%100** tamamla."
+      "title": "Future Continuous Master",
+      "description": "Complete the section **100%**."
     },
     "tense_futureperfect": {
-      "title": "Gelecekte Tamamlanmış Zaman Ustası (Future Perfect)",
-      "description": "Bölümü **%100** tamamla."
+      "title": "Future Perfect Master",
+      "description": "Complete the section **100%**."
     },
     "tense_futureperfectcontinuous": {
-      "title": "Gelecekte Süreklilik Bildiren Zaman Ustası (Future Perfect Continuous)",
-      "description": "Bölümü **%100** tamamla."
+      "title": "Future Perfect Continuous Master",
+      "description": "Complete the section **100%**."
     },
     "present_tenses_master": {
-      "title": "Present Ustası",
-      "description": "Present'teki **4 zaman** ile **Geniş Zaman & Şimdiki Zaman** bölümünü **%100** tamamla."
+      "title": "Present Master",
+      "description": "Complete the **4 present tenses** and the **Present Simple & Present Continuous** section **100%**."
     },
     "past_tenses_master": {
-      "title": "Past Ustası",
-      "description": "Past grubundaki 4 zamanı **%100** tamamla."
+      "title": "Past Master",
+      "description": "Complete the 4 tenses in the Past group **100%**."
     },
     "future_tenses_master": {
-      "title": "Future Ustası",
-      "description": "Future grubundaki 4 zamanı **%100** tamamla."
+      "title": "Future Master",
+      "description": "Complete the 4 tenses in the Future group **100%**."
     },
     "all_tenses_master": {
-      "title": "Zaman Haritası Ustası",
-      "description": "İngilizcedeki **12 zamanı** ve **Geniş Zaman & Şimdiki Zaman** bölümünü **%100** tamamla."
+      "title": "Time Map Master",
+      "description": "Complete all **12 English tenses** and the **Present Simple & Present Continuous** section **100%**."
     },
     "game_sentence-build": {
-      "title": "Cümle Kur Oyunu",
-      "description": "**Cümle Kur** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      "title": "Sentence Builder Game",
+      "description": "Succeed **10**, **25** and **50** times in the **Sentence Builder** game; earn **XP** at each stage."
     },
     "game_sentence-repair": {
-      "title": "Cümle Tamiri Oyunu",
-      "description": "**Cümle Tamiri** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      "title": "Sentence Repair Game",
+      "description": "Succeed **10**, **25** and **50** times in the **Sentence Repair** game; earn **XP** at each stage."
     },
     "game_tense-finder": {
-      "title": "Zaman Bulucu Oyunu",
-      "description": "**Zaman Bulucu** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      "title": "Tense Finder Game",
+      "description": "Succeed **10**, **25** and **50** times in the **Tense Finder** game; earn **XP** at each stage."
     },
     "game_tense-changer": {
-      "title": "Zaman Değiştirici Oyunu",
-      "description": "**Zaman Değiştirici** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      "title": "Tense Changer Game",
+      "description": "Succeed **10**, **25** and **50** times in the **Tense Changer** game; earn **XP** at each stage."
     },
     "game_error-hunt": {
-      "title": "Hata Avı Oyunu",
-      "description": "**Hata Avı** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      "title": "Error Hunt Game",
+      "description": "Succeed **10**, **25** and **50** times in the **Error Hunt** game; earn **XP** at each stage."
     },
     "game_meaning-choice": {
-      "title": "Anlam Seçimi Oyunu",
-      "description": "**Anlam Seçimi** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      "title": "Choose the Meaning Game",
+      "description": "Succeed **10**, **25** and **50** times in the **Choose the Meaning** game; earn **XP** at each stage."
     },
     "game_hangman": {
-      "title": "Adam Asmaca Oyunu",
-      "description": "**Adam Asmaca** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      "title": "Hangman Game",
+      "description": "Succeed **10**, **25** and **50** times in the **Hangman** game; earn **XP** at each stage."
     },
     "game_word-match": {
-      "title": "Kelime Eşleştir Oyunu",
-      "description": "**Kelime Eşleştir** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      "title": "Word Match Game",
+      "description": "Succeed **10**, **25** and **50** times in the **Word Match** game; earn **XP** at each stage."
     },
     "game_definition-find": {
-      "title": "Tanımdan Bul Oyunu",
-      "description": "**Tanımdan Bul** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      "title": "Find by Definition Game",
+      "description": "Succeed **10**, **25** and **50** times in the **Find by Definition** game; earn **XP** at each stage."
     },
     "game_picture-word": {
-      "title": "Resimden Kelime Oyunu",
-      "description": "**Resimden Kelime** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      "title": "Picture Word Game",
+      "description": "Succeed **10**, **25** and **50** times in the **Picture Word** game; earn **XP** at each stage."
     },
     "game_word-web": {
-      "title": "Kelime Ağı Oyunu",
-      "description": "**Kelime Ağı** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      "title": "Word Web Game",
+      "description": "Succeed **10**, **25** and **50** times in the **Word Web** game; earn **XP** at each stage."
     },
     "game_synonym-antonym": {
-      "title": "Eş mi, Zıt mı? Oyunu",
-      "description": "**Eş mi, Zıt mı?** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      "title": "Synonym or Antonym? Game",
+      "description": "Succeed **10**, **25** and **50** times in the **Synonym or Antonym?** game; earn **XP** at each stage."
     },
     "game_reading-headline": {
-      "title": "Başlık Bul Oyunu",
-      "description": "**Başlık Bul** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      "title": "Find the Headline Game",
+      "description": "Succeed **10**, **25** and **50** times in the **Find the Headline** game; earn **XP** at each stage."
     },
     "game_reading-detail": {
-      "title": "Metinden Bul Oyunu",
-      "description": "**Metinden Bul** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      "title": "Find in the Text Game",
+      "description": "Succeed **10**, **25** and **50** times in the **Find in the Text** game; earn **XP** at each stage."
     },
     "game_reading-verify": {
-      "title": "Doğru İfade Oyunu",
-      "description": "**Doğru İfade** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      "title": "Correct Statement Game",
+      "description": "Succeed **10**, **25** and **50** times in the **Correct Statement** game; earn **XP** at each stage."
     },
     "game_listening-catch": {
-      "title": "Dinle & Yakala Oyunu",
-      "description": "**Dinle & Yakala** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      "title": "Listen & Catch Game",
+      "description": "Succeed **10**, **25** and **50** times in the **Listen & Catch** game; earn **XP** at each stage."
     },
     "game_listening-scribe": {
-      "title": "Dinle & Yaz Oyunu",
-      "description": "**Dinle & Yaz** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      "title": "Listen & Write Game",
+      "description": "Succeed **10**, **25** and **50** times in the **Listen & Write** game; earn **XP** at each stage."
     },
     "game_listening-verify": {
-      "title": "Dinle & Doğrula Oyunu",
-      "description": "**Dinle & Doğrula** oyununda **10**, **25** ve **50** kez başarı kazan; her aşamada **XP** kazanırsın."
+      "title": "Listen & Verify Game",
+      "description": "Succeed **10**, **25** and **50** times in the **Listen & Verify** game; earn **XP** at each stage."
     }
   }
 }

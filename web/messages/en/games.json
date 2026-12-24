@@ -1,148 +1,148 @@
 {
-  "dashboardSubtitle": "Grammar, kelime ve diğer becerilerde oyunlarla pratik yap; seviyeni ilerlettikçe yeni modlar açılır.",
-  "skillCategoryNavAria": "Oyun bölümleri",
-  "categoryGamesAria": "{category} oyunları",
-  "play": "Oyna",
-  "backToGames": "Oyunlara dön",
-  "gameLockedTitle": "{title} kilitli",
-  "gameLockedBody": "Bu oyunu oynamak için önce **{requiredLevel}** seviyesini tamamlamalısın. **A1**'de yalnızca **Present Simple** işlenir; zaman tanıma ve dönüştürme için daha fazla zaman bölümü gerekir.",
-  "gameLockedCta": "Grammar'e git",
-  "levelLockedTitle": "{level} seviyesi kilitli",
-  "levelLockedHint": "{level} oyun modunu açmak için önce {requiredLevel} seviyesinin sınavını geçmelisin.",
-  "wordOrderBuildPrompt": "Cümleyi İngilizce oluştur.",
-  "wordOrderSlotsPlaceholder": "Kelimeye bas veya sürükleyerek cümleyi buraya diz.",
-  "wordsRemaining": "{count} kelime kaldı.",
-  "wordSlotsAria": "Cümle alanları",
-  "wordBankAria": "Kelime havuzu",
-  "checkAnswer": "Kontrol et",
-  "wordOrderCorrect": "Doğru cümle!",
-  "wordOrderWrong": "Sıra doğru değil — tekrar dene veya sonrakine geç.",
-  "wordOrderWrongAnswerPrefix": "Doğrusu: ",
+  "dashboardSubtitle": "Practice grammar, vocabulary and other skills with games; new modes unlock as your level goes up.",
+  "skillCategoryNavAria": "Game sections",
+  "categoryGamesAria": "{category} games",
+  "play": "Play",
+  "backToGames": "Back to games",
+  "gameLockedTitle": "{title} is locked",
+  "gameLockedBody": "To play this game, you must complete level **{requiredLevel}** first. **A1** only covers the **Present Simple**; recognizing and changing tenses requires more tense sections.",
+  "gameLockedCta": "Go to Grammar",
+  "levelLockedTitle": "Level {level} is locked",
+  "levelLockedHint": "To unlock the {level} game mode, you must pass the {requiredLevel} test first.",
+  "wordOrderBuildPrompt": "Build the sentence in English.",
+  "wordOrderSlotsPlaceholder": "Tap or drag the words here to build the sentence.",
+  "wordsRemaining": "{count, plural, one {# word left.} other {# words left.}}",
+  "wordSlotsAria": "Sentence slots",
+  "wordBankAria": "Word bank",
+  "checkAnswer": "Check",
+  "wordOrderCorrect": "Correct sentence!",
+  "wordOrderWrong": "The order is not right. Try again or move on to the next one.",
+  "wordOrderWrongAnswerPrefix": "Correct answer: ",
   "roundProgress": "{current} / {total}",
-  "nextRound": "Sonraki",
-  "tryAgain": "Tekrar dene",
-  "sentenceRepairStepPrompt": "Doğru cümleyi seç.",
-  "sentenceRepairSelectPrompt": "**Doğru cümleyi seç.**",
-  "sentenceRepairCorrect": "Doğru cümle!",
-  "sentenceRepairWrongFallback": "Doğru seçenek yeşil ile gösteriliyor; kuralı tekrar gözden geçir.",
-  "tenseFinderStepPrompt": "Cümledeki zamanı seç:",
-  "tenseChangerStepPrompt": "Hedef zamana uygun cümleyi seç.",
-  "meaningChoiceStepPrompt": "Doğru seçeneği işaretle.",
-  "readingHeadlineStepPrompt": "Metne en uygun başlığı seç.",
-  "readingDetailStepPrompt": "Metne uygun cevabı seç.",
-  "readingVerifyStepPrompt": "Metinle uyumlu ifadeyi seç.",
-  "listeningCatchStepPrompt": "Dinle ve doğru anlamı seç.",
-  "listeningCatchSpokenReveal": "İngilizce yazılışı: **{text}**",
-  "listeningScribeStepPrompt": "Dinle ve duyduğunu İngilizce yaz.",
-  "listeningScribeTryAgain": "Henüz doğru değil — tekrar dinleyip yaz.",
-  "listeningScribeWrong": "Doğru yazılış: **{answer}**",
-  "listeningVerifyStepPrompt": "Dinle; duyduğun cümleyi en iyi anlatan ifadeyi seç.",
-  "mcGameCorrect": "Doğru!",
-  "mcGameWrong": "Doğru cevap: **{answer}**",
-  "tenseFinderCorrect": "Doğru zaman!",
-  "errorHuntInstruction": "Cümledeki hatalı kelimeyi seç.",
-  "errorHuntCorrect": "Doğru! Olması gereken: **{correction}**",
-  "errorHuntWrong": "Doğru cevap: **{correction}**",
-  "wordMatchStepPrompt": "Kelime çiftlerini eşleştir:",
-  "definitionFindPrompt": "Bu tanım hangi kelimeyi anlatıyor?",
-  "definitionFindSlotsAria": "Kelime harf kutuları",
-  "definitionFindLetterAria": "{index}. harf",
-  "definitionFindRevealLetter": "Harf aç",
-  "definitionFindGiveUp": "Bilmiyorum",
-  "definitionFindCorrect": "Doğru!",
-  "definitionFindWrong": "Doğru cevap: **{word}**",
-  "definitionFindRevealAnswer": "Kelime: **{word}**",
-  "definitionFindHintUsed": "Harf açtığında ipucu kullandın; yine de devam edebilirsin.",
-  "pictureWordStepPrompt": "Bu resmin İngilizcesi hangisi?",
-  "wordWebStepPrompt": "Boşluğa hangi kelime gelir?",
-  "synonymAntonymStepPrompt": "Doğru kelimeyi seç:",
-  "synonymAntonymRelationSynonym": "Eş anlam",
-  "synonymAntonymRelationAntonym": "Zıt anlam",
-  "hangmanStepPrompt": "Tanıma göre harf tahmin et:",
-  "hangmanMistakes": "Hata: **{count}** / **{max}**",
-  "hangmanLivesAria": "Kalan haklar",
-  "hangmanKeyboardAria": "Harf klavyesi",
-  "hangmanWin": "Tebrikler! Kelime: **{word}**",
-  "hangmanLose": "Hakların bitti. Kelime: **{word}**",
-  "sprintStepPrompt": "Doğru seçeneği işaretle:",
-  "sprintInstruction": "60 saniye içinde mümkün olduğunca çok doğru cevap ver.",
-  "sprintStart": "Başla",
-  "sprintTimeLeft": "{seconds} sn",
-  "sprintScore": "Skor: {score}",
-  "sprintFinished": "Sprint bitti!",
-  "sprintOptionsAria": "Cevap seçenekleri",
+  "nextRound": "Next",
+  "tryAgain": "Try again",
+  "sentenceRepairStepPrompt": "Choose the correct sentence.",
+  "sentenceRepairSelectPrompt": "**Choose the correct sentence.**",
+  "sentenceRepairCorrect": "Correct sentence!",
+  "sentenceRepairWrongFallback": "The correct option is shown in green; review the rule again.",
+  "tenseFinderStepPrompt": "Choose the tense used in the sentence:",
+  "tenseChangerStepPrompt": "Choose the sentence that matches the target tense.",
+  "meaningChoiceStepPrompt": "Select the correct option.",
+  "readingHeadlineStepPrompt": "Choose the best headline for the text.",
+  "readingDetailStepPrompt": "Choose the answer that matches the text.",
+  "readingVerifyStepPrompt": "Choose the statement that agrees with the text.",
+  "listeningCatchStepPrompt": "Listen and choose the correct meaning.",
+  "listeningCatchSpokenReveal": "In English: **{text}**",
+  "listeningScribeStepPrompt": "Listen and write what you hear in English.",
+  "listeningScribeTryAgain": "Not quite right yet. Listen again and write.",
+  "listeningScribeWrong": "Correct spelling: **{answer}**",
+  "listeningVerifyStepPrompt": "Listen and choose the statement that best describes the sentence you hear.",
+  "mcGameCorrect": "Correct!",
+  "mcGameWrong": "Correct answer: **{answer}**",
+  "tenseFinderCorrect": "Correct tense!",
+  "errorHuntInstruction": "Select the incorrect word in the sentence.",
+  "errorHuntCorrect": "Correct! It should be: **{correction}**",
+  "errorHuntWrong": "Correct answer: **{correction}**",
+  "wordMatchStepPrompt": "Match the word pairs:",
+  "definitionFindPrompt": "Which word does this definition describe?",
+  "definitionFindSlotsAria": "Letter boxes for the word",
+  "definitionFindLetterAria": "Letter {index}",
+  "definitionFindRevealLetter": "Reveal a letter",
+  "definitionFindGiveUp": "I don't know",
+  "definitionFindCorrect": "Correct!",
+  "definitionFindWrong": "Correct answer: **{word}**",
+  "definitionFindRevealAnswer": "Word: **{word}**",
+  "definitionFindHintUsed": "Revealing a letter counts as using a hint; you can still continue.",
+  "pictureWordStepPrompt": "What is this picture called in English?",
+  "wordWebStepPrompt": "Which word goes in the blank?",
+  "synonymAntonymStepPrompt": "Choose the correct word:",
+  "synonymAntonymRelationSynonym": "Synonym",
+  "synonymAntonymRelationAntonym": "Antonym",
+  "hangmanStepPrompt": "Guess the letters from the definition:",
+  "hangmanMistakes": "Mistakes: **{count}** / **{max}**",
+  "hangmanLivesAria": "Lives left",
+  "hangmanKeyboardAria": "Letter keyboard",
+  "hangmanWin": "Congratulations! Word: **{word}**",
+  "hangmanLose": "You are out of lives. Word: **{word}**",
+  "sprintStepPrompt": "Select the correct option:",
+  "sprintInstruction": "Give as many correct answers as you can in 60 seconds.",
+  "sprintStart": "Start",
+  "sprintTimeLeft": "{seconds} s",
+  "sprintScore": "Score: {score}",
+  "sprintFinished": "Sprint over!",
+  "sprintOptionsAria": "Answer options",
   "items": {
     "sentenceBuild": {
-      "title": "Cümle Kur",
-      "description": "Verilen kelimeleri doğru sırayla birleştirerek İngilizce cümle oluştur."
+      "title": "Sentence Builder",
+      "description": "Put the given words in the right order to build an English sentence."
     },
     "sentenceRepair": {
-      "title": "Cümle Tamiri",
-      "description": "Eksik veya hatalı cümleleri düzelt; doğru dil bilgisi ve kelime kullanımını uygula."
+      "title": "Sentence Repair",
+      "description": "Fix incomplete or incorrect sentences using the right grammar and vocabulary."
     },
     "tenseFinder": {
-      "title": "Zaman Bulucu",
-      "description": "Cümlede kullanılan zamanı tanı ve seç."
+      "title": "Tense Finder",
+      "description": "Recognize and choose the tense used in the sentence."
     },
     "tenseChanger": {
-      "title": "Zaman Değiştirici",
-      "description": "Cümleyi hedef zamana çevir; anlamı koruyarak doğru yapıyı kur."
+      "title": "Tense Changer",
+      "description": "Change the sentence into the target tense while keeping its meaning."
     },
     "meaningChoice": {
-      "title": "Anlam Seçimi",
-      "description": "Türkçe soru veya yönergeye uygun doğru İngilizce cümleyi veya ifadeyi seç."
+      "title": "Choose the Meaning",
+      "description": "Choose the correct English sentence or phrase for the Turkish question or prompt."
     },
     "errorHunt": {
-      "title": "Hata Avı",
-      "description": "Cümledeki tek dil bilgisi veya kelime hatasını bul ve işaretle."
+      "title": "Error Hunt",
+      "description": "Find and mark the single grammar or vocabulary mistake in the sentence."
     },
     "hangman": {
-      "title": "Adam Asmaca",
-      "description": "Tanım veya harf ipuçlarından kelimeyi tahmin et; az denemeyle doğru yazılışı bul."
+      "title": "Hangman",
+      "description": "Guess the word from its definition or letter clues; find the right spelling in as few tries as you can."
     },
     "wordMatch": {
-      "title": "Kelime Eşleştir",
-      "description": "İngilizce kelimeleri Türkçe anlamlarıyla eşleştir; dinleme ile telaffuzu da pekiştir."
+      "title": "Word Match",
+      "description": "Match English words with their Turkish meanings, and practice pronunciation by listening."
     },
     "definitionFind": {
-      "title": "Tanımdan Bul",
-      "description": "İngilizce tanımdan hedef kelimeyi harf harf yaz; ipucuyla harf açabilirsin."
+      "title": "Find by Definition",
+      "description": "Write the target word letter by letter from its English definition; use hints to reveal letters."
     },
     "pictureWord": {
-      "title": "Resimden Kelime",
-      "description": "Görseldeki nesne veya kavram için doğru İngilizce kelimeyi seç."
+      "title": "Picture Word",
+      "description": "Choose the correct English word for the object or concept in the picture."
     },
     "wordWeb": {
-      "title": "Kelime Ağı",
-      "description": "Türkçe anlama uygun İngilizce kelimeyi kalıp boşluğuna yerleştir; kolokasyonları pekiştir."
+      "title": "Word Web",
+      "description": "Place the English word that matches the Turkish meaning into the phrase, and reinforce collocations."
     },
     "synonymAntonym": {
-      "title": "Eş mi, Zıt mı?",
-      "description": "Verilen kelimenin eş veya zıt anlamlısını seç; anlam ilişkilerini pekiştir."
+      "title": "Synonym or Antonym?",
+      "description": "Choose the synonym or antonym of the given word and reinforce how meanings relate."
     },
     "readingHeadline": {
-      "title": "Başlık Bul",
-      "description": "İngilizce metni oku ve ana fikre en uygun başlığı seç."
+      "title": "Find the Headline",
+      "description": "Read the English text and choose the headline that best fits the main idea."
     },
     "readingDetail": {
-      "title": "Metinden Bul",
-      "description": "Kısa İngilizce metni oku; metinde geçen doğru bilgiyi veya ayrıntıyı seç."
+      "title": "Find in the Text",
+      "description": "Read the short English text and choose the correct fact or detail from it."
     },
     "readingVerify": {
-      "title": "Doğru İfade",
-      "description": "Metni oku; metinle uyumlu ifadeyi işaretle."
+      "title": "Correct Statement",
+      "description": "Read the text and select the statement that agrees with it."
     },
     "listeningCatch": {
-      "title": "Dinle & Yakala",
-      "description": "Her oturumda karışık kelime ve cümleleri dinle; doğru Türkçe anlamı seç."
+      "title": "Listen & Catch",
+      "description": "Listen to a mix of words and sentences in each session and choose the correct Turkish meaning."
     },
     "listeningScribe": {
-      "title": "Dinle & Yaz",
-      "description": "Her oturumda karışık kelime ve cümleleri dinle; duyduğunu İngilizce yaz."
+      "title": "Listen & Write",
+      "description": "Listen to a mix of words and sentences in each session and write what you hear in English."
     },
     "listeningVerify": {
-      "title": "Dinle & Doğrula",
-      "description": "Dinlediğin cümlenin anlamına en uygun İngilizce ifadeyi seç."
+      "title": "Listen & Verify",
+      "description": "Choose the English statement that best matches the meaning of the sentence you hear."
     }
   }
 }

@@ -1,39 +1,39 @@
 {
   "nrg": {
-    "title": "Güç & Jeton Sistemi",
-    "subtitle": "Aktifken güç biriktir, **Topla butonu** ile al; **1000 gücü** **Jeton**'a çevir.",
-    "label": "Güç",
-    "currentJeton": "Mevcut Jeton",
-    "dailyCollect": "Günlük Toplama",
-    "collect": "Toplama",
-    "interval": "Süre",
-    "intervalValue": "10 dk",
-    "conversion": "Çevirim",
-    "conversionValue": "1000 Güç = 1 Jeton",
-    "collectButton": "Topla",
-    "getJeton": "Jeton Al",
-    "waitHint": "**10 dakika** aktif kal, Topla butonu ile **+100 güç** kazan.",
-    "close": "Kapat",
-    "errorGeneric": "İşlem başarısız, tekrar dene."
+    "title": "Energy & Token System",
+    "subtitle": "Build up energy while you are active and claim it with the **Collect button**; convert **1000 energy** into a **token**.",
+    "label": "Energy",
+    "currentJeton": "Current Tokens",
+    "dailyCollect": "Daily Collection",
+    "collect": "Collection",
+    "interval": "Time",
+    "intervalValue": "10 min",
+    "conversion": "Conversion",
+    "conversionValue": "1000 Energy = 1 Token",
+    "collectButton": "Collect",
+    "getJeton": "Get Token",
+    "waitHint": "Stay active for **10 minutes** and earn **+100 energy** with the Collect button.",
+    "close": "Close",
+    "errorGeneric": "Something went wrong, try again."
   },
   "jetonHelp": {
-    "title": "Jetonu başka nasıl kazanırım?",
-    "streakA": "İlk seri hedefleri — 7. ve 14. gün",
-    "streakB": "Uzun soluklu seri — 21. ve 42. gün",
-    "streakC": "90. günden itibaren her +30 gün",
-    "weeklyTop": "Haftalık ilk 5 sıralama",
-    "weeklyRank": "Haftalık 5–10. sıralama",
-    "nrg": "1000 Güç",
-    "note": "Jeton yalnız avatar alır; XP'ye ve sıralamaya etkisi yoktur.",
-    "details": "Ayrıntılar",
-    "detailTitle": "Jeton ne işe yarar, nasıl kazanırım?",
-    "detailIntro": "Jetonlarla Dükkân'dan avatar ve Seri penceresinden **Seri Koruma** alırsın. XP'ye ve sıralamaya etkisi yoktur. Jetonu çalışarak kazanırsın:"
+    "title": "How else can I earn tokens?",
+    "streakA": "First streak goals: days 7 and 14",
+    "streakB": "Long streak: days 21 and 42",
+    "streakC": "Every +30 days from day 90",
+    "weeklyTop": "Weekly top 5",
+    "weeklyRank": "Weekly ranks 5–10",
+    "nrg": "1000 Energy",
+    "note": "Tokens only buy avatars; they do not affect XP or rankings.",
+    "details": "Details",
+    "detailTitle": "What are tokens for, and how do I earn them?",
+    "detailIntro": "Use tokens to buy avatars from the Shop and **Streak Protection** from the Streak window. They do not affect XP or rankings. You earn tokens by studying:"
   },
   "dailyTasks": {
-    "label": "Günlük görevler"
+    "label": "Daily tasks"
   },
   "xpHelp": {
-    "title": "XP nasıl kazanırım?",
-    "body": "Kelime Bilgisi bölümleri, Akademi dersleri, zaman alıştırmaları, oyunlar, TenselyTV bölümleri, Günün Kelimesi/Cümlesi ve yazma-konuşma pratiğinden **XP** kazanırsın. Aynı içeriği tekrar yapmak XP vermez (ilk tamamlamada verilir); amaç tekrar değil, ilerlemedir. Paneldeki **4 günlük görevin** hepsini bitirdiğin gün ayrıca **+200 XP** kazanırsın (günde bir kez). Gün içinde bazen **2× XP** dönemi açılır; o sırada kazandığın puan ikiye katlanır."
+    "title": "How do I earn XP?",
+    "body": "You earn **XP** from Vocabulary sections, Academy lessons, tense exercises, games, TenselyTV episodes, the Word/Sentence of the Day, and writing and speaking practice. Repeating the same content does not give XP (it is awarded the first time you complete it); the goal is progress, not repetition. On days when you finish all **4 daily tasks** on your dashboard, you also earn **+200 XP** (once a day). A **2× XP** period sometimes opens during the day; points you earn during it are doubled."
   }
 }

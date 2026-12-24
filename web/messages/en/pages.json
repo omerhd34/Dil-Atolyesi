@@ -1,54 +1,54 @@
 {
   "benefits": {
-    "title": "Kazanımlar",
-    "description": "Dağınık kaynaklar arasında vakit kaybetmeden tek bir yolda çalışırsın. Her oturumun somut bir karşılığı olur: **kelime hazneni** büyütür, **dil bilgisi** kalıplarını oturtur ve dört beceriyi birlikte geliştirirsin.",
+    "title": "What You Gain",
+    "description": "Study along a single path without losing time between scattered resources. Every session brings something concrete: you grow your **vocabulary**, get comfortable with **grammar** patterns and develop all four skills together.",
     "items": {
       "vocabulary": {
-        "title": "Kalıcı kelime hazinesi",
-        "body": "Seçtiğin kelimeler sınavlar ve aralıklı tekrarla günlük kullanıma geçer. Öğrendiğini unutmadan konuşma ve yazmaya taşırsın."
+        "title": "Vocabulary that lasts",
+        "body": "Tests and spaced repetition bring the words you choose into everyday use. You carry what you learn into speaking and writing without forgetting it."
       },
       "grammar": {
-        "title": "Net dil bilgisi",
-        "body": "Bölüm anlatımını hemen alıştırmayla destekleyerek kuralı ezberlemek yerine kullanırken öğreneceksin; kalıplar zamanla kendiliğinden oturur."
+        "title": "Clear grammar",
+        "body": "Follow each lesson with practice right away and learn the rules by using them instead of memorizing them; over time, the patterns come naturally."
       },
       "skills": {
-        "title": "Dört beceri bir arada",
-        "body": "**Dinleme** ve **okumada anlama**, **yazmada mesaj kurma**, **konuşmada oyunlaştırılmış etkinlikler** aynı yolda birbirini destekler."
+        "title": "Four skills together",
+        "body": "**Understanding** what you **hear** and **read**, **getting your message across in writing** and **gamified speaking activities** support each other on the same path."
       },
       "confidence": {
-        "title": "Ölçülebilir gelişim",
-        "body": "Seviyene uygun hedeflerle nerede olduğunu ve ne kadar ilerlediğini görür, bir üst seviyeye ne zaman hazır olduğunu bilirsin."
+        "title": "Measurable progress",
+        "body": "With goals that match your level, you see where you are and how far you have come, and you know when you are ready for the next level."
       }
     }
   },
   "packages": {
-    "title": "Paketler",
-    "description": "Ücretsiz başlangıçla hemen öğrenmeye başla; gelişmiş paket seçenekleri yakında.",
+    "title": "Plans",
+    "description": "Start learning right away for free; advanced plan options are coming soon.",
     "items": {
       "starter": {
-        "name": "Başlangıç",
-        "price": "Ücretsiz",
-        "badge": "Şu an aktif",
-        "body": "Hesap oluştur, seviye sınavına gir ve atölyedeki dersler, kelime çalışması ile yapay zeka alıştırmalarına eriş."
+        "name": "Starter",
+        "price": "Free",
+        "badge": "Available now",
+        "body": "Create an account, take the placement test and get access to the workshop's lessons, vocabulary practice and AI exercises."
       },
       "pro": {
-        "name": "Gelişmiş",
-        "price": "Yakında",
-        "badge": "Hazırlanıyor",
-        "body": "Ek içerik, derinlemesine pratik ve genişletilmiş ilerleme araçları için gelişmiş paket üzerinde çalışıyoruz."
+        "name": "Advanced",
+        "price": "Coming soon",
+        "badge": "In progress",
+        "body": "We are working on an advanced plan with extra content, in-depth practice and expanded progress tools."
       }
     }
   },
   "sss": {
-    "title": "Sık Sorulan Sorular",
-    "titleEn": "FAQ(Frequently Asked Questions)",
-    "description": "Dil Atölyesi'nin nasıl işlediğine dair en çok sorulan soruları burada topladık. Hangi **seviyeden** başlayacağını, **XP**, **güç**, **jeton** ve **serinin** nasıl çalıştığını, hesabınla ilgili sorunları ve bize nasıl **ulaşabileceğini** kısa yanıtlarla öğrenebilirsin."
+    "title": "Frequently Asked Questions",
+    "titleEn": "FAQ",
+    "description": "Here are the most common questions about how Dil Atölyesi works. Find short answers on which **level** to start from, how **XP**, **energy**, **tokens** and **streaks** work, how to solve account issues and how to **contact** us."
   },
   "contact": {
-    "title": "İletişim",
-    "description": "Soruların, önerilerin veya iş birliği taleplerin için bize yazabilirsin.",
+    "title": "Contact",
+    "description": "Write to us with your questions, suggestions or partnership requests.",
     "email": "admin@dilatolyesi.com",
-    "emailLabel": "E-posta",
-    "responseNote": "Genelde bir iş günü içinde dönüş yaparız. Acil teknik sorunlarda mümkün olduğunca kısa sürede yanıtlamaya çalışırız."
+    "emailLabel": "Email",
+    "responseNote": "We usually reply within one business day. For urgent technical issues, we try to respond as quickly as possible."
   }
 }

@@ -1,15 +1,15 @@
 {
-  "title": "Güç ve Jeton",
-  "emptyTitle": "Güç bitti",
-  "description": "Her cevap {cost} güç harcar. Uygulamada aktifken 10 dakika dolunca Güç ve Jeton Sistemi penceresinden Topla butonu ile +100 güç alırsın; süre topladıktan sonra yeniden başlar.",
-  "nrg": "Güç",
-  "jetons": "Jeton",
-  "nrgAria": "Güç: {nrg} / {max}",
-  "jetonAria": "Jeton: {jetons}",
-  "full": "Güç dolu.",
-  "nextIn": "Sonraki güç: {time} (her {minutes} dakikada 1)",
-  "earnDaily": "Günde {goal} cevap ver: +{jetons} Jeton (bugün {done}/{goal})",
-  "earnStreak": "Seri ödülleri: 7. / 14. gün +5 / +10, 21. / 42. gün +12 / +18, 90. günden sonra her 30 günde +25",
-  "refill": "Güç doldur ({cost} Jeton)",
-  "refillFailed": "Güç doldurulamadı"
+  "title": "Energy and Tokens",
+  "emptyTitle": "Out of energy",
+  "description": "Each answer costs {cost} energy. After 10 minutes of activity in the app, you get +100 energy with the Collect button in the Energy & Token System window; the timer restarts after you collect.",
+  "nrg": "Energy",
+  "jetons": "Tokens",
+  "nrgAria": "Energy: {nrg} / {max}",
+  "jetonAria": "Tokens: {jetons}",
+  "full": "Energy is full.",
+  "nextIn": "Next energy: {time} (1 every {minutes, plural, one {# minute} other {# minutes}})",
+  "earnDaily": "Give {goal} answers a day: +{jetons, plural, one {# token} other {# tokens}} (today {done}/{goal})",
+  "earnStreak": "Streak rewards: day 7 / 14 +5 / +10, day 21 / 42 +12 / +18, +25 every 30 days after day 90",
+  "refill": "Refill energy ({cost, plural, one {# token} other {# tokens}})",
+  "refillFailed": "Energy could not be refilled"
 }

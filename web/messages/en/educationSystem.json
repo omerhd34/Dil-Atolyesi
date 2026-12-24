@@ -1,30 +1,30 @@
 {
-  "title": "Eğitim Sistemi",
-  "subtitle": "Önce kısa bir seviye sınavıyla başlangıç basamağını belirlersin, ardından seviyene uygun derslerle ilerlersin. **Yapay zeka (AI)** destekli **çoktan seçmeli**, **boşluk doldurma**, **doğru/yanlış**, **dinleyip yazma**, **bulmaca** ve **eşleştirme** alıştırmalarıyla öğrendiklerini pekiştirir, panelinden gelişimini takip edersin.",
+  "title": "How Learning Works",
+  "subtitle": "Start with a short placement test to find your starting step, then move forward with lessons that match your level. Reinforce what you learn with **AI-powered** **multiple choice**, **fill in the blanks**, **true/false**, **listen and write**, **puzzle** and **matching** exercises, and track your progress from your dashboard.",
   "steps": {
     "level": {
-      "title": "Seviyeni belirle",
-      "body": "Üye olduktan sonra kısa bir **seviye sınavına** girer ve **A1** ile **C2** arasında bir basamağa yerleştirilirsin. Sonuç yalnızca bir öneridir: istersen daha alt bir seviyeden, hatta **A1**'den başlayıp temelini baştan kurabilirsin."
+      "title": "Find your level",
+      "body": "After you sign up, you take a short **placement test** and are placed on a step between **A1** and **C2**. The result is only a suggestion: you can start at a lower level, even **A1**, and rebuild your foundation from scratch."
     },
     "lessons": {
-      "title": "Günlük derslerle ilerle",
-      "body": "Seviyene uygun dersler sırayla açılır. Her ders **tek bir bölüme** odaklanır: dinleme, okuma, yazma, konuşma ya da dil bilgisi. Boş günlerde fazlasını yapabilir, yoğun günlerde **kısa bir çalışmayla** yetinebilirsin."
+      "title": "Move forward with daily lessons",
+      "body": "Lessons for your level unlock in order. Each lesson focuses on **a single skill**: listening, reading, writing, speaking or grammar. Do more on free days, or settle for **a short session** on busy ones."
     },
     "practice": {
-      "title": "Yapay zeka ile pekiştir",
-      "body": "Her dersin ardından **yapay zeka** senin için alıştırma seti hazırlar: çoktan seçmeli, boşluk doldurma, doğru/yanlış, dinleyip yazma, bulmaca ve eşleştirme. Zorlandığın bölümler setlerde **daha sık** karşına çıkar."
+      "title": "Reinforce with AI",
+      "body": "After each lesson, **AI** prepares an exercise set for you: multiple choice, fill in the blanks, true/false, listen and write, puzzle and matching. The areas you struggle with come up **more often** in your sets."
     },
     "progress": {
-      "title": "İlerlemeni gör",
-      "body": "Tamamladığın dersler, güçlenen kelimelerin ve sıradaki adımın panelinde tek bakışta durur. Hangi bölümde **daha fazla pratik** gerektiğini net görür, çalışmanı buna göre planlarsın."
+      "title": "See your progress",
+      "body": "Your completed lessons, the words you are strengthening and your next step are all visible at a glance on your dashboard. You can clearly see which areas need **more practice** and plan your study around them."
     },
     "vocabulary": {
-      "title": "Kelime çalışması",
-      "body": "Kelimeleri **kelime defterine** ekleyip **çalışma süreni** başlatırsın. Süre dolunca sınava defter sayfasından girersin; doğru bildiklerin bilinenlere geçer, tekrar etmek istediklerin **aralıklı tekrarla** yeniden karşına çıkar."
+      "title": "Vocabulary practice",
+      "body": "Add words to your **word notebook** and start your **study timer**. When time is up, take the test from the notebook page; the words you get right move to your known words, and the ones you want to review come back through **spaced repetition**."
     },
     "levelAdvance": {
-      "title": "Yeterlilik ile yüksel",
-      "body": "Seviyendeki bölümleri bitirince **yeterlilik sınavına** girebilirsin. Sınavı geçtiğinde bir üst **dil seviyesi** açılır ve kilitli içerikler sırayla erişimine sunulur."
+      "title": "Level up with a proficiency test",
+      "body": "Once you finish the sections in your level, you can take the **proficiency test**. When you pass, the next **language level** opens and its locked content becomes available in order."
     }
   }
 }

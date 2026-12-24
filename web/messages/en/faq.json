@@ -1,106 +1,106 @@
 {
   "howTo": {
-    "title": "Nasıl ilerlerim?",
-    "subtitle": "Her gün bu **6 adımı** izlersen seviyeni **dengeli** ve **kesintisiz** ilerletirsin. Her kart seni ilgili bölüme götürür.",
+    "title": "How do I make progress?",
+    "subtitle": "Follow these **6 steps** every day to move your level forward in a **balanced** and **steady** way. Each card takes you to the related section.",
     "steps": {
       "overview": {
-        "title": "Kontrol Paneli'nden başla",
-        "body": "**Seviye ilerlemeni**, **günlük görevlerini** ve **kaldığın yeri** tek bakışta gör. **Devam et** kartı seni son çalıştığın içeriğe, **odak** kartı en çok geride kalan beceriye götürür.",
-        "cta": "Kontrol Paneli'ne git"
+        "title": "Start from the Dashboard",
+        "body": "See your **level progress**, your **daily tasks** and **where you left off** at a glance. The **Continue** card takes you to the last content you studied, and the **focus** card takes you to the skill that is furthest behind.",
+        "cta": "Go to Dashboard"
       },
       "grammar": {
-        "title": "Dil Bilgisi'nde bölüm bölüm ilerle",
-        "body": "Seviyene uygun bölümde önce **bölüm anlatımını** oku, sonra **alıştırmaları** çöz ve **bölüm sınavını** geç. Bölümler **3'lü gruplar** hâlinde açılır; bir grubun **3 bölümünü** ve **Karma Alıştırmalar**'ını bitirince **sıradaki grup** açılır.",
-        "cta": "Dil Bilgisi'ne git"
+        "title": "Work through Grammar section by section",
+        "body": "In a section that matches your level, first read the **lesson**, then do the **exercises** and pass the **section test**. Sections unlock in **groups of 3**; when you finish a group's **3 sections** and its **Mixed Exercises**, the **next group** unlocks.",
+        "cta": "Go to Grammar"
       },
       "vocabulary": {
-        "title": "Kelime defterini büyüt",
-        "body": "Öğrenmek istediğin kelimeleri **kelime defterine** ekle. Defterde **en az 10 kelime** olunca alıştırma açılır; bir kelimeyi **5 kez doğru** bilince **bilinenlere** geçer. **24 saatte** en fazla **{limit} kelime** ekleyebilirsin.",
-        "cta": "Kelime Bilgisi'ne git"
+        "title": "Grow your word notebook",
+        "body": "Add the words you want to learn to your **word notebook**. Practice unlocks once the notebook has **at least 10 words**; when you get a word **right 5 times**, it moves to your **known words**. You can add up to **{limit} words** every **24 hours**.",
+        "cta": "Go to Vocabulary"
       },
       "skills": {
-        "title": "Altı beceriyi dengede tut",
-        "body": "Seviye ilerlemen **altı becerinin ortalamasıyla** hesaplanır; **Dil Bilgisi** ve **Kelime Bilgisi**'nin yanında **Okuma**, **Dinleme**, **Yazma** ve **Konuşma**'yı da ihmal etme. Bu bölümlerde **alıştırmalar** bitmeden bölüm **tamamlanmış sayılmaz**.",
-        "cta": "Okuma'ya git"
+        "title": "Keep all six skills in balance",
+        "body": "Your level progress is calculated from the **average of six skills**; alongside **Grammar** and **Vocabulary**, do not neglect **Reading**, **Listening**, **Writing** and **Speaking**. In these areas, a section **does not count as complete** until its **exercises** are finished.",
+        "cta": "Go to Reading"
       },
       "levelExam": {
-        "title": "Yeterlilik sınavıyla seviye atla",
-        "body": "Seviyendeki **dil bilgisi bölümlerini** ve **alıştırmaları** bitirince o seviyenin **yeterlilik sınavına** gir. Sınavı geçtiğinde **bir üst seviye** açılır.",
-        "cta": "Sınava hazırlan"
+        "title": "Level up with the proficiency test",
+        "body": "Once you finish the **grammar sections** and **exercises** in your level, take that level's **proficiency test**. When you pass, the **next level** unlocks.",
+        "cta": "Prepare for the test"
       },
       "progress": {
-        "title": "Serini koru, ilerlemeni izle",
-        "body": "**XP**'ni, **seviye durumunu** ve **bilinen kelimelerini** takip et. Her gün **kısa da olsa** çalışmak **serini** korur; boş geçen bir gün seriyi sıfırlar.",
-        "cta": "Başarılarına bak"
+        "title": "Keep your streak and follow your progress",
+        "body": "Keep track of your **XP**, your **level status** and your **known words**. Studying every day, **even briefly**, protects your **streak**; missing a day resets it.",
+        "cta": "View your achievements"
       }
     }
   },
   "categories": {
-    "start": "Başlarken",
-    "rules": "Kurallar ve kilitler",
-    "points": "Puanlar ve ödüller",
-    "account": "Hesap ve iletişim"
+    "start": "Getting started",
+    "rules": "Rules and locks",
+    "points": "Points and rewards",
+    "account": "Account and contact"
   },
   "items": {
     "what": {
-      "question": "Dil Atölyesi nedir?",
-      "answer": "**Dil Atölyesi**, İngilizceyi kendi hızında çalışman için kurulmuş bir öğrenme platformudur. **Dil Bilgisi**, **Kelime Bilgisi**, **Okuma**, **Dinleme**, **Yazma** ve **Konuşma** aynı atölyede durur; oyunlar ve panel de ilerlemeni görünür kılar. Ne zaman çalışacağını ve ne kadar ilerleyeceğini sen belirlersin."
+      "question": "What is Dil Atölyesi?",
+      "answer": "**Dil Atölyesi** is a learning platform built for studying English at your own pace. **Grammar**, **Vocabulary**, **Reading**, **Listening**, **Writing** and **Speaking** all live in the same workshop, while games and the dashboard make your progress visible. You decide when to study and how far to go."
     },
     "level": {
-      "question": "Hangi seviyeden başlamalıyım?",
-      "answer": "Yol **A1**’den **C2**’ye kadar sıralıdır. Kısa bir **seviye sınavı** sana uygun basamağı önerir; bu sonuç bir zorunluluk değildir. Temelini güçlendirmek istersen **A1**’den de başlayabilirsin. Bir üst seviye, bulunduğun seviyedeki içerikleri bitirip o seviyenin **yeterlilik sınavını** geçince açılır."
+      "question": "Which level should I start from?",
+      "answer": "The path runs in order from **A1** to **C2**. A short **placement test** suggests the right step for you, but you do not have to follow the result. If you want to strengthen your foundation, you can also start from **A1**. The next level unlocks when you finish the content in your current level and pass its **proficiency test**."
     },
     "time": {
-      "question": "Günde ne kadar çalışmalıyım?",
-      "answer": "Zorunlu bir süre yoktur. Yoğun bir günde **kısa bir çalışma** serini korumaya yeter; vaktin varsa daha uzun oturabilirsin. Uygulamada **10 dakika** aktif kalınca **+100 güç** toplama hakkın açılır. Paneldeki **4 günlük görev** aynı gün içinde **Kelime Bilgisi**, **Dil Bilgisi**, bir **beceri** ve bir **oyun** adımı ister."
+      "question": "How much should I study each day?",
+      "answer": "There is no required amount of time. On a busy day, **a short session** is enough to keep your streak; if you have time, you can study for longer. After **10 minutes** of activity in the app, you can collect **+100 energy**. The **4 daily tasks** on your dashboard ask for one **Vocabulary**, one **Grammar**, one **skill** and one **game** step within the same day."
     },
     "levelLock": {
-      "question": "Neden bazı seviyeler kilitli?",
-      "answer": "Bir üst CEFR seviyesini ancak alt seviyenin yeterlilik sınavını geçerek açarsın; kilitli seviyedeki içeriklere giremezsin."
+      "question": "Why are some levels locked?",
+      "answer": "You can only unlock the next CEFR level by **passing the proficiency test** of the level below it; you cannot open content in a **locked level**."
     },
     "grammarOrder": {
-      "question": "Dil Bilgisi'nde sıradaki bölüm neden açılmıyor?",
-      "answer": "Dil Bilgisi'nde her bölüm için önce **bölüm anlatımı**, sonra **alıştırmalar** ve **bölüm sınavı** vardır. **Alıştırmalar**, bölümde gereken **süreyi tamamlayınca**; **bölüm sınavı** ise **tüm alıştırmaları bitirince** açılır. Bölümler **3'lü gruplar** hâlinde açılır: bir grubun **3 bölümünü** bitirince **Karma Alıştırmalar** açılır, onu da tamamlayınca **sıradaki 3 bölüm** açılır."
+      "question": "Why is the next Grammar section not unlocking?",
+      "answer": "Each Grammar section starts with the **lesson**, followed by the **exercises** and the **section test**. The **exercises** unlock when you **complete the required time** in the section, and the **section test** unlocks when you **finish all the exercises**. Sections unlock in **groups of 3**: when you finish a group's **3 sections**, its **Mixed Exercises** unlock, and when you complete those, the **next 3 sections** unlock."
     },
     "vocabularyWindow": {
-      "question": "Kelime Bilgisi'nde neden bazı bölümler kapalı?",
-      "answer": "**Kelime Bilgisi**'nde aynı seviyede aynı anda en fazla {window} bölüm açıktır; açık bölümlerden birini bitirince sıradaki bölüm açılır."
+      "question": "Why are some Vocabulary sections closed?",
+      "answer": "In **Vocabulary**, **up to {window} sections** can be open at the same time within a level; when you **finish** one of the open sections, the next one unlocks."
     },
     "wordPractice": {
-      "question": "Kelime defteri alıştırması nasıl çalışır?",
-      "answer": "Kelime defterinde en az 10 kelime olunca alıştırma açılır. Bir kelimeyi alıştırmalarda 5 kez doğru bilince kelime bilinenlere eklenir ve defterden çıkar."
+      "question": "How does word notebook practice work?",
+      "answer": "Practice unlocks once your word notebook has **at least 10 words**. When you get a word **right 5 times** in the exercises, it is **added to your known words** and removed from the notebook."
     },
     "wordQuota": {
-      "question": "Neden yeni kelime ekleyemiyorum?",
-      "answer": "Kelime defterine 24 saat içinde en fazla {limit} kelime ekleyebilirsin. Bu sınıra ulaşırsan yeni kelime eklemek ve kelimeleri bilinenlere işaretlemek 24 saat kapanır; süre dolunca hakkın yeniden açılır."
+      "question": "Why can I not add new words?",
+      "answer": "You can add **up to {limit} words within 24 hours** to your word notebook. If you reach this limit, adding new words and marking words as known are **disabled for 24 hours**; when the time is up, you can add words again."
     },
     "skillsCompletion": {
-      "question": "Beceri bölümü ne zaman tamamlanmış sayılır?",
-      "answer": "Reading, Listening, Writing ve Speaking bölümlerinde içeriği dinleyip veya okuyup alıştırmaları tamamlamadan bölüm tamamlanmış sayılmaz."
+      "question": "When does a skill section count as complete?",
+      "answer": "In Reading, Listening, Writing and Speaking, listening to or reading the content is not enough: a section **does not count as complete** until you **finish its exercises**."
     },
     "xp": {
-      "question": "XP nedir ve nasıl kazanırım?",
-      "answer": "**XP(Experience Points)**, çalışmalarından biriken ilerleme puanıdır. **Grammar**’da bölüm süresi, alıştırma, bölüm sınavı ve **yeterlilik sınavı**; **Kelime Bilgisi**’nde öğrenme, süre ve sınav; **Okuma**, **Dinleme**, **Yazma** ve **Konuşma** çalışmalarından kazanırsın. Aynı içeriği yeniden yapmak ek **XP** vermez; puan ilk tamamlamada yazılır. Günün **4 görevini** bitirdiğinde bir kez **+200 XP** alırsın. Gün içinde iki kez, **30 dakika** süren **2× XP** penceresi açılabilir; o aralıkta kazandığın puan ikiye katlanır. Günlük **+200 XP** bonusu bu çarpana girmez."
+      "question": "What is XP and how do I earn it?",
+      "answer": "**XP (Experience Points)** are the progress points you build up as you study. In **Grammar**, you earn them from section time, exercises, section tests and the **proficiency test**; in **Vocabulary**, from learning, study time and tests; and also from your **Reading**, **Listening**, **Writing** and **Speaking** work. Repeating the same content does not give extra **XP**; points are awarded the first time you complete it. When you finish all **4 daily tasks**, you get **+200 XP** once that day. A **2× XP** window lasting **30 minutes** can open twice a day; points you earn during it are doubled. The daily **+200 XP** bonus is not affected by this multiplier."
     },
     "nrg": {
-      "question": "Güç nedir ve nasıl kazanırım?",
-      "answer": "**Güç**, soru yanıtlarken harcadığın kaynaktır; her cevap **1 güç** gider. Yeni hesap **50 güç** ile açılır. Uygulamada aktifken **10 dakika** dolunca **Topla** ile **+100 güç** alırsın. Topladıktan sonra süre baştan sayılır; bekleyen hak birikmez. Günde en fazla **100** kez toplayabilir, en fazla **1000 güç** tutabilirsin. Depo doluyken toplama yeni güç eklemez."
+      "question": "What is energy and how do I earn it?",
+      "answer": "**Energy** is what you spend when answering questions; each answer costs **1 energy**. A new account starts with **50 energy**. After **10 minutes** of activity in the app, you get **+100 energy** with **Collect**. The timer restarts after you collect; uncollected rewards do not add up. You can collect up to **100** times a day and hold up to **1000 energy**. Collecting while your storage is full does not add any energy."
     },
     "jeton": {
-      "question": "Jeton nedir ve nasıl kazanırım?",
-      "answer": "**Jeton**, atölyedeki ödül birimidir. **1000 gücü** **Jeton Al** ile **1 Jetona** çevirirsin. Seri ödülleri: **7.** günde **5**, **14.** günde **10**, **21.** günde **12**, **42.** günde **18 Jeton**; **90.** günden sonra her **30** günde **25 Jeton**. Haftalık **XP** sıralamasında **1.** sıra **15**, **2.** **10**, **3.** **5**, **4.** **4**, **5–10.** sıra **2 Jeton** alır. **Jeton**, **XP**’yi ve sıralamadaki puanını değiştirmez."
+      "question": "What are tokens and how do I earn them?",
+      "answer": "**Tokens** are the workshop's reward currency. You convert **1000 energy** into **1 token** with **Get Token**. Streak rewards: **5 tokens** on day **7**, **10** on day **14**, **12** on day **21** and **18** on day **42**; after day **90**, **25 tokens** every **30** days. In the weekly **XP** ranking, **1st** place gets **15 tokens**, **2nd** gets **10**, **3rd** gets **5**, **4th** gets **4** and **5th–10th** get **2**. **Tokens** do not change your **XP** or your ranking score."
     },
     "streak": {
-      "question": "Seri nasıl işler?",
-      "answer": "**Seri**, art arda çalıştığın gün sayısıdır. Gün, **Türkiye saatiyle** gece yarısında yenilenir. O gün **XP** kazandıran bir çalışma yaptığında seri ilerler; aynı gün içinde ikinci kez artmaz. Bir günü boş bırakırsan seri **0**’a döner. **7**, **14**, **21** ve **42.** günlerde ve **90.** günden itibaren her **30** günde **Jeton** ödülü açılır."
+      "question": "How do streaks work?",
+      "answer": "Your **streak** is the number of days in a row you have studied. The day resets at midnight **Türkiye time**. Your streak grows when you do an activity that earns **XP** that day; it does not grow a second time on the same day. If you miss a day, your streak goes back to **0**. **Token** rewards unlock on days **7**, **14**, **21** and **42**, and every **30** days from day **90** onwards."
     },
     "google": {
-      "question": "Google ile kaydoldum, neden şifremle giriş yapamıyorum?",
-      "answer": "**Google** ile açılan hesapta başlangıçta bir Dil Atölyesi şifresi yoktur. Google hesabının şifresi burada geçerli değildir; **Google ile giriş yap** butonunu kullan. E-posta ve şifreyle de girmek istersen, girişten sonra **Ayarlar** içindeki **Şifre belirle** bölümünden bir şifre oluştur. Şifre belirlemeden **Şifremi Unuttum** bu hesap için çalışmaz."
+      "question": "I signed up with Google. Why can I not log in with my password?",
+      "answer": "An account created with **Google** does not have a Dil Atölyesi password at first. Your Google account password does not work here; use the **Sign in with Google** button. If you also want to log in with your email and a password, create one after signing in, under **Set password** in **Settings**. **Forgot Password** does not work for this account until you set a password."
     },
     "contact": {
-      "question": "Yardım için kime yazabilirim?",
-      "answer": "**İletişim** sayfasından ya da **admin@dilatolyesi.com** adresinden yazabilirsin. Genelde bir iş günü içinde dönüş yaparız."
+      "question": "Who can I write to for help?",
+      "answer": "You can write to us from the **Contact** page or at **admin@dilatolyesi.com**. We usually reply within one business day."
     }
   }
 }
