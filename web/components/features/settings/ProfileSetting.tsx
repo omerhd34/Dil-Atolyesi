@@ -32,6 +32,8 @@ type FieldErrors = {
   phone?: string;
 };
 
+const PHOTO_SPECS = ["256×256 px", "JPEG", "PNG", "WebP"];
+
 type PendingAvatar =
   | { type: "unchanged" }
   | { type: "upload"; dataUrl: string }
@@ -199,12 +201,7 @@ export function ProfileSetting() {
       id="profil"
       titleId="settings-profile"
       title={t("profile")}
-      description={
-        <>
-          <p>{<BoldMessageText text={t("profileHint")} />}</p>
-          <p> {<BoldMessageText text={t("profilePhotoSpec")} />}</p>
-        </>
-      }
+      description={<p>{<BoldMessageText text={t("profileHint")} />}</p>}
       icon={<UserRound className="size-5" aria-hidden />}
     >
       <form
@@ -262,15 +259,15 @@ export function ProfileSetting() {
           </div>
         </div>
 
-        <div className="rounded-2xl border border-brand-200/80 bg-surface-muted/60 p-4 dark:border-brand-700/70 dark:bg-brand-950/40">
-          <div className="flex flex-wrap items-center gap-4">
+        <div className="rounded-2xl border border-brand-200/80 bg-surface-muted/60 p-4 sm:p-5 dark:border-brand-700/70 dark:bg-brand-950/40">
+          <div className="flex flex-wrap items-center gap-4 @lg:gap-5">
             <ProfileAvatar
               name={user.name}
               email={user.email}
               avatarUrl={user.avatarUrl}
               previewSrc={previewSrc}
               shape="rounded"
-              className="aspect-square size-24 shrink-0 ring-1 ring-brand-900/10 sm:size-28 dark:ring-white/10"
+              className="aspect-square size-24 shrink-0 shadow-md ring-2 ring-white/80 sm:size-28 dark:ring-white/15"
               fallbackClassName="text-lg"
               editable
               uploading={isSaving}
@@ -278,7 +275,7 @@ export function ProfileSetting() {
               label={t("profilePhotoChange")}
             />
 
-            <div className="flex min-w-fit flex-1 flex-wrap items-center gap-2">
+            <div className="flex min-w-fit flex-wrap items-center gap-2">
               <div className="inline-grid grid-cols-[1fr] gap-2">
                 <Button
                   type="button"
@@ -305,9 +302,9 @@ export function ProfileSetting() {
                 {canRemovePhoto ? (
                   <Button
                     type="button"
-                    variant="destructive"
+                    variant="outline"
                     size="sm"
-                    className="h-9 w-full"
+                    className="h-9 w-full bg-background text-destructive hover:bg-destructive/10 hover:text-destructive dark:hover:text-destructive"
                     disabled={isSaving}
                     onClick={() => {
                       setAvatarError(null);
@@ -319,16 +316,32 @@ export function ProfileSetting() {
                   </Button>
                 ) : null}
               </div>
-
-              {avatarError ? (
-                <p
-                  className="text-xs text-red-600 dark:text-red-400"
-                  role="alert"
-                >
-                  {avatarError}
-                </p>
-              ) : null}
             </div>
+
+            <div className="flex min-w-48 flex-1 flex-col gap-2">
+              <p className="text-sm font-medium text-brand-950 dark:text-brand-100">
+                {<BoldMessageText text={t("profilePhotoSpec")} />}
+              </p>
+              <ul className="grid w-fit grid-cols-2 gap-1.5">
+                {PHOTO_SPECS.map((spec) => (
+                  <li
+                    key={spec}
+                    className="rounded-full bg-sky-500/10 px-2.5 py-0.5 text-center text-xs font-medium text-sky-800 tabular-nums dark:bg-sky-400/15 dark:text-sky-200"
+                  >
+                    {spec}
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {avatarError ? (
+              <p
+                className="basis-full text-xs text-red-600 dark:text-red-400"
+                role="alert"
+              >
+                {avatarError}
+              </p>
+            ) : null}
           </div>
         </div>
 

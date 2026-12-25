@@ -4,10 +4,33 @@ import { Button } from "@/components/ui/Button";
 
 import { useEffect, useState, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
-import { Bell, BookOpen, Check, Mail, MonitorSmartphone } from "lucide-react";
+import {
+  Bell,
+  BookOpen,
+  CalendarClock,
+  Check,
+  Clock,
+  Dumbbell,
+  Flame,
+  Mail,
+  MonitorSmartphone,
+} from "lucide-react";
+import {
+  Select,
+  SelectContent,
+  SelectGroup,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
 import { SettingsSection } from "@/components/features/settings/SettingsSection";
 import { useNotificationPreferences } from "@/hooks/useNotificationPreferences";
 import { requestBrowserNotificationPermission } from "@/lib/browserNotification";
+import {
+  formatReminderHour,
+  REMINDER_HOURS,
+} from "@/lib/reminderEmailSchedule";
+import { VOCABULARY_PRACTICE_MIN_WORDS } from "@/lib/vocabularyLimits";
 import { cn } from "@/lib/utils";
 import { useAuthStore } from "@/store/authStore";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
@@ -69,6 +92,78 @@ function NotificationRow({
           <Check className="size-3.5" strokeWidth={2.5} />
         </span>
       </Button>
+    </li>
+  );
+}
+
+function ReminderHourRow({
+  title,
+  description,
+  hour,
+  disabled,
+  onHourChange,
+}: {
+  title: string;
+  description: string;
+  hour: number;
+  disabled?: boolean;
+  onHourChange: (hour: number) => void;
+}) {
+  return (
+    <li
+      className={cn(
+        "flex w-full items-center gap-3 rounded-xl border border-border bg-background/80 px-3.5 py-3 dark:bg-brand-950/40",
+        disabled && "opacity-60",
+      )}
+    >
+      <span className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg bg-brand-100 text-brand-700 dark:bg-brand-900 dark:text-brand-200">
+        <Clock className="size-3.5" aria-hidden />
+      </span>
+      <span className="min-w-0 flex-1 space-y-0.5">
+        <span className="block text-sm font-medium text-brand-950 dark:text-brand-100">
+          {title}
+        </span>
+        <span className="block text-xs leading-snug text-brand-600 dark:text-brand-400">
+          {description}
+        </span>
+      </span>
+      <Select
+        value={hour}
+        disabled={disabled}
+        onValueChange={(value) => {
+          if (value != null) {
+            onHourChange(value);
+          }
+        }}
+      >
+        <SelectTrigger
+          aria-label={title}
+          className="shrink-0 cursor-pointer tabular-nums"
+        >
+          <SelectValue>{formatReminderHour(hour)}</SelectValue>
+        </SelectTrigger>
+        <SelectContent
+          align="end"
+          alignItemWithTrigger={false}
+          sideOffset={8}
+          className="w-68 rounded-2xl bg-white/95 p-1.5 shadow-xl ring-brand-950/10 backdrop-blur-xl dark:bg-brand-950/95 dark:ring-white/15"
+        >
+          <SelectGroup className="grid grid-cols-4 gap-1">
+            {REMINDER_HOURS.map((option) => (
+              <SelectItem
+                key={option}
+                value={option}
+                className={cn(
+                  "cursor-pointer justify-center rounded-lg px-0 py-2 font-medium tabular-nums transition-colors focus:bg-sky-500/15 dark:focus:bg-sky-400/20 [&>div]:justify-center [&>span]:hidden!",
+                  option === hour && "bg-sky-600! text-white! **:text-white!",
+                )}
+              >
+                {formatReminderHour(option)}
+              </SelectItem>
+            ))}
+          </SelectGroup>
+        </SelectContent>
+      </Select>
     </li>
   );
 }
@@ -162,6 +257,25 @@ export function NotificationSettingsSection() {
     >
       <div className="flex flex-col gap-4">
         <NotificationSubsection
+          titleId="settings-notifications-schedule"
+          title={t("notificationsScheduleTitle")}
+          ariaLabel={t("notificationsScheduleTitle")}
+        >
+          <ReminderHourRow
+            title={t("notificationsReminderHour")}
+            description={t("notificationsReminderHourHint")}
+            hour={preferences.reminderHour}
+            disabled={
+              !preferences.learnMissedDay &&
+              !preferences.streakAtRisk &&
+              !preferences.studyBreak &&
+              !preferences.testReady
+            }
+            onHourChange={(reminderHour) => patchPreferences({ reminderHour })}
+          />
+        </NotificationSubsection>
+
+        <NotificationSubsection
           titleId="settings-notifications-reminders"
           title={t("notificationsRemindersTitle")}
           ariaLabel={t("notificationsRemindersTitle")}
@@ -173,6 +287,35 @@ export function NotificationSettingsSection() {
             checked={preferences.learnMissedDay}
             onCheckedChange={(checked) =>
               patchPreferences({ learnMissedDay: checked })
+            }
+          />
+          <NotificationRow
+            title={t("notificationsStreakAtRisk")}
+            description={t("notificationsStreakAtRiskHint")}
+            icon={<Flame className="size-3.5" aria-hidden />}
+            checked={preferences.streakAtRisk}
+            onCheckedChange={(checked) =>
+              patchPreferences({ streakAtRisk: checked })
+            }
+          />
+          <NotificationRow
+            title={t("notificationsTestReady")}
+            description={t("notificationsTestReadyHint", {
+              min: VOCABULARY_PRACTICE_MIN_WORDS,
+            })}
+            icon={<Dumbbell className="size-3.5" aria-hidden />}
+            checked={preferences.testReady}
+            onCheckedChange={(checked) =>
+              patchPreferences({ testReady: checked })
+            }
+          />
+          <NotificationRow
+            title={t("notificationsStudyBreak")}
+            description={t("notificationsStudyBreakHint")}
+            icon={<CalendarClock className="size-3.5" aria-hidden />}
+            checked={preferences.studyBreak}
+            onCheckedChange={(checked) =>
+              patchPreferences({ studyBreak: checked })
             }
           />
         </NotificationSubsection>
