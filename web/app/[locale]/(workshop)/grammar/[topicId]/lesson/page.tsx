@@ -4,7 +4,6 @@ import { cookies } from "next/headers";
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { TopicContentMissing } from "@/components/features/topics/TopicContentMissing";
-import { TopicLessonProgressTracker } from "@/components/features/topics/TopicLessonProgressTracker";
 import { TopicLessonView } from "@/components/features/topics/TopicLessonView";
 import { TopicGrammarAccessGate } from "@/components/features/topics/TopicGrammarAccessGate";
 import { TopicLevelLocked } from "@/components/features/topics/TopicLevelLocked";
@@ -98,7 +97,7 @@ export default async function TopicLessonPage({ params }: PageProps) {
   const requiredLevel = getRequiredLevelToUnlock(topic.level);
 
   return (
-    <div className="mx-auto w-full max-w-7xl space-y-8 px-4 pt-0 pb-4 sm:px-6 sm:pb-6 lg:px-8 lg:pb-8">
+    <div className="mx-auto w-full max-w-7xl space-y-8 [&>header]:mb-3 px-4 pt-0 pb-4 sm:px-6 sm:pb-6 lg:px-8 lg:pb-8">
       <TopicPageHeader
         topicId={topic.id}
         title={topic.title}
@@ -118,7 +117,6 @@ export default async function TopicLessonPage({ params }: PageProps) {
           lockedKind="topic"
           displayIndex={index}
         >
-          <TopicLessonProgressTracker topicId={topic.id} />
           {isTenseTopicId(topic.id) ? (
             <TenseLessonTimeline topicId={topic.id} />
           ) : null}
@@ -127,7 +125,7 @@ export default async function TopicLessonPage({ params }: PageProps) {
       ) : (
         <TopicContentMissing />
       )}
-      <TopicAdjacentNav topicId={topic.id} />
+      <TopicAdjacentNav topicId={topic.id} activeTab="lesson" />
     </div>
   );
 }

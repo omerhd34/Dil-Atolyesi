@@ -4,6 +4,7 @@ import {
   SectionExamples,
 } from "@/components/features/topics/LessonPartBlock";
 import { LessonIntroBlock } from "@/components/features/topics/LessonIntroBlock";
+import { cn } from "@/lib/utils";
 import { LessonParagraph } from "@/components/features/topics/LessonParagraph";
 import { LessonSectionHeader } from "@/components/features/topics/LessonSectionHeader";
 import { LessonSoundParts } from "@/components/features/topics/LessonSoundParts";
@@ -30,6 +31,7 @@ function LessonBlock({
   parts,
   visual,
   examplesLabel,
+  plain = false,
 }: {
   id: string;
   title?: string;
@@ -40,19 +42,19 @@ function LessonBlock({
   parts?: TopicLessonPart[];
   visual?: TopicLessonPart["visual"];
   examplesLabel: string;
+  plain?: boolean;
 }) {
   return (
     <section
       id={`section-${id}`}
-      aria-labelledby={title ? `heading-${id}` : undefined}
-      className="workshop-card scroll-mt-24 space-y-4"
+      aria-labelledby={title && !plain ? `heading-${id}` : undefined}
+      className={cn("scroll-mt-24 space-y-4", !plain && "workshop-card")}
     >
-      {title ? (
+      {title && !plain ? (
         <LessonSectionHeader
           id={id}
           title={title}
           titleEn={titleEn}
-          paragraphs={paragraphs}
           as="h2"
         />
       ) : null}
@@ -96,10 +98,11 @@ export async function TopicLessonView({ lesson, intro }: TopicLessonViewProps) {
     (lesson.paragraphs && lesson.paragraphs.length > 0) ||
     (lesson.examples && lesson.examples.length > 0),
   );
+  const isSinglePart = !hasRootContent && lesson.parts?.length === 1;
 
   return (
     <div className="space-y-8">
-      {intro && hasGrammarIntro(intro) ? (
+      {!isSinglePart && intro && hasGrammarIntro(intro) ? (
         <LessonIntroBlock paragraphs={introParagraphs} />
       ) : null}
 
@@ -127,6 +130,7 @@ export async function TopicLessonView({ lesson, intro }: TopicLessonViewProps) {
             parts={part.parts}
             visual={part.visual}
             examplesLabel={examplesLabel}
+            plain={isSinglePart}
           />
         ))
       )}

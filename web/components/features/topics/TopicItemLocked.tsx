@@ -1,14 +1,13 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { BookOpen, Clock, Lock, PencilLine } from "lucide-react";
+import { Lock, PencilLine } from "lucide-react";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { TOPIC_BATCH_INTERVAL } from "@/data/combinedExercises";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
-import { getLessonViewRequiredMs } from "@/lib/topicProgressStorage";
 
 export type TopicItemLockedKind =
-  "topic" | "combined" | "levelExam" | "tense" | "lesson" | "exercises";
+  "topic" | "combined" | "levelExam" | "tense" | "exercises";
 
 type TopicItemLockedProps = {
   kind: TopicItemLockedKind;
@@ -36,25 +35,6 @@ export function TopicItemLocked({
         <ButtonLink href={`/grammar/${topicId}/exercises`}>
           <PencilLine className="size-4" aria-hidden />
           {t("exercisesLockedCta")}
-        </ButtonLink>
-      </div>
-    );
-  }
-
-  if (kind === "lesson" && topicId) {
-    const minutes = Math.ceil(getLessonViewRequiredMs(topicId) / 60_000);
-    return (
-      <div className="workshop-card mx-auto max-w-lg space-y-4 text-center">
-        <span className="mx-auto inline-flex size-12 items-center justify-center rounded-full bg-sky-500/15 text-sky-600 dark:text-sky-300">
-          <Clock className="size-5" aria-hidden />
-        </span>
-        <h2 className="section-title">{t("lessonLockedTitle")}</h2>
-        <p className="page-subtitle mt-0">
-          <BoldMessageText text={t("lessonLockedBody", { minutes })} />
-        </p>
-        <ButtonLink href={`/grammar/${topicId}/lesson`}>
-          <BookOpen className="size-4" aria-hidden />
-          {t("lessonLockedCta")}
         </ButtonLink>
       </div>
     );

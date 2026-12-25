@@ -137,7 +137,7 @@ function LessonFlipCard({ example }: { example: TopicLessonExample }) {
   const noteText = lessonExampleNote(example.note);
   const note2Text = lessonExampleNote(example.note2);
   const note3Text = lessonExampleNote(example.note3);
-  const spoken = example.exampleEn ?? (example.speakTr ? meaningTr : spokenEn);
+  const spoken = example.exampleEn ?? spokenEn;
 
   function toggle() {
     setFlipped((value) => !value);

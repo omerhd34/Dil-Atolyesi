@@ -138,7 +138,6 @@ export default async function TopicExamPage({ params }: PageProps) {
           topicId={topic.id}
           lockedKind="topic"
           displayIndex={index}
-          requireLessonTime
           requireExercises
           fallback={<TopicExamIntroSkeleton />}
         >
@@ -156,7 +155,7 @@ export default async function TopicExamPage({ params }: PageProps) {
       ) : (
         <TopicContentMissing />
       )}
-      <TopicAdjacentNav topicId={topic.id} />
+      <TopicAdjacentNav topicId={topic.id} activeTab="exam" />
     </div>
   );
 }

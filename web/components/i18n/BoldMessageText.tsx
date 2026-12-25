@@ -1,4 +1,6 @@
 import { Fragment } from "react";
+import { LessonSpeakableText } from "@/components/features/topics/LessonSpeakableText";
+import { lessonInlineSpeech } from "@/lib/lessonInlineSpeech";
 import { normalizeMessageEmphasis } from "@/lib/i18n/messageEmphasis";
 import { cn } from "@/lib/utils";
 
@@ -6,8 +8,7 @@ const BOLD_SEGMENT = /\*\*([^*]+)\*\*/;
 const ENGLISH_MARKER = /\\([^\\]+)\\/g;
 
 type DisplayChunk =
-  | { kind: "text"; value: string }
-  | { kind: "en"; value: string };
+  { kind: "text"; value: string } | { kind: "en"; value: string };
 
 function parseLessonDisplayChunks(text: string): DisplayChunk[] {
   const chunks: DisplayChunk[] = [];
@@ -41,10 +42,12 @@ function InlineContent({
   text,
   emphasized = false,
   emphasisClassName,
+  speakEnglish,
 }: {
   text: string;
   emphasized?: boolean;
   emphasisClassName: string;
+  speakEnglish: boolean;
 }) {
   const chunks = parseLessonDisplayChunks(text);
   const hasEnglish = chunks.some((chunk) => chunk.kind === "en");
@@ -65,6 +68,17 @@ function InlineContent({
         if (chunk.kind === "en") {
           if (!chunk.value) {
             return null;
+          }
+          const spoken = speakEnglish ? lessonInlineSpeech(chunk.value) : null;
+          if (spoken) {
+            return (
+              <LessonSpeakableText
+                key={`en-${index}`}
+                text={chunk.value}
+                spoken={spoken}
+                className={englishClass(emphasized)}
+              />
+            );
           }
           return (
             <span key={`en-${index}`} className={englishClass(emphasized)}>
@@ -91,18 +105,24 @@ function InlineContent({
 type BoldMessageTextProps = {
   text: string;
   emphasisClassName?: string;
+  speakEnglish?: boolean;
 };
 
 export function BoldMessageText({
   text,
   emphasisClassName = defaultEmphasisClass,
+  speakEnglish = false,
 }: BoldMessageTextProps) {
   const normalized = normalizeMessageEmphasis(text);
   const parts = normalized.split(BOLD_SEGMENT);
 
   if (parts.length === 1) {
     return (
-      <InlineContent text={normalized} emphasisClassName={emphasisClassName} />
+      <InlineContent
+        text={normalized}
+        emphasisClassName={emphasisClassName}
+        speakEnglish={speakEnglish}
+      />
     );
   }
 
@@ -119,6 +139,7 @@ export function BoldMessageText({
               text={part}
               emphasized={emphasized}
               emphasisClassName={emphasisClassName}
+              speakEnglish={speakEnglish}
             />
           </Fragment>
         );

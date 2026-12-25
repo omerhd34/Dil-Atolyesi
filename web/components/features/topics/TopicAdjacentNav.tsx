@@ -1,10 +1,19 @@
 "use client";
 
-import { ArrowDownLeft, ArrowDownRight } from "lucide-react";
+import {
+  ArrowDownRight,
+  ClipboardCheck,
+  Lock,
+  PencilLine,
+} from "lucide-react";
 import { useTranslations } from "next-intl";
+import { Button } from "@/components/ui/Button";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { getDashboardTopicById } from "@/data/grammar/dashboardTopics";
-import { skillLevelPath } from "@/lib/cefrPaths";
+import {
+  useGrammarExercisesDone,
+  useGrammarPendingWork,
+} from "@/hooks/useGrammarExercisesDone";
 import {
   getAdjacentGrammarTopics,
   getGrammarTopicWorkshopHref,
@@ -13,49 +22,71 @@ import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type TopicAdjacentNavProps = {
   topicId: string;
+  activeTab: "lesson" | "exam";
 };
 
-export function TopicAdjacentNav({ topicId }: TopicAdjacentNavProps) {
+export function TopicAdjacentNav({
+  topicId,
+  activeTab,
+}: TopicAdjacentNavProps) {
   const t = useTranslations("Topic");
-  const { previous, next } = getAdjacentGrammarTopics(topicId);
+  const { next } = getAdjacentGrammarTopics(topicId);
   const current = getDashboardTopicById(topicId);
-  const backHref = current ? skillLevelPath("/grammar", current.level) : null;
+  const exercisesDone = useGrammarExercisesDone(topicId);
+  const { exercisesPending, testPending } = useGrammarPendingWork(topicId);
+  const isRegularTopic = Boolean(current && !current.isExam);
+  const showExercises = isRegularTopic && exercisesPending;
+  const showTest = isRegularTopic && testPending && activeTab !== "exam";
 
-  if (!next && !previous && !backHref) {
+  if (!next && !showExercises && !showTest) {
     return null;
   }
 
   return (
     <nav
       aria-label={t("topicAdjacentNavAria")}
-      className="flex flex-wrap items-center justify-between gap-2 border-t border-border pt-6"
+      className="flex flex-wrap items-center gap-2 border-t border-border pt-6"
     >
-      <div className="flex flex-wrap items-center gap-2">
-        {backHref ? (
-          <ButtonLink href={backHref} variant="outline" className="gap-2">
-            <ArrowDownLeft className="size-4" aria-hidden />
-            {<BoldMessageText text={t("backToTopics")} />}
-          </ButtonLink>
-        ) : null}
-        {previous ? (
-          <ButtonLink
-            href={getGrammarTopicWorkshopHref(previous, "lesson")}
-            variant="outline"
-            size="sm"
-            className="gap-1.5"
-            aria-label={`${t("previousTopic")}: ${previous.title}`}
-          >
-            <ArrowDownLeft className="size-4" aria-hidden />
-            {<BoldMessageText text={t("previousTopic")} />}
-          </ButtonLink>
-        ) : null}
-      </div>
+      {showExercises ? (
+        <ButtonLink
+          href={`/grammar/${topicId}/exercises`}
+          variant="outline"
+          size="sm"
+          className="gap-1.5"
+        >
+          <PencilLine className="size-4" aria-hidden />
+          {<BoldMessageText text={t("exercises")} />}
+        </ButtonLink>
+      ) : null}
+      {showTest && exercisesDone ? (
+        <ButtonLink
+          href={`/grammar/${topicId}/exam`}
+          variant="outline"
+          size="sm"
+          className="gap-1.5"
+        >
+          <ClipboardCheck className="size-4" aria-hidden />
+          {<BoldMessageText text={t("topicExamTab")} />}
+        </ButtonLink>
+      ) : showTest ? (
+        <Button
+          type="button"
+          variant="outline"
+          size="sm"
+          className="gap-1.5"
+          title={t("exercisesLockedTitle")}
+          disabled
+        >
+          <Lock className="size-4" aria-hidden />
+          {<BoldMessageText text={t("topicExamTab")} />}
+        </Button>
+      ) : null}
       {next ? (
         <ButtonLink
           href={getGrammarTopicWorkshopHref(next, "lesson")}
           variant="outline"
           size="sm"
-          className="gap-1.5"
+          className="ml-auto gap-1.5"
           aria-label={`${t("nextTopic")}: ${next.title}`}
         >
           {<BoldMessageText text={t("nextTopic")} />}

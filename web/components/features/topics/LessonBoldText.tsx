@@ -1,5 +1,10 @@
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
-export function LessonBoldText({ text }: { text: string }) {
-  return <BoldMessageText text={text} />;
+type LessonBoldTextProps = {
+  text: string;
+  speakEnglish?: boolean;
+};
+
+export function LessonBoldText({ text, speakEnglish }: LessonBoldTextProps) {
+  return <BoldMessageText text={text} speakEnglish={speakEnglish} />;
 }

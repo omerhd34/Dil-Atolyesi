@@ -9,12 +9,6 @@ import type { VocabularyWord } from "@/data/vocabulary";
 import { getVocabularyWordElementId } from "@/lib/vocabulary/similarWords";
 import { cn } from "@/lib/utils";
 
-function getPrimaryMeaning(tr: string) {
-  const firstSense = tr.split("·")[0];
-  const withoutLabel = firstSense.replace(/^[^:,]+:\s*/, "");
-  return withoutLabel.split(/[,;]/)[0].trim() || tr;
-}
-
 type VocabularyWordJumpNavProps = {
   words: VocabularyWord[];
   activeWordId: string;
@@ -172,7 +166,7 @@ export function VocabularyWordJumpNav({
                       >
                         {String(index + 1).padStart(2, "0")}
                       </span>
-                      <span>{getPrimaryMeaning(word.tr)}</span>
+                      <span lang="en">{word.en}</span>
                     </Button>
                   </li>
                 );

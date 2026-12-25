@@ -25,10 +25,7 @@ import {
   getGrammarTopicWorkshopHref,
 } from "@/lib/topicNavigation";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
-import {
-  useGrammarExercisesDone,
-  useGrammarLessonComplete,
-} from "@/hooks/useGrammarLessonComplete";
+import { useGrammarExercisesDone } from "@/hooks/useGrammarExercisesDone";
 
 const lockedTabClassName =
   "inline-flex cursor-not-allowed items-center gap-1.5 px-3 py-2 text-base font-medium text-brand-400/70 dark:text-brand-500";
@@ -99,9 +96,8 @@ export function TopicPageHeader({
   const examHref = `/grammar/${topicId}/exam`;
   const showSectionNav = activeTab === "lesson" && sections.length > 1;
   const showTopicExamTab = !isExam;
-  const practiceLocked = useGrammarLessonComplete(topicId) === false;
   const exercisesDone = useGrammarExercisesDone(topicId);
-  const examLocked = practiceLocked || exercisesDone === false;
+  const examLocked = exercisesDone === false;
   const { previous: previousTopic, next: nextTopic } =
     getAdjacentGrammarTopics(topicId);
   const previousTopicHref = previousTopic
@@ -205,35 +201,20 @@ export function TopicPageHeader({
               <BookOpen className="size-4" aria-hidden />
               {<BoldMessageText text={t("lesson")} />}
             </Link>
-            {practiceLocked ? (
-              <span
-                className={lockedTabClassName}
-                aria-disabled="true"
-                title={t("lessonLockedTitle")}
-              >
-                <Lock className="size-4" aria-hidden />
-                {<BoldMessageText text={t("exercises")} />}
-              </span>
-            ) : (
-              <Link
-                href={exercisesHref}
-                data-slot="button"
-                className={tabClassName(activeTab === "exercises")}
-                aria-current={activeTab === "exercises" ? "page" : undefined}
-              >
-                <PencilLine className="size-4" aria-hidden />
-                {<BoldMessageText text={t("exercises")} />}
-              </Link>
-            )}
+            <Link
+              href={exercisesHref}
+              data-slot="button"
+              className={tabClassName(activeTab === "exercises")}
+              aria-current={activeTab === "exercises" ? "page" : undefined}
+            >
+              <PencilLine className="size-4" aria-hidden />
+              {<BoldMessageText text={t("exercises")} />}
+            </Link>
             {showTopicExamTab && examLocked ? (
               <span
                 className={lockedTabClassName}
                 aria-disabled="true"
-                title={
-                  practiceLocked
-                    ? t("lessonLockedTitle")
-                    : t("exercisesLockedTitle")
-                }
+                title={t("exercisesLockedTitle")}
               >
                 <Lock className="size-4" aria-hidden />
                 {<BoldMessageText text={t("topicExamTab")} />}

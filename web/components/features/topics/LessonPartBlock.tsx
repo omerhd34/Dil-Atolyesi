@@ -42,7 +42,6 @@ export function LessonPartBlock({
         id={part.id}
         title={part.title}
         titleEn={part.titleEn}
-        paragraphs={part.paragraphs}
       />
 
       {part.paragraphs.length > 0 ? (

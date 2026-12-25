@@ -14,7 +14,7 @@ export function LessonParagraph({ text, className }: LessonParagraphProps) {
         className,
       )}
     >
-      <LessonBoldText text={text} />
+      <LessonBoldText text={text} speakEnglish />
     </p>
   );
 }
