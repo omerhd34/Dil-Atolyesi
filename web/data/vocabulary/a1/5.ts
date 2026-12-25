@@ -17,8 +17,8 @@ export const vocabularyCategory5: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She finished first in the race.",
-          tr: "Yarışı birinci bitirdi.",
+          en: "Nisa finished first in the race.",
+          tr: "Nisa yarışı birinci bitirdi.",
         },
         {
           en: "This is my first time in Istanbul.",
@@ -35,6 +35,10 @@ export const vocabularyCategory5: VocabularyCategory = {
         {
           en: "Who came first in the competition?",
           tr: "Yarışmada kim birinci oldu?",
+        },
+        {
+          en: "This is Ömer's first day at school.",
+          tr: "Bu, Ömer'in okuldaki ilk günü.",
         },
       ],
     },
@@ -59,12 +63,16 @@ export const vocabularyCategory5: VocabularyCategory = {
           tr: "Okul ikinci yıl dönümünü kutladı.",
         },
         {
-          en: "He came second in the competition.",
-          tr: "Yarışmada ikinci oldu.",
+          en: "Ömer came second in the competition.",
+          tr: "Ömer yarışmada ikinci oldu.",
         },
         {
           en: "Today is my parents' second wedding anniversary.",
           tr: "Bugün annemle babamın ikinci evlilik yıl dönümü.",
+        },
+        {
+          en: "Nisa lives on the second floor.",
+          tr: "Nisa ikinci katta oturuyor.",
         },
       ],
     },
@@ -85,8 +93,8 @@ export const vocabularyCategory5: VocabularyCategory = {
           tr: "Okul üçüncü yıl dönümünü kutladı.",
         },
         {
-          en: "He came third in the competition.",
-          tr: "Yarışmada üçüncü oldu.",
+          en: "Ömer came third in the competition.",
+          tr: "Ömer yarışmada üçüncü oldu.",
         },
         {
           en: "Today is my parents' third wedding anniversary.",
@@ -95,6 +103,10 @@ export const vocabularyCategory5: VocabularyCategory = {
         {
           en: "Our team is third in the league.",
           tr: "Takımımız ligde üçüncü sırada.",
+        },
+        {
+          en: "This is my third cup of tea.",
+          tr: "Bu benim üçüncü bardak çayım.",
         },
       ],
     },

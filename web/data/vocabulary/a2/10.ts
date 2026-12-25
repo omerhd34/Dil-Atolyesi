@@ -36,6 +36,10 @@ export const vocabularyCategory10: VocabularyCategory = {
           en: "Hey, what's up?",
           tr: "Selam, ne var ne yok?",
         },
+        {
+          en: "Hey, Ömer! Wait for me!",
+          tr: "Hey, Ömer! Beni bekle!",
+        },
       ],
     },
     {
@@ -65,6 +69,10 @@ export const vocabularyCategory10: VocabularyCategory = {
         {
           en: "Welcome aboard!",
           tr: "Aramıza hoş geldin!",
+        },
+        {
+          en: "Welcome to our school, Nisa.",
+          tr: "Okulumuza hoş geldin, Nisa.",
         },
       ],
     },
@@ -98,6 +106,10 @@ export const vocabularyCategory10: VocabularyCategory = {
           en: "Congratulations on the baby!",
           tr: "Bebeğiniz için tebrikler!",
         },
+        {
+          en: "Congratulations on your new job, Ömer!",
+          tr: "Yeni işin için tebrikler, Ömer!",
+        },
       ],
     },
     {
@@ -120,7 +132,7 @@ export const vocabularyCategory10: VocabularyCategory = {
         },
         {
           en: "You're Ali's sister, right?",
-          tr: "Sen Ali'nin kız kardeşisin, değil mi?",
+          tr: "Sen Ali'nin kız kardeşisin, **değil mi**?",
         },
         {
           en: "Right, who wants coffee?",
@@ -129,6 +141,10 @@ export const vocabularyCategory10: VocabularyCategory = {
         {
           en: "We turn left here. — Right.",
           tr: "Burada sola dönüyoruz. — Tamam.",
+        },
+        {
+          en: "Right, let's begin the lesson.",
+          tr: "Pekâlâ, derse başlayalım.",
         },
       ],
     },
@@ -154,11 +170,15 @@ export const vocabularyCategory10: VocabularyCategory = {
         },
         {
           en: "Yeah, right!",
-          tr: "Hı hı, tabii!",
+          tr: "**Hı hı**, tabii!",
         },
         {
           en: "Did you like it? — Yeah, it was great.",
           tr: "Beğendin mi? — Evet, harikaydı.",
+        },
+        {
+          en: "Yeah, I saw Nisa this morning.",
+          tr: "Evet, bu sabah Nisa'yı gördüm.",
         },
       ],
     },
@@ -186,11 +206,15 @@ export const vocabularyCategory10: VocabularyCategory = {
         },
         {
           en: "See you at eight? — Cool.",
-          tr: "Sekizde görüşelim mi? — Olur.",
+          tr: "Sekizde görüşelim mi? — **Olur**.",
         },
         {
           en: "That's so cool!",
-          tr: "Bu çok havalı!",
+          tr: "Bu çok **havalı**!",
+        },
+        {
+          en: "You got two tickets? Cool!",
+          tr: "İki bilet mi aldın? Harika!",
         },
       ],
     },
@@ -221,6 +245,10 @@ export const vocabularyCategory10: VocabularyCategory = {
         {
           en: "Wow! Is this for me?",
           tr: "Vaov! Bu benim için mi?",
+        },
+        {
+          en: "Wow, Nisa! Your dress is beautiful.",
+          tr: "Vay, Nisa! Elbisen çok güzel.",
         },
       ],
     },

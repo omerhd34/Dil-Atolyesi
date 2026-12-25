@@ -14,8 +14,8 @@ export const vocabularyCategory6: VocabularyCategory = {
       meanings: [{ partOfSpeech: "yer edatı", tr: "yanında" }],
       examples: [
         {
-          en: "She sat beside me.",
-          tr: "Yanıma oturdu.",
+          en: "Nisa sat beside me.",
+          tr: "Nisa **yanıma** oturdu.",
         },
         {
           en: "There's a small table beside the bed.",
@@ -27,11 +27,15 @@ export const vocabularyCategory6: VocabularyCategory = {
         },
         {
           en: "Put the chair beside the window.",
-          tr: "Sandalyeyi pencerenin yanına koy.",
+          tr: "Sandalyeyi pencerenin **yanına** koy.",
         },
         {
-          en: "He stood beside his car.",
-          tr: "Arabasının yanında durdu.",
+          en: "Ömer stood beside his car.",
+          tr: "Ömer arabasının yanında durdu.",
+        },
+        {
+          en: "Ömer sat beside Nisa on the bench.",
+          tr: "Ömer bankta Nisa'nın yanında oturdu.",
         },
       ],
     },
@@ -48,8 +52,8 @@ export const vocabularyCategory6: VocabularyCategory = {
           tr: "Anahtarlar gazetenin altındaydı.",
         },
         {
-          en: "She wore a T-shirt underneath her jacket.",
-          tr: "Ceketinin altına bir tişört giymişti.",
+          en: "Nisa wore a T-shirt underneath her jacket.",
+          tr: "Nisa ceketinin altına bir tişört giymişti.",
         },
         {
           en: "The dog sleeps underneath the table.",
@@ -62,6 +66,10 @@ export const vocabularyCategory6: VocabularyCategory = {
         {
           en: "There's a parking lot underneath the building.",
           tr: "Binanın altında bir otopark var.",
+        },
+        {
+          en: "The cat is hiding underneath the car.",
+          tr: "Kedi arabanın altına saklanıyor.",
         },
       ],
     },
@@ -91,11 +99,15 @@ export const vocabularyCategory6: VocabularyCategory = {
         },
         {
           en: "The problem is beyond my control.",
-          tr: "Sorun benim kontrolüm dışında.",
+          tr: "Sorun benim kontrolüm **dışında**.",
         },
         {
           en: "It was beautiful beyond words.",
-          tr: "Tarif edilemeyecek kadar güzeldi.",
+          tr: "Tarif **edilemeyecek** kadar güzeldi.",
+        },
+        {
+          en: "Nisa's village is beyond those hills.",
+          tr: "Nisa'nın köyü şu tepelerin ötesinde.",
         },
       ],
     },
@@ -122,7 +134,7 @@ export const vocabularyCategory6: VocabularyCategory = {
         },
         {
           en: "The hotel is within walking distance of the beach.",
-          tr: "Otel sahile yürüme mesafesinde.",
+          tr: "Otel sahile yürüme **mesafesinde**.",
         },
         {
           en: "We must stay within the budget.",
@@ -134,7 +146,11 @@ export const vocabularyCategory6: VocabularyCategory = {
         },
         {
           en: "Everything you need is within reach.",
-          tr: "İhtiyacın olan her şey elinin altında.",
+          tr: "İhtiyacın olan her şey elinin **altında**.",
+        },
+        {
+          en: "Ömer will finish the work within two days.",
+          tr: "Ömer işi iki gün içinde bitirecek.",
         },
       ],
     },
@@ -151,15 +167,15 @@ export const vocabularyCategory6: VocabularyCategory = {
       examples: [
         {
           en: "He fell off his bike.",
-          tr: "Bisikletinden düştü.",
+          tr: "Bisikletinden **düştü**.",
         },
         {
           en: "Take your feet off the table!",
-          tr: "Ayaklarını masadan indir!",
+          tr: "Ayaklarını masadan **indir**!",
         },
         {
           en: "She got off the bus at the station.",
-          tr: "İstasyonda otobüsten indi.",
+          tr: "İstasyonda otobüsten **indi**.",
         },
         {
           en: "The island is just off the coast.",
@@ -167,7 +183,11 @@ export const vocabularyCategory6: VocabularyCategory = {
         },
         {
           en: "Keep off the grass.",
-          tr: "Çimlere basmayın.",
+          tr: "Çimlere **basmayın**.",
+        },
+        {
+          en: "Ömer fell off the ladder.",
+          tr: "Ömer merdivenden **düştü**.",
         },
       ],
     },
@@ -184,8 +204,8 @@ export const vocabularyCategory6: VocabularyCategory = {
           tr: "Kedi masanın üzerine atladı.",
         },
         {
-          en: "He climbed onto the roof.",
-          tr: "Çatıya tırmandı.",
+          en: "Ömer climbed onto the roof.",
+          tr: "Ömer **çatıya** tırmandı.",
         },
         {
           en: "Pour the sauce onto the pasta.",
@@ -193,11 +213,15 @@ export const vocabularyCategory6: VocabularyCategory = {
         },
         {
           en: "She stepped onto the stage.",
-          tr: "Sahneye çıktı.",
+          tr: "**Sahneye** çıktı.",
         },
         {
           en: "Let's move onto the next topic.",
-          tr: "Bir sonraki konuya geçelim.",
+          tr: "Bir sonraki **konuya** geçelim.",
+        },
+        {
+          en: "The actor jumped onto the stage.",
+          tr: "Oyuncu sahnenin üzerine atladı.",
         },
       ],
     },
@@ -233,6 +257,10 @@ export const vocabularyCategory6: VocabularyCategory = {
           en: "Turn your chair toward the window.",
           tr: "Sandalyeni pencereye doğru çevir.",
         },
+        {
+          en: "Nisa walked toward the exit.",
+          tr: "Nisa çıkışa doğru yürüdü.",
+        },
       ],
     },
     {
@@ -256,7 +284,7 @@ export const vocabularyCategory6: VocabularyCategory = {
         },
         {
           en: "I sent the file via email.",
-          tr: "Dosyayı e-postayla gönderdim.",
+          tr: "Dosyayı **e-postayla** gönderdim.",
         },
         {
           en: "You can contact us via our website.",
@@ -265,6 +293,10 @@ export const vocabularyCategory6: VocabularyCategory = {
         {
           en: "We heard the news via a friend.",
           tr: "Haberi bir arkadaş aracılığıyla duyduk.",
+        },
+        {
+          en: "Ömer flew to New York via London.",
+          tr: "Ömer New York'a Londra üzerinden uçtu.",
         },
       ],
     },
@@ -296,6 +328,10 @@ export const vocabularyCategory6: VocabularyCategory = {
           en: "According to the map, we're nearly there.",
           tr: "Haritaya göre neredeyse vardık.",
         },
+        {
+          en: "According to Nisa, the film is excellent.",
+          tr: "Nisa'ya göre film mükemmel.",
+        },
       ],
     },
     {
@@ -326,6 +362,10 @@ export const vocabularyCategory6: VocabularyCategory = {
           en: "Because of you, I missed the bus.",
           tr: "Senin yüzünden otobüsü kaçırdım.",
         },
+        {
+          en: "Ömer stayed at home because of the rain.",
+          tr: "Ömer yağmur yüzünden evde kaldı.",
+        },
       ],
     },
     {
@@ -346,7 +386,7 @@ export const vocabularyCategory6: VocabularyCategory = {
         },
         {
           en: "Besides being cheap, it's very good.",
-          tr: "Ucuz olmasının yanı sıra çok da iyi.",
+          tr: "Ucuz olmasının **yanı sıra** çok da iyi.",
         },
         {
           en: "I have no friends here besides you.",
@@ -354,7 +394,11 @@ export const vocabularyCategory6: VocabularyCategory = {
         },
         {
           en: "Besides tennis, he plays golf.",
-          tr: "Tenisin yanı sıra golf de oynuyor.",
+          tr: "Tenisin **yanı sıra** golf de oynuyor.",
+        },
+        {
+          en: "Besides English, Nisa speaks Arabic.",
+          tr: "Nisa İngilizceden başka Arapça da konuşur.",
         },
       ],
     },
@@ -375,8 +419,8 @@ export const vocabularyCategory6: VocabularyCategory = {
           tr: "Senden başka kimseye söylemedim.",
         },
         {
-          en: "He eats nothing but pizza.",
-          tr: "Pizzadan başka bir şey yemiyor.",
+          en: "Ömer eats nothing but pizza.",
+          tr: "Ömer pizzadan başka bir şey yemiyor.",
         },
         {
           en: "All but one of the students passed.",
@@ -385,6 +429,10 @@ export const vocabularyCategory6: VocabularyCategory = {
         {
           en: "There's no one here but us.",
           tr: "Burada bizden başka kimse yok.",
+        },
+        {
+          en: "Ömer eats nothing but fruit in the morning.",
+          tr: "Ömer sabahları meyveden başka bir şey yemez.",
         },
       ],
     },
@@ -416,6 +464,10 @@ export const vocabularyCategory6: VocabularyCategory = {
           en: "Despite everything, I still love him.",
           tr: "Her şeye rağmen onu hâlâ seviyorum.",
         },
+        {
+          en: "Nisa went swimming despite the cold.",
+          tr: "Nisa soğuğa rağmen yüzmeye gitti.",
+        },
       ],
     },
     {
@@ -436,7 +488,7 @@ export const vocabularyCategory6: VocabularyCategory = {
         },
         {
           en: "He went to the party instead of me.",
-          tr: "Benim yerime partiye o gitti.",
+          tr: "Benim **yerime** partiye o gitti.",
         },
         {
           en: "She stayed home instead of going out.",
@@ -445,6 +497,10 @@ export const vocabularyCategory6: VocabularyCategory = {
         {
           en: "Use honey instead of sugar.",
           tr: "Şeker yerine bal kullan.",
+        },
+        {
+          en: "Ömer used honey instead of sugar.",
+          tr: "Ömer şeker yerine bal kullandı.",
         },
       ],
     },
@@ -458,23 +514,27 @@ export const vocabularyCategory6: VocabularyCategory = {
       examples: [
         {
           en: "I'm writing regarding your letter.",
-          tr: "Mektubunuzla ilgili yazıyorum.",
+          tr: "Mektubunuzla **ilgili** yazıyorum.",
         },
         {
           en: "Do you have any questions regarding the course?",
-          tr: "Kursla ilgili sorunuz var mı?",
+          tr: "Kursla **ilgili** sorunuz var mı?",
         },
         {
           en: "Regarding the price, we can discuss it later.",
-          tr: "Fiyata gelince, bunu sonra konuşabiliriz.",
+          tr: "Fiyata **gelince**, bunu sonra konuşabiliriz.",
         },
         {
           en: "There are new rules regarding parking.",
-          tr: "Park etmeyle ilgili yeni kurallar var.",
+          tr: "Park etmeyle **ilgili** yeni kurallar var.",
         },
         {
           en: "I called regarding the job advert.",
           tr: "İş ilanı hakkında aradım.",
+        },
+        {
+          en: "Nisa has a question regarding her ticket.",
+          tr: "Nisa'nın biletiyle **ilgili** bir sorusu var.",
         },
       ],
     },

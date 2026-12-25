@@ -21,20 +21,24 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Yeni bir telefonun reklamını gördüm.",
         },
         {
-          en: "She put an ad in the newspaper.",
-          tr: "Gazeteye ilan verdi.",
+          en: "Nisa put an ad in the newspaper.",
+          tr: "Nisa gazeteye ilan verdi.",
         },
         {
           en: "There are too many ads on TV.",
           tr: "Televizyonda çok fazla reklam var.",
         },
         {
-          en: "He found the job through an ad.",
-          tr: "İşi bir ilan sayesinde buldu.",
+          en: "Ömer found the job through an ad.",
+          tr: "Ömer işi bir ilan sayesinde buldu.",
         },
         {
           en: "The ad was very funny.",
           tr: "Reklam çok komikti.",
+        },
+        {
+          en: "Nisa saw an ad for a new cafe.",
+          tr: "Nisa yeni bir kafenin reklamını gördü.",
         },
       ],
     },
@@ -67,8 +71,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bende yanlış adres var.",
         },
         {
-          en: "She changed her address.",
-          tr: "Adresini değiştirdi.",
+          en: "Nisa changed her address.",
+          tr: "Nisa adresini değiştirdi.",
+        },
+        {
+          en: "Can you write your address here?",
+          tr: "Adresini buraya yazar mısın?",
         },
       ],
     },
@@ -92,8 +100,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Çocuklar bir yetişkinle gelmeli.",
         },
         {
-          en: "She's an adult now.",
-          tr: "Artık yetişkin.",
+          en: "Nisa's an adult now.",
+          tr: "Nisa artık yetişkin.",
         },
         {
           en: "The film is for adults.",
@@ -102,6 +110,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "Two adults and one child, please.",
           tr: "İki yetişkin bir çocuk, lütfen.",
+        },
+        {
+          en: "The ticket for an adult is ten dollars.",
+          tr: "Yetişkin bileti on dolar.",
         },
       ],
     },
@@ -126,15 +138,19 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "Good afternoon!",
-          tr: "İyi günler!",
+          tr: "İyi **günler**!",
         },
         {
           en: "It rained all afternoon.",
           tr: "Bütün öğleden sonra yağmur yağdı.",
         },
         {
-          en: "She sleeps in the afternoon.",
-          tr: "Öğleden sonra uyur.",
+          en: "Nisa sleeps in the afternoon.",
+          tr: "Nisa öğleden sonra uyur.",
+        },
+        {
+          en: "Ömer plays tennis on Saturday afternoon.",
+          tr: "Ömer cumartesi öğleden sonra tenis oynar.",
         },
       ],
     },
@@ -168,6 +184,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "We must protect animals.",
           tr: "Hayvanları korumalıyız.",
+        },
+        {
+          en: "The elephant is a very big animal.",
+          tr: "Fil çok büyük bir hayvandır.",
         },
       ],
     },
@@ -203,6 +223,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "There's no easy answer to this problem.",
           tr: "Bu sorunun kolay bir çözümü yok.",
         },
+        {
+          en: "Ömer knows the answer to this question.",
+          tr: "Ömer bu sorunun cevabını biliyor.",
+        },
       ],
     },
     {
@@ -225,8 +249,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bu elmalar kırmızı.",
         },
         {
-          en: "She made an apple pie.",
-          tr: "Elmalı turta yaptı.",
+          en: "Nisa made an apple pie.",
+          tr: "Nisa elmalı turta yaptı.",
         },
         {
           en: "Can I have an apple?",
@@ -235,6 +259,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "Apples grow on trees.",
           tr: "Elmalar ağaçta yetişir.",
+        },
+        {
+          en: "Nisa has a green apple in her bag.",
+          tr: "Nisa'nın çantasında yeşil bir elma var.",
         },
       ],
     },
@@ -251,12 +279,12 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He broke his arm.",
-          tr: "Kolunu kırdı.",
+          en: "Ömer broke his arm.",
+          tr: "Ömer kolunu kırdı.",
         },
         {
-          en: "She held the baby in her arms.",
-          tr: "Bebeği kollarına aldı.",
+          en: "Nisa held the baby in her arms.",
+          tr: "Nisa bebeği kollarına aldı.",
         },
         {
           en: "My arm hurts.",
@@ -267,8 +295,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Kolunu kaldır.",
         },
         {
-          en: "He sat on the arm of the chair.",
-          tr: "Koltuğun koluna oturdu.",
+          en: "Ömer sat on the arm of the chair.",
+          tr: "Ömer koltuğun koluna oturdu.",
+        },
+        {
+          en: "Nisa has a bag on her arm.",
+          tr: "Nisa'nın kolunda bir çanta var.",
         },
       ],
     },
@@ -289,8 +321,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bebek uyuyor.",
         },
         {
-          en: "She had a baby last year.",
-          tr: "Geçen yıl bebeği oldu.",
+          en: "Nisa had a baby last year.",
+          tr: "Nisa'nın geçen yıl bebeği oldu.",
         },
         {
           en: "The baby is crying.",
@@ -303,6 +335,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "Look at the baby birds!",
           tr: "Yavru kuşlara bak!",
+        },
+        {
+          en: "The baby is sleeping in the bedroom.",
+          tr: "Bebek yatak odasında uyuyor.",
         },
       ],
     },
@@ -323,8 +359,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Çantam nerede?",
         },
         {
-          en: "She carries a big bag.",
-          tr: "Büyük bir çanta taşıyor.",
+          en: "Nisa carries a big bag.",
+          tr: "Nisa büyük bir çanta taşıyor.",
         },
         {
           en: "Do you need a bag?",
@@ -336,7 +372,11 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "I packed my bags.",
-          tr: "Bavullarımı hazırladım.",
+          tr: "**Bavullarımı** hazırladım.",
+        },
+        {
+          en: "Ömer left his bag on the bus.",
+          tr: "Ömer çantasını otobüste unuttu.",
         },
       ],
     },
@@ -360,8 +400,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Çocuklar topla oynuyor.",
         },
         {
-          en: "He kicked the ball.",
-          tr: "Topa vurdu.",
+          en: "Ömer kicked the ball.",
+          tr: "Ömer topa vurdu.",
         },
         {
           en: "I need a new tennis ball.",
@@ -370,6 +410,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "The ball is under the car.",
           tr: "Top arabanın altında.",
+        },
+        {
+          en: "The dog is running after the ball.",
+          tr: "Köpek topun peşinden koşuyor.",
         },
       ],
     },
@@ -397,12 +441,16 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bu muzlar sarı.",
         },
         {
-          en: "She eats a banana for breakfast.",
-          tr: "Kahvaltıda muz yer.",
+          en: "Nisa eats a banana for breakfast.",
+          tr: "Nisa kahvaltıda muz yer.",
         },
         {
           en: "How much are the bananas?",
           tr: "Muzlar ne kadar?",
+        },
+        {
+          en: "Ömer bought some bananas and milk.",
+          tr: "Ömer biraz muz ve süt aldı.",
         },
       ],
     },
@@ -419,24 +467,28 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She plays in a band.",
-          tr: "Bir grupta çalıyor.",
+          en: "Nisa plays in a band.",
+          tr: "Nisa bir **grupta** çalıyor.",
         },
         {
           en: "What's your favourite band?",
-          tr: "En sevdiğin grup hangisi?",
+          tr: "En sevdiğin **grup** hangisi?",
         },
         {
           en: "The band played all night.",
-          tr: "Grup bütün gece çaldı.",
+          tr: "**Grup** bütün gece çaldı.",
         },
         {
-          en: "She tied her hair with a band.",
-          tr: "Saçını bir lastikle bağladı.",
+          en: "Nisa tied her hair with a band.",
+          tr: "Nisa saçını bir **lastikle** bağladı.",
         },
         {
-          en: "He's the singer in a rock band.",
-          tr: "Bir rock grubunun şarkıcısı.",
+          en: "Ömer's the singer in a rock band.",
+          tr: "Ömer bir rock **grubunun** şarkıcısı.",
+        },
+        {
+          en: "Ömer's favorite band is playing tonight.",
+          tr: "Ömer'in en sevdiği **grup** bu gece çalıyor.",
         },
       ],
     },
@@ -457,8 +509,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bankaya gitmem gerek.",
         },
         {
-          en: "She works in a bank.",
-          tr: "Bir bankada çalışıyor.",
+          en: "Nisa works in a bank.",
+          tr: "Nisa bir bankada çalışıyor.",
         },
         {
           en: "Is there a bank near here?",
@@ -471,6 +523,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "The bank opens at nine.",
           tr: "Banka dokuzda açılıyor.",
+        },
+        {
+          en: "The bank is next to the post office.",
+          tr: "Banka postanenin yanında.",
         },
       ],
     },
@@ -487,8 +543,8 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He hit the ball with a bat.",
-          tr: "Topa sopayla vurdu.",
+          en: "Ömer hit the ball with a bat.",
+          tr: "Ömer topa sopayla vurdu.",
         },
         {
           en: "I need a new baseball bat.",
@@ -503,8 +559,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Mağarada yarasalar var.",
         },
         {
-          en: "She held the bat tightly.",
-          tr: "Sopayı sıkıca tuttu.",
+          en: "Nisa held the bat tightly.",
+          tr: "Nisa sopayı sıkıca tuttu.",
+        },
+        {
+          en: "Ömer has a new baseball bat.",
+          tr: "Ömer'in yeni bir beyzbol sopası var.",
         },
       ],
     },
@@ -537,8 +597,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Sıcak bir banyo yap.",
         },
         {
-          en: "She's having a bath.",
-          tr: "Banyo yapıyor.",
+          en: "Nisa's having a bath.",
+          tr: "Nisa banyo yapıyor.",
+        },
+        {
+          en: "The bath is full of warm water.",
+          tr: "Küvet ılık suyla dolu.",
         },
       ],
     },
@@ -574,6 +638,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "Where's the bathroom?",
           tr: "Tuvalet nerede?",
         },
+        {
+          en: "Nisa is in the bathroom.",
+          tr: "Nisa banyoda.",
+        },
       ],
     },
     {
@@ -607,6 +675,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "The children played on the beach.",
           tr: "Çocuklar sahilde oynadı.",
         },
+        {
+          en: "Ömer and Nisa walked on the beach.",
+          tr: "Ömer ve Nisa plajda yürüdü.",
+        },
       ],
     },
     {
@@ -630,15 +702,19 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "Coffee is made from beans.",
-          tr: "Kahve çekirdekten yapılır.",
+          tr: "Kahve **çekirdekten** yapılır.",
         },
         {
           en: "Add the beans to the soup.",
           tr: "Fasulyeleri çorbaya ekle.",
         },
         {
-          en: "She grows beans in her garden.",
-          tr: "Bahçesinde fasulye yetiştiriyor.",
+          en: "Nisa grows beans in her garden.",
+          tr: "Nisa bahçesinde fasulye yetiştiriyor.",
+        },
+        {
+          en: "We had beans and rice for dinner.",
+          tr: "Akşam yemeğinde fasulye ve pilav yedik.",
         },
       ],
     },
@@ -654,16 +730,16 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He has a long beard.",
-          tr: "Uzun bir sakalı var.",
+          en: "Ömer has a long beard.",
+          tr: "Ömer'in uzun bir sakalı var.",
         },
         {
           en: "My father has a beard.",
           tr: "Babamın sakalı var.",
         },
         {
-          en: "He shaved off his beard.",
-          tr: "Sakalını kesti.",
+          en: "Ömer shaved off his beard.",
+          tr: "Ömer sakalını kesti.",
         },
         {
           en: "A man with a grey beard.",
@@ -672,6 +748,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "You look older with a beard.",
           tr: "Sakallı daha yaşlı görünüyorsun.",
+        },
+        {
+          en: "My grandfather has a white beard.",
+          tr: "Büyükbabamın beyaz bir sakalı var.",
         },
       ],
     },
@@ -690,7 +770,7 @@ export const vocabularyCategory13: VocabularyCategory = {
       examples: [
         {
           en: "I go to bed at ten.",
-          tr: "Saat onda yatarım.",
+          tr: "Saat onda **yatarım**.",
         },
         {
           en: "The bed is very comfortable.",
@@ -705,8 +785,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Nehir yatağı kuru.",
         },
         {
-          en: "She planted roses in the flower bed.",
-          tr: "Çiçek tarhına gül dikti.",
+          en: "Nisa planted roses in the flower bed.",
+          tr: "Nisa çiçek tarhına gül dikti.",
+        },
+        {
+          en: "Ömer is still in bed.",
+          tr: "Ömer hâlâ yatakta.",
         },
       ],
     },
@@ -723,23 +807,27 @@ export const vocabularyCategory13: VocabularyCategory = {
       examples: [
         {
           en: "My bedroom is small.",
-          tr: "Yatak odam küçük.",
+          tr: "**Yatak odam** küçük.",
         },
         {
           en: "The house has three bedrooms.",
           tr: "Evin üç yatak odası var.",
         },
         {
-          en: "He's in his bedroom.",
-          tr: "Yatak odasında.",
+          en: "Ömer's in his bedroom.",
+          tr: "Ömer yatak odasında.",
         },
         {
           en: "I painted my bedroom blue.",
-          tr: "Yatak odamı maviye boyadım.",
+          tr: "**Yatak odamı** maviye boyadım.",
         },
         {
           en: "The bedroom is upstairs.",
           tr: "Yatak odası üst katta.",
+        },
+        {
+          en: "Nisa's bedroom has a big window.",
+          tr: "Nisa'nın yatak odasında büyük bir pencere var.",
         },
       ],
     },
@@ -764,16 +852,20 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bisiklet sürebilir misin?",
         },
         {
-          en: "He bought a new bike.",
-          tr: "Yeni bir bisiklet aldı.",
+          en: "Ömer bought a new bike.",
+          tr: "Ömer yeni bir bisiklet aldı.",
         },
         {
-          en: "She rides her bike every day.",
-          tr: "Her gün bisiklete biniyor.",
+          en: "Nisa rides her bike every day.",
+          tr: "Nisa her gün bisiklete biniyor.",
         },
         {
-          en: "He has a fast motor bike.",
-          tr: "Hızlı bir motosikleti var.",
+          en: "Ömer has a fast motor bike.",
+          tr: "Ömer'in hızlı bir motosikleti var.",
+        },
+        {
+          en: "Ömer goes to school by bike.",
+          tr: "Ömer okula bisikletle gider.",
         },
       ],
     },
@@ -801,12 +893,16 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Kuşların ötüşünü duyabiliyorum.",
         },
         {
-          en: "She feeds the birds every morning.",
-          tr: "Her sabah kuşları besler.",
+          en: "Nisa feeds the birds every morning.",
+          tr: "Nisa her sabah kuşları besler.",
         },
         {
           en: "What kind of bird is that?",
           tr: "O ne tür bir kuş?",
+        },
+        {
+          en: "There is a small bird in the tree.",
+          tr: "Ağaçta küçük bir kuş var.",
         },
       ],
     },
@@ -823,7 +919,7 @@ export const vocabularyCategory13: VocabularyCategory = {
       examples: [
         {
           en: "Happy birthday!",
-          tr: "Mutlu yıllar!",
+          tr: "Mutlu **yıllar**!",
         },
         {
           en: "When is your birthday?",
@@ -838,8 +934,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Doğum günü partisi yaptık.",
         },
         {
-          en: "He got a bike for his birthday.",
-          tr: "Doğum günü için bisiklet aldı.",
+          en: "Ömer got a bike for his birthday.",
+          tr: "Ömer doğum günü için bisiklet aldı.",
+        },
+        {
+          en: "Today is Ömer's birthday.",
+          tr: "Bugün Ömer'in doğum günü.",
         },
       ],
     },
@@ -855,8 +955,8 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She's wearing a white blouse.",
-          tr: "Beyaz bir bluz giyiyor.",
+          en: "Nisa's wearing a white blouse.",
+          tr: "Nisa beyaz bir bluz giyiyor.",
         },
         {
           en: "I bought a new blouse.",
@@ -871,8 +971,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bluzu mavi.",
         },
         {
-          en: "She ironed her blouse.",
-          tr: "Bluzunu ütüledi.",
+          en: "Nisa ironed her blouse.",
+          tr: "Nisa bluzunu ütüledi.",
+        },
+        {
+          en: "Nisa bought a white blouse.",
+          tr: "Nisa beyaz bir bluz aldı.",
         },
       ],
     },
@@ -903,12 +1007,16 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Taşları tahtaya koy.",
         },
         {
-          en: "She's on the board of the company.",
-          tr: "Şirketin yönetim kurulunda.",
+          en: "Nisa's on the board of the company.",
+          tr: "Nisa şirketin yönetim kurulunda.",
         },
         {
           en: "We cut the bread on a wooden board.",
           tr: "Ekmeği tahta bir kesme tahtasında kestik.",
+        },
+        {
+          en: "The teacher wrote the date on the board.",
+          tr: "Öğretmen tarihi tahtaya yazdı.",
         },
       ],
     },
@@ -940,8 +1048,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Tekne turuna çıkalım.",
         },
         {
-          en: "He sailed his boat to the island.",
-          tr: "Teknesiyle adaya gitti.",
+          en: "Ömer sailed his boat to the island.",
+          tr: "Ömer teknesiyle adaya gitti.",
+        },
+        {
+          en: "Ömer has a small blue boat.",
+          tr: "Ömer'in küçük mavi bir teknesi var.",
         },
       ],
     },
@@ -979,6 +1091,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "It's a government body.",
           tr: "Bir devlet kurumu.",
         },
+        {
+          en: "Drinking water is good for your body.",
+          tr: "Su içmek vücudun için iyidir.",
+        },
       ],
     },
     {
@@ -1002,8 +1118,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Kitaplarınızı açın.",
         },
         {
-          en: "She wrote a book about cats.",
-          tr: "Kediler hakkında bir kitap yazdı.",
+          en: "Nisa wrote a book about cats.",
+          tr: "Nisa kediler hakkında bir kitap yazdı.",
         },
         {
           en: "Write it in your exercise book.",
@@ -1012,6 +1128,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "This is my favourite book.",
           tr: "Bu en sevdiğim kitap.",
+        },
+        {
+          en: "Ömer reads a book before bed.",
+          tr: "Ömer yatmadan önce kitap okur.",
         },
       ],
     },
@@ -1046,6 +1166,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "The bookcase is made of wood.",
           tr: "Kitaplık ahşaptan.",
         },
+        {
+          en: "Ömer's bookcase is full of old books.",
+          tr: "Ömer'in kitaplığı eski kitaplarla dolu.",
+        },
       ],
     },
     {
@@ -1068,8 +1192,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Ana Caddede bir kitapçı var.",
         },
         {
-          en: "She works in a bookstore.",
-          tr: "Bir kitapçıda çalışıyor.",
+          en: "Nisa works in a bookstore.",
+          tr: "Nisa bir kitapçıda çalışıyor.",
         },
         {
           en: "Let's go to the bookstore.",
@@ -1078,6 +1202,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "The bookstore opens at ten.",
           tr: "Kitapçı onda açılıyor.",
+        },
+        {
+          en: "Ömer met Nisa at the bookstore.",
+          tr: "Ömer, Nisa ile kitapçıda buluştu.",
         },
       ],
     },
@@ -1097,8 +1225,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Yeni botlara ihtiyacım var.",
         },
         {
-          en: "She's wearing black boots.",
-          tr: "Siyah çizme giyiyor.",
+          en: "Nisa's wearing black boots.",
+          tr: "Nisa siyah çizme giyiyor.",
         },
         {
           en: "Take off your boots.",
@@ -1109,8 +1237,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bu botlar su geçirmez.",
         },
         {
-          en: "He bought a pair of boots.",
-          tr: "Bir çift bot aldı.",
+          en: "Ömer bought a pair of boots.",
+          tr: "Ömer bir çift bot aldı.",
+        },
+        {
+          en: "Nisa wears boots in winter.",
+          tr: "Nisa kışın bot giyer.",
         },
       ],
     },
@@ -1137,7 +1269,7 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "Our team is at the bottom of the league.",
-          tr: "Takımımız ligin sonunda.",
+          tr: "Takımımız ligin **sonunda**.",
         },
         {
           en: "The ship is at the bottom of the sea.",
@@ -1146,6 +1278,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "Sign your name at the bottom.",
           tr: "Adını en alta imzala.",
+        },
+        {
+          en: "My keys are at the bottom of the bag.",
+          tr: "Anahtarlarım çantanın dibinde.",
         },
       ],
     },
@@ -1170,8 +1306,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Oyuncakları kutuya koy.",
         },
         {
-          en: "She opened a box of chocolates.",
-          tr: "Bir kutu çikolata açtı.",
+          en: "Nisa opened a box of chocolates.",
+          tr: "Nisa bir kutu çikolata açtı.",
         },
         {
           en: "Tick the box.",
@@ -1180,6 +1316,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "The box is very heavy.",
           tr: "Kutu çok ağır.",
+        },
+        {
+          en: "What is in this box, Ömer?",
+          tr: "Bu kutuda ne var, Ömer?",
         },
       ],
     },
@@ -1195,24 +1335,28 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He's a nice boy.",
-          tr: "İyi bir çocuk.",
+          en: "Ömer's a nice boy.",
+          tr: "Ömer iyi bir **çocuk**.",
         },
         {
           en: "There are ten boys in my class.",
-          tr: "Sınıfımda on erkek var.",
+          tr: "Sınıfımda on **erkek** var.",
         },
         {
           en: "The boy is playing football.",
-          tr: "Çocuk futbol oynuyor.",
+          tr: "**Çocuk** futbol oynuyor.",
         },
         {
           en: "They have two boys and a girl.",
-          tr: "İki oğulları ve bir kızları var.",
+          tr: "İki **oğulları** ve bir kızları var.",
         },
         {
           en: "When I was a boy, I lived here.",
-          tr: "Çocukken burada yaşardım.",
+          tr: "**Çocukken** burada yaşardım.",
+        },
+        {
+          en: "The boy next to Nisa is my cousin.",
+          tr: "Nisa'nın yanındaki erkek çocuk benim kuzenim.",
         },
       ],
     },
@@ -1233,7 +1377,7 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "My brother is older than me.",
-          tr: "Ağabeyim benden büyük.",
+          tr: "**Ağabeyim** benden büyük.",
         },
         {
           en: "This is my little brother.",
@@ -1246,6 +1390,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "Her brother lives in London.",
           tr: "Erkek kardeşi Londra'da yaşıyor.",
+        },
+        {
+          en: "Nisa's brother plays basketball.",
+          tr: "Nisa'nın erkek kardeşi basketbol oynuyor.",
         },
       ],
     },
@@ -1280,6 +1428,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "Take the number 5 bus.",
           tr: "5 numaralı otobüse bin.",
         },
+        {
+          en: "Ömer missed the bus this morning.",
+          tr: "Ömer bu sabah otobüsü kaçırdı.",
+        },
       ],
     },
     {
@@ -1298,8 +1450,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Kafede buluşalım.",
         },
         {
-          en: "She works in a cafe.",
-          tr: "Bir kafede çalışıyor.",
+          en: "Nisa works in a cafe.",
+          tr: "Nisa bir kafede çalışıyor.",
         },
         {
           en: "There's a nice cafe near here.",
@@ -1312,6 +1464,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "The cafe is closed today.",
           tr: "Kafe bugün kapalı.",
+        },
+        {
+          en: "Ömer and Nisa met at a cafe.",
+          tr: "Ömer ve Nisa bir kafede buluştu.",
         },
       ],
     },
@@ -1340,11 +1496,15 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "Don't forget your camera.",
-          tr: "Fotoğraf makineni unutma.",
+          tr: "**Fotoğraf makineni** unutma.",
         },
         {
           en: "There are cameras in the shop.",
           tr: "Dükkânda kameralar var.",
+        },
+        {
+          en: "Nisa took her camera on holiday.",
+          tr: "Nisa fotoğraf makinesini tatile götürdü.",
         },
       ],
     },
@@ -1365,8 +1525,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "İşe arabayla giderim.",
         },
         {
-          en: "She has a red car.",
-          tr: "Kırmızı bir arabası var.",
+          en: "Nisa has a red car.",
+          tr: "Nisa'nın kırmızı bir arabası var.",
         },
         {
           en: "Where did you park the car?",
@@ -1379,6 +1539,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "We sat in the dining car of the train.",
           tr: "Trenin yemekli vagonunda oturduk.",
+        },
+        {
+          en: "Ömer washed the car on Sunday.",
+          tr: "Ömer pazar günü arabayı yıkadı.",
         },
       ],
     },
@@ -1413,6 +1577,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "My cat's name is Tom.",
           tr: "Kedimin adı Tom.",
         },
+        {
+          en: "The cat is sleeping on the chair.",
+          tr: "Kedi sandalyede uyuyor.",
+        },
       ],
     },
     {
@@ -1435,8 +1603,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "CD'yi çalara koy.",
         },
         {
-          en: "He has lots of CDs.",
-          tr: "Çok CD'si var.",
+          en: "Ömer has lots of CDs.",
+          tr: "Ömer'in çok CD'si var.",
         },
         {
           en: "Can I borrow this CD?",
@@ -1445,6 +1613,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "The CD is scratched.",
           tr: "CD çizik.",
+        },
+        {
+          en: "Nisa gave Ömer an old CD.",
+          tr: "Nisa, Ömer'e eski bir CD verdi.",
         },
       ],
     },
@@ -1476,8 +1648,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Artık CD çalarımı kullanmıyorum.",
         },
         {
-          en: "He bought a new CD player.",
-          tr: "Yeni bir CD çalar aldı.",
+          en: "Ömer bought a new CD player.",
+          tr: "Ömer yeni bir CD çalar aldı.",
+        },
+        {
+          en: "There is a CD player in Ömer's room.",
+          tr: "Ömer'in odasında bir CD çalar var.",
         },
       ],
     },
@@ -1505,12 +1681,16 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Cep telefonumu kaybettim.",
         },
         {
-          en: "She's always on her cell phone.",
-          tr: "Hep cep telefonunda.",
+          en: "Nisa's always on her cell phone.",
+          tr: "Nisa hep cep telefonunda.",
         },
         {
           en: "Can I use your cell phone?",
           tr: "Cep telefonunu kullanabilir miyim?",
+        },
+        {
+          en: "Nisa left her cell phone at home.",
+          tr: "Nisa cep telefonunu evde unuttu.",
         },
       ],
     },
@@ -1538,12 +1718,16 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bu sandalye kırık.",
         },
         {
-          en: "He fell off his chair.",
-          tr: "Sandalyesinden düştü.",
+          en: "Ömer fell off his chair.",
+          tr: "Ömer sandalyesinden düştü.",
         },
         {
           en: "There's a chair by the window.",
           tr: "Pencerenin yanında bir sandalye var.",
+        },
+        {
+          en: "There are four chairs around the table.",
+          tr: "Masanın etrafında dört sandalye var.",
         },
       ],
     },
@@ -1559,8 +1743,8 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She has one child.",
-          tr: "Bir çocuğu var.",
+          en: "Nisa has one child.",
+          tr: "Nisa'nın bir çocuğu var.",
         },
         {
           en: "The children are playing outside.",
@@ -1577,6 +1761,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "This film is not for children.",
           tr: "Bu film çocuklar için değil.",
+        },
+        {
+          en: "The child is playing with a toy car.",
+          tr: "Çocuk oyuncak arabayla oynuyor.",
         },
       ],
     },
@@ -1611,6 +1799,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "There are many museums in the city.",
           tr: "Şehirde birçok müze var.",
         },
+        {
+          en: "Nisa wants to live in a big city.",
+          tr: "Nisa büyük bir şehirde yaşamak istiyor.",
+        },
       ],
     },
     {
@@ -1636,16 +1828,20 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Onda İngilizce dersim var.",
         },
         {
-          en: "She's in first class on the train.",
-          tr: "Trende birinci sınıfta.",
+          en: "Nisa's in first class on the train.",
+          tr: "Nisa trende birinci sınıfta.",
         },
         {
-          en: "He comes from a working-class family.",
-          tr: "İşçi sınıfı bir aileden geliyor.",
+          en: "Ömer comes from a working-class family.",
+          tr: "Ömer işçi sınıfı bir aileden geliyor.",
         },
         {
           en: "The class starts at nine.",
           tr: "Ders dokuzda başlıyor.",
+        },
+        {
+          en: "Ömer and Nisa are in the same class.",
+          tr: "Ömer ve Nisa aynı sınıfta.",
         },
       ],
     },
@@ -1680,6 +1876,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "There's a computer in every classroom.",
           tr: "Her sınıfta bir bilgisayar var.",
         },
+        {
+          en: "Our classroom is on the first floor.",
+          tr: "Sınıfımız birinci katta.",
+        },
       ],
     },
     {
@@ -1713,6 +1913,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "The clock stopped.",
           tr: "Saat durdu.",
         },
+        {
+          en: "The clock on the wall is wrong.",
+          tr: "Duvardaki saat yanlış.",
+        },
       ],
     },
     {
@@ -1731,8 +1935,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Paltonu giy, hava soğuk.",
         },
         {
-          en: "She has a red coat.",
-          tr: "Kırmızı bir paltosu var.",
+          en: "Nisa has a red coat.",
+          tr: "Nisa'nın kırmızı bir paltosu var.",
         },
         {
           en: "Hang your coat here.",
@@ -1743,8 +1947,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bu mont çok sıcak tutuyor.",
         },
         {
-          en: "He took off his coat.",
-          tr: "Paltosunu çıkardı.",
+          en: "Ömer took off his coat.",
+          tr: "Ömer paltosunu çıkardı.",
+        },
+        {
+          en: "Put on your coat, it's cold outside.",
+          tr: "Paltonu giy, dışarısı soğuk.",
         },
       ],
     },
@@ -1764,8 +1972,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Kafede buluşalım.",
         },
         {
-          en: "She works in a coffee shop.",
-          tr: "Bir kahve dükkânında çalışıyor.",
+          en: "Nisa works in a coffee shop.",
+          tr: "Nisa bir kahve dükkânında çalışıyor.",
         },
         {
           en: "There's a coffee shop on the corner.",
@@ -1778,6 +1986,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "The coffee shop opens at seven.",
           tr: "Kafe yedide açılıyor.",
+        },
+        {
+          en: "Let's meet at the coffee shop at five.",
+          tr: "Saat beşte kahve dükkânında buluşalım.",
         },
       ],
     },
@@ -1813,6 +2025,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "People of all colors live here.",
           tr: "Burada her renkten insan yaşıyor.",
         },
+        {
+          en: "What color is Ömer's car?",
+          tr: "Ömer'in arabası ne renk?",
+        },
       ],
     },
     {
@@ -1831,8 +2047,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bilgisayarımı her gün kullanırım.",
         },
         {
-          en: "She bought a new computer.",
-          tr: "Yeni bir bilgisayar aldı.",
+          en: "Nisa bought a new computer.",
+          tr: "Nisa yeni bir bilgisayar aldı.",
         },
         {
           en: "The computer is broken.",
@@ -1843,8 +2059,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bilgisayarı kapat.",
         },
         {
-          en: "He plays computer games.",
-          tr: "Bilgisayar oyunları oynuyor.",
+          en: "Ömer plays computer games.",
+          tr: "Ömer bilgisayar oyunları oynuyor.",
+        },
+        {
+          en: "Ömer uses his computer every day.",
+          tr: "Ömer bilgisayarını her gün kullanır.",
         },
       ],
     },
@@ -1876,8 +2096,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "İngilizce konuşma pratiği yap.",
         },
         {
-          en: "She started a conversation with me.",
-          tr: "Benimle sohbet etmeye başladı.",
+          en: "Nisa started a conversation with me.",
+          tr: "Nisa benimle sohbet etmeye başladı.",
+        },
+        {
+          en: "Ömer and Nisa had a long conversation.",
+          tr: "Ömer ve Nisa uzun bir sohbet etti.",
         },
       ],
     },
@@ -1912,6 +2136,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "It's the biggest city in the country.",
           tr: "Ülkenin en büyük şehri.",
+        },
+        {
+          en: "Which country is Nisa from?",
+          tr: "Nisa hangi ülkeden?",
         },
       ],
     },
@@ -1948,7 +2176,11 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "Of course you can come.",
-          tr: "Tabii ki gelebilirsin.",
+          tr: "**Tabii ki** gelebilirsin.",
+        },
+        {
+          en: "Nisa is taking an English course.",
+          tr: "Nisa bir İngilizce kursuna gidiyor.",
         },
       ],
     },
@@ -1983,6 +2215,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "Milk comes from cows.",
           tr: "Süt ineklerden gelir.",
         },
+        {
+          en: "The cows are eating grass.",
+          tr: "İnekler ot yiyor.",
+        },
       ],
     },
     {
@@ -2013,8 +2249,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Hiç krakerin var mı?",
         },
         {
-          en: "She put the crackers on a plate.",
-          tr: "Krakerleri bir tabağa koydu.",
+          en: "Nisa put the crackers on a plate.",
+          tr: "Nisa krakerleri bir tabağa koydu.",
+        },
+        {
+          en: "Ömer ate some crackers with cheese.",
+          tr: "Ömer peynirle biraz kraker yedi.",
         },
       ],
     },
@@ -2042,12 +2282,16 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Kredi kartı kabul etmiyorlar.",
         },
         {
-          en: "She paid with her credit card.",
-          tr: "Kredi kartıyla ödedi.",
+          en: "Nisa paid with her credit card.",
+          tr: "Nisa kredi kartıyla ödedi.",
         },
         {
           en: "What's your credit card number?",
           tr: "Kredi kartı numaran ne?",
+        },
+        {
+          en: "Ömer lost his credit card yesterday.",
+          tr: "Ömer dün kredi kartını kaybetti.",
         },
       ],
     },
@@ -2065,15 +2309,15 @@ export const vocabularyCategory13: VocabularyCategory = {
       examples: [
         {
           en: "Put a cross next to the wrong answers.",
-          tr: "Yanlış cevapların yanına çarpı koy.",
+          tr: "Yanlış cevapların yanına **çarpı** koy.",
         },
         {
           en: "Mark it with a cross.",
-          tr: "Çarpıyla işaretle.",
+          tr: "**Çarpıyla** işaretle.",
         },
         {
-          en: "She wears a gold cross.",
-          tr: "Altın bir haç takıyor.",
+          en: "Nisa wears a gold cross.",
+          tr: "Nisa altın bir haç takıyor.",
         },
         {
           en: "There's a cross on the church.",
@@ -2081,7 +2325,11 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "Draw a cross here.",
-          tr: "Buraya bir çarpı çiz.",
+          tr: "Buraya bir **çarpı** çiz.",
+        },
+        {
+          en: "Nisa drew a small cross on the map.",
+          tr: "Nisa haritaya küçük bir çarpı işareti çizdi.",
         },
       ],
     },
@@ -2117,6 +2365,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "Put the cups on the table.",
           tr: "Fincanları masaya koy.",
         },
+        {
+          en: "Nisa has a red cup.",
+          tr: "Nisa'nın kırmızı bir fincanı var.",
+        },
       ],
     },
     {
@@ -2150,6 +2402,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "Where's Dad?",
           tr: "Babam nerede?",
         },
+        {
+          en: "Ömer's dad is a taxi driver.",
+          tr: "Ömer'in babası taksi şoförü.",
+        },
       ],
     },
     {
@@ -2174,8 +2430,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Okul balosuna gittik.",
         },
         {
-          en: "She's learning a new dance.",
-          tr: "Yeni bir dans öğreniyor.",
+          en: "Nisa's learning a new dance.",
+          tr: "Nisa yeni bir dans öğreniyor.",
         },
         {
           en: "The tango is a beautiful dance.",
@@ -2184,6 +2440,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "Modern dance is popular.",
           tr: "Modern dans popüler.",
+        },
+        {
+          en: "Nisa learned a new dance.",
+          tr: "Nisa yeni bir dans öğrendi.",
         },
       ],
     },
@@ -2203,7 +2463,7 @@ export const vocabularyCategory13: VocabularyCategory = {
       examples: [
         {
           en: "What's the date today?",
-          tr: "Bugün ayın kaçı?",
+          tr: "Bugün **ayın kaçı**?",
         },
         {
           en: "Write the date at the top.",
@@ -2214,12 +2474,16 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Toplantı için bir tarih belirleyelim.",
         },
         {
-          en: "She has a date tonight.",
-          tr: "Bu akşam bir buluşması var.",
+          en: "Nisa has a date tonight.",
+          tr: "Nisa'nın bu akşam bir buluşması var.",
         },
         {
           en: "I like dates and figs.",
           tr: "Hurma ve inciri severim.",
+        },
+        {
+          en: "What is the date today?",
+          tr: "Bugünün tarihi ne?",
         },
       ],
     },
@@ -2236,23 +2500,27 @@ export const vocabularyCategory13: VocabularyCategory = {
       examples: [
         {
           en: "They have two daughters.",
-          tr: "İki kızları var.",
+          tr: "İki **kızları** var.",
         },
         {
           en: "Her daughter is a teacher.",
-          tr: "Kızı öğretmen.",
+          tr: "**Kızı** öğretmen.",
         },
         {
           en: "This is my daughter, Ayşe.",
-          tr: "Bu kızım Ayşe.",
+          tr: "Bu **kızım** Ayşe.",
         },
         {
           en: "My daughter is five years old.",
-          tr: "Kızım beş yaşında.",
+          tr: "**Kızım** beş yaşında.",
         },
         {
-          en: "He loves his daughter very much.",
-          tr: "Kızını çok seviyor.",
+          en: "Ömer loves his daughter very much.",
+          tr: "Ömer **kızını** çok seviyor.",
+        },
+        {
+          en: "Their daughter is five years old.",
+          tr: "**Kızları** beş yaşında.",
         },
       ],
     },
@@ -2289,6 +2557,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "It was a long day at work.",
           tr: "İşte uzun bir gündü.",
         },
+        {
+          en: "Ömer had a good day at school.",
+          tr: "Ömer okulda güzel bir gün geçirdi.",
+        },
       ],
     },
     {
@@ -2304,23 +2576,27 @@ export const vocabularyCategory13: VocabularyCategory = {
       examples: [
         {
           en: "My desk is near the window.",
-          tr: "Masam pencerenin yanında.",
+          tr: "**Masam** pencerenin yanında.",
         },
         {
           en: "Put your books on the desk.",
           tr: "Kitaplarını sıraya koy.",
         },
         {
-          en: "She's at her desk.",
-          tr: "Masasında.",
+          en: "Nisa's at her desk.",
+          tr: "Nisa **masasında**.",
         },
         {
-          en: "He bought a new desk.",
-          tr: "Yeni bir çalışma masası aldı.",
+          en: "Ömer bought a new desk.",
+          tr: "Ömer yeni bir çalışma masası aldı.",
         },
         {
           en: "Ask at the information desk.",
-          tr: "Danışma masasına sor.",
+          tr: "Danışma **masasına** sor.",
+        },
+        {
+          en: "Nisa's desk is near the window.",
+          tr: "Nisa'nın **masası** pencerenin yanında.",
         },
       ],
     },
@@ -2355,6 +2631,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "Use an online dictionary.",
           tr: "Çevrimiçi bir sözlük kullan.",
         },
+        {
+          en: "Nisa looked up the word in a dictionary.",
+          tr: "Nisa kelimeye sözlükten baktı.",
+        },
       ],
     },
     {
@@ -2386,7 +2666,11 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "The hotel dining room is on the first floor.",
-          tr: "Otelin yemek salonu birinci katta.",
+          tr: "Otelin **yemek salonu** birinci katta.",
+        },
+        {
+          en: "We eat dinner in the dining room.",
+          tr: "Akşam yemeğini yemek odasında yeriz.",
         },
       ],
     },
@@ -2421,6 +2705,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "I have a doctor's appointment.",
           tr: "Doktor randevum var.",
         },
+        {
+          en: "Ömer went to the doctor yesterday.",
+          tr: "Ömer dün doktora gitti.",
+        },
       ],
     },
     {
@@ -2454,6 +2742,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "Her dog is very friendly.",
           tr: "Köpeği çok dost canlısı.",
         },
+        {
+          en: "Ömer walks his dog in the evening.",
+          tr: "Ömer akşamları köpeğini gezdirir.",
+        },
       ],
     },
     {
@@ -2468,8 +2760,8 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She's playing with her doll.",
-          tr: "Oyuncak bebeğiyle oynuyor.",
+          en: "Nisa's playing with her doll.",
+          tr: "Nisa oyuncak bebeğiyle oynuyor.",
         },
         {
           en: "I bought a doll for my daughter.",
@@ -2477,15 +2769,19 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "The doll has long hair.",
-          tr: "Bebeğin uzun saçları var.",
+          tr: "**Bebeğin** uzun saçları var.",
         },
         {
-          en: "She collects dolls.",
-          tr: "Oyuncak bebek topluyor.",
+          en: "Nisa collects dolls.",
+          tr: "Nisa oyuncak bebek topluyor.",
         },
         {
           en: "This doll is very old.",
-          tr: "Bu bebek çok eski.",
+          tr: "Bu **bebek** çok eski.",
+        },
+        {
+          en: "The little girl loves her doll.",
+          tr: "Küçük kız oyuncak bebeğini çok seviyor.",
         },
       ],
     },
@@ -2517,8 +2813,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Fiyatı beş dolar.",
         },
         {
-          en: "He paid in dollars.",
-          tr: "Dolarla ödedi.",
+          en: "Ömer paid in dollars.",
+          tr: "Ömer dolarla ödedi.",
+        },
+        {
+          en: "This hat costs ten dollars.",
+          tr: "Bu şapka on dolar.",
         },
       ],
     },
@@ -2550,8 +2850,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Kapı kilitli.",
         },
         {
-          en: "She knocked on the door.",
-          tr: "Kapıyı çaldı.",
+          en: "Nisa knocked on the door.",
+          tr: "Nisa kapıyı çaldı.",
+        },
+        {
+          en: "Ömer opened the door for Nisa.",
+          tr: "Ömer, Nisa için kapıyı açtı.",
         },
       ],
     },
@@ -2567,8 +2871,8 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She's wearing a red dress.",
-          tr: "Kırmızı bir elbise giyiyor.",
+          en: "Nisa's wearing a red dress.",
+          tr: "Nisa kırmızı bir elbise giyiyor.",
         },
         {
           en: "I bought a new dress.",
@@ -2583,8 +2887,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bu elbise çok uzun.",
         },
         {
-          en: "She made her own wedding dress.",
-          tr: "Gelinliğini kendisi dikti.",
+          en: "Nisa made her own wedding dress.",
+          tr: "Nisa **gelinliğini** kendisi dikti.",
+        },
+        {
+          en: "Nisa is wearing a new dress today.",
+          tr: "Nisa bugün yeni bir elbise giyiyor.",
         },
       ],
     },
@@ -2602,11 +2910,11 @@ export const vocabularyCategory13: VocabularyCategory = {
       examples: [
         {
           en: "Would you like a drink?",
-          tr: "Bir şey içer misin?",
+          tr: "Bir şey **içer** misin?",
         },
         {
           en: "Let's go for a drink.",
-          tr: "Bir şeyler içmeye gidelim.",
+          tr: "Bir şeyler **içmeye** gidelim.",
         },
         {
           en: "Hot drinks are good in winter.",
@@ -2619,6 +2927,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "Can I have a cold drink?",
           tr: "Soğuk bir içecek alabilir miyim?",
+        },
+        {
+          en: "Orange juice is Nisa's favorite drink.",
+          tr: "Portakal suyu Nisa'nın en sevdiği içecek.",
         },
       ],
     },
@@ -2646,12 +2958,16 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "DVD'yi oynatıcıya koy.",
         },
         {
-          en: "He has lots of DVDs.",
-          tr: "Çok DVD'si var.",
+          en: "Ömer has lots of DVDs.",
+          tr: "Ömer'in çok DVD'si var.",
         },
         {
           en: "Can I borrow this DVD?",
           tr: "Bu DVD'yi ödünç alabilir miyim?",
+        },
+        {
+          en: "Ömer and Nisa watched a DVD at home.",
+          tr: "Ömer ve Nisa evde bir DVD izledi.",
         },
       ],
     },
@@ -2667,16 +2983,16 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He has big ears.",
-          tr: "Büyük kulakları var.",
+          en: "Ömer has big ears.",
+          tr: "Ömer'in büyük kulakları var.",
         },
         {
           en: "My ear hurts.",
           tr: "Kulağım ağrıyor.",
         },
         {
-          en: "She whispered in my ear.",
-          tr: "Kulağıma fısıldadı.",
+          en: "Nisa whispered in my ear.",
+          tr: "Nisa kulağıma fısıldadı.",
         },
         {
           en: "Cover your ears!",
@@ -2685,6 +3001,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "Rabbits have long ears.",
           tr: "Tavşanların uzun kulakları var.",
+        },
+        {
+          en: "Ömer's left ear hurts.",
+          tr: "Ömer'in sol kulağı ağrıyor.",
         },
       ],
     },
@@ -2709,7 +3029,7 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "Birds lay eggs.",
-          tr: "Kuşlar yumurtlar.",
+          tr: "Kuşlar **yumurtlar**.",
         },
         {
           en: "We need eggs for the cake.",
@@ -2718,6 +3038,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "The bird is sitting on its eggs.",
           tr: "Kuş yumurtalarının üzerinde oturuyor.",
+        },
+        {
+          en: "Ömer eats two eggs for breakfast.",
+          tr: "Ömer kahvaltıda iki yumurta yer.",
         },
       ],
     },
@@ -2754,6 +3078,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "They put an end to the fighting.",
           tr: "Kavgaya son verdiler.",
         },
+        {
+          en: "Nisa cried at the end of the film.",
+          tr: "Nisa filmin sonunda ağladı.",
+        },
       ],
     },
     {
@@ -2784,8 +3112,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Silgim küçük.",
         },
         {
-          en: "She lost her eraser.",
-          tr: "Silgisini kaybetti.",
+          en: "Nisa lost her eraser.",
+          tr: "Nisa silgisini kaybetti.",
+        },
+        {
+          en: "Can I use your eraser, Ömer?",
+          tr: "Silgini kullanabilir miyim, Ömer?",
         },
       ],
     },
@@ -2820,6 +3152,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "What are you doing this evening?",
           tr: "Bu akşam ne yapıyorsun?",
         },
+        {
+          en: "Nisa reads in the evening.",
+          tr: "Nisa akşamları kitap okur.",
+        },
       ],
     },
     {
@@ -2850,8 +3186,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bu iyi bir örnek.",
         },
         {
-          en: "She set a good example.",
-          tr: "İyi bir örnek oldu.",
+          en: "Nisa set a good example.",
+          tr: "Nisa iyi bir örnek oldu.",
+        },
+        {
+          en: "The teacher gave us an example.",
+          tr: "Öğretmen bize bir örnek verdi.",
         },
       ],
     },
@@ -2867,8 +3207,8 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She has blue eyes.",
-          tr: "Mavi gözleri var.",
+          en: "Nisa has blue eyes.",
+          tr: "Nisa'nın mavi gözleri var.",
         },
         {
           en: "Close your eyes.",
@@ -2886,6 +3226,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "His eyes are brown.",
           tr: "Gözleri kahverengi.",
         },
+        {
+          en: "Close your eyes and open your hands.",
+          tr: "Gözlerini kapat ve ellerini aç.",
+        },
       ],
     },
     {
@@ -2900,16 +3244,16 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She has a beautiful face.",
-          tr: "Güzel bir yüzü var.",
+          en: "Nisa has a beautiful face.",
+          tr: "Nisa'nın güzel bir yüzü var.",
         },
         {
           en: "Wash your face.",
           tr: "Yüzünü yıka.",
         },
         {
-          en: "He had a smile on his face.",
-          tr: "Yüzünde bir gülümseme vardı.",
+          en: "Ömer had a smile on his face.",
+          tr: "Ömer'in yüzünde bir gülümseme vardı.",
         },
         {
           en: "I can't remember his face.",
@@ -2918,6 +3262,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "Her face went red.",
           tr: "Yüzü kızardı.",
+        },
+        {
+          en: "Ömer washed his face with cold water.",
+          tr: "Ömer yüzünü soğuk suyla yıkadı.",
         },
       ],
     },
@@ -2933,8 +3281,8 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He works in a factory.",
-          tr: "Bir fabrikada çalışıyor.",
+          en: "Ömer works in a factory.",
+          tr: "Ömer bir fabrikada çalışıyor.",
         },
         {
           en: "The factory makes cars.",
@@ -2951,6 +3299,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "Factory workers start at seven.",
           tr: "Fabrika işçileri yedide başlıyor.",
+        },
+        {
+          en: "This factory makes shoes.",
+          tr: "Bu fabrika ayakkabı üretiyor.",
         },
       ],
     },
@@ -2980,11 +3332,15 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "They want to start a family.",
-          tr: "Çocuk sahibi olmak istiyorlar.",
+          tr: "**Çocuk** sahibi olmak istiyorlar.",
         },
         {
           en: "We have dinner as a family.",
           tr: "Aile olarak akşam yemeği yeriz.",
+        },
+        {
+          en: "Ömer's family lives in İzmir.",
+          tr: "Ömer'in ailesi İzmir'de yaşıyor.",
         },
       ],
     },
@@ -3012,12 +3368,16 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bir çiftliği ziyaret ettik.",
         },
         {
-          en: "He works on a farm.",
-          tr: "Bir çiftlikte çalışıyor.",
+          en: "Ömer works on a farm.",
+          tr: "Ömer bir çiftlikte çalışıyor.",
         },
         {
           en: "It's a big farm.",
           tr: "Büyük bir çiftlik.",
+        },
+        {
+          en: "There are many animals on the farm.",
+          tr: "Çiftlikte birçok hayvan var.",
         },
       ],
     },
@@ -3041,8 +3401,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Babası öğretmen.",
         },
         {
-          en: "He's a good father.",
-          tr: "İyi bir baba.",
+          en: "Ömer's a good father.",
+          tr: "Ömer iyi bir baba.",
         },
         {
           en: "My father works in a bank.",
@@ -3051,6 +3411,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "Happy Father's Day!",
           tr: "Babalar Günün kutlu olsun!",
+        },
+        {
+          en: "Nisa's father works in a hospital.",
+          tr: "Nisa'nın babası bir hastanede çalışıyor.",
         },
       ],
     },
@@ -3083,8 +3447,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Ofis zemin katta.",
         },
         {
-          en: "She cleaned the kitchen floor.",
-          tr: "Mutfak zeminini temizledi.",
+          en: "Nisa cleaned the kitchen floor.",
+          tr: "Nisa mutfak zeminini temizledi.",
+        },
+        {
+          en: "Ömer's pen fell on the floor.",
+          tr: "Ömer'in kalemi yere düştü.",
         },
       ],
     },
@@ -3100,8 +3468,8 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She bought some flowers.",
-          tr: "Birkaç çiçek aldı.",
+          en: "Nisa bought some flowers.",
+          tr: "Nisa birkaç çiçek aldı.",
         },
         {
           en: "What a beautiful flower!",
@@ -3118,6 +3486,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "Roses are my favourite flowers.",
           tr: "Güller en sevdiğim çiçekler.",
+        },
+        {
+          en: "Ömer gave Nisa a yellow flower.",
+          tr: "Ömer, Nisa'ya sarı bir çiçek verdi.",
         },
       ],
     },
@@ -3139,19 +3511,23 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "I go to school on foot.",
-          tr: "Okula yürüyerek giderim.",
+          tr: "Okula **yürüyerek** giderim.",
         },
         {
-          en: "She has small feet.",
-          tr: "Küçük ayakları var.",
+          en: "Nisa has small feet.",
+          tr: "Nisa'nın küçük ayakları var.",
         },
         {
-          en: "He's six feet tall.",
-          tr: "Boyu altı fit.",
+          en: "Ömer's six feet tall.",
+          tr: "Ömer'in boyu altı fit.",
         },
         {
           en: "Wipe your feet.",
           tr: "Ayaklarını sil.",
+        },
+        {
+          en: "Ömer's left foot hurts.",
+          tr: "Ömer'in sol ayağı ağrıyor.",
         },
       ],
     },
@@ -3168,8 +3544,8 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She's my best friend.",
-          tr: "O benim en iyi arkadaşım.",
+          en: "Nisa's my best friend.",
+          tr: "Nisa benim en iyi arkadaşım.",
         },
         {
           en: "I'm meeting a friend.",
@@ -3180,12 +3556,16 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "İyi arkadaşız.",
         },
         {
-          en: "He has many friends.",
-          tr: "Birçok arkadaşı var.",
+          en: "Ömer has many friends.",
+          tr: "Ömer'in birçok arkadaşı var.",
         },
         {
-          en: "She added me as a friend online.",
-          tr: "Beni internette arkadaş olarak ekledi.",
+          en: "Nisa added me as a friend online.",
+          tr: "Nisa beni internette arkadaş olarak ekledi.",
+        },
+        {
+          en: "Nisa is my best friend.",
+          tr: "Nisa benim en iyi arkadaşım.",
         },
       ],
     },
@@ -3221,6 +3601,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "It's just a game.",
           tr: "Sadece bir oyun.",
         },
+        {
+          en: "Ömer won the game yesterday.",
+          tr: "Ömer dün oyunu kazandı.",
+        },
       ],
     },
     {
@@ -3244,8 +3628,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Çocuklar bahçede oynuyor.",
         },
         {
-          en: "She works in the garden.",
-          tr: "Bahçede çalışıyor.",
+          en: "Nisa works in the garden.",
+          tr: "Nisa bahçede çalışıyor.",
         },
         {
           en: "There are flowers in the garden.",
@@ -3254,6 +3638,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "We visited the botanical gardens.",
           tr: "Botanik bahçesini ziyaret ettik.",
+        },
+        {
+          en: "There are red roses in Nisa's garden.",
+          tr: "Nisa'nın bahçesinde kırmızı güller var.",
         },
       ],
     },
@@ -3269,8 +3657,8 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She's a nice girl.",
-          tr: "İyi bir kız.",
+          en: "Nisa's a nice girl.",
+          tr: "Nisa iyi bir kız.",
         },
         {
           en: "There are ten girls in my class.",
@@ -3287,6 +3675,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "The girls are playing outside.",
           tr: "Kızlar dışarıda oynuyor.",
+        },
+        {
+          en: "The girl with the red bag is Nisa.",
+          tr: "Kırmızı çantalı kız Nisa.",
         },
       ],
     },
@@ -3311,8 +3703,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bir grup öğrenci geldi.",
         },
         {
-          en: "She's in a pop group.",
-          tr: "Bir pop grubunda.",
+          en: "Nisa's in a pop group.",
+          tr: "Nisa bir pop grubunda.",
         },
         {
           en: "Get into groups of four.",
@@ -3321,6 +3713,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "The group is very popular.",
           tr: "Grup çok popüler.",
+        },
+        {
+          en: "Ömer works with a small group.",
+          tr: "Ömer küçük bir grupla çalışıyor.",
         },
       ],
     },
@@ -3336,16 +3732,16 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He plays the guitar.",
-          tr: "Gitar çalıyor.",
+          en: "Ömer plays the guitar.",
+          tr: "Ömer gitar çalıyor.",
         },
         {
           en: "I want to learn the guitar.",
           tr: "Gitar öğrenmek istiyorum.",
         },
         {
-          en: "She bought a new guitar.",
-          tr: "Yeni bir gitar aldı.",
+          en: "Nisa bought a new guitar.",
+          tr: "Nisa yeni bir gitar aldı.",
         },
         {
           en: "Can you play the guitar?",
@@ -3354,6 +3750,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "The guitar is on the wall.",
           tr: "Gitar duvarda.",
+        },
+        {
+          en: "Ömer is learning to play the guitar.",
+          tr: "Ömer gitar çalmayı öğreniyor.",
         },
       ],
     },
@@ -3373,20 +3773,24 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Ellerini yıka.",
         },
         {
-          en: "She held my hand.",
-          tr: "Elimi tuttu.",
+          en: "Nisa held my hand.",
+          tr: "Nisa elimi tuttu.",
         },
         {
           en: "Raise your hand.",
           tr: "Elini kaldır.",
         },
         {
-          en: "He writes with his left hand.",
-          tr: "Sol eliyle yazıyor.",
+          en: "Ömer writes with his left hand.",
+          tr: "Ömer sol eliyle yazıyor.",
         },
         {
           en: "Can you give me a hand?",
-          tr: "Bana yardım eder misin?",
+          tr: "Bana **yardım** eder misin?",
+        },
+        {
+          en: "Nisa has a pen in her hand.",
+          tr: "Nisa'nın elinde bir kalem var.",
         },
       ],
     },
@@ -3402,8 +3806,8 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He's wearing a hat.",
-          tr: "Şapka takıyor.",
+          en: "Ömer's wearing a hat.",
+          tr: "Ömer şapka takıyor.",
         },
         {
           en: "Put on your hat, it's cold.",
@@ -3414,12 +3818,16 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Şapkanı beğendim.",
         },
         {
-          en: "She bought a summer hat.",
-          tr: "Yazlık bir şapka aldı.",
+          en: "Nisa bought a summer hat.",
+          tr: "Nisa yazlık bir şapka aldı.",
         },
         {
           en: "Take off your hat.",
           tr: "Şapkanı çıkar.",
+        },
+        {
+          en: "Ömer wears a black hat in winter.",
+          tr: "Ömer kışın siyah bir şapka takar.",
         },
       ],
     },
@@ -3442,20 +3850,24 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Başım ağrıyor.",
         },
         {
-          en: "He hit his head.",
-          tr: "Başını çarptı.",
+          en: "Ömer hit his head.",
+          tr: "Ömer başını çarptı.",
         },
         {
           en: "Use your head!",
           tr: "Aklını kullan!",
         },
         {
-          en: "She's the head of the school.",
-          tr: "Okulun müdürü.",
+          en: "Nisa's the head of the school.",
+          tr: "Nisa okulun **müdürü**.",
         },
         {
-          en: "He sat at the head of the table.",
-          tr: "Masanın başına oturdu.",
+          en: "Ömer sat at the head of the table.",
+          tr: "Ömer masanın başına oturdu.",
+        },
+        {
+          en: "Nisa has a scarf on her head.",
+          tr: "Nisa'nın başında bir eşarp var.",
         },
       ],
     },
@@ -3491,6 +3903,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "Christmas is my favourite holiday.",
           tr: "Noel en sevdiğim bayram.",
         },
+        {
+          en: "Ömer and Nisa are on holiday.",
+          tr: "Ömer ve Nisa tatilde.",
+        },
       ],
     },
     {
@@ -3525,6 +3941,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "My grandmother lives in a home.",
           tr: "Büyükannem bir bakımevinde yaşıyor.",
         },
+        {
+          en: "Ömer wants to go home.",
+          tr: "Ömer eve gitmek istiyor.",
+        },
       ],
     },
     {
@@ -3539,8 +3959,8 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She rides a horse.",
-          tr: "At biniyor.",
+          en: "Nisa rides a horse.",
+          tr: "Nisa at biniyor.",
         },
         {
           en: "The horse is running.",
@@ -3551,12 +3971,16 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Üç atları var.",
         },
         {
-          en: "He fell off his horse.",
-          tr: "Atından düştü.",
+          en: "Ömer fell off his horse.",
+          tr: "Ömer atından düştü.",
         },
         {
           en: "Horses eat grass.",
           tr: "Atlar ot yer.",
+        },
+        {
+          en: "The horse is drinking water.",
+          tr: "At su içiyor.",
         },
       ],
     },
@@ -3572,12 +3996,12 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She's in hospital.",
-          tr: "Hastanede.",
+          en: "Nisa's in hospital.",
+          tr: "Nisa hastanede.",
         },
         {
-          en: "He works at a hospital.",
-          tr: "Bir hastanede çalışıyor.",
+          en: "Ömer works at a hospital.",
+          tr: "Ömer bir hastanede çalışıyor.",
         },
         {
           en: "Take him to the hospital.",
@@ -3590,6 +4014,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "The hospital is near here.",
           tr: "Hastane buraya yakın.",
+        },
+        {
+          en: "Nisa's mother is in the hospital.",
+          tr: "Nisa'nın annesi hastanede.",
         },
       ],
     },
@@ -3621,8 +4049,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bir otel odası ayırttım.",
         },
         {
-          en: "She works in a hotel.",
-          tr: "Bir otelde çalışıyor.",
+          en: "Nisa works in a hotel.",
+          tr: "Nisa bir otelde çalışıyor.",
+        },
+        {
+          en: "Our hotel is near the beach.",
+          tr: "Otelimiz plajın yakınında.",
         },
       ],
     },
@@ -3654,8 +4086,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bir saat içinde dönerim.",
         },
         {
-          en: "She works eight hours a day.",
-          tr: "Günde sekiz saat çalışıyor.",
+          en: "Nisa works eight hours a day.",
+          tr: "Nisa günde sekiz saat çalışıyor.",
+        },
+        {
+          en: "Ömer waited for an hour.",
+          tr: "Ömer bir saat bekledi.",
         },
       ],
     },
@@ -3691,6 +4127,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "There was a full house at the theatre.",
           tr: "Tiyatro salonu tıklım tıklımdı.",
         },
+        {
+          en: "Nisa's house has a green door.",
+          tr: "Nisa'nın evinin yeşil bir kapısı var.",
+        },
       ],
     },
     {
@@ -3713,8 +4153,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bu benim eşim.",
         },
         {
-          en: "She met her husband at university.",
-          tr: "Kocasıyla üniversitede tanıştı.",
+          en: "Nisa met her husband at university.",
+          tr: "Nisa kocasıyla üniversitede tanıştı.",
         },
         {
           en: "My husband cooks dinner.",
@@ -3723,6 +4163,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "They're husband and wife.",
           tr: "Karı kocalar.",
+        },
+        {
+          en: "My aunt's husband is a teacher.",
+          tr: "Teyzemin kocası öğretmen.",
         },
       ],
     },
@@ -3742,20 +4186,24 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bir ceket al, hava soğuk.",
         },
         {
-          en: "She's wearing a leather jacket.",
-          tr: "Deri bir ceket giyiyor.",
+          en: "Nisa's wearing a leather jacket.",
+          tr: "Nisa deri bir ceket giyiyor.",
         },
         {
           en: "I like your jacket.",
           tr: "Ceketini beğendim.",
         },
         {
-          en: "He took off his jacket.",
-          tr: "Ceketini çıkardı.",
+          en: "Ömer took off his jacket.",
+          tr: "Ömer ceketini çıkardı.",
         },
         {
           en: "This jacket is too small.",
           tr: "Bu ceket çok küçük.",
+        },
+        {
+          en: "Ömer's jacket is on the chair.",
+          tr: "Ömer'in ceketi sandalyenin üzerinde.",
         },
       ],
     },
@@ -3776,8 +4224,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "İşin ne?",
         },
         {
-          en: "She has a new job.",
-          tr: "Yeni bir işi var.",
+          en: "Nisa has a new job.",
+          tr: "Nisa'nın yeni bir işi var.",
         },
         {
           en: "I'm looking for a job.",
@@ -3790,6 +4238,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "It's my job to clean the kitchen.",
           tr: "Mutfağı temizlemek benim görevim.",
+        },
+        {
+          en: "Ömer likes his job very much.",
+          tr: "Ömer işini çok seviyor.",
         },
       ],
     },
@@ -3827,6 +4279,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "Press any key.",
           tr: "Herhangi bir tuşa bas.",
         },
+        {
+          en: "Nisa lost the key to her house.",
+          tr: "Nisa evinin anahtarını kaybetti.",
+        },
       ],
     },
     {
@@ -3859,6 +4315,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "They sell all kinds of things.",
           tr: "Her türlü şey satıyorlar.",
+        },
+        {
+          en: "What kind of films does Ömer like?",
+          tr: "Ömer ne tür filmleri sever?",
         },
       ],
     },
@@ -3893,6 +4353,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "The kitchen is next to the living room.",
           tr: "Mutfak oturma odasının yanında.",
         },
+        {
+          en: "Ömer is making coffee in the kitchen.",
+          tr: "Ömer mutfakta kahve yapıyor.",
+        },
       ],
     },
     {
@@ -3926,6 +4390,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "Put the knives in the drawer.",
           tr: "Bıçakları çekmeceye koy.",
         },
+        {
+          en: "Cut the bread with this knife.",
+          tr: "Ekmeği bu bıçakla kes.",
+        },
       ],
     },
     {
@@ -3940,8 +4408,8 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He broke his leg.",
-          tr: "Bacağını kırdı.",
+          en: "Ömer broke his leg.",
+          tr: "Ömer bacağını kırdı.",
         },
         {
           en: "My legs are tired.",
@@ -3949,15 +4417,19 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "The table has four legs.",
-          tr: "Masanın dört ayağı var.",
+          tr: "Masanın dört **ayağı** var.",
         },
         {
-          en: "She has long legs.",
-          tr: "Uzun bacakları var.",
+          en: "Nisa has long legs.",
+          tr: "Nisa'nın uzun bacakları var.",
         },
         {
           en: "Dogs have four legs.",
           tr: "Köpeklerin dört bacağı var.",
+        },
+        {
+          en: "Ömer's legs hurt after the run.",
+          tr: "Koşudan sonra Ömer'in bacakları ağrıyor.",
         },
       ],
     },
@@ -3986,12 +4458,16 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Günde beş dersimiz var.",
         },
         {
-          en: "She takes driving lessons.",
-          tr: "Direksiyon dersi alıyor.",
+          en: "Nisa takes driving lessons.",
+          tr: "Nisa direksiyon dersi alıyor.",
         },
         {
           en: "I learned my lesson.",
           tr: "Dersimi aldım.",
+        },
+        {
+          en: "Nisa has a piano lesson today.",
+          tr: "Nisa'nın bugün piyano dersi var.",
         },
       ],
     },
@@ -4027,6 +4503,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "Write your name in capital letters.",
           tr: "Adını büyük harflerle yaz.",
         },
+        {
+          en: "Nisa's name starts with the letter N.",
+          tr: "Nisa'nın adı N harfiyle başlar.",
+        },
       ],
     },
     {
@@ -4060,6 +4540,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "We painted the living room.",
           tr: "Oturma odasını boyadık.",
         },
+        {
+          en: "Ömer is watching TV in the living room.",
+          tr: "Ömer oturma odasında televizyon izliyor.",
+        },
       ],
     },
     {
@@ -4079,8 +4563,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Dışarıda bir adam bekliyor.",
         },
         {
-          en: "He's a kind man.",
-          tr: "İyi kalpli bir adam.",
+          en: "Ömer's a kind man.",
+          tr: "Ömer iyi kalpli bir adam.",
         },
         {
           en: "There are three men in the car.",
@@ -4088,11 +4572,15 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "Man has always wanted to fly.",
-          tr: "İnsan hep uçmak istemiştir.",
+          tr: "**İnsan** hep uçmak istemiştir.",
         },
         {
           en: "Who is that man?",
           tr: "O adam kim?",
+        },
+        {
+          en: "The man at the door is my uncle.",
+          tr: "Kapıdaki adam benim amcam.",
         },
       ],
     },
@@ -4124,8 +4612,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Kahvaltı en önemli öğündür.",
         },
         {
-          en: "She cooked a big meal.",
-          tr: "Büyük bir yemek pişirdi.",
+          en: "Nisa cooked a big meal.",
+          tr: "Nisa büyük bir yemek pişirdi.",
+        },
+        {
+          en: "Breakfast is Ömer's favorite meal.",
+          tr: "Kahvaltı Ömer'in en sevdiği öğün.",
         },
       ],
     },
@@ -4150,8 +4642,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Sana bir mesaj gönderdim.",
         },
         {
-          en: "She didn't answer my message.",
-          tr: "Mesajıma cevap vermedi.",
+          en: "Nisa didn't answer my message.",
+          tr: "Nisa mesajıma cevap vermedi.",
         },
         {
           en: "The film has a strong message.",
@@ -4160,6 +4652,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "Did you get my message?",
           tr: "Mesajımı aldın mı?",
+        },
+        {
+          en: "Ömer sent Nisa a message.",
+          tr: "Ömer, Nisa'ya bir mesaj gönderdi.",
         },
       ],
     },
@@ -4195,6 +4691,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "Just a minute, please.",
           tr: "Bir dakika lütfen.",
         },
+        {
+          en: "Ömer will be here in ten minutes.",
+          tr: "Ömer on dakika içinde burada olacak.",
+        },
       ],
     },
     {
@@ -4228,6 +4728,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "Where's Mom?",
           tr: "Annem nerede?",
         },
+        {
+          en: "Nisa's mom makes great cakes.",
+          tr: "Nisa'nın annesi harika pastalar yapar.",
+        },
       ],
     },
     {
@@ -4250,8 +4754,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bir yılda on iki ay var.",
         },
         {
-          en: "She's three months old.",
-          tr: "Üç aylık.",
+          en: "Nisa's three months old.",
+          tr: "Nisa üç aylık.",
         },
         {
           en: "I go there once a month.",
@@ -4260,6 +4764,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "What month is your birthday?",
           tr: "Doğum günün hangi ayda?",
+        },
+        {
+          en: "Ömer starts his new job next month.",
+          tr: "Ömer gelecek ay yeni işine başlıyor.",
         },
       ],
     },
@@ -4276,7 +4784,7 @@ export const vocabularyCategory13: VocabularyCategory = {
       examples: [
         {
           en: "Good morning!",
-          tr: "Günaydın!",
+          tr: "**Günaydın**!",
         },
         {
           en: "I get up early in the morning.",
@@ -4287,12 +4795,16 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bu sabah İngilizce dersim var.",
         },
         {
-          en: "She runs every morning.",
-          tr: "Her sabah koşar.",
+          en: "Nisa runs every morning.",
+          tr: "Nisa her sabah koşar.",
         },
         {
           en: "See you tomorrow morning.",
           tr: "Yarın sabah görüşürüz.",
+        },
+        {
+          en: "Nisa drinks tea in the morning.",
+          tr: "Nisa sabahları çay içer.",
         },
       ],
     },
@@ -4312,8 +4824,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Annem öğretmen.",
         },
         {
-          en: "She's a good mother.",
-          tr: "İyi bir anne.",
+          en: "Nisa's a good mother.",
+          tr: "Nisa iyi bir anne.",
         },
         {
           en: "Her mother lives with her.",
@@ -4326,6 +4838,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "I called my mother.",
           tr: "Annemi aradım.",
+        },
+        {
+          en: "Ömer's mother is a doctor.",
+          tr: "Ömer'in annesi doktor.",
         },
       ],
     },
@@ -4353,12 +4869,16 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Büyük bir ağzı var.",
         },
         {
-          en: "He put the cake in his mouth.",
-          tr: "Pastayı ağzına koydu.",
+          en: "Ömer put the cake in his mouth.",
+          tr: "Ömer pastayı ağzına koydu.",
         },
         {
           en: "Close your mouth when you eat.",
           tr: "Yerken ağzını kapat.",
+        },
+        {
+          en: "Open your mouth, please.",
+          tr: "Ağzını aç, lütfen.",
         },
       ],
     },
@@ -4387,11 +4907,15 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "We went to the movies.",
-          tr: "Sinemaya gittik.",
+          tr: "**Sinemaya** gittik.",
         },
         {
           en: "The movie starts at eight.",
           tr: "Film sekizde başlıyor.",
+        },
+        {
+          en: "Ömer wants to watch a new movie.",
+          tr: "Ömer yeni bir film izlemek istiyor.",
         },
       ],
     },
@@ -4408,23 +4932,27 @@ export const vocabularyCategory13: VocabularyCategory = {
       examples: [
         {
           en: "Let's meet at the movie theater.",
-          tr: "Sinemada buluşalım.",
+          tr: "**Sinemada** buluşalım.",
         },
         {
           en: "The movie theater is downtown.",
-          tr: "Sinema şehir merkezinde.",
+          tr: "**Sinema** şehir merkezinde.",
         },
         {
           en: "There's a new movie theater in the mall.",
-          tr: "AVM'de yeni bir sinema var.",
+          tr: "AVM'de yeni bir **sinema** var.",
         },
         {
           en: "We went to the movie theater.",
-          tr: "Sinemaya gittik.",
+          tr: "**Sinemaya** gittik.",
         },
         {
           en: "The movie theater was full.",
-          tr: "Sinema doluydu.",
+          tr: "**Sinema** doluydu.",
+        },
+        {
+          en: "There is a movie theater near Nisa's house.",
+          tr: "Nisa'nın evinin yakınında bir sinema salonu var.",
         },
       ],
     },
@@ -4458,6 +4986,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "There are many museums in London.",
           tr: "Londra'da birçok müze var.",
+        },
+        {
+          en: "Ömer and Nisa visited the museum.",
+          tr: "Ömer ve Nisa müzeyi ziyaret etti.",
         },
       ],
     },
@@ -4493,6 +5025,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "The company has a good name.",
           tr: "Şirketin iyi bir itibarı var.",
         },
+        {
+          en: "My teacher's name is Nisa.",
+          tr: "Öğretmenimin adı Nisa.",
+        },
       ],
     },
     {
@@ -4515,8 +5051,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Gazetede gördüm.",
         },
         {
-          en: "She works for a newspaper.",
-          tr: "Bir gazetede çalışıyor.",
+          en: "Nisa works for a newspaper.",
+          tr: "Nisa bir gazetede çalışıyor.",
         },
         {
           en: "Did you buy a newspaper?",
@@ -4525,6 +5061,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "Wrap it in newspaper.",
           tr: "Gazete kâğıdına sar.",
+        },
+        {
+          en: "Ömer's father reads the newspaper every day.",
+          tr: "Ömer'in babası her gün gazete okur.",
         },
       ],
     },
@@ -4557,8 +5097,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Geceleri hava karanlık.",
         },
         {
-          en: "She works at night.",
-          tr: "Geceleri çalışıyor.",
+          en: "Nisa works at night.",
+          tr: "Nisa geceleri çalışıyor.",
+        },
+        {
+          en: "It was very cold last night.",
+          tr: "Dün gece hava çok soğuktu.",
         },
       ],
     },
@@ -4574,8 +5118,8 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She has a small nose.",
-          tr: "Küçük bir burnu var.",
+          en: "Nisa has a small nose.",
+          tr: "Nisa'nın küçük bir burnu var.",
         },
         {
           en: "Blow your nose.",
@@ -4586,12 +5130,16 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Burnum üşüdü.",
         },
         {
-          en: "He broke his nose.",
-          tr: "Burnunu kırdı.",
+          en: "Ömer broke his nose.",
+          tr: "Ömer burnunu kırdı.",
         },
         {
           en: "Dogs have a good nose.",
-          tr: "Köpeklerin koku alma duyusu iyidir.",
+          tr: "Köpeklerin **koku alma duyusu** iyidir.",
+        },
+        {
+          en: "The clown has a red nose.",
+          tr: "Palyaçonun kırmızı bir burnu var.",
         },
       ],
     },
@@ -4625,8 +5173,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Kapıda bir not var.",
         },
         {
-          en: "She sang a high note.",
-          tr: "Tiz bir nota söyledi.",
+          en: "Nisa sang a high note.",
+          tr: "Nisa tiz bir nota söyledi.",
+        },
+        {
+          en: "Ömer left a note on the table.",
+          tr: "Ömer masaya bir not bıraktı.",
         },
       ],
     },
@@ -4663,6 +5215,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "Seven is my lucky number.",
           tr: "Yedi şanslı sayım.",
         },
+        {
+          en: "What is Nisa's phone number?",
+          tr: "Nisa'nın telefon numarası ne?",
+        },
       ],
     },
     {
@@ -4697,6 +5253,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "Visit our Facebook page.",
           tr: "Facebook sayfamızı ziyaret edin.",
         },
+        {
+          en: "Open your books to page ten.",
+          tr: "Kitaplarınızın onuncu sayfasını açın.",
+        },
       ],
     },
     {
@@ -4721,15 +5281,19 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "I need a new pair of jeans.",
-          tr: "Yeni bir kot pantolona ihtiyacım var.",
+          tr: "Yeni **bir** kot pantolona ihtiyacım var.",
         },
         {
-          en: "She has a pair of scissors.",
-          tr: "Bir makası var.",
+          en: "Nisa has a pair of scissors.",
+          tr: "Nisa'nın **bir** makası var.",
         },
         {
           en: "They're a happy pair.",
           tr: "Mutlu bir çift.",
+        },
+        {
+          en: "Ömer needs a pair of socks.",
+          tr: "Ömer'in bir çift çoraba ihtiyacı var.",
         },
       ],
     },
@@ -4749,12 +5313,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Annemle babam Ankara'da yaşıyor.",
         },
         {
-          en: "She's a single parent.",
-          tr: "Tek ebeveyn.",
+          en: "Nisa's a single parent.",
+          tr: "Nisa tek ebeveyn.",
         },
         {
           en: "Talk to your parents.",
-          tr: "Ailene danış.",
+          tr: "**Ailene** danış.",
         },
         {
           en: "Parents love their children.",
@@ -4763,6 +5327,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "Both my parents are teachers.",
           tr: "Annemle babamın ikisi de öğretmen.",
+        },
+        {
+          en: "Nisa's parents live in Ankara.",
+          tr: "Nisa'nın ebeveynleri Ankara'da yaşıyor.",
         },
       ],
     },
@@ -4797,6 +5365,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "I walk my dog in the park.",
           tr: "Köpeğimi parkta gezdiririm.",
         },
+        {
+          en: "Ömer runs in the park every morning.",
+          tr: "Ömer her sabah parkta koşar.",
+        },
       ],
     },
     {
@@ -4814,15 +5386,15 @@ export const vocabularyCategory13: VocabularyCategory = {
       examples: [
         {
           en: "Part of the cake is gone.",
-          tr: "Pastanın bir kısmı gitti.",
+          tr: "Pastanın bir **kısmı** gitti.",
         },
         {
           en: "I liked the first part of the film.",
           tr: "Filmin ilk bölümünü beğendim.",
         },
         {
-          en: "She got a part in the play.",
-          tr: "Oyunda bir rol aldı.",
+          en: "Nisa got a part in the play.",
+          tr: "Nisa oyunda bir rol aldı.",
         },
         {
           en: "The car needs a new part.",
@@ -4830,7 +5402,11 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "Which part of Turkey are you from?",
-          tr: "Türkiye'nin neresindensin?",
+          tr: "Türkiye'nin **neresindensin**?",
+        },
+        {
+          en: "This is the best part of the film.",
+          tr: "Bu, filmin en iyi bölümü.",
         },
       ],
     },
@@ -4863,8 +5439,12 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Seçimi hangi parti kazanacak?",
         },
         {
-          en: "She invited me to her party.",
-          tr: "Beni partisine davet etti.",
+          en: "Nisa invited me to her party.",
+          tr: "Nisa beni partisine davet etti.",
+        },
+        {
+          en: "Ömer is having a party on Saturday.",
+          tr: "Ömer cumartesi günü parti veriyor.",
         },
       ],
     },
@@ -4881,23 +5461,27 @@ export const vocabularyCategory13: VocabularyCategory = {
       examples: [
         {
           en: "Can I borrow your pen?",
-          tr: "Kalemini ödünç alabilir miyim?",
+          tr: "**Kalemini** ödünç alabilir miyim?",
         },
         {
           en: "Write with a blue pen.",
-          tr: "Mavi kalemle yaz.",
+          tr: "Mavi **kalemle** yaz.",
         },
         {
           en: "My pen doesn't work.",
-          tr: "Kalemim yazmıyor.",
+          tr: "**Kalemim** yazmıyor.",
         },
         {
           en: "I need a pen and paper.",
-          tr: "Kalem ve kâğıda ihtiyacım var.",
+          tr: "**Kalem** ve kâğıda ihtiyacım var.",
         },
         {
-          en: "She bought a new pen.",
-          tr: "Yeni bir kalem aldı.",
+          en: "Nisa bought a new pen.",
+          tr: "Nisa yeni bir **kalem** aldı.",
+        },
+        {
+          en: "Ömer has a blue pen.",
+          tr: "Ömer'in mavi bir tükenmez kalemi var.",
         },
       ],
     },
@@ -4922,15 +5506,19 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "My pencil is broken.",
-          tr: "Kalemimin ucu kırıldı.",
+          tr: "**Kalemimin** ucu kırıldı.",
         },
         {
-          en: "She drew a picture with a pencil.",
-          tr: "Kurşun kalemle bir resim çizdi.",
+          en: "Nisa drew a picture with a pencil.",
+          tr: "Nisa kurşun kalemle bir resim çizdi.",
         },
         {
           en: "Sharpen your pencil.",
-          tr: "Kalemini aç.",
+          tr: "**Kalemini** aç.",
+        },
+        {
+          en: "Can I borrow a pencil, Nisa?",
+          tr: "Bir kurşun kalem ödünç alabilir miyim, Nisa?",
         },
       ],
     },
@@ -4946,16 +5534,16 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She's a nice person.",
-          tr: "İyi bir insan.",
+          en: "Nisa's a nice person.",
+          tr: "Nisa iyi bir insan.",
         },
         {
           en: "Only one person came.",
           tr: "Sadece bir kişi geldi.",
         },
         {
-          en: "He's the right person for the job.",
-          tr: "İş için doğru kişi.",
+          en: "Ömer's the right person for the job.",
+          tr: "Ömer iş için doğru kişi.",
         },
         {
           en: "Every person is different.",
@@ -4964,6 +5552,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "Tickets are $10 per person.",
           tr: "Biletler kişi başı 10 dolar.",
+        },
+        {
+          en: "Ömer is a very kind person.",
+          tr: "Ömer çok nazik bir insan.",
         },
       ],
     },
@@ -4991,12 +5583,16 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Evcil hayvan yasak.",
         },
         {
-          en: "She loves her pet cat.",
-          tr: "Evcil kedisini çok seviyor.",
+          en: "Nisa loves her pet cat.",
+          tr: "Nisa **evcil** kedisini çok seviyor.",
         },
         {
           en: "Fish are easy pets.",
           tr: "Balıklar bakımı kolay evcil hayvanlardır.",
+        },
+        {
+          en: "Does Nisa have a pet?",
+          tr: "Nisa'nın evcil hayvanı var mı?",
         },
       ],
     },
@@ -5020,8 +5616,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Telefon çalıyor.",
         },
         {
-          en: "She's on the phone.",
-          tr: "Telefonda.",
+          en: "Nisa's on the phone.",
+          tr: "Nisa telefonda.",
         },
         {
           en: "I'll call you on the phone.",
@@ -5030,6 +5626,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "My phone is dead.",
           tr: "Telefonumun şarjı bitti.",
+        },
+        {
+          en: "Ömer is talking on the phone.",
+          tr: "Ömer telefonda konuşuyor.",
         },
       ],
     },
@@ -5053,8 +5653,8 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bu ailemin bir fotoğrafı.",
         },
         {
-          en: "She takes great photos.",
-          tr: "Harika fotoğraflar çekiyor.",
+          en: "Nisa takes great photos.",
+          tr: "Nisa harika fotoğraflar çekiyor.",
         },
         {
           en: "Look at this old photo.",
@@ -5063,6 +5663,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "Send me the photos.",
           tr: "Bana fotoğrafları gönder.",
+        },
+        {
+          en: "Nisa showed me a photo of her cat.",
+          tr: "Nisa bana kedisinin bir fotoğrafını gösterdi.",
         },
       ],
     },
@@ -5097,6 +5701,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "It's a good day for a picnic.",
           tr: "Piknik için güzel bir gün.",
         },
+        {
+          en: "Ömer and Nisa had a picnic by the lake.",
+          tr: "Ömer ve Nisa göl kenarında piknik yaptı.",
+        },
       ],
     },
     {
@@ -5114,8 +5722,8 @@ export const vocabularyCategory13: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She drew a picture of a cat.",
-          tr: "Bir kedi resmi çizdi.",
+          en: "Nisa drew a picture of a cat.",
+          tr: "Nisa bir kedi resmi çizdi.",
         },
         {
           en: "There's a picture on the wall.",
@@ -5123,15 +5731,19 @@ export const vocabularyCategory13: VocabularyCategory = {
         },
         {
           en: "Can I take your picture?",
-          tr: "Fotoğrafını çekebilir miyim?",
+          tr: "**Fotoğrafını** çekebilir miyim?",
         },
         {
           en: "Now I get the picture.",
-          tr: "Şimdi anladım.",
+          tr: "Şimdi **anladım**.",
         },
         {
           en: "The TV picture isn't clear.",
           tr: "Televizyon görüntüsü net değil.",
+        },
+        {
+          en: "There is a picture on the wall.",
+          tr: "Duvarda bir resim var.",
         },
       ],
     },
@@ -5166,6 +5778,10 @@ export const vocabularyCategory13: VocabularyCategory = {
           en: "The farmer has ten pigs.",
           tr: "Çiftçinin on domuzu var.",
         },
+        {
+          en: "Nisa saw a pink pig on the farm.",
+          tr: "Nisa çiftlikte pembe bir domuz gördü.",
+        },
       ],
     },
     {
@@ -5195,12 +5811,16 @@ export const vocabularyCategory13: VocabularyCategory = {
           tr: "Bu yer boş mu?",
         },
         {
-          en: "She got a place at university.",
-          tr: "Üniversitede yer kazandı.",
+          en: "Nisa got a place at university.",
+          tr: "Nisa üniversitede yer kazandı.",
         },
         {
           en: "Put it back in its place.",
           tr: "Yerine geri koy.",
+        },
+        {
+          en: "This is a quiet place to study.",
+          tr: "Burası ders çalışmak için sessiz bir yer.",
         },
       ],
     },
@@ -5234,6 +5854,10 @@ export const vocabularyCategory13: VocabularyCategory = {
         {
           en: "What time does the plane leave?",
           tr: "Uçak saat kaçta kalkıyor?",
+        },
+        {
+          en: "Ömer's plane leaves at noon.",
+          tr: "Ömer'in uçağı öğlen kalkıyor.",
         },
       ],
     },

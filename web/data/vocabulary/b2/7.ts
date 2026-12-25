@@ -27,11 +27,15 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "This is the least expensive option.",
-          tr: "Bu en ucuz seçenek.",
+          tr: "Bu **en** ucuz seçenek.",
         },
         {
           en: "Which car uses the least fuel?",
           tr: "Hangi araba en az yakıtı harcıyor?",
+        },
+        {
+          en: "Ömer made the least noise of all the children.",
+          tr: "Çocuklar içinde en az gürültüyü Ömer yaptı.",
         },
       ],
     },
@@ -63,6 +67,10 @@ export const vocabularyCategory7: VocabularyCategory = {
           en: "I didn't know such a thing was possible.",
           tr: "Böyle bir şeyin mümkün olduğunu bilmiyordum.",
         },
+        {
+          en: "Nisa has never heard such nonsense.",
+          tr: "Nisa böyle saçmalık hiç duymadı.",
+        },
       ],
     },
     {
@@ -81,11 +89,11 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "Neither car is mine.",
-          tr: "Arabaların ikisi de benim değil.",
+          tr: "Arabaların **ikisi de** benim değil.",
         },
         {
           en: "Neither team played well.",
-          tr: "İki takım da iyi oynamadı.",
+          tr: "**İki takım da** iyi oynamadı.",
         },
         {
           en: "Neither option is cheap.",
@@ -93,7 +101,11 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "I like neither dress.",
-          tr: "İki elbiseyi de beğenmedim.",
+          tr: "**İki elbiseyi de** beğenmedim.",
+        },
+        {
+          en: "Neither shoe fits Nisa.",
+          tr: "Ayakkabıların hiçbiri Nisa'ya olmuyor.",
         },
       ],
     },

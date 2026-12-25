@@ -26,15 +26,19 @@ export const vocabularyCategory10: VocabularyCategory = {
         },
         {
           en: "Say hello to your mother for me.",
-          tr: "Annene benden selam söyle.",
+          tr: "Annene benden **selam** söyle.",
         },
         {
           en: "Hello, can I help you?",
           tr: "Merhaba, yardımcı olabilir miyim?",
         },
         {
-          en: "She said hello and smiled.",
-          tr: "Merhaba deyip gülümsedi.",
+          en: "Nisa said hello and smiled.",
+          tr: "Nisa merhaba deyip gülümsedi.",
+        },
+        {
+          en: "Hello, Nisa! Nice to see you.",
+          tr: "Merhaba, Nisa! Seni görmek güzel.",
         },
       ],
     },
@@ -63,8 +67,12 @@ export const vocabularyCategory10: VocabularyCategory = {
           tr: "Herkese selam!",
         },
         {
-          en: "He walked past without saying hi.",
-          tr: "Selam vermeden yanımdan geçti.",
+          en: "Ömer walked past without saying hi.",
+          tr: "Ömer selam vermeden yanımdan geçti.",
+        },
+        {
+          en: "Hi, Ömer! Where are you going?",
+          tr: "Selam, Ömer! Nereye gidiyorsun?",
         },
       ],
     },
@@ -89,12 +97,16 @@ export const vocabularyCategory10: VocabularyCategory = {
           tr: "Günaydın, Bay Smith.",
         },
         {
-          en: "She said good morning to the teacher.",
-          tr: "Öğretmene günaydın dedi.",
+          en: "Nisa said good morning to the teacher.",
+          tr: "Nisa öğretmene günaydın dedi.",
         },
         {
           en: "Good morning! Coffee?",
           tr: "Günaydın! Kahve?",
+        },
+        {
+          en: "Good morning, Ömer! Did you sleep well?",
+          tr: "Günaydın, Ömer! İyi uyudun mu?",
         },
       ],
     },
@@ -128,8 +140,12 @@ export const vocabularyCategory10: VocabularyCategory = {
           tr: "İyi günler ve programa hoş geldiniz.",
         },
         {
-          en: "He said good afternoon and sat down.",
-          tr: "İyi günler deyip oturdu.",
+          en: "Ömer said good afternoon and sat down.",
+          tr: "Ömer iyi günler deyip oturdu.",
+        },
+        {
+          en: "Good afternoon, everyone. Please sit down.",
+          tr: "Tünaydın millet. Lütfen oturun.",
         },
       ],
     },
@@ -160,8 +176,12 @@ export const vocabularyCategory10: VocabularyCategory = {
           tr: "İyi akşamlar ve haberlere hoş geldiniz.",
         },
         {
-          en: "She said good evening to the neighbours.",
-          tr: "Komşulara iyi akşamlar dedi.",
+          en: "Nisa said good evening to the neighbours.",
+          tr: "Nisa komşulara iyi akşamlar dedi.",
+        },
+        {
+          en: "Good evening, Nisa. Welcome to our home.",
+          tr: "İyi akşamlar, Nisa. Evimize hoş geldin.",
         },
       ],
     },
@@ -182,8 +202,8 @@ export const vocabularyCategory10: VocabularyCategory = {
           tr: "Hoşça kal, anne!",
         },
         {
-          en: "She waved and said bye.",
-          tr: "El sallayıp hoşça kal dedi.",
+          en: "Nisa waved and said bye.",
+          tr: "Nisa el sallayıp hoşça kal dedi.",
         },
         {
           en: "Bye for now!",
@@ -192,6 +212,10 @@ export const vocabularyCategory10: VocabularyCategory = {
         {
           en: "Say bye to Grandma.",
           tr: "Büyükannene hoşça kal de.",
+        },
+        {
+          en: "Bye, Ömer! See you at school.",
+          tr: "Hoşça kal, Ömer! Okulda görüşürüz.",
         },
       ],
     },
@@ -205,11 +229,11 @@ export const vocabularyCategory10: VocabularyCategory = {
       examples: [
         {
           en: "Goodbye! Have a nice trip.",
-          tr: "Hoşça kal! İyi yolculuklar.",
+          tr: "**Hoşça kal**! İyi yolculuklar.",
         },
         {
-          en: "He left without saying goodbye.",
-          tr: "Veda etmeden gitti.",
+          en: "Ömer left without saying goodbye.",
+          tr: "Ömer **veda** etmeden gitti.",
         },
         {
           en: "Goodbye, Mr Jones.",
@@ -217,11 +241,15 @@ export const vocabularyCategory10: VocabularyCategory = {
         },
         {
           en: "It's hard to say goodbye.",
-          tr: "Veda etmek zor.",
+          tr: "**Veda** etmek zor.",
         },
         {
           en: "We said goodbye at the airport.",
-          tr: "Havalimanında vedalaştık.",
+          tr: "Havalimanında **vedalaştık**.",
+        },
+        {
+          en: "Nisa said goodbye to her friends.",
+          tr: "Nisa arkadaşlarına **veda** etti.",
         },
       ],
     },
@@ -246,12 +274,16 @@ export const vocabularyCategory10: VocabularyCategory = {
           tr: "İyi geceler, yarın görüşürüz.",
         },
         {
-          en: "She kissed the children good night.",
-          tr: "Çocukları öpüp iyi geceler dedi.",
+          en: "Nisa kissed the children good night.",
+          tr: "Nisa çocukları öpüp iyi geceler dedi.",
         },
         {
           en: "It's late. Good night, everyone.",
           tr: "Geç oldu. Herkese iyi geceler.",
+        },
+        {
+          en: "Good night, Nisa. Sleep well.",
+          tr: "İyi geceler, Nisa. İyi uykular.",
         },
       ],
     },
@@ -282,6 +314,10 @@ export const vocabularyCategory10: VocabularyCategory = {
         {
           en: "Would you like tea? — Yes, please.",
           tr: "Çay ister misin? — Evet, lütfen.",
+        },
+        {
+          en: "Can you open the window, please?",
+          tr: "Pencereyi açar mısın, lütfen?",
         },
       ],
     },
@@ -314,6 +350,10 @@ export const vocabularyCategory10: VocabularyCategory = {
         {
           en: "Many thanks for the gift.",
           tr: "Hediye için çok teşekkürler.",
+        },
+        {
+          en: "Thanks for your message, Ömer.",
+          tr: "Mesajın için sağ ol, Ömer.",
         },
       ],
     },
@@ -351,6 +391,10 @@ export const vocabularyCategory10: VocabularyCategory = {
           en: "Thank you for waiting.",
           tr: "Beklediğiniz için teşekkür ederim.",
         },
+        {
+          en: "Thank you for the flowers, Nisa.",
+          tr: "Çiçekler için teşekkür ederim, Nisa.",
+        },
       ],
     },
     {
@@ -375,11 +419,15 @@ export const vocabularyCategory10: VocabularyCategory = {
         },
         {
           en: "Is that all right with you?",
-          tr: "Bu senin için uygun mu?",
+          tr: "Bu senin için **uygun** mu?",
         },
         {
           en: "All right, everyone, listen to me.",
-          tr: "Pekâlâ, herkes beni dinlesin.",
+          tr: "**Pekâlâ**, herkes beni dinlesin.",
+        },
+        {
+          en: "All right, let's start the game.",
+          tr: "Tamam, oyuna başlayalım.",
         },
       ],
     },
@@ -415,6 +463,10 @@ export const vocabularyCategory10: VocabularyCategory = {
           en: "OK, everyone, open your books.",
           tr: "Tamam, herkes kitabını açsın.",
         },
+        {
+          en: "OK, I will wait for you here.",
+          tr: "Tamam, seni burada bekleyeceğim.",
+        },
       ],
     },
     {
@@ -434,7 +486,7 @@ export const vocabularyCategory10: VocabularyCategory = {
         },
         {
           en: "Oh no! I forgot my keys.",
-          tr: "Eyvah! Anahtarlarımı unuttum.",
+          tr: "**Eyvah**! Anahtarlarımı unuttum.",
         },
         {
           en: "Oh, that's wonderful!",
@@ -446,7 +498,11 @@ export const vocabularyCategory10: VocabularyCategory = {
         },
         {
           en: "Oh, really?",
-          tr: "Ya, öyle mi?",
+          tr: "**Ya**, öyle mi?",
+        },
+        {
+          en: "Oh, I left my phone at home!",
+          tr: "Ah, telefonumu evde bıraktım!",
         },
       ],
     },
@@ -468,7 +524,7 @@ export const vocabularyCategory10: VocabularyCategory = {
         },
         {
           en: "Well, what do you think?",
-          tr: "Eee, ne düşünüyorsun?",
+          tr: "**Eee**, ne düşünüyorsun?",
         },
         {
           en: "Well, it's not bad.",
@@ -477,6 +533,10 @@ export const vocabularyCategory10: VocabularyCategory = {
         {
           en: "Well, let me think.",
           tr: "Hımm, bir düşüneyim.",
+        },
+        {
+          en: "Well, I don't know the answer.",
+          tr: "Şey, cevabı bilmiyorum.",
         },
       ],
     },

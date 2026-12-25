@@ -22,11 +22,11 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "The dollar fell vis-a-vis the euro.",
-          tr: "Dolar avroya karşı düştü.",
+          tr: "Dolar avroya **karşı** düştü.",
         },
         {
-          en: "She discussed the plan vis-a-vis the budget.",
-          tr: "Planı bütçe açısından tartıştı.",
+          en: "Nisa discussed the plan vis-a-vis the budget.",
+          tr: "Nisa planı bütçe **açısından** tartıştı.",
         },
         {
           en: "Women's pay is low vis-a-vis men's.",
@@ -34,7 +34,11 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "He was asked about his views vis-a-vis Europe.",
-          tr: "Avrupa'ya ilişkin görüşleri soruldu.",
+          tr: "Avrupa'ya **ilişkin** görüşleri soruldu.",
+        },
+        {
+          en: "Nisa wrote a report on wages in Turkey vis-a-vis those in Germany.",
+          tr: "Nisa, Almanya'dakilerle kıyasla Türkiye'deki ücretler üzerine bir rapor yazdı.",
         },
       ],
     },

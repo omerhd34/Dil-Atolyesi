@@ -34,7 +34,11 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "We met accidentally at the station.",
-          tr: "İstasyonda tesadüfen karşılaştık.",
+          tr: "İstasyonda **tesadüfen** karşılaştık.",
+        },
+        {
+          en: "Ömer accidentally broke Nisa's glasses.",
+          tr: "Ömer yanlışlıkla Nisa'nın gözlüğünü kırdı.",
         },
       ],
     },
@@ -54,20 +58,24 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Lütfen metni yüksek sesle okuyun.",
         },
         {
-          en: "She laughed aloud.",
-          tr: "Kahkaha attı.",
+          en: "Nisa laughed aloud.",
+          tr: "Nisa **kahkaha** attı.",
         },
         {
-          en: "He was thinking aloud.",
-          tr: "Sesli düşünüyordu.",
+          en: "Ömer was thinking aloud.",
+          tr: "Ömer **sesli** düşünüyordu.",
         },
         {
           en: "Read the poem aloud.",
-          tr: "Şiiri sesli oku.",
+          tr: "Şiiri **sesli** oku.",
         },
         {
           en: "Don't say it aloud.",
           tr: "Bunu yüksek sesle söyleme.",
+        },
+        {
+          en: "Nisa read the poem aloud.",
+          tr: "Nisa şiiri yüksek sesle okudu.",
         },
       ],
     },
@@ -83,12 +91,12 @@ export const vocabularyCategory11: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She shouted angrily.",
-          tr: "Öfkeyle bağırdı.",
+          en: "Nisa shouted angrily.",
+          tr: "Nisa öfkeyle bağırdı.",
         },
         {
-          en: "He looked at me angrily.",
-          tr: "Bana kızgınca baktı.",
+          en: "Ömer looked at me angrily.",
+          tr: "Ömer bana kızgınca baktı.",
         },
         {
           en: "\"Go away!\" she said angrily.",
@@ -99,8 +107,12 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Öfkeyle tartıştılar.",
         },
         {
-          en: "He slammed the door angrily.",
-          tr: "Kapıyı öfkeyle çarptı.",
+          en: "Ömer slammed the door angrily.",
+          tr: "Ömer kapıyı öfkeyle çarptı.",
+        },
+        {
+          en: "Ömer angrily closed the door.",
+          tr: "Ömer öfkeyle kapıyı kapattı.",
         },
       ],
     },
@@ -117,23 +129,27 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "She sings beautifully.",
-          tr: "Harika şarkı söylüyor.",
+          tr: "**Harika** şarkı söylüyor.",
         },
         {
           en: "The room was beautifully decorated.",
           tr: "Oda güzelce süslenmişti.",
         },
         {
-          en: "He plays the piano beautifully.",
-          tr: "Piyanoyu harika çalıyor.",
+          en: "Ömer plays the piano beautifully.",
+          tr: "Ömer piyanoyu **harika** çalıyor.",
         },
         {
           en: "Everything went beautifully.",
-          tr: "Her şey harika gitti.",
+          tr: "Her şey **harika** gitti.",
         },
         {
           en: "The garden is beautifully kept.",
           tr: "Bahçe güzelce bakılmış.",
+        },
+        {
+          en: "Nisa sang beautifully at the wedding.",
+          tr: "Nisa düğünde harika bir şekilde şarkı söyledi.",
         },
       ],
     },
@@ -149,24 +165,28 @@ export const vocabularyCategory11: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He fought bravely.",
-          tr: "Cesurca savaştı.",
+          en: "Ömer fought bravely.",
+          tr: "Ömer cesurca savaştı.",
         },
         {
-          en: "She bravely jumped into the water.",
-          tr: "Cesurca suya atladı.",
+          en: "Nisa bravely jumped into the water.",
+          tr: "Nisa cesurca suya atladı.",
         },
         {
           en: "The firefighters acted bravely.",
           tr: "İtfaiyeciler cesurca davrandı.",
         },
         {
-          en: "He smiled bravely.",
-          tr: "Cesurca gülümsedi.",
+          en: "Ömer smiled bravely.",
+          tr: "Ömer cesurca gülümsedi.",
         },
         {
           en: "They bravely faced the danger.",
           tr: "Tehlikeyle cesurca yüzleştiler.",
+        },
+        {
+          en: "The firefighters fought the fire bravely.",
+          tr: "İtfaiyeciler yangınla cesurca mücadele etti.",
         },
       ],
     },
@@ -190,8 +210,8 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Telefonda kısaca konuştuk.",
         },
         {
-          en: "She paused briefly.",
-          tr: "Kısa bir süre durakladı.",
+          en: "Nisa paused briefly.",
+          tr: "Nisa kısa bir süre durakladı.",
         },
         {
           en: "He was briefly in hospital.",
@@ -200,6 +220,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "Briefly, the answer is no.",
           tr: "Kısacası cevap hayır.",
+        },
+        {
+          en: "Ömer spoke briefly about his trip.",
+          tr: "Ömer gezisinden kısaca bahsetti.",
         },
       ],
     },
@@ -216,23 +240,27 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "Did I spell your name correctly?",
-          tr: "Adını doğru yazdım mı?",
+          tr: "Adını **doğru** yazdım mı?",
         },
         {
           en: "Answer all the questions correctly.",
-          tr: "Tüm soruları doğru cevapla.",
+          tr: "Tüm soruları **doğru** cevapla.",
         },
         {
           en: "She guessed correctly.",
-          tr: "Doğru tahmin etti.",
+          tr: "**Doğru** tahmin etti.",
         },
         {
           en: "Make sure it's working correctly.",
-          tr: "Doğru çalıştığından emin ol.",
+          tr: "**Doğru** çalıştığından emin ol.",
         },
         {
           en: "Pronounce the word correctly.",
-          tr: "Kelimeyi doğru telaffuz et.",
+          tr: "Kelimeyi **doğru** telaffuz et.",
+        },
+        {
+          en: "Nisa answered every question correctly.",
+          tr: "Nisa her soruyu doğru şekilde cevapladı.",
         },
       ],
     },
@@ -258,15 +286,19 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Curiously, nobody saw anything.",
-          tr: "Tuhaftır ki kimse bir şey görmedi.",
+          tr: "**Tuhaftır** ki kimse bir şey görmedi.",
         },
         {
-          en: "He watched curiously.",
-          tr: "Merakla izledi.",
+          en: "Ömer watched curiously.",
+          tr: "Ömer merakla izledi.",
         },
         {
           en: "The house was curiously quiet.",
           tr: "Ev tuhaf bir şekilde sessizdi.",
+        },
+        {
+          en: "The cat looked curiously at the box.",
+          tr: "Kedi kutuya merakla baktı.",
         },
       ],
     },
@@ -282,24 +314,28 @@ export const vocabularyCategory11: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He drives dangerously.",
-          tr: "Tehlikeli araba kullanıyor.",
+          en: "Ömer drives dangerously.",
+          tr: "Ömer **tehlikeli** araba kullanıyor.",
         },
         {
           en: "The river is dangerously high.",
-          tr: "Nehir tehlikeli derecede yüksek.",
+          tr: "Nehir **tehlikeli** derecede yüksek.",
         },
         {
           en: "She was dangerously ill.",
-          tr: "Tehlikeli derecede hastaydı.",
+          tr: "**Tehlikeli** derecede hastaydı.",
         },
         {
           en: "They came dangerously close.",
-          tr: "Tehlikeli derecede yaklaştılar.",
+          tr: "**Tehlikeli** derecede yaklaştılar.",
         },
         {
           en: "Don't live dangerously.",
-          tr: "Tehlikeli yaşama.",
+          tr: "**Tehlikeli** yaşama.",
+        },
+        {
+          en: "Ömer was driving dangerously fast.",
+          tr: "Ömer tehlikeli şekilde hızlı sürüyordu.",
         },
       ],
     },
@@ -316,23 +352,27 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "Everyone thinks differently.",
-          tr: "Herkes farklı düşünür.",
+          tr: "Herkes **farklı** düşünür.",
         },
         {
           en: "I'd do it differently.",
-          tr: "Ben farklı yapardım.",
+          tr: "Ben **farklı** yapardım.",
         },
         {
-          en: "She dresses differently now.",
-          tr: "Artık farklı giyiniyor.",
+          en: "Nisa dresses differently now.",
+          tr: "Nisa artık **farklı** giyiniyor.",
         },
         {
           en: "They treat boys and girls differently.",
-          tr: "Kızlara ve erkeklere farklı davranıyorlar.",
+          tr: "Kızlara ve erkeklere **farklı** davranıyorlar.",
         },
         {
           en: "Let's try it differently.",
           tr: "Farklı şekilde deneyelim.",
+        },
+        {
+          en: "Nisa sees the problem differently.",
+          tr: "Nisa sorunu farklı şekilde görüyor.",
         },
       ],
     },
@@ -361,12 +401,16 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Doğrudan kameraya bak.",
         },
         {
-          en: "She asked me directly.",
-          tr: "Bana açıkça sordu.",
+          en: "Nisa asked me directly.",
+          tr: "Nisa bana açıkça sordu.",
         },
         {
-          en: "He lives directly opposite.",
-          tr: "Tam karşıda oturuyor.",
+          en: "Ömer lives directly opposite.",
+          tr: "Ömer **tam** karşıda oturuyor.",
+        },
+        {
+          en: "Ömer went directly home after work.",
+          tr: "Ömer işten sonra doğrudan eve gitti.",
         },
       ],
     },
@@ -386,8 +430,8 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Çocuklar heyecanla konuştu.",
         },
         {
-          en: "She ran excitedly to the door.",
-          tr: "Kapıya heyecanla koştu.",
+          en: "Nisa ran excitedly to the door.",
+          tr: "Nisa kapıya heyecanla koştu.",
         },
         {
           en: "\"We won!\" he shouted excitedly.",
@@ -400,6 +444,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "The dog barked excitedly.",
           tr: "Köpek heyecanla havladı.",
+        },
+        {
+          en: "The children talked excitedly about the zoo.",
+          tr: "Çocuklar hayvanat bahçesi hakkında heyecanla konuştu.",
         },
       ],
     },
@@ -424,7 +472,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "They sat face to face.",
-          tr: "Karşı karşıya oturdular.",
+          tr: "**Karşı karşıya** oturdular.",
         },
         {
           en: "It's better to discuss it face to face.",
@@ -433,6 +481,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "She came face to face with a bear.",
           tr: "Bir ayıyla yüz yüze geldi.",
+        },
+        {
+          en: "Nisa finally met her pen pal face to face.",
+          tr: "Nisa sonunda mektup arkadaşıyla yüz yüze tanıştı.",
         },
       ],
     },
@@ -451,7 +503,7 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "They lived happily ever after.",
-          tr: "Sonsuza dek mutlu yaşadılar.",
+          tr: "Sonsuza dek **mutlu** yaşadılar.",
         },
         {
           en: "The children played happily.",
@@ -462,12 +514,16 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Sana seve seve yardım ederim.",
         },
         {
-          en: "She smiled happily.",
-          tr: "Mutlulukla gülümsedi.",
+          en: "Nisa smiled happily.",
+          tr: "Nisa **mutlulukla** gülümsedi.",
         },
         {
           en: "Happily, everything went well.",
           tr: "Neyse ki her şey iyi gitti.",
+        },
+        {
+          en: "Ömer happily helped his neighbour.",
+          tr: "Ömer komşusuna seve seve yardım etti.",
         },
       ],
     },
@@ -488,19 +544,23 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "He smokes heavily.",
-          tr: "Çok sigara içiyor.",
+          tr: "**Çok** sigara içiyor.",
         },
         {
-          en: "She was breathing heavily.",
-          tr: "Ağır ağır nefes alıyordu.",
+          en: "Nisa was breathing heavily.",
+          tr: "Nisa **ağır ağır** nefes alıyordu.",
         },
         {
           en: "The town was heavily damaged.",
-          tr: "Kasaba ağır hasar gördü.",
+          tr: "Kasaba **ağır** hasar gördü.",
         },
         {
           en: "They rely heavily on tourism.",
-          tr: "Büyük ölçüde turizme bağımlılar.",
+          tr: "**Büyük ölçüde** turizme bağımlılar.",
+        },
+        {
+          en: "It was raining heavily when Nisa left.",
+          tr: "Nisa çıkarken yağmur şiddetli yağıyordu.",
         },
       ],
     },
@@ -521,7 +581,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "The product is sold internationally.",
-          tr: "Ürün uluslararası satılıyor.",
+          tr: "Ürün **uluslararası** satılıyor.",
         },
         {
           en: "He has worked internationally.",
@@ -529,11 +589,15 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "The band tours internationally.",
-          tr: "Grup dünya çapında turneye çıkıyor.",
+          tr: "Grup **dünya çapında** turneye çıkıyor.",
         },
         {
           en: "It's an internationally known brand.",
-          tr: "Uluslararası bilinen bir marka.",
+          tr: "**Uluslararası** bilinen bir marka.",
+        },
+        {
+          en: "Ömer's company sells its products internationally.",
+          tr: "Ömer'in şirketi ürünlerini uluslararası düzeyde satıyor.",
         },
       ],
     },
@@ -549,24 +613,28 @@ export const vocabularyCategory11: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She smiled kindly at me.",
-          tr: "Bana nazikçe gülümsedi.",
+          en: "Nisa smiled kindly at me.",
+          tr: "Nisa bana nazikçe gülümsedi.",
         },
         {
-          en: "He kindly offered to help.",
-          tr: "Nazikçe yardım etmeyi teklif etti.",
+          en: "Ömer kindly offered to help.",
+          tr: "Ömer nazikçe yardım etmeyi teklif etti.",
         },
         {
           en: "Kindly close the door.",
-          tr: "Lütfen kapıyı kapatın.",
+          tr: "**Lütfen** kapıyı kapatın.",
         },
         {
           en: "They treated us kindly.",
-          tr: "Bize nazik davrandılar.",
+          tr: "Bize **nazik** davrandılar.",
         },
         {
-          en: "She spoke kindly to the child.",
-          tr: "Çocukla nazikçe konuştu.",
+          en: "Nisa spoke kindly to the child.",
+          tr: "Nisa çocukla nazikçe konuştu.",
+        },
+        {
+          en: "Nisa kindly offered me her seat.",
+          tr: "Nisa nazikçe bana yerini teklif etti.",
         },
       ],
     },
@@ -588,19 +656,23 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "It was snowing lightly.",
-          tr: "Hafif kar yağıyordu.",
+          tr: "**Hafif** kar yağıyordu.",
         },
         {
           en: "Fry the onions lightly.",
           tr: "Soğanları hafifçe kızartın.",
         },
         {
-          en: "He sleeps lightly.",
-          tr: "Hafif uyur.",
+          en: "Ömer sleeps lightly.",
+          tr: "Ömer **hafif** uyur.",
         },
         {
           en: "Season it lightly with salt.",
           tr: "Hafifçe tuzla tatlandırın.",
+        },
+        {
+          en: "Ömer knocked lightly on the door.",
+          tr: "Ömer kapıya hafifçe vurdu.",
         },
       ],
     },
@@ -621,19 +693,23 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Don't play the music so loud.",
-          tr: "Müziği bu kadar yüksek çalma.",
+          tr: "Müziği bu kadar **yüksek** çalma.",
         },
         {
-          en: "She laughed out loud.",
-          tr: "Kahkaha attı.",
+          en: "Nisa laughed out loud.",
+          tr: "Nisa **kahkaha** attı.",
         },
         {
           en: "Read it out loud.",
-          tr: "Sesli oku.",
+          tr: "**Sesli** oku.",
         },
         {
-          en: "He shouted loud.",
-          tr: "Yüksek sesle bağırdı.",
+          en: "Ömer shouted loud.",
+          tr: "Ömer yüksek sesle bağırdı.",
+        },
+        {
+          en: "Speak loud so that everybody can hear, Ömer.",
+          tr: "Herkes duyabilsin diye yüksek sesle konuş, Ömer.",
         },
       ],
     },
@@ -649,8 +725,8 @@ export const vocabularyCategory11: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He snores loudly.",
-          tr: "Yüksek sesle horluyor.",
+          en: "Ömer snores loudly.",
+          tr: "Ömer yüksek sesle horluyor.",
         },
         {
           en: "The dog barked loudly.",
@@ -666,7 +742,11 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Someone knocked loudly on the door.",
-          tr: "Biri kapıyı sertçe çaldı.",
+          tr: "Biri kapıyı **sertçe** çaldı.",
+        },
+        {
+          en: "Ömer laughed loudly at the joke.",
+          tr: "Ömer şakaya yüksek sesle güldü.",
         },
       ],
     },
@@ -701,6 +781,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "I'd like to work part-time.",
           tr: "Yarı zamanlı çalışmak isterim.",
         },
+        {
+          en: "Nisa works part-time in a library.",
+          tr: "Nisa bir kütüphanede yarı zamanlı çalışıyor.",
+        },
       ],
     },
     {
@@ -716,23 +800,27 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "I was pleasantly surprised.",
-          tr: "Hoş bir sürpriz oldu.",
+          tr: "**Hoş** bir sürpriz oldu.",
         },
         {
-          en: "She smiled pleasantly.",
-          tr: "Hoş bir şekilde gülümsedi.",
+          en: "Nisa smiled pleasantly.",
+          tr: "Nisa hoş bir şekilde gülümsedi.",
         },
         {
           en: "The room was pleasantly warm.",
-          tr: "Oda hoş bir sıcaklıktaydı.",
+          tr: "Oda **hoş** bir sıcaklıktaydı.",
         },
         {
           en: "We chatted pleasantly.",
-          tr: "Keyifle sohbet ettik.",
+          tr: "**Keyifle** sohbet ettik.",
         },
         {
           en: "The evening passed pleasantly.",
-          tr: "Akşam hoş geçti.",
+          tr: "Akşam **hoş** geçti.",
+        },
+        {
+          en: "Ömer was pleasantly surprised by the food.",
+          tr: "Yemek Ömer'i hoş bir şekilde şaşırttı.",
         },
       ],
     },
@@ -748,24 +836,28 @@ export const vocabularyCategory11: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He asked politely.",
-          tr: "Kibarca sordu.",
+          en: "Ömer asked politely.",
+          tr: "Ömer kibarca sordu.",
         },
         {
-          en: "She politely said no.",
-          tr: "Kibarca hayır dedi.",
+          en: "Nisa politely said no.",
+          tr: "Nisa kibarca hayır dedi.",
         },
         {
           en: "Please speak politely.",
-          tr: "Lütfen kibar konuş.",
+          tr: "Lütfen **kibar** konuş.",
         },
         {
           en: "They waited politely.",
           tr: "Kibarca beklediler.",
         },
         {
-          en: "He politely opened the door for me.",
-          tr: "Kibarca kapıyı benim için açtı.",
+          en: "Ömer politely opened the door for me.",
+          tr: "Ömer kibarca kapıyı benim için açtı.",
+        },
+        {
+          en: "Nisa politely refused the offer.",
+          tr: "Nisa teklifi kibarca reddetti.",
         },
       ],
     },
@@ -790,7 +882,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Is the machine working properly?",
-          tr: "Makine düzgün çalışıyor mu?",
+          tr: "Makine **düzgün** çalışıyor mu?",
         },
         {
           en: "Eat properly.",
@@ -799,6 +891,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "Close the door properly.",
           tr: "Kapıyı düzgünce kapat.",
+        },
+        {
+          en: "Ömer's phone isn't working properly.",
+          tr: "Ömer'in telefonu düzgünce çalışmıyor.",
         },
       ],
     },
@@ -816,11 +912,11 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "Please speak quietly.",
-          tr: "Lütfen sessiz konuşun.",
+          tr: "Lütfen **sessiz** konuşun.",
         },
         {
-          en: "She closed the door quietly.",
-          tr: "Kapıyı sessizce kapattı.",
+          en: "Nisa closed the door quietly.",
+          tr: "Nisa kapıyı sessizce kapattı.",
         },
         {
           en: "He left quietly.",
@@ -828,11 +924,15 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "They lived quietly in the country.",
-          tr: "Kırsalda sakin bir hayat sürdüler.",
+          tr: "Kırsalda **sakin** bir hayat sürdüler.",
         },
         {
           en: "The baby was sleeping quietly.",
           tr: "Bebek sessizce uyuyordu.",
+        },
+        {
+          en: "Nisa quietly closed the bedroom door.",
+          tr: "Nisa yatak odasının kapısını sessizce kapattı.",
         },
       ],
     },
@@ -853,7 +953,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Drive safely!",
-          tr: "Güvenli sür!",
+          tr: "**Güvenli** sür!",
         },
         {
           en: "The plane landed safely.",
@@ -861,11 +961,15 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Keep your passport safely.",
-          tr: "Pasaportunu güvenli bir yerde sakla.",
+          tr: "Pasaportunu **güvenli** bir yerde sakla.",
         },
         {
           en: "Can you cross the road safely?",
           tr: "Yolu güvenle geçebilir misin?",
+        },
+        {
+          en: "Ömer's plane landed safely in the storm.",
+          tr: "Ömer'in uçağı fırtınada sağ salim indi.",
         },
       ],
     },
@@ -885,8 +989,8 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Gizlice buluştular.",
         },
         {
-          en: "She was secretly happy.",
-          tr: "Gizliden gizliye mutluydu.",
+          en: "Nisa was secretly happy.",
+          tr: "Nisa **gizliden gizliye** mutluydu.",
         },
         {
           en: "He secretly read her letter.",
@@ -899,6 +1003,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "I secretly hoped he would call.",
           tr: "Gizlice aramasını umuyordum.",
+        },
+        {
+          en: "Nisa secretly planned a party for Ömer.",
+          tr: "Nisa gizlice Ömer için bir parti planladı.",
         },
       ],
     },
@@ -920,19 +1028,23 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Seriously, I'm not joking.",
-          tr: "Cidden, şaka yapmıyorum.",
+          tr: "**Cidden**, şaka yapmıyorum.",
         },
         {
           en: "You should take this seriously.",
-          tr: "Bunu ciddiye almalısın.",
+          tr: "Bunu **ciddiye** almalısın.",
         },
         {
           en: "Are you seriously going to wear that?",
-          tr: "Cidden onu mu giyeceksin?",
+          tr: "**Cidden** onu mu giyeceksin?",
         },
         {
           en: "She's seriously ill.",
           tr: "Ciddi şekilde hasta.",
+        },
+        {
+          en: "Ömer was seriously ill last winter.",
+          tr: "Ömer geçen kış ciddi şekilde hastaydı.",
         },
       ],
     },
@@ -949,8 +1061,8 @@ export const vocabularyCategory11: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She spoke softly.",
-          tr: "Alçak sesle konuştu.",
+          en: "Nisa spoke softly.",
+          tr: "Nisa alçak sesle konuştu.",
         },
         {
           en: "He touched her softly.",
@@ -958,7 +1070,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "The music played softly.",
-          tr: "Müzik hafifçe çalıyordu.",
+          tr: "Müzik **hafifçe** çalıyordu.",
         },
         {
           en: "\"Good night,\" she said softly.",
@@ -966,7 +1078,11 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Snow fell softly.",
-          tr: "Kar sessizce yağdı.",
+          tr: "Kar **sessizce** yağdı.",
+        },
+        {
+          en: "Nisa spoke softly to the baby.",
+          tr: "Nisa bebekle alçak sesle konuştu.",
         },
       ],
     },
@@ -995,12 +1111,16 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Nedense ona güvenmiyorum.",
         },
         {
-          en: "She somehow managed to finish.",
-          tr: "Bir şekilde bitirmeyi başardı.",
+          en: "Nisa somehow managed to finish.",
+          tr: "Nisa bir şekilde bitirmeyi başardı.",
         },
         {
           en: "It looks different somehow.",
           tr: "Nedense farklı görünüyor.",
+        },
+        {
+          en: "Ömer somehow lost his shoes on the beach.",
+          tr: "Ömer bir şekilde ayakkabılarını plajda kaybetti.",
         },
       ],
     },
@@ -1025,7 +1145,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "She came specially to see us.",
-          tr: "Özellikle bizi görmeye geldi.",
+          tr: "**Özellikle** bizi görmeye geldi.",
         },
         {
           en: "It was specially written for children.",
@@ -1034,6 +1154,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "These rooms are specially built.",
           tr: "Bu odalar özel olarak inşa edildi.",
+        },
+        {
+          en: "Nisa's dress was specially made for the wedding.",
+          tr: "Nisa'nın elbisesi düğün için özel olarak dikildi.",
         },
       ],
     },
@@ -1061,12 +1185,16 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Birden hava soğudu.",
         },
         {
-          en: "He stopped suddenly.",
-          tr: "Aniden durdu.",
+          en: "Ömer stopped suddenly.",
+          tr: "Ömer aniden durdu.",
         },
         {
           en: "Suddenly, I remembered.",
           tr: "Birden hatırladım.",
+        },
+        {
+          en: "The lights suddenly went out in Nisa's house.",
+          tr: "Nisa'nın evinde ışıklar aniden söndü.",
         },
       ],
     },
@@ -1101,6 +1229,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "We must act urgently.",
           tr: "Acilen harekete geçmeliyiz.",
         },
+        {
+          en: "The hospital urgently needs blood.",
+          tr: "Hastanenin acilen kana ihtiyacı var.",
+        },
       ],
     },
     {
@@ -1124,16 +1256,20 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Hiçbir şey sonsuza dek sürmez.",
         },
         {
-          en: "He left the country forever.",
-          tr: "Ülkeyi temelli terk etti.",
+          en: "Ömer left the country forever.",
+          tr: "Ömer ülkeyi **temelli** terk etti.",
         },
         {
           en: "It took forever to get there.",
-          tr: "Oraya varmak bir ömür sürdü.",
+          tr: "Oraya varmak **bir ömür** sürdü.",
         },
         {
-          en: "She's forever losing her keys.",
-          tr: "Sürekli anahtarlarını kaybediyor.",
+          en: "Nisa's forever losing her keys.",
+          tr: "Nisa **sürekli** anahtarlarını kaybediyor.",
+        },
+        {
+          en: "Ömer will remember this day forever.",
+          tr: "Ömer bugünü sonsuza dek hatırlayacak.",
         },
       ],
     },
@@ -1159,7 +1295,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "He came last in the race.",
-          tr: "Yarışta sonuncu oldu.",
+          tr: "Yarışta **sonuncu** oldu.",
         },
         {
           en: "Add the salt last.",
@@ -1167,7 +1303,11 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Last, but not least, thank you.",
-          tr: "Son olarak ama aynı derecede önemli, teşekkürler.",
+          tr: "**Son** olarak ama aynı derecede önemli, teşekkürler.",
+        },
+        {
+          en: "Nisa arrived last at the meeting.",
+          tr: "Nisa toplantıya en son geldi.",
         },
       ],
     },
@@ -1202,6 +1342,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "She's been quiet lately.",
           tr: "Son zamanlarda sessiz.",
         },
+        {
+          en: "Ömer has been very tired lately.",
+          tr: "Ömer son zamanlarda çok yorgun.",
+        },
       ],
     },
     {
@@ -1234,6 +1378,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "Meanwhile, prices kept rising.",
           tr: "Bu arada fiyatlar artmaya devam etti.",
+        },
+        {
+          en: "Nisa cooked. Meanwhile, Ömer set the table.",
+          tr: "Nisa yemek yaptı. Bu arada Ömer masayı kurdu.",
         },
       ],
     },
@@ -1268,6 +1416,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "Nowadays, I work from home.",
           tr: "Bugünlerde evden çalışıyorum.",
         },
+        {
+          en: "Nowadays most people have a mobile phone.",
+          tr: "Günümüzde çoğu insanın cep telefonu var.",
+        },
       ],
     },
     {
@@ -1286,8 +1438,8 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Onunla daha önce tanışmıştım.",
         },
         {
-          en: "She previously worked in a bank.",
-          tr: "Daha önce bir bankada çalışıyordu.",
+          en: "Nisa previously worked in a bank.",
+          tr: "Nisa daha önce bir bankada çalışıyordu.",
         },
         {
           en: "The house was previously a school.",
@@ -1299,7 +1451,11 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Two days previously, it had snowed.",
-          tr: "İki gün önce kar yağmıştı.",
+          tr: "İki gün önce kar **yağmıştı**.",
+        },
+        {
+          en: "Nisa previously worked in a hotel.",
+          tr: "Nisa daha önce bir otelde çalışmıştı.",
         },
       ],
     },
@@ -1323,16 +1479,20 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Son zamanlarda güzel film izledin mi?",
         },
         {
-          en: "She recently got married.",
-          tr: "Yakın zamanda evlendi.",
+          en: "Nisa recently got married.",
+          tr: "Nisa yakın zamanda evlendi.",
         },
         {
           en: "Until recently, I lived in London.",
-          tr: "Yakın zamana kadar Londra'da yaşıyordum.",
+          tr: "**Yakın zamana** kadar Londra'da yaşıyordum.",
         },
         {
           en: "The shop opened recently.",
           tr: "Dükkân yakın zamanda açıldı.",
+        },
+        {
+          en: "Ömer has recently moved to Ankara.",
+          tr: "Ömer yakın zamanda Ankara'ya taşındı.",
         },
       ],
     },
@@ -1348,8 +1508,8 @@ export const vocabularyCategory11: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She lives abroad.",
-          tr: "Yurt dışında yaşıyor.",
+          en: "Nisa lives abroad.",
+          tr: "Nisa yurt dışında yaşıyor.",
         },
         {
           en: "I've never been abroad.",
@@ -1366,6 +1526,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "They spent a year abroad.",
           tr: "Bir yılı yurt dışında geçirdiler.",
+        },
+        {
+          en: "Nisa wants to study abroad.",
+          tr: "Nisa yurt dışında okumak istiyor.",
         },
       ],
     },
@@ -1384,7 +1548,7 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "Go straight ahead.",
-          tr: "Dümdüz ileri git.",
+          tr: "Dümdüz **ileri** git.",
         },
         {
           en: "There's a petrol station ahead.",
@@ -1392,15 +1556,19 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "We need to plan ahead.",
-          tr: "İleriyi planlamamız gerekiyor.",
+          tr: "**İleriyi** planlamamız gerekiyor.",
         },
         {
           en: "Our team was two goals ahead.",
           tr: "Takımımız iki gol öndeydi.",
         },
         {
-          en: "She walked ahead of us.",
-          tr: "Bizim önümüzde yürüdü.",
+          en: "Nisa walked ahead of us.",
+          tr: "Nisa bizim **önümüzde** yürüdü.",
+        },
+        {
+          en: "Ömer ran ahead to open the gate.",
+          tr: "Ömer kapıyı açmak için ileriye koştu.",
         },
       ],
     },
@@ -1423,19 +1591,23 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Can I bring a friend along?",
-          tr: "Bir arkadaşımı da getirebilir miyim?",
+          tr: "Bir arkadaşımı **da** getirebilir miyim?",
         },
         {
           en: "Come along with us.",
-          tr: "Bizimle gel.",
+          tr: "Bizimle **gel**.",
         },
         {
           en: "I'll be along in a minute.",
-          tr: "Birazdan gelirim.",
+          tr: "Birazdan **gelirim**.",
         },
         {
           en: "Move along, please.",
-          tr: "İlerleyin lütfen.",
+          tr: "**İlerleyin** lütfen.",
+        },
+        {
+          en: "Nisa brought her sister along to the party.",
+          tr: "Nisa kız kardeşini de partiye birlikte getirdi.",
         },
       ],
     },
@@ -1458,19 +1630,23 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Stand with your feet apart.",
-          tr: "Ayaklarını açarak dur.",
+          tr: "Ayaklarını **açarak** dur.",
         },
         {
-          en: "He took the radio apart.",
-          tr: "Radyoyu söktü.",
+          en: "Ömer took the radio apart.",
+          tr: "Ömer radyoyu **söktü**.",
         },
         {
           en: "The old book fell apart.",
-          tr: "Eski kitap dağıldı.",
+          tr: "Eski kitap **dağıldı**.",
         },
         {
           en: "They live apart now.",
           tr: "Artık ayrı yaşıyorlar.",
+        },
+        {
+          en: "Ömer took the old clock apart.",
+          tr: "Ömer eski saati **parçalarına ayırdı**.",
         },
       ],
     },
@@ -1486,12 +1662,12 @@ export const vocabularyCategory11: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He took a step backward.",
-          tr: "Bir adım geri attı.",
+          en: "Ömer took a step backward.",
+          tr: "Ömer bir adım **geri** attı.",
         },
         {
           en: "She fell backward.",
-          tr: "Arkaya doğru düştü.",
+          tr: "**Arkaya** doğru düştü.",
         },
         {
           en: "Can you count backward from ten?",
@@ -1502,8 +1678,12 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Yavaşça geri geri yürü.",
         },
         {
-          en: "He looked backward.",
-          tr: "Geriye baktı.",
+          en: "Ömer looked backward.",
+          tr: "Ömer geriye baktı.",
+        },
+        {
+          en: "Nisa took a step backward.",
+          tr: "Nisa geriye bir adım attı.",
         },
       ],
     },
@@ -1529,7 +1709,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Stay behind after class.",
-          tr: "Dersten sonra kal.",
+          tr: "Dersten sonra **kal**.",
         },
         {
           en: "We're behind with the rent.",
@@ -1538,6 +1718,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "The others are far behind.",
           tr: "Diğerleri çok geride.",
+        },
+        {
+          en: "Ömer walked ahead and Nisa stayed behind.",
+          tr: "Ömer önden yürüdü, Nisa geride kaldı.",
         },
       ],
     },
@@ -1570,7 +1754,11 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "He held her close.",
-          tr: "Ona sıkıca sarıldı.",
+          tr: "Ona sıkıca **sarıldı**.",
+        },
+        {
+          en: "Come close, Nisa. I can't hear you.",
+          tr: "Yakına gel, Nisa. Seni duyamıyorum.",
         },
       ],
     },
@@ -1587,23 +1775,27 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "We dug deep into the ground.",
-          tr: "Yerin derinlerine kazdık.",
+          tr: "Yerin **derinlerine** kazdık.",
         },
         {
-          en: "She breathed in deep.",
-          tr: "Derin nefes aldı.",
+          en: "Nisa breathed in deep.",
+          tr: "Nisa **derin** nefes aldı.",
         },
         {
           en: "They went deep into the forest.",
-          tr: "Ormanın derinliklerine girdiler.",
+          tr: "Ormanın **derinliklerine** girdiler.",
         },
         {
           en: "The fish live deep in the sea.",
-          tr: "Balıklar denizin derinlerinde yaşar.",
+          tr: "Balıklar denizin **derinlerinde** yaşar.",
         },
         {
           en: "He looked deep into her eyes.",
-          tr: "Gözlerinin derinliklerine baktı.",
+          tr: "Gözlerinin **derinliklerine** baktı.",
+        },
+        {
+          en: "Ömer dug deep to find water.",
+          tr: "Ömer su bulmak için derine kazdı.",
         },
       ],
     },
@@ -1622,23 +1814,27 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "Please step forward.",
-          tr: "Lütfen bir adım öne çıkın.",
+          tr: "Lütfen bir adım **öne** çıkın.",
         },
         {
           en: "She leaned forward.",
-          tr: "Öne eğildi.",
+          tr: "**Öne** eğildi.",
         },
         {
           en: "Move the chair forward.",
-          tr: "Sandalyeyi öne çek.",
+          tr: "Sandalyeyi **öne** çek.",
         },
         {
           en: "We're looking forward to the holiday.",
-          tr: "Tatili dört gözle bekliyoruz.",
+          tr: "Tatili **dört gözle bekliyoruz**.",
         },
         {
           en: "This is a big step forward.",
           tr: "Bu büyük bir ilerleme.",
+        },
+        {
+          en: "Nisa leaned forward to hear better.",
+          tr: "Nisa daha iyi duymak için ileri eğildi.",
         },
       ],
     },
@@ -1671,7 +1867,11 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "This is the furthest I've ever walked.",
-          tr: "Şimdiye kadar yürüdüğüm en uzun mesafe bu.",
+          tr: "Şimdiye kadar yürüdüğüm **en uzun** mesafe bu.",
+        },
+        {
+          en: "Who can throw the ball furthest, Ömer or Nisa?",
+          tr: "Topu en uzağa kim atabilir, Ömer mi Nisa mı?",
         },
       ],
     },
@@ -1689,11 +1889,11 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "The plane flew high above the clouds.",
-          tr: "Uçak bulutların çok üstünde uçtu.",
+          tr: "Uçak bulutların **çok** üstünde uçtu.",
         },
         {
-          en: "She jumped high.",
-          tr: "Yükseğe zıpladı.",
+          en: "Nisa jumped high.",
+          tr: "Nisa yükseğe zıpladı.",
         },
         {
           en: "Birds fly high in the sky.",
@@ -1701,11 +1901,15 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Prices have risen high.",
-          tr: "Fiyatlar çok yükseldi.",
+          tr: "Fiyatlar çok **yükseldi**.",
         },
         {
           en: "Aim high!",
           tr: "Hedefini yüksek tut!",
+        },
+        {
+          en: "The kite flew high above the trees.",
+          tr: "Uçurtma ağaçların üzerinde yükseğe uçtu.",
         },
       ],
     },
@@ -1730,7 +1934,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Go indoors, it's raining.",
-          tr: "İçeri gir, yağmur yağıyor.",
+          tr: "**İçeri** gir, yağmur yağıyor.",
         },
         {
           en: "Smoking indoors is not allowed.",
@@ -1739,6 +1943,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "We spent all day indoors.",
           tr: "Bütün günü içeride geçirdik.",
+        },
+        {
+          en: "Ömer stayed indoors because of the storm.",
+          tr: "Ömer fırtına yüzünden içeride kaldı.",
         },
       ],
     },
@@ -1759,19 +1967,23 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Bend low.",
-          tr: "İyice eğil.",
+          tr: "İyice **eğil**.",
         },
         {
           en: "The sun was low in the sky.",
-          tr: "Güneş alçaktaydı.",
+          tr: "Güneş **alçaktaydı**.",
         },
         {
           en: "Turn the heat down low.",
-          tr: "Ateşi kıs.",
+          tr: "Ateşi **kıs**.",
         },
         {
           en: "Birds fly low before rain.",
           tr: "Kuşlar yağmurdan önce alçaktan uçar.",
+        },
+        {
+          en: "The plane flew low over Nisa's village.",
+          tr: "Uçak, Nisa'nın köyünün üzerinden alçaktan uçtu.",
         },
       ],
     },
@@ -1797,15 +2009,19 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "The exam is getting near.",
-          tr: "Sınav yaklaşıyor.",
+          tr: "Sınav **yaklaşıyor**.",
         },
         {
           en: "Christmas is near.",
-          tr: "Noel yaklaştı.",
+          tr: "Noel **yaklaştı**.",
         },
         {
           en: "The shop is quite near.",
           tr: "Dükkân oldukça yakın.",
+        },
+        {
+          en: "Nisa's exam is getting near.",
+          tr: "Nisa'nın sınavı yakın.",
         },
       ],
     },
@@ -1840,6 +2056,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "My parents live nearby.",
           tr: "Ailem yakında oturuyor.",
         },
+        {
+          en: "Is there a pharmacy nearby, Ömer?",
+          tr: "Yakınlarda bir eczane var mı, Ömer?",
+        },
       ],
     },
     {
@@ -1859,19 +2079,23 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "She lives next door to me.",
-          tr: "Benim yan komşum.",
+          tr: "Benim **yan komşum**.",
         },
         {
           en: "The noise came from next door.",
-          tr: "Gürültü yan daireden geliyordu.",
+          tr: "Gürültü **yan daireden** geliyordu.",
         },
         {
           en: "The boy next door is very nice.",
-          tr: "Yan komşunun oğlu çok iyi.",
+          tr: "**Yan komşunun** oğlu çok iyi.",
         },
         {
           en: "I went next door to borrow some sugar.",
-          tr: "Şeker ödünç almak için komşuya gittim.",
+          tr: "Şeker ödünç almak için **komşuya** gittim.",
+        },
+        {
+          en: "A young family lives next door to Nisa.",
+          tr: "Nisa'nın **yan kapısında** genç bir aile yaşıyor.",
         },
       ],
     },
@@ -1895,8 +2119,8 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Gidecek hiçbir yerim yok.",
         },
         {
-          en: "She was nowhere to be seen.",
-          tr: "Hiçbir yerde görünmüyordu.",
+          en: "Nisa was nowhere to be seen.",
+          tr: "Nisa hiçbir yerde görünmüyordu.",
         },
         {
           en: "We're going nowhere.",
@@ -1905,6 +2129,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "Nowhere is safe.",
           tr: "Hiçbir yer güvenli değil.",
+        },
+        {
+          en: "Ömer had nowhere to sit on the train.",
+          tr: "Ömer'in trende oturacak hiçbir yeri yoktu.",
         },
       ],
     },
@@ -1924,8 +2152,8 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Karşıda kim oturuyor?",
         },
         {
-          en: "She sat opposite.",
-          tr: "Karşıya oturdu.",
+          en: "Nisa sat opposite.",
+          tr: "Nisa **karşıya** oturdu.",
         },
         {
           en: "The bank is just opposite.",
@@ -1936,8 +2164,12 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Karşıdaki ev satılık.",
         },
         {
-          en: "He was standing opposite.",
-          tr: "Karşıda duruyordu.",
+          en: "Ömer was standing opposite.",
+          tr: "Ömer karşıda duruyordu.",
+        },
+        {
+          en: "The people who live opposite are Ömer's friends.",
+          tr: "Karşıda oturan insanlar Ömer'in arkadaşları.",
         },
       ],
     },
@@ -1972,6 +2204,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "Spend more time outdoors.",
           tr: "Açık havada daha çok zaman geçir.",
         },
+        {
+          en: "The children play outdoors until dark.",
+          tr: "Çocuklar hava kararana kadar dışarıda oynar.",
+        },
       ],
     },
     {
@@ -1998,12 +2234,16 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Yemek yiyecek bir yer var mı?",
         },
         {
-          en: "She lives someplace in Texas.",
-          tr: "Teksas'ta bir yerde yaşıyor.",
+          en: "Nisa lives someplace in Texas.",
+          tr: "Nisa Teksas'ta bir yerde yaşıyor.",
         },
         {
           en: "We need someplace to stay.",
           tr: "Kalacak bir yere ihtiyacımız var.",
+        },
+        {
+          en: "Let's go someplace quiet, Nisa.",
+          tr: "Sessiz bir yere gidelim, Nisa.",
         },
       ],
     },
@@ -2020,7 +2260,7 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "Let me through, please.",
-          tr: "Geçmeme izin verin lütfen.",
+          tr: "**Geçmeme** izin verin lütfen.",
         },
         {
           en: "I read the book through.",
@@ -2028,7 +2268,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "The water came through.",
-          tr: "Su içeri sızdı.",
+          tr: "Su **içeri sızdı**.",
         },
         {
           en: "We drove through to Ankara.",
@@ -2036,7 +2276,11 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Go straight through.",
-          tr: "Doğrudan içeriden geç.",
+          tr: "Doğrudan **içeriden** geç.",
+        },
+        {
+          en: "Nisa read the letter through twice.",
+          tr: "Nisa mektubu baştan sona iki kez okudu.",
         },
       ],
     },
@@ -2052,8 +2296,8 @@ export const vocabularyCategory11: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She frequently travels abroad.",
-          tr: "Sık sık yurt dışına gider.",
+          en: "Nisa frequently travels abroad.",
+          tr: "Nisa sık sık yurt dışına gider.",
         },
         {
           en: "It frequently rains here.",
@@ -2064,12 +2308,16 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Otobüsler sık sık geçer.",
         },
         {
-          en: "He's frequently late.",
-          tr: "Sık sık geç kalır.",
+          en: "Ömer's frequently late.",
+          tr: "Ömer sık sık geç kalır.",
         },
         {
           en: "These are frequently asked questions.",
-          tr: "Bunlar sık sorulan sorular.",
+          tr: "Bunlar **sık** sorulan sorular.",
+        },
+        {
+          en: "Nisa frequently travels to London.",
+          tr: "Nisa sık sık Londra'ya gider.",
         },
       ],
     },
@@ -2100,11 +2348,15 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "It's generally accepted that smoking is bad.",
-          tr: "Sigaranın kötü olduğu genel kabul görür.",
+          tr: "Sigaranın kötü olduğu **genel** kabul görür.",
         },
         {
           en: "The food was generally good.",
           tr: "Yemekler genel olarak iyiydi.",
+        },
+        {
+          en: "Ömer generally wakes up before seven.",
+          tr: "Ömer genellikle yediden önce uyanır.",
         },
       ],
     },
@@ -2129,16 +2381,20 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Normalde yolculuk bir saat sürer.",
         },
         {
-          en: "She's not normally late.",
-          tr: "Genelde geç kalmaz.",
+          en: "Nisa's not normally late.",
+          tr: "Nisa **genelde** geç kalmaz.",
         },
         {
           en: "Try to breathe normally.",
-          tr: "Normal nefes almaya çalış.",
+          tr: "**Normal** nefes almaya çalış.",
         },
         {
           en: "The machine is working normally.",
-          tr: "Makine normal çalışıyor.",
+          tr: "Makine **normal** çalışıyor.",
+        },
+        {
+          en: "Nisa normally takes the bus to work.",
+          tr: "Nisa normalde işe otobüsle gider.",
         },
       ],
     },
@@ -2158,8 +2414,8 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Nadiren et yerim.",
         },
         {
-          en: "She rarely goes out.",
-          tr: "Nadiren dışarı çıkar.",
+          en: "Nisa rarely goes out.",
+          tr: "Nisa nadiren dışarı çıkar.",
         },
         {
           en: "It rarely snows here.",
@@ -2170,8 +2426,12 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Nadiren görüşürüz.",
         },
         {
-          en: "He's rarely late.",
-          tr: "Nadiren geç kalır.",
+          en: "Ömer's rarely late.",
+          tr: "Ömer nadiren geç kalır.",
+        },
+        {
+          en: "Ömer rarely eats in restaurants.",
+          tr: "Ömer nadiren restoranda yemek yer.",
         },
       ],
     },
@@ -2192,8 +2452,8 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Düzenli olarak egzersiz yaparım.",
         },
         {
-          en: "She visits her parents regularly.",
-          tr: "Ailesini düzenli olarak ziyaret eder.",
+          en: "Nisa visits her parents regularly.",
+          tr: "Nisa ailesini düzenli olarak ziyaret eder.",
         },
         {
           en: "Take the medicine regularly.",
@@ -2201,11 +2461,15 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Buses run regularly.",
-          tr: "Otobüsler düzenli aralıklarla geçer.",
+          tr: "Otobüsler **düzenli aralıklarla** geçer.",
         },
         {
           en: "We meet regularly.",
           tr: "Düzenli olarak buluşuruz.",
+        },
+        {
+          en: "Nisa visits her grandmother regularly.",
+          tr: "Nisa büyükannesini düzenli olarak ziyaret eder.",
         },
       ],
     },
@@ -2231,15 +2495,19 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "He was typically late.",
-          tr: "Her zamanki gibi geç kaldı.",
+          tr: "**Her zamanki gibi** geç kaldı.",
         },
         {
           en: "It's a typically English breakfast.",
-          tr: "Tipik bir İngiliz kahvaltısı.",
+          tr: "**Tipik** bir İngiliz kahvaltısı.",
         },
         {
           en: "Prices typically rise in summer.",
           tr: "Fiyatlar genellikle yazın artar.",
+        },
+        {
+          en: "It is typically hot here in August.",
+          tr: "Burada ağustosta hava genellikle sıcaktır.",
         },
       ],
     },
@@ -2260,7 +2528,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "The food was absolutely delicious.",
-          tr: "Yemek son derece lezzetliydi.",
+          tr: "Yemek **son derece** lezzetliydi.",
         },
         {
           en: "I'm absolutely sure.",
@@ -2273,6 +2541,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "It's absolutely impossible.",
           tr: "Tamamen imkânsız.",
+        },
+        {
+          en: "You are absolutely right, Nisa.",
+          tr: "Kesinlikle haklısın, Nisa.",
         },
       ],
     },
@@ -2309,6 +2581,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "Altogether, it was a good trip.",
           tr: "Genel olarak iyi bir geziydi.",
         },
+        {
+          en: "Ömer spent fifty dollars altogether.",
+          tr: "Ömer toplam elli dolar harcadı.",
+        },
       ],
     },
     {
@@ -2332,15 +2608,19 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "The food was amazingly cheap.",
-          tr: "Yemek inanılmaz ucuzdu.",
+          tr: "Yemek **inanılmaz** ucuzdu.",
         },
         {
-          en: "He looks amazingly young.",
-          tr: "İnanılmaz genç görünüyor.",
+          en: "Ömer looks amazingly young.",
+          tr: "Ömer **inanılmaz** genç görünüyor.",
         },
         {
           en: "It went amazingly well.",
-          tr: "Şaşırtıcı derecede iyi geçti.",
+          tr: "**Şaşırtıcı** derecede iyi geçti.",
+        },
+        {
+          en: "The exam was amazingly easy for Nisa.",
+          tr: "Sınav Nisa için şaşırtıcı şekilde kolaydı.",
         },
       ],
     },
@@ -2361,7 +2641,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "I can't walk any faster.",
-          tr: "Daha hızlı yürüyemem.",
+          tr: "**Daha** hızlı yürüyemem.",
         },
         {
           en: "It isn't any easier now.",
@@ -2372,8 +2652,12 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Hiç iyi mi bari?",
         },
         {
-          en: "He doesn't live here any longer.",
-          tr: "Artık burada yaşamıyor.",
+          en: "Ömer doesn't live here any longer.",
+          tr: "Ömer **artık** burada yaşamıyor.",
+        },
+        {
+          en: "Do you feel any better today, Ömer?",
+          tr: "Bugün biraz daha iyi hissediyor musun, Ömer?",
         },
       ],
     },
@@ -2390,23 +2674,27 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "It takes approximately two hours.",
-          tr: "Yaklaşık iki saat sürüyor.",
+          tr: "**Yaklaşık** iki saat sürüyor.",
         },
         {
           en: "Approximately 100 people came.",
-          tr: "Yaklaşık 100 kişi geldi.",
+          tr: "**Yaklaşık** 100 kişi geldi.",
         },
         {
           en: "The room is approximately 20 square metres.",
-          tr: "Oda yaklaşık 20 metrekare.",
+          tr: "Oda **yaklaşık** 20 metrekare.",
         },
         {
           en: "It costs approximately fifty dollars.",
-          tr: "Yaklaşık elli dolar tutuyor.",
+          tr: "**Yaklaşık** elli dolar tutuyor.",
         },
         {
           en: "We arrived at approximately six.",
-          tr: "Yaklaşık altıda vardık.",
+          tr: "**Yaklaşık** altıda vardık.",
+        },
+        {
+          en: "The journey takes approximately two hours.",
+          tr: "Yolculuk yaklaşık olarak iki saat sürüyor.",
         },
       ],
     },
@@ -2441,6 +2729,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "It's completely different.",
           tr: "Bambaşka.",
         },
+        {
+          en: "Ömer completely forgot about the meeting.",
+          tr: "Ömer toplantıyı tamamen unuttu.",
+        },
       ],
     },
     {
@@ -2459,8 +2751,8 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Kahvaltı için ekstra ödemeniz gerekiyor.",
         },
         {
-          en: "She works extra hard.",
-          tr: "Fazlasıyla çok çalışıyor.",
+          en: "Nisa works extra hard.",
+          tr: "Nisa **fazlasıyla** çok çalışıyor.",
         },
         {
           en: "I need to be extra careful.",
@@ -2468,11 +2760,15 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Do you charge extra for delivery?",
-          tr: "Teslimat için ek ücret alıyor musunuz?",
+          tr: "Teslimat için **ek** ücret alıyor musunuz?",
         },
         {
           en: "Be extra quiet, the baby's asleep.",
-          tr: "Çok sessiz ol, bebek uyuyor.",
+          tr: "**Çok** sessiz ol, bebek uyuyor.",
+        },
+        {
+          en: "Nisa paid extra for a sea view.",
+          tr: "Nisa deniz manzarası için ekstra ödedi.",
         },
       ],
     },
@@ -2507,6 +2803,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "He drives extremely fast.",
           tr: "Aşırı hızlı sürüyor.",
         },
+        {
+          en: "It was extremely cold last night.",
+          tr: "Dün gece hava son derece soğuktu.",
+        },
       ],
     },
     {
@@ -2526,8 +2826,8 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Bugün oldukça soğuk.",
         },
         {
-          en: "She speaks English fairly well.",
-          tr: "İngilizceyi oldukça iyi konuşuyor.",
+          en: "Nisa speaks English fairly well.",
+          tr: "Nisa İngilizceyi oldukça iyi konuşuyor.",
         },
         {
           en: "I'm fairly sure.",
@@ -2535,11 +2835,15 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Everyone was treated fairly.",
-          tr: "Herkese adil davranıldı.",
+          tr: "Herkese **adil** davranıldı.",
         },
         {
           en: "The money was divided fairly.",
-          tr: "Para adil bölündü.",
+          tr: "Para **adil** bölündü.",
+        },
+        {
+          en: "Ömer speaks fairly good Spanish.",
+          tr: "Ömer oldukça iyi İspanyolca konuşur.",
         },
       ],
     },
@@ -2574,6 +2878,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "I fully agree with you.",
           tr: "Sana tamamen katılıyorum.",
         },
+        {
+          en: "Nisa has fully recovered from her illness.",
+          tr: "Nisa hastalığından tamamen kurtuldu.",
+        },
       ],
     },
     {
@@ -2594,7 +2902,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "The station is further than I thought.",
-          tr: "İstasyon düşündüğümden daha uzak.",
+          tr: "İstasyon düşündüğümden **daha** uzak.",
         },
         {
           en: "Let's discuss this further.",
@@ -2602,11 +2910,15 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Prices rose further.",
-          tr: "Fiyatlar daha da arttı.",
+          tr: "Fiyatlar **daha** da arttı.",
         },
         {
           en: "Go further down the road.",
-          tr: "Yolun aşağısına doğru biraz daha git.",
+          tr: "Yolun aşağısına doğru biraz **daha** git.",
+        },
+        {
+          en: "Ömer can swim further than Nisa.",
+          tr: "Ömer, Nisa'dan daha uzağa yüzebilir.",
         },
       ],
     },
@@ -2623,23 +2935,27 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "The glass is half full.",
-          tr: "Bardak yarı dolu.",
+          tr: "Bardak **yarı** dolu.",
         },
         {
           en: "I'm half asleep.",
-          tr: "Yarı uykuluyum.",
+          tr: "**Yarı** uykuluyum.",
         },
         {
           en: "The work is half finished.",
-          tr: "İşin yarısı bitti.",
+          tr: "İşin **yarısı** bitti.",
         },
         {
           en: "He was half laughing, half crying.",
-          tr: "Yarı gülüyor, yarı ağlıyordu.",
+          tr: "**Yarı** gülüyor, **yarı** ağlıyordu.",
         },
         {
           en: "The door was half open.",
-          tr: "Kapı yarı açıktı.",
+          tr: "Kapı **yarı** açıktı.",
+        },
+        {
+          en: "The bottle is half empty.",
+          tr: "Şişe yarı yarıya boş.",
         },
       ],
     },
@@ -2660,8 +2976,8 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Seni neredeyse hiç duyamıyorum.",
         },
         {
-          en: "She hardly ever goes out.",
-          tr: "Neredeyse hiç dışarı çıkmıyor.",
+          en: "Nisa hardly ever goes out.",
+          tr: "Nisa neredeyse hiç dışarı çıkmıyor.",
         },
         {
           en: "There's hardly any milk left.",
@@ -2669,11 +2985,15 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "I hardly know him.",
-          tr: "Onu pek tanımıyorum.",
+          tr: "Onu **pek** tanımıyorum.",
         },
         {
           en: "It's hardly surprising.",
-          tr: "Hiç de şaşırtıcı değil.",
+          tr: "**Hiç de** şaşırtıcı değil.",
+        },
+        {
+          en: "Nisa hardly slept last night.",
+          tr: "Nisa dün gece neredeyse hiç uyumadı.",
         },
       ],
     },
@@ -2709,6 +3029,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "It's difficult; indeed, almost impossible.",
           tr: "Zor; hatta neredeyse imkânsız.",
         },
+        {
+          en: "Thank you very much indeed, Ömer.",
+          tr: "Gerçekten çok teşekkür ederim, Ömer.",
+        },
       ],
     },
     {
@@ -2732,15 +3056,19 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "It happened when I least expected it.",
-          tr: "En beklemediğim anda oldu.",
+          tr: "**En** beklemediğim anda oldu.",
         },
         {
           en: "This is the least expensive hotel.",
-          tr: "Bu en ucuz otel.",
+          tr: "Bu **en** ucuz otel.",
         },
         {
           en: "At least it's not raining.",
           tr: "En azından yağmur yağmıyor.",
+        },
+        {
+          en: "Ömer chose the least expensive hotel.",
+          tr: "Ömer en az pahalı oteli seçti.",
         },
       ],
     },
@@ -2775,6 +3103,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "The problem is mainly money.",
           tr: "Sorun başlıca para.",
         },
+        {
+          en: "Nisa's work is mainly with children.",
+          tr: "Nisa'nın işi çoğunlukla çocuklarla.",
+        },
       ],
     },
     {
@@ -2807,6 +3139,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "Exercise more and eat less.",
           tr: "Daha çok egzersiz yap, daha az ye.",
+        },
+        {
+          en: "You should be more careful, Ömer.",
+          tr: "Daha dikkatli olmalısın, Ömer.",
         },
       ],
     },
@@ -2841,6 +3177,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "The book is mostly about love.",
           tr: "Kitap çoğunlukla aşk hakkında.",
         },
+        {
+          en: "Nisa's friends are mostly teachers.",
+          tr: "Nisa'nın arkadaşları çoğunlukla öğretmen.",
+        },
       ],
     },
     {
@@ -2864,8 +3204,8 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Şimdi çok daha mutluyum.",
         },
         {
-          en: "She doesn't go out much.",
-          tr: "Pek dışarı çıkmaz.",
+          en: "Nisa doesn't go out much.",
+          tr: "Nisa **pek** dışarı çıkmaz.",
         },
         {
           en: "Thank you very much.",
@@ -2874,6 +3214,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "It's much too expensive.",
           tr: "Çok fazla pahalı.",
+        },
+        {
+          en: "Ömer feels much better now.",
+          tr: "Ömer şimdi çok daha iyi hissediyor.",
         },
       ],
     },
@@ -2897,8 +3241,8 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Bugün özellikle soğuk.",
         },
         {
-          en: "She's not particularly interested.",
-          tr: "Pek ilgili değil.",
+          en: "Nisa's not particularly interested.",
+          tr: "Nisa **pek** ilgili değil.",
         },
         {
           en: "This is particularly important.",
@@ -2907,6 +3251,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "I love Italy, particularly Rome.",
           tr: "İtalya'yı, özellikle Roma'yı severim.",
+        },
+        {
+          en: "Nisa particularly likes the blue one.",
+          tr: "Nisa özellikle mavi olanı beğeniyor.",
         },
       ],
     },
@@ -2931,7 +3279,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "It will be partly cloudy tomorrow.",
-          tr: "Yarın parçalı bulutlu olacak.",
+          tr: "Yarın **parçalı** bulutlu olacak.",
         },
         {
           en: "I was partly right.",
@@ -2940,6 +3288,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "The house is partly built.",
           tr: "Ev kısmen yapıldı.",
+        },
+        {
+          en: "The accident was partly Ömer's fault.",
+          tr: "Kaza kısmen Ömer'in hatasıydı.",
         },
       ],
     },
@@ -2974,6 +3326,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "Our profits increased fifteen percent.",
           tr: "Kârımız yüzde on beş arttı.",
         },
+        {
+          en: "Nisa saves ten percent of her salary.",
+          tr: "Nisa maaşının yüzde onunu biriktirir.",
+        },
       ],
     },
     {
@@ -2989,24 +3345,28 @@ export const vocabularyCategory11: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She speaks English perfectly.",
-          tr: "İngilizceyi mükemmel konuşuyor.",
+          en: "Nisa speaks English perfectly.",
+          tr: "Nisa İngilizceyi **mükemmel** konuşuyor.",
         },
         {
           en: "The dress fits perfectly.",
-          tr: "Elbise tam oturuyor.",
+          tr: "Elbise **tam** oturuyor.",
         },
         {
           en: "I understand perfectly.",
-          tr: "Gayet iyi anlıyorum.",
+          tr: "**Gayet** iyi anlıyorum.",
         },
         {
           en: "You know perfectly well what I mean.",
-          tr: "Ne demek istediğimi gayet iyi biliyorsun.",
+          tr: "Ne demek istediğimi **gayet** iyi biliyorsun.",
         },
         {
           en: "It's perfectly safe.",
           tr: "Tamamen güvenli.",
+        },
+        {
+          en: "The key fits perfectly, Ömer.",
+          tr: "Anahtar mükemmel şekilde uyuyor, Ömer.",
         },
       ],
     },
@@ -3041,6 +3401,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "We're pretty tired.",
           tr: "Epey yorgunuz.",
         },
+        {
+          en: "The water is pretty cold today.",
+          tr: "Su bugün epey soğuk.",
+        },
       ],
     },
     {
@@ -3065,7 +3429,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "I'd rather stay home.",
-          tr: "Evde kalmayı tercih ederim.",
+          tr: "Evde kalmayı **tercih** ederim.",
         },
         {
           en: "She's rather tired.",
@@ -3074,6 +3438,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "He came home late, or rather early in the morning.",
           tr: "Eve geç, daha doğrusu sabaha karşı geldi.",
+        },
+        {
+          en: "Ömer was rather quiet at dinner.",
+          tr: "Ömer yemekte oldukça sessizdi.",
         },
       ],
     },
@@ -3090,7 +3458,7 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "The test was surprisingly easy.",
-          tr: "Test şaşırtıcı derecede kolaydı.",
+          tr: "Test **şaşırtıcı** derecede kolaydı.",
         },
         {
           en: "Surprisingly, nobody came.",
@@ -3098,7 +3466,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "She looked surprisingly calm.",
-          tr: "Şaşırtıcı derecede sakin görünüyordu.",
+          tr: "**Şaşırtıcı** derecede sakin görünüyordu.",
         },
         {
           en: "The food was surprisingly good.",
@@ -3107,6 +3475,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "Not surprisingly, he was late.",
           tr: "Şaşırtıcı olmayan şekilde geç kaldı.",
+        },
+        {
+          en: "The test was surprisingly difficult.",
+          tr: "Sınav şaşırtıcı şekilde zordu.",
         },
       ],
     },
@@ -3127,8 +3499,8 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Son derece üzgünüm.",
         },
         {
-          en: "She was terribly worried.",
-          tr: "Çok endişeliydi.",
+          en: "Nisa was terribly worried.",
+          tr: "Nisa çok endişeliydi.",
         },
         {
           en: "He played terribly.",
@@ -3141,6 +3513,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "I miss you terribly.",
           tr: "Seni çok özledim.",
+        },
+        {
+          en: "Nisa is terribly busy this month.",
+          tr: "Nisa bu ay son derece meşgul.",
         },
       ],
     },
@@ -3175,6 +3551,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "That's totally wrong.",
           tr: "Bu tamamen yanlış.",
         },
+        {
+          en: "Ömer and Nisa have totally different tastes.",
+          tr: "Ömer ve Nisa'nın tamamen farklı zevkleri var.",
+        },
       ],
     },
     {
@@ -3208,6 +3588,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "Things got worse.",
           tr: "İşler daha da kötüleşti.",
         },
+        {
+          en: "Ömer sings even worse than me.",
+          tr: "Ömer benden bile daha kötü şarkı söyler.",
+        },
       ],
     },
     {
@@ -3228,7 +3612,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "It's too expensive. Besides, I don't need it.",
-          tr: "Çok pahalı. Hem zaten ihtiyacım yok.",
+          tr: "Çok pahalı. **Hem** zaten ihtiyacım yok.",
         },
         {
           en: "There were three others besides.",
@@ -3240,7 +3624,11 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "What else did you buy besides?",
-          tr: "Başka ne aldın?",
+          tr: "**Başka** ne aldın?",
+        },
+        {
+          en: "Nisa is too tired to go out. Besides, it's late.",
+          tr: "Nisa dışarı çıkamayacak kadar yorgun. Üstelik geç oldu.",
         },
       ],
     },
@@ -3271,11 +3659,15 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "I couldn't do otherwise.",
-          tr: "Başka türlü yapamazdım.",
+          tr: "Başka **türlü** yapamazdım.",
         },
         {
           en: "Unless otherwise stated, prices include tax.",
-          tr: "Aksi belirtilmedikçe fiyatlara vergi dahil.",
+          tr: "**Aksi** belirtilmedikçe fiyatlara vergi dahil.",
+        },
+        {
+          en: "Hurry up, Ömer, otherwise we'll miss the train.",
+          tr: "Acele et, Ömer, yoksa treni kaçıracağız.",
         },
       ],
     },
@@ -3300,7 +3692,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "I think, therefore I am.",
-          tr: "Düşünüyorum, öyleyse varım.",
+          tr: "Düşünüyorum, **öyleyse** varım.",
         },
         {
           en: "The road was closed; therefore, we took another route.",
@@ -3309,6 +3701,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "She's the oldest and therefore the leader.",
           tr: "En büyük o, bu nedenle lider o.",
+        },
+        {
+          en: "Nisa was sick and therefore stayed at home.",
+          tr: "Nisa hastaydı, bu nedenle evde kaldı.",
         },
       ],
     },
@@ -3336,12 +3732,16 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Geliyor musun? — Kesinlikle!",
         },
         {
-          en: "She definitely saw me.",
-          tr: "Beni kesinlikle gördü.",
+          en: "Nisa definitely saw me.",
+          tr: "Nisa beni kesinlikle gördü.",
         },
         {
           en: "That's definitely not true.",
           tr: "Bu kesinlikle doğru değil.",
+        },
+        {
+          en: "Ömer will definitely come to the wedding.",
+          tr: "Ömer düğüne kesinlikle gelecek.",
         },
       ],
     },
@@ -3375,6 +3775,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "Fortunately, she found her bag.",
           tr: "Şans eseri çantasını buldu.",
+        },
+        {
+          en: "Fortunately, Nisa had a spare key.",
+          tr: "Neyse ki Nisa'nın yedek anahtarı vardı.",
         },
       ],
     },
@@ -3410,6 +3814,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "He spoke honestly about his past.",
           tr: "Geçmişi hakkında dürüstçe konuştu.",
         },
+        {
+          en: "Ömer answered all the questions honestly.",
+          tr: "Ömer bütün soruları dürüstçe cevapladı.",
+        },
       ],
     },
     {
@@ -3437,12 +3845,16 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Umarım yakında arar.",
         },
         {
-          en: "He looked at me hopefully.",
-          tr: "Bana umutla baktı.",
+          en: "Ömer looked at me hopefully.",
+          tr: "Ömer bana umutla baktı.",
         },
         {
           en: "Hopefully, see you next week.",
           tr: "Umarım haftaya görüşürüz.",
+        },
+        {
+          en: "Hopefully, Nisa will feel better tomorrow.",
+          tr: "Umarım Nisa yarın daha iyi hisseder.",
         },
       ],
     },
@@ -3475,7 +3887,11 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Luckily for me, she agreed.",
-          tr: "Benim için şanslıydı ki kabul etti.",
+          tr: "Benim için **şanslıydı ki** kabul etti.",
+        },
+        {
+          en: "Luckily, nobody was hurt in the accident.",
+          tr: "Neyse ki kazada kimse yaralanmadı.",
         },
       ],
     },
@@ -3510,6 +3926,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "You're obviously very busy.",
           tr: "Belli ki çok meşgulsün.",
         },
+        {
+          en: "Ömer obviously didn't read the instructions.",
+          tr: "Belli ki Ömer talimatları okumamış.",
+        },
       ],
     },
     {
@@ -3526,7 +3946,7 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "Personally, I prefer tea.",
-          tr: "Şahsen ben çayı tercih ederim.",
+          tr: "**Şahsen** ben çayı tercih ederim.",
         },
         {
           en: "Personally, I don't like it.",
@@ -3538,11 +3958,15 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Don't take it personally.",
-          tr: "Üzerine alınma.",
+          tr: "Üzerine **alınma**.",
         },
         {
           en: "The manager called me personally.",
           tr: "Müdür beni bizzat aradı.",
+        },
+        {
+          en: "Nisa personally thanked every guest.",
+          tr: "Nisa her misafire bizzat teşekkür etti.",
         },
       ],
     },
@@ -3577,6 +4001,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "He didn't come either.",
           tr: "O da gelmedi.",
         },
+        {
+          en: "Ömer doesn't like fish, and Nisa doesn't either.",
+          tr: "Ömer balık sevmez, Nisa da sevmez.",
+        },
       ],
     },
     {
@@ -3593,11 +4021,11 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "She came second in the race.",
-          tr: "Yarışta ikinci oldu.",
+          tr: "Yarışta **ikinci** oldu.",
         },
         {
           en: "Second, we need more money.",
-          tr: "İkincisi, daha fazla paraya ihtiyacımız var.",
+          tr: "**İkincisi**, daha fazla paraya ihtiyacımız var.",
         },
         {
           en: "He finished second.",
@@ -3609,7 +4037,11 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Our team came second.",
-          tr: "Takımımız ikinci oldu.",
+          tr: "Takımımız **ikinci** oldu.",
+        },
+        {
+          en: "Nisa finished second in the swimming race.",
+          tr: "Nisa yüzme yarışını ikinci sırada bitirdi.",
         },
       ],
     },
@@ -3630,7 +4062,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "He spoke slowly and distinctly.",
-          tr: "Yavaş ve net konuştu.",
+          tr: "Yavaş ve **net** konuştu.",
         },
         {
           en: "It was distinctly colder today.",
@@ -3643,6 +4075,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "The two colours are distinctly different.",
           tr: "İki renk belirgin şekilde farklı.",
+        },
+        {
+          en: "Ömer distinctly remembers locking the door.",
+          tr: "Ömer kapıyı kilitlediğini açıkça hatırlıyor.",
         },
       ],
     },
@@ -3663,19 +4099,23 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "The money was divided evenly.",
-          tr: "Para eşit olarak bölündü.",
+          tr: "Para **eşit** olarak bölündü.",
         },
         {
           en: "Breathe slowly and evenly.",
-          tr: "Yavaş ve düzenli nefes al.",
+          tr: "Yavaş ve **düzenli** nefes al.",
         },
         {
           en: "The teams are evenly matched.",
-          tr: "Takımlar denk güçte.",
+          tr: "Takımlar **denk** güçte.",
         },
         {
           en: "Cut the cake evenly.",
-          tr: "Keki eşit dilimlere kes.",
+          tr: "Keki **eşit** dilimlere kes.",
+        },
+        {
+          en: "Nisa spread the butter evenly on the bread.",
+          tr: "Nisa tereyağını ekmeğe eşit şekilde sürdü.",
         },
       ],
     },
@@ -3691,24 +4131,28 @@ export const vocabularyCategory11: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She has travelled extensively in Asia.",
-          tr: "Asya'da çok geniş çapta seyahat etti.",
+          en: "Nisa has travelled extensively in Asia.",
+          tr: "Nisa Asya'da çok geniş çapta seyahat etti.",
         },
         {
           en: "The house was extensively repaired.",
-          tr: "Ev kapsamlı şekilde onarıldı.",
+          tr: "Ev **kapsamlı** şekilde onarıldı.",
         },
         {
-          en: "He writes extensively about history.",
-          tr: "Tarih hakkında kapsamlı yazılar yazıyor.",
+          en: "Ömer writes extensively about history.",
+          tr: "Ömer tarih hakkında **kapsamlı** yazılar yazıyor.",
         },
         {
           en: "The drug was extensively tested.",
-          tr: "İlaç kapsamlı şekilde test edildi.",
+          tr: "İlaç **kapsamlı** şekilde test edildi.",
         },
         {
           en: "We talked extensively about the plan.",
-          tr: "Plan hakkında uzun uzun konuştuk.",
+          tr: "Plan hakkında **uzun uzun** konuştuk.",
+        },
+        {
+          en: "Ömer has travelled extensively in Asia.",
+          tr: "Ömer Asya'yı geniş çapta gezdi.",
         },
       ],
     },
@@ -3725,11 +4169,11 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "I can't walk any farther.",
-          tr: "Daha fazla yürüyemem.",
+          tr: "**Daha fazla** yürüyemem.",
         },
         {
           en: "The station is farther than I thought.",
-          tr: "İstasyon düşündüğümden daha uzak.",
+          tr: "İstasyon düşündüğümden **daha uzak**.",
         },
         {
           en: "He threw the ball farther than me.",
@@ -3741,7 +4185,11 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "The village is farther up the hill.",
-          tr: "Köy tepenin daha yukarısında.",
+          tr: "Köy tepenin **daha** yukarısında.",
+        },
+        {
+          en: "Nisa walked farther than she planned.",
+          tr: "Nisa planladığından daha uzağa yürüdü.",
         },
       ],
     },
@@ -3770,11 +4218,15 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "This is the farthest I have ever run.",
-          tr: "Bu şimdiye kadar koştuğum en uzun mesafe.",
+          tr: "Bu şimdiye kadar koştuğum **en uzun** mesafe.",
         },
         {
           en: "Which planet is farthest from the sun?",
-          tr: "Hangi gezegen güneşe en uzaktır?",
+          tr: "Hangi gezegen güneşe **en uzaktır**?",
+        },
+        {
+          en: "Ömer lives farthest from the school.",
+          tr: "Okuldan en uzakta Ömer oturuyor.",
         },
       ],
     },
@@ -3795,12 +4247,12 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Zamanında bitirmek için hararetle çalıştılar.",
         },
         {
-          en: "She searched feverishly for her keys.",
-          tr: "Anahtarlarını telaşla aradı.",
+          en: "Nisa searched feverishly for her keys.",
+          tr: "Nisa anahtarlarını telaşla aradı.",
         },
         {
-          en: "He was writing feverishly.",
-          tr: "Hararetle yazıyordu.",
+          en: "Ömer was writing feverishly.",
+          tr: "Ömer hararetle yazıyordu.",
         },
         {
           en: "The team trained feverishly before the match.",
@@ -3808,7 +4260,11 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "The child slept feverishly all night.",
-          tr: "Çocuk bütün gece ateşler içinde uyudu.",
+          tr: "Çocuk bütün gece **ateşler içinde** uyudu.",
+        },
+        {
+          en: "Nisa worked feverishly to finish the dress.",
+          tr: "Nisa elbiseyi bitirmek için hararetle çalıştı.",
         },
       ],
     },
@@ -3834,15 +4290,19 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "From that day forth, he never lied.",
-          tr: "O günden sonra hiç yalan söylemedi.",
+          tr: "O günden **sonra** hiç yalan söylemedi.",
         },
         {
           en: "She went forth into the world.",
-          tr: "Dünyaya açıldı.",
+          tr: "Dünyaya **açıldı**.",
         },
         {
           en: "They sent forth a message of peace.",
-          tr: "Bir barış mesajı gönderdiler.",
+          tr: "Bir barış mesajı **gönderdiler**.",
+        },
+        {
+          en: "Ömer walked back and forth in the hall.",
+          tr: "Ömer koridorda ileri geri yürüdü.",
         },
       ],
     },
@@ -3859,7 +4319,7 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "These plants are genetically modified.",
-          tr: "Bu bitkiler genetiği değiştirilmiş.",
+          tr: "Bu bitkiler **genetiği** değiştirilmiş.",
         },
         {
           en: "Some diseases are genetically passed on.",
@@ -3877,6 +4337,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "Eye colour is genetically decided.",
           tr: "Göz rengi genetik olarak belirlenir.",
         },
+        {
+          en: "Humans and apes are genetically similar.",
+          tr: "İnsanlar ve maymunlar genetik olarak benzerdir.",
+        },
       ],
     },
     {
@@ -3891,12 +4355,12 @@ export const vocabularyCategory11: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She hurriedly packed her bag.",
-          tr: "Çantasını aceleyle topladı.",
+          en: "Nisa hurriedly packed her bag.",
+          tr: "Nisa çantasını aceleyle topladı.",
         },
         {
-          en: "He ate his breakfast hurriedly.",
-          tr: "Kahvaltısını alelacele yaptı.",
+          en: "Ömer ate his breakfast hurriedly.",
+          tr: "Ömer kahvaltısını alelacele yaptı.",
         },
         {
           en: "They left the house hurriedly.",
@@ -3909,6 +4373,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "The children hurriedly cleaned their room.",
           tr: "Çocuklar odalarını aceleyle topladı.",
+        },
+        {
+          en: "Ömer hurriedly wrote down the phone number.",
+          tr: "Ömer telefon numarasını aceleyle yazdı.",
         },
       ],
     },
@@ -3943,6 +4411,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "The mistake was not made intentionally.",
           tr: "Hata kasten yapılmadı.",
         },
+        {
+          en: "Ömer didn't break the window intentionally.",
+          tr: "Ömer camı kasten kırmadı.",
+        },
       ],
     },
     {
@@ -3958,15 +4430,15 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "I laughed involuntarily.",
-          tr: "Elimde olmadan güldüm.",
+          tr: "**Elimde olmadan** güldüm.",
         },
         {
           en: "She shook involuntarily in the cold.",
           tr: "Soğukta istemsizce titredi.",
         },
         {
-          en: "He closed his eyes involuntarily.",
-          tr: "Gözlerini istemsizce kapattı.",
+          en: "Ömer closed his eyes involuntarily.",
+          tr: "Ömer gözlerini istemsizce kapattı.",
         },
         {
           en: "My leg moved involuntarily.",
@@ -3975,6 +4447,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "They involuntarily stepped back.",
           tr: "İstemsizce geri adım attılar.",
+        },
+        {
+          en: "Nisa smiled involuntarily at the baby.",
+          tr: "Nisa bebeğe istemsizce gülümsedi.",
         },
       ],
     },
@@ -3990,16 +4466,16 @@ export const vocabularyCategory11: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She looked at her baby lovingly.",
-          tr: "Bebeğine sevgiyle baktı.",
+          en: "Nisa looked at her baby lovingly.",
+          tr: "Nisa bebeğine sevgiyle baktı.",
         },
         {
           en: "The house was lovingly restored.",
           tr: "Ev özenle ve sevgiyle restore edildi.",
         },
         {
-          en: "He spoke lovingly about his grandmother.",
-          tr: "Büyükannesinden sevgiyle bahsetti.",
+          en: "Ömer spoke lovingly about his grandmother.",
+          tr: "Ömer büyükannesinden sevgiyle bahsetti.",
         },
         {
           en: "The cake was lovingly made by my mother.",
@@ -4008,6 +4484,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "They lovingly cared for the old dog.",
           tr: "Yaşlı köpeğe şefkatle baktılar.",
+        },
+        {
+          en: "Ömer lovingly restored the old boat.",
+          tr: "Ömer eski tekneyi sevgiyle onardı.",
         },
       ],
     },
@@ -4027,8 +4507,8 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Çocuklar gürültüyle oynadı.",
         },
         {
-          en: "He ate his soup noisily.",
-          tr: "Çorbasını şapırdatarak içti.",
+          en: "Ömer ate his soup noisily.",
+          tr: "Ömer çorbasını **şapırdatarak** içti.",
         },
         {
           en: "The door closed noisily.",
@@ -4041,6 +4521,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "They argued noisily in the street.",
           tr: "Sokakta gürültülü bir şekilde tartıştılar.",
+        },
+        {
+          en: "The children noisily ran up the stairs.",
+          tr: "Çocuklar gürültüyle merdivenlerden yukarı koştu.",
         },
       ],
     },
@@ -4075,6 +4559,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "The problem is relatively new.",
           tr: "Sorun nispeten yeni.",
         },
+        {
+          en: "Nisa's new flat is relatively cheap.",
+          tr: "Nisa'nın yeni dairesi nispeten ucuz.",
+        },
       ],
     },
     {
@@ -4090,7 +4578,7 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "He is socially active.",
-          tr: "Sosyal açıdan aktif biri.",
+          tr: "**Sosyal** açıdan aktif biri.",
         },
         {
           en: "We meet socially sometimes.",
@@ -4101,12 +4589,16 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Burada sigara içmek toplumsal açıdan kabul görmüyor.",
         },
         {
-          en: "She is socially confident.",
-          tr: "Sosyal ortamlarda kendine güvenir.",
+          en: "Nisa is socially confident.",
+          tr: "Nisa **sosyal** ortamlarda kendine güvenir.",
         },
         {
           en: "The project is socially important.",
           tr: "Proje toplumsal açıdan önemli.",
+        },
+        {
+          en: "Ömer meets his colleagues socially at weekends.",
+          tr: "Ömer hafta sonları iş arkadaşlarıyla sosyal olarak görüşür.",
         },
       ],
     },
@@ -4127,7 +4619,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "He is visually impaired.",
-          tr: "Görme engelli.",
+          tr: "**Görme** engelli.",
         },
         {
           en: "Visually, the two cars are the same.",
@@ -4138,8 +4630,12 @@ export const vocabularyCategory11: VocabularyCategory = {
           tr: "Web sitesi görsel olarak çekici.",
         },
         {
-          en: "She explained it visually with pictures.",
-          tr: "Bunu resimlerle görsel olarak anlattı.",
+          en: "Nisa explained it visually with pictures.",
+          tr: "Nisa bunu resimlerle görsel olarak anlattı.",
+        },
+        {
+          en: "Nisa's website is visually attractive.",
+          tr: "Nisa'nın websitesi görsel olarak çekici.",
         },
       ],
     },
@@ -4172,7 +4668,11 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "We drove westward to the coast.",
-          tr: "Kıyıya doğru batıya sürdük.",
+          tr: "Kıyıya doğru **batıya** sürdük.",
+        },
+        {
+          en: "The ship turned westward at sunset.",
+          tr: "Gemi gün batımında batıya doğru döndü.",
         },
       ],
     },
@@ -4188,24 +4688,28 @@ export const vocabularyCategory11: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She works full-time at the hospital.",
-          tr: "Hastanede tam zamanlı çalışıyor.",
+          en: "Nisa works full-time at the hospital.",
+          tr: "Nisa hastanede **tam zamanlı** çalışıyor.",
         },
         {
-          en: "He studies full-time at university.",
-          tr: "Üniversitede tam zamanlı okuyor.",
+          en: "Ömer studies full-time at university.",
+          tr: "Ömer üniversitede **tam zamanlı** okuyor.",
         },
         {
           en: "I don't want to work full-time yet.",
-          tr: "Henüz tam zamanlı çalışmak istemiyorum.",
+          tr: "Henüz **tam zamanlı** çalışmak istemiyorum.",
         },
         {
           en: "After the baby, she went back to work full-time.",
-          tr: "Bebekten sonra tam zamanlı işe döndü.",
+          tr: "Bebekten sonra **tam zamanlı** işe döndü.",
         },
         {
           en: "They employ him full-time now.",
-          tr: "Artık onu tam zamanlı çalıştırıyorlar.",
+          tr: "Artık onu **tam zamanlı** çalıştırıyorlar.",
+        },
+        {
+          en: "Ömer started working full-time in May.",
+          tr: "Ömer mayısta tam zamanlı olarak çalışmaya başladı.",
         },
       ],
     },
@@ -4226,7 +4730,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "We pay the rent monthly.",
-          tr: "Kirayı aylık ödüyoruz.",
+          tr: "Kirayı **aylık** ödüyoruz.",
         },
         {
           en: "The club meets monthly.",
@@ -4234,11 +4738,15 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "Prices are checked monthly.",
-          tr: "Fiyatlar her ay kontrol ediliyor.",
+          tr: "Fiyatlar **her ay** kontrol ediliyor.",
         },
         {
           en: "You can pay monthly or yearly.",
-          tr: "Aylık ya da yıllık ödeyebilirsin.",
+          tr: "**Aylık** ya da yıllık ödeyebilirsin.",
+        },
+        {
+          en: "Nisa pays her rent monthly.",
+          tr: "Nisa kirasını aylık olarak öder.",
         },
       ],
     },
@@ -4256,7 +4764,7 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "We stayed overnight at a hotel.",
-          tr: "Gece bir otelde kaldık.",
+          tr: "**Gece** bir otelde kaldık.",
         },
         {
           en: "Leave the beans in water overnight.",
@@ -4274,6 +4782,10 @@ export const vocabularyCategory11: VocabularyCategory = {
           en: "Things won't change overnight.",
           tr: "İşler bir gecede değişmeyecek.",
         },
+        {
+          en: "Nisa became famous almost overnight.",
+          tr: "Nisa neredeyse bir gecede ünlü oldu.",
+        },
       ],
     },
     {
@@ -4290,11 +4802,11 @@ export const vocabularyCategory11: VocabularyCategory = {
       examples: [
         {
           en: "I bought this bike second-hand.",
-          tr: "Bu bisikleti ikinci el aldım.",
+          tr: "Bu bisikleti **ikinci el** aldım.",
         },
         {
           en: "Most of his books were bought second-hand.",
-          tr: "Kitaplarının çoğu ikinci el alındı.",
+          tr: "Kitaplarının çoğu **ikinci el** alındı.",
         },
         {
           en: "I heard the news second-hand.",
@@ -4302,11 +4814,15 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "It's cheaper to buy furniture second-hand.",
-          tr: "Mobilyayı ikinci el almak daha ucuz.",
+          tr: "Mobilyayı **ikinci el** almak daha ucuz.",
         },
         {
           en: "We got the car second-hand from a friend.",
-          tr: "Arabayı bir arkadaştan ikinci el aldık.",
+          tr: "Arabayı bir arkadaştan **ikinci el** aldık.",
+        },
+        {
+          en: "Ömer bought his bike second-hand.",
+          tr: "Ömer bisikletini ikinci el olarak aldı.",
         },
       ],
     },
@@ -4331,7 +4847,7 @@ export const vocabularyCategory11: VocabularyCategory = {
         },
         {
           en: "The clock is running slow.",
-          tr: "Saat geri kalıyor.",
+          tr: "Saat **geri kalıyor**.",
         },
         {
           en: "Please speak slow so I can understand.",
@@ -4340,6 +4856,10 @@ export const vocabularyCategory11: VocabularyCategory = {
         {
           en: "Take it slow and you will be fine.",
           tr: "Yavaş yavaş ilerlersen iyi olursun.",
+        },
+        {
+          en: "Drive slow near the school, Ömer.",
+          tr: "Okulun yakınında yavaş sür, Ömer.",
         },
       ],
     },

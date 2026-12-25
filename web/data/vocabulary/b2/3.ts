@@ -20,23 +20,27 @@ export const vocabularyCategory3: VocabularyCategory = {
       examples: [
         {
           en: "Shall I open the window?",
-          tr: "Pencereyi açayım mı?",
+          tr: "Pencereyi **açayım** mı?",
         },
         {
           en: "Shall we go for a walk after dinner?",
-          tr: "Akşam yemeğinden sonra yürüyüşe çıkalım mı?",
+          tr: "Akşam yemeğinden sonra yürüyüşe **çıkalım** mı?",
         },
         {
           en: "What shall we do this weekend?",
-          tr: "Bu hafta sonu ne yapalım?",
+          tr: "Bu hafta sonu ne **yapalım**?",
         },
         {
           en: "We shall never forget your kindness.",
-          tr: "İyiliğinizi asla unutmayacağız.",
+          tr: "İyiliğinizi asla **unutmayacağız**.",
         },
         {
           en: "The tenant shall pay the rent on the first day of each month.",
-          tr: "Kiracı kirayı her ayın ilk günü ödeyecektir.",
+          tr: "Kiracı kirayı her ayın ilk günü **ödeyecektir**.",
+        },
+        {
+          en: "Shall we invite Nisa to dinner?",
+          tr: "Nisa'yı yemeğe davet edelim mi?",
         },
       ],
     },

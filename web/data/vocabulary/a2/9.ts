@@ -29,7 +29,7 @@ export const vocabularyCategory9: VocabularyCategory = {
         },
         {
           en: "There's enough food for everyone.",
-          tr: "Herkese yetecek kadar yemek var.",
+          tr: "Herkese **yetecek kadar** yemek var.",
         },
         {
           en: "We have enough time.",
@@ -38,6 +38,10 @@ export const vocabularyCategory9: VocabularyCategory = {
         {
           en: "I've had enough problems for one day.",
           tr: "Bir gün için yeterince sorun yaşadım.",
+        },
+        {
+          en: "Is there enough milk for Nisa's coffee?",
+          tr: "Nisa'nın kahvesi için yeterli süt var mı?",
         },
       ],
     },
@@ -68,6 +72,10 @@ export const vocabularyCategory9: VocabularyCategory = {
         {
           en: "Try to spend less money.",
           tr: "Daha az para harcamaya çalış.",
+        },
+        {
+          en: "Ömer has less free time this year.",
+          tr: "Ömer'in bu yıl daha az boş vakti var.",
         },
       ],
     },
@@ -102,6 +110,10 @@ export const vocabularyCategory9: VocabularyCategory = {
           en: "Who has the most money?",
           tr: "En çok kimin parası var?",
         },
+        {
+          en: "Most students in Nisa's class like music.",
+          tr: "Nisa'nın sınıfındaki çoğu öğrenci müzik sever.",
+        },
       ],
     },
     {
@@ -123,8 +135,8 @@ export const vocabularyCategory9: VocabularyCategory = {
           tr: "Birkaç kişi bekliyordu.",
         },
         {
-          en: "She speaks several languages.",
-          tr: "Birkaç dil konuşuyor.",
+          en: "Nisa speaks several languages.",
+          tr: "Nisa birkaç dil konuşuyor.",
         },
         {
           en: "We stayed there for several days.",
@@ -133,6 +145,10 @@ export const vocabularyCategory9: VocabularyCategory = {
         {
           en: "Several students were absent.",
           tr: "Birkaç öğrenci gelmemişti.",
+        },
+        {
+          en: "Ömer has visited several countries.",
+          tr: "Ömer birkaç ülke gezdi.",
         },
       ],
     },
@@ -167,6 +183,10 @@ export const vocabularyCategory9: VocabularyCategory = {
           en: "I need another chance.",
           tr: "Bir şansa daha ihtiyacım var.",
         },
+        {
+          en: "Ömer wants to live in another country.",
+          tr: "Ömer başka bir ülkede yaşamak istiyor.",
+        },
       ],
     },
     {
@@ -189,7 +209,7 @@ export const vocabularyCategory9: VocabularyCategory = {
         },
         {
           en: "One morning she just left.",
-          tr: "Bir sabah çekip gitti.",
+          tr: "**Bir** sabah çekip gitti.",
         },
         {
           en: "He's the one person I trust.",
@@ -197,11 +217,15 @@ export const vocabularyCategory9: VocabularyCategory = {
         },
         {
           en: "One student in my class is from Spain.",
-          tr: "Sınıfımdaki bir öğrenci İspanyalı.",
+          tr: "Sınıfımdaki **bir** öğrenci İspanyalı.",
         },
         {
           en: "They had only one child.",
           tr: "Tek bir çocukları vardı.",
+        },
+        {
+          en: "One day Nisa will be a famous singer.",
+          tr: "Nisa bir gün ünlü bir şarkıcı olacak.",
         },
       ],
     },
@@ -224,8 +248,8 @@ export const vocabularyCategory9: VocabularyCategory = {
           tr: "Sınıfın yarısı tatilde.",
         },
         {
-          en: "She drank half a glass of milk.",
-          tr: "Yarım bardak süt içti.",
+          en: "Nisa drank half a glass of milk.",
+          tr: "Nisa yarım bardak süt içti.",
         },
         {
           en: "I bought half a kilo of cheese.",
@@ -234,6 +258,10 @@ export const vocabularyCategory9: VocabularyCategory = {
         {
           en: "Half the people liked the film.",
           tr: "İnsanların yarısı filmi beğendi.",
+        },
+        {
+          en: "Nisa waited for half an hour.",
+          tr: "Nisa yarım saat bekledi.",
         },
       ],
     },
@@ -265,7 +293,11 @@ export const vocabularyCategory9: VocabularyCategory = {
         },
         {
           en: "What did you do last night?",
-          tr: "Dün gece ne yaptın?",
+          tr: "**Dün** gece ne yaptın?",
+        },
+        {
+          en: "Ömer missed the last bus.",
+          tr: "Ömer son otobüsü kaçırdı.",
         },
       ],
     },
@@ -281,7 +313,7 @@ export const vocabularyCategory9: VocabularyCategory = {
       examples: [
         {
           en: "See you next week.",
-          tr: "Haftaya görüşürüz.",
+          tr: "**Haftaya** görüşürüz.",
         },
         {
           en: "The next train is at six.",
@@ -297,7 +329,11 @@ export const vocabularyCategory9: VocabularyCategory = {
         },
         {
           en: "Who is next in line?",
-          tr: "Sırada kim var?",
+          tr: "**Sırada** kim var?",
+        },
+        {
+          en: "Nisa is getting married next spring.",
+          tr: "Nisa gelecek bahar evleniyor.",
         },
       ],
     },
@@ -313,23 +349,27 @@ export const vocabularyCategory9: VocabularyCategory = {
       examples: [
         {
           en: "Take whatever book you like.",
-          tr: "Hangi kitabı istersen al.",
+          tr: "**Hangi** kitabı **istersen** al.",
         },
         {
           en: "Eat whatever food you want.",
-          tr: "İstediğin her yemeği ye.",
+          tr: "**İstediğin her** yemeği ye.",
         },
         {
           en: "Whatever problem you have, call me.",
-          tr: "Ne sorunun olursa olsun beni ara.",
+          tr: "**Ne** sorunun **olursa olsun** beni ara.",
         },
         {
           en: "You can wear whatever clothes you like.",
-          tr: "Hangi kıyafeti istersen giyebilirsin.",
+          tr: "**Hangi** kıyafeti **istersen** giyebilirsin.",
         },
         {
           en: "Whatever money I have is yours.",
-          tr: "Ne kadar param varsa senin.",
+          tr: "**Ne kadar** param varsa senin.",
+        },
+        {
+          en: "You can choose whatever color you like, Nisa.",
+          tr: "**Hangi** rengi **istersen** seçebilirsin, Nisa.",
         },
       ],
     },

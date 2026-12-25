@@ -17,23 +17,27 @@ export const vocabularyCategory6: VocabularyCategory = {
       examples: [
         {
           en: "Now that you're here, we can start.",
-          tr: "Artık burada olduğuna göre başlayabiliriz.",
+          tr: "**Artık** burada olduğuna göre başlayabiliriz.",
         },
         {
           en: "Now that I have a car, I can visit you more often.",
-          tr: "Artık arabam olduğu için seni daha sık ziyaret edebilirim.",
+          tr: "**Artık** arabam olduğu için seni daha sık ziyaret edebilirim.",
         },
         {
           en: "Now the exams are over, I can relax.",
-          tr: "Sınavlar bittiğine göre artık rahatlayabilirim.",
+          tr: "Sınavlar bittiğine göre **artık** rahatlayabilirim.",
         },
         {
           en: "Now that the kids are older, we travel more.",
-          tr: "Çocuklar büyüdüğü için artık daha çok seyahat ediyoruz.",
+          tr: "Çocuklar büyüdüğü için **artık** daha çok seyahat ediyoruz.",
         },
         {
           en: "Now you mention it, I do remember him.",
-          tr: "Sen söyleyince onu hatırladım.",
+          tr: "Sen söyleyince **onu** hatırladım.",
+        },
+        {
+          en: "Now that Nisa is here, we can start.",
+          tr: "Madem ki artık Nisa burada, başlayabiliriz.",
         },
       ],
     },
@@ -49,23 +53,27 @@ export const vocabularyCategory6: VocabularyCategory = {
       examples: [
         {
           en: "Once you've finished, you can go home.",
-          tr: "Bitirir bitirmez eve gidebilirsin.",
+          tr: "**Bitirir bitirmez** eve gidebilirsin.",
         },
         {
           en: "Once she arrives, we'll start the meeting.",
-          tr: "O gelir gelmez toplantıya başlarız.",
+          tr: "O **gelir gelmez** toplantıya başlarız.",
         },
         {
           en: "It's easy once you know how.",
-          tr: "Nasıl yapıldığını bilince kolay.",
+          tr: "Nasıl yapıldığını **bilince** kolay.",
         },
         {
           en: "Once I start reading, I can't stop.",
-          tr: "Okumaya bir başladım mı duramıyorum.",
+          tr: "Okumaya **bir başladım mı** duramıyorum.",
         },
         {
           en: "Once the rain stopped, we went out.",
-          tr: "Yağmur durur durmaz dışarı çıktık.",
+          tr: "Yağmur **durur durmaz** dışarı çıktık.",
+        },
+        {
+          en: "Once Ömer starts talking, he never stops.",
+          tr: "Ömer konuşmaya başladıktan sonra hiç durmaz.",
         },
       ],
     },
@@ -85,7 +93,7 @@ export const vocabularyCategory6: VocabularyCategory = {
         },
         {
           en: "We'll go to the beach provided it doesn't rain.",
-          tr: "Yağmur yağmazsa sahile gideceğiz.",
+          tr: "Yağmur **yağmazsa** sahile gideceğiz.",
         },
         {
           en: "Provided you finish your homework, you can watch TV.",
@@ -93,11 +101,15 @@ export const vocabularyCategory6: VocabularyCategory = {
         },
         {
           en: "I'll help you, provided you help me too.",
-          tr: "Sen de bana yardım edersen sana yardım ederim.",
+          tr: "Sen de bana yardım **edersen** sana yardım ederim.",
         },
         {
           en: "You can stay provided that you're quiet.",
           tr: "Sessiz olman şartıyla kalabilirsin.",
+        },
+        {
+          en: "Nisa will help you provided that you ask nicely.",
+          tr: "Kibarca istemek şartıyla Nisa sana yardım eder.",
         },
       ],
     },
@@ -131,6 +143,10 @@ export const vocabularyCategory6: VocabularyCategory = {
           en: "Whereas I enjoy summer, my husband hates the heat.",
           tr: "Ben yazdan hoşlanırım, oysa kocam sıcaktan nefret eder.",
         },
+        {
+          en: "Ömer loves the heat, whereas Nisa prefers snow.",
+          tr: "Ömer sıcağı sever, oysa Nisa karı tercih eder.",
+        },
       ],
     },
     {
@@ -144,16 +160,16 @@ export const vocabularyCategory6: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He wrote it down lest he forget.",
-          tr: "Unutmasın diye not aldı.",
+          en: "Ömer wrote it down lest he forget.",
+          tr: "Ömer unutmasın diye not aldı.",
         },
         {
           en: "Speak quietly lest you wake the baby.",
           tr: "Bebeği uyandırmayasın diye sessiz konuş.",
         },
         {
-          en: "She hurried lest she miss the train.",
-          tr: "Treni kaçırmamak için acele etti.",
+          en: "Nisa hurried lest she miss the train.",
+          tr: "Nisa treni **kaçırmamak için** acele etti.",
         },
         {
           en: "They hid lest anyone see them.",
@@ -162,6 +178,10 @@ export const vocabularyCategory6: VocabularyCategory = {
         {
           en: "Be careful lest you fall.",
           tr: "Düşmeyesin diye dikkatli ol.",
+        },
+        {
+          en: "Nisa whispered lest she wake the baby.",
+          tr: "Nisa bebeği uyandırmasın diye fısıldadı.",
         },
       ],
     },
@@ -195,6 +215,10 @@ export const vocabularyCategory6: VocabularyCategory = {
           en: "Considering how tired he was, he did a good job.",
           tr: "Ne kadar yorgun olduğu düşünülürse iyi iş çıkardı.",
         },
+        {
+          en: "Nisa did very well, considering she had no time to prepare.",
+          tr: "Hazırlanacak vakti olmadığı düşünülürse Nisa çok iyi iş çıkardı.",
+        },
       ],
     },
     {
@@ -209,15 +233,15 @@ export const vocabularyCategory6: VocabularyCategory = {
       examples: [
         {
           en: "Neither my brother nor my sister came.",
-          tr: "Ne erkek kardeşim ne de kız kardeşim geldi.",
+          tr: "**Ne** erkek kardeşim **ne de** kız kardeşim geldi.",
         },
         {
-          en: "She speaks neither French nor German.",
-          tr: "Ne Fransızca ne de Almanca konuşuyor.",
+          en: "Nisa speaks neither French nor German.",
+          tr: "Nisa **ne** Fransızca **ne de** Almanca konuşuyor.",
         },
         {
           en: "The food was neither hot nor cold.",
-          tr: "Yemek ne sıcaktı ne de soğuk.",
+          tr: "Yemek **ne** sıcaktı **ne de** soğuk.",
         },
         {
           en: "Neither you nor I can change this.",
@@ -225,7 +249,11 @@ export const vocabularyCategory6: VocabularyCategory = {
         },
         {
           en: "He neither called nor wrote.",
-          tr: "Ne aradı ne de yazdı.",
+          tr: "**Ne** aradı **ne de** yazdı.",
+        },
+        {
+          en: "Neither Ömer nor Nisa saw the sign.",
+          tr: "Tabelayı **ne** Ömer **ne de** Nisa gördü.",
         },
       ],
     },

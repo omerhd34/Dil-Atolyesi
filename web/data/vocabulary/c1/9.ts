@@ -18,15 +18,15 @@ export const vocabularyCategory9: VocabularyCategory = {
       examples: [
         {
           en: "She read a book whilst waiting for the bus.",
-          tr: "Otobüsü beklerken kitap okudu.",
+          tr: "Otobüsü **beklerken** kitap okudu.",
         },
         {
           en: "Whilst I understand your point, I disagree.",
-          tr: "Ne demek istediğini anlasam da katılmıyorum.",
+          tr: "Ne demek istediğini **anlasam** da katılmıyorum.",
         },
         {
           en: "He cooked dinner whilst she cleaned.",
-          tr: "Kadın temizlik yaparken adam akşam yemeğini pişirdi.",
+          tr: "Kadın temizlik **yaparken** adam akşam yemeğini pişirdi.",
         },
         {
           en: "Some people like summer, whilst others prefer winter.",
@@ -34,7 +34,11 @@ export const vocabularyCategory9: VocabularyCategory = {
         },
         {
           en: "Don't use your phone whilst driving.",
-          tr: "Araba kullanırken telefonunu kullanma.",
+          tr: "Araba **kullanırken** telefonunu kullanma.",
+        },
+        {
+          en: "Ömer read the paper whilst Nisa made the tea.",
+          tr: "Nisa çay yaparken Ömer gazete okudu.",
         },
       ],
     },

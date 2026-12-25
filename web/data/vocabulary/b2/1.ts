@@ -21,20 +21,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Mürettebat batan gemiyi güvenli bir şekilde terk ediyor.",
         },
         {
-          en: "We need to abandon this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice terk etmek gerekiyor.",
+          en: "They had to abandon the car in the snow.",
+          tr: "Arabayı karda **bırakıp gitmek** zorunda kaldılar.",
         },
         {
-          en: "Do you usually abandon in similar situations?",
-          tr: "Benzer durumlarda genellikle terk etmek ister misin?",
+          en: "Never abandon your dreams.",
+          tr: "Hayallerinden asla **vazgeçme**.",
         },
         {
-          en: "She always tries to abandon at the right moment.",
-          tr: "Doğru zamanda terk etmek için her zaman çaba gösterir.",
+          en: "The village was abandoned after the earthquake.",
+          tr: "Köy depremden sonra terk edildi.",
         },
         {
-          en: "It is important to abandon clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça terk etmek önemlidir.",
+          en: "Some people abandon their pets in summer.",
+          tr: "Bazı insanlar yazın evcil hayvanlarını terk ediyor.",
+        },
+        {
+          en: "Ömer abandoned the plan because it cost too much.",
+          tr: "Ömer çok pahalıya mal olacağı için planı terk etti.",
         },
       ],
     },
@@ -51,7 +55,7 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "I can't abide rude people.",
-          tr: "Kaba insanlara tahammül edemem.",
+          tr: "Kaba insanlara **tahammül edemem**.",
         },
         {
           en: "You must abide by the rules.",
@@ -62,12 +66,16 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Oyuncular hakemin kararına uymayı kabul etti.",
         },
         {
-          en: "She couldn't abide the noise any longer.",
-          tr: "Gürültüye daha fazla katlanamadı.",
+          en: "Nisa couldn't abide the noise any longer.",
+          tr: "Nisa gürültüye daha fazla katlanamadı.",
         },
         {
           en: "All members must abide by the club's rules.",
           tr: "Tüm üyeler kulübün kurallarına uymalıdır.",
+        },
+        {
+          en: "Nisa can't abide people who are cruel to animals.",
+          tr: "Nisa hayvanlara zalimce davranan insanlara katlanamaz.",
         },
       ],
     },
@@ -84,23 +92,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "States abolish outdated fees.",
-          tr: "Eyaletler eski ücretleri kaldırır.",
+          tr: "Eyaletler eski ücretleri **kaldırır**.",
         },
         {
-          en: "We need to abolish this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yürürlükten kaldırmak gerekiyor.",
+          en: "The government wants to abolish the tax.",
+          tr: "Hükümet vergiyi **kaldırmak** istiyor.",
         },
         {
-          en: "Do you usually abolish in similar situations?",
-          tr: "Benzer durumlarda genellikle yürürlükten kaldırmak ister misin?",
+          en: "Many countries have abolished the death penalty.",
+          tr: "Birçok ülke idam cezasını **kaldırdı**.",
         },
         {
-          en: "She always tries to abolish at the right moment.",
-          tr: "Doğru zamanda yürürlükten kaldırmak için her zaman çaba gösterir.",
+          en: "Slavery was abolished in the nineteenth century.",
+          tr: "Kölelik on dokuzuncu yüzyılda **kaldırıldı**.",
         },
         {
-          en: "It is important to abolish clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yürürlükten kaldırmak önemlidir.",
+          en: "The school abolished uniforms last year.",
+          tr: "Okul geçen yıl üniforma zorunluluğunu **kaldırdı**.",
+        },
+        {
+          en: "Ömer thinks the school should abolish homework.",
+          tr: "Ömer okulun ödevi **kaldırması** gerektiğini düşünüyor.",
         },
       ],
     },
@@ -121,20 +133,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Kuru toprak yağmur suyunu hızla emer.",
         },
         {
-          en: "We need to absorb this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice emmek gerekiyor.",
+          en: "Plants absorb water through their roots.",
+          tr: "Bitkiler suyu kökleriyle emer.",
         },
         {
-          en: "Do you usually absorb in similar situations?",
-          tr: "Benzer durumlarda genellikle emmek ister misin?",
+          en: "This towel absorbs water very well.",
+          tr: "Bu havlu suyu çok iyi emer.",
         },
         {
-          en: "She always tries to absorb at the right moment.",
-          tr: "Doğru zamanda emmek için her zaman çaba gösterir.",
+          en: "Children absorb new languages quickly.",
+          tr: "Çocuklar yeni dilleri çabucak özümser.",
         },
         {
-          en: "It is important to absorb clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça emmek önemlidir.",
+          en: "It takes time to absorb so much information.",
+          tr: "Bu kadar bilgiyi özümsemek zaman alır.",
+        },
+        {
+          en: "The towel absorbed all the water on Nisa's floor.",
+          tr: "Havlu Nisa'nın yerdeki bütün suyunu emdi.",
         },
       ],
     },
@@ -151,24 +167,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They try to access whenever necessary.",
-          tr: "Gerektiğinde her zaman erişmek için çalışırlar.",
+          en: "You can access the internet in the library.",
+          tr: "Kütüphanede internete erişebilirsin.",
         },
         {
-          en: "She accessed the situation carefully yesterday.",
-          tr: "Dün durumu dikkatle erişmek amacıyla ele aldı.",
+          en: "Only managers can access these files.",
+          tr: "Bu dosyalara yalnızca yöneticiler erişebilir.",
         },
         {
-          en: "He accesses effectively in his work.",
-          tr: "İşinde etkili şekilde erişmek konusunda başarılıdır.",
+          en: "The island can only be accessed by boat.",
+          tr: "Adaya yalnızca tekneyle ulaşılabiliyor.",
         },
         {
-          en: "We should learn how to access properly.",
-          tr: "Doğru bir şekilde erişmek yöntemini öğrenmeliyiz.",
+          en: "I can't access my email account.",
+          tr: "E-posta hesabıma **giremiyorum**.",
         },
         {
-          en: "Experts access it using clear methods.",
-          tr: "Uzmanlar bunu net yöntemlerle erişmek için kullanır.",
+          en: "Students access the online library with their ID.",
+          tr: "Öğrenciler çevrim içi kütüphaneye kimlikleriyle erişiyor.",
+        },
+        {
+          en: "Nisa couldn't access her email while she was abroad.",
+          tr: "Nisa yurt dışındayken e-postasına erişemedi.",
         },
       ],
     },
@@ -194,15 +214,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "We'll do our best to accommodate your needs.",
-          tr: "İhtiyaçlarınızı karşılamak için elimizden geleni yapacağız.",
+          tr: "İhtiyaçlarınızı **karşılamak** için elimizden geleni yapacağız.",
         },
         {
           en: "The school accommodates students with special needs.",
-          tr: "Okul özel ihtiyaçları olan öğrencilere uygun koşullar sağlıyor.",
+          tr: "Okul özel ihtiyaçları olan öğrencilere **uygun koşullar sağlıyor**.",
         },
         {
-          en: "She changed her plans to accommodate us.",
-          tr: "Bize uymak için planlarını değiştirdi.",
+          en: "Nisa changed her plans to accommodate us.",
+          tr: "Nisa bize **uymak** için planlarını değiştirdi.",
+        },
+        {
+          en: "Ömer's minibus can accommodate twelve passengers.",
+          tr: "Ömer'in minibüsü on iki yolcu alabilir.",
         },
       ],
     },
@@ -227,15 +251,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The bad weather accounts for the delay.",
-          tr: "Gecikmenin sebebi kötü hava.",
+          tr: "Gecikmenin **sebebi** kötü hava.",
         },
         {
-          en: "He couldn't account for his absence.",
-          tr: "Neden gelmediğini açıklayamadı.",
+          en: "Ömer couldn't account for his absence.",
+          tr: "Ömer neden gelmediğini açıklayamadı.",
         },
         {
           en: "Tourism accounts for most of the town's income.",
-          tr: "Kasabanın gelirinin çoğu turizmden geliyor.",
+          tr: "Kasabanın gelirinin çoğu turizmden **geliyor**.",
+        },
+        {
+          en: "Online sales account for half of Nisa's income.",
+          tr: "İnternet satışları Nisa'nın gelirinin yarısını oluşturuyor.",
         },
       ],
     },
@@ -255,20 +283,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Tanık adamı çantayı çalmakla suçluyor.",
         },
         {
-          en: "We need to accuse this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice suçlamak gerekiyor.",
+          en: "She accused him of lying.",
+          tr: "Onu yalan söylemekle suçladı.",
         },
         {
-          en: "Do you usually accuse in similar situations?",
-          tr: "Benzer durumlarda genellikle suçlamak ister misin?",
+          en: "Don't accuse me without any proof.",
+          tr: "Hiçbir kanıt olmadan beni suçlama.",
         },
         {
-          en: "She always tries to accuse at the right moment.",
-          tr: "Doğru zamanda suçlamak için her zaman çaba gösterir.",
+          en: "He was accused of stealing money from the company.",
+          tr: "Şirketten para çalmakla suçlandı.",
         },
         {
-          en: "It is important to accuse clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça suçlamak önemlidir.",
+          en: "Are you accusing me of cheating?",
+          tr: "Beni kopya çekmekle mi suçluyorsun?",
+        },
+        {
+          en: "The neighbour accused Ömer's dog of digging up his garden.",
+          tr: "Komşu, Ömer'in köpeğini bahçesini kazmakla suçladı.",
         },
       ],
     },
@@ -285,24 +317,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They try to ache whenever necessary.",
-          tr: "Gerektiğinde her zaman ağrımak için çalışırlar.",
+          en: "My legs ache after the long walk.",
+          tr: "Uzun yürüyüşten sonra bacaklarım ağrıyor.",
         },
         {
-          en: "She ached the situation carefully yesterday.",
-          tr: "Dün durumu dikkatle ağrımak amacıyla ele aldı.",
+          en: "My whole body aches when I have the flu.",
+          tr: "Grip olduğumda bütün vücudum ağrır.",
         },
         {
-          en: "He aches effectively in his work.",
-          tr: "İşinde etkili şekilde ağrımak konusunda başarılıdır.",
+          en: "Her eyes ache from looking at the screen.",
+          tr: "Ekrana bakmaktan gözleri ağrıyor.",
         },
         {
-          en: "We should learn how to ache properly.",
-          tr: "Doğru bir şekilde ağrımak yöntemini öğrenmeliyiz.",
+          en: "My tooth has been aching since yesterday.",
+          tr: "Dişim dünden beri sızlıyor.",
         },
         {
-          en: "Experts ache it using clear methods.",
-          tr: "Uzmanlar bunu net yöntemlerle ağrımak için kullanır.",
+          en: "His heart ached when he saw her crying.",
+          tr: "Onun ağladığını görünce yüreği sızladı.",
+        },
+        {
+          en: "Nisa's legs ached after the long climb.",
+          tr: "Uzun tırmanıştan sonra Nisa'nın bacakları ağrıdı.",
         },
       ],
     },
@@ -323,20 +359,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Öğrenciler günlük konuşmayla akıcılık kazanır.",
         },
         {
-          en: "We need to acquire this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice edinmek gerekiyor.",
+          en: "She acquired a good knowledge of Spanish in Mexico.",
+          tr: "Meksika'da iyi düzeyde İspanyolca **öğrendi**.",
         },
         {
-          en: "Do you usually acquire in similar situations?",
-          tr: "Benzer durumlarda genellikle edinmek ister misin?",
+          en: "The museum acquired two new paintings.",
+          tr: "Müze iki yeni tablo **satın aldı**.",
         },
         {
-          en: "She always tries to acquire at the right moment.",
-          tr: "Doğru zamanda edinmek için her zaman çaba gösterir.",
+          en: "Children acquire their first language naturally.",
+          tr: "Çocuklar ana dillerini doğal yolla edinir.",
         },
         {
-          en: "It is important to acquire clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça edinmek önemlidir.",
+          en: "He acquired the habit of reading every night.",
+          tr: "Her gece kitap okuma alışkanlığı edindi.",
+        },
+        {
+          en: "Ömer acquired a taste for olives in Greece.",
+          tr: "Ömer Yunanistan'da zeytin sevme alışkanlığı edindi.",
         },
       ],
     },
@@ -357,11 +397,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "You need to activate your new card.",
-          tr: "Yeni kartını aktifleştirmen gerekiyor.",
+          tr: "Yeni kartını **aktifleştirmen** gerekiyor.",
         },
         {
           en: "The heating is activated by a timer.",
-          tr: "Kalorifer bir zamanlayıcıyla çalışıyor.",
+          tr: "Kalorifer bir zamanlayıcıyla **çalışıyor**.",
         },
         {
           en: "Smoke activated the fire alarm.",
@@ -370,6 +410,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "Your account will be activated within 24 hours.",
           tr: "Hesabınız 24 saat içinde etkinleştirilecek.",
+        },
+        {
+          en: "Smoke activated the alarm in Nisa's kitchen.",
+          tr: "Duman Nisa'nın mutfağındaki alarmı çalıştırdı.",
         },
       ],
     },
@@ -389,20 +433,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Hayvanlar zamanla değişen iklimlere uyum sağlar.",
         },
         {
-          en: "We need to adapt this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice uyum sağlamak gerekiyor.",
+          en: "It takes time to adapt to a new country.",
+          tr: "Yeni bir ülkeye uyum sağlamak zaman alır.",
         },
         {
-          en: "Do you usually adapt in similar situations?",
-          tr: "Benzer durumlarda genellikle uyum sağlamak ister misin?",
+          en: "The book was adapted into a film.",
+          tr: "Kitap filme **uyarlandı**.",
         },
         {
-          en: "She always tries to adapt at the right moment.",
-          tr: "Doğru zamanda uyum sağlamak için her zaman çaba gösterir.",
+          en: "Children adapt to change more easily than adults.",
+          tr: "Çocuklar değişime yetişkinlerden daha kolay uyum sağlar.",
         },
         {
-          en: "It is important to adapt clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça uyum sağlamak önemlidir.",
+          en: "We adapted our plans because of the weather.",
+          tr: "Hava yüzünden planlarımızı **uyarladık**.",
+        },
+        {
+          en: "Ömer adapted quickly to life in a small village.",
+          tr: "Ömer küçük bir köydeki hayata çabuk uyum sağladı.",
         },
       ],
     },
@@ -418,24 +466,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He adjusts the mirror before starting the car.",
-          tr: "Arabayı çalıştırmadan önce aynayı ayarlar.",
+          en: "Ömer adjusts the mirror before starting the car.",
+          tr: "Ömer arabayı çalıştırmadan önce aynayı ayarlar.",
         },
         {
-          en: "We need to adjust this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice ayarlamak gerekiyor.",
+          en: "You can adjust the height of the chair.",
+          tr: "Sandalyenin yüksekliğini ayarlayabilirsin.",
         },
         {
-          en: "Do you usually adjust in similar situations?",
-          tr: "Benzer durumlarda genellikle ayarlamak ister misin?",
+          en: "Her eyes slowly adjusted to the dark.",
+          tr: "Gözleri yavaş yavaş karanlığa **alıştı**.",
         },
         {
-          en: "She always tries to adjust at the right moment.",
-          tr: "Doğru zamanda ayarlamak için her zaman çaba gösterir.",
+          en: "It took him a few weeks to adjust to his new job.",
+          tr: "Yeni işine **alışması** birkaç haftasını aldı.",
         },
         {
-          en: "It is important to adjust clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça ayarlamak önemlidir.",
+          en: "Adjust the volume, please. It's too loud.",
+          tr: "Lütfen sesi ayarla. Çok yüksek.",
+        },
+        {
+          en: "Nisa adjusted the mirror before she started the car.",
+          tr: "Nisa arabayı çalıştırmadan önce aynayı ayarladı.",
         },
       ],
     },
@@ -456,20 +508,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Ekipler yeni araçları kademeli olarak benimser.",
         },
         {
-          en: "We need to adopt this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice benimsemek gerekiyor.",
+          en: "They decided to adopt a little girl.",
+          tr: "Küçük bir kız evlat edinmeye karar verdiler.",
         },
         {
-          en: "Do you usually adopt in similar situations?",
-          tr: "Benzer durumlarda genellikle benimsemek ister misin?",
+          en: "The school adopted a new teaching method.",
+          tr: "Okul yeni bir öğretim yöntemi benimsedi.",
         },
         {
-          en: "She always tries to adopt at the right moment.",
-          tr: "Doğru zamanda benimsemek için her zaman çaba gösterir.",
+          en: "We adopted a dog from the animal shelter.",
+          tr: "Hayvan barınağından bir köpek **sahiplendik**.",
         },
         {
-          en: "It is important to adopt clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça benimsemek önemlidir.",
+          en: "Many companies adopt flexible working hours.",
+          tr: "Birçok şirket esnek çalışma saatleri **uyguluyor**.",
+        },
+        {
+          en: "Ömer and Nisa adopted a dog from the shelter.",
+          tr: "Ömer ve Nisa barınaktan bir köpek evlat edindi.",
         },
       ],
     },
@@ -499,11 +555,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The team advanced to the final.",
-          tr: "Takım finale yükseldi.",
+          tr: "Takım finale **yükseldi**.",
         },
         {
           en: "Scientists are advancing our knowledge of the brain.",
           tr: "Bilim insanları beyin hakkındaki bilgimizi ilerletiyor.",
+        },
+        {
+          en: "Nisa's team advanced to the final.",
+          tr: "Nisa'nın takımı finale ilerledi.",
         },
       ],
     },
@@ -523,20 +583,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Uyku kalitesi günlük enerjinizi etkiler.",
         },
         {
-          en: "We need to affect this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice etkilemek gerekiyor.",
+          en: "The weather affects my mood.",
+          tr: "Hava ruh halimi etkiliyor.",
         },
         {
-          en: "Do you usually affect in similar situations?",
-          tr: "Benzer durumlarda genellikle etkilemek ister misin?",
+          en: "How will the new law affect small businesses?",
+          tr: "Yeni yasa küçük işletmeleri nasıl etkileyecek?",
         },
         {
-          en: "She always tries to affect at the right moment.",
-          tr: "Doğru zamanda etkilemek için her zaman çaba gösterir.",
+          en: "The disease affects older people more.",
+          tr: "Hastalık yaşlıları daha çok etkiliyor.",
         },
         {
-          en: "It is important to affect clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça etkilemek önemlidir.",
+          en: "Her death affected him deeply.",
+          tr: "Onun ölümü onu derinden etkiledi.",
+        },
+        {
+          en: "The noise from the street affects Ömer's sleep.",
+          tr: "Sokaktan gelen gürültü Ömer'in uykusunu etkiliyor.",
         },
       ],
     },
@@ -557,19 +621,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The new policy alienated many voters.",
-          tr: "Yeni politika birçok seçmeni uzaklaştırdı.",
+          tr: "Yeni politika birçok seçmeni **uzaklaştırdı**.",
         },
         {
           en: "She felt alienated at her new school.",
-          tr: "Yeni okulunda kendini yabancı hissetti.",
+          tr: "Yeni okulunda kendini **yabancı** hissetti.",
         },
         {
           en: "Don't alienate your customers.",
-          tr: "Müşterilerini kendinden uzaklaştırma.",
+          tr: "Müşterilerini kendinden **uzaklaştırma**.",
         },
         {
           en: "Teenagers often feel alienated from their parents.",
-          tr: "Ergenler sıklıkla ailelerine yabancılaşmış hisseder.",
+          tr: "Ergenler sıklıkla ailelerine **yabancılaşmış** hisseder.",
+        },
+        {
+          en: "The manager's rude emails alienated the whole team.",
+          tr: "Müdürün kaba e-postaları bütün ekibi soğuttu.",
         },
       ],
     },
@@ -589,20 +657,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Programı herkesin ihtiyacına uyacak şekilde değiştiriyorlar.",
         },
         {
-          en: "We need to alter this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice değiştirmek gerekiyor.",
+          en: "Can you alter this dress for me?",
+          tr: "Bu elbiseyi benim için **tadil edebilir** misiniz?",
         },
         {
-          en: "Do you usually alter in similar situations?",
-          tr: "Benzer durumlarda genellikle değiştirmek ister misin?",
+          en: "The city has altered a lot in ten years.",
+          tr: "Şehir on yılda çok **değişti**.",
         },
         {
-          en: "She always tries to alter at the right moment.",
-          tr: "Doğru zamanda değiştirmek için her zaman çaba gösterir.",
+          en: "Nothing can alter my decision.",
+          tr: "Hiçbir şey kararımı değiştiremez.",
         },
         {
-          en: "It is important to alter clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça değiştirmek önemlidir.",
+          en: "We had to alter our travel plans.",
+          tr: "Seyahat planlarımızı değiştirmek zorunda kaldık.",
+        },
+        {
+          en: "Nisa altered the dress to fit her sister.",
+          tr: "Nisa elbiseyi kız kardeşine uyacak şekilde değiştirdi.",
         },
       ],
     },
@@ -623,19 +695,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "His answer amounted to a refusal.",
-          tr: "Cevabı bir ret anlamına geliyordu.",
+          tr: "Cevabı bir ret **anlamına geliyordu**.",
         },
         {
           en: "Her savings amount to very little.",
-          tr: "Birikimi çok az bir şey ediyor.",
+          tr: "Birikimi çok az bir şey **ediyor**.",
         },
         {
           en: "The damage amounted to millions.",
-          tr: "Hasar milyonları buldu.",
+          tr: "Hasar milyonları **buldu**.",
         },
         {
           en: "What he said amounts to a lie.",
-          tr: "Söyledikleri bir yalandan farksız.",
+          tr: "Söyledikleri bir yalandan **farksız**.",
+        },
+        {
+          en: "Ömer's phone bills amounted to 600 dollars last year.",
+          tr: "Ömer'in telefon faturaları geçen yıl 600 dolar tuttu.",
         },
       ],
     },
@@ -651,24 +727,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often amuse in daily practice.",
-          tr: "Günlük pratikte sık sık eğlendirmek eylemini yaparlar.",
+          en: "His jokes always amuse the children.",
+          tr: "Şakaları çocukları hep eğlendirir.",
         },
         {
-          en: "She amused carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde eğlendirmek işlemini gerçekleştirdi.",
+          en: "She amused herself by reading old magazines.",
+          tr: "Eski dergileri okuyarak **vakit geçirdi**.",
         },
         {
-          en: "He amuses whenever it is needed.",
-          tr: "Gerektiğinde her zaman eğlendirmek konusunda adım atar.",
+          en: "I was amused by his funny story.",
+          tr: "Komik hikâyesi beni eğlendirdi.",
         },
         {
-          en: "We should learn how to amuse well.",
-          tr: "İyi bir şekilde eğlendirmek yöntemini öğrenmeliyiz.",
+          en: "The clown amuses the audience with his tricks.",
+          tr: "Palyaço numaralarıyla seyircileri eğlendiriyor.",
         },
         {
-          en: "People amuse more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi eğlendirmek.",
+          en: "It amuses me to watch the cats play.",
+          tr: "Kedilerin oynamasını izlemek beni eğlendiriyor.",
+        },
+        {
+          en: "Ömer amused the children with card tricks.",
+          tr: "Ömer kart numaralarıyla çocukları eğlendirdi.",
         },
       ],
     },
@@ -688,20 +768,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Analist aylık satış raporlarını analiz eder.",
         },
         {
-          en: "We need to analyze this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice analiz etmek gerekiyor.",
+          en: "Scientists analyze the data from the experiment.",
+          tr: "Bilim insanları deneyden elde edilen verileri analiz ediyor.",
         },
         {
-          en: "Do you usually analyze in similar situations?",
-          tr: "Benzer durumlarda genellikle analiz etmek ister misin?",
+          en: "We need to analyze why the plan failed.",
+          tr: "Planın neden başarısız olduğunu **incelememiz** gerekiyor.",
         },
         {
-          en: "She always tries to analyze at the right moment.",
-          tr: "Doğru zamanda analiz etmek için her zaman çaba gösterir.",
+          en: "The coach analyzed the match with the players.",
+          tr: "Antrenör maçı oyuncularla birlikte analiz etti.",
         },
         {
-          en: "It is important to analyze clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça analiz etmek önemlidir.",
+          en: "Doctors analyze blood samples in the lab.",
+          tr: "Doktorlar laboratuvarda kan örneklerini **tahlil ediyor**.",
+        },
+        {
+          en: "Nisa analyzed the results before writing her report.",
+          tr: "Nisa raporunu yazmadan önce sonuçları analiz etti.",
         },
       ],
     },
@@ -719,23 +803,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "This bright design appeals to young users.",
-          tr: "Bu parlak tasarım genç kullanıcıların ilgisini çeker.",
+          tr: "Bu parlak tasarım genç kullanıcıların **ilgisini çeker**.",
         },
         {
-          en: "We need to appeal this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice başvurmak gerekiyor.",
+          en: "The police appealed for witnesses.",
+          tr: "Polis görgü tanıklarına **çağrıda bulundu**.",
         },
         {
-          en: "Do you usually appeal in similar situations?",
-          tr: "Benzer durumlarda genellikle başvurmak ister misin?",
+          en: "The idea of living abroad doesn't appeal to me.",
+          tr: "Yurt dışında yaşama fikri bana **cazip gelmiyor**.",
         },
         {
-          en: "She always tries to appeal at the right moment.",
-          tr: "Doğru zamanda başvurmak için her zaman çaba gösterir.",
+          en: "He appealed against the court's decision.",
+          tr: "Mahkemenin kararına **itiraz etti**.",
         },
         {
-          en: "It is important to appeal clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça başvurmak önemlidir.",
+          en: "The charity appeals to people for donations.",
+          tr: "Yardım kuruluşu insanlardan bağış **istiyor**.",
+        },
+        {
+          en: "The idea of living on a boat appeals to Ömer.",
+          tr: "Bir teknede yaşama fikri Ömer'i cezbediyor.",
         },
       ],
     },
@@ -755,20 +843,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Hızlı yanıtınızı takdir ederiz.",
         },
         {
-          en: "We need to appreciate this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice takdir etmek gerekiyor.",
+          en: "I really appreciate your help.",
+          tr: "Yardımın için gerçekten **minnettarım**.",
         },
         {
-          en: "Do you usually appreciate in similar situations?",
-          tr: "Benzer durumlarda genellikle takdir etmek ister misin?",
+          en: "Not everyone appreciates modern art.",
+          tr: "Herkes modern sanatı takdir etmez.",
         },
         {
-          en: "She always tries to appreciate at the right moment.",
-          tr: "Doğru zamanda takdir etmek için her zaman çaba gösterir.",
+          en: "We appreciate everything you have done for us.",
+          tr: "Bizim için yaptığın her şeyin **kıymetini biliyoruz**.",
         },
         {
-          en: "It is important to appreciate clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça takdir etmek önemlidir.",
+          en: "I'd appreciate it if you could call me back.",
+          tr: "Beni geri arayabilirsen **sevinirim**.",
+        },
+        {
+          en: "Nisa really appreciated Ömer's help with the move.",
+          tr: "Nisa, Ömer'in taşınmadaki yardımını gerçekten takdir etti.",
         },
       ],
     },
@@ -788,20 +880,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Kış düşündüğümüzden daha hızlı yaklaşıyor.",
         },
         {
-          en: "We need to approach this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yaklaşmak gerekiyor.",
+          en: "A man approached me and asked for directions.",
+          tr: "Bir adam yanıma yaklaşıp yol sordu.",
         },
         {
-          en: "Do you usually approach in similar situations?",
-          tr: "Benzer durumlarda genellikle yaklaşmak ister misin?",
+          en: "The train is approaching the station.",
+          tr: "Tren istasyona yaklaşıyor.",
         },
         {
-          en: "She always tries to approach at the right moment.",
-          tr: "Doğru zamanda yaklaşmak için her zaman çaba gösterir.",
+          en: "We need to approach this problem in a different way.",
+          tr: "Bu soruna farklı bir şekilde yaklaşmamız gerekiyor.",
         },
         {
-          en: "It is important to approach clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yaklaşmak önemlidir.",
+          en: "As the exam approached, she became more nervous.",
+          tr: "Sınav yaklaştıkça daha da gerginleşti.",
+        },
+        {
+          en: "The cat ran away when Ömer approached it.",
+          tr: "Ömer yaklaşınca kedi kaçtı.",
         },
       ],
     },
@@ -826,15 +922,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "She ascended the stairs slowly.",
-          tr: "Merdivenleri yavaşça çıktı.",
+          tr: "Merdivenleri yavaşça **çıktı**.",
         },
         {
           en: "He ascended to the throne at 18.",
-          tr: "On sekiz yaşında tahta çıktı.",
+          tr: "On sekiz yaşında tahta **çıktı**.",
         },
         {
           en: "The road ascends steeply.",
           tr: "Yol dik bir şekilde yükseliyor.",
+        },
+        {
+          en: "The balloon slowly ascended above Nisa's village.",
+          tr: "Balon yavaşça Nisa'nın köyünün üzerine yükseldi.",
         },
       ],
     },
@@ -854,20 +954,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Komite yeni yasanın etkisini değerlendiriyor.",
         },
         {
-          en: "We need to assess this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice değerlendirmek gerekiyor.",
+          en: "Teachers assess students' work every term.",
+          tr: "Öğretmenler her dönem öğrencilerin çalışmalarını değerlendirir.",
         },
         {
-          en: "Do you usually assess in similar situations?",
-          tr: "Benzer durumlarda genellikle değerlendirmek ister misin?",
+          en: "Experts came to assess the damage after the flood.",
+          tr: "Uzmanlar selden sonra hasarı **tespit etmeye** geldi.",
         },
         {
-          en: "She always tries to assess at the right moment.",
-          tr: "Doğru zamanda değerlendirmek için her zaman çaba gösterir.",
+          en: "It's difficult to assess the risks.",
+          tr: "Riskleri değerlendirmek zor.",
         },
         {
-          en: "It is important to assess clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça değerlendirmek önemlidir.",
+          en: "The doctor assesses the patient before the operation.",
+          tr: "Doktor ameliyattan önce hastayı **muayene ediyor**.",
+        },
+        {
+          en: "The doctor assessed Ömer's knee before the match.",
+          tr: "Doktor maçtan önce Ömer'in dizini değerlendirdi.",
         },
       ],
     },
@@ -888,20 +992,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Şablonlar ekiplere kurulumda yardımcı olur.",
         },
         {
-          en: "We need to assist this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yardım etmek gerekiyor.",
+          en: "Nurses assist doctors during operations.",
+          tr: "Hemşireler ameliyatlar sırasında doktorlara yardım eder.",
         },
         {
-          en: "Do you usually assist in similar situations?",
-          tr: "Benzer durumlarda genellikle yardım etmek ister misin?",
+          en: "Can I assist you with your luggage?",
+          tr: "Bavullarınızı taşımanıza yardım edebilir miyim?",
         },
         {
-          en: "She always tries to assist at the right moment.",
-          tr: "Doğru zamanda yardım etmek için her zaman çaba gösterir.",
+          en: "She assisted the teacher on the school trip.",
+          tr: "Okul gezisinde öğretmene yardımcı oldu.",
         },
         {
-          en: "It is important to assist clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yardım etmek önemlidir.",
+          en: "The new software assists users in writing reports.",
+          tr: "Yeni yazılım kullanıcılara rapor yazmada yardımcı oluyor.",
+        },
+        {
+          en: "Nisa assists the surgeon during operations.",
+          tr: "Nisa ameliyatlarda cerraha yardım eder.",
         },
       ],
     },
@@ -921,20 +1029,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Değişiklikten zaten haberdar olduğunu varsayıyorum.",
         },
         {
-          en: "We need to assume this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice varsaymak gerekiyor.",
+          en: "I assumed you were busy, so I didn't call.",
+          tr: "Meşgul olduğunu varsaydığım için aramadım.",
         },
         {
-          en: "Do you usually assume in similar situations?",
-          tr: "Benzer durumlarda genellikle varsaymak ister misin?",
+          en: "Don't assume that everyone agrees with you.",
+          tr: "Herkesin seninle aynı fikirde olduğunu varsayma.",
         },
         {
-          en: "She always tries to assume at the right moment.",
-          tr: "Doğru zamanda varsaymak için her zaman çaba gösterir.",
+          en: "Let's assume the train arrives on time.",
+          tr: "Trenin zamanında geldiğini varsayalım.",
         },
         {
-          en: "It is important to assume clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça varsaymak önemlidir.",
+          en: "She assumed responsibility for the project.",
+          tr: "Projenin sorumluluğunu **üstlendi**.",
+        },
+        {
+          en: "Ömer assumed that the shop was open on Sunday.",
+          tr: "Ömer dükkânın pazar günü açık olduğunu varsaydı.",
         },
       ],
     },
@@ -955,20 +1067,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Teknisyen verilerin güvende olduğuna dair bize teminat veriyor.",
         },
         {
-          en: "We need to assure this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice temin etmek gerekiyor.",
+          en: "I can assure you that everything is fine.",
+          tr: "Her şeyin yolunda olduğuna sizi temin ederim.",
         },
         {
-          en: "Do you usually assure in similar situations?",
-          tr: "Benzer durumlarda genellikle temin etmek ister misin?",
+          en: "The doctor assured her that the baby was healthy.",
+          tr: "Doktor bebeğin sağlıklı olduğu konusunda onu temin etti.",
         },
         {
-          en: "She always tries to assure at the right moment.",
-          tr: "Doğru zamanda temin etmek için her zaman çaba gösterir.",
+          en: "He assured me he would be on time.",
+          tr: "Zamanında geleceğine dair bana **söz verdi**.",
         },
         {
-          en: "It is important to assure clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça temin etmek önemlidir.",
+          en: "Hard work will assure your success.",
+          tr: "Sıkı çalışma başarını **garanti eder**.",
+        },
+        {
+          en: "Nisa assured Ömer that everything was ready.",
+          tr: "Nisa, Ömer'e her şeyin hazır olduğunu temin etti.",
         },
       ],
     },
@@ -989,19 +1105,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "I was astonished by the price.",
-          tr: "Fiyat karşısında şaşkına döndüm.",
+          tr: "Fiyat karşısında **şaşkına döndüm**.",
         },
         {
           en: "Her progress astonished her teachers.",
-          tr: "İlerlemesi öğretmenlerini hayrete düşürdü.",
+          tr: "İlerlemesi öğretmenlerini **hayrete düşürdü**.",
         },
         {
           en: "It astonishes me that nobody noticed.",
-          tr: "Kimsenin fark etmemesi beni çok şaşırtıyor.",
+          tr: "Kimsenin fark etmemesi beni çok **şaşırtıyor**.",
         },
         {
           en: "The magician astonished the children.",
           tr: "Sihirbaz çocukları şaşkına çevirdi.",
+        },
+        {
+          en: "Nisa's voice astonished the judges.",
+          tr: "Nisa'nın sesi jüriyi şaşkına çevirdi.",
         },
       ],
     },
@@ -1018,7 +1138,7 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "The painting was auctioned for a million dollars.",
-          tr: "Tablo açık artırmada bir milyon dolara satıldı.",
+          tr: "Tablo **açık artırmada** bir milyon dolara satıldı.",
         },
         {
           en: "They auctioned off the old furniture.",
@@ -1026,15 +1146,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The house will be auctioned next month.",
-          tr: "Ev gelecek ay açık artırmaya çıkarılacak.",
+          tr: "Ev gelecek ay **açık artırmaya çıkarılacak**.",
         },
         {
-          en: "She auctioned her dress for charity.",
-          tr: "Elbisesini hayır için açık artırmaya çıkardı.",
+          en: "Nisa auctioned her dress for charity.",
+          tr: "Nisa elbisesini hayır için **açık artırmaya çıkardı**.",
         },
         {
           en: "Rare coins are often auctioned online.",
           tr: "Nadir paralar sıklıkla internette açık artırmayla satılıyor.",
+        },
+        {
+          en: "Ömer auctioned his guitar to raise money for the hospital.",
+          tr: "Ömer hastaneye para toplamak için gitarını açık artırmayla sattı.",
         },
       ],
     },
@@ -1054,8 +1178,8 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Yağmur sesiyle uyandım.",
         },
         {
-          en: "She awoke early on her birthday.",
-          tr: "Doğum gününde erken uyandı.",
+          en: "Nisa awoke early on her birthday.",
+          tr: "Nisa doğum gününde erken uyandı.",
         },
         {
           en: "The noise awoke the whole house.",
@@ -1068,6 +1192,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "The film awoke old memories.",
           tr: "Film eski anıları uyandırdı.",
+        },
+        {
+          en: "Nisa awoke to the sound of heavy rain.",
+          tr: "Nisa şiddetli yağmur sesiyle uyandı.",
         },
       ],
     },
@@ -1083,24 +1211,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often award in daily practice.",
-          tr: "Günlük pratikte sık sık ödüllendirmek eylemini yaparlar.",
+          en: "She was awarded a prize for her novel.",
+          tr: "Romanıyla bir **ödüle layık görüldü**.",
         },
         {
-          en: "She awarded carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde ödüllendirmek işlemini gerçekleştirdi.",
+          en: "The university awards scholarships to the best students.",
+          tr: "Üniversite en başarılı öğrencilere burs **veriyor**.",
         },
         {
-          en: "He awards whenever it is needed.",
-          tr: "Gerektiğinde her zaman ödüllendirmek konusunda adım atar.",
+          en: "The judges awarded him first place.",
+          tr: "Jüri ona birincilik **ödülünü verdi**.",
         },
         {
-          en: "We should learn how to award well.",
-          tr: "İyi bir şekilde ödüllendirmek yöntemini öğrenmeliyiz.",
+          en: "They awarded the contract to a local company.",
+          tr: "İhaleyi yerel bir şirkete **verdiler**.",
         },
         {
-          en: "People award more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi ödüllendirmek.",
+          en: "The city awards a medal to brave firefighters.",
+          tr: "Belediye cesur itfaiyecilere madalya **veriyor**.",
+        },
+        {
+          en: "The university awarded Nisa a full scholarship.",
+          tr: "Üniversite Nisa'yı tam bursla ödüllendirdi.",
         },
       ],
     },
@@ -1120,20 +1252,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "İşi ve dersleri iyi dengeler.",
         },
         {
-          en: "We need to balance this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice dengelemek gerekiyor.",
+          en: "It's hard to balance work and family life.",
+          tr: "İş ve aile hayatını dengelemek zor.",
         },
         {
-          en: "Do you usually balance in similar situations?",
-          tr: "Benzer durumlarda genellikle dengelemek ister misin?",
+          en: "She balanced a book on her head.",
+          tr: "Başının üstünde bir kitabı **dengede tuttu**.",
         },
         {
-          en: "She always tries to balance at the right moment.",
-          tr: "Doğru zamanda dengelemek için her zaman çaba gösterir.",
+          en: "Try to balance your diet with fruit and vegetables.",
+          tr: "Beslenmeni meyve ve sebzeyle dengelemeye çalış.",
         },
         {
-          en: "It is important to balance clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça dengelemek önemlidir.",
+          en: "The government must balance the budget.",
+          tr: "Hükümet bütçeyi dengelemek zorunda.",
+        },
+        {
+          en: "Ömer balanced a glass on his head.",
+          tr: "Ömer bir bardağı başının üstünde dengeledi.",
         },
       ],
     },
@@ -1149,24 +1285,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often ban in daily practice.",
-          tr: "Günlük pratikte sık sık yasaklamak eylemini yaparlar.",
+          en: "The city banned cars from the old town.",
+          tr: "Belediye eski şehre araç girişini yasakladı.",
         },
         {
-          en: "She baned carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde yasaklamak işlemini gerçekleştirdi.",
+          en: "Smoking is banned in all restaurants.",
+          tr: "Bütün restoranlarda sigara içmek **yasak**.",
         },
         {
-          en: "He bans whenever it is needed.",
-          tr: "Gerektiğinde her zaman yasaklamak konusunda adım atar.",
+          en: "He was banned from driving for a year.",
+          tr: "Bir yıl süreyle araç kullanmaktan **men edildi**.",
         },
         {
-          en: "We should learn how to ban well.",
-          tr: "İyi bir şekilde yasaklamak yöntemini öğrenmeliyiz.",
+          en: "Some schools ban phones in the classroom.",
+          tr: "Bazı okullar sınıfta telefonu yasaklıyor.",
         },
         {
-          en: "People ban more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi yasaklamak.",
+          en: "They want to ban plastic bags completely.",
+          tr: "Plastik poşetleri tamamen yasaklamak istiyorlar.",
+        },
+        {
+          en: "Nisa's school has banned phones in class.",
+          tr: "Nisa'nın okulu sınıfta telefonu yasakladı.",
         },
       ],
     },
@@ -1182,24 +1322,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often bang in daily practice.",
-          tr: "Günlük pratikte sık sık çarpmak, gümlemek eylemini yaparlar.",
+          en: "Please don't bang the door.",
+          tr: "Lütfen kapıyı çarpma.",
         },
         {
-          en: "She banged carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde çarpmak, gümlemek işlemini gerçekleştirdi.",
+          en: "He banged his head on the shelf.",
+          tr: "Kafasını rafa çarptı.",
         },
         {
-          en: "He bangs whenever it is needed.",
-          tr: "Gerektiğinde her zaman çarpmak, gümlemek konusunda adım atar.",
+          en: "Someone is banging on the door.",
+          tr: "Biri kapıya sertçe **vuruyor**.",
         },
         {
-          en: "We should learn how to bang well.",
-          tr: "İyi bir şekilde çarpmak, gümlemek yöntemini öğrenmeliyiz.",
+          en: "The window banged shut in the wind.",
+          tr: "Pencere rüzgârda çarparak kapandı.",
         },
         {
-          en: "People bang more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi çarpmak, gümlemek.",
+          en: "She banged her fist on the table.",
+          tr: "Yumruğunu masaya **vurdu**.",
+        },
+        {
+          en: "Ömer banged his knee on the table.",
+          tr: "Ömer dizini masaya çarptı.",
         },
       ],
     },
@@ -1220,19 +1364,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "A fallen tree barred the road.",
-          tr: "Devrilen bir ağaç yolu kapattı.",
+          tr: "Devrilen bir ağaç yolu **kapattı**.",
         },
         {
           en: "Fans were barred from the stadium.",
           tr: "Taraftarların stadyuma girişi yasaklandı.",
         },
         {
-          en: "She barred the door with a chair.",
-          tr: "Kapıyı bir sandalyeyle kapattı.",
+          en: "Nisa barred the door with a chair.",
+          tr: "Nisa kapıyı bir sandalyeyle **kapattı**.",
         },
         {
           en: "Nothing can bar her from success.",
-          tr: "Hiçbir şey onun başarısına engel olamaz.",
+          tr: "Hiçbir şey onun başarısına **engel olamaz**.",
+        },
+        {
+          en: "A fallen tree barred the road to Ömer's village.",
+          tr: "Devrilmiş bir ağaç Ömer'in köyüne giden yolu engelledi.",
         },
       ],
     },
@@ -1248,24 +1396,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often bark in daily practice.",
-          tr: "Günlük pratikte sık sık havlamak eylemini yaparlar.",
+          en: "Our dog barks at every stranger.",
+          tr: "Köpeğimiz her yabancıya havlar.",
         },
         {
-          en: "She barked carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde havlamak işlemini gerçekleştirdi.",
+          en: "The neighbor's dog barked all night.",
+          tr: "Komşunun köpeği bütün gece havladı.",
         },
         {
-          en: "He barks whenever it is needed.",
-          tr: "Gerektiğinde her zaman havlamak konusunda adım atar.",
+          en: "Why is the dog barking?",
+          tr: "Köpek neden havlıyor?",
         },
         {
-          en: "We should learn how to bark well.",
-          tr: "İyi bir şekilde havlamak yöntemini öğrenmeliyiz.",
+          en: "Dogs bark when they hear strange noises.",
+          tr: "Köpekler tuhaf sesler duyunca havlar.",
         },
         {
-          en: "People bark more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi havlamak.",
+          en: "The puppy barks when it wants to play.",
+          tr: "Yavru köpek oynamak isteyince havlıyor.",
+        },
+        {
+          en: "Ömer's dog barks at every passing car.",
+          tr: "Ömer'in köpeği geçen her arabaya havlar.",
         },
       ],
     },
@@ -1290,15 +1442,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The room was bathed in sunlight.",
-          tr: "Oda güneş ışığına boğulmuştu.",
+          tr: "Oda güneş ışığına **boğulmuştu**.",
         },
         {
           en: "We bathed in the lake.",
           tr: "Gölde yıkandık.",
         },
         {
-          en: "He bathes once a day.",
-          tr: "Günde bir kez yıkanıyor.",
+          en: "Ömer bathes once a day.",
+          tr: "Ömer günde bir kez yıkanıyor.",
+        },
+        {
+          en: "Nisa bathed the baby in warm water.",
+          tr: "Nisa bebeği ılık suda yıkadı.",
         },
       ],
     },
@@ -1331,8 +1487,12 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Fırtınadan sonra yardım için yalvardılar.",
         },
         {
-          en: "He begged his boss for a day off.",
-          tr: "Patronundan bir gün izin istedi.",
+          en: "Ömer begged his boss for a day off.",
+          tr: "Ömer patronundan bir gün **izin istedi**.",
+        },
+        {
+          en: "The children begged Nisa to tell another story.",
+          tr: "Çocuklar bir hikâye daha anlatması için Nisa'ya yalvardı.",
         },
       ],
     },
@@ -1352,20 +1512,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Bu kırmızı bisiklet kuzenime ait.",
         },
         {
-          en: "We need to belong this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice ait olmak gerekiyor.",
+          en: "Who does this bag belong to?",
+          tr: "Bu çanta kime ait?",
         },
         {
-          en: "Do you usually belong in similar situations?",
-          tr: "Benzer durumlarda genellikle ait olmak ister misin?",
+          en: "I feel that I belong here.",
+          tr: "Buraya ait olduğumu hissediyorum.",
         },
         {
-          en: "She always tries to belong at the right moment.",
-          tr: "Doğru zamanda ait olmak için her zaman çaba gösterir.",
+          en: "These books belong on the top shelf.",
+          tr: "Bu kitapların **yeri** en üst raf.",
         },
         {
-          en: "It is important to belong clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça ait olmak önemlidir.",
+          en: "She belongs to a hiking club.",
+          tr: "Bir yürüyüş kulübüne **üye**.",
+        },
+        {
+          en: "This old watch belonged to Ömer's grandfather.",
+          tr: "Bu eski saat Ömer'in dedesine aitti.",
         },
       ],
     },
@@ -1399,7 +1563,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The road bends to the left.",
-          tr: "Yol sola kıvrılıyor.",
+          tr: "Yol sola **kıvrılıyor**.",
+        },
+        {
+          en: "Ömer bent the wire into the shape of a star.",
+          tr: "Ömer teli yıldız şeklinde büktü.",
         },
       ],
     },
@@ -1417,23 +1585,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Students benefit greatly from regular practice.",
-          tr: "Öğrenciler düzenli pratikten büyük fayda sağlar.",
+          tr: "Öğrenciler düzenli pratikten büyük **fayda sağlar**.",
         },
         {
-          en: "We need to benefit this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice faydalanmak gerekiyor.",
+          en: "Everyone will benefit from the new park.",
+          tr: "Yeni parktan herkes **yararlanacak**.",
         },
         {
-          en: "Do you usually benefit in similar situations?",
-          tr: "Benzer durumlarda genellikle faydalanmak ister misin?",
+          en: "Children benefit from playing outside.",
+          tr: "Dışarıda oynamak çocuklara **fayda sağlar**.",
         },
         {
-          en: "She always tries to benefit at the right moment.",
-          tr: "Doğru zamanda faydalanmak için her zaman çaba gösterir.",
+          en: "The new law benefits small businesses.",
+          tr: "Yeni yasa küçük işletmelerin **işine yarıyor**.",
         },
         {
-          en: "It is important to benefit clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça faydalanmak önemlidir.",
+          en: "You could benefit from some extra lessons.",
+          tr: "Biraz ek dersten **fayda görebilirsin**.",
+        },
+        {
+          en: "The new library benefits the whole neighborhood.",
+          tr: "Yeni kütüphane bütün mahalleye yarar sağlıyor.",
         },
       ],
     },
@@ -1453,20 +1625,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Sızıntılar müşteri gizliliğine ihanet eder.",
         },
         {
-          en: "We need to betray this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice ihanet etmek gerekiyor.",
+          en: "He betrayed his best friend for money.",
+          tr: "En yakın arkadaşına para için ihanet etti.",
         },
         {
-          en: "Do you usually betray in similar situations?",
-          tr: "Benzer durumlarda genellikle ihanet etmek ister misin?",
+          en: "I will never betray your trust.",
+          tr: "Güvenine asla ihanet etmem.",
         },
         {
-          en: "She always tries to betray at the right moment.",
-          tr: "Doğru zamanda ihanet etmek için her zaman çaba gösterir.",
+          en: "Her voice betrayed her fear.",
+          tr: "Sesi korkusunu **ele verdi**.",
         },
         {
-          en: "It is important to betray clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça ihanet etmek önemlidir.",
+          en: "She felt betrayed when she heard the truth.",
+          tr: "Gerçeği duyunca ihanete uğramış hissetti.",
+        },
+        {
+          en: "Nisa would never betray a friend's trust.",
+          tr: "Nisa bir arkadaşının güvenine asla ihanet etmez.",
         },
       ],
     },
@@ -1483,7 +1659,7 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "The hotel billed us for two nights.",
-          tr: "Otel bize iki gecelik fatura çıkardı.",
+          tr: "Otel bize iki gecelik **fatura çıkardı**.",
         },
         {
           en: "You'll be billed at the end of the month.",
@@ -1491,15 +1667,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "They billed me twice by mistake.",
-          tr: "Yanlışlıkla bana iki kez fatura kestiler.",
+          tr: "Yanlışlıkla bana iki kez **fatura kestiler**.",
         },
         {
           en: "The concert was billed as the event of the year.",
-          tr: "Konser yılın etkinliği olarak duyuruldu.",
+          tr: "Konser yılın etkinliği olarak **duyuruldu**.",
         },
         {
           en: "We bill our clients every two weeks.",
           tr: "Müşterilerimize iki haftada bir fatura gönderiyoruz.",
+        },
+        {
+          en: "The clinic billed Ömer for two visits instead of one.",
+          tr: "Klinik Ömer'e bir yerine iki ziyaret için fatura gönderdi.",
         },
       ],
     },
@@ -1516,7 +1696,7 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "The sun blinded me for a moment.",
-          tr: "Güneş bir an gözümü kamaştırdı.",
+          tr: "Güneş bir an **gözümü kamaştırdı**.",
         },
         {
           en: "He was blinded in the accident.",
@@ -1524,15 +1704,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Love blinded her to his faults.",
-          tr: "Aşk onun kusurlarını görmesine engel oldu.",
+          tr: "Aşk onun kusurlarını **görmesine engel** oldu.",
         },
         {
           en: "The lights blinded the driver.",
-          tr: "Farlar sürücünün gözünü aldı.",
+          tr: "Farlar sürücünün **gözünü aldı**.",
         },
         {
           en: "Don't let anger blind you.",
           tr: "Öfkenin gözünü kör etmesine izin verme.",
+        },
+        {
+          en: "The bright headlights blinded Nisa for a moment.",
+          tr: "Parlak farlar bir an Nisa'nın gözünü kamaştırdı.",
         },
       ],
     },
@@ -1548,24 +1732,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often blink in daily practice.",
-          tr: "Günlük pratikte sık sık göz kırpmak eylemini yaparlar.",
+          en: "He blinked in the bright sunlight.",
+          tr: "Parlak güneş ışığında gözlerini kırpıştırdı.",
         },
         {
-          en: "She blinked carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde göz kırpmak işlemini gerçekleştirdi.",
+          en: "She didn't even blink when she heard the news.",
+          tr: "Haberi duyduğunda gözünü bile kırpmadı.",
         },
         {
-          en: "He blinks whenever it is needed.",
-          tr: "Gerektiğinde her zaman göz kırpmak konusunda adım atar.",
+          en: "Try not to blink when I take the photo.",
+          tr: "Fotoğrafı çekerken göz kırpmamaya çalış.",
         },
         {
-          en: "We should learn how to blink well.",
-          tr: "İyi bir şekilde göz kırpmak yöntemini öğrenmeliyiz.",
+          en: "The light on the machine blinks when it's ready.",
+          tr: "Makine hazır olunca üzerindeki ışık **yanıp sönüyor**.",
         },
         {
-          en: "People blink more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi göz kırpmak.",
+          en: "We blink about fifteen times a minute.",
+          tr: "Dakikada yaklaşık on beş kez göz kırparız.",
+        },
+        {
+          en: "Ömer blinked in the strong sunlight.",
+          tr: "Ömer güçlü güneş ışığında gözlerini kırptı.",
         },
       ],
     },
@@ -1583,23 +1771,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "A truck blocked the narrow road.",
-          tr: "Bir kamyon dar yolu kapattı.",
+          tr: "Bir kamyon dar yolu **kapattı**.",
         },
         {
           en: "Please don't block the exit door.",
-          tr: "Lütfen çıkış kapısını kapatma.",
+          tr: "Lütfen çıkış kapısını **kapatma**.",
         },
         {
           en: "Sunglasses block bright light.",
           tr: "Güneş gözlükleri parlak ışığı engeller.",
         },
         {
-          en: "She blocked the spam number.",
-          tr: "Spam numarayı engelledi.",
+          en: "Nisa blocked the spam number.",
+          tr: "Nisa spam numarayı engelledi.",
         },
         {
           en: "Trees block the strong wind.",
-          tr: "Ağaçlar sert rüzgârı keser.",
+          tr: "Ağaçlar sert rüzgârı **keser**.",
+        },
+        {
+          en: "A delivery truck blocked Nisa's driveway.",
+          tr: "Bir teslimat kamyonu Nisa'nın garaj yolunu tıkadı.",
         },
       ],
     },
@@ -1615,24 +1807,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They try to blush whenever necessary.",
-          tr: "Gerektiğinde her zaman yüzü kızarmak için çalışırlar.",
+          en: "She blushed when he said she was beautiful.",
+          tr: "Ona güzel olduğunu söyleyince yüzü kızardı.",
         },
         {
-          en: "She blushed the situation carefully yesterday.",
-          tr: "Dün durumu dikkatle yüzü kızarmak amacıyla ele aldı.",
+          en: "He blushes every time he speaks in public.",
+          tr: "Topluluk önünde her konuştuğunda yüzü kızarıyor.",
         },
         {
-          en: "He blushes effectively in his work.",
-          tr: "İşinde etkili şekilde yüzü kızarmak konusunda başarılıdır.",
+          en: "Don't make me blush!",
+          tr: "Beni **utandırma**!",
         },
         {
-          en: "We should learn how to blush properly.",
-          tr: "Doğru bir şekilde yüzü kızarmak yöntemini öğrenmeliyiz.",
+          en: "The little boy blushed and hid behind his mother.",
+          tr: "Küçük çocuk **kızarıp** annesinin arkasına saklandı.",
         },
         {
-          en: "People blush more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi yüzü kızarmak.",
+          en: "I blush easily when I'm nervous.",
+          tr: "Gerginken yüzüm kolayca kızarır.",
+        },
+        {
+          en: "Ömer blushed when the teacher praised him.",
+          tr: "Öğretmen onu övünce Ömer'in yüzü kızardı.",
         },
       ],
     },
@@ -1648,24 +1844,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often boast in daily practice.",
-          tr: "Günlük pratikte sık sık övünmek eylemini yaparlar.",
+          en: "He always boasts about his expensive car.",
+          tr: "Pahalı arabasıyla hep övünür.",
         },
         {
-          en: "She boasted carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde övünmek işlemini gerçekleştirdi.",
+          en: "She doesn't like to boast, but she is very clever.",
+          tr: "Övünmeyi sevmez ama çok zekidir.",
         },
         {
-          en: "He boasts whenever it is needed.",
-          tr: "Gerektiğinde her zaman övünmek konusunda adım atar.",
+          en: "The town boasts a beautiful old castle.",
+          tr: "Kasaba güzel bir eski kaleye sahip olmakla övünüyor.",
         },
         {
-          en: "We should learn how to boast well.",
-          tr: "İyi bir şekilde övünmek yöntemini öğrenmeliyiz.",
+          en: "Stop boasting about your exam results!",
+          tr: "Sınav sonuçlarınla övünmeyi bırak!",
         },
         {
-          en: "People boast more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi övünmek.",
+          en: "He boasted that he could run faster than anyone.",
+          tr: "Herkesten hızlı koşabildiğiyle övündü.",
+        },
+        {
+          en: "Ömer never boasts about his success.",
+          tr: "Ömer başarısıyla asla övünmez.",
         },
       ],
     },
@@ -1682,23 +1882,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "I bookmarked the page so I can read it later.",
-          tr: "Sonra okuyabilmek için sayfayı yer imlerine ekledim.",
+          tr: "Sonra okuyabilmek için sayfayı **yer imlerine ekledim**.",
         },
         {
           en: "Bookmark this website — it's very useful.",
-          tr: "Bu siteyi yer imlerine ekle, çok faydalı.",
+          tr: "Bu siteyi **yer imlerine ekle**, çok faydalı.",
         },
         {
           en: "She bookmarked a few recipes for the weekend.",
-          tr: "Hafta sonu için birkaç tarifi kaydetti.",
+          tr: "Hafta sonu için birkaç tarifi **kaydetti**.",
         },
         {
           en: "How do I bookmark a page on my phone?",
-          tr: "Telefonumda bir sayfayı nasıl yer imlerine eklerim?",
+          tr: "Telefonumda bir sayfayı nasıl **yer imlerine eklerim**?",
         },
         {
-          en: "He has bookmarked hundreds of articles.",
-          tr: "Yüzlerce makaleyi yer imlerine eklemiş.",
+          en: "Ömer has bookmarked hundreds of articles.",
+          tr: "Ömer yüzlerce makaleyi **yer imlerine eklemiş**.",
+        },
+        {
+          en: "Nisa bookmarked the recipe so she could find it later.",
+          tr: "Nisa tarifi sonra bulabilmek için **yer imi olarak ekledi**.",
         },
       ],
     },
@@ -1719,20 +1923,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Düzenli egzersiz enerji seviyenizi artırır.",
         },
         {
-          en: "We need to boost this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice artırmak gerekiyor.",
+          en: "The win boosted the team's confidence.",
+          tr: "Galibiyet takımın özgüvenini artırdı.",
         },
         {
-          en: "Do you usually boost in similar situations?",
-          tr: "Benzer durumlarda genellikle artırmak ister misin?",
+          en: "Tourism boosts the local economy.",
+          tr: "Turizm yerel ekonomiyi **canlandırıyor**.",
         },
         {
-          en: "She always tries to boost at the right moment.",
-          tr: "Doğru zamanda artırmak için her zaman çaba gösterir.",
+          en: "A cup of coffee boosts my energy in the morning.",
+          tr: "Sabahları bir fincan kahve enerjimi artırıyor.",
         },
         {
-          en: "It is important to boost clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça artırmak önemlidir.",
+          en: "The company wants to boost its sales online.",
+          tr: "Şirket internetteki satışlarını artırmak istiyor.",
+        },
+        {
+          en: "A good night's sleep boosts Nisa's energy.",
+          tr: "İyi bir gece uykusu Nisa'nın enerjisini artırır.",
         },
       ],
     },
@@ -1749,23 +1957,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Turkey borders eight countries.",
-          tr: "Türkiye'nin sekiz ülkeyle sınırı var.",
+          tr: "Türkiye'nin sekiz ülkeyle **sınırı** var.",
         },
         {
           en: "The garden is bordered by tall trees.",
-          tr: "Bahçe yüksek ağaçlarla çevrili.",
+          tr: "Bahçe yüksek ağaçlarla **çevrili**.",
         },
         {
           en: "A small river borders the farm.",
-          tr: "Çiftliğin kenarından küçük bir nehir geçiyor.",
+          tr: "Çiftliğin **kenarından** küçük bir nehir geçiyor.",
         },
         {
           en: "His behavior borders on rude.",
-          tr: "Davranışı kabalığa varıyor.",
+          tr: "Davranışı kabalığa **varıyor**.",
         },
         {
           en: "The two states border each other.",
-          tr: "İki eyalet birbirine komşu.",
+          tr: "İki eyalet birbirine **komşu**.",
+        },
+        {
+          en: "Tall trees border the path to Nisa's house.",
+          tr: "Nisa'nın evine giden yolun kenarını uzun ağaçlar çevreliyor.",
         },
       ],
     },
@@ -1785,8 +1997,8 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Taşınmadan önce kitapları kutula.",
         },
         {
-          en: "He boxed when he was young.",
-          tr: "Gençken boks yaptı.",
+          en: "Ömer boxed when he was young.",
+          tr: "Ömer gençken boks yaptı.",
         },
         {
           en: "The gifts were boxed and wrapped.",
@@ -1794,11 +2006,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "I felt boxed in by the rules.",
-          tr: "Kurallar yüzünden sıkışmış hissettim.",
+          tr: "Kurallar yüzünden **sıkışmış** hissettim.",
         },
         {
-          en: "He boxes three times a week.",
-          tr: "Haftada üç kez boks yapıyor.",
+          en: "Ömer boxes three times a week.",
+          tr: "Ömer haftada üç kez boks yapıyor.",
+        },
+        {
+          en: "Ömer boxed up his old books and gave them away.",
+          tr: "Ömer eski kitaplarını kutulayıp dağıttı.",
         },
       ],
     },
@@ -1814,8 +2030,8 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He's always bragging about his car.",
-          tr: "Hep arabasıyla övünüyor.",
+          en: "Ömer's always bragging about his car.",
+          tr: "Ömer hep arabasıyla övünüyor.",
         },
         {
           en: "Stop bragging!",
@@ -1830,8 +2046,12 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Övünmek istemem ama harika yemek yaparım.",
         },
         {
-          en: "He bragged to his friends about the new job.",
-          tr: "Yeni işini arkadaşlarına övünerek anlattı.",
+          en: "Ömer bragged to his friends about the new job.",
+          tr: "Ömer yeni işini arkadaşlarına övünerek anlattı.",
+        },
+        {
+          en: "The boy bragged about his new bike all day.",
+          tr: "Çocuk bütün gün yeni bisikletiyle böbürlendi.",
         },
       ],
     },
@@ -1847,24 +2067,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often brake in daily practice.",
-          tr: "Günlük pratikte sık sık fren yapmak eylemini yaparlar.",
+          en: "The driver braked suddenly to avoid the cat.",
+          tr: "Sürücü kediye çarpmamak için aniden fren yaptı.",
         },
         {
-          en: "She braked carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde fren yapmak işlemini gerçekleştirdi.",
+          en: "Brake gently on wet roads.",
+          tr: "Islak yollarda yavaşça fren yap.",
         },
         {
-          en: "He brakes whenever it is needed.",
-          tr: "Gerektiğinde her zaman fren yapmak konusunda adım atar.",
+          en: "She braked hard at the red light.",
+          tr: "Kırmızı ışıkta sert fren yaptı.",
         },
         {
-          en: "We should learn how to brake well.",
-          tr: "İyi bir şekilde fren yapmak yöntemini öğrenmeliyiz.",
+          en: "Always brake before you turn.",
+          tr: "Dönmeden önce her zaman fren yap.",
         },
         {
-          en: "People brake more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi fren yapmak.",
+          en: "The bus braked and everyone fell forward.",
+          tr: "Otobüs fren yapınca herkes öne savruldu.",
+        },
+        {
+          en: "Nisa braked hard to avoid the cat.",
+          tr: "Nisa kediye çarpmamak için sert fren yaptı.",
         },
       ],
     },
@@ -1881,23 +2105,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "The road branches to the left.",
-          tr: "Yol sola doğru ayrılıyor.",
+          tr: "Yol sola doğru **ayrılıyor**.",
         },
         {
           en: "The company branched out into clothing.",
-          tr: "Şirket giyim alanına da açıldı.",
+          tr: "Şirket giyim alanına da **açıldı**.",
         },
         {
           en: "The river branches into two streams.",
-          tr: "Nehir iki kola ayrılıyor.",
+          tr: "Nehir iki **kola ayrılıyor**.",
         },
         {
           en: "She decided to branch out and try painting.",
-          tr: "Farklı bir şey denemeye karar verip resim yapmaya başladı.",
+          tr: "**Farklı bir şey denemeye** karar verip resim yapmaya başladı.",
         },
         {
           en: "The path branches near the lake.",
-          tr: "Patika gölün yakınında ikiye ayrılıyor.",
+          tr: "Patika gölün yakınında **ikiye ayrılıyor**.",
+        },
+        {
+          en: "The river branches into two just past Ömer's farm.",
+          tr: "Nehir Ömer'in çiftliğini geçer geçmez iki **kola ayrılıyor**.",
         },
       ],
     },
@@ -1913,24 +2141,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often breed in daily practice.",
-          tr: "Günlük pratikte sık sık yetiştirmek, üremek eylemini yaparlar.",
+          en: "They breed horses on their farm.",
+          tr: "Çiftliklerinde at yetiştiriyorlar.",
         },
         {
-          en: "She breeded carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde yetiştirmek, üremek işlemini gerçekleştirdi.",
+          en: "Mosquitoes breed in still water.",
+          tr: "Sivrisinekler durgun suda ürer.",
         },
         {
-          en: "He breeds whenever it is needed.",
-          tr: "Gerektiğinde her zaman yetiştirmek, üremek konusunda adım atar.",
+          en: "Rabbits breed very quickly.",
+          tr: "Tavşanlar çok hızlı ürer.",
         },
         {
-          en: "We should learn how to breed well.",
-          tr: "İyi bir şekilde yetiştirmek, üremek yöntemini öğrenmeliyiz.",
+          en: "He breeds dogs for a living.",
+          tr: "Geçimini köpek yetiştirerek sağlıyor.",
         },
         {
-          en: "People breed more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi yetiştirmek, üremek.",
+          en: "Some birds breed only once a year.",
+          tr: "Bazı kuşlar yılda yalnızca bir kez ürer.",
+        },
+        {
+          en: "Ömer's uncle breeds horses.",
+          tr: "Ömer'in amcası at yetiştirir.",
         },
       ],
     },
@@ -1955,15 +2187,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The minister was briefed on the situation.",
-          tr: "Bakana durum hakkında bilgi verildi.",
+          tr: "Bakana durum hakkında **bilgi verildi**.",
         },
         {
           en: "She briefed the team before the meeting.",
-          tr: "Toplantıdan önce ekibe kısa bir bilgi verdi.",
+          tr: "Toplantıdan önce ekibe kısa bir **bilgi verdi**.",
         },
         {
           en: "Reporters were briefed by the police.",
           tr: "Polis muhabirleri bilgilendirdi.",
+        },
+        {
+          en: "Nisa briefed her team before the meeting.",
+          tr: "Nisa toplantıdan önce ekibini bilgilendirdi.",
         },
       ],
     },
@@ -1999,6 +2235,10 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "Do not broadcast private information.",
           tr: "Özel bilgileri etrafa yayma.",
         },
+        {
+          en: "The station broadcast Nisa's concert live.",
+          tr: "Kanal Nisa'nın konserini canlı yayınladı.",
+        },
       ],
     },
     {
@@ -2013,24 +2253,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often browse in daily practice.",
-          tr: "Günlük pratikte sık sık göz atmak, gezinmek eylemini yaparlar.",
+          en: "I like to browse in bookshops.",
+          tr: "Kitapçılarda kitaplara göz atmayı severim.",
         },
         {
-          en: "She browsed carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde göz atmak, gezinmek işlemini gerçekleştirdi.",
+          en: "She browses the internet for cheap flights.",
+          tr: "Ucuz uçuşlar için internette geziniyor.",
         },
         {
-          en: "He browses whenever it is needed.",
-          tr: "Gerektiğinde her zaman göz atmak, gezinmek konusunda adım atar.",
+          en: "Can I help you? — No thanks, I'm just browsing.",
+          tr: "Yardımcı olabilir miyim? — Hayır teşekkürler, sadece **bakıyorum**.",
         },
         {
-          en: "We should learn how to browse well.",
-          tr: "İyi bir şekilde göz atmak, gezinmek yöntemini öğrenmeliyiz.",
+          en: "He browsed through the magazine while he waited.",
+          tr: "Beklerken dergiye **göz gezdirdi**.",
         },
         {
-          en: "People browse more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi göz atmak, gezinmek.",
+          en: "We spent the afternoon browsing the market.",
+          tr: "Öğleden sonrayı pazarda gezinerek geçirdik.",
+        },
+        {
+          en: "Ömer spent an hour browsing in the bookshop.",
+          tr: "Ömer kitapçıda bir saat kitaplara göz atarak vakit geçirdi.",
         },
       ],
     },
@@ -2051,19 +2295,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Peaches bruise easily.",
-          tr: "Şeftaliler kolayca ezilir.",
+          tr: "Şeftaliler kolayca **ezilir**.",
         },
         {
           en: "She bruises very easily.",
-          tr: "Vücudu çok kolay morarıyor.",
+          tr: "Vücudu çok kolay **morarıyor**.",
         },
         {
           en: "His pride was bruised.",
-          tr: "Gururu incindi.",
+          tr: "Gururu **incindi**.",
         },
         {
           en: "The fall bruised her arm.",
           tr: "Düşünce kolu morardı.",
+        },
+        {
+          en: "Nisa fell off her bike and bruised her arm.",
+          tr: "Nisa bisikletten düşüp kolunu morarttı.",
         },
       ],
     },
@@ -2080,15 +2328,15 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Buckle your seat belt.",
-          tr: "Emniyet kemerini tak.",
+          tr: "Emniyet kemerini **tak**.",
         },
         {
-          en: "She buckled her shoes.",
-          tr: "Ayakkabılarının tokasını taktı.",
+          en: "Nisa buckled her shoes.",
+          tr: "Nisa ayakkabılarının tokasını taktı.",
         },
         {
           en: "His legs buckled under him.",
-          tr: "Dizlerinin bağı çözüldü.",
+          tr: "Dizlerinin **bağı çözüldü**.",
         },
         {
           en: "The metal buckled in the heat.",
@@ -2096,7 +2344,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Buckle up — we're leaving.",
-          tr: "Kemerlerinizi bağlayın, yola çıkıyoruz.",
+          tr: "Kemerlerinizi **bağlayın**, yola çıkıyoruz.",
+        },
+        {
+          en: "Ömer buckled his belt and put on his coat.",
+          tr: "Ömer kemerinin tokasını takıp paltosunu giydi.",
         },
       ],
     },
@@ -2113,24 +2365,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They try to bump whenever necessary.",
-          tr: "Gerektiğinde her zaman çarpmak için çalışırlar.",
+          en: "I bumped my knee on the table.",
+          tr: "Dizimi masaya çarptım.",
         },
         {
-          en: "She bumped the situation carefully yesterday.",
-          tr: "Dün durumu dikkatle çarpmak amacıyla ele aldı.",
+          en: "Sorry, I didn't mean to bump into you.",
+          tr: "Özür dilerim, sana çarpmak istemedim.",
         },
         {
-          en: "He bumps effectively in his work.",
-          tr: "İşinde etkili şekilde çarpmak konusunda başarılıdır.",
+          en: "Guess who I bumped into at the supermarket!",
+          tr: "Bil bakalım süpermarkette kime **rastladım**!",
         },
         {
-          en: "We should learn how to bump properly.",
-          tr: "Doğru bir şekilde çarpmak yöntemini öğrenmeliyiz.",
+          en: "The car bumped into the one in front.",
+          tr: "Araba öndekine tosladı.",
         },
         {
-          en: "People bump more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi çarpmak.",
+          en: "The old bus bumps along the country road.",
+          tr: "Eski otobüs köy yolunda **sarsıla sarsıla** ilerliyor.",
+        },
+        {
+          en: "Nisa bumped into a chair in the dark.",
+          tr: "Nisa karanlıkta bir sandalyeye çarptı.",
         },
       ],
     },
@@ -2157,15 +2413,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "She burst into tears after the news.",
-          tr: "Haberi alınca gözyaşlarına boğuldu.",
+          tr: "Haberi alınca **gözyaşlarına boğuldu**.",
         },
         {
           en: "The crowd burst out laughing.",
-          tr: "Kalabalık kahkahalara boğuldu.",
+          tr: "Kalabalık **kahkahalara boğuldu**.",
         },
         {
           en: "Kids burst into the room excitedly.",
-          tr: "Çocuklar heyecanla odaya daldı.",
+          tr: "Çocuklar heyecanla odaya **daldı**.",
+        },
+        {
+          en: "The balloon burst and scared Nisa's baby.",
+          tr: "Balon patladı ve Nisa'nın bebeğini korkuttu.",
         },
       ],
     },
@@ -2185,20 +2445,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Tablo toplam maliyetleri otomatik hesaplar.",
         },
         {
-          en: "We need to calculate this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice hesaplamak gerekiyor.",
+          en: "Can you calculate how much we spent?",
+          tr: "Ne kadar harcadığımızı hesaplayabilir misin?",
         },
         {
-          en: "Do you usually calculate in similar situations?",
-          tr: "Benzer durumlarda genellikle hesaplamak ister misin?",
+          en: "The app calculates how many calories you burn.",
+          tr: "Uygulama kaç kalori yaktığını hesaplıyor.",
         },
         {
-          en: "She always tries to calculate at the right moment.",
-          tr: "Doğru zamanda hesaplamak için her zaman çaba gösterir.",
+          en: "It's difficult to calculate the cost of the trip.",
+          tr: "Gezinin maliyetini hesaplamak zor.",
         },
         {
-          en: "It is important to calculate clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça hesaplamak önemlidir.",
+          en: "Scientists calculated the distance to the star.",
+          tr: "Bilim insanları yıldıza olan uzaklığı hesapladı.",
+        },
+        {
+          en: "Ömer calculated how much paint he needed.",
+          tr: "Ömer ne kadar boya gerektiğini hesapladı.",
         },
       ],
     },
@@ -2214,8 +2478,8 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She captioned the photo 'Summer 2026'.",
-          tr: "Fotoğrafın altına 'Yaz 2026' yazdı.",
+          en: "Nisa captioned the photo 'Summer 2026'.",
+          tr: "Nisa fotoğrafın **altına** 'Yaz 2026' **yazdı**.",
         },
         {
           en: "All our videos are captioned.",
@@ -2223,7 +2487,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The picture was captioned with the date.",
-          tr: "Resmin altına tarih yazılmıştı.",
+          tr: "Resmin **altına** tarih **yazılmıştı**.",
         },
         {
           en: "How should I caption this post?",
@@ -2232,6 +2496,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "The cartoon was captioned in three languages.",
           tr: "Karikatürün altına üç dilde açıklama yazılmıştı.",
+        },
+        {
+          en: "Nisa captioned the photo \"My first snow\".",
+          tr: "Nisa fotoğrafa \"İlk karım\" diye açıklama yazdı.",
         },
       ],
     },
@@ -2249,23 +2517,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "The camera captures clear night photos.",
-          tr: "Kamera net gece fotoğrafları çeker.",
+          tr: "Kamera net gece fotoğrafları **çeker**.",
         },
         {
-          en: "We need to capture this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yakalamak gerekiyor.",
+          en: "The police captured the thief after a long chase.",
+          tr: "Polis uzun bir kovalamacanın ardından hırsızı yakaladı.",
         },
         {
-          en: "Do you usually capture in similar situations?",
-          tr: "Benzer durumlarda genellikle yakalamak ister misin?",
+          en: "The photo captures the beauty of the mountains.",
+          tr: "Fotoğraf dağların güzelliğini **yansıtıyor**.",
         },
         {
-          en: "She always tries to capture at the right moment.",
-          tr: "Doğru zamanda yakalamak için her zaman çaba gösterir.",
+          en: "The army captured the city in two days.",
+          tr: "Ordu şehri iki günde ele geçirdi.",
         },
         {
-          en: "It is important to capture clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yakalamak önemlidir.",
+          en: "Her story captured the attention of the whole class.",
+          tr: "Hikâyesi bütün sınıfın **dikkatini çekti**.",
+        },
+        {
+          en: "The photograph captures Nisa's joy perfectly.",
+          tr: "Fotoğraf Nisa'nın sevincini mükemmel yakalıyor.",
         },
       ],
     },
@@ -2284,23 +2556,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Directors cast actors for the new play.",
-          tr: "Yönetmenler yeni oyun için oyuncular seçer.",
+          tr: "Yönetmenler yeni oyun için oyuncular **seçer**.",
         },
         {
-          en: "We need to cast this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice atmak gerekiyor.",
+          en: "She was cast as the princess in the school play.",
+          tr: "Okul oyununda prenses rolü ona verildi.",
         },
         {
-          en: "Do you usually cast in similar situations?",
-          tr: "Benzer durumlarda genellikle atmak ister misin?",
+          en: "The fisherman casts his net into the sea.",
+          tr: "Balıkçı ağını denize atıyor.",
         },
         {
-          en: "She always tries to cast at the right moment.",
-          tr: "Doğru zamanda atmak için her zaman çaba gösterir.",
+          en: "The tree casts a long shadow in the evening.",
+          tr: "Ağaç akşamları uzun bir gölge **düşürüyor**.",
         },
         {
-          en: "It is important to cast clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça atmak önemlidir.",
+          en: "Millions of people cast their votes yesterday.",
+          tr: "Dün milyonlarca kişi **oy kullandı**.",
+        },
+        {
+          en: "The director cast Nisa as the queen.",
+          tr: "Yönetmen Nisa'ya kraliçe rolünü verdi.",
         },
       ],
     },
@@ -2320,20 +2596,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Şiddetli yağmur yolda gecikmelere neden olur.",
         },
         {
-          en: "We need to cause this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice neden olmak gerekiyor.",
+          en: "Smoking can cause cancer.",
+          tr: "Sigara kansere neden olabilir.",
         },
         {
-          en: "Do you usually cause in similar situations?",
-          tr: "Benzer durumlarda genellikle neden olmak ister misin?",
+          en: "The storm caused a lot of damage.",
+          tr: "Fırtına çok hasara **yol açtı**.",
         },
         {
-          en: "She always tries to cause at the right moment.",
-          tr: "Doğru zamanda neden olmak için her zaman çaba gösterir.",
+          en: "What caused the accident?",
+          tr: "Kazaya ne **sebep oldu**?",
         },
         {
-          en: "It is important to cause clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça neden olmak önemlidir.",
+          en: "I'm sorry for causing you so much trouble.",
+          tr: "Sana bu kadar sorun **çıkardığım** için özür dilerim.",
+        },
+        {
+          en: "A small mistake caused a big problem for Ömer.",
+          tr: "Küçük bir hata Ömer için büyük bir soruna neden oldu.",
         },
       ],
     },
@@ -2354,20 +2634,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Fabrika hafta sonları üretimi durdurur.",
         },
         {
-          en: "We need to cease this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice durdurmak gerekiyor.",
+          en: "The rain finally ceased in the evening.",
+          tr: "Yağmur sonunda akşam **dindi**.",
         },
         {
-          en: "Do you usually cease in similar situations?",
-          tr: "Benzer durumlarda genellikle durdurmak ister misin?",
+          en: "The company ceased trading last year.",
+          tr: "Şirket geçen yıl faaliyetlerini durdurdu.",
         },
         {
-          en: "She always tries to cease at the right moment.",
-          tr: "Doğru zamanda durdurmak için her zaman çaba gösterir.",
+          en: "His kindness never ceases to surprise me.",
+          tr: "İyiliği beni şaşırtmaktan hiç **vazgeçmiyor**.",
         },
         {
-          en: "It is important to cease clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça durdurmak önemlidir.",
+          en: "The factory will cease production next month.",
+          tr: "Fabrika gelecek ay üretimi durduracak.",
+        },
+        {
+          en: "The rain finally ceased and Nisa went out.",
+          tr: "Yağmur sonunda sona erdi ve Nisa dışarı çıktı.",
         },
       ],
     },
@@ -2383,8 +2667,8 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He chained his bike to a tree.",
-          tr: "Bisikletini bir ağaca zincirledi.",
+          en: "Ömer chained his bike to a tree.",
+          tr: "Ömer bisikletini bir ağaca zincirledi.",
         },
         {
           en: "The dog was chained outside the house.",
@@ -2400,7 +2684,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Chain the door before you go to bed.",
-          tr: "Yatmadan önce kapının zincirini tak.",
+          tr: "Yatmadan önce kapının **zincirini tak**.",
+        },
+        {
+          en: "Nisa chained the gate shut every night.",
+          tr: "Nisa her gece kapıyı zincirleyip kapatırdı.",
         },
       ],
     },
@@ -2425,15 +2713,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The discussion was chaired by a famous journalist.",
-          tr: "Tartışmayı ünlü bir gazeteci yönetti.",
+          tr: "Tartışmayı ünlü bir gazeteci **yönetti**.",
         },
         {
-          en: "He has chaired the board for ten years.",
-          tr: "On yıldır yönetim kuruluna başkanlık ediyor.",
+          en: "Ömer has chaired the board for ten years.",
+          tr: "Ömer on yıldır yönetim kuruluna başkanlık ediyor.",
         },
         {
           en: "I've been asked to chair the conference.",
           tr: "Konferansın başkanlığını yapmam istendi.",
+        },
+        {
+          en: "Nisa will chair the meeting while the director is away.",
+          tr: "Müdür yokken toplantıya Nisa başkanlık edecek.",
         },
       ],
     },
@@ -2454,20 +2746,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Bu yeni bulmaca hafızamı zorluyor.",
         },
         {
-          en: "We need to challenge this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice meydan okumak gerekiyor.",
+          en: "She challenged me to a game of chess.",
+          tr: "Bana bir satranç maçı için meydan okudu.",
         },
         {
-          en: "Do you usually challenge in similar situations?",
-          tr: "Benzer durumlarda genellikle meydan okumak ister misin?",
+          en: "This job challenges me every day.",
+          tr: "Bu iş beni her gün zorluyor.",
         },
         {
-          en: "She always tries to challenge at the right moment.",
-          tr: "Doğru zamanda meydan okumak için her zaman çaba gösterir.",
+          en: "Nobody dared to challenge the teacher's decision.",
+          tr: "Kimse öğretmenin kararına **itiraz etmeye** cesaret edemedi.",
         },
         {
-          en: "It is important to challenge clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça meydan okumak önemlidir.",
+          en: "The new findings challenge old ideas about health.",
+          tr: "Yeni bulgular sağlıkla ilgili eski fikirleri **sorguluyor**.",
+        },
+        {
+          en: "Ömer challenged Nisa to a game of chess.",
+          tr: "Ömer, Nisa'ya satrançta meydan okudu.",
         },
       ],
     },
@@ -2484,7 +2780,7 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "The report charts the growth of the company.",
-          tr: "Rapor şirketin büyümesini adım adım gösteriyor.",
+          tr: "Rapor şirketin büyümesini adım adım **gösteriyor**.",
         },
         {
           en: "We charted our progress every week.",
@@ -2496,11 +2792,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The film charts her life from childhood.",
-          tr: "Film onun hayatını çocukluğundan itibaren anlatıyor.",
+          tr: "Film onun hayatını çocukluğundan itibaren **anlatıyor**.",
         },
         {
           en: "Sailors used to chart the coast by hand.",
-          tr: "Denizciler eskiden kıyının haritasını elle çıkarırdı.",
+          tr: "Denizciler eskiden kıyının **haritasını** elle **çıkarırdı**.",
+        },
+        {
+          en: "Nisa charts the temperature in her garden every day.",
+          tr: "Nisa her gün bahçesindeki sıcaklığı kaydedip grafiğini çıkarır.",
         },
       ],
     },
@@ -2516,24 +2816,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often chase in daily practice.",
-          tr: "Günlük pratikte sık sık kovalamak eylemini yaparlar.",
+          en: "The dog chases the cat around the garden.",
+          tr: "Köpek kediyi bahçede kovalıyor.",
         },
         {
-          en: "She chased carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde kovalamak işlemini gerçekleştirdi.",
+          en: "The police chased the car through the city.",
+          tr: "Polis arabayı şehrin içinde kovaladı.",
         },
         {
-          en: "He chases whenever it is needed.",
-          tr: "Gerektiğinde her zaman kovalamak konusunda adım atar.",
+          en: "Children love to chase each other in the park.",
+          tr: "Çocuklar parkta birbirlerini kovalamaya bayılır.",
         },
         {
-          en: "We should learn how to chase well.",
-          tr: "İyi bir şekilde kovalamak yöntemini öğrenmeliyiz.",
+          en: "She chased the bus, but she missed it.",
+          tr: "Otobüsün **peşinden koştu** ama kaçırdı.",
         },
         {
-          en: "People chase more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi kovalamak.",
+          en: "Stop chasing your dreams and start living them.",
+          tr: "Hayallerinin **peşinden koşmayı** bırak ve onları yaşamaya başla.",
+        },
+        {
+          en: "Ömer chased the bus down the street.",
+          tr: "Ömer sokak boyunca otobüsü kovaladı.",
         },
       ],
     },
@@ -2569,6 +2873,10 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "We want to play fair and not cheat.",
           tr: "Adil oynamak ve hile yapmamak isteriz.",
         },
+        {
+          en: "Nobody wants to play with people who cheat.",
+          tr: "Kimse hile yapan insanlarla oynamak istemez.",
+        },
       ],
     },
     {
@@ -2593,15 +2901,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Fans cheered when the goal scored.",
-          tr: "Gol atılınca taraftarlar coştu.",
+          tr: "Gol atılınca taraftarlar **coştu**.",
         },
         {
           en: "We cheered from the stands.",
-          tr: "Tribünden alkışladık.",
+          tr: "Tribünden **alkışladık**.",
         },
         {
           en: "Let's cheer for her success.",
-          tr: "Başarısı için onu destekleyelim.",
+          tr: "Başarısı için onu **destekleyelim**.",
+        },
+        {
+          en: "Nisa's visit cheered her grandfather up.",
+          tr: "Nisa'nın ziyareti dedesini neşelendirdi.",
         },
       ],
     },
@@ -2622,19 +2934,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The dog chewed on the toy.",
-          tr: "Köpek oyuncağı kemirdi.",
+          tr: "Köpek oyuncağı **kemirdi**.",
         },
         {
-          en: "She chews gum while studying.",
-          tr: "Çalışırken sakız çiğner.",
+          en: "Nisa chews gum while studying.",
+          tr: "Nisa çalışırken sakız çiğner.",
         },
         {
-          en: "He chewed slowly at dinner.",
-          tr: "Akşam yemeğinde yavaş çiğnedi.",
+          en: "Ömer chewed slowly at dinner.",
+          tr: "Ömer akşam yemeğinde yavaş çiğnedi.",
         },
         {
           en: "Babies cannot chew hard snacks.",
           tr: "Bebekler sert atıştırmalıkları çiğneyemez.",
+        },
+        {
+          en: "Ömer's puppy chewed his new shoes.",
+          tr: "Ömer'in yavru köpeği yeni ayakkabılarını çiğnedi.",
         },
       ],
     },
@@ -2655,12 +2971,12 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Soğanları küçük parçalara doğra.",
         },
         {
-          en: "She chopped fresh herbs for the soup.",
-          tr: "Çorba için taze otlar doğradı.",
+          en: "Nisa chopped fresh herbs for the soup.",
+          tr: "Nisa çorba için taze otlar doğradı.",
         },
         {
-          en: "He chops wood in the yard.",
-          tr: "Bahçede odun keser.",
+          en: "Ömer chops wood in the yard.",
+          tr: "Ömer bahçede odun **keser**.",
         },
         {
           en: "We chopped carrots for dinner.",
@@ -2669,6 +2985,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "Be careful when you chop vegetables.",
           tr: "Sebze doğrarken dikkatli ol.",
+        },
+        {
+          en: "Ömer chopped enough wood for the whole winter.",
+          tr: "Ömer bütün kış yetecek kadar odun parçaladı.",
         },
       ],
     },
@@ -2685,15 +3005,15 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "You must cite your sources in the essay.",
-          tr: "Kompozisyonda kaynaklarını belirtmelisin.",
+          tr: "Kompozisyonda kaynaklarını **belirtmelisin**.",
         },
         {
-          en: "She cited three examples to support her idea.",
-          tr: "Fikrini desteklemek için üç örnek gösterdi.",
+          en: "Nisa cited three examples to support her idea.",
+          tr: "Nisa fikrini desteklemek için üç örnek gösterdi.",
         },
         {
           en: "He cited stress as the reason for leaving.",
-          tr: "Ayrılma nedeni olarak stresi gösterdi.",
+          tr: "Ayrılma nedeni olarak stresi **gösterdi**.",
         },
         {
           en: "The study is often cited by other scientists.",
@@ -2701,7 +3021,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Can you cite a specific case?",
-          tr: "Belirli bir örnek verebilir misin?",
+          tr: "Belirli bir örnek **verebilir** misin?",
+        },
+        {
+          en: "Nisa cited three studies in her essay.",
+          tr: "Nisa makalesinde üç çalışmadan alıntı yaptı.",
         },
       ],
     },
@@ -2721,20 +3045,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Rapor geçen yıl satışların ikiye katlandığını iddia ediyor.",
         },
         {
-          en: "We need to claim this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice iddia etmek gerekiyor.",
+          en: "He claims that he saw a UFO.",
+          tr: "Bir UFO gördüğünü iddia ediyor.",
         },
         {
-          en: "Do you usually claim in similar situations?",
-          tr: "Benzer durumlarda genellikle iddia etmek ister misin?",
+          en: "Nobody has claimed the lost wallet.",
+          tr: "Kayıp cüzdanı kimse **sahiplenmedi**.",
         },
         {
-          en: "She always tries to claim at the right moment.",
-          tr: "Doğru zamanda iddia etmek için her zaman çaba gösterir.",
+          en: "You can claim your money back if the train is late.",
+          tr: "Tren gecikirse paranı geri **talep edebilirsin**.",
         },
         {
-          en: "It is important to claim clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça iddia etmek önemlidir.",
+          en: "The storm claimed the lives of ten people.",
+          tr: "Fırtına on kişinin **hayatına mal oldu**.",
+        },
+        {
+          en: "Ömer claims that he saw a wolf in the forest.",
+          tr: "Ömer ormanda bir kurt gördüğünü iddia ediyor.",
         },
       ],
     },
@@ -2755,20 +3083,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "İşçiler yoldaki karı temizler.",
         },
         {
-          en: "We need to clear this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice temizlemek gerekiyor.",
+          en: "Can you clear the table, please?",
+          tr: "Masayı **toplayabilir** misin lütfen?",
         },
         {
-          en: "Do you usually clear in similar situations?",
-          tr: "Benzer durumlarda genellikle temizlemek ister misin?",
+          en: "The sky cleared after the storm.",
+          tr: "Fırtınadan sonra gökyüzü açıldı.",
         },
         {
-          en: "She always tries to clear at the right moment.",
-          tr: "Doğru zamanda temizlemek için her zaman çaba gösterir.",
+          en: "The police cleared the street after the accident.",
+          tr: "Polis kazadan sonra caddeyi **boşalttı**.",
         },
         {
-          en: "It is important to clear clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça temizlemek önemlidir.",
+          en: "He was cleared of all charges.",
+          tr: "Bütün suçlamalardan **aklandı**.",
+        },
+        {
+          en: "Nisa cleared the table after dinner.",
+          tr: "Nisa yemekten sonra masayı temizledi.",
         },
       ],
     },
@@ -2784,24 +3116,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often coach in daily practice.",
-          tr: "Günlük pratikte sık sık koçluk yapmak eylemini yaparlar.",
+          en: "He coaches the school basketball team.",
+          tr: "Okulun basketbol takımını **çalıştırıyor**.",
         },
         {
-          en: "She coached carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde koçluk yapmak işlemini gerçekleştirdi.",
+          en: "She coaches young tennis players at the weekend.",
+          tr: "Hafta sonları genç tenisçilere **antrenörlük yapıyor**.",
         },
         {
-          en: "He coaches whenever it is needed.",
-          tr: "Gerektiğinde her zaman koçluk yapmak konusunda adım atar.",
+          en: "My father coached me before my first match.",
+          tr: "İlk maçımdan önce babam beni **çalıştırdı**.",
         },
         {
-          en: "We should learn how to coach well.",
-          tr: "İyi bir şekilde koçluk yapmak yöntemini öğrenmeliyiz.",
+          en: "A teacher coaches students for the speaking exam.",
+          tr: "Bir öğretmen öğrencileri konuşma sınavına **hazırlıyor**.",
         },
         {
-          en: "People coach more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi koçluk yapmak.",
+          en: "He wants to coach a professional team one day.",
+          tr: "Bir gün profesyonel bir takımı **çalıştırmak** istiyor.",
+        },
+        {
+          en: "Ömer coaches the girls' football team.",
+          tr: "Ömer kız futbol takımına koçluk yapıyor.",
         },
       ],
     },
@@ -2821,20 +3157,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Eski ahşap köprü fırtına sırasında çöker.",
         },
         {
-          en: "We need to collapse this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice çökmek gerekiyor.",
+          en: "The roof collapsed under the heavy snow.",
+          tr: "Çatı ağır karın altında çöktü.",
         },
         {
-          en: "Do you usually collapse in similar situations?",
-          tr: "Benzer durumlarda genellikle çökmek ister misin?",
+          en: "He collapsed on the sofa after work.",
+          tr: "İşten sonra **kendini** kanepeye **bıraktı**.",
         },
         {
-          en: "She always tries to collapse at the right moment.",
-          tr: "Doğru zamanda çökmek için her zaman çaba gösterir.",
+          en: "The runner collapsed at the finish line.",
+          tr: "Koşucu bitiş çizgisinde yere **yığıldı**.",
         },
         {
-          en: "It is important to collapse clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça çökmek önemlidir.",
+          en: "Talks between the two countries collapsed.",
+          tr: "İki ülke arasındaki görüşmeler **çıkmaza girdi**.",
+        },
+        {
+          en: "The old bridge collapsed after the flood.",
+          tr: "Eski köprü selden sonra çöktü.",
         },
       ],
     },
@@ -2859,15 +3199,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "A bird collided with the window.",
-          tr: "Bir kuş cama çarptı.",
+          tr: "Bir kuş cama **çarptı**.",
         },
         {
           en: "Their ideas often collide.",
-          tr: "Fikirleri sık sık çatışıyor.",
+          tr: "Fikirleri sık sık **çatışıyor**.",
         },
         {
           en: "The ship collided with an iceberg.",
-          tr: "Gemi bir buzdağına çarptı.",
+          tr: "Gemi bir buzdağına **çarptı**.",
+        },
+        {
+          en: "Two cyclists collided at the corner of Ömer's street.",
+          tr: "Ömer'in sokağının köşesinde iki bisikletli çarpıştı.",
         },
       ],
     },
@@ -2887,20 +3231,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "İki basit fikri tek bir uygulamada birleştirirler.",
         },
         {
-          en: "We need to combine this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice birleştirmek gerekiyor.",
+          en: "Combine the flour and the eggs in a bowl.",
+          tr: "Unu ve yumurtaları bir kapta **karıştır**.",
         },
         {
-          en: "Do you usually combine in similar situations?",
-          tr: "Benzer durumlarda genellikle birleştirmek ister misin?",
+          en: "She combines work with study.",
+          tr: "İşi okulla **bir arada yürütüyor**.",
         },
         {
-          en: "She always tries to combine at the right moment.",
-          tr: "Doğru zamanda birleştirmek için her zaman çaba gösterir.",
+          en: "The two companies combined to form one big company.",
+          tr: "İki şirket **birleşerek** büyük bir şirket oluşturdu.",
         },
         {
-          en: "It is important to combine clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça birleştirmek önemlidir.",
+          en: "This trip combines culture and relaxation.",
+          tr: "Bu gezi kültürü ve dinlenmeyi **bir araya getiriyor**.",
+        },
+        {
+          en: "Nisa combines work with travel.",
+          tr: "Nisa işi seyahatle birleştiriyor.",
         },
       ],
     },
@@ -2921,19 +3269,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "He commands a team of fifty people.",
-          tr: "Elli kişilik bir ekibi yönetiyor.",
+          tr: "Elli kişilik bir ekibi **yönetiyor**.",
         },
         {
           en: "She commands great respect at work.",
-          tr: "İş yerinde büyük saygı görüyor.",
+          tr: "İş yerinde büyük saygı **görüyor**.",
         },
         {
           en: "The castle commands a view of the whole valley.",
-          tr: "Kale bütün vadiye hâkim bir manzaraya sahip.",
+          tr: "Kale bütün vadiye **hâkim** bir manzaraya sahip.",
         },
         {
           en: "Who commanded the army during the war?",
           tr: "Savaş sırasında orduya kim komuta etti?",
+        },
+        {
+          en: "The captain commanded the crew to lower the boats.",
+          tr: "Kaptan mürettebata filikaları indirmelerini emretti.",
         },
       ],
     },
@@ -2953,20 +3305,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Kullanıcılar yeni blog yazılarına yorum yapar.",
         },
         {
-          en: "We need to comment this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yorum yapmak gerekiyor.",
+          en: "The minister refused to comment on the news.",
+          tr: "Bakan haber hakkında yorum yapmayı reddetti.",
         },
         {
-          en: "Do you usually comment in similar situations?",
-          tr: "Benzer durumlarda genellikle yorum yapmak ister misin?",
+          en: "Many people commented on her new haircut.",
+          tr: "Birçok kişi yeni saç kesimi hakkında yorum yaptı.",
         },
         {
-          en: "She always tries to comment at the right moment.",
-          tr: "Doğru zamanda yorum yapmak için her zaman çaba gösterir.",
+          en: "Feel free to comment below the video.",
+          tr: "Videonun altına yorum yapmaktan çekinmeyin.",
         },
         {
-          en: "It is important to comment clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yorum yapmak önemlidir.",
+          en: "The teacher commented that my writing had improved.",
+          tr: "Öğretmen yazımın geliştiğini **belirtti**.",
+        },
+        {
+          en: "Nisa refused to comment on the rumour.",
+          tr: "Nisa söylenti hakkında yorum yapmayı reddetti.",
         },
       ],
     },
@@ -2983,11 +3339,11 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "The city commissioned a statue of the poet.",
-          tr: "Şehir şairin bir heykelini yaptırdı.",
+          tr: "Şehir şairin bir heykelini **yaptırdı**.",
         },
         {
           en: "We commissioned a report on the problem.",
-          tr: "Sorunla ilgili bir rapor hazırlattık.",
+          tr: "Sorunla ilgili bir rapor **hazırlattık**.",
         },
         {
           en: "She was commissioned to paint the portrait.",
@@ -2995,11 +3351,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The museum commissioned a new piece of music.",
-          tr: "Müze yeni bir müzik eseri ısmarladı.",
+          tr: "Müze yeni bir müzik eseri **ısmarladı**.",
         },
         {
           en: "The government commissioned a study on air pollution.",
-          tr: "Hükümet hava kirliliği üzerine bir araştırma yaptırdı.",
+          tr: "Hükümet hava kirliliği üzerine bir araştırma **yaptırdı**.",
+        },
+        {
+          en: "The city commissioned Nisa to paint the wall.",
+          tr: "Belediye Nisa'ya duvar için bir resim sipariş etti.",
         },
       ],
     },
@@ -3016,24 +3376,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She commits herself fully to environmental work.",
-          tr: "Kendini tamamen çevre çalışmalarına adıyor.",
+          en: "Nisa commits herself fully to environmental work.",
+          tr: "Nisa kendini tamamen çevre çalışmalarına adıyor.",
         },
         {
-          en: "We need to commit this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice adamak gerekiyor.",
+          en: "He committed a serious crime.",
+          tr: "Ciddi bir suç **işledi**.",
         },
         {
-          en: "Do you usually commit in similar situations?",
-          tr: "Benzer durumlarda genellikle adamak ister misin?",
+          en: "She is committed to helping poor children.",
+          tr: "Yoksul çocuklara yardım etmeye kendini adamış.",
         },
         {
-          en: "She always tries to commit at the right moment.",
-          tr: "Doğru zamanda adamak için her zaman çaba gösterir.",
+          en: "Don't commit to anything until you are sure.",
+          tr: "Emin olmadan hiçbir şeye **söz verme**.",
         },
         {
-          en: "It is important to commit clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça adamak önemlidir.",
+          en: "The team committed too many mistakes in the first half.",
+          tr: "Takım ilk yarıda çok fazla hata **yaptı**.",
+        },
+        {
+          en: "Ömer committed himself to finishing the course.",
+          tr: "Ömer kendini kursu bitirmeye adadı.",
         },
       ],
     },
@@ -3054,20 +3418,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Kısa piyano parçaları besteler.",
         },
         {
-          en: "We need to compose this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice bestelemek gerekiyor.",
+          en: "Mozart composed his first music at the age of five.",
+          tr: "Mozart ilk **bestesini** beş yaşında yaptı.",
         },
         {
-          en: "Do you usually compose in similar situations?",
-          tr: "Benzer durumlarda genellikle bestelemek ister misin?",
+          en: "She composes songs for children.",
+          tr: "Çocuklar için şarkılar besteliyor.",
         },
         {
-          en: "She always tries to compose at the right moment.",
-          tr: "Doğru zamanda bestelemek için her zaman çaba gösterir.",
+          en: "Water is composed of hydrogen and oxygen.",
+          tr: "Su hidrojen ve oksijenden **oluşur**.",
         },
         {
-          en: "It is important to compose clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça bestelemek önemlidir.",
+          en: "Take a deep breath and compose yourself.",
+          tr: "Derin bir nefes al ve **kendini topla**.",
+        },
+        {
+          en: "Nisa composed a song for her daughter.",
+          tr: "Nisa kızı için bir şarkı besteledi.",
         },
       ],
     },
@@ -3099,8 +3467,12 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Evrenin büyüklüğünü kavramak zor.",
         },
         {
-          en: "He couldn't comprehend what had happened.",
-          tr: "Ne olduğunu kavrayamadı.",
+          en: "Ömer couldn't comprehend what had happened.",
+          tr: "Ömer ne olduğunu kavrayamadı.",
+        },
+        {
+          en: "Ömer couldn't comprehend how the trick worked.",
+          tr: "Ömer numaranın nasıl yapıldığını kavrayamadı.",
         },
       ],
     },
@@ -3120,20 +3492,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "İki taraf zamanlama konusunda uzlaşır.",
         },
         {
-          en: "We need to compromise this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice uzlaşmak gerekiyor.",
+          en: "We couldn't agree, so we compromised.",
+          tr: "Anlaşamadık, bu yüzden **orta yolu bulduk**.",
         },
         {
-          en: "Do you usually compromise in similar situations?",
-          tr: "Benzer durumlarda genellikle uzlaşmak ister misin?",
+          en: "In a relationship, you need to compromise.",
+          tr: "Bir ilişkide **taviz vermeyi** bilmelisin.",
         },
         {
-          en: "She always tries to compromise at the right moment.",
-          tr: "Doğru zamanda uzlaşmak için her zaman çaba gösterir.",
+          en: "They compromised on the price of the car.",
+          tr: "Arabanın fiyatında uzlaştılar.",
         },
         {
-          en: "It is important to compromise clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça uzlaşmak önemlidir.",
+          en: "I won't compromise my beliefs for money.",
+          tr: "Para için inançlarımdan **taviz vermem**.",
+        },
+        {
+          en: "Ömer wanted the sea and Nisa the mountains, so they compromised.",
+          tr: "Ömer denizi, Nisa dağları istiyordu; bu yüzden uzlaştılar.",
         },
       ],
     },
@@ -3149,24 +3525,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often concern in daily practice.",
-          tr: "Günlük pratikte sık sık ilgilendirmek eylemini yaparlar.",
+          en: "This problem concerns all of us.",
+          tr: "Bu sorun hepimizi ilgilendiriyor.",
         },
         {
-          en: "She concerned carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde ilgilendirmek işlemini gerçekleştirdi.",
+          en: "Her health concerns me a lot.",
+          tr: "Sağlığı beni çok **endişelendiriyor**.",
         },
         {
-          en: "He concerns whenever it is needed.",
-          tr: "Gerektiğinde her zaman ilgilendirmek konusunda adım atar.",
+          en: "The story concerns a young girl who loses her family.",
+          tr: "Hikâye ailesini kaybeden genç bir kızı **konu alıyor**.",
         },
         {
-          en: "We should learn how to concern well.",
-          tr: "İyi bir şekilde ilgilendirmek yöntemini öğrenmeliyiz.",
+          en: "Don't worry, it doesn't concern you.",
+          tr: "Merak etme, bu seni ilgilendirmez.",
         },
         {
-          en: "People concern more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi ilgilendirmek.",
+          en: "The new rules concern students over sixteen.",
+          tr: "Yeni kurallar on altı yaşından büyük öğrencileri **kapsıyor**.",
+        },
+        {
+          en: "This letter concerns Nisa's application.",
+          tr: "Bu mektup Nisa'nın başvurusunu ilgilendiriyor.",
         },
       ],
     },
@@ -3187,20 +3567,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Araştırmacılar her sonbahar bir anket yürütür.",
         },
         {
-          en: "We need to conduct this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yürütmek gerekiyor.",
+          en: "The police are conducting an investigation.",
+          tr: "Polis bir soruşturma yürütüyor.",
         },
         {
-          en: "Do you usually conduct in similar situations?",
-          tr: "Benzer durumlarda genellikle yürütmek ister misin?",
+          en: "She conducts the city orchestra.",
+          tr: "Şehir orkestrasını **yönetiyor**.",
         },
         {
-          en: "She always tries to conduct at the right moment.",
-          tr: "Doğru zamanda yürütmek için her zaman çaba gösterir.",
+          en: "Scientists conducted experiments on mice.",
+          tr: "Bilim insanları fareler üzerinde deneyler yaptı.",
         },
         {
-          en: "It is important to conduct clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yürütmek önemlidir.",
+          en: "Copper conducts electricity very well.",
+          tr: "Bakır elektriği çok iyi **iletir**.",
+        },
+        {
+          en: "Nisa conducted a survey among her students.",
+          tr: "Nisa öğrencileri arasında bir anket yaptı.",
         },
       ],
     },
@@ -3216,24 +3600,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often confess in daily practice.",
-          tr: "Günlük pratikte sık sık itiraf etmek eylemini yaparlar.",
+          en: "He confessed that he had broken the window.",
+          tr: "Camı kırdığını itiraf etti.",
         },
         {
-          en: "She confessed carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde itiraf etmek işlemini gerçekleştirdi.",
+          en: "I must confess I don't like his music.",
+          tr: "Onun müziğini sevmediğimi itiraf etmeliyim.",
         },
         {
-          en: "He confesses whenever it is needed.",
-          tr: "Gerektiğinde her zaman itiraf etmek konusunda adım atar.",
+          en: "The man confessed to the crime.",
+          tr: "Adam suçu itiraf etti.",
         },
         {
-          en: "We should learn how to confess well.",
-          tr: "İyi bir şekilde itiraf etmek yöntemini öğrenmeliyiz.",
+          en: "She finally confessed her feelings to him.",
+          tr: "Sonunda ona duygularını **açıkladı**.",
         },
         {
-          en: "People confess more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi itiraf etmek.",
+          en: "Why did you confess if you didn't do it?",
+          tr: "Yapmadıysan neden itiraf ettin?",
+        },
+        {
+          en: "Ömer confessed that he had eaten the last cookie.",
+          tr: "Ömer son kurabiyeyi yediğini itiraf etti.",
         },
       ],
     },
@@ -3258,7 +3646,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Their passports were confiscated.",
-          tr: "Pasaportlarına el konuldu.",
+          tr: "Pasaportlarına **el konuldu**.",
         },
         {
           en: "Security confiscated the knife at the airport.",
@@ -3266,7 +3654,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Fake goods will be confiscated.",
-          tr: "Sahte mallara el konulacak.",
+          tr: "Sahte mallara **el konulacak**.",
+        },
+        {
+          en: "The teacher confiscated two phones during the lesson.",
+          tr: "Öğretmen ders sırasında iki telefona el koydu.",
         },
       ],
     },
@@ -3287,11 +3679,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The meeting conflicts with my dentist appointment.",
-          tr: "Toplantı diş hekimi randevumla çakışıyor.",
+          tr: "Toplantı diş hekimi randevumla **çakışıyor**.",
         },
         {
           en: "Their opinions often conflict.",
-          tr: "Görüşleri sık sık çatışıyor.",
+          tr: "Görüşleri sık sık **çatışıyor**.",
         },
         {
           en: "The two reports conflict on this point.",
@@ -3299,7 +3691,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Work sometimes conflicts with family life.",
-          tr: "İş bazen aile hayatıyla çatışır.",
+          tr: "İş bazen aile hayatıyla **çatışır**.",
+        },
+        {
+          en: "Ömer's story conflicts with what Nisa told us.",
+          tr: "Ömer'in anlattıkları Nisa'nın bize söyledikleriyle çelişiyor.",
         },
       ],
     },
@@ -3319,8 +3715,8 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Bina güvenlik kurallarına uygun.",
         },
         {
-          en: "He refuses to conform.",
-          tr: "Kalıplara uymayı reddediyor.",
+          en: "Ömer refuses to conform.",
+          tr: "Ömer kalıplara uymayı reddediyor.",
         },
         {
           en: "Students must conform to the dress code.",
@@ -3333,6 +3729,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "The product doesn't conform to the standards.",
           tr: "Ürün standartlara uymuyor.",
+        },
+        {
+          en: "All toys must conform to safety rules.",
+          tr: "Bütün oyuncaklar güvenlik kurallarına uymalı.",
         },
       ],
     },
@@ -3352,20 +3752,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Benzer kurallar sıkça yeni başlayanların kafasını karıştırır.",
         },
         {
-          en: "We need to confuse this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice kafasını karıştırmak gerekiyor.",
+          en: "Too many rules confuse children.",
+          tr: "Çok fazla kural çocukların kafasını karıştırır.",
         },
         {
-          en: "Do you usually confuse in similar situations?",
-          tr: "Benzer durumlarda genellikle kafasını karıştırmak ister misin?",
+          en: "I always confuse the two sisters.",
+          tr: "İki kız kardeşi hep birbirine **karıştırırım**.",
         },
         {
-          en: "She always tries to confuse at the right moment.",
-          tr: "Doğru zamanda kafasını karıştırmak için her zaman çaba gösterir.",
+          en: "His explanation only confused me more.",
+          tr: "Açıklaması **kafamı** daha da **karıştırdı**.",
         },
         {
-          en: "It is important to confuse clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça kafasını karıştırmak önemlidir.",
+          en: "Don't confuse \"affect\" with \"effect\".",
+          tr: "\"Affect\" ile \"effect\"i **karıştırma**.",
+        },
+        {
+          en: "The new road signs confused Nisa.",
+          tr: "Yeni yol tabelaları Nisa'nın kafasını karıştırdı.",
         },
       ],
     },
@@ -3382,24 +3786,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They try to congratulate whenever necessary.",
-          tr: "Gerektiğinde her zaman tebrik etmek için çalışırlar.",
+          en: "I want to congratulate you on your new job.",
+          tr: "Yeni işin için seni tebrik etmek istiyorum.",
         },
         {
-          en: "She congratulated the situation carefully yesterday.",
-          tr: "Dün durumu dikkatle tebrik etmek amacıyla ele aldı.",
+          en: "Everyone congratulated her on passing the exam.",
+          tr: "Herkes sınavı geçtiği için onu tebrik etti.",
         },
         {
-          en: "He congratulates effectively in his work.",
-          tr: "İşinde etkili şekilde tebrik etmek konusunda başarılıdır.",
+          en: "The president congratulated the winning team.",
+          tr: "Cumhurbaşkanı kazanan takımı kutladı.",
         },
         {
-          en: "We should learn how to congratulate properly.",
-          tr: "Doğru bir şekilde tebrik etmek yöntemini öğrenmeliyiz.",
+          en: "Let me congratulate you on your wedding.",
+          tr: "Düğününüz için sizi tebrik edeyim.",
         },
         {
-          en: "People congratulate more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi tebrik etmek.",
+          en: "We called to congratulate them on the birth of their baby.",
+          tr: "Bebeklerinin doğumunu kutlamak için onları aradık.",
+        },
+        {
+          en: "Everybody congratulated Ömer on his new job.",
+          tr: "Herkes Ömer'i yeni işi için tebrik etti.",
         },
       ],
     },
@@ -3415,16 +3823,16 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She tried to console her crying friend.",
-          tr: "Ağlayan arkadaşını teselli etmeye çalıştı.",
+          en: "Nisa tried to console her crying friend.",
+          tr: "Nisa ağlayan arkadaşını teselli etmeye çalıştı.",
         },
         {
           en: "Nothing could console him.",
           tr: "Hiçbir şey onu teselli edemedi.",
         },
         {
-          en: "He consoled himself with a piece of cake.",
-          tr: "Bir dilim pastayla kendini avuttu.",
+          en: "Ömer consoled himself with a piece of cake.",
+          tr: "Ömer bir dilim pastayla kendini **avuttu**.",
         },
         {
           en: "The coach consoled the players after the loss.",
@@ -3433,6 +3841,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "I consoled her as best I could.",
           tr: "Elimden geldiğince onu teselli ettim.",
+        },
+        {
+          en: "Nisa consoled her friend after the bad news.",
+          tr: "Nisa kötü haberden sonra arkadaşını teselli etti.",
         },
       ],
     },
@@ -3453,20 +3865,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Mühendisler modüler boru hatları kurar.",
         },
         {
-          en: "We need to construct this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice inşa etmek gerekiyor.",
+          en: "They plan to construct a new airport.",
+          tr: "Yeni bir havaalanı inşa etmeyi planlıyorlar.",
         },
         {
-          en: "Do you usually construct in similar situations?",
-          tr: "Benzer durumlarda genellikle inşa etmek ister misin?",
+          en: "The bridge was constructed in 1890.",
+          tr: "Köprü 1890'da inşa edildi.",
         },
         {
-          en: "She always tries to construct at the right moment.",
-          tr: "Doğru zamanda inşa etmek için her zaman çaba gösterir.",
+          en: "Construct a sentence using these three words.",
+          tr: "Bu üç kelimeyi kullanarak bir cümle kur.",
         },
         {
-          en: "It is important to construct clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça inşa etmek önemlidir.",
+          en: "Birds construct their nests from small sticks.",
+          tr: "Kuşlar yuvalarını küçük çubuklardan **yapar**.",
+        },
+        {
+          en: "Ömer constructed a treehouse for his sons.",
+          tr: "Ömer oğulları için bir ağaç ev inşa etti.",
         },
       ],
     },
@@ -3486,20 +3902,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Modern cihazlar daha az elektrik tüketir.",
         },
         {
-          en: "We need to consume this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice tüketmek gerekiyor.",
+          en: "Big cars consume a lot of fuel.",
+          tr: "Büyük arabalar çok yakıt tüketir.",
         },
         {
-          en: "Do you usually consume in similar situations?",
-          tr: "Benzer durumlarda genellikle tüketmek ister misin?",
+          en: "We consume too much sugar.",
+          tr: "Çok fazla şeker tüketiyoruz.",
         },
         {
-          en: "She always tries to consume at the right moment.",
-          tr: "Doğru zamanda tüketmek için her zaman çaba gösterir.",
+          en: "The fire consumed the whole building.",
+          tr: "Yangın bütün binayı **yuttu**.",
         },
         {
-          en: "It is important to consume clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça tüketmek önemlidir.",
+          en: "She was consumed by jealousy.",
+          tr: "Kıskançlık onu bitirip tüketti.",
+        },
+        {
+          en: "Ömer's old fridge consumes a lot of electricity.",
+          tr: "Ömer'in eski buzdolabı çok elektrik tüketiyor.",
         },
       ],
     },
@@ -3515,12 +3935,12 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He plans to contest the decision in court.",
-          tr: "Karara mahkemede itiraz etmeyi planlıyor.",
+          en: "Ömer plans to contest the decision in court.",
+          tr: "Ömer karara mahkemede itiraz etmeyi planlıyor.",
         },
         {
           en: "Five candidates are contesting the election.",
-          tr: "Seçimde beş aday yarışıyor.",
+          tr: "Seçimde beş aday **yarışıyor**.",
         },
         {
           en: "The will was contested by her children.",
@@ -3532,7 +3952,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "It was a hotly contested match.",
-          tr: "Çok çekişmeli bir maçtı.",
+          tr: "Çok **çekişmeli** bir maçtı.",
+        },
+        {
+          en: "Nisa contested the parking fine and won.",
+          tr: "Nisa park cezasına itiraz etti ve kazandı.",
         },
       ],
     },
@@ -3552,20 +3976,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Her üye projeye fikirleriyle katkıda bulunur.",
         },
         {
-          en: "We need to contribute this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice katkıda bulunmak gerekiyor.",
+          en: "Everyone contributed some money for her gift.",
+          tr: "Hediyesi için herkes biraz para **verdi**.",
         },
         {
-          en: "Do you usually contribute in similar situations?",
-          tr: "Benzer durumlarda genellikle katkıda bulunmak ister misin?",
+          en: "Smoking contributes to many health problems.",
+          tr: "Sigara birçok sağlık sorununa katkıda bulunur.",
         },
         {
-          en: "She always tries to contribute at the right moment.",
-          tr: "Doğru zamanda katkıda bulunmak için her zaman çaba gösterir.",
+          en: "She contributes articles to a travel magazine.",
+          tr: "Bir seyahat dergisine makale **yazıyor**.",
         },
         {
-          en: "It is important to contribute clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça katkıda bulunmak önemlidir.",
+          en: "How can I contribute to the team?",
+          tr: "Takıma nasıl katkıda bulunabilirim?",
+        },
+        {
+          en: "Everyone contributed ten dollars to Nisa's gift.",
+          tr: "Herkes Nisa'nın hediyesine on dolar katkıda bulundu.",
         },
       ],
     },
@@ -3585,20 +4013,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Güneş panelleri güneş ışığını elektriğe dönüştürür.",
         },
         {
-          en: "We need to convert this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice dönüştürmek gerekiyor.",
+          en: "They converted the old factory into flats.",
+          tr: "Eski fabrikayı dairelere dönüştürdüler.",
         },
         {
-          en: "Do you usually convert in similar situations?",
-          tr: "Benzer durumlarda genellikle dönüştürmek ister misin?",
+          en: "Can you convert dollars into euros here?",
+          tr: "Burada doları avroya **çevirebilir** misiniz?",
         },
         {
-          en: "She always tries to convert at the right moment.",
-          tr: "Doğru zamanda dönüştürmek için her zaman çaba gösterir.",
+          en: "The sofa converts into a bed.",
+          tr: "Kanepe yatağa **dönüşüyor**.",
         },
         {
-          en: "It is important to convert clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça dönüştürmek önemlidir.",
+          en: "He converted to Islam last year.",
+          tr: "Geçen yıl Müslüman **oldu**.",
+        },
+        {
+          en: "Ömer converted the garage into a small studio.",
+          tr: "Ömer garajı küçük bir stüdyoya dönüştürdü.",
         },
       ],
     },
@@ -3624,15 +4056,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The weather cools down at night.",
-          tr: "Hava geceleri serinler.",
+          tr: "Hava geceleri **serinler**.",
         },
         {
           en: "Put it in the fridge to cool.",
           tr: "Soğuması için buzdolabına koy.",
         },
         {
-          en: "She cooled the tea with ice.",
-          tr: "Çayı buzla soğuttu.",
+          en: "Nisa cooled the tea with ice.",
+          tr: "Nisa çayı buzla soğuttu.",
+        },
+        {
+          en: "Let the cake cool before you cut it, Nisa.",
+          tr: "Kesmeden önce pastanın soğumasını bekle, Nisa.",
         },
       ],
     },
@@ -3648,24 +4084,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often cooperate in daily practice.",
-          tr: "Günlük pratikte sık sık işbirliği yapmak eylemini yaparlar.",
+          en: "The two countries cooperate on many projects.",
+          tr: "İki ülke birçok projede **iş birliği yapıyor**.",
         },
         {
-          en: "She cooperated carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde işbirliği yapmak işlemini gerçekleştirdi.",
+          en: "If we cooperate, we can finish faster.",
+          tr: "**İş birliği yaparsak** daha hızlı bitirebiliriz.",
         },
         {
-          en: "He cooperates whenever it is needed.",
-          tr: "Gerektiğinde her zaman işbirliği yapmak konusunda adım atar.",
+          en: "The witness refused to cooperate with the police.",
+          tr: "Tanık polisle **iş birliği yapmayı** reddetti.",
         },
         {
-          en: "We should learn how to cooperate well.",
-          tr: "İyi bir şekilde işbirliği yapmak yöntemini öğrenmeliyiz.",
+          en: "Students cooperate in small groups.",
+          tr: "Öğrenciler küçük gruplar hâlinde **birlikte çalışıyor**.",
         },
         {
-          en: "People cooperate more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi işbirliği yapmak.",
+          en: "The weather didn't cooperate, so we stayed at home.",
+          tr: "Hava bize **izin vermedi**, o yüzden evde kaldık.",
+        },
+        {
+          en: "The two schools cooperated to build a sports hall.",
+          tr: "İki okul bir spor salonu yapmak için **iş birliği yaptı**.",
         },
       ],
     },
@@ -3685,20 +4125,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "İyi alışkanlıklar çalışanların stresle başa çıkmasına yardımcı olur.",
         },
         {
-          en: "We need to cope this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice başa çıkmak gerekiyor.",
+          en: "She can't cope with all this work.",
+          tr: "Bütün bu işin **altından kalkamıyor**.",
         },
         {
-          en: "Do you usually cope in similar situations?",
-          tr: "Benzer durumlarda genellikle başa çıkmak ister misin?",
+          en: "How do you cope with stress?",
+          tr: "Stresle nasıl başa çıkıyorsun?",
         },
         {
-          en: "She always tries to cope at the right moment.",
-          tr: "Doğru zamanda başa çıkmak için her zaman çaba gösterir.",
+          en: "He coped well after losing his job.",
+          tr: "İşini kaybettikten sonra durumla iyi başa çıktı.",
         },
         {
-          en: "It is important to cope clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça başa çıkmak önemlidir.",
+          en: "The hospital can't cope with so many patients.",
+          tr: "Hastane bu kadar çok hastayla başa çıkamıyor.",
+        },
+        {
+          en: "Nisa is learning to cope with stress.",
+          tr: "Nisa stresle başa çıkmayı öğreniyor.",
         },
       ],
     },
@@ -3718,20 +4162,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Öğretmen yazım hatalarını düzeltir.",
         },
         {
-          en: "We need to correct this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice düzeltmek gerekiyor.",
+          en: "Please correct me if I'm wrong.",
+          tr: "Yanılıyorsam lütfen beni düzelt.",
         },
         {
-          en: "Do you usually correct in similar situations?",
-          tr: "Benzer durumlarda genellikle düzeltmek ister misin?",
+          en: "The teacher corrects our homework every evening.",
+          tr: "Öğretmen her akşam ödevlerimizi düzeltiyor.",
         },
         {
-          en: "She always tries to correct at the right moment.",
-          tr: "Doğru zamanda düzeltmek için her zaman çaba gösterir.",
+          en: "Glasses can correct your eyesight.",
+          tr: "Gözlük görme bozukluğunu düzeltebilir.",
         },
         {
-          en: "It is important to correct clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça düzeltmek önemlidir.",
+          en: "She corrected the mistakes in her essay.",
+          tr: "Kompozisyonundaki hataları düzeltti.",
+        },
+        {
+          en: "Ömer politely corrected the waiter's mistake.",
+          tr: "Ömer garsonun hatasını kibarca düzeltti.",
         },
       ],
     },
@@ -3752,20 +4200,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Rakamlar faturayla örtüşür.",
         },
         {
-          en: "We need to correspond this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yazışmak gerekiyor.",
+          en: "His story doesn't correspond with the facts.",
+          tr: "Anlattıkları gerçeklerle örtüşmüyor.",
         },
         {
-          en: "Do you usually correspond in similar situations?",
-          tr: "Benzer durumlarda genellikle yazışmak ister misin?",
+          en: "We corresponded by email for two years.",
+          tr: "İki yıl boyunca e-postayla yazıştık.",
         },
         {
-          en: "She always tries to correspond at the right moment.",
-          tr: "Doğru zamanda yazışmak için her zaman çaba gösterir.",
+          en: "Each number corresponds to a letter.",
+          tr: "Her sayı bir harfe **karşılık geliyor**.",
         },
         {
-          en: "It is important to correspond clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yazışmak önemlidir.",
+          en: "I correspond with a pen friend in Japan.",
+          tr: "Japonya'daki bir mektup arkadaşımla yazışıyorum.",
+        },
+        {
+          en: "Nisa corresponded with a girl in Japan for years.",
+          tr: "Nisa yıllarca Japonya'daki bir kızla yazıştı.",
         },
       ],
     },
@@ -3790,7 +4242,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "He was counseled to stay calm.",
-          tr: "Sakin kalması tavsiye edildi.",
+          tr: "Sakin kalması **tavsiye edildi**.",
         },
         {
           en: "They counsel families in crisis.",
@@ -3798,7 +4250,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "My lawyer counseled me not to sign.",
-          tr: "Avukatım imzalamamamı tavsiye etti.",
+          tr: "Avukatım imzalamamamı **tavsiye etti**.",
+        },
+        {
+          en: "Nisa counsels students who have problems at home.",
+          tr: "Nisa evde sorun yaşayan öğrencilere danışmanlık yapıyor.",
         },
       ],
     },
@@ -3834,6 +4290,10 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "The wall started to crack slowly.",
           tr: "Duvar yavaşça çatlamaya başladı.",
         },
+        {
+          en: "Ömer cracked two eggs into the bowl.",
+          tr: "Ömer kâseye iki yumurta kırdı.",
+        },
       ],
     },
     {
@@ -3848,24 +4308,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often crawl in daily practice.",
-          tr: "Günlük pratikte sık sık emeklemek, sürünmek eylemini yaparlar.",
+          en: "Babies crawl before they walk.",
+          tr: "Bebekler yürümeden önce emekler.",
         },
         {
-          en: "She crawled carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde emeklemek, sürünmek işlemini gerçekleştirdi.",
+          en: "A spider is crawling up the wall.",
+          tr: "Duvarda bir örümcek **tırmanıyor**.",
         },
         {
-          en: "He crawls whenever it is needed.",
-          tr: "Gerektiğinde her zaman emeklemek, sürünmek konusunda adım atar.",
+          en: "The traffic crawled along the highway.",
+          tr: "Trafik otoyolda **kaplumbağa hızıyla ilerledi**.",
         },
         {
-          en: "We should learn how to crawl well.",
-          tr: "İyi bir şekilde emeklemek, sürünmek yöntemini öğrenmeliyiz.",
+          en: "He crawled under the bed to find his shoe.",
+          tr: "Ayakkabısını bulmak için yatağın altına süründü.",
         },
         {
-          en: "People crawl more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi emeklemek, sürünmek.",
+          en: "My son started to crawl at eight months.",
+          tr: "Oğlum sekiz aylıkken emeklemeye başladı.",
+        },
+        {
+          en: "Nisa's baby started to crawl last week.",
+          tr: "Nisa'nın bebeği geçen hafta emeklemeye başladı.",
         },
       ],
     },
@@ -3886,11 +4350,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "She is credited with saving the company.",
-          tr: "Şirketi kurtaran kişi olarak kabul ediliyor.",
+          tr: "Şirketi kurtaran kişi olarak **kabul ediliyor**.",
         },
         {
           en: "We have credited 50 dollars to your card.",
-          tr: "Kartınıza 50 dolar iade ettik.",
+          tr: "Kartınıza 50 dolar **iade ettik**.",
         },
         {
           en: "The invention is credited to a young engineer.",
@@ -3898,7 +4362,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "I didn't credit him with so much patience.",
-          tr: "Onun bu kadar sabırlı olduğunu düşünmezdim.",
+          tr: "Onun bu kadar sabırlı olduğunu **düşünmezdim**.",
+        },
+        {
+          en: "The bank credited fifty dollars to Ömer's account.",
+          tr: "Banka Ömer'in hesabına elli dolar yatırdı.",
         },
       ],
     },
@@ -3918,20 +4386,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Eleştirmenler filmi zayıf konusu nedeniyle eleştiriyor.",
         },
         {
-          en: "We need to criticize this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice eleştirmek gerekiyor.",
+          en: "Don't criticize people in front of others.",
+          tr: "İnsanları başkalarının önünde eleştirme.",
         },
         {
-          en: "Do you usually criticize in similar situations?",
-          tr: "Benzer durumlarda genellikle eleştirmek ister misin?",
+          en: "The plan was criticized by many experts.",
+          tr: "Plan birçok uzman tarafından eleştirildi.",
         },
         {
-          en: "She always tries to criticize at the right moment.",
-          tr: "Doğru zamanda eleştirmek için her zaman çaba gösterir.",
+          en: "She always criticizes my cooking.",
+          tr: "Yemeklerimi hep eleştirir.",
         },
         {
-          en: "It is important to criticize clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça eleştirmek önemlidir.",
+          en: "It's easy to criticize but hard to help.",
+          tr: "Eleştirmek kolay, yardım etmek zor.",
+        },
+        {
+          en: "Nisa criticized the plan because it was too expensive.",
+          tr: "Nisa çok pahalı olduğu için planı eleştirdi.",
         },
       ],
     },
@@ -3948,24 +4420,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They try to cruise whenever necessary.",
-          tr: "Gerektiğinde her zaman gemiyle gezmek için çalışırlar.",
+          en: "We cruised around the Greek islands.",
+          tr: "Yunan adaları arasında gemiyle gezdik.",
         },
         {
-          en: "She cruised the situation carefully yesterday.",
-          tr: "Dün durumu dikkatle gemiyle gezmek amacıyla ele aldı.",
+          en: "The car cruises along the coast road.",
+          tr: "Araba sahil yolunda rahatça ilerliyor.",
         },
         {
-          en: "He cruises effectively in his work.",
-          tr: "İşinde etkili şekilde gemiyle gezmek konusunda başarılıdır.",
+          en: "They want to cruise the Mediterranean next summer.",
+          tr: "Gelecek yaz Akdeniz'de **gemi turu yapmak** istiyorlar.",
         },
         {
-          en: "We should learn how to cruise properly.",
-          tr: "Doğru bir şekilde gemiyle gezmek yöntemini öğrenmeliyiz.",
+          en: "The plane is cruising at ten thousand meters.",
+          tr: "Uçak on bin metrede **seyrediyor**.",
         },
         {
-          en: "People cruise more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi gemiyle gezmek.",
+          en: "Our team cruised to an easy win.",
+          tr: "Takımımız rahat bir galibiyete **uzandı**.",
+        },
+        {
+          en: "Ömer cruised along the coast in his old car.",
+          tr: "Ömer eski arabasıyla kıyı boyunca rahatça ilerledi.",
         },
       ],
     },
@@ -3982,23 +4458,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Rest helps cure a mild cold.",
-          tr: "Dinlenme hafif bir soğuk algınlığını iyileştirmeye yardımcı olur.",
+          tr: "Dinlenme hafif bir soğuk algınlığını **iyileştirmeye** yardımcı olur.",
         },
         {
-          en: "We need to cure this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice tedavi etmek gerekiyor.",
+          en: "Doctors can't cure every disease.",
+          tr: "Doktorlar her hastalığı tedavi edemez.",
         },
         {
-          en: "Do you usually cure in similar situations?",
-          tr: "Benzer durumlarda genellikle tedavi etmek ister misin?",
+          en: "This medicine will cure your headache.",
+          tr: "Bu ilaç baş ağrını **geçirecek**.",
         },
         {
-          en: "She always tries to cure at the right moment.",
-          tr: "Doğru zamanda tedavi etmek için her zaman çaba gösterir.",
+          en: "Scientists hope to cure cancer one day.",
+          tr: "Bilim insanları bir gün kanseri tedavi etmeyi umuyor.",
         },
         {
-          en: "It is important to cure clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça tedavi etmek önemlidir.",
+          en: "The trip cured her fear of flying.",
+          tr: "Yolculuk onun uçak korkusunu **yendi**.",
+        },
+        {
+          en: "A week by the sea cured Nisa's cough.",
+          tr: "Deniz kenarında bir hafta Nisa'nın öksürüğünü tedavi etti.",
         },
       ],
     },
@@ -4014,12 +4494,12 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He cursed when he hit his finger.",
-          tr: "Parmağına vurunca küfretti.",
+          en: "Ömer cursed when he hit his finger.",
+          tr: "Ömer parmağına vurunca küfretti.",
         },
         {
           en: "She cursed the bad weather.",
-          tr: "Kötü havaya lanet okudu.",
+          tr: "Kötü havaya **lanet okudu**.",
         },
         {
           en: "Don't curse in front of the children.",
@@ -4027,11 +4507,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The village was said to be cursed.",
-          tr: "Köyün lanetli olduğu söylenirdi.",
+          tr: "Köyün **lanetli** olduğu söylenirdi.",
         },
         {
           en: "He cursed himself for being so stupid.",
-          tr: "Bu kadar aptal olduğu için kendine kızdı.",
+          tr: "Bu kadar aptal olduğu için kendine **kızdı**.",
+        },
+        {
+          en: "Ömer cursed when he dropped the hammer on his foot.",
+          tr: "Ömer çekici ayağına düşürünce küfretti.",
         },
       ],
     },
@@ -4060,11 +4544,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The ball curved into the net.",
-          tr: "Top falso alarak ağlara gitti.",
+          tr: "Top **falso alarak** ağlara gitti.",
         },
         {
           en: "The path curves up the hill.",
           tr: "Patika tepeye doğru kıvrılarak çıkıyor.",
+        },
+        {
+          en: "The road curves around the lake near Nisa's village.",
+          tr: "Yol Nisa'nın köyünün yakınındaki gölün etrafında kıvrılıyor.",
         },
       ],
     },
@@ -4085,11 +4573,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "How dare you speak to me like that!",
-          tr: "Benimle böyle konuşmaya nasıl cüret edersin!",
+          tr: "Benimle böyle konuşmaya nasıl **cüret edersin**!",
         },
         {
           en: "I dare you to jump into the lake.",
-          tr: "Göle atlayamazsın, hadi bakalım!",
+          tr: "Göle atlayamazsın, **hadi bakalım**!",
         },
         {
           en: "Nobody dared to move.",
@@ -4097,7 +4585,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Don't you dare touch my phone!",
-          tr: "Sakın telefonuma dokunma!",
+          tr: "**Sakın** telefonuma dokunma!",
+        },
+        {
+          en: "Nisa didn't dare to look down from the tower.",
+          tr: "Nisa kuleden aşağı bakmaya cesaret edemedi.",
         },
       ],
     },
@@ -4118,7 +4610,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Her mood darkened after the call.",
-          tr: "Telefondan sonra keyfi kaçtı.",
+          tr: "Telefondan sonra **keyfi kaçtı**.",
         },
         {
           en: "Darken the room to watch the film.",
@@ -4130,7 +4622,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The wood darkens with age.",
-          tr: "Ahşap zamanla koyulaşır.",
+          tr: "Ahşap zamanla **koyulaşır**.",
+        },
+        {
+          en: "The sky darkened and Ömer hurried home.",
+          tr: "Gökyüzü karardı ve Ömer eve koşturdu.",
         },
       ],
     },
@@ -4147,24 +4643,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They try to dash whenever necessary.",
-          tr: "Gerektiğinde her zaman fırlamak için çalışırlar.",
+          en: "I have to dash. I'm late for work.",
+          tr: "Fırlamam lazım. İşe geç kaldım.",
         },
         {
-          en: "She dashed the situation carefully yesterday.",
-          tr: "Dün durumu dikkatle fırlamak amacıyla ele aldı.",
+          en: "She dashed out of the room in tears.",
+          tr: "Gözyaşları içinde odadan fırladı.",
         },
         {
-          en: "He dashes effectively in his work.",
-          tr: "İşinde etkili şekilde fırlamak konusunda başarılıdır.",
+          en: "He dashed across the road to catch the bus.",
+          tr: "Otobüse yetişmek için karşıya koştu.",
         },
         {
-          en: "We should learn how to dash properly.",
-          tr: "Doğru bir şekilde fırlamak yöntemini öğrenmeliyiz.",
+          en: "The children dashed into the garden.",
+          tr: "Çocuklar bahçeye fırladı.",
         },
         {
-          en: "People dash more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi fırlamak.",
+          en: "His hopes were dashed when he failed the test.",
+          tr: "Testte başarısız olunca umutları **suya düştü**.",
+        },
+        {
+          en: "Nisa dashed across the road to catch the tram.",
+          tr: "Nisa tramvaya yetişmek için yolun karşısına fırladı.",
         },
       ],
     },
@@ -4181,24 +4681,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They try to debit whenever necessary.",
-          tr: "Gerektiğinde her zaman hesaptan düşmek için çalışırlar.",
+          en: "The bank will debit your account every month.",
+          tr: "Banka her ay hesabınızdan para **çekecek**.",
         },
         {
-          en: "She debited the situation carefully yesterday.",
-          tr: "Dün durumu dikkatle hesaptan düşmek amacıyla ele aldı.",
+          en: "The money was debited from my card yesterday.",
+          tr: "Para dün kartımdan **çekildi**.",
         },
         {
-          en: "He debits effectively in his work.",
-          tr: "İşinde etkili şekilde hesaptan düşmek konusunda başarılıdır.",
+          en: "They debited the wrong amount from my account.",
+          tr: "Hesabımdan yanlış miktar **çektiler**.",
         },
         {
-          en: "We should learn how to debit properly.",
-          tr: "Doğru bir şekilde hesaptan düşmek yöntemini öğrenmeliyiz.",
+          en: "The rent is debited on the first day of the month.",
+          tr: "Kira ayın ilk günü hesaptan düşülüyor.",
         },
         {
-          en: "People debit more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi hesaptan düşmek.",
+          en: "Check when the payment is debited.",
+          tr: "Ödemenin ne zaman hesaptan düşüldüğünü kontrol et.",
+        },
+        {
+          en: "The bank debited the rent from Ömer's account.",
+          tr: "Banka kirayı Ömer'in hesabından **düştü**.",
         },
       ],
     },
@@ -4219,20 +4723,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Kullanılmayan bağlantılar zamanla bozulur.",
         },
         {
-          en: "We need to decay this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice çürümek gerekiyor.",
+          en: "Sugar makes your teeth decay.",
+          tr: "Şeker dişlerinin çürümesine neden olur.",
         },
         {
-          en: "Do you usually decay in similar situations?",
-          tr: "Benzer durumlarda genellikle çürümek ister misin?",
+          en: "Leaves decay and become part of the soil.",
+          tr: "Yapraklar çürüyüp toprağa karışır.",
         },
         {
-          en: "She always tries to decay at the right moment.",
-          tr: "Doğru zamanda çürümek için her zaman çaba gösterir.",
+          en: "The old building is slowly decaying.",
+          tr: "Eski bina yavaş yavaş çürüyor.",
         },
         {
-          en: "It is important to decay clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça çürümek önemlidir.",
+          en: "Fruit decays quickly in hot weather.",
+          tr: "Meyveler sıcak havada çabuk bozulur.",
+        },
+        {
+          en: "Nisa's tooth decayed because she ignored the pain.",
+          tr: "Nisa ağrıyı önemsemediği için dişi çürüdü.",
         },
       ],
     },
@@ -4253,20 +4761,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Sahte reklamlar alıcıları kandırır.",
         },
         {
-          en: "We need to deceive this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice kandırmak gerekiyor.",
+          en: "He deceived his parents about his grades.",
+          tr: "Notları konusunda annesiyle babasını kandırdı.",
         },
         {
-          en: "Do you usually deceive in similar situations?",
-          tr: "Benzer durumlarda genellikle kandırmak ister misin?",
+          en: "Don't let his smile deceive you.",
+          tr: "Gülümsemesi seni **yanıltmasın**.",
         },
         {
-          en: "She always tries to deceive at the right moment.",
-          tr: "Doğru zamanda kandırmak için her zaman çaba gösterir.",
+          en: "She felt deceived by her best friend.",
+          tr: "En yakın arkadaşı tarafından aldatılmış hissetti.",
         },
         {
-          en: "It is important to deceive clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça kandırmak önemlidir.",
+          en: "Appearances can deceive.",
+          tr: "Görünüş aldatıcı olabilir.",
+        },
+        {
+          en: "The seller deceived Ömer about the age of the car.",
+          tr: "Satıcı arabanın yaşı konusunda Ömer'i kandırdı.",
         },
       ],
     },
@@ -4283,24 +4795,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He politely declines the invitation to speak.",
-          tr: "Konuşma yapma davetini nazikçe reddediyor.",
+          en: "Ömer politely declines the invitation to speak.",
+          tr: "Ömer konuşma yapma davetini nazikçe reddediyor.",
         },
         {
-          en: "We need to decline this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice reddetmek gerekiyor.",
+          en: "She declined the job offer.",
+          tr: "İş teklifini reddetti.",
         },
         {
-          en: "Do you usually decline in similar situations?",
-          tr: "Benzer durumlarda genellikle reddetmek ister misin?",
+          en: "The number of birds has declined.",
+          tr: "Kuş sayısı azaldı.",
         },
         {
-          en: "She always tries to decline at the right moment.",
-          tr: "Doğru zamanda reddetmek için her zaman çaba gösterir.",
+          en: "His health declined after the accident.",
+          tr: "Kazadan sonra sağlığı **kötüleşti**.",
         },
         {
-          en: "It is important to decline clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça reddetmek önemlidir.",
+          en: "I'm afraid I must decline your invitation.",
+          tr: "Korkarım davetinizi **geri çevirmek** zorundayım.",
+        },
+        {
+          en: "Nisa politely declined the invitation.",
+          tr: "Nisa daveti kibarca reddetti.",
         },
       ],
     },
@@ -4316,12 +4832,12 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She dedicated her life to medicine.",
-          tr: "Hayatını tıbba adadı.",
+          en: "Nisa dedicated her life to medicine.",
+          tr: "Nisa hayatını tıbba adadı.",
         },
         {
-          en: "He dedicated the song to his mother.",
-          tr: "Şarkıyı annesine ithaf etti.",
+          en: "Ömer dedicated the song to his mother.",
+          tr: "Ömer şarkıyı annesine ithaf etti.",
         },
         {
           en: "The book is dedicated to my children.",
@@ -4329,11 +4845,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "We dedicate one hour a day to reading.",
-          tr: "Günde bir saati okumaya ayırıyoruz.",
+          tr: "Günde bir saati okumaya **ayırıyoruz**.",
         },
         {
           en: "The park was dedicated to the soldiers.",
           tr: "Park askerlerin anısına adandı.",
+        },
+        {
+          en: "Ömer dedicated his first book to Nisa.",
+          tr: "Ömer ilk kitabını Nisa'ya ithaf etti.",
         },
       ],
     },
@@ -4353,20 +4873,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Rehber tüm teknik terimleri basitçe tanımlar.",
         },
         {
-          en: "We need to define this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice tanımlamak gerekiyor.",
+          en: "How do you define happiness?",
+          tr: "Mutluluğu nasıl tanımlarsın?",
         },
         {
-          en: "Do you usually define in similar situations?",
-          tr: "Benzer durumlarda genellikle tanımlamak ister misin?",
+          en: "The dictionary defines this word in two ways.",
+          tr: "Sözlük bu kelimeyi iki şekilde tanımlıyor.",
         },
         {
-          en: "She always tries to define at the right moment.",
-          tr: "Doğru zamanda tanımlamak için her zaman çaba gösterir.",
+          en: "It's hard to define what makes a good teacher.",
+          tr: "İyi bir öğretmeni neyin iyi yaptığını tanımlamak zor.",
         },
         {
-          en: "It is important to define clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça tanımlamak önemlidir.",
+          en: "Your choices define who you are.",
+          tr: "Seçimlerin kim olduğunu **belirler**.",
+        },
+        {
+          en: "How would you define success, Ömer?",
+          tr: "Başarıyı nasıl tanımlarsın, Ömer?",
         },
       ],
     },
@@ -4383,24 +4907,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They try to demolish whenever necessary.",
-          tr: "Gerektiğinde her zaman yıkmak için çalışırlar.",
+          en: "They demolished the old stadium last year.",
+          tr: "Eski stadyumu geçen yıl yıktılar.",
         },
         {
-          en: "She demolished the situation carefully yesterday.",
-          tr: "Dün durumu dikkatle yıkmak amacıyla ele aldı.",
+          en: "The building will be demolished next month.",
+          tr: "Bina gelecek ay yıkılacak.",
         },
         {
-          en: "He demolishes effectively in his work.",
-          tr: "İşinde etkili şekilde yıkmak konusunda başarılıdır.",
+          en: "The storm demolished several houses.",
+          tr: "Fırtına birkaç evi yerle bir etti.",
         },
         {
-          en: "We should learn how to demolish properly.",
-          tr: "Doğru bir şekilde yıkmak yöntemini öğrenmeliyiz.",
+          en: "They want to demolish the school and build a car park.",
+          tr: "Okulu yıkıp otopark yapmak istiyorlar.",
         },
         {
-          en: "People demolish more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi yıkmak.",
+          en: "Our team demolished them five to nil.",
+          tr: "Takımımız onları beş sıfır **ezdi**.",
+        },
+        {
+          en: "They demolished the old cinema where Ömer and Nisa met.",
+          tr: "Ömer ile Nisa'nın tanıştığı eski sinemayı yıktılar.",
         },
       ],
     },
@@ -4421,20 +4949,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Deney mıknatısların gücünü gösteriyor.",
         },
         {
-          en: "We need to demonstrate this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice göstermek gerekiyor.",
+          en: "The teacher demonstrated how to use the machine.",
+          tr: "Öğretmen makinenin nasıl kullanıldığını gösterdi.",
         },
         {
-          en: "Do you usually demonstrate in similar situations?",
-          tr: "Benzer durumlarda genellikle göstermek ister misin?",
+          en: "Thousands of people demonstrated against the war.",
+          tr: "Binlerce kişi savaşa karşı gösteri yaptı.",
         },
         {
-          en: "She always tries to demonstrate at the right moment.",
-          tr: "Doğru zamanda göstermek için her zaman çaba gösterir.",
+          en: "The study demonstrates that exercise is good for the brain.",
+          tr: "Çalışma egzersizin beyne iyi geldiğini kanıtlıyor.",
         },
         {
-          en: "It is important to demonstrate clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça göstermek önemlidir.",
+          en: "She demonstrates great skill on the piano.",
+          tr: "Piyanoda büyük bir yetenek **sergiliyor**.",
+        },
+        {
+          en: "Nisa demonstrated how to use the machine.",
+          tr: "Nisa makinenin nasıl kullanıldığını gösterdi.",
         },
       ],
     },
@@ -4454,20 +4986,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Şüpheli suçla herhangi bir ilgisi olduğunu inkar ediyor.",
         },
         {
-          en: "We need to deny this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice inkar etmek gerekiyor.",
+          en: "He denied stealing the money.",
+          tr: "Parayı çaldığını **inkâr etti**.",
         },
         {
-          en: "Do you usually deny in similar situations?",
-          tr: "Benzer durumlarda genellikle inkar etmek ister misin?",
+          en: "She doesn't deny that she made a mistake.",
+          tr: "Hata yaptığını **inkâr etmiyor**.",
         },
         {
-          en: "She always tries to deny at the right moment.",
-          tr: "Doğru zamanda inkar etmek için her zaman çaba gösterir.",
+          en: "They were denied entry to the country.",
+          tr: "Ülkeye girişleri **reddedildi**.",
         },
         {
-          en: "It is important to deny clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça inkar etmek önemlidir.",
+          en: "There's no point denying it. We saw you.",
+          tr: "**İnkâr etmenin** anlamı yok. Seni gördük.",
+        },
+        {
+          en: "Ömer denied breaking the window.",
+          tr: "Ömer camı kırdığını **inkâr etti**.",
         },
       ],
     },
@@ -4483,24 +5019,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often deprive in daily practice.",
-          tr: "Günlük pratikte sık sık mahrum bırakmak eylemini yaparlar.",
+          en: "The prisoners were deprived of food.",
+          tr: "Mahkûmlar yiyecekten mahrum bırakıldı.",
         },
         {
-          en: "She deprived carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde mahrum bırakmak işlemini gerçekleştirdi.",
+          en: "Don't deprive yourself of sleep before an exam.",
+          tr: "Sınavdan önce kendini **uykusuz bırakma**.",
         },
         {
-          en: "He deprives whenever it is needed.",
-          tr: "Gerektiğinde her zaman mahrum bırakmak konusunda adım atar.",
+          en: "Many children are deprived of education.",
+          tr: "Birçok çocuk eğitimden **mahrum kalıyor**.",
         },
         {
-          en: "We should learn how to deprive well.",
-          tr: "İyi bir şekilde mahrum bırakmak yöntemini öğrenmeliyiz.",
+          en: "The new law deprives workers of their rights.",
+          tr: "Yeni yasa işçileri haklarından mahrum bırakıyor.",
         },
         {
-          en: "People deprive more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi mahrum bırakmak.",
+          en: "Losing his job deprived him of his confidence.",
+          tr: "İşini kaybetmesi onu özgüveninden **yoksun bıraktı**.",
+        },
+        {
+          en: "The noise deprived Nisa of sleep for a week.",
+          tr: "Gürültü Nisa'yı bir hafta uykudan mahrum bıraktı.",
         },
       ],
     },
@@ -4517,8 +5057,8 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She derives great pleasure from gardening.",
-          tr: "Bahçıvanlıktan büyük keyif alıyor.",
+          en: "Nisa derives great pleasure from gardening.",
+          tr: "Nisa bahçıvanlıktan büyük keyif **alıyor**.",
         },
         {
           en: "The word derives from Greek.",
@@ -4530,11 +5070,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The town derives its name from the river.",
-          tr: "Kasaba adını nehirden alıyor.",
+          tr: "Kasaba adını nehirden **alıyor**.",
         },
         {
           en: "What lessons can we derive from this?",
-          tr: "Bundan ne dersler çıkarabiliriz?",
+          tr: "Bundan ne dersler **çıkarabiliriz**?",
+        },
+        {
+          en: "Many English words derive from Latin.",
+          tr: "Birçok İngilizce kelime Latinceden gelir.",
         },
       ],
     },
@@ -4555,20 +5099,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Patikalar sahile doğru iner.",
         },
         {
-          en: "We need to descend this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice inmek gerekiyor.",
+          en: "The plane began to descend.",
+          tr: "Uçak alçalmaya başladı.",
         },
         {
-          en: "Do you usually descend in similar situations?",
-          tr: "Benzer durumlarda genellikle inmek ister misin?",
+          en: "We descended the mountain before dark.",
+          tr: "Hava kararmadan dağdan indik.",
         },
         {
-          en: "She always tries to descend at the right moment.",
-          tr: "Doğru zamanda inmek için her zaman çaba gösterir.",
+          en: "She slowly descends the stairs.",
+          tr: "Merdivenlerden yavaşça iniyor.",
         },
         {
-          en: "It is important to descend clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça inmek önemlidir.",
+          en: "Silence descended on the room.",
+          tr: "Odaya bir sessizlik **çöktü**.",
+        },
+        {
+          en: "The plane began to descend towards Izmir.",
+          tr: "Uçak İzmir'e doğru alçalmaya başladı.",
         },
       ],
     },
@@ -4589,11 +5137,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The soldiers deserted the army.",
-          tr: "Askerler ordudan firar etti.",
+          tr: "Askerler ordudan **firar etti**.",
         },
         {
           en: "The streets were deserted at night.",
-          tr: "Sokaklar gece bomboştu.",
+          tr: "Sokaklar gece **bomboştu**.",
         },
         {
           en: "Her courage deserted her at the last minute.",
@@ -4602,6 +5150,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "Customers deserted the shop after the price rise.",
           tr: "Zamdan sonra müşteriler dükkânı terk etti.",
+        },
+        {
+          en: "Most of the villagers deserted the area after the flood.",
+          tr: "Köylülerin çoğu selden sonra bölgeyi terk etti.",
         },
       ],
     },
@@ -4622,19 +5174,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The handle detached from the bag.",
-          tr: "Sap çantadan koptu.",
+          tr: "Sap çantadan **koptu**.",
         },
         {
           en: "You can detach the hood from the coat.",
-          tr: "Kapüşonu montdan çıkarabilirsin.",
+          tr: "Kapüşonu montdan **çıkarabilirsin**.",
         },
         {
-          en: "He tried to detach himself from his emotions.",
-          tr: "Duygularından uzaklaşmaya çalıştı.",
+          en: "Ömer tried to detach himself from his emotions.",
+          tr: "Ömer duygularından **uzaklaşmaya** çalıştı.",
         },
         {
           en: "Detach the battery before cleaning.",
-          tr: "Temizlemeden önce bataryayı çıkar.",
+          tr: "Temizlemeden önce bataryayı **çıkar**.",
+        },
+        {
+          en: "Detach the form and send it to Nisa.",
+          tr: "Formu ayırıp Nisa'ya gönderin.",
         },
       ],
     },
@@ -4654,20 +5210,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Rapor projenin maliyetlerini ayrıntılı olarak anlatıyor.",
         },
         {
-          en: "She detailed her plans for the new school.",
-          tr: "Yeni okul için planlarını ayrıntılarıyla anlattı.",
+          en: "Nisa detailed her plans for the new school.",
+          tr: "Nisa yeni okul için planlarını **ayrıntılarıyla anlattı**.",
         },
         {
           en: "The letter details what went wrong.",
-          tr: "Mektup neyin yanlış gittiğini ayrıntılı olarak açıklıyor.",
+          tr: "Mektup neyin yanlış gittiğini **ayrıntılı olarak açıklıyor**.",
         },
         {
           en: "Can you detail the steps you took?",
-          tr: "Attığın adımları ayrıntılı anlatabilir misin?",
+          tr: "Attığın adımları **ayrıntılı anlatabilir** misin?",
         },
         {
           en: "The book details his life in Paris.",
           tr: "Kitap onun Paris'teki hayatını ayrıntılı olarak anlatıyor.",
+        },
+        {
+          en: "Nisa's report details every step of the project.",
+          tr: "Nisa'nın raporu projenin her adımını ayrıntılı olarak anlatıyor.",
         },
       ],
     },
@@ -4683,8 +5243,8 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She devoted her life to helping others.",
-          tr: "Hayatını başkalarına yardım etmeye adadı.",
+          en: "Nisa devoted her life to helping others.",
+          tr: "Nisa hayatını başkalarına yardım etmeye adadı.",
         },
         {
           en: "I devote two hours a day to studying.",
@@ -4696,11 +5256,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "He is devoted to his family.",
-          tr: "Ailesine çok bağlı.",
+          tr: "Ailesine çok **bağlı**.",
         },
         {
           en: "We should devote more money to education.",
           tr: "Eğitime daha fazla para ayırmalıyız.",
+        },
+        {
+          en: "Ömer devotes his weekends to his family.",
+          tr: "Ömer hafta sonlarını ailesine ayırıyor.",
         },
       ],
     },
@@ -4720,20 +5284,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Planlarımız küçük ayrıntılarda farklılık gösterir.",
         },
         {
-          en: "We need to differ this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice farklı olmak gerekiyor.",
+          en: "Opinions differ on this question.",
+          tr: "Bu konuda görüşler farklı.",
         },
         {
-          en: "Do you usually differ in similar situations?",
-          tr: "Benzer durumlarda genellikle farklı olmak ister misin?",
+          en: "The two brothers differ in many ways.",
+          tr: "İki kardeş birçok açıdan birbirinden farklı.",
         },
         {
-          en: "She always tries to differ at the right moment.",
-          tr: "Doğru zamanda farklı olmak için her zaman çaba gösterir.",
+          en: "Prices differ from shop to shop.",
+          tr: "Fiyatlar dükkândan dükkâna **değişiyor**.",
         },
         {
-          en: "It is important to differ clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça farklı olmak önemlidir.",
+          en: "I'm afraid I differ with you on that.",
+          tr: "Korkarım bu konuda seninle **aynı fikirde değilim**.",
+        },
+        {
+          en: "Ömer and Nisa differ in their taste in music.",
+          tr: "Ömer ve Nisa'nın müzik zevkleri farklı.",
         },
       ],
     },
@@ -4750,24 +5318,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They try to dip whenever necessary.",
-          tr: "Gerektiğinde her zaman batırmak için çalışırlar.",
+          en: "Dip the bread in the soup.",
+          tr: "Ekmeği çorbaya **ban**.",
         },
         {
-          en: "She diped the situation carefully yesterday.",
-          tr: "Dün durumu dikkatle batırmak amacıyla ele aldı.",
+          en: "She dipped her toe into the water.",
+          tr: "Ayak parmağını suya daldırdı.",
         },
         {
-          en: "He dips effectively in his work.",
-          tr: "İşinde etkili şekilde batırmak konusunda başarılıdır.",
+          en: "Temperatures dip below zero at night.",
+          tr: "Gece sıcaklıklar sıfırın altına **düşüyor**.",
         },
         {
-          en: "We should learn how to dip properly.",
-          tr: "Doğru bir şekilde batırmak yöntemini öğrenmeliyiz.",
+          en: "He dips his biscuit in his tea.",
+          tr: "Bisküvisini çayına batırıyor.",
         },
         {
-          en: "People dip more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi batırmak.",
+          en: "The road dips down to the river.",
+          tr: "Yol nehre doğru **iniyor**.",
+        },
+        {
+          en: "Ömer dipped his bread in the olive oil.",
+          tr: "Ömer ekmeğini zeytinyağına batırdı.",
         },
       ],
     },
@@ -4788,7 +5360,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "You can disable notifications in settings.",
-          tr: "Bildirimleri ayarlardan kapatabilirsin.",
+          tr: "Bildirimleri ayarlardan **kapatabilirsin**.",
         },
         {
           en: "The accident disabled him for life.",
@@ -4796,11 +5368,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Hackers disabled the website.",
-          tr: "Bilgisayar korsanları web sitesini çökertti.",
+          tr: "Bilgisayar korsanları web sitesini **çökertti**.",
         },
         {
           en: "The camera was disabled.",
           tr: "Kamera devre dışı bırakılmıştı.",
+        },
+        {
+          en: "Nisa disabled the alarm before opening the door.",
+          tr: "Nisa kapıyı açmadan önce alarmı devre dışı bıraktı.",
         },
       ],
     },
@@ -4816,24 +5392,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often disapprove in daily practice.",
-          tr: "Günlük pratikte sık sık onaylamamak eylemini yaparlar.",
+          en: "Her parents disapprove of her boyfriend.",
+          tr: "Annesiyle babası erkek arkadaşını onaylamıyor.",
         },
         {
-          en: "She disapproved carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde onaylamamak işlemini gerçekleştirdi.",
+          en: "I disapprove of people who smoke near children.",
+          tr: "Çocukların yanında sigara içen insanları onaylamıyorum.",
         },
         {
-          en: "He disapproves whenever it is needed.",
-          tr: "Gerektiğinde her zaman onaylamamak konusunda adım atar.",
+          en: "Many teachers disapprove of the new rules.",
+          tr: "Birçok öğretmen yeni kuralları onaylamıyor.",
         },
         {
-          en: "We should learn how to disapprove well.",
-          tr: "İyi bir şekilde onaylamamak yöntemini öğrenmeliyiz.",
+          en: "She disapproved of my decision to leave school.",
+          tr: "Okulu bırakma kararımı onaylamadı.",
         },
         {
-          en: "People disapprove more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi onaylamamak.",
+          en: "My grandfather disapproves of long hair on men.",
+          tr: "Büyükbabam erkeklerin uzun saç bırakmasını onaylamıyor.",
+        },
+        {
+          en: "Ömer's parents disapproved of his long hair.",
+          tr: "Ömer'in anne babası uzun saçlarını onaylamıyordu.",
         },
       ],
     },
@@ -4858,15 +5438,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Experts disarmed the bomb.",
-          tr: "Uzmanlar bombayı etkisiz hale getirdi.",
+          tr: "Uzmanlar bombayı **etkisiz hale getirdi**.",
         },
         {
           en: "Her smile disarmed him.",
-          tr: "Gülümsemesi onu yumuşattı.",
+          tr: "Gülümsemesi onu **yumuşattı**.",
         },
         {
           en: "Both countries agreed to disarm.",
-          tr: "İki ülke de silahsızlanmayı kabul etti.",
+          tr: "İki ülke de **silahsızlanmayı** kabul etti.",
+        },
+        {
+          en: "The police disarmed the man without hurting him.",
+          tr: "Polis adamı incitmeden silahsızlandırdı.",
         },
       ],
     },
@@ -4901,6 +5485,10 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "We disassembled the tent in ten minutes.",
           tr: "Çadırı on dakikada söktük.",
         },
+        {
+          en: "Ömer disassembled the clock but couldn't put it back together.",
+          tr: "Ömer saati parçalarına ayırdı ama tekrar birleştiremedi.",
+        },
       ],
     },
     {
@@ -4916,23 +5504,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Parents need to discipline their children.",
-          tr: "Ebeveynlerin çocuklarına disiplin vermesi gerekir.",
+          tr: "Ebeveynlerin çocuklarına **disiplin vermesi** gerekir.",
         },
         {
           en: "He was disciplined for being late.",
-          tr: "Geç kaldığı için disiplin cezası aldı.",
+          tr: "Geç kaldığı için **disiplin** cezası aldı.",
         },
         {
           en: "You need to discipline yourself to study.",
-          tr: "Ders çalışmak için kendine disiplin kazandırmalısın.",
+          tr: "Ders çalışmak için kendine **disiplin kazandırmalısın**.",
         },
         {
           en: "The company disciplined two workers.",
-          tr: "Şirket iki çalışana disiplin cezası verdi.",
+          tr: "Şirket iki çalışana **disiplin** cezası verdi.",
         },
         {
-          en: "She disciplines herself to wake up early.",
-          tr: "Erken kalkmak için kendini zorluyor.",
+          en: "Nisa disciplines herself to wake up early.",
+          tr: "Nisa erken kalkmak için kendini **zorluyor**.",
+        },
+        {
+          en: "The coach disciplined two players for being late.",
+          tr: "Antrenör geç kalan iki oyuncuyu cezalandırdı.",
         },
       ],
     },
@@ -4949,23 +5541,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "This model has been discontinued.",
-          tr: "Bu modelin üretimi durduruldu.",
+          tr: "Bu modelin **üretimi durduruldu**.",
         },
         {
           en: "The bus service was discontinued.",
-          tr: "Otobüs seferleri kaldırıldı.",
+          tr: "Otobüs seferleri **kaldırıldı**.",
         },
         {
           en: "Discontinue the medicine if you feel sick.",
-          tr: "Kendini kötü hissedersen ilacı bırak.",
+          tr: "Kendini kötü hissedersen ilacı **bırak**.",
         },
         {
           en: "They discontinued the magazine last year.",
-          tr: "Dergiyi geçen yıl kapattılar.",
+          tr: "Dergiyi geçen yıl **kapattılar**.",
         },
         {
           en: "The product will be discontinued in May.",
-          tr: "Ürün mayısta satıştan kaldırılacak.",
+          tr: "Ürün mayısta **satıştan kaldırılacak**.",
+        },
+        {
+          en: "The company discontinued Nisa's favourite perfume.",
+          tr: "Şirket Nisa'nın en sevdiği parfümün üretimini durdurdu.",
         },
       ],
     },
@@ -4998,7 +5594,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Don't discount her opinion just because she's young.",
-          tr: "Genç diye onun fikrini hafife alma.",
+          tr: "Genç diye onun fikrini **hafife alma**.",
+        },
+        {
+          en: "The shop discounted all winter coats by half.",
+          tr: "Mağaza bütün kışlık paltolarda yarı yarıya indirim yaptı.",
         },
       ],
     },
@@ -5018,20 +5618,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Zor sınavlar öğrenenlerin cesaretini kırmamalıdır.",
         },
         {
-          en: "We need to discourage this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice cesaretini kırmak gerekiyor.",
+          en: "Don't let one bad result discourage you.",
+          tr: "Tek bir kötü sonuç cesaretini kırmasın.",
         },
         {
-          en: "Do you usually discourage in similar situations?",
-          tr: "Benzer durumlarda genellikle cesaretini kırmak ister misin?",
+          en: "High prices discourage people from buying.",
+          tr: "Yüksek fiyatlar insanları satın almaktan **caydırıyor**.",
         },
         {
-          en: "She always tries to discourage at the right moment.",
-          tr: "Doğru zamanda cesaretini kırmak için her zaman çaba gösterir.",
+          en: "Her parents discouraged her from becoming an actress.",
+          tr: "Annesiyle babası onu oyuncu olmaktan **vazgeçirmeye** çalıştı.",
         },
         {
-          en: "It is important to discourage clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça cesaretini kırmak önemlidir.",
+          en: "The signs discourage visitors from feeding the animals.",
+          tr: "Tabelalar ziyaretçileri hayvanları beslemekten **caydırıyor**.",
+        },
+        {
+          en: "Don't let one bad result discourage you, Ömer.",
+          tr: "Tek bir kötü sonucun cesaretini kırmasına izin verme, Ömer.",
         },
       ],
     },
@@ -5047,24 +5651,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often disguise in daily practice.",
-          tr: "Günlük pratikte sık sık kılık değiştirmek eylemini yaparlar.",
+          en: "He disguised himself as a waiter.",
+          tr: "Garson **kılığına girdi**.",
         },
         {
-          en: "She disguised carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde kılık değiştirmek işlemini gerçekleştirdi.",
+          en: "She couldn't disguise her disappointment.",
+          tr: "Hayal kırıklığını **gizleyemedi**.",
         },
         {
-          en: "He disguises whenever it is needed.",
-          tr: "Gerektiğinde her zaman kılık değiştirmek konusunda adım atar.",
+          en: "The thief was disguised as a police officer.",
+          tr: "Hırsız polis **kılığına girmişti**.",
         },
         {
-          en: "We should learn how to disguise well.",
-          tr: "İyi bir şekilde kılık değiştirmek yöntemini öğrenmeliyiz.",
+          en: "He tried to disguise his voice on the phone.",
+          tr: "Telefonda sesini **değiştirmeye** çalıştı.",
         },
         {
-          en: "People disguise more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi kılık değiştirmek.",
+          en: "They disguised the gift so the kids wouldn't guess.",
+          tr: "Çocuklar tahmin etmesin diye hediyeyi **kamufle ettiler**.",
+        },
+        {
+          en: "Ömer disguised himself as an old man for the play.",
+          tr: "Ömer oyun için yaşlı bir adam **kılığına girdi**.",
         },
       ],
     },
@@ -5085,11 +5693,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "His behavior disgusts me.",
-          tr: "Davranışları midemi bulandırıyor.",
+          tr: "Davranışları **midemi bulandırıyor**.",
         },
         {
           en: "She was disgusted by the dirty kitchen.",
-          tr: "Kirli mutfaktan tiksindi.",
+          tr: "Kirli mutfaktan **tiksindi**.",
         },
         {
           en: "The film disgusted many viewers.",
@@ -5097,7 +5705,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "I'm disgusted with myself.",
-          tr: "Kendimden iğreniyorum.",
+          tr: "Kendimden **iğreniyorum**.",
+        },
+        {
+          en: "The smell of the old fish disgusted Nisa.",
+          tr: "Bayat balığın kokusu Nisa'yı iğrendirdi.",
         },
       ],
     },
@@ -5113,24 +5725,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He disobeyed his parents.",
-          tr: "Ailesinin sözünü dinlemedi.",
+          en: "Ömer disobeyed his parents.",
+          tr: "Ömer ailesinin **sözünü dinlemedi**.",
         },
         {
           en: "Soldiers who disobey orders are punished.",
-          tr: "Emirlere uymayan askerler cezalandırılır.",
+          tr: "Emirlere **uymayan** askerler cezalandırılır.",
         },
         {
           en: "Don't disobey the rules.",
-          tr: "Kurallara karşı gelme.",
+          tr: "Kurallara **karşı gelme**.",
         },
         {
           en: "The dog disobeyed and ran away.",
-          tr: "Köpek söz dinlemeyip kaçtı.",
+          tr: "Köpek **söz dinlemeyip** kaçtı.",
         },
         {
           en: "She was punished for disobeying the teacher.",
-          tr: "Öğretmenin sözünü dinlemediği için cezalandırıldı.",
+          tr: "Öğretmenin **sözünü dinlemediği** için cezalandırıldı.",
+        },
+        {
+          en: "The young soldier disobeyed the order.",
+          tr: "Genç asker emre itaat etmedi.",
         },
       ],
     },
@@ -5146,16 +5762,16 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He disregarded the doctor's advice.",
-          tr: "Doktorun tavsiyesini umursamadı.",
+          en: "Ömer disregarded the doctor's advice.",
+          tr: "Ömer doktorun tavsiyesini umursamadı.",
         },
         {
           en: "Please disregard my last email.",
-          tr: "Lütfen son e-postamı dikkate almayın.",
+          tr: "Lütfen son e-postamı **dikkate almayın**.",
         },
         {
           en: "They disregarded the safety rules.",
-          tr: "Güvenlik kurallarını hiçe saydılar.",
+          tr: "Güvenlik kurallarını **hiçe saydılar**.",
         },
         {
           en: "You can't disregard the facts.",
@@ -5164,6 +5780,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "She disregarded the warning signs.",
           tr: "Uyarı işaretlerini umursamadı.",
+        },
+        {
+          en: "Ömer disregarded the warning and got lost.",
+          tr: "Ömer uyarıyı umursamadı ve kayboldu.",
         },
       ],
     },
@@ -5184,20 +5804,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Kesintiler günlük satışları aksatır.",
         },
         {
-          en: "We need to disrupt this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice aksatmak gerekiyor.",
+          en: "The strike disrupted train services.",
+          tr: "Grev tren seferlerini aksattı.",
         },
         {
-          en: "Do you usually disrupt in similar situations?",
-          tr: "Benzer durumlarda genellikle aksatmak ister misin?",
+          en: "Please don't disrupt the lesson.",
+          tr: "Lütfen dersi **bölme**.",
         },
         {
-          en: "She always tries to disrupt at the right moment.",
-          tr: "Doğru zamanda aksatmak için her zaman çaba gösterir.",
+          en: "Heavy snow disrupted flights across Europe.",
+          tr: "Yoğun kar Avrupa genelinde uçuşları aksattı.",
         },
         {
-          en: "It is important to disrupt clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça aksatmak önemlidir.",
+          en: "The noise disrupted my sleep.",
+          tr: "Gürültü uykumu **böldü**.",
+        },
+        {
+          en: "Heavy snow disrupted Nisa's travel plans.",
+          tr: "Yoğun kar Nisa'nın seyahat planlarını aksattı.",
         },
       ],
     },
@@ -5217,20 +5841,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Uzmanlar küçük sorunları kritik olanlardan ayırt eder.",
         },
         {
-          en: "We need to distinguish this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice ayırt etmek gerekiyor.",
+          en: "Can you distinguish between these two colors?",
+          tr: "Bu iki rengi birbirinden ayırt edebilir misin?",
         },
         {
-          en: "Do you usually distinguish in similar situations?",
-          tr: "Benzer durumlarda genellikle ayırt etmek ister misin?",
+          en: "It's hard to distinguish the twins.",
+          tr: "İkizleri ayırt etmek zor.",
         },
         {
-          en: "She always tries to distinguish at the right moment.",
-          tr: "Doğru zamanda ayırt etmek için her zaman çaba gösterir.",
+          en: "What distinguishes humans from animals?",
+          tr: "İnsanı hayvanlardan **ayıran** nedir?",
         },
         {
-          en: "It is important to distinguish clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça ayırt etmek önemlidir.",
+          en: "He distinguished himself as a brave soldier.",
+          tr: "Cesur bir asker olarak **öne çıktı**.",
+        },
+        {
+          en: "Ömer can't distinguish red from green.",
+          tr: "Ömer kırmızıyı yeşilden ayırt edemiyor.",
         },
       ],
     },
@@ -5246,24 +5874,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often distract in daily practice.",
-          tr: "Günlük pratikte sık sık dikkatini dağıtmak eylemini yaparlar.",
+          en: "Don't distract me while I'm driving.",
+          tr: "Araba kullanırken **dikkatimi dağıtma**.",
         },
         {
-          en: "She distracted carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde dikkatini dağıtmak işlemini gerçekleştirdi.",
+          en: "The noise distracted the students.",
+          tr: "Gürültü öğrencilerin dikkatini dağıttı.",
         },
         {
-          en: "He distracts whenever it is needed.",
-          tr: "Gerektiğinde her zaman dikkatini dağıtmak konusunda adım atar.",
+          en: "Phones distract us from our work.",
+          tr: "Telefonlar **dikkatimizi** işimizden **uzaklaştırıyor**.",
         },
         {
-          en: "We should learn how to distract well.",
-          tr: "İyi bir şekilde dikkatini dağıtmak yöntemini öğrenmeliyiz.",
+          en: "She tried to distract the child with a toy.",
+          tr: "Çocuğun dikkatini bir oyuncakla dağıtmaya çalıştı.",
         },
         {
-          en: "People distract more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi dikkatini dağıtmak.",
+          en: "I get distracted easily when I study at home.",
+          tr: "Evde ders çalışırken **dikkatim** kolayca **dağılıyor**.",
+        },
+        {
+          en: "The television distracted Nisa from her work.",
+          tr: "Televizyon Nisa'nın dikkatini işinden dağıttı.",
         },
       ],
     },
@@ -5283,20 +5915,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Gönüllüler gıda kolileri dağıtır.",
         },
         {
-          en: "We need to distribute this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice dağıtmak gerekiyor.",
+          en: "The teacher distributes the exam papers.",
+          tr: "Öğretmen sınav kâğıtlarını dağıtıyor.",
         },
         {
-          en: "Do you usually distribute in similar situations?",
-          tr: "Benzer durumlarda genellikle dağıtmak ister misin?",
+          en: "They distributed leaflets in the street.",
+          tr: "Sokakta broşür dağıttılar.",
         },
         {
-          en: "She always tries to distribute at the right moment.",
-          tr: "Doğru zamanda dağıtmak için her zaman çaba gösterir.",
+          en: "Food was distributed to the families after the flood.",
+          tr: "Selden sonra ailelere yiyecek dağıtıldı.",
         },
         {
-          en: "It is important to distribute clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça dağıtmak önemlidir.",
+          en: "The company distributes its products all over Europe.",
+          tr: "Şirket ürünlerini Avrupa'nın her yerine dağıtıyor.",
+        },
+        {
+          en: "Ömer distributed the exam papers to the class.",
+          tr: "Ömer sınav kâğıtlarını sınıfa dağıttı.",
         },
       ],
     },
@@ -5316,20 +5952,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Yüksek müzik uyuyan komşuları rahatsız eder.",
         },
         {
-          en: "We need to disturb this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice rahatsız etmek gerekiyor.",
+          en: "Please do not disturb.",
+          tr: "Lütfen rahatsız etmeyin.",
         },
         {
-          en: "Do you usually disturb in similar situations?",
-          tr: "Benzer durumlarda genellikle rahatsız etmek ister misin?",
+          en: "I'm sorry to disturb you so late.",
+          tr: "Sizi bu kadar geç rahatsız ettiğim için özür dilerim.",
         },
         {
-          en: "She always tries to disturb at the right moment.",
-          tr: "Doğru zamanda rahatsız etmek için her zaman çaba gösterir.",
+          en: "The news disturbed me a lot.",
+          tr: "Haber beni çok **tedirgin etti**.",
         },
         {
-          en: "It is important to disturb clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça rahatsız etmek önemlidir.",
+          en: "Try not to disturb the baby. She's sleeping.",
+          tr: "Bebeği rahatsız etmemeye çalış. Uyuyor.",
+        },
+        {
+          en: "Please don't disturb Nisa while she is studying.",
+          tr: "Lütfen Nisa ders çalışırken onu rahatsız etme.",
         },
       ],
     },
@@ -5345,24 +5985,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often divorce in daily practice.",
-          tr: "Günlük pratikte sık sık boşanmak eylemini yaparlar.",
+          en: "Her parents divorced when she was ten.",
+          tr: "O on yaşındayken annesiyle babası boşandı.",
         },
         {
-          en: "She divorced carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde boşanmak işlemini gerçekleştirdi.",
+          en: "They divorced after twenty years of marriage.",
+          tr: "Yirmi yıllık evliliğin ardından boşandılar.",
         },
         {
-          en: "He divorces whenever it is needed.",
-          tr: "Gerektiğinde her zaman boşanmak konusunda adım atar.",
+          en: "He wants to divorce his wife.",
+          tr: "Eşinden boşanmak istiyor.",
         },
         {
-          en: "We should learn how to divorce well.",
-          tr: "İyi bir şekilde boşanmak yöntemini öğrenmeliyiz.",
+          en: "Many couples divorce in the first five years.",
+          tr: "Birçok çift ilk beş yıl içinde boşanıyor.",
         },
         {
-          en: "People divorce more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi boşanmak.",
+          en: "She divorced her husband and moved to London.",
+          tr: "Kocasından boşanıp Londra'ya taşındı.",
+        },
+        {
+          en: "Ömer's neighbours divorced last year.",
+          tr: "Ömer'in komşuları geçen yıl boşandı.",
         },
       ],
     },
@@ -5383,19 +6027,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Please document every step of the process.",
-          tr: "Lütfen sürecin her adımını kayda geçirin.",
+          tr: "Lütfen sürecin her adımını **kayda geçirin**.",
         },
         {
           en: "The problem has been well documented.",
           tr: "Sorun iyi belgelenmiş durumda.",
         },
         {
-          en: "She documented her trip with photos.",
-          tr: "Gezisini fotoğraflarla belgeledi.",
+          en: "Nisa documented her trip with photos.",
+          tr: "Nisa gezisini fotoğraflarla belgeledi.",
         },
         {
           en: "Doctors must document all treatment.",
-          tr: "Doktorlar tüm tedavileri kayıt altına almalıdır.",
+          tr: "Doktorlar tüm tedavileri **kayıt altına almalıdır**.",
+        },
+        {
+          en: "Nisa documents village life with her camera.",
+          tr: "Nisa köy hayatını kamerasıyla belgeliyor.",
         },
       ],
     },
@@ -5415,8 +6063,8 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Toptan kaçtı.",
         },
         {
-          en: "She dodged the question.",
-          tr: "Soruyu geçiştirdi.",
+          en: "Nisa dodged the question.",
+          tr: "Nisa soruyu **geçiştirdi**.",
         },
         {
           en: "He was accused of dodging taxes.",
@@ -5424,11 +6072,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "We dodged through the crowd.",
-          tr: "Kalabalığın arasından sıyrılarak geçtik.",
+          tr: "Kalabalığın arasından **sıyrılarak** geçtik.",
         },
         {
           en: "The boxer dodged a punch.",
-          tr: "Boksör bir yumruktan sıyrıldı.",
+          tr: "Boksör bir yumruktan **sıyrıldı**.",
+        },
+        {
+          en: "Ömer dodged the snowball and laughed.",
+          tr: "Ömer kartopundan kaçıp güldü.",
         },
       ],
     },
@@ -5449,20 +6101,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Mobil trafik perakende sitelerine hakim olur.",
         },
         {
-          en: "We need to dominate this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice hakim olmak gerekiyor.",
+          en: "The castle dominates the town.",
+          tr: "Kale kasabaya **hâkim** bir konumda duruyor.",
         },
         {
-          en: "Do you usually dominate in similar situations?",
-          tr: "Benzer durumlarda genellikle hakim olmak ister misin?",
+          en: "Our team dominated the whole match.",
+          tr: "Takımımız bütün maç boyunca **üstünlük kurdu**.",
         },
         {
-          en: "She always tries to dominate at the right moment.",
-          tr: "Doğru zamanda hakim olmak için her zaman çaba gösterir.",
+          en: "He tends to dominate conversations.",
+          tr: "Sohbetlerde hep **sözü ele alma** eğiliminde.",
         },
         {
-          en: "It is important to dominate clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça hakim olmak önemlidir.",
+          en: "The story dominated the news all week.",
+          tr: "Haber bütün hafta gündeme **damgasını vurdu**.",
+        },
+        {
+          en: "Ömer's team dominated the second half.",
+          tr: "Ömer'in takımı ikinci yarıya **hâkim oldu**.",
         },
       ],
     },
@@ -5478,24 +6134,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often donate in daily practice.",
-          tr: "Günlük pratikte sık sık bağışlamak eylemini yaparlar.",
+          en: "She donates blood twice a year.",
+          tr: "Yılda iki kez kan bağışlıyor.",
         },
         {
-          en: "She donated carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde bağışlamak işlemini gerçekleştirdi.",
+          en: "We donated our old clothes to charity.",
+          tr: "Eski kıyafetlerimizi bir yardım kuruluşuna bağışladık.",
         },
         {
-          en: "He donates whenever it is needed.",
-          tr: "Gerektiğinde her zaman bağışlamak konusunda adım atar.",
+          en: "He donated a lot of money to the hospital.",
+          tr: "Hastaneye çok para bağışladı.",
         },
         {
-          en: "We should learn how to donate well.",
-          tr: "İyi bir şekilde bağışlamak yöntemini öğrenmeliyiz.",
+          en: "Many people donate food during the holidays.",
+          tr: "Bayramlarda birçok insan yiyecek bağışlıyor.",
         },
         {
-          en: "People donate more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi bağışlamak.",
+          en: "Would you like to donate to our school library?",
+          tr: "Okul kütüphanemize **bağış yapmak** ister misiniz?",
+        },
+        {
+          en: "Nisa donated her old laptop to the school.",
+          tr: "Nisa eski dizüstü bilgisayarını okula bağışladı.",
         },
       ],
     },
@@ -5515,20 +6175,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Şirket bu yıl çevrimiçi satışlarını ikiye katlar.",
         },
         {
-          en: "We need to double this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice ikiye katlamak gerekiyor.",
+          en: "The price of the tickets doubled this year.",
+          tr: "Bilet fiyatları bu yıl **iki katına çıktı**.",
         },
         {
-          en: "Do you usually double in similar situations?",
-          tr: "Benzer durumlarda genellikle ikiye katlamak ister misin?",
+          en: "The number of students has doubled in five years.",
+          tr: "Öğrenci sayısı beş yılda ikiye katlandı.",
         },
         {
-          en: "She always tries to double at the right moment.",
-          tr: "Doğru zamanda ikiye katlamak için her zaman çaba gösterir.",
+          en: "Double the recipe if you have more guests.",
+          tr: "Daha çok misafirin varsa tarifteki miktarları **iki katına çıkar**.",
         },
         {
-          en: "It is important to double clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça ikiye katlamak önemlidir.",
+          en: "This room doubles as an office.",
+          tr: "Bu oda **aynı zamanda** ofis olarak da **kullanılıyor**.",
+        },
+        {
+          en: "Nisa's shop doubled its sales in a year.",
+          tr: "Nisa'nın dükkânı satışlarını bir yılda ikiye katladı.",
         },
       ],
     },
@@ -5546,23 +6210,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "I doubt he arrives before noon.",
-          tr: "Öğleden önce geleceğinden şüphe duyuyorum.",
+          tr: "Öğleden önce geleceğinden **şüphe duyuyorum**.",
         },
         {
-          en: "We need to doubt this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice şüphelenmek gerekiyor.",
+          en: "I doubt that he will come.",
+          tr: "Geleceğinden **şüpheliyim**.",
         },
         {
-          en: "Do you usually doubt in similar situations?",
-          tr: "Benzer durumlarda genellikle şüphelenmek ister misin?",
+          en: "Nobody doubts her talent.",
+          tr: "Kimse onun yeteneğinden **şüphe etmiyor**.",
         },
         {
-          en: "She always tries to doubt at the right moment.",
-          tr: "Doğru zamanda şüphelenmek için her zaman çaba gösterir.",
+          en: "I never doubted you for a second.",
+          tr: "Senden bir saniye bile **şüphe etmedim**.",
         },
         {
-          en: "It is important to doubt clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça şüphelenmek önemlidir.",
+          en: "She began to doubt her own decision.",
+          tr: "Kendi kararından kuşku duymaya başladı.",
+        },
+        {
+          en: "Ömer doubts that the bus will come on time.",
+          tr: "Ömer otobüsün zamanında geleceğinden kuşku duyuyor.",
         },
       ],
     },
@@ -5590,12 +6258,16 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Kıyafetleri terden sırılsıklamdı.",
         },
         {
-          en: "He drenched his salad in dressing.",
-          tr: "Salatasına bol sos döktü.",
+          en: "Ömer drenched his salad in dressing.",
+          tr: "Ömer salatasına **bol** sos **döktü**.",
         },
         {
           en: "The garden was drenched after the storm.",
           tr: "Fırtınadan sonra bahçe sırılsıklamdı.",
+        },
+        {
+          en: "A sudden shower drenched Ömer on his way home.",
+          tr: "Ani bir sağanak eve dönerken Ömer'i sırılsıklam etti.",
         },
       ],
     },
@@ -5611,24 +6283,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They often drown in daily practice.",
-          tr: "Günlük pratikte sık sık boğulmak eylemini yaparlar.",
+          en: "He almost drowned in the river as a child.",
+          tr: "Çocukken neredeyse nehirde boğuluyordu.",
         },
         {
-          en: "She drowned carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde boğulmak işlemini gerçekleştirdi.",
+          en: "Many people drown every summer.",
+          tr: "Her yaz birçok insan boğuluyor.",
         },
         {
-          en: "He drowns whenever it is needed.",
-          tr: "Gerektiğinde her zaman boğulmak konusunda adım atar.",
+          en: "The music drowned out our voices.",
+          tr: "Müzik seslerimizi **bastırdı**.",
         },
         {
-          en: "We should learn how to drown well.",
-          tr: "İyi bir şekilde boğulmak yöntemini öğrenmeliyiz.",
+          en: "Don't drown your food in sauce.",
+          tr: "Yemeğini sosa **boğma**.",
         },
         {
-          en: "People drown more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi boğulmak.",
+          en: "She was drowning in work before the holidays.",
+          tr: "Tatilden önce işe boğulmuştu.",
+        },
+        {
+          en: "Ömer saved a child who was drowning in the lake.",
+          tr: "Ömer gölde boğulmakta olan bir çocuğu kurtardı.",
         },
       ],
     },
@@ -5645,11 +6321,11 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Can you duplicate this key?",
-          tr: "Bu anahtarın kopyasını çıkarabilir misin?",
+          tr: "Bu anahtarın **kopyasını çıkarabilir** misin?",
         },
         {
           en: "Don't duplicate work that's already done.",
-          tr: "Zaten yapılmış işi tekrarlama.",
+          tr: "Zaten yapılmış işi **tekrarlama**.",
         },
         {
           en: "The file was duplicated by mistake.",
@@ -5657,11 +6333,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Scientists tried to duplicate the results.",
-          tr: "Bilim insanları sonuçları tekrarlamaya çalıştı.",
+          tr: "Bilim insanları sonuçları **tekrarlamaya** çalıştı.",
         },
         {
           en: "Her success will be hard to duplicate.",
-          tr: "Onun başarısını tekrarlamak zor olacak.",
+          tr: "Onun başarısını **tekrarlamak** zor olacak.",
+        },
+        {
+          en: "Nisa duplicated the key for her neighbour.",
+          tr: "Nisa anahtarı komşusu için çoğalttı.",
         },
       ],
     },
@@ -5679,11 +6359,11 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Don't dwell on the past.",
-          tr: "Geçmişe takılma.",
+          tr: "Geçmişe **takılma**.",
         },
         {
-          en: "She dwelt on every little mistake.",
-          tr: "Her küçük hatayı kafasına taktı.",
+          en: "Nisa dwelt on every little mistake.",
+          tr: "Nisa her küçük hatayı **kafasına taktı**.",
         },
         {
           en: "Many animals dwell in the forest.",
@@ -5695,7 +6375,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Let's not dwell on it any longer.",
-          tr: "Bunun üzerinde daha fazla durmayalım.",
+          tr: "Bunun **üzerinde** daha fazla **durmayalım**.",
+        },
+        {
+          en: "Try not to dwell on the past, Nisa.",
+          tr: "Geçmişi kafaya takmamaya çalış, Nisa.",
         },
       ],
     },
@@ -5731,6 +6415,10 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "We edit the draft together.",
           tr: "Taslağı birlikte düzenleriz.",
         },
+        {
+          en: "Nisa edits videos for a news website.",
+          tr: "Nisa bir haber sitesi için video kurguluyor.",
+        },
       ],
     },
     {
@@ -5749,20 +6437,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Okullar gençleri gelecek için eğitir.",
         },
         {
-          en: "We need to educate this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice eğitmek gerekiyor.",
+          en: "Parents should educate their children about money.",
+          tr: "Anne babalar çocuklarını para konusunda **bilinçlendirmeli**.",
         },
         {
-          en: "Do you usually educate in similar situations?",
-          tr: "Benzer durumlarda genellikle eğitmek ister misin?",
+          en: "She was educated in France.",
+          tr: "Fransa'da eğitim aldı.",
         },
         {
-          en: "She always tries to educate at the right moment.",
-          tr: "Doğru zamanda eğitmek için her zaman çaba gösterir.",
+          en: "The campaign educates people about healthy eating.",
+          tr: "Kampanya insanları sağlıklı beslenme konusunda **bilgilendiriyor**.",
         },
         {
-          en: "It is important to educate clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça eğitmek önemlidir.",
+          en: "We need to educate young drivers about safety.",
+          tr: "Genç sürücüleri güvenlik konusunda eğitmemiz gerekiyor.",
+        },
+        {
+          en: "Nisa's project educates farmers about saving water.",
+          tr: "Nisa'nın projesi çiftçileri su tasarrufu konusunda eğitiyor.",
         },
       ],
     },
@@ -5779,23 +6471,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Could you elaborate on your idea?",
-          tr: "Fikrini biraz açabilir misin?",
+          tr: "Fikrini biraz **açabilir** misin?",
         },
         {
           en: "He refused to elaborate.",
-          tr: "Ayrıntı vermeyi reddetti.",
+          tr: "**Ayrıntı vermeyi** reddetti.",
         },
         {
-          en: "She elaborated on her plans for the future.",
-          tr: "Gelecek planlarını ayrıntılı anlattı.",
+          en: "Nisa elaborated on her plans for the future.",
+          tr: "Nisa gelecek planlarını **ayrıntılı anlattı**.",
         },
         {
           en: "The minister didn't elaborate on the details.",
-          tr: "Bakan ayrıntılara girmedi.",
+          tr: "Bakan **ayrıntılara girmedi**.",
         },
         {
           en: "Let me elaborate a little.",
-          tr: "Biraz daha açayım.",
+          tr: "Biraz daha **açayım**.",
+        },
+        {
+          en: "Could you elaborate on your idea, Ömer?",
+          tr: "Fikrini ayrıntılandırabilir misin, Ömer?",
         },
       ],
     },
@@ -5815,20 +6511,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Üyeler her iki yılda bir başkan seçer.",
         },
         {
-          en: "We need to elect this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice seçmek gerekiyor.",
+          en: "The people elected a new president.",
+          tr: "Halk yeni bir cumhurbaşkanı seçti.",
         },
         {
-          en: "Do you usually elect in similar situations?",
-          tr: "Benzer durumlarda genellikle seçmek ister misin?",
+          en: "She was elected class representative.",
+          tr: "Sınıf temsilcisi seçildi.",
         },
         {
-          en: "She always tries to elect at the right moment.",
-          tr: "Doğru zamanda seçmek için her zaman çaba gösterir.",
+          en: "Who will they elect as mayor?",
+          tr: "Belediye başkanı olarak kimi seçecekler?",
         },
         {
-          en: "It is important to elect clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça seçmek önemlidir.",
+          en: "He was elected to parliament in 2018.",
+          tr: "2018'de milletvekili seçildi.",
+        },
+        {
+          en: "The students elected Nisa as class president.",
+          tr: "Öğrenciler Nisa'yı sınıf başkanı seçti.",
         },
       ],
     },
@@ -5848,20 +6548,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Uzun kayıtlardan desenler ortaya çıkar.",
         },
         {
-          en: "We need to emerge this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice ortaya çıkmak gerekiyor.",
+          en: "The sun emerged from behind the clouds.",
+          tr: "Güneş bulutların arkasından **çıktı**.",
         },
         {
-          en: "Do you usually emerge in similar situations?",
-          tr: "Benzer durumlarda genellikle ortaya çıkmak ister misin?",
+          en: "New problems emerged during the project.",
+          tr: "Proje sırasında yeni sorunlar ortaya çıktı.",
         },
         {
-          en: "She always tries to emerge at the right moment.",
-          tr: "Doğru zamanda ortaya çıkmak için her zaman çaba gösterir.",
+          en: "She emerged from the meeting looking happy.",
+          tr: "Toplantıdan mutlu bir yüzle **çıktı**.",
         },
         {
-          en: "It is important to emerge clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça ortaya çıkmak önemlidir.",
+          en: "The truth finally emerged after many years.",
+          tr: "Gerçek yıllar sonra nihayet ortaya çıktı.",
+        },
+        {
+          en: "Ömer emerged from the cave covered in mud.",
+          tr: "Ömer mağaradan çamur içinde ortaya çıktı.",
         },
       ],
     },
@@ -5881,20 +6585,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Konuşmacı ekip çalışmasının önemini vurguluyor.",
         },
         {
-          en: "We need to emphasize this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice vurgulamak gerekiyor.",
+          en: "She emphasized the importance of sleep.",
+          tr: "Uykunun önemini vurguladı.",
         },
         {
-          en: "Do you usually emphasize in similar situations?",
-          tr: "Benzer durumlarda genellikle vurgulamak ister misin?",
+          en: "I want to emphasize that this is only a test.",
+          tr: "Bunun sadece bir deneme olduğunu vurgulamak istiyorum.",
         },
         {
-          en: "She always tries to emphasize at the right moment.",
-          tr: "Doğru zamanda vurgulamak için her zaman çaba gösterir.",
+          en: "The teacher emphasized the key points again.",
+          tr: "Öğretmen ana noktaları tekrar vurguladı.",
         },
         {
-          en: "It is important to emphasize clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça vurgulamak önemlidir.",
+          en: "He always emphasizes the need for hard work.",
+          tr: "Sıkı çalışmanın gerekliliğinin hep **altını çizer**.",
+        },
+        {
+          en: "Nisa emphasized the importance of clean water.",
+          tr: "Nisa temiz suyun önemini vurguladı.",
         },
       ],
     },
@@ -5914,20 +6622,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Bu özellik daha hızlı dosya paylaşımına olanak sağlar.",
         },
         {
-          en: "We need to enable this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice olanak sağlamak gerekiyor.",
+          en: "The money will enable us to buy new books.",
+          tr: "Para yeni kitaplar almamızı **sağlayacak**.",
         },
         {
-          en: "Do you usually enable in similar situations?",
-          tr: "Benzer durumlarda genellikle olanak sağlamak ister misin?",
+          en: "The internet enables people to work from home.",
+          tr: "İnternet insanların evden çalışmasına olanak sağlıyor.",
         },
         {
-          en: "She always tries to enable at the right moment.",
-          tr: "Doğru zamanda olanak sağlamak için her zaman çaba gösterir.",
+          en: "Glasses enable him to read small letters.",
+          tr: "Gözlük küçük harfleri okuyabilmesini **sağlıyor**.",
         },
         {
-          en: "It is important to enable clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça olanak sağlamak önemlidir.",
+          en: "Please enable cookies in your browser.",
+          tr: "Lütfen tarayıcınızda çerezleri **etkinleştirin**.",
+        },
+        {
+          en: "The scholarship enabled Nisa to study in Paris.",
+          tr: "Burs Nisa'ya Paris'te okuma olanağı sağladı.",
         },
       ],
     },
@@ -5944,24 +6656,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They try to enclose whenever necessary.",
-          tr: "Gerektiğinde her zaman çevrelemek için çalışırlar.",
+          en: "Please enclose a copy of your passport.",
+          tr: "Lütfen pasaportunuzun bir kopyasını **ekleyin**.",
         },
         {
-          en: "She enclosed the situation carefully yesterday.",
-          tr: "Dün durumu dikkatle çevrelemek amacıyla ele aldı.",
+          en: "I enclose a photo with this letter.",
+          tr: "Bu mektupla **birlikte** bir fotoğraf **gönderiyorum**.",
         },
         {
-          en: "He encloses effectively in his work.",
-          tr: "İşinde etkili şekilde çevrelemek konusunda başarılıdır.",
+          en: "A high wall encloses the garden.",
+          tr: "Bahçeyi yüksek bir duvar çevreliyor.",
         },
         {
-          en: "We should learn how to enclose properly.",
-          tr: "Doğru bir şekilde çevrelemek yöntemini öğrenmeliyiz.",
+          en: "The farm is enclosed by a wooden fence.",
+          tr: "Çiftlik ahşap bir çitle **çevrili**.",
         },
         {
-          en: "People enclose more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi çevrelemek.",
+          en: "She enclosed a check in the envelope.",
+          tr: "Zarfın **içine** bir çek **koydu**.",
+        },
+        {
+          en: "Ömer enclosed a photo with his letter.",
+          tr: "Ömer mektubuyla birlikte zarfa bir fotoğraf koydu.",
         },
       ],
     },
@@ -5996,6 +6712,10 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "They encoded the file for security.",
           tr: "Güvenlik için dosyayı şifrelediler.",
         },
+        {
+          en: "The program encodes every message Nisa sends.",
+          tr: "Program Nisa'nın gönderdiği her mesajı şifreliyor.",
+        },
       ],
     },
     {
@@ -6014,20 +6734,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Geliştiriciler testlerde hatalarla karşılaşır.",
         },
         {
-          en: "We need to encounter this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice karşılaşmak gerekiyor.",
+          en: "We encountered a few problems on the way.",
+          tr: "Yolda birkaç sorunla karşılaştık.",
         },
         {
-          en: "Do you usually encounter in similar situations?",
-          tr: "Benzer durumlarda genellikle karşılaşmak ister misin?",
+          en: "I encountered an old friend at the airport.",
+          tr: "Havaalanında eski bir arkadaşıma **rastladım**.",
         },
         {
-          en: "She always tries to encounter at the right moment.",
-          tr: "Doğru zamanda karşılaşmak için her zaman çaba gösterir.",
+          en: "Tourists may encounter wild animals in the park.",
+          tr: "Turistler parkta vahşi hayvanlarla karşılaşabilir.",
         },
         {
-          en: "It is important to encounter clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça karşılaşmak önemlidir.",
+          en: "She encountered a lot of difficulties in her first job.",
+          tr: "İlk işinde birçok zorlukla karşılaştı.",
+        },
+        {
+          en: "Ömer encountered a bear on the mountain path.",
+          tr: "Ömer dağ yolunda bir ayıyla karşılaştı.",
         },
       ],
     },
@@ -6048,20 +6772,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Bu antik duvarlar yüzyıllar süren sert rüzgarlara dayanır.",
         },
         {
-          en: "We need to endure this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice dayanmak gerekiyor.",
+          en: "She endured a lot of pain after the accident.",
+          tr: "Kazadan sonra çok acı **çekti**.",
         },
         {
-          en: "Do you usually endure in similar situations?",
-          tr: "Benzer durumlarda genellikle dayanmak ister misin?",
+          en: "I can't endure this noise any longer.",
+          tr: "Bu gürültüye daha fazla katlanamıyorum.",
         },
         {
-          en: "She always tries to endure at the right moment.",
-          tr: "Doğru zamanda dayanmak için her zaman çaba gösterir.",
+          en: "Their friendship endured for fifty years.",
+          tr: "Arkadaşlıkları elli yıl **sürdü**.",
         },
         {
-          en: "It is important to endure clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça dayanmak önemlidir.",
+          en: "The soldiers endured cold and hunger.",
+          tr: "Askerler soğuğa ve açlığa katlandı.",
+        },
+        {
+          en: "Nisa endured the long wait without complaining.",
+          tr: "Nisa uzun bekleyişe şikâyet etmeden katlandı.",
         },
       ],
     },
@@ -6082,7 +6810,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "They enlarged the kitchen.",
-          tr: "Mutfağı genişlettiler.",
+          tr: "Mutfağı **genişlettiler**.",
         },
         {
           en: "The image was enlarged to show details.",
@@ -6095,6 +6823,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "Her pupils enlarged in the dark.",
           tr: "Karanlıkta göz bebekleri büyüdü.",
+        },
+        {
+          en: "Nisa enlarged the photo and put it on the wall.",
+          tr: "Nisa fotoğrafı büyütüp duvara astı.",
         },
       ],
     },
@@ -6111,7 +6843,7 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Please ensure that all doors are locked.",
-          tr: "Lütfen tüm kapıların kilitli olduğundan emin olun.",
+          tr: "Lütfen tüm kapıların kilitli olduğundan **emin olun**.",
         },
         {
           en: "We must ensure everyone is safe.",
@@ -6128,6 +6860,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "Check the address to ensure the letter arrives.",
           tr: "Mektubun ulaşması için adresi kontrol et.",
+        },
+        {
+          en: "Please ensure that the door is locked, Ömer.",
+          tr: "Lütfen kapının kilitli olmasını sağla, Ömer.",
         },
       ],
     },
@@ -6147,86 +6883,98 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Lisanslar ücretsiz güncelleme hakkı verir.",
         },
         {
-          en: "We need to entitle this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice hak vermek gerekiyor.",
+          en: "This ticket entitles you to a free drink.",
+          tr: "Bu bilet size ücretsiz bir içecek hakkı veriyor.",
         },
         {
-          en: "Do you usually entitle in similar situations?",
-          tr: "Benzer durumlarda genellikle hak vermek ister misin?",
+          en: "Every child is entitled to education.",
+          tr: "Her çocuğun eğitim **hakkı vardır**.",
         },
         {
-          en: "She always tries to entitle at the right moment.",
-          tr: "Doğru zamanda hak vermek için her zaman çaba gösterir.",
+          en: "Members are entitled to a discount.",
+          tr: "Üyeler indirim almaya **hak kazanır**.",
         },
         {
-          en: "It is important to entitle clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça hak vermek önemlidir.",
+          en: "Her first novel was entitled \"The Long Road\".",
+          tr: "İlk romanının **adı** \"Uzun Yol\" idi.",
+        },
+        {
+          en: "This card entitles Nisa to a ten percent discount.",
+          tr: "Bu kart Nisa'ya yüzde on indirim hakkı veriyor.",
         },
       ],
     },
     {
       id: "1-186",
       en: "envy",
-      tr: "envy",
+      tr: "imrenmek, kıskanmak",
       verbType: "Main Verb",
       pronunciation: "envy",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "envy" },
+        { partOfSpeech: "fiil", tr: "imrenmek, kıskanmak" },
       ],
       examples: [
         {
-          en: "They often envy in daily practice.",
-          tr: "Günlük pratikte sık sık envy eylemini yaparlar.",
+          en: "I envy people who can sing well.",
+          tr: "İyi şarkı söyleyebilen insanlara **imreniyorum**.",
         },
         {
-          en: "She envied carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde envy işlemini gerçekleştirdi.",
+          en: "She envies her sister's beautiful hair.",
+          tr: "Kız kardeşinin güzel saçlarını **kıskanıyor**.",
         },
         {
-          en: "He envies whenever it is needed.",
-          tr: "Gerektiğinde her zaman envy konusunda adım atar.",
+          en: "Many people envied his success.",
+          tr: "Birçok kişi onun başarısını **kıskandı**.",
         },
         {
-          en: "We should learn how to envy well.",
-          tr: "İyi bir şekilde envy yöntemini öğrenmeliyiz.",
+          en: "I don't envy you. That job sounds really hard.",
+          tr: "**Yerinde olmak** istemezdim. O iş gerçekten zor görünüyor.",
         },
         {
-          en: "People envy more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi envy.",
+          en: "Don't envy others. Be happy with what you have.",
+          tr: "Başkalarını **kıskanma**. Sahip olduklarınla mutlu ol.",
+        },
+        {
+          en: "Ömer envies people who can sleep on planes.",
+          tr: "Ömer uçakta uyuyabilen insanlara **imrenir**.",
         },
       ],
     },
     {
       id: "1-187",
       en: "equip",
-      tr: "equip",
+      tr: "donatmak, sağlamak",
       verbType: "Main Verb",
       pronunciation: "equip",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "equip" },
+        { partOfSpeech: "fiil", tr: "donatmak, sağlamak" },
       ],
       examples: [
         {
-          en: "They often equip in daily practice.",
-          tr: "Günlük pratikte sık sık equip eylemini yaparlar.",
+          en: "The school equipped every classroom with a computer.",
+          tr: "Okul her sınıfı bir bilgisayarla **donattı**.",
         },
         {
-          en: "She equiped carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde equip işlemini gerçekleştirdi.",
+          en: "The kitchen is equipped with modern machines.",
+          tr: "Mutfak modern makinelerle **donatılmış**.",
         },
         {
-          en: "He equips whenever it is needed.",
-          tr: "Gerektiğinde her zaman equip konusunda adım atar.",
+          en: "They equipped the soldiers with new uniforms.",
+          tr: "Askerlere yeni üniformalar **sağladılar**.",
         },
         {
-          en: "We should learn how to equip well.",
-          tr: "İyi bir şekilde equip yöntemini öğrenmeliyiz.",
+          en: "This course will equip you with useful skills.",
+          tr: "Bu kurs sana faydalı beceriler **kazandıracak**.",
         },
         {
-          en: "People equip more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi equip.",
+          en: "We need to equip the team for the trip.",
+          tr: "Ekibi gezi için gerekli malzemelerle **donatmamız** gerekiyor.",
+        },
+        {
+          en: "Nisa equipped her kitchen with modern machines.",
+          tr: "Nisa mutfağını modern makinelerle **donattı**.",
         },
       ],
     },
@@ -6243,24 +6991,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "They try to erase whenever necessary.",
-          tr: "Gerektiğinde her zaman silmek için çalışırlar.",
+          en: "Erase the board before the next lesson.",
+          tr: "Bir sonraki dersten önce tahtayı sil.",
         },
         {
-          en: "She erased the situation carefully yesterday.",
-          tr: "Dün durumu dikkatle silmek amacıyla ele aldı.",
+          en: "I accidentally erased all my photos.",
+          tr: "Yanlışlıkla bütün fotoğraflarımı sildim.",
         },
         {
-          en: "He erases effectively in his work.",
-          tr: "İşinde etkili şekilde silmek konusunda başarılıdır.",
+          en: "You can't erase the past.",
+          tr: "Geçmişi silemezsin.",
         },
         {
-          en: "We should learn how to erase properly.",
-          tr: "Doğru bir şekilde silmek yöntemini öğrenmeliyiz.",
+          en: "Use a pencil so you can erase your mistakes.",
+          tr: "Hatalarını silebilmen için kurşun kalem kullan.",
         },
         {
-          en: "People erase more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi silmek.",
+          en: "Time can't erase these memories.",
+          tr: "Zaman bu anıları silemez.",
+        },
+        {
+          en: "Ömer accidentally erased all his holiday photos.",
+          tr: "Ömer yanlışlıkla bütün tatil fotoğraflarını sildi.",
         },
       ],
     },
@@ -6285,7 +7037,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Guards escorted the prisoner to court.",
-          tr: "Gardiyanlar mahkumu mahkemeye götürdü.",
+          tr: "Gardiyanlar mahkumu mahkemeye **götürdü**.",
         },
         {
           en: "A guide will escort you around the museum.",
@@ -6293,7 +7045,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "She was escorted out of the building.",
-          tr: "Binadan çıkarıldı.",
+          tr: "Binadan **çıkarıldı**.",
+        },
+        {
+          en: "Two guards escorted the singer to her car.",
+          tr: "İki koruma şarkıcıya arabasına kadar eşlik etti.",
         },
       ],
     },
@@ -6313,20 +7069,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "İstanbul'da yeni bir araştırma merkezi kuruyorlar.",
         },
         {
-          en: "We need to establish this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice kurmak gerekiyor.",
+          en: "The school was established in 1950.",
+          tr: "Okul 1950'de kuruldu.",
         },
         {
-          en: "Do you usually establish in similar situations?",
-          tr: "Benzer durumlarda genellikle kurmak ister misin?",
+          en: "They want to establish a business in Turkey.",
+          tr: "Türkiye'de bir iş kurmak istiyorlar.",
         },
         {
-          en: "She always tries to establish at the right moment.",
-          tr: "Doğru zamanda kurmak için her zaman çaba gösterir.",
+          en: "The police are trying to establish what happened.",
+          tr: "Polis neler olduğunu **tespit etmeye** çalışıyor.",
         },
         {
-          en: "It is important to establish clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça kurmak önemlidir.",
+          en: "She quickly established herself as a talented writer.",
+          tr: "Kısa sürede yetenekli bir yazar olarak kendini **kabul ettirdi**.",
+        },
+        {
+          en: "Nisa established her own company at twenty-five.",
+          tr: "Nisa yirmi beş yaşında kendi şirketini kurdu.",
         },
       ],
     },
@@ -6346,20 +7106,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Mühendisler maliyetleri doğru tahmin eder.",
         },
         {
-          en: "We need to estimate this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice tahmin etmek gerekiyor.",
+          en: "Can you estimate how long the work will take?",
+          tr: "İşin ne kadar süreceğini tahmin edebilir misin?",
         },
         {
-          en: "Do you usually estimate in similar situations?",
-          tr: "Benzer durumlarda genellikle tahmin etmek ister misin?",
+          en: "The cost was estimated at two million dollars.",
+          tr: "Maliyetin iki milyon dolar olduğu tahmin edildi.",
         },
         {
-          en: "She always tries to estimate at the right moment.",
-          tr: "Doğru zamanda tahmin etmek için her zaman çaba gösterir.",
+          en: "It's hard to estimate the number of people here.",
+          tr: "Buradaki insan sayısını tahmin etmek zor.",
         },
         {
-          en: "It is important to estimate clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça tahmin etmek önemlidir.",
+          en: "Scientists estimate that the earth is billions of years old.",
+          tr: "Bilim insanları dünyanın milyarlarca yaşında olduğunu tahmin ediyor.",
+        },
+        {
+          en: "Ömer estimated that the repair would take two days.",
+          tr: "Ömer tamirin iki gün süreceğini tahmin etti.",
         },
       ],
     },
@@ -6388,11 +7152,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The thief evaded capture.",
-          tr: "Hırsız yakalanmaktan kurtuldu.",
+          tr: "Hırsız yakalanmaktan **kurtuldu**.",
         },
         {
           en: "Don't try to evade responsibility.",
           tr: "Sorumluluktan kaçmaya çalışma.",
+        },
+        {
+          en: "The minister evaded the journalist's question.",
+          tr: "Bakan gazetecinin sorusundan kaçtı.",
         },
       ],
     },
@@ -6413,11 +7181,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Our hopes evaporated.",
-          tr: "Umutlarımız uçup gitti.",
+          tr: "Umutlarımız **uçup gitti**.",
         },
         {
           en: "Leave the sauce to let some liquid evaporate.",
-          tr: "Suyunun bir kısmı uçsun diye sosu bırak.",
+          tr: "Suyunun bir kısmı **uçsun** diye sosu bırak.",
         },
         {
           en: "Her anger evaporated when she saw him.",
@@ -6425,7 +7193,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The puddles evaporated quickly.",
-          tr: "Su birikintileri hızla kurudu.",
+          tr: "Su birikintileri hızla **kurudu**.",
+        },
+        {
+          en: "The puddles evaporated in the hot sun.",
+          tr: "Su birikintileri sıcak güneşte buharlaştı.",
         },
       ],
     },
@@ -6445,20 +7217,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Doktorlar hastaları dikkatle inceler.",
         },
         {
-          en: "We need to examine this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice incelemek gerekiyor.",
+          en: "The doctor examined my throat.",
+          tr: "Doktor boğazımı **muayene etti**.",
         },
         {
-          en: "Do you usually examine in similar situations?",
-          tr: "Benzer durumlarda genellikle incelemek ister misin?",
+          en: "The police examined the car for clues.",
+          tr: "Polis ipucu bulmak için arabayı inceledi.",
         },
         {
-          en: "She always tries to examine at the right moment.",
-          tr: "Doğru zamanda incelemek için her zaman çaba gösterir.",
+          en: "We will examine the problem in the next lesson.",
+          tr: "Sorunu bir sonraki derste inceleyeceğiz.",
         },
         {
-          en: "It is important to examine clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça incelemek önemlidir.",
+          en: "Students are examined at the end of each year.",
+          tr: "Öğrenciler her yılın sonunda **sınava tabi tutulur**.",
+        },
+        {
+          en: "The vet examined Nisa's cat carefully.",
+          tr: "Veteriner Nisa'nın kedisini dikkatle inceledi.",
         },
       ],
     },
@@ -6478,20 +7254,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Şirket hizmetlerini yeni şehirlere genişletiyor.",
         },
         {
-          en: "We need to expand this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice genişletmek gerekiyor.",
+          en: "The company wants to expand into Asia.",
+          tr: "Şirket Asya'ya **açılmak** istiyor.",
         },
         {
-          en: "Do you usually expand in similar situations?",
-          tr: "Benzer durumlarda genellikle genişletmek ister misin?",
+          en: "Metal expands when it gets hot.",
+          tr: "Metal ısınınca **genleşir**.",
         },
         {
-          en: "She always tries to expand at the right moment.",
-          tr: "Doğru zamanda genişletmek için her zaman çaba gösterir.",
+          en: "Reading expands your knowledge.",
+          tr: "Okumak bilgini genişletir.",
         },
         {
-          en: "It is important to expand clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça genişletmek önemlidir.",
+          en: "The city has expanded a lot in recent years.",
+          tr: "Şehir son yıllarda çok **büyüdü**.",
+        },
+        {
+          en: "Ömer wants to expand his restaurant next year.",
+          tr: "Ömer gelecek yıl restoranını genişletmek istiyor.",
         },
       ],
     },
@@ -6511,20 +7291,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Laboratuvarlar yeni alaşımlarla deney yapar.",
         },
         {
-          en: "We need to experiment this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice deney yapmak gerekiyor.",
+          en: "Children love to experiment with colors.",
+          tr: "Çocuklar renklerle **denemeler yapmaya** bayılır.",
         },
         {
-          en: "Do you usually experiment in similar situations?",
-          tr: "Benzer durumlarda genellikle deney yapmak ister misin?",
+          en: "Scientists experiment on plants to find new medicines.",
+          tr: "Bilim insanları yeni ilaçlar bulmak için bitkiler üzerinde deney yapıyor.",
         },
         {
-          en: "She always tries to experiment at the right moment.",
-          tr: "Doğru zamanda deney yapmak için her zaman çaba gösterir.",
+          en: "She likes to experiment in the kitchen.",
+          tr: "Mutfakta yeni şeyler **denemeyi** sever.",
         },
         {
-          en: "It is important to experiment clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça deney yapmak önemlidir.",
+          en: "Many companies refuse to experiment on animals.",
+          tr: "Birçok şirket hayvanlar üzerinde deney yapmayı reddediyor.",
+        },
+        {
+          en: "Nisa likes to experiment with new spices.",
+          tr: "Nisa yeni baharatlarla deney yapmayı sever.",
         },
       ],
     },
@@ -6545,53 +7329,61 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Siteler hızlı önbellekten faydalanır.",
         },
         {
-          en: "We need to exploit this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice faydalanmak gerekiyor.",
+          en: "The company exploits its workers.",
+          tr: "Şirket çalışanlarını sömürüyor.",
         },
         {
-          en: "Do you usually exploit in similar situations?",
-          tr: "Benzer durumlarda genellikle faydalanmak ister misin?",
+          en: "We should exploit the sun's energy better.",
+          tr: "Güneş enerjisinden daha iyi **yararlanmalıyız**.",
         },
         {
-          en: "She always tries to exploit at the right moment.",
-          tr: "Doğru zamanda faydalanmak için her zaman çaba gösterir.",
+          en: "He exploited her kindness for his own benefit.",
+          tr: "Onun iyiliğini kendi çıkarı için **kullandı**.",
         },
         {
-          en: "It is important to exploit clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça faydalanmak önemlidir.",
+          en: "The team exploited every mistake the other side made.",
+          tr: "Takım rakibin yaptığı her hatayı **değerlendirdi**.",
+        },
+        {
+          en: "The company exploits the river to produce energy.",
+          tr: "Şirket enerji üretmek için nehirden faydalanıyor.",
         },
       ],
     },
     {
       id: "1-198",
       en: "export",
-      tr: "export",
+      tr: "ihraç etmek, dışa aktarmak",
       verbType: "Main Verb",
       pronunciation: "export",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "export" },
+        { partOfSpeech: "fiil", tr: "ihraç etmek, dışa aktarmak" },
       ],
       examples: [
         {
-          en: "They often export in daily practice.",
-          tr: "Günlük pratikte sık sık export eylemini yaparlar.",
+          en: "Turkey exports a lot of fruit to Europe.",
+          tr: "Türkiye Avrupa'ya çok miktarda meyve **ihraç ediyor**.",
         },
         {
-          en: "She exported carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde export işlemini gerçekleştirdi.",
+          en: "The factory exports most of its products.",
+          tr: "Fabrika ürünlerinin çoğunu **ihraç ediyor**.",
         },
         {
-          en: "He exports whenever it is needed.",
-          tr: "Gerektiğinde her zaman export konusunda adım atar.",
+          en: "You can export the table as a PDF.",
+          tr: "Tabloyu PDF olarak **dışa aktarabilirsin**.",
         },
         {
-          en: "We should learn how to export well.",
-          tr: "İyi bir şekilde export yöntemini öğrenmeliyiz.",
+          en: "The country exported more cars this year.",
+          tr: "Ülke bu yıl daha fazla araba **ihraç etti**.",
         },
         {
-          en: "People export more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi export.",
+          en: "They want to export their olive oil to Japan.",
+          tr: "Zeytinyağlarını Japonya'ya **ihraç etmek** istiyorlar.",
+        },
+        {
+          en: "Ömer's company exports olive oil to Germany.",
+          tr: "Ömer'in şirketi Almanya'ya zeytinyağı **ihraç ediyor**.",
         },
       ],
     },
@@ -6612,20 +7404,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Açık pencereler odaları esintiye maruz bırakır.",
         },
         {
-          en: "We need to expose this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice maruz bırakmak gerekiyor.",
+          en: "Don't expose your skin to the sun for too long.",
+          tr: "Cildini uzun süre güneşe maruz bırakma.",
         },
         {
-          en: "Do you usually expose in similar situations?",
-          tr: "Benzer durumlarda genellikle maruz bırakmak ister misin?",
+          en: "The newspaper exposed the minister's lies.",
+          tr: "Gazete bakanın yalanlarını ortaya çıkardı.",
         },
         {
-          en: "She always tries to expose at the right moment.",
-          tr: "Doğru zamanda maruz bırakmak için her zaman çaba gösterir.",
+          en: "Workers were exposed to dangerous chemicals.",
+          tr: "İşçiler tehlikeli kimyasallara **maruz kaldı**.",
         },
         {
-          en: "It is important to expose clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça maruz bırakmak önemlidir.",
+          en: "Travel exposes children to new cultures.",
+          tr: "Seyahat çocukları yeni kültürlerle **tanıştırır**.",
+        },
+        {
+          en: "Don't expose the plants to direct sunlight, Nisa.",
+          tr: "Bitkileri doğrudan güneş ışığına maruz bırakma, Nisa.",
         },
       ],
     },
@@ -6641,24 +7437,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She expresses her thoughts clearly in class.",
-          tr: "Derste düşüncelerini açıkça ifade eder.",
+          en: "Nisa expresses her thoughts clearly in class.",
+          tr: "Nisa derste düşüncelerini açıkça ifade eder.",
         },
         {
-          en: "We need to express this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice ifade etmek gerekiyor.",
+          en: "Music helps me express my feelings.",
+          tr: "Müzik duygularımı ifade etmeme yardımcı oluyor.",
         },
         {
-          en: "Do you usually express in similar situations?",
-          tr: "Benzer durumlarda genellikle ifade etmek ister misin?",
+          en: "She expressed her thanks to everyone.",
+          tr: "Herkese teşekkürlerini **iletti**.",
         },
         {
-          en: "She always tries to express at the right moment.",
-          tr: "Doğru zamanda ifade etmek için her zaman çaba gösterir.",
+          en: "It's hard to express this in English.",
+          tr: "Bunu İngilizce ifade etmek zor.",
         },
         {
-          en: "It is important to express clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça ifade etmek önemlidir.",
+          en: "The children express themselves through art.",
+          tr: "Çocuklar kendilerini sanat yoluyla ifade ediyor.",
+        },
+        {
+          en: "Ömer finds it difficult to express his feelings.",
+          tr: "Ömer duygularını ifade etmekte zorlanıyor.",
         },
       ],
     },
@@ -6679,119 +7479,135 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Kütüphane haziranda çalışma saatlerini uzatır.",
         },
         {
-          en: "We need to extend this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice uzatmak gerekiyor.",
+          en: "I want to extend my visa for another month.",
+          tr: "Vizemi bir ay daha uzatmak istiyorum.",
         },
         {
-          en: "Do you usually extend in similar situations?",
-          tr: "Benzer durumlarda genellikle uzatmak ister misin?",
+          en: "They extended the house by adding a new room.",
+          tr: "Yeni bir oda ekleyerek evi genişlettiler.",
         },
         {
-          en: "She always tries to extend at the right moment.",
-          tr: "Doğru zamanda uzatmak için her zaman çaba gösterir.",
+          en: "The park extends to the river.",
+          tr: "Park nehre kadar **uzanıyor**.",
         },
         {
-          en: "It is important to extend clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça uzatmak önemlidir.",
+          en: "The deadline has been extended to Friday.",
+          tr: "Son teslim tarihi cumaya uzatıldı.",
+        },
+        {
+          en: "Nisa extended her holiday by three days.",
+          tr: "Nisa tatilini üç gün uzattı.",
         },
       ],
     },
     {
       id: "1-202",
       en: "extract",
-      tr: "extract",
+      tr: "çıkarmak, çekmek",
       verbType: "Main Verb",
       pronunciation: "extract",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "extract" },
+        { partOfSpeech: "fiil", tr: "çıkarmak, çekmek" },
       ],
       examples: [
         {
-          en: "They often extract in daily practice.",
-          tr: "Günlük pratikte sık sık extract eylemini yaparlar.",
+          en: "The dentist extracted two of my teeth.",
+          tr: "Dişçi iki dişimi **çekti**.",
         },
         {
-          en: "She extracted carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde extract işlemini gerçekleştirdi.",
+          en: "Oil is extracted from olives.",
+          tr: "Yağ zeytinden **elde edilir**.",
         },
         {
-          en: "He extracts whenever it is needed.",
-          tr: "Gerektiğinde her zaman extract konusunda adım atar.",
+          en: "They extract gold from the mountain.",
+          tr: "Dağdan altın **çıkarıyorlar**.",
         },
         {
-          en: "We should learn how to extract well.",
-          tr: "İyi bir şekilde extract yöntemini öğrenmeliyiz.",
+          en: "She extracted the important information from the report.",
+          tr: "Rapordan önemli bilgileri **çıkardı**.",
         },
         {
-          en: "People extract more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi extract.",
+          en: "The machine extracts juice from oranges.",
+          tr: "Makine portakallardan meyve suyu **çıkarıyor**.",
+        },
+        {
+          en: "The dentist extracted one of Ömer's teeth.",
+          tr: "Diş hekimi Ömer'in dişlerinden birini **çekti**.",
         },
       ],
     },
     {
       id: "1-203",
       en: "fade",
-      tr: "fade",
+      tr: "solmak, yavaş yavaş kaybolmak",
       verbType: "Main Verb",
       pronunciation: "fade",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "fade" },
+        { partOfSpeech: "fiil", tr: "solmak, yavaş yavaş kaybolmak" },
       ],
       examples: [
         {
-          en: "They often fade in daily practice.",
-          tr: "Günlük pratikte sık sık fade eylemini yaparlar.",
+          en: "The colors of the curtains faded in the sun.",
+          tr: "Perdelerin rengi güneşte **soldu**.",
         },
         {
-          en: "She faded carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde fade işlemini gerçekleştirdi.",
+          en: "The music slowly faded away.",
+          tr: "Müzik yavaş yavaş **kayboldu**.",
         },
         {
-          en: "He fades whenever it is needed.",
-          tr: "Gerektiğinde her zaman fade konusunda adım atar.",
+          en: "Her smile faded when she heard the news.",
+          tr: "Haberi duyunca gülümsemesi **kayboldu**.",
         },
         {
-          en: "We should learn how to fade well.",
-          tr: "İyi bir şekilde fade yöntemini öğrenmeliyiz.",
+          en: "My memories of that day are starting to fade.",
+          tr: "O güne dair anılarım **silinmeye** başlıyor.",
         },
         {
-          en: "People fade more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi fade.",
+          en: "Jeans fade after many washes.",
+          tr: "Kot pantolonlar çok yıkandıktan sonra **solar**.",
+        },
+        {
+          en: "Nisa's blue curtains have faded in the sun.",
+          tr: "Nisa'nın mavi perdeleri güneşte **soldu**.",
         },
       ],
     },
     {
       id: "1-204",
       en: "faint",
-      tr: "faint",
+      tr: "bayılmak",
       verbType: "Main Verb",
       pronunciation: "faint",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "faint" },
+        { partOfSpeech: "fiil", tr: "bayılmak" },
       ],
       examples: [
         {
-          en: "They often faint in daily practice.",
-          tr: "Günlük pratikte sık sık faint eylemini yaparlar.",
+          en: "She fainted because of the heat.",
+          tr: "Sıcak yüzünden **bayıldı**.",
         },
         {
-          en: "She fainted carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde faint işlemini gerçekleştirdi.",
+          en: "He faints when he sees blood.",
+          tr: "Kan görünce **bayılıyor**.",
         },
         {
-          en: "He faints whenever it is needed.",
-          tr: "Gerektiğinde her zaman faint konusunda adım atar.",
+          en: "I almost fainted when I saw the price.",
+          tr: "Fiyatı görünce neredeyse **bayılıyordum**.",
         },
         {
-          en: "We should learn how to faint well.",
-          tr: "İyi bir şekilde faint yöntemini öğrenmeliyiz.",
+          en: "Several people fainted during the long ceremony.",
+          tr: "Uzun tören sırasında birkaç kişi **bayıldı**.",
         },
         {
-          en: "People faint more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi faint.",
+          en: "If you feel you are going to faint, sit down.",
+          tr: "**Bayılacakmış** gibi hissedersen otur.",
+        },
+        {
+          en: "Ömer fainted when he saw the needle.",
+          tr: "Ömer iğneyi görünce **bayıldı**.",
         },
       ],
     },
@@ -6812,7 +7628,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "I don't fancy going out tonight.",
-          tr: "Bu akşam dışarı çıkmak içimden gelmiyor.",
+          tr: "Bu akşam dışarı çıkmak **içimden gelmiyor**.",
         },
         {
           en: "I think he fancies you.",
@@ -6820,11 +7636,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Fancy meeting you here!",
-          tr: "Seni burada görmek ne sürpriz!",
+          tr: "Seni burada görmek **ne sürpriz**!",
         },
         {
           en: "What do you fancy for dinner?",
           tr: "Akşam yemeğinde canın ne istiyor?",
+        },
+        {
+          en: "Do you fancy a walk by the river, Nisa?",
+          tr: "Nehir kenarında yürümek ister misin, Nisa?",
         },
       ],
     },
@@ -6840,12 +7660,12 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He fantasizes about being rich.",
-          tr: "Zengin olmanın hayalini kuruyor.",
+          en: "Ömer fantasizes about being rich.",
+          tr: "Ömer zengin olmanın hayalini kuruyor.",
         },
         {
-          en: "She fantasized about living in Paris.",
-          tr: "Paris'te yaşamanın hayalini kurdu.",
+          en: "Nisa fantasized about living in Paris.",
+          tr: "Nisa Paris'te yaşamanın hayalini kurdu.",
         },
         {
           en: "Stop fantasizing and get to work.",
@@ -6853,11 +7673,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Kids often fantasize about being heroes.",
-          tr: "Çocuklar sıklıkla kahraman olmayı hayal eder.",
+          tr: "Çocuklar sıklıkla kahraman olmayı **hayal eder**.",
         },
         {
           en: "I used to fantasize about winning the lottery.",
-          tr: "Eskiden piyangoyu kazanmayı hayal ederdim.",
+          tr: "Eskiden piyangoyu kazanmayı **hayal ederdim**.",
+        },
+        {
+          en: "Ömer fantasizes about living on a desert island.",
+          tr: "Ömer ıssız bir adada yaşamanın hayalini kuruyor.",
         },
       ],
     },
@@ -6878,7 +7702,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The teacher seems to favor the girls.",
-          tr: "Öğretmen kızları kayırıyor gibi.",
+          tr: "Öğretmen kızları **kayırıyor** gibi.",
         },
         {
           en: "I favor walking over driving in the city.",
@@ -6886,11 +7710,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The weather favored the home team.",
-          tr: "Hava ev sahibi takımın lehineydi.",
+          tr: "Hava ev sahibi takımın **lehineydi**.",
         },
         {
           en: "Which option do you favor?",
           tr: "Hangi seçeneği tercih ediyorsun?",
+        },
+        {
+          en: "Most of the students favored Nisa's idea.",
+          tr: "Öğrencilerin çoğu Nisa'nın fikrini destekledi.",
         },
       ],
     },
@@ -6910,20 +7738,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Bazı insanlar uçmaktan korkar.",
         },
         {
-          en: "We need to fear this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice korkmak gerekiyor.",
+          en: "Many children fear the dark.",
+          tr: "Birçok çocuk karanlıktan korkar.",
         },
         {
-          en: "Do you usually fear in similar situations?",
-          tr: "Benzer durumlarda genellikle korkmak ister misin?",
+          en: "I fear we are too late.",
+          tr: "Korkarım çok geç kaldık.",
         },
         {
-          en: "She always tries to fear at the right moment.",
-          tr: "Doğru zamanda korkmak için her zaman çaba gösterir.",
+          en: "There is nothing to fear.",
+          tr: "Korkacak bir şey yok.",
         },
         {
-          en: "It is important to fear clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça korkmak önemlidir.",
+          en: "She fears losing her job.",
+          tr: "İşini kaybetmekten korkuyor.",
+        },
+        {
+          en: "Ömer fears losing his job.",
+          tr: "Ömer işini kaybetmekten korkuyor.",
         },
       ],
     },
@@ -6948,15 +7780,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Feast your eyes on this view!",
-          tr: "Bu manzaranın tadını çıkar!",
+          tr: "Bu manzaranın **tadını çıkar**!",
         },
         {
           en: "Birds feasted on the berries.",
-          tr: "Kuşlar böğürtlenleri afiyetle yedi.",
+          tr: "Kuşlar böğürtlenleri **afiyetle yedi**.",
         },
         {
           en: "The family feasted to celebrate the wedding.",
-          tr: "Aile düğünü kutlamak için ziyafet verdi.",
+          tr: "Aile düğünü kutlamak için **ziyafet verdi**.",
+        },
+        {
+          en: "They feasted on fresh fish at Ömer's wedding.",
+          tr: "Ömer'in düğününde taze balıkla ziyafet çektiler.",
         },
       ],
     },
@@ -6977,20 +7813,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Açılış sayfası vaka analizlerine yer verir.",
         },
         {
-          en: "We need to feature this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice öne çıkarmak gerekiyor.",
+          en: "The film features a famous Turkish actor.",
+          tr: "Filmde ünlü bir Türk oyuncu **rol alıyor**.",
         },
         {
-          en: "Do you usually feature in similar situations?",
-          tr: "Benzer durumlarda genellikle öne çıkarmak ister misin?",
+          en: "The museum features art from the nineteenth century.",
+          tr: "Müzede on dokuzuncu yüzyıla ait sanat eserleri **sergileniyor**.",
         },
         {
-          en: "She always tries to feature at the right moment.",
-          tr: "Doğru zamanda öne çıkarmak için her zaman çaba gösterir.",
+          en: "Her photo was featured in a magazine.",
+          tr: "Fotoğrafı bir dergide **yer aldı**.",
         },
         {
-          en: "It is important to feature clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça öne çıkarmak önemlidir.",
+          en: "The new phone features a bigger screen.",
+          tr: "Yeni telefonun daha büyük bir ekranı **var**.",
+        },
+        {
+          en: "The magazine featured Nisa's garden in its May issue.",
+          tr: "Dergi mayıs sayısında Nisa'nın bahçesine yer verdi.",
         },
       ],
     },
@@ -7011,19 +7851,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The field is fenced off.",
-          tr: "Tarla çitle ayrılmış.",
+          tr: "Tarla **çitle** ayrılmış.",
         },
         {
-          en: "He fenced in the dog's area.",
-          tr: "Köpeğin alanını çitle çevirdi.",
+          en: "Ömer fenced in the dog's area.",
+          tr: "Ömer köpeğin alanını çitle çevirdi.",
         },
         {
-          en: "She fences at university.",
-          tr: "Üniversitede eskrim yapıyor.",
+          en: "Nisa fences at university.",
+          tr: "Nisa üniversitede **eskrim** yapıyor.",
         },
         {
           en: "The pool should be fenced for safety.",
-          tr: "Havuzun güvenlik için çitle çevrilmesi gerekir.",
+          tr: "Havuzun güvenlik için **çitle çevrilmesi** gerekir.",
+        },
+        {
+          en: "Ömer fenced the garden to keep the goats out.",
+          tr: "Ömer keçiler girmesin diye bahçeyi çitle çevirdi.",
         },
       ],
     },
@@ -7045,7 +7889,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "She filed a complaint against her neighbor.",
-          tr: "Komşusu hakkında şikâyette bulundu.",
+          tr: "Komşusu hakkında **şikâyette bulundu**.",
         },
         {
           en: "They filed for divorce last year.",
@@ -7053,77 +7897,89 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The reporter filed her story from Paris.",
-          tr: "Muhabir haberini Paris'ten gönderdi.",
+          tr: "Muhabir haberini Paris'ten **gönderdi**.",
         },
         {
           en: "All the reports are filed by date.",
           tr: "Bütün raporlar tarihe göre dosyalanmış.",
+        },
+        {
+          en: "Nisa filed a complaint about the broken lift.",
+          tr: "Nisa bozuk asansör hakkında şikâyet açtı.",
         },
       ],
     },
     {
       id: "1-213",
       en: "finance",
-      tr: "finance",
+      tr: "finanse etmek",
       verbType: "Main Verb",
       pronunciation: "finance",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "finance" },
+        { partOfSpeech: "fiil", tr: "finanse etmek" },
       ],
       examples: [
         {
-          en: "They often finance in daily practice.",
-          tr: "Günlük pratikte sık sık finance eylemini yaparlar.",
+          en: "The project is financed by the government.",
+          tr: "Proje hükümet tarafından **finanse ediliyor**.",
         },
         {
-          en: "She financed carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde finance işlemini gerçekleştirdi.",
+          en: "How will you finance your studies?",
+          tr: "Eğitimini nasıl **finanse edeceksin**?",
         },
         {
-          en: "He finances whenever it is needed.",
-          tr: "Gerektiğinde her zaman finance konusunda adım atar.",
+          en: "They financed the new house with a bank loan.",
+          tr: "Yeni evi banka kredisiyle **finanse ettiler**.",
         },
         {
-          en: "We should learn how to finance well.",
-          tr: "İyi bir şekilde finance yöntemini öğrenmeliyiz.",
+          en: "The company finances schools in poor areas.",
+          tr: "Şirket yoksul bölgelerdeki okulları **finanse ediyor**.",
         },
         {
-          en: "People finance more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi finance.",
+          en: "He works at night to finance his trip.",
+          tr: "Gezisini **finanse etmek** için geceleri çalışıyor.",
+        },
+        {
+          en: "Ömer's grandmother financed his education.",
+          tr: "Ömer'in eğitimini büyükannesi **finanse etti**.",
         },
       ],
     },
     {
       id: "1-214",
       en: "fine",
-      tr: "fine",
+      tr: "para cezası vermek",
       verbType: "Main Verb",
       pronunciation: "fine",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "fine" },
+        { partOfSpeech: "fiil", tr: "para cezası vermek" },
       ],
       examples: [
         {
-          en: "They often fine in daily practice.",
-          tr: "Günlük pratikte sık sık fine eylemini yaparlar.",
+          en: "He was fined for parking in the wrong place.",
+          tr: "Yanlış yere park ettiği için **para cezası** aldı.",
         },
         {
-          en: "She fined carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde fine işlemini gerçekleştirdi.",
+          en: "The police can fine you for driving too fast.",
+          tr: "Polis hız yaptığın için sana **ceza kesebilir**.",
         },
         {
-          en: "He fines whenever it is needed.",
-          tr: "Gerektiğinde her zaman fine konusunda adım atar.",
+          en: "The library fines people who return books late.",
+          tr: "Kütüphane kitapları geç getirenlere **ceza uyguluyor**.",
         },
         {
-          en: "We should learn how to fine well.",
-          tr: "İyi bir şekilde fine yöntemini öğrenmeliyiz.",
+          en: "The company was fined for polluting the river.",
+          tr: "Şirkete nehri kirlettiği için **para cezası verildi**.",
         },
         {
-          en: "People fine more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi fine.",
+          en: "They fined him two hundred euros.",
+          tr: "Ona iki yüz avro **para cezası kestiler**.",
+        },
+        {
+          en: "The police fined Ömer for driving too fast.",
+          tr: "Polis Ömer'e aşırı hızdan **para cezası kesti**.",
         },
       ],
     },
@@ -7144,20 +8000,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Şirket iki dikkatsiz çalışanı işten çıkarır.",
         },
         {
-          en: "We need to fire this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice ateş etmek gerekiyor.",
+          en: "The soldiers fired at the enemy.",
+          tr: "Askerler düşmana ateş açtı.",
         },
         {
-          en: "Do you usually fire in similar situations?",
-          tr: "Benzer durumlarda genellikle ateş etmek ister misin?",
+          en: "He was fired for being late every day.",
+          tr: "Her gün geç kaldığı için **işten kovuldu**.",
         },
         {
-          en: "She always tries to fire at the right moment.",
-          tr: "Doğru zamanda ateş etmek için her zaman çaba gösterir.",
+          en: "They fired the manager after the bad results.",
+          tr: "Kötü sonuçlardan sonra müdürü işten çıkardılar.",
         },
         {
-          en: "It is important to fire clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça ateş etmek önemlidir.",
+          en: "Don't fire until I give the order.",
+          tr: "Ben emir verene kadar ateş etmeyin.",
+        },
+        {
+          en: "The company fired twenty workers last month.",
+          tr: "Şirket geçen ay yirmi işçiyi işten çıkardı.",
         },
       ],
     },
@@ -7182,15 +8042,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Her energy began to flag in the afternoon.",
-          tr: "Öğleden sonra enerjisi düşmeye başladı.",
+          tr: "Öğleden sonra enerjisi **düşmeye** başladı.",
         },
         {
           en: "He flagged down a taxi.",
-          tr: "El sallayarak bir taksi durdurdu.",
+          tr: "**El sallayarak** bir taksi **durdurdu**.",
         },
         {
           en: "The system flagged the problem.",
           tr: "Sistem sorunu işaretledi.",
+        },
+        {
+          en: "Nisa flagged the important emails in red.",
+          tr: "Nisa önemli e-postaları kırmızıyla işaretledi.",
         },
       ],
     },
@@ -7211,11 +8075,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Her cheeks flamed with embarrassment.",
-          tr: "Utançtan yanakları kızardı.",
+          tr: "Utançtan yanakları **kızardı**.",
         },
         {
           en: "The logs flamed in the fireplace.",
-          tr: "Kütükler şöminede alev alev yanıyordu.",
+          tr: "Kütükler şöminede **alev alev yanıyordu**.",
         },
         {
           en: "His anger flamed again.",
@@ -7223,40 +8087,48 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The trees flamed red in autumn.",
-          tr: "Ağaçlar sonbaharda kıpkırmızı oldu.",
+          tr: "Ağaçlar sonbaharda **kıpkırmızı** oldu.",
+        },
+        {
+          en: "The fire flamed up when Ömer added dry wood.",
+          tr: "Ömer kuru odun atınca ateş alevlendi.",
         },
       ],
     },
     {
       id: "1-218",
       en: "flash",
-      tr: "flash",
+      tr: "yanıp sönmek, parlamak",
       verbType: "Main Verb",
       pronunciation: "flash",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "flash" },
+        { partOfSpeech: "fiil", tr: "yanıp sönmek, parlamak" },
       ],
       examples: [
         {
-          en: "They often flash in daily practice.",
-          tr: "Günlük pratikte sık sık flash eylemini yaparlar.",
+          en: "A light flashed in the window.",
+          tr: "Pencerede bir ışık **yanıp söndü**.",
         },
         {
-          en: "She flashed carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde flash işlemini gerçekleştirdi.",
+          en: "Lightning flashed across the sky.",
+          tr: "Gökyüzünde şimşek **çaktı**.",
         },
         {
-          en: "He flashes whenever it is needed.",
-          tr: "Gerektiğinde her zaman flash konusunda adım atar.",
+          en: "The driver flashed his lights at me.",
+          tr: "Sürücü bana **selektör yaptı**.",
         },
         {
-          en: "We should learn how to flash well.",
-          tr: "İyi bir şekilde flash yöntemini öğrenmeliyiz.",
+          en: "The idea flashed through my mind.",
+          tr: "Fikir **bir anda aklımdan geçti**.",
         },
         {
-          en: "People flash more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi flash.",
+          en: "The police car flashes its blue lights.",
+          tr: "Polis arabası mavi ışıklarını **yakıp söndürüyor**.",
+        },
+        {
+          en: "Lightning flashed over Nisa's house.",
+          tr: "Nisa'nın evinin üzerinde şimşek **çaktı**.",
         },
       ],
     },
@@ -7272,24 +8144,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He flicked the switch.",
-          tr: "Düğmeye bastı.",
+          en: "Ömer flicked the switch.",
+          tr: "Ömer düğmeye bastı.",
         },
         {
-          en: "She flicked through the magazine.",
-          tr: "Dergiyi hızlıca karıştırdı.",
+          en: "Nisa flicked through the magazine.",
+          tr: "Nisa dergiyi hızlıca **karıştırdı**.",
         },
         {
           en: "He flicked a crumb off the table.",
-          tr: "Masadaki bir kırıntıyı fiskeyle attı.",
+          tr: "Masadaki bir kırıntıyı **fiskeyle attı**.",
         },
         {
           en: "The horse flicked its tail.",
-          tr: "At kuyruğunu salladı.",
+          tr: "At kuyruğunu **salladı**.",
         },
         {
           en: "Flick the light on, please.",
-          tr: "Işığı yak lütfen.",
+          tr: "Işığı **yak** lütfen.",
+        },
+        {
+          en: "Ömer flicked the switch, but the light didn't come on.",
+          tr: "Ömer düğmeye bastı ama ışık yanmadı.",
         },
       ],
     },
@@ -7309,20 +8185,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Nehir vadinin içinden akar.",
         },
         {
-          en: "We need to flow this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice akmak gerekiyor.",
+          en: "Blood flows through our veins.",
+          tr: "Kan damarlarımızda akar.",
         },
         {
-          en: "Do you usually flow in similar situations?",
-          tr: "Benzer durumlarda genellikle akmak ister misin?",
+          en: "The river flows into the sea.",
+          tr: "Nehir denize **dökülüyor**.",
         },
         {
-          en: "She always tries to flow at the right moment.",
-          tr: "Doğru zamanda akmak için her zaman çaba gösterir.",
+          en: "Traffic is flowing well this morning.",
+          tr: "Bu sabah trafik akıcı.",
         },
         {
-          en: "It is important to flow clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça akmak önemlidir.",
+          en: "The conversation flowed easily all evening.",
+          tr: "Sohbet bütün akşam kolayca aktı.",
+        },
+        {
+          en: "A small stream flows behind Nisa's house.",
+          tr: "Nisa'nın evinin arkasından küçük bir dere akıyor.",
         },
       ],
     },
@@ -7343,11 +8223,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The roses flowered early this year.",
-          tr: "Güller bu yıl erken açtı.",
+          tr: "Güller bu yıl erken **açtı**.",
         },
         {
           en: "Her talent flowered in Paris.",
-          tr: "Yeteneği Paris'te çiçeklendi.",
+          tr: "Yeteneği Paris'te **çiçeklendi**.",
         },
         {
           en: "The tree only flowers every few years.",
@@ -7355,40 +8235,48 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Their friendship flowered over time.",
-          tr: "Dostlukları zamanla gelişti.",
+          tr: "Dostlukları zamanla **gelişti**.",
+        },
+        {
+          en: "Nisa's roses flower twice a year.",
+          tr: "Nisa'nın gülleri yılda iki kez çiçek açar.",
         },
       ],
     },
     {
       id: "1-222",
       en: "fool",
-      tr: "fool",
+      tr: "kandırmak, aldatmak",
       verbType: "Main Verb",
       pronunciation: "fool",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "fool" },
+        { partOfSpeech: "fiil", tr: "kandırmak, aldatmak" },
       ],
       examples: [
         {
-          en: "They often fool in daily practice.",
-          tr: "Günlük pratikte sık sık fool eylemini yaparlar.",
+          en: "Don't try to fool me.",
+          tr: "Beni **kandırmaya** çalışma.",
         },
         {
-          en: "She fooled carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde fool işlemini gerçekleştirdi.",
+          en: "He fooled everyone with his story.",
+          tr: "Hikâyesiyle herkesi **kandırdı**.",
         },
         {
-          en: "He fools whenever it is needed.",
-          tr: "Gerektiğinde her zaman fool konusunda adım atar.",
+          en: "You can't fool me. I know the truth.",
+          tr: "Beni **kandıramazsın**. Gerçeği biliyorum.",
         },
         {
-          en: "We should learn how to fool well.",
-          tr: "İyi bir şekilde fool yöntemini öğrenmeliyiz.",
+          en: "She fooled her parents into thinking she was at school.",
+          tr: "Annesiyle babasını okulda olduğuna inandırarak **kandırdı**.",
         },
         {
-          en: "People fool more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi fool.",
+          en: "Stop fooling around and do your homework.",
+          tr: "**Oyalanmayı** bırak da ödevini yap.",
+        },
+        {
+          en: "Ömer's disguise didn't fool Nisa.",
+          tr: "Ömer'in kılığı Nisa'yı **kandıramadı**.",
         },
       ],
     },
@@ -7414,7 +8302,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Parents forbid kids from staying up late.",
-          tr: "Ebeveynler çocukların geç yatmasına izin vermez.",
+          tr: "Ebeveynler çocukların geç yatmasına **izin vermez**.",
         },
         {
           en: "The law forbids parking here.",
@@ -7423,6 +8311,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "She strictly forbids loud music at night.",
           tr: "Gece yüksek sesli müziği kesinlikle yasaklar.",
+        },
+        {
+          en: "The museum forbids flash photography.",
+          tr: "Müze flaşlı fotoğraf çekmeyi yasaklıyor.",
         },
       ],
     },
@@ -7442,20 +8334,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Yağmur organizatörleri içeri taşınmaya zorlar.",
         },
         {
-          en: "We need to force this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice zorlamak gerekiyor.",
+          en: "Nobody can force you to do this.",
+          tr: "Kimse seni bunu yapmaya zorlayamaz.",
         },
         {
-          en: "Do you usually force in similar situations?",
-          tr: "Benzer durumlarda genellikle zorlamak ister misin?",
+          en: "The rain forced us to stay inside.",
+          tr: "Yağmur içeride kalmamıza **neden oldu**.",
         },
         {
-          en: "She always tries to force at the right moment.",
-          tr: "Doğru zamanda zorlamak için her zaman çaba gösterir.",
+          en: "They had to force the door open.",
+          tr: "Kapıyı zorla açmak zorunda kaldılar.",
         },
         {
-          en: "It is important to force clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça zorlamak önemlidir.",
+          en: "Don't force yourself to eat if you're not hungry.",
+          tr: "Aç değilsen kendini yemeye zorlama.",
+        },
+        {
+          en: "Bad weather forced Ömer to turn back.",
+          tr: "Kötü hava Ömer'i geri dönmeye zorladı.",
         },
       ],
     },
@@ -7472,23 +8368,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Rain is forecast for tomorrow.",
-          tr: "Yarın için yağmur bekleniyor.",
+          tr: "Yarın için yağmur **bekleniyor**.",
         },
         {
           en: "Experts forecast a rise in prices.",
-          tr: "Uzmanlar fiyatlarda artış öngörüyor.",
+          tr: "Uzmanlar fiyatlarda artış **öngörüyor**.",
         },
         {
           en: "They forecast snow in the mountains.",
-          tr: "Dağlarda kar yağışı bekleniyor.",
+          tr: "Dağlarda kar yağışı **bekleniyor**.",
         },
         {
           en: "Sales are forecast to grow by 5%.",
-          tr: "Satışların %5 artması öngörülüyor.",
+          tr: "Satışların %5 artması **öngörülüyor**.",
         },
         {
           en: "Nobody forecast the crisis.",
-          tr: "Kimse krizi öngörmedi.",
+          tr: "Kimse krizi **öngörmedi**.",
+        },
+        {
+          en: "Experts forecast heavy snow for the weekend.",
+          tr: "Uzmanlar hafta sonu için yoğun kar tahmin ediyor.",
         },
       ],
     },
@@ -7505,23 +8405,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "The road forks after the bridge.",
-          tr: "Yol köprüden sonra ikiye ayrılıyor.",
+          tr: "Yol köprüden sonra **ikiye ayrılıyor**.",
         },
         {
           en: "Fork left at the church.",
-          tr: "Kilisenin orada sola sap.",
+          tr: "Kilisenin orada sola **sap**.",
         },
         {
           en: "I had to fork out 200 dollars for repairs.",
-          tr: "Tamir için 200 dolar sökülmek zorunda kaldım.",
+          tr: "Tamir için 200 dolar **sökülmek** zorunda kaldım.",
         },
         {
           en: "The river forks into two.",
-          tr: "Nehir ikiye ayrılıyor.",
+          tr: "Nehir **ikiye ayrılıyor**.",
         },
         {
           en: "The path forks near the lake.",
-          tr: "Patika gölün yakınında ikiye ayrılıyor.",
+          tr: "Patika gölün yakınında **ikiye ayrılıyor**.",
+        },
+        {
+          en: "The path forks near Ömer's farm.",
+          tr: "Patika Ömer'in çiftliğinin yakınında çatallanıyor.",
         },
       ],
     },
@@ -7542,11 +8446,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Milk is fortified with vitamins.",
-          tr: "Süt vitaminlerle zenginleştirilmiş.",
+          tr: "Süt vitaminlerle **zenginleştirilmiş**.",
         },
         {
           en: "A good breakfast will fortify you.",
-          tr: "İyi bir kahvaltı sana güç verir.",
+          tr: "İyi bir kahvaltı sana **güç verir**.",
         },
         {
           en: "They fortified the castle.",
@@ -7554,7 +8458,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Her faith fortified her.",
-          tr: "İnancı ona güç verdi.",
+          tr: "İnancı ona **güç verdi**.",
+        },
+        {
+          en: "The king fortified the city with high walls.",
+          tr: "Kral şehri yüksek surlarla güçlendirdi.",
         },
       ],
     },
@@ -7574,86 +8482,98 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Küçük bir tasarım stüdyosu kurarlar.",
         },
         {
-          en: "We need to found this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice kurmak gerekiyor.",
+          en: "The company was founded in 1985.",
+          tr: "Şirket 1985'te kuruldu.",
         },
         {
-          en: "Do you usually found in similar situations?",
-          tr: "Benzer durumlarda genellikle kurmak ister misin?",
+          en: "Atatürk founded the Turkish Republic in 1923.",
+          tr: "Atatürk Türkiye Cumhuriyeti'ni 1923'te kurdu.",
         },
         {
-          en: "She always tries to found at the right moment.",
-          tr: "Doğru zamanda kurmak için her zaman çaba gösterir.",
+          en: "They founded a school for poor children.",
+          tr: "Yoksul çocuklar için bir okul kurdular.",
         },
         {
-          en: "It is important to found clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça kurmak önemlidir.",
+          en: "She wants to found her own company one day.",
+          tr: "Bir gün kendi şirketini kurmak istiyor.",
+        },
+        {
+          en: "Ömer's grandfather founded this school in 1950.",
+          tr: "Bu okulu 1950'de Ömer'in dedesi kurdu.",
         },
       ],
     },
     {
       id: "1-229",
       en: "free",
-      tr: "free",
+      tr: "serbest bırakmak, kurtarmak",
       verbType: "Main Verb",
       pronunciation: "free",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "free" },
+        { partOfSpeech: "fiil", tr: "serbest bırakmak, kurtarmak" },
       ],
       examples: [
         {
-          en: "They often free in daily practice.",
-          tr: "Günlük pratikte sık sık free eylemini yaparlar.",
+          en: "The police freed the hostages.",
+          tr: "Polis rehineleri **serbest bıraktı**.",
         },
         {
-          en: "She freed carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde free işlemini gerçekleştirdi.",
+          en: "The new machine frees us from boring work.",
+          tr: "Yeni makine bizi sıkıcı işlerden **kurtarıyor**.",
         },
         {
-          en: "He frees whenever it is needed.",
-          tr: "Gerektiğinde her zaman free konusunda adım atar.",
+          en: "They freed the bird from its cage.",
+          tr: "Kuşu kafesinden **serbest bıraktılar**.",
         },
         {
-          en: "We should learn how to free well.",
-          tr: "İyi bir şekilde free yöntemini öğrenmeliyiz.",
+          en: "He was freed after ten years in prison.",
+          tr: "On yıl hapis yattıktan sonra **serbest bırakıldı**.",
         },
         {
-          en: "People free more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi free.",
+          en: "Can you help me free my foot? It's stuck.",
+          tr: "Ayağımı **kurtarmama** yardım eder misin? Sıkıştı.",
+        },
+        {
+          en: "Nisa freed the bird from the net.",
+          tr: "Nisa kuşu ağdan **kurtardı**.",
         },
       ],
     },
     {
       id: "1-230",
       en: "frighten",
-      tr: "frighten",
+      tr: "korkutmak",
       verbType: "Main Verb",
       pronunciation: "frighten",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "frighten" },
+        { partOfSpeech: "fiil", tr: "korkutmak" },
       ],
       examples: [
         {
-          en: "They often frighten in daily practice.",
-          tr: "Günlük pratikte sık sık frighten eylemini yaparlar.",
+          en: "Loud noises frighten the baby.",
+          tr: "Yüksek sesler bebeği **korkutuyor**.",
         },
         {
-          en: "She frightened carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde frighten işlemini gerçekleştirdi.",
+          en: "Sorry, I didn't mean to frighten you.",
+          tr: "Özür dilerim, seni **korkutmak** istemedim.",
         },
         {
-          en: "He frightens whenever it is needed.",
-          tr: "Gerektiğinde her zaman frighten konusunda adım atar.",
+          en: "The film frightened the children.",
+          tr: "Film çocukları **korkuttu**.",
         },
         {
-          en: "We should learn how to frighten well.",
-          tr: "İyi bir şekilde frighten yöntemini öğrenmeliyiz.",
+          en: "Dogs frighten him because one bit him as a child.",
+          tr: "Çocukken bir köpek onu ısırdığı için köpeklerden **korkuyor**.",
         },
         {
-          en: "People frighten more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi frighten.",
+          en: "The thought of flying frightens me.",
+          tr: "Uçakla yolculuk etme düşüncesi beni **korkutuyor**.",
+        },
+        {
+          en: "The loud thunder frightened Nisa's cat.",
+          tr: "Yüksek gök gürültüsü Nisa'nın kedisini **korkuttu**.",
         },
       ],
     },
@@ -7678,15 +8598,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The plane was fueled before take-off.",
-          tr: "Uçağa kalkıştan önce yakıt verildi.",
+          tr: "Uçağa kalkıştan önce **yakıt verildi**.",
         },
         {
           en: "Coffee fuels me through the morning.",
-          tr: "Kahve sabah boyunca bana enerji veriyor.",
+          tr: "Kahve sabah boyunca bana **enerji veriyor**.",
         },
         {
           en: "Social media fueled the rumor.",
           tr: "Sosyal medya söylentiyi körükledi.",
+        },
+        {
+          en: "The minister's silence fueled the rumours.",
+          tr: "Bakanın sessizliği söylentileri körükledi.",
         },
       ],
     },
@@ -7711,15 +8635,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Can you furnish us with more details?",
-          tr: "Bize daha fazla ayrıntı sağlayabilir misiniz?",
+          tr: "Bize daha fazla ayrıntı **sağlayabilir** misiniz?",
         },
         {
           en: "We rented a furnished apartment.",
-          tr: "Eşyalı bir daire kiraladık.",
+          tr: "**Eşyalı** bir daire kiraladık.",
         },
         {
           en: "It cost a lot to furnish the house.",
           tr: "Evi döşemek çok pahalıya mal oldu.",
+        },
+        {
+          en: "Nisa furnished her flat with second-hand pieces.",
+          tr: "Nisa dairesini ikinci el eşyalarla döşedi.",
         },
       ],
     },
@@ -7740,20 +8668,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Ekip saat onda ana salonda toplanır.",
         },
         {
-          en: "We need to gather this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice toplamak gerekiyor.",
+          en: "A crowd gathered to watch the street musician.",
+          tr: "Sokak müzisyenini izlemek için bir kalabalık toplandı.",
         },
         {
-          en: "Do you usually gather in similar situations?",
-          tr: "Benzer durumlarda genellikle toplamak ister misin?",
+          en: "We gathered wood for the fire.",
+          tr: "Ateş için odun topladık.",
         },
         {
-          en: "She always tries to gather at the right moment.",
-          tr: "Doğru zamanda toplamak için her zaman çaba gösterir.",
+          en: "The family gathers for dinner every Sunday.",
+          tr: "Aile her pazar akşam yemeği için bir araya gelir.",
         },
         {
-          en: "It is important to gather clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça toplamak önemlidir.",
+          en: "The police are gathering information about the crime.",
+          tr: "Polis suçla ilgili bilgi topluyor.",
+        },
+        {
+          en: "Ömer gathered wood for the fire.",
+          tr: "Ömer ateş için odun topladı.",
         },
       ],
     },
@@ -7774,20 +8706,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Uygulama anında özet bir rapor oluşturur.",
         },
         {
-          en: "We need to generate this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice üretmek gerekiyor.",
+          en: "Solar panels generate electricity.",
+          tr: "Güneş panelleri elektrik üretir.",
         },
         {
-          en: "Do you usually generate in similar situations?",
-          tr: "Benzer durumlarda genellikle üretmek ister misin?",
+          en: "Tourism generates a lot of jobs.",
+          tr: "Turizm çok sayıda iş imkânı **yaratır**.",
         },
         {
-          en: "She always tries to generate at the right moment.",
-          tr: "Doğru zamanda üretmek için her zaman çaba gösterir.",
+          en: "The news generated a lot of interest.",
+          tr: "Haber çok ilgi **uyandırdı**.",
         },
         {
-          en: "It is important to generate clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça üretmek önemlidir.",
+          en: "The machine generates a lot of heat.",
+          tr: "Makine çok ısı üretiyor.",
+        },
+        {
+          en: "The windmill generates power for Ömer's village.",
+          tr: "Rüzgâr değirmeni Ömer'in köyü için elektrik üretiyor.",
         },
       ],
     },
@@ -7815,12 +8751,16 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Uçak süzülerek durdu.",
         },
         {
-          en: "She glided into the room.",
-          tr: "Odaya süzülerek girdi.",
+          en: "Nisa glided into the room.",
+          tr: "Nisa odaya süzülerek girdi.",
         },
         {
           en: "Eagles glide on the wind.",
           tr: "Kartallar rüzgârda süzülür.",
+        },
+        {
+          en: "Two swans glided across the lake.",
+          tr: "Gölün üzerinde iki kuğu süzüldü.",
         },
       ],
     },
@@ -7849,11 +8789,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Her eyes glittered with excitement.",
-          tr: "Gözleri heyecanla parlıyordu.",
+          tr: "Gözleri heyecanla **parlıyordu**.",
         },
         {
           en: "All that glitters is not gold.",
-          tr: "Her parlayan şey altın değildir.",
+          tr: "Her **parlayan** şey altın değildir.",
+        },
+        {
+          en: "Snow glittered on the roofs in the morning sun.",
+          tr: "Sabah güneşinde çatılardaki kar parıldıyordu.",
         },
       ],
     },
@@ -7874,19 +8818,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Just google it if you don't know.",
-          tr: "Bilmiyorsan Google'a sor.",
+          tr: "Bilmiyorsan **Google'a sor**.",
         },
         {
-          en: "She googled her new boss before the interview.",
-          tr: "Mülakattan önce yeni patronunu Google'da araştırdı.",
+          en: "Nisa googled her new boss before the interview.",
+          tr: "Nisa mülakattan önce yeni patronunu Google'da araştırdı.",
         },
         {
           en: "Have you ever googled your own name?",
           tr: "Hiç kendi adını Google'da arattın mı?",
         },
         {
-          en: "He googled the word to find its meaning.",
-          tr: "Anlamını bulmak için kelimeyi Google'da arattı.",
+          en: "Ömer googled the word to find its meaning.",
+          tr: "Ömer anlamını bulmak için kelimeyi Google'da arattı.",
+        },
+        {
+          en: "Ömer googled the restaurant before booking a table.",
+          tr: "Ömer masa ayırtmadan önce restoranı Google'da aradı.",
         },
       ],
     },
@@ -7921,38 +8869,46 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "I don't like people who gossip.",
           tr: "Dedikodu yapan insanları sevmem.",
         },
+        {
+          en: "Nisa hates it when people gossip about others.",
+          tr: "Nisa insanların başkaları hakkında dedikodu yapmasından nefret eder.",
+        },
       ],
     },
     {
       id: "1-239",
       en: "govern",
-      tr: "govern",
+      tr: "yönetmek, belirlemek",
       verbType: "Main Verb",
       pronunciation: "govern",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "govern" },
+        { partOfSpeech: "fiil", tr: "yönetmek, belirlemek" },
       ],
       examples: [
         {
-          en: "They often govern in daily practice.",
-          tr: "Günlük pratikte sık sık govern eylemini yaparlar.",
+          en: "The country is governed by a president.",
+          tr: "Ülke bir cumhurbaşkanı tarafından **yönetiliyor**.",
         },
         {
-          en: "She governed carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde govern işlemini gerçekleştirdi.",
+          en: "The party governed for twenty years.",
+          tr: "Parti yirmi yıl **iktidarda kaldı**.",
         },
         {
-          en: "He governs whenever it is needed.",
-          tr: "Gerektiğinde her zaman govern konusunda adım atar.",
+          en: "Strict rules govern the use of phones in school.",
+          tr: "Okulda telefon kullanımını sıkı kurallar **belirliyor**.",
         },
         {
-          en: "We should learn how to govern well.",
-          tr: "İyi bir şekilde govern yöntemini öğrenmeliyiz.",
+          en: "Don't let your fear govern your life.",
+          tr: "Korkunun hayatını **yönetmesine** izin verme.",
         },
         {
-          en: "People govern more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi govern.",
+          en: "The queen governed the country for fifty years.",
+          tr: "Kraliçe ülkeyi elli yıl **yönetti**.",
+        },
+        {
+          en: "The same party has governed the country for ten years.",
+          tr: "Ülkeyi on yıldır aynı parti **yönetiyor**.",
         },
       ],
     },
@@ -7968,8 +8924,8 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She will graduate from university next June.",
-          tr: "Gelecek haziran üniversiteden mezun olacak.",
+          en: "Nisa will graduate from university next June.",
+          tr: "Nisa gelecek haziran üniversiteden mezun olacak.",
         },
         {
           en: "He graduated with a degree in engineering.",
@@ -7986,6 +8942,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "They plan to celebrate after they graduate.",
           tr: "Mezun olduktan sonra kutlama yapmayı planlıyorlar.",
+        },
+        {
+          en: "Nisa graduated from university with honors.",
+          tr: "Nisa üniversiteden onur derecesiyle mezun oldu.",
         },
       ],
     },
@@ -8006,20 +8966,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Kurul arşive erişim izni verir.",
         },
         {
-          en: "We need to grant this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice vermek gerekiyor.",
+          en: "The bank granted him a loan.",
+          tr: "Banka ona kredi verdi.",
         },
         {
-          en: "Do you usually grant in similar situations?",
-          tr: "Benzer durumlarda genellikle vermek ister misin?",
+          en: "She was granted a visa to study in the US.",
+          tr: "ABD'de okumak için vize **aldı**.",
         },
         {
-          en: "She always tries to grant at the right moment.",
-          tr: "Doğru zamanda vermek için her zaman çaba gösterir.",
+          en: "I'll grant that he's clever, but he's lazy.",
+          tr: "Zeki olduğunu **kabul ediyorum** ama tembel.",
         },
         {
-          en: "It is important to grant clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça vermek önemlidir.",
+          en: "Never take your parents for granted.",
+          tr: "Anne babanın kıymetini asla **hafife alma**.",
+        },
+        {
+          en: "The bank granted Ömer a loan.",
+          tr: "Banka Ömer'e kredi verdi.",
         },
       ],
     },
@@ -8052,7 +9016,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "I tend to graze all day instead of eating meals.",
-          tr: "Öğün yemek yerine bütün gün atıştırmaya meyilliyim.",
+          tr: "Öğün yemek yerine bütün gün **atıştırmaya** meyilliyim.",
+        },
+        {
+          en: "Ömer's sheep graze on the hill all day.",
+          tr: "Ömer'in koyunları bütün gün tepede otlar.",
         },
       ],
     },
@@ -8072,8 +9040,8 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Pişirmeden önce tavayı yağla.",
         },
         {
-          en: "He greased the bike chain.",
-          tr: "Bisiklet zincirini yağladı.",
+          en: "Ömer greased the bike chain.",
+          tr: "Ömer bisiklet zincirini yağladı.",
         },
         {
           en: "Grease the wheels so they turn easily.",
@@ -8081,11 +9049,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Her hair looked greasy.",
-          tr: "Saçları yağlı görünüyordu.",
+          tr: "Saçları **yağlı** görünüyordu.",
         },
         {
           en: "Lightly grease a baking tray.",
           tr: "Bir fırın tepsisini hafifçe yağla.",
+        },
+        {
+          en: "Nisa greased the pan before pouring in the batter.",
+          tr: "Nisa hamuru dökmeden önce tavayı yağladı.",
         },
       ],
     },
@@ -8101,8 +9073,8 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She is still grieving for her husband.",
-          tr: "Hâlâ kocasının yasını tutuyor.",
+          en: "Nisa is still grieving for her husband.",
+          tr: "Nisa hâlâ kocasının yasını tutuyor.",
         },
         {
           en: "The whole town grieved.",
@@ -8110,7 +9082,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "It grieves me to see you so sad.",
-          tr: "Seni bu kadar üzgün görmek beni yaralıyor.",
+          tr: "Seni bu kadar üzgün görmek beni **yaralıyor**.",
         },
         {
           en: "People grieve in different ways.",
@@ -8120,38 +9092,46 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "Give yourself time to grieve.",
           tr: "Yas tutmak için kendine zaman tanı.",
         },
+        {
+          en: "Ömer grieved for his grandfather for a long time.",
+          tr: "Ömer dedesi için uzun süre yas tuttu.",
+        },
       ],
     },
     {
       id: "1-245",
       en: "grip",
-      tr: "grip",
+      tr: "kavramak, sıkıca tutmak",
       verbType: "Main Verb",
       pronunciation: "grip",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "grip" },
+        { partOfSpeech: "fiil", tr: "kavramak, sıkıca tutmak" },
       ],
       examples: [
         {
-          en: "They often grip in daily practice.",
-          tr: "Günlük pratikte sık sık grip eylemini yaparlar.",
+          en: "She gripped my hand tightly.",
+          tr: "Elimi sıkıca **kavradı**.",
         },
         {
-          en: "She griped carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde grip işlemini gerçekleştirdi.",
+          en: "Grip the rope with both hands.",
+          tr: "İpi iki elinle **sıkıca tut**.",
         },
         {
-          en: "He grips whenever it is needed.",
-          tr: "Gerektiğinde her zaman grip konusunda adım atar.",
+          en: "The story gripped me from the first page.",
+          tr: "Hikâye ilk sayfadan beni **sardı**.",
         },
         {
-          en: "We should learn how to grip well.",
-          tr: "İyi bir şekilde grip yöntemini öğrenmeliyiz.",
+          en: "These shoes grip the road well.",
+          tr: "Bu ayakkabılar yolu iyi **tutuyor**.",
         },
         {
-          en: "People grip more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi grip.",
+          en: "Fear gripped the whole village.",
+          tr: "Bütün köyü korku **sardı**.",
+        },
+        {
+          en: "The child gripped Nisa's hand on the bridge.",
+          tr: "Çocuk köprüde Nisa'nın elini sıkıca **kavradı**.",
         },
       ],
     },
@@ -8167,24 +9147,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She grooms her horse every day.",
-          tr: "Atının bakımını her gün yapıyor.",
+          en: "Nisa grooms her horse every day.",
+          tr: "Nisa atının bakımını her gün yapıyor.",
         },
         {
           en: "Monkeys groom each other.",
-          tr: "Maymunlar birbirini temizler.",
+          tr: "Maymunlar birbirini **temizler**.",
         },
         {
           en: "He is being groomed for the top job.",
-          tr: "Üst düzey görev için yetiştiriliyor.",
+          tr: "Üst düzey görev için **yetiştiriliyor**.",
         },
         {
           en: "The dog needs grooming.",
-          tr: "Köpeğin bakıma ihtiyacı var.",
+          tr: "Köpeğin **bakıma** ihtiyacı var.",
         },
         {
-          en: "He always looks well groomed.",
-          tr: "Her zaman bakımlı görünüyor.",
+          en: "Ömer always looks well groomed.",
+          tr: "Ömer her zaman **bakımlı** görünüyor.",
+        },
+        {
+          en: "Nisa grooms her horse every morning.",
+          tr: "Nisa her sabah atının bakımını yapar.",
         },
       ],
     },
@@ -8204,53 +9188,61 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Şirket güvenli ödeme işlemlerini garanti eder.",
         },
         {
-          en: "We need to guarantee this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice garanti etmek gerekiyor.",
+          en: "We guarantee that you will be happy with our service.",
+          tr: "Hizmetimizden memnun kalacağınızı garanti ediyoruz.",
         },
         {
-          en: "Do you usually guarantee in similar situations?",
-          tr: "Benzer durumlarda genellikle garanti etmek ister misin?",
+          en: "The watch is guaranteed for two years.",
+          tr: "Saatin iki yıl garantisi var.",
         },
         {
-          en: "She always tries to guarantee at the right moment.",
-          tr: "Doğru zamanda garanti etmek için her zaman çaba gösterir.",
+          en: "Money doesn't guarantee happiness.",
+          tr: "Para mutluluğu garanti etmez.",
         },
         {
-          en: "It is important to guarantee clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça garanti etmek önemlidir.",
+          en: "I can't guarantee that I'll be there on time.",
+          tr: "Oraya zamanında varacağımı garanti edemem.",
+        },
+        {
+          en: "The shop guarantees the watch for five years.",
+          tr: "Mağaza saati beş yıl garanti ediyor.",
         },
       ],
     },
     {
       id: "1-248",
       en: "guard",
-      tr: "guard",
+      tr: "korumak, nöbet tutmak",
       verbType: "Main Verb",
       pronunciation: "guard",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "guard" },
+        { partOfSpeech: "fiil", tr: "korumak, nöbet tutmak" },
       ],
       examples: [
         {
-          en: "They often guard in daily practice.",
-          tr: "Günlük pratikte sık sık guard eylemini yaparlar.",
+          en: "Soldiers guard the palace day and night.",
+          tr: "Askerler sarayı gece gündüz **koruyor**.",
         },
         {
-          en: "She guarded carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde guard işlemini gerçekleştirdi.",
+          en: "The dog guards the house when we are away.",
+          tr: "Biz yokken köpek evi **koruyor**.",
         },
         {
-          en: "He guards whenever it is needed.",
-          tr: "Gerektiğinde her zaman guard konusunda adım atar.",
+          en: "She guards her secrets carefully.",
+          tr: "Sırlarını dikkatle **saklıyor**.",
         },
         {
-          en: "We should learn how to guard well.",
-          tr: "İyi bir şekilde guard yöntemini öğrenmeliyiz.",
+          en: "Two police officers guarded the door.",
+          tr: "Kapıyı iki polis memuru **korudu**.",
         },
         {
-          en: "People guard more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi guard.",
+          en: "The goalkeeper guards the goal.",
+          tr: "Kaleci kaleyi **koruyor**.",
+        },
+        {
+          en: "Two large dogs guard Ömer's farm.",
+          tr: "Ömer'in çiftliğini iki büyük köpek **koruyor**.",
         },
       ],
     },
@@ -8275,15 +9267,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Journalists harassed the actor for photos.",
-          tr: "Gazeteciler fotoğraf için oyuncuyu rahat bırakmadı.",
+          tr: "Gazeteciler fotoğraf için oyuncuyu **rahat bırakmadı**.",
         },
         {
-          en: "He was harassed at work.",
-          tr: "İş yerinde tacize uğradı.",
+          en: "Ömer was harassed at work.",
+          tr: "Ömer iş yerinde tacize uğradı.",
         },
         {
           en: "Don't let anyone harass you online.",
           tr: "Kimsenin seni internette rahatsız etmesine izin verme.",
+        },
+        {
+          en: "Photographers harassed the actress outside her home.",
+          tr: "Fotoğrafçılar aktrisi evinin önünde rahatsız etti.",
         },
       ],
     },
@@ -8303,20 +9299,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Aşırı güneş hassas cilde zarar verir.",
         },
         {
-          en: "We need to harm this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice zarar vermek gerekiyor.",
+          en: "Too much sun can harm your skin.",
+          tr: "Fazla güneş cildine zarar verebilir.",
         },
         {
-          en: "Do you usually harm in similar situations?",
-          tr: "Benzer durumlarda genellikle zarar vermek ister misin?",
+          en: "These chemicals harm the environment.",
+          tr: "Bu kimyasallar çevreye zarar veriyor.",
         },
         {
-          en: "She always tries to harm at the right moment.",
-          tr: "Doğru zamanda zarar vermek için her zaman çaba gösterir.",
+          en: "The dog won't harm you.",
+          tr: "Köpek sana zarar vermez.",
         },
         {
-          en: "It is important to harm clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça zarar vermek önemlidir.",
+          en: "Nobody was harmed in the accident.",
+          tr: "Kazada kimse **yaralanmadı**.",
+        },
+        {
+          en: "Too much sun can harm your skin, Ömer.",
+          tr: "Fazla güneş cildine zarar verebilir, Ömer.",
         },
       ],
     },
@@ -8337,7 +9337,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The eggs will hatch in two weeks.",
-          tr: "Yumurtalar iki haftada çatlayacak.",
+          tr: "Yumurtalar iki haftada **çatlayacak**.",
         },
         {
           en: "They hatched a plan to escape.",
@@ -8349,40 +9349,48 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "What are you two hatching?",
-          tr: "Siz ikiniz ne planlıyorsunuz?",
+          tr: "Siz ikiniz ne **planlıyorsunuz**?",
+        },
+        {
+          en: "Six chicks hatched on Nisa's farm this morning.",
+          tr: "Bu sabah Nisa'nın çiftliğinde altı civciv yumurtadan çıktı.",
         },
       ],
     },
     {
       id: "1-252",
       en: "haunt",
-      tr: "haunt",
+      tr: "musallat olmak, aklından çıkmamak",
       verbType: "Main Verb",
       pronunciation: "haunt",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "haunt" },
+        { partOfSpeech: "fiil", tr: "musallat olmak, aklından çıkmamak" },
       ],
       examples: [
         {
-          en: "They often haunt in daily practice.",
-          tr: "Günlük pratikte sık sık haunt eylemini yaparlar.",
+          en: "People say a ghost haunts the old house.",
+          tr: "İnsanlar eski evde bir hayalet **dolaştığını** söylüyor.",
         },
         {
-          en: "She haunted carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde haunt işlemini gerçekleştirdi.",
+          en: "The memory of the accident still haunts her.",
+          tr: "Kazanın anısı hâlâ onun **peşini bırakmıyor**.",
         },
         {
-          en: "He haunts whenever it is needed.",
-          tr: "Gerektiğinde her zaman haunt konusunda adım atar.",
+          en: "That sad song haunts me.",
+          tr: "O hüzünlü şarkı **aklımdan çıkmıyor**.",
         },
         {
-          en: "We should learn how to haunt well.",
-          tr: "İyi bir şekilde haunt yöntemini öğrenmeliyiz.",
+          en: "His mistakes came back to haunt him.",
+          tr: "Hataları sonradan **başına bela oldu**.",
         },
         {
-          en: "People haunt more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi haunt.",
+          en: "The castle is said to be haunted.",
+          tr: "Kalenin **perili** olduğu söylenir.",
+        },
+        {
+          en: "People say a ghost haunts the old castle.",
+          tr: "İnsanlar eski kaleye bir hayaletin **musallat olduğunu** söyler.",
         },
       ],
     },
@@ -8403,20 +9411,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Toplantıdan sonra eve yöneliriz.",
         },
         {
-          en: "We need to head this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yönetmek gerekiyor.",
+          en: "Where are you heading?",
+          tr: "Nereye **gidiyorsun**?",
         },
         {
-          en: "Do you usually head in similar situations?",
-          tr: "Benzer durumlarda genellikle yönetmek ister misin?",
+          en: "She heads the marketing department.",
+          tr: "Pazarlama bölümünü yönetiyor.",
         },
         {
-          en: "She always tries to head at the right moment.",
-          tr: "Doğru zamanda yönetmek için her zaman çaba gösterir.",
+          en: "He headed the ball into the goal.",
+          tr: "Topu **kafayla** gole **gönderdi**.",
         },
         {
-          en: "It is important to head clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yönetmek önemlidir.",
+          en: "We headed for the beach after lunch.",
+          tr: "Öğle yemeğinden sonra kumsala doğru **yola çıktık**.",
+        },
+        {
+          en: "Nisa heads the marketing department.",
+          tr: "Nisa pazarlama bölümünü yönetiyor.",
         },
       ],
     },
@@ -8442,7 +9454,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Time helps heal emotional pain.",
-          tr: "Zaman duygusal acıyı dindirir.",
+          tr: "Zaman duygusal acıyı **dindirir**.",
         },
         {
           en: "The cream heals dry skin.",
@@ -8451,6 +9463,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "Wounds heal slowly with care.",
           tr: "Yaralar bakımla yavaş iyileşir.",
+        },
+        {
+          en: "Ömer's broken arm healed in six weeks.",
+          tr: "Ömer'in kırık kolu altı haftada iyileşti.",
         },
       ],
     },
@@ -8475,7 +9491,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "They heaped praise on the new player.",
-          tr: "Yeni oyuncuya övgü yağdırdılar.",
+          tr: "Yeni oyuncuya övgü **yağdırdılar**.",
         },
         {
           en: "He heaped the clothes on the bed.",
@@ -8483,7 +9499,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Add two heaped spoons of sugar.",
-          tr: "İki tepeleme kaşık şeker ekle.",
+          tr: "İki **tepeleme** kaşık şeker ekle.",
+        },
+        {
+          en: "Ömer heaped rice onto his plate.",
+          tr: "Ömer tabağına pilav yığdı.",
         },
       ],
     },
@@ -8500,15 +9520,15 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Don't hesitate to call me if you need help.",
-          tr: "Yardıma ihtiyacın olursa beni aramaktan çekinme.",
+          tr: "Yardıma ihtiyacın olursa beni aramaktan **çekinme**.",
         },
         {
-          en: "She hesitated before answering the question.",
-          tr: "Soruyu cevaplamadan önce tereddüt etti.",
+          en: "Nisa hesitated before answering the question.",
+          tr: "Nisa soruyu cevaplamadan önce tereddüt etti.",
         },
         {
           en: "He hesitated at the door, then walked in.",
-          tr: "Kapıda bir an duraksadı, sonra içeri girdi.",
+          tr: "Kapıda bir an **duraksadı**, sonra içeri girdi.",
         },
         {
           en: "If you like it, don't hesitate — buy it.",
@@ -8518,38 +9538,46 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "I hesitated for a moment and missed the chance.",
           tr: "Bir an tereddüt ettim ve fırsatı kaçırdım.",
         },
+        {
+          en: "Nisa hesitated before opening the letter.",
+          tr: "Nisa mektubu açmadan önce tereddüt etti.",
+        },
       ],
     },
     {
       id: "1-257",
       en: "highlight",
-      tr: "highlight",
+      tr: "vurgulamak, işaretlemek",
       verbType: "Main Verb",
       pronunciation: "highlight",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "highlight" },
+        { partOfSpeech: "fiil", tr: "vurgulamak, işaretlemek" },
       ],
       examples: [
         {
-          en: "They often highlight in daily practice.",
-          tr: "Günlük pratikte sık sık highlight eylemini yaparlar.",
+          en: "Highlight the important words in yellow.",
+          tr: "Önemli kelimeleri sarıyla **işaretle**.",
         },
         {
-          en: "She highlighted carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde highlight işlemini gerçekleştirdi.",
+          en: "The report highlights the need for more doctors.",
+          tr: "Rapor daha fazla doktora duyulan ihtiyacı **vurguluyor**.",
         },
         {
-          en: "He highlights whenever it is needed.",
-          tr: "Gerektiğinde her zaman highlight konusunda adım atar.",
+          en: "She had her hair highlighted.",
+          tr: "Saçına **röfle yaptırdı**.",
         },
         {
-          en: "We should learn how to highlight well.",
-          tr: "İyi bir şekilde highlight yöntemini öğrenmeliyiz.",
+          en: "The teacher highlighted our common mistakes.",
+          tr: "Öğretmen sık yaptığımız hataların **altını çizdi**.",
         },
         {
-          en: "People highlight more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi highlight.",
+          en: "The festival highlights local food and music.",
+          tr: "Festival yerel yemekleri ve müziği **ön plana çıkarıyor**.",
+        },
+        {
+          en: "Ömer highlighted the difficult words in yellow.",
+          tr: "Ömer zor kelimeleri sarıyla **vurguladı**.",
         },
       ],
     },
@@ -8579,11 +9607,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "They hire interns in summer.",
-          tr: "Yazın stajyer alırlar.",
+          tr: "Yazın stajyer **alırlar**.",
         },
         {
           en: "Who did you hire for the job?",
           tr: "İş için kimi işe aldınız?",
+        },
+        {
+          en: "Nisa hired two new cooks for the summer.",
+          tr: "Nisa yaz için iki yeni aşçı işe aldı.",
         },
       ],
     },
@@ -8608,15 +9640,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "You must honor your promises.",
-          tr: "Sözlerini tutmalısın.",
+          tr: "Sözlerini **tutmalısın**.",
         },
         {
           en: "The company honored the old price.",
-          tr: "Şirket eski fiyata sadık kaldı.",
+          tr: "Şirket eski fiyata **sadık kaldı**.",
         },
         {
           en: "She was honored for her work with children.",
-          tr: "Çocuklarla yaptığı çalışmalar için ödüllendirildi.",
+          tr: "Çocuklarla yaptığı çalışmalar için **ödüllendirildi**.",
+        },
+        {
+          en: "Ömer always honors his promises.",
+          tr: "Ömer sözünü her zaman tutar.",
         },
       ],
     },
@@ -8633,23 +9669,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Hook your bag on the back of the chair.",
-          tr: "Çantanı sandalyenin arkasına as.",
+          tr: "Çantanı sandalyenin arkasına **as**.",
         },
         {
-          en: "He hooked a big fish.",
-          tr: "Büyük bir balık yakaladı.",
+          en: "Ömer hooked a big fish.",
+          tr: "Ömer büyük bir balık **yakaladı**.",
         },
         {
           en: "Can you hook up the printer to my laptop?",
-          tr: "Yazıcıyı dizüstü bilgisayarıma bağlayabilir misin?",
+          tr: "Yazıcıyı dizüstü bilgisayarıma **bağlayabilir** misin?",
         },
         {
           en: "She's hooked on that TV series.",
-          tr: "O diziye bağımlı oldu.",
+          tr: "O diziye **bağımlı** oldu.",
         },
         {
           en: "The trailer was hooked to the car.",
-          tr: "Römork arabaya bağlanmıştı.",
+          tr: "Römork arabaya **bağlanmıştı**.",
+        },
+        {
+          en: "Nisa hooked her bag onto the back of the chair.",
+          tr: "Nisa çantasını sandalyenin arkasına taktı.",
         },
       ],
     },
@@ -8666,23 +9706,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "A helicopter hovered above the house.",
-          tr: "Bir helikopter evin üzerinde asılı duruyordu.",
+          tr: "Bir helikopter evin üzerinde **asılı duruyordu**.",
         },
         {
           en: "Bees hovered over the flowers.",
-          tr: "Arılar çiçeklerin üzerinde uçuşuyordu.",
+          tr: "Arılar çiçeklerin üzerinde **uçuşuyordu**.",
         },
         {
           en: "Stop hovering — I can do it myself.",
-          tr: "Başımda dikilmeyi bırak, kendim yapabilirim.",
+          tr: "Başımda **dikilmeyi** bırak, kendim yapabilirim.",
         },
         {
           en: "Hover over the icon to see the name.",
-          tr: "Adını görmek için imlecini simgenin üzerine getir.",
+          tr: "Adını görmek için imlecini simgenin **üzerine getir**.",
         },
         {
           en: "Temperatures hovered around zero.",
-          tr: "Sıcaklıklar sıfır civarında seyretti.",
+          tr: "Sıcaklıklar sıfır civarında **seyretti**.",
+        },
+        {
+          en: "A helicopter hovered above Ömer's street.",
+          tr: "Ömer'in sokağının üzerinde bir helikopter havada asılı durdu.",
         },
       ],
     },
@@ -8703,20 +9747,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Test ana sorunu hızlıca belirler.",
         },
         {
-          en: "We need to identify this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice tanımlamak gerekiyor.",
+          en: "Can you identify the man in this photo?",
+          tr: "Bu fotoğraftaki adamı **tanıyabilir** misin?",
         },
         {
-          en: "Do you usually identify in similar situations?",
-          tr: "Benzer durumlarda genellikle tanımlamak ister misin?",
+          en: "The police identified the thief from the video.",
+          tr: "Polis hırsızın **kimliğini** videodan **tespit etti**.",
         },
         {
-          en: "She always tries to identify at the right moment.",
-          tr: "Doğru zamanda tanımlamak için her zaman çaba gösterir.",
+          en: "We need to identify the cause of the problem.",
+          tr: "Sorunun nedenini belirlememiz gerekiyor.",
         },
         {
-          en: "It is important to identify clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça tanımlamak önemlidir.",
+          en: "Many young people identify with the main character.",
+          tr: "Birçok genç kendini ana karakterle **özdeşleştiriyor**.",
+        },
+        {
+          en: "Ömer can identify a bird by its song.",
+          tr: "Ömer bir kuşu ötüşünden belirleyebilir.",
         },
       ],
     },
@@ -8732,24 +9780,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He ignores the noise and keeps studying.",
-          tr: "Gürültüyü görmezden gelip ders çalışmaya devam ediyor.",
+          en: "Ömer ignores the noise and keeps studying.",
+          tr: "Ömer gürültüyü görmezden gelip ders çalışmaya devam ediyor.",
         },
         {
-          en: "We need to ignore this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice görmezden gelmek gerekiyor.",
+          en: "She ignored my advice.",
+          tr: "Tavsiyemi **dikkate almadı**.",
         },
         {
-          en: "Do you usually ignore in similar situations?",
-          tr: "Benzer durumlarda genellikle görmezden gelmek ister misin?",
+          en: "Don't ignore the warning signs.",
+          tr: "Uyarı işaretlerini görmezden gelme.",
         },
         {
-          en: "She always tries to ignore at the right moment.",
-          tr: "Doğru zamanda görmezden gelmek için her zaman çaba gösterir.",
+          en: "He ignored me all evening.",
+          tr: "Bütün akşam beni görmezden geldi.",
         },
         {
-          en: "It is important to ignore clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça görmezden gelmek önemlidir.",
+          en: "You can't just ignore the problem.",
+          tr: "Sorunu öylece görmezden gelemezsin.",
+        },
+        {
+          en: "Nisa ignored the ringing phone.",
+          tr: "Nisa çalan telefonu görmezden geldi.",
         },
       ],
     },
@@ -8770,11 +9822,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The bridge is illuminated at night.",
-          tr: "Köprü geceleri ışıklandırılıyor.",
+          tr: "Köprü geceleri **ışıklandırılıyor**.",
         },
         {
           en: "The book illuminates the history of the city.",
-          tr: "Kitap şehrin tarihine ışık tutuyor.",
+          tr: "Kitap şehrin tarihine **ışık tutuyor**.",
         },
         {
           en: "Her smile illuminated her face.",
@@ -8783,6 +9835,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "Street lamps illuminate the road.",
           tr: "Sokak lambaları yolu aydınlatıyor.",
+        },
+        {
+          en: "Hundreds of candles illuminated the church.",
+          tr: "Yüzlerce mum kiliseyi aydınlattı.",
         },
       ],
     },
@@ -8803,20 +9859,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Şema sistemin nasıl çalıştığını gösterir.",
         },
         {
-          en: "We need to illustrate this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice örnekle açıklamak gerekiyor.",
+          en: "The book is illustrated with beautiful pictures.",
+          tr: "Kitap güzel resimlerle **süslenmiş**.",
         },
         {
-          en: "Do you usually illustrate in similar situations?",
-          tr: "Benzer durumlarda genellikle örnekle açıklamak ister misin?",
+          en: "Let me illustrate my point with an example.",
+          tr: "Söylediğimi bir örnekle açıklayayım.",
         },
         {
-          en: "She always tries to illustrate at the right moment.",
-          tr: "Doğru zamanda örnekle açıklamak için her zaman çaba gösterir.",
+          en: "This story illustrates how important friendship is.",
+          tr: "Bu hikâye arkadaşlığın ne kadar önemli olduğunu gösteriyor.",
         },
         {
-          en: "It is important to illustrate clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça örnekle açıklamak önemlidir.",
+          en: "She illustrates books for children.",
+          tr: "Çocuk kitaplarını **resimliyor**.",
+        },
+        {
+          en: "Ömer illustrated his point with a short story.",
+          tr: "Ömer söylediğini kısa bir hikâyeyle **açıkladı**.",
         },
       ],
     },
@@ -8836,20 +9896,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Sebzeleri kaynar suya daldır.",
         },
         {
-          en: "She immersed herself in her work.",
-          tr: "Kendini işine verdi.",
+          en: "Nisa immersed herself in her work.",
+          tr: "Nisa kendini işine **verdi**.",
         },
         {
           en: "The best way to learn is to immerse yourself in the language.",
-          tr: "Öğrenmenin en iyi yolu kendini dile tamamen vermektir.",
+          tr: "Öğrenmenin en iyi yolu kendini dile **tamamen vermektir**.",
         },
         {
-          en: "He was immersed in a book.",
-          tr: "Kendini bir kitaba kaptırmıştı.",
+          en: "Ömer was immersed in a book.",
+          tr: "Ömer kendini bir kitaba kaptırmıştı.",
         },
         {
           en: "The game immerses players in another world.",
-          tr: "Oyun oyuncuları başka bir dünyaya götürüyor.",
+          tr: "Oyun oyuncuları başka bir dünyaya **götürüyor**.",
+        },
+        {
+          en: "Nisa immersed herself in her new book.",
+          tr: "Nisa kendini yeni kitabına kaptırdı.",
         },
       ],
     },
@@ -8869,20 +9933,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Okul yeni bir dijital kütüphane sistemi uyguluyor.",
         },
         {
-          en: "We need to implement this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice uygulamak gerekiyor.",
+          en: "The government will implement the new law next year.",
+          tr: "Hükümet yeni yasayı gelecek yıl uygulamaya koyacak.",
         },
         {
-          en: "Do you usually implement in similar situations?",
-          tr: "Benzer durumlarda genellikle uygulamak ister misin?",
+          en: "It's easy to make plans but hard to implement them.",
+          tr: "Plan yapmak kolay ama onları uygulamak zor.",
         },
         {
-          en: "She always tries to implement at the right moment.",
-          tr: "Doğru zamanda uygulamak için her zaman çaba gösterir.",
+          en: "The school implemented a no-phone rule.",
+          tr: "Okul telefon yasağı kuralını uygulamaya koydu.",
         },
         {
-          en: "It is important to implement clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça uygulamak önemlidir.",
+          en: "We need more money to implement these changes.",
+          tr: "Bu değişiklikleri **hayata geçirmek** için daha fazla paraya ihtiyacımız var.",
+        },
+        {
+          en: "The school implemented Nisa's plan in autumn.",
+          tr: "Okul Nisa'nın planını sonbaharda uyguladı.",
         },
       ],
     },
@@ -8911,11 +9979,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "You can import your contacts from your old phone.",
-          tr: "Kişilerini eski telefonundan aktarabilirsin.",
+          tr: "Kişilerini eski telefonundan **aktarabilirsin**.",
         },
         {
           en: "The country imports most of its food.",
           tr: "Ülke gıdasının çoğunu ithal ediyor.",
+        },
+        {
+          en: "Ömer imports coffee from Brazil.",
+          tr: "Ömer Brezilya'dan kahve ithal ediyor.",
         },
       ],
     },
@@ -8935,20 +10007,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Net konuşması jüriyi etkiler.",
         },
         {
-          en: "We need to impress this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice etkilemek gerekiyor.",
+          en: "She wanted to impress her new boss.",
+          tr: "Yeni patronunu etkilemek istedi.",
         },
         {
-          en: "Do you usually impress in similar situations?",
-          tr: "Benzer durumlarda genellikle etkilemek ister misin?",
+          en: "His English really impressed me.",
+          tr: "İngilizcesi beni gerçekten etkiledi.",
         },
         {
-          en: "She always tries to impress at the right moment.",
-          tr: "Doğru zamanda etkilemek için her zaman çaba gösterir.",
+          en: "I was impressed by the beautiful old city.",
+          tr: "Güzel eski şehir beni çok etkiledi.",
         },
         {
-          en: "It is important to impress clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça etkilemek önemlidir.",
+          en: "He tries hard to impress girls.",
+          tr: "Kızları etkilemek için çok uğraşıyor.",
+        },
+        {
+          en: "Nisa's drawings impressed the art teacher.",
+          tr: "Nisa'nın çizimleri resim öğretmenini etkiledi.",
         },
       ],
     },
@@ -8969,20 +10045,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Grafik kullanıcılarda istikrarlı bir artış gösterir.",
         },
         {
-          en: "We need to indicate this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice göstermek gerekiyor.",
+          en: "The arrow indicates the way to the exit.",
+          tr: "Ok çıkışın yönünü gösteriyor.",
         },
         {
-          en: "Do you usually indicate in similar situations?",
-          tr: "Benzer durumlarda genellikle göstermek ister misin?",
+          en: "Studies indicate that coffee can be good for you.",
+          tr: "Araştırmalar kahvenin sağlığa faydalı olabileceğini gösteriyor.",
         },
         {
-          en: "She always tries to indicate at the right moment.",
-          tr: "Doğru zamanda göstermek için her zaman çaba gösterir.",
+          en: "He indicated that he wanted to leave.",
+          tr: "Gitmek istediğini **belli etti**.",
         },
         {
-          en: "It is important to indicate clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça göstermek önemlidir.",
+          en: "Please indicate your answer with a tick.",
+          tr: "Lütfen cevabınızı bir işaretle belirtin.",
+        },
+        {
+          en: "The red light indicates that the battery is low.",
+          tr: "Kırmızı ışık pilin az olduğunu gösterir.",
         },
       ],
     },
@@ -9002,20 +10082,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Hava durumu günlük trafiği etkiler.",
         },
         {
-          en: "We need to influence this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice etkilemek gerekiyor.",
+          en: "Parents influence their children's choices.",
+          tr: "Anne babalar çocuklarının seçimlerini etkiler.",
         },
         {
-          en: "Do you usually influence in similar situations?",
-          tr: "Benzer durumlarda genellikle etkilemek ister misin?",
+          en: "The moon influences the tides.",
+          tr: "Ay gelgitleri etkiler.",
         },
         {
-          en: "She always tries to influence at the right moment.",
-          tr: "Doğru zamanda etkilemek için her zaman çaba gösterir.",
+          en: "Don't let other people influence your decision.",
+          tr: "Başkalarının kararını etkilemesine izin verme.",
         },
         {
-          en: "It is important to influence clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça etkilemek önemlidir.",
+          en: "Her music was influenced by jazz.",
+          tr: "Müziği cazdan etkilenmişti.",
+        },
+        {
+          en: "Ömer's grandfather influenced his choice of career.",
+          tr: "Ömer'in dedesi meslek seçimini etkiledi.",
         },
       ],
     },
@@ -9035,20 +10119,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Derin bir nefes al ve tut.",
         },
         {
-          en: "She inhaled the smell of fresh bread.",
-          tr: "Taze ekmek kokusunu içine çekti.",
+          en: "Nisa inhaled the smell of fresh bread.",
+          tr: "Nisa taze ekmek kokusunu **içine çekti**.",
         },
         {
           en: "Don't inhale the smoke.",
           tr: "Dumanı soluma.",
         },
         {
-          en: "He inhaled too much dust.",
-          tr: "Çok fazla toz soludu.",
+          en: "Ömer inhaled too much dust.",
+          tr: "Ömer çok fazla toz soludu.",
         },
         {
           en: "Inhale through your nose.",
           tr: "Burnundan nefes al.",
+        },
+        {
+          en: "Nisa inhaled the smell of the pine trees.",
+          tr: "Nisa çam ağaçlarının kokusunu soludu.",
         },
       ],
     },
@@ -9081,7 +10169,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "She innovated new ways of teaching.",
-          tr: "Yeni öğretim yöntemleri geliştirdi.",
+          tr: "Yeni öğretim yöntemleri **geliştirdi**.",
+        },
+        {
+          en: "Small companies often innovate faster than large ones.",
+          tr: "Küçük şirketler çoğu zaman büyüklerden daha hızlı yenilik yapar.",
         },
       ],
     },
@@ -9116,38 +10208,46 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "It took hours to input the information.",
           tr: "Bilgileri girmek saatler sürdü.",
         },
+        {
+          en: "Ömer input the data into the computer.",
+          tr: "Ömer verileri bilgisayara girdi.",
+        },
       ],
     },
     {
       id: "1-275",
       en: "inquire",
-      tr: "inquire",
+      tr: "sormak, bilgi almak",
       verbType: "Main Verb",
       pronunciation: "inquire",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "inquire" },
+        { partOfSpeech: "fiil", tr: "sormak, bilgi almak" },
       ],
       examples: [
         {
-          en: "They often inquire in daily practice.",
-          tr: "Günlük pratikte sık sık inquire eylemini yaparlar.",
+          en: "I'm calling to inquire about the job advertisement.",
+          tr: "İş ilanı hakkında **bilgi almak** için arıyorum.",
         },
         {
-          en: "She inquired carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde inquire işlemini gerçekleştirdi.",
+          en: "She inquired about the price of the tickets.",
+          tr: "Biletlerin fiyatını **sordu**.",
         },
         {
-          en: "He inquires whenever it is needed.",
-          tr: "Gerektiğinde her zaman inquire konusunda adım atar.",
+          en: "He inquired whether the museum was open on Sundays.",
+          tr: "Müzenin pazar günleri açık olup olmadığını **sordu**.",
         },
         {
-          en: "We should learn how to inquire well.",
-          tr: "İyi bir şekilde inquire yöntemini öğrenmeliyiz.",
+          en: "Please inquire at the reception desk.",
+          tr: "Lütfen resepsiyona **danışın**.",
         },
         {
-          en: "People inquire more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi inquire.",
+          en: "The police are inquiring into his past.",
+          tr: "Polis onun geçmişini **araştırıyor**.",
+        },
+        {
+          en: "Nisa inquired about evening classes at the college.",
+          tr: "Nisa kolejdeki akşam derslerini **sordu**.",
         },
       ],
     },
@@ -9167,20 +10267,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "İyi mentörler genç ekiplere ilham verir.",
         },
         {
-          en: "We need to inspire this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice ilham vermek gerekiyor.",
+          en: "Her story inspired me to start writing.",
+          tr: "Hikâyesi bana yazmaya başlamam için ilham verdi.",
         },
         {
-          en: "Do you usually inspire in similar situations?",
-          tr: "Benzer durumlarda genellikle ilham vermek ister misin?",
+          en: "The painter was inspired by the sea.",
+          tr: "Ressam denizden **ilham aldı**.",
         },
         {
-          en: "She always tries to inspire at the right moment.",
-          tr: "Doğru zamanda ilham vermek için her zaman çaba gösterir.",
+          en: "A good teacher inspires students to learn.",
+          tr: "İyi bir öğretmen öğrencileri öğrenmeye **teşvik eder**.",
         },
         {
-          en: "It is important to inspire clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça ilham vermek önemlidir.",
+          en: "What inspires you to work so hard?",
+          tr: "Seni bu kadar çok çalışmaya ne **motive ediyor**?",
+        },
+        {
+          en: "The mountains inspired Nisa to paint.",
+          tr: "Dağlar Nisa'ya resim yapması için ilham verdi.",
         },
       ],
     },
@@ -9209,77 +10313,89 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Rich people are insulated from the crisis.",
-          tr: "Zenginler krizden korunuyor.",
+          tr: "Zenginler krizden **korunuyor**.",
         },
         {
           en: "A good coat insulates you from the cold.",
-          tr: "İyi bir mont seni soğuktan korur.",
+          tr: "İyi bir mont seni soğuktan **korur**.",
+        },
+        {
+          en: "Ömer insulated the roof before winter.",
+          tr: "Ömer kıştan önce çatıyı yalıttı.",
         },
       ],
     },
     {
       id: "1-278",
       en: "insult",
-      tr: "insult",
+      tr: "hakaret etmek, aşağılamak",
       verbType: "Main Verb",
       pronunciation: "insult",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "insult" },
+        { partOfSpeech: "fiil", tr: "hakaret etmek, aşağılamak" },
       ],
       examples: [
         {
-          en: "They often insult in daily practice.",
-          tr: "Günlük pratikte sık sık insult eylemini yaparlar.",
+          en: "He insulted me in front of my friends.",
+          tr: "Arkadaşlarımın önünde bana **hakaret etti**.",
         },
         {
-          en: "She insulted carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde insult işlemini gerçekleştirdi.",
+          en: "I didn't mean to insult you.",
+          tr: "Seni **aşağılamak** istemedim.",
         },
         {
-          en: "He insults whenever it is needed.",
-          tr: "Gerektiğinde her zaman insult konusunda adım atar.",
+          en: "She felt insulted by his comments.",
+          tr: "Yorumları karşısında **aşağılanmış** hissetti.",
         },
         {
-          en: "We should learn how to insult well.",
-          tr: "İyi bir şekilde insult yöntemini öğrenmeliyiz.",
+          en: "Don't insult people just because they disagree with you.",
+          tr: "İnsanlara sadece seninle aynı fikirde olmadıkları için **hakaret etme**.",
         },
         {
-          en: "People insult more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi insult.",
+          en: "The fans insulted the referee after the match.",
+          tr: "Taraftarlar maçtan sonra hakeme **hakaret etti**.",
+        },
+        {
+          en: "Ömer didn't mean to insult the cook.",
+          tr: "Ömer aşçıya **hakaret etmek** istememişti.",
         },
       ],
     },
     {
       id: "1-279",
       en: "insure",
-      tr: "insure",
+      tr: "sigortalamak, sigorta ettirmek",
       verbType: "Main Verb",
       pronunciation: "insure",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "insure" },
+        { partOfSpeech: "fiil", tr: "sigortalamak, sigorta ettirmek" },
       ],
       examples: [
         {
-          en: "They often insure in daily practice.",
-          tr: "Günlük pratikte sık sık insure eylemini yaparlar.",
+          en: "You should insure your house against fire.",
+          tr: "Evini yangına karşı **sigortalatmalısın**.",
         },
         {
-          en: "She insured carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde insure işlemini gerçekleştirdi.",
+          en: "Is your car insured?",
+          tr: "Araban **sigortalı** mı?",
         },
         {
-          en: "He insures whenever it is needed.",
-          tr: "Gerektiğinde her zaman insure konusunda adım atar.",
+          en: "They insured the painting for a million dollars.",
+          tr: "Tabloyu bir milyon dolara **sigortalattılar**.",
         },
         {
-          en: "We should learn how to insure well.",
-          tr: "İyi bir şekilde insure yöntemini öğrenmeliyiz.",
+          en: "We insure our luggage before every long trip.",
+          tr: "Her uzun yolculuktan önce bavullarımızı **sigortalatırız**.",
         },
         {
-          en: "People insure more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi insure.",
+          en: "The company insures its workers against accidents.",
+          tr: "Şirket çalışanlarını kazalara karşı **sigortalatıyor**.",
+        },
+        {
+          en: "Nisa insured her camera before the trip.",
+          tr: "Nisa geziden önce kamerasını **sigortalattı**.",
         },
       ],
     },
@@ -9299,20 +10415,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Öğrenciler küçük gruplarda etkileşim kurar.",
         },
         {
-          en: "We need to interact this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice etkileşim kurmak gerekiyor.",
+          en: "Children learn by interacting with other children.",
+          tr: "Çocuklar diğer çocuklarla etkileşim kurarak öğrenir.",
         },
         {
-          en: "Do you usually interact in similar situations?",
-          tr: "Benzer durumlarda genellikle etkileşim kurmak ister misin?",
+          en: "The teacher interacts well with her students.",
+          tr: "Öğretmen öğrencileriyle iyi **iletişim kuruyor**.",
         },
         {
-          en: "She always tries to interact at the right moment.",
-          tr: "Doğru zamanda etkileşim kurmak için her zaman çaba gösterir.",
+          en: "Some medicines interact badly with alcohol.",
+          tr: "Bazı ilaçlar alkolle kötü **etkileşime girer**.",
         },
         {
-          en: "It is important to interact clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça etkileşim kurmak önemlidir.",
+          en: "Visitors can interact with the animals at the farm.",
+          tr: "Ziyaretçiler çiftlikte hayvanlarla etkileşim kurabilir.",
+        },
+        {
+          en: "Nisa's students interact with each other in English.",
+          tr: "Nisa'nın öğrencileri birbirleriyle İngilizce etkileşim kuruyor.",
         },
       ],
     },
@@ -9329,7 +10449,7 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Police intercepted the car at the border.",
-          tr: "Polis aracı sınırda durdurdu.",
+          tr: "Polis aracı sınırda **durdurdu**.",
         },
         {
           en: "The letter was intercepted.",
@@ -9337,7 +10457,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "He intercepted the pass and scored.",
-          tr: "Pası kesip gol attı.",
+          tr: "Pası **kesip** gol attı.",
         },
         {
           en: "Spies intercepted their messages.",
@@ -9345,7 +10465,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "She intercepted me in the hall.",
-          tr: "Koridorda önümü kesti.",
+          tr: "Koridorda **önümü kesti**.",
+        },
+        {
+          en: "A defender intercepted Ömer's pass.",
+          tr: "Bir defans oyuncusu Ömer'in pasını kesip topu ele geçirdi.",
         },
       ],
     },
@@ -9366,20 +10490,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Gürültü sese engel olur.",
         },
         {
-          en: "We need to interfere this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice karışmak gerekiyor.",
+          en: "Please don't interfere in my private life.",
+          tr: "Lütfen özel hayatıma karışma.",
         },
         {
-          en: "Do you usually interfere in similar situations?",
-          tr: "Benzer durumlarda genellikle karışmak ister misin?",
+          en: "Phones can interfere with your sleep.",
+          tr: "Telefonlar uykunu **olumsuz etkileyebilir**.",
         },
         {
-          en: "She always tries to interfere at the right moment.",
-          tr: "Doğru zamanda karışmak için her zaman çaba gösterir.",
+          en: "Her mother always interferes in her decisions.",
+          tr: "Annesi kararlarına hep karışır.",
         },
         {
-          en: "It is important to interfere clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça karışmak önemlidir.",
+          en: "Don't let your hobby interfere with your studies.",
+          tr: "Hobinin derslerine engel olmasına izin verme.",
+        },
+        {
+          en: "Don't let your phone interfere with your work, Ömer.",
+          tr: "Telefonunun işine engel olmasına izin verme, Ömer.",
         },
       ],
     },
@@ -9399,20 +10527,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Araçlar ham metrikleri net yorumlar.",
         },
         {
-          en: "We need to interpret this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yorumlamak gerekiyor.",
+          en: "How do you interpret this poem?",
+          tr: "Bu şiiri nasıl yorumluyorsun?",
         },
         {
-          en: "Do you usually interpret in similar situations?",
-          tr: "Benzer durumlarda genellikle yorumlamak ister misin?",
+          en: "She interprets for tourists who don't speak Turkish.",
+          tr: "Türkçe bilmeyen turistlere **tercümanlık yapıyor**.",
         },
         {
-          en: "She always tries to interpret at the right moment.",
-          tr: "Doğru zamanda yorumlamak için her zaman çaba gösterir.",
+          en: "I interpreted his silence as a yes.",
+          tr: "Sessizliğini bir evet olarak yorumladım.",
         },
         {
-          en: "It is important to interpret clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yorumlamak önemlidir.",
+          en: "Doctors interpret the test results.",
+          tr: "Doktorlar test sonuçlarını yorumluyor.",
+        },
+        {
+          en: "Nisa interpreted his silence as a yes.",
+          tr: "Nisa onun sessizliğini evet olarak yorumladı.",
         },
       ],
     },
@@ -9432,20 +10564,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Yabani otlar boş bahçeleri istila eder.",
         },
         {
-          en: "We need to invade this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice istila etmek gerekiyor.",
+          en: "The army invaded the country in 1939.",
+          tr: "Ordu 1939'da ülkeyi **işgal etti**.",
         },
         {
-          en: "Do you usually invade in similar situations?",
-          tr: "Benzer durumlarda genellikle istila etmek ister misin?",
+          en: "Tourists invade the town every summer.",
+          tr: "Her yaz turistler kasabayı istila ediyor.",
         },
         {
-          en: "She always tries to invade at the right moment.",
-          tr: "Doğru zamanda istila etmek için her zaman çaba gösterir.",
+          en: "Don't invade my privacy!",
+          tr: "Özel hayatıma **müdahale etme**!",
         },
         {
-          en: "It is important to invade clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça istila etmek önemlidir.",
+          en: "Ants invaded our kitchen.",
+          tr: "Karıncalar mutfağımızı istila etti.",
+        },
+        {
+          en: "Ants invaded Nisa's kitchen last summer.",
+          tr: "Geçen yaz karıncalar Nisa'nın mutfağını istila etti.",
         },
       ],
     },
@@ -9465,20 +10601,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Küçük firmalar daha iyi güvenliğe yatırım yapar.",
         },
         {
-          en: "We need to invest this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yatırım yapmak gerekiyor.",
+          en: "He invested all his money in a new business.",
+          tr: "Bütün parasını yeni bir işe **yatırdı**.",
         },
         {
-          en: "Do you usually invest in similar situations?",
-          tr: "Benzer durumlarda genellikle yatırım yapmak ister misin?",
+          en: "It's wise to invest in your education.",
+          tr: "Eğitimine yatırım yapmak akıllıca.",
         },
         {
-          en: "She always tries to invest at the right moment.",
-          tr: "Doğru zamanda yatırım yapmak için her zaman çaba gösterir.",
+          en: "They invested a lot of time in the project.",
+          tr: "Projeye çok zaman **harcadılar**.",
         },
         {
-          en: "It is important to invest clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yatırım yapmak önemlidir.",
+          en: "Many people invest in gold.",
+          tr: "Birçok insan altına yatırım yapıyor.",
+        },
+        {
+          en: "Ömer invested his savings in a small farm.",
+          tr: "Ömer birikimini küçük bir çiftliğe **yatırdı**.",
         },
       ],
     },
@@ -9499,20 +10639,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Mühendisler çökmenin nedenini araştırır.",
         },
         {
-          en: "We need to investigate this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice araştırmak gerekiyor.",
+          en: "The police are investigating the murder.",
+          tr: "Polis cinayeti **soruşturuyor**.",
         },
         {
-          en: "Do you usually investigate in similar situations?",
-          tr: "Benzer durumlarda genellikle araştırmak ister misin?",
+          en: "Scientists investigate why bees are disappearing.",
+          tr: "Bilim insanları arıların neden yok olduğunu araştırıyor.",
         },
         {
-          en: "She always tries to investigate at the right moment.",
-          tr: "Doğru zamanda araştırmak için her zaman çaba gösterir.",
+          en: "We need to investigate the problem carefully.",
+          tr: "Sorunu dikkatlice incelememiz gerekiyor.",
         },
         {
-          en: "It is important to investigate clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça araştırmak önemlidir.",
+          en: "A journalist investigated the company's secrets.",
+          tr: "Bir gazeteci şirketin sırlarını araştırdı.",
+        },
+        {
+          en: "A journalist is investigating the missing money.",
+          tr: "Bir gazeteci kayıp parayı araştırıyor.",
         },
       ],
     },
@@ -9529,56 +10673,64 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Sick patients are isolated from others.",
-          tr: "Hasta kişiler diğerlerinden ayrı tutuluyor.",
+          tr: "Hasta kişiler diğerlerinden **ayrı tutuluyor**.",
         },
         {
           en: "The village was isolated by the snow.",
-          tr: "Köy kar yüzünden dünyadan koptu.",
+          tr: "Köy kar yüzünden **dünyadan koptu**.",
         },
         {
           en: "Scientists isolated the virus.",
-          tr: "Bilim insanları virüsü izole etti.",
+          tr: "Bilim insanları virüsü **izole etti**.",
         },
         {
-          en: "She felt isolated in her new school.",
-          tr: "Yeni okulunda kendini yalnız hissetti.",
+          en: "Nisa felt isolated in her new school.",
+          tr: "Nisa yeni okulunda kendini **yalnız** hissetti.",
         },
         {
           en: "Try to isolate the cause of the problem.",
           tr: "Sorunun nedenini ayırt etmeye çalış.",
+        },
+        {
+          en: "Heavy snow isolated Ömer's village for a week.",
+          tr: "Yoğun kar Ömer'in köyünü bir hafta dünyadan yalıttı.",
         },
       ],
     },
     {
       id: "1-288",
       en: "itch",
-      tr: "itch",
+      tr: "kaşınmak",
       verbType: "Main Verb",
       pronunciation: "itch",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "itch" },
+        { partOfSpeech: "fiil", tr: "kaşınmak" },
       ],
       examples: [
         {
-          en: "They often itch in daily practice.",
-          tr: "Günlük pratikte sık sık itch eylemini yaparlar.",
+          en: "My nose itches.",
+          tr: "Burnum **kaşınıyor**.",
         },
         {
-          en: "She itched carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde itch işlemini gerçekleştirdi.",
+          en: "This sweater makes my skin itch.",
+          tr: "Bu kazak cildimi **kaşındırıyor**.",
         },
         {
-          en: "He itches whenever it is needed.",
-          tr: "Gerektiğinde her zaman itch konusunda adım atar.",
+          en: "Mosquito bites itch a lot.",
+          tr: "Sivrisinek ısırıkları çok **kaşınır**.",
         },
         {
-          en: "We should learn how to itch well.",
-          tr: "İyi bir şekilde itch yöntemini öğrenmeliyiz.",
+          en: "Don't scratch it even if it itches.",
+          tr: "**Kaşınsa** bile kaşıma.",
         },
         {
-          en: "People itch more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi itch.",
+          en: "My eyes itch in spring.",
+          tr: "İlkbaharda gözlerim **kaşınır**.",
+        },
+        {
+          en: "The wool sweater makes Ömer's neck itch.",
+          tr: "Yün kazak Ömer'in boynunu **kaşındırıyor**.",
         },
       ],
     },
@@ -9595,15 +10747,15 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "He was jailed for three years.",
-          tr: "Üç yıl hapse mahkûm edildi.",
+          tr: "Üç yıl **hapse mahkûm edildi**.",
         },
         {
           en: "The judge jailed both men.",
-          tr: "Hâkim iki adamı da hapse gönderdi.",
+          tr: "Hâkim iki adamı da **hapse gönderdi**.",
         },
         {
           en: "She was jailed for drunk driving.",
-          tr: "Alkollü araç kullanmaktan hapse girdi.",
+          tr: "Alkollü araç kullanmaktan **hapse girdi**.",
         },
         {
           en: "Several journalists have been jailed.",
@@ -9611,7 +10763,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "They could be jailed for life.",
-          tr: "Ömür boyu hapis cezası alabilirler.",
+          tr: "Ömür boyu **hapis cezası** alabilirler.",
+        },
+        {
+          en: "The court jailed the thief for two years.",
+          tr: "Mahkeme hırsızı iki yıl hapse attı.",
         },
       ],
     },
@@ -9627,24 +10783,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He jerked the door open.",
-          tr: "Kapıyı hızla çekip açtı.",
+          en: "Ömer jerked the door open.",
+          tr: "Ömer kapıyı **hızla çekip** açtı.",
         },
         {
           en: "The bus jerked forward.",
           tr: "Otobüs sarsılarak ilerledi.",
         },
         {
-          en: "She jerked her hand away.",
-          tr: "Elini birden çekti.",
+          en: "Nisa jerked her hand away.",
+          tr: "Nisa elini birden çekti.",
         },
         {
           en: "His head jerked up when he heard his name.",
-          tr: "Adını duyunca başını birden kaldırdı.",
+          tr: "Adını duyunca başını **birden kaldırdı**.",
         },
         {
           en: "The train jerked to a stop.",
           tr: "Tren sarsılarak durdu.",
+        },
+        {
+          en: "The train jerked and Nisa spilled her tea.",
+          tr: "Tren sarsıldı ve Nisa çayını döktü.",
         },
       ],
     },
@@ -9665,20 +10825,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Güçlü sonuçlar ilk yatırımı haklı çıkarır.",
         },
         {
-          en: "We need to justify this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice haklı çıkarmak gerekiyor.",
+          en: "How can you justify spending so much money?",
+          tr: "Bu kadar para harcamayı nasıl haklı çıkarabilirsin?",
         },
         {
-          en: "Do you usually justify in similar situations?",
-          tr: "Benzer durumlarda genellikle haklı çıkarmak ister misin?",
+          en: "Nothing can justify violence.",
+          tr: "Hiçbir şey şiddeti haklı çıkaramaz.",
         },
         {
-          en: "She always tries to justify at the right moment.",
-          tr: "Doğru zamanda haklı çıkarmak için her zaman çaba gösterir.",
+          en: "She tried to justify her decision to the team.",
+          tr: "Kararını ekibe gerekçelendirmeye çalıştı.",
         },
         {
-          en: "It is important to justify clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça haklı çıkarmak önemlidir.",
+          en: "The results justify all the hard work.",
+          tr: "Sonuçlar bütün o sıkı çalışmaya **değdiğini** gösteriyor.",
+        },
+        {
+          en: "Ömer tried to justify his decision to Nisa.",
+          tr: "Ömer kararını Nisa'ya gerekçelendirmeye çalıştı.",
         },
       ],
     },
@@ -9694,8 +10858,8 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She knelt down to tie her shoe.",
-          tr: "Ayakkabısını bağlamak için diz çöktü.",
+          en: "Nisa knelt down to tie her shoe.",
+          tr: "Nisa ayakkabısını bağlamak için diz çöktü.",
         },
         {
           en: "Gardeners often kneel on soft pads.",
@@ -9713,6 +10877,10 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "They knelt in silence for a minute.",
           tr: "Bir dakika boyunca sessizce diz çöktüler.",
         },
+        {
+          en: "Nisa knelt to tie her daughter's shoes.",
+          tr: "Nisa kızının ayakkabılarını bağlamak için diz çöktü.",
+        },
       ],
     },
     {
@@ -9727,8 +10895,8 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He knotted his tie.",
-          tr: "Kravatını bağladı.",
+          en: "Ömer knotted his tie.",
+          tr: "Ömer kravatını **bağladı**.",
         },
         {
           en: "Knot the ends of the rope.",
@@ -9740,11 +10908,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Her hair was knotted.",
-          tr: "Saçı düğüm düğümdü.",
+          tr: "Saçı **düğüm düğümdü**.",
         },
         {
-          en: "She knotted a scarf around her neck.",
-          tr: "Boynuna bir eşarp bağladı.",
+          en: "Nisa knotted a scarf around her neck.",
+          tr: "Nisa boynuna bir eşarp **bağladı**.",
+        },
+        {
+          en: "Ömer knotted the rope around the tree.",
+          tr: "Ömer ipi ağacın etrafına düğümledi.",
         },
       ],
     },
@@ -9765,20 +10937,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Taslakta net başlıklar eksik.",
         },
         {
-          en: "We need to lack this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice eksik olmak gerekiyor.",
+          en: "He lacks confidence.",
+          tr: "Özgüveni eksik.",
         },
         {
-          en: "Do you usually lack in similar situations?",
-          tr: "Benzer durumlarda genellikle eksik olmak ister misin?",
+          en: "The team lacks a good goalkeeper.",
+          tr: "Takımın iyi bir kalecisi **yok**.",
         },
         {
-          en: "She always tries to lack at the right moment.",
-          tr: "Doğru zamanda eksik olmak için her zaman çaba gösterir.",
+          en: "What she lacks in experience, she makes up for in energy.",
+          tr: "Deneyim eksikliğini enerjisiyle telafi ediyor.",
         },
         {
-          en: "It is important to lack clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça eksik olmak önemlidir.",
+          en: "The soup lacks salt.",
+          tr: "Çorbanın tuzu eksik.",
+        },
+        {
+          en: "The soup lacks salt, Ömer.",
+          tr: "Çorbanın tuzu eksik, Ömer.",
         },
       ],
     },
@@ -9799,53 +10975,61 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Stüdyo güncellemeyi pazartesi başlatır.",
         },
         {
-          en: "We need to launch this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice başlatmak gerekiyor.",
+          en: "They launched a new phone last week.",
+          tr: "Geçen hafta yeni bir telefon piyasaya sürdüler.",
         },
         {
-          en: "Do you usually launch in similar situations?",
-          tr: "Benzer durumlarda genellikle başlatmak ister misin?",
+          en: "The rocket was launched in the morning.",
+          tr: "Roket sabah **fırlatıldı**.",
         },
         {
-          en: "She always tries to launch at the right moment.",
-          tr: "Doğru zamanda başlatmak için her zaman çaba gösterir.",
+          en: "The city launched a campaign against plastic.",
+          tr: "Belediye plastiğe karşı bir kampanya başlattı.",
         },
         {
-          en: "It is important to launch clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça başlatmak önemlidir.",
+          en: "She launched her own business at twenty-five.",
+          tr: "Yirmi beş yaşında kendi işini **kurdu**.",
+        },
+        {
+          en: "Nisa launched her own clothing brand.",
+          tr: "Nisa kendi giyim markasını piyasaya sürdü.",
         },
       ],
     },
     {
       id: "1-296",
       en: "leak",
-      tr: "leak",
+      tr: "sızmak, sızdırmak, akıtmak",
       verbType: "Main Verb",
       pronunciation: "leak",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "leak" },
+        { partOfSpeech: "fiil", tr: "sızmak, sızdırmak, akıtmak" },
       ],
       examples: [
         {
-          en: "They often leak in daily practice.",
-          tr: "Günlük pratikte sık sık leak eylemini yaparlar.",
+          en: "The roof leaks when it rains.",
+          tr: "Yağmur yağınca çatı **akıtıyor**.",
         },
         {
-          en: "She leaked carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde leak işlemini gerçekleştirdi.",
+          en: "Water is leaking from the pipe.",
+          tr: "Borudan su **sızıyor**.",
         },
         {
-          en: "He leaks whenever it is needed.",
-          tr: "Gerektiğinde her zaman leak konusunda adım atar.",
+          en: "Someone leaked the exam questions.",
+          tr: "Biri sınav sorularını **sızdırdı**.",
         },
         {
-          en: "We should learn how to leak well.",
-          tr: "İyi bir şekilde leak yöntemini öğrenmeliyiz.",
+          en: "The news was leaked to the press.",
+          tr: "Haber basına **sızdırıldı**.",
         },
         {
-          en: "People leak more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi leak.",
+          en: "My pen leaked in my bag.",
+          tr: "Kalemim çantamda **akıttı**.",
+        },
+        {
+          en: "Ömer's roof leaks when it rains.",
+          tr: "Yağmur yağınca Ömer'in çatısı **akıtıyor**.",
         },
       ],
     },
@@ -9870,15 +11054,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The other team leveled the score in the 80th minute.",
-          tr: "Diğer takım 80. dakikada skoru eşitledi.",
+          tr: "Diğer takım 80. dakikada skoru **eşitledi**.",
         },
         {
           en: "Prices have leveled off this month.",
-          tr: "Fiyatlar bu ay sabitlendi.",
+          tr: "Fiyatlar bu ay **sabitlendi**.",
         },
         {
           en: "Let me level with you — the news isn't good.",
-          tr: "Sana açık konuşayım, haberler iyi değil.",
+          tr: "Sana **açık konuşayım**, haberler iyi değil.",
+        },
+        {
+          en: "Ömer leveled the ground before building the shed.",
+          tr: "Ömer kulübeyi yapmadan önce zemini düzledi.",
         },
       ],
     },
@@ -9895,7 +11083,7 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "The city was liberated in 1945.",
-          tr: "Şehir 1945'te kurtarıldı.",
+          tr: "Şehir 1945'te **kurtarıldı**.",
         },
         {
           en: "Moving abroad liberated her.",
@@ -9903,15 +11091,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "They liberated the animals from the cages.",
-          tr: "Hayvanları kafeslerden kurtardılar.",
+          tr: "Hayvanları kafeslerden **kurtardılar**.",
         },
         {
           en: "Technology can liberate us from boring work.",
-          tr: "Teknoloji bizi sıkıcı işlerden kurtarabilir.",
+          tr: "Teknoloji bizi sıkıcı işlerden **kurtarabilir**.",
         },
         {
           en: "The army liberated the prisoners.",
-          tr: "Ordu esirleri kurtardı.",
+          tr: "Ordu esirleri **kurtardı**.",
+        },
+        {
+          en: "The army liberated the city in spring.",
+          tr: "Ordu şehri ilkbaharda özgürleştirdi.",
         },
       ],
     },
@@ -9928,23 +11120,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "The restaurant is licensed to sell alcohol.",
-          tr: "Restoranın alkol satma ruhsatı var.",
+          tr: "Restoranın alkol satma **ruhsatı** var.",
         },
         {
           en: "Doctors must be licensed.",
-          tr: "Doktorların lisanslı olması gerekir.",
+          tr: "Doktorların **lisanslı** olması gerekir.",
         },
         {
           en: "The software is licensed to one user.",
-          tr: "Yazılımın lisansı tek kullanıcı için.",
+          tr: "Yazılımın **lisansı** tek kullanıcı için.",
         },
         {
           en: "They licensed the song for a film.",
-          tr: "Şarkının bir filmde kullanılma hakkını verdiler.",
+          tr: "Şarkının bir filmde **kullanılma hakkını** verdiler.",
         },
         {
           en: "Is this taxi licensed?",
-          tr: "Bu taksinin ruhsatı var mı?",
+          tr: "Bu taksinin **ruhsatı** var mı?",
+        },
+        {
+          en: "The city licensed Nisa to sell food on the street.",
+          tr: "Belediye Nisa'ya sokakta yiyecek satma ruhsatı verdi.",
         },
       ],
     },
@@ -9964,8 +11160,8 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Köpek elimi yaladı.",
         },
         {
-          en: "She licked the ice cream before it melted.",
-          tr: "Erimeden önce dondurmayı yaladı.",
+          en: "Nisa licked the ice cream before it melted.",
+          tr: "Nisa erimeden önce dondurmayı yaladı.",
         },
         {
           en: "Don't lick your fingers at the table.",
@@ -9976,8 +11172,12 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Kedi patilerini yalıyordu.",
         },
         {
-          en: "He licked the stamp and put it on the envelope.",
-          tr: "Pulu yalayıp zarfın üzerine yapıştırdı.",
+          en: "Ömer licked the stamp and put it on the envelope.",
+          tr: "Ömer pulu yalayıp zarfın üzerine yapıştırdı.",
+        },
+        {
+          en: "The dog licked Nisa's face.",
+          tr: "Köpek Nisa'nın yüzünü yaladı.",
         },
       ],
     },
@@ -10002,15 +11202,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Lighten up — it's only a game!",
-          tr: "Biraz rahatla, sadece bir oyun!",
+          tr: "Biraz **rahatla**, sadece bir oyun!",
         },
         {
           en: "A joke lightened the mood.",
-          tr: "Bir şaka ortamı yumuşattı.",
+          tr: "Bir şaka ortamı **yumuşattı**.",
         },
         {
-          en: "She lightened her hair for summer.",
-          tr: "Yaz için saçını açtırdı.",
+          en: "Nisa lightened her hair for summer.",
+          tr: "Nisa yaz için saçını **açtırdı**.",
+        },
+        {
+          en: "Ömer lightened his backpack by leaving two books at home.",
+          tr: "Ömer iki kitabı evde bırakarak çantasını hafifletti.",
         },
       ],
     },
@@ -10030,20 +11234,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Filtreler arama sonuçlarını tarihe göre sınırlar.",
         },
         {
-          en: "We need to limit this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice sınırlamak gerekiyor.",
+          en: "We need to limit how much sugar we eat.",
+          tr: "Yediğimiz şeker miktarını sınırlamamız gerekiyor.",
         },
         {
-          en: "Do you usually limit in similar situations?",
-          tr: "Benzer durumlarda genellikle sınırlamak ister misin?",
+          en: "The number of tickets is limited.",
+          tr: "Bilet sayısı **sınırlı**.",
         },
         {
-          en: "She always tries to limit at the right moment.",
-          tr: "Doğru zamanda sınırlamak için her zaman çaba gösterir.",
+          en: "My parents limit my screen time.",
+          tr: "Annemle babam ekran süremi sınırlıyor.",
         },
         {
-          en: "It is important to limit clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça sınırlamak önemlidir.",
+          en: "Don't limit yourself. You can do more.",
+          tr: "Kendini sınırlama. Daha fazlasını yapabilirsin.",
+        },
+        {
+          en: "Nisa limits her children to one hour of television.",
+          tr: "Nisa çocuklarının televizyonunu bir saatle sınırlıyor.",
         },
       ],
     },
@@ -10064,20 +11272,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Bu köprü şehrin iki yakasını birbirine bağlar.",
         },
         {
-          en: "We need to link this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice bağlamak gerekiyor.",
+          en: "A tunnel links the two countries.",
+          tr: "Bir tünel iki ülkeyi birbirine bağlıyor.",
         },
         {
-          en: "Do you usually link in similar situations?",
-          tr: "Benzer durumlarda genellikle bağlamak ister misin?",
+          en: "Scientists have linked smoking to cancer.",
+          tr: "Bilim insanları sigarayla kanser arasında bağlantı kurdu.",
         },
         {
-          en: "She always tries to link at the right moment.",
-          tr: "Doğru zamanda bağlamak için her zaman çaba gösterir.",
+          en: "Click this to link your account to your phone.",
+          tr: "Hesabını telefonuna bağlamak için buna tıkla.",
         },
         {
-          en: "It is important to link clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça bağlamak önemlidir.",
+          en: "The two crimes are linked.",
+          tr: "İki suç birbiriyle bağlantılı.",
+        },
+        {
+          en: "A new road links Ömer's village to the city.",
+          tr: "Yeni bir yol Ömer'in köyünü şehre bağlıyor.",
         },
       ],
     },
@@ -10093,57 +11305,65 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She lists the tasks for the day.",
-          tr: "Günün görevlerini listeler.",
+          en: "Nisa lists the tasks for the day.",
+          tr: "Nisa günün görevlerini listeler.",
         },
         {
-          en: "She likes to list this week.",
-          tr: "O bu hafta listelemek seviyor.",
+          en: "Please list your hobbies on the form.",
+          tr: "Lütfen hobilerinizi forma **yazın**.",
         },
         {
-          en: "Sara should list at home.",
-          tr: "Sara evde listelemek için hazır olmalı.",
+          en: "The menu lists all the dishes and their prices.",
+          tr: "Menüde bütün yemekler ve fiyatları listeleniyor.",
         },
         {
-          en: "The teacher likes to list with friends.",
-          tr: "Öğretmen arkadaşlarla listelemek seviyor.",
+          en: "I listed everything I need for the trip.",
+          tr: "Gezi için ihtiyacım olan her şeyi listeledim.",
         },
         {
-          en: "I should list in the evening.",
-          tr: "Ben akşam listelemek için hazır olmalı.",
+          en: "Can you list three countries in Africa?",
+          tr: "Afrika'daki üç ülkenin adını **sayabilir** misin?",
+        },
+        {
+          en: "Nisa listed everything she needed for the trip.",
+          tr: "Nisa gezi için gereken her şeyi listeledi.",
         },
       ],
     },
     {
       id: "1-305",
       en: "load",
-      tr: "load",
+      tr: "yüklemek",
       verbType: "Main Verb",
       pronunciation: "load",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "load" },
+        { partOfSpeech: "fiil", tr: "yüklemek" },
       ],
       examples: [
         {
-          en: "They often load in daily practice.",
-          tr: "Günlük pratikte sık sık load eylemini yaparlar.",
+          en: "Help me load the car before we leave.",
+          tr: "Yola çıkmadan önce arabaya eşyaları **yüklememe** yardım et.",
         },
         {
-          en: "She loaded carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde load işlemini gerçekleştirdi.",
+          en: "The page is loading very slowly.",
+          tr: "Sayfa çok yavaş **yükleniyor**.",
         },
         {
-          en: "He loads whenever it is needed.",
-          tr: "Gerektiğinde her zaman load konusunda adım atar.",
+          en: "They loaded the boxes onto the truck.",
+          tr: "Kutuları kamyona **yüklediler**.",
         },
         {
-          en: "We should learn how to load well.",
-          tr: "İyi bir şekilde load yöntemini öğrenmeliyiz.",
+          en: "Load the dishwasher after dinner, please.",
+          tr: "Lütfen akşam yemeğinden sonra bulaşık makinesini **doldur**.",
         },
         {
-          en: "People load more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi load.",
+          en: "He loads the game and starts to play.",
+          tr: "Oyunu **açıp** oynamaya başlıyor.",
+        },
+        {
+          en: "Ömer loaded the boxes into the van.",
+          tr: "Ömer kutuları kamyonete **yükledi**.",
         },
       ],
     },
@@ -10161,23 +11381,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Sensors locate the fault in seconds.",
-          tr: "Sensörler arızayı saniyeler içinde tespit eder.",
+          tr: "Sensörler arızayı saniyeler içinde **tespit eder**.",
         },
         {
-          en: "We need to locate this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice konumlandırmak gerekiyor.",
+          en: "Can you locate our town on the map?",
+          tr: "Kasabamızı haritada bulabilir misin?",
         },
         {
-          en: "Do you usually locate in similar situations?",
-          tr: "Benzer durumlarda genellikle konumlandırmak ister misin?",
+          en: "The hotel is located near the beach.",
+          tr: "Otel kumsalın yakınında **yer alıyor**.",
         },
         {
-          en: "She always tries to locate at the right moment.",
-          tr: "Doğru zamanda konumlandırmak için her zaman çaba gösterir.",
+          en: "The police located the missing car.",
+          tr: "Polis kayıp arabanın **yerini tespit etti**.",
         },
         {
-          en: "It is important to locate clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça konumlandırmak önemlidir.",
+          en: "The company located its new office in the city center.",
+          tr: "Şirket yeni ofisini şehir merkezine konumlandırdı.",
+        },
+        {
+          en: "Nisa finally located her lost suitcase.",
+          tr: "Nisa sonunda kayıp valizini buldu.",
         },
       ],
     },
@@ -10193,24 +11417,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She longed for home.",
-          tr: "Evini özledi.",
+          en: "Nisa longed for home.",
+          tr: "Nisa evini özledi.",
         },
         {
           en: "I'm longing to see you again.",
           tr: "Seni tekrar görmek için can atıyorum.",
         },
         {
-          en: "He longed for a quiet life.",
-          tr: "Sakin bir hayata hasretti.",
+          en: "Ömer longed for a quiet life.",
+          tr: "Ömer sakin bir hayata **hasretti**.",
         },
         {
           en: "The kids longed for summer.",
-          tr: "Çocuklar yazı iple çekti.",
+          tr: "Çocuklar yazı **iple çekti**.",
         },
         {
           en: "I long to travel the world.",
-          tr: "Dünyayı gezmeyi çok istiyorum.",
+          tr: "Dünyayı gezmeyi **çok istiyorum**.",
+        },
+        {
+          en: "Ömer longs for the quiet of his village.",
+          tr: "Ömer köyünün sessizliğini özlüyor.",
         },
       ],
     },
@@ -10229,7 +11457,7 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Please lower your voice in the library.",
-          tr: "Lütfen kütüphanede sesini alçalt.",
+          tr: "Lütfen kütüphanede sesini **alçalt**.",
         },
         {
           en: "They lowered the price for the sale.",
@@ -10237,7 +11465,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Can you lower the volume a bit?",
-          tr: "Sesi biraz kısabilir misin?",
+          tr: "Sesi biraz **kısabilir** misin?",
         },
         {
           en: "Turn the dial to lower the heat.",
@@ -10246,6 +11474,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "The store lowers prices every weekend.",
           tr: "Mağaza her hafta sonu fiyatları indirir.",
+        },
+        {
+          en: "Nisa lowered her voice so nobody could hear.",
+          tr: "Nisa kimse duymasın diye sesini **alçalttı**.",
         },
       ],
     },
@@ -10263,23 +11495,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Regular updates maintain high security standards.",
-          tr: "Düzenli güncellemeler yüksek güvenlik standartlarını korur.",
+          tr: "Düzenli güncellemeler yüksek güvenlik standartlarını **korur**.",
         },
         {
-          en: "We need to maintain this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice sürdürmek gerekiyor.",
+          en: "It's important to maintain a healthy weight.",
+          tr: "Sağlıklı bir kiloyu **korumak** önemli.",
         },
         {
-          en: "Do you usually maintain in similar situations?",
-          tr: "Benzer durumlarda genellikle sürdürmek ister misin?",
+          en: "They maintain the park very well.",
+          tr: "Parkın bakımını çok iyi yapıyorlar.",
         },
         {
-          en: "She always tries to maintain at the right moment.",
-          tr: "Doğru zamanda sürdürmek için her zaman çaba gösterir.",
+          en: "She maintained that she was innocent.",
+          tr: "Masum olduğunu **iddia etmeye** devam etti.",
         },
         {
-          en: "It is important to maintain clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça sürdürmek önemlidir.",
+          en: "We maintained our friendship for thirty years.",
+          tr: "Arkadaşlığımızı otuz yıl sürdürdük.",
+        },
+        {
+          en: "Ömer maintains his old car himself.",
+          tr: "Ömer eski arabasının bakımını kendisi yapıyor.",
         },
       ],
     },
@@ -10300,20 +11536,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Tesisler cam şişe üretir.",
         },
         {
-          en: "We need to manufacture this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice üretmek gerekiyor.",
+          en: "Ömer's company manufactures bicycles.",
+          tr: "Ömer'in şirketi bisiklet üretiyor.",
         },
         {
-          en: "Do you usually manufacture in similar situations?",
-          tr: "Benzer durumlarda genellikle üretmek ister misin?",
+          en: "These chairs are manufactured in Italy.",
+          tr: "Bu sandalyeler İtalya'da imal ediliyor.",
         },
         {
-          en: "She always tries to manufacture at the right moment.",
-          tr: "Doğru zamanda üretmek için her zaman çaba gösterir.",
+          en: "The factory manufactures 500 cars a day.",
+          tr: "Fabrika günde 500 araba üretiyor.",
         },
         {
-          en: "It is important to manufacture clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça üretmek önemlidir.",
+          en: "Nisa's team manufactures medical equipment.",
+          tr: "Nisa'nın ekibi tıbbi ekipman üretiyor.",
+        },
+        {
+          en: "They stopped manufacturing this model in 2010.",
+          tr: "Bu modeli imal etmeyi 2010'da bıraktılar.",
         },
       ],
     },
@@ -10334,19 +11574,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "We mapped out a route for the trip.",
-          tr: "Gezi için bir rota planladık.",
+          tr: "Gezi için bir rota **planladık**.",
         },
         {
-          en: "She has mapped out her whole career.",
-          tr: "Bütün kariyerini planlamış.",
+          en: "Nisa has mapped out her whole career.",
+          tr: "Nisa bütün kariyerini **planlamış**.",
         },
         {
           en: "The area has never been mapped.",
-          tr: "Bölgenin hiç haritası çıkarılmamış.",
+          tr: "Bölgenin hiç **haritası çıkarılmamış**.",
         },
         {
           en: "The app maps the best way to get home.",
-          tr: "Uygulama eve en iyi yolu haritada gösteriyor.",
+          tr: "Uygulama eve en iyi yolu **haritada** gösteriyor.",
+        },
+        {
+          en: "Nisa mapped the caves with her team.",
+          tr: "Nisa ekibiyle birlikte mağaraların haritasını çıkardı.",
         },
       ],
     },
@@ -10366,20 +11610,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Öğretmenler tamamlanan çalışma kağıtlarını işaretler.",
         },
         {
-          en: "We need to mark this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice işaretlemek gerekiyor.",
+          en: "Nisa marked her place in the book with a ribbon.",
+          tr: "Nisa kitapta kaldığı yeri bir kurdeleyle işaretledi.",
         },
         {
-          en: "Do you usually mark in similar situations?",
-          tr: "Benzer durumlarda genellikle işaretlemek ister misin?",
+          en: "The teacher marked our exams last night.",
+          tr: "Öğretmen sınavlarımızı dün gece **okudu**.",
         },
         {
-          en: "She always tries to mark at the right moment.",
-          tr: "Doğru zamanda işaretlemek için her zaman çaba gösterir.",
+          en: "Ömer marked the date on the calendar.",
+          tr: "Ömer tarihi takvimde işaretledi.",
         },
         {
-          en: "It is important to mark clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça işaretlemek önemlidir.",
+          en: "The path is marked with yellow signs.",
+          tr: "Patika sarı levhalarla işaretlenmiş.",
+        },
+        {
+          en: "Mark the correct answer with a cross.",
+          tr: "Doğru cevabı çarpıyla işaretleyin.",
         },
       ],
     },
@@ -10395,24 +11643,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She masked her fear with a smile.",
-          tr: "Korkusunu bir gülümsemeyle gizledi.",
+          en: "Nisa masked her fear with a smile.",
+          tr: "Nisa korkusunu bir gülümsemeyle gizledi.",
         },
         {
           en: "Spices can mask the taste of old meat.",
-          tr: "Baharatlar bayat etin tadını bastırabilir.",
+          tr: "Baharatlar bayat **etin** tadını **bastırabilir**.",
         },
         {
           en: "The music masked the noise of the traffic.",
-          tr: "Müzik trafik gürültüsünü bastırdı.",
+          tr: "Müzik trafik gürültüsünü **bastırdı**.",
         },
         {
-          en: "He masked his face to hide his identity.",
-          tr: "Kimliğini gizlemek için yüzünü maskeledi.",
+          en: "Ömer masked his face to hide his identity.",
+          tr: "Ömer kimliğini gizlemek için yüzünü maskeledi.",
         },
         {
           en: "Don't mask the problem — solve it.",
-          tr: "Sorunu örtbas etme, çöz.",
+          tr: "Sorunu **örtbas etme**, çöz.",
+        },
+        {
+          en: "Ömer masked his disappointment with a smile.",
+          tr: "Ömer hayal kırıklığını bir gülümsemeyle gizledi.",
         },
       ],
     },
@@ -10432,8 +11684,8 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Bir dilde ustalaşmak yıllar alır.",
         },
         {
-          en: "She mastered the piano at a young age.",
-          tr: "Genç yaşta piyanoda ustalaştı.",
+          en: "Nisa mastered the piano at a young age.",
+          tr: "Nisa genç yaşta piyanoda ustalaştı.",
         },
         {
           en: "He finally mastered the new software.",
@@ -10441,11 +11693,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Have you mastered the past tense yet?",
-          tr: "Geçmiş zamanı tam öğrendin mi?",
+          tr: "Geçmiş zamanı **tam öğrendin** mi?",
         },
         {
           en: "Try to master your fear of speaking in public.",
-          tr: "Topluluk önünde konuşma korkunu yenmeye çalış.",
+          tr: "Topluluk önünde konuşma korkunu **yenmeye** çalış.",
+        },
+        {
+          en: "Nisa mastered the violin in five years.",
+          tr: "Nisa beş yılda kemanda ustalaştı.",
         },
       ],
     },
@@ -10470,7 +11726,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The animals mate for life.",
-          tr: "Bu hayvanlar ömür boyu aynı eşle kalır.",
+          tr: "Bu hayvanlar ömür boyu aynı **eşle** kalır.",
         },
         {
           en: "Some insects die after they mate.",
@@ -10479,6 +11735,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "The male sings to attract a female to mate.",
           tr: "Erkek, çiftleşmek için dişiyi çekmek amacıyla öter.",
+        },
+        {
+          en: "These birds mate for life.",
+          tr: "Bu kuşlar ömür boyu aynı eşle çiftleşir.",
         },
       ],
     },
@@ -10498,20 +11758,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Araç sayfa yüklenme hızını doğru şekilde ölçer.",
         },
         {
-          en: "We need to measure this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice ölçmek gerekiyor.",
+          en: "Ömer measured the window before buying curtains.",
+          tr: "Ömer perde almadan önce pencereyi ölçtü.",
         },
         {
-          en: "Do you usually measure in similar situations?",
-          tr: "Benzer durumlarda genellikle ölçmek ister misin?",
+          en: "The nurse measured Nisa's height.",
+          tr: "Hemşire Nisa'nın boyunu ölçtü.",
         },
         {
-          en: "She always tries to measure at the right moment.",
-          tr: "Doğru zamanda ölçmek için her zaman çaba gösterir.",
+          en: "This device measures air quality.",
+          tr: "Bu cihaz hava kalitesini ölçer.",
         },
         {
-          en: "It is important to measure clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça ölçmek önemlidir.",
+          en: "Measure the flour carefully, Nisa.",
+          tr: "Unu dikkatle ölç, Nisa.",
+        },
+        {
+          en: "How do we measure happiness?",
+          tr: "Mutluluğu nasıl ölçeriz?",
         },
       ],
     },
@@ -10532,7 +11796,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "A teacher mediated the argument.",
-          tr: "Bir öğretmen tartışmada arabulucu oldu.",
+          tr: "Bir öğretmen tartışmada **arabulucu oldu**.",
         },
         {
           en: "She was asked to mediate the dispute.",
@@ -10545,6 +11809,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "He mediated between his parents.",
           tr: "Ailesi arasında arabuluculuk yaptı.",
+        },
+        {
+          en: "Nisa mediated between her two angry colleagues.",
+          tr: "Nisa iki kızgın iş arkadaşı arasında arabuluculuk yaptı.",
         },
       ],
     },
@@ -10572,12 +11840,16 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Keşişler saatlerce meditasyon yapar.",
         },
         {
-          en: "He sat quietly, meditating.",
-          tr: "Sessizce oturup meditasyon yaptı.",
+          en: "Ömer sat quietly, meditating.",
+          tr: "Ömer sessizce oturup meditasyon yaptı.",
         },
         {
           en: "Try to meditate before bed.",
           tr: "Yatmadan önce meditasyon yapmayı dene.",
+        },
+        {
+          en: "Ömer meditates for ten minutes before work.",
+          tr: "Ömer işten önce on dakika meditasyon yapar.",
         },
       ],
     },
@@ -10610,8 +11882,12 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Çikolata oda sıcaklığında erir.",
         },
         {
-          en: "She melted cheese on the toast.",
-          tr: "Tostun üzerinde peynir eritti.",
+          en: "Nisa melted cheese on the toast.",
+          tr: "Nisa tostun üzerinde peynir eritti.",
+        },
+        {
+          en: "The snow melted before Nisa could build a snowman.",
+          tr: "Nisa kardan adam yapamadan kar eridi.",
         },
       ],
     },
@@ -10640,11 +11916,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "His leg is mending well.",
-          tr: "Bacağı iyi iyileşiyor.",
+          tr: "Bacağı iyi **iyileşiyor**.",
         },
         {
           en: "It's time to mend the fence.",
           tr: "Çiti onarmanın zamanı geldi.",
+        },
+        {
+          en: "Ömer mended the broken fence last weekend.",
+          tr: "Ömer geçen hafta sonu kırık çiti onardı.",
         },
       ],
     },
@@ -10679,6 +11959,10 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "She mimicked his accent perfectly.",
           tr: "Aksanını mükemmel taklit etti.",
         },
+        {
+          en: "Nisa's parrot mimics the sound of the doorbell.",
+          tr: "Nisa'nın papağanı kapı zilinin sesini taklit ediyor.",
+        },
       ],
     },
     {
@@ -10698,7 +11982,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "I mistook him for a teacher.",
-          tr: "Onu öğretmen sandım.",
+          tr: "Onu öğretmen **sandım**.",
         },
         {
           en: "You can't mistake her voice.",
@@ -10710,7 +11994,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Don't mistake kindness for weakness.",
-          tr: "İyiliği zayıflık sanma.",
+          tr: "İyiliği zayıflık **sanma**.",
+        },
+        {
+          en: "People often mistake Nisa for her sister.",
+          tr: "İnsanlar Nisa'yı sık sık kız kardeşiyle karıştırır.",
         },
       ],
     },
@@ -10743,7 +12031,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "He felt misunderstood by his parents.",
-          tr: "Ailesi tarafından anlaşılmadığını hissetti.",
+          tr: "Ailesi tarafından **anlaşılmadığını** hissetti.",
+        },
+        {
+          en: "Ömer misunderstood the instructions and turned left.",
+          tr: "Ömer talimatları yanlış anladı ve sola döndü.",
         },
       ],
     },
@@ -10768,15 +12060,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "She mocked his new haircut.",
-          tr: "Yeni saç kesimiyle dalga geçti.",
+          tr: "Yeni saç kesimiyle **dalga geçti**.",
         },
         {
           en: "The comedian mocked politicians.",
           tr: "Komedyen politikacılarla alay etti.",
         },
         {
-          en: "He felt mocked by the other students.",
-          tr: "Diğer öğrencilerin onunla alay ettiğini hissetti.",
+          en: "Ömer felt mocked by the other students.",
+          tr: "Ömer diğer öğrencilerin onunla alay ettiğini hissetti.",
+        },
+        {
+          en: "It is cruel to mock someone's accent.",
+          tr: "Birinin aksanıyla alay etmek zalimce.",
         },
       ],
     },
@@ -10797,8 +12093,8 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Yeni okul bir Fin tasarımı örnek alınarak yapıldı.",
         },
         {
-          en: "She models for a famous clothing brand.",
-          tr: "Ünlü bir giyim markasına mankenlik yapıyor.",
+          en: "Nisa models for a famous clothing brand.",
+          tr: "Nisa ünlü bir giyim markasına mankenlik yapıyor.",
         },
         {
           en: "He modeled his style on his favorite singer.",
@@ -10810,7 +12106,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Scientists modeled the spread of the virus.",
-          tr: "Bilim insanları virüsün yayılmasını modelledi.",
+          tr: "Bilim insanları virüsün yayılmasını **modelledi**.",
+        },
+        {
+          en: "Nisa modeled for a fashion magazine at eighteen.",
+          tr: "Nisa on sekiz yaşında bir moda dergisi için mankenlik yaptı.",
         },
       ],
     },
@@ -10845,6 +12145,10 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "They gathered to mourn the victims.",
           tr: "Kurbanların yasını tutmak için toplandılar.",
         },
+        {
+          en: "The whole village mourned the old teacher.",
+          tr: "Bütün köy yaşlı öğretmen için yas tuttu.",
+        },
       ],
     },
     {
@@ -10872,11 +12176,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Our problems have multiplied this year.",
-          tr: "Bu yıl sorunlarımız katlandı.",
+          tr: "Bu yıl sorunlarımız **katlandı**.",
         },
         {
           en: "Can you multiply these numbers in your head?",
           tr: "Bu sayıları kafadan çarpabilir misin?",
+        },
+        {
+          en: "Ömer multiplied the price by twelve.",
+          tr: "Ömer fiyatı on ikiyle çarptı.",
         },
       ],
     },
@@ -10911,6 +12219,10 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "I can't hear you when you mumble.",
           tr: "Mırıldandığında seni duyamıyorum.",
         },
+        {
+          en: "Ömer mumbled something in his sleep.",
+          tr: "Ömer uykusunda bir şeyler mırıldandı.",
+        },
       ],
     },
     {
@@ -10925,12 +12237,12 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He muttered something about the weather.",
-          tr: "Hava hakkında bir şeyler homurdandı.",
+          en: "Ömer muttered something about the weather.",
+          tr: "Ömer hava hakkında bir şeyler homurdandı.",
         },
         {
-          en: "She muttered under her breath and walked away.",
-          tr: "Kendi kendine söylenip uzaklaştı.",
+          en: "Nisa muttered under her breath and walked away.",
+          tr: "Nisa kendi kendine **söylenip** uzaklaştı.",
         },
         {
           en: "What are you muttering about?",
@@ -10938,11 +12250,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Some people muttered that the price was too high.",
-          tr: "Bazıları fiyatın çok yüksek olduğunu söylenip durdu.",
+          tr: "Bazıları fiyatın çok yüksek olduğunu **söylenip durdu**.",
         },
         {
-          en: "He was muttering angrily at his computer.",
-          tr: "Bilgisayarına öfkeyle söyleniyordu.",
+          en: "Ömer was muttering angrily at his computer.",
+          tr: "Ömer bilgisayarına öfkeyle **söyleniyordu**.",
+        },
+        {
+          en: "The old man muttered about the cold weather.",
+          tr: "Yaşlı adam soğuk hava hakkında homurdandı.",
         },
       ],
     },
@@ -10959,7 +12275,7 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Sailors used the stars to navigate.",
-          tr: "Denizciler yön bulmak için yıldızları kullanırdı.",
+          tr: "Denizciler **yön bulmak** için yıldızları kullanırdı.",
         },
         {
           en: "It's easy to navigate the website.",
@@ -10971,11 +12287,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "I'll drive and you navigate.",
-          tr: "Ben süreyim, sen yol tarif et.",
+          tr: "Ben süreyim, sen **yol tarif et**.",
         },
         {
-          en: "He helped me navigate the system.",
-          tr: "Sistemin içinden çıkmama yardım etti.",
+          en: "Ömer helped me navigate the system.",
+          tr: "Ömer sistemin **içinden çıkmama** yardım etti.",
+        },
+        {
+          en: "Ömer navigated through the fog with a compass.",
+          tr: "Ömer siste pusulayla yolunu buldu.",
         },
       ],
     },
@@ -10995,53 +12315,61 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Fare peyniri kemirdi.",
         },
         {
-          en: "She nibbled a cookie.",
-          tr: "Bir kurabiyeyi azar azar yedi.",
+          en: "Nisa nibbled a cookie.",
+          tr: "Nisa bir kurabiyeyi **azar azar yedi**.",
         },
         {
           en: "Fish nibbled at my feet.",
-          tr: "Balıklar ayaklarımı ısırdı.",
+          tr: "Balıklar ayaklarımı **ısırdı**.",
         },
         {
-          en: "He nibbled nervously on his pen.",
-          tr: "Gergin bir şekilde kalemini kemirdi.",
+          en: "Ömer nibbled nervously on his pen.",
+          tr: "Ömer gergin bir şekilde kalemini kemirdi.",
         },
         {
           en: "I'll just nibble something before dinner.",
           tr: "Akşam yemeğinden önce biraz atıştırırım.",
+        },
+        {
+          en: "Nisa nibbled a biscuit while she worked.",
+          tr: "Nisa çalışırken bir bisküvi kemirdi.",
         },
       ],
     },
     {
       id: "1-332",
       en: "nod",
-      tr: "nod",
+      tr: "başını sallamak, başıyla onaylamak",
       verbType: "Main Verb",
       pronunciation: "nod",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "nod" },
+        { partOfSpeech: "fiil", tr: "başını sallamak, başıyla onaylamak" },
       ],
       examples: [
         {
-          en: "They often nod in daily practice.",
-          tr: "Günlük pratikte sık sık nod eylemini yaparlar.",
+          en: "Ömer nodded and closed the door.",
+          tr: "Ömer **başını salladı** ve kapıyı kapattı.",
         },
         {
-          en: "She noded carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde nod işlemini gerçekleştirdi.",
+          en: "Nisa nodded to show that she understood.",
+          tr: "Nisa anladığını göstermek için **başını salladı**.",
         },
         {
-          en: "He nods whenever it is needed.",
-          tr: "Gerektiğinde her zaman nod konusunda adım atar.",
+          en: "The guard nodded at us as we entered.",
+          tr: "Biz girerken görevli bize **başıyla selam verdi**.",
         },
         {
-          en: "We should learn how to nod well.",
-          tr: "İyi bir şekilde nod yöntemini öğrenmeliyiz.",
+          en: "Ömer nods politely whenever we meet.",
+          tr: "Ömer ne zaman karşılaşsak kibarca **başıyla selam verir**.",
         },
         {
-          en: "People nod more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi nod.",
+          en: "The students nodded in agreement.",
+          tr: "Öğrenciler onaylayarak **başlarını salladı**.",
+        },
+        {
+          en: "Just nod if you agree, Nisa.",
+          tr: "Katılıyorsan sadece **başını salla**, Nisa.",
         },
       ],
     },
@@ -11058,7 +12386,7 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Relations between the countries have normalized.",
-          tr: "Ülkeler arasındaki ilişkiler normale döndü.",
+          tr: "Ülkeler arasındaki ilişkiler **normale döndü**.",
         },
         {
           en: "We shouldn't normalize violence.",
@@ -11066,15 +12394,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "His blood pressure normalized after a week.",
-          tr: "Bir hafta sonra tansiyonu normale döndü.",
+          tr: "Bir hafta sonra tansiyonu **normale döndü**.",
         },
         {
           en: "The data needs to be normalized.",
-          tr: "Verilerin standart hale getirilmesi gerekiyor.",
+          tr: "Verilerin **standart hale getirilmesi** gerekiyor.",
         },
         {
           en: "Talking about mental health helps normalize it.",
-          tr: "Ruh sağlığı hakkında konuşmak onu olağan hale getirir.",
+          tr: "Ruh sağlığı hakkında konuşmak onu **olağan hale getirir**.",
+        },
+        {
+          en: "Nisa's book tries to normalize asking for help.",
+          tr: "Nisa'nın kitabı yardım istemeyi normalleştirmeye çalışıyor.",
         },
       ],
     },
@@ -11095,7 +12427,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Good teachers nurture talent.",
-          tr: "İyi öğretmenler yeteneği geliştirir.",
+          tr: "İyi öğretmenler yeteneği **geliştirir**.",
         },
         {
           en: "She nurtured the plants carefully.",
@@ -11103,44 +12435,52 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "We want to nurture a love of reading.",
-          tr: "Okuma sevgisini geliştirmek istiyoruz.",
+          tr: "Okuma sevgisini **geliştirmek** istiyoruz.",
         },
         {
           en: "The company nurtures young designers.",
           tr: "Şirket genç tasarımcıları yetiştiriyor.",
+        },
+        {
+          en: "Good teachers nurture their students' talents.",
+          tr: "İyi öğretmenler öğrencilerinin yeteneklerini besler.",
         },
       ],
     },
     {
       id: "1-335",
       en: "obey",
-      tr: "obey",
+      tr: "itaat etmek, uymak",
       verbType: "Main Verb",
       pronunciation: "obey",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "obey" },
+        { partOfSpeech: "fiil", tr: "itaat etmek, uymak" },
       ],
       examples: [
         {
-          en: "They often obey in daily practice.",
-          tr: "Günlük pratikte sık sık obey eylemini yaparlar.",
+          en: "Ömer's dog obeys every command.",
+          tr: "Ömer'in köpeği her komuta **itaat eder**.",
         },
         {
-          en: "She obeyed carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde obey işlemini gerçekleştirdi.",
+          en: "Drivers must obey the speed limit.",
+          tr: "Sürücüler hız sınırına **uymalı**.",
         },
         {
-          en: "He obeys whenever it is needed.",
-          tr: "Gerektiğinde her zaman obey konusunda adım atar.",
+          en: "Nisa taught her horse to obey her.",
+          tr: "Nisa atına kendisine **itaat etmeyi** öğretti.",
         },
         {
-          en: "We should learn how to obey well.",
-          tr: "İyi bir şekilde obey yöntemini öğrenmeliyiz.",
+          en: "The soldiers obeyed the order immediately.",
+          tr: "Askerler emre hemen **itaat etti**.",
         },
         {
-          en: "People obey more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi obey.",
+          en: "Ömer refused to obey the unfair rule.",
+          tr: "Ömer adaletsiz kurala **uymayı** reddetti.",
+        },
+        {
+          en: "Children don't always obey their parents.",
+          tr: "Çocuklar her zaman anne babalarının **sözünü dinlemez**.",
         },
       ],
     },
@@ -11160,20 +12500,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Komşular geç saatte inşaata itiraz eder.",
         },
         {
-          en: "We need to object this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice itiraz etmek gerekiyor.",
+          en: "Nisa objected to the new parking fee.",
+          tr: "Nisa yeni park ücretine itiraz etti.",
         },
         {
-          en: "Do you usually object in similar situations?",
-          tr: "Benzer durumlarda genellikle itiraz etmek ister misin?",
+          en: "Nobody objected when Ömer opened the window.",
+          tr: "Ömer pencereyi açınca kimse itiraz etmedi.",
         },
         {
-          en: "She always tries to object at the right moment.",
-          tr: "Doğru zamanda itiraz etmek için her zaman çaba gösterir.",
+          en: "The neighbours objected to the noise.",
+          tr: "Komşular gürültüye itiraz etti.",
         },
         {
-          en: "It is important to object clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça itiraz etmek önemlidir.",
+          en: "Ömer strongly objects to hunting.",
+          tr: "Ömer avcılığa şiddetle itiraz ediyor.",
+        },
+        {
+          en: "If you don't object, I'll invite Nisa too.",
+          tr: "İtiraz etmezsen Nisa'yı da davet edeceğim.",
         },
       ],
     },
@@ -11193,20 +12537,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Gökbilimciler gökyüzünü tepelerden gözlemler.",
         },
         {
-          en: "We need to observe this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice gözlemlemek gerekiyor.",
+          en: "Nisa observes the stars from her roof.",
+          tr: "Nisa yıldızları çatısından gözlemler.",
         },
         {
-          en: "Do you usually observe in similar situations?",
-          tr: "Benzer durumlarda genellikle gözlemlemek ister misin?",
+          en: "Ömer observed the birds quietly for an hour.",
+          tr: "Ömer kuşları bir saat sessizce gözlemledi.",
         },
         {
-          en: "She always tries to observe at the right moment.",
-          tr: "Doğru zamanda gözlemlemek için her zaman çaba gösterir.",
+          en: "The police observed the house all night.",
+          tr: "Polis evi bütün gece gözlemledi.",
         },
         {
-          en: "It is important to observe clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça gözlemlemek önemlidir.",
+          en: "Scientists have observed a change in the climate.",
+          tr: "Bilim insanları iklimde bir değişiklik gözlemledi.",
+        },
+        {
+          en: "Observe how Nisa holds the brush.",
+          tr: "Nisa'nın fırçayı nasıl tuttuğunu gözlemle.",
         },
       ],
     },
@@ -11226,20 +12574,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Kursu tamamladıktan sonra bir sertifika elde edersin.",
         },
         {
-          en: "We need to obtain this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice elde etmek gerekiyor.",
+          en: "Nisa obtained permission to enter the building.",
+          tr: "Nisa binaya girmek için izin elde etti.",
         },
         {
-          en: "Do you usually obtain in similar situations?",
-          tr: "Benzer durumlarda genellikle elde etmek ister misin?",
+          en: "You can obtain a map from the tourist office.",
+          tr: "Turizm ofisinden bir harita elde edebilirsiniz.",
         },
         {
-          en: "She always tries to obtain at the right moment.",
-          tr: "Doğru zamanda elde etmek için her zaman çaba gösterir.",
+          en: "Ömer obtained his pilot's licence last year.",
+          tr: "Ömer pilotluk lisansını geçen yıl elde etti.",
         },
         {
-          en: "It is important to obtain clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça elde etmek önemlidir.",
+          en: "The information was difficult to obtain.",
+          tr: "Bilgiyi elde etmek zordu.",
+        },
+        {
+          en: "How did Ömer obtain this rare book?",
+          tr: "Ömer bu nadir kitabı nasıl elde etti?",
         },
       ],
     },
@@ -11260,20 +12612,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Önbellek minimum bellek kaplar.",
         },
         {
-          en: "We need to occupy this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice kaplamak gerekiyor.",
+          en: "Nisa's books occupy a whole wall.",
+          tr: "Nisa'nın kitapları bütün bir duvarı kaplıyor.",
         },
         {
-          en: "Do you usually occupy in similar situations?",
-          tr: "Benzer durumlarda genellikle kaplamak ister misin?",
+          en: "A family from Izmir occupies the second floor.",
+          tr: "İkinci katı İzmirli bir aile **kullanıyor**.",
         },
         {
-          en: "She always tries to occupy at the right moment.",
-          tr: "Doğru zamanda kaplamak için her zaman çaba gösterir.",
+          en: "The army occupied the city for two years.",
+          tr: "Ordu şehri iki yıl işgal etti.",
         },
         {
-          en: "It is important to occupy clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça kaplamak önemlidir.",
+          en: "The seat next to Ömer was occupied.",
+          tr: "Ömer'in yanındaki koltuk **doluydu**.",
+        },
+        {
+          en: "The bed occupies most of the room.",
+          tr: "Yatak odanın çoğunu kaplıyor.",
         },
       ],
     },
@@ -11290,56 +12646,64 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Errors occur mainly on stale tokens.",
-          tr: "Hatalar çoğunlukla eski jetonlarda oluşur.",
+          tr: "Hatalar çoğunlukla eski jetonlarda **oluşur**.",
         },
         {
-          en: "We need to occur this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice meydana gelmek gerekiyor.",
+          en: "The accident occurred near Nisa's school.",
+          tr: "Kaza Nisa'nın okulunun yakınında meydana geldi.",
         },
         {
-          en: "Do you usually occur in similar situations?",
-          tr: "Benzer durumlarda genellikle meydana gelmek ister misin?",
+          en: "Earthquakes often occur in this region.",
+          tr: "Bu bölgede sık sık deprem meydana gelir.",
         },
         {
-          en: "She always tries to occur at the right moment.",
-          tr: "Doğru zamanda meydana gelmek için her zaman çaba gösterir.",
+          en: "The mistake occurred while Ömer was away.",
+          tr: "Hata Ömer yokken meydana geldi.",
         },
         {
-          en: "It is important to occur clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça meydana gelmek önemlidir.",
+          en: "When did the fire occur?",
+          tr: "Yangın ne zaman meydana geldi?",
+        },
+        {
+          en: "The same problem occurred again last week.",
+          tr: "Aynı sorun geçen hafta yine meydana geldi.",
         },
       ],
     },
     {
       id: "1-341",
       en: "offend",
-      tr: "offend",
+      tr: "gücendirmek, kırmak",
       verbType: "Main Verb",
       pronunciation: "offend",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "offend" },
+        { partOfSpeech: "fiil", tr: "gücendirmek, kırmak" },
       ],
       examples: [
         {
-          en: "They often offend in daily practice.",
-          tr: "Günlük pratikte sık sık offend eylemini yaparlar.",
+          en: "Ömer didn't want to offend his host.",
+          tr: "Ömer ev sahibini **gücendirmek** istemedi.",
         },
         {
-          en: "She offended carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde offend işlemini gerçekleştirdi.",
+          en: "Nisa was offended by the rude comment.",
+          tr: "Nisa kaba yorumdan **gücendi**.",
         },
         {
-          en: "He offends whenever it is needed.",
-          tr: "Gerektiğinde her zaman offend konusunda adım atar.",
+          en: "The joke offended several people in the room.",
+          tr: "Şaka odadaki birkaç kişiyi **gücendirdi**.",
         },
         {
-          en: "We should learn how to offend well.",
-          tr: "İyi bir şekilde offend yöntemini öğrenmeliyiz.",
+          en: "I'm sorry if I offended you, Nisa.",
+          tr: "Seni **gücendirdiysem** özür dilerim, Nisa.",
         },
         {
-          en: "People offend more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi offend.",
+          en: "Some words offend older readers.",
+          tr: "Bazı kelimeler yaşlı okurları **rahatsız eder**.",
+        },
+        {
+          en: "Ömer apologized because he had offended Nisa.",
+          tr: "Ömer, Nisa'yı **gücendirdiği** için özür diledi.",
         },
       ],
     },
@@ -11365,15 +12729,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "They do not oppose fair rules.",
-          tr: "Adil kurallara karşı değiller.",
+          tr: "Adil kurallara **karşı değiller**.",
         },
         {
-          en: "He opposed raising taxes.",
-          tr: "Vergilerin artırılmasına itiraz etti.",
+          en: "Ömer opposed raising taxes.",
+          tr: "Ömer vergilerin artırılmasına itiraz etti.",
         },
         {
           en: "Voters opposed the proposal.",
-          tr: "Seçmenler teklifi reddetti.",
+          tr: "Seçmenler teklifi **reddetti**.",
+        },
+        {
+          en: "Ömer opposed the plan to cut down the trees.",
+          tr: "Ömer ağaçları kesme planına karşı çıktı.",
         },
       ],
     },
@@ -11390,23 +12758,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Optimize your website for mobile phones.",
-          tr: "Web siteni cep telefonları için optimize et.",
+          tr: "Web siteni cep telefonları için **optimize et**.",
         },
         {
           en: "We need to optimize our time.",
-          tr: "Zamanımızı en verimli şekilde kullanmamız gerekiyor.",
+          tr: "Zamanımızı **en verimli şekilde** kullanmamız gerekiyor.",
         },
         {
           en: "The app was optimized for speed.",
-          tr: "Uygulama hız için optimize edildi.",
+          tr: "Uygulama hız için **optimize edildi**.",
         },
         {
           en: "They optimized the delivery routes.",
-          tr: "Teslimat rotalarını iyileştirdiler.",
+          tr: "Teslimat rotalarını **iyileştirdiler**.",
         },
         {
           en: "How can I optimize my photos?",
-          tr: "Fotoğraflarımı nasıl optimize edebilirim?",
+          tr: "Fotoğraflarımı nasıl **optimize edebilirim**?",
+        },
+        {
+          en: "Nisa optimized the website for mobile phones.",
+          tr: "Nisa siteyi cep telefonları için **en iyi hâle getirdi**.",
         },
       ],
     },
@@ -11428,19 +12800,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Can you briefly outline your main idea?",
-          tr: "Ana fikrini kısaca özetleyebilir misin?",
+          tr: "Ana fikrini kısaca **özetleyebilir** misin?",
         },
         {
           en: "The report outlines three possible solutions.",
-          tr: "Rapor üç olası çözümü ana hatlarıyla ortaya koyuyor.",
+          tr: "Rapor üç olası çözümü **ana hatlarıyla ortaya koyuyor**.",
         },
         {
           en: "She outlined the steps we need to take.",
-          tr: "Atmamız gereken adımları özetledi.",
+          tr: "**Atmamız** gereken adımları **özetledi**.",
         },
         {
           en: "Mountains were outlined against the evening sky.",
-          tr: "Dağların silueti akşam gökyüzünde belirmişti.",
+          tr: "Dağların **silueti** akşam gökyüzünde **belirmişti**.",
+        },
+        {
+          en: "Ömer outlined his plan in five minutes.",
+          tr: "Ömer planını beş dakikada ana hatlarıyla anlattı.",
         },
       ],
     },
@@ -11456,24 +12832,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She overcomes her fear of speaking.",
-          tr: "Konuşma korkusunun üstesinden gelir.",
+          en: "Nisa overcomes her fear of speaking.",
+          tr: "Nisa konuşma korkusunun üstesinden gelir.",
         },
         {
-          en: "We need to overcome this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice üstesinden gelmek gerekiyor.",
+          en: "Nisa overcame her fear of water.",
+          tr: "Nisa su korkusunun üstesinden geldi.",
         },
         {
-          en: "Do you usually overcome in similar situations?",
-          tr: "Benzer durumlarda genellikle üstesinden gelmek ister misin?",
+          en: "Ömer overcame many difficulties to become a doctor.",
+          tr: "Ömer doktor olmak için birçok zorluğun üstesinden geldi.",
         },
         {
-          en: "She always tries to overcome at the right moment.",
-          tr: "Doğru zamanda üstesinden gelmek için her zaman çaba gösterir.",
+          en: "The team overcame a two-goal deficit.",
+          tr: "Takım iki gollük farkın üstesinden geldi.",
         },
         {
-          en: "It is important to overcome clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça üstesinden gelmek önemlidir.",
+          en: "How did you overcome your shyness, Nisa?",
+          tr: "Utangaçlığının üstesinden nasıl geldin, Nisa?",
+        },
+        {
+          en: "Together we can overcome this problem.",
+          tr: "Birlikte bu sorunun üstesinden gelebiliriz.",
         },
       ],
     },
@@ -11490,56 +12870,64 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Busy teams overlook small typos.",
-          tr: "Yoğun ekipler küçük yazım hatalarını atlar.",
+          tr: "Yoğun ekipler küçük yazım hatalarını **atlar**.",
         },
         {
-          en: "We need to overlook this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice göz ardı etmek gerekiyor.",
+          en: "Ömer overlooked an important detail in the contract.",
+          tr: "Ömer sözleşmedeki önemli bir ayrıntıyı **gözden kaçırdı**.",
         },
         {
-          en: "Do you usually overlook in similar situations?",
-          tr: "Benzer durumlarda genellikle göz ardı etmek ister misin?",
+          en: "Nisa decided to overlook his mistake.",
+          tr: "Nisa onun hatasını göz ardı etmeye karar verdi.",
         },
         {
-          en: "She always tries to overlook at the right moment.",
-          tr: "Doğru zamanda göz ardı etmek için her zaman çaba gösterir.",
+          en: "Small shops are often overlooked by tourists.",
+          tr: "Küçük dükkânlar turistlerce sık sık göz ardı edilir.",
         },
         {
-          en: "It is important to overlook clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça göz ardı etmek önemlidir.",
+          en: "It is easy to overlook the small print.",
+          tr: "Küçük yazıları göz ardı etmek kolaydır.",
+        },
+        {
+          en: "The police overlooked a vital clue.",
+          tr: "Polis çok önemli bir ipucunu **gözden kaçırdı**.",
         },
       ],
     },
     {
       id: "1-347",
       en: "overtake",
-      tr: "overtake",
+      tr: "sollamak, geçmek",
       verbType: "Main Verb",
       pronunciation: "overtake",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "overtake" },
+        { partOfSpeech: "fiil", tr: "sollamak, geçmek" },
       ],
       examples: [
         {
-          en: "They often overtake in daily practice.",
-          tr: "Günlük pratikte sık sık overtake eylemini yaparlar.",
+          en: "Ömer overtook two trucks on the hill.",
+          tr: "Ömer yokuşta iki kamyonu **solladı**.",
         },
         {
-          en: "She overtaked carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde overtake işlemini gerçekleştirdi.",
+          en: "Never overtake on a bend.",
+          tr: "Virajda asla **sollama yapmayın**.",
         },
         {
-          en: "He overtakes whenever it is needed.",
-          tr: "Gerektiğinde her zaman overtake konusunda adım atar.",
+          en: "Nisa overtook the leader in the last lap.",
+          tr: "Nisa son turda lideri **geçti**.",
         },
         {
-          en: "We should learn how to overtake well.",
-          tr: "İyi bir şekilde overtake yöntemini öğrenmeliyiz.",
+          en: "A motorbike overtook us on the right.",
+          tr: "Bir motosiklet bizi sağdan **solladı**.",
         },
         {
-          en: "People overtake more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi overtake.",
+          en: "It is dangerous to overtake in the fog.",
+          tr: "Siste **sollamak** tehlikelidir.",
+        },
+        {
+          en: "Online sales have overtaken shop sales.",
+          tr: "İnternet satışları mağaza satışlarını **geçti**.",
         },
       ],
     },
@@ -11560,19 +12948,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Pace yourself — the race is long.",
-          tr: "Temponu ayarla, yarış uzun.",
+          tr: "**Temponu** ayarla, yarış uzun.",
         },
         {
-          en: "She paced nervously outside the hospital.",
-          tr: "Hastanenin önünde gergin bir şekilde volta attı.",
+          en: "Nisa paced nervously outside the hospital.",
+          tr: "Nisa hastanenin önünde gergin bir şekilde volta attı.",
         },
         {
           en: "The film is well paced and never boring.",
-          tr: "Filmin temposu iyi, hiç sıkmıyor.",
+          tr: "Filmin **temposu** iyi, hiç sıkmıyor.",
         },
         {
           en: "Try to pace your studying over the whole term.",
-          tr: "Çalışmanı bütün döneme yaymaya çalış.",
+          tr: "Çalışmanı bütün döneme **yaymaya** çalış.",
+        },
+        {
+          en: "Ömer paced up and down outside the hospital room.",
+          tr: "Ömer hastane odasının önünde volta attı.",
         },
       ],
     },
@@ -11597,15 +12989,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The holiday is packaged with flights and hotel.",
-          tr: "Tatil, uçuş ve otelle birlikte paket olarak satılıyor.",
+          tr: "Tatil, uçuş ve otelle birlikte **paket** olarak satılıyor.",
         },
         {
           en: "The singer was packaged as a teen star.",
-          tr: "Şarkıcı bir gençlik yıldızı olarak pazarlandı.",
+          tr: "Şarkıcı bir gençlik yıldızı olarak **pazarlandı**.",
         },
         {
           en: "Please package the order carefully.",
           tr: "Lütfen siparişi dikkatlice paketleyin.",
+        },
+        {
+          en: "Nisa packages her cookies in small boxes.",
+          tr: "Nisa kurabiyelerini küçük kutulara paketler.",
         },
       ],
     },
@@ -11630,7 +13026,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The duck paddled across the pond.",
-          tr: "Ördek gölette yüzerek karşıya geçti.",
+          tr: "Ördek gölette **yüzerek** karşıya geçti.",
         },
         {
           en: "Paddle harder — we're almost there!",
@@ -11638,7 +13034,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "She paddled her board out to sea.",
-          tr: "Sörf tahtasıyla kulaç atarak açığa çıktı.",
+          tr: "Sörf tahtasıyla **kulaç atarak** açığa çıktı.",
+        },
+        {
+          en: "Ömer paddled across the lake at sunrise.",
+          tr: "Ömer gün doğumunda gölün karşısına kürek çekti.",
         },
       ],
     },
@@ -11667,44 +13067,52 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Our cat is very pampered.",
-          tr: "Kedimiz çok şımarık.",
+          tr: "Kedimiz çok **şımarık**.",
         },
         {
           en: "You deserve to be pampered.",
           tr: "Şımartılmayı hak ediyorsun.",
+        },
+        {
+          en: "Nisa pampered herself with a day at the spa.",
+          tr: "Nisa spada bir günle kendini şımarttı.",
         },
       ],
     },
     {
       id: "1-352",
       en: "panic",
-      tr: "panic",
+      tr: "panik yapmak, paniğe kapılmak",
       verbType: "Main Verb",
       pronunciation: "panic",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "panic" },
+        { partOfSpeech: "fiil", tr: "panik yapmak, paniğe kapılmak" },
       ],
       examples: [
         {
-          en: "They often panic in daily practice.",
-          tr: "Günlük pratikte sık sık panic eylemini yaparlar.",
+          en: "Don't panic, Ömer. We have enough time.",
+          tr: "**Panik yapma**, Ömer. Yeterince zamanımız var.",
         },
         {
-          en: "She paniced carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde panic işlemini gerçekleştirdi.",
+          en: "Nisa panicked when she lost her passport.",
+          tr: "Nisa pasaportunu kaybedince **paniğe kapıldı**.",
         },
         {
-          en: "He panics whenever it is needed.",
-          tr: "Gerektiğinde her zaman panic konusunda adım atar.",
+          en: "The horses panicked during the storm.",
+          tr: "Atlar fırtına sırasında **paniğe kapıldı**.",
         },
         {
-          en: "We should learn how to panic well.",
-          tr: "İyi bir şekilde panic yöntemini öğrenmeliyiz.",
+          en: "Ömer never panics in an emergency.",
+          tr: "Ömer acil durumda asla **panik yapmaz**.",
         },
         {
-          en: "People panic more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi panic.",
+          en: "People began to panic when the lights went out.",
+          tr: "Işıklar sönünce insanlar **paniğe kapılmaya** başladı.",
+        },
+        {
+          en: "There is no need to panic, Nisa.",
+          tr: "**Panik yapmaya** gerek yok, Nisa.",
         },
       ],
     },
@@ -11724,20 +13132,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Zirveye iki yüzden fazla konuk katılır.",
         },
         {
-          en: "We need to participate this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice katılmak gerekiyor.",
+          en: "Nisa participated in a cooking contest.",
+          tr: "Nisa bir yemek yarışmasına katıldı.",
         },
         {
-          en: "Do you usually participate in similar situations?",
-          tr: "Benzer durumlarda genellikle katılmak ister misin?",
+          en: "Ömer participates in every school event.",
+          tr: "Ömer her okul etkinliğine katılır.",
         },
         {
-          en: "She always tries to participate at the right moment.",
-          tr: "Doğru zamanda katılmak için her zaman çaba gösterir.",
+          en: "Ten countries participated in the meeting.",
+          tr: "Toplantıya on ülke katıldı.",
         },
         {
-          en: "It is important to participate clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça katılmak önemlidir.",
+          en: "All students are welcome to participate.",
+          tr: "Bütün öğrenciler katılabilir.",
+        },
+        {
+          en: "Ömer couldn't participate because of his injury.",
+          tr: "Ömer sakatlığı yüzünden katılamadı.",
         },
       ],
     },
@@ -11758,8 +13170,8 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Patatesleri soyup parçalara kes.",
         },
         {
-          en: "She peeled an orange for her son.",
-          tr: "Oğluna bir portakal soydu.",
+          en: "Nisa peeled an orange for her son.",
+          tr: "Nisa oğluna bir portakal soydu.",
         },
         {
           en: "My skin is peeling after the sunburn.",
@@ -11767,44 +13179,52 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The paint is peeling off the walls.",
-          tr: "Boya duvarlardan dökülüyor.",
+          tr: "Boya duvarlardan **dökülüyor**.",
         },
         {
           en: "He peeled the sticker off his new laptop.",
-          tr: "Yeni dizüstü bilgisayarındaki etiketi söktü.",
+          tr: "Yeni dizüstü bilgisayarındaki etiketi **söktü**.",
+        },
+        {
+          en: "Ömer peeled the potatoes for dinner.",
+          tr: "Ömer akşam yemeği için patatesleri soydu.",
         },
       ],
     },
     {
       id: "1-355",
       en: "photograph",
-      tr: "photograph",
+      tr: "fotoğraflamak, fotoğrafını çekmek",
       verbType: "Main Verb",
       pronunciation: "photograph",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "photograph" },
+        { partOfSpeech: "fiil", tr: "fotoğraflamak, fotoğrafını çekmek" },
       ],
       examples: [
         {
-          en: "They often photograph in daily practice.",
-          tr: "Günlük pratikte sık sık photograph eylemini yaparlar.",
+          en: "Nisa photographs old doors in every city.",
+          tr: "Nisa her şehirde eski kapıları **fotoğraflar**.",
         },
         {
-          en: "She photographed carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde photograph işlemini gerçekleştirdi.",
+          en: "Ömer photographed the birds from a boat.",
+          tr: "Ömer kuşları bir tekneden **fotoğrafladı**.",
         },
         {
-          en: "He photographs whenever it is needed.",
-          tr: "Gerektiğinde her zaman photograph konusunda adım atar.",
+          en: "The bride was photographed in the garden.",
+          tr: "Gelin bahçede **fotoğraflandı**.",
         },
         {
-          en: "We should learn how to photograph well.",
-          tr: "İyi bir şekilde photograph yöntemini öğrenmeliyiz.",
+          en: "You must not photograph the paintings here.",
+          tr: "Buradaki tabloların **fotoğrafını çekemezsiniz**.",
         },
         {
-          en: "People photograph more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi photograph.",
+          en: "Ömer has photographed many famous actors.",
+          tr: "Ömer birçok ünlü oyuncunun **fotoğrafını çekti**.",
+        },
+        {
+          en: "Nisa loves photographing city streets at night.",
+          tr: "Nisa geceleri şehir sokaklarını **fotoğraflamayı** çok sever.",
         },
       ],
     },
@@ -11829,15 +13249,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Work is piling up on my desk.",
-          tr: "İşler masamda birikiyor.",
+          tr: "İşler masamda **birikiyor**.",
         },
         {
           en: "They piled into the car and drove off.",
-          tr: "Arabaya doluşup yola çıktılar.",
+          tr: "Arabaya **doluşup** yola çıktılar.",
         },
         {
-          en: "He piled food onto his plate.",
-          tr: "Tabağına yemek yığdı.",
+          en: "Ömer piled food onto his plate.",
+          tr: "Ömer tabağına yemek yığdı.",
+        },
+        {
+          en: "Nisa piled the plates in the sink.",
+          tr: "Nisa tabakları lavaboya yığdı.",
         },
       ],
     },
@@ -11858,11 +13282,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Add a pinch of salt.",
-          tr: "Bir tutam tuz ekle.",
+          tr: "Bir **tutam** tuz ekle.",
         },
         {
           en: "These shoes pinch my toes.",
-          tr: "Bu ayakkabılar parmaklarımı sıkıyor.",
+          tr: "Bu ayakkabılar parmaklarımı **sıkıyor**.",
         },
         {
           en: "Pinch yourself — you're not dreaming!",
@@ -11870,7 +13294,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Someone pinched my wallet.",
-          tr: "Biri cüzdanımı araklamış.",
+          tr: "Biri cüzdanımı **araklamış**.",
+        },
+        {
+          en: "Ömer pinched his arm to check he wasn't dreaming.",
+          tr: "Ömer rüya görmediğinden emin olmak için kolunu çimdikledi.",
         },
       ],
     },
@@ -11891,7 +13319,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "She was accused of plotting against the king.",
-          tr: "Krala karşı komplo kurmakla suçlandı.",
+          tr: "Krala karşı **komplo kurmakla** suçlandı.",
         },
         {
           en: "Plot the points on the graph.",
@@ -11899,11 +13327,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The sailors plotted their course on the map.",
-          tr: "Denizciler rotalarını haritaya çizdi.",
+          tr: "Denizciler rotalarını haritaya **çizdi**.",
         },
         {
           en: "What are you two plotting?",
-          tr: "Siz ikiniz ne planlıyorsunuz?",
+          tr: "Siz ikiniz ne **planlıyorsunuz**?",
+        },
+        {
+          en: "In the film, two brothers plot to steal a diamond.",
+          tr: "Filmde iki erkek kardeş bir elmas çalmak için plan kurar.",
         },
       ],
     },
@@ -11939,6 +13371,10 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "Many birds were poisoned by the oil spill.",
           tr: "Petrol sızıntısı yüzünden birçok kuş zehirlendi.",
         },
+        {
+          en: "The factory poisoned the river for years.",
+          tr: "Fabrika nehri yıllarca zehirledi.",
+        },
       ],
     },
     {
@@ -11970,7 +13406,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The lake is too polluted to swim in.",
-          tr: "Göl yüzülemeyecek kadar kirli.",
+          tr: "Göl yüzülemeyecek kadar **kirli**.",
+        },
+        {
+          en: "Old buses pollute the air in the city center.",
+          tr: "Eski otobüsler şehir merkezinde havayı kirletiyor.",
         },
       ],
     },
@@ -11991,19 +13431,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The guards positioned themselves at the door.",
-          tr: "Korumalar kapının önünde konumlandı.",
+          tr: "Korumalar kapının önünde **konumlandı**.",
         },
         {
           en: "The company is positioning itself as a green brand.",
           tr: "Şirket kendini çevreci bir marka olarak konumlandırıyor.",
         },
         {
-          en: "She positioned the vase in the center of the table.",
-          tr: "Vazoyu masanın ortasına yerleştirdi.",
+          en: "Nisa positioned the vase in the center of the table.",
+          tr: "Nisa vazoyu masanın ortasına yerleştirdi.",
         },
         {
           en: "The hotel is well positioned near the beach.",
-          tr: "Otel sahile yakın, iyi bir konumda.",
+          tr: "Otel sahile yakın, iyi bir **konumda**.",
+        },
+        {
+          en: "Nisa positioned her desk near the window.",
+          tr: "Nisa masasını pencerenin yanına yerleştirdi.",
         },
       ],
     },
@@ -12022,7 +13466,7 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Someone was pounding on the door.",
-          tr: "Biri kapıyı yumrukluyordu.",
+          tr: "Biri kapıyı **yumrukluyordu**.",
         },
         {
           en: "My heart was pounding before the exam.",
@@ -12040,6 +13484,10 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "Rain pounded on the roof all night.",
           tr: "Yağmur bütün gece çatıyı dövdü.",
         },
+        {
+          en: "Nisa's heart pounded before the race.",
+          tr: "Yarıştan önce Nisa'nın kalbi güm güm atıyordu.",
+        },
       ],
     },
     {
@@ -12055,56 +13503,64 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "The car is powered by electricity.",
-          tr: "Araba elektrikle çalışıyor.",
+          tr: "Araba elektrikle **çalışıyor**.",
         },
         {
           en: "Solar panels power the whole building.",
-          tr: "Güneş panelleri bütün binaya enerji sağlıyor.",
+          tr: "Güneş panelleri bütün binaya **enerji sağlıyor**.",
         },
         {
           en: "The phone is powered by a small battery.",
-          tr: "Telefon küçük bir pilyle çalışıyor.",
+          tr: "Telefon küçük bir pilyle **çalışıyor**.",
         },
         {
-          en: "She powered through the last kilometer.",
-          tr: "Son kilometreyi bütün gücüyle koştu.",
+          en: "Nisa powered through the last kilometer.",
+          tr: "Nisa son kilometreyi bütün **gücüyle** koştu.",
         },
         {
           en: "Power down your laptop before you travel.",
-          tr: "Seyahat etmeden önce dizüstü bilgisayarını kapat.",
+          tr: "Seyahat etmeden önce dizüstü bilgisayarını **kapat**.",
+        },
+        {
+          en: "The sun powers all the lights in Ömer's garden.",
+          tr: "Ömer'in bahçesindeki bütün ışıklara güneş güç veriyor.",
         },
       ],
     },
     {
       id: "1-364",
       en: "praise",
-      tr: "praise",
+      tr: "övmek",
       verbType: "Main Verb",
       pronunciation: "praise",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "praise" },
+        { partOfSpeech: "fiil", tr: "övmek" },
       ],
       examples: [
         {
-          en: "They often praise in daily practice.",
-          tr: "Günlük pratikte sık sık praise eylemini yaparlar.",
+          en: "The teacher praised Ömer for his honesty.",
+          tr: "Öğretmen Ömer'i dürüstlüğü için **övdü**.",
         },
         {
-          en: "She praised carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde praise işlemini gerçekleştirdi.",
+          en: "Critics praised Nisa's first novel.",
+          tr: "Eleştirmenler Nisa'nın ilk romanını **övdü**.",
         },
         {
-          en: "He praises whenever it is needed.",
-          tr: "Gerektiğinde her zaman praise konusunda adım atar.",
+          en: "Ömer always praises his mother's cooking.",
+          tr: "Ömer annesinin yemeklerini hep **över**.",
         },
         {
-          en: "We should learn how to praise well.",
-          tr: "İyi bir şekilde praise yöntemini öğrenmeliyiz.",
+          en: "The mayor praised the firefighters.",
+          tr: "Belediye başkanı itfaiyecileri **övdü**.",
         },
         {
-          en: "People praise more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi praise.",
+          en: "Nisa was praised for her quick thinking.",
+          tr: "Nisa hızlı düşündüğü için **övüldü**.",
+        },
+        {
+          en: "Praise children when they do something well.",
+          tr: "Çocukları bir şeyi iyi yaptıklarında **övün**.",
         },
       ],
     },
@@ -12129,15 +13585,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Practice what you preach.",
-          tr: "Söylediğini kendin de uygula.",
+          tr: "Söylediğini kendin de **uygula**.",
         },
         {
           en: "He preaches the value of hard work.",
-          tr: "Sıkı çalışmanın değerini anlatıp duruyor.",
+          tr: "Sıkı çalışmanın değerini **anlatıp duruyor**.",
         },
         {
-          en: "She preached in small villages.",
-          tr: "Küçük köylerde vaaz verdi.",
+          en: "Nisa preached in small villages.",
+          tr: "Nisa küçük köylerde vaaz verdi.",
+        },
+        {
+          en: "Ömer's uncle preaches about saving money but never does it.",
+          tr: "Ömer'in amcası para biriktirme konusunda nasihat eder ama kendisi hiç yapmaz.",
         },
       ],
     },
@@ -12157,20 +13617,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Ekipler cuma günü haftalık demolar sunar.",
         },
         {
-          en: "We need to present this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice sunmak gerekiyor.",
+          en: "Nisa presented her ideas to the board.",
+          tr: "Nisa fikirlerini kurula sundu.",
         },
         {
-          en: "Do you usually present in similar situations?",
-          tr: "Benzer durumlarda genellikle sunmak ister misin?",
+          en: "Ömer presents a radio show on Sundays.",
+          tr: "Ömer pazar günleri bir radyo programı sunuyor.",
         },
         {
-          en: "She always tries to present at the right moment.",
-          tr: "Doğru zamanda sunmak için her zaman çaba gösterir.",
+          en: "The mayor presented the winner with a cup.",
+          tr: "Belediye başkanı kazanana bir kupa sundu.",
         },
         {
-          en: "It is important to present clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça sunmak önemlidir.",
+          en: "Each group will present its project tomorrow.",
+          tr: "Her grup projesini yarın sunacak.",
+        },
+        {
+          en: "Ömer was nervous about presenting the report.",
+          tr: "Ömer raporu sunacağı için gergindi.",
         },
       ],
     },
@@ -12191,20 +13655,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Müzeler değerli tarihi eserleri korur.",
         },
         {
-          en: "We need to preserve this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice korumak gerekiyor.",
+          en: "Salt helps to preserve fish.",
+          tr: "Tuz balığın muhafaza edilmesine yardımcı olur.",
         },
         {
-          en: "Do you usually preserve in similar situations?",
-          tr: "Benzer durumlarda genellikle korumak ister misin?",
+          en: "Nisa works to preserve old buildings.",
+          tr: "Nisa eski binaları korumak için çalışıyor.",
         },
         {
-          en: "She always tries to preserve at the right moment.",
-          tr: "Doğru zamanda korumak için her zaman çaba gösterir.",
+          en: "The letters were preserved in a wooden box.",
+          tr: "Mektuplar ahşap bir kutuda muhafaza edildi.",
         },
         {
-          en: "It is important to preserve clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça korumak önemlidir.",
+          en: "Ömer wants to preserve his family's traditions.",
+          tr: "Ömer ailesinin geleneklerini korumak istiyor.",
+        },
+        {
+          en: "The law preserves the forest around the lake.",
+          tr: "Yasa gölün çevresindeki ormanı koruyor.",
         },
       ],
     },
@@ -12224,20 +13692,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Çocuklar pilot gibi davranır.",
         },
         {
-          en: "We need to pretend this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice gibi davranmak gerekiyor.",
+          en: "Ömer pretended to be asleep.",
+          tr: "Ömer uyuyormuş gibi davrandı.",
         },
         {
-          en: "Do you usually pretend in similar situations?",
-          tr: "Benzer durumlarda genellikle gibi davranmak ister misin?",
+          en: "Nisa pretended that she hadn't heard him.",
+          tr: "Nisa onu duymamış gibi davrandı.",
         },
         {
-          en: "She always tries to pretend at the right moment.",
-          tr: "Doğru zamanda gibi davranmak için her zaman çaba gösterir.",
+          en: "The children pretended to be pirates.",
+          tr: "Çocuklar korsanmış gibi davrandı.",
         },
         {
-          en: "It is important to pretend clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça gibi davranmak önemlidir.",
+          en: "Don't pretend you don't know, Ömer.",
+          tr: "Bilmiyormuş gibi davranma, Ömer.",
+        },
+        {
+          en: "Nisa is not angry; she is only pretending.",
+          tr: "Nisa kızgın değil, sadece öyleymiş gibi davranıyor.",
         },
       ],
     },
@@ -12259,11 +13731,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Critics previewed the film last week.",
-          tr: "Eleştirmenler filmi geçen hafta önceden izledi.",
+          tr: "Eleştirmenler filmi geçen hafta **önceden izledi**.",
         },
         {
           en: "The magazine previews the new season's fashion.",
-          tr: "Dergi yeni sezonun modasını önceden tanıtıyor.",
+          tr: "Dergi yeni sezonun modasını **önceden tanıtıyor**.",
         },
         {
           en: "Click here to preview your website.",
@@ -12271,7 +13743,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The teacher previewed the next lesson's topics.",
-          tr: "Öğretmen bir sonraki dersin konularına kısaca göz attı.",
+          tr: "Öğretmen bir sonraki dersin konularına **kısaca göz attı**.",
+        },
+        {
+          en: "Nisa previewed the photos before printing them.",
+          tr: "Nisa fotoğrafları basmadan önce önizledi.",
         },
       ],
     },
@@ -12288,11 +13764,11 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "The tickets are priced at 30 dollars.",
-          tr: "Biletler 30 dolardan satılıyor.",
+          tr: "Biletler 30 dolardan **satılıyor**.",
         },
         {
           en: "The house is priced too high.",
-          tr: "Evin fiyatı çok yüksek belirlenmiş.",
+          tr: "Evin **fiyatı** çok yüksek belirlenmiş.",
         },
         {
           en: "We need to price the new product carefully.",
@@ -12300,11 +13776,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Many families have been priced out of the city.",
-          tr: "Birçok aile yüksek fiyatlar yüzünden şehirden çıkmak zorunda kaldı.",
+          tr: "Birçok aile yüksek **fiyatlar** yüzünden şehirden çıkmak zorunda kaldı.",
         },
         {
           en: "These shoes are reasonably priced.",
-          tr: "Bu ayakkabıların fiyatı makul.",
+          tr: "Bu ayakkabıların **fiyatı** makul.",
+        },
+        {
+          en: "Ömer priced his paintings too low.",
+          tr: "Ömer tablolarını fazla düşük fiyatlandırdı.",
         },
       ],
     },
@@ -12324,20 +13804,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Sunucular siparişleri saniyeler içinde işler.",
         },
         {
-          en: "We need to process this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice işlemek gerekiyor.",
+          en: "Nisa processes hundreds of orders a day.",
+          tr: "Nisa günde yüzlerce sipariş işliyor.",
         },
         {
-          en: "Do you usually process in similar situations?",
-          tr: "Benzer durumlarda genellikle işlemek ister misin?",
+          en: "The computer processes data in seconds.",
+          tr: "Bilgisayar verileri saniyeler içinde işler.",
         },
         {
-          en: "She always tries to process at the right moment.",
-          tr: "Doğru zamanda işlemek için her zaman çaba gösterir.",
+          en: "Ömer's application is being processed.",
+          tr: "Ömer'in başvurusu işleniyor.",
         },
         {
-          en: "It is important to process clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça işlemek önemlidir.",
+          en: "The factory processes milk into cheese.",
+          tr: "Fabrika sütü işleyip peynire dönüştürüyor.",
+        },
+        {
+          en: "Ömer needs time to process the news.",
+          tr: "Ömer'in haberi zihninde işlemek için zamana ihtiyacı var.",
         },
       ],
     },
@@ -12358,20 +13842,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Öğrenenler pratikle daha hızlı ilerler.",
         },
         {
-          en: "We need to progress this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice ilerlemek gerekiyor.",
+          en: "Nisa's English is progressing well.",
+          tr: "Nisa'nın İngilizcesi iyi ilerliyor.",
         },
         {
-          en: "Do you usually progress in similar situations?",
-          tr: "Benzer durumlarda genellikle ilerlemek ister misin?",
+          en: "The work progressed slowly because of the rain.",
+          tr: "İş yağmur yüzünden yavaş ilerledi.",
         },
         {
-          en: "She always tries to progress at the right moment.",
-          tr: "Doğru zamanda ilerlemek için her zaman çaba gösterir.",
+          en: "Ömer progressed from beginner to advanced in two years.",
+          tr: "Ömer iki yılda başlangıçtan ileri düzeye ilerledi.",
         },
         {
-          en: "It is important to progress clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça ilerlemek önemlidir.",
+          en: "How is the project progressing, Ömer?",
+          tr: "Proje nasıl ilerliyor, Ömer?",
+        },
+        {
+          en: "As the evening progressed, Nisa relaxed.",
+          tr: "Akşam ilerledikçe Nisa rahatladı.",
         },
       ],
     },
@@ -12391,20 +13879,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Kurallar yinelenen anahtarları yasaklar.",
         },
         {
-          en: "We need to prohibit this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yasaklamak gerekiyor.",
+          en: "The law prohibits smoking in restaurants.",
+          tr: "Yasa restoranlarda sigara içmeyi yasaklıyor.",
         },
         {
-          en: "Do you usually prohibit in similar situations?",
-          tr: "Benzer durumlarda genellikle yasaklamak ister misin?",
+          en: "Nisa's school prohibits running in the halls.",
+          tr: "Nisa'nın okulu koridorlarda koşmayı yasaklıyor.",
         },
         {
-          en: "She always tries to prohibit at the right moment.",
-          tr: "Doğru zamanda yasaklamak için her zaman çaba gösterir.",
+          en: "Swimming is prohibited in this lake.",
+          tr: "Bu gölde yüzmek **yasaktır**.",
         },
         {
-          en: "It is important to prohibit clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yasaklamak önemlidir.",
+          en: "The rules prohibit visitors from feeding the animals.",
+          tr: "Kurallar ziyaretçilerin hayvanları beslemesini yasaklıyor.",
+        },
+        {
+          en: "They prohibited cars in the old town.",
+          tr: "Eski şehirde arabaları yasakladılar.",
         },
       ],
     },
@@ -12426,19 +13918,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The population is projected to double.",
-          tr: "Nüfusun ikiye katlanması bekleniyor.",
+          tr: "Nüfusun ikiye katlanması **bekleniyor**.",
         },
         {
           en: "The film was projected onto a large screen.",
           tr: "Film büyük bir perdeye yansıtıldı.",
         },
         {
-          en: "She projects confidence when she speaks.",
-          tr: "Konuşurken kendinden emin bir izlenim veriyor.",
+          en: "Nisa projects confidence when she speaks.",
+          tr: "Nisa konuşurken kendinden emin bir **izlenim veriyor**.",
         },
         {
           en: "They projected images onto the building.",
           tr: "Binanın üzerine görüntüler yansıttılar.",
+        },
+        {
+          en: "The company projects higher sales next year.",
+          tr: "Şirket gelecek yıl daha yüksek satış öngörüyor.",
         },
       ],
     },
@@ -12459,19 +13955,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "What prompted you to change jobs?",
-          tr: "Seni iş değiştirmeye ne yöneltti?",
+          tr: "Seni iş değiştirmeye ne **yöneltti**?",
         },
         {
           en: "The accident prompted new safety rules.",
-          tr: "Kaza yeni güvenlik kurallarına yol açtı.",
+          tr: "Kaza yeni güvenlik kurallarına **yol açtı**.",
         },
         {
           en: "The website prompts you to enter your password.",
-          tr: "Web sitesi şifrenizi girmenizi istiyor.",
+          tr: "Web sitesi şifrenizi girmenizi **istiyor**.",
         },
         {
           en: "Her question prompted a long discussion.",
-          tr: "Sorusu uzun bir tartışma başlattı.",
+          tr: "Sorusu uzun bir tartışma **başlattı**.",
+        },
+        {
+          en: "Nisa's question prompted a long discussion.",
+          tr: "Nisa'nın sorusu uzun bir tartışmaya neden oldu.",
         },
       ],
     },
@@ -12492,20 +13992,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Mimarlar daha temiz bir şema önerir.",
         },
         {
-          en: "We need to propose this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice önermek gerekiyor.",
+          en: "Ömer proposed a simple solution.",
+          tr: "Ömer basit bir çözüm önerdi.",
         },
         {
-          en: "Do you usually propose in similar situations?",
-          tr: "Benzer durumlarda genellikle önermek ister misin?",
+          en: "Ömer proposed to Nisa on the beach.",
+          tr: "Ömer, Nisa'ya plajda evlenme teklif etti.",
         },
         {
-          en: "She always tries to propose at the right moment.",
-          tr: "Doğru zamanda önermek için her zaman çaba gösterir.",
+          en: "Nisa proposed moving the meeting to Friday.",
+          tr: "Nisa toplantıyı cumaya almayı önerdi.",
         },
         {
-          en: "It is important to propose clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça önermek önemlidir.",
+          en: "The council proposed a new bridge.",
+          tr: "Meclis yeni bir köprü önerdi.",
+        },
+        {
+          en: "What do you propose we do, Nisa?",
+          tr: "Ne yapmamızı önerirsin, Nisa?",
         },
       ],
     },
@@ -12530,8 +14034,8 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Öğrenciler yüksek harçları protesto ediyor.",
         },
         {
-          en: "He protested that he was innocent.",
-          tr: "Masum olduğunu söyleyerek itiraz etti.",
+          en: "Ömer protested that he was innocent.",
+          tr: "Ömer masum olduğunu söyleyerek itiraz etti.",
         },
         {
           en: "Workers protested outside the factory.",
@@ -12540,6 +14044,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "She protested, but nobody listened.",
           tr: "İtiraz etti ama kimse dinlemedi.",
+        },
+        {
+          en: "Hundreds of students protested against the new fees.",
+          tr: "Yüzlerce öğrenci yeni ücretleri protesto etti.",
         },
       ],
     },
@@ -12563,49 +14071,57 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Konseri duyurmak için sosyal medyayı kullandılar.",
         },
         {
-          en: "She doesn't like to publicize her private life.",
-          tr: "Özel hayatını ortaya dökmekten hoşlanmıyor.",
+          en: "Nisa doesn't like to publicize her private life.",
+          tr: "Nisa özel hayatını **ortaya dökmekten** hoşlanmıyor.",
         },
         {
           en: "The campaign publicized the problem.",
-          tr: "Kampanya soruna dikkat çekti.",
+          tr: "Kampanya soruna **dikkat çekti**.",
         },
         {
           en: "We need to publicize our new product.",
           tr: "Yeni ürünümüzü tanıtmamız gerekiyor.",
+        },
+        {
+          en: "Ömer publicized the concert with posters.",
+          tr: "Ömer konseri afişlerle duyurdu.",
         },
       ],
     },
     {
       id: "1-379",
       en: "punch",
-      tr: "punch",
+      tr: "yumruklamak, yumruk atmak",
       verbType: "Main Verb",
       pronunciation: "punch",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "punch" },
+        { partOfSpeech: "fiil", tr: "yumruklamak, yumruk atmak" },
       ],
       examples: [
         {
-          en: "They often punch in daily practice.",
-          tr: "Günlük pratikte sık sık punch eylemini yaparlar.",
+          en: "Ömer punched the bag for ten minutes.",
+          tr: "Ömer on dakika boyunca kum torbasını **yumrukladı**.",
         },
         {
-          en: "She punched carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde punch işlemini gerçekleştirdi.",
+          en: "The boxer punched his opponent hard.",
+          tr: "Boksör rakibini sert **yumrukladı**.",
         },
         {
-          en: "He punches whenever it is needed.",
-          tr: "Gerektiğinde her zaman punch konusunda adım atar.",
+          en: "Nisa punched the pillow in anger.",
+          tr: "Nisa öfkeyle yastığı **yumrukladı**.",
         },
         {
-          en: "We should learn how to punch well.",
-          tr: "İyi bir şekilde punch yöntemini öğrenmeliyiz.",
+          en: "Ömer punched the air when his team scored.",
+          tr: "Takımı gol atınca Ömer havayı **yumrukladı**.",
         },
         {
-          en: "People punch more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi punch.",
+          en: "The conductor punched our tickets.",
+          tr: "Kondüktör biletlerimizi **deldi**.",
+        },
+        {
+          en: "It is never right to punch someone.",
+          tr: "Birine **yumruk atmak** asla doğru değildir.",
         },
       ],
     },
@@ -12625,53 +14141,61 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Müşteriler lisansları çevrimiçi satın alır.",
         },
         {
-          en: "We need to purchase this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice satın almak gerekiyor.",
+          en: "Nisa purchased two tickets for the opera.",
+          tr: "Nisa opera için iki bilet satın aldı.",
         },
         {
-          en: "Do you usually purchase in similar situations?",
-          tr: "Benzer durumlarda genellikle satın almak ister misin?",
+          en: "Ömer purchased the land last spring.",
+          tr: "Ömer araziyi geçen ilkbaharda satın aldı.",
         },
         {
-          en: "She always tries to purchase at the right moment.",
-          tr: "Doğru zamanda satın almak için her zaman çaba gösterir.",
+          en: "You can purchase tickets online.",
+          tr: "Biletleri internetten satın alabilirsiniz.",
         },
         {
-          en: "It is important to purchase clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça satın almak önemlidir.",
+          en: "The museum purchased a rare painting.",
+          tr: "Müze nadir bir tablo satın aldı.",
+        },
+        {
+          en: "Ömer regrets purchasing such an expensive car.",
+          tr: "Ömer bu kadar pahalı bir araba satın aldığına pişman.",
         },
       ],
     },
     {
       id: "1-381",
       en: "qualify",
-      tr: "qualify",
+      tr: "hak kazanmak, nitelik kazanmak",
       verbType: "Main Verb",
       pronunciation: "qualify",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "qualify" },
+        { partOfSpeech: "fiil", tr: "hak kazanmak, nitelik kazanmak" },
       ],
       examples: [
         {
-          en: "They often qualify in daily practice.",
-          tr: "Günlük pratikte sık sık qualify eylemini yaparlar.",
+          en: "Nisa qualified as a doctor last year.",
+          tr: "Nisa geçen yıl doktor olmaya **hak kazandı**.",
         },
         {
-          en: "She qualified carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde qualify işlemini gerçekleştirdi.",
+          en: "Ömer's team qualified for the final.",
+          tr: "Ömer'in takımı finale kalmaya **hak kazandı**.",
         },
         {
-          en: "He qualifies whenever it is needed.",
-          tr: "Gerektiğinde her zaman qualify konusunda adım atar.",
+          en: "Students qualify for a cheaper ticket.",
+          tr: "Öğrenciler daha ucuz bir bilete **hak kazanır**.",
         },
         {
-          en: "We should learn how to qualify well.",
-          tr: "İyi bir şekilde qualify yöntemini öğrenmeliyiz.",
+          en: "This course qualifies Nisa to teach yoga.",
+          tr: "Bu kurs Nisa'ya yoga öğretme **yetkisi** veriyor.",
         },
         {
-          en: "People qualify more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi qualify.",
+          en: "Ömer didn't qualify for the loan.",
+          tr: "Ömer kredi almaya **uygun bulunmadı**.",
+        },
+        {
+          en: "Only ten runners qualified for the race.",
+          tr: "Yarış için yalnızca on koşucu **elemeyi geçti**.",
         },
       ],
     },
@@ -12706,6 +14230,10 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "The children quarreled about which film to watch.",
           tr: "Çocuklar hangi filmi izleyecekleri konusunda kavga etti.",
         },
+        {
+          en: "Ömer and his brother quarreled over the last seat.",
+          tr: "Ömer ve erkek kardeşi son koltuk için kavga etti.",
+        },
       ],
     },
     {
@@ -12724,20 +14252,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Araştırmacılar güncel olmayan varsayımları sorgular.",
         },
         {
-          en: "We need to question this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice sorgulamak gerekiyor.",
+          en: "Nisa questioned the results of the study.",
+          tr: "Nisa çalışmanın sonuçlarını sorguladı.",
         },
         {
-          en: "Do you usually question in similar situations?",
-          tr: "Benzer durumlarda genellikle sorgulamak ister misin?",
+          en: "The police questioned Ömer about the accident.",
+          tr: "Polis kaza hakkında Ömer'i sorguladı.",
         },
         {
-          en: "She always tries to question at the right moment.",
-          tr: "Doğru zamanda sorgulamak için her zaman çaba gösterir.",
+          en: "Nobody questioned the decision.",
+          tr: "Kimse kararı sorgulamadı.",
         },
         {
-          en: "It is important to question clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça sorgulamak önemlidir.",
+          en: "Ömer began to question his choice.",
+          tr: "Ömer seçimini sorgulamaya başladı.",
+        },
+        {
+          en: "Good students question what they read.",
+          tr: "İyi öğrenciler okuduklarını sorgular.",
         },
       ],
     },
@@ -12762,15 +14294,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Temperatures ranged between 20 and 30 degrees.",
-          tr: "Sıcaklıklar 20 ile 30 derece arasında seyretti.",
+          tr: "Sıcaklıklar 20 ile 30 derece **arasında seyretti**.",
         },
         {
           en: "Her interests range from music to science.",
-          tr: "İlgi alanları müzikten bilime kadar uzanıyor.",
+          tr: "İlgi alanları müzikten bilime **kadar uzanıyor**.",
         },
         {
           en: "The menu ranges from simple snacks to full meals.",
-          tr: "Menüde basit atıştırmalıklardan tam öğünlere kadar seçenek var.",
+          tr: "Menüde basit atıştırmalıklardan tam öğünlere **kadar** seçenek var.",
+        },
+        {
+          en: "Prices at Nisa's shop range from five to fifty dollars.",
+          tr: "Nisa'nın dükkânında fiyatlar beş ile elli dolar arasında değişiyor.",
         },
       ],
     },
@@ -12805,6 +14341,10 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "Survivors of rape need support, not blame.",
           tr: "Tecavüz mağdurlarının suçlanmaya değil desteğe ihtiyacı var.",
         },
+        {
+          en: "The man who raped the victim was sent to prison.",
+          tr: "Kurbana tecavüz eden adam hapse gönderildi.",
+        },
       ],
     },
     {
@@ -12820,23 +14360,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Users react quickly to clear prompts.",
-          tr: "Kullanıcılar net uyarılara hızla tepki verir.",
+          tr: "Kullanıcılar net uyarılara hızla **tepki verir**.",
         },
         {
-          en: "We need to react this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice tepki göstermek gerekiyor.",
+          en: "How did Nisa react to the news?",
+          tr: "Nisa habere nasıl tepki gösterdi?",
         },
         {
-          en: "Do you usually react in similar situations?",
-          tr: "Benzer durumlarda genellikle tepki göstermek ister misin?",
+          en: "Ömer reacted calmly to the bad news.",
+          tr: "Ömer kötü habere sakin tepki gösterdi.",
         },
         {
-          en: "She always tries to react at the right moment.",
-          tr: "Doğru zamanda tepki göstermek için her zaman çaba gösterir.",
+          en: "The driver reacted too late.",
+          tr: "Sürücü çok geç tepki gösterdi.",
         },
         {
-          en: "It is important to react clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça tepki göstermek önemlidir.",
+          en: "Nisa's skin reacts to cheap soap.",
+          tr: "Nisa'nın cildi ucuz sabuna tepki gösteriyor.",
+        },
+        {
+          en: "People react differently to stress.",
+          tr: "İnsanlar strese farklı tepki gösterir.",
         },
       ],
     },
@@ -12854,23 +14398,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "We rearranged the furniture in the living room.",
-          tr: "Oturma odasındaki mobilyaların yerini değiştirdik.",
+          tr: "Oturma odasındaki mobilyaların **yerini değiştirdik**.",
         },
         {
           en: "Can we rearrange the meeting for Thursday?",
-          tr: "Toplantıyı perşembeye alabilir miyiz?",
+          tr: "Toplantıyı perşembeye **alabilir miyiz**?",
         },
         {
           en: "She rearranged the books by color.",
-          tr: "Kitapları renklerine göre yeniden dizdi.",
+          tr: "Kitapları renklerine göre **yeniden dizdi**.",
         },
         {
           en: "Rearrange the letters to make a new word.",
-          tr: "Yeni bir kelime oluşturmak için harflerin yerini değiştir.",
+          tr: "Yeni bir kelime oluşturmak için harflerin **yerini değiştir**.",
         },
         {
           en: "I had to rearrange my plans because of the rain.",
-          tr: "Yağmur yüzünden planlarımı değiştirmek zorunda kaldım.",
+          tr: "Yağmur yüzünden planlarımı **değiştirmek** zorunda kaldım.",
+        },
+        {
+          en: "Nisa rearranged the furniture in her room.",
+          tr: "Nisa odasındaki mobilyaları yeniden düzenledi.",
         },
       ],
     },
@@ -12891,7 +14439,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The soldiers rebelled against their leader.",
-          tr: "Askerler liderlerine karşı ayaklandı.",
+          tr: "Askerler liderlerine karşı **ayaklandı**.",
         },
         {
           en: "She rebelled against the strict school rules.",
@@ -12899,11 +14447,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The people rebelled against the high taxes.",
-          tr: "Halk yüksek vergilere karşı ayaklandı.",
+          tr: "Halk yüksek vergilere karşı **ayaklandı**.",
         },
         {
           en: "My body rebelled after so much fast food.",
           tr: "Bu kadar fast fooddan sonra vücudum isyan etti.",
+        },
+        {
+          en: "The farmers rebelled against the high taxes.",
+          tr: "Çiftçiler yüksek vergilere isyan etti.",
         },
       ],
     },
@@ -12924,20 +14476,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Adını seminerden hatırlıyorum.",
         },
         {
-          en: "We need to recall this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice hatırlamak gerekiyor.",
+          en: "Nisa can't recall his name.",
+          tr: "Nisa onun adını hatırlayamıyor.",
         },
         {
-          en: "Do you usually recall in similar situations?",
-          tr: "Benzer durumlarda genellikle hatırlamak ister misin?",
+          en: "Ömer recalled his first day at school.",
+          tr: "Ömer okuldaki ilk gününü hatırladı.",
         },
         {
-          en: "She always tries to recall at the right moment.",
-          tr: "Doğru zamanda hatırlamak için her zaman çaba gösterir.",
+          en: "The company recalled thousands of cars.",
+          tr: "Şirket binlerce arabayı geri çağırdı.",
         },
         {
-          en: "It is important to recall clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça hatırlamak önemlidir.",
+          en: "Do you recall what Ömer said?",
+          tr: "Ömer'in ne dediğini hatırlıyor musun?",
+        },
+        {
+          en: "As far as I recall, Nisa was not there.",
+          tr: "Hatırladığım kadarıyla Nisa orada değildi.",
         },
       ],
     },
@@ -12955,11 +14511,11 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "I reckon it will rain later.",
-          tr: "Bence sonra yağmur yağacak.",
+          tr: "**Bence** sonra yağmur yağacak.",
         },
         {
           en: "Do you reckon she'll come?",
-          tr: "Sence gelir mi?",
+          tr: "**Sence** gelir mi?",
         },
         {
           en: "The trip is reckoned to cost 2,000 dollars.",
@@ -12967,11 +14523,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "I reckon we'll be there by six.",
-          tr: "Bence saat altıya kadar orada oluruz.",
+          tr: "**Bence** saat altıya kadar orada oluruz.",
         },
         {
           en: "He is reckoned to be the best player in the team.",
-          tr: "Takımın en iyi oyuncusu olarak kabul ediliyor.",
+          tr: "Takımın en iyi oyuncusu olarak **kabul ediliyor**.",
+        },
+        {
+          en: "Ömer reckons it will rain this afternoon.",
+          tr: "Ömer bu öğleden sonra yağmur yağacağını düşünüyor.",
         },
       ],
     },
@@ -12992,20 +14552,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Ekran parlak güneş ışığını yansıtır.",
         },
         {
-          en: "We need to reflect this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yansıtmak gerekiyor.",
+          en: "The lake reflects the mountains.",
+          tr: "Göl dağları yansıtıyor.",
         },
         {
-          en: "Do you usually reflect in similar situations?",
-          tr: "Benzer durumlarda genellikle yansıtmak ister misin?",
+          en: "Nisa reflected on her decision all night.",
+          tr: "Nisa kararı üzerinde bütün gece düşündü.",
         },
         {
-          en: "She always tries to reflect at the right moment.",
-          tr: "Doğru zamanda yansıtmak için her zaman çaba gösterir.",
+          en: "Ömer's songs reflect his childhood.",
+          tr: "Ömer'in şarkıları çocukluğunu yansıtıyor.",
         },
         {
-          en: "It is important to reflect clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yansıtmak önemlidir.",
+          en: "White walls reflect more light.",
+          tr: "Beyaz duvarlar daha çok ışık yansıtır.",
+        },
+        {
+          en: "The price reflects the quality.",
+          tr: "Fiyat kaliteyi yansıtıyor.",
         },
       ],
     },
@@ -13040,38 +14604,46 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "Will they refund the delivery charge?",
           tr: "Teslimat ücretini iade edecekler mi?",
         },
+        {
+          en: "The airline refunded Nisa's ticket.",
+          tr: "Havayolu Nisa'nın biletinin parasını iade etti.",
+        },
       ],
     },
     {
       id: "1-393",
       en: "regain",
-      tr: "regain",
+      tr: "yeniden kazanmak, geri kazanmak",
       verbType: "Main Verb",
       pronunciation: "regain",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "regain" },
+        { partOfSpeech: "fiil", tr: "yeniden kazanmak, geri kazanmak" },
       ],
       examples: [
         {
-          en: "They often regain in daily practice.",
-          tr: "Günlük pratikte sık sık regain eylemini yaparlar.",
+          en: "Nisa regained her strength after the illness.",
+          tr: "Nisa hastalıktan sonra gücünü **yeniden kazandı**.",
         },
         {
-          en: "She regained carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde regain işlemini gerçekleştirdi.",
+          en: "Ömer regained control of the car.",
+          tr: "Ömer arabanın kontrolünü **yeniden kazandı**.",
         },
         {
-          en: "He regains whenever it is needed.",
-          tr: "Gerektiğinde her zaman regain konusunda adım atar.",
+          en: "The patient regained consciousness in the evening.",
+          tr: "Hasta akşam bilincini **yeniden kazandı**.",
         },
         {
-          en: "We should learn how to regain well.",
-          tr: "İyi bir şekilde regain yöntemini öğrenmeliyiz.",
+          en: "It took Nisa years to regain her confidence.",
+          tr: "Nisa'nın özgüvenini **yeniden kazanması** yıllar aldı.",
         },
         {
-          en: "People regain more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi regain.",
+          en: "The team regained first place.",
+          tr: "Takım birinciliği **geri aldı**.",
+        },
+        {
+          en: "Ömer slipped but quickly regained his balance.",
+          tr: "Ömer kaydı ama dengesini çabucak **yeniden buldu**.",
         },
       ],
     },
@@ -13092,20 +14664,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Meslektaşları onu bir mentör olarak görür.",
         },
         {
-          en: "We need to regard this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice saymak gerekiyor.",
+          en: "Everyone regards Nisa as an expert.",
+          tr: "Herkes Nisa'yı uzman olarak görüyor.",
         },
         {
-          en: "Do you usually regard in similar situations?",
-          tr: "Benzer durumlarda genellikle saymak ister misin?",
+          en: "Ömer regards his dog as family.",
+          tr: "Ömer köpeğini aileden sayıyor.",
         },
         {
-          en: "She always tries to regard at the right moment.",
-          tr: "Doğru zamanda saymak için her zaman çaba gösterir.",
+          en: "The bridge is regarded as a work of art.",
+          tr: "Köprü bir sanat eseri sayılıyor.",
         },
         {
-          en: "It is important to regard clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça saymak önemlidir.",
+          en: "Nisa regards honesty as very important.",
+          tr: "Nisa dürüstlüğü çok önemli görür.",
+        },
+        {
+          en: "He is widely regarded as the best player.",
+          tr: "O, genel olarak en iyi oyuncu olarak görülüyor.",
         },
       ],
     },
@@ -13125,20 +14701,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Ayrıştırıcı bozuk JSON verisini reddeder.",
         },
         {
-          en: "We need to reject this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice reddetmek gerekiyor.",
+          en: "The publisher rejected Nisa's first book.",
+          tr: "Yayıncı Nisa'nın ilk kitabını reddetti.",
         },
         {
-          en: "Do you usually reject in similar situations?",
-          tr: "Benzer durumlarda genellikle reddetmek ister misin?",
+          en: "Ömer rejected the job because of the low pay.",
+          tr: "Ömer düşük maaş yüzünden işi reddetti.",
         },
         {
-          en: "She always tries to reject at the right moment.",
-          tr: "Doğru zamanda reddetmek için her zaman çaba gösterir.",
+          en: "The machine rejects old coins.",
+          tr: "Makine eski paraları reddediyor.",
         },
         {
-          en: "It is important to reject clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça reddetmek önemlidir.",
+          en: "The council rejected the plan.",
+          tr: "Meclis planı reddetti.",
+        },
+        {
+          en: "Nisa was afraid of being rejected.",
+          tr: "Nisa reddedilmekten korkuyordu.",
         },
       ],
     },
@@ -13159,20 +14739,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Ekip yama notlarını aylık yayımlar.",
         },
         {
-          en: "We need to release this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yayımlamak gerekiyor.",
+          en: "Nisa's band released a new album.",
+          tr: "Nisa'nın grubu yeni bir albüm yayımladı.",
         },
         {
-          en: "Do you usually release in similar situations?",
-          tr: "Benzer durumlarda genellikle yayımlamak ister misin?",
+          en: "Ömer released the fish back into the river.",
+          tr: "Ömer balığı nehre geri serbest bıraktı.",
         },
         {
-          en: "She always tries to release at the right moment.",
-          tr: "Doğru zamanda yayımlamak için her zaman çaba gösterir.",
+          en: "The film will be released in May.",
+          tr: "Film mayısta yayımlanacak.",
         },
         {
-          en: "It is important to release clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yayımlamak önemlidir.",
+          en: "The police released the man after two hours.",
+          tr: "Polis adamı iki saat sonra serbest bıraktı.",
+        },
+        {
+          en: "Nisa released the balloon and watched it rise.",
+          tr: "Nisa balonu serbest bırakıp yükselişini izledi.",
         },
       ],
     },
@@ -13207,6 +14791,10 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "We rely heavily on our volunteers.",
           tr: "Gönüllülerimize çok güveniyoruz.",
         },
+        {
+          en: "Ömer relies on the bus to get to work.",
+          tr: "Ömer işe gitmek için otobüse bağımlı.",
+        },
       ],
     },
     {
@@ -13225,86 +14813,98 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Sprint panosunda iki görev kaldı.",
         },
         {
-          en: "We need to remain this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice kalmak gerekiyor.",
+          en: "Nisa remained silent during the meeting.",
+          tr: "Nisa toplantı boyunca sessiz kaldı.",
         },
         {
-          en: "Do you usually remain in similar situations?",
-          tr: "Benzer durumlarda genellikle kalmak ister misin?",
+          en: "Only two seats remain.",
+          tr: "Yalnızca iki koltuk kaldı.",
         },
         {
-          en: "She always tries to remain at the right moment.",
-          tr: "Doğru zamanda kalmak için her zaman çaba gösterir.",
+          en: "Ömer remained in bed until noon.",
+          tr: "Ömer öğlene kadar yatakta kaldı.",
         },
         {
-          en: "It is important to remain clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça kalmak önemlidir.",
+          en: "The shop will remain open all night.",
+          tr: "Dükkân bütün gece açık kalacak.",
+        },
+        {
+          en: "Ömer and Nisa remained good friends.",
+          tr: "Ömer ve Nisa iyi arkadaş kaldı.",
         },
       ],
     },
     {
       id: "1-399",
       en: "remark",
-      tr: "remark",
+      tr: "belirtmek, söylemek",
       verbType: "Main Verb",
       pronunciation: "remark",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "remark" },
+        { partOfSpeech: "fiil", tr: "belirtmek, söylemek" },
       ],
       examples: [
         {
-          en: "They often remark in daily practice.",
-          tr: "Günlük pratikte sık sık remark eylemini yaparlar.",
+          en: "Nisa remarked that the soup was cold.",
+          tr: "Nisa çorbanın soğuk olduğunu **belirtti**.",
         },
         {
-          en: "She remarked carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde remark işlemini gerçekleştirdi.",
+          en: "Ömer remarked on the beautiful view.",
+          tr: "Ömer güzel manzaradan **söz etti**.",
         },
         {
-          en: "He remarks whenever it is needed.",
-          tr: "Gerektiğinde her zaman remark konusunda adım atar.",
+          en: "\"It's quiet here,\" remarked Nisa.",
+          tr: "Nisa \"Burası sessiz,\" **dedi**.",
         },
         {
-          en: "We should learn how to remark well.",
-          tr: "İyi bir şekilde remark yöntemini öğrenmeliyiz.",
+          en: "Several guests remarked on Nisa's dress.",
+          tr: "Birkaç konuk Nisa'nın elbisesi hakkında **yorum yaptı**.",
         },
         {
-          en: "People remark more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi remark.",
+          en: "Critics have remarked that the film is too long.",
+          tr: "Eleştirmenler filmin fazla uzun olduğunu **belirtti**.",
+        },
+        {
+          en: "Ömer often remarks how fast time passes.",
+          tr: "Ömer sık sık zamanın ne kadar hızlı geçtiğini **söyler**.",
         },
       ],
     },
     {
       id: "1-400",
       en: "renew",
-      tr: "renew",
+      tr: "yenilemek",
       verbType: "Main Verb",
       pronunciation: "renew",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "renew" },
+        { partOfSpeech: "fiil", tr: "yenilemek" },
       ],
       examples: [
         {
-          en: "They often renew in daily practice.",
-          tr: "Günlük pratikte sık sık renew eylemini yaparlar.",
+          en: "Ömer renewed his passport last week.",
+          tr: "Ömer pasaportunu geçen hafta **yeniledi**.",
         },
         {
-          en: "She renewed carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde renew işlemini gerçekleştirdi.",
+          en: "Nisa renews her gym membership every year.",
+          tr: "Nisa spor salonu üyeliğini her yıl **yeniler**.",
         },
         {
-          en: "He renews whenever it is needed.",
-          tr: "Gerektiğinde her zaman renew konusunda adım atar.",
+          en: "You can renew your library books online.",
+          tr: "Kütüphane kitaplarınızı internetten **yenileyebilirsiniz**.",
         },
         {
-          en: "We should learn how to renew well.",
-          tr: "İyi bir şekilde renew yöntemini öğrenmeliyiz.",
+          en: "The company didn't renew Ömer's contract.",
+          tr: "Şirket Ömer'in sözleşmesini **yenilemedi**.",
         },
         {
-          en: "People renew more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi renew.",
+          en: "They renewed their friendship after ten years.",
+          tr: "On yıl sonra dostluklarını **yenilediler**.",
+        },
+        {
+          en: "Nisa forgot to renew her licence.",
+          tr: "Nisa ehliyetini **yenilemeyi** unuttu.",
         },
       ],
     },
@@ -13325,20 +14925,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Parayı gelecek ay geri ödeyeceğim.",
         },
         {
-          en: "He repaid the loan in five years.",
-          tr: "Krediyi beş yılda geri ödedi.",
+          en: "Ömer repaid the loan in five years.",
+          tr: "Ömer krediyi beş yılda geri ödedi.",
         },
         {
           en: "How can I ever repay your kindness?",
-          tr: "İyiliğinin karşılığını nasıl ödeyebilirim?",
+          tr: "İyiliğinin **karşılığını** nasıl **ödeyebilirim**?",
         },
         {
-          en: "She worked hard to repay her debts.",
-          tr: "Borçlarını ödemek için çok çalıştı.",
+          en: "Nisa worked hard to repay her debts.",
+          tr: "Nisa borçlarını **ödemek** için çok çalıştı.",
         },
         {
           en: "Your hard work will repay you in the end.",
           tr: "Sıkı çalışman sonunda karşılığını verecek.",
+        },
+        {
+          en: "Ömer repaid the loan in two years.",
+          tr: "Ömer krediyi iki yılda geri ödedi.",
         },
       ],
     },
@@ -13358,20 +14962,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Simgeler temel eylemleri temsil eder.",
         },
         {
-          en: "We need to represent this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice temsil etmek gerekiyor.",
+          en: "Nisa represents our school at the contest.",
+          tr: "Nisa yarışmada okulumuzu temsil ediyor.",
         },
         {
-          en: "Do you usually represent in similar situations?",
-          tr: "Benzer durumlarda genellikle temsil etmek ister misin?",
+          en: "The red lines on the map represent roads.",
+          tr: "Haritadaki kırmızı çizgiler yolları temsil eder.",
         },
         {
-          en: "She always tries to represent at the right moment.",
-          tr: "Doğru zamanda temsil etmek için her zaman çaba gösterir.",
+          en: "A famous lawyer represented Ömer.",
+          tr: "Ömer'i ünlü bir avukat temsil etti.",
         },
         {
-          en: "It is important to represent clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça temsil etmek önemlidir.",
+          en: "The dove represents peace.",
+          tr: "Güvercin barışı temsil eder.",
+        },
+        {
+          en: "Ömer is proud to represent his country.",
+          tr: "Ömer ülkesini temsil etmekten gurur duyuyor.",
         },
       ],
     },
@@ -13388,23 +14996,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Can we reschedule our meeting for next week?",
-          tr: "Toplantımızı gelecek haftaya alabilir miyiz?",
+          tr: "Toplantımızı gelecek haftaya **alabilir miyiz**?",
         },
         {
           en: "The concert has been rescheduled because of the storm.",
-          tr: "Konser fırtına yüzünden ileri bir tarihe ertelendi.",
+          tr: "Konser fırtına yüzünden ileri bir tarihe **ertelendi**.",
         },
         {
           en: "I need to reschedule my dentist appointment.",
-          tr: "Diş hekimi randevumu değiştirmem gerekiyor.",
+          tr: "Diş hekimi randevumu **değiştirmem** gerekiyor.",
         },
         {
           en: "The airline rescheduled our flight.",
-          tr: "Havayolu uçuşumuzun saatini değiştirdi.",
+          tr: "Havayolu uçuşumuzun **saatini değiştirdi**.",
         },
         {
-          en: "She rescheduled the interview twice.",
-          tr: "Mülakatın tarihini iki kez değiştirdi.",
+          en: "Nisa rescheduled the interview twice.",
+          tr: "Nisa mülakatın **tarihini** iki kez **değiştirdi**.",
+        },
+        {
+          en: "Nisa rescheduled the meeting for Thursday.",
+          tr: "Nisa toplantıyı perşembeye yeniden planladı.",
         },
       ],
     },
@@ -13424,20 +15036,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Öğrenciler kütüphanede konular araştırır.",
         },
         {
-          en: "We need to research this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice araştırmak gerekiyor.",
+          en: "Nisa is researching the history of her family.",
+          tr: "Nisa ailesinin tarihini araştırıyor.",
         },
         {
-          en: "Do you usually research in similar situations?",
-          tr: "Benzer durumlarda genellikle araştırmak ister misin?",
+          en: "Ömer researched hotels before the trip.",
+          tr: "Ömer geziden önce otelleri araştırdı.",
         },
         {
-          en: "She always tries to research at the right moment.",
-          tr: "Doğru zamanda araştırmak için her zaman çaba gösterir.",
+          en: "They are researching a new vaccine.",
+          tr: "Yeni bir aşı üzerine araştırma yapıyorlar.",
         },
         {
-          en: "It is important to research clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça araştırmak önemlidir.",
+          en: "Nisa spent two years researching her novel.",
+          tr: "Nisa romanı için iki yıl araştırma yaptı.",
+        },
+        {
+          en: "Always research a company before an interview.",
+          tr: "Mülakattan önce şirketi mutlaka araştırın.",
         },
       ],
     },
@@ -13458,12 +15074,12 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Bakan skandalın ardından istifa etti.",
         },
         {
-          en: "She resigned from her job to start her own business.",
-          tr: "Kendi işini kurmak için işinden istifa etti.",
+          en: "Nisa resigned from her job to start her own business.",
+          tr: "Nisa kendi işini kurmak için işinden istifa etti.",
         },
         {
-          en: "He refused to resign despite the pressure.",
-          tr: "Baskıya rağmen istifa etmeyi reddetti.",
+          en: "Ömer refused to resign despite the pressure.",
+          tr: "Ömer baskıya rağmen istifa etmeyi reddetti.",
         },
         {
           en: "I've resigned myself to working this weekend.",
@@ -13472,6 +15088,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "Why did the coach resign so suddenly?",
           tr: "Antrenör neden bu kadar aniden istifa etti?",
+        },
+        {
+          en: "Ömer resigned from his job to travel.",
+          tr: "Ömer seyahat etmek için işinden istifa etti.",
         },
       ],
     },
@@ -13489,23 +15109,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Strong roofs resist heavy snow.",
-          tr: "Sağlam çatılar ağır kara dayanır.",
+          tr: "Sağlam çatılar ağır kara **dayanır**.",
         },
         {
-          en: "We need to resist this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice direnmek gerekiyor.",
+          en: "Ömer can't resist chocolate.",
+          tr: "Ömer çikolataya karşı koyamaz.",
         },
         {
-          en: "Do you usually resist in similar situations?",
-          tr: "Benzer durumlarda genellikle direnmek ister misin?",
+          en: "Nisa resisted the temptation to look.",
+          tr: "Nisa bakma isteğine direndi.",
         },
         {
-          en: "She always tries to resist at the right moment.",
-          tr: "Doğru zamanda direnmek için her zaman çaba gösterir.",
+          en: "The villagers resisted the army for months.",
+          tr: "Köylüler orduya aylarca direndi.",
         },
         {
-          en: "It is important to resist clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça direnmek önemlidir.",
+          en: "This material resists heat.",
+          tr: "Bu malzeme ısıya direnir.",
+        },
+        {
+          en: "Ömer resisted all attempts to change his mind.",
+          tr: "Ömer fikrini değiştirme çabalarının hepsine direndi.",
         },
       ],
     },
@@ -13525,20 +15149,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Sistem bir saniyeden kısa sürede yanıt verir.",
         },
         {
-          en: "We need to respond this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yanıt vermek gerekiyor.",
+          en: "Nisa responded to my email within an hour.",
+          tr: "Nisa e-postama bir saat içinde yanıt verdi.",
         },
         {
-          en: "Do you usually respond in similar situations?",
-          tr: "Benzer durumlarda genellikle yanıt vermek ister misin?",
+          en: "Ömer didn't respond to the question.",
+          tr: "Ömer soruya yanıt vermedi.",
         },
         {
-          en: "She always tries to respond at the right moment.",
-          tr: "Doğru zamanda yanıt vermek için her zaman çaba gösterir.",
+          en: "The patient is responding well to treatment.",
+          tr: "Hasta tedaviye iyi yanıt veriyor.",
         },
         {
-          en: "It is important to respond clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yanıt vermek önemlidir.",
+          en: "The police responded quickly to the call.",
+          tr: "Polis çağrıya hızla yanıt verdi.",
+        },
+        {
+          en: "How did Ömer respond to the offer?",
+          tr: "Ömer teklife nasıl yanıt verdi?",
         },
       ],
     },
@@ -13559,20 +15187,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Anlık görüntüler önceki durumları geri yükler.",
         },
         {
-          en: "We need to restore this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice geri yüklemek gerekiyor.",
+          en: "Ömer restores old furniture.",
+          tr: "Ömer eski mobilyaları onarır.",
         },
         {
-          en: "Do you usually restore in similar situations?",
-          tr: "Benzer durumlarda genellikle geri yüklemek ister misin?",
+          en: "Nisa restored the files from a backup.",
+          tr: "Nisa dosyaları bir yedekten geri yükledi.",
         },
         {
-          en: "She always tries to restore at the right moment.",
-          tr: "Doğru zamanda geri yüklemek için her zaman çaba gösterir.",
+          en: "The painting was carefully restored.",
+          tr: "Tablo özenle onarıldı.",
         },
         {
-          en: "It is important to restore clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça geri yüklemek önemlidir.",
+          en: "Power was restored after three hours.",
+          tr: "Elektrik üç saat sonra **geri geldi**.",
+        },
+        {
+          en: "They are restoring the old theater.",
+          tr: "Eski tiyatroyu onarıyorlar.",
         },
       ],
     },
@@ -13592,20 +15224,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "İzler yavaş sorguları ortaya çıkarır.",
         },
         {
-          en: "We need to reveal this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice ortaya çıkarmak gerekiyor.",
+          en: "Nisa revealed the secret at last.",
+          tr: "Nisa sonunda sırrı ortaya çıkardı.",
         },
         {
-          en: "Do you usually reveal in similar situations?",
-          tr: "Benzer durumlarda genellikle ortaya çıkarmak ister misin?",
+          en: "The curtain opened to reveal a dark stage.",
+          tr: "Perde açıldı ve karanlık bir sahneyi ortaya çıkardı.",
         },
         {
-          en: "She always tries to reveal at the right moment.",
-          tr: "Doğru zamanda ortaya çıkarmak için her zaman çaba gösterir.",
+          en: "Ömer never reveals his age.",
+          tr: "Ömer yaşını asla **açığa çıkarmaz**.",
         },
         {
-          en: "It is important to reveal clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça ortaya çıkarmak önemlidir.",
+          en: "The test revealed a serious problem.",
+          tr: "Test ciddi bir sorunu ortaya çıkardı.",
+        },
+        {
+          en: "The letter reveals the truth about Ömer's family.",
+          tr: "Mektup Ömer'in ailesi hakkındaki gerçeği ortaya çıkarıyor.",
         },
       ],
     },
@@ -13625,20 +15261,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Öğrenciler sınavlardan önce notları gözden geçirir.",
         },
         {
-          en: "We need to revise this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice gözden geçirmek gerekiyor.",
+          en: "Nisa revised her essay three times.",
+          tr: "Nisa denemesini üç kez gözden geçirdi.",
         },
         {
-          en: "Do you usually revise in similar situations?",
-          tr: "Benzer durumlarda genellikle gözden geçirmek ister misin?",
+          en: "Ömer is revising for his history exam.",
+          tr: "Ömer tarih sınavı için konuları gözden geçiriyor.",
         },
         {
-          en: "She always tries to revise at the right moment.",
-          tr: "Doğru zamanda gözden geçirmek için her zaman çaba gösterir.",
+          en: "The author revised the last chapter.",
+          tr: "Yazar son bölümü gözden geçirdi.",
         },
         {
-          en: "It is important to revise clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça gözden geçirmek önemlidir.",
+          en: "We need to revise our budget.",
+          tr: "Bütçemizi gözden geçirmemiz gerekiyor.",
+        },
+        {
+          en: "The plan was revised after Nisa's comments.",
+          tr: "Plan Nisa'nın yorumlarından sonra gözden geçirildi.",
         },
       ],
     },
@@ -13658,53 +15298,61 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Öğretmenler çalışkan öğrencileri ödüllendirir.",
         },
         {
-          en: "We need to reward this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice ödüllendirmek gerekiyor.",
+          en: "Nisa rewarded her dog with a biscuit.",
+          tr: "Nisa köpeğini bir bisküviyle ödüllendirdi.",
         },
         {
-          en: "Do you usually reward in similar situations?",
-          tr: "Benzer durumlarda genellikle ödüllendirmek ister misin?",
+          en: "The company rewards hard workers.",
+          tr: "Şirket çok çalışanları ödüllendirir.",
         },
         {
-          en: "She always tries to reward at the right moment.",
-          tr: "Doğru zamanda ödüllendirmek için her zaman çaba gösterir.",
+          en: "Ömer was rewarded for finding the wallet.",
+          tr: "Ömer cüzdanı bulduğu için ödüllendirildi.",
         },
         {
-          en: "It is important to reward clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça ödüllendirmek önemlidir.",
+          en: "Ömer's patience was finally rewarded.",
+          tr: "Ömer'in sabrı sonunda ödüllendirildi.",
+        },
+        {
+          en: "The king rewarded the brave knight with gold.",
+          tr: "Kral cesur şövalyeyi altınla ödüllendirdi.",
         },
       ],
     },
     {
       id: "1-412",
       en: "rewrite",
-      tr: "rewrite",
+      tr: "yeniden yazmak",
       verbType: "Main Verb",
       pronunciation: "rewrite",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "rewrite" },
+        { partOfSpeech: "fiil", tr: "yeniden yazmak" },
       ],
       examples: [
         {
-          en: "They often rewrite in daily practice.",
-          tr: "Günlük pratikte sık sık rewrite eylemini yaparlar.",
+          en: "Nisa rewrote the ending of her story.",
+          tr: "Nisa hikâyesinin sonunu **yeniden yazdı**.",
         },
         {
-          en: "She rewrited carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde rewrite işlemini gerçekleştirdi.",
+          en: "The teacher asked Ömer to rewrite his essay.",
+          tr: "Öğretmen Ömer'den denemesini **yeniden yazmasını** istedi.",
         },
         {
-          en: "He rewrites whenever it is needed.",
-          tr: "Gerektiğinde her zaman rewrite konusunda adım atar.",
+          en: "Ömer has rewritten the letter five times.",
+          tr: "Ömer mektubu beş kez **yeniden yazdı**.",
         },
         {
-          en: "We should learn how to rewrite well.",
-          tr: "İyi bir şekilde rewrite yöntemini öğrenmeliyiz.",
+          en: "Rewrite the sentence in the past tense.",
+          tr: "Cümleyi geçmiş zamanda **yeniden yazın**.",
         },
         {
-          en: "People rewrite more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi rewrite.",
+          en: "The speech was rewritten at the last minute.",
+          tr: "Konuşma son dakikada **yeniden yazıldı**.",
+        },
+        {
+          en: "Nisa is rewriting the song for the piano.",
+          tr: "Nisa şarkıyı piyano için **yeniden yazıyor**.",
         },
       ],
     },
@@ -13721,23 +15369,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "I need to get rid of these old clothes.",
-          tr: "Bu eski kıyafetlerden kurtulmam lazım.",
+          tr: "Bu eski kıyafetlerden **kurtulmam** lazım.",
         },
         {
           en: "How can I get rid of a headache quickly?",
-          tr: "Baş ağrısından hızlıca nasıl kurtulabilirim?",
+          tr: "Baş ağrısından hızlıca nasıl **kurtulabilirim**?",
         },
         {
           en: "We finally got rid of the mice in the kitchen.",
-          tr: "Sonunda mutfaktaki farelerden kurtulduk.",
+          tr: "Sonunda mutfaktaki farelerden **kurtulduk**.",
         },
         {
           en: "The new mayor promised to rid the city of crime.",
-          tr: "Yeni belediye başkanı şehri suçtan arındırma sözü verdi.",
+          tr: "Yeni belediye başkanı şehri suçtan **arındırma** sözü verdi.",
         },
         {
           en: "She's trying to rid herself of bad habits.",
-          tr: "Kötü alışkanlıklarından kurtulmaya çalışıyor.",
+          tr: "Kötü alışkanlıklarından **kurtulmaya** çalışıyor.",
+        },
+        {
+          en: "Nisa rid the garden of weeds.",
+          tr: "Nisa bahçeyi yabani otlardan kurtardı.",
         },
       ],
     },
@@ -13754,8 +15406,8 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He ripped his jeans on a fence.",
-          tr: "Kotunu bir çite takıp yırttı.",
+          en: "Ömer ripped his jeans on a fence.",
+          tr: "Ömer kotunu bir çite takıp yırttı.",
         },
         {
           en: "She ripped open the envelope.",
@@ -13771,40 +15423,48 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "He ripped the poster off the wall.",
-          tr: "Posteri duvardan söktü.",
+          tr: "Posteri duvardan **söktü**.",
+        },
+        {
+          en: "Ömer ripped his jeans on the fence.",
+          tr: "Ömer kotunu çitte yırttı.",
         },
       ],
     },
     {
       id: "1-415",
       en: "risk",
-      tr: "risk",
+      tr: "riske atmak, göze almak",
       verbType: "Main Verb",
       pronunciation: "risk",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "risk" },
+        { partOfSpeech: "fiil", tr: "riske atmak, göze almak" },
       ],
       examples: [
         {
-          en: "They often risk in daily practice.",
-          tr: "Günlük pratikte sık sık risk eylemini yaparlar.",
+          en: "Ömer risked his life to save the child.",
+          tr: "Ömer çocuğu kurtarmak için hayatını riske attı.",
         },
         {
-          en: "She risked carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde risk işlemini gerçekleştirdi.",
+          en: "Nisa didn't want to risk missing the train.",
+          tr: "Nisa treni kaçırmayı **göze almak** istemedi.",
         },
         {
-          en: "He risks whenever it is needed.",
-          tr: "Gerektiğinde her zaman risk konusunda adım atar.",
+          en: "They risked everything to start the company.",
+          tr: "Şirketi kurmak için her şeyi riske attılar.",
         },
         {
-          en: "We should learn how to risk well.",
-          tr: "İyi bir şekilde risk yöntemini öğrenmeliyiz.",
+          en: "Don't risk driving in this storm, Ömer.",
+          tr: "Bu fırtınada araba sürme riskine girme, Ömer.",
         },
         {
-          en: "People risk more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi risk.",
+          en: "Ömer risked losing his job by telling the truth.",
+          tr: "Ömer gerçeği söyleyerek işini kaybetmeyi **göze aldı**.",
+        },
+        {
+          en: "Nisa never risks her savings.",
+          tr: "Nisa birikimini asla riske atmaz.",
         },
       ],
     },
@@ -13832,12 +15492,16 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Yabani atlar tepelerde dolaşıyor.",
         },
         {
-          en: "He let his eyes roam around the room.",
-          tr: "Gözlerini odada gezdirdi.",
+          en: "Ömer let his eyes roam around the room.",
+          tr: "Ömer gözlerini odada **gezdirdi**.",
         },
         {
           en: "Children roamed the beach all day.",
           tr: "Çocuklar bütün gün sahilde dolaştı.",
+        },
+        {
+          en: "Cows roam freely in Ömer's village.",
+          tr: "Ömer'in köyünde inekler serbestçe dolaşır.",
         },
       ],
     },
@@ -13858,20 +15522,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Top çimenlerin üzerinde yuvarlanır.",
         },
         {
-          en: "We need to roll this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yuvarlamak gerekiyor.",
+          en: "Ömer rolled the barrel down the hill.",
+          tr: "Ömer fıçıyı tepeden aşağı yuvarladı.",
         },
         {
-          en: "Do you usually roll in similar situations?",
-          tr: "Benzer durumlarda genellikle yuvarlamak ister misin?",
+          en: "The ball rolled under Nisa's car.",
+          tr: "Top Nisa'nın arabasının altına yuvarlandı.",
         },
         {
-          en: "She always tries to roll at the right moment.",
-          tr: "Doğru zamanda yuvarlamak için her zaman çaba gösterir.",
+          en: "Nisa rolled the dough into a circle.",
+          tr: "Nisa hamuru daire şeklinde **açtı**.",
         },
         {
-          en: "It is important to roll clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yuvarlamak önemlidir.",
+          en: "A tear rolled down Ömer's cheek.",
+          tr: "Ömer'in yanağından bir gözyaşı yuvarlandı.",
+        },
+        {
+          en: "The dog rolled over on the grass.",
+          tr: "Köpek çimenin üzerinde yuvarlandı.",
         },
       ],
     },
@@ -13896,15 +15564,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Let's round off the evening with dessert.",
-          tr: "Akşamı tatlıyla tamamlayalım.",
+          tr: "Akşamı tatlıyla **tamamlayalım**.",
         },
         {
           en: "Police rounded up the suspects.",
-          tr: "Polis şüphelileri topladı.",
+          tr: "Polis şüphelileri **topladı**.",
         },
         {
           en: "Round your lips to make the sound.",
           tr: "Sesi çıkarmak için dudaklarını yuvarla.",
+        },
+        {
+          en: "Nisa rounded the corner and saw the sea.",
+          tr: "Nisa köşeyi döndü ve denizi gördü.",
         },
       ],
     },
@@ -13924,8 +15596,8 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Gölün karşısına kürek çektik.",
         },
         {
-          en: "He rows for the university team.",
-          tr: "Üniversite takımında kürek çekiyor.",
+          en: "Ömer rows for the university team.",
+          tr: "Ömer üniversite takımında kürek çekiyor.",
         },
         {
           en: "They rowed the boat back to the shore.",
@@ -13938,6 +15610,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "She rowed for hours and was exhausted.",
           tr: "Saatlerce kürek çekti ve bitkin düştü.",
+        },
+        {
+          en: "Ömer rowed the boat to the island.",
+          tr: "Ömer tekneyi adaya kadar kürek çekerek götürdü.",
         },
       ],
     },
@@ -13954,12 +15630,12 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He rubbed his eyes and yawned.",
-          tr: "Gözlerini ovuşturup esnedi.",
+          en: "Ömer rubbed his eyes and yawned.",
+          tr: "Ömer gözlerini ovuşturup esnedi.",
         },
         {
           en: "Rub the cream into your skin.",
-          tr: "Kremi cildine yedire yedire sür.",
+          tr: "Kremi cildine **yedire yedire** sür.",
         },
         {
           en: "The cat rubbed against my legs.",
@@ -13967,11 +15643,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "These shoes rub my heels.",
-          tr: "Bu ayakkabılar topuklarımı vuruyor.",
+          tr: "Bu ayakkabılar topuklarımı **vuruyor**.",
         },
         {
-          en: "She rubbed her hands together to keep warm.",
-          tr: "Isınmak için ellerini birbirine sürttü.",
+          en: "Nisa rubbed her hands together to keep warm.",
+          tr: "Nisa ısınmak için ellerini birbirine sürttü.",
+        },
+        {
+          en: "Nisa rubbed her cold hands together.",
+          tr: "Nisa soğuk ellerini birbirine sürttü.",
         },
       ],
     },
@@ -14000,12 +15680,16 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Tek bir hata planı mahvedebilir.",
         },
         {
-          en: "He ruined his shirt with coffee.",
-          tr: "Kahveyle gömleğini mahvetti.",
+          en: "Ömer ruined his shirt with coffee.",
+          tr: "Ömer kahveyle gömleğini mahvetti.",
         },
         {
           en: "Bad news ruined the mood.",
           tr: "Kötü haber morali bozdu.",
+        },
+        {
+          en: "Rain ruined Nisa's garden party.",
+          tr: "Yağmur Nisa'nın bahçe partisini mahvetti.",
         },
       ],
     },
@@ -14023,23 +15707,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Regulations rule data retention periods.",
-          tr: "Düzenlemeler veri saklama sürelerini belirler.",
+          tr: "Düzenlemeler veri saklama sürelerini **belirler**.",
         },
         {
-          en: "We need to rule this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yönetmek gerekiyor.",
+          en: "The queen ruled the country for sixty years.",
+          tr: "Kraliçe ülkeyi altmış yıl yönetti.",
         },
         {
-          en: "Do you usually rule in similar situations?",
-          tr: "Benzer durumlarda genellikle yönetmek ister misin?",
+          en: "The Romans once ruled this land.",
+          tr: "Bu toprakları bir zamanlar Romalılar yönetirdi.",
         },
         {
-          en: "She always tries to rule at the right moment.",
-          tr: "Doğru zamanda yönetmek için her zaman çaba gösterir.",
+          en: "The judge ruled that Ömer was right.",
+          tr: "Yargıç Ömer'in haklı olduğuna **karar verdi**.",
         },
         {
-          en: "It is important to rule clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yönetmek önemlidir.",
+          en: "Don't let fear rule your life, Nisa.",
+          tr: "Korkunun hayatını yönetmesine izin verme, Nisa.",
+        },
+        {
+          en: "The king ruled with kindness.",
+          tr: "Kral ülkeyi iyilikle yönetti.",
         },
       ],
     },
@@ -14060,20 +15748,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Acele etme, bolca vaktimiz var.",
         },
         {
-          en: "She rushed to catch the morning bus.",
-          tr: "Sabah otobüsüne yetişmek için koştu.",
+          en: "Nisa rushed to catch the morning bus.",
+          tr: "Nisa sabah otobüsüne yetişmek için **koştu**.",
         },
         {
           en: "People rush home after work.",
           tr: "İnsanlar işten sonra eve koşuşturur.",
         },
         {
-          en: "He rushed out of the room quickly.",
-          tr: "Odadan hızlıca dışarı fırladı.",
+          en: "Ömer rushed out of the room quickly.",
+          tr: "Ömer odadan hızlıca dışarı **fırladı**.",
         },
         {
           en: "Never rush important decisions.",
           tr: "Önemli kararlarda asla acele etme.",
+        },
+        {
+          en: "Ömer rushed to the station but missed the train.",
+          tr: "Ömer istasyona **koşturdu** ama treni kaçırdı.",
         },
       ],
     },
@@ -14090,23 +15782,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Fast support satisfies customers.",
-          tr: "Hızlı destek müşterileri memnun eder.",
+          tr: "Hızlı destek müşterileri **memnun eder**.",
         },
         {
-          en: "We need to satisfy this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice tatmin etmek gerekiyor.",
+          en: "Nothing satisfies Nisa's difficult boss.",
+          tr: "Hiçbir şey Nisa'nın zor patronunu tatmin etmiyor.",
         },
         {
-          en: "Do you usually satisfy in similar situations?",
-          tr: "Benzer durumlarda genellikle tatmin etmek ister misin?",
+          en: "The meal satisfied everyone.",
+          tr: "Yemek herkesi tatmin etti.",
         },
         {
-          en: "She always tries to satisfy at the right moment.",
-          tr: "Doğru zamanda tatmin etmek için her zaman çaba gösterir.",
+          en: "Ömer's answer didn't satisfy the teacher.",
+          tr: "Ömer'in cevabı öğretmeni tatmin etmedi.",
         },
         {
-          en: "It is important to satisfy clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça tatmin etmek önemlidir.",
+          en: "The hotel tries to satisfy every guest.",
+          tr: "Otel her konuğu tatmin etmeye çalışır.",
+        },
+        {
+          en: "One small cake satisfied Nisa's hunger.",
+          tr: "Küçük bir pasta Nisa'nın açlığını tatmin etti.",
         },
       ],
     },
@@ -14122,8 +15818,8 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She scattered seeds in the garden.",
-          tr: "Bahçeye tohum serpti.",
+          en: "Nisa scattered seeds in the garden.",
+          tr: "Nisa bahçeye tohum **serpti**.",
         },
         {
           en: "The crowd scattered when it started to rain.",
@@ -14135,44 +15831,52 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Scatter some cheese on top.",
-          tr: "Üzerine biraz peynir serp.",
+          tr: "Üzerine biraz peynir **serp**.",
         },
         {
           en: "His family is scattered across the world.",
           tr: "Ailesi dünyanın dört bir yanına dağılmış.",
+        },
+        {
+          en: "Nisa scattered seeds for the birds.",
+          tr: "Nisa kuşlar için yem saçtı.",
         },
       ],
     },
     {
       id: "1-426",
       en: "schedule",
-      tr: "schedule",
+      tr: "planlamak, programa almak",
       verbType: "Main Verb",
       pronunciation: "schedule",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "schedule" },
+        { partOfSpeech: "fiil", tr: "planlamak, programa almak" },
       ],
       examples: [
         {
-          en: "They often schedule in daily practice.",
-          tr: "Günlük pratikte sık sık schedule eylemini yaparlar.",
+          en: "Nisa scheduled the interview for Monday.",
+          tr: "Nisa mülakatı pazartesiye **planladı**.",
         },
         {
-          en: "She scheduled carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde schedule işlemini gerçekleştirdi.",
+          en: "The flight is scheduled to leave at nine.",
+          tr: "Uçuşun dokuzda kalkması **planlanıyor**.",
         },
         {
-          en: "He schedules whenever it is needed.",
-          tr: "Gerektiğinde her zaman schedule konusunda adım atar.",
+          en: "Ömer scheduled a meeting with the architect.",
+          tr: "Ömer mimarla bir toplantı **planladı**.",
         },
         {
-          en: "We should learn how to schedule well.",
-          tr: "İyi bir şekilde schedule yöntemini öğrenmeliyiz.",
+          en: "The concert was scheduled for June.",
+          tr: "Konser hazirana **planlanmıştı**.",
         },
         {
-          en: "People schedule more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi schedule.",
+          en: "Can we schedule a call for tomorrow, Ömer?",
+          tr: "Yarın için bir görüşme **planlayabilir** miyiz, Ömer?",
+        },
+        {
+          en: "Nisa schedules time for exercise every day.",
+          tr: "Nisa her gün egzersiz için zaman **ayırır**.",
         },
       ],
     },
@@ -14205,40 +15909,48 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "They barely scraped through the exam.",
-          tr: "Sınavı kıl payı geçtiler.",
+          tr: "Sınavı **kıl payı geçtiler**.",
+        },
+        {
+          en: "Ömer scraped the ice off the car window.",
+          tr: "Ömer arabanın camındaki buzu kazıdı.",
         },
       ],
     },
     {
       id: "1-428",
       en: "scratch",
-      tr: "scratch",
+      tr: "tırmalamak, çizmek, kaşımak",
       verbType: "Main Verb",
       pronunciation: "scratch",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "scratch" },
+        { partOfSpeech: "fiil", tr: "tırmalamak, çizmek, kaşımak" },
       ],
       examples: [
         {
-          en: "They often scratch in daily practice.",
-          tr: "Günlük pratikte sık sık scratch eylemini yaparlar.",
+          en: "The cat scratched Nisa's hand.",
+          tr: "Kedi Nisa'nın elini **tırmaladı**.",
         },
         {
-          en: "She scratched carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde scratch işlemini gerçekleştirdi.",
+          en: "Ömer scratched his head and thought.",
+          tr: "Ömer başını **kaşıyıp** düşündü.",
         },
         {
-          en: "He scratches whenever it is needed.",
-          tr: "Gerektiğinde her zaman scratch konusunda adım atar.",
+          en: "Someone scratched Ömer's new car.",
+          tr: "Birisi Ömer'in yeni arabasını **çizdi**.",
         },
         {
-          en: "We should learn how to scratch well.",
-          tr: "İyi bir şekilde scratch yöntemini öğrenmeliyiz.",
+          en: "Try not to scratch the mosquito bites, Nisa.",
+          tr: "Sivrisinek ısırıklarını **kaşımamaya** çalış, Nisa.",
         },
         {
-          en: "People scratch more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi scratch.",
+          en: "The dog is scratching at the door.",
+          tr: "Köpek kapıyı **tırmalıyor**.",
+        },
+        {
+          en: "Diamonds can scratch glass.",
+          tr: "Elmas camı **çizebilir**.",
         },
       ],
     },
@@ -14268,11 +15980,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The company screens all job applicants.",
-          tr: "Şirket tüm iş başvurularını eliyor.",
+          tr: "Şirket tüm iş başvurularını **eliyor**.",
         },
         {
           en: "I screen my calls when I'm busy.",
-          tr: "Meşgulken kimin aradığına bakıp öyle açıyorum.",
+          tr: "Meşgulken **kimin aradığına bakıp** öyle açıyorum.",
+        },
+        {
+          en: "All passengers are screened before boarding.",
+          tr: "Bütün yolcular uçağa binmeden önce kontrolden geçirilir.",
         },
       ],
     },
@@ -14296,8 +16012,8 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Çocuk duvara karalama yaptı.",
         },
         {
-          en: "She scribbled her number on a napkin.",
-          tr: "Numarasını bir peçeteye karaladı.",
+          en: "Nisa scribbled her number on a napkin.",
+          tr: "Nisa numarasını bir peçeteye karaladı.",
         },
         {
           en: "Don't scribble in the book.",
@@ -14305,7 +16021,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "I scribbled down the address.",
-          tr: "Adresi aceleyle not ettim.",
+          tr: "Adresi **aceleyle not ettim**.",
+        },
+        {
+          en: "Ömer scribbled a phone number on his hand.",
+          tr: "Ömer eline bir telefon numarası karaladı.",
         },
       ],
     },
@@ -14323,7 +16043,7 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Please be seated.",
-          tr: "Lütfen oturun.",
+          tr: "Lütfen **oturun**.",
         },
         {
           en: "The waiter seated us by the window.",
@@ -14331,7 +16051,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The theater seats 500 people.",
-          tr: "Tiyatro 500 kişilik.",
+          tr: "Tiyatro 500 **kişilik**.",
         },
         {
           en: "She was seated next to the director.",
@@ -14340,6 +16060,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "Remain seated until the plane stops.",
           tr: "Uçak durana kadar yerinizden kalkmayın.",
+        },
+        {
+          en: "The waiter seated Ömer and Nisa by the window.",
+          tr: "Garson Ömer ile Nisa'yı pencere kenarına oturttu.",
         },
       ],
     },
@@ -14357,23 +16081,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "She secured a job at a big company.",
-          tr: "Büyük bir şirkette iş buldu.",
+          tr: "Büyük bir şirkette iş **buldu**.",
         },
         {
           en: "The team secured their place in the final.",
-          tr: "Takım finaldeki yerini garantiledi.",
+          tr: "Takım finaldeki yerini **garantiledi**.",
         },
         {
           en: "Secure the boxes before you drive.",
-          tr: "Yola çıkmadan önce kutuları sabitle.",
+          tr: "Yola çıkmadan önce kutuları **sabitle**.",
         },
         {
           en: "Police secured the area after the accident.",
-          tr: "Polis kazadan sonra bölgeyi güvenlik altına aldı.",
+          tr: "Polis kazadan sonra bölgeyi **güvenlik altına aldı**.",
         },
         {
           en: "We need to secure more money for the project.",
-          tr: "Proje için daha fazla para bulmamız gerekiyor.",
+          tr: "Proje için daha fazla para **bulmamız** gerekiyor.",
+        },
+        {
+          en: "Nisa secured a place at a good university.",
+          tr: "Nisa iyi bir üniversitede yer elde etti.",
         },
       ],
     },
@@ -14394,20 +16122,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Girişimler erken dönemde geri bildirim arar.",
         },
         {
-          en: "We need to seek this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice aramak gerekiyor.",
+          en: "Ömer is seeking a new job.",
+          tr: "Ömer yeni bir iş arıyor.",
         },
         {
-          en: "Do you usually seek in similar situations?",
-          tr: "Benzer durumlarda genellikle aramak ister misin?",
+          en: "Nisa sought advice from her lawyer.",
+          tr: "Nisa avukatından tavsiye **istedi**.",
         },
         {
-          en: "She always tries to seek at the right moment.",
-          tr: "Doğru zamanda aramak için her zaman çaba gösterir.",
+          en: "The birds seek shelter in the trees.",
+          tr: "Kuşlar ağaçlarda sığınak arar.",
         },
         {
-          en: "It is important to seek clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça aramak önemlidir.",
+          en: "They sought a peaceful solution.",
+          tr: "Barışçıl bir çözüm aradılar.",
+        },
+        {
+          en: "The company is seeking young designers.",
+          tr: "Şirket genç tasarımcılar arıyor.",
         },
       ],
     },
@@ -14424,23 +16156,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Teams seize new market chances.",
-          tr: "Ekipler yeni pazar fırsatlarını yakalar.",
+          tr: "Ekipler yeni pazar fırsatlarını **yakalar**.",
         },
         {
-          en: "We need to seize this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice ele geçirmek gerekiyor.",
+          en: "The police seized the stolen paintings.",
+          tr: "Polis çalıntı tabloları ele geçirdi.",
         },
         {
-          en: "Do you usually seize in similar situations?",
-          tr: "Benzer durumlarda genellikle ele geçirmek ister misin?",
+          en: "Nisa seized the chance to study abroad.",
+          tr: "Nisa yurt dışında okuma fırsatını **yakaladı**.",
         },
         {
-          en: "She always tries to seize at the right moment.",
-          tr: "Doğru zamanda ele geçirmek için her zaman çaba gösterir.",
+          en: "Rebels seized the airport at night.",
+          tr: "İsyancılar havalimanını gece ele geçirdi.",
         },
         {
-          en: "It is important to seize clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça ele geçirmek önemlidir.",
+          en: "Ömer seized the rope and climbed up.",
+          tr: "Ömer ipi **yakalayıp** yukarı tırmandı.",
+        },
+        {
+          en: "The army seized control of the city.",
+          tr: "Ordu şehrin kontrolünü ele geçirdi.",
         },
       ],
     },
@@ -14457,23 +16193,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "The judge sentenced him to five years in prison.",
-          tr: "Hâkim onu beş yıl hapis cezasına çarptırdı.",
+          tr: "Hâkim onu beş yıl hapis **cezasına çarptırdı**.",
         },
         {
           en: "She was sentenced to 200 hours of community service.",
-          tr: "200 saat kamu hizmeti cezasına çarptırıldı.",
+          tr: "200 saat kamu hizmeti **cezasına çarptırıldı**.",
         },
         {
           en: "The two men were sentenced yesterday.",
-          tr: "İki adam dün cezaya çarptırıldı.",
+          tr: "İki adam dün **cezaya çarptırıldı**.",
         },
         {
           en: "He could be sentenced to life.",
-          tr: "Ömür boyu hapis cezası alabilir.",
+          tr: "Ömür boyu hapis **cezası** alabilir.",
         },
         {
           en: "The court sentenced the driver for dangerous driving.",
-          tr: "Mahkeme sürücüyü tehlikeli araç kullanmaktan cezalandırdı.",
+          tr: "Mahkeme sürücüyü tehlikeli araç kullanmaktan **cezalandırdı**.",
+        },
+        {
+          en: "The judge sentenced the thief to two years in prison.",
+          tr: "Yargıç hırsızı iki yıl hapse mahkûm etti.",
         },
       ],
     },
@@ -14493,20 +16233,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Klasörler müşteri varlıklarını temizce ayırır.",
         },
         {
-          en: "We need to separate this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice ayırmak gerekiyor.",
+          en: "Nisa separated the eggs carefully.",
+          tr: "Nisa yumurtaların sarısını ve beyazını dikkatle ayırdı.",
         },
         {
-          en: "Do you usually separate in similar situations?",
-          tr: "Benzer durumlarda genellikle ayırmak ister misin?",
+          en: "A river separates the two countries.",
+          tr: "İki ülkeyi bir nehir ayırıyor.",
         },
         {
-          en: "She always tries to separate at the right moment.",
-          tr: "Doğru zamanda ayırmak için her zaman çaba gösterir.",
+          en: "Ömer separated the two fighting dogs.",
+          tr: "Ömer kavga eden iki köpeği ayırdı.",
         },
         {
-          en: "It is important to separate clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça ayırmak önemlidir.",
+          en: "Ömer's neighbours separated last year.",
+          tr: "Ömer'in komşuları geçen yıl **ayrıldı**.",
+        },
+        {
+          en: "Please separate glass from paper.",
+          tr: "Lütfen camı kâğıttan ayırın.",
         },
       ],
     },
@@ -14527,20 +16271,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Ekipler fatura anlaşmazlıklarını hızlı çözer.",
         },
         {
-          en: "We need to settle this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yerleşmek gerekiyor.",
+          en: "Nisa settled in Ankara after university.",
+          tr: "Nisa üniversiteden sonra Ankara'ya yerleşti.",
         },
         {
-          en: "Do you usually settle in similar situations?",
-          tr: "Benzer durumlarda genellikle yerleşmek ister misin?",
+          en: "Ömer settled the argument with a joke.",
+          tr: "Ömer tartışmayı bir şakayla çözdü.",
         },
         {
-          en: "She always tries to settle at the right moment.",
-          tr: "Doğru zamanda yerleşmek için her zaman çaba gösterir.",
+          en: "The two companies settled out of court.",
+          tr: "İki şirket mahkeme dışında **uzlaştı**.",
         },
         {
-          en: "It is important to settle clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yerleşmek önemlidir.",
+          en: "Nisa settled into her new job quickly.",
+          tr: "Nisa yeni işine çabuk yerleşti.",
+        },
+        {
+          en: "The family settled near the river.",
+          tr: "Aile nehrin yakınına yerleşti.",
         },
       ],
     },
@@ -14565,15 +16313,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The trees shelter the house from the wind.",
-          tr: "Ağaçlar evi rüzgârdan koruyor.",
+          tr: "Ağaçlar evi rüzgârdan **koruyor**.",
         },
         {
-          en: "She had a very sheltered childhood.",
-          tr: "Çok korunaklı bir çocukluk geçirdi.",
+          en: "Nisa had a very sheltered childhood.",
+          tr: "Nisa çok korunaklı bir çocukluk geçirdi.",
         },
         {
           en: "Animals shelter in caves during storms.",
-          tr: "Hayvanlar fırtınada mağaralara sığınır.",
+          tr: "Hayvanlar fırtınada mağaralara **sığınır**.",
+        },
+        {
+          en: "Ömer sheltered from the rain under a tree.",
+          tr: "Ömer bir ağacın altında yağmurdan korundu.",
         },
       ],
     },
@@ -14594,7 +16346,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Your order will be shipped tomorrow.",
-          tr: "Siparişiniz yarın kargoya verilecek.",
+          tr: "Siparişiniz yarın **kargoya verilecek**.",
         },
         {
           en: "Do you ship to Turkey?",
@@ -14602,11 +16354,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The cars are shipped from Japan.",
-          tr: "Arabalar Japonya'dan gemiyle getiriliyor.",
+          tr: "Arabalar Japonya'dan **gemiyle getiriliyor**.",
         },
         {
           en: "It costs ten dollars to ship this package.",
           tr: "Bu paketi göndermek on dolar tutuyor.",
+        },
+        {
+          en: "Nisa ships her handmade candles all over the country.",
+          tr: "Nisa el yapımı mumlarını ülkenin her yerine gönderiyor.",
         },
       ],
     },
@@ -14627,7 +16383,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "She shivered when she heard the strange noise.",
-          tr: "Garip sesi duyunca ürperdi.",
+          tr: "Garip sesi duyunca **ürperdi**.",
         },
         {
           en: "Come inside — you're shivering!",
@@ -14639,40 +16395,48 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "He shivered at the thought of the dark forest.",
-          tr: "Karanlık ormanı düşününce tüyleri ürperdi.",
+          tr: "Karanlık ormanı düşününce **tüyleri ürperdi**.",
+        },
+        {
+          en: "Nisa shivered in her thin jacket.",
+          tr: "Nisa ince ceketiyle titredi.",
         },
       ],
     },
     {
       id: "1-441",
       en: "shock",
-      tr: "shock",
+      tr: "şoke etmek, sarsmak",
       verbType: "Main Verb",
       pronunciation: "shock",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "shock" },
+        { partOfSpeech: "fiil", tr: "şoke etmek, sarsmak" },
       ],
       examples: [
         {
-          en: "They often shock in daily practice.",
-          tr: "Günlük pratikte sık sık shock eylemini yaparlar.",
+          en: "The news shocked Ömer deeply.",
+          tr: "Haber Ömer'i derinden **sarstı**.",
         },
         {
-          en: "She shocked carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde shock işlemini gerçekleştirdi.",
+          en: "The high prices shocked Nisa.",
+          tr: "Yüksek fiyatlar Nisa'yı **şok etti**.",
         },
         {
-          en: "He shocks whenever it is needed.",
-          tr: "Gerektiğinde her zaman shock konusunda adım atar.",
+          en: "Ömer was shocked to see the empty house.",
+          tr: "Ömer boş evi görünce **şok oldu**.",
         },
         {
-          en: "We should learn how to shock well.",
-          tr: "İyi bir şekilde shock yöntemini öğrenmeliyiz.",
+          en: "The film shocked audiences in 1970.",
+          tr: "Film 1970'te seyirciyi **şok etti**.",
         },
         {
-          en: "People shock more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi shock.",
+          en: "It shocks Nisa that people waste so much food.",
+          tr: "İnsanların bu kadar çok yemek israf etmesi Nisa'yı **şok ediyor**.",
+        },
+        {
+          en: "His sudden death shocked the whole country.",
+          tr: "Ani ölümü bütün ülkeyi **şok etti**.",
         },
       ],
     },
@@ -14692,20 +16456,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Her sabah işe gitmeden önce duş alırım.",
         },
         {
-          en: "He showered and changed after the game.",
-          tr: "Maçtan sonra duş alıp üstünü değiştirdi.",
+          en: "Ömer showered and changed after the game.",
+          tr: "Ömer maçtan sonra duş alıp üstünü değiştirdi.",
         },
         {
           en: "You can shower at the gym.",
           tr: "Spor salonunda duş alabilirsin.",
         },
         {
-          en: "She was showering when the phone rang.",
-          tr: "Telefon çaldığında duş alıyordu.",
+          en: "Nisa was showering when the phone rang.",
+          tr: "Nisa telefon çaldığında duş alıyordu.",
         },
         {
           en: "Please shower before using the pool.",
           tr: "Lütfen havuzu kullanmadan önce duş alın.",
+        },
+        {
+          en: "Ömer showers before breakfast.",
+          tr: "Ömer kahvaltıdan önce duş alır.",
         },
       ],
     },
@@ -14734,11 +16502,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The brakes shrieked.",
-          tr: "Frenler acı acı öttü.",
+          tr: "Frenler **acı acı öttü**.",
         },
         {
-          en: "He shrieked in pain.",
-          tr: "Acıyla çığlık attı.",
+          en: "Ömer shrieked in pain.",
+          tr: "Ömer acıyla çığlık attı.",
+        },
+        {
+          en: "Nisa shrieked when she saw the mouse.",
+          tr: "Nisa fareyi görünce çığlık attı.",
         },
       ],
     },
@@ -14759,53 +16531,61 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Sıkıştırma görsel boyutunu küçültür.",
         },
         {
-          en: "We need to shrink this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice küçülmek gerekiyor.",
+          en: "Ömer's sweater shrank in hot water.",
+          tr: "Ömer'in kazağı sıcak suda çekip küçüldü.",
         },
         {
-          en: "Do you usually shrink in similar situations?",
-          tr: "Benzer durumlarda genellikle küçülmek ister misin?",
+          en: "The lake is shrinking every year.",
+          tr: "Göl her yıl küçülüyor.",
         },
         {
-          en: "She always tries to shrink at the right moment.",
-          tr: "Doğru zamanda küçülmek için her zaman çaba gösterir.",
+          en: "Cotton shirts sometimes shrink in the wash.",
+          tr: "Pamuklu gömlekler bazen yıkanınca küçülür.",
         },
         {
-          en: "It is important to shrink clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça küçülmek önemlidir.",
+          en: "The village has shrunk since the factory closed.",
+          tr: "Fabrika kapandığından beri köy küçüldü.",
+        },
+        {
+          en: "Nisa's team shrank from ten people to six.",
+          tr: "Nisa'nın ekibi on kişiden altıya küçüldü.",
         },
       ],
     },
     {
       id: "1-445",
       en: "sigh",
-      tr: "sigh",
+      tr: "iç çekmek",
       verbType: "Main Verb",
       pronunciation: "sigh",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "sigh" },
+        { partOfSpeech: "fiil", tr: "iç çekmek" },
       ],
       examples: [
         {
-          en: "They often sigh in daily practice.",
-          tr: "Günlük pratikte sık sık sigh eylemini yaparlar.",
+          en: "Nisa sighed and closed the book.",
+          tr: "Nisa **iç çekip** kitabı kapattı.",
         },
         {
-          en: "She sighed carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde sigh işlemini gerçekleştirdi.",
+          en: "Ömer sighed with relief.",
+          tr: "Ömer rahatlayarak **derin bir nefes aldı**.",
         },
         {
-          en: "He sighs whenever it is needed.",
-          tr: "Gerektiğinde her zaman sigh konusunda adım atar.",
+          en: "Why are you sighing, Nisa?",
+          tr: "Neden **iç çekiyorsun**, Nisa?",
         },
         {
-          en: "We should learn how to sigh well.",
-          tr: "İyi bir şekilde sigh yöntemini öğrenmeliyiz.",
+          en: "The old man sighed and sat down.",
+          tr: "Yaşlı adam **iç çekip** oturdu.",
         },
         {
-          en: "People sigh more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi sigh.",
+          en: "\"I miss summer,\" sighed Nisa.",
+          tr: "Nisa \"Yazı özledim,\" diye **iç çekti**.",
+        },
+        {
+          en: "Ömer sighs every time the phone rings.",
+          tr: "Ömer telefon her çaldığında **iç çeker**.",
         },
       ],
     },
@@ -14826,52 +16606,60 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "She sized up the situation quickly.",
-          tr: "Durumu hızla değerlendirdi.",
+          tr: "Durumu hızla **değerlendirdi**.",
         },
         {
           en: "The boxers sized each other up.",
-          tr: "Boksörler birbirini süzdü.",
+          tr: "Boksörler birbirini **süzdü**.",
         },
         {
           en: "Rings can be sized to fit you.",
-          tr: "Yüzükler parmağınıza göre ayarlanabilir.",
+          tr: "Yüzükler parmağınıza **göre ayarlanabilir**.",
         },
         {
           en: "He sized up his opponent.",
           tr: "Rakibini tarttı.",
+        },
+        {
+          en: "Nisa sized the picture to fit the frame.",
+          tr: "Nisa resmi çerçeveye uyacak şekilde boyutlandırdı.",
         },
       ],
     },
     {
       id: "1-447",
       en: "skip",
-      tr: "skip",
+      tr: "atlamak, asmak (ders)",
       verbType: "Main Verb",
       pronunciation: "skip",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "skip" },
+        { partOfSpeech: "fiil", tr: "atlamak, asmak (ders)" },
       ],
       examples: [
         {
-          en: "They often skip in daily practice.",
-          tr: "Günlük pratikte sık sık skip eylemini yaparlar.",
+          en: "Ömer skipped breakfast this morning.",
+          tr: "Ömer bu sabah kahvaltıyı **atladı**.",
         },
         {
-          en: "She skiped carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde skip işlemini gerçekleştirdi.",
+          en: "Nisa skipped the boring chapters.",
+          tr: "Nisa sıkıcı bölümleri **atladı**.",
         },
         {
-          en: "He skips whenever it is needed.",
-          tr: "Gerektiğinde her zaman skip konusunda adım atar.",
+          en: "You shouldn't skip classes, Ömer.",
+          tr: "Dersleri **asmamalısın**, Ömer.",
         },
         {
-          en: "We should learn how to skip well.",
-          tr: "İyi bir şekilde skip yöntemini öğrenmeliyiz.",
+          en: "Let's skip this question and come back later.",
+          tr: "Bu soruyu **atlayalım**, sonra döneriz.",
         },
         {
-          en: "People skip more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi skip.",
+          en: "The girl skipped happily along the path.",
+          tr: "Kız patika boyunca neşeyle **sekti**.",
+        },
+        {
+          en: "Nisa never skips her morning walk.",
+          tr: "Nisa sabah yürüyüşünü asla **atlamaz**.",
         },
       ],
     },
@@ -14893,8 +16681,8 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Kapıyı çarpıp gitti.",
         },
         {
-          en: "He slammed his fist on the table.",
-          tr: "Yumruğunu masaya vurdu.",
+          en: "Ömer slammed his fist on the table.",
+          tr: "Ömer yumruğunu masaya **vurdu**.",
         },
         {
           en: "The car slammed into a wall.",
@@ -14902,77 +16690,89 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Critics slammed the new law.",
-          tr: "Eleştirmenler yeni yasayı sert dille eleştirdi.",
+          tr: "Eleştirmenler yeni yasayı **sert dille eleştirdi**.",
         },
         {
           en: "Don't slam the car door, please.",
           tr: "Lütfen araba kapısını çarpma.",
+        },
+        {
+          en: "Ömer slammed the car door by accident.",
+          tr: "Ömer arabanın kapısını kazara çarptı.",
         },
       ],
     },
     {
       id: "1-449",
       en: "slap",
-      tr: "slap",
+      tr: "tokat atmak, şaplak atmak",
       verbType: "Main Verb",
       pronunciation: "slap",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "slap" },
+        { partOfSpeech: "fiil", tr: "tokat atmak, şaplak atmak" },
       ],
       examples: [
         {
-          en: "They often slap in daily practice.",
-          tr: "Günlük pratikte sık sık slap eylemini yaparlar.",
+          en: "Nisa slapped a mosquito on her arm.",
+          tr: "Nisa kolundaki sivrisineğe **şaplak attı**.",
         },
         {
-          en: "She slaped carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde slap işlemini gerçekleştirdi.",
+          en: "In the film, the queen slaps the prince.",
+          tr: "Filmde kraliçe prense **tokat atar**.",
         },
         {
-          en: "He slaps whenever it is needed.",
-          tr: "Gerektiğinde her zaman slap konusunda adım atar.",
+          en: "Ömer slapped his friend on the back.",
+          tr: "Ömer arkadaşının sırtına **vurdu**.",
         },
         {
-          en: "We should learn how to slap well.",
-          tr: "İyi bir şekilde slap yöntemini öğrenmeliyiz.",
+          en: "The waves slapped against the boat.",
+          tr: "Dalgalar tekneye **çarpıyordu**.",
         },
         {
-          en: "People slap more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi slap.",
+          en: "Nobody has the right to slap a child.",
+          tr: "Kimsenin bir çocuğa **tokat atmaya** hakkı yoktur.",
+        },
+        {
+          en: "Ömer slapped a stamp on the letter.",
+          tr: "Ömer mektuba bir pul **yapıştırıverdi**.",
         },
       ],
     },
     {
       id: "1-450",
       en: "slice",
-      tr: "slice",
+      tr: "dilimlemek",
       verbType: "Main Verb",
       pronunciation: "slice",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "slice" },
+        { partOfSpeech: "fiil", tr: "dilimlemek" },
       ],
       examples: [
         {
-          en: "They often slice in daily practice.",
-          tr: "Günlük pratikte sık sık slice eylemini yaparlar.",
+          en: "Nisa sliced the bread for breakfast.",
+          tr: "Nisa kahvaltı için ekmeği **dilimledi**.",
         },
         {
-          en: "She sliced carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde slice işlemini gerçekleştirdi.",
+          en: "Ömer sliced the tomatoes very thin.",
+          tr: "Ömer domatesleri çok ince **dilimledi**.",
         },
         {
-          en: "He slices whenever it is needed.",
-          tr: "Gerektiğinde her zaman slice konusunda adım atar.",
+          en: "Slice the onions and fry them.",
+          tr: "Soğanları **dilimleyip** kızartın.",
         },
         {
-          en: "We should learn how to slice well.",
-          tr: "İyi bir şekilde slice yöntemini öğrenmeliyiz.",
+          en: "The machine slices cheese quickly.",
+          tr: "Makine peyniri hızla **dilimler**.",
         },
         {
-          en: "People slice more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi slice.",
+          en: "Nisa sliced the cake into eight pieces.",
+          tr: "Nisa pastayı sekiz parçaya **dilimledi**.",
+        },
+        {
+          en: "Be careful when you slice the meat, Ömer.",
+          tr: "Eti **dilimlerken** dikkatli ol, Ömer.",
         },
       ],
     },
@@ -15005,7 +16805,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Prices slid for the third month.",
-          tr: "Fiyatlar üçüncü ay da geriledi.",
+          tr: "Fiyatlar üçüncü ay da **geriledi**.",
+        },
+        {
+          en: "Ömer slid across the wet floor.",
+          tr: "Ömer ıslak zeminde kaydı.",
         },
       ],
     },
@@ -15022,11 +16826,11 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "The garden slopes down to the river.",
-          tr: "Bahçe nehre doğru eğimle iniyor.",
+          tr: "Bahçe nehre doğru **eğimle** iniyor.",
         },
         {
           en: "The road slopes steeply here.",
-          tr: "Yol burada dik bir eğimle iniyor.",
+          tr: "Yol burada dik bir **eğimle** iniyor.",
         },
         {
           en: "The roof slopes to let the rain run off.",
@@ -15034,44 +16838,52 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Her handwriting slopes to the right.",
-          tr: "El yazısı sağa yatık.",
+          tr: "El yazısı sağa **yatık**.",
         },
         {
           en: "The field slopes gently towards the sea.",
-          tr: "Tarla denize doğru hafif bir eğimle iniyor.",
+          tr: "Tarla denize doğru hafif bir **eğimle** iniyor.",
+        },
+        {
+          en: "Nisa's garden slopes down to the river.",
+          tr: "Nisa'nın bahçesi nehre doğru eğimli.",
         },
       ],
     },
     {
       id: "1-453",
       en: "smash",
-      tr: "smash",
+      tr: "paramparça etmek, parçalamak",
       verbType: "Main Verb",
       pronunciation: "smash",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "smash" },
+        { partOfSpeech: "fiil", tr: "paramparça etmek, parçalamak" },
       ],
       examples: [
         {
-          en: "They often smash in daily practice.",
-          tr: "Günlük pratikte sık sık smash eylemini yaparlar.",
+          en: "Ömer smashed a plate by accident.",
+          tr: "Ömer kazara bir tabağı **paramparça etti**.",
         },
         {
-          en: "She smashed carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde smash işlemini gerçekleştirdi.",
+          en: "The ball smashed Nisa's window.",
+          tr: "Top Nisa'nın camını **kırdı**.",
         },
         {
-          en: "He smashes whenever it is needed.",
-          tr: "Gerektiğinde her zaman smash konusunda adım atar.",
+          en: "The storm smashed the boats against the rocks.",
+          tr: "Fırtına tekneleri kayalara **çarpıp parçaladı**.",
         },
         {
-          en: "We should learn how to smash well.",
-          tr: "İyi bir şekilde smash yöntemini öğrenmeliyiz.",
+          en: "Nisa smashed the world record.",
+          tr: "Nisa dünya rekorunu **paramparça etti**.",
         },
         {
-          en: "People smash more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi smash.",
+          en: "The glass fell and smashed on the floor.",
+          tr: "Bardak düşüp yerde **paramparça oldu**.",
+        },
+        {
+          en: "Firefighters smashed the door to get in.",
+          tr: "İtfaiyeciler girmek için kapıyı **kırdı**.",
         },
       ],
     },
@@ -15087,8 +16899,8 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She smoothed her dress.",
-          tr: "Elbisesini düzeltti.",
+          en: "Nisa smoothed her dress.",
+          tr: "Nisa elbisesini düzeltti.",
         },
         {
           en: "Smooth the surface with sandpaper.",
@@ -15096,15 +16908,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "He tried to smooth things over.",
-          tr: "Ortalığı yatıştırmaya çalıştı.",
+          tr: "Ortalığı **yatıştırmaya** çalıştı.",
         },
         {
           en: "Smooth the cream over your skin.",
-          tr: "Kremi cildine yay.",
+          tr: "Kremi cildine **yay**.",
         },
         {
           en: "The new road will smooth the journey.",
-          tr: "Yeni yol yolculuğu kolaylaştıracak.",
+          tr: "Yeni yol yolculuğu **kolaylaştıracak**.",
+        },
+        {
+          en: "Nisa smoothed the tablecloth with her hand.",
+          tr: "Nisa masa örtüsünü eliyle düzeltti.",
         },
       ],
     },
@@ -15124,8 +16940,8 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Gece gizlice evden çıktı.",
         },
         {
-          en: "She sneaked a look at her phone.",
-          tr: "Telefonuna gizlice göz attı.",
+          en: "Nisa sneaked a look at her phone.",
+          tr: "Nisa telefonuna **gizlice göz attı**.",
         },
         {
           en: "We sneaked into the cinema.",
@@ -15133,110 +16949,126 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Don't sneak up on me like that!",
-          tr: "Bana öyle sinsice yaklaşma!",
+          tr: "Bana öyle **sinsice yaklaşma**!",
         },
         {
           en: "The kids sneaked some cookies.",
-          tr: "Çocuklar gizlice birkaç kurabiye aşırdı.",
+          tr: "Çocuklar **gizlice** birkaç kurabiye **aşırdı**.",
+        },
+        {
+          en: "Ömer sneaked into the kitchen for a cookie.",
+          tr: "Ömer bir kurabiye için mutfağa gizlice girdi.",
         },
       ],
     },
     {
       id: "1-456",
       en: "sneeze",
-      tr: "sneeze",
+      tr: "hapşırmak",
       verbType: "Main Verb",
       pronunciation: "sneeze",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "sneeze" },
+        { partOfSpeech: "fiil", tr: "hapşırmak" },
       ],
       examples: [
         {
-          en: "They often sneeze in daily practice.",
-          tr: "Günlük pratikte sık sık sneeze eylemini yaparlar.",
+          en: "Nisa sneezes whenever she smells pepper.",
+          tr: "Nisa ne zaman karabiber koklasa **hapşırır**.",
         },
         {
-          en: "She sneezed carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde sneeze işlemini gerçekleştirdi.",
+          en: "Ömer sneezed three times in a row.",
+          tr: "Ömer art arda üç kez **hapşırdı**.",
         },
         {
-          en: "He sneezes whenever it is needed.",
-          tr: "Gerektiğinde her zaman sneeze konusunda adım atar.",
+          en: "Dust makes me sneeze.",
+          tr: "Toz beni **hapşırtır**.",
         },
         {
-          en: "We should learn how to sneeze well.",
-          tr: "İyi bir şekilde sneeze yöntemini öğrenmeliyiz.",
+          en: "Cover your mouth when you sneeze, Ömer.",
+          tr: "**Hapşırırken** ağzını kapat, Ömer.",
         },
         {
-          en: "People sneeze more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi sneeze.",
+          en: "The cat sneezed and ran away.",
+          tr: "Kedi **hapşırıp** kaçtı.",
+        },
+        {
+          en: "Nisa has been sneezing all morning.",
+          tr: "Nisa bütün sabah **hapşırıyor**.",
         },
       ],
     },
     {
       id: "1-457",
       en: "snore",
-      tr: "snore",
+      tr: "horlamak",
       verbType: "Main Verb",
       pronunciation: "snore",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "snore" },
+        { partOfSpeech: "fiil", tr: "horlamak" },
       ],
       examples: [
         {
-          en: "They often snore in daily practice.",
-          tr: "Günlük pratikte sık sık snore eylemini yaparlar.",
+          en: "Ömer snores when he sleeps on his back.",
+          tr: "Ömer sırtüstü uyuyunca **horlar**.",
         },
         {
-          en: "She snored carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde snore işlemini gerçekleştirdi.",
+          en: "The man next to Nisa snored during the film.",
+          tr: "Nisa'nın yanındaki adam film boyunca **horladı**.",
         },
         {
-          en: "He snores whenever it is needed.",
-          tr: "Gerektiğinde her zaman snore konusunda adım atar.",
+          en: "Do I snore, Nisa?",
+          tr: "**Horluyor** muyum, Nisa?",
         },
         {
-          en: "We should learn how to snore well.",
-          tr: "İyi bir şekilde snore yöntemini öğrenmeliyiz.",
+          en: "The old dog was snoring by the fire.",
+          tr: "Yaşlı köpek ateşin yanında **horluyordu**.",
         },
         {
-          en: "People snore more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi snore.",
+          en: "Ömer snored so loudly that he woke himself up.",
+          tr: "Ömer o kadar gürültülü **horladı** ki kendini uyandırdı.",
+        },
+        {
+          en: "My grandfather never admits that he snores.",
+          tr: "Dedem **horladığını** asla kabul etmez.",
         },
       ],
     },
     {
       id: "1-458",
       en: "soak",
-      tr: "soak",
+      tr: "suda bekletmek, ıslatmak",
       verbType: "Main Verb",
       pronunciation: "soak",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "soak" },
+        { partOfSpeech: "fiil", tr: "suda bekletmek, ıslatmak" },
       ],
       examples: [
         {
-          en: "They often soak in daily practice.",
-          tr: "Günlük pratikte sık sık soak eylemini yaparlar.",
+          en: "Soak the beans overnight, Ömer.",
+          tr: "Fasulyeleri gece boyunca **suda beklet**, Ömer.",
         },
         {
-          en: "She soaked carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde soak işlemini gerçekleştirdi.",
+          en: "Nisa soaked her tired feet in warm water.",
+          tr: "Nisa yorgun ayaklarını ılık **suda bekletti**.",
         },
         {
-          en: "He soaks whenever it is needed.",
-          tr: "Gerektiğinde her zaman soak konusunda adım atar.",
+          en: "The rain soaked Ömer to the skin.",
+          tr: "Yağmur Ömer'i iliklerine kadar **ıslattı**.",
         },
         {
-          en: "We should learn how to soak well.",
-          tr: "İyi bir şekilde soak yöntemini öğrenmeliyiz.",
+          en: "Nisa soaked the shirt to remove the stain.",
+          tr: "Nisa lekeyi çıkarmak için gömleği **suya bastırdı**.",
         },
         {
-          en: "People soak more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi soak.",
+          en: "The bread soaked up the sauce.",
+          tr: "Ekmek sosu **emdi**.",
+        },
+        {
+          en: "Leave the rice to soak for an hour.",
+          tr: "Pirinci bir saat **ıslanmaya** bırakın.",
         },
       ],
     },
@@ -15257,19 +17089,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "He sobbed when he heard the news.",
-          tr: "Haberi duyunca hıçkırıklara boğuldu.",
+          tr: "Haberi duyunca **hıçkırıklara boğuldu**.",
         },
         {
-          en: "She sobbed on her mother's shoulder.",
-          tr: "Annesinin omzunda hıçkırarak ağladı.",
+          en: "Nisa sobbed on her mother's shoulder.",
+          tr: "Nisa annesinin omzunda **hıçkırarak ağladı**.",
         },
         {
           en: "I could hear someone sobbing next door.",
-          tr: "Yan odada birinin hıçkırarak ağladığını duyabiliyordum.",
+          tr: "Yan odada birinin **hıçkırarak ağladığını** duyabiliyordum.",
         },
         {
           en: "The film made everyone in the cinema sob.",
-          tr: "Film sinemadaki herkesi hüngür hüngür ağlattı.",
+          tr: "Film sinemadaki herkesi **hüngür hüngür ağlattı**.",
+        },
+        {
+          en: "The lost child sobbed in Nisa's arms.",
+          tr: "Kayıp çocuk Nisa'nın kollarında hıçkıra hıçkıra ağladı.",
         },
       ],
     },
@@ -15289,8 +17125,8 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Bugünlerde sosyalleşmeye pek vaktim yok.",
         },
         {
-          en: "She enjoys socializing with her colleagues.",
-          tr: "İş arkadaşlarıyla vakit geçirmekten keyif alıyor.",
+          en: "Nisa enjoys socializing with her colleagues.",
+          tr: "Nisa iş arkadaşlarıyla **vakit geçirmekten** keyif alıyor.",
         },
         {
           en: "Puppies need to socialize with other dogs.",
@@ -15298,11 +17134,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "We socialized after the conference.",
-          tr: "Konferanstan sonra sohbet edip kaynaştık.",
+          tr: "Konferanstan sonra sohbet edip **kaynaştık**.",
         },
         {
-          en: "He finds it hard to socialize at parties.",
-          tr: "Partilerde insanlarla kaynaşmakta zorlanıyor.",
+          en: "Ömer finds it hard to socialize at parties.",
+          tr: "Ömer partilerde insanlarla **kaynaşmakta** zorlanıyor.",
+        },
+        {
+          en: "Ömer rarely socializes with his colleagues.",
+          tr: "Ömer iş arkadaşlarıyla nadiren sosyalleşir.",
         },
       ],
     },
@@ -15335,7 +17175,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Warm tea can soothe a sore throat.",
-          tr: "Sıcak çay boğaz ağrısını hafifletebilir.",
+          tr: "Sıcak çay boğaz ağrısını **hafifletebilir**.",
+        },
+        {
+          en: "Nisa soothed the crying baby with a song.",
+          tr: "Nisa ağlayan bebeği bir şarkıyla yatıştırdı.",
         },
       ],
     },
@@ -15356,20 +17200,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Her sabah e-postaları klasörlere ayırırım.",
         },
         {
-          en: "We need to sort this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice sıralamak gerekiyor.",
+          en: "Ömer sorted his socks by color.",
+          tr: "Ömer çoraplarını renklerine göre ayırdı.",
         },
         {
-          en: "Do you usually sort in similar situations?",
-          tr: "Benzer durumlarda genellikle sıralamak ister misin?",
+          en: "Nisa sorts the mail every morning.",
+          tr: "Nisa her sabah postayı ayırır.",
         },
         {
-          en: "She always tries to sort at the right moment.",
-          tr: "Doğru zamanda sıralamak için her zaman çaba gösterir.",
+          en: "The computer sorts the names alphabetically.",
+          tr: "Bilgisayar isimleri alfabetik olarak sıralar.",
         },
         {
-          en: "It is important to sort clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça sıralamak önemlidir.",
+          en: "Please sort the books by author.",
+          tr: "Lütfen kitapları yazara göre sıralayın.",
+        },
+        {
+          en: "The children sorted the shells by size.",
+          tr: "Çocuklar deniz kabuklarını boyuna göre sıraladı.",
         },
       ],
     },
@@ -15394,15 +17242,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The diamond sparkled.",
-          tr: "Pırlanta parıldadı.",
+          tr: "Pırlanta **parıldadı**.",
         },
         {
           en: "The kitchen sparkled after cleaning.",
-          tr: "Temizlikten sonra mutfak pırıl pırıl oldu.",
+          tr: "Temizlikten sonra mutfak **pırıl pırıl** oldu.",
         },
         {
-          en: "She sparkled at the party.",
-          tr: "Partide göz kamaştırdı.",
+          en: "Nisa sparkled at the party.",
+          tr: "Nisa partide **göz kamaştırdı**.",
+        },
+        {
+          en: "The sea sparkled in the morning light.",
+          tr: "Deniz sabah ışığında ışıldıyordu.",
         },
       ],
     },
@@ -15423,11 +17275,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The restaurant specializes in seafood.",
-          tr: "Restoranın uzmanlık alanı deniz ürünleri.",
+          tr: "Restoranın **uzmanlık** alanı deniz ürünleri.",
         },
         {
-          en: "He wants to specialize in heart surgery.",
-          tr: "Kalp cerrahisinde uzmanlaşmak istiyor.",
+          en: "Ömer wants to specialize in heart surgery.",
+          tr: "Ömer kalp cerrahisinde uzmanlaşmak istiyor.",
         },
         {
           en: "Our company specializes in software for schools.",
@@ -15436,6 +17288,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "Many lawyers specialize in one area of law.",
           tr: "Birçok avukat hukukun tek bir alanında uzmanlaşır.",
+        },
+        {
+          en: "Nisa specializes in children's diseases.",
+          tr: "Nisa çocuk hastalıklarında uzmanlaşmıştır.",
         },
       ],
     },
@@ -15455,20 +17311,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Şemalar zorunlu alanları belirtir.",
         },
         {
-          en: "We need to specify this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice belirtmek gerekiyor.",
+          en: "Please specify the size when you order.",
+          tr: "Sipariş verirken lütfen bedeni belirtin.",
         },
         {
-          en: "Do you usually specify in similar situations?",
-          tr: "Benzer durumlarda genellikle belirtmek ister misin?",
+          en: "Ömer didn't specify a date.",
+          tr: "Ömer bir tarih belirtmedi.",
         },
         {
-          en: "She always tries to specify at the right moment.",
-          tr: "Doğru zamanda belirtmek için her zaman çaba gösterir.",
+          en: "The contract specifies the price.",
+          tr: "Sözleşme fiyatı belirtiyor.",
         },
         {
-          en: "It is important to specify clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça belirtmek önemlidir.",
+          en: "Nisa specified that she wanted a quiet room.",
+          tr: "Nisa sessiz bir oda istediğini belirtti.",
+        },
+        {
+          en: "The rules specify how many players can join.",
+          tr: "Kurallar kaç oyuncunun katılabileceğini belirtiyor.",
         },
       ],
     },
@@ -15503,6 +17363,10 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "Exercise can speed up your recovery.",
           tr: "Egzersiz iyileşmeni hızlandırabilir.",
         },
+        {
+          en: "An ambulance sped past Ömer's house.",
+          tr: "Bir ambulans Ömer'in evinin önünden hızla geçti.",
+        },
       ],
     },
     {
@@ -15527,7 +17391,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "She splashed cold water on her face.",
-          tr: "Yüzüne soğuk su çarptı.",
+          tr: "Yüzüne soğuk su **çarptı**.",
         },
         {
           en: "Coffee splashed onto my shirt.",
@@ -15535,7 +17399,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Rain splashed against the window.",
-          tr: "Yağmur cama çarpıyordu.",
+          tr: "Yağmur cama **çarpıyordu**.",
+        },
+        {
+          en: "A passing car splashed Nisa with mud.",
+          tr: "Geçen bir araba Nisa'ya çamur sıçrattı.",
         },
       ],
     },
@@ -15561,15 +17429,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The wooden plank split in half.",
-          tr: "Tahta kalas ortadan yarıldı.",
+          tr: "Tahta kalas ortadan **yarıldı**.",
         },
         {
           en: "We split the work fairly.",
-          tr: "İşi adilce paylaştık.",
+          tr: "İşi adilce **paylaştık**.",
         },
         {
           en: "She split the apple with him.",
-          tr: "Elmayı onunla paylaştı.",
+          tr: "Elmayı onunla **paylaştı**.",
+        },
+        {
+          en: "Ömer and Nisa split the bill.",
+          tr: "Ömer ve Nisa hesabı bölüştü.",
         },
       ],
     },
@@ -15598,77 +17470,89 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The company sponsored her studies abroad.",
-          tr: "Şirket yurt dışındaki eğitimini finanse etti.",
+          tr: "Şirket yurt dışındaki eğitimini **finanse etti**.",
         },
         {
           en: "They want to sponsor a concert next summer.",
           tr: "Gelecek yaz bir konsere sponsor olmak istiyorlar.",
+        },
+        {
+          en: "A local bank sponsors Ömer's team.",
+          tr: "Yerel bir banka Ömer'in takımına sponsor oluyor.",
         },
       ],
     },
     {
       id: "1-470",
       en: "spot",
-      tr: "spot",
+      tr: "fark etmek, görmek",
       verbType: "Main Verb",
       pronunciation: "spot",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "spot" },
+        { partOfSpeech: "fiil", tr: "fark etmek, görmek" },
       ],
       examples: [
         {
-          en: "They often spot in daily practice.",
-          tr: "Günlük pratikte sık sık spot eylemini yaparlar.",
+          en: "Nisa spotted a deer in the forest.",
+          tr: "Nisa ormanda bir geyik **gördü**.",
         },
         {
-          en: "She spoted carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde spot işlemini gerçekleştirdi.",
+          en: "Ömer spotted three mistakes in the report.",
+          tr: "Ömer raporda üç hata **fark etti**.",
         },
         {
-          en: "He spots whenever it is needed.",
-          tr: "Gerektiğinde her zaman spot konusunda adım atar.",
+          en: "A guard spotted the thief on camera.",
+          tr: "Bir güvenlik görevlisi hırsızı kamerada **fark etti**.",
         },
         {
-          en: "We should learn how to spot well.",
-          tr: "İyi bir şekilde spot yöntemini öğrenmeliyiz.",
+          en: "Can you spot the difference, Nisa?",
+          tr: "Farkı **görebiliyor** musun, Nisa?",
         },
         {
-          en: "People spot more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi spot.",
+          en: "The actor was spotted at a cafe.",
+          tr: "Oyuncu bir kafede **görüldü**.",
+        },
+        {
+          en: "It is easy to spot Ömer in a crowd.",
+          tr: "Ömer'i kalabalıkta **fark etmek** kolaydır.",
         },
       ],
     },
     {
       id: "1-471",
       en: "spray",
-      tr: "spray",
+      tr: "püskürtmek, sıkmak",
       verbType: "Main Verb",
       pronunciation: "spray",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "spray" },
+        { partOfSpeech: "fiil", tr: "püskürtmek, sıkmak" },
       ],
       examples: [
         {
-          en: "They often spray in daily practice.",
-          tr: "Günlük pratikte sık sık spray eylemini yaparlar.",
+          en: "Nisa sprayed water on the plants.",
+          tr: "Nisa bitkilere su **püskürttü**.",
         },
         {
-          en: "She sprayed carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde spray işlemini gerçekleştirdi.",
+          en: "Farmers spray their crops in spring.",
+          tr: "Çiftçiler ilkbaharda ekinlerini **ilaçlar**.",
         },
         {
-          en: "He sprays whenever it is needed.",
-          tr: "Gerektiğinde her zaman spray konusunda adım atar.",
+          en: "Ömer sprayed the old bike with red paint.",
+          tr: "Ömer eski bisiklete kırmızı boya **püskürttü**.",
         },
         {
-          en: "We should learn how to spray well.",
-          tr: "İyi bir şekilde spray yöntemini öğrenmeliyiz.",
+          en: "The elephant sprayed us with water.",
+          tr: "Fil bize su **püskürttü**.",
         },
         {
-          en: "People spray more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi spray.",
+          en: "Someone sprayed a message on the wall.",
+          tr: "Birisi duvara **spreyle** bir mesaj **yazdı**.",
+        },
+        {
+          en: "Nisa sprays perfume on her scarf.",
+          tr: "Nisa atkısına parfüm **sıkar**.",
         },
       ],
     },
@@ -15689,20 +17573,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Çimenlerin üzerine bir battaniye sereriz.",
         },
         {
-          en: "We need to spread this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yaymak gerekiyor.",
+          en: "Nisa spread jam on her toast.",
+          tr: "Nisa kızarmış ekmeğine reçel **sürdü**.",
         },
         {
-          en: "Do you usually spread in similar situations?",
-          tr: "Benzer durumlarda genellikle yaymak ister misin?",
+          en: "The news spread quickly through the village.",
+          tr: "Haber köyde hızla yayıldı.",
         },
         {
-          en: "She always tries to spread at the right moment.",
-          tr: "Doğru zamanda yaymak için her zaman çaba gösterir.",
+          en: "Ömer spread the map on the table.",
+          tr: "Ömer haritayı masaya serdi.",
         },
         {
-          en: "It is important to spread clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yaymak önemlidir.",
+          en: "The fire spread to the next building.",
+          tr: "Yangın yandaki binaya yayıldı.",
+        },
+        {
+          en: "Please don't spread rumours about Nisa.",
+          tr: "Lütfen Nisa hakkında söylenti yayma.",
         },
       ],
     },
@@ -15719,23 +17607,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Three squared is nine.",
-          tr: "Üçün karesi dokuz.",
+          tr: "Üçün **karesi** dokuz.",
         },
         {
           en: "I need to square things with my boss.",
-          tr: "Patronumla aradaki meseleyi halletmem lazım.",
+          tr: "Patronumla aradaki meseleyi **halletmem** lazım.",
         },
         {
           en: "His story doesn't square with the facts.",
-          tr: "Anlattıkları gerçeklerle örtüşmüyor.",
+          tr: "Anlattıkları gerçeklerle **örtüşmüyor**.",
         },
         {
           en: "Square the corners of the paper.",
-          tr: "Kâğıdın köşelerini düzelt.",
+          tr: "Kâğıdın **köşelerini** düzelt.",
         },
         {
           en: "Let's square up — I owe you ten dollars.",
-          tr: "Hesaplaşalım, sana on dolar borcum var.",
+          tr: "**Hesaplaşalım**, sana on dolar borcum var.",
+        },
+        {
+          en: "If you square five, you get twenty-five.",
+          tr: "Beşin karesini alırsan yirmi beş eder.",
         },
       ],
     },
@@ -15761,7 +17653,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "We all squashed into the small car.",
-          tr: "Hepimiz küçük arabaya sıkıştık.",
+          tr: "Hepimiz küçük arabaya **sıkıştık**.",
         },
         {
           en: "She squashed the spider with a shoe.",
@@ -15771,38 +17663,46 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "Can you squash one more book into your bag?",
           tr: "Çantana bir kitap daha sıkıştırabilir misin?",
         },
+        {
+          en: "Ömer sat on the box and squashed the cake.",
+          tr: "Ömer kutunun üstüne oturup pastayı ezdi.",
+        },
       ],
     },
     {
       id: "1-475",
       en: "squeeze",
-      tr: "squeeze",
+      tr: "sıkmak, sıkışmak",
       verbType: "Main Verb",
       pronunciation: "squeeze",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "squeeze" },
+        { partOfSpeech: "fiil", tr: "sıkmak, sıkışmak" },
       ],
       examples: [
         {
-          en: "They often squeeze in daily practice.",
-          tr: "Günlük pratikte sık sık squeeze eylemini yaparlar.",
+          en: "Nisa squeezed two oranges for juice.",
+          tr: "Nisa meyve suyu için iki portakal **sıktı**.",
         },
         {
-          en: "She squeezed carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde squeeze işlemini gerçekleştirdi.",
+          en: "Ömer squeezed Nisa's hand.",
+          tr: "Ömer, Nisa'nın elini **sıktı**.",
         },
         {
-          en: "He squeezes whenever it is needed.",
-          tr: "Gerektiğinde her zaman squeeze konusunda adım atar.",
+          en: "Four of us squeezed into the small car.",
+          tr: "Dördümüz küçük arabaya **sıkıştık**.",
         },
         {
-          en: "We should learn how to squeeze well.",
-          tr: "İyi bir şekilde squeeze yöntemini öğrenmeliyiz.",
+          en: "Squeeze the sponge before you use it.",
+          tr: "Kullanmadan önce süngeri **sıkın**.",
         },
         {
-          en: "People squeeze more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi squeeze.",
+          en: "Ömer squeezed the last of the toothpaste out.",
+          tr: "Ömer diş macununun sonunu **sıkıp** çıkardı.",
+        },
+        {
+          en: "The cat squeezed through a hole in the fence.",
+          tr: "Kedi çitteki delikten **sıkışarak** geçti.",
         },
       ],
     },
@@ -15824,7 +17724,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "She stabbed a piece of meat with her fork.",
-          tr: "Çatalını bir et parçasına batırdı.",
+          tr: "Çatalını bir et parçasına **batırdı**.",
         },
         {
           en: "He felt betrayed, as if his friend had stabbed him in the back.",
@@ -15836,7 +17736,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "He stabbed at the screen with his finger.",
-          tr: "Parmağıyla ekrana sertçe dokundu.",
+          tr: "Parmağıyla ekrana **sertçe dokundu**.",
+        },
+        {
+          en: "Ömer stabbed the potato with his fork.",
+          tr: "Ömer çatalını patatese sapladı.",
         },
       ],
     },
@@ -15861,15 +17765,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The city staged the Olympic Games in 2004.",
-          tr: "Şehir 2004'te olimpiyat oyunlarına ev sahipliği yaptı.",
+          tr: "Şehir 2004'te olimpiyat oyunlarına **ev sahipliği yaptı**.",
         },
         {
           en: "The photo looks staged, not natural.",
-          tr: "Fotoğraf doğal değil, kurgulanmış gibi duruyor.",
+          tr: "Fotoğraf doğal değil, **kurgulanmış** gibi duruyor.",
         },
         {
           en: "The team staged a great comeback.",
-          tr: "Takım müthiş bir geri dönüşe imza attı.",
+          tr: "Takım müthiş bir geri dönüşe **imza attı**.",
+        },
+        {
+          en: "Nisa's students staged a play about friendship.",
+          tr: "Nisa'nın öğrencileri dostluk hakkında bir oyun sahneledi.",
         },
       ],
     },
@@ -15889,20 +17797,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Memurlar resmi belgeleri damgalar.",
         },
         {
-          en: "We need to stamp this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice damgalamak gerekiyor.",
+          en: "The officer stamped Ömer's passport.",
+          tr: "Memur Ömer'in pasaportunu damgaladı.",
         },
         {
-          en: "Do you usually stamp in similar situations?",
-          tr: "Benzer durumlarda genellikle damgalamak ister misin?",
+          en: "Nisa stamps every library book.",
+          tr: "Nisa her kütüphane kitabını damgalar.",
         },
         {
-          en: "She always tries to stamp at the right moment.",
-          tr: "Doğru zamanda damgalamak için her zaman çaba gösterir.",
+          en: "The date is stamped on the box.",
+          tr: "Tarih kutunun üzerine damgalanmış.",
         },
         {
-          en: "It is important to stamp clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça damgalamak önemlidir.",
+          en: "They stamped the letter \"urgent\".",
+          tr: "Mektuba \"acil\" **damgası vurdular**.",
+        },
+        {
+          en: "Please stamp this form for me.",
+          tr: "Lütfen bu formu benim için damgalayın.",
         },
       ],
     },
@@ -15918,24 +17830,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He stares at the night sky in silence.",
-          tr: "Sessizce gece gökyüzüne bakar.",
+          en: "Ömer stares at the night sky in silence.",
+          tr: "Ömer sessizce gece gökyüzüne **bakar**.",
         },
         {
-          en: "We need to stare this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice dikkatle bakmak gerekiyor.",
+          en: "Why are you staring at me, Ömer?",
+          tr: "Neden bana **dik dik bakıyorsun**, Ömer?",
         },
         {
-          en: "Do you usually stare in similar situations?",
-          tr: "Benzer durumlarda genellikle dikkatle bakmak ister misin?",
+          en: "Nisa stared at the empty screen.",
+          tr: "Nisa boş ekrana dikkatle baktı.",
         },
         {
-          en: "She always tries to stare at the right moment.",
-          tr: "Doğru zamanda dikkatle bakmak için her zaman çaba gösterir.",
+          en: "It is rude to stare at strangers.",
+          tr: "Yabancılara **dik dik bakmak** kabalıktır.",
         },
         {
-          en: "It is important to stare clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça dikkatle bakmak önemlidir.",
+          en: "Ömer stared out of the window for an hour.",
+          tr: "Ömer bir saat pencereden dışarı **bakıp durdu**.",
+        },
+        {
+          en: "The cat stared at the fish tank.",
+          tr: "Kedi akvaryuma **gözünü dikip baktı**.",
         },
       ],
     },
@@ -15956,53 +17872,61 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Duyuru açılış saatlerini belirtir.",
         },
         {
-          en: "We need to state this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice belirtmek gerekiyor.",
+          en: "Nisa stated her opinion clearly.",
+          tr: "Nisa görüşünü açıkça belirtti.",
         },
         {
-          en: "Do you usually state in similar situations?",
-          tr: "Benzer durumlarda genellikle belirtmek ister misin?",
+          en: "The sign states that parking is free.",
+          tr: "Tabela park etmenin ücretsiz olduğunu belirtiyor.",
         },
         {
-          en: "She always tries to state at the right moment.",
-          tr: "Doğru zamanda belirtmek için her zaman çaba gösterir.",
+          en: "Ömer stated that he had never been there.",
+          tr: "Ömer oraya hiç gitmediğini ifade etti.",
         },
         {
-          en: "It is important to state clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça belirtmek önemlidir.",
+          en: "Please state your name and address.",
+          tr: "Lütfen adınızı ve adresinizi belirtin.",
+        },
+        {
+          en: "The law states this very clearly.",
+          tr: "Yasa bunu çok açık ifade ediyor.",
         },
       ],
     },
     {
       id: "1-481",
       en: "steer",
-      tr: "steer",
+      tr: "yönlendirmek, direksiyonu kullanmak",
       verbType: "Main Verb",
       pronunciation: "steer",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "steer" },
+        { partOfSpeech: "fiil", tr: "yönlendirmek, direksiyonu kullanmak" },
       ],
       examples: [
         {
-          en: "They often steer in daily practice.",
-          tr: "Günlük pratikte sık sık steer eylemini yaparlar.",
+          en: "Ömer steered the boat into the harbor.",
+          tr: "Ömer tekneyi limana **yönlendirdi**.",
         },
         {
-          en: "She steered carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde steer işlemini gerçekleştirdi.",
+          en: "Nisa steered the conversation to another topic.",
+          tr: "Nisa sohbeti başka bir konuya **yönlendirdi**.",
         },
         {
-          en: "He steers whenever it is needed.",
-          tr: "Gerektiğinde her zaman steer konusunda adım atar.",
+          en: "This old truck is hard to steer.",
+          tr: "Bu eski kamyonun **direksiyonunu kontrol etmek** zor.",
         },
         {
-          en: "We should learn how to steer well.",
-          tr: "İyi bir şekilde steer yöntemini öğrenmeliyiz.",
+          en: "Ömer steered with one hand.",
+          tr: "Ömer tek elle **direksiyon kullandı**.",
         },
         {
-          en: "People steer more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi steer.",
+          en: "The captain steered around the rocks.",
+          tr: "Kaptan gemiyi kayaların etrafından **geçirdi**.",
+        },
+        {
+          en: "Nisa's father steered her toward science.",
+          tr: "Babası Nisa'yı bilime **yönlendirdi**.",
         },
       ],
     },
@@ -16019,7 +17943,7 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Please step inside.",
-          tr: "Lütfen içeri buyurun.",
+          tr: "Lütfen içeri **buyurun**.",
         },
         {
           en: "Sorry, I stepped on your foot.",
@@ -16027,15 +17951,19 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "She stepped out of the car.",
-          tr: "Arabadan indi.",
+          tr: "Arabadan **indi**.",
         },
         {
           en: "Step back from the edge!",
-          tr: "Kenardan geri çekil!",
+          tr: "Kenardan geri **çekil**!",
         },
         {
-          en: "He stepped onto the stage and smiled.",
-          tr: "Sahneye çıkıp gülümsedi.",
+          en: "Ömer stepped onto the stage and smiled.",
+          tr: "Ömer sahneye **çıkıp** gülümsedi.",
+        },
+        {
+          en: "Ömer stepped on a piece of glass.",
+          tr: "Ömer bir cam parçasına bastı.",
         },
       ],
     },
@@ -16056,20 +17984,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "İyi sorular yaratıcı düşünmeyi canlandırır.",
         },
         {
-          en: "We need to stimulate this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice uyarmak gerekiyor.",
+          en: "The new law stimulated trade.",
+          tr: "Yeni yasa ticareti canlandırdı.",
         },
         {
-          en: "Do you usually stimulate in similar situations?",
-          tr: "Benzer durumlarda genellikle uyarmak ister misin?",
+          en: "Coffee stimulates the brain.",
+          tr: "Kahve beyni uyarır.",
         },
         {
-          en: "She always tries to stimulate at the right moment.",
-          tr: "Doğru zamanda uyarmak için her zaman çaba gösterir.",
+          en: "Nisa's questions stimulate discussion in class.",
+          tr: "Nisa'nın soruları sınıfta tartışmayı canlandırıyor.",
         },
         {
-          en: "It is important to stimulate clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça uyarmak önemlidir.",
+          en: "Bright colors stimulate babies.",
+          tr: "Parlak renkler bebekleri uyarır.",
+        },
+        {
+          en: "The trip stimulated Ömer's interest in history.",
+          tr: "Gezi Ömer'in tarihe ilgisini canlandırdı.",
         },
       ],
     },
@@ -16090,20 +18022,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Kışlık kıyafetleri kutularda saklarız.",
         },
         {
-          en: "We need to store this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice depolamak gerekiyor.",
+          en: "Ömer stores his tools in the garage.",
+          tr: "Ömer aletlerini garajda saklar.",
         },
         {
-          en: "Do you usually store in similar situations?",
-          tr: "Benzer durumlarda genellikle depolamak ister misin?",
+          en: "Store the medicine in a cool place.",
+          tr: "İlacı serin bir yerde saklayın.",
         },
         {
-          en: "She always tries to store at the right moment.",
-          tr: "Doğru zamanda depolamak için her zaman çaba gösterir.",
+          en: "Nisa stored apples for the winter.",
+          tr: "Nisa kış için elma depoladı.",
         },
         {
-          en: "It is important to store clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça depolamak önemlidir.",
+          en: "The photos are stored on Ömer's laptop.",
+          tr: "Fotoğraflar Ömer'in bilgisayarında saklanıyor.",
+        },
+        {
+          en: "Camels store fat in their humps.",
+          tr: "Develer hörgüçlerinde yağ depolar.",
         },
       ],
     },
@@ -16120,56 +18056,64 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Straighten your back.",
-          tr: "Sırtını dik tut.",
+          tr: "Sırtını **dik tut**.",
         },
         {
           en: "She straightened the picture on the wall.",
           tr: "Duvardaki resmi düzeltti.",
         },
         {
-          en: "He straightened his tie.",
-          tr: "Kravatını düzeltti.",
+          en: "Ömer straightened his tie.",
+          tr: "Ömer kravatını düzeltti.",
         },
         {
           en: "The road straightens after the hill.",
-          tr: "Yol tepeden sonra düzleşiyor.",
+          tr: "Yol tepeden sonra **düzleşiyor**.",
         },
         {
           en: "We need to straighten things out.",
-          tr: "İşleri yoluna koymamız gerekiyor.",
+          tr: "İşleri **yoluna koymamız** gerekiyor.",
+        },
+        {
+          en: "Ömer straightened his tie before the interview.",
+          tr: "Ömer mülakattan önce kravatını düzeltti.",
         },
       ],
     },
     {
       id: "1-486",
       en: "strain",
-      tr: "strain",
+      tr: "incitmek, yormak, zorlamak",
       verbType: "Main Verb",
       pronunciation: "strain",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "strain" },
+        { partOfSpeech: "fiil", tr: "incitmek, yormak, zorlamak" },
       ],
       examples: [
         {
-          en: "They often strain in daily practice.",
-          tr: "Günlük pratikte sık sık strain eylemini yaparlar.",
+          en: "Ömer strained his back lifting the sofa.",
+          tr: "Ömer kanepeyi kaldırırken sırtını **incitti**.",
         },
         {
-          en: "She strained carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde strain işlemini gerçekleştirdi.",
+          en: "Nisa strained to hear the quiet speaker.",
+          tr: "Nisa sessiz konuşmacıyı duymak için **kendini zorladı**.",
         },
         {
-          en: "He strains whenever it is needed.",
-          tr: "Gerektiğinde her zaman strain konusunda adım atar.",
+          en: "Reading in the dark strains your eyes.",
+          tr: "Karanlıkta okumak gözlerinizi **yorar**.",
         },
         {
-          en: "We should learn how to strain well.",
-          tr: "İyi bir şekilde strain yöntemini öğrenmeliyiz.",
+          en: "Strain the pasta and add the sauce.",
+          tr: "Makarnayı **süzüp** sosu ekleyin.",
         },
         {
-          en: "People strain more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi strain.",
+          en: "The argument strained their friendship.",
+          tr: "Tartışma dostluklarını **gerdi**.",
+        },
+        {
+          en: "Nisa strained the tea into a cup.",
+          tr: "Nisa çayı bir fincana **süzdü**.",
         },
       ],
     },
@@ -16186,56 +18130,64 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Strap the baby into the car seat.",
-          tr: "Bebeği oto koltuğuna bağla.",
+          tr: "Bebeği oto koltuğuna **bağla**.",
         },
         {
-          en: "He strapped the bag to his bike.",
-          tr: "Çantayı bisikletine bağladı.",
+          en: "Ömer strapped the bag to his bike.",
+          tr: "Ömer çantayı bisikletine **bağladı**.",
         },
         {
-          en: "She strapped on her watch.",
-          tr: "Saatini taktı.",
+          en: "Nisa strapped on her watch.",
+          tr: "Nisa saatini **taktı**.",
         },
         {
           en: "Strap yourself in.",
-          tr: "Kemerini bağla.",
+          tr: "**Kemerini bağla**.",
         },
         {
           en: "I'm strapped for cash this month.",
-          tr: "Bu ay param çok kısıtlı.",
+          tr: "Bu ay param çok **kısıtlı**.",
+        },
+        {
+          en: "Nisa strapped the baby into the car seat.",
+          tr: "Nisa bebeği araba koltuğuna kayışla bağladı.",
         },
       ],
     },
     {
       id: "1-488",
       en: "strengthen",
-      tr: "strengthen",
+      tr: "güçlendirmek",
       verbType: "Main Verb",
       pronunciation: "strengthen",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "strengthen" },
+        { partOfSpeech: "fiil", tr: "güçlendirmek" },
       ],
       examples: [
         {
-          en: "They often strengthen in daily practice.",
-          tr: "Günlük pratikte sık sık strengthen eylemini yaparlar.",
+          en: "Swimming strengthens Nisa's back.",
+          tr: "Yüzmek Nisa'nın sırtını **güçlendiriyor**.",
         },
         {
-          en: "She strengthened carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde strengthen işlemini gerçekleştirdi.",
+          en: "Ömer strengthened the old bridge with steel.",
+          tr: "Ömer eski köprüyü çelikle **güçlendirdi**.",
         },
         {
-          en: "He strengthens whenever it is needed.",
-          tr: "Gerektiğinde her zaman strengthen konusunda adım atar.",
+          en: "The trip strengthened their friendship.",
+          tr: "Gezi dostluklarını **güçlendirdi**.",
         },
         {
-          en: "We should learn how to strengthen well.",
-          tr: "İyi bir şekilde strengthen yöntemini öğrenmeliyiz.",
+          en: "Milk helps to strengthen bones.",
+          tr: "Süt kemikleri **güçlendirmeye** yardımcı olur.",
         },
         {
-          en: "People strengthen more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi strengthen.",
+          en: "The wind strengthened during the night.",
+          tr: "Rüzgâr gece boyunca **kuvvetlendi**.",
+        },
+        {
+          en: "The team needs to strengthen its defense.",
+          tr: "Takımın savunmasını **güçlendirmesi** gerekiyor.",
         },
       ],
     },
@@ -16256,20 +18208,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Dokümanlar doğru hata yönetimini vurgular.",
         },
         {
-          en: "We need to stress this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice vurgulamak gerekiyor.",
+          en: "Nisa stressed that the job was urgent.",
+          tr: "Nisa işin acil olduğunu vurguladı.",
         },
         {
-          en: "Do you usually stress in similar situations?",
-          tr: "Benzer durumlarda genellikle vurgulamak ister misin?",
+          en: "Exams always stress Ömer.",
+          tr: "Sınavlar Ömer'i hep gerer.",
         },
         {
-          en: "She always tries to stress at the right moment.",
-          tr: "Doğru zamanda vurgulamak için her zaman çaba gösterir.",
+          en: "The doctor stressed the importance of sleep.",
+          tr: "Doktor uykunun önemini vurguladı.",
         },
         {
-          en: "It is important to stress clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça vurgulamak önemlidir.",
+          en: "In this word, you stress the first syllable.",
+          tr: "Bu kelimede ilk hece vurgulanır.",
+        },
+        {
+          en: "Ömer stressed that nobody was to blame.",
+          tr: "Ömer kimsenin suçlu olmadığını vurguladı.",
         },
       ],
     },
@@ -16290,53 +18246,61 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Düzenler geniş ekranlarda esner.",
         },
         {
-          en: "We need to stretch this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice esnemek gerekiyor.",
+          en: "Ömer stretches before he runs.",
+          tr: "Ömer koşmadan önce esneme hareketleri yapar.",
         },
         {
-          en: "Do you usually stretch in similar situations?",
-          tr: "Benzer durumlarda genellikle esnemek ister misin?",
+          en: "The cat stretched and went back to sleep.",
+          tr: "Kedi **gerinip** yeniden uyudu.",
         },
         {
-          en: "She always tries to stretch at the right moment.",
-          tr: "Doğru zamanda esnemek için her zaman çaba gösterir.",
+          en: "The forest stretches for miles.",
+          tr: "Orman kilometrelerce **uzanıyor**.",
         },
         {
-          en: "It is important to stretch clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça esnemek önemlidir.",
+          en: "Nisa stretched the rope between two trees.",
+          tr: "Nisa ipi iki ağaç arasına **gerdi**.",
+        },
+        {
+          en: "Ömer's old jumper has stretched.",
+          tr: "Ömer'in eski kazağı esnemiş.",
         },
       ],
     },
     {
       id: "1-491",
       en: "stroke",
-      tr: "stroke",
+      tr: "okşamak",
       verbType: "Main Verb",
       pronunciation: "stroke",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "stroke" },
+        { partOfSpeech: "fiil", tr: "okşamak" },
       ],
       examples: [
         {
-          en: "They often stroke in daily practice.",
-          tr: "Günlük pratikte sık sık stroke eylemini yaparlar.",
+          en: "Nisa stroked the cat gently.",
+          tr: "Nisa kediyi nazikçe **okşadı**.",
         },
         {
-          en: "She stroked carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde stroke işlemini gerçekleştirdi.",
+          en: "Ömer stroked his beard while thinking.",
+          tr: "Ömer düşünürken sakalını **sıvazladı**.",
         },
         {
-          en: "He strokes whenever it is needed.",
-          tr: "Gerektiğinde her zaman stroke konusunda adım atar.",
+          en: "The child stroked the pony's nose.",
+          tr: "Çocuk midillinin burnunu **okşadı**.",
         },
         {
-          en: "We should learn how to stroke well.",
-          tr: "İyi bir şekilde stroke yöntemini öğrenmeliyiz.",
+          en: "Nisa's mother stroked her hair.",
+          tr: "Annesi Nisa'nın saçını **okşadı**.",
         },
         {
-          en: "People stroke more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi stroke.",
+          en: "This dog loves being stroked.",
+          tr: "Bu köpek **okşanmayı** çok sever.",
+        },
+        {
+          en: "Don't stroke the horse from behind, Ömer.",
+          tr: "Atı arkadan **okşama**, Ömer.",
         },
       ],
     },
@@ -16357,20 +18321,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Eski tarayıcılar yeni CSS ile zorlanır.",
         },
         {
-          en: "We need to struggle this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice zorlanmak gerekiyor.",
+          en: "Ömer struggled with the heavy suitcase.",
+          tr: "Ömer ağır valizle zorlandı.",
         },
         {
-          en: "Do you usually struggle in similar situations?",
-          tr: "Benzer durumlarda genellikle zorlanmak ister misin?",
+          en: "Nisa struggled to stay awake.",
+          tr: "Nisa uyanık kalmakta zorlandı.",
         },
         {
-          en: "She always tries to struggle at the right moment.",
-          tr: "Doğru zamanda zorlanmak için her zaman çaba gösterir.",
+          en: "Many small shops are struggling to survive.",
+          tr: "Birçok küçük dükkân ayakta kalmak için mücadele ediyor.",
         },
         {
-          en: "It is important to struggle clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça zorlanmak önemlidir.",
+          en: "Ömer struggles with maths.",
+          tr: "Ömer matematikte zorlanıyor.",
+        },
+        {
+          en: "The fish struggled in the net.",
+          tr: "Balık ağda çırpınıp mücadele etti.",
         },
       ],
     },
@@ -16386,24 +18354,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She stuffed her clothes into a bag.",
-          tr: "Kıyafetlerini bir çantaya tıkıştırdı.",
+          en: "Nisa stuffed her clothes into a bag.",
+          tr: "Nisa kıyafetlerini bir çantaya **tıkıştırdı**.",
         },
         {
           en: "We stuffed the chicken with rice.",
-          tr: "Tavuğun içini pilavla doldurduk.",
+          tr: "Tavuğun içini pilavla **doldurduk**.",
         },
         {
           en: "I'm stuffed — I can't eat any more.",
-          tr: "Tıka basa doydum, daha fazla yiyemem.",
+          tr: "**Tıka basa** doydum, daha fazla yiyemem.",
         },
         {
-          en: "He stuffed the money into his pocket.",
-          tr: "Parayı cebine sokuşturdu.",
+          en: "Ömer stuffed the money into his pocket.",
+          tr: "Ömer parayı cebine **sokuşturdu**.",
         },
         {
           en: "The pillows are stuffed with feathers.",
-          tr: "Yastıklar kuş tüyüyle doldurulmuş.",
+          tr: "Yastıklar kuş tüyüyle **doldurulmuş**.",
+        },
+        {
+          en: "Ömer stuffed his clothes into a small bag.",
+          tr: "Ömer kıyafetlerini küçük bir çantaya tıka basa doldurdu.",
         },
       ],
     },
@@ -16424,53 +18396,61 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Adaylar portfolyolarını çevrimiçi sunar.",
         },
         {
-          en: "We need to submit this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice göndermek gerekiyor.",
+          en: "Nisa submitted her thesis on Friday.",
+          tr: "Nisa tezini cuma günü sundu.",
         },
         {
-          en: "Do you usually submit in similar situations?",
-          tr: "Benzer durumlarda genellikle göndermek ister misin?",
+          en: "You must submit the form by noon, Ömer.",
+          tr: "Formu öğlene kadar göndermelisin, Ömer.",
         },
         {
-          en: "She always tries to submit at the right moment.",
-          tr: "Doğru zamanda göndermek için her zaman çaba gösterir.",
+          en: "Ömer submitted three photos to the contest.",
+          tr: "Ömer yarışmaya üç fotoğraf gönderdi.",
         },
         {
-          en: "It is important to submit clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça göndermek önemlidir.",
+          en: "The report was submitted too late.",
+          tr: "Rapor çok geç sunuldu.",
+        },
+        {
+          en: "Submit your homework online.",
+          tr: "Ödevinizi internetten gönderin.",
         },
       ],
     },
     {
       id: "1-495",
       en: "substitute",
-      tr: "substitute",
+      tr: "yerine kullanmak, yerine geçirmek",
       verbType: "Main Verb",
       pronunciation: "substitute",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "substitute" },
+        { partOfSpeech: "fiil", tr: "yerine kullanmak, yerine geçirmek" },
       ],
       examples: [
         {
-          en: "They often substitute in daily practice.",
-          tr: "Günlük pratikte sık sık substitute eylemini yaparlar.",
+          en: "You can substitute honey for sugar.",
+          tr: "Şeker **yerine** bal **kullanabilirsiniz**.",
         },
         {
-          en: "She substituted carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde substitute işlemini gerçekleştirdi.",
+          en: "Nisa substituted for the sick teacher.",
+          tr: "Nisa hasta öğretmenin **yerine girdi**.",
         },
         {
-          en: "He substitutes whenever it is needed.",
-          tr: "Gerektiğinde her zaman substitute konusunda adım atar.",
+          en: "The coach substituted Ömer in the second half.",
+          tr: "Antrenör ikinci yarıda Ömer'i **değiştirdi**.",
         },
         {
-          en: "We should learn how to substitute well.",
-          tr: "İyi bir şekilde substitute yöntemini öğrenmeliyiz.",
+          en: "Nisa substitutes oil for butter in this recipe.",
+          tr: "Nisa bu tarifte tereyağı **yerine** sıvı yağ **kullanır**.",
         },
         {
-          en: "People substitute more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi substitute.",
+          en: "Nothing can substitute for experience.",
+          tr: "Hiçbir şey deneyimin **yerini tutamaz**.",
+        },
+        {
+          en: "The word \"big\" was substituted with \"huge\".",
+          tr: "\"Big\" kelimesi \"huge\" ile **değiştirildi**.",
         },
       ],
     },
@@ -16491,20 +18471,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Görseller çok büyükse sayfalar zarar görür.",
         },
         {
-          en: "We need to suffer this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice zarar görmek gerekiyor.",
+          en: "Ömer suffers from headaches.",
+          tr: "Ömer baş ağrılarından acı çeker.",
         },
         {
-          en: "Do you usually suffer in similar situations?",
-          tr: "Benzer durumlarda genellikle zarar görmek ister misin?",
+          en: "The farm suffered badly in the storm.",
+          tr: "Çiftlik fırtınada büyük zarar gördü.",
         },
         {
-          en: "She always tries to suffer at the right moment.",
-          tr: "Doğru zamanda zarar görmek için her zaman çaba gösterir.",
+          en: "Nisa hates to see animals suffer.",
+          tr: "Nisa hayvanların acı çektiğini görmekten nefret eder.",
         },
         {
-          en: "It is important to suffer clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça zarar görmek önemlidir.",
+          en: "The company suffered heavy losses.",
+          tr: "Şirket ağır kayıplardan zarar gördü.",
+        },
+        {
+          en: "Ömer's work suffered when he was ill.",
+          tr: "Ömer hastayken işi zarar gördü.",
         },
       ],
     },
@@ -16525,20 +18509,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Karanlık mod uzun okuma seanslarına uyar.",
         },
         {
-          en: "We need to suit this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice uygun olmak gerekiyor.",
+          en: "That color really suits Nisa.",
+          tr: "O renk Nisa'ya gerçekten **yakışıyor**.",
         },
         {
-          en: "Do you usually suit in similar situations?",
-          tr: "Benzer durumlarda genellikle uygun olmak ister misin?",
+          en: "Does Friday suit you, Ömer?",
+          tr: "Cuma sana uygun mu, Ömer?",
         },
         {
-          en: "She always tries to suit at the right moment.",
-          tr: "Doğru zamanda uygun olmak için her zaman çaba gösterir.",
+          en: "City life doesn't suit Ömer.",
+          tr: "Şehir hayatı Ömer'e uymuyor.",
         },
         {
-          en: "It is important to suit clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça uygun olmak önemlidir.",
+          en: "Short hair suits Nisa's face.",
+          tr: "Kısa saç Nisa'nın yüzüne uyuyor.",
+        },
+        {
+          en: "Choose a time that suits everyone.",
+          tr: "Herkese uygun bir saat seçin.",
         },
       ],
     },
@@ -16573,38 +18561,46 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "The teacher summed up the lesson at the end.",
           tr: "Öğretmen dersin sonunda konuyu özetledi.",
         },
+        {
+          en: "Nisa summed up the meeting in two sentences.",
+          tr: "Nisa toplantıyı iki cümleyle özetledi.",
+        },
       ],
     },
     {
       id: "1-499",
       en: "supervise",
-      tr: "supervise",
+      tr: "denetlemek, nezaret etmek",
       verbType: "Main Verb",
       pronunciation: "supervise",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "supervise" },
+        { partOfSpeech: "fiil", tr: "denetlemek, nezaret etmek" },
       ],
       examples: [
         {
-          en: "They often supervise in daily practice.",
-          tr: "Günlük pratikte sık sık supervise eylemini yaparlar.",
+          en: "Nisa supervises ten nurses.",
+          tr: "Nisa on hemşireye **nezaret ediyor**.",
         },
         {
-          en: "She supervised carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde supervise işlemini gerçekleştirdi.",
+          en: "Ömer supervised the building work.",
+          tr: "Ömer inşaat işini **denetledi**.",
         },
         {
-          en: "He supervises whenever it is needed.",
-          tr: "Gerektiğinde her zaman supervise konusunda adım atar.",
+          en: "Young children must be supervised near water.",
+          tr: "Küçük çocuklar suyun yakınında **gözetim altında** olmalı.",
         },
         {
-          en: "We should learn how to supervise well.",
-          tr: "İyi bir şekilde supervise yöntemini öğrenmeliyiz.",
+          en: "Who is supervising the exam?",
+          tr: "Sınavda kim **gözetmenlik yapıyor**?",
         },
         {
-          en: "People supervise more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi supervise.",
+          en: "A professor supervised Nisa's research.",
+          tr: "Nisa'nın araştırmasını bir profesör **yönetti**.",
+        },
+        {
+          en: "Ömer was asked to supervise the new workers.",
+          tr: "Ömer'den yeni işçileri **denetlemesi** istendi.",
         },
       ],
     },
@@ -16625,20 +18621,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Tedarikçiler donanımı zamanında sağlar.",
         },
         {
-          en: "We need to supply this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice sağlamak gerekiyor.",
+          en: "Ömer's farm supplies milk to the town.",
+          tr: "Ömer'in çiftliği kasabaya süt sağlıyor.",
         },
         {
-          en: "Do you usually supply in similar situations?",
-          tr: "Benzer durumlarda genellikle sağlamak ister misin?",
+          en: "The school supplies all the books.",
+          tr: "Bütün kitapları okul sağlıyor.",
         },
         {
-          en: "She always tries to supply at the right moment.",
-          tr: "Doğru zamanda sağlamak için her zaman çaba gösterir.",
+          en: "Nisa supplied the drinks for the party.",
+          tr: "Partinin içeceklerini Nisa sağladı.",
         },
         {
-          en: "It is important to supply clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça sağlamak önemlidir.",
+          en: "The river supplies water to three cities.",
+          tr: "Nehir üç şehre su sağlıyor.",
+        },
+        {
+          en: "This company supplies furniture to hotels.",
+          tr: "Bu şirket otellere mobilya tedarik ediyor.",
         },
       ],
     },
@@ -16659,20 +18659,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Minimal uygulamalar düşük bant genişliğinde ayakta kalır.",
         },
         {
-          en: "We need to survive this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice ayakta kalmak gerekiyor.",
+          en: "Ömer survived the accident without a scratch.",
+          tr: "Ömer kazadan burnu bile kanamadan **sağ çıktı**.",
         },
         {
-          en: "Do you usually survive in similar situations?",
-          tr: "Benzer durumlarda genellikle ayakta kalmak ister misin?",
+          en: "Camels can survive for days without water.",
+          tr: "Develer günlerce susuz hayatta kalabilir.",
         },
         {
-          en: "She always tries to survive at the right moment.",
-          tr: "Doğru zamanda ayakta kalmak için her zaman çaba gösterir.",
+          en: "Nisa's shop survived the crisis.",
+          tr: "Nisa'nın dükkânı krizde ayakta kaldı.",
         },
         {
-          en: "It is important to survive clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça ayakta kalmak önemlidir.",
+          en: "Only one tree survived the fire.",
+          tr: "Yangından yalnızca bir ağaç **kurtuldu**.",
+        },
+        {
+          en: "They survived on fish and rainwater.",
+          tr: "Balık ve yağmur suyuyla hayatta kaldılar.",
         },
       ],
     },
@@ -16692,20 +18696,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Kayıtlar bir bellek sızıntısından şüphelenir.",
         },
         {
-          en: "We need to suspect this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice şüphelenmek gerekiyor.",
+          en: "Nisa suspected that something was wrong.",
+          tr: "Nisa bir şeylerin ters gittiğinden şüphelendi.",
         },
         {
-          en: "Do you usually suspect in similar situations?",
-          tr: "Benzer durumlarda genellikle şüphelenmek ister misin?",
+          en: "The police suspect the driver of lying.",
+          tr: "Polis sürücünün yalan söylediğinden şüpheleniyor.",
         },
         {
-          en: "She always tries to suspect at the right moment.",
-          tr: "Doğru zamanda şüphelenmek için her zaman çaba gösterir.",
+          en: "Ömer suspects that the dog ate the cake.",
+          tr: "Ömer pastayı köpeğin yediğinden şüpheleniyor.",
         },
         {
-          en: "It is important to suspect clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça şüphelenmek önemlidir.",
+          en: "Nobody suspected the quiet gardener.",
+          tr: "Sessiz bahçıvandan kimse şüphelenmedi.",
+        },
+        {
+          en: "I suspect that Nisa already knows.",
+          tr: "Nisa'nın zaten bildiğinden şüpheleniyorum.",
         },
       ],
     },
@@ -16726,53 +18734,61 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Yöneticiler pasif hesapları askıya alır.",
         },
         {
-          en: "We need to suspend this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice askıya almak gerekiyor.",
+          en: "The match was suspended because of rain.",
+          tr: "Maç yağmur yüzünden ertelendi.",
         },
         {
-          en: "Do you usually suspend in similar situations?",
-          tr: "Benzer durumlarda genellikle askıya almak ister misin?",
+          en: "They suspended the bus service for a week.",
+          tr: "Otobüs seferlerini bir hafta askıya aldılar.",
         },
         {
-          en: "She always tries to suspend at the right moment.",
-          tr: "Doğru zamanda askıya almak için her zaman çaba gösterir.",
+          en: "A lamp was suspended from the ceiling.",
+          tr: "Tavandan bir lamba **sarkıyordu**.",
         },
         {
-          en: "It is important to suspend clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça askıya almak önemlidir.",
+          en: "The airline suspended all flights.",
+          tr: "Havayolu bütün uçuşları askıya aldı.",
+        },
+        {
+          en: "The player was suspended for three games.",
+          tr: "Oyuncu üç maç için kadrodan askıya alındı.",
         },
       ],
     },
     {
       id: "1-504",
       en: "swallow",
-      tr: "swallow",
+      tr: "yutmak",
       verbType: "Main Verb",
       pronunciation: "swallow",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "swallow" },
+        { partOfSpeech: "fiil", tr: "yutmak" },
       ],
       examples: [
         {
-          en: "They often swallow in daily practice.",
-          tr: "Günlük pratikte sık sık swallow eylemini yaparlar.",
+          en: "Nisa swallowed the pill with some water.",
+          tr: "Nisa hapı biraz suyla **yuttu**.",
         },
         {
-          en: "She swallowed carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde swallow işlemini gerçekleştirdi.",
+          en: "It hurts when Ömer swallows.",
+          tr: "Ömer **yutkununca** canı acıyor.",
         },
         {
-          en: "He swallows whenever it is needed.",
-          tr: "Gerektiğinde her zaman swallow konusunda adım atar.",
+          en: "The snake swallowed the egg whole.",
+          tr: "Yılan yumurtayı bütün hâlde **yuttu**.",
         },
         {
-          en: "We should learn how to swallow well.",
-          tr: "İyi bir şekilde swallow yöntemini öğrenmeliyiz.",
+          en: "Ömer swallowed his pride and apologized.",
+          tr: "Ömer gururunu **yutup** özür diledi.",
         },
         {
-          en: "People swallow more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi swallow.",
+          en: "Don't swallow the seeds, Nisa.",
+          tr: "Çekirdekleri **yutma**, Nisa.",
+        },
+        {
+          en: "Ömer swallowed a fly while cycling.",
+          tr: "Ömer bisiklet sürerken bir sinek **yuttu**.",
         },
       ],
     },
@@ -16805,41 +18821,49 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Tanıklar ifade vermeden önce yemin eder.",
         },
         {
-          en: "She swore never to return there.",
-          tr: "Oraya bir daha dönmemeye yemin etti.",
+          en: "Nisa swore never to return there.",
+          tr: "Nisa oraya bir daha dönmemeye yemin etti.",
+        },
+        {
+          en: "Ömer swore that he was telling the truth.",
+          tr: "Ömer doğruyu söylediğine yemin etti.",
         },
       ],
     },
     {
       id: "1-506",
       en: "sweat",
-      tr: "sweat",
+      tr: "terlemek",
       verbType: "Main Verb",
       pronunciation: "sweat",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "sweat" },
+        { partOfSpeech: "fiil", tr: "terlemek" },
       ],
       examples: [
         {
-          en: "They often sweat in daily practice.",
-          tr: "Günlük pratikte sık sık sweat eylemini yaparlar.",
+          en: "Ömer sweats a lot when he plays tennis.",
+          tr: "Ömer tenis oynarken çok **terler**.",
         },
         {
-          en: "She sweated carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde sweat işlemini gerçekleştirdi.",
+          en: "Nisa was sweating in her winter coat.",
+          tr: "Nisa kışlık paltosunun içinde **terliyordu**.",
         },
         {
-          en: "He sweats whenever it is needed.",
-          tr: "Gerektiğinde her zaman sweat konusunda adım atar.",
+          en: "Horses sweat, but dogs hardly do.",
+          tr: "Atlar **terler** ama köpekler neredeyse hiç **terlemez**.",
         },
         {
-          en: "We should learn how to sweat well.",
-          tr: "İyi bir şekilde sweat yöntemini öğrenmeliyiz.",
+          en: "Ömer sweated through the long interview.",
+          tr: "Ömer uzun mülakat boyunca **terledi**.",
         },
         {
-          en: "People sweat more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi sweat.",
+          en: "My hands sweat when I am nervous.",
+          tr: "Gergin olunca ellerim **terler**.",
+        },
+        {
+          en: "You sweat to keep your body cool.",
+          tr: "Vücudunuzu serin tutmak için **terlersiniz**.",
         },
       ],
     },
@@ -16855,8 +18879,8 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He sweeps the kitchen floor every night.",
-          tr: "Her gece mutfak zeminini süpürür.",
+          en: "Ömer sweeps the kitchen floor every night.",
+          tr: "Ömer her gece mutfak zeminini süpürür.",
         },
         {
           en: "You need to sweep this week.",
@@ -16873,6 +18897,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "The student wants to sweep in the evening.",
           tr: "Öğrenci akşam süpürmek istiyor.",
+        },
+        {
+          en: "Nisa swept the leaves off the path.",
+          tr: "Nisa yoldaki yaprakları süpürdü.",
         },
       ],
     },
@@ -16893,11 +18921,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The river swelled after the rain.",
-          tr: "Yağmurdan sonra nehir kabardı.",
+          tr: "Yağmurdan sonra nehir **kabardı**.",
         },
         {
           en: "The crowd swelled to thousands.",
-          tr: "Kalabalık binlere ulaştı.",
+          tr: "Kalabalık binlere **ulaştı**.",
         },
         {
           en: "Her eyes swelled from crying.",
@@ -16905,7 +18933,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The music swelled at the end.",
-          tr: "Müzik sonda yükseldi.",
+          tr: "Müzik sonda **yükseldi**.",
+        },
+        {
+          en: "Ömer's ankle swelled after the fall.",
+          tr: "Düştükten sonra Ömer'in ayak bileği şişti.",
         },
       ],
     },
@@ -16927,19 +18959,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The door swung open in the wind.",
-          tr: "Kapı rüzgarda açıldı.",
+          tr: "Kapı rüzgarda **açıldı**.",
         },
         {
-          en: "She swung her bag happily.",
-          tr: "Çantasını neşeyle salladı.",
+          en: "Nisa swung her bag happily.",
+          tr: "Nisa çantasını neşeyle salladı.",
         },
         {
           en: "Prices swing sharply each season.",
-          tr: "Fiyatlar her mevsim keskin şekilde dalgalanır.",
+          tr: "Fiyatlar her mevsim keskin şekilde **dalgalanır**.",
         },
         {
           en: "He swung the bat and missed.",
-          tr: "Sopayı savurdu ama ıskaladı.",
+          tr: "Sopayı **savurdu** ama ıskaladı.",
+        },
+        {
+          en: "The monkey swung from branch to branch.",
+          tr: "Maymun daldan dala sallandı.",
         },
       ],
     },
@@ -16960,20 +18996,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Kullanıcılar tek tıkla temaları değiştirir.",
         },
         {
-          en: "We need to switch this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice değiştirmek gerekiyor.",
+          en: "Nisa switched to a cheaper phone company.",
+          tr: "Nisa daha ucuz bir telefon şirketine **geçti**.",
         },
         {
-          en: "Do you usually switch in similar situations?",
-          tr: "Benzer durumlarda genellikle değiştirmek ister misin?",
+          en: "Ömer switched seats with an old lady.",
+          tr: "Ömer yaşlı bir hanımla yer değiştirdi.",
         },
         {
-          en: "She always tries to switch at the right moment.",
-          tr: "Doğru zamanda değiştirmek için her zaman çaba gösterir.",
+          en: "The speaker switched from Turkish to English.",
+          tr: "Konuşmacı Türkçeden İngilizceye **geçti**.",
         },
         {
-          en: "It is important to switch clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça değiştirmek önemlidir.",
+          en: "Nisa switched jobs twice last year.",
+          tr: "Nisa geçen yıl iki kez iş değiştirdi.",
+        },
+        {
+          en: "Let's switch the meeting to Tuesday.",
+          tr: "Toplantıyı salıya **alalım**.",
         },
       ],
     },
@@ -16994,20 +19034,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Aynı anda tek bir hatayı ele alırız.",
         },
         {
-          en: "We need to tackle this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice ele almak gerekiyor.",
+          en: "Nisa tackled the hardest question first.",
+          tr: "Nisa önce en zor soruyu ele aldı.",
         },
         {
-          en: "Do you usually tackle in similar situations?",
-          tr: "Benzer durumlarda genellikle ele almak ister misin?",
+          en: "The city must tackle air pollution.",
+          tr: "Şehir hava kirliliği sorununu ele almalı.",
         },
         {
-          en: "She always tries to tackle at the right moment.",
-          tr: "Doğru zamanda ele almak için her zaman çaba gösterir.",
+          en: "Ömer tackled the pile of dishes after dinner.",
+          tr: "Ömer yemekten sonra bulaşık yığınını ele aldı.",
         },
         {
-          en: "It is important to tackle clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça ele almak önemlidir.",
+          en: "How should we tackle this problem?",
+          tr: "Bu sorunu nasıl çözmeliyiz?",
+        },
+        {
+          en: "The new minister promised to tackle unemployment.",
+          tr: "Yeni bakan işsizlik sorununu ele alacağına söz verdi.",
         },
       ],
     },
@@ -17023,12 +19067,12 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She tagged me in a photo on social media.",
-          tr: "Sosyal medyada bir fotoğrafta beni etiketledi.",
+          en: "Nisa tagged me in a photo on social media.",
+          tr: "Nisa sosyal medyada bir fotoğrafta beni etiketledi.",
         },
         {
           en: "All the bags were tagged with names.",
-          tr: "Bütün çantalara isim etiketi takılmıştı.",
+          tr: "Bütün çantalara isim **etiketi** takılmıştı.",
         },
         {
           en: "Scientists tagged the birds to track them.",
@@ -17040,7 +19084,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Can I tag along with you to the party?",
-          tr: "Partiye seninle takılabilir miyim?",
+          tr: "Partiye seninle **takılabilir** miyim?",
+        },
+        {
+          en: "Nisa tagged Ömer in the photo.",
+          tr: "Nisa fotoğrafta Ömer'i etiketledi.",
         },
       ],
     },
@@ -17061,20 +19109,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Devam etmek için ekrana dokun.",
         },
         {
-          en: "He tapped the glass with his finger.",
-          tr: "Parmağıyla cama hafifçe vurdu.",
+          en: "Ömer tapped the glass with his finger.",
+          tr: "Ömer parmağıyla cama hafifçe vurdu.",
         },
         {
-          en: "She tapped her foot to the music.",
-          tr: "Müziğe ayaklarıyla ritim tuttu.",
+          en: "Nisa tapped her foot to the music.",
+          tr: "Nisa müziğe ayaklarıyla **ritim tuttu**.",
         },
         {
           en: "We tapped the door gently.",
-          tr: "Kapıya nazikçe tıklattık.",
+          tr: "Kapıya nazikçe **tıklattık**.",
         },
         {
           en: "Don't tap the microphone.",
-          tr: "Mikrofona vurma.",
+          tr: "Mikrofona **vurma**.",
+        },
+        {
+          en: "Ömer tapped Nisa on the shoulder.",
+          tr: "Ömer, Nisa'nın omzuna hafifçe vurdu.",
         },
       ],
     },
@@ -17090,8 +19142,8 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He had his daughter's name tattooed on his arm.",
-          tr: "Kolunda kızının adını dövme yaptırdı.",
+          en: "Ömer had his daughter's name tattooed on his arm.",
+          tr: "Ömer kolunda kızının adını dövme yaptırdı.",
         },
         {
           en: "She tattooed a small star on her wrist.",
@@ -17109,38 +19161,46 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "Are you sure you want to get tattooed?",
           tr: "Dövme yaptırmak istediğinden emin misin?",
         },
+        {
+          en: "The sailor had a ship tattooed on his arm.",
+          tr: "Denizci koluna bir gemi dövmesi yaptırmıştı.",
+        },
       ],
     },
     {
       id: "1-515",
       en: "tease",
-      tr: "tease",
+      tr: "takılmak, kızdırmak",
       verbType: "Main Verb",
       pronunciation: "tease",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "tease" },
+        { partOfSpeech: "fiil", tr: "takılmak, kızdırmak" },
       ],
       examples: [
         {
-          en: "They often tease in daily practice.",
-          tr: "Günlük pratikte sık sık tease eylemini yaparlar.",
+          en: "Ömer's friends tease him about his hat.",
+          tr: "Arkadaşları Ömer'e şapkası yüzünden **takılır**.",
         },
         {
-          en: "She teased carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde tease işlemini gerçekleştirdi.",
+          en: "Nisa was only teasing you.",
+          tr: "Nisa sana sadece **takılıyordu**.",
         },
         {
-          en: "He teases whenever it is needed.",
-          tr: "Gerektiğinde her zaman tease konusunda adım atar.",
+          en: "Don't tease the dog, Ömer.",
+          tr: "Köpeği **kızdırma**, Ömer.",
         },
         {
-          en: "We should learn how to tease well.",
-          tr: "İyi bir şekilde tease yöntemini öğrenmeliyiz.",
+          en: "Nisa's brother teased her all the time.",
+          tr: "Erkek kardeşi Nisa'ya sürekli **takılırdı**.",
         },
         {
-          en: "People tease more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi tease.",
+          en: "They teased Ömer about his new haircut.",
+          tr: "Ömer'e yeni saç kesimi yüzünden **takıldılar**.",
+        },
+        {
+          en: "It isn't kind to tease a shy child.",
+          tr: "Utangaç bir çocuğa **sataşmak** hoş değil.",
         },
       ],
     },
@@ -17161,11 +19221,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "This period is often termed the Golden Age.",
-          tr: "Bu döneme genellikle Altın Çağ denir.",
+          tr: "Bu döneme genellikle Altın Çağ **denir**.",
         },
         {
           en: "Doctors term this condition 'insomnia'.",
-          tr: "Doktorlar bu duruma 'uykusuzluk' diyor.",
+          tr: "Doktorlar bu duruma 'uykusuzluk' **diyor**.",
         },
         {
           en: "He termed the decision unfair.",
@@ -17173,7 +19233,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "What would you term this style of music?",
-          tr: "Bu müzik tarzına ne ad verirsin?",
+          tr: "Bu müzik tarzına ne **ad verirsin**?",
+        },
+        {
+          en: "Critics termed Nisa's novel a masterpiece.",
+          tr: "Eleştirmenler Nisa'nın romanını şaheser olarak nitelendirdi.",
         },
       ],
     },
@@ -17199,7 +19263,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "She was terrified of flying.",
-          tr: "Uçmaktan ödü kopuyordu.",
+          tr: "Uçmaktan **ödü kopuyordu**.",
         },
         {
           en: "The film terrified audiences in the 1970s.",
@@ -17207,7 +19271,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "It terrifies me to think what could have happened.",
-          tr: "Neler olabileceğini düşünmek beni korkutuyor.",
+          tr: "Neler olabileceğini düşünmek beni **korkutuyor**.",
+        },
+        {
+          en: "Snakes terrify Ömer.",
+          tr: "Yılanlar Ömer'i dehşete düşürür.",
         },
       ],
     },
@@ -17224,15 +19292,15 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "The snow thawed in the afternoon.",
-          tr: "Kar öğleden sonra eridi.",
+          tr: "Kar öğleden sonra **eridi**.",
         },
         {
           en: "Thaw the meat before cooking.",
-          tr: "Eti pişirmeden önce çözdür.",
+          tr: "Eti pişirmeden önce **çözdür**.",
         },
         {
           en: "Relations between the countries have thawed.",
-          tr: "Ülkeler arasındaki ilişkiler yumuşadı.",
+          tr: "Ülkeler arasındaki ilişkiler **yumuşadı**.",
         },
         {
           en: "The lake thaws in April.",
@@ -17241,6 +19309,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "Leave the bread out to thaw.",
           tr: "Ekmeği çözülsün diye dışarıda bırak.",
+        },
+        {
+          en: "The ice on the lake thawed in March.",
+          tr: "Göldeki buz martta çözüldü.",
         },
       ],
     },
@@ -17260,20 +19332,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Kesintiler müşteri güvenini tehdit eder.",
         },
         {
-          en: "We need to threaten this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice tehdit etmek gerekiyor.",
+          en: "The noise threatens the quiet of the village.",
+          tr: "Gürültü köyün sessizliğini tehdit ediyor.",
         },
         {
-          en: "Do you usually threaten in similar situations?",
-          tr: "Benzer durumlarda genellikle tehdit etmek ister misin?",
+          en: "The robber threatened the shopkeeper with a knife.",
+          tr: "Soyguncu dükkâncıyı bıçakla tehdit etti.",
         },
         {
-          en: "She always tries to threaten at the right moment.",
-          tr: "Doğru zamanda tehdit etmek için her zaman çaba gösterir.",
+          en: "The workers threatened to go on strike.",
+          tr: "İşçiler greve gitmekle tehdit etti.",
         },
         {
-          en: "It is important to threaten clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça tehdit etmek önemlidir.",
+          en: "Pollution threatens these fish.",
+          tr: "Kirlilik bu balıkları tehdit ediyor.",
+        },
+        {
+          en: "Dark clouds threatened rain on Nisa's wedding day.",
+          tr: "Kara bulutlar Nisa'nın düğün gününü yağmurla tehdit ediyordu.",
         },
       ],
     },
@@ -17289,12 +19365,12 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He thumped the table angrily.",
-          tr: "Öfkeyle masayı yumrukladı.",
+          en: "Ömer thumped the table angrily.",
+          tr: "Ömer öfkeyle masayı yumrukladı.",
         },
         {
           en: "My heart was thumping.",
-          tr: "Kalbim güm güm atıyordu.",
+          tr: "Kalbim **güm güm atıyordu**.",
         },
         {
           en: "Someone thumped on the door.",
@@ -17302,11 +19378,15 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The music thumped all night.",
-          tr: "Müzik bütün gece gümbürdedi.",
+          tr: "Müzik bütün gece **gümbürdedi**.",
         },
         {
           en: "She thumped him on the back.",
-          tr: "Sırtına bir şaplak attı.",
+          tr: "Sırtına bir **şaplak attı**.",
+        },
+        {
+          en: "Ömer thumped the table and laughed.",
+          tr: "Ömer masayı yumruklayıp güldü.",
         },
       ],
     },
@@ -17327,7 +19407,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Trains thundered past the house.",
-          tr: "Trenler gümbürdeyerek evin önünden geçti.",
+          tr: "Trenler **gümbürdeyerek** evin önünden geçti.",
         },
         {
           en: "'Get out!' he thundered.",
@@ -17335,77 +19415,89 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Horses thundered across the field.",
-          tr: "Atlar tarlada dörtnala koştu.",
+          tr: "Atlar tarlada **dörtnala** koştu.",
         },
         {
           en: "It's starting to thunder.",
           tr: "Gök gürlemeye başladı.",
+        },
+        {
+          en: "It thundered all night, and Nisa couldn't sleep.",
+          tr: "Bütün gece gök gürledi ve Nisa uyuyamadı.",
         },
       ],
     },
     {
       id: "1-522",
       en: "tighten",
-      tr: "tighten",
+      tr: "sıkmak, sıkılaştırmak",
       verbType: "Main Verb",
       pronunciation: "tighten",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "tighten" },
+        { partOfSpeech: "fiil", tr: "sıkmak, sıkılaştırmak" },
       ],
       examples: [
         {
-          en: "They often tighten in daily practice.",
-          tr: "Günlük pratikte sık sık tighten eylemini yaparlar.",
+          en: "Ömer tightened the screws on the chair.",
+          tr: "Ömer sandalyenin vidalarını **sıktı**.",
         },
         {
-          en: "She tightened carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde tighten işlemini gerçekleştirdi.",
+          en: "Nisa tightened her grip on the rope.",
+          tr: "Nisa ipi **daha sıkı kavradı**.",
         },
         {
-          en: "He tightens whenever it is needed.",
-          tr: "Gerektiğinde her zaman tighten konusunda adım atar.",
+          en: "The government tightened the rules.",
+          tr: "Hükümet kuralları **sıkılaştırdı**.",
         },
         {
-          en: "We should learn how to tighten well.",
-          tr: "İyi bir şekilde tighten yöntemini öğrenmeliyiz.",
+          en: "Tighten your belt, Ömer.",
+          tr: "Kemerini **sık**, Ömer.",
         },
         {
-          en: "People tighten more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi tighten.",
+          en: "Security was tightened at the airport.",
+          tr: "Havalimanında güvenlik **sıkılaştırıldı**.",
+        },
+        {
+          en: "Nisa felt her throat tighten.",
+          tr: "Nisa boğazının **düğümlendiğini** hissetti.",
         },
       ],
     },
     {
       id: "1-523",
       en: "time",
-      tr: "time",
+      tr: "süresini ölçmek, zamanlamak",
       verbType: "Main Verb",
       pronunciation: "time",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "time" },
+        { partOfSpeech: "fiil", tr: "süresini ölçmek, zamanlamak" },
       ],
       examples: [
         {
-          en: "They often time in daily practice.",
-          tr: "Günlük pratikte sık sık time eylemini yaparlar.",
+          en: "Ömer timed his run with a stopwatch.",
+          tr: "Ömer koşusunu kronometreyle **ölçtü**.",
         },
         {
-          en: "She timed carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde time işlemini gerçekleştirdi.",
+          en: "Nisa timed her visit perfectly.",
+          tr: "Nisa ziyaretinin **zamanını** mükemmel **ayarladı**.",
         },
         {
-          en: "He times whenever it is needed.",
-          tr: "Gerektiğinde her zaman time konusunda adım atar.",
+          en: "The lights are timed to go off at midnight.",
+          tr: "Işıklar gece yarısı sönecek şekilde **ayarlı**.",
         },
         {
-          en: "We should learn how to time well.",
-          tr: "İyi bir şekilde time yöntemini öğrenmeliyiz.",
+          en: "The coach timed each swimmer.",
+          tr: "Antrenör her yüzücünün **süresini tuttu**.",
         },
         {
-          en: "People time more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi time.",
+          en: "Time how long it takes you to read this, Ömer.",
+          tr: "Bunu okumanın ne kadar sürdüğünü **ölç**, Ömer.",
+        },
+        {
+          en: "Nisa's joke was perfectly timed.",
+          tr: "Nisa'nın şakası tam **zamanında geldi**.",
         },
       ],
     },
@@ -17422,7 +19514,7 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Her first novel was titled 'Home'.",
-          tr: "İlk romanının adı 'Ev' idi.",
+          tr: "İlk romanının **adı** 'Ev' idi.",
         },
         {
           en: "How should I title my essay?",
@@ -17430,48 +19522,56 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The exhibition is titled 'Life in the City'.",
-          tr: "Sergi 'Şehirde Hayat' adını taşıyor.",
+          tr: "Sergi 'Şehirde Hayat' **adını taşıyor**.",
         },
         {
-          en: "He titled the song after his daughter.",
-          tr: "Şarkıya kızının adını verdi.",
+          en: "Ömer titled the song after his daughter.",
+          tr: "Ömer şarkıya kızının **adını verdi**.",
         },
         {
           en: "The report was titled 'A Plan for the Future'.",
-          tr: "Raporun başlığı 'Gelecek İçin Bir Plan' idi.",
+          tr: "Raporun **başlığı** 'Gelecek İçin Bir Plan' idi.",
+        },
+        {
+          en: "Nisa titled her poem \"Winter Morning\".",
+          tr: "Nisa şiirine \"Kış Sabahı\" başlığını koydu.",
         },
       ],
     },
     {
       id: "1-525",
       en: "tolerate",
-      tr: "tolerate",
+      tr: "tahammül etmek, göz yummak",
       verbType: "Main Verb",
       pronunciation: "tolerate",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "tolerate" },
+        { partOfSpeech: "fiil", tr: "tahammül etmek, göz yummak" },
       ],
       examples: [
         {
-          en: "They often tolerate in daily practice.",
-          tr: "Günlük pratikte sık sık tolerate eylemini yaparlar.",
+          en: "Ömer can't tolerate noise when he works.",
+          tr: "Ömer çalışırken gürültüye **tahammül edemez**.",
         },
         {
-          en: "She tolerated carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde tolerate işlemini gerçekleştirdi.",
+          en: "Nisa won't tolerate lies.",
+          tr: "Nisa yalana **tahammül etmez**.",
         },
         {
-          en: "He tolerates whenever it is needed.",
-          tr: "Gerektiğinde her zaman tolerate konusunda adım atar.",
+          en: "The school doesn't tolerate bullying.",
+          tr: "Okul zorbalığa **göz yummaz**.",
         },
         {
-          en: "We should learn how to tolerate well.",
-          tr: "İyi bir şekilde tolerate yöntemini öğrenmeliyiz.",
+          en: "This plant tolerates cold weather.",
+          tr: "Bu bitki soğuk havaya **dayanır**.",
         },
         {
-          en: "People tolerate more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi tolerate.",
+          en: "Ömer tolerated his neighbour's loud music for years.",
+          tr: "Ömer komşusunun yüksek sesli müziğine yıllarca **katlandı**.",
+        },
+        {
+          en: "Some people can't tolerate milk.",
+          tr: "Bazı insanların vücudu sütü **tolere edemez**.",
         },
       ],
     },
@@ -17506,6 +19606,10 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "The children were towing a sled.",
           tr: "Çocuklar bir kızak çekiyordu.",
         },
+        {
+          en: "A tractor towed Nisa's car out of the mud.",
+          tr: "Bir traktör Nisa'nın arabasını çamurdan çekti.",
+        },
       ],
     },
     {
@@ -17526,19 +19630,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "We traded seats on the train.",
-          tr: "Trende yerlerimizi değiştirdik.",
+          tr: "Trende yerlerimizi **değiştirdik**.",
         },
         {
           en: "He trades stocks online.",
-          tr: "İnternette hisse senedi alım satımı yapar.",
+          tr: "İnternette hisse senedi **alım satımı yapar**.",
         },
         {
           en: "They traded ideas during the meeting.",
-          tr: "Toplantıda fikir alışverişinde bulundular.",
+          tr: "Toplantıda fikir **alışverişinde bulundular**.",
         },
         {
           en: "Merchants trade spices in the market.",
-          tr: "Tüccarlar pazarda baharat satar.",
+          tr: "Tüccarlar pazarda baharat **satar**.",
+        },
+        {
+          en: "Ömer traded his old bike for a guitar.",
+          tr: "Ömer eski bisikletini bir gitarla takas etti.",
         },
       ],
     },
@@ -17558,53 +19666,61 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "İyi aydınlatma her odayı dönüştürür.",
         },
         {
-          en: "We need to transform this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice dönüştürmek gerekiyor.",
+          en: "Nisa transformed the old barn into a cafe.",
+          tr: "Nisa eski ahırı bir kafeye dönüştürdü.",
         },
         {
-          en: "Do you usually transform in similar situations?",
-          tr: "Benzer durumlarda genellikle dönüştürmek ister misin?",
+          en: "The internet has transformed the way we work.",
+          tr: "İnternet çalışma şeklimizi dönüştürdü.",
         },
         {
-          en: "She always tries to transform at the right moment.",
-          tr: "Doğru zamanda dönüştürmek için her zaman çaba gösterir.",
+          en: "A new haircut transformed Ömer.",
+          tr: "Yeni bir saç kesimi Ömer'i bambaşka birine dönüştürdü.",
         },
         {
-          en: "It is important to transform clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça dönüştürmek önemlidir.",
+          en: "Heat transforms ice into water.",
+          tr: "Isı buzu suya dönüştürür.",
+        },
+        {
+          en: "The caterpillar transformed into a butterfly.",
+          tr: "Tırtıl kelebeğe **dönüştü**.",
         },
       ],
     },
     {
       id: "1-529",
       en: "transport",
-      tr: "transport",
+      tr: "taşımak, nakletmek",
       verbType: "Main Verb",
       pronunciation: "transport",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "transport" },
+        { partOfSpeech: "fiil", tr: "taşımak, nakletmek" },
       ],
       examples: [
         {
-          en: "They often transport in daily practice.",
-          tr: "Günlük pratikte sık sık transport eylemini yaparlar.",
+          en: "Ömer transports fruit to the city market.",
+          tr: "Ömer şehir pazarına meyve **taşır**.",
         },
         {
-          en: "She transported carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde transport işlemini gerçekleştirdi.",
+          en: "Ships transport most of the world's goods.",
+          tr: "Dünyadaki malların çoğunu gemiler **taşır**.",
         },
         {
-          en: "He transports whenever it is needed.",
-          tr: "Gerektiğinde her zaman transport konusunda adım atar.",
+          en: "The patient was transported by helicopter.",
+          tr: "Hasta helikopterle **taşındı**.",
         },
         {
-          en: "We should learn how to transport well.",
-          tr: "İyi bir şekilde transport yöntemini öğrenmeliyiz.",
+          en: "Trains transport thousands of workers daily.",
+          tr: "Trenler her gün binlerce işçi **taşır**.",
         },
         {
-          en: "People transport more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi transport.",
+          en: "Nisa transported the paintings in wooden boxes.",
+          tr: "Nisa tabloları ahşap kutularda **taşıdı**.",
+        },
+        {
+          en: "The smell transported Nisa back to her childhood.",
+          tr: "Koku Nisa'yı çocukluğuna **götürdü**.",
         },
       ],
     },
@@ -17621,23 +19737,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Several people were trapped in the building.",
-          tr: "Binada birkaç kişi mahsur kaldı.",
+          tr: "Binada birkaç kişi **mahsur kaldı**.",
         },
         {
           en: "The farmer trapped the fox.",
-          tr: "Çiftçi tilkiyi tuzakla yakaladı.",
+          tr: "Çiftçi tilkiyi **tuzakla** yakaladı.",
         },
         {
-          en: "She felt trapped in her job.",
-          tr: "İşinde kapana kısılmış gibi hissediyordu.",
+          en: "Nisa felt trapped in her job.",
+          tr: "Nisa işinde **kapana kısılmış** gibi hissediyordu.",
         },
         {
           en: "Police trapped the thief in an alley.",
-          tr: "Polis hırsızı bir ara sokakta sıkıştırdı.",
+          tr: "Polis hırsızı bir ara sokakta **sıkıştırdı**.",
         },
         {
           en: "Heat is trapped by the glass roof.",
-          tr: "Isı cam çatının altında hapsoluyor.",
+          tr: "Isı cam çatının altında **hapsoluyor**.",
+        },
+        {
+          en: "Three climbers were trapped in the cave.",
+          tr: "Üç dağcı mağarada **mahsur kaldı**.",
         },
       ],
     },
@@ -17658,86 +19778,98 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Klinik küçük yaralanmaları hızlıca tedavi eder.",
         },
         {
-          en: "We need to treat this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice davranmak gerekiyor.",
+          en: "Nisa treats everyone with respect.",
+          tr: "Nisa herkese saygıyla davranır.",
         },
         {
-          en: "Do you usually treat in similar situations?",
-          tr: "Benzer durumlarda genellikle davranmak ister misin?",
+          en: "The doctor treated Ömer's burn.",
+          tr: "Doktor Ömer'in yanığını tedavi etti.",
         },
         {
-          en: "She always tries to treat at the right moment.",
-          tr: "Doğru zamanda davranmak için her zaman çaba gösterir.",
+          en: "Don't treat me like a child, Ömer.",
+          tr: "Bana çocukmuşum gibi davranma, Ömer.",
         },
         {
-          en: "It is important to treat clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça davranmak önemlidir.",
+          en: "This illness is easy to treat.",
+          tr: "Bu hastalığı tedavi etmek kolay.",
+        },
+        {
+          en: "Ömer treats his old books with care.",
+          tr: "Ömer eski kitaplarına özenle davranır.",
         },
       ],
     },
     {
       id: "1-532",
       en: "tremble",
-      tr: "tremble",
+      tr: "titremek",
       verbType: "Main Verb",
       pronunciation: "tremble",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "tremble" },
+        { partOfSpeech: "fiil", tr: "titremek" },
       ],
       examples: [
         {
-          en: "They often tremble in daily practice.",
-          tr: "Günlük pratikte sık sık tremble eylemini yaparlar.",
+          en: "Nisa's hands trembled before the speech.",
+          tr: "Konuşmadan önce Nisa'nın elleri **titredi**.",
         },
         {
-          en: "She trembled carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde tremble işlemini gerçekleştirdi.",
+          en: "The dog trembled during the storm.",
+          tr: "Köpek fırtına sırasında **titredi**.",
         },
         {
-          en: "He trembles whenever it is needed.",
-          tr: "Gerektiğinde her zaman tremble konusunda adım atar.",
+          en: "Ömer's voice trembled with anger.",
+          tr: "Ömer'in sesi öfkeden **titredi**.",
         },
         {
-          en: "We should learn how to tremble well.",
-          tr: "İyi bir şekilde tremble yöntemini öğrenmeliyiz.",
+          en: "The ground trembled for a few seconds.",
+          tr: "Yer birkaç saniye **titredi**.",
         },
         {
-          en: "People tremble more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi tremble.",
+          en: "The lost child was trembling with cold.",
+          tr: "Kayıp çocuk soğuktan **titriyordu**.",
+        },
+        {
+          en: "Nisa trembled when she opened the letter.",
+          tr: "Nisa mektubu açarken **titriyordu**.",
         },
       ],
     },
     {
       id: "1-533",
       en: "trick",
-      tr: "trick",
+      tr: "kandırmak",
       verbType: "Main Verb",
       pronunciation: "trick",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "trick" },
+        { partOfSpeech: "fiil", tr: "kandırmak" },
       ],
       examples: [
         {
-          en: "They often trick in daily practice.",
-          tr: "Günlük pratikte sık sık trick eylemini yaparlar.",
+          en: "Ömer tricked his friends with a fake spider.",
+          tr: "Ömer sahte bir örümcekle arkadaşlarını **kandırdı**.",
         },
         {
-          en: "She tricked carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde trick işlemini gerçekleştirdi.",
+          en: "The seller tricked us into paying more.",
+          tr: "Satıcı bizi **kandırıp** daha fazla ödetti.",
         },
         {
-          en: "He tricks whenever it is needed.",
-          tr: "Gerektiğinde her zaman trick konusunda adım atar.",
+          en: "Nisa isn't easily tricked.",
+          tr: "Nisa kolay **kandırılmaz**.",
         },
         {
-          en: "We should learn how to trick well.",
-          tr: "İyi bir şekilde trick yöntemini öğrenmeliyiz.",
+          en: "The fox tricked the crow in the story.",
+          tr: "Hikâyede tilki kargayı **kandırdı**.",
         },
         {
-          en: "People trick more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi trick.",
+          en: "You can't trick me again, Ömer!",
+          tr: "Beni bir daha **kandıramazsın**, Ömer!",
+        },
+        {
+          en: "Someone tried to trick Nisa on the phone.",
+          tr: "Birisi telefonda Nisa'yı **kandırmaya** çalıştı.",
         },
       ],
     },
@@ -17754,7 +19886,7 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "I need to trim my hair.",
-          tr: "Saçımın uçlarını aldırmam lazım.",
+          tr: "Saçımın **uçlarını aldırmam** lazım.",
         },
         {
           en: "He trimmed the hedge.",
@@ -17762,48 +19894,56 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Trim the fat off the meat.",
-          tr: "Etin yağını ayıkla.",
+          tr: "Etin yağını **ayıkla**.",
         },
         {
           en: "We need to trim our costs.",
-          tr: "Masraflarımızı kısmamız gerekiyor.",
+          tr: "Masraflarımızı **kısmamız** gerekiyor.",
         },
         {
           en: "She trimmed the photo before posting it.",
           tr: "Paylaşmadan önce fotoğrafı kırptı.",
+        },
+        {
+          en: "Ömer trims his beard on Sundays.",
+          tr: "Ömer sakalını pazar günleri kırpar.",
         },
       ],
     },
     {
       id: "1-535",
       en: "trip",
-      tr: "trip",
+      tr: "takılıp tökezlemek, çelme takmak",
       verbType: "Main Verb",
       pronunciation: "trip",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "trip" },
+        { partOfSpeech: "fiil", tr: "takılıp tökezlemek, çelme takmak" },
       ],
       examples: [
         {
-          en: "They often trip in daily practice.",
-          tr: "Günlük pratikte sık sık trip eylemini yaparlar.",
+          en: "Nisa tripped over the cat.",
+          tr: "Nisa kediye **takılıp tökezledi**.",
         },
         {
-          en: "She triped carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde trip işlemini gerçekleştirdi.",
+          en: "Ömer tripped on the stairs.",
+          tr: "Ömer merdivende **tökezledi**.",
         },
         {
-          en: "He trips whenever it is needed.",
-          tr: "Gerektiğinde her zaman trip konusunda adım atar.",
+          en: "Be careful not to trip on the rug.",
+          tr: "Kilime **takılmamaya** dikkat edin.",
         },
         {
-          en: "We should learn how to trip well.",
-          tr: "İyi bir şekilde trip yöntemini öğrenmeliyiz.",
+          en: "The waiter tripped and dropped the plates.",
+          tr: "Garson **takılıp** tabakları düşürdü.",
         },
         {
-          en: "People trip more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi trip.",
+          en: "Ömer tripped but didn't fall.",
+          tr: "Ömer **tökezledi** ama düşmedi.",
+        },
+        {
+          en: "Someone could trip over that bag, Nisa.",
+          tr: "Birisi o çantaya **takılabilir**, Nisa.",
         },
       ],
     },
@@ -17820,7 +19960,7 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Prices have tripled in ten years.",
-          tr: "Fiyatlar on yılda üç katına çıktı.",
+          tr: "Fiyatlar on yılda **üç katına çıktı**.",
         },
         {
           en: "The company tripled its profits.",
@@ -17828,7 +19968,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The population tripled.",
-          tr: "Nüfus üç katına çıktı.",
+          tr: "Nüfus **üç katına çıktı**.",
         },
         {
           en: "Triple the recipe for a big party.",
@@ -17836,7 +19976,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Sales tripled after the advert.",
-          tr: "Reklamdan sonra satışlar üçe katlandı.",
+          tr: "Reklamdan sonra satışlar **üçe katlandı**.",
+        },
+        {
+          en: "Nisa's shop tripled its sales in December.",
+          tr: "Nisa'nın dükkânı aralıkta satışlarını üç katına çıkardı.",
         },
       ],
     },
@@ -17857,7 +20001,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "What's troubling you?",
-          tr: "Seni ne üzüyor?",
+          tr: "Seni ne **üzüyor**?",
         },
         {
           en: "Her back has been troubling her for weeks.",
@@ -17869,7 +20013,11 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Don't trouble yourself — I'll do it.",
-          tr: "Sen zahmet etme, ben yaparım.",
+          tr: "Sen **zahmet etme**, ben yaparım.",
+        },
+        {
+          en: "What is troubling you, Ömer?",
+          tr: "Seni endişelendiren ne, Ömer?",
         },
       ],
     },
@@ -17885,24 +20033,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He troubleshoots computer problems for a living.",
-          tr: "Bilgisayar sorunlarını gidererek geçimini sağlıyor.",
+          en: "Ömer troubleshoots computer problems for a living.",
+          tr: "Ömer bilgisayar sorunlarını gidererek geçimini sağlıyor.",
         },
         {
           en: "Let's troubleshoot the printer.",
-          tr: "Yazıcının sorununu bulalım.",
+          tr: "Yazıcının **sorununu bulalım**.",
         },
         {
           en: "Try these steps to troubleshoot the problem.",
           tr: "Sorunu gidermek için bu adımları dene.",
         },
         {
-          en: "She spent an hour troubleshooting the network.",
-          tr: "Ağ sorununu çözmek için bir saat uğraştı.",
+          en: "Nisa spent an hour troubleshooting the network.",
+          tr: "Nisa ağ **sorununu çözmek** için bir saat uğraştı.",
         },
         {
           en: "The guide helps you troubleshoot common errors.",
-          tr: "Kılavuz yaygın hataları gidermene yardım ediyor.",
+          tr: "Kılavuz yaygın hataları **gidermene** yardım ediyor.",
+        },
+        {
+          en: "A young technician troubleshot Nisa's printer over the phone.",
+          tr: "Genç bir teknisyen Nisa'nın yazıcısındaki sorunu telefonda giderdi.",
         },
       ],
     },
@@ -17923,19 +20075,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "He tugged the door but it wouldn't open.",
-          tr: "Kapıyı çekti ama açılmadı.",
+          tr: "Kapıyı **çekti** ama açılmadı.",
         },
         {
           en: "The dog tugged on its lead.",
           tr: "Köpek tasmasını çekiştirdi.",
         },
         {
-          en: "She tugged off her boots.",
-          tr: "Botlarını çekip çıkardı.",
+          en: "Nisa tugged off her boots.",
+          tr: "Nisa botlarını **çekip** çıkardı.",
         },
         {
           en: "It tugged at my heart.",
-          tr: "Bu yüreğime dokundu.",
+          tr: "Bu **yüreğime dokundu**.",
+        },
+        {
+          en: "The child tugged at Nisa's sleeve.",
+          tr: "Çocuk Nisa'nın kolunu çekiştirdi.",
         },
       ],
     },
@@ -17956,118 +20112,134 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "His eyes twinkled when he laughed.",
-          tr: "Gülünce gözleri parlıyordu.",
+          tr: "Gülünce gözleri **parlıyordu**.",
         },
         {
           en: "Lights twinkled on the Christmas tree.",
-          tr: "Yılbaşı ağacında ışıklar yanıp sönüyordu.",
+          tr: "Yılbaşı ağacında ışıklar **yanıp sönüyordu**.",
         },
         {
           en: "The city twinkled below us.",
-          tr: "Şehir aşağıda ışıl ışıl parlıyordu.",
+          tr: "Şehir aşağıda **ışıl ışıl parlıyordu**.",
         },
         {
           en: "Twinkle, twinkle, little star.",
-          tr: "Parla parla küçük yıldız.",
+          tr: "**Parla parla** küçük yıldız.",
+        },
+        {
+          en: "Thousands of stars twinkled above Ömer's tent.",
+          tr: "Ömer'in çadırının üzerinde binlerce yıldız parıldıyordu.",
         },
       ],
     },
     {
       id: "1-541",
       en: "underestimate",
-      tr: "underestimate",
+      tr: "hafife almak, küçümsemek",
       verbType: "Main Verb",
       pronunciation: "underestimate",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "underestimate" },
+        { partOfSpeech: "fiil", tr: "hafife almak, küçümsemek" },
       ],
       examples: [
         {
-          en: "They often underestimate in daily practice.",
-          tr: "Günlük pratikte sık sık underestimate eylemini yaparlar.",
+          en: "Never underestimate Nisa.",
+          tr: "Nisa'yı asla **küçümseme**.",
         },
         {
-          en: "She underestimated carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde underestimate işlemini gerçekleştirdi.",
+          en: "Ömer underestimated the cost of the repairs.",
+          tr: "Ömer tamirin maliyetini **olduğundan az tahmin etti**.",
         },
         {
-          en: "He underestimates whenever it is needed.",
-          tr: "Gerektiğinde her zaman underestimate konusunda adım atar.",
+          en: "They underestimated the strength of the storm.",
+          tr: "Fırtınanın gücünü **hafife aldılar**.",
         },
         {
-          en: "We should learn how to underestimate well.",
-          tr: "İyi bir şekilde underestimate yöntemini öğrenmeliyiz.",
+          en: "People often underestimate quiet students.",
+          tr: "İnsanlar sessiz öğrencileri sık sık **küçümser**.",
         },
         {
-          en: "People underestimate more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi underestimate.",
+          en: "Ömer underestimated how cold it would be.",
+          tr: "Ömer havanın ne kadar soğuk olacağını **hafife aldı**.",
+        },
+        {
+          en: "Don't underestimate the power of sleep.",
+          tr: "Uykunun gücünü **hafife almayın**.",
         },
       ],
     },
     {
       id: "1-542",
       en: "undo",
-      tr: "undo",
+      tr: "çözmek, geri almak",
       verbType: "Main Verb",
       pronunciation: "undo",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "undo" },
+        { partOfSpeech: "fiil", tr: "çözmek, geri almak" },
       ],
       examples: [
         {
-          en: "They often undo in daily practice.",
-          tr: "Günlük pratikte sık sık undo eylemini yaparlar.",
+          en: "Nisa undid the top button of her shirt.",
+          tr: "Nisa gömleğinin üst düğmesini **çözdü**.",
         },
         {
-          en: "She undoed carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde undo işlemini gerçekleştirdi.",
+          en: "Ömer couldn't undo the knot.",
+          tr: "Ömer düğümü **çözemedi**.",
         },
         {
-          en: "He undoes whenever it is needed.",
-          tr: "Gerektiğinde her zaman undo konusunda adım atar.",
+          en: "Click here to undo the last change.",
+          tr: "Son değişikliği **geri almak** için buraya tıklayın.",
         },
         {
-          en: "We should learn how to undo well.",
-          tr: "İyi bir şekilde undo yöntemini öğrenmeliyiz.",
+          en: "You can't undo the past, Nisa.",
+          tr: "Geçmişi **geri alamazsın**, Nisa.",
         },
         {
-          en: "People undo more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi undo.",
+          en: "One mistake can undo years of work.",
+          tr: "Tek bir hata yılların emeğini **boşa çıkarabilir**.",
+        },
+        {
+          en: "Ömer undid the straps on his bag.",
+          tr: "Ömer çantasının kayışlarını **çözdü**.",
         },
       ],
     },
     {
       id: "1-543",
       en: "unlock",
-      tr: "unlock",
+      tr: "kilidini açmak",
       verbType: "Main Verb",
       pronunciation: "unlock",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "unlock" },
+        { partOfSpeech: "fiil", tr: "kilidini açmak" },
       ],
       examples: [
         {
-          en: "They often unlock in daily practice.",
-          tr: "Günlük pratikte sık sık unlock eylemini yaparlar.",
+          en: "Ömer unlocked the door with his spare key.",
+          tr: "Ömer kapıyı yedek anahtarıyla **açtı**.",
         },
         {
-          en: "She unlocked carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde unlock işlemini gerçekleştirdi.",
+          en: "Nisa unlocks her phone with her thumb.",
+          tr: "Nisa telefonunun **kilidini** başparmağıyla **açar**.",
         },
         {
-          en: "He unlocks whenever it is needed.",
-          tr: "Gerektiğinde her zaman unlock konusunda adım atar.",
+          en: "The guard unlocked the gate at eight.",
+          tr: "Görevli kapının **kilidini** sekizde **açtı**.",
         },
         {
-          en: "We should learn how to unlock well.",
-          tr: "İyi bir şekilde unlock yöntemini öğrenmeliyiz.",
+          en: "Can you unlock the car, Ömer?",
+          tr: "Arabanın **kilidini açar** mısın, Ömer?",
         },
         {
-          en: "People unlock more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi unlock.",
+          en: "Someone left the back door unlocked.",
+          tr: "Birisi arka kapının **kilidini açık** bırakmış.",
+        },
+        {
+          en: "Good teachers unlock their students' potential.",
+          tr: "İyi öğretmenler öğrencilerinin potansiyelini **açığa çıkarır**.",
         },
       ],
     },
@@ -18087,12 +20259,12 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Bu düğümü çözebilir misin?",
         },
         {
-          en: "He untied his shoes and took them off.",
-          tr: "Ayakkabılarının bağcıklarını çözüp çıkardı.",
+          en: "Ömer untied his shoes and took them off.",
+          tr: "Ömer ayakkabılarının bağcıklarını çözüp çıkardı.",
         },
         {
-          en: "She untied the boat and pushed it into the water.",
-          tr: "Tekneyi çözüp suya itti.",
+          en: "Nisa untied the boat and pushed it into the water.",
+          tr: "Nisa tekneyi çözüp suya itti.",
         },
         {
           en: "Untie the dog before you go inside.",
@@ -18101,6 +20273,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "The prisoner managed to untie his hands.",
           tr: "Mahkum ellerini çözmeyi başardı.",
+        },
+        {
+          en: "Nisa untied her shoes and walked on the grass.",
+          tr: "Nisa ayakkabılarının bağını çözüp çimende yürüdü.",
         },
       ],
     },
@@ -18121,53 +20297,61 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Sunucuları her yıl yükseltiriz.",
         },
         {
-          en: "We need to upgrade this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice yükseltmek gerekiyor.",
+          en: "Ömer upgraded his computer last month.",
+          tr: "Ömer geçen ay bilgisayarını yükseltti.",
         },
         {
-          en: "Do you usually upgrade in similar situations?",
-          tr: "Benzer durumlarda genellikle yükseltmek ister misin?",
+          en: "The airline upgraded Nisa to first class.",
+          tr: "Havayolu Nisa'yı birinci sınıfa yükseltti.",
         },
         {
-          en: "She always tries to upgrade at the right moment.",
-          tr: "Doğru zamanda yükseltmek için her zaman çaba gösterir.",
+          en: "The hotel is upgrading its rooms.",
+          tr: "Otel odalarını **yeniliyor**.",
         },
         {
-          en: "It is important to upgrade clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça yükseltmek önemlidir.",
+          en: "You need to upgrade the software.",
+          tr: "Yazılımı yükseltmeniz gerekiyor.",
+        },
+        {
+          en: "Nisa upgraded to a bigger flat.",
+          tr: "Nisa daha büyük bir daireye geçip standardını yükseltti.",
         },
       ],
     },
     {
       id: "1-546",
       en: "upset",
-      tr: "upset",
+      tr: "üzmek, altüst etmek",
       verbType: "Main Verb",
       pronunciation: "upset",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "upset" },
+        { partOfSpeech: "fiil", tr: "üzmek, altüst etmek" },
       ],
       examples: [
         {
-          en: "They often upset in daily practice.",
-          tr: "Günlük pratikte sık sık upset eylemini yaparlar.",
+          en: "Ömer's words upset Nisa.",
+          tr: "Ömer'in sözleri Nisa'yı **üzdü**.",
         },
         {
-          en: "She upseted carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde upset işlemini gerçekleştirdi.",
+          en: "The sad ending upset the children.",
+          tr: "Hüzünlü son çocukları **üzdü**.",
         },
         {
-          en: "He upsets whenever it is needed.",
-          tr: "Gerektiğinde her zaman upset konusunda adım atar.",
+          en: "Don't upset your sister, Ömer.",
+          tr: "Kız kardeşini **üzme**, Ömer.",
         },
         {
-          en: "We should learn how to upset well.",
-          tr: "İyi bir şekilde upset yöntemini öğrenmeliyiz.",
+          en: "The bad weather upset our plans.",
+          tr: "Kötü hava planlarımızı **bozdu**.",
         },
         {
-          en: "People upset more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi upset.",
+          en: "It upsets Nisa when people shout.",
+          tr: "İnsanların bağırması Nisa'yı **üzer**.",
+        },
+        {
+          en: "Spicy food upsets Ömer's stomach.",
+          tr: "Baharatlı yemek Ömer'in midesini **bozar**.",
         },
       ],
     },
@@ -18191,8 +20375,8 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Yangın alarmından sonra bina boşaltıldı.",
         },
         {
-          en: "He vacated his seat for an old woman.",
-          tr: "Yerini yaşlı bir kadına bıraktı.",
+          en: "Ömer vacated his seat for an old woman.",
+          tr: "Ömer yerini yaşlı bir kadına **bıraktı**.",
         },
         {
           en: "They must vacate the flat next month.",
@@ -18201,6 +20385,10 @@ export const vocabularyCategory1: VocabularyCategory = {
         {
           en: "The position was vacated last year.",
           tr: "Görev geçen yıl boşaldı.",
+        },
+        {
+          en: "Guests must vacate their rooms by eleven.",
+          tr: "Konuklar odalarını on bire kadar boşaltmalı.",
         },
       ],
     },
@@ -18225,81 +20413,93 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Validate your ticket before boarding.",
-          tr: "Binmeden önce biletinizi okutun.",
+          tr: "Binmeden önce biletinizi **okutun**.",
         },
         {
-          en: "She needed someone to validate her feelings.",
-          tr: "Duygularını onaylayacak birine ihtiyacı vardı.",
+          en: "Nisa needed someone to validate her feelings.",
+          tr: "Nisa'nın duygularını onaylayacak birine ihtiyacı vardı.",
         },
         {
           en: "The data has not been validated yet.",
           tr: "Veriler henüz doğrulanmadı.",
+        },
+        {
+          en: "The new study validates Nisa's theory.",
+          tr: "Yeni çalışma Nisa'nın teorisini doğruluyor.",
         },
       ],
     },
     {
       id: "1-549",
       en: "value",
-      tr: "value",
+      tr: "değer vermek, değer biçmek",
       verbType: "Main Verb",
       pronunciation: "value",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "value" },
+        { partOfSpeech: "fiil", tr: "değer vermek, değer biçmek" },
       ],
       examples: [
         {
-          en: "They often value in daily practice.",
-          tr: "Günlük pratikte sık sık value eylemini yaparlar.",
+          en: "Nisa values honesty above everything.",
+          tr: "Nisa dürüstlüğe her şeyden çok **değer verir**.",
         },
         {
-          en: "She valued carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde value işlemini gerçekleştirdi.",
+          en: "Ömer values his free time.",
+          tr: "Ömer boş zamanına **değer verir**.",
         },
         {
-          en: "He values whenever it is needed.",
-          tr: "Gerektiğinde her zaman value konusunda adım atar.",
+          en: "An expert valued the ring at 2,000 dollars.",
+          tr: "Bir uzman yüzüğe 2.000 dolar **değer biçti**.",
         },
         {
-          en: "We should learn how to value well.",
-          tr: "İyi bir şekilde value yöntemini öğrenmeliyiz.",
+          en: "Nisa values Ömer's opinion.",
+          tr: "Nisa, Ömer'in görüşüne **değer verir**.",
         },
         {
-          en: "People value more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi value.",
+          en: "Good companies value their workers.",
+          tr: "İyi şirketler çalışanlarına **değer verir**.",
+        },
+        {
+          en: "The house was valued last week.",
+          tr: "Eve geçen hafta **değer biçildi**.",
         },
       ],
     },
     {
       id: "1-550",
       en: "vanish",
-      tr: "vanish",
+      tr: "yok olmak, kaybolmak",
       verbType: "Main Verb",
       pronunciation: "vanish",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "vanish" },
+        { partOfSpeech: "fiil", tr: "yok olmak, kaybolmak" },
       ],
       examples: [
         {
-          en: "They often vanish in daily practice.",
-          tr: "Günlük pratikte sık sık vanish eylemini yaparlar.",
+          en: "The magician vanished in a cloud of smoke.",
+          tr: "Sihirbaz bir duman bulutu içinde **yok oldu**.",
         },
         {
-          en: "She vanished carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde vanish işlemini gerçekleştirdi.",
+          en: "Ömer's keys have vanished again.",
+          tr: "Ömer'in anahtarları yine **ortadan kayboldu**.",
         },
         {
-          en: "He vanishes whenever it is needed.",
-          tr: "Gerektiğinde her zaman vanish konusunda adım atar.",
+          en: "Nisa's smile vanished when she read the letter.",
+          tr: "Mektubu okuyunca Nisa'nın gülümsemesi **kayboldu**.",
         },
         {
-          en: "We should learn how to vanish well.",
-          tr: "İyi bir şekilde vanish yöntemini öğrenmeliyiz.",
+          en: "The plane vanished from the radar.",
+          tr: "Uçak radardan **kayboldu**.",
         },
         {
-          en: "People vanish more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi vanish.",
+          en: "Many old traditions are vanishing.",
+          tr: "Birçok eski gelenek **yok oluyor**.",
+        },
+        {
+          en: "The cake vanished in five minutes.",
+          tr: "Pasta beş dakikada **yok oldu**.",
         },
       ],
     },
@@ -18320,20 +20520,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Fiyatlar bölgeye ve plana göre değişir.",
         },
         {
-          en: "We need to vary this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice değişmek gerekiyor.",
+          en: "Prices vary from shop to shop.",
+          tr: "Fiyatlar dükkândan dükkâna değişir.",
         },
         {
-          en: "Do you usually vary in similar situations?",
-          tr: "Benzer durumlarda genellikle değişmek ister misin?",
+          en: "Nisa varies her route to work.",
+          tr: "Nisa işe gidiş yolunu değiştirir.",
         },
         {
-          en: "She always tries to vary at the right moment.",
-          tr: "Doğru zamanda değişmek için her zaman çaba gösterir.",
+          en: "The weather varies a lot in spring.",
+          tr: "İlkbaharda hava çok değişir.",
         },
         {
-          en: "It is important to vary clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça değişmek önemlidir.",
+          en: "Opinions vary on this subject.",
+          tr: "Bu konuda görüşler farklılık gösterir.",
+        },
+        {
+          en: "Ömer's mood varies from day to day.",
+          tr: "Ömer'in ruh hâli günden güne değişir.",
         },
       ],
     },
@@ -18354,85 +20558,97 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "I can't visualize what the room will look like.",
-          tr: "Odanın nasıl görüneceğini gözümde canlandıramıyorum.",
+          tr: "Odanın nasıl görüneceğini **gözümde canlandıramıyorum**.",
         },
         {
           en: "Athletes visualize winning before a race.",
-          tr: "Sporcular yarıştan önce kazanmayı hayal eder.",
+          tr: "Sporcular yarıştan önce kazanmayı **hayal eder**.",
         },
         {
           en: "The chart helps us visualize the data.",
-          tr: "Grafik verileri görselleştirmemize yardım ediyor.",
+          tr: "Grafik verileri **görselleştirmemize** yardım ediyor.",
         },
         {
           en: "Close your eyes and visualize the sea.",
-          tr: "Gözlerini kapat ve denizi hayal et.",
+          tr: "Gözlerini kapat ve denizi **hayal et**.",
+        },
+        {
+          en: "Nisa visualized her new kitchen before she drew it.",
+          tr: "Nisa yeni mutfağını çizmeden önce gözünde canlandırdı.",
         },
       ],
     },
     {
       id: "1-553",
       en: "wander",
-      tr: "wander",
+      tr: "dolaşmak, uzaklaşmak",
       verbType: "Main Verb",
       pronunciation: "wander",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "wander" },
+        { partOfSpeech: "fiil", tr: "dolaşmak, uzaklaşmak" },
       ],
       examples: [
         {
-          en: "They often wander in daily practice.",
-          tr: "Günlük pratikte sık sık wander eylemini yaparlar.",
+          en: "Ömer wandered through the old streets.",
+          tr: "Ömer eski sokaklarda **dolaştı**.",
         },
         {
-          en: "She wandered carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde wander işlemini gerçekleştirdi.",
+          en: "Nisa wandered around the market for hours.",
+          tr: "Nisa saatlerce pazarda **gezindi**.",
         },
         {
-          en: "He wanders whenever it is needed.",
-          tr: "Gerektiğinde her zaman wander konusunda adım atar.",
+          en: "The child wandered away from his parents.",
+          tr: "Çocuk anne babasından **uzaklaştı**.",
         },
         {
-          en: "We should learn how to wander well.",
-          tr: "İyi bir şekilde wander yöntemini öğrenmeliyiz.",
+          en: "Ömer's mind wandered during the lecture.",
+          tr: "Ders sırasında Ömer'in **aklı başka yerlere gitti**.",
         },
         {
-          en: "People wander more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi wander.",
+          en: "Cows were wandering along the road.",
+          tr: "İnekler yol boyunca **dolaşıyordu**.",
+        },
+        {
+          en: "Nisa likes to wander without a map.",
+          tr: "Nisa haritasız **gezinmeyi** sever.",
         },
       ],
     },
     {
       id: "1-554",
       en: "water",
-      tr: "water",
+      tr: "sulamak",
       verbType: "Main Verb",
       pronunciation: "water",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "water" },
+        { partOfSpeech: "fiil", tr: "sulamak" },
       ],
       examples: [
         {
-          en: "They often water in daily practice.",
-          tr: "Günlük pratikte sık sık water eylemini yaparlar.",
+          en: "Nisa waters her flowers every evening.",
+          tr: "Nisa her akşam çiçeklerini **sular**.",
         },
         {
-          en: "She watered carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde water işlemini gerçekleştirdi.",
+          en: "Ömer forgot to water the plants.",
+          tr: "Ömer bitkileri **sulamayı** unuttu.",
         },
         {
-          en: "He waters whenever it is needed.",
-          tr: "Gerektiğinde her zaman water konusunda adım atar.",
+          en: "The farmer waters his fields at night.",
+          tr: "Çiftçi tarlalarını gece **sular**.",
         },
         {
-          en: "We should learn how to water well.",
-          tr: "İyi bir şekilde water yöntemini öğrenmeliyiz.",
+          en: "Can you water my garden while I'm away, Nisa?",
+          tr: "Ben yokken bahçemi **sular** mısın, Nisa?",
         },
         {
-          en: "People water more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi water.",
+          en: "Onions make Ömer's eyes water.",
+          tr: "Soğan Ömer'in gözlerini **sulandırır**.",
+        },
+        {
+          en: "The smell of fresh bread made Nisa's mouth water.",
+          tr: "Taze ekmek kokusu Nisa'nın ağzını **sulandırdı**.",
         },
       ],
     },
@@ -18453,118 +20669,134 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "The dog whined at the door.",
-          tr: "Köpek kapının önünde inledi.",
+          tr: "Köpek kapının önünde **inledi**.",
         },
         {
-          en: "He's always whining about his job.",
-          tr: "Hep işinden yakınıyor.",
+          en: "Ömer's always whining about his job.",
+          tr: "Ömer hep işinden **yakınıyor**.",
         },
         {
           en: "The engine whined loudly.",
-          tr: "Motor yüksek sesle vızıldadı.",
+          tr: "Motor yüksek sesle **vızıldadı**.",
         },
         {
           en: "Children whine when they're tired.",
           tr: "Çocuklar yorgunken mızmızlanır.",
+        },
+        {
+          en: "The dog whined at the door until Ömer let it in.",
+          tr: "Ömer içeri alana kadar köpek kapıda sızlandı.",
         },
       ],
     },
     {
       id: "1-556",
       en: "whisper",
-      tr: "whisper",
+      tr: "fısıldamak",
       verbType: "Main Verb",
       pronunciation: "whisper",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "whisper" },
+        { partOfSpeech: "fiil", tr: "fısıldamak" },
       ],
       examples: [
         {
-          en: "They often whisper in daily practice.",
-          tr: "Günlük pratikte sık sık whisper eylemini yaparlar.",
+          en: "Nisa whispered a secret to Ömer.",
+          tr: "Nisa, Ömer'e bir sır **fısıldadı**.",
         },
         {
-          en: "She whispered carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde whisper işlemini gerçekleştirdi.",
+          en: "Why are you whispering, Ömer?",
+          tr: "Neden **fısıldıyorsun**, Ömer?",
         },
         {
-          en: "He whispers whenever it is needed.",
-          tr: "Gerektiğinde her zaman whisper konusunda adım atar.",
+          en: "The students whispered during the test.",
+          tr: "Öğrenciler sınav sırasında **fısıldaştı**.",
         },
         {
-          en: "We should learn how to whisper well.",
-          tr: "İyi bir şekilde whisper yöntemini öğrenmeliyiz.",
+          en: "Ömer whispered so that the baby wouldn't wake.",
+          tr: "Ömer bebek uyanmasın diye **fısıldadı**.",
         },
         {
-          en: "People whisper more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi whisper.",
+          en: "\"Look at that bird,\" whispered Nisa.",
+          tr: "Nisa \"Şu kuşa bak,\" diye **fısıldadı**.",
+        },
+        {
+          en: "You have to whisper in the library.",
+          tr: "Kütüphanede **fısıldayarak** konuşmalısın.",
         },
       ],
     },
     {
       id: "1-557",
       en: "whistle",
-      tr: "whistle",
+      tr: "ıslık çalmak",
       verbType: "Main Verb",
       pronunciation: "whistle",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "whistle" },
+        { partOfSpeech: "fiil", tr: "ıslık çalmak" },
       ],
       examples: [
         {
-          en: "They often whistle in daily practice.",
-          tr: "Günlük pratikte sık sık whistle eylemini yaparlar.",
+          en: "Ömer whistled a happy tune.",
+          tr: "Ömer neşeli bir ezgi **ıslıkladı**.",
         },
         {
-          en: "She whistled carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde whistle işlemini gerçekleştirdi.",
+          en: "The kettle is whistling, Nisa.",
+          tr: "Çaydanlık **ötüyor**, Nisa.",
         },
         {
-          en: "He whistles whenever it is needed.",
-          tr: "Gerektiğinde her zaman whistle konusunda adım atar.",
+          en: "Ömer whistled to call his dog.",
+          tr: "Ömer köpeğini çağırmak için **ıslık çaldı**.",
         },
         {
-          en: "We should learn how to whistle well.",
-          tr: "İyi bir şekilde whistle yöntemini öğrenmeliyiz.",
+          en: "The wind whistled through the trees.",
+          tr: "Rüzgâr ağaçların arasında **ıslık çaldı**.",
         },
         {
-          en: "People whistle more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi whistle.",
+          en: "Nisa can't whistle.",
+          tr: "Nisa **ıslık çalamaz**.",
+        },
+        {
+          en: "Ömer whistles while he cooks.",
+          tr: "Ömer yemek yaparken **ıslık çalar**.",
         },
       ],
     },
     {
       id: "1-558",
       en: "widen",
-      tr: "widen",
+      tr: "genişletmek, genişlemek",
       verbType: "Main Verb",
       pronunciation: "widen",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "widen" },
+        { partOfSpeech: "fiil", tr: "genişletmek, genişlemek" },
       ],
       examples: [
         {
-          en: "They often widen in daily practice.",
-          tr: "Günlük pratikte sık sık widen eylemini yaparlar.",
+          en: "They widened the road near Nisa's house.",
+          tr: "Nisa'nın evinin yakınındaki yolu **genişlettiler**.",
         },
         {
-          en: "She widened carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde widen işlemini gerçekleştirdi.",
+          en: "The river widens near the sea.",
+          tr: "Nehir denize yakın **genişler**.",
         },
         {
-          en: "He widens whenever it is needed.",
-          tr: "Gerektiğinde her zaman widen konusunda adım atar.",
+          en: "Ömer's eyes widened in surprise.",
+          tr: "Ömer'in gözleri şaşkınlıkla **açıldı**.",
         },
         {
-          en: "We should learn how to widen well.",
-          tr: "İyi bir şekilde widen yöntemini öğrenmeliyiz.",
+          en: "The gap between rich and poor is widening.",
+          tr: "Zengin ile fakir arasındaki uçurum **genişliyor**.",
         },
         {
-          en: "People widen more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi widen.",
+          en: "Travel widens your view of the world.",
+          tr: "Seyahat dünya görüşünüzü **genişletir**.",
+        },
+        {
+          en: "Ömer widened the door for the wheelchair.",
+          tr: "Ömer tekerlekli sandalye için kapıyı **genişletti**.",
         },
       ],
     },
@@ -18581,23 +20813,27 @@ export const vocabularyCategory1: VocabularyCategory = {
       examples: [
         {
           en: "Can you wiggle your ears?",
-          tr: "Kulaklarını oynatabilir misin?",
+          tr: "Kulaklarını **oynatabilir** misin?",
         },
         {
-          en: "She wiggled her toes in the sand.",
-          tr: "Ayak parmaklarını kumda kıpırdattı.",
+          en: "Nisa wiggled her toes in the sand.",
+          tr: "Nisa ayak parmaklarını kumda kıpırdattı.",
         },
         {
           en: "The worm wiggled on the ground.",
-          tr: "Solucan yerde kıvrıldı.",
+          tr: "Solucan yerde **kıvrıldı**.",
         },
         {
-          en: "He wiggled into his jeans.",
-          tr: "Kıvrılarak kotunun içine girdi.",
+          en: "Ömer wiggled into his jeans.",
+          tr: "Ömer **kıvrılarak** kotunun içine **girdi**.",
         },
         {
           en: "Stop wiggling and sit still.",
-          tr: "Kıpırdanmayı bırak da otur.",
+          tr: "**Kıpırdanmayı** bırak da otur.",
+        },
+        {
+          en: "Nisa can wiggle her ears.",
+          tr: "Nisa kulaklarını kıpırdatabilir.",
         },
       ],
     },
@@ -18623,7 +20859,7 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "She wound the wool into a ball.",
-          tr: "Yünü yumak yaptı.",
+          tr: "Yünü **yumak yaptı**.",
         },
         {
           en: "Don't forget to wind your watch.",
@@ -18631,40 +20867,48 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "He wound the cable around his hand.",
-          tr: "Kabloyu eline doladı.",
+          tr: "Kabloyu eline **doladı**.",
+        },
+        {
+          en: "The path winds through the hills to Ömer's village.",
+          tr: "Patika tepelerin arasından Ömer'in köyüne kıvrılarak gider.",
         },
       ],
     },
     {
       id: "1-561",
       en: "wipe",
-      tr: "wipe",
+      tr: "silmek",
       verbType: "Main Verb",
       pronunciation: "wipe",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "wipe" },
+        { partOfSpeech: "fiil", tr: "silmek" },
       ],
       examples: [
         {
-          en: "They often wipe in daily practice.",
-          tr: "Günlük pratikte sık sık wipe eylemini yaparlar.",
+          en: "Nisa wiped the table with a wet cloth.",
+          tr: "Nisa masayı ıslak bezle **sildi**.",
         },
         {
-          en: "She wiped carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde wipe işlemini gerçekleştirdi.",
+          en: "Ömer wiped his glasses on his shirt.",
+          tr: "Ömer gözlüğünü gömleğine **sildi**.",
         },
         {
-          en: "He wipes whenever it is needed.",
-          tr: "Gerektiğinde her zaman wipe konusunda adım atar.",
+          en: "Please wipe your feet, Ömer.",
+          tr: "Lütfen ayaklarını **sil**, Ömer.",
         },
         {
-          en: "We should learn how to wipe well.",
-          tr: "İyi bir şekilde wipe yöntemini öğrenmeliyiz.",
+          en: "Nisa wiped away her tears.",
+          tr: "Nisa gözyaşlarını **sildi**.",
         },
         {
-          en: "People wipe more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi wipe.",
+          en: "The teacher wiped the board.",
+          tr: "Öğretmen tahtayı **sildi**.",
+        },
+        {
+          en: "The virus wiped all of Ömer's files.",
+          tr: "Virüs Ömer'in bütün dosyalarını **sildi**.",
         },
       ],
     },
@@ -18684,20 +20928,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Yolcular parlak bir gün batımına tanık olur.",
         },
         {
-          en: "We need to witness this carefully before the deadline.",
-          tr: "Son teslim tarihinden önce bunu dikkatlice tanık olmak gerekiyor.",
+          en: "Nisa witnessed the accident from her window.",
+          tr: "Nisa kazaya penceresinden tanık oldu.",
         },
         {
-          en: "Do you usually witness in similar situations?",
-          tr: "Benzer durumlarda genellikle tanık olmak ister misin?",
+          en: "Ömer witnessed a robbery on his way home.",
+          tr: "Ömer eve giderken bir soyguna tanık oldu.",
         },
         {
-          en: "She always tries to witness at the right moment.",
-          tr: "Doğru zamanda tanık olmak için her zaman çaba gösterir.",
+          en: "Did anyone witness the fight?",
+          tr: "Kavgaya tanık olan var mı?",
         },
         {
-          en: "It is important to witness clearly when working in a team.",
-          tr: "Bir takımda çalışırken açıkça tanık olmak önemlidir.",
+          en: "This square has witnessed many protests.",
+          tr: "Bu meydan birçok protestoya tanık oldu.",
+        },
+        {
+          en: "Thousands witnessed the launch of the rocket.",
+          tr: "Roketin fırlatılışına binlerce kişi tanık oldu.",
         },
       ],
     },
@@ -18732,6 +20980,10 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "Several people were seriously wounded.",
           tr: "Birkaç kişi ağır yaralandı.",
         },
+        {
+          en: "Ömer's sharp words wounded Nisa.",
+          tr: "Ömer'in sert sözleri Nisa'yı yaraladı.",
+        },
       ],
     },
     {
@@ -18750,8 +21002,8 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Çocuklar çimlerde güreşti.",
         },
         {
-          en: "He wrestles for his school.",
-          tr: "Okulu için güreşiyor.",
+          en: "Ömer wrestles for his school.",
+          tr: "Ömer okulu için güreşiyor.",
         },
         {
           en: "She wrestled with the decision for weeks.",
@@ -18765,38 +21017,46 @@ export const vocabularyCategory1: VocabularyCategory = {
           en: "I wrestled with the heavy suitcase.",
           tr: "Ağır bavulla boğuştum.",
         },
+        {
+          en: "Ömer wrestled with the problem all weekend.",
+          tr: "Ömer bütün hafta sonu sorunla boğuştu.",
+        },
       ],
     },
     {
       id: "1-565",
       en: "yawn",
-      tr: "yawn",
+      tr: "esnemek",
       verbType: "Main Verb",
       pronunciation: "yawn",
       partOfSpeech: ["fiil"],
       meanings: [
-        { partOfSpeech: "fiil", tr: "yawn" },
+        { partOfSpeech: "fiil", tr: "esnemek" },
       ],
       examples: [
         {
-          en: "They often yawn in daily practice.",
-          tr: "Günlük pratikte sık sık yawn eylemini yaparlar.",
+          en: "Nisa yawned during the long film.",
+          tr: "Nisa uzun film sırasında **esnedi**.",
         },
         {
-          en: "She yawned carefully yesterday.",
-          tr: "Dün dikkatli bir şekilde yawn işlemini gerçekleştirdi.",
+          en: "Ömer yawned and looked at the clock.",
+          tr: "Ömer **esneyip** saate baktı.",
         },
         {
-          en: "He yawns whenever it is needed.",
-          tr: "Gerektiğinde her zaman yawn konusunda adım atar.",
+          en: "When one person yawns, others follow.",
+          tr: "Biri **esneyince** diğerleri de **esner**.",
         },
         {
-          en: "We should learn how to yawn well.",
-          tr: "İyi bir şekilde yawn yöntemini öğrenmeliyiz.",
+          en: "The baby yawned and closed her eyes.",
+          tr: "Bebek **esneyip** gözlerini kapattı.",
         },
         {
-          en: "People yawn more with experience.",
-          tr: "İnsanlar deneyim kazandıkça daha iyi yawn.",
+          en: "Why do people yawn?",
+          tr: "İnsanlar neden **esner**?",
+        },
+        {
+          en: "Ömer couldn't stop yawning in the meeting.",
+          tr: "Ömer toplantıda **esnemeden** duramadı.",
         },
       ],
     },
@@ -18812,24 +21072,28 @@ export const vocabularyCategory1: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She yearned for her homeland.",
-          tr: "Memleketine hasret çekti.",
+          en: "Nisa yearned for her homeland.",
+          tr: "Nisa memleketine hasret çekti.",
         },
         {
-          en: "He yearned to be free.",
-          tr: "Özgür olmayı çok istedi.",
+          en: "Ömer yearned to be free.",
+          tr: "Ömer özgür olmayı **çok istedi**.",
         },
         {
           en: "I yearn for a quiet weekend.",
-          tr: "Sakin bir hafta sonu için can atıyorum.",
+          tr: "Sakin bir hafta sonu için **can atıyorum**.",
         },
         {
           en: "They yearned for peace.",
-          tr: "Barışa hasret kaldılar.",
+          tr: "Barışa **hasret kaldılar**.",
         },
         {
           en: "Children yearn for their parents' attention.",
-          tr: "Çocuklar ailelerinin ilgisini çok ister.",
+          tr: "Çocuklar ailelerinin ilgisini **çok ister**.",
+        },
+        {
+          en: "Nisa yearns for a house by the sea.",
+          tr: "Nisa deniz kenarında bir evin hasretini çekiyor.",
         },
       ],
     },
@@ -18850,20 +21114,24 @@ export const vocabularyCategory1: VocabularyCategory = {
           tr: "Odanın öbür ucundan bağırma.",
         },
         {
-          en: "He yelled for help loudly.",
-          tr: "Yüksek sesle yardım diye bağırdı.",
+          en: "Ömer yelled for help loudly.",
+          tr: "Ömer yüksek sesle yardım diye bağırdı.",
         },
         {
           en: "Coaches yell instructions during games.",
           tr: "Antrenörler maçta talimat bağırır.",
         },
         {
-          en: "She yelled when the ball hit.",
-          tr: "Top çarpınca haykırdı.",
+          en: "Nisa yelled when the ball hit.",
+          tr: "Nisa top çarpınca haykırdı.",
         },
         {
           en: "Nobody needs to yell here.",
           tr: "Burada kimsenin bağırmasına gerek yok.",
+        },
+        {
+          en: "Ömer yelled across the street to get Nisa's attention.",
+          tr: "Ömer, Nisa'nın dikkatini çekmek için sokağın karşısından bağırdı.",
         },
       ],
     },
@@ -18884,19 +21152,23 @@ export const vocabularyCategory1: VocabularyCategory = {
         },
         {
           en: "Zap the soup in the microwave.",
-          tr: "Çorbayı mikrodalgada ısıt.",
+          tr: "Çorbayı mikrodalgada **ısıt**.",
         },
         {
-          en: "He zapped through the TV channels.",
-          tr: "Kanallar arasında hızla geçiş yaptı.",
+          en: "Ömer zapped through the TV channels.",
+          tr: "Ömer kanallar arasında **hızla geçiş yaptı**.",
         },
         {
           en: "The heat zapped my energy.",
-          tr: "Sıcak enerjimi tüketti.",
+          tr: "Sıcak enerjimi **tüketti**.",
         },
         {
           en: "Lightning zapped the tree.",
-          tr: "Yıldırım ağaca düştü.",
+          tr: "Yıldırım ağaca **düştü**.",
+        },
+        {
+          en: "Ömer zapped three aliens in the video game.",
+          tr: "Ömer video oyununda üç uzaylıyı vurdu.",
         },
       ],
     },

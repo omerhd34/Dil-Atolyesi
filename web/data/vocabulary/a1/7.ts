@@ -23,15 +23,19 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "Close the door behind you.",
-          tr: "Arkandan kapıyı kapat.",
+          tr: "**Arkandan** kapıyı kapat.",
         },
         {
-          en: "He hid behind a tree.",
-          tr: "Bir ağacın arkasına saklandı.",
+          en: "Ömer hid behind a tree.",
+          tr: "Ömer bir ağacın arkasına saklandı.",
         },
         {
           en: "Who is the man behind you?",
-          tr: "Arkandaki adam kim?",
+          tr: "**Arkandaki** adam kim?",
+        },
+        {
+          en: "Nisa is sitting behind Ömer.",
+          tr: "Nisa, Ömer'in arkasında oturuyor.",
         },
       ],
     },
@@ -45,7 +49,7 @@ export const vocabularyCategory7: VocabularyCategory = {
       examples: [
         {
           en: "It's raining — let's go inside the house.",
-          tr: "Yağmur yağıyor, eve girelim.",
+          tr: "Yağmur yağıyor, **eve** girelim.",
         },
         {
           en: "What's inside the box?",
@@ -57,11 +61,15 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "It's warm inside the car.",
-          tr: "Arabanın içi sıcak.",
+          tr: "Arabanın **içi** sıcak.",
         },
         {
           en: "The children are playing inside.",
-          tr: "Çocuklar içeride oynuyor.",
+          tr: "Çocuklar **içeride** oynuyor.",
+        },
+        {
+          en: "It is warm inside the house.",
+          tr: "Evin içinde hava sıcak.",
         },
       ],
     },
@@ -79,7 +87,7 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "Is there a bank near here?",
-          tr: "Buralarda bir banka var mı?",
+          tr: "**Buralarda** bir banka var mı?",
         },
         {
           en: "Don't stand near the fire.",
@@ -87,11 +95,15 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "The hotel is near the beach.",
-          tr: "Otel sahile yakın.",
+          tr: "Otel sahile **yakın**.",
         },
         {
           en: "Sit near me.",
-          tr: "Yanıma otur.",
+          tr: "**Yanıma** otur.",
+        },
+        {
+          en: "Ömer lives near the station.",
+          tr: "Ömer istasyonun yakınında oturuyor.",
         },
       ],
     },
@@ -112,7 +124,7 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "Put your bag under your seat.",
-          tr: "Çantanı koltuğunun altına koy.",
+          tr: "Çantanı koltuğunun **altına** koy.",
         },
         {
           en: "Children under 12 travel free.",
@@ -124,7 +136,11 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "We sat under a tree.",
-          tr: "Bir ağacın altına oturduk.",
+          tr: "Bir ağacın **altına** oturduk.",
+        },
+        {
+          en: "The shoes are under the bed.",
+          tr: "Ayakkabılar yatağın altında.",
         },
       ],
     },
@@ -145,8 +161,8 @@ export const vocabularyCategory7: VocabularyCategory = {
           tr: "Akşam yemeğinden sonra yürüyüşe çıkarım.",
         },
         {
-          en: "She arrived after midnight.",
-          tr: "Gece yarısından sonra geldi.",
+          en: "Nisa arrived after midnight.",
+          tr: "Nisa gece yarısından sonra geldi.",
         },
         {
           en: "Brush your teeth after breakfast.",
@@ -155,6 +171,10 @@ export const vocabularyCategory7: VocabularyCategory = {
         {
           en: "Turn left after the bank.",
           tr: "Bankadan sonra sola dön.",
+        },
+        {
+          en: "We played football after school.",
+          tr: "Okuldan sonra futbol oynadık.",
         },
       ],
     },
@@ -179,12 +199,16 @@ export const vocabularyCategory7: VocabularyCategory = {
           tr: "Çıkmadan önce beni ara.",
         },
         {
-          en: "She finished before me.",
-          tr: "Benden önce bitirdi.",
+          en: "Nisa finished before me.",
+          tr: "Nisa benden önce bitirdi.",
         },
         {
           en: "The day before yesterday was Sunday.",
           tr: "Önceki gün pazardı.",
+        },
+        {
+          en: "Ömer drinks coffee before work.",
+          tr: "Ömer işten önce kahve içer.",
         },
       ],
     },
@@ -204,7 +228,7 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "The bus leaves at half past eight.",
-          tr: "Otobüs sekiz buçukta kalkıyor.",
+          tr: "Otobüs sekiz **buçukta** kalkıyor.",
         },
         {
           en: "It's quarter past two.",
@@ -212,11 +236,15 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "I woke up at twenty past seven.",
-          tr: "Yediyi yirmi geçe uyandım.",
+          tr: "Yediyi yirmi **geçe** uyandım.",
         },
         {
           en: "We arrived at five past nine.",
-          tr: "Dokuzu beş geçe vardık.",
+          tr: "Dokuzu beş **geçe** vardık.",
+        },
+        {
+          en: "It's twenty past eight.",
+          tr: "Saat sekizi yirmi geçiyor.",
         },
       ],
     },
@@ -241,12 +269,16 @@ export const vocabularyCategory7: VocabularyCategory = {
           tr: "Filmin sonuna kadar kaldık.",
         },
         {
-          en: "She worked until midnight.",
-          tr: "Gece yarısına kadar çalıştı.",
+          en: "Nisa worked until midnight.",
+          tr: "Nisa gece yarısına kadar çalıştı.",
         },
         {
           en: "See you until then!",
           tr: "O zamana kadar görüşürüz!",
+        },
+        {
+          en: "Nisa slept until noon.",
+          tr: "Nisa öğlene kadar uyudu.",
         },
       ],
     },
@@ -271,23 +303,27 @@ export const vocabularyCategory7: VocabularyCategory = {
       examples: [
         {
           en: "I'm at home.",
-          tr: "Evdeyim.",
+          tr: "**Evdeyim**.",
         },
         {
           en: "The film starts at seven o'clock.",
-          tr: "Film saat yedide başlıyor.",
+          tr: "Film saat **yedide** başlıyor.",
         },
         {
           en: "Look at that bird!",
-          tr: "Şu kuşa bak!",
+          tr: "Şu **kuşa** bak!",
         },
         {
-          en: "She's waiting at the bus stop.",
-          tr: "Otobüs durağında bekliyor.",
+          en: "Nisa's waiting at the bus stop.",
+          tr: "Nisa otobüs **durağında** bekliyor.",
         },
         {
           en: "My email is ali at gmail dot com.",
-          tr: "E-postam ali et gmail nokta com.",
+          tr: "E-postam ali **et** gmail nokta com.",
+        },
+        {
+          en: "Ömer is at the airport now.",
+          tr: "Ömer şu anda **havalimanında**.",
         },
       ],
     },
@@ -312,7 +348,7 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "The shop is closed between one and two.",
-          tr: "Dükkân bir ile iki arası kapalı.",
+          tr: "Dükkân bir ile iki **arası** kapalı.",
         },
         {
           en: "We shared the pizza between the three of us.",
@@ -320,11 +356,15 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "Sit between your brother and sister.",
-          tr: "Ağabeyinle ablanın arasına otur.",
+          tr: "Ağabeyinle ablanın **arasına** otur.",
         },
         {
           en: "I'll call you between six and seven.",
           tr: "Seni altı ile yedi arasında ararım.",
+        },
+        {
+          en: "Nisa sat between Ömer and me.",
+          tr: "Nisa, Ömer ile benim **aramda** oturdu.",
         },
       ],
     },
@@ -343,23 +383,27 @@ export const vocabularyCategory7: VocabularyCategory = {
       examples: [
         {
           en: "I'm from Turkey.",
-          tr: "Türkiyeliyim.",
+          tr: "**Türkiyeliyim**.",
         },
         {
-          en: "He walked from the station to the hotel.",
-          tr: "İstasyondan otele yürüdü.",
+          en: "Ömer walked from the station to the hotel.",
+          tr: "Ömer **istasyondan** otele yürüdü.",
         },
         {
           en: "The shop is open from nine to six.",
-          tr: "Dükkân dokuzdan altıya kadar açık.",
+          tr: "Dükkân **dokuzdan** altıya kadar açık.",
         },
         {
           en: "Our house is two kilometers from the beach.",
-          tr: "Evimiz sahile iki kilometre uzaklıkta.",
+          tr: "Evimiz **sahile** iki kilometre uzaklıkta.",
         },
         {
           en: "I got a letter from my friend.",
-          tr: "Arkadaşımdan bir mektup aldım.",
+          tr: "**Arkadaşımdan** bir mektup aldım.",
+        },
+        {
+          en: "I got a letter from Nisa.",
+          tr: "**Nisa'dan** bir mektup aldım.",
         },
       ],
     },
@@ -379,23 +423,27 @@ export const vocabularyCategory7: VocabularyCategory = {
       examples: [
         {
           en: "The keys are in my bag.",
-          tr: "Anahtarlar çantamda.",
+          tr: "Anahtarlar **çantamda**.",
         },
         {
-          en: "She lives in London.",
-          tr: "Londra'da yaşıyor.",
+          en: "Nisa lives in London.",
+          tr: "Nisa **Londra'da** yaşıyor.",
         },
         {
           en: "My birthday is in May.",
-          tr: "Doğum günüm mayısta.",
+          tr: "Doğum günüm **mayısta**.",
         },
         {
           en: "It's cold in winter.",
-          tr: "Kışın hava soğuk.",
+          tr: "**Kışın** hava soğuk.",
         },
         {
           en: "I'll be back in ten minutes.",
           tr: "On dakika içinde dönerim.",
+        },
+        {
+          en: "My birthday is in July.",
+          tr: "Doğum günüm **temmuzda**.",
         },
       ],
     },
@@ -420,19 +468,23 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "I'll see you on Monday.",
-          tr: "Pazartesi görüşürüz.",
+          tr: "**Pazartesi** görüşürüz.",
         },
         {
           en: "My birthday is on the 5th of May.",
-          tr: "Doğum günüm 5 Mayıs'ta.",
+          tr: "Doğum günüm 5 **Mayıs'ta**.",
         },
         {
           en: "There's a picture on the wall.",
-          tr: "Duvarda bir resim var.",
+          tr: "**Duvarda** bir resim var.",
         },
         {
           en: "Is your computer connected? — Yes, I'm on the internet.",
           tr: "Bilgisayarın bağlı mı? — Evet, internetteyim.",
+        },
+        {
+          en: "Ömer put the plates on the table.",
+          tr: "Ömer tabakları masanın **üzerine** koydu.",
         },
       ],
     },
@@ -450,24 +502,28 @@ export const vocabularyCategory7: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She walked into the room.",
-          tr: "Odaya girdi.",
+          en: "Nisa walked into the room.",
+          tr: "Nisa **odaya** girdi.",
         },
         {
           en: "Put the milk into the fridge.",
-          tr: "Sütü buzdolabına koy.",
+          tr: "Sütü **buzdolabına** koy.",
         },
         {
-          en: "He jumped into the pool.",
-          tr: "Havuza atladı.",
+          en: "Ömer jumped into the pool.",
+          tr: "Ömer **havuza** atladı.",
         },
         {
           en: "Get into the car.",
-          tr: "Arabaya bin.",
+          tr: "**Arabaya** bin.",
         },
         {
           en: "Translate this into English.",
-          tr: "Bunu İngilizceye çevir.",
+          tr: "Bunu **İngilizceye** çevir.",
+        },
+        {
+          en: "Nisa put the milk into the refrigerator.",
+          tr: "Nisa sütü buzdolabının içine koydu.",
         },
       ],
     },
@@ -485,11 +541,11 @@ export const vocabularyCategory7: VocabularyCategory = {
       examples: [
         {
           en: "I go to school by bus.",
-          tr: "Okula otobüsle giderim.",
+          tr: "**Okula** otobüsle giderim.",
         },
         {
           en: "We went to Paris last summer.",
-          tr: "Geçen yaz Paris'e gittik.",
+          tr: "Geçen yaz **Paris'e** gittik.",
         },
         {
           en: "It's ten to six.",
@@ -497,11 +553,15 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "I want to learn English.",
-          tr: "İngilizce öğrenmek istiyorum.",
+          tr: "İngilizce **öğrenmek** istiyorum.",
         },
         {
           en: "Give the book to your sister.",
-          tr: "Kitabı kız kardeşine ver.",
+          tr: "Kitabı kız **kardeşine** ver.",
+        },
+        {
+          en: "Ömer is going to the market.",
+          tr: "Ömer **pazara** gidiyor.",
         },
       ],
     },
@@ -523,15 +583,19 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "Tell me about your family.",
-          tr: "Bana ailenden bahset.",
+          tr: "Bana **ailenden** bahset.",
         },
         {
           en: "I'm worried about the exam.",
-          tr: "Sınav konusunda endişeliyim.",
+          tr: "Sınav **konusunda** endişeliyim.",
         },
         {
           en: "We watched a film about animals.",
           tr: "Hayvanlar hakkında bir film izledik.",
+        },
+        {
+          en: "This book is about animals.",
+          tr: "Bu kitap hayvanlar hakkında.",
         },
       ],
     },
@@ -544,24 +608,28 @@ export const vocabularyCategory7: VocabularyCategory = {
       meanings: [{ partOfSpeech: "edat", tr: "olarak (iş, görev)" }],
       examples: [
         {
-          en: "She works as a nurse.",
-          tr: "Hemşire olarak çalışıyor.",
+          en: "Nisa works as a nurse.",
+          tr: "Nisa hemşire olarak çalışıyor.",
         },
         {
-          en: "He got a job as a waiter.",
-          tr: "Garson olarak iş buldu.",
+          en: "Ömer got a job as a waiter.",
+          tr: "Ömer garson olarak iş buldu.",
         },
         {
           en: "I used the box as a table.",
           tr: "Kutuyu masa olarak kullandım.",
         },
         {
-          en: "She is famous as a singer.",
-          tr: "Şarkıcı olarak ünlü.",
+          en: "Nisa is famous as a singer.",
+          tr: "Nisa şarkıcı olarak ünlü.",
         },
         {
           en: "As a child, I lived in Izmir.",
-          tr: "Çocukken İzmir'de yaşadım.",
+          tr: "**Çocukken** İzmir'de yaşadım.",
+        },
+        {
+          en: "Ömer works as a cook in a hotel.",
+          tr: "Ömer bir otelde aşçı olarak çalışıyor.",
         },
       ],
     },
@@ -582,19 +650,23 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "I've lived here for five years.",
-          tr: "Beş yıldır burada yaşıyorum.",
+          tr: "Beş **yıldır** burada yaşıyorum.",
         },
         {
           en: "We walked for two kilometers.",
-          tr: "İki kilometre yürüdük.",
+          tr: "**İki kilometre** yürüdük.",
         },
         {
           en: "What's this button for?",
-          tr: "Bu düğme ne işe yarıyor?",
+          tr: "Bu düğme **ne işe** yarıyor?",
         },
         {
           en: "Thank you for your help.",
           tr: "Yardımın için teşekkürler.",
+        },
+        {
+          en: "This letter is for Nisa.",
+          tr: "Bu mektup Nisa için.",
         },
       ],
     },
@@ -613,11 +685,11 @@ export const vocabularyCategory7: VocabularyCategory = {
       examples: [
         {
           en: "The color of the car is red.",
-          tr: "Arabanın rengi kırmızı.",
+          tr: "**Arabanın** rengi kırmızı.",
         },
         {
-          en: "She drank a glass of water.",
-          tr: "Bir bardak su içti.",
+          en: "Nisa drank a glass of water.",
+          tr: "Nisa bir bardak su içti.",
         },
         {
           en: "I bought a bag of apples.",
@@ -625,11 +697,15 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "Two of my friends are doctors.",
-          tr: "Arkadaşlarımdan ikisi doktor.",
+          tr: "**Arkadaşlarımdan** ikisi doktor.",
         },
         {
           en: "This is a photo of my family.",
-          tr: "Bu benim ailemin bir fotoğrafı.",
+          tr: "Bu benim **ailemin** bir fotoğrafı.",
+        },
+        {
+          en: "Nisa is a friend of my sister.",
+          tr: "Nisa kız **kardeşimin** bir arkadaşı.",
         },
       ],
     },
@@ -642,24 +718,28 @@ export const vocabularyCategory7: VocabularyCategory = {
       meanings: [{ partOfSpeech: "edat", tr: "-den/-dan (karşılaştırma)" }],
       examples: [
         {
-          en: "She is taller than me.",
-          tr: "Benden daha uzun.",
+          en: "Nisa is taller than me.",
+          tr: "Nisa **benden** daha uzun.",
         },
         {
           en: "A car is faster than a bike.",
-          tr: "Araba bisikletten daha hızlıdır.",
+          tr: "Araba **bisikletten** daha hızlıdır.",
         },
         {
           en: "This book is better than the film.",
-          tr: "Bu kitap filmden daha iyi.",
+          tr: "Bu kitap **filmden** daha iyi.",
         },
         {
           en: "It's colder today than yesterday.",
-          tr: "Bugün dünden daha soğuk.",
+          tr: "Bugün **dünden** daha soğuk.",
         },
         {
-          en: "He earns more than his brother.",
-          tr: "Kardeşinden daha fazla kazanıyor.",
+          en: "Ömer earns more than his brother.",
+          tr: "Ömer **kardeşinden** daha fazla kazanıyor.",
+        },
+        {
+          en: "Ömer is older than Nisa.",
+          tr: "Ömer, **Nisa'dan** daha büyük.",
         },
       ],
     },
@@ -677,23 +757,27 @@ export const vocabularyCategory7: VocabularyCategory = {
       examples: [
         {
           en: "I live with my parents.",
-          tr: "Annem ve babamla yaşıyorum.",
+          tr: "Annem ve **babamla** yaşıyorum.",
         },
         {
           en: "Do you want to come with us?",
-          tr: "Bizimle gelmek ister misin?",
+          tr: "**Bizimle** gelmek ister misin?",
         },
         {
-          en: "She's the girl with long hair.",
-          tr: "O, uzun saçlı kız.",
+          en: "Nisa's the girl with long hair.",
+          tr: "Nisa uzun **saçlı** kız.",
         },
         {
           en: "Cut the bread with this knife.",
-          tr: "Ekmeği bu bıçakla kes.",
+          tr: "Ekmeği bu **bıçakla** kes.",
         },
         {
           en: "I'd like a coffee with milk.",
-          tr: "Sütlü bir kahve istiyorum.",
+          tr: "**Sütlü** bir kahve istiyorum.",
+        },
+        {
+          en: "Nisa went to the cinema with Ömer.",
+          tr: "Nisa sinemaya Ömer ile gitti.",
         },
       ],
     },
@@ -728,6 +812,10 @@ export const vocabularyCategory7: VocabularyCategory = {
           en: "Hold your hands above your head.",
           tr: "Ellerini başının üstünde tut.",
         },
+        {
+          en: "There is a clock above the door.",
+          tr: "Kapının üstünde bir saat var.",
+        },
       ],
     },
     {
@@ -747,7 +835,7 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "Write your name below the picture.",
-          tr: "Adını resmin altına yaz.",
+          tr: "Adını resmin **altına** yaz.",
         },
         {
           en: "The kitchen is below my bedroom.",
@@ -760,6 +848,10 @@ export const vocabularyCategory7: VocabularyCategory = {
         {
           en: "The fish swim below the boat.",
           tr: "Balıklar teknenin altında yüzüyor.",
+        },
+        {
+          en: "The people below us are very quiet.",
+          tr: "**Altımızda** oturan insanlar çok sessiz.",
         },
       ],
     },

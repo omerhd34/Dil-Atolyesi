@@ -33,6 +33,10 @@ export const vocabularyCategory4: VocabularyCategory = {
           en: "Wait one minute!",
           tr: "Bir dakika bekle!",
         },
+        {
+          en: "Ömer has one brother.",
+          tr: "Ömer'in bir erkek kardeşi var.",
+        },
       ],
     },
     {
@@ -60,8 +64,12 @@ export const vocabularyCategory4: VocabularyCategory = {
           tr: "Bu bölüm iki sayfa.",
         },
         {
-          en: "She scored two points in the game.",
-          tr: "Oyunda iki puan aldı.",
+          en: "Nisa scored two points in the game.",
+          tr: "Nisa oyunda iki puan aldı.",
+        },
+        {
+          en: "Nisa bought two tickets for the film.",
+          tr: "Nisa film için iki bilet aldı.",
         },
       ],
     },
@@ -86,12 +94,16 @@ export const vocabularyCategory4: VocabularyCategory = {
           tr: "Bu bölüm üç sayfa.",
         },
         {
-          en: "She scored three points in the game.",
-          tr: "Oyunda üç puan aldı.",
+          en: "Nisa scored three points in the game.",
+          tr: "Nisa oyunda üç puan aldı.",
         },
         {
           en: "Our house is number three.",
           tr: "Evimizin numarası üç.",
+        },
+        {
+          en: "We have three rooms in our house.",
+          tr: "Evimizde üç oda var.",
         },
       ],
     },
@@ -112,8 +124,8 @@ export const vocabularyCategory4: VocabularyCategory = {
           tr: "Bu bölüm dört sayfa.",
         },
         {
-          en: "She scored four points in the game.",
-          tr: "Oyunda dört puan aldı.",
+          en: "Nisa scored four points in the game.",
+          tr: "Nisa oyunda dört puan aldı.",
         },
         {
           en: "Our house is number four.",
@@ -122,6 +134,10 @@ export const vocabularyCategory4: VocabularyCategory = {
         {
           en: "We waited for four minutes at the bus stop.",
           tr: "Otobüs durağında dört dakika bekledik.",
+        },
+        {
+          en: "A chair has four legs.",
+          tr: "Bir sandalyenin dört ayağı vardır.",
         },
       ],
     },
@@ -138,8 +154,8 @@ export const vocabularyCategory4: VocabularyCategory = {
           tr: "Bu bölüm beş sayfa.",
         },
         {
-          en: "She scored five points in the game.",
-          tr: "Oyunda beş puan aldı.",
+          en: "Nisa scored five points in the game.",
+          tr: "Nisa oyunda beş puan aldı.",
         },
         {
           en: "Our house is number five.",
@@ -153,6 +169,10 @@ export const vocabularyCategory4: VocabularyCategory = {
           en: "The museum has five rooms.",
           tr: "Müzenin beş odası var.",
         },
+        {
+          en: "Ömer waited for five minutes.",
+          tr: "Ömer beş dakika bekledi.",
+        },
       ],
     },
     {
@@ -164,8 +184,8 @@ export const vocabularyCategory4: VocabularyCategory = {
       meanings: [{ partOfSpeech: "asıl sayı", tr: "altı" }],
       examples: [
         {
-          en: "She scored six points in the game.",
-          tr: "Oyunda altı puan aldı.",
+          en: "Nisa scored six points in the game.",
+          tr: "Nisa oyunda altı puan aldı.",
         },
         {
           en: "Our house is number six.",
@@ -182,6 +202,10 @@ export const vocabularyCategory4: VocabularyCategory = {
         {
           en: "I have six photos on my phone from the trip.",
           tr: "Telefonumda geziden altı fotoğraf var.",
+        },
+        {
+          en: "There are six eggs in the box.",
+          tr: "Kutuda altı yumurta var.",
         },
       ],
     },
@@ -213,6 +237,10 @@ export const vocabularyCategory4: VocabularyCategory = {
           en: "It's seven degrees outside today.",
           tr: "Bugün dışarıda hava yedi derece.",
         },
+        {
+          en: "There are seven days in a week.",
+          tr: "Bir haftada yedi gün vardır.",
+        },
       ],
     },
     {
@@ -242,6 +270,10 @@ export const vocabularyCategory4: VocabularyCategory = {
         {
           en: "Please turn to page eight.",
           tr: "Lütfen sekiz numaralı sayfayı açın.",
+        },
+        {
+          en: "Nisa sleeps eight hours a night.",
+          tr: "Nisa gecede sekiz saat uyur.",
         },
       ],
     },
@@ -273,6 +305,10 @@ export const vocabularyCategory4: VocabularyCategory = {
           en: "The tickets cost nine dollars each.",
           tr: "Biletler tanesi dokuz dolar.",
         },
+        {
+          en: "Our lesson starts at nine.",
+          tr: "Dersimiz dokuzda başlıyor.",
+        },
       ],
     },
     {
@@ -302,6 +338,10 @@ export const vocabularyCategory4: VocabularyCategory = {
         {
           en: "The shop is open ten hours a day.",
           tr: "Dükkân günde on saat açık.",
+        },
+        {
+          en: "Ömer counted to ten.",
+          tr: "Ömer ona kadar saydı.",
         },
       ],
     },
@@ -333,6 +373,10 @@ export const vocabularyCategory4: VocabularyCategory = {
           en: "There are eleven apartments in this building.",
           tr: "Bu binada on bir daire var.",
         },
+        {
+          en: "There are eleven players in a football team.",
+          tr: "Bir futbol takımında on bir oyuncu vardır.",
+        },
       ],
     },
     {
@@ -360,8 +404,12 @@ export const vocabularyCategory4: VocabularyCategory = {
           tr: "Bu binada on iki daire var.",
         },
         {
-          en: "He ran twelve kilometers last month.",
-          tr: "Geçen ay on iki kilometre koştu.",
+          en: "Ömer ran twelve kilometers last month.",
+          tr: "Ömer geçen ay on iki kilometre koştu.",
+        },
+        {
+          en: "There are twelve months in a year.",
+          tr: "Bir yılda on iki ay vardır.",
         },
       ],
     },
@@ -386,12 +434,16 @@ export const vocabularyCategory4: VocabularyCategory = {
           tr: "Bu binada on üç daire var.",
         },
         {
-          en: "He ran thirteen kilometers last month.",
-          tr: "Geçen ay on üç kilometre koştu.",
+          en: "Ömer ran thirteen kilometers last month.",
+          tr: "Ömer geçen ay on üç kilometre koştu.",
         },
         {
           en: "There are thirteen students in our class.",
           tr: "Sınıfımızda on üç öğrenci var.",
+        },
+        {
+          en: "Nisa has thirteen cousins.",
+          tr: "Nisa'nın on üç kuzeni var.",
         },
       ],
     },
@@ -412,8 +464,8 @@ export const vocabularyCategory4: VocabularyCategory = {
           tr: "Bu binada on dört daire var.",
         },
         {
-          en: "He ran fourteen kilometers last month.",
-          tr: "Geçen ay on dört kilometre koştu.",
+          en: "Ömer ran fourteen kilometers last month.",
+          tr: "Ömer geçen ay on dört kilometre koştu.",
         },
         {
           en: "There are fourteen students in our class.",
@@ -422,6 +474,10 @@ export const vocabularyCategory4: VocabularyCategory = {
         {
           en: "I paid fourteen dollars for these shoes.",
           tr: "Bu ayakkabılar için on dört dolar ödedim.",
+        },
+        {
+          en: "My sister is fourteen years old.",
+          tr: "Kız kardeşim on dört yaşında.",
         },
       ],
     },
@@ -438,8 +494,8 @@ export const vocabularyCategory4: VocabularyCategory = {
           tr: "Bu binada on beş daire var.",
         },
         {
-          en: "He ran fifteen kilometers last month.",
-          tr: "Geçen ay on beş kilometre koştu.",
+          en: "Ömer ran fifteen kilometers last month.",
+          tr: "Ömer geçen ay on beş kilometre koştu.",
         },
         {
           en: "There are fifteen students in our class.",
@@ -453,6 +509,10 @@ export const vocabularyCategory4: VocabularyCategory = {
           en: "It takes fifteen minutes to walk to school.",
           tr: "Okula yürümek on beş dakika sürüyor.",
         },
+        {
+          en: "The bus comes in fifteen minutes.",
+          tr: "Otobüs on beş dakika içinde geliyor.",
+        },
       ],
     },
     {
@@ -464,8 +524,8 @@ export const vocabularyCategory4: VocabularyCategory = {
       meanings: [{ partOfSpeech: "asıl sayı", tr: "on altı" }],
       examples: [
         {
-          en: "He ran sixteen kilometers last month.",
-          tr: "Geçen ay on altı kilometre koştu.",
+          en: "Ömer ran sixteen kilometers last month.",
+          tr: "Ömer geçen ay on altı kilometre koştu.",
         },
         {
           en: "There are sixteen students in our class.",
@@ -482,6 +542,10 @@ export const vocabularyCategory4: VocabularyCategory = {
         {
           en: "My little brother is sixteen years old.",
           tr: "Küçük erkek kardeşim on altı yaşında.",
+        },
+        {
+          en: "There are sixteen chairs in the room.",
+          tr: "Odada on altı sandalye var.",
         },
       ],
     },
@@ -513,6 +577,10 @@ export const vocabularyCategory4: VocabularyCategory = {
           en: "Seventeen people came to the meeting.",
           tr: "Toplantıya on yedi kişi geldi.",
         },
+        {
+          en: "Ömer read seventeen pages today.",
+          tr: "Ömer bugün on yedi sayfa okudu.",
+        },
       ],
     },
     {
@@ -543,6 +611,10 @@ export const vocabularyCategory4: VocabularyCategory = {
           en: "This chapter has eighteen pages.",
           tr: "Bu bölüm on sekiz sayfa.",
         },
+        {
+          en: "You can drive when you are eighteen.",
+          tr: "On sekiz yaşında araba sürebilirsin.",
+        },
       ],
     },
     {
@@ -570,8 +642,12 @@ export const vocabularyCategory4: VocabularyCategory = {
           tr: "Bu bölüm on dokuz sayfa.",
         },
         {
-          en: "She scored nineteen points in the game.",
-          tr: "Oyunda on dokuz puan aldı.",
+          en: "Nisa scored nineteen points in the game.",
+          tr: "Nisa oyunda on dokuz puan aldı.",
+        },
+        {
+          en: "There are nineteen students in Nisa's class.",
+          tr: "Nisa'nın sınıfında on dokuz öğrenci var.",
         },
       ],
     },
@@ -596,12 +672,16 @@ export const vocabularyCategory4: VocabularyCategory = {
           tr: "Bu kitap yirmi sayfa.",
         },
         {
-          en: "She scored twenty points in the game.",
-          tr: "Oyunda yirmi puan aldı.",
+          en: "Nisa scored twenty points in the game.",
+          tr: "Nisa oyunda yirmi puan aldı.",
         },
         {
           en: "Our house is number twenty.",
           tr: "Evimizin numarası yirmi.",
+        },
+        {
+          en: "This T-shirt costs twenty dollars.",
+          tr: "Bu tişört yirmi dolar.",
         },
       ],
     },
@@ -622,8 +702,8 @@ export const vocabularyCategory4: VocabularyCategory = {
           tr: "Bu kitap yirmi bir sayfa.",
         },
         {
-          en: "She scored twenty-one points in the game.",
-          tr: "Oyunda yirmi bir puan aldı.",
+          en: "Nisa scored twenty-one points in the game.",
+          tr: "Nisa oyunda yirmi bir puan aldı.",
         },
         {
           en: "Our house is number twenty-one.",
@@ -632,6 +712,10 @@ export const vocabularyCategory4: VocabularyCategory = {
         {
           en: "We waited for twenty-one minutes at the bus stop.",
           tr: "Otobüs durağında yirmi bir dakika bekledik.",
+        },
+        {
+          en: "Ömer lives at number twenty-one.",
+          tr: "Ömer yirmi bir numarada oturuyor.",
         },
       ],
     },
@@ -648,8 +732,8 @@ export const vocabularyCategory4: VocabularyCategory = {
           tr: "Bu kitap yirmi iki sayfa.",
         },
         {
-          en: "She scored twenty-two points in the game.",
-          tr: "Oyunda yirmi iki puan aldı.",
+          en: "Nisa scored twenty-two points in the game.",
+          tr: "Nisa oyunda yirmi iki puan aldı.",
         },
         {
           en: "Our house is number twenty-two.",
@@ -663,6 +747,10 @@ export const vocabularyCategory4: VocabularyCategory = {
           en: "The museum has twenty-two rooms.",
           tr: "Müzenin yirmi iki odası var.",
         },
+        {
+          en: "It is twenty-two degrees today.",
+          tr: "Bugün hava yirmi iki derece.",
+        },
       ],
     },
     {
@@ -674,8 +762,8 @@ export const vocabularyCategory4: VocabularyCategory = {
       meanings: [{ partOfSpeech: "asıl sayı", tr: "yirmi üç" }],
       examples: [
         {
-          en: "She scored twenty-three points in the game.",
-          tr: "Oyunda yirmi üç puan aldı.",
+          en: "Nisa scored twenty-three points in the game.",
+          tr: "Nisa oyunda yirmi üç puan aldı.",
         },
         {
           en: "Our house is number twenty-three.",
@@ -692,6 +780,10 @@ export const vocabularyCategory4: VocabularyCategory = {
         {
           en: "I have twenty-three photos on my phone from the trip.",
           tr: "Telefonumda geziden yirmi üç fotoğraf var.",
+        },
+        {
+          en: "Nisa's birthday is on May twenty-three.",
+          tr: "Nisa'nın doğum günü yirmi üç Mayıs'ta.",
         },
       ],
     },
@@ -723,6 +815,10 @@ export const vocabularyCategory4: VocabularyCategory = {
           en: "It's twenty-four degrees outside today.",
           tr: "Bugün dışarıda hava yirmi dört derece.",
         },
+        {
+          en: "There are twenty-four hours in a day.",
+          tr: "Bir günde yirmi dört saat vardır.",
+        },
       ],
     },
     {
@@ -752,6 +848,10 @@ export const vocabularyCategory4: VocabularyCategory = {
         {
           en: "Please turn to page twenty-five.",
           tr: "Lütfen yirmi beş numaralı sayfayı açın.",
+        },
+        {
+          en: "Ömer wrote twenty-five new words.",
+          tr: "Ömer yirmi beş yeni kelime yazdı.",
         },
       ],
     },
@@ -783,6 +883,10 @@ export const vocabularyCategory4: VocabularyCategory = {
           en: "The tickets cost twenty-six dollars each.",
           tr: "Biletler tanesi yirmi altı dolar.",
         },
+        {
+          en: "There are twenty-six letters in the English alphabet.",
+          tr: "İngiliz alfabesinde yirmi altı harf vardır.",
+        },
       ],
     },
     {
@@ -813,6 +917,10 @@ export const vocabularyCategory4: VocabularyCategory = {
           en: "There are twenty-seven apartments in this building.",
           tr: "Bu binada yirmi yedi daire var.",
         },
+        {
+          en: "The teacher has twenty-seven books on the shelf.",
+          tr: "Öğretmenin rafta yirmi yedi kitabı var.",
+        },
       ],
     },
     {
@@ -840,8 +948,12 @@ export const vocabularyCategory4: VocabularyCategory = {
           tr: "Bu binada yirmi sekiz daire var.",
         },
         {
-          en: "He ran twenty-eight kilometers last month.",
-          tr: "Geçen ay yirmi sekiz kilometre koştu.",
+          en: "Ömer ran twenty-eight kilometers last month.",
+          tr: "Ömer geçen ay yirmi sekiz kilometre koştu.",
+        },
+        {
+          en: "February usually has twenty-eight days.",
+          tr: "Şubat genellikle yirmi sekiz gündür.",
         },
       ],
     },
@@ -866,12 +978,16 @@ export const vocabularyCategory4: VocabularyCategory = {
           tr: "Bu binada yirmi dokuz daire var.",
         },
         {
-          en: "He ran twenty-nine kilometers last month.",
-          tr: "Geçen ay yirmi dokuz kilometre koştu.",
+          en: "Ömer ran twenty-nine kilometers last month.",
+          tr: "Ömer geçen ay yirmi dokuz kilometre koştu.",
         },
         {
           en: "There are twenty-nine students in our class.",
           tr: "Sınıfımızda yirmi dokuz öğrenci var.",
+        },
+        {
+          en: "There are twenty-nine letters in the Turkish alphabet.",
+          tr: "Türk alfabesinde yirmi dokuz harf vardır.",
         },
       ],
     },

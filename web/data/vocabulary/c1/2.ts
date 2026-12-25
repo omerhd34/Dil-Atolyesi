@@ -21,20 +21,24 @@ export const vocabularyCategory2: VocabularyCategory = {
           tr: "Yolculuktan önce Fransızcamı tazelemem lazım.",
         },
         {
-          en: "She's brushing up on her math for the exam.",
-          tr: "Sınav için matematiğini tazeliyor.",
+          en: "Nisa's brushing up on her math for the exam.",
+          tr: "Nisa sınav için matematiğini tazeliyor.",
         },
         {
           en: "It's a good time to brush up on your skills.",
           tr: "Becerilerini tazelemek için iyi bir zaman.",
         },
         {
-          en: "He brushed up on the company's history before the interview.",
-          tr: "Mülakattan önce şirketin geçmişini gözden geçirdi.",
+          en: "Ömer brushed up on the company's history before the interview.",
+          tr: "Ömer mülakattan önce şirketin geçmişini **gözden geçirdi**.",
         },
         {
           en: "Brush up on the rules before the game.",
-          tr: "Oyundan önce kuralları bir gözden geçir.",
+          tr: "Oyundan önce kuralları bir **gözden geçir**.",
+        },
+        {
+          en: "Nisa is brushing up on her German before the trip.",
+          tr: "Nisa geziden önce Almancasını tazeliyor.",
         },
       ],
     },
@@ -60,15 +64,19 @@ export const vocabularyCategory2: VocabularyCategory = {
         },
         {
           en: "Let's meet for coffee and catch up.",
-          tr: "Bir kahve içip hasret giderelim.",
+          tr: "Bir kahve içip **hasret giderelim**.",
         },
         {
           en: "Sorry I'm late — I got caught up at work.",
-          tr: "Geç kaldığım için özür dilerim, işte bir şeye takıldım.",
+          tr: "Geç kaldığım için özür dilerim, işte bir şeye **takıldım**.",
         },
         {
           en: "Many tourists were caught up in the strike.",
-          tr: "Birçok turist grevin ortasında kaldı.",
+          tr: "Birçok turist grevin **ortasında kaldı**.",
+        },
+        {
+          en: "Ömer worked at weekends to catch up.",
+          tr: "Ömer açığı kapatmak için hafta sonları çalıştı.",
         },
       ],
     },
@@ -93,7 +101,7 @@ export const vocabularyCategory2: VocabularyCategory = {
         },
         {
           en: "The government promised to crack down on crime.",
-          tr: "Hükümet suçla sıkı mücadele sözü verdi.",
+          tr: "Hükümet suçla **sıkı mücadele** sözü verdi.",
         },
         {
           en: "They're cracking down on illegal parking.",
@@ -101,7 +109,11 @@ export const vocabularyCategory2: VocabularyCategory = {
         },
         {
           en: "The city cracked down on noisy bars.",
-          tr: "Şehir gürültülü barlara karşı sert önlemler aldı.",
+          tr: "Şehir gürültülü barlara karşı **sert önlemler aldı**.",
+        },
+        {
+          en: "The city is cracking down on illegal parking.",
+          tr: "Belediye yasa dışı park etmeye karşı sıkı önlem alıyor.",
         },
       ],
     },
@@ -122,11 +134,11 @@ export const vocabularyCategory2: VocabularyCategory = {
         },
         {
           en: "The deal fell through at the last minute.",
-          tr: "Anlaşma son dakikada bozuldu.",
+          tr: "Anlaşma son dakikada **bozuldu**.",
         },
         {
           en: "If this job falls through, I'll look for another.",
-          tr: "Bu iş olmazsa başka bir tane ararım.",
+          tr: "Bu iş **olmazsa** başka bir tane ararım.",
         },
         {
           en: "The house sale fell through.",
@@ -135,6 +147,10 @@ export const vocabularyCategory2: VocabularyCategory = {
         {
           en: "All our plans for the weekend fell through.",
           tr: "Hafta sonu için yaptığımız bütün planlar suya düştü.",
+        },
+        {
+          en: "Ömer's holiday plans fell through.",
+          tr: "Ömer'in tatil planları suya düştü.",
         },
       ],
     },
@@ -163,11 +179,15 @@ export const vocabularyCategory2: VocabularyCategory = {
         },
         {
           en: "I can't go along with that idea.",
-          tr: "O fikre katılamam.",
+          tr: "O fikre **katılamam**.",
         },
         {
-          en: "He just goes along with the crowd.",
-          tr: "Hep kalabalığa uyuyor.",
+          en: "Ömer just goes along with the crowd.",
+          tr: "Ömer hep kalabalığa uyuyor.",
+        },
+        {
+          en: "Nisa went along with the group's decision.",
+          tr: "Nisa grubun kararına uydu.",
         },
       ],
     },
@@ -200,7 +220,11 @@ export const vocabularyCategory2: VocabularyCategory = {
         },
         {
           en: "Let's meet and iron out the plan.",
-          tr: "Buluşup planı netleştirelim.",
+          tr: "Buluşup planı **netleştirelim**.",
+        },
+        {
+          en: "Ömer and Nisa ironed out the last problems.",
+          tr: "Ömer ve Nisa son sorunları halletti.",
         },
       ],
     },
@@ -221,11 +245,11 @@ export const vocabularyCategory2: VocabularyCategory = {
         },
         {
           en: "He tried hard to live up to his father's name.",
-          tr: "Babasının adına layık olmak için çok çabaladı.",
+          tr: "Babasının adına **layık olmak** için çok çabaladı.",
         },
         {
           en: "The hotel lived up to its reputation.",
-          tr: "Otel ününü hak ediyordu.",
+          tr: "Otel ününü **hak ediyordu**.",
         },
         {
           en: "It's hard to live up to such high standards.",
@@ -234,6 +258,10 @@ export const vocabularyCategory2: VocabularyCategory = {
         {
           en: "Did the new phone live up to the hype?",
           tr: "Yeni telefon abartılan beklentileri karşıladı mı?",
+        },
+        {
+          en: "The hotel lived up to Nisa's expectations.",
+          tr: "Otel Nisa'nın beklentilerini karşıladı.",
         },
       ],
     },
@@ -251,11 +279,11 @@ export const vocabularyCategory2: VocabularyCategory = {
       examples: [
         {
           en: "Learning English opened up new job opportunities for her.",
-          tr: "İngilizce öğrenmek ona yeni iş fırsatları sağladı.",
+          tr: "İngilizce öğrenmek ona yeni iş fırsatları **sağladı**.",
         },
         {
           en: "The new road will open up the area to tourists.",
-          tr: "Yeni yol bölgeyi turistlere açacak.",
+          tr: "Yeni yol bölgeyi turistlere **açacak**.",
         },
         {
           en: "It took him a long time to open up about his problems.",
@@ -263,11 +291,15 @@ export const vocabularyCategory2: VocabularyCategory = {
         },
         {
           en: "The internet has opened up a world of information.",
-          tr: "İnternet önümüze koca bir bilgi dünyası açtı.",
+          tr: "İnternet önümüze koca bir bilgi dünyası **açtı**.",
         },
         {
-          en: "She finally opened up to her best friend.",
-          tr: "Sonunda en yakın arkadaşına içini döktü.",
+          en: "Nisa finally opened up to her best friend.",
+          tr: "Nisa sonunda en yakın arkadaşına **içini döktü**.",
+        },
+        {
+          en: "Learning Chinese opened up new chances for Ömer.",
+          tr: "Çince öğrenmek Ömer için yeni fırsatlar yarattı.",
         },
       ],
     },
@@ -288,19 +320,23 @@ export const vocabularyCategory2: VocabularyCategory = {
         },
         {
           en: "Old coins will be phased out next year.",
-          tr: "Eski madeni paralar gelecek yıl kademeli olarak tedavülden kalkacak.",
+          tr: "Eski madeni paralar gelecek yıl **kademeli olarak** tedavülden kalkacak.",
         },
         {
           en: "The government plans to phase out coal power.",
-          tr: "Hükümet kömürle elektrik üretimini aşamalı olarak bitirmeyi planlıyor.",
+          tr: "Hükümet kömürle elektrik üretimini **aşamalı olarak** bitirmeyi planlıyor.",
         },
         {
           en: "This model is being phased out.",
-          tr: "Bu modelin üretimi kademeli olarak durduruluyor.",
+          tr: "Bu modelin üretimi **kademeli olarak** durduruluyor.",
         },
         {
           en: "Paper tickets were phased out in 2020.",
           tr: "Kâğıt biletler 2020'de aşamalı olarak kaldırıldı.",
+        },
+        {
+          en: "The city will phase out diesel buses.",
+          tr: "Şehir dizel otobüsleri aşamalı olarak kaldıracak.",
         },
       ],
     },
@@ -322,11 +358,11 @@ export const vocabularyCategory2: VocabularyCategory = {
         },
         {
           en: "The band put out a new single last week.",
-          tr: "Grup geçen hafta yeni bir şarkı çıkardı.",
+          tr: "Grup geçen hafta yeni bir şarkı **çıkardı**.",
         },
         {
           en: "The company put out a statement this morning.",
-          tr: "Şirket bu sabah bir açıklama yaptı.",
+          tr: "Şirket bu sabah bir açıklama **yaptı**.",
         },
         {
           en: "Firefighters put out the fire in an hour.",
@@ -335,6 +371,10 @@ export const vocabularyCategory2: VocabularyCategory = {
         {
           en: "Please put out your cigarette.",
           tr: "Lütfen sigaranızı söndürün.",
+        },
+        {
+          en: "Ömer put out the fire with sand.",
+          tr: "Ömer ateşi kumla söndürdü.",
         },
       ],
     },
@@ -360,7 +400,7 @@ export const vocabularyCategory2: VocabularyCategory = {
         },
         {
           en: "The car was written off after the accident.",
-          tr: "Araba kazadan sonra pert oldu.",
+          tr: "Araba kazadan sonra **pert** oldu.",
         },
         {
           en: "Critics wrote off the film, but it was a big hit.",
@@ -369,6 +409,10 @@ export const vocabularyCategory2: VocabularyCategory = {
         {
           en: "Many people wrote off the team after the first match.",
           tr: "Birçok kişi ilk maçtan sonra takımı gözden çıkardı.",
+        },
+        {
+          en: "The bank wrote off part of the debt.",
+          tr: "Banka borcun bir kısmını sildi.",
         },
       ],
     },
@@ -393,7 +437,7 @@ export const vocabularyCategory2: VocabularyCategory = {
         },
         {
           en: "The road is apt to flood in winter.",
-          tr: "Yol kışın su basmaya meyilli.",
+          tr: "Yol kışın su basmaya **meyilli**.",
         },
         {
           en: "She is apt to get angry quickly.",
@@ -402,6 +446,10 @@ export const vocabularyCategory2: VocabularyCategory = {
         {
           en: "Old cars are apt to break down.",
           tr: "Eski arabaların bozulması muhtemeldir.",
+        },
+        {
+          en: "Ömer is apt to forget birthdays.",
+          tr: "Ömer doğum günlerini unutmaya eğilimlidir.",
         },
       ],
     },
@@ -418,24 +466,28 @@ export const vocabularyCategory2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He wants to bulk up before the season.",
-          tr: "Sezondan önce kas yapmak istiyor.",
+          en: "Ömer wants to bulk up before the season.",
+          tr: "Ömer sezondan önce kas yapmak istiyor.",
         },
         {
-          en: "She is eating more to bulk up.",
-          tr: "Kilo almak için daha çok yiyor.",
+          en: "Nisa is eating more to bulk up.",
+          tr: "Nisa kilo almak için daha çok yiyor.",
         },
         {
           en: "Add beans to bulk up the soup.",
-          tr: "Çorbayı doyurucu yapmak için fasulye ekle.",
+          tr: "Çorbayı **doyurucu** yapmak için fasulye ekle.",
         },
         {
           en: "The company bulked up its sales team.",
-          tr: "Şirket satış ekibini büyüttü.",
+          tr: "Şirket satış ekibini **büyüttü**.",
         },
         {
           en: "Athletes bulk up in the gym.",
           tr: "Sporcular spor salonunda kas yapar.",
+        },
+        {
+          en: "Ömer bulked up for the film role.",
+          tr: "Ömer film rolü için kas yaptı.",
         },
       ],
     },
@@ -452,23 +504,27 @@ export const vocabularyCategory2: VocabularyCategory = {
       examples: [
         {
           en: "These rules pertain to all students.",
-          tr: "Bu kurallar tüm öğrencileri ilgilendiriyor.",
+          tr: "Bu kurallar tüm öğrencileri **ilgilendiriyor**.",
         },
         {
           en: "The documents pertain to the case.",
-          tr: "Belgeler davayla ilgili.",
+          tr: "Belgeler davayla **ilgili**.",
         },
         {
           en: "This question doesn't pertain to the topic.",
-          tr: "Bu soru konuyla ilgili değil.",
+          tr: "Bu soru konuyla **ilgili değil**.",
         },
         {
           en: "The law pertains to small businesses.",
-          tr: "Yasa küçük işletmelerle ilgili.",
+          tr: "Yasa küçük işletmelerle **ilgili**.",
         },
         {
           en: "Questions pertaining to money go to the office.",
-          tr: "Parayla ilgili sorular ofise yöneltilir.",
+          tr: "Parayla **ilgili** sorular ofise yöneltilir.",
+        },
+        {
+          en: "These documents pertain to the sale of the house.",
+          tr: "Bu belgeler evin satışıyla ilgili.",
         },
       ],
     },
@@ -485,8 +541,8 @@ export const vocabularyCategory2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She has no one to turn to.",
-          tr: "Başvurabileceği kimse yok.",
+          en: "Nisa has no one to turn to.",
+          tr: "Nisa'nın başvurabileceği kimse yok.",
         },
         {
           en: "He turned to his father for advice.",
@@ -498,11 +554,15 @@ export const vocabularyCategory2: VocabularyCategory = {
         },
         {
           en: "Turn to page 20.",
-          tr: "20. sayfayı açın.",
+          tr: "20. sayfayı **açın**.",
         },
         {
-          en: "She turned to writing after she retired.",
-          tr: "Emekli olduktan sonra yazmaya yöneldi.",
+          en: "Nisa turned to writing after she retired.",
+          tr: "Nisa emekli olduktan sonra yazmaya yöneldi.",
+        },
+        {
+          en: "Nisa turned to her brother for advice.",
+          tr: "Nisa tavsiye için erkek kardeşine başvurdu.",
         },
       ],
     },

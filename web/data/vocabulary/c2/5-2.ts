@@ -37,6 +37,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Child restraints in cars.",
           tr: "Arabalarda çocuk koltukları.",
         },
+        {
+          en: "Nisa showed great restraint during the argument.",
+          tr: "Nisa tartışma sırasında büyük bir ölçülülük gösterdi.",
+        },
       ],
     },
     {
@@ -69,6 +73,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A fashion retailer.",
           tr: "Bir moda perakendecisi.",
+        },
+        {
+          en: "Ömer works for a large clothing retailer.",
+          tr: "Ömer büyük bir giyim perakendecisinde çalışıyor.",
         },
       ],
     },
@@ -104,6 +112,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A weekend retreat.",
           tr: "Bir hafta sonu kaçamağı.",
         },
+        {
+          en: "Nisa spent a week at a yoga retreat.",
+          tr: "Nisa bir yoga inziva yerinde bir hafta geçirdi.",
+        },
       ],
     },
     {
@@ -136,6 +148,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A 20-year reunion.",
           tr: "20. yıl buluşması.",
+        },
+        {
+          en: "Ömer met his old friends at a school reunion.",
+          tr: "Ömer eski arkadaşlarıyla okulun yeniden bir araya gelme toplantısında buluştu.",
         },
       ],
     },
@@ -170,6 +186,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A sudden revelation.",
           tr: "Ani bir aydınlanma.",
         },
+        {
+          en: "The revelation of the secret shocked Nisa.",
+          tr: "Sırrın açığa çıkması Nisa'yı şoke etti.",
+        },
       ],
     },
     {
@@ -203,6 +223,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A sudden reversal.",
           tr: "Ani bir değişiklik.",
         },
+        {
+          en: "Nisa welcomed the reversal of the decision.",
+          tr: "Nisa kararın tersine dönmesini memnuniyetle karşıladı.",
+        },
       ],
     },
     {
@@ -235,6 +259,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Seventies revival.",
           tr: "Yetmişler modasının geri dönüşü.",
+        },
+        {
+          en: "Nisa's city is enjoying a cultural revival.",
+          tr: "Nisa'nın şehri kültürel bir canlanma yaşıyor.",
         },
       ],
     },
@@ -270,6 +298,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A rhyme scheme.",
           tr: "Bir uyak düzeni.",
         },
+        {
+          en: "Nisa taught the children a funny rhyme.",
+          tr: "Nisa çocuklara komik bir tekerleme öğretti.",
+        },
       ],
     },
     {
@@ -292,8 +324,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Kırmızı bir kurdele.",
         },
         {
-          en: "She wore a ribbon in her hair.",
-          tr: "Saçına kurdele taktı.",
+          en: "Nisa wore a ribbon in her hair.",
+          tr: "Nisa saçına kurdele taktı.",
         },
         {
           en: "Cut the ribbon.",
@@ -302,6 +334,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A blue ribbon.",
           tr: "Mavi bir kurdele.",
+        },
+        {
+          en: "Nisa tied the present with a red ribbon.",
+          tr: "Nisa hediyeyi kırmızı bir kurdeleyle bağladı.",
         },
       ],
     },
@@ -336,6 +372,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A daily ritual.",
           tr: "Günlük bir ritüel.",
         },
+        {
+          en: "Morning coffee is a ritual for Ömer.",
+          tr: "Sabah kahvesi Ömer için bir ritüeldir.",
+        },
       ],
     },
     {
@@ -369,6 +409,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "An old rivalry.",
           tr: "Eski bir rekabet.",
         },
+        {
+          en: "There is a friendly rivalry between Ömer and Nisa.",
+          tr: "Ömer'le Nisa arasında dostça bir rekabet var.",
+        },
       ],
     },
     {
@@ -401,6 +445,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "The roar of the sea.",
           tr: "Denizin uğultusu.",
+        },
+        {
+          en: "Nisa heard the roar of a lion at night.",
+          tr: "Nisa gece bir aslanın kükremesini duydu.",
         },
       ],
     },
@@ -436,6 +484,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A round of golf.",
           tr: "Bir tur golf.",
         },
+        {
+          en: "Ömer was knocked out in the third round.",
+          tr: "Ömer üçüncü raundda nakavt oldu.",
+        },
       ],
     },
     {
@@ -469,6 +521,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The ruling was unanimous.",
           tr: "Karar oybirliğiyle alındı.",
         },
+        {
+          en: "Nisa plans to appeal against the court's ruling.",
+          tr: "Nisa mahkemenin kararına itiraz etmeyi planlıyor.",
+        },
       ],
     },
     {
@@ -488,8 +544,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Deri bir eyer.",
         },
         {
-          en: "He sat in the saddle.",
-          tr: "Eyere oturdu.",
+          en: "Ömer sat in the saddle.",
+          tr: "Ömer eyere oturdu.",
         },
         {
           en: "A bike saddle.",
@@ -502,6 +558,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Put the saddle on the horse.",
           tr: "Ata eyer vur.",
+        },
+        {
+          en: "Ömer adjusted the saddle of his bike.",
+          tr: "Ömer bisikletinin selesini ayarladı.",
         },
       ],
     },
@@ -536,6 +596,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Under sail.",
           tr: "Yelkenle.",
         },
+        {
+          en: "The wind filled the white sails.",
+          tr: "Rüzgâr beyaz yelkenleri doldurdu.",
+        },
       ],
     },
     {
@@ -569,6 +633,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Without official sanction.",
           tr: "Resmi onay olmadan.",
         },
+        {
+          en: "The UN imposed sanctions on the country.",
+          tr: "BM ülkeye yaptırım uyguladı.",
+        },
       ],
     },
     {
@@ -601,6 +669,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Proverbs and sayings.",
           tr: "Atasözleri ve deyişler.",
+        },
+        {
+          en: "Ömer's father has a saying about hard work.",
+          tr: "Ömer'in babasının çok çalışmakla ilgili bir sözü var.",
         },
       ],
     },
@@ -636,6 +708,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The scan showed nothing.",
           tr: "Tarama bir şey göstermedi.",
         },
+        {
+          en: "The scan showed that Nisa's baby was healthy.",
+          tr: "Ultrason Nisa'nın bebeğinin sağlıklı olduğunu gösterdi.",
+        },
       ],
     },
     {
@@ -668,6 +744,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Different scenarios.",
           tr: "Farklı senaryolar.",
+        },
+        {
+          en: "In the worst scenario, Ömer will miss the flight.",
+          tr: "En kötü senaryoda Ömer uçağı kaçırır.",
         },
       ],
     },
@@ -703,6 +783,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Sell it for scrap.",
           tr: "Hurdaya sat.",
         },
+        {
+          en: "Nisa wrote the address on a scrap of paper.",
+          tr: "Nisa adresi bir kâğıt parçasına yazdı.",
+        },
       ],
     },
     {
@@ -735,6 +819,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A refined sensibility.",
           tr: "İnce bir duyarlılık.",
+        },
+        {
+          en: "Nisa has the sensibility of a poet.",
+          tr: "Nisa'da bir şairin duyarlılığı var.",
         },
       ],
     },
@@ -769,6 +857,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Market sentiment.",
           tr: "Piyasa havası.",
         },
+        {
+          en: "I share Nisa's sentiments on this issue.",
+          tr: "Bu konuda Nisa'nın düşüncelerini paylaşıyorum.",
+        },
       ],
     },
     {
@@ -802,6 +894,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A protective shield.",
           tr: "Koruyucu bir kalkan.",
         },
+        {
+          en: "The knight raised his shield.",
+          tr: "Şövalye kalkanını kaldırdı.",
+        },
       ],
     },
     {
@@ -824,8 +920,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Bir kar küreği.",
         },
         {
-          en: "He picked up a shovel.",
-          tr: "Bir kürek aldı.",
+          en: "Ömer picked up a shovel.",
+          tr: "Ömer bir kürek aldı.",
         },
         {
           en: "A garden shovel.",
@@ -834,6 +930,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Hand me the shovel.",
           tr: "Küreği uzat.",
+        },
+        {
+          en: "Ömer cleared the snow with a shovel.",
+          tr: "Ömer karı kürekle temizledi.",
         },
       ],
     },
@@ -857,8 +957,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Kardeş rekabeti.",
         },
         {
-          en: "She has three siblings.",
-          tr: "Üç kardeşi var.",
+          en: "Nisa has three siblings.",
+          tr: "Nisa'nın üç kardeşi var.",
         },
         {
           en: "Older siblings.",
@@ -867,6 +967,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Siblings often fight.",
           tr: "Kardeşler sık kavga eder.",
+        },
+        {
+          en: "Nisa has three younger siblings.",
+          tr: "Nisa'nın üç küçük kardeşi var.",
         },
       ],
     },
@@ -901,6 +1005,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A useful simplification.",
           tr: "Faydalı bir basitleştirme.",
         },
+        {
+          en: "Nisa welcomed the simplification of the tax form.",
+          tr: "Nisa vergi formunun basitleştirilmesini memnuniyetle karşıladı.",
+        },
       ],
     },
     {
@@ -934,6 +1042,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The seven deadly sins.",
           tr: "Yedi ölümcül günah.",
         },
+        {
+          en: "Many religions regard greed as a sin.",
+          tr: "Birçok din açgözlülüğü günah sayar.",
+        },
       ],
     },
     {
@@ -956,8 +1068,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Bir yudum su.",
         },
         {
-          en: "She took a sip of tea.",
-          tr: "Çayından bir yudum aldı.",
+          en: "Nisa took a sip of tea.",
+          tr: "Nisa çayından bir yudum aldı.",
         },
         {
           en: "Just a sip.",
@@ -966,6 +1078,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Small sips.",
           tr: "Küçük yudumlar.",
+        },
+        {
+          en: "Ömer took a sip of his hot tea.",
+          tr: "Ömer sıcak çayından bir yudum aldı.",
         },
       ],
     },
@@ -1000,6 +1116,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Sirens wailed.",
           tr: "Sirenler öttü.",
         },
+        {
+          en: "Nisa heard the siren of an ambulance.",
+          tr: "Nisa bir ambulansın sirenini duydu.",
+        },
       ],
     },
     {
@@ -1032,6 +1152,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "The skull protects the brain.",
           tr: "Kafatası beyni korur.",
+        },
+        {
+          en: "Ömer found the skull of a wolf in the forest.",
+          tr: "Ömer ormanda bir kurdun kafatasını buldu.",
         },
       ],
     },
@@ -1066,6 +1190,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "I heard a slap.",
           tr: "Bir tokat sesi duydum.",
         },
+        {
+          en: "In the film, the heroine gives the villain a slap.",
+          tr: "Filmde kadın kahraman kötü adama tokat atıyor.",
+        },
       ],
     },
     {
@@ -1099,6 +1227,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "She's a bit of a snob.",
           tr: "Biraz züppe.",
         },
+        {
+          en: "Only a snob would laugh at Ömer's cheap shoes.",
+          tr: "Ömer'in ucuz ayakkabılarına ancak bir züppe güler.",
+        },
       ],
     },
     {
@@ -1125,12 +1257,16 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Üzülerek söylüyorum.",
         },
         {
-          en: "She hid her sorrow.",
-          tr: "Kederini gizledi.",
+          en: "Nisa hid her sorrow.",
+          tr: "Nisa kederini gizledi.",
         },
         {
           en: "Drown your sorrows.",
           tr: "Dertlerini içkiyle unutmak.",
+        },
+        {
+          en: "Nisa's song is full of sorrow.",
+          tr: "Nisa'nın şarkısı kederle dolu.",
         },
       ],
     },
@@ -1165,6 +1301,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Sparks flew.",
           tr: "Kıvılcımlar saçıldı.",
         },
+        {
+          en: "A single spark started the fire.",
+          tr: "Yangını tek bir kıvılcım başlattı.",
+        },
       ],
     },
     {
@@ -1197,6 +1337,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Collect specimens.",
           tr: "Numune topla.",
+        },
+        {
+          en: "The nurse took a blood specimen from Ömer.",
+          tr: "Hemşire Ömer'den kan örneği aldı.",
         },
       ],
     },
@@ -1232,6 +1376,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Turn the spotlight on.",
           tr: "Dikkati çek.",
         },
+        {
+          en: "Nisa stood alone in the spotlight.",
+          tr: "Nisa spot ışığı altında tek başına durdu.",
+        },
       ],
     },
     {
@@ -1264,6 +1412,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Name of spouse.",
           tr: "Eşin adı.",
+        },
+        {
+          en: "Employees may bring their spouses to the party.",
+          tr: "Çalışanlar partiye eşlerini getirebilir.",
         },
       ],
     },
@@ -1298,6 +1450,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The squad trained hard.",
           tr: "Kadro sıkı çalıştı.",
         },
+        {
+          en: "Ömer was chosen for the national squad.",
+          tr: "Ömer millî takım kadrosuna seçildi.",
+        },
       ],
     },
     {
@@ -1330,6 +1486,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "An old stable.",
           tr: "Eski bir ahır.",
+        },
+        {
+          en: "Nisa led the horse back to its stable.",
+          tr: "Nisa atı ahırına geri götürdü.",
         },
       ],
     },
@@ -1364,6 +1524,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "His political stance.",
           tr: "Siyasi duruşu.",
         },
+        {
+          en: "Nisa took a firm stance against cheating.",
+          tr: "Nisa kopya çekmeye karşı kesin bir tutum aldı.",
+        },
       ],
     },
     {
@@ -1396,6 +1560,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A different standpoint.",
           tr: "Farklı bir bakış açısı.",
+        },
+        {
+          en: "From a teacher's standpoint, small classes are better.",
+          tr: "Bir öğretmenin bakış açısından küçük sınıflar daha iyidir.",
         },
       ],
     },
@@ -1431,6 +1599,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A stimulus package.",
           tr: "Bir teşvik paketi.",
         },
+        {
+          en: "Light is an important stimulus for plants.",
+          tr: "Işık bitkiler için önemli bir uyarıcıdır.",
+        },
       ],
     },
     {
@@ -1465,6 +1637,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Cross stitch.",
           tr: "Kanaviçe.",
         },
+        {
+          en: "Ömer needed five stitches in his hand.",
+          tr: "Ömer'in eline beş dikiş atılması gerekti.",
+        },
       ],
     },
     {
@@ -1497,6 +1673,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Different strands of thought.",
           tr: "Farklı düşünce akımları.",
+        },
+        {
+          en: "A strand of hair fell across Nisa's face.",
+          tr: "Nisa'nın yüzüne bir tel saç düştü.",
         },
       ],
     },
@@ -1531,6 +1711,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Bag strap.",
           tr: "Çanta askısı.",
         },
+        {
+          en: "The strap of Nisa's bag broke.",
+          tr: "Nisa'nın çantasının askısı koptu.",
+        },
       ],
     },
     {
@@ -1563,6 +1747,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Migraine sufferers.",
           tr: "Migren hastaları.",
+        },
+        {
+          en: "The new drug helps migraine sufferers.",
+          tr: "Yeni ilaç migren hastalarına yardımcı oluyor.",
         },
       ],
     },
@@ -1598,6 +1786,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A single room supplement.",
           tr: "Tek kişilik oda farkı.",
         },
+        {
+          en: "Ömer takes a vitamin D supplement in winter.",
+          tr: "Ömer kışın D vitamini takviyesi alır.",
+        },
       ],
     },
     {
@@ -1616,8 +1808,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Soyadın ne?",
         },
         {
-          en: "She changed her surname.",
-          tr: "Soyadını değiştirdi.",
+          en: "Nisa changed her surname.",
+          tr: "Nisa soyadını değiştirdi.",
         },
         {
           en: "A common surname.",
@@ -1630,6 +1822,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Write your surname.",
           tr: "Soyadını yaz.",
+        },
+        {
+          en: "Nisa kept her own surname after marriage.",
+          tr: "Nisa evlendikten sonra kendi soyadını korudu.",
         },
       ],
     },
@@ -1664,6 +1860,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A surplus of workers.",
           tr: "İşçi fazlası.",
         },
+        {
+          en: "Ömer gives his surplus vegetables to neighbours.",
+          tr: "Ömer fazla sebzelerini komşularına verir.",
+        },
       ],
     },
     {
@@ -1696,6 +1896,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "The exam syllabus.",
           tr: "Sınav konuları.",
+        },
+        {
+          en: "Nisa handed out the syllabus on the first day.",
+          tr: "Nisa ilk gün ders programını dağıttı.",
         },
       ],
     },
@@ -1730,6 +1934,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Synonyms and antonyms.",
           tr: "Eşanlamlılar ve zıt anlamlılar.",
         },
+        {
+          en: "Nisa looked for a synonym of the word happy.",
+          tr: "Nisa mutlu kelimesinin eşanlamlısını aradı.",
+        },
       ],
     },
     {
@@ -1762,6 +1970,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A burden on taxpayers.",
           tr: "Vergi verenlere bir yük.",
+        },
+        {
+          en: "The stadium cost taxpayers millions.",
+          tr: "Stadyum vergi mükelleflerine milyonlara mal oldu.",
         },
       ],
     },
@@ -1796,6 +2008,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The tenant moved out.",
           tr: "Kiracı taşındı.",
         },
+        {
+          en: "Ömer's tenant pays the rent on time.",
+          tr: "Ömer'in kiracısı kirayı zamanında öder.",
+        },
       ],
     },
     {
@@ -1828,6 +2044,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A political thinker.",
           tr: "Siyasi bir düşünür.",
+        },
+        {
+          en: "Ibn Khaldun was a great thinker.",
+          tr: "İbn Haldun büyük bir düşünürdü.",
         },
       ],
     },
@@ -1863,6 +2083,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A common thread.",
           tr: "Ortak bir nokta.",
         },
+        {
+          en: "Nisa sewed the button with blue thread.",
+          tr: "Nisa düğmeyi mavi iplikle dikti.",
+        },
       ],
     },
     {
@@ -1889,12 +2113,16 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Bir vergi eşiği.",
         },
         {
-          en: "He stood on the threshold.",
-          tr: "Eşikte durdu.",
+          en: "Ömer stood on the threshold.",
+          tr: "Ömer eşikte durdu.",
         },
         {
           en: "Above the threshold.",
           tr: "Eşiğin üzerinde.",
+        },
+        {
+          en: "Ömer has a high pain threshold.",
+          tr: "Ömer'in acı eşiği yüksek.",
         },
       ],
     },
@@ -1928,6 +2156,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "The throne room.",
           tr: "Taht odası.",
+        },
+        {
+          en: "The young queen came to the throne in 1558.",
+          tr: "Genç kraliçe 1558'de tahta çıktı.",
         },
       ],
     },
@@ -1963,6 +2195,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A cake tin.",
           tr: "Kek kalıbı.",
         },
+        {
+          en: "Ömer opened a tin of sardines.",
+          tr: "Ömer bir konserve kutusu sardalya açtı.",
+        },
       ],
     },
     {
@@ -1985,8 +2221,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Küçük çocuklar için oyuncaklar.",
         },
         {
-          en: "She has a toddler.",
-          tr: "Küçük bir çocuğu var.",
+          en: "Nisa has a toddler.",
+          tr: "Nisa'nın küçük bir çocuğu var.",
         },
         {
           en: "Toddlers are curious.",
@@ -1995,6 +2231,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A toddler group.",
           tr: "Bir küçük çocuk grubu.",
+        },
+        {
+          en: "Nisa put her toddler to bed at seven.",
+          tr: "Nisa **küçük çocuğunu** yedide yatırdı.",
         },
       ],
     },
@@ -2029,6 +2269,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A tractor broke down.",
           tr: "Bir traktör bozuldu.",
         },
+        {
+          en: "Ömer drives a tractor on his uncle's farm.",
+          tr: "Ömer amcasının çiftliğinde traktör kullanır.",
+        },
       ],
     },
     {
@@ -2061,6 +2305,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "An independent trader.",
           tr: "Bağımsız bir tüccar.",
+        },
+        {
+          en: "Venetian traders brought silk to Europe.",
+          tr: "Venedikli tüccarlar ipeği Avrupa'ya getirdi.",
         },
       ],
     },
@@ -2095,6 +2343,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Patience is a good trait.",
           tr: "Sabır iyi bir özellik.",
         },
+        {
+          en: "Honesty is Nisa's best trait.",
+          tr: "Dürüstlük Nisa'nın en iyi özelliğidir.",
+        },
       ],
     },
     {
@@ -2127,6 +2379,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "In transition.",
           tr: "Geçiş sürecinde.",
+        },
+        {
+          en: "The transition to the new system was smooth.",
+          tr: "Yeni sisteme geçiş sorunsuz oldu.",
         },
       ],
     },
@@ -2163,6 +2419,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The transmission was interrupted.",
           tr: "Yayın kesildi.",
         },
+        {
+          en: "Ömer's car needs a new transmission.",
+          tr: "Ömer'in arabasına yeni bir şanzıman gerekiyor.",
+        },
       ],
     },
     {
@@ -2185,8 +2445,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Bir böbrek nakli.",
         },
         {
-          en: "He needs a transplant.",
-          tr: "Nakle ihtiyacı var.",
+          en: "Ömer needs a transplant.",
+          tr: "Ömer'in nakle ihtiyacı var.",
         },
         {
           en: "Organ transplants.",
@@ -2195,6 +2455,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A transplant patient.",
           tr: "Bir nakil hastası.",
+        },
+        {
+          en: "The child is waiting for a heart transplant.",
+          tr: "Çocuk kalp nakli bekliyor.",
         },
       ],
     },
@@ -2228,6 +2492,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Recover from trauma.",
           tr: "Travmadan iyileş.",
+        },
+        {
+          en: "Nisa helps children recover from trauma.",
+          tr: "Nisa çocukların travmadan kurtulmasına yardım ediyor.",
         },
       ],
     },
@@ -2263,6 +2531,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A birthday treat.",
           tr: "Bir doğum günü sürprizi.",
         },
+        {
+          en: "Ömer bought ice cream as a treat for the children.",
+          tr: "Ömer çocuklara ikram olarak dondurma aldı.",
+        },
       ],
     },
     {
@@ -2295,6 +2567,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Break a treaty.",
           tr: "Bir antlaşmayı boz.",
+        },
+        {
+          en: "The treaty ended ten years of war.",
+          tr: "Antlaşma on yıllık savaşı sona erdirdi.",
         },
       ],
     },
@@ -2330,6 +2606,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A tribute band.",
           tr: "Bir tribute grubu.",
         },
+        {
+          en: "Nisa paid tribute to her first teacher.",
+          tr: "Nisa ilk öğretmenine saygılarını sundu.",
+        },
       ],
     },
     {
@@ -2360,8 +2640,12 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Bir roman üçlemesi.",
         },
         {
-          en: "She wrote a trilogy.",
-          tr: "Bir üçleme yazdı.",
+          en: "Nisa wrote a trilogy.",
+          tr: "Nisa bir üçleme yazdı.",
+        },
+        {
+          en: "Ömer read the whole trilogy in a week.",
+          tr: "Ömer üçlemenin tamamını bir haftada okudu.",
         },
       ],
     },
@@ -2396,6 +2680,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The famous trio.",
           tr: "Ünlü üçlü.",
         },
+        {
+          en: "A jazz trio played at Nisa's wedding.",
+          tr: "Nisa'nın düğününde bir caz üçlüsü çaldı.",
+        },
       ],
     },
     {
@@ -2428,6 +2716,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A joint undertaking.",
           tr: "Ortak bir girişim.",
+        },
+        {
+          en: "Building the tunnel was a huge undertaking.",
+          tr: "Tünelin yapımı dev bir girişimdi.",
         },
       ],
     },
@@ -2462,6 +2754,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The urge to travel.",
           tr: "Seyahat etme isteği.",
         },
+        {
+          en: "Ömer felt a strong urge to laugh.",
+          tr: "Ömer şiddetli bir gülme isteği duydu.",
+        },
       ],
     },
     {
@@ -2494,6 +2790,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Vaccination rates.",
           tr: "Aşılama oranları.",
+        },
+        {
+          en: "Vaccination protects children from measles.",
+          tr: "Aşılama çocukları kızamıktan korur.",
         },
       ],
     },
@@ -2528,6 +2828,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The vaccine works.",
           tr: "Aşı işe yarıyor.",
         },
+        {
+          en: "Nisa helped develop a new vaccine.",
+          tr: "Nisa yeni bir aşının geliştirilmesine yardım etti.",
+        },
       ],
     },
     {
@@ -2561,6 +2865,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Venture capital.",
           tr: "Risk sermayesi.",
         },
+        {
+          en: "Nisa's new venture is an online bookshop.",
+          tr: "Nisa'nın yeni girişimi bir internet kitapçısı.",
+        },
       ],
     },
     {
@@ -2584,8 +2892,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Can yeleği.",
         },
         {
-          en: "He wore a vest under his shirt.",
-          tr: "Gömleğinin altına atlet giydi.",
+          en: "Ömer wore a vest under his shirt.",
+          tr: "Ömer gömleğinin altına atlet giydi.",
         },
         {
           en: "A knitted vest.",
@@ -2594,6 +2902,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A safety vest.",
           tr: "Reflektörlü yelek.",
+        },
+        {
+          en: "Ömer wore a grey vest under his jacket.",
+          tr: "Ömer ceketinin altına gri bir yelek giydi.",
         },
       ],
     },
@@ -2629,6 +2941,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Veterans marched in the parade.",
           tr: "Gaziler geçit töreninde yürüdü.",
         },
+        {
+          en: "Ömer's grandfather is a Korean War veteran.",
+          tr: "Ömer'in dedesi Kore Savaşı gazisi.",
+        },
       ],
     },
     {
@@ -2661,6 +2977,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A small vice.",
           tr: "Küçük bir kusur.",
+        },
+        {
+          en: "Chocolate is Nisa's only vice.",
+          tr: "Çikolata Nisa'nın tek kötü alışkanlığı.",
         },
       ],
     },
@@ -2695,6 +3015,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A virgin birth.",
           tr: "Bakireden doğum.",
         },
+        {
+          en: "The old legend tells of a virgin and a unicorn.",
+          tr: "Eski efsane bir bakire ile tek boynuzlu atı anlatır.",
+        },
       ],
     },
     {
@@ -2727,6 +3051,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Make a virtue of necessity.",
           tr: "Zorunluluğu fırsata çevir.",
+        },
+        {
+          en: "Patience is a virtue, Ömer.",
+          tr: "Sabır bir erdemdir, Ömer.",
         },
       ],
     },
@@ -2761,6 +3089,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Vocation training.",
           tr: "Meslek eğitimi.",
         },
+        {
+          en: "For Nisa, nursing is a vocation.",
+          tr: "Nisa için hemşirelik bir çağrıdır.",
+        },
       ],
     },
     {
@@ -2793,6 +3125,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Millions of voters.",
           tr: "Milyonlarca seçmen.",
+        },
+        {
+          en: "The candidate spoke to young voters.",
+          tr: "Aday genç seçmenlerle konuştu.",
         },
       ],
     },
@@ -2827,6 +3163,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Keep your vows.",
           tr: "Yeminine sadık kal.",
         },
+        {
+          en: "The monk took a vow of silence.",
+          tr: "Keşiş sessizlik yemini etti.",
+        },
       ],
     },
     {
@@ -2860,6 +3200,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The war on drugs.",
           tr: "Uyuşturucuyla savaş.",
         },
+        {
+          en: "Ömer's great-grandfather died in the war.",
+          tr: "Ömer'in büyük dedesi savaşta öldü.",
+        },
       ],
     },
     {
@@ -2882,8 +3226,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Büyük bir depo.",
         },
         {
-          en: "He works in a warehouse.",
-          tr: "Bir depoda çalışıyor.",
+          en: "Ömer works in a warehouse.",
+          tr: "Ömer bir depoda çalışıyor.",
         },
         {
           en: "An empty warehouse.",
@@ -2892,6 +3236,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A warehouse fire.",
           tr: "Bir depo yangını.",
+        },
+        {
+          en: "The books are stored in a warehouse in Izmir.",
+          tr: "Kitaplar İzmir'deki bir depoda saklanıyor.",
         },
       ],
     },
@@ -2926,6 +3274,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A common weed.",
           tr: "Yaygın bir yabani ot.",
         },
+        {
+          en: "Ömer pulled the weeds out of his garden.",
+          tr: "Ömer bahçesindeki yabani otları söktü.",
+        },
       ],
     },
     {
@@ -2959,6 +3311,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Just a whim.",
           tr: "Sadece bir heves.",
         },
+        {
+          en: "Nisa bought a ticket to Rome on a whim.",
+          tr: "Nisa ani bir istekle Roma'ya bilet aldı.",
+        },
       ],
     },
     {
@@ -2991,6 +3347,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A voice in the wilderness.",
           tr: "Kimsenin duymadığı bir ses.",
+        },
+        {
+          en: "Ömer spent a month in the Alaskan wilderness.",
+          tr: "Ömer Alaska'nın vahşi doğasında bir ay geçirdi.",
         },
       ],
     },
@@ -3027,6 +3387,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Withdrawal from the competition.",
           tr: "Yarışmadan çekilme.",
         },
+        {
+          en: "Nisa made a withdrawal from her account.",
+          tr: "Nisa hesabından para çekme işlemi yaptı.",
+        },
       ],
     },
     {
@@ -3060,6 +3424,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A small woodland.",
           tr: "Küçük bir koru.",
         },
+        {
+          en: "Nisa walks her dog in the woodland.",
+          tr: "Nisa köpeğini ormanlık alanda gezdirir.",
+        },
       ],
     },
     {
@@ -3092,6 +3460,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "She's a real workaholic.",
           tr: "Gerçek bir işkolik.",
+        },
+        {
+          en: "Ömer's boss is a workaholic who never takes a holiday.",
+          tr: "Ömer'in patronu hiç tatil yapmayan bir işkolik.",
         },
       ],
     },
@@ -3127,6 +3499,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A train wreck.",
           tr: "Bir tren kazası.",
         },
+        {
+          en: "Divers found the wreck of an old ship.",
+          tr: "Dalgıçlar eski bir geminin enkazını buldu.",
+        },
       ],
     },
     {
@@ -3141,8 +3517,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She has wrinkles around her eyes.",
-          tr: "Gözlerinin etrafında kırışıklıklar var.",
+          en: "Nisa has wrinkles around her eyes.",
+          tr: "Nisa'nın gözlerinin etrafında kırışıklıklar var.",
         },
         {
           en: "Wrinkles in the shirt.",
@@ -3159,6 +3535,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Deep wrinkles.",
           tr: "Derin kırışıklıklar.",
+        },
+        {
+          en: "Nisa ironed the wrinkles out of her dress.",
+          tr: "Nisa elbisesinin kırışıklarını ütüledi.",
         },
       ],
     },
@@ -3193,6 +3573,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Thanks in anticipation.",
           tr: "Şimdiden teşekkürler.",
         },
+        {
+          en: "The children waited for the show with anticipation.",
+          tr: "Çocuklar gösteriyi büyük bir beklenti içinde beklediler.",
+        },
       ],
     },
     {
@@ -3225,6 +3609,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "The future of artificial intelligence.",
           tr: "Yapay zekânın geleceği.",
+        },
+        {
+          en: "Artificial intelligence helps doctors read scans.",
+          tr: "Yapay zekâ doktorların taramaları okumasına yardım ediyor.",
         },
       ],
     },
@@ -3259,6 +3647,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Modern astronomy.",
           tr: "Modern astronomi.",
         },
+        {
+          en: "Nisa bought a telescope because she loves astronomy.",
+          tr: "Nisa astronomiyi sevdiği için teleskop aldı.",
+        },
       ],
     },
     {
@@ -3291,6 +3683,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Awe and wonder.",
           tr: "Huşu ve hayret.",
+        },
+        {
+          en: "Ömer looked at the waterfall in awe.",
+          tr: "Ömer şelaleye derin bir hayranlıkla baktı.",
         },
       ],
     },
@@ -3325,6 +3721,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Musical backing.",
           tr: "Müzik eşliği.",
         },
+        {
+          en: "Nisa has the backing of the whole team.",
+          tr: "Nisa bütün ekibin desteğine sahip.",
+        },
       ],
     },
     {
@@ -3357,6 +3757,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A blackmail letter.",
           tr: "Bir şantaj mektubu.",
+        },
+        {
+          en: "The hacker was arrested for blackmail.",
+          tr: "Bilgisayar korsanı şantajdan tutuklandı.",
         },
       ],
     },
@@ -3391,6 +3795,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Accusations of bribery.",
           tr: "Rüşvet suçlamaları.",
         },
+        {
+          en: "The official was accused of bribery.",
+          tr: "Memur rüşvetçilikle suçlandı.",
+        },
       ],
     },
     {
@@ -3424,6 +3832,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Modern capitalism.",
           tr: "Modern kapitalizm.",
         },
+        {
+          en: "The book is a history of modern capitalism.",
+          tr: "Kitap modern kapitalizmin bir tarihi.",
+        },
       ],
     },
     {
@@ -3454,8 +3866,12 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Kişisel karizma.",
         },
         {
-          en: "He lacks charisma.",
-          tr: "Karizması yok.",
+          en: "Ömer lacks charisma.",
+          tr: "Ömer'in karizması yok.",
+        },
+        {
+          en: "The new leader lacks charisma.",
+          tr: "Yeni liderin karizması yok.",
         },
       ],
     },
@@ -3489,6 +3905,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Cheerfulness helps.",
           tr: "Neşe yardımcı olur.",
+        },
+        {
+          en: "Nisa's cheerfulness lifts the whole office.",
+          tr: "Nisa'nın neşesi bütün ofisi canlandırıyor.",
         },
       ],
     },
@@ -3524,6 +3944,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Air circulation.",
           tr: "Hava dolaşımı.",
         },
+        {
+          en: "Exercise improves Ömer's circulation.",
+          tr: "Egzersiz Ömer'in kan dolaşımını iyileştiriyor.",
+        },
       ],
     },
     {
@@ -3542,8 +3966,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Resmin netliği.",
         },
         {
-          en: "She explains with clarity.",
-          tr: "Açık bir şekilde anlatıyor.",
+          en: "Nisa explains with clarity.",
+          tr: "Nisa açık bir şekilde anlatıyor.",
         },
         {
           en: "Clarity of thought.",
@@ -3556,6 +3980,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "The water's clarity.",
           tr: "Suyun berraklığı.",
+        },
+        {
+          en: "Nisa explained the rules with great clarity.",
+          tr: "Nisa kuralları büyük bir açıklıkla anlattı.",
         },
       ],
     },
@@ -3590,6 +4018,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "She laughed at her own clumsiness.",
           tr: "Kendi sakarlığına güldü.",
         },
+        {
+          en: "Ömer's clumsiness cost him another glass.",
+          tr: "Ömer'in sakarlığı ona bir bardağa daha mal oldu.",
+        },
       ],
     },
     {
@@ -3622,6 +4054,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Improve coherence.",
           tr: "Tutarlılığı artır.",
+        },
+        {
+          en: "The essay lacks coherence, Ömer.",
+          tr: "Denemede bütünlük eksik, Ömer.",
         },
       ],
     },
@@ -3656,6 +4092,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Emotional coldness.",
           tr: "Duygusal soğukluk.",
         },
+        {
+          en: "Nisa was hurt by the coldness of his voice.",
+          tr: "Sesindeki soğukluk Nisa'yı incitti.",
+        },
       ],
     },
     {
@@ -3688,6 +4128,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Unarmed combat.",
           tr: "Silahsız dövüş.",
+        },
+        {
+          en: "The soldiers were trained for combat.",
+          tr: "Askerler çatışma için eğitilmişti.",
         },
       ],
     },
@@ -3722,6 +4166,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Beneath contempt.",
           tr: "Küçümsenmeye bile değmez.",
         },
+        {
+          en: "The dictator treated his people with contempt.",
+          tr: "Diktatör halkına hor görmeyle davrandı.",
+        },
       ],
     },
     {
@@ -3754,6 +4202,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Continuity and change.",
           tr: "Süreklilik ve değişim.",
+        },
+        {
+          en: "The school needs continuity in teaching.",
+          tr: "Okulun öğretimde sürekliliğe ihtiyacı var.",
         },
       ],
     },
@@ -3788,6 +4240,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The use of contraception.",
           tr: "Doğum kontrolü kullanımı.",
         },
+        {
+          en: "The nurse gives advice on contraception.",
+          tr: "Hemşire doğum kontrolü konusunda tavsiye verir.",
+        },
       ],
     },
     {
@@ -3821,6 +4277,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Swim near the coral.",
           tr: "Mercanların yakınında yüz.",
         },
+        {
+          en: "Nisa saw bright coral while diving.",
+          tr: "Nisa dalarken parlak renkli mercanlar gördü.",
+        },
       ],
     },
     {
@@ -3844,8 +4304,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Savunma avukatı.",
         },
         {
-          en: "She gave me good counsel.",
-          tr: "Bana iyi bir öğüt verdi.",
+          en: "Nisa gave me good counsel.",
+          tr: "Nisa bana iyi bir öğüt verdi.",
         },
         {
           en: "Legal counsel.",
@@ -3854,6 +4314,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Keep your own counsel.",
           tr: "Fikrini kendine sakla.",
+        },
+        {
+          en: "Ömer often seeks his grandfather's counsel.",
+          tr: "Ömer sık sık dedesinin tavsiyesine başvurur.",
         },
       ],
     },
@@ -3869,8 +4333,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She's having counseling.",
-          tr: "Psikolojik destek alıyor.",
+          en: "Nisa's having counseling.",
+          tr: "Nisa psikolojik destek alıyor.",
         },
         {
           en: "Marriage counseling.",
@@ -3887,6 +4351,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Grief counseling.",
           tr: "Yas danışmanlığı.",
+        },
+        {
+          en: "Ömer and his wife went to marriage counseling.",
+          tr: "Ömer ve eşi evlilik danışmanlığına gitti.",
         },
       ],
     },
@@ -3921,6 +4389,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A moment of craziness.",
           tr: "Bir anlık delilik.",
         },
+        {
+          en: "Swimming in the sea in January is pure craziness.",
+          tr: "Ocakta denizde yüzmek tam bir çılgınlık.",
+        },
       ],
     },
     {
@@ -3935,8 +4407,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He lost his credibility.",
-          tr: "İnandırıcılığını kaybetti.",
+          en: "Ömer lost his credibility.",
+          tr: "Ömer inandırıcılığını kaybetti.",
         },
         {
           en: "The story lacks credibility.",
@@ -3954,6 +4426,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The credibility of the witness.",
           tr: "Tanığın güvenilirliği.",
         },
+        {
+          en: "The scandal damaged the paper's credibility.",
+          tr: "Skandal gazetenin güvenilirliğine zarar verdi.",
+        },
       ],
     },
     {
@@ -3969,8 +4445,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She got custody of the children.",
-          tr: "Çocukların velayetini aldı.",
+          en: "Nisa got custody of the children.",
+          tr: "Nisa çocukların velayetini aldı.",
         },
         {
           en: "He's in police custody.",
@@ -3987,6 +4463,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A custody battle.",
           tr: "Velayet savaşı.",
+        },
+        {
+          en: "The court gave the mother custody of the children.",
+          tr: "Mahkeme çocukların velayetini anneye verdi.",
         },
       ],
     },
@@ -4021,6 +4501,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Prevent decay.",
           tr: "Çürümeyi önle.",
         },
+        {
+          en: "Sugar causes tooth decay.",
+          tr: "Şeker diş çürümesine yol açar.",
+        },
       ],
     },
     {
@@ -4053,6 +4537,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Dependence on parents.",
           tr: "Ebeveynlere bağımlılık.",
+        },
+        {
+          en: "The country wants to reduce its dependence on oil.",
+          tr: "Ülke petrole olan bağımlılığını azaltmak istiyor.",
         },
       ],
     },
@@ -4087,6 +4575,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Desperation drove him to steal.",
           tr: "Çaresizlik onu hırsızlığa itti.",
         },
+        {
+          en: "In desperation, Nisa called her old boss.",
+          tr: "Nisa çaresizlik içinde eski patronunu aradı.",
+        },
       ],
     },
     {
@@ -4119,6 +4611,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Emotional devastation.",
           tr: "Duygusal yıkım.",
+        },
+        {
+          en: "The earthquake left devastation behind it.",
+          tr: "Deprem arkasında yıkım bıraktı.",
         },
       ],
     },
@@ -4153,6 +4649,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A medicine for diarrhea.",
           tr: "İshal için bir ilaç.",
         },
+        {
+          en: "Ömer got diarrhea from the street food.",
+          tr: "Ömer sokak yemeğinden ishal oldu.",
+        },
       ],
     },
     {
@@ -4175,8 +4675,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "İnsan onuru.",
         },
         {
-          en: "She kept her dignity.",
-          tr: "Onurunu korudu.",
+          en: "Nisa kept her dignity.",
+          tr: "Nisa onurunu korudu.",
         },
         {
           en: "Die with dignity.",
@@ -4185,6 +4685,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Beneath my dignity.",
           tr: "Onuruma yakışmaz.",
+        },
+        {
+          en: "Nisa accepted the defeat with dignity.",
+          tr: "Nisa yenilgiyi onuruyla kabul etti.",
         },
       ],
     },
@@ -4212,12 +4716,16 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Diplomasiyle çöz.",
         },
         {
-          en: "She handled it with diplomacy.",
-          tr: "Diplomatik bir şekilde ele aldı.",
+          en: "Nisa handled it with diplomacy.",
+          tr: "Nisa diplomatik bir şekilde ele aldı.",
         },
         {
           en: "Diplomacy failed.",
           tr: "Diplomasi başarısız oldu.",
+        },
+        {
+          en: "Nisa solved the family quarrel with diplomacy.",
+          tr: "Nisa aile kavgasını diplomasiyle çözdü.",
         },
       ],
     },
@@ -4253,6 +4761,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Viewer discretion is advised.",
           tr: "İzleyicilerin dikkatine.",
         },
+        {
+          en: "You can rely on Nisa's discretion.",
+          tr: "Nisa'nın ağzının sıkılığına güvenebilirsin.",
+        },
       ],
     },
     {
@@ -4286,6 +4798,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A feeling of disgust.",
           tr: "Bir iğrenme hissi.",
         },
+        {
+          en: "Ömer looked at the dirty plate with disgust.",
+          tr: "Ömer kirli tabağa tiksintiyle baktı.",
+        },
       ],
     },
     {
@@ -4304,8 +4820,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Bizi üzerek yağmur yağdı.",
         },
         {
-          en: "She watched in dismay.",
-          tr: "Endişeyle izledi.",
+          en: "Nisa watched in dismay.",
+          tr: "Nisa endişeyle izledi.",
         },
         {
           en: "The news caused dismay.",
@@ -4318,6 +4834,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Shock and dismay.",
           tr: "Şok ve dehşet.",
+        },
+        {
+          en: "Ömer saw with dismay that his car had gone.",
+          tr: "Ömer arabasının gittiğini dehşet içinde gördü.",
         },
       ],
     },
@@ -4352,6 +4872,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Low disposable income.",
           tr: "Düşük harcanabilir gelir.",
         },
+        {
+          en: "Rising rents reduce people's disposable income.",
+          tr: "Artan kiralar insanların harcanabilir gelirini azaltıyor.",
+        },
       ],
     },
     {
@@ -4384,6 +4908,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A sample of DNA.",
           tr: "Bir DNA örneği.",
+        },
+        {
+          en: "The police found the thief through his DNA.",
+          tr: "Polis hırsızı DNA'sı sayesinde buldu.",
         },
       ],
     },
@@ -4418,6 +4946,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Political dominance.",
           tr: "Siyasi üstünlük.",
         },
+        {
+          en: "The team lost its dominance in the league.",
+          tr: "Takım ligdeki üstünlüğünü kaybetti.",
+        },
       ],
     },
     {
@@ -4450,6 +4982,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Impending doom.",
           tr: "Yaklaşan felaket.",
+        },
+        {
+          en: "The old witch predicted doom for the king.",
+          tr: "Yaşlı cadı krala kötü son kehanetinde bulundu.",
         },
       ],
     },
@@ -4484,6 +5020,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The elimination of waste.",
           tr: "İsrafın önlenmesi.",
         },
+        {
+          en: "Nisa works for the elimination of poverty.",
+          tr: "Nisa yoksulluğun ortadan kaldırılması için çalışıyor.",
+        },
       ],
     },
     {
@@ -4516,6 +5056,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Empathy is important for doctors.",
           tr: "Doktorlar için empati önemli.",
+        },
+        {
+          en: "Reading novels helps children develop empathy.",
+          tr: "Roman okumak çocukların empati geliştirmesine yardımcı olur.",
         },
       ],
     },
@@ -4550,6 +5094,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Mental endurance.",
           tr: "Zihinsel dayanıklılık.",
         },
+        {
+          en: "The desert race is a test of endurance.",
+          tr: "Çöl yarışı bir dayanıklılık sınavıdır.",
+        },
       ],
     },
     {
@@ -4583,6 +5131,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The essence of happiness.",
           tr: "Mutluluğun özü.",
         },
+        {
+          en: "Trust is the essence of friendship.",
+          tr: "Güven arkadaşlığın özüdür.",
+        },
       ],
     },
     {
@@ -4597,8 +5149,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He lived in exile.",
-          tr: "Sürgünde yaşadı.",
+          en: "Ömer lived in exile.",
+          tr: "Ömer sürgünde yaşadı.",
         },
         {
           en: "Political exile.",
@@ -4615,6 +5167,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A writer in exile.",
           tr: "Sürgündeki bir yazar.",
+        },
+        {
+          en: "The poet spent twenty years in exile.",
+          tr: "Şair yirmi yılını sürgünde geçirdi.",
         },
       ],
     },
@@ -4650,6 +5206,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "My own flesh and blood.",
           tr: "Öz evladım.",
         },
+        {
+          en: "The thorn cut deep into Ömer's flesh.",
+          tr: "Diken Ömer'in etine derince battı.",
+        },
       ],
     },
     {
@@ -4676,12 +5236,16 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Affetmenin gücü.",
         },
         {
-          en: "She begged forgiveness.",
-          tr: "Af için yalvardı.",
+          en: "Nisa begged forgiveness.",
+          tr: "Nisa af için yalvardı.",
         },
         {
           en: "Love and forgiveness.",
           tr: "Sevgi ve af.",
+        },
+        {
+          en: "Ömer asked Nisa for forgiveness.",
+          tr: "Ömer, Nisa'dan af diledi.",
         },
       ],
     },
@@ -4717,6 +5281,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A sense of fulfillment.",
           tr: "Doyum duygusu.",
         },
+        {
+          en: "Nisa finds fulfillment in her work.",
+          tr: "Nisa işinde tatmin buluyor.",
+        },
       ],
     },
     {
@@ -4731,16 +5299,16 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She was in a fury.",
-          tr: "Öfkeden kudurmuştu.",
+          en: "Nisa was in a fury.",
+          tr: "Nisa öfkeden kudurmuştu.",
         },
         {
           en: "The fury of the storm.",
           tr: "Fırtınanın şiddeti.",
         },
         {
-          en: "He shouted in fury.",
-          tr: "Öfkeyle bağırdı.",
+          en: "Ömer shouted in fury.",
+          tr: "Ömer öfkeyle bağırdı.",
         },
         {
           en: "Hell hath no fury like a woman scorned.",
@@ -4749,6 +5317,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Blind fury.",
           tr: "Kör öfke.",
+        },
+        {
+          en: "The king shouted with fury.",
+          tr: "Kral hiddetle bağırdı.",
         },
       ],
     },
@@ -4783,6 +5355,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Friendship involves give-and-take.",
           tr: "Arkadaşlık karşılıklılık içerir.",
         },
+        {
+          en: "Every friendship needs some give-and-take.",
+          tr: "Her arkadaşlık biraz karşılıklı ödün gerektirir.",
+        },
       ],
     },
     {
@@ -4815,6 +5391,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A glow of pride.",
           tr: "Bir gurur ışıltısı.",
+        },
+        {
+          en: "Nisa sat in the warm glow of the fire.",
+          tr: "Nisa ateşin sıcak parıltısında oturdu.",
         },
       ],
     },
@@ -4849,6 +5429,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "She's the glue that holds the team together.",
           tr: "Takımı bir arada tutan o.",
         },
+        {
+          en: "Ömer fixed the chair with wood glue.",
+          tr: "Ömer sandalyeyi ahşap tutkalıyla onardı.",
+        },
       ],
     },
     {
@@ -4882,6 +5466,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Out of the goodness of her heart.",
           tr: "İyi kalpliliğinden.",
         },
+        {
+          en: "Nisa believes in the goodness of people.",
+          tr: "Nisa insanların iyiliğine inanır.",
+        },
       ],
     },
     {
@@ -4897,16 +5485,16 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She has a good grasp of English.",
-          tr: "İngilizceyi iyi kavramış.",
+          en: "Nisa has a good grasp of English.",
+          tr: "Nisa İngilizceyi iyi kavramış.",
         },
         {
           en: "Success is within our grasp.",
           tr: "Başarı elimizin altında.",
         },
         {
-          en: "He has a firm grasp.",
-          tr: "Sağlam tutuyor.",
+          en: "Ömer has a firm grasp.",
+          tr: "Ömer sağlam tutuyor.",
         },
         {
           en: "Beyond my grasp.",
@@ -4915,6 +5503,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A basic grasp of maths.",
           tr: "Temel bir matematik bilgisi.",
+        },
+        {
+          en: "Nisa has a good grasp of economics.",
+          tr: "Nisa'nın iyi bir ekonomi kavrayışı var.",
         },
       ],
     },
@@ -4949,6 +5541,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Hail fell in summer.",
           tr: "Yazın dolu yağdı.",
         },
+        {
+          en: "The hail damaged Ömer's car.",
+          tr: "Dolu Ömer'in arabasına zarar verdi.",
+        },
       ],
     },
     {
@@ -4981,6 +5577,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Turkish heritage.",
           tr: "Türk mirası.",
+        },
+        {
+          en: "The old city is part of the world's heritage.",
+          tr: "Eski şehir dünya mirasının bir parçası.",
         },
       ],
     },
@@ -5015,6 +5615,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Homelessness in big cities.",
           tr: "Büyük şehirlerde evsizlik.",
         },
+        {
+          en: "Nisa's charity fights homelessness.",
+          tr: "Nisa'nın hayır kurumu evsizlikle mücadele ediyor.",
+        },
       ],
     },
     {
@@ -5045,8 +5649,12 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Çatışmaların sonu.",
         },
         {
-          en: "She felt hostility.",
-          tr: "Düşmanlık hissetti.",
+          en: "Nisa felt hostility.",
+          tr: "Nisa düşmanlık hissetti.",
+        },
+        {
+          en: "There is still hostility between the two villages.",
+          tr: "İki köy arasında hâlâ düşmanlık var.",
         },
       ],
     },
@@ -5062,8 +5670,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She showed great humility.",
-          tr: "Büyük bir alçakgönüllülük gösterdi.",
+          en: "Nisa showed great humility.",
+          tr: "Nisa büyük bir alçakgönüllülük gösterdi.",
         },
         {
           en: "A lesson in humility.",
@@ -5080,6 +5688,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Despite his fame, he has humility.",
           tr: "Ünlü olmasına rağmen alçakgönüllü.",
+        },
+        {
+          en: "Nisa accepted the prize with humility.",
+          tr: "Nisa ödülü alçakgönüllülükle kabul etti.",
         },
       ],
     },
@@ -5114,6 +5726,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Accused of hypocrisy.",
           tr: "İkiyüzlülükle suçlandı.",
         },
+        {
+          en: "Nisa can't stand the hypocrisy of politicians.",
+          tr: "Nisa siyasetçilerin ikiyüzlülüğüne katlanamıyor.",
+        },
       ],
     },
     {
@@ -5147,6 +5763,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Fight ignorance.",
           tr: "Cehaletle mücadele et.",
         },
+        {
+          en: "Prejudice often comes from ignorance.",
+          tr: "Önyargı çoğu zaman cehaletten doğar.",
+        },
       ],
     },
     {
@@ -5161,8 +5781,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She showed her impatience.",
-          tr: "Sabırsızlığını gösterdi.",
+          en: "Nisa showed her impatience.",
+          tr: "Nisa sabırsızlığını gösterdi.",
         },
         {
           en: "With growing impatience.",
@@ -5179,6 +5799,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "In his impatience, he left.",
           tr: "Sabırsızlıkla çekip gitti.",
+        },
+        {
+          en: "Ömer couldn't hide his impatience.",
+          tr: "Ömer sabırsızlığını gizleyemedi.",
         },
       ],
     },
@@ -5213,6 +5837,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The implementation phase.",
           tr: "Uygulama aşaması.",
         },
+        {
+          en: "Nisa is in charge of the implementation of the plan.",
+          tr: "Planın uygulanmasından Nisa sorumlu.",
+        },
       ],
     },
     {
@@ -5246,6 +5874,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The threat of imprisonment.",
           tr: "Hapis tehdidi.",
         },
+        {
+          en: "The thief faces ten years' imprisonment.",
+          tr: "Hırsız on yıl hapis cezasıyla karşı karşıya.",
+        },
       ],
     },
     {
@@ -5260,8 +5892,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She showed indifference.",
-          tr: "İlgisizlik gösterdi.",
+          en: "Nisa showed indifference.",
+          tr: "Nisa ilgisizlik gösterdi.",
         },
         {
           en: "Public indifference.",
@@ -5278,6 +5910,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A matter of indifference.",
           tr: "Önemsiz bir konu.",
+        },
+        {
+          en: "Nisa was shocked by the crowd's indifference.",
+          tr: "Kalabalığın kayıtsızlığı Nisa'yı şoke etti.",
         },
       ],
     },
@@ -5311,6 +5947,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Her style shows individuality.",
           tr: "Tarzı özgünlüğünü gösteriyor.",
+        },
+        {
+          en: "Nisa expresses her individuality through her clothes.",
+          tr: "Nisa bireyselliğini kıyafetleriyle ifade eder.",
         },
       ],
     },
@@ -5346,6 +5986,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The project is in its infancy.",
           tr: "Proje başlangıç aşamasında.",
         },
+        {
+          en: "Space tourism is still in its infancy.",
+          tr: "Uzay turizmi hâlâ başlangıç döneminde.",
+        },
       ],
     },
     {
@@ -5379,6 +6023,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Inferiority in numbers.",
           tr: "Sayıca azlık.",
         },
+        {
+          en: "The younger brother suffered from feelings of inferiority.",
+          tr: "Küçük kardeş aşağılık duygusundan mustaripti.",
+        },
       ],
     },
     {
@@ -5393,8 +6041,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She suffers from insomnia.",
-          tr: "Uykusuzluk çekiyor.",
+          en: "Nisa suffers from insomnia.",
+          tr: "Nisa uykusuzluk çekiyor.",
         },
         {
           en: "Stress causes insomnia.",
@@ -5411,6 +6059,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Coffee can cause insomnia.",
           tr: "Kahve uykusuzluğa neden olabilir.",
+        },
+        {
+          en: "Ömer drinks herbal tea for his insomnia.",
+          tr: "Ömer uykusuzluğu için bitki çayı içer.",
         },
       ],
     },
@@ -5445,6 +6097,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Personal integrity.",
           tr: "Kişisel dürüstlük.",
         },
+        {
+          en: "Nisa is a judge of great integrity.",
+          tr: "Nisa büyük bir dürüstlüğe sahip bir hâkim.",
+        },
       ],
     },
     {
@@ -5478,6 +6134,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Emotion and intellect.",
           tr: "Duygu ve akıl.",
         },
+        {
+          en: "The professor is admired for her sharp intellect.",
+          tr: "Profesör keskin zekâsıyla takdir ediliyor.",
+        },
       ],
     },
     {
@@ -5496,8 +6156,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Işığın yoğunluğu.",
         },
         {
-          en: "She spoke with intensity.",
-          tr: "Yoğun bir duyguyla konuştu.",
+          en: "Nisa spoke with intensity.",
+          tr: "Nisa yoğun bir duyguyla konuştu.",
         },
         {
           en: "The intensity of the storm.",
@@ -5510,6 +6170,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "The intensity of her feelings.",
           tr: "Duygularının yoğunluğu.",
+        },
+        {
+          en: "The intensity of the light hurt Ömer's eyes.",
+          tr: "Işığın yoğunluğu Ömer'in gözlerini acıttı.",
         },
       ],
     },
@@ -5543,6 +6207,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Criminal intent.",
           tr: "Suç kastı.",
+        },
+        {
+          en: "Ömer had no intent to offend anyone.",
+          tr: "Ömer'in kimseyi kırma niyeti yoktu.",
         },
       ],
     },
@@ -5578,6 +6246,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Fight intolerance.",
           tr: "Hoşgörüsüzlükle mücadele et.",
         },
+        {
+          en: "Religious intolerance forced them to leave.",
+          tr: "Dinî hoşgörüsüzlük onları ayrılmaya zorladı.",
+        },
       ],
     },
     {
@@ -5611,6 +6283,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A strong intuition.",
           tr: "Güçlü bir sezgi.",
         },
+        {
+          en: "Nisa's intuition told her to stay.",
+          tr: "Sezgisi Nisa'ya kalmasını söyledi.",
+        },
       ],
     },
     {
@@ -5637,12 +6313,16 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Hastalık izni.",
         },
         {
-          en: "He took a week's leave.",
-          tr: "Bir hafta izin aldı.",
+          en: "Ömer took a week's leave.",
+          tr: "Ömer bir hafta izin aldı.",
         },
         {
           en: "Leave of absence.",
           tr: "İzin.",
+        },
+        {
+          en: "Ömer took a week's leave to paint the house.",
+          tr: "Ömer evi boyamak için bir haftalık izin aldı.",
         },
       ],
     },
@@ -5677,6 +6357,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Introduce legislation.",
           tr: "Yasa teklifi sun.",
         },
+        {
+          en: "The new legislation protects tenants.",
+          tr: "Yeni mevzuat kiracıları koruyor.",
+        },
       ],
     },
     {
@@ -5709,6 +6393,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A high likelihood.",
           tr: "Yüksek bir olasılık.",
+        },
+        {
+          en: "There is little likelihood of rain today.",
+          tr: "Bugün yağmur olasılığı düşük.",
         },
       ],
     },
@@ -5744,6 +6432,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Change the linen.",
           tr: "Çarşafları değiştir.",
         },
+        {
+          en: "Nisa wore a white linen dress.",
+          tr: "Nisa beyaz keten bir elbise giydi.",
+        },
       ],
     },
     {
@@ -5776,6 +6468,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "With loathing.",
           tr: "Tiksintiyle.",
+        },
+        {
+          en: "The hero is filled with loathing for the tyrant.",
+          tr: "Kahramanın içi zorbaya karşı nefretle dolu.",
         },
       ],
     },
@@ -5810,6 +6506,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Her longevity in the job.",
           tr: "İşteki uzun süresi.",
         },
+        {
+          en: "The islanders are famous for their longevity.",
+          tr: "Adalılar uzun ömürleriyle ünlü.",
+        },
       ],
     },
     {
@@ -5842,6 +6542,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "The lumber industry.",
           tr: "Kereste sanayii.",
+        },
+        {
+          en: "Ömer bought lumber to build a shed.",
+          tr: "Ömer kulübe yapmak için kereste aldı.",
         },
       ],
     },
@@ -5876,6 +6580,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Reject materialism.",
           tr: "Maddeciliği reddet.",
         },
+        {
+          en: "The monk criticized the materialism of modern life.",
+          tr: "Keşiş modern hayatın maddeciliğini eleştirdi.",
+        },
       ],
     },
     {
@@ -5908,6 +6616,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Mediocrity is everywhere.",
           tr: "Vasatlık her yerde.",
+        },
+        {
+          en: "Nisa refuses to accept mediocrity in her work.",
+          tr: "Nisa işinde vasatlığı kabul etmiyor.",
         },
       ],
     },
@@ -5942,6 +6654,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "He begged for mercy.",
           tr: "Merhamet diledi.",
         },
+        {
+          en: "The king showed no mercy to his enemies.",
+          tr: "Kral düşmanlarına hiç merhamet göstermedi.",
+        },
       ],
     },
     {
@@ -5975,6 +6691,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Political momentum.",
           tr: "Siyasi ivme.",
         },
+        {
+          en: "Nisa's campaign is gaining momentum.",
+          tr: "Nisa'nın kampanyası ivme kazanıyor.",
+        },
       ],
     },
     {
@@ -6007,6 +6727,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "The win lifted morale.",
           tr: "Galibiyet morali yükseltti.",
+        },
+        {
+          en: "The victory raised the team's morale.",
+          tr: "Galibiyet takımın moralini yükseltti.",
         },
       ],
     },
@@ -6042,6 +6766,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Aware of his own mortality.",
           tr: "Kendi ölümlülüğünün farkında.",
         },
+        {
+          en: "The vaccine reduced child mortality.",
+          tr: "Aşı çocuk ölüm oranını düşürdü.",
+        },
       ],
     },
     {
@@ -6075,6 +6803,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Criminal negligence.",
           tr: "Taksirli suç.",
         },
+        {
+          en: "The accident was caused by the driver's negligence.",
+          tr: "Kazaya sürücünün ihmali yol açtı.",
+        },
       ],
     },
     {
@@ -6090,8 +6822,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He lost his nerve.",
-          tr: "Cesaretini kaybetti.",
+          en: "Ömer lost his nerve.",
+          tr: "Ömer cesaretini kaybetti.",
         },
         {
           en: "You've got a nerve!",
@@ -6106,8 +6838,12 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Sırtımda bir sinir.",
         },
         {
-          en: "She has nerves of steel.",
-          tr: "Çelik gibi sinirleri var.",
+          en: "Nisa has nerves of steel.",
+          tr: "Nisa'nın çelik gibi sinirleri var.",
+        },
+        {
+          en: "Ömer didn't have the nerve to jump.",
+          tr: "Ömer'in atlamaya cesareti yoktu.",
         },
       ],
     },
@@ -6142,6 +6878,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Children need normality.",
           tr: "Çocukların normal bir düzene ihtiyacı var.",
         },
+        {
+          en: "After the flood, Nisa longed for normality.",
+          tr: "Selden sonra Nisa normalliği özledi.",
+        },
       ],
     },
     {
@@ -6174,6 +6914,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Childhood nostalgia.",
           tr: "Çocukluk özlemi.",
+        },
+        {
+          en: "The old song filled Ömer with nostalgia.",
+          tr: "Eski şarkı Ömer'i nostaljiyle doldurdu.",
         },
       ],
     },
@@ -6208,6 +6952,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Honesty and openness.",
           tr: "Dürüstlük ve açıklık.",
         },
+        {
+          en: "Ömer values Nisa's openness.",
+          tr: "Ömer, Nisa'nın açıklığına değer verir.",
+        },
       ],
     },
     {
@@ -6240,6 +6988,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Optimism about the future.",
           tr: "Gelecekle ilgili iyimserlik.",
+        },
+        {
+          en: "Nisa faced the operation with optimism.",
+          tr: "Nisa ameliyatı iyimserlikle karşıladı.",
         },
       ],
     },
@@ -6274,6 +7026,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Daily output.",
           tr: "Günlük üretim.",
         },
+        {
+          en: "The factory doubled its output.",
+          tr: "Fabrika üretimini iki katına çıkardı.",
+        },
       ],
     },
     {
@@ -6306,6 +7062,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Moral outrage.",
           tr: "Ahlaki öfke.",
+        },
+        {
+          en: "The verdict caused public outrage.",
+          tr: "Karar halkta infial yarattı.",
         },
       ],
     },
@@ -6340,6 +7100,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Avoid overload.",
           tr: "Aşırı yükten kaçın.",
         },
+        {
+          en: "The cable melted because of an electrical overload.",
+          tr: "Kablo aşırı elektrik yükü yüzünden eridi.",
+        },
       ],
     },
     {
@@ -6372,6 +7136,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Negative peer pressure.",
           tr: "Olumsuz akran baskısı.",
+        },
+        {
+          en: "Ömer started smoking because of peer pressure.",
+          tr: "Ömer akran baskısı yüzünden sigaraya başladı.",
         },
       ],
     },
@@ -6406,6 +7174,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A lesson in perseverance.",
           tr: "Bir azim dersi.",
         },
+        {
+          en: "Nisa's perseverance finally paid off.",
+          tr: "Nisa'nın azmi sonunda karşılığını verdi.",
+        },
       ],
     },
     {
@@ -6438,6 +7210,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Through sheer persistence.",
           tr: "Sırf azimle.",
+        },
+        {
+          en: "Ömer got the job through sheer persistence.",
+          tr: "Ömer işi tamamen ısrarı sayesinde aldı.",
         },
       ],
     },
@@ -6472,6 +7248,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Political persuasion.",
           tr: "Siyasi görüş.",
         },
+        {
+          en: "After much persuasion, Nisa agreed to sing.",
+          tr: "Uzun bir ikna çabasından sonra Nisa şarkı söylemeyi kabul etti.",
+        },
       ],
     },
     {
@@ -6504,6 +7284,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Predator and prey.",
           tr: "Avcı ve av.",
+        },
+        {
+          en: "The eagle dropped onto its prey.",
+          tr: "Kartal avının üzerine indi.",
         },
       ],
     },
@@ -6538,6 +7322,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The market sells fresh produce.",
           tr: "Pazar taze ürün satıyor.",
         },
+        {
+          en: "Nisa buys fresh produce from local farmers.",
+          tr: "Nisa taze ürünleri yerel çiftçilerden alır.",
+        },
       ],
     },
     {
@@ -6570,6 +7358,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Spread propaganda.",
           tr: "Propaganda yay.",
+        },
+        {
+          en: "The film was made as war propaganda.",
+          tr: "Film savaş propagandası olarak yapıldı.",
         },
       ],
     },
@@ -6605,6 +7397,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Criminal prosecution.",
           tr: "Cezai kovuşturma.",
         },
+        {
+          en: "The prosecution called three witnesses.",
+          tr: "Savcılık üç tanık çağırdı.",
+        },
       ],
     },
     {
@@ -6638,6 +7434,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Proximity to schools.",
           tr: "Okullara yakınlık.",
         },
+        {
+          en: "Nisa likes the flat for its proximity to the sea.",
+          tr: "Nisa daireyi denize yakınlığı için seviyor.",
+        },
       ],
     },
     {
@@ -6670,6 +7470,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Reasoning skills.",
           tr: "Akıl yürütme becerileri.",
+        },
+        {
+          en: "Nisa couldn't follow Ömer's reasoning.",
+          tr: "Nisa, Ömer'in akıl yürütmesini takip edemedi.",
         },
       ],
     },
@@ -6705,6 +7509,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "International recognition.",
           tr: "Uluslararası tanınma.",
         },
+        {
+          en: "Nisa finally received recognition for her work.",
+          tr: "Nisa sonunda çalışmaları için takdir gördü.",
+        },
       ],
     },
     {
@@ -6738,6 +7546,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A women's refuge.",
           tr: "Kadın sığınma evi.",
         },
+        {
+          en: "The climbers found refuge in a small hut.",
+          tr: "Dağcılar küçük bir kulübede sığınak buldu.",
+        },
       ],
     },
     {
@@ -6753,12 +7565,12 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He ate with relish.",
-          tr: "Zevkle yedi.",
+          en: "Ömer ate with relish.",
+          tr: "Ömer zevkle yedi.",
         },
         {
-          en: "She took relish in the challenge.",
-          tr: "Zorluktan keyif aldı.",
+          en: "Nisa took relish in the challenge.",
+          tr: "Nisa zorluktan keyif aldı.",
         },
         {
           en: "A tomato relish.",
@@ -6771,6 +7583,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Hot dog relish.",
           tr: "Sosisli turşusu.",
+        },
+        {
+          en: "Ömer ate the baklava with relish.",
+          tr: "Ömer baklavayı zevkle yedi.",
         },
       ],
     },
@@ -6786,8 +7602,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He showed no remorse.",
-          tr: "Hiç pişmanlık göstermedi.",
+          en: "Ömer showed no remorse.",
+          tr: "Ömer hiç pişmanlık göstermedi.",
         },
         {
           en: "Full of remorse.",
@@ -6805,6 +7621,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Without remorse.",
           tr: "Pişmanlık duymadan.",
         },
+        {
+          en: "The thief showed genuine remorse.",
+          tr: "Hırsız gerçek bir pişmanlık gösterdi.",
+        },
       ],
     },
     {
@@ -6819,8 +7639,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She felt resentment.",
-          tr: "Kırgınlık hissetti.",
+          en: "Nisa felt resentment.",
+          tr: "Nisa kırgınlık hissetti.",
         },
         {
           en: "Deep resentment.",
@@ -6838,6 +7658,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Resentment builds up.",
           tr: "Kırgınlık birikir.",
         },
+        {
+          en: "The pay gap caused resentment among the staff.",
+          tr: "Ücret farkı personel arasında kırgınlığa yol açtı.",
+        },
       ],
     },
     {
@@ -6852,8 +7676,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She showed great resilience.",
-          tr: "Büyük bir dayanıklılık gösterdi.",
+          en: "Nisa showed great resilience.",
+          tr: "Nisa büyük bir dayanıklılık gösterdi.",
         },
         {
           en: "The resilience of the economy.",
@@ -6870,6 +7694,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Children's resilience.",
           tr: "Çocukların toparlanma gücü.",
+        },
+        {
+          en: "Nisa admires the resilience of the villagers.",
+          tr: "Nisa köylülerin dayanıklılığına hayran.",
         },
       ],
     },
@@ -6904,6 +7732,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Without resistance.",
           tr: "Direnişsiz.",
         },
+        {
+          en: "The troops met strong resistance.",
+          tr: "Askerler güçlü bir direnişle karşılaştı.",
+        },
       ],
     },
     {
@@ -6918,8 +7750,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She showed great resolve.",
-          tr: "Büyük kararlılık gösterdi.",
+          en: "Nisa showed great resolve.",
+          tr: "Nisa büyük kararlılık gösterdi.",
         },
         {
           en: "Strengthen our resolve.",
@@ -6936,6 +7768,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Test our resolve.",
           tr: "Kararlılığımızı sına.",
+        },
+        {
+          en: "The defeat strengthened Ömer's resolve.",
+          tr: "Yenilgi Ömer'in kararlılığını güçlendirdi.",
         },
       ],
     },
@@ -6969,6 +7805,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "The retention of information.",
           tr: "Bilginin saklanması.",
+        },
+        {
+          en: "The company is worried about staff retention.",
+          tr: "Şirket personeli elde tutma konusunda endişeli.",
         },
       ],
     },
@@ -7004,6 +7844,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "It had the reverse effect.",
           tr: "Ters etki yaptı.",
         },
+        {
+          en: "Ömer put the car in reverse.",
+          tr: "Ömer arabayı geri vitese aldı.",
+        },
       ],
     },
     {
@@ -7036,6 +7880,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Scarcity drives up prices.",
           tr: "Kıtlık fiyatları artırır.",
+        },
+        {
+          en: "The scarcity of water is a serious problem.",
+          tr: "Su kıtlığı ciddi bir sorun.",
         },
       ],
     },
@@ -7070,6 +7918,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Formal schooling.",
           tr: "Örgün eğitim.",
         },
+        {
+          en: "Ömer's grandfather had only five years of schooling.",
+          tr: "Ömer'in dedesi yalnızca beş yıl okul eğitimi gördü.",
+        },
       ],
     },
     {
@@ -7103,6 +7955,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Media scrutiny.",
           tr: "Medyanın mercek altına alması.",
         },
+        {
+          en: "The company's accounts are under scrutiny.",
+          tr: "Şirketin hesapları dikkatli bir inceleme altında.",
+        },
       ],
     },
     {
@@ -7117,8 +7973,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She speaks with self-assurance.",
-          tr: "Kendinden emin konuşuyor.",
+          en: "Nisa speaks with self-assurance.",
+          tr: "Nisa kendinden emin konuşuyor.",
         },
         {
           en: "A lack of self-assurance.",
@@ -7129,12 +7985,16 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Sakin bir özgüven.",
         },
         {
-          en: "He has great self-assurance.",
-          tr: "Büyük bir özgüveni var.",
+          en: "Ömer has great self-assurance.",
+          tr: "Ömer'in büyük bir özgüveni var.",
         },
         {
           en: "Self-assurance comes with experience.",
           tr: "Özgüven deneyimle gelir.",
+        },
+        {
+          en: "Nisa answered with calm self-assurance.",
+          tr: "Nisa sakin bir özgüvenle cevap verdi.",
         },
       ],
     },
@@ -7169,6 +8029,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Emotional self-awareness.",
           tr: "Duygusal öz farkındalık.",
         },
+        {
+          en: "Keeping a diary increased Nisa's self-awareness.",
+          tr: "Günlük tutmak Nisa'nın öz farkındalığını artırdı.",
+        },
       ],
     },
     {
@@ -7183,8 +8047,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She lost her self-control.",
-          tr: "Kendine hâkimiyetini kaybetti.",
+          en: "Nisa lost her self-control.",
+          tr: "Nisa kendine hâkimiyetini kaybetti.",
         },
         {
           en: "It takes self-control.",
@@ -7201,6 +8065,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A lack of self-control.",
           tr: "Öz denetim eksikliği.",
+        },
+        {
+          en: "Ömer needs self-control to refuse baklava.",
+          tr: "Ömer'in baklavayı reddetmek için kendine hâkim olması gerek.",
         },
       ],
     },
@@ -7220,8 +8088,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Ders çalışmak öz disiplin ister.",
         },
         {
-          en: "She has great self-discipline.",
-          tr: "Büyük bir öz disiplini var.",
+          en: "Nisa has great self-discipline.",
+          tr: "Nisa'nın büyük bir öz disiplini var.",
         },
         {
           en: "Lack of self-discipline.",
@@ -7234,6 +8102,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Self-discipline is the key.",
           tr: "Anahtar öz disiplindir.",
+        },
+        {
+          en: "Learning a language requires self-discipline.",
+          tr: "Dil öğrenmek öz disiplin gerektirir.",
         },
       ],
     },
@@ -7268,6 +8140,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Build self-reliance.",
           tr: "Kendine yeterlilik geliştir.",
         },
+        {
+          en: "Camping teaches children self-reliance.",
+          tr: "Kamp yapmak çocuklara kendine yeterlilik öğretir.",
+        },
       ],
     },
     {
@@ -7286,8 +8162,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Öz saygını koru.",
         },
         {
-          en: "He lost his self-respect.",
-          tr: "Öz saygısını kaybetti.",
+          en: "Ömer lost his self-respect.",
+          tr: "Ömer öz saygısını kaybetti.",
         },
         {
           en: "A sense of self-respect.",
@@ -7300,6 +8176,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Without self-respect.",
           tr: "Öz saygısız.",
+        },
+        {
+          en: "Ömer kept his self-respect and refused the bribe.",
+          tr: "Ömer öz saygısını koruyup rüşveti reddetti.",
         },
       ],
     },
@@ -7327,12 +8207,16 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "İç huzur.",
         },
         {
-          en: "She has great serenity.",
-          tr: "Büyük bir dinginliği var.",
+          en: "Nisa has great serenity.",
+          tr: "Nisa'nın büyük bir dinginliği var.",
         },
         {
           en: "Peace and serenity.",
           tr: "Barış ve huzur.",
+        },
+        {
+          en: "Nisa loves the serenity of the lake at dawn.",
+          tr: "Nisa şafakta gölün dinginliğini çok sever.",
         },
       ],
     },
@@ -7366,6 +8250,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Underestimate the severity.",
           tr: "Ciddiyetini küçümse.",
+        },
+        {
+          en: "Doctors didn't realize the severity of Ömer's injury.",
+          tr: "Doktorlar Ömer'in yarasının ciddiyetini fark etmedi.",
         },
       ],
     },
@@ -7401,6 +8289,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Plastic silverware.",
           tr: "Plastik çatal bıçak.",
         },
+        {
+          en: "Nisa polished the silverware before the dinner.",
+          tr: "Nisa yemekten önce gümüş eşyaları parlattı.",
+        },
       ],
     },
     {
@@ -7419,8 +8311,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Samimiyetinden şüphe etmiyorum.",
         },
         {
-          en: "He spoke with sincerity.",
-          tr: "İçtenlikle konuştu.",
+          en: "Ömer spoke with sincerity.",
+          tr: "Ömer içtenlikle konuştu.",
         },
         {
           en: "In all sincerity.",
@@ -7433,6 +8325,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Honesty and sincerity.",
           tr: "Dürüstlük ve samimiyet.",
+        },
+        {
+          en: "Nobody doubted the sincerity of Ömer's apology.",
+          tr: "Kimse Ömer'in özründeki samimiyetten şüphe etmedi.",
         },
       ],
     },
@@ -7468,6 +8364,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Mass slaughter.",
           tr: "Toplu katliam.",
         },
+        {
+          en: "The museum remembers the victims of the slaughter.",
+          tr: "Müze katliamın kurbanlarını anıyor.",
+        },
       ],
     },
     {
@@ -7486,8 +8386,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Sosyalizm ve kapitalizm.",
         },
         {
-          en: "He believes in socialism.",
-          tr: "Sosyalizme inanıyor.",
+          en: "Ömer believes in socialism.",
+          tr: "Ömer sosyalizme inanıyor.",
         },
         {
           en: "Democratic socialism.",
@@ -7500,6 +8400,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "The ideals of socialism.",
           tr: "Sosyalizmin idealleri.",
+        },
+        {
+          en: "Nisa wrote her thesis on the history of socialism.",
+          tr: "Nisa tezini sosyalizmin tarihi üzerine yazdı.",
         },
       ],
     },
@@ -7534,6 +8438,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Public spending.",
           tr: "Kamu harcaması.",
         },
+        {
+          en: "Ömer is trying to reduce his spending.",
+          tr: "Ömer harcamasını azaltmaya çalışıyor.",
+        },
       ],
     },
     {
@@ -7548,8 +8456,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He did it out of spite.",
-          tr: "Bunu kinden yaptı.",
+          en: "Ömer did it out of spite.",
+          tr: "Ömer bunu kinden yaptı.",
         },
         {
           en: "In spite of the rain.",
@@ -7566,6 +8474,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "In spite of everything.",
           tr: "Her şeye rağmen.",
+        },
+        {
+          en: "The boy broke the toy out of spite.",
+          tr: "Çocuk oyuncağı garezinden kırdı.",
         },
       ],
     },
@@ -7600,6 +8512,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The splendor of the sunset.",
           tr: "Gün batımının görkemi.",
         },
+        {
+          en: "Nisa was amazed by the splendor of the palace.",
+          tr: "Nisa sarayın ihtişamına hayran kaldı.",
+        },
       ],
     },
     {
@@ -7614,8 +8530,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She rose to stardom.",
-          tr: "Yıldızlığa yükseldi.",
+          en: "Nisa rose to stardom.",
+          tr: "Nisa yıldızlığa yükseldi.",
         },
         {
           en: "The road to stardom.",
@@ -7632,6 +8548,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Stardom changed him.",
           tr: "Şöhret onu değiştirdi.",
+        },
+        {
+          en: "The role brought the young actor stardom.",
+          tr: "Rol genç oyuncuya şöhret getirdi.",
         },
       ],
     },
@@ -7666,6 +8586,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Prevent starvation.",
           tr: "Açlığı önle.",
         },
+        {
+          en: "Millions of people face starvation.",
+          tr: "Milyonlarca insan açlıkla karşı karşıya.",
+        },
       ],
     },
     {
@@ -7698,6 +8622,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Her stubbornness paid off.",
           tr: "İnadı karşılığını verdi.",
+        },
+        {
+          en: "Ömer's stubbornness runs in the family.",
+          tr: "Ömer'in inatçılığı aileden geliyor.",
         },
       ],
     },
@@ -7732,6 +8660,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Stupidity is dangerous.",
           tr: "Aptallık tehlikelidir.",
         },
+        {
+          en: "Driving without a seat belt is pure stupidity.",
+          tr: "Emniyet kemeri takmadan araba kullanmak tam bir aptallık.",
+        },
       ],
     },
     {
@@ -7764,6 +8696,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Technical superiority.",
           tr: "Teknik üstünlük.",
+        },
+        {
+          en: "The army's technical superiority won the battle.",
+          tr: "Savaşı ordunun teknik üstünlüğü kazandı.",
         },
       ],
     },
@@ -7798,6 +8734,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Unbearable suspense.",
           tr: "Dayanılmaz bir merak.",
         },
+        {
+          en: "The film kept Nisa in suspense until the end.",
+          tr: "Film Nisa'yı sonuna kadar gerilim içinde tuttu.",
+        },
       ],
     },
     {
@@ -7831,6 +8771,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Long-term sustainability.",
           tr: "Uzun vadeli sürdürülebilirlik.",
         },
+        {
+          en: "Sustainability is at the heart of Nisa's business.",
+          tr: "Sürdürülebilirlik Nisa'nın işinin merkezinde.",
+        },
       ],
     },
     {
@@ -7849,8 +8793,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "İncelikle ele al.",
         },
         {
-          en: "She showed great tact.",
-          tr: "Büyük bir incelik gösterdi.",
+          en: "Nisa showed great tact.",
+          tr: "Nisa büyük bir incelik gösterdi.",
         },
         {
           en: "A lack of tact.",
@@ -7863,6 +8807,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "It requires tact.",
           tr: "İncelik gerektiriyor.",
+        },
+        {
+          en: "Nisa handled the complaint with tact.",
+          tr: "Nisa şikâyeti nezaketle ele aldı.",
         },
       ],
     },
@@ -7879,8 +8827,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She spoke with tenderness.",
-          tr: "Şefkatle konuştu.",
+          en: "Nisa spoke with tenderness.",
+          tr: "Nisa şefkatle konuştu.",
         },
         {
           en: "Tenderness and love.",
@@ -7897,6 +8845,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A moment of tenderness.",
           tr: "Bir şefkat anı.",
+        },
+        {
+          en: "Ömer spoke to the child with tenderness.",
+          tr: "Ömer çocukla şefkatle konuştu.",
         },
       ],
     },
@@ -7930,6 +8882,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Cut timber.",
           tr: "Kesilmiş kereste.",
+        },
+        {
+          en: "The old house is built of timber.",
+          tr: "Eski ev keresteden yapılmış.",
         },
       ],
     },
@@ -7965,6 +8921,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A spirit of tolerance.",
           tr: "Hoşgörü ruhu.",
         },
+        {
+          en: "The city is known for its religious tolerance.",
+          tr: "Şehir dinî hoşgörüsüyle tanınıyor.",
+        },
       ],
     },
     {
@@ -7987,8 +8947,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Malzemenin sertliği.",
         },
         {
-          en: "She showed toughness.",
-          tr: "Dayanıklılık gösterdi.",
+          en: "Nisa showed toughness.",
+          tr: "Nisa dayanıklılık gösterdi.",
         },
         {
           en: "Physical toughness.",
@@ -7997,6 +8957,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Toughness and courage.",
           tr: "Dayanıklılık ve cesaret.",
+        },
+        {
+          en: "The toughness of the leather makes the boots last.",
+          tr: "Derinin sertliği botları uzun ömürlü yapar.",
         },
       ],
     },
@@ -8031,6 +8995,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The tranquility of the night.",
           tr: "Gecenin sükûneti.",
         },
+        {
+          en: "Nisa enjoys the tranquility of village mornings.",
+          tr: "Nisa köy sabahlarının sükûnetinin tadını çıkarır.",
+        },
       ],
     },
     {
@@ -8063,6 +9031,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "In a state of turmoil.",
           tr: "Kargaşa içinde.",
+        },
+        {
+          en: "The country has been in turmoil since the coup.",
+          tr: "Ülke darbeden beri kargaşa içinde.",
         },
       ],
     },
@@ -8097,6 +9069,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "A period of unrest.",
           tr: "Bir huzursuzluk dönemi.",
         },
+        {
+          en: "High prices caused social unrest.",
+          tr: "Yüksek fiyatlar toplumsal huzursuzluğa yol açtı.",
+        },
       ],
     },
     {
@@ -8129,6 +9105,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Pay for the upkeep.",
           tr: "Bakım masrafını öde.",
+        },
+        {
+          en: "The upkeep of the old house is expensive for Ömer.",
+          tr: "Eski evin bakımı Ömer için pahalı.",
         },
       ],
     },
@@ -8163,6 +9143,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Scientific validity.",
           tr: "Bilimsel geçerlilik.",
         },
+        {
+          en: "Experts questioned the validity of the test.",
+          tr: "Uzmanlar testin geçerliliğini sorguladı.",
+        },
       ],
     },
     {
@@ -8195,6 +9179,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Mindless vandalism.",
           tr: "Anlamsız vandalizm.",
+        },
+        {
+          en: "The school spent thousands repairing the vandalism.",
+          tr: "Okul vandalizmin izlerini onarmak için binlerce lira harcadı.",
         },
       ],
     },
@@ -8229,6 +9217,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Vanity of vanities.",
           tr: "Boş şeyler.",
         },
+        {
+          en: "The actor's vanity made him look in every mirror.",
+          tr: "Oyuncu kibri yüzünden her aynaya bakardı.",
+        },
       ],
     },
     {
@@ -8261,6 +9253,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A velvet voice.",
           tr: "Kadife gibi bir ses.",
+        },
+        {
+          en: "Nisa's sofa is covered in green velvet.",
+          tr: "Nisa'nın kanepesi yeşil kadifeyle kaplı.",
         },
       ],
     },
@@ -8295,6 +9291,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Lose vitality.",
           tr: "Canlılığını kaybet.",
         },
+        {
+          en: "Ömer's grandmother is full of vitality at eighty.",
+          tr: "Ömer'in büyükannesi seksen yaşında canlılıkla dolu.",
+        },
       ],
     },
     {
@@ -8313,8 +9313,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Diyet yapmak irade ister.",
         },
         {
-          en: "She has great willpower.",
-          tr: "Büyük bir irade gücü var.",
+          en: "Nisa has great willpower.",
+          tr: "Nisa'nın büyük bir irade gücü var.",
         },
         {
           en: "Lack of willpower.",
@@ -8327,6 +9327,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Test your willpower.",
           tr: "İrade gücünü sına.",
+        },
+        {
+          en: "Ömer gave up sugar through willpower.",
+          tr: "Ömer şekeri irade gücüyle bıraktı.",
         },
       ],
     },
@@ -8362,6 +9366,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The worship of money.",
           tr: "Paraya tapınma.",
         },
+        {
+          en: "The temple was a place of worship for centuries.",
+          tr: "Tapınak yüzyıllarca bir ibadet yeriydi.",
+        },
       ],
     },
     {
@@ -8395,6 +9403,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The wreckage of his life.",
           tr: "Hayatının enkazı.",
         },
+        {
+          en: "Rescuers searched the wreckage of the plane.",
+          tr: "Kurtarma ekipleri uçağın enkazını aradı.",
+        },
       ],
     },
     {
@@ -8427,6 +9439,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "A rise in xenophobia.",
           tr: "Yabancı düşmanlığında artış.",
+        },
+        {
+          en: "Nisa's article warns against rising xenophobia.",
+          tr: "Nisa'nın makalesi artan yabancı düşmanlığına karşı uyarıyor.",
         },
       ],
     },
@@ -8462,6 +9478,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Coffee grounds.",
           tr: "Kahve telvesi.",
         },
+        {
+          en: "Ömer and Nisa walked through the palace grounds.",
+          tr: "Ömer ve Nisa sarayın bahçesinde yürüdü.",
+        },
       ],
     },
     {
@@ -8496,6 +9516,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The proceedings of the conference.",
           tr: "Konferans bildirileri.",
         },
+        {
+          en: "Nisa started legal proceedings against the builder.",
+          tr: "Nisa müteahhide karşı dava süreci başlattı.",
+        },
       ],
     },
     {
@@ -8528,6 +9552,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Fame and riches.",
           tr: "Şöhret ve servet.",
+        },
+        {
+          en: "The explorers dreamed of gold and riches.",
+          tr: "Kâşifler altın ve servet hayali kuruyordu.",
         },
       ],
     },
@@ -8562,6 +9590,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Hold talks.",
           tr: "Görüşme yap.",
         },
+        {
+          en: "Peace talks will continue tomorrow.",
+          tr: "Barış görüşmeleri yarın devam edecek.",
+        },
       ],
     },
     {
@@ -8594,6 +9626,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Thousands of troops.",
           tr: "Binlerce asker.",
+        },
+        {
+          en: "The government sent troops to the border.",
+          tr: "Hükûmet sınıra asker gönderdi.",
         },
       ],
     },
@@ -8629,6 +9665,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The team received a detailed brief before the mission.",
           tr: "Ekip görevden önce ayrıntılı bir brifing aldı.",
         },
+        {
+          en: "The designer followed Nisa's brief exactly.",
+          tr: "Tasarımcı Nisa'nın talimatına tam olarak uydu.",
+        },
       ],
     },
     {
@@ -8652,16 +9692,20 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Bir sürü ördek yavrusu annelerini takip etti.",
         },
         {
-          en: "She has a large brood of children.",
-          tr: "Kalabalık bir çocuk sürüsü var.",
+          en: "Nisa has a large brood of children.",
+          tr: "Nisa'nın kalabalık bir çocuk sürüsü var.",
         },
         {
           en: "The bird fed its brood all day.",
           tr: "Kuş bütün gün yavrularını besledi.",
         },
         {
-          en: "He took his whole brood to the beach.",
-          tr: "Bütün çoluk çocuğunu plaja götürdü.",
+          en: "Ömer took his whole brood to the beach.",
+          tr: "Ömer bütün çoluk çocuğunu plaja götürdü.",
+        },
+        {
+          en: "The hen protected her brood under her wings.",
+          tr: "Tavuk yavrularını kanatlarının altında korudu.",
         },
       ],
     },
@@ -8695,6 +9739,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Brain activity is a correlate of thought.",
           tr: "Beyin etkinliği düşüncenin bir karşılığıdır.",
+        },
+        {
+          en: "Low income is a common correlate of poor health.",
+          tr: "Düşük gelir, kötü sağlıkla sık görülen bağıntılı bir unsurdur.",
         },
       ],
     },
@@ -8730,6 +9778,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "She lived as a solitary in the mountains.",
           tr: "Dağlarda münzevi bir hayat sürdü.",
         },
+        {
+          en: "The prisoner spent a week in solitary.",
+          tr: "Mahkûm bir hafta hücre hapsinde kaldı.",
+        },
       ],
     },
     {
@@ -8762,6 +9814,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Scientists studied the aberration in the data.",
           tr: "Bilim insanları verilerdeki sapmayı inceledi.",
+        },
+        {
+          en: "The snow in May was an aberration.",
+          tr: "Mayısta yağan kar bir anormallikti.",
         },
       ],
     },
@@ -8796,6 +9852,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Accountability builds trust.",
           tr: "Hesap verebilirlik güven oluşturur.",
         },
+        {
+          en: "Voters want more accountability from politicians.",
+          tr: "Seçmenler siyasetçilerden daha fazla hesap verebilirlik istiyor.",
+        },
       ],
     },
     {
@@ -8828,6 +9888,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Corn acreage increased.",
           tr: "Mısır ekim alanı arttı.",
+        },
+        {
+          en: "Ömer wants to increase the acreage of his farm.",
+          tr: "Ömer çiftliğinin arazi büyüklüğünü artırmak istiyor.",
         },
       ],
     },
@@ -8862,6 +9926,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Acrobatics need strength and balance.",
           tr: "Akrobasi güç ve denge gerektirir.",
         },
+        {
+          en: "The children loved the acrobatics at the circus.",
+          tr: "Çocuklar sirkteki akrobasiyi çok sevdi.",
+        },
       ],
     },
     {
@@ -8895,6 +9963,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Check the label for additives.",
           tr: "Katkı maddeleri için etikete bak.",
         },
+        {
+          en: "This bread contains no additives.",
+          tr: "Bu ekmek hiç katkı maddesi içermiyor.",
+        },
       ],
     },
     {
@@ -8913,8 +9985,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Satrançta bir usta.",
         },
         {
-          en: "She became an adept in yoga.",
-          tr: "Yogada uzmanlaştı.",
+          en: "Nisa became an adept in yoga.",
+          tr: "Nisa yogada uzmanlaştı.",
         },
         {
           en: "Only an adept could solve this puzzle.",
@@ -8927,6 +9999,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "He is an adept of magic tricks.",
           tr: "Sihirbazlık numaralarında usta.",
+        },
+        {
+          en: "Ömer is an adept at chess.",
+          tr: "Ömer satrançta bir ustadır.",
         },
       ],
     },
@@ -8962,6 +10038,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Test the adhesion of the paint.",
           tr: "Boyanın yapışmasını test et.",
         },
+        {
+          en: "The tires provide good adhesion to the road.",
+          tr: "Lastikler yola iyi bir yapışma sağlıyor.",
+        },
       ],
     },
     {
@@ -8980,8 +10060,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Odada hiç süs yoktu.",
         },
         {
-          en: "She wore a flower as an adornment.",
-          tr: "Süs olarak bir çiçek taktı.",
+          en: "Nisa wore a flower as an adornment.",
+          tr: "Nisa süs olarak bir çiçek taktı.",
         },
         {
           en: "The church is full of golden adornments.",
@@ -8994,6 +10074,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "The adornments were removed after the party.",
           tr: "Süsler partiden sonra kaldırıldı.",
+        },
+        {
+          en: "Nisa wore no adornment except a silver ring.",
+          tr: "Nisa gümüş bir yüzük dışında hiç süs takmıyordu.",
         },
       ],
     },
@@ -9013,8 +10097,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Aksanı tamamen yapmacık.",
         },
         {
-          en: "He speaks without affectation.",
-          tr: "Yapmacıklıktan uzak konuşuyor.",
+          en: "Ömer speaks without affectation.",
+          tr: "Ömer yapmacıklıktan uzak konuşuyor.",
         },
         {
           en: "Wearing sunglasses indoors is an affectation.",
@@ -9027,6 +10111,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Her shyness was not an affectation.",
           tr: "Utangaçlığı yapmacık değildi.",
+        },
+        {
+          en: "His British accent is pure affectation.",
+          tr: "İngiliz aksanı tam bir yapmacıklık.",
         },
       ],
     },
@@ -9061,6 +10149,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Agility is important in football.",
           tr: "Futbolda çeviklik önemlidir.",
         },
+        {
+          en: "The goalkeeper surprised everyone with his agility.",
+          tr: "Kaleci çevikliğiyle herkesi şaşırttı.",
+        },
       ],
     },
     {
@@ -9091,8 +10183,12 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Birçok masal alegoridir.",
         },
         {
-          en: "He explained the allegory to the class.",
-          tr: "Alegoriyi sınıfa açıkladı.",
+          en: "Ömer explained the allegory to the class.",
+          tr: "Ömer alegoriyi sınıfa açıkladı.",
+        },
+        {
+          en: "The story is an allegory of good and evil.",
+          tr: "Hikâye iyilik ve kötülüğün bir alegorisidir.",
         },
       ],
     },
@@ -9128,6 +10224,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "She rents an allotment in the town.",
           tr: "Kasabada bir hobi bahçesi kiralıyor.",
         },
+        {
+          en: "Ömer grows potatoes on his allotment.",
+          tr: "Ömer hobi bahçesinde patates yetiştiriyor.",
+        },
       ],
     },
     {
@@ -9160,6 +10260,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "I didn't understand the allusion.",
           tr: "Göndermeyi anlamadım.",
+        },
+        {
+          en: "Nisa's poem contains an allusion to Homer.",
+          tr: "Nisa'nın şiirinde Homeros'a bir gönderme var.",
         },
       ],
     },
@@ -9194,6 +10298,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "She writes poems about her angst.",
           tr: "Sıkıntıları hakkında şiirler yazıyor.",
         },
+        {
+          en: "The novel captures teenage angst perfectly.",
+          tr: "Roman ergenlik kaygısını kusursuz yansıtıyor.",
+        },
       ],
     },
     {
@@ -9216,8 +10324,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Bina köşeli yapısıyla tanınıyor.",
         },
         {
-          en: "She liked the angularity of the design.",
-          tr: "Tasarımın köşeli hatlarını beğendi.",
+          en: "Nisa liked the angularity of the design.",
+          tr: "Nisa tasarımın köşeli hatlarını beğendi.",
         },
         {
           en: "The angularity of the rocks made climbing hard.",
@@ -9226,6 +10334,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "His drawings show angularity.",
           tr: "Çizimlerinde köşeli hatlar görülüyor.",
+        },
+        {
+          en: "The angularity of the building looks aggressive.",
+          tr: "Binanın köşeliliği saldırgan görünüyor.",
         },
       ],
     },
@@ -9261,6 +10373,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The annex was added in 1990.",
           tr: "Ek bina 1990'da eklendi.",
         },
+        {
+          en: "Nisa's class is in the new annex.",
+          tr: "Nisa'nın sınıfı yeni ek binada.",
+        },
       ],
     },
     {
@@ -9283,8 +10399,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "İnternet anonimlik sunuyor.",
         },
         {
-          en: "She enjoys the anonymity of the big city.",
-          tr: "Büyük şehrin isimsizliğinden hoşlanıyor.",
+          en: "Nisa enjoys the anonymity of the big city.",
+          tr: "Nisa büyük şehrin isimsizliğinden hoşlanıyor.",
         },
         {
           en: "The donor wants anonymity.",
@@ -9293,6 +10409,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Anonymity protects the witnesses.",
           tr: "İsimsizlik tanıkları korur.",
+        },
+        {
+          en: "The donor asked for complete anonymity.",
+          tr: "Bağışçı tam bir anonimlik istedi.",
         },
       ],
     },
@@ -9326,6 +10446,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "The album is an anthology of her best songs.",
           tr: "Albüm en iyi şarkılarının bir derlemesi.",
+        },
+        {
+          en: "Nisa's story appeared in an anthology.",
+          tr: "Nisa'nın öyküsü bir antolojide yer aldı.",
         },
       ],
     },
@@ -9361,6 +10485,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "They found an antidote just in time.",
           tr: "Tam zamanında bir panzehir buldular.",
         },
+        {
+          en: "The doctor gave the hiker an antidote to the snake venom.",
+          tr: "Doktor yürüyüşçüye yılan zehrine karşı panzehir verdi.",
+        },
       ],
     },
     {
@@ -9393,6 +10521,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "The speech used antithesis for effect.",
           tr: "Konuşma etki için karşıtlık kullandı.",
+        },
+        {
+          en: "Slow village life is the antithesis of Ömer's job.",
+          tr: "Sakin köy hayatı Ömer'in işinin tam zıddıdır.",
         },
       ],
     },
@@ -9428,6 +10560,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "He was called the apostle of peace.",
           tr: "Barışın elçisi olarak anıldı.",
         },
+        {
+          en: "Nisa is an apostle of slow travel.",
+          tr: "Nisa yavaş seyahatin bir savunucusudur.",
+        },
       ],
     },
     {
@@ -9442,24 +10578,28 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She has an aptitude for languages.",
-          tr: "Dillere yeteneği var.",
+          en: "Nisa has an aptitude for languages.",
+          tr: "Nisa'nın dillere yeteneği var.",
         },
         {
           en: "The test measures your aptitude.",
           tr: "Test yeteneğini ölçüyor.",
         },
         {
-          en: "He showed an aptitude for music.",
-          tr: "Müziğe yatkınlık gösterdi.",
+          en: "Ömer showed an aptitude for music.",
+          tr: "Ömer müziğe yatkınlık gösterdi.",
         },
         {
           en: "Students take an aptitude test.",
           tr: "Öğrenciler bir yetenek sınavına giriyor.",
         },
         {
-          en: "She has no aptitude for math.",
-          tr: "Matematiğe yeteneği yok.",
+          en: "Nisa has no aptitude for math.",
+          tr: "Nisa'nın matematiğe yeteneği yok.",
+        },
+        {
+          en: "Ömer showed an early aptitude for music.",
+          tr: "Ömer erken yaşta müziğe yetenek gösterdi.",
         },
       ],
     },
@@ -9475,8 +10615,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He is the archetype of a hero.",
-          tr: "O bir kahramanın tipik örneği.",
+          en: "Ömer is the archetype of a hero.",
+          tr: "Ömer bir kahramanın tipik örneği.",
         },
         {
           en: "The story uses old archetypes.",
@@ -9494,6 +10634,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Jung wrote about archetypes.",
           tr: "Jung arketipler hakkında yazdı.",
         },
+        {
+          en: "The wise old man is a common archetype in tales.",
+          tr: "Bilge yaşlı adam masallarda yaygın bir arketiptir.",
+        },
       ],
     },
     {
@@ -9508,8 +10652,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He spoke with great ardor.",
-          tr: "Büyük bir coşkuyla konuştu.",
+          en: "Ömer spoke with great ardor.",
+          tr: "Ömer büyük bir coşkuyla konuştu.",
         },
         {
           en: "Her ardor for music never faded.",
@@ -9526,6 +10670,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "They worked with ardor and passion.",
           tr: "Şevk ve tutkuyla çalıştılar.",
+        },
+        {
+          en: "Nisa spoke about her work with ardor.",
+          tr: "Nisa işinden şevkle bahsetti.",
         },
       ],
     },
@@ -9558,8 +10706,12 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           tr: "Eski cephanelik artık bir müze.",
         },
         {
-          en: "He has a large armory of arguments.",
-          tr: "Geniş bir argüman cephaneliği var.",
+          en: "Ömer has a large armory of arguments.",
+          tr: "Ömer'in geniş bir argüman cephaneliği var.",
+        },
+        {
+          en: "The rebels broke into the armory.",
+          tr: "İsyancılar cephaneliğe girdi.",
         },
       ],
     },
@@ -9596,6 +10748,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The articulation of a policy is not enough.",
           tr: "Bir politikayı ifade etmek yetmez.",
         },
+        {
+          en: "The actor practises his articulation every morning.",
+          tr: "Oyuncu her sabah telaffuz çalışması yapar.",
+        },
       ],
     },
     {
@@ -9629,6 +10785,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "The artifact was stolen from the museum.",
           tr: "Eser müzeden çalındı.",
         },
+        {
+          en: "The museum displays artifacts from Göbekli Tepe.",
+          tr: "Müze Göbekli Tepe'den eserler sergiliyor.",
+        },
       ],
     },
     {
@@ -9644,8 +10804,8 @@ export const vocabularyCategory5_2: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He won by artifice, not skill.",
-          tr: "Yetenekle değil hileyle kazandı.",
+          en: "Ömer won by artifice, not skill.",
+          tr: "Ömer yetenekle değil hileyle kazandı.",
         },
         {
           en: "Her charm was pure artifice.",
@@ -9662,6 +10822,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Politics is full of artifice.",
           tr: "Siyaset hileyle dolu.",
+        },
+        {
+          en: "The spy won their trust by artifice.",
+          tr: "Casus güvenlerini hileyle kazandı.",
         },
       ],
     },
@@ -9697,6 +10861,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Cultural assimilation was a big issue.",
           tr: "Kültürel asimilasyon büyük bir sorundu.",
         },
+        {
+          en: "Language classes help the assimilation of newcomers.",
+          tr: "Dil kursları yeni gelenlerin uyumuna yardımcı olur.",
+        },
       ],
     },
     {
@@ -9730,6 +10898,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Apply the astringent with cotton.",
           tr: "Toniği pamukla sür.",
         },
+        {
+          en: "Nisa cleans her face with a mild astringent.",
+          tr: "Nisa yüzünü hafif bir tonikle temizler.",
+        },
       ],
     },
     {
@@ -9762,6 +10934,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "Athleticism alone won't win games.",
           tr: "Tek başına atletik güç maç kazandırmaz.",
+        },
+        {
+          en: "The dancer combines grace with athleticism.",
+          tr: "Dansçı zarafeti sportif yetenekle birleştiriyor.",
         },
       ],
     },
@@ -9797,6 +10973,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
           en: "Attrition among students is a concern.",
           tr: "Öğrenci kaybı bir endişe kaynağı.",
         },
+        {
+          en: "The company reduced its staff by natural attrition.",
+          tr: "Şirket personelini doğal personel kaybıyla azalttı.",
+        },
       ],
     },
     {
@@ -9830,6 +11010,10 @@ export const vocabularyCategory5_2: VocabularyCategory = {
         {
           en: "The monks live in austerity.",
           tr: "Rahipler sade bir hayat yaşıyor.",
+        },
+        {
+          en: "The years of austerity hurt public services.",
+          tr: "Kemer sıkma yılları kamu hizmetlerine zarar verdi.",
         },
       ],
     },

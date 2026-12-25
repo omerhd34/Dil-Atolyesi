@@ -33,6 +33,10 @@ export const vocabularyCategory4: VocabularyCategory = {
           en: "She finished fortieth in the race.",
           tr: "Yarışı kırkıncı bitirdi.",
         },
+        {
+          en: "Nisa's parents celebrated their fortieth anniversary.",
+          tr: "Nisa'nın anne babası kırkıncı yıl dönümlerini kutladı.",
+        },
       ],
     },
     {
@@ -62,6 +66,10 @@ export const vocabularyCategory4: VocabularyCategory = {
         {
           en: "We live on the fiftieth floor.",
           tr: "Ellinci katta oturuyoruz.",
+        },
+        {
+          en: "Hawaii became the fiftieth state of America.",
+          tr: "Hawaii, Amerika'nın ellinci eyaleti oldu.",
         },
       ],
     },
@@ -93,6 +101,10 @@ export const vocabularyCategory4: VocabularyCategory = {
           en: "He came sixtieth in the competition.",
           tr: "Yarışmada altmışıncı oldu.",
         },
+        {
+          en: "Ömer gave his father a watch on his sixtieth birthday.",
+          tr: "Ömer babasına altmışıncı yaş gününde bir saat verdi.",
+        },
       ],
     },
     {
@@ -122,6 +134,10 @@ export const vocabularyCategory4: VocabularyCategory = {
         {
           en: "Today is my parents' seventieth wedding anniversary.",
           tr: "Bugün annemle babamın yetmişinci evlilik yıl dönümü.",
+        },
+        {
+          en: "Nisa's office is on the seventieth floor.",
+          tr: "Nisa'nın ofisi yetmişinci katta.",
         },
       ],
     },
@@ -153,6 +169,10 @@ export const vocabularyCategory4: VocabularyCategory = {
           en: "My grandmother is celebrating her eightieth birthday.",
           tr: "Büyükannem sekseninci doğum gününü kutluyor.",
         },
+        {
+          en: "Ömer finished eightieth out of five hundred runners.",
+          tr: "Ömer beş yüz koşucu arasında sekseninci oldu.",
+        },
       ],
     },
     {
@@ -183,6 +203,10 @@ export const vocabularyCategory4: VocabularyCategory = {
           en: "She finished ninetieth in the race.",
           tr: "Yarışı doksanıncı bitirdi.",
         },
+        {
+          en: "The winning goal came in the ninetieth minute.",
+          tr: "Galibiyet golü doksanıncı dakikada geldi.",
+        },
       ],
     },
     {
@@ -211,7 +235,11 @@ export const vocabularyCategory4: VocabularyCategory = {
         },
         {
           en: "A hundredth of a second can decide the race.",
-          tr: "Saniyenin yüzde biri yarışı belirleyebilir.",
+          tr: "Saniyenin **yüzde biri** yarışı belirleyebilir.",
+        },
+        {
+          en: "Ömer scored his hundredth goal for the team.",
+          tr: "Ömer takım için yüzüncü golünü attı.",
         },
       ],
     },
@@ -241,7 +269,11 @@ export const vocabularyCategory4: VocabularyCategory = {
         },
         {
           en: "A thousandth of a second is very short.",
-          tr: "Saniyenin binde biri çok kısa bir süredir.",
+          tr: "Saniyenin **binde biri** çok kısa bir süredir.",
+        },
+        {
+          en: "Nisa was the shop's thousandth customer.",
+          tr: "Nisa dükkânın bininci müşterisiydi.",
         },
       ],
     },

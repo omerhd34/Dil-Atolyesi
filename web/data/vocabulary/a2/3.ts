@@ -21,7 +21,7 @@ export const vocabularyCategory3: VocabularyCategory = {
       examples: [
         {
           en: "She could read when she was four.",
-          tr: "Dört yaşındayken okuyabiliyordu.",
+          tr: "Dört yaşındayken **okuyabiliyordu**.",
         },
         {
           en: "Could you tell me the way to the station?",
@@ -29,15 +29,19 @@ export const vocabularyCategory3: VocabularyCategory = {
         },
         {
           en: "It could rain later, so take an umbrella.",
-          tr: "Sonra yağmur yağabilir, şemsiye al.",
+          tr: "Sonra yağmur **yağabilir**, şemsiye al.",
         },
         {
           en: "We could go to the cinema tonight.",
-          tr: "Bu akşam sinemaya gidebiliriz.",
+          tr: "Bu akşam sinemaya **gidebiliriz**.",
         },
         {
           en: "Could I use your phone for a minute?",
-          tr: "Telefonunuzu bir dakika kullanabilir miyim?",
+          tr: "Telefonunuzu bir dakika **kullanabilir miyim**?",
+        },
+        {
+          en: "Nisa could read when she was four.",
+          tr: "Nisa dört yaşındayken **okuyabiliyordu**.",
         },
       ],
     },
@@ -55,7 +59,7 @@ export const vocabularyCategory3: VocabularyCategory = {
       examples: [
         {
           en: "I may be late tonight.",
-          tr: "Bu akşam geç kalabilirim.",
+          tr: "Bu akşam geç **kalabilirim**.",
         },
         {
           en: "May I come in?",
@@ -63,15 +67,19 @@ export const vocabularyCategory3: VocabularyCategory = {
         },
         {
           en: "The museum may be closed on Mondays.",
-          tr: "Müze pazartesileri kapalı olabilir.",
+          tr: "Müze pazartesileri kapalı **olabilir**.",
         },
         {
           en: "You may leave when you have finished the test.",
-          tr: "Sınavı bitirince çıkabilirsiniz.",
+          tr: "Sınavı bitirince **çıkabilirsiniz**.",
         },
         {
           en: "He may not know about the meeting.",
-          tr: "Toplantıdan haberi olmayabilir.",
+          tr: "Toplantıdan haberi **olmayabilir**.",
+        },
+        {
+          en: "You may use a dictionary in the exam.",
+          tr: "Sınavda sözlük **kullanabilirsiniz**.",
         },
       ],
     },
@@ -88,23 +96,27 @@ export const vocabularyCategory3: VocabularyCategory = {
       examples: [
         {
           en: "I might go to the party, but I'm not sure.",
-          tr: "Partiye gidebilirim ama emin değilim.",
+          tr: "Partiye **gidebilirim** ama emin değilim.",
         },
         {
           en: "Take a coat — it might get cold later.",
-          tr: "Ceket al, sonra hava soğuyabilir.",
+          tr: "Ceket al, sonra hava **soğuyabilir**.",
         },
         {
           en: "She might be at home now.",
-          tr: "Şu an evde olabilir.",
+          tr: "Şu an evde **olabilir**.",
         },
         {
           en: "They might not come because of the traffic.",
-          tr: "Trafik yüzünden gelmeyebilirler.",
+          tr: "Trafik yüzünden **gelmeyebilirler**.",
         },
         {
           en: "You might be right.",
-          tr: "Haklı olabilirsin.",
+          tr: "Haklı **olabilirsin**.",
+        },
+        {
+          en: "Ömer might come to the party.",
+          tr: "Ömer partiye **gelebilir**.",
         },
       ],
     },
@@ -122,15 +134,15 @@ export const vocabularyCategory3: VocabularyCategory = {
       examples: [
         {
           en: "You must wear a seat belt.",
-          tr: "Emniyet kemeri takmalısın.",
+          tr: "Emniyet kemeri **takmalısın**.",
         },
         {
           en: "I must finish this report today.",
-          tr: "Bu raporu bugün bitirmem lazım.",
+          tr: "Bu raporu bugün **bitirmem lazım**.",
         },
         {
           en: "You mustn't touch that — it's hot.",
-          tr: "Ona dokunmamalısın, sıcak.",
+          tr: "Ona **dokunmamalısın**, sıcak.",
         },
         {
           en: "She must be tired after such a long trip.",
@@ -139,6 +151,10 @@ export const vocabularyCategory3: VocabularyCategory = {
         {
           en: "That must be the new teacher.",
           tr: "Yeni öğretmen o olmalı.",
+        },
+        {
+          en: "Nisa must finish the report today.",
+          tr: "Nisa raporu bugün **bitirmeli**.",
         },
       ],
     },
@@ -157,23 +173,27 @@ export const vocabularyCategory3: VocabularyCategory = {
       examples: [
         {
           en: "You should see a doctor about that cough.",
-          tr: "O öksürük için doktora görünmelisin.",
+          tr: "O öksürük için doktora **görünmelisin**.",
         },
         {
           en: "What should I wear to the interview?",
-          tr: "Mülakata ne giymeliyim?",
+          tr: "Mülakata ne **giymeliyim**?",
         },
         {
           en: "You shouldn't eat so much sugar.",
-          tr: "Bu kadar çok şeker yememelisin.",
+          tr: "Bu kadar çok şeker **yememelisin**.",
         },
         {
           en: "We should be there by six.",
-          tr: "Altıya kadar orada oluruz herhalde.",
+          tr: "Altıya kadar orada **oluruz herhalde**.",
         },
         {
           en: "The package should arrive tomorrow.",
-          tr: "Paketin yarın gelmesi gerekiyor.",
+          tr: "Paketin yarın gelmesi **gerekiyor**.",
+        },
+        {
+          en: "Ömer should drink more water.",
+          tr: "Ömer daha çok su **içmeli**.",
         },
       ],
     },

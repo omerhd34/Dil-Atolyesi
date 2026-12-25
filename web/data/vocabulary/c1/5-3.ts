@@ -18,11 +18,11 @@ export const vocabularyCategory5_3: VocabularyCategory = {
       examples: [
         {
           en: "They walked at a sedate pace.",
-          tr: "Ağır adımlarla yürüdüler.",
+          tr: "**Ağır** adımlarla yürüdüler.",
         },
         {
-          en: "He leads a sedate life.",
-          tr: "Sakin bir hayat sürüyor.",
+          en: "Ömer leads a sedate life.",
+          tr: "Ömer sakin bir hayat sürüyor.",
         },
         {
           en: "The town is quiet and sedate.",
@@ -35,6 +35,10 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         {
           en: "The party was rather sedate.",
           tr: "Parti oldukça sakindi.",
+        },
+        {
+          en: "Nisa's grandparents lead a sedate life.",
+          tr: "Nisa'nın büyükanne ve büyükbabası sakin bir hayat sürüyor.",
         },
       ],
     },
@@ -55,19 +59,23 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "Could a computer become sentient?",
-          tr: "Bir bilgisayar bilinç kazanabilir mi?",
+          tr: "Bir bilgisayar **bilinç kazanabilir** mi?",
         },
         {
           en: "Plants are not sentient.",
-          tr: "Bitkiler hissetmez.",
+          tr: "Bitkiler **hissetmez**.",
         },
         {
           en: "The film is about a sentient robot.",
-          tr: "Film bilinç sahibi bir robot hakkında.",
+          tr: "Film **bilinç sahibi** bir robot hakkında.",
         },
         {
           en: "All sentient creatures feel pain.",
           tr: "Tüm duyarlı canlılar acı hisseder.",
+        },
+        {
+          en: "The novel is about a sentient robot.",
+          tr: "Roman hisseden bir robot hakkında.",
         },
       ],
     },
@@ -83,16 +91,16 @@ export const vocabularyCategory5_3: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She wore showy jewelry.",
-          tr: "Gösterişli takılar taktı.",
+          en: "Nisa wore showy jewelry.",
+          tr: "Nisa gösterişli takılar taktı.",
         },
         {
           en: "The garden has showy flowers.",
-          tr: "Bahçede göz alıcı çiçekler var.",
+          tr: "Bahçede **göz alıcı** çiçekler var.",
         },
         {
-          en: "He drives a showy sports car.",
-          tr: "Gösterişli bir spor araba sürüyor.",
+          en: "Ömer drives a showy sports car.",
+          tr: "Ömer gösterişli bir spor araba sürüyor.",
         },
         {
           en: "The house is too showy.",
@@ -101,6 +109,10 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         {
           en: "I prefer simple, not showy, clothes.",
           tr: "Gösterişli değil sade kıyafetleri tercih ederim.",
+        },
+        {
+          en: "Nisa thinks the gold taps are too showy.",
+          tr: "Nisa altın muslukların fazla gösterişli olduğunu düşünüyor.",
         },
       ],
     },
@@ -137,6 +149,10 @@ export const vocabularyCategory5_3: VocabularyCategory = {
           en: "Keep the line slack.",
           tr: "Hattı gevşek tut.",
         },
+        {
+          en: "The rope was slack, so Ömer pulled it tight.",
+          tr: "İp gevşekti, bu yüzden Ömer onu gerdi.",
+        },
       ],
     },
     {
@@ -151,16 +167,16 @@ export const vocabularyCategory5_3: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He had a smug smile on his face.",
-          tr: "Yüzünde kendini beğenmiş bir gülümseme vardı.",
+          en: "Ömer had a smug smile on his face.",
+          tr: "Ömer'in yüzünde kendini beğenmiş bir gülümseme vardı.",
         },
         {
           en: "Don't be so smug.",
           tr: "Bu kadar kendini beğenmiş olma.",
         },
         {
-          en: "She looked smug after winning.",
-          tr: "Kazandıktan sonra kendinden memnun görünüyordu.",
+          en: "Nisa looked smug after winning.",
+          tr: "Nisa kazandıktan sonra **kendinden memnun** görünüyordu.",
         },
         {
           en: "His smug attitude annoyed everyone.",
@@ -168,7 +184,11 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "They were smug about their success.",
-          tr: "Başarılarıyla övünüyorlardı.",
+          tr: "Başarılarıyla **övünüyorlardı**.",
+        },
+        {
+          en: "The winner had a smug smile on his face.",
+          tr: "Kazananın yüzünde kendini beğenmiş bir gülümseme vardı.",
         },
       ],
     },
@@ -189,20 +209,24 @@ export const vocabularyCategory5_3: VocabularyCategory = {
           tr: "Hava kasvetliydi.",
         },
         {
-          en: "He wore a somber black suit.",
-          tr: "Koyu siyah bir takım giydi.",
+          en: "Ömer wore a somber black suit.",
+          tr: "Ömer **koyu** siyah bir takım giydi.",
         },
         {
           en: "The funeral was a somber occasion.",
           tr: "Cenaze ağır bir ortamdı.",
         },
         {
-          en: "She spoke in a somber voice.",
-          tr: "Ciddi bir sesle konuştu.",
+          en: "Nisa spoke in a somber voice.",
+          tr: "Nisa ciddi bir sesle konuştu.",
         },
         {
           en: "The room was painted in somber colors.",
-          tr: "Oda koyu renklere boyanmıştı.",
+          tr: "Oda **koyu** renklere boyanmıştı.",
+        },
+        {
+          en: "The mood at the meeting was somber.",
+          tr: "Toplantıdaki hava kasvetliydi.",
         },
       ],
     },
@@ -231,11 +255,15 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "The soldiers ate a spartan meal.",
-          tr: "Askerler basit bir yemek yedi.",
+          tr: "Askerler **basit** bir yemek yedi.",
         },
         {
           en: "He keeps a spartan diet.",
           tr: "Çok sade bir diyet uyguluyor.",
+        },
+        {
+          en: "Ömer's room is spartan: a bed and a chair.",
+          tr: "Ömer'in odası sade: bir yatak ve bir sandalye.",
         },
       ],
     },
@@ -260,15 +288,19 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "These ideas are purely speculative.",
-          tr: "Bu fikirler tamamen varsayıma dayalı.",
+          tr: "Bu fikirler tamamen **varsayıma dayalı**.",
         },
         {
-          en: "She wrote a speculative novel.",
-          tr: "Spekülatif bir roman yazdı.",
+          en: "Nisa wrote a speculative novel.",
+          tr: "Nisa spekülatif bir roman yazdı.",
         },
         {
           en: "The price rise was speculative.",
           tr: "Fiyat artışı spekülatifti.",
+        },
+        {
+          en: "The article was based on speculative claims.",
+          tr: "Makale spekülatif iddialara dayanıyordu.",
         },
       ],
     },
@@ -289,7 +321,7 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "She is fun and spontaneous.",
-          tr: "Eğlenceli ve doğal biri.",
+          tr: "Eğlenceli ve **doğal** biri.",
         },
         {
           en: "It was a spontaneous decision.",
@@ -302,6 +334,10 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         {
           en: "We took a spontaneous trip to the sea.",
           tr: "Plansız bir deniz gezisi yaptık.",
+        },
+        {
+          en: "Ömer and Nisa made a spontaneous trip to the coast.",
+          tr: "Ömer ve Nisa kıyıya plansız bir gezi yaptı.",
         },
       ],
     },
@@ -317,8 +353,8 @@ export const vocabularyCategory5_3: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She heard the staccato sound of gunfire.",
-          tr: "Silahların kesik kesik sesini duydu.",
+          en: "Nisa heard the staccato sound of gunfire.",
+          tr: "Nisa silahların kesik kesik sesini duydu.",
         },
         {
           en: "He spoke in short, staccato sentences.",
@@ -335,6 +371,10 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         {
           en: "The music has a staccato rhythm.",
           tr: "Müziğin kesik kesik bir ritmi var.",
+        },
+        {
+          en: "The staccato sound of rain filled the tent.",
+          tr: "Yağmurun kesik kesik sesi çadırı doldurdu.",
         },
       ],
     },
@@ -354,8 +394,8 @@ export const vocabularyCategory5_3: VocabularyCategory = {
           tr: "Sonuçlar şaşırtıcıydı.",
         },
         {
-          en: "She has startling blue eyes.",
-          tr: "Şaşırtıcı derecede mavi gözleri var.",
+          en: "Nisa has startling blue eyes.",
+          tr: "Nisa'nın şaşırtıcı derecede mavi gözleri var.",
         },
         {
           en: "He made a startling discovery.",
@@ -368,6 +408,10 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         {
           en: "The change was startling.",
           tr: "Değişim şaşırtıcıydı.",
+        },
+        {
+          en: "Nisa made a startling discovery in the attic.",
+          tr: "Nisa tavan arasında şaşırtıcı bir keşif yaptı.",
         },
       ],
     },
@@ -387,8 +431,8 @@ export const vocabularyCategory5_3: VocabularyCategory = {
           tr: "Görkemli bir malikaneyi ziyaret ettiler.",
         },
         {
-          en: "She walked with stately steps.",
-          tr: "Heybetli adımlarla yürüdü.",
+          en: "Nisa walked with stately steps.",
+          tr: "Nisa heybetli adımlarla yürüdü.",
         },
         {
           en: "The stately trees lined the road.",
@@ -401,6 +445,10 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         {
           en: "It was a stately ceremony.",
           tr: "Görkemli bir törendi.",
+        },
+        {
+          en: "A stately mansion stands on the hill.",
+          tr: "Tepede heybetli bir konak duruyor.",
         },
       ],
     },
@@ -435,6 +483,10 @@ export const vocabularyCategory5_3: VocabularyCategory = {
           en: "He has grown into a strapping teenager.",
           tr: "İri yarı bir gence dönüştü.",
         },
+        {
+          en: "Two strapping young men carried the piano.",
+          tr: "Piyanoyu iki iri yarı genç taşıdı.",
+        },
       ],
     },
     {
@@ -455,19 +507,23 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "A stray bullet hit the car.",
-          tr: "Seken bir kurşun arabaya isabet etti.",
+          tr: "**Seken** bir kurşun arabaya isabet etti.",
         },
         {
           en: "There are many stray dogs in the city.",
-          tr: "Şehirde birçok sokak köpeği var.",
+          tr: "Şehirde birçok **sokak** köpeği var.",
         },
         {
-          en: "She pushed a stray hair from her face.",
-          tr: "Yüzüne düşen bir saç telini itti.",
+          en: "Nisa pushed a stray hair from her face.",
+          tr: "Nisa **yüzüne düşen** bir saç telini itti.",
         },
         {
           en: "He found a stray sock under the bed.",
-          tr: "Yatağın altında teki kayıp bir çorap buldu.",
+          tr: "Yatağın altında **teki kayıp** bir çorap buldu.",
+        },
+        {
+          en: "Nisa feeds the stray cats in her street.",
+          tr: "Nisa sokağındaki sahipsiz kedileri besler.",
         },
       ],
     },
@@ -493,15 +549,19 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "He is a stuffy old professor.",
-          tr: "Sıkıcı ve resmi, yaşlı bir profesör.",
+          tr: "Sıkıcı ve **resmi**, yaşlı bir profesör.",
         },
         {
           en: "I have a stuffy nose.",
-          tr: "Burnum tıkalı.",
+          tr: "Burnum **tıkalı**.",
         },
         {
           en: "The club is a bit stuffy.",
           tr: "Kulüp biraz resmi ve sıkıcı.",
+        },
+        {
+          en: "Open a window, Ömer; it's stuffy in here.",
+          tr: "Bir pencere aç Ömer, burası havasız.",
         },
       ],
     },
@@ -530,11 +590,15 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "The editor checked for stylistic errors.",
-          tr: "Editör üslup hatalarını kontrol etti.",
+          tr: "Editör **üslup** hatalarını kontrol etti.",
         },
         {
           en: "His stylistic features are easy to recognize.",
-          tr: "Üslup özellikleri kolayca tanınıyor.",
+          tr: "**Üslup** özellikleri kolayca tanınıyor.",
+        },
+        {
+          en: "There are stylistic differences between the two poems.",
+          tr: "İki şiir arasında üslupla ilgili farklar var.",
         },
       ],
     },
@@ -551,23 +615,27 @@ export const vocabularyCategory5_3: VocabularyCategory = {
       examples: [
         {
           en: "They live in a suburban house.",
-          tr: "Banliyöde bir evde yaşıyorlar.",
+          tr: "**Banliyöde** bir evde yaşıyorlar.",
         },
         {
           en: "Suburban life is quiet.",
-          tr: "Banliyö hayatı sakin.",
+          tr: "**Banliyö** hayatı sakin.",
         },
         {
-          en: "She grew up in suburban London.",
-          tr: "Londra'nın banliyölerinde büyüdü.",
+          en: "Nisa grew up in suburban London.",
+          tr: "Nisa Londra'nın **banliyölerinde** büyüdü.",
         },
         {
           en: "The suburban train is crowded.",
-          tr: "Banliyö treni kalabalık.",
+          tr: "**Banliyö** treni kalabalık.",
         },
         {
           en: "Suburban areas are growing fast.",
           tr: "Şehir dışı bölgeler hızla büyüyor.",
+        },
+        {
+          en: "Nisa lives in a suburban house with a garden.",
+          tr: "Nisa banliyöde, bahçeli bir evde yaşıyor.",
         },
       ],
     },
@@ -591,16 +659,20 @@ export const vocabularyCategory5_3: VocabularyCategory = {
           tr: "Şeftaliler sulu.",
         },
         {
-          en: "She cooked a succulent steak.",
-          tr: "Sulu bir biftek pişirdi.",
+          en: "Nisa cooked a succulent steak.",
+          tr: "Nisa sulu bir biftek pişirdi.",
         },
         {
           en: "Succulent plants store water.",
-          tr: "Etli bitkiler su depolar.",
+          tr: "**Etli** bitkiler su depolar.",
         },
         {
           en: "The fruit was sweet and succulent.",
           tr: "Meyve tatlı ve suluydu.",
+        },
+        {
+          en: "Ömer served succulent grilled lamb.",
+          tr: "Ömer sulu, ızgara kuzu eti ikram etti.",
         },
       ],
     },
@@ -629,11 +701,15 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "Her skin feels supple.",
-          tr: "Cildi yumuşacık.",
+          tr: "Cildi **yumuşacık**.",
         },
         {
           en: "Yoga makes you more supple.",
           tr: "Yoga seni daha esnek yapar.",
+        },
+        {
+          en: "Yoga keeps Nisa's body supple.",
+          tr: "Yoga Nisa'nın vücudunu esnek tutuyor.",
         },
       ],
     },
@@ -650,23 +726,27 @@ export const vocabularyCategory5_3: VocabularyCategory = {
       examples: [
         {
           en: "The crime is symptomatic of a larger problem.",
-          tr: "Suç daha büyük bir sorunun belirtisi.",
+          tr: "Suç daha büyük bir sorunun **belirtisi**.",
         },
         {
           en: "The patient is still symptomatic.",
-          tr: "Hastada hâlâ belirtiler var.",
+          tr: "Hastada hâlâ **belirtiler** var.",
         },
         {
           en: "Fever is symptomatic of infection.",
-          tr: "Ateş enfeksiyon belirtisidir.",
+          tr: "Ateş enfeksiyon **belirtisidir**.",
         },
         {
           en: "His anger is symptomatic of stress.",
-          tr: "Öfkesi stresin belirtisi.",
+          tr: "Öfkesi stresin **belirtisi**.",
         },
         {
           en: "Symptomatic treatment eases the pain.",
-          tr: "Belirtilere yönelik tedavi acıyı hafifletir.",
+          tr: "**Belirtilere yönelik** tedavi acıyı hafifletir.",
+        },
+        {
+          en: "The delays are symptomatic of a bigger problem.",
+          tr: "Gecikmeler daha büyük bir sorunun belirtisi niteliğinde.",
         },
       ],
     },
@@ -701,6 +781,10 @@ export const vocabularyCategory5_3: VocabularyCategory = {
           en: "The pitch has synthetic grass.",
           tr: "Sahada yapay çim var.",
         },
+        {
+          en: "The sweater is made of synthetic wool.",
+          tr: "Kazak sentetik yünden yapılmış.",
+        },
       ],
     },
     {
@@ -716,23 +800,27 @@ export const vocabularyCategory5_3: VocabularyCategory = {
       examples: [
         {
           en: "Her hair was tangled.",
-          tr: "Saçları karmakarışıktı.",
+          tr: "Saçları **karmakarışıktı**.",
         },
         {
           en: "The wires are tangled.",
-          tr: "Kablolar birbirine dolanmış.",
+          tr: "Kablolar **birbirine dolanmış**.",
         },
         {
           en: "It's a tangled story.",
-          tr: "Karmaşık bir hikaye.",
+          tr: "**Karmaşık** bir hikaye.",
         },
         {
           en: "The fishing line got tangled.",
-          tr: "Olta ipi dolaştı.",
+          tr: "Olta ipi **dolaştı**.",
         },
         {
           en: "They have a tangled relationship.",
           tr: "Karışık bir ilişkileri var.",
+        },
+        {
+          en: "Ömer spent an hour on the tangled cables.",
+          tr: "Ömer dolaşık kablolarla bir saat uğraştı.",
         },
       ],
     },
@@ -749,11 +837,11 @@ export const vocabularyCategory5_3: VocabularyCategory = {
       examples: [
         {
           en: "His silence was tantamount to a confession.",
-          tr: "Sessizliği itiraf anlamına geliyordu.",
+          tr: "Sessizliği itiraf **anlamına geliyordu**.",
         },
         {
           en: "Refusing would be tantamount to quitting.",
-          tr: "Reddetmek istifa etmekle aynı şey olur.",
+          tr: "Reddetmek istifa etmekle **aynı şey** olur.",
         },
         {
           en: "The decision is tantamount to war.",
@@ -765,7 +853,11 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "Doing nothing is tantamount to agreeing.",
-          tr: "Hiçbir şey yapmamak kabul etmek anlamına gelir.",
+          tr: "Hiçbir şey yapmamak kabul etmek **anlamına gelir**.",
+        },
+        {
+          en: "For Ömer, giving up was tantamount to failure.",
+          tr: "Ömer için vazgeçmek başarısızlıkla eşdeğerdi.",
         },
       ],
     },
@@ -786,11 +878,11 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "His face was taut with worry.",
-          tr: "Yüzü endişeden gerilmişti.",
+          tr: "Yüzü endişeden **gerilmişti**.",
         },
         {
-          en: "She has a taut, athletic body.",
-          tr: "Sıkı, atletik bir vücudu var.",
+          en: "Nisa has a taut, athletic body.",
+          tr: "Nisa'nın sıkı, atletik bir vücudu var.",
         },
         {
           en: "The film is a taut thriller.",
@@ -799,6 +891,10 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         {
           en: "The muscles in his neck were taut.",
           tr: "Boynundaki kaslar gergindi.",
+        },
+        {
+          en: "Pull the string until it is taut, Nisa.",
+          tr: "İpi gergin olana kadar çek, Nisa.",
         },
       ],
     },
@@ -819,11 +915,11 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "Her red eyes were a telltale sign she had cried.",
-          tr: "Kızarmış gözleri ağladığını ele veriyordu.",
+          tr: "Kızarmış gözleri ağladığını **ele veriyordu**.",
         },
         {
-          en: "He showed the telltale symptoms of flu.",
-          tr: "Gribin tipik belirtilerini gösterdi.",
+          en: "Ömer showed the telltale symptoms of flu.",
+          tr: "Ömer gribin **tipik** belirtilerini gösterdi.",
         },
         {
           en: "The telltale smell of smoke filled the room.",
@@ -832,6 +928,10 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         {
           en: "Look for telltale cracks in the wall.",
           tr: "Duvarda sorunu ele veren çatlaklara bak.",
+        },
+        {
+          en: "There were telltale crumbs on Ömer's shirt.",
+          tr: "Ömer'in gömleğinde onu ele veren kırıntılar vardı.",
         },
       ],
     },
@@ -853,19 +953,23 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "My old car is temperamental.",
-          tr: "Eski arabam nazlı.",
+          tr: "Eski arabam **nazlı**.",
         },
         {
-          en: "She has a temperamental personality.",
-          tr: "Değişken bir kişiliği var.",
+          en: "Nisa has a temperamental personality.",
+          tr: "Nisa'nın değişken bir kişiliği var.",
         },
         {
           en: "The printer is temperamental.",
-          tr: "Yazıcı ne zaman çalışacağı belli olmayan bir alet.",
+          tr: "Yazıcı **ne zaman çalışacağı belli olmayan** bir alet.",
         },
         {
           en: "Cats can be temperamental.",
           tr: "Kediler huysuz olabilir.",
+        },
+        {
+          en: "Ömer's old motorbike is temperamental in winter.",
+          tr: "Ömer'in eski motosikleti kışın huysuzdur.",
         },
       ],
     },
@@ -886,11 +990,11 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "It was a torturous climb.",
-          tr: "Çok zorlu bir tırmanıştı.",
+          tr: "Çok **zorlu** bir tırmanıştı.",
         },
         {
           en: "The pain was torturous.",
-          tr: "Acı dayanılmazdı.",
+          tr: "Acı **dayanılmazdı**.",
         },
         {
           en: "They endured torturous conditions.",
@@ -899,6 +1003,10 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         {
           en: "The meeting was long and torturous.",
           tr: "Toplantı uzun ve işkence gibiydi.",
+        },
+        {
+          en: "The wait for the results was torturous.",
+          tr: "Sonuçları beklemek işkence gibiydi.",
         },
       ],
     },
@@ -923,15 +1031,19 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "It was a transatlantic voyage.",
-          tr: "Atlantik'i aşan bir yolculuktu.",
+          tr: "**Atlantik'i aşan** bir yolculuktu.",
         },
         {
           en: "They have a transatlantic relationship.",
-          tr: "Atlantik'in iki yakası arasında bir ilişkileri var.",
+          tr: "**Atlantik'in iki yakası arasında** bir ilişkileri var.",
         },
         {
           en: "Transatlantic trade is important.",
           tr: "Atlantik ötesi ticaret önemlidir.",
+        },
+        {
+          en: "Nisa slept through the whole transatlantic flight.",
+          tr: "Nisa Atlantik ötesi uçuşun tamamında uyudu.",
         },
       ],
     },
@@ -952,19 +1064,23 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "The children can be very trying.",
-          tr: "Çocuklar insanın sabrını çok zorlayabiliyor.",
+          tr: "Çocuklar insanın **sabrını çok zorlayabiliyor**.",
         },
         {
           en: "They lived through trying times.",
-          tr: "Zor zamanlar yaşadılar.",
+          tr: "**Zor** zamanlar yaşadılar.",
         },
         {
           en: "The situation was trying for everyone.",
-          tr: "Durum herkes için yıpratıcıydı.",
+          tr: "Durum herkes için **yıpratıcıydı**.",
         },
         {
-          en: "She was patient in a trying situation.",
-          tr: "Zor bir durumda sabırlı davrandı.",
+          en: "Nisa was patient in a trying situation.",
+          tr: "Nisa **zor** bir durumda sabırlı davrandı.",
+        },
+        {
+          en: "Ömer had a trying day at work.",
+          tr: "Ömer işte yorucu bir gün geçirdi.",
         },
       ],
     },
@@ -984,20 +1100,24 @@ export const vocabularyCategory5_3: VocabularyCategory = {
           tr: "Artık yardımsız yürüyebiliyor.",
         },
         {
-          en: "She climbed the mountain unassisted.",
-          tr: "Dağa kendi başına tırmandı.",
+          en: "Nisa climbed the mountain unassisted.",
+          tr: "Nisa dağa kendi başına tırmandı.",
         },
         {
           en: "The baby was born unassisted.",
-          tr: "Bebek yardım almadan doğdu.",
+          tr: "Bebek **yardım almadan** doğdu.",
         },
         {
-          en: "He scored an unassisted goal.",
-          tr: "Asist almadan gol attı.",
+          en: "Ömer scored an unassisted goal.",
+          tr: "Ömer **asist almadan** gol attı.",
         },
         {
           en: "The patient eats unassisted.",
           tr: "Hasta yardımsız yemek yiyor.",
+        },
+        {
+          en: "The baby took her first unassisted steps.",
+          tr: "Bebek ilk yardımsız adımlarını attı.",
         },
       ],
     },
@@ -1014,11 +1134,11 @@ export const vocabularyCategory5_3: VocabularyCategory = {
       examples: [
         {
           en: "His excuse was unconvincing.",
-          tr: "Bahanesi inandırıcı değildi.",
+          tr: "Bahanesi **inandırıcı değildi**.",
         },
         {
           en: "The acting was unconvincing.",
-          tr: "Oyunculuk inandırıcı değildi.",
+          tr: "Oyunculuk **inandırıcı değildi**.",
         },
         {
           en: "She gave an unconvincing smile.",
@@ -1026,11 +1146,15 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "The argument is unconvincing.",
-          tr: "Sav ikna edici değil.",
+          tr: "Sav **ikna edici değil**.",
         },
         {
           en: "His story sounded unconvincing.",
-          tr: "Hikayesi inandırıcı gelmedi.",
+          tr: "Hikayesi **inandırıcı gelmedi**.",
+        },
+        {
+          en: "Ömer gave an unconvincing excuse.",
+          tr: "Ömer inandırıcı olmayan bir bahane sundu.",
         },
       ],
     },
@@ -1047,23 +1171,27 @@ export const vocabularyCategory5_3: VocabularyCategory = {
       examples: [
         {
           en: "She was undaunted by the difficulties.",
-          tr: "Zorluklar onu yıldırmadı.",
+          tr: "Zorluklar onu **yıldırmadı**.",
         },
         {
           en: "Undaunted, he tried again.",
-          tr: "Yılmadan tekrar denedi.",
+          tr: "**Yılmadan** tekrar denedi.",
         },
         {
           en: "The team remained undaunted.",
-          tr: "Takım yılmadı.",
+          tr: "Takım **yılmadı**.",
         },
         {
           en: "He was undaunted by failure.",
-          tr: "Başarısızlık onu yıldırmadı.",
+          tr: "Başarısızlık onu **yıldırmadı**.",
         },
         {
           en: "Undaunted, they continued the journey.",
-          tr: "Yılmadan yolculuğa devam ettiler.",
+          tr: "**Yılmadan** yolculuğa devam ettiler.",
+        },
+        {
+          en: "Undaunted by the rain, Nisa continued her run.",
+          tr: "Yağmurdan yılmamış olan Nisa koşusuna devam etti.",
         },
       ],
     },
@@ -1092,11 +1220,15 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "They face an unenviable choice.",
-          tr: "Zor bir seçimle karşı karşıyalar.",
+          tr: "**Zor** bir seçimle karşı karşıyalar.",
         },
         {
           en: "The coach has an unenviable record.",
-          tr: "Antrenörün hiç de iç açıcı olmayan bir sicili var.",
+          tr: "Antrenörün **hiç de iç açıcı olmayan** bir sicili var.",
+        },
+        {
+          en: "Ömer had the unenviable job of telling them the bad news.",
+          tr: "Kötü haberi onlara verme gibi tatsız bir iş Ömer'e düştü.",
         },
       ],
     },
@@ -1113,15 +1245,15 @@ export const vocabularyCategory5_3: VocabularyCategory = {
       examples: [
         {
           en: "The food was uninspiring.",
-          tr: "Yemek sıradandı.",
+          tr: "Yemek **sıradandı**.",
         },
         {
-          en: "He gave an uninspiring speech.",
-          tr: "Heyecan uyandırmayan bir konuşma yaptı.",
+          en: "Ömer gave an uninspiring speech.",
+          tr: "Ömer **heyecan uyandırmayan** bir konuşma yaptı.",
         },
         {
           en: "The view was uninspiring.",
-          tr: "Manzara sıradandı.",
+          tr: "Manzara **sıradandı**.",
         },
         {
           en: "The team played an uninspiring game.",
@@ -1129,7 +1261,11 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "Their new album is uninspiring.",
-          tr: "Yeni albümleri ilham verici değil.",
+          tr: "Yeni albümleri **ilham verici değil**.",
+        },
+        {
+          en: "The view from the office is uninspiring.",
+          tr: "Ofisin manzarası sıkıcı.",
         },
       ],
     },
@@ -1146,23 +1282,27 @@ export const vocabularyCategory5_3: VocabularyCategory = {
       examples: [
         {
           en: "The class was unmanageable.",
-          tr: "Sınıf kontrol edilemiyordu.",
+          tr: "Sınıf **kontrol edilemiyordu**.",
         },
         {
           en: "Her hair is unmanageable in the rain.",
-          tr: "Saçları yağmurda zapt edilemiyor.",
+          tr: "Saçları yağmurda **zapt edilemiyor**.",
         },
         {
           en: "The debt became unmanageable.",
-          tr: "Borç altından kalkılamaz hale geldi.",
+          tr: "Borç **altından kalkılamaz** hale geldi.",
         },
         {
           en: "The workload is unmanageable.",
-          tr: "İş yükü kaldırılamayacak kadar ağır.",
+          tr: "İş yükü **kaldırılamayacak kadar ağır**.",
         },
         {
           en: "The dog was unmanageable.",
-          tr: "Köpek söz dinlemiyordu.",
+          tr: "Köpek **söz dinlemiyordu**.",
+        },
+        {
+          en: "Nisa's hair becomes unmanageable in humid weather.",
+          tr: "Nisa'nın saçı nemli havada kontrol edilemez hâle gelir.",
         },
       ],
     },
@@ -1183,7 +1323,7 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "The station was unmanned at night.",
-          tr: "İstasyon gece görevlisizdi.",
+          tr: "İstasyon gece **görevlisizdi**.",
         },
         {
           en: "The army uses unmanned planes.",
@@ -1191,11 +1331,15 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "The border post was unmanned.",
-          tr: "Sınır karakolunda kimse yoktu.",
+          tr: "Sınır karakolunda **kimse yoktu**.",
         },
         {
           en: "An unmanned boat crossed the ocean.",
           tr: "İnsansız bir tekne okyanusu geçti.",
+        },
+        {
+          en: "An unmanned spacecraft landed on the moon.",
+          tr: "İnsansız bir uzay aracı Ay'a indi.",
         },
       ],
     },
@@ -1213,15 +1357,15 @@ export const vocabularyCategory5_3: VocabularyCategory = {
       examples: [
         {
           en: "I'm completely unmusical.",
-          tr: "Müzikle hiç aram yok.",
+          tr: "**Müzikle hiç aram yok**.",
         },
         {
           en: "The sound was harsh and unmusical.",
-          tr: "Ses sert ve kulak tırmalayıcıydı.",
+          tr: "Ses sert ve **kulak tırmalayıcıydı**.",
         },
         {
-          en: "He has an unmusical voice.",
-          tr: "Kulak tırmalayan bir sesi var.",
+          en: "Ömer has an unmusical voice.",
+          tr: "Ömer'in kulak tırmalayan bir sesi var.",
         },
         {
           en: "Even unmusical people enjoy this song.",
@@ -1229,7 +1373,11 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "The machine made an unmusical noise.",
-          tr: "Makine kulak tırmalayıcı bir ses çıkardı.",
+          tr: "Makine **kulak tırmalayıcı** bir ses çıkardı.",
+        },
+        {
+          en: "Ömer jokes that he is completely unmusical.",
+          tr: "Ömer müzikten hiç anlamayan biri olduğunu şakayla söyler.",
         },
       ],
     },
@@ -1254,15 +1402,19 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "The room is unoccupied.",
-          tr: "Odada kimse yok.",
+          tr: "Odada **kimse yok**.",
         },
         {
           en: "Unoccupied buildings attract thieves.",
           tr: "Boş binalar hırsızları çeker.",
         },
         {
-          en: "She kept her mind unoccupied.",
-          tr: "Zihnini boş tuttu.",
+          en: "Nisa kept her mind unoccupied.",
+          tr: "Nisa zihnini boş tuttu.",
+        },
+        {
+          en: "The house next to Nisa's is unoccupied.",
+          tr: "Nisa'nın yanındaki ev boş.",
         },
       ],
     },
@@ -1279,7 +1431,7 @@ export const vocabularyCategory5_3: VocabularyCategory = {
       examples: [
         {
           en: "His remarks were gentle and unscathing.",
-          tr: "Sözleri nazik ve kırıcı değildi.",
+          tr: "Sözleri nazik ve **kırıcı değildi**.",
         },
         {
           en: "She gave an unscathing review.",
@@ -1287,15 +1439,19 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "The criticism was surprisingly unscathing.",
-          tr: "Eleştiri şaşırtıcı derecede yumuşaktı.",
+          tr: "Eleştiri şaşırtıcı derecede **yumuşaktı**.",
         },
         {
           en: "He made an unscathing joke.",
-          tr: "Kimseyi incitmeyen bir şaka yaptı.",
+          tr: "**Kimseyi incitmeyen** bir şaka yaptı.",
         },
         {
           en: "The report was unscathing for the minister.",
-          tr: "Rapor bakana zarar vermedi.",
+          tr: "Rapor bakana **zarar vermedi**.",
+        },
+        {
+          en: "Ömer was grateful for the editor's unscathing comments.",
+          tr: "Ömer editörün kırıcı olmayan yorumlarına minnettardı.",
         },
       ],
     },
@@ -1324,11 +1480,15 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "The news was unsettling.",
-          tr: "Haber huzur kaçırıcıydı.",
+          tr: "Haber **huzur kaçırıcıydı**.",
         },
         {
-          en: "She had an unsettling feeling.",
-          tr: "İçinde huzursuz bir his vardı.",
+          en: "Nisa had an unsettling feeling.",
+          tr: "Nisa'nın içinde **huzursuz** bir his vardı.",
+        },
+        {
+          en: "Nisa found the empty streets unsettling.",
+          tr: "Nisa boş sokakları huzursuz edici buldu.",
         },
       ],
     },
@@ -1349,7 +1509,7 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "Her hair was untangled after brushing.",
-          tr: "Taradıktan sonra saçları açıldı.",
+          tr: "Taradıktan sonra saçları **açıldı**.",
         },
         {
           en: "The untangled rope lay on the ground.",
@@ -1357,11 +1517,15 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "Now the mystery is untangled.",
-          tr: "Artık gizem çözüldü.",
+          tr: "Artık gizem **çözüldü**.",
         },
         {
           en: "Keep the fishing line untangled.",
-          tr: "Olta ipini dolaşmamış halde tut.",
+          tr: "Olta ipini **dolaşmamış** halde tut.",
+        },
+        {
+          en: "Ömer hung up the untangled lights.",
+          tr: "Ömer çözülmüş ışıkları astı.",
         },
       ],
     },
@@ -1377,12 +1541,12 @@ export const vocabularyCategory5_3: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She has unwavering faith.",
-          tr: "Sarsılmaz bir inancı var.",
+          en: "Nisa has unwavering faith.",
+          tr: "Nisa'nın sarsılmaz bir inancı var.",
         },
         {
-          en: "He gave unwavering support.",
-          tr: "Sarsılmaz bir destek verdi.",
+          en: "Ömer gave unwavering support.",
+          tr: "Ömer sarsılmaz bir destek verdi.",
         },
         {
           en: "Her loyalty was unwavering.",
@@ -1393,8 +1557,12 @@ export const vocabularyCategory5_3: VocabularyCategory = {
           tr: "Sarsılmaz bir kararlılık gösterdiler.",
         },
         {
-          en: "He looked at me with an unwavering gaze.",
-          tr: "Bana gözünü kırpmadan baktı.",
+          en: "Ömer looked at me with an unwavering gaze.",
+          tr: "Ömer bana **gözünü kırpmadan** baktı.",
+        },
+        {
+          en: "Nisa has the unwavering support of her family.",
+          tr: "Nisa ailesinin sarsılmaz desteğine sahip.",
         },
       ],
     },
@@ -1415,7 +1583,7 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "They were victorious in the end.",
-          tr: "Sonunda zafer kazandılar.",
+          tr: "Sonunda **zafer kazandılar**.",
         },
         {
           en: "The victorious army returned home.",
@@ -1426,8 +1594,12 @@ export const vocabularyCategory5_3: VocabularyCategory = {
           tr: "Galip çıktı.",
         },
         {
-          en: "He gave a victorious smile.",
-          tr: "Zafer kazanmış birinin gülümsemesiyle gülümsedi.",
+          en: "Ömer gave a victorious smile.",
+          tr: "Ömer **zafer kazanmış** birinin gülümsemesiyle gülümsedi.",
+        },
+        {
+          en: "The victorious team paraded through the city.",
+          tr: "Galip takım şehirde geçit yaptı.",
         },
       ],
     },
@@ -1451,8 +1623,8 @@ export const vocabularyCategory5_3: VocabularyCategory = {
           tr: "Gün batımında gökyüzü mora döndü.",
         },
         {
-          en: "He has violet eyes.",
-          tr: "Menekşe rengi gözleri var.",
+          en: "Ömer has violet eyes.",
+          tr: "Ömer'in menekşe rengi gözleri var.",
         },
         {
           en: "The walls are painted violet.",
@@ -1461,6 +1633,10 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         {
           en: "I bought violet flowers.",
           tr: "Mor çiçekler aldım.",
+        },
+        {
+          en: "Nisa wore a violet scarf.",
+          tr: "Nisa menekşe rengi bir atkı taktı.",
         },
       ],
     },
@@ -1476,12 +1652,12 @@ export const vocabularyCategory5_3: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He has a voracious appetite.",
-          tr: "Doymak bilmez bir iştahı var.",
+          en: "Ömer has a voracious appetite.",
+          tr: "Ömer'in doymak bilmez bir iştahı var.",
         },
         {
           en: "She is a voracious reader.",
-          tr: "Doymak bilmeyen bir okuyucu.",
+          tr: "**Doymak bilmeyen** bir okuyucu.",
         },
         {
           en: "Sharks are voracious hunters.",
@@ -1489,11 +1665,15 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "The children were voracious.",
-          tr: "Çocuklar kurt gibi açtı.",
+          tr: "Çocuklar **kurt gibi** açtı.",
         },
         {
-          en: "He has a voracious desire to learn.",
-          tr: "Öğrenmeye karşı doymak bilmez bir isteği var.",
+          en: "Ömer has a voracious desire to learn.",
+          tr: "Ömer'in öğrenmeye karşı doymak bilmez bir isteği var.",
+        },
+        {
+          en: "Ömer has a voracious appetite after swimming.",
+          tr: "Ömer'in yüzdükten sonra doymak bilmez bir iştahı olur.",
         },
       ],
     },
@@ -1513,12 +1693,12 @@ export const vocabularyCategory5_3: VocabularyCategory = {
           tr: "Buruşuk yüzlü yaşlı bir adam bankta oturuyordu.",
         },
         {
-          en: "She has a wizened face.",
-          tr: "Kırış kırış bir yüzü var.",
+          en: "Nisa has a wizened face.",
+          tr: "Nisa'nın **kırış kırış** bir yüzü var.",
         },
         {
           en: "The apples were wizened.",
-          tr: "Elmalar buruşmuştu.",
+          tr: "Elmalar **buruşmuştu**.",
         },
         {
           en: "His wizened hands shook.",
@@ -1527,6 +1707,10 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         {
           en: "The wizened tree still gives fruit.",
           tr: "Kurumuş ağaç hâlâ meyve veriyor.",
+        },
+        {
+          en: "A few wizened apples hung on the tree.",
+          tr: "Ağaçta birkaç buruşuk elma asılıydı.",
         },
       ],
     },
@@ -1561,6 +1745,10 @@ export const vocabularyCategory5_3: VocabularyCategory = {
           en: "Deer live in wooded places.",
           tr: "Geyikler ağaçlık yerlerde yaşar.",
         },
+        {
+          en: "Ömer's cabin stands on a wooded hill.",
+          tr: "Ömer'in kulübesi ağaçlık bir tepede duruyor.",
+        },
       ],
     },
     {
@@ -1575,12 +1763,12 @@ export const vocabularyCategory5_3: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She gave a wry smile.",
-          tr: "Buruk bir gülümsemeyle gülümsedi.",
+          en: "Nisa gave a wry smile.",
+          tr: "Nisa buruk bir gülümsemeyle gülümsedi.",
         },
         {
-          en: "He has a wry sense of humor.",
-          tr: "Alaycı bir mizah anlayışı var.",
+          en: "Ömer has a wry sense of humor.",
+          tr: "Ömer'in alaycı bir mizah anlayışı var.",
         },
         {
           en: "\"Typical,\" he said with a wry laugh.",
@@ -1592,7 +1780,11 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         },
         {
           en: "She made a wry comment.",
-          tr: "İğneleyici bir yorum yaptı.",
+          tr: "**İğneleyici** bir yorum yaptı.",
+        },
+        {
+          en: "Nisa answered with a wry smile.",
+          tr: "Nisa buruk bir gülümsemeyle cevap verdi.",
         },
       ],
     },
@@ -1608,8 +1800,8 @@ export const vocabularyCategory5_3: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He has a zany sense of humor.",
-          tr: "Çılgın bir mizah anlayışı var.",
+          en: "Ömer has a zany sense of humor.",
+          tr: "Ömer'in çılgın bir mizah anlayışı var.",
         },
         {
           en: "The film is full of zany characters.",
@@ -1626,6 +1818,10 @@ export const vocabularyCategory5_3: VocabularyCategory = {
         {
           en: "They wore zany costumes.",
           tr: "Komik kostümler giydiler.",
+        },
+        {
+          en: "Ömer loves zany cartoons.",
+          tr: "Ömer çılgın çizgi filmleri çok sever.",
         },
       ],
     },

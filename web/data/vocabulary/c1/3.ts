@@ -25,7 +25,7 @@ export const vocabularyCategory3: VocabularyCategory = {
         },
         {
           en: "Living by oneself can be lonely.",
-          tr: "Tek başına yaşamak yalnızlık verebilir.",
+          tr: "**Tek başına** yaşamak yalnızlık verebilir.",
         },
         {
           en: "It's hard to laugh at oneself.",
@@ -34,6 +34,10 @@ export const vocabularyCategory3: VocabularyCategory = {
         {
           en: "Teaching oneself a language takes time.",
           tr: "Bir dili kendi kendine öğrenmek zaman alır.",
+        },
+        {
+          en: "It is important to be honest with oneself.",
+          tr: "İnsanın kendine karşı dürüst olması önemlidir.",
         },
       ],
     },
@@ -46,24 +50,28 @@ export const vocabularyCategory3: VocabularyCategory = {
       meanings: [{ partOfSpeech: "belgisiz zamir", tr: "öyle biri/bir şey" }],
       examples: [
         {
-          en: "He's a child, and should be treated as such.",
-          tr: "O bir çocuk ve öyle davranılmalı.",
+          en: "Ömer's a child, and should be treated as such.",
+          tr: "Ömer bir çocuk ve öyle davranılmalı.",
         },
         {
           en: "Such is life.",
-          tr: "Hayat böyle.",
+          tr: "Hayat **böyle**.",
         },
         {
           en: "She's a great teacher, and is respected as such.",
-          tr: "Harika bir öğretmen ve bu şekilde saygı görüyor.",
+          tr: "Harika bir öğretmen ve **bu şekilde** saygı görüyor.",
         },
         {
           en: "The rules are such that nobody can change them.",
           tr: "Kurallar öyle ki kimse değiştiremez.",
         },
         {
-          en: "He's not a real doctor as such.",
-          tr: "O, tam anlamıyla gerçek bir doktor değil.",
+          en: "Ömer's not a real doctor as such.",
+          tr: "Ömer **tam anlamıyla** gerçek bir doktor değil.",
+        },
+        {
+          en: "If such is the case, Nisa will wait.",
+          tr: "Durum öyleyse Nisa bekleyecek.",
         },
       ],
     },

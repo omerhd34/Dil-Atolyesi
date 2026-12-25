@@ -22,7 +22,7 @@ export const vocabularyCategory8: VocabularyCategory = {
         },
         {
           en: "I was hungry, so I made a sandwich.",
-          tr: "Acıkmıştım, o yüzden bir sandviç yaptım.",
+          tr: "Acıkmıştım, **o yüzden** bir sandviç yaptım.",
         },
         {
           en: "So, what did you do at the weekend?",
@@ -35,6 +35,10 @@ export const vocabularyCategory8: VocabularyCategory = {
         {
           en: "So, are you coming or not?",
           tr: "Peki, geliyor musun gelmiyor musun?",
+        },
+        {
+          en: "It was raining, so Nisa took a taxi.",
+          tr: "Yağmur yağıyordu, bu yüzden Nisa taksiye bindi.",
         },
       ],
     },
@@ -55,8 +59,8 @@ export const vocabularyCategory8: VocabularyCategory = {
           tr: "Geç olduğu için taksiye bindik.",
         },
         {
-          en: "She smiled as she opened the door.",
-          tr: "Kapıyı açarken gülümsedi.",
+          en: "Nisa smiled as she opened the door.",
+          tr: "Nisa kapıyı **açarken** gülümsedi.",
         },
         {
           en: "Do as I say!",
@@ -68,7 +72,11 @@ export const vocabularyCategory8: VocabularyCategory = {
         },
         {
           en: "As time passed, we became friends.",
-          tr: "Zaman geçtikçe arkadaş olduk.",
+          tr: "Zaman **geçtikçe** arkadaş olduk.",
+        },
+        {
+          en: "As it was late, Ömer went home.",
+          tr: "Geç olduğu için Ömer eve gitti.",
         },
       ],
     },
@@ -97,15 +105,19 @@ export const vocabularyCategory8: VocabularyCategory = {
         },
         {
           en: "Let's go before it starts raining.",
-          tr: "Yağmur başlamadan gidelim.",
+          tr: "Yağmur **başlamadan** gidelim.",
         },
         {
           en: "It was a long time before she came back.",
-          tr: "Geri dönmesi uzun zaman aldı.",
+          tr: "Geri **dönmesi** uzun zaman aldı.",
         },
         {
           en: "Think before you speak.",
           tr: "Konuşmadan önce düşün.",
+        },
+        {
+          en: "Nisa turned off the lights before she left.",
+          tr: "Nisa çıkmadan önce ışıkları kapattı.",
         },
       ],
     },
@@ -123,23 +135,27 @@ export const vocabularyCategory8: VocabularyCategory = {
       examples: [
         {
           en: "If it rains, we'll stay at home.",
-          tr: "Yağmur yağarsa evde kalırız.",
+          tr: "Yağmur **yağarsa** evde kalırız.",
         },
         {
           en: "If you heat ice, it melts.",
-          tr: "Buzu ısıtırsan erir.",
+          tr: "Buzu **ısıtırsan** erir.",
         },
         {
           en: "I don't know if he's coming.",
-          tr: "Gelip gelmeyeceğini bilmiyorum.",
+          tr: "Gelip **gelmeyeceğini** bilmiyorum.",
         },
         {
           en: "If I were you, I'd take the job.",
-          tr: "Senin yerinde olsam işi kabul ederdim.",
+          tr: "Senin yerinde **olsam** işi kabul ederdim.",
         },
         {
           en: "If you had asked me, I would have helped.",
-          tr: "Bana sorsaydın yardım ederdim.",
+          tr: "Bana **sorsaydın** yardım ederdim.",
+        },
+        {
+          en: "If it rains, Ömer will stay at home.",
+          tr: "Yağmur **yağarsa** Ömer evde kalacak.",
         },
       ],
     },
@@ -161,20 +177,24 @@ export const vocabularyCategory8: VocabularyCategory = {
           tr: "Bence o haklı.",
         },
         {
-          en: "She said that she was tired.",
-          tr: "Yorgun olduğunu söyledi.",
+          en: "Nisa said that she was tired.",
+          tr: "Nisa yorgun **olduğunu** söyledi.",
         },
         {
           en: "I'm sure that you'll pass.",
-          tr: "Geçeceğinden eminim.",
+          tr: "**Geçeceğinden** eminim.",
         },
         {
           en: "It's a pity that you can't come.",
-          tr: "Gelememen çok yazık.",
+          tr: "**Gelememen** çok yazık.",
         },
         {
           en: "I hope that you like it.",
           tr: "Umarım beğenirsin.",
+        },
+        {
+          en: "Nisa thinks that the test was easy.",
+          tr: "Nisa sınavın kolay **olduğunu** düşünüyor.",
         },
       ],
     },
@@ -191,23 +211,27 @@ export const vocabularyCategory8: VocabularyCategory = {
       examples: [
         {
           en: "Call me when you get home.",
-          tr: "Eve vardığında beni ara.",
+          tr: "Eve **vardığında** beni ara.",
         },
         {
           en: "When I was a child, I lived in Bursa.",
-          tr: "Çocukken Bursa'da yaşıyordum.",
+          tr: "**Çocukken** Bursa'da yaşıyordum.",
         },
         {
           en: "I was reading when the phone rang.",
-          tr: "Telefon çaldığında kitap okuyordum.",
+          tr: "Telefon **çaldığında** kitap okuyordum.",
         },
         {
           en: "Why buy a new car when the old one works fine?",
-          tr: "Eskisi gayet iyi çalışırken neden yeni araba alasın?",
+          tr: "Eskisi gayet iyi **çalışırken** neden yeni araba alasın?",
         },
         {
           en: "When it rains, I stay at home.",
-          tr: "Yağmur yağdığında evde kalırım.",
+          tr: "Yağmur **yağdığında** evde kalırım.",
+        },
+        {
+          en: "Ömer was happy when he saw Nisa.",
+          tr: "Ömer, Nisa'yı **gördüğünde** mutlu oldu.",
         },
       ],
     },
@@ -239,11 +263,15 @@ export const vocabularyCategory8: VocabularyCategory = {
         },
         {
           en: "This is the café where we first met.",
-          tr: "İlk tanıştığımız kafe burası.",
+          tr: "İlk **tanıştığımız** kafe burası.",
         },
         {
           en: "Where possible, use public transport.",
-          tr: "Mümkün olduğunda toplu taşıma kullanın.",
+          tr: "Mümkün **olduğunda** toplu taşıma kullanın.",
+        },
+        {
+          en: "This is the cafe where Ömer works.",
+          tr: "Burası Ömer'in **çalıştığı** kafe.",
         },
       ],
     },
@@ -261,11 +289,11 @@ export const vocabularyCategory8: VocabularyCategory = {
       examples: [
         {
           en: "I listen to music while I'm cooking.",
-          tr: "Yemek yaparken müzik dinlerim.",
+          tr: "Yemek **yaparken** müzik dinlerim.",
         },
         {
           en: "Someone called while you were out.",
-          tr: "Sen dışarıdayken biri aradı.",
+          tr: "Sen **dışarıdayken** biri aradı.",
         },
         {
           en: "I like tea, while my wife prefers coffee.",
@@ -273,11 +301,15 @@ export const vocabularyCategory8: VocabularyCategory = {
         },
         {
           en: "While I understand your point, I don't agree.",
-          tr: "Ne demek istediğini anlasam da katılmıyorum.",
+          tr: "Ne demek istediğini **anlasam da** katılmıyorum.",
         },
         {
           en: "Don't text while you're driving.",
-          tr: "Araba sürerken mesaj yazma.",
+          tr: "Araba **sürerken** mesaj yazma.",
+        },
+        {
+          en: "Nisa listens to music while she cooks.",
+          tr: "Nisa yemek **yaparken** müzik dinler.",
         },
       ],
     },
@@ -293,23 +325,27 @@ export const vocabularyCategory8: VocabularyCategory = {
       examples: [
         {
           en: "You can have either tea or coffee.",
-          tr: "Ya çay ya da kahve alabilirsin.",
+          tr: "**Ya** çay **ya da** kahve alabilirsin.",
         },
         {
           en: "Either you come with me or you stay here.",
-          tr: "Ya benimle gelirsin ya da burada kalırsın.",
+          tr: "**Ya** benimle gelirsin **ya da** burada kalırsın.",
         },
         {
           en: "We can go either today or tomorrow.",
-          tr: "Ya bugün ya da yarın gidebiliriz.",
+          tr: "**Ya** bugün **ya da** yarın gidebiliriz.",
         },
         {
           en: "Either John or Mary will help you.",
-          tr: "Ya John ya da Mary sana yardım edecek.",
+          tr: "**Ya** John **ya da** Mary sana yardım edecek.",
         },
         {
           en: "I want either a cat or a dog.",
-          tr: "Ya bir kedi ya da bir köpek istiyorum.",
+          tr: "**Ya** bir kedi **ya da** bir köpek istiyorum.",
+        },
+        {
+          en: "Ömer will either call or send a message.",
+          tr: "Ömer **ya** arayacak **ya da** mesaj atacak.",
         },
       ],
     },
@@ -325,11 +361,11 @@ export const vocabularyCategory8: VocabularyCategory = {
       examples: [
         {
           en: "I would go, except I'm too tired.",
-          tr: "Giderdim ama çok yorgunum.",
+          tr: "Giderdim **ama** çok yorgunum.",
         },
         {
           en: "I know nothing except that he is gone.",
-          tr: "Gittiği dışında hiçbir şey bilmiyorum.",
+          tr: "Gittiği **dışında** hiçbir şey bilmiyorum.",
         },
         {
           en: "The flat is nice, except it's very small.",
@@ -337,11 +373,15 @@ export const vocabularyCategory8: VocabularyCategory = {
         },
         {
           en: "I'd buy it, except I don't have money.",
-          tr: "Alırdım ama param yok.",
+          tr: "**Alırdım** ama param yok.",
         },
         {
-          en: "She is fine, except she can't sleep.",
-          tr: "İyi, yalnız uyuyamıyor.",
+          en: "Nisa is fine, except she can't sleep.",
+          tr: "Nisa iyi, yalnız uyuyamıyor.",
+        },
+        {
+          en: "Nisa would come, except she has to work.",
+          tr: "Nisa gelirdi, ancak çalışması gerekiyor.",
         },
       ],
     },
@@ -374,6 +414,10 @@ export const vocabularyCategory8: VocabularyCategory = {
         {
           en: "They ran, for the bus was coming.",
           tr: "Koştular, çünkü otobüs geliyordu.",
+        },
+        {
+          en: "They were happy, for spring was near.",
+          tr: "Mutluydular, çünkü bahar yakındı.",
         },
       ],
     },

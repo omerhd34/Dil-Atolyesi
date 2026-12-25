@@ -33,6 +33,10 @@ export const vocabularyCategory7: VocabularyCategory = {
           en: "We're late, plus we forgot the tickets.",
           tr: "Geç kaldık, üstüne bir de biletleri unuttuk.",
         },
+        {
+          en: "The flat is cheap, plus it is near the school.",
+          tr: "Daire ucuz, üstelik okula yakın.",
+        },
       ],
     },
     {
@@ -55,15 +59,19 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "She was tired, yet she kept working.",
-          tr: "Yorgundu, yine de çalışmaya devam etti.",
+          tr: "Yorgundu, **yine de** çalışmaya devam etti.",
         },
         {
           en: "The plan is simple, yet effective.",
-          tr: "Plan basit ama etkili.",
+          tr: "Plan basit **ama** etkili.",
         },
         {
           en: "I've told him many times, yet he never listens.",
-          tr: "Ona defalarca söyledim, yine de hiç dinlemiyor.",
+          tr: "Ona defalarca söyledim, **yine de** hiç dinlemiyor.",
+        },
+        {
+          en: "Ömer is rich, yet he lives a simple life.",
+          tr: "Ömer zengin, buna rağmen sade bir hayat yaşıyor.",
         },
       ],
     },
@@ -94,6 +102,10 @@ export const vocabularyCategory7: VocabularyCategory = {
         {
           en: "He felt better after he took the medicine.",
           tr: "İlacı aldıktan sonra daha iyi hissetti.",
+        },
+        {
+          en: "Nisa went to bed after she finished her book.",
+          tr: "Nisa kitabını bitirdikten sonra yattı.",
         },
       ],
     },
@@ -128,6 +140,10 @@ export const vocabularyCategory7: VocabularyCategory = {
           en: "Although I was tired, I couldn't sleep.",
           tr: "Yorgun olduğum halde uyuyamadım.",
         },
+        {
+          en: "Although it was late, Ömer kept working.",
+          tr: "Geç olmasına rağmen Ömer çalışmaya devam etti.",
+        },
       ],
     },
     {
@@ -161,7 +177,11 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "Nobody loves you like I do.",
-          tr: "Kimse seni benim kadar sevmez.",
+          tr: "Kimse seni benim **kadar** sevmez.",
+        },
+        {
+          en: "Ömer talks like he knows everything.",
+          tr: "Ömer her şeyi biliyormuş gibi konuşur.",
         },
       ],
     },
@@ -194,7 +214,11 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "It's been two years since I saw him.",
-          tr: "Onu görmeyeli iki yıl oldu.",
+          tr: "Onu **görmeyeli** iki yıl oldu.",
+        },
+        {
+          en: "Nisa has played the piano since she was five.",
+          tr: "Nisa beş yaşından beri piyano çalıyor.",
         },
       ],
     },
@@ -227,7 +251,11 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "It's a good film, though a bit long.",
-          tr: "İyi bir film, biraz uzun olsa da.",
+          tr: "İyi bir film, biraz uzun **olsa da**.",
+        },
+        {
+          en: "Though he was tired, Ömer helped us.",
+          tr: "Yorgun olmasına rağmen Ömer bize yardım etti.",
         },
       ],
     },
@@ -261,6 +289,10 @@ export const vocabularyCategory7: VocabularyCategory = {
           en: "Keep walking till you see the bank.",
           tr: "Bankayı görene kadar yürümeye devam et.",
         },
+        {
+          en: "Wait here till Nisa comes back.",
+          tr: "Nisa dönene kadar burada bekle.",
+        },
       ],
     },
     {
@@ -273,23 +305,27 @@ export const vocabularyCategory7: VocabularyCategory = {
       examples: [
         {
           en: "You won't pass unless you study.",
-          tr: "Çalışmazsan geçemezsin.",
+          tr: "**Çalışmazsan** geçemezsin.",
         },
         {
           en: "I'll go unless it rains.",
-          tr: "Yağmur yağmazsa giderim.",
+          tr: "Yağmur **yağmazsa** giderim.",
         },
         {
           en: "Don't call me unless it's important.",
-          tr: "Önemli olmadıkça beni arama.",
+          tr: "Önemli **olmadıkça** beni arama.",
         },
         {
           en: "Unless you hurry, you'll miss the bus.",
-          tr: "Acele etmezsen otobüsü kaçırırsın.",
+          tr: "Acele **etmezsen** otobüsü kaçırırsın.",
         },
         {
           en: "We can't go in unless we have tickets.",
-          tr: "Biletimiz olmadan içeri giremeyiz.",
+          tr: "Biletimiz **olmadan** içeri giremeyiz.",
+        },
+        {
+          en: "Ömer won't come unless you invite him.",
+          tr: "Ömer onu davet **etmezsen** gelmez.",
         },
       ],
     },
@@ -324,6 +360,10 @@ export const vocabularyCategory7: VocabularyCategory = {
           en: "We can't leave until the rain stops.",
           tr: "Yağmur durana kadar çıkamayız.",
         },
+        {
+          en: "Nisa waited until the rain stopped.",
+          tr: "Nisa yağmur durana kadar bekledi.",
+        },
       ],
     },
     {
@@ -349,15 +389,19 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "I visit my grandmother whenever I can.",
-          tr: "Fırsat buldukça büyükannemi ziyaret ediyorum.",
+          tr: "Fırsat **buldukça** büyükannemi ziyaret ediyorum.",
         },
         {
           en: "Call me whenever you need help.",
-          tr: "Yardıma ihtiyacın olduğunda beni ara.",
+          tr: "Yardıma ihtiyacın **olduğunda** beni ara.",
         },
         {
           en: "Whenever it rains, the roof leaks.",
           tr: "Ne zaman yağmur yağsa çatı akıtıyor.",
+        },
+        {
+          en: "Ömer brings flowers whenever he visits.",
+          tr: "Ömer her ziyaret ettiğinde çiçek getirir.",
         },
       ],
     },
@@ -385,11 +429,15 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "You can find this shop wherever you are.",
-          tr: "Nerede olursan ol bu mağazayı bulabilirsin.",
+          tr: "**Nerede olursan ol** bu mağazayı bulabilirsin.",
         },
         {
           en: "Wherever possible, we use local food.",
-          tr: "Mümkün olan her yerde yerel yiyecekler kullanıyoruz.",
+          tr: "Mümkün olan **her yerde** yerel yiyecekler kullanıyoruz.",
+        },
+        {
+          en: "The dog follows Nisa wherever she goes.",
+          tr: "Köpek, Nisa nereye gitse onu takip eder.",
         },
       ],
     },
@@ -408,11 +456,11 @@ export const vocabularyCategory7: VocabularyCategory = {
       examples: [
         {
           en: "I don't know whether he's coming.",
-          tr: "Gelip gelmeyeceğini bilmiyorum.",
+          tr: "**Gelip gelmeyeceğini** bilmiyorum.",
         },
         {
           en: "She asked whether I liked the food.",
-          tr: "Yemeği beğenip beğenmediğimi sordu.",
+          tr: "Yemeği **beğenip beğenmediğimi** sordu.",
         },
         {
           en: "Whether you like it or not, you have to go.",
@@ -420,11 +468,15 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "I'm not sure whether it's true.",
-          tr: "Doğru olup olmadığından emin değilim.",
+          tr: "Doğru **olup olmadığından** emin değilim.",
         },
         {
           en: "We'll play whether it rains or not.",
-          tr: "Yağmur yağsa da yağmasa da oynayacağız.",
+          tr: "Yağmur **yağsa da yağmasa da** oynayacağız.",
+        },
+        {
+          en: "Ömer doesn't know whether Nisa is coming.",
+          tr: "Ömer, Nisa'nın **gelip gelmediğini** bilmiyor.",
         },
       ],
     },
@@ -445,7 +497,7 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "She can't swim, nor can I.",
-          tr: "O yüzemez, ben de yüzemem.",
+          tr: "O yüzemez, ben **de** yüzemem.",
         },
         {
           en: "He didn't call, nor did he write.",
@@ -457,7 +509,11 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "Nor do I understand it.",
-          tr: "Ben de anlamıyorum.",
+          tr: "Ben **de** anlamıyorum.",
+        },
+        {
+          en: "Nisa doesn't smoke, nor does she drink.",
+          tr: "Nisa sigara içmez, içki **de** içmez.",
         },
       ],
     },
@@ -481,7 +537,7 @@ export const vocabularyCategory7: VocabularyCategory = {
         },
         {
           en: "Provided it doesn't rain, we'll have a picnic.",
-          tr: "Yağmur yağmazsa piknik yapacağız.",
+          tr: "Yağmur **yağmazsa** piknik yapacağız.",
         },
         {
           en: "You can borrow my car provided you drive carefully.",
@@ -490,6 +546,10 @@ export const vocabularyCategory7: VocabularyCategory = {
         {
           en: "We'll win provided we play well.",
           tr: "İyi oynamamız koşuluyla kazanırız.",
+        },
+        {
+          en: "Ömer can use the car provided he drives carefully.",
+          tr: "Ömer dikkatli sürmesi şartıyla arabayı kullanabilir.",
         },
       ],
     },

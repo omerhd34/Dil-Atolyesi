@@ -18,15 +18,15 @@ export const vocabularyCategory5: VocabularyCategory = {
       examples: [
         {
           en: "You can eat whatever you want.",
-          tr: "Ne istersen yiyebilirsin.",
+          tr: "**Ne istersen** yiyebilirsin.",
         },
         {
           en: "Whatever happens, I'll help you.",
-          tr: "Ne olursa olsun sana yardım edeceğim.",
+          tr: "**Ne olursa olsun** sana yardım edeceğim.",
         },
         {
           en: "Do whatever you like.",
-          tr: "Ne istersen yap.",
+          tr: "**Ne istersen** yap.",
         },
         {
           en: "Tea or coffee? — Whatever.",
@@ -34,7 +34,11 @@ export const vocabularyCategory5: VocabularyCategory = {
         },
         {
           en: "Whatever you decide is fine with me.",
-          tr: "Ne karar verirsen bana uyar.",
+          tr: "**Ne** karar verirsen bana uyar.",
+        },
+        {
+          en: "Take whatever you need from the kitchen, Nisa.",
+          tr: "Mutfaktan **ne istersen** al, Nisa.",
         },
       ],
     },
@@ -63,11 +67,15 @@ export const vocabularyCategory5: VocabularyCategory = {
         },
         {
           en: "That's the girl whose father is a pilot.",
-          tr: "Babası pilot olan kız o.",
+          tr: "**Babası** pilot olan kız o.",
         },
         {
           en: "He's the man whose car was stolen.",
-          tr: "Arabası çalınan adam o.",
+          tr: "**Arabası** çalınan adam o.",
+        },
+        {
+          en: "Whose is this umbrella, Ömer?",
+          tr: "Bu şemsiye kimin, Ömer?",
         },
       ],
     },
@@ -83,23 +91,27 @@ export const vocabularyCategory5: VocabularyCategory = {
       examples: [
         {
           en: "You can have either of the two rooms.",
-          tr: "İki odadan birini alabilirsin.",
+          tr: "**İki odadan birini** alabilirsin.",
         },
         {
           en: "I don't like either of them.",
-          tr: "İkisini de sevmiyorum.",
+          tr: "**İkisini de** sevmiyorum.",
         },
         {
           en: "Tea or coffee? — Either is fine.",
-          tr: "Çay mı kahve mi? — Hangisi olursa.",
+          tr: "Çay mı kahve mi? — **Hangisi olursa**.",
         },
         {
           en: "Either of these dates is OK for me.",
-          tr: "Bu tarihlerin ikisi de bana uyar.",
+          tr: "Bu tarihlerin **ikisi de** bana uyar.",
         },
         {
           en: "Did either of you call me?",
-          tr: "İkinizden biri beni aradı mı?",
+          tr: "**İkinizden biri** beni aradı mı?",
+        },
+        {
+          en: "There are two buses, and Nisa can take either.",
+          tr: "İki otobüs var, Nisa ikisinden birine binebilir.",
         },
       ],
     },
@@ -123,8 +135,8 @@ export const vocabularyCategory5: VocabularyCategory = {
           tr: "O pastadan biraz alabilir miyim?",
         },
         {
-          en: "He eats very little.",
-          tr: "Çok az yiyor.",
+          en: "Ömer eats very little.",
+          tr: "Ömer çok az yiyor.",
         },
         {
           en: "There's little we can do now.",
@@ -133,6 +145,10 @@ export const vocabularyCategory5: VocabularyCategory = {
         {
           en: "I know a little about computers.",
           tr: "Bilgisayarlar hakkında biraz bilgim var.",
+        },
+        {
+          en: "Ömer knows a little about computers.",
+          tr: "Ömer bilgisayarlar hakkında biraz şey bilir.",
         },
       ],
     },
@@ -150,7 +166,7 @@ export const vocabularyCategory5: VocabularyCategory = {
         },
         {
           en: "I wanted some cake, but there was none left.",
-          tr: "Biraz pasta istedim ama hiç kalmamıştı.",
+          tr: "Biraz pasta istedim ama **hiç** kalmamıştı.",
         },
         {
           en: "None of the answers were correct.",
@@ -158,11 +174,15 @@ export const vocabularyCategory5: VocabularyCategory = {
         },
         {
           en: "How many tickets do you have? — None.",
-          tr: "Kaç biletin var? — Hiç yok.",
+          tr: "Kaç biletin var? — **Hiç** yok.",
         },
         {
           en: "None of this is your fault.",
           tr: "Bunların hiçbiri senin hatan değil.",
+        },
+        {
+          en: "None of Nisa's friends speaks Japanese.",
+          tr: "Nisa'nın arkadaşlarının hiçbiri Japonca bilmiyor.",
         },
       ],
     },
@@ -176,23 +196,27 @@ export const vocabularyCategory5: VocabularyCategory = {
       examples: [
         {
           en: "Don't worry, we have plenty of time.",
-          tr: "Merak etme, bolca vaktimiz var.",
+          tr: "Merak etme, **bolca** vaktimiz var.",
         },
         {
           en: "There's plenty of food for everyone.",
-          tr: "Herkese yetecek kadar bol yemek var.",
+          tr: "Herkese yetecek kadar **bol** yemek var.",
         },
         {
           en: "Drink plenty of water.",
-          tr: "Bol su iç.",
+          tr: "**Bol** su iç.",
         },
         {
           en: "Do you need more chairs? — No, we have plenty.",
-          tr: "Daha fazla sandalye lazım mı? — Hayır, yeterince var.",
+          tr: "Daha fazla sandalye lazım mı? — Hayır, **yeterince** var.",
         },
         {
-          en: "She has plenty of friends.",
-          tr: "Bir sürü arkadaşı var.",
+          en: "Nisa has plenty of friends.",
+          tr: "Nisa'nın **bir sürü** arkadaşı var.",
+        },
+        {
+          en: "Don't buy any bread, Ömer. We have plenty.",
+          tr: "Ekmek alma, Ömer. Bol bol var.",
         },
       ],
     },
@@ -209,15 +233,15 @@ export const vocabularyCategory5: VocabularyCategory = {
       examples: [
         {
           en: "Few of the students passed the test.",
-          tr: "Öğrencilerin azı sınavı geçti.",
+          tr: "Öğrencilerin **azı** sınavı geçti.",
         },
         {
           en: "Many people applied, but few were chosen.",
-          tr: "Birçok kişi başvurdu ama azı seçildi.",
+          tr: "Birçok kişi başvurdu ama **azı** seçildi.",
         },
         {
           en: "I know a few of them.",
-          tr: "Onlardan birkaçını tanıyorum.",
+          tr: "Onlardan **birkaçını** tanıyorum.",
         },
         {
           en: "Only a few came to the meeting.",
@@ -225,7 +249,11 @@ export const vocabularyCategory5: VocabularyCategory = {
         },
         {
           en: "Few can do this job well.",
-          tr: "Bu işi az kişi iyi yapabilir.",
+          tr: "Bu işi **az** kişi iyi yapabilir.",
+        },
+        {
+          en: "Many people applied, but few got the job.",
+          tr: "Çok kişi başvurdu ama az sayıda kişi işi aldı.",
         },
       ],
     },

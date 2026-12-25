@@ -26,8 +26,8 @@ export const vocabularyCategory8: VocabularyCategory = {
           tr: "Çay ve kahve severim.",
         },
         {
-          en: "She opened the door and went out.",
-          tr: "Kapıyı açıp dışarı çıktı.",
+          en: "Nisa opened the door and went out.",
+          tr: "Nisa kapıyı **açıp** dışarı çıktı.",
         },
         {
           en: "Come and see my new room!",
@@ -35,11 +35,15 @@ export const vocabularyCategory8: VocabularyCategory = {
         },
         {
           en: "We waited for hours and hours.",
-          tr: "Saatlerce bekledik.",
+          tr: "**Saatlerce** bekledik.",
         },
         {
           en: "Two hundred and fifty people came.",
           tr: "İki yüz elli kişi geldi.",
+        },
+        {
+          en: "Ömer and Nisa live in the same street.",
+          tr: "Ömer ve Nisa aynı sokakta oturuyor.",
         },
       ],
     },
@@ -67,12 +71,16 @@ export const vocabularyCategory8: VocabularyCategory = {
           tr: "Üzgünüm ama gelemem.",
         },
         {
-          en: "She's rich but not happy.",
-          tr: "Zengin ama mutlu değil.",
+          en: "Nisa's rich but not happy.",
+          tr: "Nisa zengin ama mutlu değil.",
         },
         {
           en: "Excuse me, but is this seat free?",
-          tr: "Affedersiniz, bu koltuk boş mu?",
+          tr: "**Affedersiniz**, bu koltuk boş mu?",
+        },
+        {
+          en: "Ömer is tired, but he is happy.",
+          tr: "Ömer yorgun ama mutlu.",
         },
       ],
     },
@@ -95,11 +103,11 @@ export const vocabularyCategory8: VocabularyCategory = {
       examples: [
         {
           en: "Do you want tea or coffee?",
-          tr: "Çay mı kahve mi istersin?",
+          tr: "Çay **mı** kahve **mi** istersin?",
         },
         {
           en: "I don't eat meat or fish.",
-          tr: "Ne et ne de balık yerim.",
+          tr: "**Ne** et **ne de** balık yerim.",
         },
         {
           en: "Hurry up, or we'll be late!",
@@ -112,6 +120,10 @@ export const vocabularyCategory8: VocabularyCategory = {
         {
           en: "It costs 20 euros, or about 22 dollars.",
           tr: "20 avro, yani yaklaşık 22 dolar tutuyor.",
+        },
+        {
+          en: "Do you want an apple or a banana?",
+          tr: "Elma mı istersin yoksa muz mu?",
         },
       ],
     },
@@ -130,8 +142,8 @@ export const vocabularyCategory8: VocabularyCategory = {
           tr: "İyi uyumadığım için yorgunum.",
         },
         {
-          en: "She's happy because she passed the exam.",
-          tr: "Sınavı geçtiği için mutlu.",
+          en: "Nisa's happy because she passed the exam.",
+          tr: "Nisa sınavı geçtiği için mutlu.",
         },
         {
           en: "We stayed at home because it was raining.",
@@ -144,6 +156,10 @@ export const vocabularyCategory8: VocabularyCategory = {
         {
           en: "I called you because I need help.",
           tr: "Yardıma ihtiyacım olduğu için seni aradım.",
+        },
+        {
+          en: "Nisa is happy because it is her birthday.",
+          tr: "Nisa mutlu çünkü bugün onun doğum günü.",
         },
       ],
     },
@@ -158,24 +174,28 @@ export const vocabularyCategory8: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "She is taller than me.",
-          tr: "Benden daha uzun.",
+          en: "Nisa is taller than me.",
+          tr: "Nisa **benden** daha uzun.",
         },
         {
           en: "It's colder than yesterday.",
-          tr: "Dünden daha soğuk.",
+          tr: "**Dünden** daha soğuk.",
         },
         {
           en: "I like tea more than coffee.",
-          tr: "Çayı kahveden daha çok severim.",
+          tr: "Çayı **kahveden** daha çok severim.",
         },
         {
-          en: "He runs faster than his brother.",
-          tr: "Erkek kardeşinden daha hızlı koşuyor.",
+          en: "Ömer runs faster than his brother.",
+          tr: "Ömer erkek **kardeşinden** daha hızlı koşuyor.",
         },
         {
           en: "This book is better than that one.",
-          tr: "Bu kitap ötekinden daha iyi.",
+          tr: "Bu kitap **ötekinden** daha iyi.",
+        },
+        {
+          en: "My bag is heavier than your bag.",
+          tr: "Benim çantam **seninkinden** daha ağır.",
         },
       ],
     },

@@ -18,11 +18,11 @@ export const vocabularyCategory2: VocabularyCategory = {
       examples: [
         {
           en: "Where do you come from?",
-          tr: "Nerelisin?",
+          tr: "**Nerelisin**?",
         },
         {
           en: "I come from a small town near Izmir.",
-          tr: "İzmir yakınlarındaki küçük bir kasabadanım.",
+          tr: "İzmir yakınlarındaki küçük bir **kasabadanım**.",
         },
         {
           en: "This word comes from Latin.",
@@ -35,6 +35,10 @@ export const vocabularyCategory2: VocabularyCategory = {
         {
           en: "Where did that noise come from?",
           tr: "O ses nereden geldi?",
+        },
+        {
+          en: "Ömer comes from a big family.",
+          tr: "Ömer büyük bir aileden geliyor.",
         },
       ],
     },
@@ -59,16 +63,20 @@ export const vocabularyCategory2: VocabularyCategory = {
           tr: "Bugün saat kaçta kalktın?",
         },
         {
-          en: "She got up and opened the window.",
-          tr: "Kalkıp pencereyi açtı.",
+          en: "Nisa got up and opened the window.",
+          tr: "Nisa kalkıp pencereyi açtı.",
         },
         {
           en: "Can you get me up at six tomorrow?",
           tr: "Yarın beni altıda kaldırabilir misin?",
         },
         {
-          en: "He hates getting up early on Mondays.",
-          tr: "Pazartesileri erken kalkmaktan nefret ediyor.",
+          en: "Ömer hates getting up early on Mondays.",
+          tr: "Ömer pazartesileri erken kalkmaktan nefret ediyor.",
+        },
+        {
+          en: "Nisa gets up at seven every morning.",
+          tr: "Nisa her sabah yedide kalkar.",
         },
       ],
     },
@@ -88,8 +96,8 @@ export const vocabularyCategory2: VocabularyCategory = {
           tr: "Bu akşam yemeğe dışarı çıkalım.",
         },
         {
-          en: "She goes out with her friends on Fridays.",
-          tr: "Cumaları arkadaşlarıyla dışarı çıkıyor.",
+          en: "Nisa goes out with her friends on Fridays.",
+          tr: "Nisa cumaları arkadaşlarıyla dışarı çıkıyor.",
         },
         {
           en: "Don't go out without a coat — it's cold.",
@@ -100,8 +108,12 @@ export const vocabularyCategory2: VocabularyCategory = {
           tr: "Geçen hafta sonu dışarı çıkmadık.",
         },
         {
-          en: "He went out to buy some bread.",
-          tr: "Ekmek almak için dışarı çıktı.",
+          en: "Ömer went out to buy some bread.",
+          tr: "Ömer ekmek almak için dışarı çıktı.",
+        },
+        {
+          en: "Nisa went out with her friends last night.",
+          tr: "Nisa dün gece arkadaşlarıyla dışarı çıktı.",
         },
       ],
     },
@@ -121,20 +133,24 @@ export const vocabularyCategory2: VocabularyCategory = {
           tr: "Lütfen oturun, rahatınıza bakın.",
         },
         {
-          en: "She sat down next to me on the bus.",
-          tr: "Otobüste yanıma oturdu.",
+          en: "Nisa sat down next to me on the bus.",
+          tr: "Nisa otobüste yanıma oturdu.",
         },
         {
           en: "Sit down — dinner is ready.",
           tr: "Oturun, yemek hazır.",
         },
         {
-          en: "He was so tired that he sat down on the floor.",
-          tr: "O kadar yorgundu ki yere oturdu.",
+          en: "Ömer was so tired that he sat down on the floor.",
+          tr: "Ömer o kadar yorgundu ki yere oturdu.",
         },
         {
           en: "Can I sit down here?",
           tr: "Buraya oturabilir miyim?",
+        },
+        {
+          en: "Ömer sat down and opened his book.",
+          tr: "Ömer oturdu ve kitabını açtı.",
         },
       ],
     },
@@ -158,16 +174,20 @@ export const vocabularyCategory2: VocabularyCategory = {
           tr: "Lütfen ayağa kalkın ve adınızı söyleyin.",
         },
         {
-          en: "He stood up and gave his seat to an old woman.",
-          tr: "Ayağa kalkıp yerini yaşlı bir kadına verdi.",
+          en: "Ömer stood up and gave his seat to an old woman.",
+          tr: "Ömer ayağa kalkıp yerini yaşlı bir kadına verdi.",
         },
         {
           en: "Don't stand up too quickly — you might feel dizzy.",
-          tr: "Çok hızlı kalkma, başın dönebilir.",
+          tr: "Çok hızlı **kalkma**, başın dönebilir.",
         },
         {
           en: "I've been sitting all day; I need to stand up.",
           tr: "Bütün gün oturdum, ayağa kalkmam lazım.",
+        },
+        {
+          en: "Please stand up when you speak.",
+          tr: "Konuşurken lütfen ayağa kalkın.",
         },
       ],
     },
@@ -200,8 +220,12 @@ export const vocabularyCategory2: VocabularyCategory = {
           tr: "Sessiz ol, kardeşini uyandırma.",
         },
         {
-          en: "He woke up feeling much better.",
-          tr: "Çok daha iyi hissederek uyandı.",
+          en: "Ömer woke up feeling much better.",
+          tr: "Ömer çok daha iyi hissederek uyandı.",
+        },
+        {
+          en: "Nisa woke up late on Sunday.",
+          tr: "Nisa pazar günü geç uyandı.",
         },
       ],
     },
@@ -230,12 +254,16 @@ export const vocabularyCategory2: VocabularyCategory = {
           tr: "Yemekten önce git elini yüzünü yıka.",
         },
         {
-          en: "He washed up quickly and went to bed.",
-          tr: "Bulaşıkları çabucak yıkayıp yattı.",
+          en: "Ömer washed up quickly and went to bed.",
+          tr: "Ömer bulaşıkları çabucak yıkayıp yattı.",
         },
         {
           en: "Whose turn is it to wash up?",
-          tr: "Bulaşık sırası kimde?",
+          tr: "**Bulaşık** sırası kimde?",
+        },
+        {
+          en: "Ömer washes up after dinner.",
+          tr: "Ömer akşam yemeğinden sonra bulaşıkları yıkar.",
         },
       ],
     },

@@ -26,7 +26,7 @@ export const vocabularyCategory9: VocabularyCategory = {
         },
         {
           en: "Cheers to the happy couple!",
-          tr: "Mutlu çiftin şerefine!",
+          tr: "Mutlu çiftin **şerefine**!",
         },
         {
           en: "Here's your coffee. — Cheers!",
@@ -35,6 +35,10 @@ export const vocabularyCategory9: VocabularyCategory = {
         {
           en: "Cheers, everyone!",
           tr: "Herkese şerefe!",
+        },
+        {
+          en: "Cheers, Ömer! That was very kind.",
+          tr: "Sağ ol, Ömer! Çok naziktin.",
         },
       ],
     },
@@ -71,6 +75,10 @@ export const vocabularyCategory9: VocabularyCategory = {
           en: "Damn, that hurt!",
           tr: "Kahretsin, acıdı!",
         },
+        {
+          en: "Damn, I missed the bus again!",
+          tr: "Kahretsin, otobüsü yine kaçırdım!",
+        },
       ],
     },
     {
@@ -103,6 +111,10 @@ export const vocabularyCategory9: VocabularyCategory = {
           en: "Gee, it's cold today!",
           tr: "Aman, bugün hava soğuk!",
         },
+        {
+          en: "Gee, Nisa, that's a lovely dress!",
+          tr: "Vay, Nisa, ne hoş bir elbise!",
+        },
       ],
     },
     {
@@ -125,15 +137,19 @@ export const vocabularyCategory9: VocabularyCategory = {
         },
         {
           en: "Goodness, that was close!",
-          tr: "Aman, az kalsın!",
+          tr: "**Aman**, az kalsın!",
         },
         {
           en: "Thank goodness you are safe.",
-          tr: "Çok şükür güvendesin.",
+          tr: "Çok **şükür** güvendesin.",
         },
         {
           en: "Goodness me, what a mess!",
           tr: "Aman Tanrım, ne dağınıklık!",
+        },
+        {
+          en: "Goodness, Ömer! You scared me!",
+          tr: "Aman Tanrım, Ömer! Beni korkuttun!",
         },
       ],
     },

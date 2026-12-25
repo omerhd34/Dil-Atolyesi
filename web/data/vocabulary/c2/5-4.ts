@@ -36,6 +36,10 @@ export const vocabularyCategory5_4: VocabularyCategory = {
           en: "Nerves act as transmitters of signals.",
           tr: "Sinirler sinyal vericisi olarak görev yapar.",
         },
+        {
+          en: "The radio transmitter is on top of the hill.",
+          tr: "Radyo vericisi tepenin üstünde.",
+        },
       ],
     },
     {
@@ -50,8 +54,8 @@ export const vocabularyCategory5_4: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He was accused of treachery.",
-          tr: "İhanetle suçlandı.",
+          en: "Ömer was accused of treachery.",
+          tr: "Ömer ihanetle suçlandı.",
         },
         {
           en: "The story is about love and treachery.",
@@ -68,6 +72,10 @@ export const vocabularyCategory5_4: VocabularyCategory = {
         {
           en: "Treachery destroyed the alliance.",
           tr: "İhanet ittifakı yıktı.",
+        },
+        {
+          en: "The general was punished for his treachery.",
+          tr: "General ihaneti yüzünden cezalandırıldı.",
         },
       ],
     },
@@ -89,11 +97,11 @@ export const vocabularyCategory5_4: VocabularyCategory = {
         },
         {
           en: "She made a trifle for dessert.",
-          tr: "Tatlı olarak bir trifle yaptı.",
+          tr: "Tatlı olarak bir **trifle** yaptı.",
         },
         {
           en: "It cost a mere trifle.",
-          tr: "Çok az bir paraya mal oldu.",
+          tr: "**Çok az bir** paraya mal oldu.",
         },
         {
           en: "They argued over a trifle.",
@@ -101,7 +109,11 @@ export const vocabularyCategory5_4: VocabularyCategory = {
         },
         {
           en: "The trifle had cream and fruit.",
-          tr: "Tatlıda krema ve meyve vardı.",
+          tr: "**Tatlıda** krema ve meyve vardı.",
+        },
+        {
+          en: "Ömer and Nisa never argue over trifles.",
+          tr: "Ömer ve Nisa önemsiz şeyler için asla tartışmaz.",
         },
       ],
     },
@@ -118,7 +130,7 @@ export const vocabularyCategory5_4: VocabularyCategory = {
       examples: [
         {
           en: "It's a truism that money can't buy love.",
-          tr: "Paranın aşkı satın alamayacağı herkesçe bilinen bir gerçek.",
+          tr: "Paranın aşkı satın alamayacağı **herkesçe bilinen bir gerçek**.",
         },
         {
           en: "His speech was full of truisms.",
@@ -126,15 +138,19 @@ export const vocabularyCategory5_4: VocabularyCategory = {
         },
         {
           en: "That's just a truism.",
-          tr: "Bu sadece herkesin bildiği bir şey.",
+          tr: "Bu sadece **herkesin bildiği bir şey**.",
         },
         {
           en: "It is a truism that practice makes perfect.",
-          tr: "Pratiğin mükemmelleştirdiği herkesçe bilinir.",
+          tr: "Pratiğin mükemmelleştirdiği **herkesçe bilinir**.",
         },
         {
           en: "The book repeats old truisms.",
           tr: "Kitap eski basmakalıp sözleri tekrarlıyor.",
+        },
+        {
+          en: "It is a truism that health matters more than money.",
+          tr: "Sağlığın paradan önemli olduğu herkesçe bilinen bir gerçektir.",
         },
       ],
     },
@@ -159,8 +175,8 @@ export const vocabularyCategory5_4: VocabularyCategory = {
           tr: "Tankın tareti yavaşça döndü.",
         },
         {
-          en: "She lives in a house with a turret.",
-          tr: "Kuleli bir evde yaşıyor.",
+          en: "Nisa lives in a house with a turret.",
+          tr: "Nisa **kuleli** bir evde yaşıyor.",
         },
         {
           en: "A flag flew from the turret.",
@@ -168,7 +184,11 @@ export const vocabularyCategory5_4: VocabularyCategory = {
         },
         {
           en: "The princess was locked in the turret.",
-          tr: "Prenses kuleye kapatılmıştı.",
+          tr: "Prenses **kuleye** kapatılmıştı.",
+        },
+        {
+          en: "Nisa climbed to the turret of the castle.",
+          tr: "Nisa kalenin küçük kulesine çıktı.",
         },
       ],
     },
@@ -200,8 +220,12 @@ export const vocabularyCategory5_4: VocabularyCategory = {
           tr: "Kameranın göze batmaması yönetmenin işini kolaylaştırıyor.",
         },
         {
-          en: "He valued unobtrusiveness in his staff.",
-          tr: "Çalışanlarında dikkat çekmemeye değer verirdi.",
+          en: "Ömer valued unobtrusiveness in his staff.",
+          tr: "Ömer çalışanlarında dikkat çekmemeye değer verirdi.",
+        },
+        {
+          en: "A good waiter is valued for his unobtrusiveness.",
+          tr: "İyi bir garson göze batmamasıyla değer görür.",
         },
       ],
     },
@@ -236,6 +260,10 @@ export const vocabularyCategory5_4: VocabularyCategory = {
           en: "We measured the utilization of the machines.",
           tr: "Makinelerin kullanım oranını ölçtük.",
         },
+        {
+          en: "The report recommends better utilization of solar energy.",
+          tr: "Rapor güneş enerjisinin daha iyi kullanımını öneriyor.",
+        },
       ],
     },
     {
@@ -269,6 +297,10 @@ export const vocabularyCategory5_4: VocabularyCategory = {
           en: "Vandals destroyed the bus stop.",
           tr: "Vandallar otobüs durağını yıktı.",
         },
+        {
+          en: "Vandals broke the windows of the bus stop.",
+          tr: "Vandallar otobüs durağının camlarını kırdı.",
+        },
       ],
     },
     {
@@ -292,15 +324,19 @@ export const vocabularyCategory5_4: VocabularyCategory = {
         },
         {
           en: "The actors aimed for verisimilitude.",
-          tr: "Oyuncular gerçeğe yakınlığı hedefledi.",
+          tr: "Oyuncular **gerçeğe yakınlığı** hedefledi.",
         },
         {
           en: "The novel's verisimilitude is impressive.",
-          tr: "Romanın gerçekçiliği etkileyici.",
+          tr: "Romanın **gerçekçiliği** etkileyici.",
         },
         {
           en: "Costumes help create verisimilitude.",
           tr: "Kostümler gerçeğe benzerlik yaratmaya yardım eder.",
+        },
+        {
+          en: "Real street names add verisimilitude to the novel.",
+          tr: "Gerçek sokak adları romana inandırıcılık katıyor.",
         },
       ],
     },
@@ -321,19 +357,23 @@ export const vocabularyCategory5_4: VocabularyCategory = {
         },
         {
           en: "Rats are considered vermin.",
-          tr: "Fareler zararlı hayvan sayılır.",
+          tr: "Fareler **zararlı hayvan** sayılır.",
         },
         {
           en: "They used poison to kill the vermin.",
-          tr: "Zararlıları öldürmek için zehir kullandılar.",
+          tr: "**Zararlıları** öldürmek için zehir kullandılar.",
         },
         {
           en: "Food left outside attracts vermin.",
-          tr: "Dışarıda bırakılan yiyecek haşereleri çeker.",
+          tr: "Dışarıda bırakılan yiyecek **haşereleri** çeker.",
         },
         {
           en: "He called the criminals vermin.",
-          tr: "Suçlulara haşere dedi.",
+          tr: "Suçlulara **haşere** dedi.",
+        },
+        {
+          en: "The old barn was full of vermin.",
+          tr: "Eski ahır zararlı hayvanlarla doluydu.",
         },
       ],
     },
@@ -354,11 +394,11 @@ export const vocabularyCategory5_4: VocabularyCategory = {
         },
         {
           en: "The police searched the vicinity.",
-          tr: "Polis çevreyi aradı.",
+          tr: "Polis **çevreyi** aradı.",
         },
         {
           en: "They live in the vicinity of the school.",
-          tr: "Okulun yakınında yaşıyorlar.",
+          tr: "Okulun **yakınında** yaşıyorlar.",
         },
         {
           en: "The cost is in the vicinity of $1,000.",
@@ -367,6 +407,10 @@ export const vocabularyCategory5_4: VocabularyCategory = {
         {
           en: "No one was in the vicinity at the time.",
           tr: "O sırada civarda kimse yoktu.",
+        },
+        {
+          en: "There are three bakeries in the vicinity of Ömer's house.",
+          tr: "Ömer'in evinin civarında üç fırın var.",
         },
       ],
     },
@@ -383,7 +427,7 @@ export const vocabularyCategory5_4: VocabularyCategory = {
       examples: [
         {
           en: "The result was a vindication of her methods.",
-          tr: "Sonuç yöntemlerinin haklılığını kanıtladı.",
+          tr: "Sonuç yöntemlerinin **haklılığını** kanıtladı.",
         },
         {
           en: "He saw the verdict as a vindication.",
@@ -391,15 +435,19 @@ export const vocabularyCategory5_4: VocabularyCategory = {
         },
         {
           en: "The report brought vindication for the scientists.",
-          tr: "Rapor bilim insanlarını haklı çıkardı.",
+          tr: "Rapor bilim insanlarını **haklı çıkardı**.",
         },
         {
-          en: "She felt a sense of vindication.",
-          tr: "Haklı çıkmanın hissini yaşadı.",
+          en: "Nisa felt a sense of vindication.",
+          tr: "Nisa haklı çıkmanın hissini yaşadı.",
         },
         {
           en: "The win was a vindication of the coach's plan.",
-          tr: "Galibiyet antrenörün planının doğru olduğunu gösterdi.",
+          tr: "Galibiyet antrenörün planının **doğru olduğunu gösterdi**.",
+        },
+        {
+          en: "The court's decision was a vindication for Nisa.",
+          tr: "Mahkemenin kararı Nisa için bir aklanmaydı.",
         },
       ],
     },
@@ -427,12 +475,16 @@ export const vocabularyCategory5_4: VocabularyCategory = {
           tr: "Kemandaki ustalığı ünlüdür.",
         },
         {
-          en: "She played with virtuosity.",
-          tr: "Ustalıkla çaldı.",
+          en: "Nisa played with virtuosity.",
+          tr: "Nisa ustalıkla çaldı.",
         },
         {
           en: "The dancer's virtuosity was breathtaking.",
           tr: "Dansçının ustalığı nefes kesiciydi.",
+        },
+        {
+          en: "The audience admired the pianist's virtuosity.",
+          tr: "Seyirciler piyanistin virtüözlüğüne hayran kaldı.",
         },
       ],
     },
@@ -457,7 +509,7 @@ export const vocabularyCategory5_4: VocabularyCategory = {
         },
         {
           en: "She is a virtuoso of the guitar.",
-          tr: "Gitarda bir usta.",
+          tr: "Gitarda bir **usta**.",
         },
         {
           en: "Virtuosos practice for hours every day.",
@@ -466,6 +518,10 @@ export const vocabularyCategory5_4: VocabularyCategory = {
         {
           en: "The young virtuoso won the competition.",
           tr: "Genç virtüöz yarışmayı kazandı.",
+        },
+        {
+          en: "Nisa took lessons from a violin virtuoso.",
+          tr: "Nisa bir keman virtüözünden ders aldı.",
         },
       ],
     },
@@ -481,8 +537,8 @@ export const vocabularyCategory5_4: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "He ate with great voracity.",
-          tr: "Büyük bir oburlukla yedi.",
+          en: "Ömer ate with great voracity.",
+          tr: "Ömer büyük bir **oburlukla** yedi.",
         },
         {
           en: "Her voracity for books is amazing.",
@@ -490,7 +546,7 @@ export const vocabularyCategory5_4: VocabularyCategory = {
         },
         {
           en: "The voracity of the insects destroyed the crops.",
-          tr: "Böceklerin oburluğu mahsulü yok etti.",
+          tr: "Böceklerin **oburluğu** mahsulü yok etti.",
         },
         {
           en: "His voracity for power scared people.",
@@ -498,7 +554,11 @@ export const vocabularyCategory5_4: VocabularyCategory = {
         },
         {
           en: "The shark attacked with voracity.",
-          tr: "Köpekbalığı obur bir hırsla saldırdı.",
+          tr: "Köpekbalığı **obur bir hırsla** saldırdı.",
+        },
+        {
+          en: "Ömer reads history books with real voracity.",
+          tr: "Ömer tarih kitaplarını gerçek bir doymazlıkla okur.",
         },
       ],
     },
@@ -533,6 +593,10 @@ export const vocabularyCategory5_4: VocabularyCategory = {
           en: "The city is a vortex of activity.",
           tr: "Şehir bir hareket girdabı.",
         },
+        {
+          en: "The leaf disappeared into the vortex.",
+          tr: "Yaprak girdabın içinde kayboldu.",
+        },
       ],
     },
     {
@@ -553,19 +617,23 @@ export const vocabularyCategory5_4: VocabularyCategory = {
         },
         {
           en: "They had a whirlwind romance.",
-          tr: "Baş döndürücü bir aşk yaşadılar.",
+          tr: "**Baş döndürücü** bir aşk yaşadılar.",
         },
         {
           en: "The week was a whirlwind of meetings.",
-          tr: "Hafta baş döndürücü bir toplantı trafiğiyle geçti.",
+          tr: "Hafta **baş döndürücü** bir toplantı trafiğiyle geçti.",
         },
         {
-          en: "She came in like a whirlwind.",
-          tr: "Bir kasırga gibi içeri daldı.",
+          en: "Nisa came in like a whirlwind.",
+          tr: "Nisa bir kasırga gibi içeri daldı.",
         },
         {
           en: "It was a whirlwind tour of Europe.",
-          tr: "Hızlı bir Avrupa turuydu.",
+          tr: "**Hızlı** bir Avrupa turuydu.",
+        },
+        {
+          en: "The whirlwind lifted leaves high into the air.",
+          tr: "Hortum yaprakları havaya kaldırdı.",
         },
       ],
     },
@@ -583,11 +651,11 @@ export const vocabularyCategory5_4: VocabularyCategory = {
       examples: [
         {
           en: "The article's wordage is too high.",
-          tr: "Makalenin kelime sayısı çok fazla.",
+          tr: "Makalenin **kelime sayısı** çok fazla.",
         },
         {
           en: "Check the wordage before you submit.",
-          tr: "Göndermeden önce kelime sayısını kontrol et.",
+          tr: "Göndermeden önce **kelime sayısını** kontrol et.",
         },
         {
           en: "The report is full of unnecessary wordage.",
@@ -595,11 +663,15 @@ export const vocabularyCategory5_4: VocabularyCategory = {
         },
         {
           en: "Writers are paid by wordage.",
-          tr: "Yazarlara kelime sayısına göre ödeme yapılıyor.",
+          tr: "Yazarlara **kelime sayısına** göre ödeme yapılıyor.",
         },
         {
           en: "Reduce the wordage to 500.",
-          tr: "Kelime sayısını 500'e indir.",
+          tr: "**Kelime sayısını** 500'e indir.",
+        },
+        {
+          en: "The editor asked Nisa to reduce the wordage.",
+          tr: "Editör Nisa'dan sözcük sayısını azaltmasını istedi.",
         },
       ],
     },
@@ -634,6 +706,10 @@ export const vocabularyCategory5_4: VocabularyCategory = {
           en: "Every team needs a good wordsmith.",
           tr: "Her ekibin iyi bir söz ustasına ihtiyacı var.",
         },
+        {
+          en: "Nisa is a gifted wordsmith who writes speeches.",
+          tr: "Nisa konuşma metinleri yazan yetenekli bir söz ustası.",
+        },
       ],
     },
     {
@@ -652,8 +728,8 @@ export const vocabularyCategory5_4: VocabularyCategory = {
           tr: "Zoolog Afrika hayvanlarını inceliyor.",
         },
         {
-          en: "She wants to be a zoologist.",
-          tr: "Zoolog olmak istiyor.",
+          en: "Nisa wants to be a zoologist.",
+          tr: "Nisa zoolog olmak istiyor.",
         },
         {
           en: "Zoologists tracked the wolves.",
@@ -666,6 +742,10 @@ export const vocabularyCategory5_4: VocabularyCategory = {
         {
           en: "A zoologist explained the animal's behavior.",
           tr: "Bir zoolog hayvanın davranışını açıkladı.",
+        },
+        {
+          en: "The zoologist studied gorillas in Rwanda.",
+          tr: "Zoolog Ruanda'da gorilleri inceledi.",
         },
       ],
     },
@@ -689,8 +769,8 @@ export const vocabularyCategory5_4: VocabularyCategory = {
           tr: "Zooloji hayvanları inceleyen bilimdir.",
         },
         {
-          en: "She has a degree in zoology.",
-          tr: "Zooloji diploması var.",
+          en: "Nisa has a degree in zoology.",
+          tr: "Nisa'nın zooloji diploması var.",
         },
         {
           en: "The zoology department is large.",
@@ -699,6 +779,10 @@ export const vocabularyCategory5_4: VocabularyCategory = {
         {
           en: "Marine zoology fascinates him.",
           tr: "Deniz zoolojisi onu büyülüyor.",
+        },
+        {
+          en: "Ömer chose zoology because he loves animals.",
+          tr: "Ömer hayvanları sevdiği için zoolojiyi seçti.",
         },
       ],
     },

@@ -35,6 +35,10 @@ export const vocabularyCategory2: VocabularyCategory = {
           en: "I would buy it, only I don't have the money.",
           tr: "Alırdım ama param yok.",
         },
+        {
+          en: "Ömer would help, only he is too busy.",
+          tr: "Ömer yardım ederdi ama çok meşgul.",
+        },
       ],
     },
     {
@@ -52,23 +56,27 @@ export const vocabularyCategory2: VocabularyCategory = {
       examples: [
         {
           en: "It was a great success, albeit a small one.",
-          tr: "Küçük de olsa büyük bir başarıydı.",
+          tr: "Küçük **de olsa** büyük bir başarıydı.",
         },
         {
-          en: "He agreed, albeit unwillingly.",
-          tr: "İstemeyerek de olsa kabul etti.",
+          en: "Ömer agreed, albeit unwillingly.",
+          tr: "Ömer istemeyerek **de olsa** kabul etti.",
         },
         {
           en: "The plan worked, albeit slowly.",
-          tr: "Plan yavaş da olsa işe yaradı.",
+          tr: "Plan yavaş **da olsa** işe yaradı.",
         },
         {
-          en: "She improved, albeit only a little.",
-          tr: "Az da olsa gelişti.",
+          en: "Nisa improved, albeit only a little.",
+          tr: "Nisa az **da olsa** gelişti.",
         },
         {
           en: "It was an interesting, albeit long, film.",
-          tr: "Uzun olsa da ilginç bir filmdi.",
+          tr: "Uzun **olsa da** ilginç bir filmdi.",
+        },
+        {
+          en: "Nisa won, albeit by a single point.",
+          tr: "Nisa kazandı, gerçi yalnızca bir puan farkla.",
         },
       ],
     },
@@ -91,7 +99,7 @@ export const vocabularyCategory2: VocabularyCategory = {
         },
         {
           en: "You can decorate the room however you like.",
-          tr: "Odayı istediğin gibi dekore edebilirsin.",
+          tr: "Odayı **istediğin gibi** dekore edebilirsin.",
         },
         {
           en: "However hard I try, I can't remember his name.",
@@ -99,11 +107,15 @@ export const vocabularyCategory2: VocabularyCategory = {
         },
         {
           en: "However you look at it, it was a mistake.",
-          tr: "Nereden bakarsan bak, bu bir hataydı.",
+          tr: "**Nereden bakarsan bak**, bu bir hataydı.",
         },
         {
           en: "Dress however you want.",
-          tr: "İstediğin gibi giyin.",
+          tr: "**İstediğin gibi** giyin.",
+        },
+        {
+          en: "However you look at it, Ömer made a mistake.",
+          tr: "Nasıl bakarsan bak, Ömer bir hata yaptı.",
         },
       ],
     },
@@ -122,7 +134,7 @@ export const vocabularyCategory2: VocabularyCategory = {
       examples: [
         {
           en: "I'll help you insofar as I can.",
-          tr: "Elimden geldiğince sana yardım edeceğim.",
+          tr: "**Elimden geldiğince** sana yardım edeceğim.",
         },
         {
           en: "The plan was successful insofar as it saved money.",
@@ -138,7 +150,11 @@ export const vocabularyCategory2: VocabularyCategory = {
         },
         {
           en: "We agree insofar as the main points are concerned.",
-          tr: "Ana noktalar söz konusu olduğunda aynı fikirdeyiz.",
+          tr: "Ana noktalar **söz konusu olduğunda** aynı fikirdeyiz.",
+        },
+        {
+          en: "Nisa follows the news only insofar as it affects her work.",
+          tr: "Nisa haberleri yalnızca işini etkilediği ölçüde takip eder.",
         },
       ],
     },

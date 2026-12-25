@@ -20,7 +20,7 @@ export const vocabularyCategory3: VocabularyCategory = {
       examples: [
         {
           en: "I can swim, but I cannot dive.",
-          tr: "Yüzebilirim ama dalamam.",
+          tr: "**Yüzebilirim** ama dalamam.",
         },
         {
           en: "Can I help you with your bags?",
@@ -28,15 +28,19 @@ export const vocabularyCategory3: VocabularyCategory = {
         },
         {
           en: "Can't you hear the music?",
-          tr: "Müziği duyamıyor musun?",
+          tr: "Müziği **duyamıyor** musun?",
         },
         {
           en: "You can't park here after six o'clock.",
-          tr: "Saat altıdan sonra buraya park edemezsin.",
+          tr: "Saat altıdan sonra buraya park **edemezsin**.",
         },
         {
           en: "It can be very cold here in winter.",
-          tr: "Burası kışın çok soğuk olabilir.",
+          tr: "Burası kışın çok soğuk **olabilir**.",
+        },
+        {
+          en: "Nisa can speak three languages.",
+          tr: "Nisa üç dil **konuşabilir**.",
         },
       ],
     },
@@ -55,23 +59,27 @@ export const vocabularyCategory3: VocabularyCategory = {
       examples: [
         {
           en: "I will call you tomorrow.",
-          tr: "Yarın seni arayacağım.",
+          tr: "Yarın seni **arayacağım**.",
         },
         {
           en: "Will you help me carry this box?",
           tr: "Bu kutuyu taşımama yardım eder misin?",
         },
         {
-          en: "She won't tell me her secret.",
-          tr: "Sırrını bana söylemiyor.",
+          en: "Nisa won't tell me her secret.",
+          tr: "Nisa sırrını bana **söylemiyor**.",
         },
         {
           en: "If it rains, we'll stay at home.",
-          tr: "Yağmur yağarsa evde kalırız.",
+          tr: "Yağmur yağarsa evde **kalırız**.",
         },
         {
           en: "The car won't start.",
-          tr: "Araba çalışmıyor.",
+          tr: "Araba **çalışmıyor**.",
+        },
+        {
+          en: "Ömer will call you tomorrow.",
+          tr: "Ömer seni yarın **arayacak**.",
         },
       ],
     },
@@ -93,8 +101,8 @@ export const vocabularyCategory3: VocabularyCategory = {
           tr: "Şimdi gitmem gerekiyor.",
         },
         {
-          en: "She has to work on Saturday.",
-          tr: "Cumartesi çalışmak zorunda.",
+          en: "Nisa has to work on Saturday.",
+          tr: "Nisa cumartesi çalışmak zorunda.",
         },
         {
           en: "Do we have to wear a uniform?",
@@ -105,8 +113,12 @@ export const vocabularyCategory3: VocabularyCategory = {
           tr: "Gelmek zorunda değilsin.",
         },
         {
-          en: "He has to get up early.",
-          tr: "Erken kalkmak zorunda.",
+          en: "Ömer has to get up early.",
+          tr: "Ömer erken kalkmak zorunda.",
+        },
+        {
+          en: "Nisa has to finish her homework.",
+          tr: "Nisa ödevini bitirmek zorunda.",
         },
       ],
     },

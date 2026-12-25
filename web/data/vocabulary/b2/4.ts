@@ -17,23 +17,27 @@ export const vocabularyCategory4: VocabularyCategory = {
       examples: [
         {
           en: "Take whichever you like.",
-          tr: "Hangisini istersen al.",
+          tr: "**Hangisini** istersen al.",
         },
         {
           en: "Whichever you choose, you'll be happy.",
-          tr: "Hangisini seçersen seç, memnun kalacaksın.",
+          tr: "**Hangisini** seçersen seç, memnun kalacaksın.",
         },
         {
           en: "You can sit in whichever seat is free.",
-          tr: "Hangi koltuk boşsa oraya oturabilirsin.",
+          tr: "**Hangi** koltuk boşsa oraya oturabilirsin.",
         },
         {
           en: "Whichever is cheaper, we'll buy it.",
-          tr: "Hangisi daha ucuzsa onu alacağız.",
+          tr: "**Hangisi** daha ucuzsa onu alacağız.",
         },
         {
           en: "Choose whichever color you prefer.",
-          tr: "Hangi rengi tercih edersen onu seç.",
+          tr: "**Hangi** rengi tercih edersen onu seç.",
+        },
+        {
+          en: "Take whichever book you like, Nisa.",
+          tr: "**Hangi** kitabı istersen onu al, Nisa.",
         },
       ],
     },
@@ -50,15 +54,15 @@ export const vocabularyCategory4: VocabularyCategory = {
       examples: [
         {
           en: "Whoever comes first will win the prize.",
-          tr: "İlk kim gelirse ödülü o kazanacak.",
+          tr: "İlk **kim** gelirse ödülü o kazanacak.",
         },
         {
           en: "Give it to whoever wants it.",
-          tr: "Kim isterse ona ver.",
+          tr: "**Kim** isterse ona ver.",
         },
         {
           en: "Whoever called, I'm not at home.",
-          tr: "Kim aradıysa, evde değilim.",
+          tr: "**Kim** aradıysa, evde değilim.",
         },
         {
           en: "Whoever did this will be punished.",
@@ -66,7 +70,11 @@ export const vocabularyCategory4: VocabularyCategory = {
         },
         {
           en: "Invite whoever you like.",
-          tr: "Kimi istersen davet et.",
+          tr: "**Kimi** istersen davet et.",
+        },
+        {
+          en: "Whoever finds Ömer's dog will get a reward.",
+          tr: "Ömer'in köpeğini **kim** bulursa ödül alacak.",
         },
       ],
     },
@@ -91,7 +99,7 @@ export const vocabularyCategory4: VocabularyCategory = {
         },
         {
           en: "The man to whom I spoke was very kind.",
-          tr: "Konuştuğum adam çok nazikti.",
+          tr: "**Konuştuğum** adam çok nazikti.",
         },
         {
           en: "She has two sons, both of whom are doctors.",
@@ -100,6 +108,10 @@ export const vocabularyCategory4: VocabularyCategory = {
         {
           en: "With whom did you go?",
           tr: "Kiminle gittin?",
+        },
+        {
+          en: "The man whom Nisa met was a famous poet.",
+          tr: "Nisa'nın **tanıştığı** kişi ünlü bir şairdi.",
         },
       ],
     },
@@ -117,7 +129,7 @@ export const vocabularyCategory4: VocabularyCategory = {
         },
         {
           en: "It's the least I can do.",
-          tr: "Yapabileceğim en ufak şey bu.",
+          tr: "Yapabileceğim **en ufak** şey bu.",
         },
         {
           en: "Who spent the least?",
@@ -130,6 +142,10 @@ export const vocabularyCategory4: VocabularyCategory = {
         {
           en: "I like this one the least.",
           tr: "En az bunu seviyorum.",
+        },
+        {
+          en: "Of the three brothers, Ömer talks the least.",
+          tr: "Üç kardeş içinde en az konuşan Ömer'dir.",
         },
       ],
     },
@@ -153,15 +169,19 @@ export const vocabularyCategory4: VocabularyCategory = {
         },
         {
           en: "Neither of the answers is correct.",
-          tr: "İki cevap da doğru değil.",
+          tr: "**İki** cevap **da** doğru değil.",
         },
         {
           en: "I liked neither of the films.",
-          tr: "İki filmi de beğenmedim.",
+          tr: "**İki** filmi **de** beğenmedim.",
         },
         {
           en: "Neither of us knew the way.",
-          tr: "İkimiz de yolu bilmiyorduk.",
+          tr: "**İkimiz de** yolu bilmiyorduk.",
+        },
+        {
+          en: "Neither of Nisa's sisters can drive.",
+          tr: "Nisa'nın kız kardeşlerinin **ikisi de** araba kullanamaz.",
         },
       ],
     },
@@ -181,19 +201,23 @@ export const vocabularyCategory4: VocabularyCategory = {
         },
         {
           en: "Who's next?",
-          tr: "Sırada kim var?",
+          tr: "**Sırada** kim var?",
         },
         {
           en: "What happens next?",
-          tr: "Sonra ne olacak?",
+          tr: "**Sonra** ne olacak?",
         },
         {
           en: "The next to arrive was my brother.",
-          tr: "Sonra gelen erkek kardeşimdi.",
+          tr: "**Sonra** gelen erkek kardeşimdi.",
         },
         {
           en: "One minute he's happy, the next he's angry.",
           tr: "Bir an mutlu, bir sonraki an öfkeli.",
+        },
+        {
+          en: "Ömer was the next to speak.",
+          tr: "Sıradaki konuşmacı Ömer'di.",
         },
       ],
     },

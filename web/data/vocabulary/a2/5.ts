@@ -33,6 +33,10 @@ export const vocabularyCategory5: VocabularyCategory = {
           en: "My son is celebrating his fourth birthday.",
           tr: "Oğlum dördüncü doğum gününü kutluyor.",
         },
+        {
+          en: "This is Ömer's fourth coffee today.",
+          tr: "Bu, Ömer'in bugünkü dördüncü kahvesi.",
+        },
       ],
     },
     {
@@ -62,6 +66,10 @@ export const vocabularyCategory5: VocabularyCategory = {
         {
           en: "She finished fifth in the race.",
           tr: "Yarışı beşinci bitirdi.",
+        },
+        {
+          en: "Friday is the fifth day of the working week.",
+          tr: "Cuma, çalışma haftasının beşinci günüdür.",
         },
       ],
     },
@@ -93,6 +101,10 @@ export const vocabularyCategory5: VocabularyCategory = {
           en: "We live on the sixth floor.",
           tr: "Altıncı katta oturuyoruz.",
         },
+        {
+          en: "June is the sixth month of the year.",
+          tr: "Haziran yılın altıncı ayıdır.",
+        },
       ],
     },
     {
@@ -122,6 +134,10 @@ export const vocabularyCategory5: VocabularyCategory = {
         {
           en: "The meeting is on the seventh of June.",
           tr: "Toplantı haziranın yedinci günü.",
+        },
+        {
+          en: "Ömer's office is on the seventh floor.",
+          tr: "Ömer'in ofisi yedinci katta.",
         },
       ],
     },
@@ -153,6 +169,10 @@ export const vocabularyCategory5: VocabularyCategory = {
           en: "This is the eighth time I've watched this film.",
           tr: "Bu filmi sekizinci kez izliyorum.",
         },
+        {
+          en: "Nisa is in the eighth grade.",
+          tr: "Nisa sekizinci sınıfta.",
+        },
       ],
     },
     {
@@ -182,6 +202,10 @@ export const vocabularyCategory5: VocabularyCategory = {
         {
           en: "The school celebrated its ninth anniversary.",
           tr: "Okul dokuzuncu yıl dönümünü kutladı.",
+        },
+        {
+          en: "Ömer's birthday is on the ninth of March.",
+          tr: "Ömer'in doğum günü mart ayının **dokuzunda**.",
         },
       ],
     },
@@ -213,6 +237,10 @@ export const vocabularyCategory5: VocabularyCategory = {
           en: "He came tenth in the competition.",
           tr: "Yarışmada onuncu oldu.",
         },
+        {
+          en: "This is the tenth time Ömer has called.",
+          tr: "Ömer onuncu kez arıyor.",
+        },
       ],
     },
     {
@@ -242,6 +270,10 @@ export const vocabularyCategory5: VocabularyCategory = {
         {
           en: "Today is my parents' eleventh wedding anniversary.",
           tr: "Bugün annemle babamın on birinci evlilik yıl dönümü.",
+        },
+        {
+          en: "November is the eleventh month of the year.",
+          tr: "Kasım yılın on birinci ayıdır.",
         },
       ],
     },
@@ -273,6 +305,10 @@ export const vocabularyCategory5: VocabularyCategory = {
           en: "Our team is twelfth in the league.",
           tr: "Takımımız ligde on ikinci sırada.",
         },
+        {
+          en: "Nisa had a party for her twelfth birthday.",
+          tr: "Nisa on ikinci yaş günü için parti verdi.",
+        },
       ],
     },
     {
@@ -302,6 +338,10 @@ export const vocabularyCategory5: VocabularyCategory = {
         {
           en: "My son is celebrating his thirteenth birthday.",
           tr: "Oğlum on üçüncü doğum gününü kutluyor.",
+        },
+        {
+          en: "Some hotels have no thirteenth floor.",
+          tr: "Bazı otellerde on üçüncü kat yoktur.",
         },
       ],
     },
@@ -333,6 +373,10 @@ export const vocabularyCategory5: VocabularyCategory = {
           en: "She finished fourteenth in the race.",
           tr: "Yarışı on dördüncü bitirdi.",
         },
+        {
+          en: "Valentine's Day is on the fourteenth of February.",
+          tr: "Sevgililer Günü şubatın on dördüncü günüdür.",
+        },
       ],
     },
     {
@@ -362,6 +406,10 @@ export const vocabularyCategory5: VocabularyCategory = {
         {
           en: "We live on the fifteenth floor.",
           tr: "On beşinci katta oturuyoruz.",
+        },
+        {
+          en: "Ömer pays his rent on the fifteenth of the month.",
+          tr: "Ömer kirasını ayın on beşinci günü öder.",
         },
       ],
     },
@@ -393,6 +441,10 @@ export const vocabularyCategory5: VocabularyCategory = {
           en: "The meeting is on the sixteenth of June.",
           tr: "Toplantı haziranın on altıncı günü.",
         },
+        {
+          en: "Nisa's sixteenth birthday was great fun.",
+          tr: "Nisa'nın on altıncı yaş günü çok eğlenceliydi.",
+        },
       ],
     },
     {
@@ -422,6 +474,10 @@ export const vocabularyCategory5: VocabularyCategory = {
         {
           en: "This is the seventeenth time I've watched this film.",
           tr: "Bu filmi on yedinci kez izliyorum.",
+        },
+        {
+          en: "This house is from the seventeenth century.",
+          tr: "Bu ev on yedinci yüzyıldan kalma.",
         },
       ],
     },
@@ -453,6 +509,10 @@ export const vocabularyCategory5: VocabularyCategory = {
           en: "The school celebrated its eighteenth anniversary.",
           tr: "Okul on sekizinci yıl dönümünü kutladı.",
         },
+        {
+          en: "Ömer got a car for his eighteenth birthday.",
+          tr: "Ömer on sekizinci yaş gününde bir araba aldı.",
+        },
       ],
     },
     {
@@ -482,6 +542,10 @@ export const vocabularyCategory5: VocabularyCategory = {
         {
           en: "He came nineteenth in the competition.",
           tr: "Yarışmada on dokuzuncu oldu.",
+        },
+        {
+          en: "Nisa reads novels from the nineteenth century.",
+          tr: "Nisa on dokuzuncu yüzyıl romanları okur.",
         },
       ],
     },
@@ -513,6 +577,10 @@ export const vocabularyCategory5: VocabularyCategory = {
           en: "Today is my parents' twentieth wedding anniversary.",
           tr: "Bugün annemle babamın yirminci evlilik yıl dönümü.",
         },
+        {
+          en: "Cars changed life in the twentieth century.",
+          tr: "Arabalar yirminci yüzyılda hayatı değiştirdi.",
+        },
       ],
     },
     {
@@ -542,6 +610,10 @@ export const vocabularyCategory5: VocabularyCategory = {
         {
           en: "My sister is celebrating her twenty-first birthday.",
           tr: "Ablam yirmi birinci doğum gününü kutluyor.",
+        },
+        {
+          en: "We live in the twenty-first century.",
+          tr: "Yirmi birinci yüzyılda yaşıyoruz.",
         },
       ],
     },
@@ -573,6 +645,10 @@ export const vocabularyCategory5: VocabularyCategory = {
           en: "She finished twenty-second in the race.",
           tr: "Yarışı yirmi ikinci bitirdi.",
         },
+        {
+          en: "Ömer's exam is on the twenty-second of May.",
+          tr: "Ömer'in sınavı mayısın yirmi ikinci günü.",
+        },
       ],
     },
     {
@@ -602,6 +678,10 @@ export const vocabularyCategory5: VocabularyCategory = {
         {
           en: "We live on the twenty-third floor.",
           tr: "Yirmi üçüncü katta oturuyoruz.",
+        },
+        {
+          en: "Nisa finished twenty-third in the race.",
+          tr: "Nisa yarışı yirmi üçüncü bitirdi.",
         },
       ],
     },
@@ -633,6 +713,10 @@ export const vocabularyCategory5: VocabularyCategory = {
           en: "The meeting is on the twenty-fourth of June.",
           tr: "Toplantı haziranın yirmi dördüncü günü.",
         },
+        {
+          en: "Today is Ömer's twenty-fourth birthday.",
+          tr: "Bugün Ömer'in yirmi dördüncü yaş günü.",
+        },
       ],
     },
     {
@@ -662,6 +746,10 @@ export const vocabularyCategory5: VocabularyCategory = {
         {
           en: "This is the twenty-fifth time I've watched this film.",
           tr: "Bu filmi yirmi beşinci kez izliyorum.",
+        },
+        {
+          en: "Christmas is on the twenty-fifth of December.",
+          tr: "Noel, aralığın yirmi beşinci günüdür.",
         },
       ],
     },
@@ -693,6 +781,10 @@ export const vocabularyCategory5: VocabularyCategory = {
           en: "This is the twenty-sixth time I've watched this film.",
           tr: "Bu filmi yirmi altıncı kez izliyorum.",
         },
+        {
+          en: "Nisa moved to London on her twenty-sixth birthday.",
+          tr: "Nisa yirmi altıncı yaş gününde Londra'ya taşındı.",
+        },
       ],
     },
     {
@@ -722,6 +814,10 @@ export const vocabularyCategory5: VocabularyCategory = {
         {
           en: "The school celebrated its twenty-seventh anniversary.",
           tr: "Okul yirmi yedinci yıl dönümünü kutladı.",
+        },
+        {
+          en: "Ömer's meeting is on the twenty-seventh.",
+          tr: "Ömer'in toplantısı ayın yirmi yedinci günü.",
         },
       ],
     },
@@ -753,6 +849,10 @@ export const vocabularyCategory5: VocabularyCategory = {
           en: "He came twenty-eighth in the competition.",
           tr: "Yarışmada yirmi sekizinci oldu.",
         },
+        {
+          en: "The shop opens on the twenty-eighth of June.",
+          tr: "Dükkân haziranın yirmi sekizinci günü açılıyor.",
+        },
       ],
     },
     {
@@ -782,6 +882,10 @@ export const vocabularyCategory5: VocabularyCategory = {
         {
           en: "Today is my parents' twenty-ninth wedding anniversary.",
           tr: "Bugün annemle babamın yirmi dokuzuncu evlilik yıl dönümü.",
+        },
+        {
+          en: "October the twenty-ninth is a holiday in Turkey.",
+          tr: "Ekimin yirmi dokuzuncu günü Türkiye'de bayramdır.",
         },
       ],
     },
@@ -813,6 +917,10 @@ export const vocabularyCategory5: VocabularyCategory = {
           en: "My sister is celebrating her thirtieth birthday.",
           tr: "Ablam otuzuncu doğum gününü kutluyor.",
         },
+        {
+          en: "Nisa celebrated her thirtieth birthday in Rome.",
+          tr: "Nisa otuzuncu yaş gününü Roma'da kutladı.",
+        },
       ],
     },
     {
@@ -842,6 +950,10 @@ export const vocabularyCategory5: VocabularyCategory = {
         {
           en: "She finished thirty-first in the race.",
           tr: "Yarışı otuz birinci bitirdi.",
+        },
+        {
+          en: "New Year's Eve is the thirty-first of December.",
+          tr: "Yılbaşı gecesi aralığın otuz birinci günüdür.",
         },
       ],
     },
