@@ -76,7 +76,6 @@ export default async function WritingSectionPage({
         titleEn={section.titleEn}
         level={section.level}
         index={index}
-        sectionId={sectionId}
       />
       {!unlocked && requiredLevel ? (
         <WritingLevelLocked

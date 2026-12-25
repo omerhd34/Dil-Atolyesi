@@ -1,86 +1,39 @@
 "use client";
 
-import { useTranslations } from "next-intl";
 import { BookOpen } from "lucide-react";
-import { Badge } from "@/components/ui/Badge";
-import { Button } from "@/components/ui/Button";
-import { ButtonLink } from "@/components/ui/ButtonLink";
-import { CardFooter } from "@/components/ui/Card";
-import type { ReadingSection } from "@/data/readings/types";
+import { useTranslations } from "next-intl";
+import { StopCard } from "@/components/features/path/StopCards";
+import type { ReadingSectionSummary } from "@/data/readings/types";
 import { useReadingSectionPercent } from "@/hooks/useReadingProgress";
 import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
-import { EnglishUiHint } from "@/components/ui/EnglishUiHint";
-import {
-  DashboardItemCardHeader,
-  dashboardItemTitleSecondary,
-} from "@/components/features/dashboard/DashboardItemCardHeader";
-import {
-  DashboardProgressCard,
-  dashboardItemCardFooterClass,
-} from "@/components/features/dashboard/DashboardProgressCard";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ReadingSectionCardProps = {
-  section: ReadingSection;
+  section: ReadingSectionSummary;
   index: number;
-  locked?: boolean;
 };
 
 export function ReadingSectionCard({
   section,
   index,
-  locked = false,
 }: ReadingSectionCardProps) {
-  const t = useTranslations("Dashboard");
-  const tReading = useTranslations("Reading");
-  const titleEn = getDistinctSecondaryTitle(section.title, section.titleEn);
+  const t = useTranslations("Reading");
   const percent = useReadingSectionPercent(section);
 
   return (
-    <DashboardProgressCard
-      progress={percent}
-      locked={locked}
-      progressAriaLabel={tReading("sectionProgressAria", { progress: percent })}
-    >
-      <DashboardItemCardHeader
-        indexBadge={
-          <Badge variant="secondary">
-            {<BoldMessageText text={tReading("sectionLabel", { index })} />}
-          </Badge>
-        }
-        progressLabel={t("vocabularyProgress", { progress: percent })}
-        locked={locked}
-        title={section.title}
-        titleSecondary={titleEn ? dashboardItemTitleSecondary(titleEn) : null}
-      />
-
-      <CardFooter className={dashboardItemCardFooterClass(1)}>
-        {locked ? (
-          <EnglishUiHint
-            hint={tReading("openTextHint")}
-            wrapperClassName="w-full"
-          >
-            <Button type="button" variant="outline" size="sm" disabled>
-              <BookOpen className="text-current" aria-hidden />
-              {<BoldMessageText text={tReading("openText")} />}
-            </Button>
-          </EnglishUiHint>
-        ) : (
-          <EnglishUiHint
-            hint={tReading("openTextHint")}
-            wrapperClassName="w-full"
-          >
-            <ButtonLink
-              href={`/reading/${section.id}`}
-              variant="outline"
-              size="sm"
-            >
-              <BookOpen className="text-current" aria-hidden />
-              {<BoldMessageText text={tReading("openText")} />}
-            </ButtonLink>
-          </EnglishUiHint>
-        )}
-      </CardFooter>
-    </DashboardProgressCard>
+    <StopCard
+      stop={{
+        key: section.id,
+        tone: "a1",
+        coin: <BookOpen className="size-7" strokeWidth={2} aria-hidden />,
+        title: section.title,
+        titleEn: getDistinctSecondaryTitle(section.title, section.titleEn),
+        facts: [t("sectionNumber", { index })],
+        href: `/reading/${section.id}`,
+        percent,
+        started: percent > 0,
+        done: percent >= 100,
+        locked: false,
+      }}
+    />
   );
 }

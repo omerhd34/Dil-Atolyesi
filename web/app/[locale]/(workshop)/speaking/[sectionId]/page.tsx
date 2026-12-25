@@ -73,7 +73,6 @@ export default async function SpeakingSectionPage({
         titleEn={section.titleEn}
         level={section.level}
         index={index}
-        sectionId={sectionId}
       />
       {!unlocked && requiredLevel ? (
         <SpeakingLevelLocked

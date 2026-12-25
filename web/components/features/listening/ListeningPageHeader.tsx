@@ -3,13 +3,14 @@
 import { useTranslations } from "next-intl";
 import { ArrowLeft } from "lucide-react";
 import type { ListeningLevel } from "@/data/listenings/types";
-import { ListeningSectionPassStatus } from "./ListeningSectionPassStatus";
+import { EnglishTitleMark } from "@/components/features/dashboard/SectionPageHeading";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { SpeakEnglishTitleButton } from "@/components/ui/SpeakEnglishTitleButton";
 import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
 import { getCefrLevelBadgeClass } from "@/lib/topicAccess";
 import { cn } from "@/lib/utils";
-import { skillLevelPath } from "@/lib/cefrPaths";
+import { skillSectionParentPath } from "@/lib/cefrPaths";
+import { getListeningSectionsByLevel } from "@/lib/listeningContent";
 import { workshopStickyToolbarRowClassName } from "@/lib/workshopPageLayout";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
@@ -18,7 +19,6 @@ type ListeningPageHeaderProps = {
   titleEn: string;
   level: ListeningLevel;
   index: number;
-  sectionId: string;
 };
 
 export function ListeningPageHeader({
@@ -26,7 +26,6 @@ export function ListeningPageHeader({
   titleEn,
   level,
   index,
-  sectionId,
 }: ListeningPageHeaderProps) {
   const t = useTranslations("Listening");
   const englishTitle = getDistinctSecondaryTitle(title, titleEn);
@@ -35,7 +34,11 @@ export function ListeningPageHeader({
     <header className="space-y-4">
       <div className={workshopStickyToolbarRowClassName}>
         <ButtonLink
-          href={skillLevelPath("/listening", level)}
+          href={skillSectionParentPath(
+            "/listening",
+            level,
+            getListeningSectionsByLevel(level).length,
+          )}
           variant="outline"
           size="sm"
         >
@@ -58,19 +61,14 @@ export function ListeningPageHeader({
         </p>
       </div>
 
-      <div className="space-y-2">
-        <div className="space-y-1">
-          <h1 className="page-title">{title}</h1>
-          {englishTitle ? (
-            <div className="flex min-w-0 items-center gap-0.5">
-              <p className="min-w-0 text-base font-medium tracking-wide text-brand-500 italic dark:text-brand-400">
-                {englishTitle}
-              </p>
-              <SpeakEnglishTitleButton text={englishTitle} />
-            </div>
-          ) : null}
-        </div>
-        <ListeningSectionPassStatus sectionId={sectionId} />
+      <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+        <h1 className="page-title">{title}</h1>
+        {englishTitle ? (
+          <div className="flex min-w-0 items-center gap-0.5">
+            <EnglishTitleMark>{englishTitle}</EnglishTitleMark>
+            <SpeakEnglishTitleButton text={englishTitle} />
+          </div>
+        ) : null}
       </div>
     </header>
   );

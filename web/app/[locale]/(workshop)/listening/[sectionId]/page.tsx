@@ -73,7 +73,6 @@ export default async function ListeningSectionPage({
         titleEn={section.titleEn}
         level={section.level}
         index={index}
-        sectionId={sectionId}
       />
       {!unlocked && requiredLevel ? (
         <ListeningLevelLocked

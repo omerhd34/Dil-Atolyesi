@@ -1,90 +1,40 @@
 "use client";
 
+import { PenLine } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { MessageSquare } from "lucide-react";
-import { Badge } from "@/components/ui/Badge";
-import { Button } from "@/components/ui/Button";
-import { ButtonLink } from "@/components/ui/ButtonLink";
-import { CardFooter } from "@/components/ui/Card";
+import { StopCard } from "@/components/features/path/StopCards";
 import type { WritingSection } from "@/data/writings/types";
 import { useWritingSectionPercent } from "@/hooks/useWritingProgress";
 import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
-import { EnglishUiHint } from "@/components/ui/EnglishUiHint";
-import {
-  DashboardItemCardHeader,
-  dashboardItemSummary,
-  dashboardItemTitleSecondary,
-} from "@/components/features/dashboard/DashboardItemCardHeader";
-import {
-  DashboardProgressCard,
-  dashboardItemCardFooterClass,
-} from "@/components/features/dashboard/DashboardProgressCard";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type WritingSectionCardProps = {
   section: WritingSection;
   index: number;
-  locked?: boolean;
 };
 
 export function WritingSectionCard({
   section,
   index,
-  locked = false,
 }: WritingSectionCardProps) {
-  const t = useTranslations("Dashboard");
-  const tWriting = useTranslations("Writing");
-  const titleEn = getDistinctSecondaryTitle(section.title, section.titleEn);
+  const t = useTranslations("Writing");
   const percent = useWritingSectionPercent(section);
 
   return (
-    <DashboardProgressCard
-      progress={percent}
-      locked={locked}
-      progressAriaLabel={tWriting("sectionProgressAria", { progress: percent })}
-    >
-      <DashboardItemCardHeader
-        indexBadge={
-          <Badge variant="secondary">
-            {<BoldMessageText text={tWriting("sectionLabel", { index })} />}
-          </Badge>
-        }
-        progressLabel={t("vocabularyProgress", { progress: percent })}
-        locked={locked}
-        title={section.title}
-        titleSecondary={titleEn ? dashboardItemTitleSecondary(titleEn) : null}
-        description={
-          section.summaryTr ? dashboardItemSummary(section.summaryTr) : null
-        }
-      />
-
-      <CardFooter className={dashboardItemCardFooterClass(1)}>
-        {locked ? (
-          <EnglishUiHint
-            hint={tWriting("openModelHint")}
-            wrapperClassName="w-full"
-          >
-            <Button type="button" variant="outline" size="sm" disabled>
-              <MessageSquare className="text-current" aria-hidden />
-              {<BoldMessageText text={tWriting("openModel")} />}
-            </Button>
-          </EnglishUiHint>
-        ) : (
-          <EnglishUiHint
-            hint={tWriting("openModelHint")}
-            wrapperClassName="w-full"
-          >
-            <ButtonLink
-              href={`/writing/${section.id}`}
-              variant="outline"
-              size="sm"
-            >
-              <MessageSquare className="text-current" aria-hidden />
-              {<BoldMessageText text={tWriting("openModel")} />}
-            </ButtonLink>
-          </EnglishUiHint>
-        )}
-      </CardFooter>
-    </DashboardProgressCard>
+    <StopCard
+      stop={{
+        key: section.id,
+        tone: "pink",
+        coin: <PenLine className="size-7" strokeWidth={2} aria-hidden />,
+        title: section.title,
+        titleEn: getDistinctSecondaryTitle(section.title, section.titleEn),
+        blurb: section.summaryTr,
+        facts: [t("sectionNumber", { index })],
+        href: `/writing/${section.id}`,
+        percent,
+        started: percent > 0,
+        done: percent >= 100,
+        locked: false,
+      }}
+    />
   );
 }

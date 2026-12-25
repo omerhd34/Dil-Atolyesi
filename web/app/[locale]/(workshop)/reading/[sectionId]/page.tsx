@@ -3,6 +3,7 @@ export const instant = false;
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { NextSectionNav } from "@/components/features/topics/NextSectionNav";
+import { ReadingLevelGate } from "@/components/features/reading/ReadingLevelGate";
 import { ReadingLevelLocked } from "@/components/features/reading/ReadingLevelLocked";
 import { ReadingPageHeader } from "@/components/features/reading/ReadingPageHeader";
 import { ReadingSectionView } from "@/components/features/reading/ReadingSectionView";
@@ -12,10 +13,8 @@ import {
   getNextReadingSection,
   readingSections,
 } from "@/lib/readingContent";
-import {
-  canAccessReadingLevel,
-  getRequiredReadingLevelToUnlock,
-} from "@/lib/readingAccess";
+import { getFullReadingSectionById } from "@/lib/readingFullContent";
+import { getRequiredReadingLevelToUnlock } from "@/lib/readingAccess";
 import { parseReadingSectionTab } from "@/lib/readingSectionTab";
 import { workshopDetailPageClassNameWide } from "@/lib/workshopPageLayout";
 
@@ -56,7 +55,7 @@ export default async function ReadingSectionPage({
   const resolvedSearch = await searchParams;
   setRequestLocale(locale);
 
-  const section = getReadingSectionById(sectionId);
+  const section = getFullReadingSectionById(sectionId);
   if (!section) {
     notFound();
   }
@@ -64,7 +63,6 @@ export default async function ReadingSectionPage({
   const tab = parseReadingSectionTab(resolvedSearch.tab);
   const index = getReadingSectionIndexInLevel(sectionId);
   const nextSection = getNextReadingSection(sectionId);
-  const unlocked = canAccessReadingLevel(section.level);
   const requiredLevel = getRequiredReadingLevelToUnlock(section.level);
 
   return (
@@ -74,16 +72,20 @@ export default async function ReadingSectionPage({
         titleEn={section.titleEn}
         level={section.level}
         index={index}
-        sectionId={sectionId}
       />
-      {!unlocked && requiredLevel ? (
-        <ReadingLevelLocked
-          level={section.level}
-          requiredLevel={requiredLevel}
-        />
-      ) : (
+      <ReadingLevelGate
+        level={section.level}
+        locked={
+          requiredLevel ? (
+            <ReadingLevelLocked
+              level={section.level}
+              requiredLevel={requiredLevel}
+            />
+          ) : null
+        }
+      >
         <ReadingSectionView section={section} />
-      )}
+      </ReadingLevelGate>
       <NextSectionNav
         next={
           nextSection
