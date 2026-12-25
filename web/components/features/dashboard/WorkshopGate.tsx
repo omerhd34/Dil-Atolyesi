@@ -6,6 +6,9 @@ import { DashboardHomeLoading } from "@/components/features/dashboard/DashboardH
 import { VocabularySectionSkeleton } from "@/components/features/dashboard/VocabularySectionSkeleton";
 import { WorkshopLoading } from "@/components/features/dashboard/WorkshopLoading";
 import { LearnMissedDayNotificationWatcher } from "@/components/features/dashboard/LearnMissedDayNotificationWatcher";
+import { StudyActivityNotificationWatcher } from "@/components/features/dashboard/StudyActivityNotificationWatcher";
+import { SettingsLoading } from "@/components/features/settings/SettingsLoading";
+import { TestReadyNotificationWatcher } from "@/components/features/dashboard/TestReadyNotificationWatcher";
 import { useSessionHint } from "@/components/providers/SessionHintProvider";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { AUTH_ACCOUNT_PATH, WORKSHOP_PATH } from "@/lib/appPaths";
@@ -28,6 +31,7 @@ export function WorkshopGate({ children }: WorkshopGateProps) {
     pathname === WORKSHOP_PATH || pathname.endsWith(WORKSHOP_PATH);
   const onVocabularyHub =
     pathname === "/vocabulary" || pathname.endsWith("/vocabulary");
+  const onSettings = pathname === "/settings" || pathname.endsWith("/settings");
 
   useLayoutEffect(() => {
     if (status === "anonymous") {
@@ -46,12 +50,17 @@ export function WorkshopGate({ children }: WorkshopGateProps) {
     if (onVocabularyHub) {
       return <VocabularySectionSkeleton />;
     }
+    if (onSettings) {
+      return <SettingsLoading />;
+    }
     return <WorkshopLoading />;
   }
 
   return (
     <>
       <LearnMissedDayNotificationWatcher />
+      <StudyActivityNotificationWatcher />
+      <TestReadyNotificationWatcher />
       {children}
     </>
   );

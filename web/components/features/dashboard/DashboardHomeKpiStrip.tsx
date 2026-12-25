@@ -12,7 +12,13 @@ import { useVocabularyUiStore } from "@/store/vocabularyUiStore";
 
 const TENSE_TOTAL = Math.max(ENGLISH_TENSES.length, 1);
 
-export function DashboardHomeKpiStrip() {
+type DashboardHomeKpiStripProps = {
+  vocabularyWordTotal: number;
+};
+
+export function DashboardHomeKpiStrip({
+  vocabularyWordTotal,
+}: DashboardHomeKpiStripProps) {
   const t = useTranslations("Dashboard");
   const { data: streak } = useStreakQuery();
   const { data: knownWords } = useKnownVocabularyWordsQuery();
@@ -58,11 +64,15 @@ export function DashboardHomeKpiStrip() {
         titleInfo={t("progressKnownWordsKpiInfo")}
         trailing={vocabularyLevel}
         value={String(knownWordCount)}
-        suffix={t("progressKnownWordsSuffix")}
-        progress={knownWordCount > 0 ? 1 : 0}
-        progressMax={1}
-        progressLabel={t("progressKnownWordsHint")}
-        footer={t("progressKnownWordsHint")}
+        suffix={t("progressKnownWordsSuffix", { max: vocabularyWordTotal })}
+        progress={knownWordCount}
+        progressMax={vocabularyWordTotal}
+        progressLabel={t("progressKpiRatioAria", {
+          label: t("progressKnownWordsKpi"),
+          value: knownWordCount,
+          max: vocabularyWordTotal,
+        })}
+        footer={t("progressKnownWordsHint", { count: vocabularyWordTotal })}
       />
 
       <DashboardKpiStatCard

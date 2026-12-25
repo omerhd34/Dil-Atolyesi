@@ -2,6 +2,12 @@ export const instant = false;
 
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { DashboardHome } from "@/components/features/dashboard/DashboardHome";
+import { vocabularyCategories } from "@/data/vocabulary";
+
+const VOCABULARY_WORD_TOTAL = vocabularyCategories.reduce(
+  (sum, category) => sum + category.words.length,
+  0,
+);
 
 export async function generateMetadata({
   params,
@@ -25,5 +31,5 @@ export default async function WorkshopPage({
   const { locale } = await params;
   setRequestLocale(locale);
 
-  return <DashboardHome />;
+  return <DashboardHome vocabularyWordTotal={VOCABULARY_WORD_TOTAL} />;
 }

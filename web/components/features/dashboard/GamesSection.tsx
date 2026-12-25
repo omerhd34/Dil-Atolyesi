@@ -19,16 +19,20 @@ export function GamesSection() {
 
   return (
     <section id="games" aria-labelledby="games-heading" className="space-y-8">
-      <div className="space-y-4">
-        <SectionPageHeading
-          id="games-heading"
-          title={tSkills("games.tr")}
-          titleEn={tSkills("games.en")}
-          subtitle={tGames("dashboardSubtitle")}
-          icon={Gamepad2}
-          iconClassName="border-red-500/30 bg-red-500/12 text-red-800 dark:text-red-200"
-        />
-        <GameSkillCategoryNav />
+      <div className="flex flex-col gap-4 xl:flex-row xl:items-start xl:justify-between xl:gap-6">
+        <div className="min-w-0 xl:flex-1">
+          <SectionPageHeading
+            id="games-heading"
+            title={tSkills("games.tr")}
+            titleEn={tSkills("games.en")}
+            subtitle={tGames("dashboardSubtitle")}
+            icon={Gamepad2}
+            iconClassName="border-red-500/30 bg-red-500/12 text-red-800 dark:text-red-200"
+          />
+        </div>
+        <div className="xl:shrink-0">
+          <GameSkillCategoryNav />
+        </div>
       </div>
 
       <div className="space-y-10">

@@ -11,7 +11,11 @@ import { MyPointsSection } from "@/components/features/dashboard/MyPointsSection
 import { WorkshopLegacyHashRedirect } from "@/components/features/dashboard/WorkshopLegacyHashRedirect";
 import { MyNrgSection } from "@/components/features/dashboard/MyNrgSection";
 
-export function DashboardHome() {
+type DashboardHomeProps = {
+  vocabularyWordTotal: number;
+};
+
+export function DashboardHome({ vocabularyWordTotal }: DashboardHomeProps) {
   const t = useTranslations("Dashboard");
 
   return (
@@ -19,7 +23,7 @@ export function DashboardHome() {
       <WorkshopLegacyHashRedirect />
 
       <DashboardWelcomeHeader />
-      <DashboardHomeKpiStrip />
+      <DashboardHomeKpiStrip vocabularyWordTotal={vocabularyWordTotal} />
 
       <section
         aria-label={t("homeMainAria")}

@@ -58,6 +58,7 @@ export function KnownWordsByCategory({ words }: KnownWordsByCategoryProps) {
               <Button
                 variant="unstyled"
                 type="button"
+                data-btn-motion="off"
                 aria-expanded={isOpen}
                 onClick={() => {
                   setOpenCategoryId((current) =>

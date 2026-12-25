@@ -46,7 +46,7 @@ export function AppSidebar() {
   const { t, label: navLabel, tooltip: navTooltip } = useAppNavText();
   const tNav = useTranslations("Nav");
   const pathname = usePathname();
-  const { setOpenMobile } = useSidebar();
+  const { state, setOpenMobile } = useSidebar();
 
   const setNrgDialogOpen = useNrgStore((s) => s.setDialogOpen);
 
@@ -70,7 +70,7 @@ export function AppSidebar() {
     const Icon = item.Icon;
     const active = isActive(item.href);
     const label = navLabel(item.labelKey);
-    const tooltip = navTooltip(item.labelKey);
+    const tooltip = state === "collapsed" ? label : navTooltip(item.labelKey);
 
     return (
       <SidebarMenuItem key={item.labelKey}>

@@ -76,7 +76,7 @@ export function Navbar() {
         </nav>
 
         <nav className="hidden items-center justify-self-end gap-3 lg:flex">
-          <LanguageToggle />
+          {user ? null : <LanguageToggle />}
           <ThemeToggle />
           {user ? (
             <>
@@ -99,7 +99,7 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center justify-self-end gap-2 lg:hidden">
-          <LanguageToggle />
+          {user ? null : <LanguageToggle />}
           <ThemeToggle />
           {user ? (
             <UserMenu

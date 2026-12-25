@@ -6,6 +6,8 @@ export const WORKSHOP_GRAMMAR_TIME_MAP_PATH = "/grammar/time-map";
 export const WORKSHOP_GRAMMAR_VERBS_PATH = "/grammar/ri-verb";
 export const LEGACY_WORKSHOP_GRAMMAR_VERBS_PATH = "/grammar/verbs";
 export const WORKSHOP_VOCABULARY_PATH = "/vocabulary";
+export const WORKSHOP_VOCABULARY_PRACTICE_PATH =
+  "/vocabulary/word-notebook/practice";
 export const WORKSHOP_READING_PATH = "/reading";
 export const WORKSHOP_LISTENING_PATH = "/listening";
 export const WORKSHOP_WRITING_PATH = "/writing";

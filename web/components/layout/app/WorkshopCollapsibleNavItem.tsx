@@ -16,12 +16,21 @@ import {
   SidebarMenuSub,
   SidebarMenuSubButton,
   SidebarMenuSubItem,
+  useSidebar,
 } from "@/components/ui/sidebar";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuLinkItem,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 import { cn } from "@/lib/utils";
 
 export type WorkshopSubNavEntry = {
   readonly href: string;
   readonly labelKey: AppNavLabelKey;
+  readonly Icon: LucideIcon;
 };
 
 type SubNavToggleMessageKey =
@@ -47,6 +56,9 @@ type WorkshopCollapsibleNavItemProps = {
 const sidebarSubNavToggleClassName =
   "absolute inset-y-0 right-1.5 z-[1] my-auto flex size-8 shrink-0 items-center justify-center rounded-md p-0 text-sidebar-foreground/70 ring-sidebar-ring outline-hidden hover:bg-transparent hover:text-sidebar-foreground focus-visible:ring-2";
 
+const flyoutLinkClassName =
+  "font-medium data-[current=true]:font-semibold data-[current=true]:text-sky-600 dark:data-[current=true]:text-sky-300";
+
 export function WorkshopCollapsibleNavItem({
   parentHref,
   parentLabelKey,
@@ -65,6 +77,71 @@ export function WorkshopCollapsibleNavItem({
   const parentLabel = navLabel(parentLabelKey);
   const parentTooltip = navTooltip(parentTooltipKey);
   const [subNavOpen, setSubNavOpen] = useState(true);
+  const { state, isMobile } = useSidebar();
+
+  if (!isMobile) {
+    const collapsed = state === "collapsed";
+    const subItemActive = subNav.some((item) =>
+      isSubItemActive(pathname, item.href),
+    );
+    const parentActive = sectionActive && !subItemActive;
+
+    return (
+      <SidebarMenuItem>
+        <DropdownMenu modal={false}>
+          <SidebarMenuButton
+            isActive={sectionActive}
+            aria-label={parentLabel}
+            className={sidebarNavButtonClassName}
+            render={<DropdownMenuTrigger openOnHover delay={100} />}
+          >
+            <Icon className="size-4" strokeWidth={1.75} aria-hidden />
+            {collapsed ? null : (
+              <>
+                <span className="min-w-0 flex-1 truncate">{parentLabel}</span>
+                <ChevronRight className="size-4 shrink-0" aria-hidden />
+              </>
+            )}
+          </SidebarMenuButton>
+          <DropdownMenuContent
+            side="right"
+            align="start"
+            sideOffset={20}
+            className="w-auto min-w-48"
+          >
+            <DropdownMenuLinkItem
+              render={<Link href={parentHref} />}
+              className={flyoutLinkClassName}
+              data-current={parentActive}
+              aria-current={parentActive ? "page" : undefined}
+              onClick={(event) => onNavigate(event, parentHref)}
+            >
+              <Icon strokeWidth={1.75} aria-hidden />
+              {parentLabel}
+            </DropdownMenuLinkItem>
+            <DropdownMenuSeparator />
+            {subNav.map((item) => {
+              const itemActive = isSubItemActive(pathname, item.href);
+
+              return (
+                <DropdownMenuLinkItem
+                  key={item.href}
+                  render={<Link href={item.href} />}
+                  className={flyoutLinkClassName}
+                  data-current={itemActive}
+                  aria-current={itemActive ? "page" : undefined}
+                  onClick={(event) => onNavigate(event, item.href)}
+                >
+                  <item.Icon strokeWidth={1.75} aria-hidden />
+                  {navLabel(item.labelKey)}
+                </DropdownMenuLinkItem>
+              );
+            })}
+          </DropdownMenuContent>
+        </DropdownMenu>
+      </SidebarMenuItem>
+    );
+  }
 
   return (
     <SidebarMenuItem>
