@@ -83,7 +83,7 @@ export function NotificationsPanel({
               key={item.id}
               item={item}
               layout={layout}
-              typeLabel={typeLabel}
+              typeLabel={item.type === "nrg_ready" ? undefined : typeLabel}
               timeLabel={formatNotificationTime(item.createdAt)}
               dismissLabel={t("notificationsDismiss")}
               onOpen={() => {
@@ -226,11 +226,11 @@ export function NotificationsPanel({
         className="w-full space-y-4"
         aria-labelledby="notifications-heading"
       >
-        <header className="flex items-start gap-3">
+        <header className="flex items-center gap-3">
           <span className="flex size-11 shrink-0 items-center justify-center rounded-2xl border border-sky-500/30 bg-sky-500/12 text-sky-700 dark:text-sky-200">
             <Bell className="size-5" strokeWidth={1.75} aria-hidden />
           </span>
-          <div className="min-w-0 space-y-1">
+          <div className="min-w-0">
             <h1
               id="notifications-heading"
               className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
@@ -245,15 +245,6 @@ export function NotificationsPanel({
                 </EnglishTitleMark>
               ) : null}
             </h1>
-            {unreadCount > 0 ? (
-              <p className="page-subtitle mt-0">
-                {
-                  <BoldMessageText
-                    text={t("unreadNotifications", { count: unreadCount })}
-                  />
-                }
-              </p>
-            ) : null}
           </div>
         </header>
 

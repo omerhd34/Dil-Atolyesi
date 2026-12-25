@@ -210,7 +210,6 @@ export function PlacementTestSection() {
         id="placement-heading"
         title={t("title")}
         titleEn={t("titleEn")}
-        subtitle={t("subtitle")}
         icon={ClipboardCheck}
         iconClassName="border-amber-500/30 bg-amber-500/12 text-amber-700 dark:text-amber-200"
       />

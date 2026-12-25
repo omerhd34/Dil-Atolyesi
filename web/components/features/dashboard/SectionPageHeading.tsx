@@ -16,8 +16,6 @@ type SectionPageHeadingProps = {
   id: string;
   title: string;
   titleEn?: string;
-  subtitle: ReactNode;
-  subtitleClassName?: string;
   icon?: LucideIcon;
   iconClassName?: string;
   action?: ReactNode;
@@ -40,8 +38,6 @@ export function SectionPageHeading({
   id,
   title,
   titleEn,
-  subtitle,
-  subtitleClassName,
   icon: Icon,
   iconClassName,
   action,
@@ -51,7 +47,7 @@ export function SectionPageHeading({
     <div
       className={cn(
         "min-w-0 flex-1",
-        action && "flex items-start justify-between gap-3",
+        action && "flex items-center justify-between gap-3",
       )}
     >
       <div className="min-w-0">
@@ -66,14 +62,6 @@ export function SectionPageHeading({
             </EnglishTitleMark>
           ) : null}
         </h1>
-        <p
-          className={cn(
-            "page-subtitle mt-0.5 max-w-2xl leading-snug",
-            subtitleClassName,
-          )}
-        >
-          {renderHeadingText(subtitle)}
-        </p>
       </div>
       {action ? <div className="shrink-0">{action}</div> : null}
     </div>
@@ -85,7 +73,7 @@ export function SectionPageHeading({
 
   return (
     <header className="space-y-2">
-      <div className="flex items-start gap-3">
+      <div className="flex items-center gap-3">
         <span
           className={cn(
             "flex size-11 shrink-0 items-center justify-center rounded-2xl border",

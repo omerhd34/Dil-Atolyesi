@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
-import { LevelLockedDialog } from "@/components/features/dashboard/LevelLockedDialog";
 import { TopicLevelFilter } from "@/components/features/dashboard/TopicLevelFilter";
 import { GameCatalogLocked } from "@/components/features/games/shared/GameCatalogLocked";
 import { GameLevelLocked } from "@/components/features/games/shared/GameLevelLocked";
@@ -12,7 +11,6 @@ import { getGameCatalogItem, type GameId } from "@/data/games/catalog";
 import type { CefrLevel } from "@/data/grammar/cefrLevel";
 import {
   canAccessGame,
-  canAccessGameLevel,
   GAME_LEVEL_ORDER,
   getRequiredCompletedLevelForGame,
   getRequiredGameLevelToUnlock,
@@ -30,24 +28,13 @@ type GamePlayViewProps = {
 
 export function GamePlayView({ gameId }: GamePlayViewProps) {
   const t = useTranslations("Games");
-  const tDashboard = useTranslations("Dashboard");
   const { level: activeLevel } = useLevelStatus();
   const passedExams = usePassedLevelExams();
   const [selectedLevel, setSelectedLevel] = useState<CefrLevel>(activeLevel);
-  const [lockDialogOpen, setLockDialogOpen] = useState(false);
 
   const isLevelUnlockedCheck = useGameLevelUnlockedCheck();
   const levelUnlocked = useCanAccessGameLevel(selectedLevel);
   const requiredLevel = getRequiredGameLevelToUnlock(selectedLevel);
-
-  function handleLevelChange(level: CefrLevel) {
-    setSelectedLevel(level);
-    if (!canAccessGameLevel(level, passedExams)) {
-      setLockDialogOpen(true);
-      return;
-    }
-    setLockDialogOpen(false);
-  }
 
   const catalogGame = getGameCatalogItem(gameId);
   if (!catalogGame) {
@@ -76,7 +63,7 @@ export function GamePlayView({ gameId }: GamePlayViewProps) {
 
       <TopicLevelFilter
         value={selectedLevel}
-        onChange={handleLevelChange}
+        onChange={setSelectedLevel}
         levels={GAME_LEVEL_ORDER}
         isUnlocked={isLevelUnlockedCheck}
       />
@@ -90,21 +77,6 @@ export function GamePlayView({ gameId }: GamePlayViewProps) {
           level={selectedLevel}
         />
       )}
-
-      <LevelLockedDialog
-        open={lockDialogOpen}
-        onOpenChange={setLockDialogOpen}
-        title={t("levelLockedTitle", { level: selectedLevel })}
-        description={
-          requiredLevel
-            ? t("levelLockedHint", {
-                level: selectedLevel,
-                requiredLevel,
-              })
-            : null
-        }
-        ctaLabel={tDashboard("vocabularyLevelLockedCta")}
-      />
     </div>
   );
 }

@@ -14,6 +14,7 @@ const APP_NOTIFICATION_TYPES = [
   "streak_at_risk",
   "study_break",
   "test_ready",
+  "nrg_ready",
 ] as const;
 
 export type AppNotificationType = (typeof APP_NOTIFICATION_TYPES)[number];
@@ -39,6 +40,7 @@ const NOTIFICATION_HREF_BY_TYPE: Record<AppNotificationType, string> = {
   streak_at_risk: WORKSHOP_PATH,
   study_break: WORKSHOP_PATH,
   test_ready: WORKSHOP_VOCABULARY_PRACTICE_PATH,
+  nrg_ready: WORKSHOP_PATH,
 };
 
 export function resolveNotificationHref(

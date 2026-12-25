@@ -46,7 +46,7 @@ export function SettingsView() {
 
   return (
     <div className="page-shell page-shell--settings">
-      <header className="flex flex-col gap-1.5 border-b border-(--glass-line) pb-5">
+      <header className="border-b border-(--glass-line) pb-5">
         <h1 className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1">
           <span>{<BoldMessageText text={t("title")} />}</span>
           {getDistinctSecondaryTitle(t("title"), t("titleEn")) ? (
@@ -55,9 +55,6 @@ export function SettingsView() {
             </EnglishTitleMark>
           ) : null}
         </h1>
-        <p className="page-subtitle mt-0 max-w-2xl">
-          {<BoldMessageText text={t("description")} />}
-        </p>
       </header>
 
       <div className="grid grid-cols-1 gap-5 sm:gap-6 xl:grid-cols-2 xl:items-stretch">

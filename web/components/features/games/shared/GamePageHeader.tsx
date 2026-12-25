@@ -13,17 +13,13 @@ type GamePageHeaderProps = {
 export function GamePageHeader({ translationKey }: GamePageHeaderProps) {
   const t = useTranslations("Games");
   const title = t(`items.${translationKey}.title`);
-  const description = t(`items.${translationKey}.description`);
 
   return (
-    <header className="flex items-start pt-4 sm:pt-5 justify-between gap-4">
-      <div className="min-w-0 space-y-2">
+    <header className="flex items-center pt-4 sm:pt-5 justify-between gap-4">
+      <div className="min-w-0">
         <h1 className="page-title">
           <BoldMessageText text={title} />
         </h1>
-        <p className="page-subtitle mt-0 max-w-2xl text-pretty">
-          <BoldMessageText text={description} />
-        </p>
       </div>
       <ButtonLink
         href="/games"

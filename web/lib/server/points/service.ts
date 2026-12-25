@@ -4,6 +4,7 @@ import {
   type PointsEventReason,
 } from "@/lib/points/reasons";
 import { isAchievementMetricReason } from "@/lib/points/achievementMetricReasons";
+import { resolveGrammarPointsAmount } from "@/lib/points/grammarXp";
 import { resolvePointsAmount } from "@/lib/points/xpAmounts";
 import { getPrisma } from "@/lib/server/prisma";
 import { recordStreakActivity } from "@/lib/server/streak/service";
@@ -94,7 +95,9 @@ export async function awardPoints(
   correctCount?: number,
   exerciseType?: string,
 ): Promise<AwardPointsResult> {
-  const xpAmount = resolvePointsAmount(reason, correctCount, exerciseType);
+  const xpAmount =
+    resolveGrammarPointsAmount(reason, sourceKey) ??
+    resolvePointsAmount(reason, correctCount, exerciseType);
   const result = await persistPointsEvent(userId, reason, sourceKey, xpAmount);
   if (result.awarded) {
     await syncAchievementMilestoneRewards(userId);

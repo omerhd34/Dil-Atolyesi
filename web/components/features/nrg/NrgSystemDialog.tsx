@@ -20,14 +20,9 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
+import { NrgCollectCountdown } from "@/components/features/nrg/NrgCollectCountdown";
 import { NrgEntryNotice } from "@/components/features/nrg/NrgEntryNotice";
-import {
-  DAILY_TASK_BONUS,
-  LEVEL_EXAM_JETONS,
-  NRG,
-  TOPIC_EXAM_JETONS,
-  previewNrgCollectAmount,
-} from "@/lib/gamification/rules";
+import { NRG, previewNrgCollectAmount } from "@/lib/gamification/rules";
 import { cn } from "@/lib/utils";
 import type { GamificationState } from "@/store/nrgStore";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
@@ -158,7 +153,15 @@ export function NrgSystemDialog({
                 {<BoldMessageText text={g("nrg.interval")} />}
               </p>
               <p className="mt-1 font-display text-lg font-bold whitespace-nowrap">
-                {<BoldMessageText text={g("nrg.intervalValue")} />}
+                {data.pendingCollects > 0 ? (
+                  g("nrg.intervalReady")
+                ) : data.collectsToday >= data.collectCap ? (
+                  g("nrg.intervalValue")
+                ) : (
+                  <NrgCollectCountdown
+                    nextCollectInSec={data.nextCollectInSec}
+                  />
+                )}
               </p>
             </div>
             <div className="min-w-0 border-l border-sky-500/15 px-3 py-3 sm:px-4 dark:border-white/10">
@@ -211,25 +214,6 @@ export function NrgSystemDialog({
                 <BoldMessageText text={g("nrg.waitHint")} />
               </p>
             </div>
-            <ul className="space-y-1.5 rounded-2xl border border-amber-500/25 bg-amber-500/8 px-4 py-3 text-sm dark:bg-amber-500/10">
-              {(
-                [
-                  ["dailyTasks", DAILY_TASK_BONUS.jetons],
-                  ["topicExam", TOPIC_EXAM_JETONS],
-                  ["levelExam", LEVEL_EXAM_JETONS],
-                ] as const
-              ).map(([key, jetons]) => (
-                <li
-                  key={key}
-                  className="flex items-center justify-between gap-3"
-                >
-                  <span>{g(`jetonHelp.${key}`)}</span>
-                  <span className="shrink-0 font-semibold text-amber-800 tabular-nums dark:text-amber-200">
-                    {g("jetonAmount", { count: jetons })}
-                  </span>
-                </li>
-              ))}
-            </ul>
             <Link
               href={WORKSHOP_FAQ_PATH}
               onClick={() => onOpenChange(false)}

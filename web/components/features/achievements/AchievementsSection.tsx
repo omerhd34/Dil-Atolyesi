@@ -79,11 +79,11 @@ export function AchievementsSection() {
       className="space-y-6"
     >
       <header className="space-y-2">
-        <div className="flex items-start gap-3">
+        <div className="flex items-center gap-3">
           <span className="flex size-11 shrink-0 items-center justify-center rounded-2xl border border-amber-500/30 bg-amber-500/12 text-amber-700 dark:text-amber-200">
             <Trophy className="size-5" strokeWidth={1.75} aria-hidden />
           </span>
-          <div className="min-w-0 space-y-1">
+          <div className="min-w-0">
             <h1
               id="achievements-heading"
               className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1"
@@ -95,9 +95,6 @@ export function AchievementsSection() {
                 </EnglishTitleMark>
               ) : null}
             </h1>
-            <p className="page-subtitle mt-0 max-w-2xl">
-              <BoldMessageText text={t("subtitle")} />
-            </p>
           </div>
         </div>
       </header>

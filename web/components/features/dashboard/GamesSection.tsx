@@ -25,7 +25,6 @@ export function GamesSection() {
             id="games-heading"
             title={tSkills("games.tr")}
             titleEn={tSkills("games.en")}
-            subtitle={tGames("dashboardSubtitle")}
             icon={Gamepad2}
             iconClassName="border-red-500/30 bg-red-500/12 text-red-800 dark:text-red-200"
           />

@@ -3,7 +3,13 @@
 import { useEffect, useRef } from "react";
 import { useTranslations } from "next-intl";
 import { toast } from "@/components/ui/toast";
-import { NRG } from "@/lib/gamification/rules";
+import { WORKSHOP_PATH } from "@/lib/appPaths";
+import { showBrowserNotification } from "@/lib/browserNotification";
+import { istanbulParts, NRG } from "@/lib/gamification/rules";
+import {
+  dismissNotificationsOfType,
+  ensureNotification,
+} from "@/lib/notificationsStorage";
 import { useAuthStore } from "@/store/authStore";
 import { useNrgStore } from "@/store/nrgStore";
 import { NrgPills } from "@/components/features/nrg/NrgPills";
@@ -15,6 +21,7 @@ const IDLE_LIMIT_MS = 120_000;
 export function NrgStatus() {
   const g = useTranslations("Gamification");
   const authStatus = useAuthStore((s) => s.status);
+  const userId = useAuthStore((s) => s.user?.id);
   const data = useNrgStore((s) => s.data);
   const dialogOpen = useNrgStore((s) => s.dialogOpen);
   const requiredNrg = useNrgStore((s) => s.requiredNrg);
@@ -23,6 +30,37 @@ export function NrgStatus() {
   const lastInput = useRef(Date.now());
   const lastJetonsEarned = useRef<number | undefined>(undefined);
   const jetonsEarned = data?.jetonsEarned;
+  const collectsToday = data?.collectsToday;
+  const canCollect =
+    data !== undefined && data.pendingCollects > 0 && data.nrg < data.nrgMax;
+
+  useEffect(() => {
+    if (!userId || collectsToday === undefined) {
+      return;
+    }
+    if (!canCollect) {
+      dismissNotificationsOfType("nrg_ready");
+      return;
+    }
+    const now = new Date();
+    const id = `nrg-ready-${userId}-${istanbulParts(now).dayKey}-${collectsToday}`;
+    dismissNotificationsOfType("nrg_ready", id);
+    const notification = {
+      id,
+      type: "nrg_ready" as const,
+      title: g("nrg.readyNotificationTitle"),
+      body: g("nrg.readyNotificationBody"),
+      href: WORKSHOP_PATH,
+      createdAt: now.toISOString(),
+      read: false,
+    };
+    const { created } = ensureNotification(notification);
+    if (created) {
+      showBrowserNotification(notification, () =>
+        useNrgStore.getState().setDialogOpen(true),
+      );
+    }
+  }, [canCollect, collectsToday, g, userId]);
 
   useEffect(() => {
     const previous = lastJetonsEarned.current;
@@ -104,7 +142,7 @@ export function NrgStatus() {
           g={g}
           data={data}
           requiredNrg={requiredNrg}
-          canCollect={data.pendingCollects > 0 && data.nrg < data.nrgMax}
+          canCollect={canCollect}
           canConvert={data.nrg >= NRG.PER_JETON}
           busy={busy}
           onCollect={() => void run("collect")}

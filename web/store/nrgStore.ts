@@ -30,6 +30,7 @@ export type NrgEntryResult = "ok" | "insufficient" | "error";
 type NrgStoreState = {
   data: GamificationState | undefined;
   receivedAt: number;
+  beatAt: number;
   dialogOpen: boolean;
   requiredNrg: number | null;
   busy: boolean;
@@ -49,6 +50,7 @@ type NrgStoreState = {
 
 let spendChain: Promise<void> = Promise.resolve();
 let pendingSpends = 0;
+let lastBeatAt = 0;
 
 function authToken(): string | null {
   return useAuthStore.getState().accessToken;
@@ -57,6 +59,7 @@ function authToken(): string | null {
 export const useNrgStore = create<NrgStoreState>((set, get) => ({
   data: undefined,
   receivedAt: 0,
+  beatAt: 0,
   dialogOpen: false,
   requiredNrg: null,
   busy: false,
@@ -65,11 +68,14 @@ export const useNrgStore = create<NrgStoreState>((set, get) => ({
   fetchState: async () => {
     const token = authToken();
     if (!token || pendingSpends > 0) return;
+    if (lastBeatAt === 0) lastBeatAt = Date.now();
     try {
       const data = await apiRequest<GamificationState>("/gamification/state", {
         accessToken: token,
       });
-      if (pendingSpends === 0) set({ data, receivedAt: Date.now() });
+      if (pendingSpends === 0) {
+        set({ data, receivedAt: Date.now(), beatAt: lastBeatAt });
+      }
     } catch {}
   },
   fetchNrg: () => get().fetchState(),
@@ -83,11 +89,13 @@ export const useNrgStore = create<NrgStoreState>((set, get) => ({
     ) {
       return;
     }
+    const startedAt = Date.now();
     try {
       await apiRequest<{ earned: number }>("/gamification/heartbeat", {
         method: "POST",
         accessToken: token,
       });
+      lastBeatAt = startedAt;
       await get().fetchState();
     } catch {}
   },
@@ -224,14 +232,17 @@ export const useNrgStore = create<NrgStoreState>((set, get) => ({
     return true;
   },
 
-  clear: () =>
+  clear: () => {
+    lastBeatAt = 0;
     set({
       data: undefined,
       receivedAt: 0,
+      beatAt: 0,
       dialogOpen: false,
       requiredNrg: null,
       busy: false,
-    }),
+    });
+  },
 }));
 
 export function ensureNrg(required: number): boolean {

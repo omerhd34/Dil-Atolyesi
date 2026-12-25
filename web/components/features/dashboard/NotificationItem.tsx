@@ -1,6 +1,14 @@
 "use client";
 
-import { BookOpen, CalendarClock, Dumbbell, Flame, X } from "lucide-react";
+import type { MouseEvent } from "react";
+import {
+  BookOpen,
+  CalendarClock,
+  Dumbbell,
+  Flame,
+  X,
+  Zap,
+} from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
@@ -9,12 +17,14 @@ import {
   type AppNotification,
   type AppNotificationType,
 } from "@/lib/notificationsStorage";
+import { useNrgStore } from "@/store/nrgStore";
 
 const NOTIFICATION_ICONS: Record<AppNotificationType, typeof BookOpen> = {
   learn_missed_day: BookOpen,
   streak_at_risk: Flame,
   study_break: CalendarClock,
   test_ready: Dumbbell,
+  nrg_ready: Zap,
 };
 
 type NotificationItemProps = {
@@ -40,7 +50,11 @@ export function NotificationItem({
   const Icon = NOTIFICATION_ICONS[item.type];
   const isPage = layout === "page";
 
-  function handleOpen() {
+  function handleOpen(event: MouseEvent<HTMLAnchorElement>) {
+    if (item.type === "nrg_ready") {
+      event.preventDefault();
+      useNrgStore.getState().setDialogOpen(true);
+    }
     onOpen();
   }
 

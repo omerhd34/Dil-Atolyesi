@@ -18,16 +18,13 @@ export function DashboardWelcomeHeader() {
   const displayName = user ? resolveUserDisplayName(user) : null;
 
   return (
-    <header className="dashboard-welcome-header flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+    <header className="dashboard-welcome-header flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
       <div className="min-w-0">
         <h1 className="page-title sm:text-[1.65rem]">
           {displayName
             ? t("homeWelcome", { name: displayName })
             : t("homeWelcomeGuest")}
         </h1>
-        <p className="page-subtitle dashboard-text-dim mt-1.5 font-medium">
-          {<BoldMessageText text={t("homeWelcomeSubtitle")} />}
-        </p>
       </div>
 
       {showStreak ? (

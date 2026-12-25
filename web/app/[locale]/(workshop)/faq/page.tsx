@@ -18,7 +18,6 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/Card";
-import { ACTIVE_VOCABULARY_WINDOW } from "@/lib/vocabularyAccess";
 import { LEARN_WORD_PERIOD_LIMIT } from "@/lib/vocabularyLimits";
 
 type PageProps = {
@@ -38,7 +37,6 @@ function FaqContent() {
   const tFaq = useTranslations("Faq");
 
   const messageValues = {
-    window: ACTIVE_VOCABULARY_WINDOW,
     limit: LEARN_WORD_PERIOD_LIMIT,
   };
 
@@ -48,7 +46,6 @@ function FaqContent() {
         id="faq-heading"
         title={t("title")}
         titleEn={t("titleEn")}
-        subtitle={t("description")}
         icon={CircleHelp}
         iconClassName="border-amber-500/30 bg-amber-500/12 text-amber-700 dark:text-amber-200"
       />

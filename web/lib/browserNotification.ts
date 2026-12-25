@@ -19,7 +19,10 @@ export async function requestBrowserNotificationPermission(): Promise<
   return Notification.requestPermission();
 }
 
-export function showBrowserNotification(notification: AppNotification): void {
+export function showBrowserNotification(
+  notification: AppNotification,
+  onOpen?: () => void,
+): void {
   if (typeof window === "undefined" || !("Notification" in window)) {
     return;
   }
@@ -37,6 +40,10 @@ export function showBrowserNotification(notification: AppNotification): void {
     browserNotification.onclick = () => {
       window.focus();
       browserNotification.close();
+      if (onOpen) {
+        onOpen();
+        return;
+      }
       window.location.assign(notification.href);
     };
   } catch {}
