@@ -1,0 +1,1 @@
+ALTER TABLE `User` ADD COLUMN `notifyStreakAtRisk` BOOLEAN NOT NULL DEFAULT true;

@@ -1,0 +1,1 @@
+ALTER TABLE `User` ADD COLUMN `notifyStudyBreak` BOOLEAN NOT NULL DEFAULT true;

@@ -47,6 +47,8 @@ enum PointsEventReason {
   WRITING_CORRECT_ANSWER
   SPEAKING_CORRECT_ANSWER
   ACHIEVEMENT_MILESTONE
+  GAME_COMPLETE
+  GAME_WIN
 }
 
 model User {
@@ -66,6 +68,7 @@ model User {
   vocabularyLearnLockedUntil    DateTime?
   vocabularyLearnLastSelectedAt DateTime?
   vocabularyLearnLastUnlockedAt DateTime?
+  vocabularyTestLastAnsweredAt  DateTime?
   refreshTokens                 RefreshToken[]
   emailVerificationTokens       EmailVerificationToken[]
   passwordResetTokens           PasswordResetToken[]
@@ -74,8 +77,11 @@ model User {
   streak                        Streak?
   pointsEvents                  PointsEvent[]
   notifyLearnMissedDay          Boolean                  @default(true)
+  notifyStreakAtRisk            Boolean                  @default(true)
+  notifyStudyBreak              Boolean                  @default(true)
   notifyTestReady               Boolean                  @default(true)
   notifyEmail                   Boolean                  @default(true)
+  reminderHour                  Int                      @default(13)
   locale                        String                   @default("tr") @db.VarChar(5)
   reminderEmailDeliveries       ReminderEmailDelivery[]
   nrg                           Int                      @default(50) @map("energy")
