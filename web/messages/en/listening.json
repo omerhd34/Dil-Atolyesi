@@ -24,7 +24,6 @@
   "sectionPassHint": "To pass the section, listen to the recording and answer the questions with at least {percent}% accuracy.",
   "studyRewardTitle": "Listen to the recording.",
   "studyRewardBody": "Listen to the recording and answer the questions below with **at least {percent}%** accuracy to earn **XP**.",
-  "remainingTime": "Time left: {time}",
   "studyRewardDoneTitle": "Recording and questions completed.",
   "studyRewardDoneBody": "The XP for this step has been added.",
   "studyRewardXp": "{count} XP",

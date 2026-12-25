@@ -24,7 +24,6 @@
   "sectionPassHint": "Bölümü geçmek için kaydı dinleyip soruları en az %{percent} doğrulukla cevapla.",
   "studyRewardTitle": "Kaydı dinle.",
   "studyRewardBody": "Kaydı dinleyip alttaki soruları **en az %{percent}** doğrulukla cevaplayınca **XP** kazanırsın.",
-  "remainingTime": "Kalan süre: {time}",
   "studyRewardDoneTitle": "Kayıt ve sorular tamamlandı.",
   "studyRewardDoneBody": "Bu adımın XP'si yazıldı.",
   "studyRewardXp": "{count} XP",

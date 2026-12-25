@@ -12,7 +12,7 @@
   "homeContinueHeroInfo": "The last section you studied, or the starting point, for each skill. Tap a row to go straight to that section.",
   "homeContinueSkillNotStarted": "Not started",
   "myPoints": "XP",
-  "myPointsInfo": "The XP you earn from Grammar section time, exercises, tests and the proficiency test; General Review; Vocabulary word tab time and exercises; the word test; and Reading, Listening, Writing and Speaking exercises adds up here. Repeating the same activity does not give extra XP.",
+  "myPointsInfo": "The XP you earn from Grammar exercises, tests and the proficiency test; General Review; Vocabulary word learning and exercises; the word test; and Reading, Listening, Writing and Speaking exercises and games adds up here. Repeating the same activity does not give extra XP.",
   "myPointsDailyHint": "XP you earned today",
   "myPointsWeeklyHint": "XP you earned this week",
   "myPointsMonthlyHint": "XP you earned this month",
@@ -210,22 +210,22 @@
   "skillLevelEmpty": "There is no content at this level yet.",
   "grammarLevels": {
     "A1": {
-      "blurb": "Alphabet and Pronunciation, Subject Pronouns, The Verb To Be, Possessive Adjectives, Possessive Pronouns, Articles, Singular and Plural Nouns, Expressing Possession, There Is and There Are, Countable and Uncountable Nouns, Quantifiers, Prepositions of Place, Prepositions of Time, Imperatives, Modals: Ability and Permission, Present Simple, Adverbs of Frequency, Basic Question Words, Object Pronouns, Adjectives, Adverbs, Possessive 's, Basic Conjunctions, Expressing Wants, Basic Sentence Structure, Basic Verb Forms"
+      "blurb": "Pronouns, the verb to be, present simple and basic sentences."
     },
     "A2": {
-      "blurb": "Present Continuous, Present Simple and Present Continuous, Stative Verbs, Past Simple, Past Forms of To Be, Regular and Irregular Verbs, Past Time Expressions, Future Simple, Be Going To, Comparing Future Forms, Ability and Permission, Obligation and Prohibition, Lack of Obligation, Advice, Possibility, Comparative Adjectives, Superlative Adjectives, Comparisons of Equality, Too and Enough, Adverbs of Manner, Indefinite Pronouns, Both, Either and Neither, Advanced Quantifiers, Prepositions of Movement, Gerunds and Infinitives, Verb Patterns, Zero Conditional, First Conditional, Basic Relative Clauses, Reflexive Pronouns, Past Habits, Basic Passive, Question Tags, Agreement and Similarity, Indirect Questions"
+      "blurb": "Present, past and future tenses, comparisons and basic conditionals."
     },
     "B1": {
-      "blurb": "Present Perfect, Present Perfect Time Expressions, Present Perfect and Past Simple, Present Perfect Continuous, Present Perfect Simple and Continuous, Past Continuous, Past Simple and Past Continuous, Past Perfect, Past Perfect and Past Simple, Future Continuous, Advanced Future Forms, Second Conditional, Third Conditional, Comparing Conditionals, Conditional Conjunctions, Modals of Deduction, Modal Perfect, Past Advice and Regret, Passive Voice, Active and Passive, Reported Speech, Reported Questions, Reported Commands and Requests, Reporting Verbs, Relative Clauses, Relative Pronouns, Gerund and Infinitive, Make, Let and Allow, Habit Structures, Wish, Having Something Done, Idiomatic Verbs, Phrasal Verbs, Linking Expressions, Contrast Structures, Degree and Emphasis, Emphatic Do, Question Word and Infinitive, -ed and -ing Adjectives"
+      "blurb": "Perfect tenses, conditionals, passive voice and reported speech."
     },
     "B2": {
-      "blurb": "Past Perfect Continuous, Future Perfect, Future Perfect Continuous, Future in the Past, Mixed Conditionals, Advanced Conditional Forms, Inverted Conditionals, Advanced Wish, If Only, Preference Structures, It's Time, Advanced Modals, Needn't Have and Didn't Need To, Advanced Modal Perfect, Advanced Passive Forms, Passive Reporting, Advanced Causatives, Advanced Reported Speech, Reduced Relative Clauses, Participle Clauses, Perfect Participle, Fronting, Ellipsis, Substitution, Advanced Question Tags, Complex Noun Phrases, Advanced Articles, Determiners, Advanced Quantifiers, Advanced Prepositions, Dependent Prepositions, Discourse Markers, Advanced Linking Expressions, Nominalization, Parallel Structures"
+      "blurb": "Mixed conditionals, advanced modals and passives, linkers and reduced clauses."
     },
     "C1": {
-      "blurb": "Advanced Tense and Aspect, Complex Perfect Forms, Advanced Future Forms, Advanced Modal Perfect, Modal Deduction, Inverted Conditionals, Implied Conditionals, Subjunctive, Mandative Subjunctive, Advanced Passive, Passive Infinitive and Gerund, Perfect Passive, Complex Reporting, Advanced Causatives, Advanced Relative Clauses, Participle Clauses, Absolute Participles, Reduced Adverbial Clauses, Advanced Infinitives, Perfect Gerund and Infinitive, Verb Complementation, Inversion, Cleft Sentences, Ellipsis and Substitution, Dislocation, Fronting, Nominalization, Noun Clauses, Adverbial Clauses, Concessive Structures, Advanced Conjunctions, Prepositional Phrases, Determiners, Articles, Cohesion, Punctuation"
+      "blurb": "Inversion and emphasis, the subjunctive and complex clauses."
     },
     "C2": {
-      "blurb": "Comprehensive Grammar Mastery, Nuances of Tense and Aspect, Subtle Differences Between Modals, Advanced Subjunctive, Complex Conditionals, Stylistic Inversion, Fronting and Focus, Emphatic Sentences, Embedded Clauses, Clause Reduction, Complex Participles, Absolute Constructions, Nominalization and Verbalization, Complex Syntax, Information Structure, Pragmatic Meaning, Implication and Presupposition, Ambiguity, Discourse Structures, Register and Style, Rhetoric, Irony and Satire, Idiomatic Language, Collocations, Lexical Precision, Punctuation and Style"
+      "blurb": "Subtle shades of meaning, style, rhetoric and idiomatic usage."
     }
   },
   "readingLevels": {
@@ -407,8 +407,8 @@
   "testCardReady": "{count, plural, one {# word is} other {# words are}} ready to practice.",
   "testCardCta": "Practice",
   "skillSectionSubtitle": "This section is not ready yet.",
-  "myNrgInfo": "Each answer costs 1 energy; games charge energy at the start of a round instead (15, or 20 for the 60-second game). You need enough energy to start an exercise or an exam. After 10 minutes of activity in the app, you get +100 energy with the Collect button; the timer restarts after you collect, and uncollected rewards do not add up. You can collect up to 100 times a day and hold up to 1000 energy.",
-  "myJetonInfo": "Earn tokens by converting 1000 energy into 1 token or through streak rewards.",
+  "myNrgInfo": "Each answer costs 1 energy; games charge energy at the start of a round instead (15). You need enough energy to start an exercise or an exam. After 10 minutes of activity in the app, you get +100 energy with the Collect button; the timer restarts after you collect, and uncollected rewards do not add up. You can collect up to 100 times a day and hold up to 1000 energy.",
+  "myJetonInfo": "Earn tokens by converting 1000 energy into 1 token, finishing the 4 daily tasks (+1), passing a section test (+1) or a proficiency test (+10) for the first time, and through streak and weekly ranking rewards.",
   "studiedTodayPracticeProgress": "{correct} / {total} correct",
   "testCardLocked": "Your word notebook has **{count}** {count, plural, one {word} other {words}}. Add **{remaining}** more to practice.",
   "knownWordsAddTitle": "Add a word you know",

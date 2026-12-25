@@ -23,7 +23,6 @@
   "studyRewardDoneTitle": "Questions completed.",
   "studyRewardDoneBody": "The XP for this step has been added.",
   "studyRewardXp": "{count} XP",
-  "remainingTime": "Time left: {time}",
   "sectionPassedHint": "You have completed this section.",
   "sectionPassedTitle": "Section completed",
   "practiceNeedListen": "To pass the section, you must also listen to the text.",

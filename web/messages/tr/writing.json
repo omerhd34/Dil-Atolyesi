@@ -25,7 +25,6 @@
   "studyRewardDoneTitle": "Sorular tamamlandı.",
   "studyRewardDoneBody": "Bu adımın XP'si yazıldı.",
   "studyRewardXp": "{count} XP",
-  "remainingTime": "Kalan süre: {time}",
   "sectionPassedHint": "Bu bölümü tamamladın.",
   "sectionPassedTitle": "Bölüm tamamlandı",
   "practiceNeedModel": "Bölümü geçmek için örnek mesajı da incelemelisin.",

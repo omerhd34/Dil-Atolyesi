@@ -36,7 +36,10 @@
     "note": "Jetonla avatar alır, sorularda ipucu açarsın (1 Jeton); XP'ye ve sıralamaya etkisi yoktur.",
     "details": "Ayrıntılar",
     "detailTitle": "Jeton ne işe yarar, nasıl kazanırım?",
-    "detailIntro": "Jetonlarla Dükkân'dan avatar ve Seri penceresinden **Seri Koruma** alırsın; sorularda ipucu açmak **1 Jeton** harcar. XP'ye ve sıralamaya etkisi yoktur. Jetonu çalışarak kazanırsın:"
+    "detailIntro": "Jetonlarla Dükkân'dan avatar ve Seri penceresinden **Seri Koruma** alırsın; sorularda ipucu açmak **1 Jeton** harcar. XP'ye ve sıralamaya etkisi yoktur. Jetonu çalışarak kazanırsın:",
+    "dailyTasks": "4 günlük görevi bitir",
+    "topicExam": "Bölüm sınavını ilk kez geç",
+    "levelExam": "Yeterlilik sınavını ilk kez geç"
   },
   "dailyTasks": {
     "label": "Günlük görevler"
@@ -44,5 +47,7 @@
   "xpHelp": {
     "title": "XP nasıl kazanırım?",
     "body": "Kelime Bilgisi bölümleri, Akademi dersleri, zaman alıştırmaları, oyunlar, TenselyTV bölümleri, Günün Kelimesi/Cümlesi ve yazma-konuşma pratiğinden **XP** kazanırsın. Aynı içeriği tekrar yapmak XP vermez (ilk tamamlamada verilir); amaç tekrar değil, ilerlemedir. Paneldeki **4 günlük görevin** hepsini bitirdiğin gün ayrıca **+200 XP** kazanırsın (günde bir kez). Gün içinde bazen **2× XP** dönemi açılır; o sırada kazandığın puan ikiye katlanır."
-  }
+  },
+  "jetonEarned": "+{count} Jeton kazandın!",
+  "jetonAmount": "+{count} Jeton"
 }

@@ -12,7 +12,7 @@
   "homeContinueHeroInfo": "Her beceri alanında kaldığın son bölüm veya başlangıç noktası. Satıra dokunarak doğrudan o bölüme gidersin.",
   "homeContinueSkillNotStarted": "Başlanmadı",
   "myPoints": "XP",
-  "myPointsInfo": "Dil bilgisinde bölüm süresi, alıştırma, test ve yeterlilik sınavı; Genel Tekrar; Kelime Bilgisi'nde kelime sekmesi süresi ve alıştırma; kelime sınavı; Okuma, Dinleme, Yazma ve Konuşma alıştırmalarından kazandığın XP burada toplanır. Aynı etkinliği tekrarlamak ek XP getirmez.",
+  "myPointsInfo": "Dil bilgisinde alıştırma, test ve yeterlilik sınavı; Genel Tekrar; Kelime Bilgisi'nde kelime öğrenme ve alıştırma; kelime sınavı; Okuma, Dinleme, Yazma ve Konuşma alıştırmalarından ve oyunlardan kazandığın XP burada toplanır. Aynı etkinliği tekrarlamak ek XP getirmez.",
   "myPointsDailyHint": "Bugün kazandığın XP",
   "myPointsWeeklyHint": "Bu hafta kazandığın XP",
   "myPointsMonthlyHint": "Bu ay kazandığın XP",
@@ -210,22 +210,22 @@
   "skillLevelEmpty": "Bu seviyede henüz içerik yok.",
   "grammarLevels": {
     "A1": {
-      "blurb": "Alfabe ve Ses Bilgisi, Özne Zamirleri, Olmak Fiili, İyelik Sıfatları, İyelik Zamirleri, Tanımlıklar, Tekil ve Çoğul İsimler, Sahiplik Bildirme, Varlık Bildirme, Sayılabilen ve Sayılamayan İsimler, Miktar Belirteçleri, Yer Edatları, Zaman Edatları, Emir Cümleleri, Kipler: Yapabilmek ve İzin, Geniş Zaman, Sıklık Zarfları, Temel Soru Kelimeleri, Nesne Zamirleri, Sıfatlar, Zarflar, İyelik Eki, Temel Bağlaçlar, İstek Bildirme, Temel Cümle Yapısı, Fiillerin Temel Biçimleri"
+      "blurb": "Zamirler, to be fiili, geniş zaman ve temel cümle kurma."
     },
     "A2": {
-      "blurb": "Şimdiki Zaman, Geniş Zaman ve Şimdiki Zaman, Durum Fiilleri, Di'li Geçmiş Zaman, Olmak Fiilinin Geçmiş Hâli, Düzenli ve Düzensiz Fiiller, Geçmiş Zaman İfadeleri, Gelecek Zaman, Be Going To, Gelecek Zaman Yapılarının Karşılaştırılması, Yetenek ve İzin, Zorunluluk ve Yasak, Zorunda Olmama, Tavsiye, Olasılık, Karşılaştırma Sıfatları, Üstünlük Sıfatları, Eşitlik Karşılaştırmaları, Fazlalık ve Yeterlilik, Durum Zarfları, Belirsiz Zamirler, Seçim ve Birliktelik Yapıları, İleri Miktar Belirteçleri, Hareket Edatları, Gerund ve Mastar, Fiil Kalıpları, Sıfırıncı Koşul, Birinci Koşul, Temel İlgi Cümlecikleri, Dönüşlü Zamirler, Geçmiş Alışkanlıklar, Temel Edilgen Yapı, Soru Eklentileri, Katılma ve Benzerlik, Dolaylı Sorular"
+      "blurb": "Şimdiki, geçmiş ve gelecek zaman, karşılaştırmalar ve temel koşul cümleleri."
     },
     "B1": {
-      "blurb": "Yakın Geçmiş Zaman, Present Perfect Zaman İfadeleri, Present Perfect ve Past Simple, Yakın Geçmişten Günümüze Süregelen Zaman, Present Perfect Simple ve Continuous, Geçmişte Devam Eden Zaman, Past Simple ve Past Continuous, Geçmişte Tamamlanmış Zaman, Past Perfect ve Past Simple, Gelecekte Devam Eden Zaman, İleri Gelecek Zaman Yapıları, İkinci Koşul, Üçüncü Koşul, Koşul Cümlelerinin Karşılaştırılması, Koşul Bağlaçları, Çıkarım Bildiren Modallar, Modal Perfect, Geçmişte Tavsiye ve Pişmanlık, Edilgen Yapı, Etken ve Edilgen, Dolaylı Anlatım, Dolaylı Sorular, Dolaylı Emir ve Rica, Aktarım Fiilleri, İlgi Cümlecikleri, İlgi Zamirleri, Gerund ve Infinitive, Yaptırma ve İzin, Alışkanlık Yapıları, Wish, Bir İşi Başkasına Yaptırma, Deyimsel Fiiller, Phrasal Verbs, Bağlayıcı İfadeler, Zıtlık Yapıları, Derece ve Vurgu, Vurgulu Do, Soru Kelimesi ve Infinitive, -ed ve -ing Sıfatları"
+      "blurb": "Perfect zamanlar, koşul cümleleri, edilgen yapı ve dolaylı anlatım."
     },
     "B2": {
-      "blurb": "Geçmişte Süreklilik Bildiren Zaman, Gelecekte Tamamlanmış Zaman, Gelecekte Süreklilik, Geçmişten Bakılan Gelecek, Karma Koşul Cümleleri, İleri Koşul Yapıları, Devrik Koşul, İleri Wish, Keşke, Tercih Yapıları, Zamanı Geldi Yapısı, İleri Modal Fiiller, Needn't Have ve Didn't Need To, İleri Modal Perfect, İleri Edilgen Yapılar, Edilgen Aktarım, İleri Ettirgen Yapılar, İleri Dolaylı Anlatım, Kısaltılmış İlgi Cümlecikleri, Participle Cümlecikleri, Perfect Participle, Öne Taşıma, Eksiltili Yapılar, İkame Yapıları, İleri Soru Eklentileri, Karmaşık İsim Öbekleri, İleri Artikel, Belirleyiciler, İleri Miktar Belirteçleri, İleri Edatlar, Bağımlı Edatlar, Söylem Belirteçleri, İleri Bağlayıcı İfadeler, İsimleştirme, Paralel Yapılar"
+      "blurb": "Karma koşullar, ileri modal ve edilgen yapılar, bağlaçlar ve kısaltmalar."
     },
     "C1": {
-      "blurb": "İleri Zaman ve Görünüş, Karmaşık Perfect Yapıları, İleri Gelecek Zaman, İleri Modal Perfect, Modal Çıkarım, Devrik Koşul, Örtük Koşul, Subjunctive, Mandative Subjunctive, İleri Edilgen, Edilgen Infinitive ve Gerund, Perfect Edilgen, Karmaşık Aktarım, İleri Ettirgen, İleri İlgi Cümlecikleri, Participle Cümlecikleri, Bağımsız Participle, Kısaltılmış Zarf Cümlecikleri, İleri Infinitive, Perfect Gerund ve Infinitive, Fiil Tamamlama, Devrik Yapılar, Cleft Cümleleri, Ellipsis ve Substitution, Dislocation, Fronting, İsimleştirme, İsim Cümlecikleri, Zarf Cümlecikleri, Taviz Yapıları, İleri Bağlaçlar, Edat Öbekleri, Belirleyiciler, Artikel, Bağdaşıklık, Noktalama"
+      "blurb": "Devrik ve vurgulu cümleler, subjunctive ve karmaşık cümlecikler."
     },
     "C2": {
-      "blurb": "Kapsamlı Dil Bilgisi Hâkimiyeti, Zaman ve Görünüş İncelikleri, Modal Fiillerin İnce Anlam Farkları, İleri Subjunctive, Karmaşık Koşul, Üslupsal Devrik Yapılar, Öne Taşıma ve Odaklama, Vurgu Cümleleri, İç İçe Cümlecikler, Cümlecik Kısaltmaları, Karmaşık Participle, Bağımsız Yapılar, İsimleştirme ve Fiilleştirme, Karmaşık Sözdizimi, Bilgi Yapısı, Edimbilimsel Anlam, İma ve Önvarsayım, Anlam Belirsizliği, Söylem Yapıları, Dil Düzeyi ve Üslup, Retorik, İroni ve Hiciv, Deyimsel Dil, Eşdizim Kalıpları, Sözcüksel Hassasiyet, Noktalama ve Üslup"
+      "blurb": "İnce anlam farkları, üslup, söz sanatları ve deyimsel kullanım."
     }
   },
   "readingLevels": {
@@ -407,8 +407,8 @@
   "testCardReady": "{count} kelime alıştırmaya hazır.",
   "testCardCta": "Alıştırma yap",
   "skillSectionSubtitle": "Bu bölüm henüz hazır değil.",
-  "myNrgInfo": "Her cevap 1 güç harcar; oyunlarda ise güç tur başında harcanır (15, 60 saniyelik oyunda 20). Alıştırmalara ve sınavlara başlamak için yeterli gücün olmalıdır. Uygulamada aktifken 10 dakika dolunca Topla butonu ile +100 güç alırsın; süre topladıktan sonra yeniden başlar, bekleyen hak birikmez. Günde en fazla 100 toplama yapılır ve en fazla 1000 güç biriktirebilirsin.",
-  "myJetonInfo": "Jeton; 1000 gücü 1 Jeton'a çevirerek veya seri ödülleriyle kazanılır.",
+  "myNrgInfo": "Her cevap 1 güç harcar; oyunlarda ise güç tur başında harcanır (15). Alıştırmalara ve sınavlara başlamak için yeterli gücün olmalıdır. Uygulamada aktifken 10 dakika dolunca Topla butonu ile +100 güç alırsın; süre topladıktan sonra yeniden başlar, bekleyen hak birikmez. Günde en fazla 100 toplama yapılır ve en fazla 1000 güç biriktirebilirsin.",
+  "myJetonInfo": "Jeton; 1000 gücü 1 Jeton'a çevirerek, 4 günlük görevi bitirerek (+1), bölüm sınavını (+1) ve yeterlilik sınavını (+10) ilk kez geçerek, seri ödülleriyle ve haftalık sıralamayla kazanılır.",
   "studiedTodayPracticeProgress": "{correct} / {total} doğru",
   "testCardLocked": "Kelime defterinde **{count}** kelime var. Alıştırma için **{remaining}** kelime daha eklemelisin.",
   "knownWordsAddTitle": "Bildiğin bir kelimeyi ekle",
