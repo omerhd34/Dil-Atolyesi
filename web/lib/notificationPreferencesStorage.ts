@@ -1,13 +1,21 @@
 export type NotificationPreferences = {
   learnMissedDay: boolean;
+  streakAtRisk: boolean;
+  studyBreak: boolean;
+  testReady: boolean;
   emailNotify: boolean;
   browserPush: boolean;
+  reminderHour: number;
 };
 
 import {
   clientStorageEvent,
   migrateLocalStorageKey,
 } from "@/lib/clientStorageKeys";
+import {
+  DEFAULT_REMINDER_HOUR,
+  isReminderHour,
+} from "@/lib/reminderEmailSchedule";
 
 const STORAGE_SUFFIX = "notification-preferences";
 export const NOTIFICATION_PREFERENCES_CHANGED_EVENT = clientStorageEvent(
@@ -16,8 +24,12 @@ export const NOTIFICATION_PREFERENCES_CHANGED_EVENT = clientStorageEvent(
 
 export const DEFAULT_NOTIFICATION_PREFERENCES: NotificationPreferences = {
   learnMissedDay: true,
+  streakAtRisk: true,
+  studyBreak: true,
+  testReady: true,
   emailNotify: true,
   browserPush: true,
+  reminderHour: DEFAULT_REMINDER_HOUR,
 };
 
 function canUseStorage(): boolean {
@@ -47,11 +59,26 @@ function mergeNotificationPreferences(
 
   return {
     learnMissedDay: partial.learnMissedDay,
+    streakAtRisk:
+      typeof partial.streakAtRisk === "boolean"
+        ? partial.streakAtRisk
+        : DEFAULT_NOTIFICATION_PREFERENCES.streakAtRisk,
+    studyBreak:
+      typeof partial.studyBreak === "boolean"
+        ? partial.studyBreak
+        : DEFAULT_NOTIFICATION_PREFERENCES.studyBreak,
+    testReady:
+      typeof partial.testReady === "boolean"
+        ? partial.testReady
+        : DEFAULT_NOTIFICATION_PREFERENCES.testReady,
     browserPush: partial.browserPush,
     emailNotify:
       typeof partial.emailNotify === "boolean"
         ? partial.emailNotify
         : DEFAULT_NOTIFICATION_PREFERENCES.emailNotify,
+    reminderHour: isReminderHour(partial.reminderHour)
+      ? partial.reminderHour
+      : DEFAULT_REMINDER_HOUR,
   };
 }
 
@@ -64,8 +91,12 @@ function isNotificationPreferences(
   const item = value as Record<string, unknown>;
   return (
     typeof item.learnMissedDay === "boolean" &&
+    typeof item.streakAtRisk === "boolean" &&
+    typeof item.studyBreak === "boolean" &&
+    typeof item.testReady === "boolean" &&
     typeof item.emailNotify === "boolean" &&
-    typeof item.browserPush === "boolean"
+    typeof item.browserPush === "boolean" &&
+    isReminderHour(item.reminderHour)
   );
 }
 

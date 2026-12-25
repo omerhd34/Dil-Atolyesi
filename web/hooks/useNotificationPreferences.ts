@@ -8,13 +8,18 @@ import {
   updateNotificationPreferences,
   type NotificationPreferences,
 } from "@/lib/notificationPreferencesStorage";
-import { savePreferencesToServer } from "@/lib/notificationPreferencesClient";
+import {
+  fetchServerPreferences,
+  savePreferencesToServer,
+} from "@/lib/notificationPreferencesClient";
 import { useAuthStore } from "@/store/authStore";
 
 let initialSyncDone = false;
+let serverSyncedUserId: string | null = null;
 
 export function useNotificationPreferences() {
   const accessToken = useAuthStore((state) => state.accessToken);
+  const userId = useAuthStore((state) => state.user?.id ?? null);
   const [preferences, setPreferences] = useState<NotificationPreferences>(
     DEFAULT_NOTIFICATION_PREFERENCES,
   );
@@ -47,12 +52,56 @@ export function useNotificationPreferences() {
     });
   }, [accessToken]);
 
+  useEffect(() => {
+    if (!accessToken || !userId || serverSyncedUserId === userId) {
+      return;
+    }
+    serverSyncedUserId = userId;
+    const before = readNotificationPreferences();
+    void fetchServerPreferences(accessToken).then((server) => {
+      if (serverSyncedUserId !== userId) {
+        return;
+      }
+      if (!server) {
+        serverSyncedUserId = null;
+        return;
+      }
+      const current = readNotificationPreferences();
+      updateNotificationPreferences({
+        ...(current.reminderHour === before.reminderHour && {
+          reminderHour: server.reminderHour,
+        }),
+        ...(current.streakAtRisk === before.streakAtRisk && {
+          streakAtRisk: server.streakAtRisk,
+        }),
+        ...(current.studyBreak === before.studyBreak && {
+          studyBreak: server.studyBreak,
+        }),
+        ...(current.testReady === before.testReady && {
+          testReady: server.testReady,
+        }),
+      });
+    });
+  }, [accessToken, userId]);
+
   function patchPreferences(patch: Partial<NotificationPreferences>) {
     const next = updateNotificationPreferences(patch);
     setPreferences(next);
     void savePreferencesToServer({
       learnMissedDay: next.learnMissedDay,
       emailNotify: next.emailNotify,
+      ...(patch.reminderHour !== undefined && {
+        reminderHour: patch.reminderHour,
+      }),
+      ...(patch.streakAtRisk !== undefined && {
+        streakAtRisk: patch.streakAtRisk,
+      }),
+      ...(patch.studyBreak !== undefined && {
+        studyBreak: patch.studyBreak,
+      }),
+      ...(patch.testReady !== undefined && {
+        testReady: patch.testReady,
+      }),
     });
     return next;
   }

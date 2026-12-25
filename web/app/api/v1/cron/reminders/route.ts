@@ -1,12 +1,15 @@
 import { NextResponse } from "next/server";
-import { getLearnMissedDayNoticeAtSlot } from "@/lib/learnMissedDay";
 import { formatLocalDateKey } from "@/lib/localDateTime";
 import {
-  getReminderEmailSlot,
-  isReminderEmailSlotId,
+  formatReminderHour,
+  isReminderHour,
   REMINDER_EMAIL_TIME_ZONE,
 } from "@/lib/reminderEmailSchedule";
 import { getPrisma } from "@/lib/server/prisma";
+import {
+  collectRemindersForUser,
+  REMINDER_USER_SELECT,
+} from "@/lib/server/notifications/collectReminders";
 import { sendUserReminderEmail } from "@/lib/server/notifications/sendReminderEmail";
 
 export async function GET(request: Request) {
@@ -21,85 +24,53 @@ export async function GET(request: Request) {
     return NextResponse.json({ error: "APP_URL missing" }, { status: 500 });
   }
 
-  const slotParam = new URL(request.url).searchParams.get("slot");
-  if (!slotParam || !isReminderEmailSlotId(slotParam)) {
+  const hourParam = new URL(request.url).searchParams.get("hour");
+  const hour = hourParam ? Number(hourParam) : null;
+  if (!isReminderHour(hour)) {
     return NextResponse.json(
-      { error: "slot query must be noon" },
+      { error: "hour query must be between 0 and 23" },
       { status: 400 },
     );
   }
 
-  const slot = getReminderEmailSlot(slotParam);
+  const slot = formatReminderHour(hour);
   const prisma = getPrisma();
   const nowMs = Date.now();
   const dateKey = formatLocalDateKey(new Date(nowMs), REMINDER_EMAIL_TIME_ZONE);
-  const dispatch = { dateKey, slot: slot.id };
+  const dispatch = { dateKey, slot };
 
   const users = await prisma.user.findMany({
     where: {
       emailVerifiedAt: { not: null },
       notifyEmail: true,
+      reminderHour: hour,
     },
-    select: {
-      id: true,
-      createdAt: true,
-      notifyLearnMissedDay: true,
-      vocabularyLearnLastSelectedAt: true,
-      vocabularyLearnLastUnlockedAt: true,
-      vocabularyLearnLockedUntil: true,
-    },
+    select: REMINDER_USER_SELECT,
   });
 
-  let sentLearnMissed = 0;
+  let sentEmails = 0;
+  let sentReminders = 0;
 
-  for (const u of users) {
+  for (const user of users) {
     try {
-      if (u.notifyLearnMissedDay) {
-        const lockedUntil =
-          u.vocabularyLearnLockedUntil &&
-          u.vocabularyLearnLockedUntil.getTime() > nowMs
-            ? u.vocabularyLearnLockedUntil.toISOString()
-            : null;
-
-        const notice = getLearnMissedDayNoticeAtSlot(
-          {
-            nowMs,
-            lastSelectedAt:
-              u.vocabularyLearnLastSelectedAt?.toISOString() ?? null,
-            learnUnlockedAt:
-              u.vocabularyLearnLastUnlockedAt?.toISOString() ?? null,
-            lockedUntil,
-            accountCreatedAt: u.createdAt.toISOString(),
-            timeZone: REMINDER_EMAIL_TIME_ZONE,
-          },
-          slot.hour,
-          slot.minute,
-          slot.id,
-        );
-
-        if (notice) {
-          const result = await sendUserReminderEmail(
-            u.id,
-            {
-              kind: "learn_missed_day",
-              notificationId: notice.id,
-            },
-            origin,
-            dispatch,
-          );
-          if (result.delivered) {
-            sentLearnMissed++;
-          }
-        }
+      const items = await collectRemindersForUser(user, hour, nowMs);
+      if (items.length === 0) {
+        continue;
+      }
+      const { delivered } = await sendUserReminderEmail(
+        user.id,
+        items,
+        origin,
+        dispatch,
+      );
+      if (delivered) {
+        sentEmails++;
+        sentReminders += items.length;
       }
     } catch (error) {
-      console.error("reminder failed", u.id, error);
+      console.error("reminder failed", user.id, error);
     }
   }
 
-  return NextResponse.json({
-    ok: true,
-    slot: slot.id,
-    sentLearnMissed,
-  });
+  return NextResponse.json({ ok: true, slot, sentEmails, sentReminders });
 }

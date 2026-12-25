@@ -77,7 +77,7 @@ export function getStartOfLocalDayMs(
     Number(get("second")),
   );
 
-  const offsetMs = asUtc - date.getTime();
+  const offsetMs = asUtc - Math.floor(date.getTime() / 1000) * 1000;
   const localMidnightAsUtc = Date.UTC(
     Number(get("year")),
     Number(get("month")) - 1,

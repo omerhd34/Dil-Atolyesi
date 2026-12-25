@@ -7,9 +7,6 @@ import {
 import { readNotifications } from "@/lib/notificationsStorage";
 import { LEARN_WORD_LOCK_MS } from "@/lib/vocabularyLimits";
 
-export const LEARN_MISSED_NOTIFY_HOUR = 13;
-export const LEARN_MISSED_NOTIFY_MINUTE = 0;
-
 export type LearnMissedDayInput = {
   nowMs: number;
   lastSelectedAt: string | null;
@@ -106,7 +103,6 @@ export function getLearnMissedDayNoticeAtSlot(
   input: LearnMissedDayInput,
   slotHour: number,
   slotMinute: number,
-  slotId?: string,
 ): LearnMissedDayNotice | null {
   if (input.lockedUntil) {
     return null;
@@ -150,9 +146,8 @@ export function getLearnMissedDayNoticeAtSlot(
   }
 
   const dateKey = formatLocalDateKey(new Date(notifyAtMs), timeZone);
-  const suffix = slotId ? `-${slotId}` : "";
   return {
-    id: `learn-missed-${dateKey}${suffix}`,
+    id: `learn-missed-${dateKey}`,
     anchorMs: anchor,
     notifyAtMs,
   };
@@ -160,10 +155,7 @@ export function getLearnMissedDayNoticeAtSlot(
 
 export function getLearnMissedDayNotice(
   input: LearnMissedDayInput,
+  hour: number,
 ): LearnMissedDayNotice | null {
-  return getLearnMissedDayNoticeAtSlot(
-    input,
-    LEARN_MISSED_NOTIFY_HOUR,
-    LEARN_MISSED_NOTIFY_MINUTE,
-  );
+  return getLearnMissedDayNoticeAtSlot(input, hour, 0);
 }

@@ -1,13 +1,21 @@
 "use client";
 
-import { BookOpen, X } from "lucide-react";
+import { BookOpen, CalendarClock, Dumbbell, Flame, X } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
 import {
   resolveNotificationHref,
   type AppNotification,
+  type AppNotificationType,
 } from "@/lib/notificationsStorage";
+
+const NOTIFICATION_ICONS: Record<AppNotificationType, typeof BookOpen> = {
+  learn_missed_day: BookOpen,
+  streak_at_risk: Flame,
+  study_break: CalendarClock,
+  test_ready: Dumbbell,
+};
 
 type NotificationItemProps = {
   item: AppNotification;
@@ -29,6 +37,7 @@ export function NotificationItem({
   onDismiss,
 }: NotificationItemProps) {
   const href = resolveNotificationHref(item.type, item.href);
+  const Icon = NOTIFICATION_ICONS[item.type];
   const isPage = layout === "page";
 
   function handleOpen() {
@@ -56,7 +65,7 @@ export function NotificationItem({
           )}
           aria-hidden
         >
-          <BookOpen className={isPage ? "size-5" : "size-4"} strokeWidth={1.75} />
+          <Icon className={isPage ? "size-5" : "size-4"} strokeWidth={1.75} />
           {!item.read ? (
             <span className="absolute -top-0.5 -right-0.5 size-2.5 rounded-full bg-sky-500 ring-2 ring-background" />
           ) : null}

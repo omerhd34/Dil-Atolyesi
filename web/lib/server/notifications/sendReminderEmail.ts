@@ -1,29 +1,35 @@
 import { getPathname } from "@/i18n/navigation";
 import { resolveAppLocale } from "@/lib/i18n/appLocale";
 import { AppError } from "@/lib/server/AppError";
-import { buildReminderEmail, sendMail } from "@/lib/server/mail";
+import {
+  buildReminderEmail,
+  sendMail,
+  type ReminderEmailItem,
+  type ReminderEmailKind,
+} from "@/lib/server/mail";
 import {
   recordReminderEmailDelivery,
   wasReminderEmailDelivered,
 } from "@/lib/server/notifications/reminderEmailDelivery";
 import { getPrisma } from "@/lib/server/prisma";
-import type { ReminderEmailSlotId } from "@/lib/reminderEmailSchedule";
-import type { SendNotificationEmailBody } from "@/validators/notifications.schema";
 import { runWithLocale } from "@/lib/server/requestLocale";
 import { serverT } from "@/lib/server/serverMessages";
 
-const REMINDER_PATHS: Record<SendNotificationEmailBody["kind"], string> = {
+const REMINDER_PATHS: Record<ReminderEmailKind, string> = {
   learn_missed_day: "/vocabulary",
+  streak_at_risk: "/dashboard",
+  study_break: "/dashboard",
+  test_ready: "/vocabulary/word-notebook/practice",
 };
 
 export type ReminderEmailDispatch = {
   dateKey: string;
-  slot: ReminderEmailSlotId;
+  slot: string;
 };
 
 export async function sendUserReminderEmail(
   userId: string,
-  input: SendNotificationEmailBody,
+  items: readonly ReminderEmailItem[],
   origin: string,
   dispatch: ReminderEmailDispatch,
 ): Promise<{ sent: true; delivered: boolean }> {
@@ -36,7 +42,6 @@ export async function sendUserReminderEmail(
       emailVerifiedAt: true,
       locale: true,
       notifyEmail: true,
-      notifyLearnMissedDay: true,
     },
   });
 
@@ -60,33 +65,22 @@ export async function sendUserReminderEmail(
     );
   }
 
-  if (input.kind === "learn_missed_day" && !user.notifyLearnMissedDay) {
-    throw new AppError(
-      serverT("notifications.emailDisabled"),
-      403,
-      "EMAIL_DISABLED",
-    );
-  }
-
-  if (
-    await wasReminderEmailDelivered(
-      userId,
-      input.kind,
-      dispatch.dateKey,
-      dispatch.slot,
-    )
-  ) {
+  if (await wasReminderEmailDelivered(userId, dispatch.dateKey)) {
     return { sent: true, delivered: false };
   }
 
   const locale = resolveAppLocale(user.locale);
-  const actionPath = getPathname({ href: REMINDER_PATHS[input.kind], locale });
-  const actionUrl = `${origin.replace(/\/$/, "")}${actionPath}`;
+  const baseUrl = origin.replace(/\/$/, "");
   const content = runWithLocale(locale, () =>
     buildReminderEmail({
       name: user.name,
-      kind: input.kind,
-      actionUrl,
+      items: items.map((item) => ({
+        ...item,
+        actionUrl: `${baseUrl}${getPathname({
+          href: REMINDER_PATHS[item.kind],
+          locale,
+        })}`,
+      })),
     }),
   );
 
@@ -97,7 +91,7 @@ export async function sendUserReminderEmail(
 
   await recordReminderEmailDelivery(
     userId,
-    input.kind,
+    items.map((item) => item.kind),
     dispatch.dateKey,
     dispatch.slot,
   );

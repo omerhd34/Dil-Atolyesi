@@ -1,23 +1,16 @@
 export const REMINDER_EMAIL_TIME_ZONE = "Europe/Istanbul";
 
-export const REMINDER_EMAIL_SLOTS = [
-  { id: "noon", hour: 13, minute: 0 },
-] as const;
+export const DEFAULT_REMINDER_HOUR = 13;
 
-export type ReminderEmailSlotId = (typeof REMINDER_EMAIL_SLOTS)[number]["id"];
+export const REMINDER_HOURS: readonly number[] = Array.from(
+  { length: 24 },
+  (_, hour) => hour,
+);
 
-export function isReminderEmailSlotId(
-  value: string,
-): value is ReminderEmailSlotId {
-  return REMINDER_EMAIL_SLOTS.some((slot) => slot.id === value);
+export function isReminderHour(value: unknown): value is number {
+  return typeof value === "number" && REMINDER_HOURS.includes(value);
 }
 
-export function getReminderEmailSlot(
-  slotId: ReminderEmailSlotId,
-): (typeof REMINDER_EMAIL_SLOTS)[number] {
-  const slot = REMINDER_EMAIL_SLOTS.find((item) => item.id === slotId);
-  if (!slot) {
-    throw new Error(`Unknown reminder email slot: ${slotId}`);
-  }
-  return slot;
+export function formatReminderHour(hour: number): string {
+  return `${String(hour).padStart(2, "0")}:00`;
 }

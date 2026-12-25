@@ -2,12 +2,21 @@ import {
   clientStorageEvent,
   migrateLocalStorageKey,
 } from "@/lib/clientStorageKeys";
+import { WORKSHOP_PATH } from "@/lib/appPaths";
 import {
   resolveLegacyWorkshopHref,
   WORKSHOP_VOCABULARY_PATH,
+  WORKSHOP_VOCABULARY_PRACTICE_PATH,
 } from "@/lib/workshopSectionRoutes";
 
-export type AppNotificationType = "learn_missed_day";
+const APP_NOTIFICATION_TYPES = [
+  "learn_missed_day",
+  "streak_at_risk",
+  "study_break",
+  "test_ready",
+] as const;
+
+export type AppNotificationType = (typeof APP_NOTIFICATION_TYPES)[number];
 
 export type AppNotification = {
   id: string;
@@ -27,6 +36,9 @@ export const NOTIFICATIONS_CHANGED_EVENT = clientStorageEvent(
 
 const NOTIFICATION_HREF_BY_TYPE: Record<AppNotificationType, string> = {
   learn_missed_day: WORKSHOP_VOCABULARY_PATH,
+  streak_at_risk: WORKSHOP_PATH,
+  study_break: WORKSHOP_PATH,
+  test_ready: WORKSHOP_VOCABULARY_PRACTICE_PATH,
 };
 
 export function resolveNotificationHref(
@@ -84,7 +96,7 @@ function isAppNotification(value: unknown): value is AppNotification {
   const item = value as Record<string, unknown>;
   return (
     typeof item.id === "string" &&
-    item.type === "learn_missed_day" &&
+    APP_NOTIFICATION_TYPES.some((type) => type === item.type) &&
     typeof item.title === "string" &&
     typeof item.body === "string" &&
     typeof item.href === "string" &&
@@ -145,16 +157,20 @@ function rememberDismissedId(id: string): void {
   rememberDismissedIds([id]);
 }
 
+export function isNotificationKnown(id: string): boolean {
+  return (
+    readNotifications().some((item) => item.id === id) ||
+    readDismissedIds().includes(id)
+  );
+}
+
 export function ensureNotification(notification: AppNotification): {
   notifications: AppNotification[];
   created: boolean;
 } {
   const normalized = normalizeNotification(notification);
   const current = readNotifications();
-  if (
-    current.some((item) => item.id === normalized.id) ||
-    readDismissedIds().includes(normalized.id)
-  ) {
+  if (isNotificationKnown(normalized.id)) {
     return { notifications: current, created: false };
   }
 
@@ -185,6 +201,17 @@ export function dismissNotification(id: string): AppNotification[] {
   const next = readNotifications().filter((item) => item.id !== id);
   writeNotifications(next);
   return next;
+}
+
+export function dismissNotificationsOfType(
+  type: AppNotificationType,
+  exceptId: string | null = null,
+): void {
+  for (const item of readNotifications()) {
+    if (item.type === type && item.id !== exceptId) {
+      dismissNotification(item.id);
+    }
+  }
 }
 
 export function dismissAllNotifications(): AppNotification[] {

@@ -1,8 +1,100 @@
 {
   "crons": [
     {
-      "path": "/api/v1/cron/reminders?slot=noon",
+      "path": "/api/v1/cron/reminders?hour=0",
+      "schedule": "0 21 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=1",
+      "schedule": "0 22 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=2",
+      "schedule": "0 23 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=3",
+      "schedule": "0 0 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=4",
+      "schedule": "0 1 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=5",
+      "schedule": "0 2 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=6",
+      "schedule": "0 3 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=7",
+      "schedule": "0 4 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=8",
+      "schedule": "0 5 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=9",
+      "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=10",
+      "schedule": "0 7 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=11",
+      "schedule": "0 8 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=12",
+      "schedule": "0 9 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=13",
       "schedule": "0 10 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=14",
+      "schedule": "0 11 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=15",
+      "schedule": "0 12 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=16",
+      "schedule": "0 13 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=17",
+      "schedule": "0 14 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=18",
+      "schedule": "0 15 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=19",
+      "schedule": "0 16 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=20",
+      "schedule": "0 17 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=21",
+      "schedule": "0 18 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=22",
+      "schedule": "0 19 * * *"
+    },
+    {
+      "path": "/api/v1/cron/reminders?hour=23",
+      "schedule": "0 20 * * *"
     }
   ]
 }

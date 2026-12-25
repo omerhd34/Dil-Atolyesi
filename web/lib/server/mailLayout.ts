@@ -12,15 +12,23 @@ export function escapeHtml(text: string): string {
     .replaceAll('"', "&quot;");
 }
 
+export type TransactionalEmailSection = {
+  heading: string;
+  text: string;
+  actionUrl: string;
+  buttonLabel: string;
+};
+
 export type TransactionalEmailContent = {
   preheader?: string;
   eyebrow?: string;
   heading: string;
   greeting: string;
   paragraphs: string[];
-  actionUrl: string;
-  buttonLabel: string;
+  actionUrl?: string;
+  buttonLabel?: string;
   linkFallback?: boolean;
+  sections?: TransactionalEmailSection[];
   footerNotes: string[];
 };
 
@@ -58,12 +66,37 @@ export function buildTransactionalEmailHtml(
         `<p style="margin:0 0 16px;font-size:16px;line-height:1.6;color:${COLORS.body};">${escapeHtml(p)}</p>`,
     )
     .join("");
-  const actionUrl = escapeHtml(content.actionUrl);
-  const buttonLabel = escapeHtml(content.buttonLabel);
+  const actionUrl = escapeHtml(content.actionUrl ?? "");
+  const buttonLabel = escapeHtml(content.buttonLabel ?? "");
   const footerNotes = content.footerNotes
     .map(
       (note) =>
         `<p style="margin:0 0 8px;font-size:12px;line-height:1.55;color:${COLORS.faint};">${escapeHtml(note)}</p>`,
+    )
+    .join("");
+
+  const action =
+    actionUrl && buttonLabel
+      ? `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:8px 0 28px;">
+                  <tr>
+                    <td align="center">
+                      <a href="${actionUrl}" style="display:inline-block;background:${COLORS.accent};color:#ffffff;text-decoration:none;font-weight:600;font-size:15px;line-height:1;padding:14px 28px;border-radius:12px;box-shadow:0 4px 14px rgba(2,132,199,0.35);">${buttonLabel}</a>
+                    </td>
+                  </tr>
+                </table>`
+      : "";
+  const sections = (content.sections ?? [])
+    .map(
+      (section) =>
+        `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 14px;background:${COLORS.linkBoxBg};border:1px solid ${COLORS.cardBorder};border-radius:14px;">
+        <tr>
+          <td style="padding:18px 20px;">
+            <h2 style="margin:0 0 6px;font-size:17px;line-height:1.35;font-weight:700;color:${COLORS.brand};">${escapeHtml(section.heading)}</h2>
+            <p style="margin:0 0 14px;font-size:14px;line-height:1.55;color:${COLORS.body};">${escapeHtml(section.text)}</p>
+            <a href="${escapeHtml(section.actionUrl)}" style="display:inline-block;background:${COLORS.accent};color:#ffffff;text-decoration:none;font-weight:600;font-size:14px;line-height:1;padding:11px 20px;border-radius:10px;">${escapeHtml(section.buttonLabel)}</a>
+          </td>
+        </tr>
+      </table>`,
     )
     .join("");
 
@@ -119,13 +152,8 @@ export function buildTransactionalEmailHtml(
                 <h1 style="margin:0 0 18px;font-size:24px;line-height:1.25;font-weight:700;color:${COLORS.brand};letter-spacing:-0.02em;">${heading}</h1>
                 <p style="margin:0 0 16px;font-size:16px;line-height:1.5;color:${COLORS.brandMuted};">${greeting}</p>
                 ${paragraphs}
-                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:8px 0 28px;">
-                  <tr>
-                    <td align="center">
-                      <a href="${actionUrl}" style="display:inline-block;background:${COLORS.accent};color:#ffffff;text-decoration:none;font-weight:600;font-size:15px;line-height:1;padding:14px 28px;border-radius:12px;box-shadow:0 4px 14px rgba(2,132,199,0.35);">${buttonLabel}</a>
-                    </td>
-                  </tr>
-                </table>
+                ${sections}
+                ${action}
                 ${linkFallback}
               </td>
             </tr>

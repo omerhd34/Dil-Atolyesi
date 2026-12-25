@@ -10,6 +10,7 @@ import {
   markLearnMissedNotified,
   wasLearnMissedNotifiedToday,
 } from "@/lib/learnMissedDay";
+import { readNotificationPreferences } from "@/lib/notificationPreferencesStorage";
 import { ensureNotification } from "@/lib/notificationsStorage";
 import { useVocabularyLearnQuotaQuery } from "@/store/api";
 import { useAuthStore } from "@/store/authStore";
@@ -54,13 +55,16 @@ export function LearnMissedDayNotificationWatcher() {
         return;
       }
 
-      const notice = getLearnMissedDayNotice({
-        nowMs,
-        lastSelectedAt: quota.lastLearnSelectedAt ?? null,
-        learnUnlockedAt: quota.learnUnlockedAt ?? null,
-        lockedUntil: quota.lockedUntil,
-        accountCreatedAt: user.createdAt,
-      });
+      const notice = getLearnMissedDayNotice(
+        {
+          nowMs,
+          lastSelectedAt: quota.lastLearnSelectedAt ?? null,
+          learnUnlockedAt: quota.learnUnlockedAt ?? null,
+          lockedUntil: quota.lockedUntil,
+          accountCreatedAt: user.createdAt,
+        },
+        readNotificationPreferences().reminderHour,
+      );
 
       if (!notice) {
         return;

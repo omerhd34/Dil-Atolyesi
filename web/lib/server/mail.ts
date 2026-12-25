@@ -88,40 +88,97 @@ export function buildVerificationEmail(params: {
   return { subject, html, text };
 }
 
-export type ReminderEmailKind = "learn_missed_day";
+export type ReminderEmailKind =
+  | "learn_missed_day"
+  | "streak_at_risk"
+  | "study_break"
+  | "test_ready";
+
+export type ReminderEmailItem = {
+  kind: ReminderEmailKind;
+  values: Record<string, number>;
+};
+
+const REMINDER_MESSAGE_KEYS: Record<ReminderEmailKind, string> = {
+  learn_missed_day: "mail.reminder.learnMissedDay",
+  streak_at_risk: "mail.reminder.streakAtRisk",
+  study_break: "mail.reminder.studyBreak",
+  test_ready: "mail.reminder.testReady",
+};
 
 export function buildReminderEmail(params: {
   name: string | null;
-  kind: ReminderEmailKind;
-  actionUrl: string;
+  items: ReadonlyArray<ReminderEmailItem & { actionUrl: string }>;
 }): { subject: string; html: string; text: string } {
   const greeting = mailGreeting(params.name);
   const settingsHint = serverT("mail.reminder.settingsHint");
-
-  const key = "mail.reminder.learnMissedDay";
-
-  const subject = serverT(`${key}.subject`, { brand: BRAND_NAME });
-  const heading = serverT(`${key}.heading`);
-  const lead = serverT(`${key}.lead`);
-  const buttonLabel = serverT(`${key}.button`);
-
-  const text = [greeting, "", lead, params.actionUrl, "", settingsHint].join(
-    "\n",
-  );
-
-  const html = buildTransactionalEmailHtml({
-    preheader: lead,
-    eyebrow: serverT(`${key}.eyebrow`),
-    heading,
-    greeting,
-    paragraphs: [lead],
-    actionUrl: params.actionUrl,
-    buttonLabel,
-    linkFallback: true,
-    footerNotes: [settingsHint],
+  const sections = params.items.map((item) => {
+    const key = REMINDER_MESSAGE_KEYS[item.kind];
+    return {
+      eyebrow: serverT(`${key}.eyebrow`),
+      heading: serverT(`${key}.heading`, item.values),
+      text: serverT(`${key}.lead`, item.values),
+      buttonLabel: serverT(`${key}.button`),
+      actionUrl: item.actionUrl,
+    };
   });
 
-  return { subject, html, text };
+  const [first] = sections;
+  if (sections.length === 1 && first) {
+    return {
+      subject: `${BRAND_NAME} — ${first.heading}`,
+      text: [
+        greeting,
+        "",
+        first.text,
+        first.actionUrl,
+        "",
+        settingsHint,
+      ].join("\n"),
+      html: buildTransactionalEmailHtml({
+        preheader: first.text,
+        eyebrow: first.eyebrow,
+        heading: first.heading,
+        greeting,
+        paragraphs: [first.text],
+        actionUrl: first.actionUrl,
+        buttonLabel: first.buttonLabel,
+        linkFallback: true,
+        footerNotes: [settingsHint],
+      }),
+    };
+  }
+
+  const heading = serverT("mail.reminder.combined.heading", {
+    count: sections.length,
+  });
+  const lead = serverT("mail.reminder.combined.lead");
+
+  return {
+    subject: `${BRAND_NAME} — ${heading}`,
+    text: [
+      greeting,
+      "",
+      lead,
+      "",
+      ...sections.flatMap((section) => [
+        section.heading,
+        section.text,
+        section.actionUrl,
+        "",
+      ]),
+      settingsHint,
+    ].join("\n"),
+    html: buildTransactionalEmailHtml({
+      preheader: sections.map((section) => section.heading).join(" "),
+      eyebrow: serverT("mail.reminder.combined.eyebrow"),
+      heading,
+      greeting,
+      paragraphs: [lead],
+      sections,
+      footerNotes: [settingsHint],
+    }),
+  };
 }
 
 export function buildPasswordResetEmail(params: {

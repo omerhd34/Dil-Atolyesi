@@ -2,11 +2,16 @@ import type { NotificationPreferences } from "@/lib/notificationPreferencesStora
 
 export type ServerNotificationPreferences = Pick<
   NotificationPreferences,
-  "learnMissedDay" | "emailNotify"
+  | "learnMissedDay"
+  | "streakAtRisk"
+  | "studyBreak"
+  | "testReady"
+  | "emailNotify"
+  | "reminderHour"
 >;
 
 export async function savePreferencesToServer(
-  body: ServerNotificationPreferences,
+  body: Partial<ServerNotificationPreferences>,
 ): Promise<void> {
   if (typeof window === "undefined") {
     return;
@@ -26,4 +31,18 @@ export async function savePreferencesToServer(
       accessToken: token,
     });
   } catch {}
+}
+
+export async function fetchServerPreferences(
+  accessToken: string,
+): Promise<ServerNotificationPreferences | null> {
+  const { apiRequest } = await import("@/lib/apiClient");
+  try {
+    return await apiRequest<ServerNotificationPreferences>(
+      "/notifications/preferences",
+      { accessToken },
+    );
+  } catch {
+    return null;
+  }
 }
