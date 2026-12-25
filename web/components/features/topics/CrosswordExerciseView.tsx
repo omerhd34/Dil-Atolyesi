@@ -38,13 +38,15 @@ import {
 import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
 import { useCorrectAnswerMetricAward } from "@/hooks/useCorrectAnswerMetricAward";
 import { cn } from "@/lib/utils";
-import { trySpendNrg } from "@/store/nrgStore";
+import { ensureNrg, trySpendNrg } from "@/store/nrgStore";
+import { requiredNrgForQuestions } from "@/lib/gamification/rules";
+import { totalCrosswordClueCount } from "@/lib/exerciseTypeProgress";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type CrosswordExerciseViewProps = {
   exercises: CrosswordExercise[];
   onComplete?: ExerciseOnComplete;
-  onRestart?: () => void;
+  onRestart?: () => void | boolean;
   onProgress?: (percent: number) => void;
   draftKey?: string | null;
   progressShare?: number;
@@ -496,6 +498,13 @@ export function CrosswordExerciseView({
         ) : null}
         <ExerciseFinishedActions
           onRetry={() => {
+            if (
+              !ensureNrg(
+                requiredNrgForQuestions(totalCrosswordClueCount(exercises)),
+              )
+            ) {
+              return;
+            }
             completionRecorded.current = false;
             resetAll();
           }}
@@ -717,7 +726,9 @@ export function CrosswordExerciseView({
             variant="outline"
             className="gap-2"
             onClick={() => {
-              onRestart?.();
+              if (onRestart?.() === false) {
+                return;
+              }
               resetAll();
             }}
           >

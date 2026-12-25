@@ -2,6 +2,8 @@
 
 import { ReadingExerciseSection } from "@/components/features/reading/ReadingExerciseSection";
 import { ReadingMultipleChoiceTest } from "@/components/features/reading/ReadingMultipleChoiceTest";
+import { NrgPracticeGate } from "@/components/features/nrg/NrgPracticeGate";
+import { flattenReadingExerciseBlock } from "@/lib/reading/flattenReadingExercises";
 import type { ReadingSection } from "@/data/readings/types";
 import { tryMarkReadingLevelPassed } from "@/lib/readingAccess";
 import { markReadingPracticeDone } from "@/lib/readingProgressStorage";
@@ -31,19 +33,23 @@ export function ReadingExercisesView({ section }: ReadingExercisesViewProps) {
 
   if (multipleChoice.length > 0) {
     return (
-      <ReadingMultipleChoiceTest
-        sectionId={section.id}
-        questions={multipleChoice}
-        onComplete={handleComplete}
-      />
+      <NrgPracticeGate questionCount={multipleChoice.length}>
+        <ReadingMultipleChoiceTest
+          sectionId={section.id}
+          questions={multipleChoice}
+          onComplete={handleComplete}
+        />
+      </NrgPracticeGate>
     );
   }
 
   return (
-    <ReadingExerciseSection
-      sectionId={section.id}
-      block={block}
-      onComplete={handleComplete}
-    />
+    <NrgPracticeGate questionCount={flattenReadingExerciseBlock(block).length}>
+      <ReadingExerciseSection
+        sectionId={section.id}
+        block={block}
+        onComplete={handleComplete}
+      />
+    </NrgPracticeGate>
   );
 }

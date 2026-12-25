@@ -81,6 +81,14 @@ import {
   totalCrosswordClueCount,
 } from "@/lib/exerciseTypeProgress";
 import { toTopicTestExercises } from "@/lib/topicExam";
+import { useNrgGate } from "@/hooks/useNrgGate";
+import {
+  NRG,
+  remainingNrgForSlots,
+  requiredNrgForLevelExam,
+  requiredNrgForQuestions,
+} from "@/lib/gamification/rules";
+import { ensureNrg } from "@/store/nrgStore";
 import { shuffleSeeded } from "@/lib/seededRandom";
 import { getNextLevel } from "@/lib/topicAccess";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
@@ -237,6 +245,7 @@ export function TopicExercisesView({
   typeDescOverrides,
   mixedPractice,
 }: TopicExercisesViewProps) {
+  const { checkRequirement } = useNrgGate();
   const t = useTranslations("Topic");
   const locale = resolveAppLocale(useLocale());
   const selectionKey = progressKey ?? topicId ?? null;
@@ -680,12 +689,13 @@ export function TopicExercisesView({
   );
 
   const restartLevelPart = useCallback(
-    (part: LevelExamPart) => {
-      if (!level) {
-        return;
+    (part: LevelExamPart, required: number): boolean => {
+      if (!level || !ensureNrg(required)) {
+        return false;
       }
       writeLevelExamPartProgress(level, part, { percent: 0, passed: false });
       setPassedLevelParts((current) => current.filter((item) => item !== part));
+      return true;
     },
     [level],
   );
@@ -705,6 +715,71 @@ export function TopicExercisesView({
       }) satisfies Record<ExerciseType, number>,
     [levelExamCrosswords, levelExamFillBlanks],
   );
+
+  function isLevelPartTouched(part: LevelExamPart): boolean {
+    return (
+      passedLevelParts.includes(part) || (levelPartPercents[part] ?? 0) > 0
+    );
+  }
+
+  function freshLevelPartNrg(part: LevelExamPart): number {
+    const otherPartTouched =
+      level !== undefined &&
+      getLevelExamParts(level).some(
+        (item) => item !== part && isLevelPartTouched(item),
+      );
+    return otherPartTouched
+      ? requiredNrgForQuestions(levelExamCounts[part])
+      : requiredNrgForLevelExam(levelExamCounts[part]);
+  }
+
+  function levelPartNrg(part: LevelExamPart): number {
+    if (!isLevelPartTouched(part)) {
+      return freshLevelPartNrg(part);
+    }
+    if (part === "crossword") {
+      return passedLevelParts.includes(part) ? 0 : NRG.PER_ANSWER;
+    }
+    return remainingNrgForSlots(
+      levelExamCounts[part],
+      readLinearSession(`level:${level}:${part}`)?.slots,
+    );
+  }
+
+  function practiceNrg(type: ExerciseType): number {
+    if (type === "crossword") {
+      const percent = typeProgress?.crossword ?? 0;
+      if (percent >= 100) {
+        return 0;
+      }
+      return percent > 0
+        ? NRG.PER_ANSWER
+        : requiredNrgForQuestions(counts.crossword);
+    }
+    const sessionKey =
+      type === "mixed" ? mixedSessionKey : `${selectionKey}:${type}`;
+    return remainingNrgForSlots(
+      counts[type],
+      sessionKey ? readLinearSession(sessionKey)?.slots : undefined,
+    );
+  }
+
+  function practiceNrgByType(): Partial<Record<ExerciseType, number>> {
+    return Object.fromEntries(
+      (Object.keys(counts) as ExerciseType[]).map((type) => [
+        type,
+        practiceNrg(type),
+      ]),
+    );
+  }
+
+  function selectExercise(type: ExerciseType) {
+    void checkRequirement(practiceNrg(type)).then((ok) => {
+      if (ok) {
+        beginExerciseSession(type);
+      }
+    });
+  }
 
   function tryFinalizeLevelExam(nextPassed: LevelExamPart[]) {
     if (!level) {
@@ -751,6 +826,9 @@ export function TopicExercisesView({
 
   function retryCurrentLevelPart() {
     if (!level || !levelExamSelected) {
+      return;
+    }
+    if (!ensureNrg(freshLevelPartNrg(levelExamSelected))) {
       return;
     }
     setLevelPartOutcome(null);
@@ -861,9 +939,9 @@ export function TopicExercisesView({
     [topicId],
   );
 
-  function handleMixedPracticeRestart() {
-    if (!topicId) {
-      return;
+  function handleMixedPracticeRestart(): boolean {
+    if (!topicId || !ensureNrg(requiredNrgForQuestions(counts.mixed))) {
+      return false;
     }
     unmarkTopicExerciseTypeCompleted(topicId, "mixed");
     if (mixedSessionKey) {
@@ -877,6 +955,7 @@ export function TopicExercisesView({
       );
     }
     setSessionNonce((value) => value + 1);
+    return true;
   }
 
   const persistMixedPracticeSession = useCallback(
@@ -967,7 +1046,13 @@ export function TopicExercisesView({
     setSelectedType(null);
   }
 
-  function handleSessionRestart() {
+  function handleSessionRestart(): boolean {
+    if (
+      selectedType &&
+      !ensureNrg(requiredNrgForQuestions(counts[selectedType]))
+    ) {
+      return false;
+    }
     if (topicId && selectedType) {
       unmarkTopicExerciseTypeCompleted(topicId, selectedType);
     }
@@ -976,8 +1061,7 @@ export function TopicExercisesView({
     }
     onExerciseSessionStart?.(selectedType ?? undefined);
     if (selectedType === "mixed" && practiceMixed) {
-      handleMixedPracticeRestart();
-      return;
+      return handleMixedPracticeRestart();
     }
     if (selectionKey && selectedType) {
       clearLinearSession(`${selectionKey}:${selectedType}`);
@@ -994,6 +1078,7 @@ export function TopicExercisesView({
       }
     }
     setSessionNonce((value) => value + 1);
+    return true;
   }
 
   if (isExam && level) {
@@ -1065,12 +1150,21 @@ export function TopicExercisesView({
             }}
             title={t("levelExamChooseTitle")}
             subtitle={t("levelExamChooseSubtitle", examPassCopy)}
+            nrgByType={{
+              fill_blank: levelPartNrg("fill_blank"),
+              crossword: levelPartNrg("crossword"),
+            }}
             onSelect={(type) => {
               if (type !== "crossword" && type !== "fill_blank") {
                 return;
               }
-              setLevelPartOutcome(null);
-              setLevelExamSelected(type);
+              void checkRequirement(levelPartNrg(type)).then((ok) => {
+                if (!ok) {
+                  return;
+                }
+                setLevelPartOutcome(null);
+                setLevelExamSelected(type);
+              });
             }}
           />
         </div>
@@ -1153,7 +1247,9 @@ export function TopicExercisesView({
               exercises={levelExamCrosswords}
               draftKey={level ? `level:${level}:crossword` : null}
               onProgress={handleCrosswordProgress}
-              onRestart={() => restartLevelPart("crossword")}
+              onRestart={() =>
+                restartLevelPart("crossword", freshLevelPartNrg("crossword"))
+              }
               onComplete={(result) =>
                 handleLevelExamPartComplete("crossword", result)
               }
@@ -1178,7 +1274,9 @@ export function TopicExercisesView({
                   : undefined
               }
               onSessionChange={handleFillBlankSession}
-              onRestart={() => restartLevelPart("fill_blank")}
+              onRestart={() =>
+                restartLevelPart("fill_blank", freshLevelPartNrg("fill_blank"))
+              }
               onComplete={(result) =>
                 handleLevelExamPartComplete("fill_blank", result)
               }
@@ -1211,7 +1309,8 @@ export function TopicExercisesView({
           counts={counts}
           completedTypes={completedTypes}
           progressPercents={typeProgress}
-          onSelect={beginExerciseSession}
+          nrgByType={practiceNrgByType()}
+          onSelect={selectExercise}
           typeDescOverrides={typeDescOverrides}
           xpByType={exerciseXpByType}
         />
@@ -1292,6 +1391,9 @@ export function TopicExercisesView({
                 );
               }}
               onRestart={() => {
+                if (!ensureNrg(requiredNrgForQuestions(counts.matching))) {
+                  return false;
+                }
                 if (topicId) {
                   unmarkTopicExerciseTypeCompleted(topicId, "matching");
                 }
@@ -1300,6 +1402,7 @@ export function TopicExercisesView({
                   assignFreshExerciseOrder("matching");
                 }
                 setSessionNonce((value) => value + 1);
+                return true;
               }}
               onBackToTypes={backToExerciseTypePicker}
             />
@@ -1315,7 +1418,8 @@ export function TopicExercisesView({
         counts={counts}
         completedTypes={completedTypes}
         progressPercents={typeProgress}
-        onSelect={beginExerciseSession}
+        nrgByType={practiceNrgByType()}
+        onSelect={selectExercise}
         typeDescOverrides={typeDescOverrides}
         xpByType={exerciseXpByType}
       />

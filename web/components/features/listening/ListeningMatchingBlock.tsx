@@ -28,6 +28,7 @@ import { LessonSpeakButton } from "@/components/features/topics/LessonSpeakButto
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/Button";
 import { shuffleIndicesSeeded } from "@/lib/shuffleIndices";
+import { gameCardClass } from "@/components/features/games/shared/gameCardStyles";
 import { cn } from "@/lib/utils";
 import { trySpendNrg } from "@/store/nrgStore";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
@@ -35,6 +36,7 @@ import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ListeningMatchingBlockProps = {
   usesNrg?: boolean;
+  autoCheck?: boolean;
   question: ListeningMatchingQuestion;
   number?: number;
   titleVariant?: "section" | "prompt";
@@ -47,6 +49,7 @@ type ListeningMatchingBlockProps = {
   navTrailing?: ReactNode;
   leftListen?: boolean;
   showQuestionHeader?: boolean;
+  appearance?: "default" | "card";
   showInQuestionRetry?: boolean;
   wrongMatchHint?: string;
   initialSession?: MatchingBlockSessionState;
@@ -73,6 +76,8 @@ type PendingMatchSelection =
 
 export function ListeningMatchingBlock({
   usesNrg = true,
+  autoCheck = false,
+  appearance = "default",
   question,
   number,
   titleVariant,
@@ -119,8 +124,11 @@ export function ListeningMatchingBlock({
 
   const allAssigned = Object.keys(assignments).length === question.pairs.length;
 
-  function isPairCorrect(leftIndex: number): boolean {
-    const rightSlot = assignments[leftIndex];
+  function isPairCorrect(
+    leftIndex: number,
+    currentAssignments = assignments,
+  ): boolean {
+    const rightSlot = currentAssignments[leftIndex];
     if (rightSlot === undefined) {
       return false;
     }
@@ -203,20 +211,17 @@ export function ListeningMatchingBlock({
     if (takenBy !== null && takenBy !== leftIndex) {
       return;
     }
-    setAssignments((prev) => {
-      const next = { ...prev };
-      for (const [left, slot] of Object.entries(next)) {
-        if (Number(left) !== leftIndex && slot === rightSlot) {
-          delete next[Number(left)];
-        }
-      }
-      if (next[leftIndex] === rightSlot) {
-        delete next[leftIndex];
-      } else {
-        next[leftIndex] = rightSlot;
-      }
-      return next;
-    });
+    const next = { ...assignments };
+    if (next[leftIndex] === rightSlot) {
+      delete next[leftIndex];
+    } else {
+      next[leftIndex] = rightSlot;
+    }
+    setAssignments(next);
+
+    if (autoCheck && Object.keys(next).length === question.pairs.length) {
+      grade(next);
+    }
   }
 
   function handleLeftClick(index: number) {
@@ -280,14 +285,21 @@ export function ListeningMatchingBlock({
     if (usesNrg && !trySpendNrg()) {
       return;
     }
+    grade(assignments);
+  }
+
+  function grade(currentAssignments: Record<number, number>) {
     setRevealed(true);
     const correctLeftIndices = question.pairs
       .map((_, i) => i)
-      .filter((i) => isPairCorrect(i));
-    const correctPairs = correctLeftIndices.length;
+      .filter((i) => isPairCorrect(i, currentAssignments));
     if (!graded) {
       setGraded(true);
-      onGraded(correctPairs, question.pairs.length, correctLeftIndices);
+      onGraded(
+        correctLeftIndices.length,
+        question.pairs.length,
+        correctLeftIndices,
+      );
     }
   }
 
@@ -411,6 +423,7 @@ export function ListeningMatchingBlock({
             return (
               <Fragment key={`${question.id}-row-${rowIndex}`}>
                 <MatchPill
+                  appearance={appearance}
                   ref={(node) => {
                     leftRefs.current[leftIndex] = node;
                   }}
@@ -431,6 +444,7 @@ export function ListeningMatchingBlock({
                   onClick={() => handleLeftClick(leftIndex)}
                 />
                 <MatchPill
+                  appearance={appearance}
                   ref={(node) => {
                     rightRefs.current[rightSlot] = node;
                   }}
@@ -438,7 +452,10 @@ export function ListeningMatchingBlock({
                   label={rightLabel}
                   badge={revealed ? undefined : (rightBadge ?? undefined)}
                   disabled={revealed}
-                  selected={rightPending || (rightTarget && !rightPaired)}
+                  selected={
+                    rightPending ||
+                    (appearance === "default" && rightTarget && !rightPaired)
+                  }
                   paired={rightPaired && !revealed}
                   targetable={rightTarget && !rightPaired}
                   correct={rightCorrect}
@@ -489,7 +506,7 @@ export function ListeningMatchingBlock({
           )}
         >
           {navTrailing}
-          {!revealed ? (
+          {!revealed && !autoCheck ? (
             <ExerciseCheckButton
               type="button"
               disabled={!allAssigned}
@@ -499,7 +516,7 @@ export function ListeningMatchingBlock({
               <ListChecks className="size-4" aria-hidden />
               {<BoldMessageText text={t("checkMatches")} />}
             </ExerciseCheckButton>
-          ) : !allCorrect && showInQuestionRetry ? (
+          ) : revealed && !allCorrect && showInQuestionRetry ? (
             <Button
               type="button"
               variant="outline"
@@ -520,6 +537,7 @@ export function ListeningMatchingBlock({
 }
 
 type MatchPillProps = {
+  appearance: "default" | "card";
   side: "left" | "right";
   label: string;
   listenText?: string;
@@ -538,6 +556,7 @@ type MatchPillProps = {
 function matchPillSurfaceClass(
   props: Pick<
     MatchPillProps,
+    | "appearance"
     | "side"
     | "disabled"
     | "selected"
@@ -551,6 +570,7 @@ function matchPillSurfaceClass(
   listenable: boolean,
 ) {
   const {
+    appearance,
     side,
     disabled,
     selected,
@@ -561,6 +581,26 @@ function matchPillSurfaceClass(
     dimmed,
     clickable,
   } = props;
+
+  if (appearance === "card") {
+    const state = correct
+      ? "correct"
+      : wrong
+        ? "wrong"
+        : selected || paired
+          ? "selected"
+          : "idle";
+    return cn(
+      gameCardClass(state, clickable && !disabled),
+      "relative flex min-h-16 w-full items-center justify-center px-4 py-3 text-center text-base leading-snug sm:text-[17px]",
+      targetable && !selected && "ring-2 ring-sky-500/30",
+      dimmed && !disabled && "opacity-50",
+      correct &&
+        "reading-test-pop z-20 motion-safe:animate-[reading-option-pop_0.45s_ease-out]",
+      wrong &&
+        "reading-test-shake z-20 motion-safe:animate-[reading-option-shake_0.45s_ease-in-out]",
+    );
+  }
 
   return cn(
     "relative flex min-h-16 w-full items-center rounded-full border text-center text-sm font-medium leading-snug shadow-sm backdrop-blur-sm transition-[transform,opacity,box-shadow,border-color] duration-300 ease-out",
@@ -628,6 +668,7 @@ function MatchPillBadges({
 
 const MatchPill = forwardRef<HTMLElement, MatchPillProps>(function MatchPill(
   {
+    appearance,
     side,
     label,
     listenText,
@@ -645,6 +686,7 @@ const MatchPill = forwardRef<HTMLElement, MatchPillProps>(function MatchPill(
   ref,
 ) {
   const surfaceProps = {
+    appearance,
     side,
     disabled,
     selected,

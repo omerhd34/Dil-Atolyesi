@@ -39,6 +39,8 @@ import { didPassExamScore, EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { awardSpeakingPracticePart } from "@/lib/speakingProgressStorage";
 import { recordSpeakingCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
 import { trySpendNrg } from "@/store/nrgStore";
+import { useNrgGate } from "@/hooks/useNrgGate";
+import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
@@ -71,6 +73,7 @@ export function SpeakingPracticeTest({
   onPracticeReset,
 }: SpeakingPracticeTestProps) {
   const t = useTranslations("Speaking");
+  const { checkRequirement } = useNrgGate();
   const router = useRouter();
   const pathname = usePathname();
   const anagram = block.anagram ?? [];
@@ -134,11 +137,13 @@ export function SpeakingPracticeTest({
   const sectionComplete = passed && modelViewed;
 
   useEffect(() => {
-    if (!allDone) {
-      return;
+    if (allDone) {
+      setSummaryOpen(true);
     }
-    setSummaryOpen(true);
-    if (completionSentRef.current) {
+  }, [allDone]);
+
+  useEffect(() => {
+    if (!allDone || completionSentRef.current) {
       return;
     }
     completionSentRef.current = true;
@@ -411,6 +416,17 @@ export function SpeakingPracticeTest({
     });
   }
 
+  const nrgByPart: Record<SpeakingExercisePart, number> = {
+    wheel: requiredNrgForQuestions(exerciseCounts.wheel - wheelDone.size),
+    openBox: requiredNrgForQuestions(exerciseCounts.openBox - boxDone.size),
+    randomCards: requiredNrgForQuestions(
+      exerciseCounts.randomCards - cardsDone.size,
+    ),
+    anagram: requiredNrgForQuestions(
+      anagramScores.filter((score) => score === null).length,
+    ),
+  };
+
   const activePart = selectedPart
     ? practicePartConfigs.find((part) => part.key === selectedPart)
     : null;
@@ -423,7 +439,12 @@ export function SpeakingPracticeTest({
           counts={exerciseCounts}
           progressPercents={progressPercents}
           xp={SPEAKING_PRACTICE_COMPLETE_XP}
-          onSelect={setSelectedPart}
+          nrgByPart={nrgByPart}
+          onSelect={(part) => {
+            void checkRequirement(nrgByPart[part]).then((ok) => {
+              if (ok) setSelectedPart(part);
+            });
+          }}
         />
       ) : activePart ? (
         <div className="space-y-4">

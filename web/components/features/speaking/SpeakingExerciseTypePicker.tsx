@@ -11,6 +11,7 @@ import {
   Sparkles,
   SpellCheck,
 } from "lucide-react";
+import { NrgAmountTag } from "@/components/features/nrg/NrgAmountTag";
 import { Badge } from "@/components/ui/Badge";
 import { cn } from "@/lib/utils";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
@@ -25,6 +26,7 @@ type SpeakingExerciseTypePickerProps = {
   available: SpeakingExercisePart[];
   counts: Partial<Record<SpeakingExercisePart, number>>;
   progressPercents: Partial<Record<SpeakingExercisePart, number>>;
+  nrgByPart: Partial<Record<SpeakingExercisePart, number>>;
   xp: number;
   onSelect: (part: SpeakingExercisePart) => void;
 };
@@ -69,6 +71,7 @@ export function SpeakingExerciseTypePicker({
   available,
   counts,
   progressPercents,
+  nrgByPart,
   xp,
   onSelect,
 }: SpeakingExerciseTypePickerProps) {
@@ -154,6 +157,7 @@ export function SpeakingExerciseTypePicker({
                     {<BoldMessageText text={t(descKey)} />}
                   </span>
                 </span>
+                <NrgAmountTag amount={nrgByPart[part]} />
                 <span className="mt-auto flex w-full items-center justify-between gap-3 pt-1">
                   <span className="text-xs text-brand-500 dark:text-brand-500">
                     {<BoldMessageText text={t("itemCount", { count })} />}

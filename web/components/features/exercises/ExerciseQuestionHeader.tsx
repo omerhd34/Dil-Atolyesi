@@ -5,6 +5,8 @@ import { useTranslations } from "next-intl";
 import { Lightbulb } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { LessonBoldText } from "@/components/features/topics/LessonBoldText";
+import { HintNoJetonNotice } from "@/components/features/exercises/HintNoJetonNotice";
+import { useHintPayment } from "@/hooks/useHintPayment";
 import { cn } from "@/lib/utils";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
@@ -34,16 +36,18 @@ export function ExerciseQuestionHeader({
   titleVariant = "section",
 }: ExerciseQuestionHeaderProps) {
   const t = useTranslations("Exercises");
+  const { payForHint, deniedKey } = useHintPayment();
   const [open, setOpen] = useState(false);
   const titleKey = typeof title === "string" ? title : null;
 
   useEffect(() => {
     setOpen(false);
-  }, [hint, number, titleKey]);
+  }, [hint, number, titleKey, headingId]);
 
   const hintText = hint?.trim() ?? "";
   const hasHint = hintText.length > 0;
   const hintVisible = showHint && hasHint;
+  const questionKey = [number, headingId, titleKey, hintText].join("|");
 
   const hasTitle = title != null && title !== "";
   const hasHeading = number !== undefined || hasTitle || headingAddon != null;
@@ -99,6 +103,9 @@ export function ExerciseQuestionHeader({
         {actions || hintVisible ? (
           <div className="flex shrink-0 flex-wrap items-start justify-end gap-2">
             {actions}
+            {hintVisible && !open && deniedKey === questionKey ? (
+              <HintNoJetonNotice className="max-w-56 sm:max-w-none" />
+            ) : null}
             {hintVisible ? (
               <Button
                 type="button"
@@ -108,7 +115,10 @@ export function ExerciseQuestionHeader({
                 aria-expanded={open}
                 onClick={(event) => {
                   event.stopPropagation();
-                  setOpen((value) => !value);
+                  if (!open && !payForHint(questionKey)) {
+                    return;
+                  }
+                  setOpen(!open);
                 }}
               >
                 <Lightbulb className="size-4" aria-hidden />

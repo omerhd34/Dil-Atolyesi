@@ -15,6 +15,8 @@ import type {
   SpeakingAnagramQuestion,
   SpeakingAnagramWord,
 } from "@/data/speakings/types";
+import { HintNoJetonNotice } from "@/components/features/exercises/HintNoJetonNotice";
+import { useHintPayment } from "@/hooks/useHintPayment";
 import { cn } from "@/lib/utils";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
@@ -82,6 +84,7 @@ export function SpeakingAnagramBlock({
   );
   const [revealed, setRevealed] = useState(false);
   const [speakingDone, setSpeakingDone] = useState(false);
+  const { payForHint, deniedKey } = useHintPayment();
   const [sentenceHintVisible, setSentenceHintVisible] = useState(false);
 
   const sentenceMeaningTr = question.speakWhenDoneTr?.trim() ?? "";
@@ -186,36 +189,46 @@ export function SpeakingAnagramBlock({
         className="space-y-0"
         actions={
           sentenceMeaningTr ? (
-            <Popover
-              open={sentenceHintVisible}
-              onOpenChange={setSentenceHintVisible}
-            >
-              <PopoverTrigger
-                type="button"
-                className={cn(
-                  "inline-flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-lg border transition-colors",
-                  sentenceHintVisible
-                    ? "border-amber-400/60 bg-amber-500/15 text-amber-700 dark:text-amber-300"
-                    : "border-border/60 bg-muted/30 text-brand-600 hover:border-amber-400/50 hover:bg-amber-500/10 dark:text-brand-400",
-                )}
-                aria-expanded={sentenceHintVisible}
-                aria-label={
-                  sentenceHintVisible
-                    ? t("anagramSentenceHintHide")
-                    : t("anagramSentenceHintShow")
-                }
+            <>
+              {deniedKey === sentenceMeaningTr ? (
+                <HintNoJetonNotice className="max-w-56 sm:max-w-none" />
+              ) : null}
+              <Popover
+                open={sentenceHintVisible}
+                onOpenChange={(open) => {
+                  if (open && !payForHint(sentenceMeaningTr)) {
+                    return;
+                  }
+                  setSentenceHintVisible(open);
+                }}
               >
-                <Lightbulb className="size-4" aria-hidden />
-              </PopoverTrigger>
-              <PopoverContent
-                side="bottom"
-                align="end"
-                sideOffset={8}
-                className="z-200 w-[min(18rem,calc(100vw-2rem))] rounded-xl border border-amber-300/50 bg-amber-50 p-3 text-sm leading-relaxed text-brand-900 shadow-lg ring-1 ring-amber-200/60 dark:border-amber-600/40 dark:bg-amber-950 dark:text-brand-100 dark:ring-amber-800/40"
-              >
-                <p>{sentenceMeaningTr}</p>
-              </PopoverContent>
-            </Popover>
+                <PopoverTrigger
+                  type="button"
+                  className={cn(
+                    "inline-flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-lg border transition-colors",
+                    sentenceHintVisible
+                      ? "border-amber-400/60 bg-amber-500/15 text-amber-700 dark:text-amber-300"
+                      : "border-border/60 bg-muted/30 text-brand-600 hover:border-amber-400/50 hover:bg-amber-500/10 dark:text-brand-400",
+                  )}
+                  aria-expanded={sentenceHintVisible}
+                  aria-label={
+                    sentenceHintVisible
+                      ? t("anagramSentenceHintHide")
+                      : t("anagramSentenceHintShow")
+                  }
+                >
+                  <Lightbulb className="size-4" aria-hidden />
+                </PopoverTrigger>
+                <PopoverContent
+                  side="bottom"
+                  align="end"
+                  sideOffset={8}
+                  className="z-200 w-[min(18rem,calc(100vw-2rem))] rounded-xl border border-amber-300/50 bg-amber-50 p-3 text-sm leading-relaxed text-brand-900 shadow-lg ring-1 ring-amber-200/60 dark:border-amber-600/40 dark:bg-amber-950 dark:text-brand-100 dark:ring-amber-800/40"
+                >
+                  <p>{sentenceMeaningTr}</p>
+                </PopoverContent>
+              </Popover>
+            </>
           ) : null
         }
       />
@@ -240,7 +253,8 @@ export function SpeakingAnagramBlock({
                   aria-label={t("anagramSlotsAria")}
                 >
                   {state.slots.map((slot, slotIndex) => (
-                    <Button variant="unstyled"
+                    <Button
+                      variant="unstyled"
                       key={`slot-${wordIndex}-${slotIndex}`}
                       type="button"
                       disabled={!slot || revealed}
@@ -267,7 +281,8 @@ export function SpeakingAnagramBlock({
                   aria-label={t("anagramBankAria")}
                 >
                   {state.bank.map((letter, letterIndex) => (
-                    <Button variant="unstyled"
+                    <Button
+                      variant="unstyled"
                       key={`bank-${wordIndex}-${letterIndex}-${letter}`}
                       type="button"
                       disabled={revealed}

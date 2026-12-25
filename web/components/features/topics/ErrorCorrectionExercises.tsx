@@ -24,7 +24,8 @@ import {
   isErrorCorrectionFullyCorrect,
 } from "@/lib/errorCorrection";
 import { cn } from "@/lib/utils";
-import { trySpendNrg } from "@/store/nrgStore";
+import { ensureNrg, trySpendNrg } from "@/store/nrgStore";
+import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ExerciseSessionResult = {
@@ -41,7 +42,7 @@ type ErrorCorrectionSlot = {
 type ErrorCorrectionExercisesProps = {
   exercises: ErrorCorrectionExercise[];
   onComplete?: ExerciseOnComplete;
-  onRestart?: () => void;
+  onRestart?: () => void | boolean;
   initialIndex?: number;
   initialSlots?: ErrorCorrectionSlot[];
   progressShare?: number;
@@ -170,6 +171,9 @@ export function ErrorCorrectionExercises({
   });
 
   function handleRetry() {
+    if (!ensureNrg(requiredNrgForQuestions(exercises.length))) {
+      return;
+    }
     completionRecorded.current = false;
     resetSession();
   }
@@ -368,7 +372,9 @@ export function ErrorCorrectionExercises({
                   variant="outline"
                   className="gap-2"
                   onClick={() => {
-                    onRestart?.();
+                    if (onRestart?.() === false) {
+                      return;
+                    }
                     resetSession();
                   }}
                 >

@@ -20,7 +20,8 @@ import {
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { cn } from "@/lib/utils";
 import { recordReadingCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
-import { trySpendNrg } from "@/store/nrgStore";
+import { ensureNrg, trySpendNrg } from "@/store/nrgStore";
+import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const PASS_PERCENT = EXAM_PASS_PERCENT;
@@ -165,6 +166,13 @@ export function ReadingExerciseSection({
 
   const canRestart = index > 0;
   const continueLabel = tTopic(nextLabelKey);
+
+  function handleRestart() {
+    if (ensureNrg(requiredNrgForQuestions(items.length))) {
+      resetSession();
+    }
+  }
+
   const answered = slots.filter((slot) => slot.checked).length;
   const percent =
     items.length === 0 ? 0 : Math.round((answered / items.length) * 100);
@@ -190,7 +198,7 @@ export function ReadingExerciseSection({
             />
           }
         </p>
-        <Button type="button" onClick={resetSession}>
+        <Button type="button" onClick={handleRestart}>
           {<BoldMessageText text={tTopic("retry")} />}
         </Button>
       </div>
@@ -258,7 +266,7 @@ export function ReadingExerciseSection({
                   type="button"
                   variant="outline"
                   className="gap-2"
-                  onClick={resetSession}
+                  onClick={handleRestart}
                 >
                   <RotateCcw className="size-4" aria-hidden />
                   {<BoldMessageText text={tTopic("restart")} />}

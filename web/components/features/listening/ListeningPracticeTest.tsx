@@ -34,7 +34,8 @@ import { scrollToListeningSection } from "@/lib/listeningSectionTab";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { cn } from "@/lib/utils";
 import { recordListeningCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
-import { trySpendNrg } from "@/store/nrgStore";
+import { ensureNrg, trySpendNrg } from "@/store/nrgStore";
+import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 
@@ -68,6 +69,16 @@ function totalGradableItems(block: ListeningExerciseBlock): number {
     (block.listenChoice ?? []).length +
     (block.trueFalse ?? []).length +
     countMatchingPairs(block)
+  );
+}
+
+export function listeningPracticeAnswerCount(
+  block: ListeningExerciseBlock,
+): number {
+  return (
+    (block.listenChoice ?? []).length +
+    (block.trueFalse ?? []).length +
+    (block.matching ?? []).length
   );
 }
 
@@ -187,11 +198,13 @@ export function ListeningPracticeTest({
   const sectionComplete = passed && listened;
 
   useEffect(() => {
-    if (!allDone) {
-      return;
+    if (allDone) {
+      setSummaryOpen(true);
     }
-    setSummaryOpen(true);
-    if (completionSentRef.current) {
+  }, [allDone]);
+
+  useEffect(() => {
+    if (!allDone || completionSentRef.current) {
       return;
     }
     completionSentRef.current = true;
@@ -199,8 +212,11 @@ export function ListeningPracticeTest({
   }, [allDone, correct, onComplete, passed, percent]);
 
   function handleReset() {
-    completionSentRef.current = false;
     setSummaryOpen(false);
+    if (!ensureNrg(requiredNrgForQuestions(listeningPracticeAnswerCount(block)))) {
+      return;
+    }
+    completionSentRef.current = false;
     setClipSlots(listenChoice.map(() => null));
     setTfSlots(trueFalse.map(() => null));
     setMatchScores(matching.map(() => null));

@@ -40,6 +40,10 @@ import {
   GRAMMAR_LEVEL_EXAM_XP,
   GRAMMAR_TOPIC_EXAM_COMPLETE_XP,
 } from "@/lib/points/xpAmounts";
+import { NrgEntryNotice } from "@/components/features/nrg/NrgEntryNotice";
+import { useNrgGate } from "@/hooks/useNrgGate";
+import { requiredNrgForQuestions } from "@/lib/gamification/rules";
+import { ensureNrg } from "@/store/nrgStore";
 import { didPassTopicExamScore } from "@/lib/topicExam";
 import {
   emptyTopicExamDraft,
@@ -125,6 +129,7 @@ export function TopicExamView({
   testIntro,
 }: TopicExamViewProps) {
   const t = useTranslations("Topic");
+  const { busy: gateBusy, checkRequirement } = useNrgGate();
   const examCrosswordDraftKey = `topic:${topicId}:exam:crossword`;
   const isMixedTest = mixedTest.length > 0;
   const isListeningTest = listeningTest.length > 0;
@@ -689,6 +694,56 @@ export function TopicExamView({
   );
   const showPicker = requiredParts.length > 1;
 
+  function partQuestionCount(part: TopicTestPart): number {
+    switch (part) {
+      case "listening":
+        return orderedListeningTest.length;
+      case "error_correction":
+        return orderedErrorCorrectionTest.length;
+      case "mixed":
+        return orderedMixedTest.length;
+      case "fill_blank":
+        return fillBlanks.length;
+      case "crossword":
+        return totalCrosswordClueCount(crosswords);
+      default:
+        return orderedMultipleChoice.length;
+    }
+  }
+
+  function freshPartNrg(part: TopicTestPart): number {
+    return requiredNrgForQuestions(partQuestionCount(part));
+  }
+
+  function resumePartNrg(part: TopicTestPart): number {
+    if (part === "crossword") {
+      return requiredNrgForQuestions(1);
+    }
+    const checked =
+      draft.parts[part]?.slots.filter((slot) => slot.checked).length ?? 0;
+    return requiredNrgForQuestions(partQuestionCount(part) - checked);
+  }
+
+  function pickedPartNrg(part: TopicTestPart): number {
+    const saved = draft.parts[part];
+    const hasSavedSlots =
+      saved !== undefined &&
+      saved.slots.length === partQuestionCount(part) &&
+      saved.slots.some((slot) => slot.checked);
+    return hasSavedSlots || testPartSessionStarted(part, saved)
+      ? resumePartNrg(part)
+      : freshPartNrg(part);
+  }
+
+  function restartPart(part: TopicTestPart): boolean {
+    if (!ensureNrg(freshPartNrg(part))) {
+      return false;
+    }
+    clearPartPass(part);
+    setPartOutcome(null);
+    return true;
+  }
+
   if (showPicker && !selected) {
     return (
       <div className="space-y-4">
@@ -762,8 +817,13 @@ export function TopicExamView({
             ) {
               return;
             }
-            setPartOutcome(null);
-            setSelected(type);
+            void checkRequirement(pickedPartNrg(type)).then((ok) => {
+              if (!ok) {
+                return;
+              }
+              setPartOutcome(null);
+              setSelected(type);
+            });
           }}
         />
       </div>
@@ -801,6 +861,8 @@ export function TopicExamView({
             : orderedMultipleChoice.length;
 
   if (!showPicker && !testStarted) {
+    const freshNrg = freshPartNrg(activePart);
+    const startNrg = sessionInProgress ? resumePartNrg(activePart) : freshNrg;
     const examXp = isLevelExamTopicId(topicId)
       ? GRAMMAR_LEVEL_EXAM_XP
       : GRAMMAR_TOPIC_EXAM_COMPLETE_XP;
@@ -835,10 +897,15 @@ export function TopicExamView({
               {<BoldMessageText text={t("typeCompletedDesc")} />}
             </p>
           ) : null}
+          <NrgEntryNotice amount={startNrg} mode="requirement" />
           <div className="flex flex-wrap items-center justify-center gap-2">
             <Button
               type="button"
-              onClick={() => {
+              disabled={gateBusy}
+              onClick={async () => {
+                if (!(await checkRequirement(startNrg))) {
+                  return;
+                }
                 if (!sessionInProgress) {
                   if (activePart === "mixed") {
                     freshMixedOrderRef.current = null;
@@ -865,7 +932,11 @@ export function TopicExamView({
               <Button
                 type="button"
                 variant="outline"
-                onClick={() => {
+                disabled={gateBusy}
+                onClick={async () => {
+                  if (!(await checkRequirement(freshNrg))) {
+                    return;
+                  }
                   clearPartPass(activePart);
                   setPartOutcome(null);
                   setTestStarted(true);
@@ -986,7 +1057,7 @@ export function TopicExamView({
               : undefined
           }
           onSessionChange={handleListeningSession}
-          onRestart={() => clearPartPass("listening")}
+          onRestart={() => restartPart("listening")}
           onComplete={(result) => handleComplete("listening", result)}
           pointsScope={testPointsScope}
         />
@@ -1015,7 +1086,7 @@ export function TopicExamView({
               : undefined
           }
           onSessionChange={handleErrorCorrectionSession}
-          onRestart={() => clearPartPass("error_correction")}
+          onRestart={() => restartPart("error_correction")}
           onComplete={(result) => handleComplete("error_correction", result)}
           pointsScope={testPointsScope}
         />
@@ -1072,7 +1143,7 @@ export function TopicExamView({
               : undefined
           }
           onSessionChange={handleMixedTestSession}
-          onRestart={() => clearPartPass("mixed")}
+          onRestart={() => restartPart("mixed")}
           onComplete={(result) => handleComplete("mixed", result)}
           pointsScope={testPointsScope}
         />
@@ -1083,7 +1154,7 @@ export function TopicExamView({
           draftKey={examCrosswordDraftKey}
           liveProgressPercent={false}
           onProgress={handleCrosswordProgress}
-          onRestart={() => clearPartPass("crossword")}
+          onRestart={() => restartPart("crossword")}
           onComplete={(result) => handleComplete("crossword", result)}
           pointsScope={testPointsScope}
         />
@@ -1106,7 +1177,7 @@ export function TopicExamView({
               : undefined
           }
           onSessionChange={handleFillBlankSession}
-          onRestart={() => clearPartPass("fill_blank")}
+          onRestart={() => restartPart("fill_blank")}
           onComplete={(result) => handleComplete("fill_blank", result)}
           pointsScope={testPointsScope}
         />
@@ -1129,7 +1200,7 @@ export function TopicExamView({
               : undefined
           }
           onSessionChange={handleMultipleChoiceSession}
-          onRestart={() => clearPartPass("multiple_choice")}
+          onRestart={() => restartPart("multiple_choice")}
           onComplete={(result) => handleComplete("multiple_choice", result)}
           pointsScope={testPointsScope}
         />

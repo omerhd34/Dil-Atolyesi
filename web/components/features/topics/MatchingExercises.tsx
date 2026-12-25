@@ -39,7 +39,7 @@ type MatchingSlot = {
 type MatchingExercisesProps = {
   exercises: MatchingExercise[];
   onComplete?: ExerciseOnComplete;
-  onRestart?: () => void;
+  onRestart?: () => void | boolean;
   initialIndex?: number;
   initialSlots?: MatchingSlot[];
   onSessionChange?: (session: {
@@ -215,8 +215,10 @@ export function MatchingExercises({
         correct={correctCount}
         total={exercises.length}
         onRetry={() => {
+          if (onRestart?.() === false) {
+            return;
+          }
           completionRecorded.current = false;
-          onRestart?.();
           resetSession();
         }}
         onBackToTypes={onBackToTypes}
@@ -285,7 +287,9 @@ export function MatchingExercises({
                     variant="outline"
                     className="gap-2"
                     onClick={() => {
-                      onRestart?.();
+                      if (onRestart?.() === false) {
+                        return;
+                      }
                       completionRecorded.current = false;
                       resetSession();
                     }}

@@ -26,7 +26,8 @@ import { Fragment, type ReactNode } from "react";
 import { cn } from "@/lib/utils";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { recordWritingCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
-import { trySpendNrg } from "@/store/nrgStore";
+import { ensureNrg, trySpendNrg } from "@/store/nrgStore";
+import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
@@ -55,6 +56,15 @@ function totalGradableItems(block: WritingExerciseBlock): number {
   const task2 = block.task2?.length ?? 0;
   const task3 = block.task3?.length ?? 0;
   return categorizeCount + task1 + task2 + task3;
+}
+
+export function writingPracticeAnswerCount(block: WritingExerciseBlock): number {
+  return (
+    (block.categorize ? 1 : 0) +
+    (block.task1?.length ?? 0) +
+    (block.task2?.length ?? 0) +
+    (block.task3?.length ?? 0)
+  );
 }
 
 export function WritingPracticeTest({
@@ -146,11 +156,13 @@ export function WritingPracticeTest({
   const sectionComplete = passed;
 
   useEffect(() => {
-    if (!allDone) {
-      return;
+    if (allDone) {
+      setSummaryOpen(true);
     }
-    setSummaryOpen(true);
-    if (completionSentRef.current) {
+  }, [allDone]);
+
+  useEffect(() => {
+    if (!allDone || completionSentRef.current) {
       return;
     }
     completionSentRef.current = true;
@@ -158,8 +170,11 @@ export function WritingPracticeTest({
   }, [allDone, correct, onAllTasksComplete, passed, percent]);
 
   function handleReset() {
-    completionSentRef.current = false;
     setSummaryOpen(false);
+    if (!ensureNrg(requiredNrgForQuestions(writingPracticeAnswerCount(block)))) {
+      return;
+    }
+    completionSentRef.current = false;
     setCategorizeScore(null);
     setTask1Slots(task1.map(() => null));
     setTask2Slots(task2.map(() => null));

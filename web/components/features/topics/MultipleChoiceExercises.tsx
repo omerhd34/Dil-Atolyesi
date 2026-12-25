@@ -22,7 +22,8 @@ import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
 import { useCorrectAnswerMetricAward } from "@/hooks/useCorrectAnswerMetricAward";
 import { multipleChoiceSpeakText } from "@/lib/exerciseSpeakText";
 import { cn } from "@/lib/utils";
-import { trySpendNrg } from "@/store/nrgStore";
+import { ensureNrg, trySpendNrg } from "@/store/nrgStore";
+import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export type ExerciseSessionResult = {
@@ -38,7 +39,7 @@ type ChoiceSlot = {
 type MultipleChoiceExercisesProps = {
   exercises: MultipleChoiceExercise[];
   onComplete?: ExerciseOnComplete;
-  onRestart?: () => void;
+  onRestart?: () => void | boolean;
   initialIndex?: number;
   initialSlots?: ChoiceSlot[];
   progressShare?: number;
@@ -158,6 +159,9 @@ export function MultipleChoiceExercises({
     active: resultDialogOpen && isCorrect,
   });
   function handleRetry() {
+    if (!ensureNrg(requiredNrgForQuestions(exercises.length))) {
+      return;
+    }
     completionRecorded.current = false;
     resetSession();
   }
@@ -289,7 +293,9 @@ export function MultipleChoiceExercises({
                   variant="outline"
                   className="gap-2"
                   onClick={() => {
-                    onRestart?.();
+                    if (onRestart?.() === false) {
+                      return;
+                    }
                     resetSession();
                   }}
                 >

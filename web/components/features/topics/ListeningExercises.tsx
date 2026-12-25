@@ -43,7 +43,8 @@ import {
 import { speakIconButtonClasses } from "@/lib/speakIconButton";
 import { speakText, stopSpeaking } from "@/lib/speakText";
 import { cn } from "@/lib/utils";
-import { trySpendNrg } from "@/store/nrgStore";
+import { ensureNrg, trySpendNrg } from "@/store/nrgStore";
+import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ExerciseSessionResult = {
@@ -54,7 +55,7 @@ type ExerciseSessionResult = {
 type ListeningExercisesProps = {
   exercises: ListeningExercise[];
   onComplete?: ExerciseOnComplete;
-  onRestart?: () => void;
+  onRestart?: () => void | boolean;
   initialIndex?: number;
   initialSlots?: ListeningSlot[];
   progressShare?: number;
@@ -739,7 +740,11 @@ export function ListeningExercises({
       <ExerciseFinishedSection
         correct={correctCount}
         total={exercises.length}
-        onRetry={resetAll}
+        onRetry={() => {
+          if (ensureNrg(requiredNrgForQuestions(exercises.length))) {
+            resetAll();
+          }
+        }}
         onBackToTypes={onBackToTypes}
         pointsEarned={pointsEarned}
         pointsAlreadyCounted={pointsAlreadyCounted}
@@ -1003,7 +1008,9 @@ export function ListeningExercises({
                     variant="outline"
                     className="gap-2"
                     onClick={() => {
-                      onRestart?.();
+                      if (onRestart?.() === false) {
+                        return;
+                      }
                       resetAll();
                     }}
                   >
@@ -1045,7 +1052,9 @@ export function ListeningExercises({
                   variant="outline"
                   className="gap-2"
                   onClick={() => {
-                    onRestart?.();
+                    if (onRestart?.() === false) {
+                      return;
+                    }
                     resetAll();
                   }}
                 >

@@ -45,7 +45,8 @@ import {
   LISTENING_DICTATION_MAX_ATTEMPTS,
 } from "@/lib/listeningDictation";
 import { cn } from "@/lib/utils";
-import { trySpendNrg } from "@/store/nrgStore";
+import { ensureNrg, trySpendNrg } from "@/store/nrgStore";
+import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export type ExerciseSessionResult = {
@@ -69,7 +70,7 @@ type MixedSlot = {
 type TopicMixedTestExercisesProps = {
   exercises: (TopicTestExercise | MatchingExercise)[];
   onComplete?: ExerciseOnComplete;
-  onRestart?: () => void;
+  onRestart?: () => void | boolean;
   initialIndex?: number;
   initialSlots?: MixedSlot[];
   onSessionChange?: (session: {
@@ -258,6 +259,9 @@ export function TopicMixedTestExercises({
   }, [exercises, finished, runComplete, slots]);
 
   function handleRetry() {
+    if (!ensureNrg(requiredNrgForQuestions(exercises.length))) {
+      return;
+    }
     completionRecorded.current = false;
     resetSession();
   }
@@ -272,9 +276,6 @@ export function TopicMixedTestExercises({
 
   const syncMatchingState = useCallback(
     (state: MatchingBlockSessionState) => {
-      if (!trySpendNrg()) {
-        return;
-      }
       updateCurrent({
         assignments: state.assignments,
         revealed: state.revealed,
@@ -403,7 +404,9 @@ export function TopicMixedTestExercises({
                       variant="outline"
                       className="gap-2"
                       onClick={() => {
-                        onRestart?.();
+                        if (onRestart?.() === false) {
+                          return;
+                        }
                         resetSession();
                       }}
                     >
@@ -589,7 +592,9 @@ export function TopicMixedTestExercises({
                     variant="outline"
                     className="gap-2"
                     onClick={() => {
-                      onRestart?.();
+                      if (onRestart?.() === false) {
+                        return;
+                      }
                       resetSession();
                     }}
                   >
@@ -770,7 +775,9 @@ export function TopicMixedTestExercises({
                   variant="outline"
                   className="gap-2"
                   onClick={() => {
-                    onRestart?.();
+                    if (onRestart?.() === false) {
+                      return;
+                    }
                     resetSession();
                   }}
                 >

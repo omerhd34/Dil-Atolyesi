@@ -14,6 +14,7 @@ import {
   TextCursorInput,
   ToggleRight,
 } from "lucide-react";
+import { NrgAmountTag } from "@/components/features/nrg/NrgAmountTag";
 import { Badge } from "@/components/ui/Badge";
 import type { ExerciseType } from "@/data/grammar/types";
 import { cn } from "@/lib/utils";
@@ -29,6 +30,7 @@ type ExerciseTypePickerProps = {
   subtitle?: string;
   typeDescOverrides?: Partial<Record<ExerciseType, string>>;
   xpByType?: Partial<Record<ExerciseType, number>>;
+  nrgByType?: Partial<Record<ExerciseType, number>>;
 };
 
 const TYPE_ITEMS: {
@@ -105,6 +107,7 @@ export function ExerciseTypePicker({
   subtitle,
   typeDescOverrides,
   xpByType,
+  nrgByType,
 }: ExerciseTypePickerProps) {
   const t = useTranslations("Topic");
   const visibleItems = TYPE_ITEMS.filter((item) => counts[item.type] > 0);
@@ -198,6 +201,7 @@ export function ExerciseTypePicker({
                       : (typeDescOverrides?.[type] ?? t(descKey))}
                   </span>
                 </span>
+                <NrgAmountTag amount={nrgByType?.[type]} />
                 <span className="mt-auto flex w-full items-center justify-between gap-3 pt-1">
                   <span className="text-xs text-brand-500 dark:text-brand-500">
                     {countLabel}

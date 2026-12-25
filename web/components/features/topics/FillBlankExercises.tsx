@@ -21,7 +21,8 @@ import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
 import { useCorrectAnswerMetricAward } from "@/hooks/useCorrectAnswerMetricAward";
 import { fillBlankSpeakText } from "@/lib/exerciseSpeakText";
 import { cn } from "@/lib/utils";
-import { trySpendNrg } from "@/store/nrgStore";
+import { ensureNrg, trySpendNrg } from "@/store/nrgStore";
+import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ExerciseSessionResult = {
@@ -32,7 +33,7 @@ type ExerciseSessionResult = {
 type FillBlankExercisesProps = {
   exercises: FillBlankExercise[];
   onComplete?: ExerciseOnComplete;
-  onRestart?: () => void;
+  onRestart?: () => void | boolean;
   initialIndex?: number;
   initialSlots?: BlankSlot[];
   progressShare?: number;
@@ -168,6 +169,9 @@ export function FillBlankExercises({
   });
 
   function handleRetry() {
+    if (!ensureNrg(requiredNrgForQuestions(exercises.length))) {
+      return;
+    }
     completionRecorded.current = false;
     resetSession();
   }
@@ -300,7 +304,9 @@ export function FillBlankExercises({
                   variant="outline"
                   className="gap-2"
                   onClick={() => {
-                    onRestart?.();
+                    if (onRestart?.() === false) {
+                      return;
+                    }
                     resetSession();
                   }}
                 >

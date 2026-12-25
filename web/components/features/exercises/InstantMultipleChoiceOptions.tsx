@@ -3,9 +3,15 @@
 import { Button } from "@/components/ui/Button";
 
 import { Check, X } from "lucide-react";
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipTrigger,
+} from "@/components/ui/tooltip";
+import { gameCardClass } from "@/components/features/games/shared/gameCardStyles";
 import { cn } from "@/lib/utils";
 
-const OPTION_LETTERS = ["A", "B", "C", "D", "E", "F", "G", "H"] as const;
+const OPTION_LETTERS = "ABCDEFGHIJKL".split("");
 
 function optionLetter(index: number): string {
   return OPTION_LETTERS[index] ?? String(index + 1);
@@ -19,6 +25,8 @@ type InstantMultipleChoiceOptionsProps = {
   onSelect: (optionIndex: number) => void;
   labelledBy?: string;
   optionsAriaLabel: string;
+  appearance?: "default" | "card";
+  getOptionHint?: (option: string) => string | null;
   className?: string;
 };
 
@@ -30,12 +38,17 @@ export function InstantMultipleChoiceOptions({
   onSelect,
   labelledBy,
   optionsAriaLabel,
+  appearance = "default",
+  getOptionHint,
   className,
 }: InstantMultipleChoiceOptionsProps) {
+  const isCard = appearance === "card";
+
   return (
     <div
       className={cn(
-        "grid gap-2",
+        "grid",
+        isCard ? "gap-3" : "gap-2",
         options.length >= 2 ? "grid-cols-2" : "grid-cols-1",
         className,
       )}
@@ -44,18 +57,19 @@ export function InstantMultipleChoiceOptions({
       aria-label={optionsAriaLabel}
     >
       {options.map((option, optionIndex) => {
+        const optionHint = getOptionHint?.(option) ?? null;
         const isSelected = selected === optionIndex;
         const isCorrect = optionIndex === correctIndex;
         const showCorrect = revealed && isCorrect;
         const showWrong = revealed && isSelected && !isCorrect;
 
-        return (
+        const optionButton = (
           <Button variant="unstyled"
             key={`${optionIndex}-${option}`}
             type="button"
             role="radio"
             aria-checked={isSelected}
-            aria-label={`${optionLetter(optionIndex)}. ${option}`}
+            aria-label={`${optionLetter(optionIndex)}. ${option}${optionHint ? ` (${optionHint})` : ""}`}
             disabled={revealed}
             onClick={() => onSelect(optionIndex)}
             className={cn(
@@ -75,6 +89,21 @@ export function InstantMultipleChoiceOptions({
               !revealed &&
                 !isSelected &&
                 "border-border bg-background/60 text-brand-800 hover:border-brand-400 dark:bg-brand-950/30 dark:text-brand-200",
+              isCard && [
+                gameCardClass(
+                  showCorrect
+                    ? "correct"
+                    : showWrong
+                      ? "wrong"
+                      : revealed
+                        ? "muted"
+                        : isSelected
+                          ? "selected"
+                          : "idle",
+                  !revealed,
+                ),
+                "min-h-14 px-3.5 py-3 text-base ring-0 sm:text-[17px]",
+              ],
             )}
           >
             <span
@@ -90,6 +119,17 @@ export function InstantMultipleChoiceOptions({
                 !revealed &&
                   !isSelected &&
                   "bg-(--glass-2) text-brand-600 dark:text-brand-300",
+                isCard && "size-8 rounded-[10px] text-sm",
+                isCard &&
+                  !revealed &&
+                  (isSelected
+                    ? "bg-sky-500/20 text-sky-800 dark:bg-sky-400/25 dark:text-sky-100"
+                    : "bg-(--glass-2) text-brand-800 shadow-(--glass-inset) dark:bg-(--glass-2) dark:text-brand-100"),
+                isCard &&
+                  revealed &&
+                  !showCorrect &&
+                  !showWrong &&
+                  "bg-(--glass) text-muted-foreground",
               )}
             >
               {showCorrect ? (
@@ -102,6 +142,22 @@ export function InstantMultipleChoiceOptions({
             </span>
             <span className="min-w-0 flex-1 leading-snug">{option}</span>
           </Button>
+        );
+
+        if (!optionHint) {
+          return optionButton;
+        }
+
+        return (
+          <Tooltip key={`${optionIndex}-${option}`} disableHoverablePopup>
+            <TooltipTrigger delay={0} render={optionButton} />
+            <TooltipContent
+              sideOffset={6}
+              className="pointer-events-none rounded-lg px-3 py-1.5 text-sm font-medium"
+            >
+              {optionHint}
+            </TooltipContent>
+          </Tooltip>
         );
       })}
     </div>
