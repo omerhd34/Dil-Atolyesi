@@ -7,8 +7,7 @@ export const topicContent53: TopicContent = {
   titleEng: "Zero Conditional",
   titleEx: "If + Present, Present, Zero Conditional, General Truths",
   intro:
-    "Bu bölümde **\\if\\** ile kurulan **sıfırıncı koşul** cümlelerinde **genel doğruları** ve **her zaman geçerli sonuçları** (**\\if + present, present\\**) ifade etmeyi öğreneceksin.",
-  viewMinutes: 3,
+    "Sıfırıncı koşul, şart gerçekleştiğinde sonucun her zaman aynı olduğu durumları anlatır: bilimsel gerçekler, kurallar ve alışkanlıklar. İki tarafta da geniş zaman kullanılır: **\\If you heat ice, it melts.\\** Burada **\\if\\** yerine **\\when\\** de gelebilir, anlam neredeyse değişmez. **\\If\\** cümlesi başta olduğunda araya virgül konur, sona geldiğinde konmaz.",
   testIntro:
     "Bu test, **Sıfırıncı Koşul** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **6 soru** var: **Çoktan Seçmeli** (1), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (1). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

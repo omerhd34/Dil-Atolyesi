@@ -7,8 +7,7 @@ export const topicContent160: TopicContent = {
   titleEng: "Reduced Adverbial Clauses",
   titleEx: "While Walking, If Asked, Reduced Adverbials",
   intro:
-    "Bu bölümde **Kısaltılmış Zarf Cümlecikleri** bölümünde **\\While Walking\\**, **\\If Asked\\**, **\\Reduced Adverbials\\** kullanarak zarf cümlecikleriyle neden–sonuç ve zamanı öğreneceksin.",
-  viewMinutes: 4,
+    "Zarf cümleciğinin öznesi ana cümleninkiyle aynıysa özne ve **\\be\\** atılabilir: **\\While I was walking home\\** yerine **\\While walking home\\**, **\\If you are asked\\** yerine **\\If asked\\** denir. **\\When, while, if, although, once, unless\\** bu kısaltmaya uygundur: **\\Although tired, she kept working.\\** Etken anlam **\\-ing\\**, edilgen anlam **V3** ile verilir. Özneler farklıysa kısaltma yapılmaz.",
   testIntro:
     "Bu test, **Kısaltılmış Zarf Cümlecikleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

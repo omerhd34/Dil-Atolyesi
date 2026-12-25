@@ -7,8 +7,7 @@ export const topicContent3: TopicContent = {
   titleEng: "To Be – Affirmative, Negative, Interrogative Forms",
   titleEx: "Am, Is, Are",
   intro:
-    "Bu bölümde **\\Am\\**, **\\Is\\**, **\\Are\\** yardımcı fiillerini kullanarak kim olduğunu, nasıl hissettiğini ve nerede bulunduğunu ifade etmeyi; olumlu, olumsuz ve soru cümleleri kurmayı öğreneceksin.",
-  viewMinutes: 15,
+    "Türkçede **«öğrenciyim»** veya **«hazırsın»** derken kullandığın **-im, -sin, -dir** eklerinin işini İngilizcede ayrı bir fiil görür: **\\to be\\ (olmak)**. Bu fiil şimdiki zamanda özneye göre **\\am\\**, **\\is\\** veya **\\are\\** olur: **\\I am a student.\\** Olumsuz cümlede fiilden sonra **\\not\\** gelir, soruda ise fiil öznenin önüne geçer: **\\Are you ready?\\**",
   testIntro:
     "Bu test, **Olmak – Olumlu, Olumsuz ve Soru Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **19 soru** var: **Çoktan Seçmeli** (9), **Boşluk Doldurma** (5), **Doğru / Yanlış** (4) ve **Dinleme** (1). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
@@ -18,10 +17,9 @@ export const topicContent3: TopicContent = {
         title: "Olmak Fiili: Olumlu Cümleler",
         titleEn: "To Be — Affirmative",
         paragraphs: [
-          "Olumlu **\\to be\\** cümlelerinde sıra şöyledir: **özne + \\am / is / are\\ + tamamlayıcı**. Tamamlayıcı meslek (**\\a doctor\\**), sıfat (**\\happy\\**) veya yer (**\\at home\\**) olabilir. Cümle Türkçede çoğu zaman **-dır / -dir** veya **olmak** ile karşılanır; İngilizcede ise bu anlamı taşıyan fiil ayrı bir kelimedir.",
-          "**\\I\\** ile yalnızca **\\am\\** kullanılır: **\\I am tired.\\** **\\He\\**, **\\she\\**, **\\it\\** tekil öznelerle **\\is\\** gelir. **\\You\\**, **\\we\\**, **\\they\\** ile **\\are\\** kullanılır. Tabloda her özne için hazır bir örnek cümle göreceksin; önce özneyi oku, ardından doğru fiili söylemeye alış.",
-          "Meslek bildirirken çoğu zaman tekil, sayılabilir isimlerden önce **\\a\\** veya **\\an\\** gelir: **\\I am a student.\\**, **\\He is an engineer.\\** (Ses bilgisi ileride tanımlıklar bölümünde ayrıntılanır.) Sıfatlar ve yer ifadelerinde tanımlık şart değildir: **\\She is happy.\\**, **\\They are at home.\\**",
-          "Bu bölüm yalnızca **olumlu** yapıya odaklanır. Olumsuz (**\\is not\\**, **\\aren't\\**), soru (**\\Is she…?\\**) ve konuşmadaki kısaltmalar (**\\I'm\\**, **\\you're\\**) aşağıdaki alt başlıklarda aynı örnek öznelerle pekiştirilir.",
+          "Olumlu **\\to be\\** cümlelerinde sıra şöyledir: **özne + \\am / is / are\\ + tamamlayıcı**. Tamamlayıcı; meslek (**\\a doctor\\**), özellik (**\\happy\\**) ya da yer (**\\at home\\**) bildirir.",
+          "**\\I\\** ile yalnızca **\\am\\** kullanılır. **\\He\\**, **\\she\\** ve **\\it\\** ile **\\is\\**; **\\you\\**, **\\we\\** ve **\\they\\** ile **\\are\\** gelir.",
+          "Birinin mesleğini söylerken meslek adının önüne **\\a\\** veya **\\an\\** gelir: **\\a doctor\\**, **\\an engineer\\**. **\\happy\\** gibi sıfatlar ise tek başına kullanılır, önlerine **\\a\\** gelmez.",
         ],
         examplesTitle: "Olumlu örnekler",
         examplesLayout: "columns",
@@ -32,37 +30,37 @@ export const topicContent3: TopicContent = {
         },
         examples: [
           {
-            en: "I am a police officer.",
+            en: "\\I am\\ a police officer.",
             tr: "Ben bir polisim.",
             note: "I → am",
           },
           {
-            en: "You are my friend.",
-            tr: "Sen benim arkadaşınsın.",
+            en: "\\You are\\ my friend.",
+            tr: "Sen benim arkadaşımsın.",
             note: "you → are",
           },
           {
-            en: "He is a doctor.",
+            en: "\\He is\\ a doctor.",
             tr: "O bir doktordur.",
             note: "he → is",
           },
           {
-            en: "She is happy.",
+            en: "\\She is\\ happy.",
             tr: "O mutludur.",
             note: "she → is",
           },
           {
-            en: "It is a cat.",
+            en: "\\It is\\ a cat.",
             tr: "O bir kedidir.",
             note: "it → is",
           },
           {
-            en: "We are ready.",
+            en: "\\We are\\ ready.",
             tr: "Biz hazırız.",
             note: "we → are",
           },
           {
-            en: "They are at home.",
+            en: "\\They are\\ at home.",
             tr: "Onlar evdedir.",
             note: "they → are",
           },

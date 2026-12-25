@@ -7,8 +7,7 @@ export const topicContent108: TopicContent = {
   titleEng: "Inverted Conditionals",
   titleEx: "Had I Known, Were I You, Should You Need",
   intro:
-    "Bu bölümde **\\Had I known\\**, **\\Were I you\\**, **\\Should you need\\** gibi **devrik koşul** kalıplarını öğreneceksin.",
-  viewMinutes: 3,
+    "Resmî ve edebî İngilizcede **\\if\\** tamamen kaldırılabilir; onun yerine yardımcı fiil öznenin önüne geçer. **\\If I had known\\** yerine **\\Had I known\\**, **\\If I were you\\** yerine **\\Were I you\\**, **\\If you should need\\** yerine **\\Should you need\\** denir. Anlam değişmez, yalnızca üslup yükselir. İş yazışmalarındaki **\\Should you have any questions…\\** kalıbı bunun en tanıdık örneğidir.",
   testIntro:
     "Bu test, **Devrik Koşul Cümleleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **17 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (4), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

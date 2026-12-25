@@ -7,8 +7,7 @@ export const topicContent147: TopicContent = {
   titleEng: "Advanced Modal Deduction",
   titleEx: "Must Have, Can't Have, Deduction",
   intro:
-    "Bu bölümde **İleri Modal Çıkarım Yapıları** bölümünde **\\Must Have\\**, **\\Can't Have\\**, **\\Deduction\\** kullanarak modal perfect ile geçmişe yönelik çıkarımı öğreneceksin.",
-  viewMinutes: 4,
+    "Çıkarım yaparken seçilen modal, konuşanın ne kadar emin olduğunu gösterir. Geçmiş için **\\must have\\** neredeyse kesinliği, **\\can't have\\** ve **\\couldn't have\\** imkânsızlığı, **\\may have\\** ve **\\might have\\** açık ihtimali bildirir. **\\The lights are off; they must have gone out.\\** cümlesinde kanıt da sonuç da bellidir. **\\Surely\\**, **\\presumably\\** ve **\\in all likelihood\\** gibi ifadeler bu dereceyi daha da inceltir.",
   testIntro:
     "Bu test, **İleri Modal Çıkarım Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

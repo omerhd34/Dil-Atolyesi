@@ -8,8 +8,7 @@ export const topicContent1: TopicContent = {
   titleEx:
     "A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z",
   intro:
-    "Bu bölümde İngiliz alfabesinin **26 harfini**, harflerin **Türkçe okunuşlarını**, kelime içindeki temel **ses değişimlerini** ve **SH**, **CH**, **TH**, **PH** gibi ikili harflerin telaffuz kurallarını öğreneceksin.",
-  viewMinutes: 12,
+    "İngiliz alfabesinde **26 harf** bulunur. **A, E, I, O** ve **U** sesli, geri kalan **21 harf sessizdir**; **Y** ise kelimeye göre **sesli** gibi de okunabilir. Türkçedeki **ç, ğ, ı, ö, ş, ü** harfleri İngilizcede yoktur; buna karşılık **Q, W, X** harfleri vardır. Türkçe büyük ölçüde yazıldığı gibi okunur, İngilizcede ise bir harf farklı kelimelerde farklı sesler verebilir: **C** harfi **\\cat\\** kelimesinde **/k/**, **\\city\\** kelimesinde **/s/** okunur. **\\SH\\**, **\\CH\\**, **\\TH\\** ve **\\PH\\** gibi ikililerde de iki harf birleşip tek bir ses oluşturur.",
   practiceMixed: false,
   testQuestionCount: 30,
   testOptionCount: 6,
@@ -22,10 +21,9 @@ export const topicContent1: TopicContent = {
         title: "Alfabe & Temel Ses Bilgisi",
         titleEn: "Alphabet & Basic Phonics",
         paragraphs: [
-          "Bu bölümde her harfi **adıyla** okumayı öğreneceksin. Harfler kısmında önce **İngilizce harf**, altında **Türkçe okunuş** ve arkasında bir **örnek kelime** vardır. Önce harf adını söyle, ardından örnek kelimenin ilk sesinin o harfle uyumlu olup olmadığına kulak ver.",
-          "Büyük harf (**A, B, C…**) ile küçük harf (**a, b, c…**) aynı harftir; okunuş değişmez. **I** harfi cümlede **her zaman büyük** yazılır; alfabede ise **\\ay\\** diye adlandırılır. ",
-          "Örnek kelimeler (**\\apple\\**, **\\book\\**, **\\cat\\** gibi) henüz harfin **kelime içindeki** tüm ses değişimlerini göstermez; sadece başlangıç sesi için hatırlatma görevi görür. **\\W\\** (**\\dablyu\\**) ve **\\Z\\** (**\\zed\\** / **\\zi\\**) gibi harflerde İngiliz ve Amerikan telaffuzu farklı olabilir — ikisini de duymak faydalıdır.",
-          "Aşağıdaki kartlarda harfleri sırayla çalış. Önce okunuşu yüksek sesle tekrarla, sonra örnek kelimeyi dene. Sonraki alt başlıkta **\\C\\**, **\\G\\** ve **\\Y\\** harflerinin kelime içinde nasıl değiştiğini; ondan sonra da **\\sh\\**, **\\ch\\**, **\\th\\** ikililerini işleyeceğiz.",
+          "Her harfin bir **adı**, bir de kelime içinde verdiği **sesi** vardır: **B** harfinin adı **bi**, **\\book\\** kelimesindeki sesi ise **/b/** olur. Harf adları özellikle isim, e-posta veya adres kodlarken işine yarar. Kartlarda önce **İngilizce harf**, altında **Türkçe okunuş** ve arkasında bir **örnek kelime** vardır. Önce harf adını söyle, ardından örnek kelimenin ilk sesinin o harfle uyumlu olup olmadığına kulak ver.",
+          "Büyük harf (**A, B, C…**) ile küçük harf (**a, b, c…**) aynı harftir; okunuş değişmez. **\\I\\** harfi cümlede **her zaman büyük** yazılır; alfabede ise **ay** diye adlandırılır. ",
+          "Örnek kelimeler (**\\apple\\**, **\\book\\**, **\\cat\\** gibi) henüz harfin **kelime içindeki** tüm ses değişimlerini göstermez; sadece başlangıç sesi için hatırlatma görevi görür. **\\W\\** harfi **dablyu** diye okunur. **\\Z\\** harfi ise Amerikan İngilizcesinde **zi**, İngiliz  İngilizcesinde **zed** diye okunur; ikisini de duymak faydalıdır.",
         ],
         examplesTitle: "Harfler",
         examplesLayout: "columns",
@@ -198,7 +196,7 @@ export const topicContent1: TopicContent = {
         title: "Temel Harf-Ses İlişkileri",
         titleEn: "Basic Letter–Sound Patterns",
         paragraphs: [
-          "Alfabede öğrendiğin harf adı ile kelimenin içinde duyduğun ses her zaman aynı değildir. Bir harfin nasıl okunacağı çoğu zaman hemen yanındaki harfe bağlıdır. Bu bölümde en sık karşına çıkacak üç harfe bakıyoruz: **C**, **G** ve **Y**.",
+          "Alfabede öğrendiğin harf adı ile kelimenin içinde duyduğun ses her zaman aynı değildir. Bir harfin nasıl okunacağı çoğu zaman hemen yanındaki harfe bağlıdır. Bu değişimin en sık görüldüğü üç harf **C**, **G** ve **Y** harfleridir.",
           "**C** harfinin iki yüzü vardır. Sesli harflerden **a**, **o** veya **u** önünde sert bir **/k/** sesi verir; örneğin **\\cat\\**, **\\car\\**, **\\cold\\** kelimelerinde olduğu gibi. Buna karşılık **e**, **i** veya **y** önünde yumuşar ve **/s/** gibi okunur; **\\city\\**, **\\center\\**, **\\cell\\** bu duruma güzel örneklerdir.",
           "**G** harfi de aynı mantıkla çalışır. **a**, **o** veya **u** önünde sert **/g/** sesini duyarsın; **\\go\\**, **\\game\\**, **\\gum\\** gibi. Öte yandan **e**, **i** veya **y** önünde çoğu zaman yumuşak bir ses çıkar; **\\giant\\**, **\\gentle\\**, **\\gym\\** bunun örnekleridir. Her kuralda olduğu gibi burada da istisnalar var, ama merak etme; örnekleri duydukça kulağın kendiliğinden alışacak.",
           "**Y** harfi ise bulunduğu yere göre değişir. Kelimenin başında **/y/** sesi verir: **\\yes\\**, **\\yellow\\**, **\\you\\**. Kısa kelimelerin sonunda çoğunlukla **/ay/** gibi okunur: **\\my\\**, **\\fly\\**, **\\sky\\**. Daha uzun kelimelerin sonunda ise genellikle kısa bir **/i/** sesine dönüşür: **\\happy\\**, **\\baby\\**, **\\sunny\\**.",
@@ -252,8 +250,23 @@ export const topicContent1: TopicContent = {
             note: "g → /g/",
           },
           {
+            en: "gum",
+            tr: "sakız",
+            note: "g → /g/",
+          },
+          {
             en: "giant",
             tr: "dev",
+            note: "g → /c/",
+          },
+          {
+            en: "gentle",
+            tr: "nazik",
+            note: "g → /c/",
+          },
+          {
+            en: "gym",
+            tr: "spor salonu",
             note: "g → /c/",
           },
           {
@@ -262,13 +275,38 @@ export const topicContent1: TopicContent = {
             note: "y başta → /y/",
           },
           {
+            en: "yellow",
+            tr: "sarı",
+            note: "y başta → /y/",
+          },
+          {
             en: "happy",
             tr: "mutlu",
             note: "y sonda → /i/",
           },
           {
+            en: "baby",
+            tr: "bebek",
+            note: "y sonda → /i/",
+          },
+          {
+            en: "sunny",
+            tr: "güneşli",
+            note: "y sonda → /i/",
+          },
+          {
             en: "my",
             tr: "benim",
+            note: "y sonda → /ay/",
+          },
+          {
+            en: "fly",
+            tr: "uçmak",
+            note: "y sonda → /ay/",
+          },
+          {
+            en: "sky",
+            tr: "gökyüzü",
             note: "y sonda → /ay/",
           },
         ],
@@ -307,6 +345,11 @@ export const topicContent1: TopicContent = {
             note: "sh → /ş/",
           },
           {
+            en: "fish",
+            tr: "balık",
+            note: "sh → /ş/",
+          },
+          {
             en: "chair",
             tr: "sandalye",
             note: "ch → /ç/",
@@ -322,6 +365,11 @@ export const topicContent1: TopicContent = {
             note: "ch → /ç/",
           },
           {
+            en: "lunch",
+            tr: "öğle yemeği",
+            note: "ch → /ç/",
+          },
+          {
             en: "thanks",
             tr: "teşekkürler",
             note: "th → peltek, nefesli",
@@ -329,6 +377,16 @@ export const topicContent1: TopicContent = {
           {
             en: "three",
             tr: "üç",
+            note: "th → peltek, nefesli",
+          },
+          {
+            en: "think",
+            tr: "düşünmek",
+            note: "th → peltek, nefesli",
+          },
+          {
+            en: "bath",
+            tr: "banyo",
             note: "th → peltek, nefesli",
           },
           {
@@ -342,6 +400,16 @@ export const topicContent1: TopicContent = {
             note: "th → titreşimli",
           },
           {
+            en: "they",
+            tr: "onlar",
+            note: "th → titreşimli",
+          },
+          {
+            en: "mother",
+            tr: "anne",
+            note: "th → titreşimli",
+          },
+          {
             en: "phone",
             tr: "telefon",
             note: "ph → /f/",
@@ -349,6 +417,16 @@ export const topicContent1: TopicContent = {
           {
             en: "photo",
             tr: "fotoğraf",
+            note: "ph → /f/",
+          },
+          {
+            en: "elephant",
+            tr: "fil",
+            note: "ph → /f/",
+          },
+          {
+            en: "alphabet",
+            tr: "alfabe",
             note: "ph → /f/",
           },
         ],

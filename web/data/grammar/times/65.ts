@@ -7,8 +7,7 @@ export const topicContent65: TopicContent = {
   titleEng: "Present Perfect Continuous",
   titleEx: "Have / Has Been + V-ing, For, Since",
   intro:
-    "Bu bölümde **\\have been\\** + **\\-ing\\** ile **yakın geçmişte süreklilik** bildiren **\\Present Perfect Continuous\\** yapısını öğreneceksin.",
-  viewMinutes: 4,
+    "**Present Perfect Continuous**, geçmişte başlayıp hâlâ süren ya da etkisi yeni hissedilen eylemleri anlatır: **\\I have been waiting for two hours.\\** (İki saattir bekliyorum.) Kalıbı **\\have / has been\\** + fiil + **\\-ing\\** şeklindedir. Türkçedeki «-dir … -yor» anlamı burada **\\for\\** ve **\\since\\** ile verilir. Vurgu sonuçta değil, eylemin sürecinde ve ne kadar devam ettiğindedir.",
   testIntro:
     "Bu test, **Yakın Geçmişten Günümüze Süregelen Zaman** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

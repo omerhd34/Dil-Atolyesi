@@ -7,8 +7,7 @@ export const topicContent17: TopicContent = {
   titleEng: "Adverbs of Frequency",
   titleEx: "Always, Usually, Often, Sometimes, Rarely, Never",
   intro:
-    "Bu bölümde **\\Always\\**, **\\Usually\\**, **\\Often\\**, **\\Sometimes\\**, **\\Hardly ever\\** ve **\\Never\\** sıklık zarflarını; bir eylemin ne sıklıkla yapıldığını cümle içinde nasıl belirteceğini öğreneceksin.",
-  viewMinutes: 4,
+    "Sıklık zarfları bir işin ne kadar sık yapıldığını söyler. En sıktan hiçe doğru şöyle sıralanır: **\\always\\** (her zaman), **\\usually\\** (genellikle), **\\often\\** (sık sık), **\\sometimes\\** (bazen), **\\rarely\\** (nadiren), **\\never\\** (asla). Genellikle ana fiilden önce, **\\to be\\** fiilinden sonra gelirler: **\\I always walk.\\**, **\\She is never late.\\** **\\Never\\** zaten olumsuz olduğu için cümleye ayrıca **\\not\\** eklenmez.",
   testIntro:
     "Bu test, **Sıklık Zarfları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

@@ -7,8 +7,7 @@ export const topicContent174: TopicContent = {
   titleEng: "Advanced Conjunctions",
   titleEx: "Notwithstanding, Albeit, Complex Conjunctions",
   intro:
-    "Bu bölümde **İleri Bağlaçlar** bölümünde **\\Notwithstanding\\**, **\\Albeit\\**, **\\Complex Conjunctions\\** kullanarak ileri düzey bağlaçları öğreneceksin.",
-  viewMinutes: 3,
+    "Bazı bağlaçlar anlamdan çok üslup farkı yaratır. **\\Albeit\\** «her ne kadar … olsa da» demektir ve genellikle kısa bir niteleme ekler: **\\a useful, albeit expensive, tool\\**. **\\Notwithstanding\\** «-e rağmen» anlamındadır, hukuk ve resmî metinlerde görülür; isimden önce de sonra da gelebilir. **\\Insofar as\\**, **\\inasmuch as\\** ve **\\given that\\** ise kapsamı ve gerekçeyi incelikle belirler.",
   testIntro:
     "Bu test, **İleri Bağlaçlar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

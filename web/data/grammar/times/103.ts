@@ -7,8 +7,7 @@ export const topicContent103: TopicContent = {
   titleEng: "Future Perfect",
   titleEx: "Will Have + V3, By June, By Then",
   intro:
-    "Bu bölümde **\\will have\\** + üçüncü hâl ile gelecekte belirli bir ana kadar tamamlanmış olacak eylemi (**\\Future Perfect\\**) öğreneceksin.",
-  viewMinutes: 4,
+    "**Future Perfect**, gelecekteki bir noktadan geriye bakar ve o ana kadar neyin bitmiş olacağını söyler: **\\By June, I will have finished the course.\\** (Haziran'a kadar kursu bitirmiş olacağım.) Kalıbı **\\will have\\** + **V3** şeklindedir ve bütün öznelerde aynıdır. **\\By\\**, **\\by then\\** ve **\\by the time\\** son sınırı çizer. **\\By the time\\** cümleciğinde **\\will\\** değil, geniş zaman kullanılır.",
   testIntro:
     "Bu test, **Gelecekte Tamamlanmış Zaman** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **17 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (4), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

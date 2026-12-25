@@ -7,8 +7,7 @@ export const topicContent182: TopicContent = {
   titleEng: "Comprehensive Grammar Mastery",
   titleEx: "Mastery, Integration, Accuracy",
   intro:
-    "Bu bölümde **Kapsamlı Grammar Hâkimiyeti** bölümünde **\\Mastery\\**, **\\Integration\\**, **\\Accuracy\\** kullanarak B2–C2 yapılarını tek bir akışta birleştirmeyi öğreneceksin.",
-  viewMinutes: 4,
+    "Dilbilgisine hâkim olmak, kuralları tek tek bilmekten çok onları aynı anda ve doğru yerde kullanabilmektir. Tek bir cümlede perfect zaman, devrik yapı, isimleştirme ve ilgi cümleciği bir araya gelebilir: **\\Had the committee, whose approval was needed, been consulted, the delay would have been avoided.\\** C2 düzeyinde soru artık yalnızca «doğru mu?» değil, «en uygun seçim bu mu?» sorusudur.",
   testIntro:
     "Bu test, **Kapsamlı Grammar Hâkimiyeti** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

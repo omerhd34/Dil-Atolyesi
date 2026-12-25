@@ -7,8 +7,7 @@ export const topicContent158: TopicContent = {
   titleEng: "Advanced Participle Clauses",
   titleEx: "Participle, Absolute, Reduced",
   intro:
-    "Bu bölümde **İleri Participle Cümlecikleri** bölümünde **\\Participle\\**, **\\Absolute\\**, **\\Reduced\\** kullanarak yan cümlecikleri kısaltmayı ve zaman–özne ilişkisini netleştirmeyi öğreneceksin.",
-  viewMinutes: 4,
+    "Participle cümlecikleri zaman, sebep, koşul ve sonucu bağlaçsız anlatarak yazıyı sıkılaştırır: **\\Seen from above, the city looks tiny.\\** Kısaltılan bölümün gizli öznesi ana cümleninkiyle aynı olmalıdır; değilse «asılı kalan» bir yapı ortaya çıkar. Öznenin farklı olması gerekiyorsa açıkça yazılır ve **absolute** yapı oluşur: **\\The meeting over, everyone left.\\**",
   testIntro:
     "Bu test, **İleri Participle Cümlecikleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

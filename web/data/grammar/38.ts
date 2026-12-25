@@ -7,8 +7,7 @@ export const topicContent38: TopicContent = {
   titleEng: "Obligation and Prohibition",
   titleEx: "Must / Mustn't / Have To / Has To",
   intro:
-    "Bu bölümde **\\must\\** / **\\mustn't\\** ile **güçlü zorunluluk ve yasak**; **\\have to\\** / **\\has to\\** ile **dış kurallardan gelen zorunluluğu** ayırmayı öğreneceksin.",
-  viewMinutes: 3,
+    "**\\Must\\** ve **\\have to\\** «-meli, zorunda» anlamı taşır. **\\Must\\** çoğunlukla konuşanın kendi hissettiği gerekliliği, **\\have to\\** ise kural ve koşullardan gelen zorunluluğu anlatır: **\\I must call my mother.\\**, **\\I have to wear a uniform.\\** **\\Mustn't\\** yasak bildirir: **\\You mustn't smoke here.\\** **\\Must\\** hiç çekimlenmez; **\\have to\\** ise **\\he / she / it\\** ile **\\has to\\** olur.",
   testIntro:
     "Bu test, **Zorunluluk ve Yasak** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

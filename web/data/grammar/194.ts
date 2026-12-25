@@ -7,8 +7,7 @@ export const topicContent194: TopicContent = {
   titleEng: "Advanced Nominalisation and Verbalisation",
   titleEx: "Nominalisation, Verbalisation",
   intro:
-    "Bu bölümde **İsimleştirme ve Fiilleştirme** bölümünde **\\Nominalisation\\**, **\\Verbalisation\\** kullanarak fiilleri isimleştirerek akademik yoğunluk oluşturmayı öğreneceksin.",
-  viewMinutes: 3,
+    "Aynı fikir isimle de fiille de anlatılabilir ve bu seçim metnin karakterini belirler. **\\The implementation of the plan\\** mesafeli ve resmîdir; **\\We implemented the plan\\** canlı ve doğrudandır. İngilizcede isimler de kolayca fiile dönüşür: **\\to email\\**, **\\to google\\**, **\\to chair a meeting\\**. Akademik yazı isimlere yaslanır, etkili anlatım ise eylemi fiile geri verir.",
   testIntro:
     "Bu test, **İsimleştirme ve Fiilleştirme** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

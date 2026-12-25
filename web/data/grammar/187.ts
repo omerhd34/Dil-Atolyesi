@@ -7,8 +7,7 @@ export const topicContent187: TopicContent = {
   titleEng: "Stylistic Inversion",
   titleEx: "Stylistic Inversion, Literary Style",
   intro:
-    "Bu bölümde **Üslupsal Devrik Yapılar** bölümünde **\\Stylistic Inversion\\**, **\\Literary Style\\** kullanarak ögeyi öne taşıyarak vurgu ve devrik düzen kurmayı öğreneceksin.",
-  viewMinutes: 3,
+    "Her devrik yapı dilbilgisel bir zorunluluk değildir; bazen yalnızca üslup seçimidir. Yer bildiren ifadeyle başlayan **\\Down the road came a stranger.\\** cümlesi, yabancıyı sahneye en son çıkararak merak yaratır. **\\Gone are the days when…\\** geçmişe özlem duyurur, **\\«Run!» shouted the man\\** ise anlatıda doğaldır. Bu cümlelerde **\\did\\** eklenmez, ana fiil doğrudan öznenin önüne geçer.",
   testIntro:
     "Bu test, **Üslupsal Devrik Yapılar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

@@ -7,8 +7,7 @@ export const topicContent122: TopicContent = {
   titleEng: "Perfect Participle Clauses",
   titleEx: "Having Done, Having Been, Perfect Participle",
   intro:
-    "Bu bölümde **Perfect Participle Cümlecikleri** bölümünde **\\Having Done\\**, **\\Having Been\\**, **\\Perfect Participle\\** kullanarak yan cümlecikleri kısaltmayı ve zaman–özne ilişkisini netleştirmeyi öğreneceksin.",
-  viewMinutes: 3,
+    "**Perfect participle**, bir eylemin ana cümledeki eylemden önce bittiğini gösterir: **\\Having finished her work, she went home.\\** (İşini bitirdikten sonra eve gitti.) Etken biçimi **\\having\\** + **V3**, edilgen biçimi **\\having been\\** + **V3** şeklindedir. Hem zaman sırasını hem de sebebi anlatabilir: **\\Having been warned, he was careful.\\** Olumsuzda **\\not\\** en başa gelir: **\\Not having slept, I was exhausted.\\**",
   testIntro:
     "Bu test, **Perfect Participle Cümlecikleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

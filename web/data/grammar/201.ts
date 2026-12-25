@@ -7,8 +7,7 @@ export const topicContent201: TopicContent = {
   titleEng: "Advanced Register and Style",
   titleEx: "Register, Style, Formal, Informal",
   intro:
-    "Bu bölümde **İleri Dil Düzeyi ve Üslup** bölümünde **\\Register\\**, **\\Style\\**, **\\Formal\\** ve **\\Informal\\** yapılarını kullanarak bağlama göre anlam ve üslup seçimini öğreneceksin.",
-  viewMinutes: 3,
+    "Aynı düşünce, kime söylendiğine göre bambaşka bir kılığa girer. **\\Gimme a sec\\**, **\\Just a moment, please\\** ve **\\We would appreciate your patience\\** üçü de beklemeyi ister, ama her biri başka bir ortama aittir. Resmî dil Latin kökenli kelimeleri, tam biçimleri ve edilgeni; gündelik dil kısaltmaları ve phrasal verb'leri sever. Asıl beceri, seçilen düzeyi metin boyunca tutarlı sürdürmektir.",
   testIntro:
     "Bu test, **İleri Dil Düzeyi ve Üslup** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

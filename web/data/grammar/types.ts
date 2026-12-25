@@ -4,7 +4,6 @@ export type TopicLessonExample = {
   note?: string;
   note2?: string;
   note3?: string;
-  speakTr?: boolean;
   exampleEn?: string;
   exampleTr?: string;
 };
@@ -214,7 +213,6 @@ export type TopicContent = {
   titleEng: string;
   titleEx: string;
   intro?: GrammarIntro;
-  viewMinutes?: number;
   testQuestionCount?: number;
   testFillBlankCount?: number;
   testOptionCount?: number;

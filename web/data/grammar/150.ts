@@ -7,8 +7,7 @@ export const topicContent150: TopicContent = {
   titleEng: "Advanced Subjunctive Mood",
   titleEx: "Subjunctive, Were, Be, Mandative",
   intro:
-    "Bu bölümde **İleri Subjunctive** bölümünde **\\Subjunctive\\**, **\\Were\\**, **\\Be\\** ve **\\Mandative\\** yapılarını kullanarak subjunctive ile öneri, istek ve resmî ifadeyi öğreneceksin.",
-  viewMinutes: 3,
+    "**Subjunctive**, gerçeği değil isteneni, önerileni ya da varsayılanı anlatan fiil biçimidir. **\\Demand, recommend, insist\\** gibi fiillerden sonra fiil bütün öznelerde yalın kalır: **\\They demanded that he be present.\\** Varsayımlarda ise **\\were\\** kullanılır: **\\If I were rich…\\** **\\He be\\** ya da **\\she go\\** gibi ifadeler ilk bakışta hatalı görünse de bu yapının doğru biçimleridir.",
   testIntro:
     "Bu test, **İleri Subjunctive** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

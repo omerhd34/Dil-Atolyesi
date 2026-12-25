@@ -7,8 +7,7 @@ export const topicContent12: TopicContent = {
   titleEng: "Prepositions of Place",
   titleEx: "In, On, At, Under, Behind, Between, Next To",
   intro:
-    "Bu bölümde **\\In\\**, **\\On\\**, **\\At\\**, **\\Under\\**, **\\Behind\\**, **\\Between\\**, **\\Next To\\** yer edatlarını, Türkçe karşılıklarını ve bir kişinin ya da nesnenin bulunduğu yeri cümle içinde nasıl ifade edeceğini öğreneceksin.",
-  viewMinutes: 5,
+    "Yer edatları bir kişinin ya da nesnenin nerede olduğunu gösterir. Türkçede bu işi çoğunlukla **-de / -da** eki yapar; İngilizcede ise ismin önüne ayrı bir kelime gelir. **\\In\\** bir şeyin içini, **\\on\\** yüzeyini, **\\at\\** belirli bir noktayı anlatır: **\\in the box\\**, **\\on the table\\**, **\\at the door\\**. **\\Under\\** altında, **\\behind\\** arkasında, **\\between\\** iki şeyin arasında, **\\next to\\** ise yanında demektir.",
   testIntro:
     "Bu test, **Yer Edatları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

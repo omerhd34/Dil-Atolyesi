@@ -7,8 +7,7 @@ export const topicContent153: TopicContent = {
   titleEng: "Passive Infinitives and Gerunds",
   titleEx: "To Be Done, Being Done, Passive -ing",
   intro:
-    "Bu bölümde **Edilgen Infinitive ve Gerund** bölümünde **\\To Be Done\\**, **\\Being Done\\**, **\\Passive -ing\\** kullanarak edilgen ve ettirgen yapıları öğreneceksin.",
-  viewMinutes: 4,
+    "Gerund ve infinitive de edilgen olabilir. **\\To be done\\** «yapılması», **\\being done\\** «yapılıyor olması» anlamı taşır: **\\She wants to be promoted.\\**, **\\I hate being interrupted.\\** Hangi biçimin geleceğini yine önceki fiil ya da edat belirler. **\\Need\\** fiilinde ilginç bir kısayol vardır: **\\The car needs washing\\** etken görünür, ama **\\needs to be washed\\** anlamına gelir.",
   testIntro:
     "Bu test, **Edilgen Infinitive ve Gerund** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

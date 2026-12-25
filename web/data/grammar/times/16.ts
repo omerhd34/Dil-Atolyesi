@@ -7,8 +7,7 @@ export const topicContent16: TopicContent = {
   titleEng: "Present Simple",
   titleEx: "Do, Does, V1, Always, Usually",
   intro:
-    "Bu bölümde **geniş zaman (Present Simple)** yapısını; alışkanlık, genel gerçek ve düzenli tekrarlar için **\\do\\**, **\\does\\**, fiilin **V1** biçimi ve **\\always\\**, **\\usually\\** gibi sıklık zarflarını öğreneceksin.",
-  viewMinutes: 4,
+    "Geniş zaman (**Present Simple**), her zaman ya da düzenli olarak yapılan işleri, alışkanlıkları ve genel gerçekleri anlatır: **\\I drink coffee every morning.\\**, **\\Water boils at 100 degrees.\\** Olumlu cümlede fiil yalın hâldedir; **\\he / she / it\\** öznelerinde **\\-s\\** eki alır: **\\She works here.\\** Olumsuz ve soru cümlelerinde **\\do\\** veya **\\does\\** devreye girer. **\\Always\\** ve **\\usually\\** gibi zarflar da işin ne sıklıkla yapıldığını gösterir.",
   testIntro:
     "Bu test, **Geniş Zaman** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **12 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

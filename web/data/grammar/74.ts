@@ -7,8 +7,7 @@ export const topicContent74: TopicContent = {
   titleEng: "Third Conditional",
   titleEx: "If + Past Perfect, Would Have + V3",
   intro:
-    "Bu bölümde **\\if\\** + **\\Past Perfect\\**, **\\would have\\** + üçüncü hâl ile kurulan **üçüncü koşul** (geçmişte gerçekleşmemiş) yapısını öğreneceksin.",
-  viewMinutes: 4,
+    "Üçüncü koşul, geçmişte olmamış bir şeyi olmuş gibi düşünür ve sonucunun nasıl değişeceğini anlatır: **\\If I had studied, I would have passed.\\** (Çalışsaydım geçerdim, ama çalışmadım.) **\\If\\** tarafında **Past Perfect**, sonuç tarafında **\\would have\\** + **V3** bulunur. Geçmiş artık değiştirilemeyeceği için bu yapı çoğunlukla pişmanlık, eleştiri ya da rahatlama taşır.",
   testIntro:
     "Bu test, **Üçüncü Koşul** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **15 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

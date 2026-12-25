@@ -7,8 +7,7 @@ export const topicContent28: TopicContent = {
   titleEng: "Present Simple vs. Present Continuous",
   titleEx: "Present Simple, Present Continuous, Always, Now",
   intro:
-    "Bu bölümde **geniş zaman** ile **şimdiki zaman** arasındaki farkı; alışkanlık ve genel gerçek için **Present Simple**, «şu an» ve geçici durum için **Present Continuous** seçimini öğreneceksin.",
-  viewMinutes: 3,
+    "Geniş zaman her zaman geçerli olanı, şimdiki zaman ise şu an ya da geçici olarak süreni anlatır: **\\I work in a bank.\\** kalıcı bir işi, **\\I am working from home this week.\\** geçici bir durumu bildirir. Türkçede «her gün gidiyorum» diyebiliriz, ama İngilizcede alışkanlıklar için **\\I go every day\\** kullanılır. **\\Always, usually, every day\\** geniş zamana, **\\now, at the moment\\** şimdiki zamana işaret eder.",
   testIntro:
     "Bu test, **Geniş Zaman & Şimdiki Zaman** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

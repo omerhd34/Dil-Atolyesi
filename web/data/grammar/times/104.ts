@@ -7,8 +7,7 @@ export const topicContent104: TopicContent = {
   titleEng: "Future Perfect Continuous",
   titleEx: "Will Have Been + V-ing, For Ten Years",
   intro:
-    "Bu bölümde **\\will have been\\** + **\\-ing\\** ile gelecekte bir ana kadar süregelen eylemi (**\\Future Perfect Continuous\\**) öğreneceksin.",
-  viewMinutes: 4,
+    "**Future Perfect Continuous**, bir eylemin gelecekteki bir ana gelindiğinde ne kadar süredir devam ediyor olacağını anlatır: **\\Next month, I will have been working here for ten years.\\** Kalıbı **\\will have been\\** + fiil + **\\-ing\\** şeklindedir. Ağırlık noktası süredir, bu yüzden **\\for\\** ifadesi neredeyse hep yanındadır. **Future Perfect** ise süreye değil, tamamlanmaya odaklanır.",
   testIntro:
     "Bu test, **Gelecekte Süreklilik Bildiren Zaman** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **16 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (3), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

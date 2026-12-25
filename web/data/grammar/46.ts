@@ -7,8 +7,7 @@ export const topicContent46: TopicContent = {
   titleEng: "Adverbs of Manner",
   titleEx: "Quickly, Slowly, Carefully, -ly, Adverbs Of Manner",
   intro:
-    "Bu bölümde **\\-ly\\** ile türetilen ve düzensiz biçimli **durum zarflarını** fiillerin nasıl gerçekleştiğini anlatmak için kullanmayı öğreneceksin.",
-  viewMinutes: 3,
+    "Durum zarfları bir eylemin nasıl gerçekleştiğini anlatır: **\\He drives carefully.\\** (Dikkatli araba kullanır.) Çoğu sıfata **\\-ly\\** eklenerek türetilir: **\\slow – slowly\\**, **\\easy – easily\\**. **\\Good – well\\**, **\\fast – fast\\** ve **\\hard – hard\\** bu kurala uymaz. Dikkat edilmesi gereken bir tuzak da **\\hardly\\** kelimesidir; «sıkı çalışarak» değil, «neredeyse hiç» anlamına gelir.",
   testIntro:
     "Bu test, **Durum Zarfları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

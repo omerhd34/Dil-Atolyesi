@@ -7,8 +7,7 @@ export const topicContent91: TopicContent = {
   titleEng: "Used To / Be Used To / Get Used To",
   titleEx: "Used To, Be Used To, Get Used To",
   intro:
-    "Bu bölümde **\\used to\\**, **\\be used to\\** ve **\\get used to\\** arasındaki farkı öğreneceksin.",
-  viewMinutes: 4,
+    "Birbirine çok benzeyen üç yapı, üç ayrı anlam taşır. **\\I used to smoke\\** artık sürmeyen eski bir alışkanlığı anlatır. **\\I am used to getting up early\\** buna alışkın olduğunu, **\\I am getting used to it\\** ise alışma sürecini bildirir. İlkinden sonra yalın fiil gelir; diğer ikisinde **\\to\\** edat olduğu için ardından isim ya da **\\-ing\\** gelir.",
   testIntro:
     "Bu test, **Alışkanlık Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

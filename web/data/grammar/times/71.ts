@@ -7,8 +7,7 @@ export const topicContent71: TopicContent = {
   titleEng: "Future Continuous",
   titleEx: "Will Be + V-ing, This Time Tomorrow",
   intro:
-    "Bu bölümde **\\will be\\** + **\\-ing\\** ile gelecekte **belirli bir anda sürmekte olacağını** anlatan **\\Future Continuous\\** yapısını öğreneceksin.",
-  viewMinutes: 4,
+    "**Future Continuous**, gelecekte belirli bir anda sürüyor olacak eylemi anlatır: **\\This time tomorrow, I will be flying to London.\\** (Yarın bu saatlerde Londra'ya uçuyor olacağım.) Kalıbı **\\will be\\** + fiil + **\\-ing\\** şeklindedir. Birinin planını baskı hissettirmeden sormak için de kullanılır: **\\Will you be using the car tonight?\\**",
   testIntro:
     "Bu test, **Gelecekte Devam Eden Zaman** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **15 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

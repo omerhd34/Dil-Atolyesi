@@ -7,8 +7,7 @@ export const topicContent144: TopicContent = {
   titleEng: "Complex Perfect Structures",
   titleEx: "Complex Perfect, Layered Tenses",
   intro:
-    "Bu bölümde **Karmaşık Perfect Yapıları** bölümünde **\\Complex Perfect\\**, **\\Layered Tenses\\** kullanarak zaman ve görünüş ince ayrımlarını öğreneceksin.",
-  viewMinutes: 3,
+    "Perfect yapılar bir olayı başka bir zaman noktasına bağlar; karmaşık cümlelerde bu bağlar üst üste biner. **\\By the time she retires, she will have been teaching for forty years.\\** cümlesinde hem gelecekteki bir sınır hem de o ana uzanan bir süreç vardır. Mastarlar da perfect olabilir: **\\He seems to have forgotten.\\** Doğru biçimi bulmak için önce hangi ana göre konuşulduğunu belirlemek gerekir.",
   testIntro:
     "Bu test, **Karmaşık Perfect Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

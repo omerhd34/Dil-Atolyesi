@@ -7,8 +7,7 @@ export const topicContent192: TopicContent = {
   titleEng: "Complex Participle Constructions",
   titleEx: "Complex Participle, Stacked Modifiers",
   intro:
-    "Bu bölümde **Karmaşık Participle Yapıları** bölümünde **\\Complex Participle\\**, **\\Stacked Modifiers\\** kullanarak yan cümlecikleri kısaltmayı ve zaman–özne ilişkisini netleştirmeyi öğreneceksin.",
-  viewMinutes: 3,
+    "Karmaşık participle yapılarında birden fazla niteleyici aynı ismi ya da cümleyi katman katman açıklar: **\\Exhausted by the journey and having eaten nothing all day, she fell asleep.\\** İlk bölüm edilgen, ikincisi öncelik bildiren bir yapıdır; ikisi de aynı özneye bağlanır. İsimden önce gelen bileşik sıfatlar da bu aileye girer: **\\a rapidly changing world\\**. Sıralama, zaman ve önem ilişkisini korumalıdır.",
   testIntro:
     "Bu test, **Karmaşık Participle Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

@@ -7,8 +7,7 @@ export const topicContent109: TopicContent = {
   titleEng: "Advanced Wish Structures",
   titleEx: "Wish + Past, Wish + Past Perfect",
   intro:
-    "Bu bölümde **\\wish\\**, **\\would rather\\** ve geçmiş formlarla ileri düzey **dilek ve hayal** ifadelerini pekiştirirsin.",
-  viewMinutes: 3,
+    "**\\Wish\\** ile dilek kurarken fiilin zamanı, dileğin hangi ana ait olduğunu gösterir. Şimdi için **Past Simple**, geçmiş için **Past Perfect**, başkasının davranışından şikâyet için **\\would\\** gelir: **\\I wish you would listen.\\** Kişinin kendi iradesi için **\\I wish I would\\** denmez, **\\I wish I could\\** tercih edilir. **\\Would rather\\** + özne + geçmiş biçim de benzer bir tercihi anlatır: **\\I'd rather you stayed.\\**",
   testIntro:
     "Bu test, **İleri Wish Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **16 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (3), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

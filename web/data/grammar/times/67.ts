@@ -7,8 +7,7 @@ export const topicContent67: TopicContent = {
   titleEng: "Past Continuous",
   titleEx: "Was / Were + V-ing, While, When",
   intro:
-    "Bu bölümde **\\was\\** / **\\were\\** + **\\-ing\\** ile geçmişte **belirli bir anda devam eden** eylemi anlatan **\\Past Continuous\\** yapısını öğreneceksin.",
-  viewMinutes: 4,
+    "**Past Continuous**, geçmişte belirli bir anda sürmekte olan eylemi anlatır ve Türkçedeki **-yordu** ekine karşılık gelir: **\\I was sleeping at midnight.\\** Kalıbı **\\was / were\\** + fiil + **\\-ing\\** şeklindedir. **\\While\\** sürmekte olan eylemi, **\\when\\** çoğunlukla araya giren kısa olayı tanıtır: **\\I was cooking when the phone rang.\\** Hikâyelerde arka planı ve atmosferi bu zaman kurar.",
   testIntro:
     "Bu test, **Geçmişte Devam Eden Zaman** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **15 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

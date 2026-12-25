@@ -7,8 +7,7 @@ export const topicContent171: TopicContent = {
   titleEng: "Noun Clause Structures",
   titleEx: "That-Clause, Wh-Clause, Whether",
   intro:
-    "Bu bölümde **İsim Cümlecikleri** bölümünde **\\That-Clause\\**, **\\Wh-Clause\\**, **\\Whether\\** kullanarak uzun isim öbeklerini doğru sırayla kurmayı öğreneceksin.",
-  viewMinutes: 3,
+    "İsim cümlecikleri, bütün bir cümlenin isim gibi davranmasını sağlar; özne, nesne ya da tamamlayıcı olabilir. **\\That\\** bir bilgiyi, **\\whether\\** bir belirsizliği, **\\what / how / why\\** gibi kelimeler ise sorunun konusunu cümleye taşır: **\\What she said surprised me.\\**, **\\Whether he comes is unclear.\\** İçeride soru düzeni değil, düz cümle sırası kullanılır. Edattan sonra **\\if\\** değil **\\whether\\** gelir.",
   testIntro:
     "Bu test, **İsim Cümlecikleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

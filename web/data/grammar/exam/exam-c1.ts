@@ -6,13 +6,13 @@ export const topicContentExamC1: TopicContent = {
   title: "C1 Yeterlilik Sınavı",
   titleEng: "C1 Proficiency Exam",
   titleEx: "C1 Proficiency Exam",
-  intro: "**C1 Yeterlilik Sınavı** konusuna giriş;.",
+  intro: "**C1 Yeterlilik Sınavı**, C1 düzeyindeki dilbilgisi konularının tamamını bir arada ölçer. Sorular tek bir konuya bağlı kalmaz; doğru yapıyı cümlenin anlamına ve bağlamına göre seçmek gerekir.",
   lesson: {
     title: "C1 Yeterlilik Sınavı",
     titleEn: "C1 Proficiency Exam",
     paragraphs: [
       '"C1 Yeterlilik Sınavı" başlığında C1 Yeterlilik Sınavı konusunun önemli noktalarını adım adım görürsün.',
-      "Bu bölümde kalıpları tanı, örnekleri sesli tekrarla ve ardından alıştırmalara geç. C1 seviyesinde düzenli tekrar yeterlidir.",
+      "Kalıpları tanı, örnekleri sesli tekrarla ve ardından alıştırmalara geç. C1 seviyesinde düzenli tekrar yeterlidir.",
       "Bu bir yeterlilik sınavı bölümüdür: önceki konuları hatırlayarak ilerlemeyi hedefle.",
     ],
     examples: [

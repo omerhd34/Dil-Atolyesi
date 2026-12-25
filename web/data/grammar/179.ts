@@ -7,8 +7,7 @@ export const topicContent179: TopicContent = {
   titleEng: "Advanced Sentence Structures",
   titleEx: "Sentence Structure, Complexity, Embedding",
   intro:
-    "Bu bölümde **İleri Cümle Yapıları** bölümünde **\\Sentence Structure\\**, **\\Complexity\\**, **\\Embedding\\** kullanarak uzun isim öbeklerini doğru sırayla kurmayı öğreneceksin.",
-  viewMinutes: 4,
+    "Uzun bir cümle, kelimeleri art arda eklemekle değil, cümlecikleri doğru yere yerleştirmekle kurulur. Eşit fikirler **\\and, but, so\\** ile yan yana durur; bağımlı fikirler **\\because, although, which\\** gibi kelimelerle ana cümleye bağlanır. Bir cümlecik başka birinin içine de girebilir: **\\The idea that he might leave worries me.\\** Ana özne ile fiili gözden kaybetmediğin sürece cümle uzasa da anlaşılır kalır.",
   testIntro:
     "Bu test, **İleri Cümle Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

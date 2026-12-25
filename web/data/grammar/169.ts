@@ -7,8 +7,7 @@ export const topicContent169: TopicContent = {
   titleEng: "Advanced Fronting",
   titleEx: "Fronting, Focus, Theme",
   intro:
-    "Bu bölümde **İleri Fronting** bölümünde **\\Fronting\\**, **\\Focus\\**, **\\Theme\\** kullanarak ögeyi öne taşıyarak vurgu ve devrik düzen kurmayı öğreneceksin.",
-  viewMinutes: 4,
+    "Cümlenin başına ne koyduğun, okurun geri kalanı nasıl okuyacağını belirler. **\\This problem we can solve.\\** cümlesinde nesne başa geçerek diğer sorunlarla karşıtlık kurar. Sıfat, zarf ve cümlecikler de öne alınabilir: **\\Even more surprising was his reaction.\\**, **\\What he did next, nobody knows.\\** Öne taşıma, önceki cümleyle bağ kurduğunda en doğal hâlini alır.",
   testIntro:
     "Bu test, **İleri Fronting** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

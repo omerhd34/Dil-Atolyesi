@@ -7,8 +7,7 @@ export const topicContent115: TopicContent = {
   titleEng: "Advanced Modal Perfects",
   titleEx: "Might Have, Could Have, Should Have, Must Have",
   intro:
-    "Bu bölümde **\\might have\\**, **\\could have\\**, **\\should have\\**, **\\must have\\** ile geçmiş olasılık, eleştiri ve çıkarımı bir arada çalışırsın.",
-  viewMinutes: 3,
+    "Geçmiş hakkında konuşurken modal seçimi bütün tonu değiştirir. **\\You might have told me!\\** sitem, **\\You could have been hurt\\** kıl payı atlatılmış bir tehlike, **\\You should have asked\\** eleştiri, **\\You must have been scared\\** ise güçlü bir tahmin bildirir. Yapı hepsinde aynıdır: modal + **\\have\\** + **V3**. Farkı yaratan, konuşanın olaya nereden baktığıdır.",
   testIntro:
     "Bu test, **İleri Modal Perfect Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

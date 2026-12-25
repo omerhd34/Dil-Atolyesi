@@ -7,8 +7,7 @@ export const topicContent142: TopicContent = {
   titleEng: "Parallel Structures",
   titleEx: "Parallelism, Not Only But Also, Either Or",
   intro:
-    "Bu bölümde **Paralel Yapılar** bölümünde **\\Parallelism\\**, **\\Not Only But Also\\**, **\\Either Or\\** kullanarak paralel dilbilgisel yapılarla net anlatımı öğreneceksin.",
-  viewMinutes: 3,
+    "Paralel yapı, aynı görevdeki ögelerin aynı dilbilgisel biçimde verilmesidir: **\\She likes reading, writing and swimming.\\** Listeye **\\to swim\\** gibi farklı bir biçim girerse denge bozulur. **\\Not only … but also\\**, **\\either … or\\** ve **\\both … and\\** gibi ikili bağlaçların iki yanında da aynı tür yapı bulunmalıdır. Paralellik cümleyi hem okunur hem de akılda kalıcı yapar.",
   testIntro:
     "Bu test, **Paralel Yapılar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

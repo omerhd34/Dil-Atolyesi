@@ -7,8 +7,7 @@ export const topicContent60: TopicContent = {
   titleEng: "Expressing Agreement and Similarity",
   titleEx: "So / Neither",
   intro:
-    "Bu bölümde **\\so\\** ve **\\neither\\** ile başkasının cümlesine **aynı şekilde katılmayı** (olumlu ve olumsuz) öğreneceksin.",
-  viewMinutes: 3,
+    "Birine «ben de» demenin iki yolu vardır. Olumlu bir cümleye **\\so\\**, olumsuz bir cümleye **\\neither\\** ile katılırsın: **\\I love tea. – So do I.\\**, **\\I don't smoke. – Neither do I.\\** Yardımcı fiil ilk cümleden alınır ve özneden önce gelir: **\\I am tired. – So am I.\\** Daha basit seçenekler olarak **\\Me too\\** ve **\\Me neither\\** de günlük konuşmada yaygındır.",
   testIntro:
     "Bu test, **Katılma & Benzerlik Bildirme** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

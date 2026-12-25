@@ -6,9 +6,6 @@ export const topicContent2: TopicContent = {
   title: "Özne Zamirleri",
   titleEng: "Subject Pronouns",
   titleEx: "I, You, He, She, It, We, They",
-  intro:
-    "İngilizcedeki **7 özne zamirini** (**\\I, You, He, She, It, We, They\\**), Türkçe karşılıklarını ve cümlede kimin ya da neyin özne olduğunu nasıl belirttiklerini öğreneceksin.",
-  viewMinutes: 10,
   testIntro:
     "Bu test, **Özne Zamirleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **19 soru** var: **Çoktan Seçmeli** (9), **Boşluk Doldurma** (5), **Doğru / Yanlış** (4) ve **Dinleme** (1). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
@@ -18,10 +15,9 @@ export const topicContent2: TopicContent = {
         title: "Özne Zamirleri",
         titleEn: "Subject Pronouns",
         paragraphs: [
-          "Özne zamiri cümlenin **başına** gelir ve **kimin** hareket ettiğini ya da **kimin** hakkında konuştuğunu gösterir. Fiil, seçtiğin zamire göre çekimlenir; bu yüzden zamir değişince fiil biçimi de değişebilir. Aşağıdaki tablo günlük İngilizcede en sık gördüğün yedi zamiri tek yerde toplar.",
+          "Özne zamiri düz cümlede fiilden **önce** gelir; işi **kimin** yaptığını ya da **kimden** söz edildiğini gösterir. Türkçede «Geliyorum.» deyip özneyi atlayabilirsin, İngilizcede ise özne neredeyse her zaman söylenir: **\\I am coming.\\** Fiil de zamire göre değişebilir: **\\I am\\**, **\\you are\\**, **\\he is\\**.",
           "**\\I\\** her zaman **büyük harfle** yazılır; cümlenin ortasında veya sonunda bile küçültülmez. **\\You\\** hem **sen** hem **siz** anlamına gelir; karşındaki kişi sayısı bağlamdan anlaşılır, zamir değişmez.",
-          "Türkçede tek **o** varken İngilizcede üç ayrım vardır: erkek kişi **\\he\\**, kadın kişi **\\she\\**, hayvan / eşya / soyut durum **\\it\\**. Örneğin **\\The cat is hungry. It wants food.\\** cümlesinde **\\it\\** kediyi gösterir. **\\We\\** konuşanı da kapsayan grubu, **\\they\\** ise konuşan ve karşısındaki dışındaki kişileri veya çoğul şeyleri anlatır.",
-          "Zamir seçerken önce **kim?** sorusunu sor: Ben → **\\I\\**, karşımdaki → **\\you\\**, erkek → **\\he\\**, kadın → **\\she\\**, nesne veya hayvan → **\\it\\**, biz → **\\we\\**, onlar → **\\they\\**. Karttaki örnekleri sesli okuyup her satırda hangi sorunun cevabı olduğunu kontrol et.",
+          "Türkçede tek **o** varken İngilizcede üç ayrım vardır: erkek kişi **\\he\\**, kadın kişi **\\she\\**, hayvan / eşya / soyut durum **\\it\\**. Örneğin **\\The cat is hungry. It wants food.\\** cümlelerinde **\\it\\** kediyi gösterir. **\\We\\** konuşanı da kapsayan grubu, **\\they\\** ise konuşan ve karşısındaki dışındaki kişileri veya çoğul şeyleri anlatır.",
         ],
         examplesTitle: "Özne zamirleri",
         examplesLayout: "columns",
@@ -34,11 +30,12 @@ export const topicContent2: TopicContent = {
           {
             en: "I",
             tr: "Ben",
-            note: "Her zaman büyük harfle yazılır.",
+            note: "Her zaman büyük harf",
           },
           {
             en: "You",
             tr: "Sen & Siz",
+            note: "Tekil ve çoğul aynı",
           },
           {
             en: "He",
@@ -53,6 +50,7 @@ export const topicContent2: TopicContent = {
           {
             en: "It",
             tr: "O (nesne / hayvan)",
+            note: "kedi, masa",
           },
           {
             en: "We",

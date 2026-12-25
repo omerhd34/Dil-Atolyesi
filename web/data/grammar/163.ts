@@ -7,8 +7,7 @@ export const topicContent163: TopicContent = {
   titleEng: "Advanced Verb Complementation",
   titleEx: "Verb Complementation, Patterns",
   intro:
-    "Bu bölümde **İleri Fiil Tamamlama Yapıları** bölümünde **\\Verb Complementation\\**, **\\Patterns\\** kullanarak infinitive ve gerund tamamlamalarını öğreneceksin.",
-  viewMinutes: 3,
+    "Her fiil, cümlenin geri kalanını biçimlendiren bir kalıp taşır. **\\Prevent\\** **\\from\\** + **\\-ing\\**, **\\enable\\** kişi + **\\to\\**, **\\insist\\** **\\on\\** ya da **\\that\\** ister: **\\The noise prevented me from sleeping.\\** Anlamı yakın fiiller bile farklı davranır: **\\suggest doing\\** denir, **\\propose\\** ise hem **\\doing\\** hem **\\to do\\** alabilir. Doğru tamamlama, kelimeyi bilmek kadar onun çevresini de bilmeyi gerektirir.",
   testIntro:
     "Bu test, **İleri Fiil Tamamlama Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

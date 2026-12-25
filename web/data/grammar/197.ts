@@ -7,8 +7,7 @@ export const topicContent197: TopicContent = {
   titleEng: "Pragmatic Meaning",
   titleEx: "Pragmatics, Context, Speaker Meaning",
   intro:
-    "Bu bölümde **Edimbilimsel Anlam** bölümünde **\\Pragmatics\\**, **\\Context\\**, **\\Speaker Meaning\\** kullanarak bağlama göre anlam ve üslup seçimini öğreneceksin.",
-  viewMinutes: 3,
+    "Edimbilim, kelimelerin ne dediğiyle değil, konuşanın ne demek istediğiyle ilgilenir. **\\It's cold in here\\** sözü bir hava yorumu değil, pencereyi kapatma ricası olabilir. **\\Can you pass the salt?\\** de yetenek sormaz. Anlamı ortam, ilişki, ses tonu ve kültür birlikte kurar. İngilizcede dolaylı söyleyiş çoğu zaman nezaket göstergesidir; satır arasını okumak bu yüzden önemlidir.",
   testIntro:
     "Bu test, **Edimbilimsel Anlam** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

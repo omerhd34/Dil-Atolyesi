@@ -7,8 +7,7 @@ export const topicContent131: TopicContent = {
   titleEng: "Substitution",
   titleEx: "Do So, One / Ones, Such, Substitution",
   intro:
-    "Bu bölümde **İkame Yapıları** bölümünde **\\Do So\\**, **\\One / Ones\\**, **\\Such\\** ve **\\Substitution\\** yapılarını kullanarak tekrarları ikame sözcüklerle yer değiştirmeyi öğreneceksin.",
-  viewMinutes: 4,
+    "İkame, daha önce söylenmiş bir kelimeyi tekrar etmek yerine onun yerine kısa bir kelime koymaktır. İsmin yerini **\\one / ones\\**, fiil öbeğinin yerini **\\do so\\**, bütün bir cümlenin yerini **\\so\\** tutar: **\\I'd like the red one.\\**, **\\He asked me to leave, and I did so.\\**, **\\I think so.\\** **\\Such\\** ise sözü edilen türden bir şeye gönderme yapar. Metin hem kısalır hem akıcılaşır.",
   testIntro:
     "Bu test, **İkame Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

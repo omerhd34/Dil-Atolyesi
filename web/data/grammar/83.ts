@@ -7,8 +7,7 @@ export const topicContent83: TopicContent = {
   titleEng: "Reported Questions",
   titleEx: "Ask, If, Whether, Wh- Words",
   intro:
-    "Bu bölümde **\\ask\\**, **\\if\\** / **\\whether\\** ve **wh-** kelimeleriyle **dolaylı soru** aktarımını öğreneceksin.",
-  viewMinutes: 3,
+    "Birinin sorusunu aktarırken soru cümlesi düz cümleye dönüşür: **\\Where do you live?\\** sorusu **\\He asked me where I lived.\\** olur. Yardımcı **\\do / does / did\\** kaybolur, özne fiilden önce gelir ve soru işareti kullanılmaz. Evet–hayır soruları **\\if\\** ya da **\\whether\\** ile bağlanır: **\\She asked if I was ready.\\** Türkçedeki «-ip …-mediğini sordu» anlamını bu iki kelime karşılar.",
   testIntro:
     "Bu test, **Dolaylı Sorular** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **17 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (4), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

@@ -7,8 +7,7 @@ export const topicContent114: TopicContent = {
   titleEng: "Needn't Have vs Didn't Need To",
   titleEx: "Needn't Have, Didn't Need To",
   intro:
-    "Bu bölümde **\\needn't have\\** ve **\\didn't need to\\** arasındaki ince anlam farkını öğreneceksin.",
-  viewMinutes: 3,
+    "Bu iki yapı Türkçeye benzer çevrilir, ama gerçekte ne olduğunu farklı anlatır. **\\I needn't have cooked\\**: yemek yaptım, meğer gerek yokmuş. **\\I didn't need to cook\\**: gerek yoktu ve çoğu zaman yapmadım da. İlkinde emek boşa gitmiştir; ikincisinde ise yalnızca zorunluluğun olmadığı söylenir, işin yapılıp yapılmadığını bağlam belirler.",
   testIntro:
     "Bu test, **Needn't Have ve Didn't Need To** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

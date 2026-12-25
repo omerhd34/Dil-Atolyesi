@@ -7,8 +7,7 @@ export const topicContent32: TopicContent = {
   titleEng: "Regular and Irregular Verbs",
   titleEx: "Regular Verbs, Irregular Verbs, -ed, V2",
   intro:
-    "Bu bölümde **Past Simple** için **V2** (geçmiş biçim) oluşturmayı öğreneceksin: düzenli fiillerde **\\-ed\\**, düzensiz fiillerde değişen kök ve yaygın **V1 → V2** çiftleri.",
-  viewMinutes: 3,
+    "Geçmiş zaman kurarken fiiller ikiye ayrılır. Düzenli fiiller **\\-ed\\** alır: **\\play – played\\**, **\\study – studied\\**, **\\stop – stopped\\**. Düzensiz fiillerde ek yoktur, kelimenin kendisi değişir: **\\go – went\\**, **\\buy – bought\\**; bazıları ise hiç değişmez: **\\cut – cut\\**. En sık kullanılan fiillerin birçoğu düzensizdir, bu yüzden onları çiftler hâlinde ezberlemek en pratik yoldur.",
   testIntro:
     "Bu test, **Düzenli & Düzensiz Fiiller** konusunda öğrendiklerini ölçer. Test şu bölümlerden oluşur: . Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

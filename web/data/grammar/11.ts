@@ -7,8 +7,7 @@ export const topicContent11: TopicContent = {
   titleEng: "Quantifiers",
   titleEx: "Some, Any, Much, Many, A Lot Of, Lots Of",
   intro:
-    "Bu bölümde **\\Some\\**, **\\Any\\**, **\\Much\\**, **\\Many\\**, **\\A Lot Of\\**, **\\Lots Of\\** miktar belirteçlerini, Türkçe karşılıklarını ve sayılabilen veya sayılamayan isimlerle olumlu, olumsuz ve soru cümlelerinde nasıl kullanıldıklarını öğreneceksin.",
-  viewMinutes: 5,
+    "Miktar belirteçleri kesin sayı vermeden «biraz, birkaç, çok, hiç» demeyi sağlar. **\\Some\\** çoğunlukla olumlu cümlelerde, **\\any\\** olumsuz ve soru cümlelerinde görülür: **\\I have some milk.\\**, **\\I don't have any milk.\\** **\\Many\\** sayılabilen, **\\much\\** sayılamayan isimlerle kullanılır. **\\A lot of\\** ve **\\lots of\\** her iki isim türüyle de rahatça söylenir.",
   testIntro:
     "Bu test, **Miktar Belirteçleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **12 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

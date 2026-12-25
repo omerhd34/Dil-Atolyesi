@@ -7,8 +7,7 @@ export const topicContent25: TopicContent = {
   titleEng: "Basic Sentence Structure",
   titleEx: "Subject, Verb, Object, SVO, Word Order",
   intro:
-    "Bu bölümde İngilizcede **özne (S) – fiil (V) – nesne (O)** dizilişini ve **kelime sırası** kurallarını; basit olumlu cümleyi nasıl okuyup kuracağını öğreneceksin.",
-  viewMinutes: 3,
+    "İngilizce bir cümlenin temel dizilişi **özne + fiil + nesne** şeklindedir: **\\I read books.\\** Türkçede fiil genellikle sona gelir («Ben kitap okurum»), İngilizcede ise öznenin hemen ardındadır. Türkçe ekler sayesinde kelimelerin yerini değiştirmeye izin verir; İngilizcede anlamı sıra belirler. **\\The dog sees the cat\\** ile **\\The cat sees the dog\\** bu yüzden bambaşka iki cümledir. Yer ve zaman bilgisi çoğunlukla sona eklenir.",
   testIntro:
     "Bu test, **Temel Cümle Yapısı** konusunda öğrendiklerini ölçer. Test şu bölümlerden oluşur: . Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

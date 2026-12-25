@@ -7,8 +7,7 @@ export const topicContent101: TopicContent = {
   titleEng: "Participle Adjectives",
   titleEx: "-ed Adjectives, -ing Adjectives, Bored, Boring",
   intro:
-    "Bu bölümde **\\-ed\\** ve **\\-ing\\** sıfatlarının «kendini» ve «başkalarını» nasıl hissettirdiği anlamlarını ayırt etmeyi öğreneceksin.",
-  viewMinutes: 3,
+    "Aynı kökten gelen iki sıfat bambaşka şeyler söyleyebilir. **\\-ed\\** ile bitenler kişinin ne hissettiğini, **\\-ing\\** ile bitenler bu hissi neyin yarattığını anlatır: **\\I am bored\\** «sıkıldım», **\\The film is boring\\** «film sıkıcı» demektir. **\\I am boring\\** dersen sıkıcı biri olduğunu söylemiş olursun. **\\Interested / interesting\\** ve **\\tired / tiring\\** de aynı mantıkla çalışır.",
   testIntro:
     "Bu test, **-ed ve -ing Sıfatları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

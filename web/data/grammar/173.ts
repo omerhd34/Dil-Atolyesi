@@ -7,8 +7,7 @@ export const topicContent173: TopicContent = {
   titleEng: "Advanced Concessive Structures",
   titleEx: "Much As, However + Adj, Concession",
   intro:
-    "Bu bölümde **İleri Taviz Yapıları** bölümünde **\\Much As\\**, **\\However + Adj\\**, **\\Concession\\** kullanarak taviz ve zıtlık bildiren kalıpları öğreneceksin.",
-  viewMinutes: 4,
+    "Taviz yapıları bir gerçeği kabul eder, ama sonucun yine de değişmediğini söyler. **\\Much as I respect him, I disagree.\\** (Ona ne kadar saygı duysam da katılmıyorum.) **\\However\\** bir sıfattan önce geldiğinde «ne kadar … olursa olsun» anlamı verir: **\\However hard it is, keep going.\\** **\\Tired as she was\\** gibi sıfatın öne alındığı yapılar da aynı anlamı daha edebî bir tonla taşır.",
   testIntro:
     "Bu test, **İleri Taviz Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **12 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

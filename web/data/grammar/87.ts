@@ -7,8 +7,7 @@ export const topicContent87: TopicContent = {
   titleEng: "Non-Defining Relative Clauses",
   titleEx: "Commas, Who, Which, Non-Defining",
   intro:
-    "Bu bölümde **virgüllü**, ismi değiştirmeyen **tanımlayıcı olmayan ilgi cümleciklerini** öğreneceksin.",
-  viewMinutes: 3,
+    "Tanımlayıcı olmayan ilgi cümlecikleri, zaten bilinen bir kişi ya da şey hakkında ek bilgi verir: **\\My brother, who lives in Ankara, is a pilot.\\** Virgüller arasındaki bölüm çıkarılsa da cümlenin ana anlamı korunur. Bu yapıda **\\that\\** kullanılmaz ve ilgi zamiri atılamaz. Virgül anlamı değiştirebilir: virgüllü cümlede tek kardeş vardır, virgülsüzünde ise birden fazla kardeşten biri kastedilir.",
   testIntro:
     "Bu test, **Tanımlayıcı Olmayan İlgi Cümlecikleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **13 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

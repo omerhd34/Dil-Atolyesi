@@ -6,13 +6,13 @@ export const topicContentExamB2: TopicContent = {
   title: "B2 Yeterlilik Sınavı",
   titleEng: "B2 Proficiency Exam",
   titleEx: "B2 Proficiency Exam",
-  intro: "**B2 Yeterlilik Sınavı** konusuna giriş;.",
+  intro: "**B2 Yeterlilik Sınavı**, B2 düzeyindeki dilbilgisi konularının tamamını bir arada ölçer. Sorular tek bir konuya bağlı kalmaz; doğru yapıyı cümlenin anlamına ve bağlamına göre seçmek gerekir.",
   lesson: {
     title: "B2 Yeterlilik Sınavı",
     titleEn: "B2 Proficiency Exam",
     paragraphs: [
       '"B2 Yeterlilik Sınavı" başlığında B2 Yeterlilik Sınavı konusunun önemli noktalarını adım adım görürsün.',
-      "Bu bölümde kalıpları tanı, örnekleri sesli tekrarla ve ardından alıştırmalara geç. B2 seviyesinde düzenli tekrar yeterlidir.",
+      "Kalıpları tanı, örnekleri sesli tekrarla ve ardından alıştırmalara geç. B2 seviyesinde düzenli tekrar yeterlidir.",
       "Bu bir yeterlilik sınavı bölümüdür: önceki konuları hatırlayarak ilerlemeyi hedefle.",
     ],
     examples: [

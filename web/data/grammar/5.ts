@@ -7,8 +7,7 @@ export const topicContent5: TopicContent = {
   titleEng: "Possessive Pronouns",
   titleEx: "Mine, Yours, His, Hers, Ours, Theirs",
   intro:
-    "Bu bölümde **\\Mine\\**, **\\Yours\\**, **\\His\\**, **\\Hers\\**, **\\Ours\\**, **\\Theirs\\** iyelik zamirlerini, Türkçe karşılıklarını ve bir şeyin kime ait olduğunu isim tekrarına gerek kalmadan nasıl ifade edeceğini öğreneceksin.",
-  viewMinutes: 4,
+    "İyelik zamirleri «benimki, seninki, onunki» anlamına gelir ve ismin yerini tutar: **\\This book is mine.\\** (Bu kitap benim.) **\\Mine, yours, his, hers, ours, theirs\\** kelimelerinden sonra isim gelmez, çünkü neyden söz edildiği zaten bellidir. **\\My\\** ile **\\mine\\** arasındaki fark buradadır: **\\my book\\** derken isim söylenir, **\\mine\\** derken söylenmez.",
   testIntro:
     "Bu test, **İyelik Zamirleri** konusunda öğrendiklerini ölçer. Test şu bölümlerden oluşur: **Çoktan Seçmeli** (2). Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

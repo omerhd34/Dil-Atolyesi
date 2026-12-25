@@ -7,8 +7,7 @@ export const topicContent7: TopicContent = {
   titleEng: "Singular & Plural Nouns",
   titleEx: "-s, -es, -ies, Irregular Plurals",
   intro:
-    "Bu bölümde İngilizcede isimlerin **tekil ve çoğul** hâllerini, düzenli çoğul eklerini (**\\-s\\**, **\\-es\\**, **\\-ies\\**) ve düzensiz çoğul biçimlerini öğreneceksin.",
-  viewMinutes: 6,
+    "İngilizcede isimlerin çoğu **\\-s\\** ekiyle çoğul olur: **\\book – books\\**. **-s, -sh, -ch, -x** gibi seslerle bitenler **\\-es\\** alır: **\\box – boxes\\**. Sessiz harf + **y** ile bitenlerde **y** düşer ve **\\-ies\\** gelir: **\\city – cities\\**. Bazı isimler ise kurala uymaz: **\\child – children\\**, **\\man – men\\**. Türkçedeki «iki kitap» kullanımının aksine, İngilizcede sayıdan sonra isim çoğul olur: **\\two books\\**.",
   testIntro:
     "Bu test, **Tekil & Çoğul İsimler** konusunda öğrendiklerini ölçer. Test şu bölümlerden oluşur: . Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

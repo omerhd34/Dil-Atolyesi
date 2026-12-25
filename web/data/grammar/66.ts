@@ -7,8 +7,7 @@ export const topicContent66: TopicContent = {
   titleEng: "Present Perfect Simple vs Continuous",
   titleEx: "Have Done, Have Been Doing, How Long",
   intro:
-    "Bu bölümde **\\Present Perfect Simple\\** ile **\\Present Perfect Continuous\\** arasındaki anlam farkını ve **\\how long\\** sorularında doğru seçimi öğreneceksin.",
-  viewMinutes: 4,
+    "**Present Perfect Simple** sonuca ve miktara, **Continuous** ise sürece ve süreye odaklanır: **\\I have written three emails.\\** ne kadar iş bittiğini, **\\I have been writing emails all morning.\\** zamanın neyle geçtiğini anlatır. **\\How many\\** genellikle ilkini, **\\how long\\** çoğunlukla ikincisini çağırır. **\\Know\\** ve **\\like\\** gibi durum fiilleri ise süre belirtilse bile Simple biçimde kalır: **\\I have known her for years.\\**",
   testIntro:
     "Bu test, **Present Perfect Simple vs Continuous** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

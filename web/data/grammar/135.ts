@@ -7,8 +7,7 @@ export const topicContent135: TopicContent = {
   titleEng: "Determiners",
   titleEx: "All, Every, Each, Both, Either",
   intro:
-    "Bu bölümde **Belirleyiciler** bölümünde **\\All\\**, **\\Every\\**, **\\Each\\** ve **\\Both\\**, **\\Either\\** yapılarını kullanarak belirleyici ve miktar ifadelerini öğreneceksin.",
-  viewMinutes: 3,
+    "Belirleyiciler ismin önünde durur ve kaç tanesinden, hangisinden söz edildiğini gösterir. **\\All\\** bütünü, **\\every\\** grubun tamamını tek tek düşünerek, **\\each\\** ise her birini ayrı ayrı anlatır. **\\Every\\** ve **\\each\\** tekil isim ve tekil fiil ister: **\\Every student has a book.\\** **\\Both\\** iki şeyin ikisini, **\\either\\** ikisinden herhangi birini gösterir.",
   testIntro:
     "Bu test, **Belirleyiciler** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

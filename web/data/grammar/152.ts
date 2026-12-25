@@ -7,8 +7,7 @@ export const topicContent152: TopicContent = {
   titleEng: "Advanced Passive Constructions",
   titleEx: "Advanced Passive, Impersonal Passive",
   intro:
-    "Bu bölümde **İleri Edilgen Yapılar** bölümünde **\\Advanced Passive\\**, **\\Impersonal Passive\\** kullanarak edilgen ve ettirgen yapıları öğreneceksin.",
-  viewMinutes: 3,
+    "İleri edilgen yapılar, yapanı geri plana çekerken bilgiyi daha nesnel sunar. Kişisiz edilgende cümle **\\it\\** ile başlar: **\\It is widely believed that…\\**, **\\It has been suggested that…\\** Aynı bilgi **\\to\\** ile de verilebilir: **\\The plan is thought to have failed.\\** İki nesneli fiillerde ise iki seçenek vardır: **\\She was given a prize\\** ve **\\A prize was given to her\\**. Seçim, cümlede neyin öne çıkacağını belirler.",
   testIntro:
     "Bu test, **İleri Edilgen Yapılar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

@@ -7,8 +7,7 @@ export const topicContent41: TopicContent = {
   titleEng: "Probability",
   titleEx: "May / Might",
   intro:
-    "Bu bölümde **\\may\\** ve **\\might\\** ile **olasılık** ve **belirsiz gelecek** ifade etmeyi; **\\can\\** kesin yetenekten ayırmayı öğreneceksin.",
-  viewMinutes: 3,
+    "**\\May\\** ve **\\might\\**, bir şeyin olabileceğini ama kesin olmadığını anlatır; Türkçedeki «-ebilir, belki» anlamına karşılık gelir: **\\It may rain.\\**, **\\She might be at home.\\** **\\Might\\** çoğu zaman biraz daha zayıf bir ihtimal hissettirir. **\\Can\\** yeteneği veya genel olarak mümkün olanı anlatırken **\\may / might\\** belirli bir durum hakkındaki tahmini bildirir. İkisinden sonra da fiil yalın kalır.",
   testIntro:
     "Bu test, **Olasılık** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

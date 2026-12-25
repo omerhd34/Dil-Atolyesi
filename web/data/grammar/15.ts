@@ -7,8 +7,7 @@ export const topicContent15: TopicContent = {
   titleEng: "Modals: To be able to & Permission",
   titleEx: "Can / Can't",
   intro:
-    "Bu bölümde **\\Can\\** ve **\\Can't\\** kiplerini kullanarak bir şeyi **yapabilmeyi**, **yapamamayı**, **izin istemeyi** ve **izin vermeyi**; soru ve kısa cevap formlarını öğreneceksin.",
-  viewMinutes: 4,
+    "**\\Can\\**, Türkçedeki **-ebilmek** ekinin karşılığıdır; yetenek ve izin bildirir: **\\I can swim.\\** (Yüzebilirim.) Olumsuzu **\\can't\\** biçimindedir ve hem yapamamayı hem de izin verilmediğini anlatır. **\\Can\\** hiçbir öznede değişmez, ardından gelen fiil de her zaman yalın kalır: **\\She can drive.\\** Soru sormak için başa geçer: **\\Can I sit here?\\**",
   testIntro:
     "Bu test, **Kipler: Yapabilmek & İzin** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **13 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
@@ -21,7 +20,7 @@ export const topicContent15: TopicContent = {
           "**\\Can\\** ve **\\can't\\** yardımcı fiil gibi çekimlenir: tüm öznelerle **\\can\\** aynı kalır; olumsuz **\\cannot\\** / **\\can't\\**, soruda **\\Can\\** başa gelir. Arkasından **mastar (V1)** gelir: **\\I can swim.\\** — Yüzebilirim.",
           "**\\Can\\** iki ana anlam taşır: **yetenek** (şu an yapabilmek) ve **izin** (yapmana izin var). **\\Nisa can speak English.\\** yetenek; **\\You can leave now.\\** izin. **\\Can't\\** karşıtı: **\\I can't drive.\\** — Araba kullanamam.",
           "İzin istemek için **\\Can I…?\\** kullanılır: **\\Can I open the window?\\** Kibar cevap: **\\Yes, you can.\\** / **\\No, you can't.\\** veya **\\Of course.\\** **\\Could I…?\\** daha kibar (ileri seviye); A1'de **\\Can I…?\\** yeterlidir.",
-          "**\\Can\\** geçmiş zaman değildir; geçmiş yetenek için ileride **\\could\\** görürsün. Bu derste yalnızca şimdiki yetenek ve izin odaklı kal. Karttaki cümleleri kendi becerilerinle değiştir.",
+          "**\\Can\\** geçmiş zaman değildir; geçmiş yetenek için ileride **\\could\\** görürsün. Karttaki cümleleri kendi becerilerinle değiştir.",
         ],
         examplesTitle: "Can / Can't",
         examplesLayout: "columns",

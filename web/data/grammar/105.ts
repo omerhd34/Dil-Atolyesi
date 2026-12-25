@@ -7,8 +7,7 @@ export const topicContent105: TopicContent = {
   titleEng: "Future in the Past",
   titleEx: "Was / Were To, Was Going To, Would, Was About To",
   intro:
-    "Bu bölümde geçmişte geleceğe yönelik planları anlatan **geçmişten bakılan gelecek** (**\\was going to\\**, **\\would\\**, **\\was to\\**) yapılarını öğreneceksin.",
-  viewMinutes: 3,
+    "Bazen geçmişte dururken geleceğe bakarız: o an henüz olmamış, planlanan ya da olmak üzere olan şeylerden söz ederiz. **\\I was going to call you\\** gerçekleşmemiş bir niyeti, **\\She was about to leave\\** olmak üzere olan bir eylemi anlatır. **\\Would\\** sonradan olacakları, **\\was / were to\\** ise özellikle anlatılarda kaderin getirdiğini bildirir: **\\He was to become a famous writer.\\**",
   testIntro:
     "Bu test, **Geçmişten Bakılan Gelecek** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **16 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (3), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

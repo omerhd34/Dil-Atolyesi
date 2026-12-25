@@ -7,8 +7,7 @@ export const topicContent95: TopicContent = {
   titleEng: "Separable and Inseparable Phrasal Verbs",
   titleEx: "Separable, Inseparable, Put On, Look Up",
   intro:
-    "Bu bölümde **ayrılabilen** ve **ayrılamayan phrasal verb** farkını nesne konumuna göre öğreneceksin.",
-  viewMinutes: 3,
+    "Bazı phrasal verb'lerde nesne araya girebilir, bazılarında giremez. **Ayrılabilenlerde** **\\put on your coat\\** da **\\put your coat on\\** da doğrudur; nesne zamirse araya girmek zorundadır: **\\put it on\\**. **Ayrılamayanlarda** ise iki parça hep yan yana durur: **\\look after the baby\\**, **\\look after her\\**. Bir phrasal verb öğrenirken hangi gruba girdiğini de birlikte not etmek işini kolaylaştırır.",
   testIntro:
     "Bu test, **Ayrılabilen ve Ayrılamayan Phrasal Verbs** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

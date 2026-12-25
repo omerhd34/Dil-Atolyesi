@@ -21,15 +21,6 @@ import {
 
 const GRAMMAR_DIR = path.resolve(process.cwd(), "data/grammar");
 const HANDWRITTEN_PRACTICE = new Set(["1", "2", "3", "4"]);
-const SKIPPED_LENGTH_KEYS = new Set([
-  "id",
-  "examplesLayout",
-  "examplesPerRow",
-  "exampleHeaders",
-  "image",
-  "icon",
-]);
-
 function fixMarkdown(value: string): string {
   return value.replace(/\*{4}\\/g, "**\\").replace(/\\\*{4}/g, "\\**");
 }
@@ -70,43 +61,6 @@ function normalizeLesson<T extends PartLike>(node: T): T {
     examples: node.examples?.map(splitLabeledExample),
     parts: node.parts?.map((part) => normalizeLesson(part)),
   };
-}
-
-function countWords(value: unknown): number {
-  if (typeof value === "string") {
-    return value
-      .replace(/[*\\]/g, " ")
-      .split(/\s+/)
-      .filter((word) => /[\p{L}\d]/u.test(word)).length;
-  }
-  if (Array.isArray(value)) {
-    return value.reduce((sum: number, item) => sum + countWords(item), 0);
-  }
-  if (value && typeof value === "object") {
-    return Object.entries(value).reduce(
-      (sum, [key, item]) =>
-        SKIPPED_LENGTH_KEYS.has(key) ? sum : sum + countWords(item),
-      0,
-    );
-  }
-  return 0;
-}
-
-function countExamples(parts: unknown): number {
-  if (!Array.isArray(parts)) {
-    return 0;
-  }
-  return parts.reduce((sum: number, part) => {
-    const record = part as { examples?: unknown[]; parts?: unknown };
-    return sum + (record.examples?.length ?? 0) + countExamples(record.parts);
-  }, 0);
-}
-
-function lessonViewMinutes(content: TopicContent): number {
-  const lesson = content.lesson as { examples?: unknown[]; parts?: unknown };
-  const words = countWords(content.lesson) + countWords(content.intro);
-  const examples = (lesson.examples?.length ?? 0) + countExamples(lesson.parts);
-  return Math.min(20, Math.max(3, Math.ceil(words / 80 + examples / 6)));
 }
 
 const TEST_TYPE_LABELS: Record<string, string> = {
@@ -223,7 +177,6 @@ function rebuild(content: TopicContent): TopicContent {
   if (HANDWRITTEN_PRACTICE.has(content.topicId)) {
     return { ...fixed, testIntro: buildTestIntro(fixed) };
   }
-  fixed.viewMinutes = lessonViewMinutes(fixed);
   const practice = buildLessonPractice(fixed);
   const built: TopicContent = { ...fixed, ...practice };
   return {
@@ -233,7 +186,6 @@ function rebuild(content: TopicContent): TopicContent {
     titleEng: fixed.titleEng,
     titleEx: fixed.titleEx,
     intro: fixed.intro,
-    viewMinutes: fixed.viewMinutes,
     practiceMixed: fixed.practiceMixed,
     testOptionCount: fixed.testOptionCount,
     testIntro: buildTestIntro(built),

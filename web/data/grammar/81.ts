@@ -7,8 +7,7 @@ export const topicContent81: TopicContent = {
   titleEng: "Active vs Passive Voice",
   titleEx: "Active Voice, Passive Voice",
   intro:
-    "Bu bölümde **etken** ve **edilgen** cümleleri aynı olayı farklı odakla anlatarak karşılaştırmayı öğreneceksin.",
-  viewMinutes: 3,
+    "Aynı olay iki farklı açıdan anlatılabilir. **Etken** cümle işi yapanı öne çıkarır: **\\The chef cooked the meal.\\** **Edilgen** cümle ise yapılanı: **\\The meal was cooked by the chef.\\** Dönüşümde etken cümlenin nesnesi özne olur, fiil **\\be\\** + **V3** biçimine girer, eski özne istenirse **\\by\\** ile eklenir. **\\Arrive\\** ve **\\sleep\\** gibi nesne almayan fiiller edilgen yapılamaz.",
   testIntro:
     "Bu test, **Etken ve Edilgen Yapı** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **12 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

@@ -7,8 +7,7 @@ export const topicContent203: TopicContent = {
   titleEng: "Irony, Sarcasm and Satire",
   titleEx: "Irony, Sarcasm, Satire, Tone",
   intro:
-    "Bu bölümde **İroni, Alay ve Hiciv** bölümünde **\\Irony\\**, **\\Sarcasm\\**, **\\Satire\\** ve **\\Tone\\** yapılarını kullanarak bağlama göre anlam ve üslup seçimini öğreneceksin.",
-  viewMinutes: 4,
+    "**İroni**, söylenenle kastedilenin ya da beklenenle olanın birbirine ters düşmesidir. **Alay** (sarcasm) bunu bir kişiye yönelterek iğneler: **\\Oh, great. Another meeting.\\** **Hiciv** (satire) ise mizahı toplumu ve kurumları eleştirmek için kullanır. İpucu genellikle ses tonunda, abartıda ya da durumla sözün uyuşmazlığındadır. Yazıda ton duyulmadığı için yanlış anlaşılması çok kolaydır.",
   testIntro:
     "Bu test, **İroni, Alay ve Hiciv** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

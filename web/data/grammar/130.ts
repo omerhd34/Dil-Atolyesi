@@ -7,8 +7,7 @@ export const topicContent130: TopicContent = {
   titleEng: "Ellipsis",
   titleEx: "Omission, So Do I, Auxiliary Ellipsis",
   intro:
-    "Bu bölümde **Eksiltili Yapılar** bölümünde **\\Omission\\**, **\\So Do I\\**, **\\Auxiliary Ellipsis\\** kullanarak bağlamda anlaşılan kısımları atlayarak doğal akış oluşturmayı öğreneceksin.",
-  viewMinutes: 4,
+    "Dinleyenin zaten bildiği kelimeleri tekrar etmemek, doğal İngilizcenin en belirgin özelliklerinden biridir. **\\Can you swim? – Yes, I can.\\** cevabında fiil söylenmez, yardımcı fiil onun yerini tutar. **\\So do I\\** ve **\\Neither can I\\** aynı mantıkla çalışır. **\\To\\** da tek başına kalabilir: **\\I'd love to.\\** Konuşmada özne bile düşebilir: **\\Sounds good!\\**",
   testIntro:
     "Bu test, **Eksiltili Yapılar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

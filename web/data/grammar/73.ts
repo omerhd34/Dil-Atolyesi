@@ -7,8 +7,7 @@ export const topicContent73: TopicContent = {
   titleEng: "Second Conditional",
   titleEx: "If + Past Simple, Would + Verb",
   intro:
-    "Bu bölümde **\\if\\** + **\\Past Simple\\**, **\\would\\** + fiil ile kurulan **ikinci koşul** (gerçek dışı şimdi/gelecek) cümlelerini öğreneceksin.",
-  viewMinutes: 4,
+    "İkinci koşul, şu an gerçek olmayan ya da gerçekleşmesi pek beklenmeyen durumları hayal eder: **\\If I had more time, I would travel.\\** (Daha çok vaktim olsa seyahat ederdim.) **\\If\\** tarafında **Past Simple**, sonuç tarafında **\\would\\** + yalın fiil kullanılır. Fiil geçmiş biçimindedir ama anlam şimdiye veya geleceğe aittir. **\\If I were you\\** kalıbı ise tavsiye vermenin klasik yoludur.",
   testIntro:
     "Bu test, **İkinci Koşul** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **16 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (3), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

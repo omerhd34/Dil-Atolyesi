@@ -7,8 +7,7 @@ export const topicContent82: TopicContent = {
   titleEng: "Reported Speech",
   titleEx: "Say, Tell, Backshift, That-Clause",
   intro:
-    "Bu bölümde **dolaylı anlatım** (**\\reported speech\\**) ile başkasının sözünü **zaman kaydırması** ve **\\that\\** cümleleriyle aktarmayı öğreneceksin.",
-  viewMinutes: 3,
+    "Dolaylı anlatım, birinin söylediğini kendi cümlemizin içinde aktarmaktır: **\\She said that she was tired.\\** (Yorgun olduğunu söyledi.) Aktaran fiil geçmişteyse asıl cümlenin zamanı genellikle bir basamak geriye kayar: **\\am\\** yerine **\\was\\**, **\\will\\** yerine **\\would\\** gelir. Zamirler ve **\\today\\**, **\\here\\** gibi ifadeler de bakış açısına göre değişir. **\\Say\\** doğrudan sözle, **\\tell\\** ise sözün söylendiği kişiyle kullanılır: **\\She told me\\**.",
   testIntro:
     "Bu test, **Dolaylı Anlatım** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **16 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (3), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

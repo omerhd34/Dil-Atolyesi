@@ -7,8 +7,7 @@ export const topicContent156: TopicContent = {
   titleEng: "Advanced Causative Structures",
   titleEx: "Have Done, Get Done, Causative Patterns",
   intro:
-    "Bu bölümde **İleri Ettirgen Yapılar** bölümünde **\\Have Done\\**, **\\Get Done\\**, **\\Causative Patterns\\** kullanarak edilgen ve ettirgen yapıları öğreneceksin.",
-  viewMinutes: 4,
+    "**\\Have something done\\** ve **\\get something done\\** çoğunlukla bir hizmet aldırmayı anlatır: **\\We had the house painted.\\** Ama aynı yapı, başa gelen istenmeyen bir olay için de kullanılır: **\\He had his wallet stolen.\\** **\\Get\\** daha gündeliktir ve bir işi zorlukla tamamlamayı da ifade edebilir: **\\I finally got it finished.\\** Zaman yalnızca **\\have / get\\** üzerinde değişir, **V3** sabit kalır.",
   testIntro:
     "Bu test, **İleri Ettirgen Yapılar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

@@ -7,8 +7,7 @@ export const topicContent193: TopicContent = {
   titleEng: "Advanced Absolute Constructions",
   titleEx: "Absolute, Independent Participial",
   intro:
-    "Bu bölümde **İleri Bağımsız Yapılar** bölümünde **\\Absolute\\**, **\\Independent Participial\\** kullanarak yan cümlecikleri kısaltmayı ve zaman–özne ilişkisini netleştirmeyi öğreneceksin.",
-  viewMinutes: 3,
+    "Bağımsız yapılar ana cümleye bağlaçsız eklenir ve kendi öznesini taşır: **\\His hands shaking, he opened the letter.\\** (Elleri titreyerek mektubu açtı.) **\\With\\** eklenince daha gündelik bir ton kazanır: **\\With his hands shaking…\\** Fiil tamamen düşebilir: **\\Dinner over, they left.\\** Edebî anlatımda sahneye ayrıntı katar, resmî metinde ise koşul ve gerekçeyi kısaca verir.",
   testIntro:
     "Bu test, **İleri Bağımsız Yapılar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

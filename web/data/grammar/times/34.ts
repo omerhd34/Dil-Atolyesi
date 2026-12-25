@@ -7,8 +7,7 @@ export const topicContent34: TopicContent = {
   titleEng: "Future with Will",
   titleEx: "Will, Won't, I'll, Predictions, Promises",
   intro:
-    "Bu bölümde **\\will\\** ile **spontan karar**, **tahmin** ve **söz** bildiren gelecek zaman cümlelerini; **\\won't\\** olumsuzu ve **\\Will you…?\\** sorularını öğreneceksin.",
-  viewMinutes: 3,
+    "**\\Will\\**, geleceği anlatmanın en temel yollarından biridir ve Türkçedeki **-ecek** ekine yakındır. Konuşma anında verilen kararlarda, tahminlerde ve sözlerde kullanılır: **\\I'll help you.\\**, **\\It will rain.\\**, **\\I will call you, I promise.\\** Bütün öznelerde aynı kalır ve ardından yalın fiil gelir. Olumsuzu **\\won't\\**, sorusu **\\Will you…?\\** biçimindedir.",
   testIntro:
     "Bu test, **Gelecek Zaman** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

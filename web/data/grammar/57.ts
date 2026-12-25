@@ -7,8 +7,7 @@ export const topicContent57: TopicContent = {
   titleEng: "Past Habits",
   titleEx: "Used To",
   intro:
-    "Bu bölümde **\\used to\\** ile **artık yapılmayan geçmiş alışkanlıkları** ve **geçmişteki durumları** ifade etmeyi öğreneceksin.",
-  viewMinutes: 3,
+    "**\\Used to\\**, geçmişte düzenli yapılan ya da bir süre doğru olan ama artık sürmeyen şeyleri anlatır: **\\I used to live in Izmir.\\** (Eskiden İzmir'de yaşardım.) Türkçedeki «eskiden …-erdim» anlamına karşılık gelir ve bugünle bir karşıtlık kurar. Ardından yalın fiil gelir. **\\Did\\** kullanıldığında **d** harfi düşer: **\\I didn't use to like coffee.\\**, **\\Did you use to play?\\**",
   testIntro:
     "Bu test, **Geçmiş Alışkanlıklar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
@@ -20,7 +19,7 @@ export const topicContent57: TopicContent = {
         paragraphs: [
           "**\\Used to + V1\\** = eskiden (artık değil): **\\I used to smoke.\\** Olumsuz **\\didn't use to\\**, soru **\\Did you use to…?\\**",
           "Şimdiki alışkanlık için **\\usually\\** kullanılır; **\\used to\\** yalnızca **geçmiş** contrast verir.",
-          "**\\Be used to + -ing\\** farklı kalıp = «alışkın olmak»; bu derste **\\used to\\** odakta.",
+          "**\\Be used to + -ing\\** farklı kalıp = «alışkın olmak»; **\\used to\\** ile karıştırılmamalıdır.",
           "Çocukluk veya beş yıl önceki hayatından üç **used to** cümlesi yaz.",
         ],
         examplesTitle: "Used to",

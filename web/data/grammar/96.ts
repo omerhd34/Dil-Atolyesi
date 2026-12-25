@@ -7,8 +7,7 @@ export const topicContent96: TopicContent = {
   titleEng: "Linking Words",
   titleEx: "However, Therefore, Moreover, Furthermore",
   intro:
-    "Bu bölümde cümle ve paragraf bağını güçlendiren **\\however\\**, **\\therefore\\**, **\\moreover\\** gibi bağlayıcıları öğreneceksin.",
-  viewMinutes: 3,
+    "Bağlayıcı ifadeler iki cümle arasındaki mantık ilişkisini okura gösterir. **\\However\\** zıtlık, **\\therefore\\** sonuç, **\\moreover\\** ve **\\furthermore\\** ek bilgi bildirir: **\\The hotel was expensive. However, the service was poor.\\** Bağlaçlardan farklı olarak genellikle yeni bir cümlenin başında ya da noktalı virgülden sonra gelir ve ardından virgül alırlar. Daha çok yazılı ve resmî dilde tercih edilirler.",
   testIntro:
     "Bu test, **Bağlayıcı İfadeler** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

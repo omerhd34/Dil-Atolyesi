@@ -7,8 +7,7 @@ export const topicContent162: TopicContent = {
   titleEng: "Perfect Gerund and Infinitive",
   titleEx: "Having Done, To Have Done",
   intro:
-    "Bu bölümde **Perfect Gerund ve Infinitive** bölümünde **\\Having Done\\**, **\\To Have Done\\** kullanarak infinitive ve gerund tamamlamalarını öğreneceksin.",
-  viewMinutes: 3,
+    "Perfect gerund ve perfect infinitive, eylemin ana fiilden önce gerçekleştiğini gösterir: **\\He admitted having lied.\\**, **\\She seems to have left.\\** **\\He seems to be ill\\** şimdiki, **\\He seems to have been ill\\** önceki bir durumdan söz eder. Sıra zaten açıksa **\\admitted lying\\** gibi yalın biçim de yeterlidir. **\\Would like to have seen\\** gibi kalıplarda ise gerçekleşmemiş bir istek duyulur.",
   testIntro:
     "Bu test, **Perfect Gerund ve Infinitive** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

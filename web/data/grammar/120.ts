@@ -7,8 +7,7 @@ export const topicContent120: TopicContent = {
   titleEng: "Reduced Relative Clauses",
   titleEx: "V-ing, V3, Standing, Written",
   intro:
-    "Bu bölümde **\\-ing\\** ve **\\V3\\** ile kısaltılmış **ilgi cümleciklerini** (**\\reduced relative clauses\\**) öğreneceksin.",
-  viewMinutes: 3,
+    "İlgi zamiri ve **\\be\\** fiili atıldığında ilgi cümleciği kısalır, anlam aynı kalır. Etken anlam **\\-ing\\** ile, edilgen anlam **V3** ile gösterilir: **\\the man who is standing there\\** ifadesi **\\the man standing there\\**, **\\the book which was written in 1950\\** ifadesi **\\the book written in 1950\\** olur. Türkçedeki «orada duran adam» ve «1950'de yazılan kitap» ifadelerine çok benzeyen bu yapı, yazıyı sadeleştirir.",
   testIntro:
     "Bu test, **Kısaltılmış İlgi Cümlecikleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

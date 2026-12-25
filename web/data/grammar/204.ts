@@ -7,8 +7,7 @@ export const topicContent204: TopicContent = {
   titleEng: "Advanced Idiomatic Language Structures",
   titleEx: "Idioms, Fixed Expressions",
   intro:
-    "Bu bölümde **İleri Deyimsel Dil Yapıları** bölümünde **\\Idioms\\**, **\\Fixed Expressions\\** kullanarak bağlama göre anlam ve üslup seçimini öğreneceksin.",
-  viewMinutes: 3,
+    "Deyimler, anlamı kelimelerinin toplamından çıkmayan kalıplardır: **\\spill the beans\\** «baklayı ağzından çıkarmak», **\\once in a blue moon\\** «kırk yılda bir» demektir. Kelimeleri çoğunlukla değiştirilemez; **\\spill the peas\\** kimseye bir şey anlatmaz. Birçoğu gündelik dile aittir ve resmî metinde sırıtabilir. Anlam kadar, hangi ortamda ve ne sıklıkla kullanıldıklarını bilmek de gerekir.",
   testIntro:
     "Bu test, **İleri Deyimsel Dil Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

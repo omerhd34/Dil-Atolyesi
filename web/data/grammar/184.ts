@@ -7,8 +7,7 @@ export const topicContent184: TopicContent = {
   titleEng: "Advanced Modal Nuances",
   titleEx: "Modal Nuance, Register, Politeness",
   intro:
-    "Bu bölümde **Modal Fiillerin İnce Anlam Farkları** bölümünde **\\Modal Nuance\\**, **\\Register\\**, **\\Politeness\\** kullanarak modal perfect ile geçmişe yönelik çıkarımı öğreneceksin.",
-  viewMinutes: 4,
+    "Modal fiillerin farkı çoğu zaman sözlükte değil, ilişkide ve ortamda saklıdır. **\\Can you\\**, **\\could you\\** ve **\\would you mind\\** aynı isteği giderek daha nazik iletir. **\\You must try this!\\** zorlamaz, içten bir ikramdır; **\\You might want to rethink that\\** ise öneri kılığında bir uyarı olabilir. **\\Will\\** bir alışkanlığı bile anlatabilir: **\\He will leave the lights on.\\** Doğru seçim, kiminle nerede konuştuğuna bağlıdır.",
   testIntro:
     "Bu test, **Modal Fiillerin İnce Anlam Farkları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

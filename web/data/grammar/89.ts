@@ -7,8 +7,7 @@ export const topicContent89: TopicContent = {
   titleEng: "Advanced Gerunds and Infinitives",
   titleEx: "Verb + -ing, Verb + To Infinitive, Enjoy Doing",
   intro:
-    "Bu bölümde fiilden sonra **\\‑ing\\** mi **\\to\\** mu geldiğini bileceğin **ileri gerund ve infinitive** kalıplarını öğreneceksin.",
-  viewMinutes: 3,
+    "Bir fiilden sonra **\\-ing\\** mi yoksa **\\to\\** mu geleceği bazen yalnızca kalıp, bazen de anlam meselesidir. **\\I remember locking the door.\\** kapıyı kilitlediğini hatırlamak, **\\Remember to lock the door.\\** kilitlemeyi unutmamaktır. **\\Try\\**, **\\stop\\**, **\\forget\\** ve **\\regret\\** fiillerinde de benzer bir ayrım vardır. Genel eğilim olarak **\\-ing\\** gerçekleşmiş ya da yaşanan eyleme, **\\to\\** ise ileriye dönük niyete bakar.",
   testIntro:
     "Bu test, **İleri Gerund ve Infinitive** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (3), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

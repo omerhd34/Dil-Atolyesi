@@ -7,8 +7,7 @@ export const topicContent29: TopicContent = {
   titleEng: "Stative Verbs",
   titleEx: "Know, Like, Believe, Understand, Stative Verbs",
   intro:
-    "Bu bölümde **durum fiillerini (stative verbs)**; düşünce, duygu ve sahiplik bildiren **\\know\\**, **\\like\\**, **\\believe\\**, **\\understand\\** gibi fiillerin neden çoğu zaman **\\-ing\\** almadığını öğreneceksin.",
-  viewMinutes: 3,
+    "Durum fiilleri bir hareketi değil; düşünceyi, duyguyu, algıyı veya sahipliği anlatır: **\\know, like, believe, understand\\**. Ortada süren bir eylem olmadığı için genellikle **\\-ing\\** almazlar. Türkçede «biliyorum» ya da «anlıyorum» deriz, İngilizcede ise **\\I know\\** ve **\\I understand\\** denir; **\\I am knowing\\** yanlıştır. **\\Think\\** ve **\\have\\** gibi bazı fiiller anlama göre iki şekilde de kullanılabilir.",
   testIntro:
     "Bu test, **Durum Fiilleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **12 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

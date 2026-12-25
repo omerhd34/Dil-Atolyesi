@@ -7,8 +7,7 @@ export const topicContent36: TopicContent = {
   titleEng: "Future Forms",
   titleEx: "Will, Be Going To, Present Continuous For Future",
   intro:
-    "Bu bölümde **\\will\\**, **\\be going to\\** ve gelecek için **\\present continuous\\** yapılarını **aynı durumda** hangisinin daha doğal olduğu üzerinden karşılaştırmayı öğreneceksin.",
-  viewMinutes: 3,
+    "İngilizcede geleceği anlatmanın birden fazla yolu vardır ve seçim, kararın ne zaman verildiğine bağlıdır. **\\Will\\** o anda alınan karar için, **\\be going to\\** önceden düşünülmüş niyet için, **Present Continuous** ise günü ve saati ayarlanmış programlar için uygundur: **\\I'll answer the phone.\\**, **\\I'm going to learn Spanish.\\**, **\\I'm meeting Nisa at six.\\** Üçü de Türkçeye çoğu zaman aynı biçimde çevrilir, aradaki fark niyet ve kesinliktedir.",
   testIntro:
     "Bu test, **Gelecek Zaman Yapılarının Karşılaştırılması** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

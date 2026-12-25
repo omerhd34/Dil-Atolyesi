@@ -7,8 +7,7 @@ export const topicContent88: TopicContent = {
   titleEng: "Relative Pronouns",
   titleEx: "Who, Whom, Whose, Which, That",
   intro:
-    "Bu bölümde **\\who\\**, **\\whom\\**, **\\whose\\**, **\\which\\**, **\\that\\** ilgi zamirlerinin rollerini ayırt etmeyi öğreneceksin.",
-  viewMinutes: 3,
+    "İlgi zamirleri, cümleciği anlattığı isme bağlar ve her biri farklı bir görev üstlenir. **\\Who\\** kişiyi özne olarak, **\\whom\\** daha resmî dilde nesne olarak gösterir; **\\whose\\** sahiplik bildirir: **\\the woman whose car was stolen\\** (arabası çalınan kadın). **\\Which\\** nesne ve hayvanlar için, **\\that\\** ise tanımlayıcı cümleciklerde her ikisi için kullanılır. Doğru seçim, zamirin kimi anlattığına ve cümlecikteki rolüne bağlıdır.",
   testIntro:
     "Bu test, **İlgi Zamirleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **16 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (3), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

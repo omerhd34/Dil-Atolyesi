@@ -7,8 +7,7 @@ export const topicContent154: TopicContent = {
   titleEng: "Perfect Passive Structures",
   titleEx: "Has Been Done, Had Been Built",
   intro:
-    "Bu bölümde **Perfect Edilgen Yapılar** bölümünde **\\Has Been Done\\**, **\\Had Been Built\\** kullanarak edilgen ve ettirgen yapıları öğreneceksin.",
-  viewMinutes: 3,
+    "Perfect edilgen, bir işin tamamlanmış olduğunu yapanı söylemeden bildirir. Kalıbı **\\have / has / had been\\** + **V3** şeklindedir: **\\The bridge has been repaired\\** bugüne uzanan sonucu, **\\The bridge had been built before the war\\** geçmişteki bir andan öncesini anlatır. Gelecekte ise **\\will have been\\** + **V3** kullanılır. **\\Been\\** atılırsa anlam bozulur, çünkü cümleyi edilgen yapan odur.",
   testIntro:
     "Bu test, **Perfect Edilgen Yapılar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

@@ -7,8 +7,7 @@ export const topicContent176: TopicContent = {
   titleEng: "Complex Preposition Patterns",
   titleEx: "In Spite Of, In View Of, Complex Prepositions",
   intro:
-    "Bu bölümde **Karmaşık Edat Kalıpları** bölümünde **\\In Spite Of\\**, **\\In View Of\\**, **\\Complex Prepositions\\** kullanarak edat ve edat öbeklerini öğreneceksin.",
-  viewMinutes: 4,
+    "Karmaşık edatlar birkaç kelimeden oluşur ama tek bir edat gibi çalışır: **\\in spite of\\** (-e rağmen), **\\in view of\\** (göz önüne alındığında), **\\on account of\\** (nedeniyle), **\\by means of\\** (aracılığıyla). İçlerindeki kelimeler değiştirilemez, araya artikel eklenemez. Ardından cümle değil isim öbeği gelir; cümle gerektiğinde **\\the fact that\\** eklenir: **\\in view of the fact that he resigned\\**.",
   testIntro:
     "Bu test, **Karmaşık Edat Kalıpları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

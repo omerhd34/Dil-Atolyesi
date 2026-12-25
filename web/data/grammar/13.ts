@@ -7,8 +7,7 @@ export const topicContent13: TopicContent = {
   titleEng: "Prepositions of Time",
   titleEx: "In, On, At, For, Since, Until, From ... To",
   intro:
-    "Bu bölümde **\\In\\**, **\\On\\**, **\\At\\**, **\\For\\**, **\\Since\\**, **\\Until\\** ve **\\From … To\\** zaman edatlarını; gün, ay, saat, süre ve başlangıç–bitiş anlatımında hangi kalıbın kullanıldığını öğreneceksin.",
-  viewMinutes: 4,
+    "Zaman edatları bir olayın ne zaman olduğunu veya ne kadar sürdüğünü gösterir. **\\At\\** saatlerle, **\\on\\** gün ve tarihlerle, **\\in\\** ay, mevsim ve yıllarla kullanılır: **\\at 7 o'clock\\**, **\\on Monday\\**, **\\in July\\**. **\\For\\** sürenin uzunluğunu, **\\since\\** başlangıç noktasını, **\\until\\** bitiş noktasını bildirir. **\\From … to\\** ise iki ucu birlikte verir: **\\from 9 to 5\\**.",
   testIntro:
     "Bu test, **Zaman Edatları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

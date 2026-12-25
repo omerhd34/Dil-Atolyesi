@@ -7,8 +7,7 @@ export const topicContent112: TopicContent = {
   titleEng: "It's (High) Time",
   titleEx: "It's Time, It's High Time, Past Simple",
   intro:
-    "Bu bölümde **\\It's time\\** ve **\\It's high time\\** ile yapılması gerekeni vurgulayan kalıpları öğreneceksin.",
-  viewMinutes: 3,
+    "**\\It's time\\**, bir şeyin vaktinin geldiğini söyler. Ardından **\\to\\** + fiil gelebilir: **\\It's time to go.\\** Özne eklenince fiil geçmiş biçime girer, anlam ise şimdiye aittir: **\\It's time you went to bed.\\** Bu biçim, işin aslında çoktan yapılmış olması gerektiğini sezdirir. **\\It's high time\\** ve **\\It's about time\\** bu sabırsızlığı daha da belirginleştirir.",
   testIntro:
     "Bu test, **Zamanı Geldi Yapısı** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **17 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (4), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

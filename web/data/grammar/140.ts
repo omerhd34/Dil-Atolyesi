@@ -7,8 +7,7 @@ export const topicContent140: TopicContent = {
   titleEng: "Advanced Linking Words",
   titleEx: "Nevertheless, Moreover, Conversely, Hence",
   intro:
-    "Bu bölümde **İleri Bağlayıcı İfadeler** bölümünde **\\Nevertheless\\**, **\\Moreover\\**, **\\Conversely\\** ve **\\Hence\\** yapılarını kullanarak paragraf ve konuşma akışında bağlayıcı ifadeleri öğreneceksin.",
-  viewMinutes: 3,
+    "İleri bağlayıcılar düşünceler arasındaki ilişkiyi daha kesin çizer. **\\Nevertheless\\** «yine de», **\\moreover\\** «dahası», **\\conversely\\** «tersine», **\\hence\\** ise «bu nedenle» anlamı verir. **\\Hence\\** ardından cümle kurulmadan yalnızca isim de gelebilir: **\\He grew up in Paris, hence his accent.\\** Cümleleri virgülle değil, nokta ya da noktalı virgülle ayırırlar; akademik ve resmî yazının vazgeçilmezleridir.",
   testIntro:
     "Bu test, **İleri Bağlayıcı İfadeler** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

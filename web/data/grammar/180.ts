@@ -7,8 +7,7 @@ export const topicContent180: TopicContent = {
   titleEng: "Cohesion and Coherence",
   titleEx: "Cohesion, Coherence, Reference, Lexical Chains",
   intro:
-    "Bu bölümde **Bağdaşıklık ve Tutarlılık** bölümünde **\\Cohesion\\**, **\\Coherence\\**, **\\Reference\\** ve **\\Lexical Chains\\** yapılarını kullanarak paragraf ve konuşma akışında bağlayıcı ifadeleri öğreneceksin.",
-  viewMinutes: 4,
+    "**Bağdaşıklık** cümlelerin dil yoluyla, **tutarlılık** ise fikirlerin mantık yoluyla birbirine bağlanmasıdır. İlkini zamirler, **\\this\\** ve **\\such\\** gibi göndermeler, bağlayıcılar ve aynı alandan kelimeler sağlar. Ancak bağlayıcılarla dolu bir metin de dağınık olabilir; sıralama ve konu bütünlüğü yoksa kelimeler yetmez. İyi bir paragrafta her cümle bir öncekinin bıraktığı yerden devam eder.",
   testIntro:
     "Bu test, **Bağdaşıklık ve Tutarlılık** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

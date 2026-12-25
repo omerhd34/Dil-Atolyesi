@@ -7,8 +7,7 @@ export const topicContent56: TopicContent = {
   titleEng: "Reflexive Pronouns",
   titleEx: "Myself, Yourself, Himself, Herself, Itself, Ourselves",
   intro:
-    "Bu bölümde **\\myself\\**, **\\yourself\\** vb. **dönüşlü zamirleri** özne ile nesnenin aynı kişi olduğu cümlelerde kullanmayı öğreneceksin.",
-  viewMinutes: 3,
+    "Dönüşlü zamirler, işi yapanla işten etkilenenin aynı kişi olduğunu gösterir ve Türkçedeki «kendim, kendin, kendisi» anlamına gelir: **\\I cut myself.\\** (Kendimi kestim.) Tekillerde **\\-self\\**, çoğullarda **\\-selves\\** ile biterler: **\\myself, yourself, himself, herself, itself, ourselves, themselves\\**. **\\By myself\\** «tek başıma» anlamı verir; **\\I made it myself\\** ise işi bizzat yaptığını vurgular.",
   testIntro:
     "Bu test, **Dönüşlü Zamirler** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

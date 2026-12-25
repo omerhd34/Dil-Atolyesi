@@ -7,8 +7,7 @@ export const topicContent175: TopicContent = {
   titleEng: "Advanced Prepositional Phrases",
   titleEx: "In Terms Of, With Regard To, Prepositional Phrase",
   intro:
-    "Bu bölümde **İleri Edat Öbekleri** bölümünde **\\In Terms Of\\**, **\\With Regard To\\**, **\\Prepositional Phrase\\** kullanarak edat ve edat öbeklerini öğreneceksin.",
-  viewMinutes: 4,
+    "Edat öbekleri söylenenin hangi açıdan ele alındığını gösterir. **\\In terms of\\** «açısından», **\\with regard to\\** «ile ilgili olarak», **\\on behalf of\\** «adına» demektir: **\\In terms of cost, this is the best option.\\** Ardından isim, zamir ya da **\\-ing\\** gelir. Rapor ve sunumlarda konuyu daraltmak için çok işe yararlar; gereksiz kullanıldıklarında ise **\\about\\** gibi sade bir edat daha iyidir.",
   testIntro:
     "Bu test, **İleri Edat Öbekleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

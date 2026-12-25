@@ -7,8 +7,7 @@ export const topicContent40: TopicContent = {
   titleEng: "Advice",
   titleEx: "Should / Shouldn't",
   intro:
-    "Bu bölümde **\\should\\** ve **\\shouldn't\\** ile **tavsiye**, **uyarı** ve **«en iyisi»** önerilerini ifade etmeyi öğreneceksin.",
-  viewMinutes: 3,
+    "**\\Should\\**, tavsiye vermenin en yaygın yoludur ve «-se iyi olur, -meli» anlamına gelir: **\\You should drink more water.\\** **\\Must\\** kadar güçlü değildir; zorlamaz, önerir. **\\Shouldn't\\** ise yapılmaması daha doğru olan şeyi söyler: **\\You shouldn't drive so fast.\\** Fikir sormak için **\\Should I…?\\**, tavsiyeyi yumuşatmak için **\\I think you should…\\** kullanılır.",
   testIntro:
     "Bu test, **Tavsiye** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

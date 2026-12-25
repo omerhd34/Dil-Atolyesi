@@ -1,5 +1,4 @@
 import type { DashboardTopic } from "@/data/grammar/dashboardTopics";
-import { GRAMMAR_LESSON_TIME_MINUTES } from "@/lib/points/xpAmounts";
 import type { TopicContent as TopicContentType } from "@/data/grammar/types";
 
 export type TopicCatalogSeed = Pick<
@@ -309,7 +308,7 @@ export function createTopicContent(topic: DashboardTopic): TopicContent {
       titleEn: topic.titleEng || topic.titleEx,
       paragraphs: [
         `"${topic.title}" başlığında bu konunun önemli noktalarını adım adım görürsün.`,
-        `Bu bölümde kalıpları tanı, örnekleri sesli tekrarla ve ardından alıştırmalara geç. ${topic.level} seviyesinde düzenli tekrar yeterlidir.`,
+        `Kalıpları tanı, örnekleri sesli tekrarla ve ardından alıştırmalara geç. ${topic.level} seviyesinde düzenli tekrar yeterlidir.`,
         topic.isExam
           ? "Bu bir yeterlilik sınavı bölümüdür: önceki konuları hatırlayarak ilerlemeyi hedefle."
           : "Kısa not: Anlamadığın bir örneği işaretleyip alıştırmada yeniden dene.",
@@ -440,7 +439,6 @@ export function createTopicContentFromSeed(
     titleEng: seed.titleEng,
     titleEx: seed.titleEx,
     intro: `**${seed.title.trim()}** (${seed.titleEng.trim()}) konusuna giriş;.`,
-    viewMinutes: GRAMMAR_LESSON_TIME_MINUTES,
     testIntro: `${seed.title} bölümünü pekiştiren test. Başarılar.`,
     lesson: {
       parts: [

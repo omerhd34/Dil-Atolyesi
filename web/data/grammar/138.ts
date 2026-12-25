@@ -7,8 +7,7 @@ export const topicContent138: TopicContent = {
   titleEng: "Dependent Prepositions",
   titleEx: "Depend On, Apologise For, Good At",
   intro:
-    "Bu bölümde **Bağımlı Edatlar** bölümünde **\\Depend On\\**, **\\Apologise For\\**, **\\Good At\\** kullanarak edat ve edat öbeklerini öğreneceksin.",
-  viewMinutes: 3,
+    "Birçok fiil, sıfat ve isim belirli bir edatla kalıplaşmıştır: **\\depend on\\**, **\\apologise for\\**, **\\good at\\**, **\\interested in\\**. Bu edatlar Türkçedeki eklerle birebir örtüşmez: «-e bağlı» derken **\\on\\**, «-den sorumlu» derken **\\responsible for\\** kullanılır. Bu yüzden kelimeyi edatıyla tek bir parça gibi öğrenmek en güvenli yoldur. Edattan sonra fiil gelirse **\\-ing\\** alır: **\\good at singing\\**.",
   testIntro:
     "Bu test, **Bağımlı Edatlar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

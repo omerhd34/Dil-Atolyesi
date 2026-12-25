@@ -7,8 +7,7 @@ export const topicContent85: TopicContent = {
   titleEng: "Reporting Verbs",
   titleEx: "Deny, Admit, Suggest, Advise, Warn, Insist",
   intro:
-    "Bu bölümde **\\deny\\**, **\\admit\\**, **\\suggest\\**, **\\warn\\** gibi **aktarım fiillerini** **\\that\\** veya **\\‑ing\\** ile kullanmayı öğreneceksin.",
-  viewMinutes: 3,
+    "**\\Say\\** ve **\\tell\\** sözü aktarır, aktarım fiilleri ise sözün niyetini de anlatır: inkâr, itiraf, öneri, uyarı. **\\He denied taking the money.\\** cümlesi tek kelimeyle bütün konuşmayı özetler. Her fiilin kendi kalıbı vardır: **\\deny / admit / suggest\\** + **\\-ing\\**, **\\advise / warn\\** + kişi + **\\to\\**, **\\insist on\\** + **\\-ing\\**. **\\Suggest\\** fiilinden sonra **\\to\\** gelmemesi özellikle akılda tutulmalıdır.",
   testIntro:
     "Bu test, **Aktarım Fiilleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **17 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (4), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

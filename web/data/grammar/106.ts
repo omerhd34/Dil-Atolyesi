@@ -7,8 +7,7 @@ export const topicContent106: TopicContent = {
   titleEng: "Mixed Conditionals",
   titleEx: "If I Had, I Would Be, Mixed Types",
   intro:
-    "Bu bölümde farklı koşul türlerinin karıştığı **karma koşul cümlelerini** öğreneceksin.",
-  viewMinutes: 4,
+    "Şart ile sonuç her zaman aynı zamana ait değildir; karma koşul bu iki farklı zamanı tek cümlede birleştirir. Geçmişteki bir şartın bugünkü sonucu için: **\\If I had taken that job, I would be rich now.\\** Genel bir durumun geçmişteki sonucu için: **\\If I were braver, I would have spoken.\\** Her iki tarafın biçimi, anlattığı zamana göre ayrı ayrı seçilir.",
   testIntro:
     "Bu test, **Karma Koşul Cümleleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **16 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (3), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

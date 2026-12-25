@@ -7,8 +7,7 @@ export const topicContent55: TopicContent = {
   titleEng: "Basic Relative Clauses",
   titleEx: "Who, Which, That, Where, Basic Relative Clauses",
   intro:
-    "Bu bölümde **\\who\\**, **\\which\\**, **\\that\\** ve **\\where\\** ile isimleri tanımlayan **temel ilgi cümleciklerini** öğreneceksin.",
-  viewMinutes: 3,
+    "İlgi cümlecikleri bir isim hakkında ek bilgi verir ve iki cümleyi tek cümlede birleştirir: **\\The man who lives here is a doctor.\\** (Burada yaşayan adam doktordur.) **\\Who\\** kişiler, **\\which\\** nesneler, **\\that\\** her ikisi, **\\where\\** ise yerler için kullanılır. Türkçede bu bilgi ismin önünde yer alır («burada yaşayan adam»), İngilizcede ise isimden hemen sonra gelir.",
   testIntro:
     "Bu test, **Temel İlgi Cümlecikleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

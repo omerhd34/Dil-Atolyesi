@@ -7,8 +7,7 @@ export const topicContent37: TopicContent = {
   titleEng: "Modals Expressing Ability and Permission",
   titleEx: "Can / Could",
   intro:
-    "Bu bölümde **\\can\\** ile **yetenek** ve **günlük izin**; **\\could\\** ile **geçmişteki yetenek** ve **kibar rica** ifade etmeyi öğreneceksin.",
-  viewMinutes: 3,
+    "**\\Can\\** şu anki yeteneği ve gündelik izni anlatır: **\\I can cook.\\**, **\\You can go now.\\** **\\Could\\** ise geçmişteki yetenek için kullanılır: **\\I could swim when I was five.\\** Aynı kelime rica cümlesinde geçmiş anlamı taşımaz, yalnızca daha kibar bir ton verir: **\\Could you help me?\\** Her ikisinden sonra da fiil yalın hâlde gelir.",
   testIntro:
     "Bu test, **Yetenek ve İzin Bildiren Modallar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

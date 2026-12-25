@@ -7,8 +7,7 @@ export const topicContent31: TopicContent = {
   titleEng: "The Past Tense of the Verb 'To Be'",
   titleEx: "Was / Were",
   intro:
-    "Bu bölümde **to be** fiilinin geçmiş biçimlerini **\\was\\** ve **\\were\\** ile öğrenir; geçmişteki **durum, yer ve kimlik** cümlelerini olumlu, olumsuz ve soru olarak kurmayı pekiştirirsin.",
-  viewMinutes: 4,
+    "**\\Was\\** ve **\\were\\**, **\\to be\\** fiilinin geçmiş hâlidir; Türkçedeki **-idi** anlamını verir. **\\I / he / she / it\\** ile **\\was\\**, **\\you / we / they\\** ile **\\were\\** kullanılır: **\\I was tired.\\**, **\\They were at school.\\** Geçmişteki durum, yer ve kimlik bu iki kelimeyle anlatılır. **\\Did\\** ile kullanılmazlar; olumsuzu **\\wasn't / weren't\\**, sorusu ise **\\Were you at home?\\** şeklindedir.",
   testIntro:
     "Bu test, **To Be Fiilinin Geçmiş Hâli** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **12 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

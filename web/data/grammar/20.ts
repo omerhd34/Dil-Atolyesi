@@ -7,8 +7,7 @@ export const topicContent20: TopicContent = {
   titleEng: "Adjectives",
   titleEx: "Big, Small, Happy, Old, New, Adjective Order",
   intro:
-    "Bu bölümde **sıfatları** kullanarak isimleri **büyük, küçük, mutlu, eski, yeni** gibi nitelendirmeyi ve birden fazla sıfatın cümle içindeki **temel sırasını** öğreneceksin.",
-  viewMinutes: 4,
+    "Sıfatlar isimlerin nasıl olduğunu anlatır: **\\a big house\\**, **\\an old car\\**. Türkçedeki gibi isimden önce gelirler ve isim çoğul olsa bile değişmezler: **\\big houses\\**. **\\To be\\** fiilinden sonra da kullanılabilirler: **\\The house is big.\\** Birden fazla sıfat yan yana geldiğinde belli bir sıra izlenir; genellikle önce görüş, sonra büyüklük, yaş ve renk söylenir: **\\a beautiful small old house\\**.",
   testIntro:
     "Bu test, **Sıfatlar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

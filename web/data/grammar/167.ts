@@ -7,8 +7,7 @@ export const topicContent167: TopicContent = {
   titleEng: "Advanced Ellipsis and Substitution",
   titleEx: "Ellipsis, Substitution, Pro-Forms",
   intro:
-    "Bu bölümde **İleri Ellipsis ve Substitution** bölümünde **\\Ellipsis\\**, **\\Substitution\\**, **\\Pro-Forms\\** kullanarak bağlamda anlaşılan kısımları atlayarak doğal akış oluşturmayı öğreneceksin.",
-  viewMinutes: 3,
+    "**Ellipsis** anlaşılan kısmı tamamen atar, **substitution** ise yerine kısa bir kelime koyar. **\\She wanted to come but couldn't.\\** cümlesinde fiil atılmış, **\\I need a pen; do you have one?\\** cümlesinde ismin yerini **\\one\\** almıştır. **\\So\\**, **\\not\\**, **\\do so\\** ve **\\the same\\** de bu işi görür: **\\I hope not.\\** Hangi parçanın atılabileceğini, okurun onu geri bulup bulamayacağı belirler.",
   testIntro:
     "Bu test, **İleri Ellipsis ve Substitution** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

@@ -7,8 +7,7 @@ export const topicContent111: TopicContent = {
   titleEng: "Would Rather / Would Prefer",
   titleEx: "Would Rather, Would Prefer, Than",
   intro:
-    "Bu bölümde **\\would rather\\** ve **\\would prefer\\** ile tercih ve kişisel seçim bildirmeyi öğreneceksin.",
-  viewMinutes: 3,
+    "**\\Would rather\\** ve **\\would prefer\\** ikisi de tercih bildirir, ama kalıpları farklıdır. **\\Would rather\\** yalın fiil ve **\\than\\** alır: **\\I'd rather walk than drive.\\** **\\Would prefer\\** ise **\\to\\** ister ve genellikle **\\rather than\\** ile karşılaştırılır: **\\I'd prefer to walk rather than drive.\\** Başkasının ne yapmasını istediğini söylerken **\\would rather\\** sonrası geçmiş biçim gelir: **\\I'd rather you didn't smoke.\\**",
   testIntro:
     "Bu test, **Tercih Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (4), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

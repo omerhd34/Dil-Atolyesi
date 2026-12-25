@@ -7,8 +7,7 @@ export const topicContent137: TopicContent = {
   titleEng: "Advanced Prepositions",
   titleEx: "Despite, Owing To, Due To, Regarding",
   intro:
-    "Bu bölümde **İleri Edat Kullanımları** bölümünde **\\Despite\\**, **\\Owing To\\**, **\\Due To\\** ve **\\Regarding\\** yapılarını kullanarak edat ve edat öbeklerini öğreneceksin.",
-  viewMinutes: 3,
+    "Bazı edatlar yalnızca yer ve zaman değil; sebep, zıtlık ve konu ilişkisi de kurar. **\\Despite\\** «-e rağmen», **\\owing to\\** ve **\\due to\\** «nedeniyle», **\\regarding\\** «ile ilgili olarak» demektir. Hepsinin ardından cümle değil, isim ya da **\\-ing\\** gelir: **\\The flight was cancelled due to fog.\\** Daha resmî oldukları için rapor, haber ve iş yazışmalarında sık görülürler.",
   testIntro:
     "Bu test, **İleri Edat Kullanımları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

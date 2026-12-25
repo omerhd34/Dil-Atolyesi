@@ -7,8 +7,7 @@ export const topicContent198: TopicContent = {
   titleEng: "Implicature and Presupposition",
   titleEx: "Implicature, Presupposition, Grice",
   intro:
-    "Bu bölümde **İma ve Önvarsayım** bölümünde **\\Implicature\\**, **\\Presupposition\\**, **\\Grice\\** kullanarak bağlama göre anlam ve üslup seçimini öğreneceksin.",
-  viewMinutes: 3,
+    "**İma**, söylenmeyen ama anlaşılması beklenen anlamdır: **\\Some of the students passed.\\** cümlesi, hepsinin geçmediğini düşündürür. **Önvarsayım** ise cümlenin baştan doğru kabul ettiği bilgidir: **\\She stopped smoking\\** demek için önceden içiyor olması gerekir. Dilbilimci **Grice**, konuşanların doğru, yeterli, ilgili ve açık olmaya çalıştığını söyler; ima çoğunlukla bu beklenti bilerek bozulduğunda doğar.",
   testIntro:
     "Bu test, **İma ve Önvarsayım** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

@@ -7,8 +7,7 @@ export const topicContent145: TopicContent = {
   titleEng: "Advanced Future Expressions",
   titleEx: "By Then, By The Time, Within",
   intro:
-    "Bu bölümde **İleri Gelecek Zaman İfadeleri** bölümünde **\\By Then\\**, **\\By The Time\\**, **\\Within\\** kullanarak gelecek zamanı tamamlayıcı zarflarla öğreneceksin.",
-  viewMinutes: 4,
+    "Geleceği kesinleştiren şey çoğu zaman fiil değil, zaman ifadesidir. **\\By then\\** «o zamana kadar», **\\by the time\\** «-diğinde artık», **\\within\\** ise «içinde, süre dolmadan» demektir: **\\We will reply within two days.\\** **\\By\\** ile tamamlanma vurgulandığı için **Future Perfect** sık eşlik eder. **\\By the time\\** ardından gelen cümlecikte ise **\\will\\** yerine geniş zaman kullanılır.",
   testIntro:
     "Bu test, **İleri Gelecek Zaman İfadeleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

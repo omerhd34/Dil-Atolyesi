@@ -7,8 +7,7 @@ export const topicContent43: TopicContent = {
   titleEng: "Superlatives",
   titleEx: "The Biggest, The Most, -est, -iest, Superlatives",
   intro:
-    "Bu bölümde **\\the …-est\\**, **\\the most …\\** ve düzensiz **superlative** yapılarla **bir grup içinde en üstün** öğeyi ifade etmeyi öğreneceksin.",
-  viewMinutes: 3,
+    "Üstünlük sıfatları bir grubun içindeki «en» olanı gösterir: **\\the biggest city\\**, **\\the most beautiful song\\**. Kısa sıfatlar **\\-est\\**, **-y** ile bitenler **\\-iest\\** alır; uzun sıfatların önüne **\\the most\\** gelir. Eşi olmayan bir şeyden söz edildiği için önünde genellikle **\\the\\** bulunur. **\\Good – the best\\** ve **\\bad – the worst\\** düzensizdir.",
   testIntro:
     "Bu test, **Üstünlük Sıfatları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

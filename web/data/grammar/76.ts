@@ -7,8 +7,7 @@ export const topicContent76: TopicContent = {
   titleEng: "Conditional Conjunctions",
   titleEx: "Unless, As Long As, Provided That",
   intro:
-    "Bu bölümde **\\unless\\**, **\\as long as\\**, **\\provided that\\** gibi **koşul bağlaçlarını** öğreneceksin.",
-  viewMinutes: 4,
+    "Koşul kurmanın tek yolu **\\if\\** değildir. **\\Unless\\** «-medikçe» anlamına gelir ve olumsuzluğu kendi içinde taşır: **\\Unless you hurry, you will be late.\\** **\\As long as\\** «-diği sürece», **\\provided that\\** ise «-mesi şartıyla» demektir; ikisi de şartı daha belirgin kılar. **\\Provided that\\** daha resmîdir ve sözleşme, kural gibi metinlerde sık görülür. **\\If\\** gibi bunlardan sonra da gelecek için geniş zaman kullanılır.",
   testIntro:
     "Bu test, **Koşul Bağlaçları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **17 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (4), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

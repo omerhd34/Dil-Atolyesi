@@ -7,8 +7,7 @@ export const topicContent75: TopicContent = {
   titleEng: "Zero, First, Second and Third Conditionals",
   titleEx: "Zero, First, Second, Third, Conditionals",
   intro:
-    "Bu bölümde **sıfırıncı, birinci, ikinci ve üçüncü koşul** yapılarını anlam ve form açısından karşılaştırmayı öğreneceksin.",
-  viewMinutes: 4,
+    "Koşul cümlelerini birbirinden ayıran şey, şartın gerçeğe ne kadar yakın olduğudur. **Sıfırıncı** her zaman doğru olanı, **birinci** gelecekteki gerçek ihtimali, **ikinci** şimdiye dair hayali, **üçüncü** ise geçmişte kaçmış ihtimali anlatır. Aynı fikir dört ayrı biçimde söylenebilir: **\\If it rains, I stay.\\**, **\\If it rains, I will stay.\\**, **\\If it rained, I would stay.\\**, **\\If it had rained, I would have stayed.\\**",
   testIntro:
     "Bu test, **Koşul Cümlelerinin Karşılaştırılması** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **17 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (4), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

@@ -7,8 +7,7 @@ export const topicContent146: TopicContent = {
   titleEng: "Advanced Modal Perfect Structures",
   titleEx: "Could Have Been, Might Have Been",
   intro:
-    "Bu bölümde **İleri Modal Perfect Yapıları** bölümünde **\\Could Have Been\\**, **\\Might Have Been\\** kullanarak modal perfect ile geçmişe yönelik çıkarımı öğreneceksin.",
-  viewMinutes: 3,
+    "Modal perfect yapıya **\\been\\** eklendiğinde iki yeni kapı açılır. Edilgen anlam için **\\been\\** + **V3** gelir: **\\It could have been stolen.\\** (Çalınmış olabilir.) Süren eylem için **\\been\\** + **\\-ing\\** kullanılır: **\\She might have been sleeping.\\** (Uyuyor olabilirdi.) Böylece geçmişe dair bir tahmin, işi kimin yaptığını ya da işin sürüp sürmediğini de hissettirir.",
   testIntro:
     "Bu test, **İleri Modal Perfect Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

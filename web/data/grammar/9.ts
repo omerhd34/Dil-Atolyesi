@@ -7,8 +7,7 @@ export const topicContent9: TopicContent = {
   titleEng: "Declaration of Assets",
   titleEx: "There is / There are",
   intro:
-    "Bu bölümde **\\There is\\**, **\\There are\\** yapılarını kullanarak bir yerde nelerin bulunduğunu veya bulunmadığını ifade etmeyi; tekil ve çoğul isimlerle olumlu, olumsuz ve soru cümleleri kurmayı öğreneceksin.",
-  viewMinutes: 6,
+    "**\\There is\\** ve **\\there are\\**, bir yerde bir şeyin **var** olduğunu söyler. Tekil ve sayılamayan isimlerle **\\there is\\**, çoğul isimlerle **\\there are\\** kullanılır: **\\There is a cat in the garden.\\**, **\\There are two chairs in the room.\\** «Yok» demek için **\\there isn't / there aren't\\**, sormak için **\\Is there…? / Are there…?\\** kalıbı gelir. Buradaki **\\there\\** «orada» anlamı taşımaz; yalnızca varlık bildiren yapının parçasıdır.",
   testIntro:
     "Bu test, **Varlık Bildirme** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

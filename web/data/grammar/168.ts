@@ -7,8 +7,7 @@ export const topicContent168: TopicContent = {
   titleEng: "Dislocation",
   titleEx: "Left Dislocation, Right Dislocation, Topic",
   intro:
-    "Bu bölümde **Dislocation** bölümünde **\\Left Dislocation\\**, **\\Right Dislocation\\**, **\\Topic\\** kullanarak konuyu cümle dışına taşıyan dislocation yapılarını öğreneceksin.",
-  viewMinutes: 3,
+    "**Dislocation**, bir ögenin cümlenin dışına alınıp yerine zamir bırakılmasıdır. Solda, konuyu baştan duyurur: **\\My brother, he never listens.\\** Sağda, sonradan açıklık getirir: **\\He's a nice guy, your brother.\\** Fronting ile farkı, cümlenin içinde ögeyi karşılayan bir zamirin kalmasıdır. Konuşma dilinde çok doğaldır; resmî yazıda ise genellikle kullanılmaz.",
   testIntro:
     "Bu test, **Dislocation** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

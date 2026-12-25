@@ -7,8 +7,7 @@ export const topicContent78: TopicContent = {
   titleEng: "Modal Perfect Structures",
   titleEx: "Must Have, Can't Have, Could Have, May Have, Might Have",
   intro:
-    "Bu bölümde **\\must have\\**, **\\can't have\\**, **\\could have\\** gibi **modal perfect** yapılarıyla geçmişe yönelik çıkarım kurmayı öğreneceksin.",
-  viewMinutes: 4,
+    "**Modal perfect**, geçmişte olmuş olabilecek şeyler hakkında bugünden tahmin yürütür. Kalıbı modal + **\\have\\** + **V3** şeklindedir: **\\She must have forgotten.\\** (Unutmuş olmalı.), **\\He can't have seen us.\\** (Bizi görmüş olamaz.) **\\May have\\** ve **\\might have\\** açık bir ihtimali, **\\could have\\** ise hem ihtimali hem de mümkünken gerçekleşmemiş olanı anlatabilir. **\\Have\\** hiçbir öznede **\\has\\** olmaz.",
   testIntro:
     "Bu test, **Modal Perfect Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

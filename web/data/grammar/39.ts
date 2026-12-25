@@ -7,8 +7,7 @@ export const topicContent39: TopicContent = {
   titleEng: "Don't Have To / Doesn't Have To",
   titleEx: "Don't Have To / Doesn't Have To",
   intro:
-    "Bu bölümde **\\don't have to\\** ve **\\doesn't have to\\** ile **zorunlu olmayan** durumları, **\\mustn't\\** yasağından ayırmayı öğreneceksin.",
-  viewMinutes: 3,
+    "**\\Don't have to\\** ve **\\doesn't have to\\**, bir işin gerekli olmadığını, istersen yapabileceğini söyler: **\\You don't have to come.\\** (Gelmek zorunda değilsin.) **\\Mustn't\\** ile karıştırıldığında anlam tamamen değişir: **\\You mustn't come\\** «gelmen yasak» demektir. Biri seçim özgürlüğü tanır, diğeri kapıyı kapatır. **\\He / she / it\\** ile **\\doesn't have to\\** kullanılır.",
   testIntro:
     "Bu test, **Zorunda Olmama** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {

@@ -7,8 +7,7 @@ export const topicContent195: TopicContent = {
   titleEng: "Complex Syntactic Structures",
   titleEx: "Syntax, Density, Embedded Structure",
   intro:
-    "Bu bölümde **Karmaşık Sözdizimsel Yapılar** bölümünde **\\Syntax\\**, **\\Density\\**, **\\Embedded Structure\\** kullanarak iç içe cümlecikleri katmanlı biçimde öğreneceksin.",
-  viewMinutes: 3,
+    "Karmaşık sözdizimi, çok sayıda bilgiyi tek ve düzenli bir cümlede toplar. Uzun isim öbekleri, gömülü cümlecikler ve ara sözler üst üste gelebilir: **\\The claim that the policy, which few had read, was flawed proved true.\\** Omurga aslında kısadır: **\\The claim proved true.\\** Okurken bu omurgayı bulmak, yazarken de özne ile fiili çok uzaklaştırmamak gerekir.",
   testIntro:
     "Bu test, **Karmaşık Sözdizimsel Yapılar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
