@@ -63,8 +63,8 @@
       "answer": "Each Grammar section starts with the **lesson**, followed by the **exercises** and the **section test**. The **exercises** unlock when you **complete the required time** in the section, and the **section test** unlocks when you **finish all the exercises**. Sections unlock in **groups of 3**: when you finish a group's **3 sections**, its **Mixed Exercises** unlock, and when you complete those, the **next 3 sections** unlock."
     },
     "vocabularyWindow": {
-      "question": "Why are some Vocabulary sections closed?",
-      "answer": "In **Vocabulary**, **up to {window} sections** can be open at the same time within a level; when you **finish** one of the open sections, the next one unlocks."
+      "question": "Why are some parts of speech locked in Vocabulary?",
+      "answer": "The next level of a **part of speech** unlocks once **all of its words** at the previous level are in your known words. At an open level, **all sections and word groups** of that part of speech are open, in no set order."
     },
     "wordPractice": {
       "question": "How does word notebook practice work?",

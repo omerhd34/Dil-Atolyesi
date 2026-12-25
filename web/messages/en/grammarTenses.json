@@ -2,7 +2,6 @@
   "title": "Time Map",
   "titleEn": "Time Map",
   "openLessonAria": "{title}: go to lesson",
-  "subtitle": "Learn the 12 English tenses in three groups, **Present**, **Past** and **Future**, in order from easy to difficult. Each tense has a lesson, exercises and a test. When you complete all three steps and reach **100%**, the next tense unlocks. This way, you never move on before a section is solid, and your knowledge builds up step by step.",
   "timeline": {
     "title": "Time Map",
     "past": "Past",
@@ -22,12 +21,6 @@
     "futurecontinuousDescription": "An action that will be in progress at a specific moment in the future.",
     "futureperfectDescription": "An action that will be completed by a certain moment in the future.",
     "futureperfectcontinuousDescription": "An action that will start before a point in the future and continue up to that moment."
-  },
-  "progressAria": "Tense progress {progress}%",
-  "group": {
-    "present": "Present Tenses",
-    "past": "Past Tenses",
-    "future": "Future Tenses"
   },
   "groupShort": {
     "present": "Present",

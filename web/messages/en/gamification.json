@@ -9,6 +9,8 @@
     "practiceStart": "Start exercise"
   },
   "nrg": {
+    "readyNotificationTitle": "Your energy is ready to collect!",
+    "readyNotificationBody": "Press the Collect button to claim it.",
     "title": "Energy & Token System",
     "subtitle": "Build up energy while you are active and claim it with the **Collect button**; convert **1000 energy** into a **token**.",
     "label": "Energy",
@@ -17,6 +19,7 @@
     "collect": "Collection",
     "interval": "Time",
     "intervalValue": "10 min",
+    "intervalReady": "Ready",
     "conversion": "Conversion",
     "conversionValue": "1000 Energy = 1 Token",
     "collectButton": "Collect",
@@ -36,10 +39,7 @@
     "note": "Tokens buy avatars and question hints (1 token each); they do not affect XP or rankings.",
     "details": "Details",
     "detailTitle": "What are tokens for, and how do I earn them?",
-    "detailIntro": "Use tokens to buy avatars from the Shop and **Streak Protection** from the Streak window; opening a hint on a question costs **1 token**. They do not affect XP or rankings. You earn tokens by studying:",
-    "dailyTasks": "Finish the 4 daily tasks",
-    "topicExam": "Pass a section test for the first time",
-    "levelExam": "Pass a proficiency test for the first time"
+    "detailIntro": "Use tokens to buy avatars from the Shop and **Streak Protection** from the Streak window; opening a hint on a question costs **1 token**. They do not affect XP or rankings. You earn tokens by studying:"
   },
   "dailyTasks": {
     "label": "Daily tasks"
@@ -48,6 +48,5 @@
     "title": "How do I earn XP?",
     "body": "You earn **XP** from Vocabulary sections, Academy lessons, tense exercises, games, TenselyTV episodes, the Word/Sentence of the Day, and writing and speaking practice. Repeating the same content does not give XP (it is awarded the first time you complete it); the goal is progress, not repetition. On days when you finish all **4 daily tasks** on your dashboard, you also earn **+200 XP** (once a day). A **2× XP** period sometimes opens during the day; points you earn during it are doubled."
   },
-  "jetonEarned": "You earned {count, plural, one {# token} other {# tokens}}!",
-  "jetonAmount": "+{count, plural, one {# token} other {# tokens}}"
+  "jetonEarned": "You earned {count, plural, one {# token} other {# tokens}}!"
 }

@@ -63,8 +63,8 @@
       "answer": "Dil Bilgisi'nde her bölüm için önce **bölüm anlatımı**, sonra **alıştırmalar** ve **bölüm sınavı** vardır. **Alıştırmalar**, bölümde gereken **süreyi tamamlayınca**; **bölüm sınavı** ise **tüm alıştırmaları bitirince** açılır. Bölümler **3'lü gruplar** hâlinde açılır: bir grubun **3 bölümünü** bitirince **Karma Alıştırmalar** açılır, onu da tamamlayınca **sıradaki 3 bölüm** açılır."
     },
     "vocabularyWindow": {
-      "question": "Kelime Bilgisi'nde neden bazı bölümler kapalı?",
-      "answer": "**Kelime Bilgisi**'nde aynı seviyede aynı anda **en fazla {window} bölüm** açıktır; açık bölümlerden birini **bitirince** sıradaki bölüm açılır."
+      "question": "Kelime Bilgisi'nde neden bazı kelime türleri kilitli?",
+      "answer": "Bir **kelime türünün** sonraki seviyesi, önceki seviyedeki **bütün kelimeleri** bilinenlere eklenince açılır. Açık bir seviyede o türün **bütün bölümleri ve kelime grupları** açıktır, aralarında sıra yoktur."
     },
     "wordPractice": {
       "question": "Kelime defteri alıştırması nasıl çalışır?",

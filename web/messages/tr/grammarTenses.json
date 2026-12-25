@@ -2,12 +2,11 @@
   "title": "Zaman Haritası",
   "titleEn": "Time Map",
   "openLessonAria": "{title} — derse git",
-  "subtitle": "İngilizcedeki 12 zamanı **Geniş & Şimdiki**, **Geçmiş** ve **Gelecek** olmak üzere üç grupta, kolaydan zora doğru sırayla öğreneceksin. Her zaman; bölüm anlatımı, alıştırmalar ve testten oluşur. Bu üç adımı tamamlayıp **%100**'e ulaştığında sıradaki zamanın kilidi açılır. Böylece her bölümü sağlam oturtmadan ilerlemezsin ve bilgilerin üst üste güçlenir.",
   "timeline": {
     "title": "Zaman Haritası",
-    "past": "Geçmiş",
-    "now": "Şimdi",
-    "future": "Gelecek",
+    "past": "GEÇMİŞ",
+    "now": "ŞİMDİ",
+    "future": "GELECEK",
     "pickerAria": "Karşılaştırmak için zaman seç",
     "chartAria": "Seçili zamanın zaman haritası: {description}",
     "presentsimpleDescription": "Belirli bir ana bağlı değil — geçmişte de, şimdi de, gelecekte de tekrar tekrar geçerli.",
@@ -22,12 +21,6 @@
     "futurecontinuousDescription": "Gelecekte belirli bir anda devam edecek eylem — gelecekte açılacak süreç.",
     "futureperfectDescription": "Gelecekteki bir ana kadar tamamlanmış olacak eylem — geleceğe uzanan tamamlanma.",
     "futureperfectcontinuousDescription": "Gelecekte bir noktadan önce başlayıp o ana kadar sürecek eylem."
-  },
-  "progressAria": "Zaman ilerlemesi %{progress}",
-  "group": {
-    "present": "Şimdiki ve Geniş Zamanlar (Present)",
-    "past": "Geçmiş Zamanlar (Past)",
-    "future": "Gelecek Zamanlar (Future)"
   },
   "groupShort": {
     "present": "Present (Geniş & Şimdiki Zaman)",

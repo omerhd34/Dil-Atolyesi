@@ -4,7 +4,6 @@
   "statsAria": "Özet istatistikler",
   "homeWelcome": "Hoş geldin, {name}!",
   "homeWelcomeGuest": "Hoş geldin!",
-  "homeWelcomeSubtitle": "Şimdi hangi beceriyi güçlendirmek istersin?",
   "homeStreakBadge": "{count} gün seri",
   "homeKpiAria": "Kontrol paneli özeti",
   "homeMainAria": "Devam et ve günlük özet",
@@ -69,7 +68,6 @@
   "testReadyNotificationBody": "Kelime defterinde {count} kelime alıştırmaya hazır. Kısa bir testle kendini dene.",
   "studyBreakNotificationTitle": "{days} gündür çalışmadın.",
   "studyBreakNotificationBody": "Kaldığın yerden devam et. Birkaç dakikalık kısa bir çalışma yeterli.",
-  "topicsSubtitle": "Seviyeni seç ve konuları sırayla çalış. Bir seviyenin sınavını geçince bir sonraki seviye açılır.",
   "topicLabel": "{index}. BÖLÜM",
   "tensesHubLabel": "ZAMANLAR",
   "tenseTopicProgressAria": "Zaman ilerlemesi %{progress}",
@@ -98,20 +96,30 @@
   "examPassed": "Geçildi",
   "examProgress": "%{progress}",
   "examProgressAria": "Sınav ilerlemesi %{progress}",
+  "pathStart": "Başla",
+  "pathContinue": "Devam et",
+  "pathStepsDone": "{done}/{total} adım",
+  "pathSummary": "Toplam **{units}** ünite var. Hepsini tamamladığında **{xp, number} XP** kazanırsın.",
+  "pathLevelProgressAria": "Seviye ilerlemesi %{progress}",
+  "pathUnit": "{index}. Ünite",
+  "pathXp": "+{xp, number} XP",
+  "pathDone": "Tamamlandı",
+  "pathExamStart": "Sınava başla",
+  "pathLevelsDone": "{done}/{total} seviye",
+  "pathOverallProgressAria": "Genel ilerleme %{progress}",
+  "pathUnitCount": "{count} ünite",
+  "pathWordsKnown": "{known, number}/{total, number} kelime öğrenildi",
+  "pathWordClassSummary": "Bu seviyede **{count}** sözcük türü var. {count, plural, one {Tamamladığında} other {Hepsini tamamladığında}} **{words, number}** kelime öğrenmiş olursun.",
+  "pathLevelSectionSummary": "**{levels}** seviyede toplam **{sections}** bölüm var. Hepsini tamamladığında **{words, number}** kelime öğrenmiş olursun.",
+  "pathWordGroupSummary": "Bu bölümde **{count}** kelime grubu var. {count, plural, one {Tamamladığında} other {Hepsini tamamladığında}} **{words, number}** kelime öğrenmiş olursun.",
+  "pathSectionSummary": "Bu sözcük türünde **{count}** bölüm var. {count, plural, one {Tamamladığında} other {Hepsini tamamladığında}} **{words, number}** kelime öğrenmiş olursun.",
   "levelFilterAria": "Seviye seçimi",
   "locked": "Kilitli",
-  "topicsLevelLockedTitle": "{level} seviyesi kilitli",
-  "topicsLevelLockedCta": "Anladım",
-  "levelLockedHint": "{level} bölümlerini açmak için önce {requiredLevel} seviyesinin sınavını geçmelisin.",
   "vocabularyTitle": "Kelime Bilgisi",
-  "vocabularySubtitle": "Fiillerden kalıp ifadelere kadar bir **sözcük türü** seç; kelimeleri seviye seviye öğren, alıştırmalarla pekiştir ve ilerlemeni adım adım takip et.",
-  "vocabularyLevelLockedTitle": "{level} seviyesi kilitli",
-  "vocabularyLevelLockedHint": "{level} kelimelerini açmak için önce {requiredLevel} seviyesini tamamlamalısın.",
   "vocabularyLevelLockedCta": "Anladım",
   "vocabularyLevelLockedShort": "Önceki seviyeyi tamamla",
   "vocabularyBackToLevels": "Seviyelere dön",
   "skillNextLevel": "Bir sonraki seviyeye geç",
-  "vocabularyLevelViewSubtitle": "{level} - {name}",
   "vocabularyLevelEmpty": "Bu seviyede henüz kelime bölümü yok.",
   "vocabularyLevelWordCount": "{count} kelime",
   "vocabularyTotalWordCount": "Toplam **{count, number}** kelime",
@@ -137,76 +145,80 @@
   "vocabularySearchFiltersAria": "Arama filtreleri",
   "vocabularySearchHiddenLocked": "{count, number} kilitli sonuç gizlendi",
   "vocabularySearchAllLocked": "**“{query}”** için **{count, number}** sonuç var ama hepsi kilitli. Görmek için **Kilitlileri göster** seçeneğini aç.",
-  "vocabularyLevelSectionCount": "{count} bölüm",
-  "vocabularyLevelProgress": "%{progress}",
   "vocabularyLevelProgressAria": "{level} kelime ilerlemesi %{progress}",
-  "vocabularyLevelOpenAria": "{level} {name} seviyesini aç",
   "vocabularyBackToWordClasses": "Kelime türlerine dön",
-  "vocabularyWordClassViewSubtitle": "Seviyeni seç ve öğrenmeye başla",
-  "vocabularyWordClassLevelSubtitle": "{level} - {name}",
-  "vocabularyWordClassLevelCount": "{count} seviye",
-  "vocabularyWordClassSoon": "Yakında",
   "vocabularyWordClassOpenAria": "{name} kelimelerini aç",
   "vocabularyWordClassProgressAria": "{name} ilerlemesi %{progress}",
   "vocabularyWordClasses": {
     "verbs": {
       "title": "Verbs",
       "name": "Fiiller",
+      "singular": "Fiil",
       "blurb": "Hareket, oluş ve durum bildiren kelimeler: ana fiiller, öbek fiiller (phrasal verbs) ve kip fiilleri (modals)."
     },
     "nouns": {
       "title": "Nouns",
       "name": "İsimler",
+      "singular": "İsim",
       "blurb": "Varlıkları, kavramları, yerleri ve kişileri adlandıran kelimeler."
     },
     "adjectives": {
       "title": "Adjectives",
       "name": "Sıfatlar",
+      "singular": "Sıfat",
       "blurb": "İsimleri niteleyerek renk, boyut, biçim, duygu gibi özellikler bildiren kelimeler."
     },
     "adverbs": {
       "title": "Adverbs",
       "name": "Zarflar",
+      "singular": "Zarf",
       "blurb": "Fiilleri, sıfatları, diğer zarfları ve cümleleri zaman, yer, sıklık, derece ve biçim yönünden niteleyen kelimeler."
     },
     "pronouns": {
       "title": "Pronouns",
       "name": "Zamirler",
+      "singular": "Zamir",
       "blurb": "İsimlerin yerine kullanılan kelimeler: kişi, iyelik, işaret, soru, dönüşlü ve belirsiz zamirler."
     },
     "prepositions": {
       "title": "Prepositions",
       "name": "Edatlar",
+      "singular": "Edat",
       "blurb": "İsim veya zamirden önce gelip yer, zaman, yön ve araç gibi ilişkileri gösteren kelimeler."
     },
     "conjunctions": {
       "title": "Conjunctions",
       "name": "Bağlaçlar",
+      "singular": "Bağlaç",
       "blurb": "Kelimeleri, öbekleri ve cümleleri birbirine bağlayan kelimeler."
     },
     "determiners": {
       "title": "Determiners",
       "name": "Belirleyiciler",
+      "singular": "Belirleyici",
       "blurb": "İsimden önce gelip belirlilik, işaret, sahiplik ve miktar bildiren kelimeler."
     },
     "exclamations": {
       "title": "Exclamations",
       "name": "Ünlemler",
+      "singular": "Ünlem",
       "blurb": "Duygu, şaşkınlık ve tepki bildiren kısa ifadeler."
     },
     "numbers": {
       "title": "Numbers",
       "name": "Sayılar",
+      "singular": "Sayı",
       "blurb": "Asıl sayılar, sıra sayıları, kesirler ve sayıyla ilgili diğer kelimeler."
     },
     "phrases": {
       "title": "Phrases",
       "name": "Kalıp İfadeler",
+      "singular": "Kalıp İfade",
       "blurb": "Selamlaşma, rica, teşekkür gibi günlük konuşmada kalıp hâlinde kullanılan ifadeler."
     }
   },
-  "skillLevelProgressAria": "{level} ilerlemesi %{progress}",
   "skillLevelSectionCount": "{count} bölüm",
+  "skillLevelSoon": "Yakında",
   "skillLevelEmpty": "Bu seviyede henüz içerik yok.",
   "grammarLevels": {
     "A1": {
@@ -226,86 +238,6 @@
     },
     "C2": {
       "blurb": "İnce anlam farkları, üslup, söz sanatları ve deyimsel kullanım."
-    }
-  },
-  "readingLevels": {
-    "A1": {
-      "blurb": "Harika Ailem"
-    },
-    "A2": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    },
-    "B1": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    },
-    "B2": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    },
-    "C1": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    },
-    "C2": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    }
-  },
-  "listeningLevels": {
-    "A1": {
-      "blurb": "Kafede Bir Sabah"
-    },
-    "A2": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    },
-    "B1": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    },
-    "B2": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    },
-    "C1": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    },
-    "C2": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    }
-  },
-  "writingLevels": {
-    "A1": {
-      "blurb": "Geç kalacağını haber veren mesaj"
-    },
-    "A2": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    },
-    "B1": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    },
-    "B2": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    },
-    "C1": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    },
-    "C2": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    }
-  },
-  "speakingLevels": {
-    "A1": {
-      "blurb": "Konuşma etkinliği"
-    },
-    "A2": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    },
-    "B1": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    },
-    "B2": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    },
-    "C1": {
-      "blurb": "Bu seviyede henüz bölüm yok."
-    },
-    "C2": {
-      "blurb": "Bu seviyede henüz bölüm yok."
     }
   },
   "vocabularyLevels": {
@@ -379,7 +311,6 @@
   "knownWordsTitle": "Bilinen Kelimeler",
   "knownWordsTitleEn": "Known Words",
   "knownWordsDocumentTitle": "Dil Atölyesi - Bilinen Kelimeler",
-  "knownWordsSubtitle": "Kelimeler bölümlere göre gruplanır. Bir bölümü açıp bakabilirsin.",
   "knownWordsCount": "{count} kelime",
   "knownWordsCategoryCount": "{count} kelime",
   "knownWordsListAria": "Bilinen kelimeler listesi",
@@ -392,7 +323,6 @@
   "studiedTodayTitle": "Kelime Defteri",
   "studiedTodayTitleEn": "Word Notebook",
   "studiedTodayDocumentTitle": "Dil Atölyesi - Kelime Defteri",
-  "studiedTodaySubtitle": "Defterine eklediğin kelimeler burada durur.",
   "studiedTodayCategoryCount": "{count} kelime",
   "studiedTodayListAria": "Kelime defteri listesi",
   "studiedTodayLoading": "Kelime defteri yükleniyor…",

@@ -1,7 +1,6 @@
 {
   "title": "Ayarlar",
   "titleEn": "Settings",
-  "description": "Profil, dil, bildirim, okuma, şifre ve öğrenim ilerlemesini buradan yönet.",
   "profile": "Profil",
   "profileHint": "İsimi, soyisimini, isteğe bağlı kullanıcı adını ve profil fotoğrafını buradan yönet.",
   "profilePhotoSpec": "Kare fotoğraf önerilir",

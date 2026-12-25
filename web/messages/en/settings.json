@@ -1,7 +1,6 @@
 {
   "title": "Settings",
   "titleEn": "Settings",
-  "description": "Manage your profile, language, notifications, speech, password and learning progress here.",
   "profile": "Profile",
   "profileHint": "Manage your first name, last name, optional username and profile photo here.",
   "profilePhotoSpec": "Square photo recommended",

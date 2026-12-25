@@ -4,7 +4,6 @@
   "statsAria": "Summary statistics",
   "homeWelcome": "Welcome, {name}!",
   "homeWelcomeGuest": "Welcome!",
-  "homeWelcomeSubtitle": "Which skill would you like to strengthen now?",
   "homeStreakBadge": "{count}-day streak",
   "homeKpiAria": "Dashboard summary",
   "homeMainAria": "Continue and daily summary",
@@ -69,7 +68,6 @@
   "testReadyNotificationBody": "{count} words in your notebook are ready to practice. Try a short test.",
   "studyBreakNotificationTitle": "You have not studied for {days} days.",
   "studyBreakNotificationBody": "Pick up where you left off. A short session of a few minutes is enough.",
-  "topicsSubtitle": "Choose your level and study the topics in order. The next level unlocks when you pass the test for your current one.",
   "topicLabel": "SECTION {index}",
   "tensesHubLabel": "TENSES",
   "tenseTopicProgressAria": "Tense progress {progress}%",
@@ -98,20 +96,30 @@
   "examPassed": "Passed",
   "examProgress": "{progress}%",
   "examProgressAria": "Test progress {progress}%",
+  "pathStart": "Start",
+  "pathContinue": "Continue",
+  "pathStepsDone": "{done}/{total} steps",
+  "pathSummary": "There {units, plural, one {is **#** unit} other {are **#** units}} in total. Complete them all to earn **{xp, number} XP**.",
+  "pathLevelProgressAria": "Level progress {progress}%",
+  "pathUnit": "Unit {index}",
+  "pathXp": "+{xp, number} XP",
+  "pathDone": "Completed",
+  "pathExamStart": "Start the test",
+  "pathLevelsDone": "{done}/{total} levels",
+  "pathOverallProgressAria": "Overall progress {progress}%",
+  "pathUnitCount": "{count, plural, one {# unit} other {# units}}",
+  "pathWordsKnown": "{known, number}/{total, number} words learned",
+  "pathWordClassSummary": "This level has {count, plural, one {**#** part of speech} other {**#** parts of speech}}. Complete {count, plural, one {it} other {them all}} to learn **{words, number}** words.",
+  "pathLevelSectionSummary": "There are {sections, plural, one {**#** section} other {**#** sections}} across {levels, plural, one {**#** level} other {**#** levels}}. Complete them all to learn **{words, number}** words.",
+  "pathWordGroupSummary": "This section has {count, plural, one {**#** word group} other {**#** word groups}}. Complete {count, plural, one {it} other {them all}} to learn **{words, number}** words.",
+  "pathSectionSummary": "This part of speech has {count, plural, one {**#** section} other {**#** sections}}. Complete {count, plural, one {it} other {them all}} to learn **{words, number}** words.",
   "levelFilterAria": "Level selection",
   "locked": "Locked",
-  "topicsLevelLockedTitle": "Level {level} is locked",
-  "topicsLevelLockedCta": "Got it",
-  "levelLockedHint": "To unlock the {level} sections, you must pass the {requiredLevel} test first.",
   "vocabularyTitle": "Vocabulary",
-  "vocabularySubtitle": "Choose a **part of speech**, from verbs to phrases; learn words level by level, reinforce them with exercises and follow your progress step by step.",
-  "vocabularyLevelLockedTitle": "Level {level} is locked",
-  "vocabularyLevelLockedHint": "To unlock the {level} words, you must complete level {requiredLevel} first.",
   "vocabularyLevelLockedCta": "Got it",
   "vocabularyLevelLockedShort": "Complete the previous level",
   "vocabularyBackToLevels": "Back to levels",
   "skillNextLevel": "Go to the next level",
-  "vocabularyLevelViewSubtitle": "{level} - {name}",
   "vocabularyLevelEmpty": "There are no vocabulary sections at this level yet.",
   "vocabularyLevelWordCount": "{count, plural, one {# word} other {# words}}",
   "vocabularyTotalWordCount": "**{count, number}** words in total",
@@ -137,76 +145,80 @@
   "vocabularySearchFiltersAria": "Search filters",
   "vocabularySearchHiddenLocked": "{count, plural, one {# locked result hidden} other {# locked results hidden}}",
   "vocabularySearchAllLocked": "There {count, plural, one {is **#** result} other {are **#** results}} for **“{query}”**, but everything found is locked. Turn on **Show locked** to see what was found.",
-  "vocabularyLevelSectionCount": "{count, plural, one {# section} other {# sections}}",
-  "vocabularyLevelProgress": "{progress}%",
   "vocabularyLevelProgressAria": "{level} vocabulary progress {progress}%",
-  "vocabularyLevelOpenAria": "Open level {level} {name}",
   "vocabularyBackToWordClasses": "Back to parts of speech",
-  "vocabularyWordClassViewSubtitle": "Choose your level and start learning",
-  "vocabularyWordClassLevelSubtitle": "{level} - {name}",
-  "vocabularyWordClassLevelCount": "{count, plural, one {# level} other {# levels}}",
-  "vocabularyWordClassSoon": "Coming soon",
   "vocabularyWordClassOpenAria": "Open {name}",
   "vocabularyWordClassProgressAria": "{name} progress {progress}%",
   "vocabularyWordClasses": {
     "verbs": {
       "title": "Verbs",
       "name": "Verbs",
+      "singular": "Verb",
       "blurb": "Words that express actions, events and states: main verbs, phrasal verbs and modal verbs."
     },
     "nouns": {
       "title": "Nouns",
       "name": "Nouns",
+      "singular": "Noun",
       "blurb": "Words that name things, ideas, places and people."
     },
     "adjectives": {
       "title": "Adjectives",
       "name": "Adjectives",
+      "singular": "Adjective",
       "blurb": "Words that describe nouns by qualities such as color, size, shape and feeling."
     },
     "adverbs": {
       "title": "Adverbs",
       "name": "Adverbs",
+      "singular": "Adverb",
       "blurb": "Words that modify verbs, adjectives, other adverbs and sentences in terms of time, place, frequency, degree and manner."
     },
     "pronouns": {
       "title": "Pronouns",
       "name": "Pronouns",
+      "singular": "Pronoun",
       "blurb": "Words used in place of nouns: personal, possessive, demonstrative, interrogative, reflexive and indefinite pronouns."
     },
     "prepositions": {
       "title": "Prepositions",
       "name": "Prepositions",
+      "singular": "Preposition",
       "blurb": "Words that come before a noun or pronoun and show relationships such as place, time, direction and means."
     },
     "conjunctions": {
       "title": "Conjunctions",
       "name": "Conjunctions",
+      "singular": "Conjunction",
       "blurb": "Words that connect words, phrases and sentences."
     },
     "determiners": {
       "title": "Determiners",
       "name": "Determiners",
+      "singular": "Determiner",
       "blurb": "Words that come before a noun and show definiteness, reference, possession and quantity."
     },
     "exclamations": {
       "title": "Exclamations",
       "name": "Exclamations",
+      "singular": "Exclamation",
       "blurb": "Short expressions of emotion, surprise and reaction."
     },
     "numbers": {
       "title": "Numbers",
       "name": "Numbers",
+      "singular": "Number",
       "blurb": "Cardinal numbers, ordinal numbers, fractions and other number words."
     },
     "phrases": {
       "title": "Phrases",
       "name": "Phrases",
+      "singular": "Phrase",
       "blurb": "Set expressions used in everyday speech, such as greetings, requests and thanks."
     }
   },
-  "skillLevelProgressAria": "{level} progress {progress}%",
   "skillLevelSectionCount": "{count, plural, one {# section} other {# sections}}",
+  "skillLevelSoon": "Coming soon",
   "skillLevelEmpty": "There is no content at this level yet.",
   "grammarLevels": {
     "A1": {
@@ -226,86 +238,6 @@
     },
     "C2": {
       "blurb": "Subtle shades of meaning, style, rhetoric and idiomatic usage."
-    }
-  },
-  "readingLevels": {
-    "A1": {
-      "blurb": "My Wonderful Family"
-    },
-    "A2": {
-      "blurb": "There are no sections at this level yet."
-    },
-    "B1": {
-      "blurb": "There are no sections at this level yet."
-    },
-    "B2": {
-      "blurb": "There are no sections at this level yet."
-    },
-    "C1": {
-      "blurb": "There are no sections at this level yet."
-    },
-    "C2": {
-      "blurb": "There are no sections at this level yet."
-    }
-  },
-  "listeningLevels": {
-    "A1": {
-      "blurb": "A Morning at the Café"
-    },
-    "A2": {
-      "blurb": "There are no sections at this level yet."
-    },
-    "B1": {
-      "blurb": "There are no sections at this level yet."
-    },
-    "B2": {
-      "blurb": "There are no sections at this level yet."
-    },
-    "C1": {
-      "blurb": "There are no sections at this level yet."
-    },
-    "C2": {
-      "blurb": "There are no sections at this level yet."
-    }
-  },
-  "writingLevels": {
-    "A1": {
-      "blurb": "A message to say you will be late"
-    },
-    "A2": {
-      "blurb": "There are no sections at this level yet."
-    },
-    "B1": {
-      "blurb": "There are no sections at this level yet."
-    },
-    "B2": {
-      "blurb": "There are no sections at this level yet."
-    },
-    "C1": {
-      "blurb": "There are no sections at this level yet."
-    },
-    "C2": {
-      "blurb": "There are no sections at this level yet."
-    }
-  },
-  "speakingLevels": {
-    "A1": {
-      "blurb": "Speaking activity"
-    },
-    "A2": {
-      "blurb": "There are no sections at this level yet."
-    },
-    "B1": {
-      "blurb": "There are no sections at this level yet."
-    },
-    "B2": {
-      "blurb": "There are no sections at this level yet."
-    },
-    "C1": {
-      "blurb": "There are no sections at this level yet."
-    },
-    "C2": {
-      "blurb": "There are no sections at this level yet."
     }
   },
   "vocabularyLevels": {
@@ -379,7 +311,6 @@
   "knownWordsTitle": "Known Words",
   "knownWordsTitleEn": "Known Words",
   "knownWordsDocumentTitle": "Dil Atölyesi - Known Words",
-  "knownWordsSubtitle": "Words are grouped by section. Open a section to take a look.",
   "knownWordsCount": "{count, plural, one {# word} other {# words}}",
   "knownWordsCategoryCount": "{count, plural, one {# word} other {# words}}",
   "knownWordsListAria": "List of known words",
@@ -392,7 +323,6 @@
   "studiedTodayTitle": "Word Notebook",
   "studiedTodayTitleEn": "Word Notebook",
   "studiedTodayDocumentTitle": "Dil Atölyesi - Word Notebook",
-  "studiedTodaySubtitle": "The words you add to your notebook are kept here.",
   "studiedTodayCategoryCount": "{count, plural, one {# word} other {# words}}",
   "studiedTodayListAria": "Word notebook list",
   "studiedTodayLoading": "Loading word notebook…",

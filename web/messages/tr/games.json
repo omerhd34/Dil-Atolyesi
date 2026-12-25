@@ -1,7 +1,6 @@
 {
   "roundStartTitle": "Tura hazır mısın?",
   "roundStartBody": "Bu turda **{count}** soru var. Güç yalnızca tura başlarken harcanır.",
-  "dashboardSubtitle": "Dil bilgisi, kelime ve diğer becerilerde oyunlarla pratik yap; seviyeni ilerlettikçe yeni modlar açılır.",
   "skillCategoryNavAria": "Oyun bölümleri",
   "categoryGamesAria": "{category} oyunları",
   "play": "Oyna",
@@ -9,7 +8,6 @@
   "gameLockedTitle": "{title} kilitli",
   "gameLockedBody": "Bu oyunu oynamak için önce **{requiredLevel}** seviyesini tamamlamalısın. **A1**'de yalnızca **Present Simple** işlenir; zaman tanıma ve dönüştürme için daha fazla zaman bölümü gerekir.",
   "gameLockedCta": "Dil Bilgisi'ne git",
-  "levelLockedTitle": "{level} seviyesi kilitli",
   "levelLockedHint": "{level} oyun modunu açmak için önce {requiredLevel} seviyesinin sınavını geçmelisin.",
   "wordOrderSlotsPlaceholder": "Kelimeye bas veya sürükleyerek cümleyi buraya diz.",
   "wordSlotsAria": "Cümle alanları",

@@ -1,7 +1,6 @@
 {
   "title": "Seviye Belirleme Testi",
   "titleEn": "Level Assessment Test",
-  "subtitle": "İngilizce dil seviyenizi yaklaşık olarak belirlemek için bu testi çözebilirsiniz.",
   "start": "Teste başla",
   "retake": "Testi yeniden çöz",
   "savedResult": "Kayıtlı sonucun **{level} — {name}**",

@@ -1,7 +1,6 @@
 {
   "roundStartTitle": "Ready for a round?",
   "roundStartBody": "This round has {count, plural, one {**#** question} other {**#** questions}}. Energy is only spent when you start the round.",
-  "dashboardSubtitle": "Practice grammar, vocabulary and other skills with games; new modes unlock as your level goes up.",
   "skillCategoryNavAria": "Game sections",
   "categoryGamesAria": "{category} games",
   "play": "Play",
@@ -9,7 +8,6 @@
   "gameLockedTitle": "{title} is locked",
   "gameLockedBody": "To play this game, you must complete level **{requiredLevel}** first. **A1** only covers the **Present Simple**; recognizing and changing tenses requires more tense sections.",
   "gameLockedCta": "Go to Grammar",
-  "levelLockedTitle": "Level {level} is locked",
   "levelLockedHint": "To unlock the {level} game mode, you must pass the {requiredLevel} test first.",
   "wordOrderSlotsPlaceholder": "Tap or drag the words here to build the sentence.",
   "wordSlotsAria": "Sentence slots",

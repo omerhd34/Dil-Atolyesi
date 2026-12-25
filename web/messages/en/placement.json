@@ -1,7 +1,6 @@
 {
   "title": "Placement Test",
   "titleEn": "Placement Test",
-  "subtitle": "Take this test to get an approximate idea of your English level.",
   "start": "Start the test",
   "retake": "Retake the test",
   "savedResult": "Your saved result: **{level} — {name}**",
