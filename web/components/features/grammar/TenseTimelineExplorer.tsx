@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/Button";
 
 import { useLocale, useTranslations } from "next-intl";
 import { TenseCurriculumLevelBadge } from "@/components/features/grammar/TenseCurriculumLevelBadge";
+import { TenseLessonLink } from "@/components/features/grammar/TenseLessonLink";
 import { TenseTimeline } from "@/components/features/grammar/TenseTimeline";
 import { Card } from "@/components/ui/Card";
 import { SpeakEnglishTitleButton } from "@/components/ui/SpeakEnglishTitleButton";
@@ -100,7 +101,7 @@ export function TenseTimelineExplorer({
                         key={tense.slug}
                         className={cn(
                           FILTER_CHIP_BUTTON_CLASS,
-                          "relative h-auto min-h-8 flex-col items-stretch justify-start p-0",
+                          "relative h-auto min-h-15 flex-col items-stretch justify-start p-0",
                           "focus-within:ring-3 focus-within:ring-ring/50",
                           active
                             ? SKY_OPTION_SELECTED_CLASSES
@@ -116,10 +117,7 @@ export function TenseTimelineExplorer({
                           onClick={() => onSelectSlug(tense.slug)}
                         >
                           <span
-                            className={cn(
-                              "block text-xs leading-snug font-medium text-foreground",
-                              !optionSecondary && "pe-7",
-                            )}
+                            className="block pe-7 text-xs leading-snug font-medium text-foreground"
                           >
                             {optionEnglish}
                           </span>
@@ -136,11 +134,17 @@ export function TenseTimelineExplorer({
                             </span>
                           ) : null}
                         </Button>
-                        <SpeakEnglishTitleButton
-                          text={optionEnglish}
-                          className="absolute top-2 right-0.5 z-[2]"
-                          iconClassName="size-3.5"
-                        />
+                        <div className="absolute inset-y-0 right-0.5 z-[2] flex flex-col items-center justify-center">
+                          <TenseLessonLink
+                            topicId={tense.topicId}
+                            title={optionEnglish}
+                          />
+                          <SpeakEnglishTitleButton
+                            text={optionEnglish}
+                            className="size-7"
+                            iconClassName="size-3.5"
+                          />
+                        </div>
                       </div>
                     );
                   })}

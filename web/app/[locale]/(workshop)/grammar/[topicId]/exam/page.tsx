@@ -120,7 +120,6 @@ export default async function TopicExamPage({ params }: PageProps) {
         topicId={topic.id}
         title={topic.title}
         titleEng={topic.titleEng}
-        titleEx={topic.titleEx}
         level={topic.level}
         index={index}
         activeTab="exam"

@@ -29,8 +29,8 @@ import type {
   TopicTestExercise,
 } from "@/data/grammar/types";
 import { examPassCopy } from "@/lib/examPassThreshold";
+import { getGrammarTopicXp } from "@/lib/points/grammarXp";
 import {
-  GRAMMAR_EXERCISE_XP_BY_TYPE,
   VOCABULARY_EXERCISE_XP_BY_TYPE,
 } from "@/lib/points/xpAmounts";
 import { didPassExamScore, markLevelExamPassed } from "@/lib/levelExamStorage";
@@ -327,11 +327,12 @@ export function TopicExercisesView({
     [progressKey],
   );
 
-  const exerciseXpByType = topicId
-    ? GRAMMAR_EXERCISE_XP_BY_TYPE
-    : vocabularyCategoryId
-      ? VOCABULARY_EXERCISE_XP_BY_TYPE
-      : undefined;
+  const exerciseXpByType = useMemo(() => {
+    if (topicId) {
+      return getGrammarTopicXp(topicId).exercises;
+    }
+    return vocabularyCategoryId ? VOCABULARY_EXERCISE_XP_BY_TYPE : undefined;
+  }, [topicId, vocabularyCategoryId]);
 
   useEffect(() => {
     if (vocabularyCategoryId !== null) {

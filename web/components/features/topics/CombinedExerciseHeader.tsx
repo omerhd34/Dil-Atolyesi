@@ -51,20 +51,9 @@ export function CombinedExerciseHeader({
         </div>
       </div>
 
-      <div className="space-y-2">
-        <h1 className="page-title">
-          {<BoldMessageText text={t("combinedExerciseTitle")} />}
-        </h1>
-        <p className="max-w-3xl text-sm text-brand-600 dark:text-brand-400">
-          {
-            <BoldMessageText
-              text={t("combinedExerciseSubtitle", {
-                count: combined.topics.length,
-              })}
-            />
-          }
-        </p>
-      </div>
+      <h1 className="page-title">
+        {<BoldMessageText text={t("combinedExerciseTitle")} />}
+      </h1>
     </header>
   );
 }

@@ -6,8 +6,7 @@ import { ButtonLink } from "@/components/ui/ButtonLink";
 import { TOPIC_BATCH_INTERVAL } from "@/data/combinedExercises";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
-export type TopicItemLockedKind =
-  "topic" | "combined" | "levelExam" | "tense" | "exercises";
+export type TopicItemLockedKind = "topic" | "levelExam" | "tense" | "exercises";
 
 type TopicItemLockedProps = {
   kind: TopicItemLockedKind;
@@ -45,18 +44,14 @@ export function TopicItemLocked({
       ? t("tenseSequenceLockedTitle")
       : kind === "topic" && index != null
         ? t("topicItemLockedTitleTopic", { index })
-        : kind === "combined" && index != null
-          ? t("topicItemLockedTitleCombined", { index })
-          : t("topicItemLockedTitleLevelExam");
+        : t("topicItemLockedTitleLevelExam");
 
   const body =
     kind === "tense"
       ? t("tenseSequenceLockedBody")
       : kind === "levelExam"
         ? t("topicItemLockedBodyLevelExam")
-        : kind === "combined"
-          ? t("topicItemLockedBodyCombined", { count: TOPIC_BATCH_INTERVAL })
-          : t("topicItemLockedBody", { count: TOPIC_BATCH_INTERVAL });
+        : t("topicItemLockedBody", { count: TOPIC_BATCH_INTERVAL });
 
   const backHref = kind === "tense" ? "/grammar/time-map" : "/grammar";
   const backLabel = kind === "tense" ? t("backToTenses") : t("backToTopics");

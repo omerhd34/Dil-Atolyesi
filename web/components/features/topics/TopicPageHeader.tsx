@@ -48,7 +48,6 @@ type TopicPageHeaderProps = {
   topicId: string;
   title: string;
   titleEng?: string;
-  titleEx?: string;
   level: CefrLevel;
   index: number;
   activeTab: "lesson" | "exercises" | "exam";
@@ -56,31 +55,10 @@ type TopicPageHeaderProps = {
   isExam?: boolean;
 };
 
-function distinctTitleEx(
-  title: string,
-  titleEng: string | undefined,
-  titleEx: string | undefined,
-): string | undefined {
-  const trimmed = titleEx?.trim();
-  if (!trimmed) {
-    return undefined;
-  }
-  const normalize = (value: string) =>
-    value.trim().replace(/\s+/g, " ").toLocaleLowerCase("en");
-  if (normalize(trimmed) === normalize(title)) {
-    return undefined;
-  }
-  if (titleEng && normalize(trimmed) === normalize(titleEng)) {
-    return undefined;
-  }
-  return trimmed;
-}
-
 export function TopicPageHeader({
   topicId,
   title,
   titleEng,
-  titleEx,
   level,
   index,
   activeTab,
@@ -89,7 +67,6 @@ export function TopicPageHeader({
 }: TopicPageHeaderProps) {
   const t = useTranslations("Topic");
   const englishTitle = getDistinctSecondaryTitle(title, titleEng);
-  const patternSummary = distinctTitleEx(title, titleEng, titleEx);
 
   const lessonHref = `/grammar/${topicId}/lesson`;
   const exercisesHref = `/grammar/${topicId}/exercises`;
@@ -172,19 +149,12 @@ export function TopicPageHeader({
         </div>
       </div>
 
-      <div className="space-y-1">
-        <h1 className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1">
+      <h1 className="page-title flex flex-wrap items-center gap-x-2.5 gap-y-1">
           <span>{title}</span>
           {englishTitle ? (
             <EnglishTitleMark>{englishTitle}</EnglishTitleMark>
           ) : null}
         </h1>
-        {patternSummary ? (
-          <p className="text-sm leading-snug text-brand-600 dark:text-brand-300">
-            {patternSummary}
-          </p>
-        ) : null}
-      </div>
 
       {!isExam ? (
         <div className="space-y-3 border-b border-border">

@@ -10,15 +10,13 @@ import { useTopicItemAccessVersion } from "@/hooks/useTopicItemAccessVersion";
 import { canAccessTenseInGroupSequence } from "@/lib/grammar/tenseSequenceAccess";
 import { isTenseTopicId } from "@/lib/grammar/tenseAccess";
 import {
-  canAccessCombinedExercise,
   canAccessGrammarTopicOrExam,
   getTopicDisplayIndex,
 } from "@/lib/topicItemAccess";
 
 type TopicGrammarAccessGateProps = {
   children: ReactNode;
-  topicId?: string;
-  combinedId?: string;
+  topicId: string;
   lockedKind: TopicItemLockedKind;
   displayIndex?: number;
   requireExercises?: boolean;
@@ -28,38 +26,29 @@ type TopicGrammarAccessGateProps = {
 export function TopicGrammarAccessGate({
   children,
   topicId,
-  combinedId,
   lockedKind,
   displayIndex,
   requireExercises = false,
   fallback = null,
 }: TopicGrammarAccessGateProps) {
   const accessVersion = useTopicItemAccessVersion();
-  const exercisesDone = useGrammarExercisesDone(topicId ?? "");
+  const exercisesDone = useGrammarExercisesDone(topicId);
 
-  const allowed = useMemo(() => {
-    if (topicId) {
-      return canAccessGrammarTopicOrExam(topicId);
-    }
-    if (combinedId) {
-      return canAccessCombinedExercise(combinedId);
-    }
-    return false;
-  }, [topicId, combinedId, accessVersion]);
+  const allowed = useMemo(
+    () => canAccessGrammarTopicOrExam(topicId),
+    [topicId, accessVersion],
+  );
 
   if (!allowed) {
-    const index =
-      displayIndex ?? (topicId ? getTopicDisplayIndex(topicId) : undefined);
+    const index = displayIndex ?? getTopicDisplayIndex(topicId);
     const kind =
-      topicId &&
-      isTenseTopicId(topicId) &&
-      !canAccessTenseInGroupSequence(topicId)
+      isTenseTopicId(topicId) && !canAccessTenseInGroupSequence(topicId)
         ? "tense"
         : lockedKind;
     return <TopicItemLocked kind={kind} index={index} />;
   }
 
-  if (requireExercises && topicId) {
+  if (requireExercises) {
     if (exercisesDone === null) {
       return fallback;
     }

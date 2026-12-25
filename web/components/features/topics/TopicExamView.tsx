@@ -36,10 +36,8 @@ import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
 import { clearCrosswordDraft } from "@/lib/exerciseDraftStorage";
 import { totalCrosswordClueCount } from "@/lib/exerciseTypeProgress";
 import { examPassCopy } from "@/lib/examPassThreshold";
-import {
-  GRAMMAR_LEVEL_EXAM_XP,
-  GRAMMAR_TOPIC_EXAM_COMPLETE_XP,
-} from "@/lib/points/xpAmounts";
+import { getGrammarTopicXp } from "@/lib/points/grammarXp";
+import { GRAMMAR_LEVEL_EXAM_XP } from "@/lib/points/xpAmounts";
 import { NrgEntryNotice } from "@/components/features/nrg/NrgEntryNotice";
 import { useNrgGate } from "@/hooks/useNrgGate";
 import { requiredNrgForQuestions } from "@/lib/gamification/rules";
@@ -865,7 +863,7 @@ export function TopicExamView({
     const startNrg = sessionInProgress ? resumePartNrg(activePart) : freshNrg;
     const examXp = isLevelExamTopicId(topicId)
       ? GRAMMAR_LEVEL_EXAM_XP
-      : GRAMMAR_TOPIC_EXAM_COMPLETE_XP;
+      : getGrammarTopicXp(topicId).test;
 
     return (
       <div className="workshop-card relative mx-auto max-w-2xl text-center">
