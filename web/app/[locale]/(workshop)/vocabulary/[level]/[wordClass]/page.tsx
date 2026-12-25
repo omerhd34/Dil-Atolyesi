@@ -10,18 +10,19 @@ import {
 } from "@/data/vocabulary";
 import { redirect } from "@/i18n/navigation";
 import {
+  getOnlyVocabularyCategory,
   parseVocabularyLevelParam,
   parseVocabularyWordClassParam,
   vocabularyLevelPath,
 } from "@/lib/vocabularyPaths";
 
 type PageProps = {
-  params: Promise<{ locale: string; wordClass: string; level: string }>;
+  params: Promise<{ locale: string; level: string; wordClass: string }>;
 };
 
 export function generateStaticParams() {
-  return VOCABULARY_WORD_CLASS_ORDER.flatMap((wordClass) =>
-    VOCABULARY_LEVEL_ORDER.map((level) => ({ wordClass, level })),
+  return VOCABULARY_LEVEL_ORDER.flatMap((level) =>
+    VOCABULARY_WORD_CLASS_ORDER.map((wordClass) => ({ level, wordClass })),
   );
 }
 
@@ -39,7 +40,7 @@ export async function generateMetadata({ params }: PageProps) {
   return { title: tMeta("pageTitle", { title }) };
 }
 
-export default async function VocabularyWordClassLevelPage({
+export default async function VocabularyLevelWordClassPage({
   params,
 }: PageProps) {
   const { locale, wordClass, level } = await params;
@@ -51,7 +52,11 @@ export default async function VocabularyWordClassLevelPage({
     notFound();
   }
 
-  if (activeWordClass !== wordClass || activeLevel !== level) {
+  if (
+    activeWordClass !== wordClass ||
+    activeLevel !== level ||
+    getOnlyVocabularyCategory(activeLevel, activeWordClass)
+  ) {
     redirect({
       href: vocabularyLevelPath(activeLevel, activeWordClass),
       locale,

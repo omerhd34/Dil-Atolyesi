@@ -25,7 +25,6 @@ export function KnownWordsSection() {
           id="known-words-heading"
           title={t("knownWordsTitle")}
           titleEn={t("knownWordsTitleEn")}
-          subtitle={t("knownWordsSubtitle")}
           icon={BookMarked}
           iconClassName="border-teal-500/30 bg-teal-500/12 text-teal-800 dark:text-teal-200"
         />

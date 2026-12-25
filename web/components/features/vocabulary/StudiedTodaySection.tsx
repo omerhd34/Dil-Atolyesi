@@ -130,7 +130,6 @@ export function StudiedTodaySection() {
         id="studied-today-heading"
         title={t("studiedTodayTitle")}
         titleEn={t("studiedTodayTitleEn")}
-        subtitle={t("studiedTodaySubtitle")}
         icon={Notebook}
         iconClassName="border-teal-500/30 bg-teal-500/12 text-teal-800 dark:text-teal-200"
       />

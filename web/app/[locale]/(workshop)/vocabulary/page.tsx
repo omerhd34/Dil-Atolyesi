@@ -8,7 +8,6 @@ import {
   parseVocabularyLevelParam,
   parseVocabularyWordClassParam,
   vocabularyLevelPath,
-  vocabularyWordClassPath,
 } from "@/lib/vocabularyPaths";
 
 type PageProps = {
@@ -36,21 +35,21 @@ export default async function VocabularyHubPage({
   const { locale } = await params;
   const resolvedSearch = await searchParams;
   setRequestLocale(locale);
-  const legacyWordClass = parseVocabularyWordClassParam(resolvedSearch.class);
+  const legacyLevel = parseVocabularyLevelParam(resolvedSearch.level);
 
-  if (legacyWordClass) {
-    const legacyLevel = parseVocabularyLevelParam(resolvedSearch.level);
+  if (legacyLevel) {
     redirect({
-      href: legacyLevel
-        ? vocabularyLevelPath(legacyLevel, legacyWordClass)
-        : vocabularyWordClassPath(legacyWordClass),
+      href: vocabularyLevelPath(
+        legacyLevel,
+        parseVocabularyWordClassParam(resolvedSearch.class),
+      ),
       locale,
     });
   }
 
   return (
     <WorkshopSectionShell showStatsBar={false}>
-      <VocabularySection activeWordClass={null} activeLevel={null} />
+      <VocabularySection activeLevel={null} activeWordClass={null} />
     </WorkshopSectionShell>
   );
 }

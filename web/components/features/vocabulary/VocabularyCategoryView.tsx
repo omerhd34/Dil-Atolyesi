@@ -3,16 +3,13 @@
 import { useEffect, useMemo, type ReactNode } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { resolveAppLocale } from "@/lib/i18n/appLocale";
-import { Lock } from "lucide-react";
 import type { VocabularyWord, VocabularyWordClass } from "@/data/vocabulary";
-import { ButtonLink } from "@/components/ui/ButtonLink";
 import {
   VocabularyGroupGrid,
   getVocabularyGroupTitle,
 } from "@/components/features/vocabulary/VocabularyGroupGrid";
 import {
   groupVocabularyWords,
-  isVocabularyGroupUnlocked,
   vocabularyKnownIdsFromStatuses,
 } from "@/lib/vocabulary/wordGroups";
 import { useRouter } from "@/i18n/navigation";
@@ -26,10 +23,8 @@ import { getVocabularyCategoryViewSkeletonVariant } from "@/lib/vocabulary/categ
 import { VocabularyWordList } from "@/components/features/vocabulary/VocabularyWordList";
 import { TopicExercisesView } from "@/components/features/topics/TopicExercisesView";
 import {
-  canAccessVocabularyCategory,
   canAccessVocabularyCategoryLevel,
   getRequiredVocabularyLevelToUnlock,
-  getVocabularyCategoryDisplayIndex,
   getVocabularyCategoryLevel,
 } from "@/lib/vocabularyAccess";
 import {
@@ -45,7 +40,6 @@ import {
 import { useVocabularyUiStore } from "@/store/vocabularyUiStore";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import {
-  vocabularyCategoryPath,
   vocabularyGroupExercisesPath,
   vocabularyGroupPath,
 } from "@/lib/vocabularyPaths";
@@ -82,7 +76,6 @@ export function VocabularyCategoryView({
       : groups.length === 1
         ? groups[0]
         : undefined;
-  const categoryPath = vocabularyCategoryPath(categoryId);
 
   function handleTabChange(next: VocabularyCategoryTab) {
     if (next === tab || !activeGroup) {
@@ -126,7 +119,6 @@ export function VocabularyCategoryView({
     categoryId,
     knownWordIds,
   );
-  const unlocked = canAccessVocabularyCategory(categoryId, knownWordIds);
   const requiredLevel = level
     ? getRequiredVocabularyLevelToUnlock(level)
     : null;
@@ -159,6 +151,7 @@ export function VocabularyCategoryView({
           tab,
           groupNumber === null ? null : String(groupNumber),
         )}
+        groupCount={groups.length}
       />
     );
   }
@@ -171,42 +164,12 @@ export function VocabularyCategoryView({
     );
   }
 
-  if (!unlocked) {
+  if (!levelUnlocked) {
     return (
       <VocabularyCategoryLocked
-        index={getVocabularyCategoryDisplayIndex(categoryId)}
-        reason={!levelUnlocked ? "level" : "window"}
-        level={level}
         categoryId={categoryId}
         requiredLevel={requiredLevel}
       />
-    );
-  }
-
-  if (
-    activeGroup &&
-    !isVocabularyGroupUnlocked(groups, activeGroup.number, groupKnownWordIds)
-  ) {
-    return (
-      <div className="workshop-card mx-auto max-w-lg space-y-4 text-center">
-        <span className="mx-auto inline-flex size-12 items-center justify-center rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-300">
-          <Lock className="size-5" aria-hidden />
-        </span>
-        <h2 className="section-title">
-          {t("groupLockedTitle", {
-            title: getVocabularyGroupTitle(
-              t,
-              wordClass,
-              activeGroup.number,
-              activeGroup.words.length,
-            ),
-          })}
-        </h2>
-        <p className="page-subtitle mt-0">{t("groupLockedBody")}</p>
-        <ButtonLink href={categoryPath} variant="outline">
-          {t("backToGroups")}
-        </ButtonLink>
-      </div>
     );
   }
 

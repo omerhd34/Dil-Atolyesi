@@ -16,7 +16,6 @@ export function FalseFriendsSection() {
         id="false-friends-heading"
         title={t("falseFriendsTitle")}
         titleEn={t("falseFriendsTitleEn")}
-        subtitle={t("falseFriendsSubtitle")}
         icon={Languages}
         iconClassName="border-teal-500/30 bg-teal-500/12 text-teal-800 dark:text-teal-200"
       />

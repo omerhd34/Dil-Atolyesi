@@ -8,15 +8,22 @@ import { vocabularySectionPercent } from "@/lib/vocabularySectionProgress";
 import { VOCABULARY_WORDS_TIME_CHANGED_EVENT } from "@/lib/vocabularyWordsTimeStorage";
 import { VOCABULARY_EXERCISE_PROGRESS_CHANGED_EVENT } from "@/lib/vocabularyExerciseProgressStorage";
 
-export function useVocabularySectionPercent(
-  category: VocabularyCategory,
+export function useVocabularySectionPercents(
+  categories: readonly VocabularyCategory[],
   knownWordIds: ReadonlySet<string>,
-): number {
-  const [percent, setPercent] = useState(0);
+): Record<string, number> {
+  const [percents, setPercents] = useState<Record<string, number>>({});
 
   useEffect(() => {
     function refresh() {
-      setPercent(vocabularySectionPercent(category, knownWordIds));
+      setPercents(
+        Object.fromEntries(
+          categories.map((category) => [
+            category.id,
+            vocabularySectionPercent(category, knownWordIds),
+          ]),
+        ),
+      );
     }
 
     refresh();
@@ -39,7 +46,7 @@ export function useVocabularySectionPercent(
       );
       window.removeEventListener("storage", refresh);
     };
-  }, [category, knownWordIds]);
+  }, [categories, knownWordIds]);
 
-  return percent;
+  return percents;
 }

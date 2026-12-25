@@ -7,7 +7,7 @@ import type { VocabularyWordClass } from "@/data/vocabulary";
 import { Button } from "@/components/ui/Button";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { SpeakEnglishTitleButton } from "@/components/ui/SpeakEnglishTitleButton";
-import { VOCABULARY_WORD_CLASS_STYLE } from "@/components/features/dashboard/VocabularyWordClassCard";
+import { VOCABULARY_WORD_CLASS_STYLE } from "@/components/features/vocabulary/wordClassStyle";
 import { LEVEL_BADGE_CLASS } from "@/components/features/vocabulary/VocabularyWordSearch";
 import { cn } from "@/lib/utils";
 import { getVocabularyGroupTitle } from "@/components/features/vocabulary/VocabularyGroupGrid";

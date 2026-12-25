@@ -33,7 +33,7 @@ function redirectLegacyGrammarVerbsPath(
   }
 
   const targetPath = fromVocabulary
-    ? `${WORKSHOP_VOCABULARY_PATH}/verbs`
+    ? WORKSHOP_VOCABULARY_PATH
     : WORKSHOP_GRAMMAR_VERBS_PATH;
   const target = new URL(`${localePrefix}${targetPath}${search}`, request.url);
   const response = NextResponse.redirect(target, 307);

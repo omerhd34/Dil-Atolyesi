@@ -9,7 +9,6 @@ import type { VocabularyCategoryTab } from "@/components/features/vocabulary/Voc
 import { vocabularyCategories, type VocabularyCategory } from "@/data/vocabulary";
 import { getVocabularyCategoryViewSkeletonVariant } from "@/lib/vocabulary/categoryViewSkeletonVariant";
 import { groupVocabularyWords } from "@/lib/vocabulary/wordGroups";
-import { getVocabularyCategoryDisplayIndex } from "@/lib/vocabularyAccess";
 import {
   findVocabularyCategoryBySlug,
   parseVocabularyGroupParam,
@@ -131,7 +130,6 @@ export async function VocabularyCategoryRoutePage({
   }
   const { category, groupNumber } = resolved;
   const t = await getTranslations("Vocabulary");
-  const index = getVocabularyCategoryDisplayIndex(category.id);
   const showBackToGroups =
     groupNumber !== null &&
     groupVocabularyWords(category.words, category.priority).length > 1;
@@ -141,9 +139,6 @@ export async function VocabularyCategoryRoutePage({
       <VocabularyCategoryHeader
         title={category.title}
         titleEn={category.titleEn}
-        index={index}
-        wordCount={category.words.length}
-        level={category.level}
         categoryId={category.id}
         showBackToGroups={showBackToGroups}
       />
@@ -155,6 +150,9 @@ export async function VocabularyCategoryRoutePage({
               tab,
               groupNumber === null ? null : String(groupNumber),
             )}
+            groupCount={
+              groupVocabularyWords(category.words, category.priority).length
+            }
           />
         }
       >

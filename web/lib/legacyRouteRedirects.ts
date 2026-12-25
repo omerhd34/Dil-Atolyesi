@@ -6,9 +6,33 @@ import {
 } from "./appPaths";
 
 const WORKSHOP_GRAMMAR_PATH = "/grammar";
+const LOCALE_PARAM = ":locale(tr|en)";
+const WORD_CLASS_PARAM =
+  ":wordClass(verbs|nouns|adjectives|adverbs|pronouns|prepositions|conjunctions|determiners|exclamations|numbers|phrases)";
+const LEVEL_PARAM = ":level(A1|A2|B1|B2|C1|C2)";
 
 export function getLegacyRouteRedirects() {
   return [
+    {
+      source: `/vocabulary/${WORD_CLASS_PARAM}`,
+      destination: "/vocabulary",
+      permanent: false,
+    },
+    {
+      source: `/${LOCALE_PARAM}/vocabulary/${WORD_CLASS_PARAM}`,
+      destination: "/:locale/vocabulary",
+      permanent: false,
+    },
+    {
+      source: `/vocabulary/${WORD_CLASS_PARAM}/${LEVEL_PARAM}/:path*`,
+      destination: "/vocabulary/:level/:wordClass/:path*",
+      permanent: true,
+    },
+    {
+      source: `/${LOCALE_PARAM}/vocabulary/${WORD_CLASS_PARAM}/${LEVEL_PARAM}/:path*`,
+      destination: "/:locale/vocabulary/:level/:wordClass/:path*",
+      permanent: true,
+    },
     {
       source: "/vocabulary/exam",
       destination: "/vocabulary/word-notebook/practice",

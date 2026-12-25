@@ -2,8 +2,6 @@ import type { VocabularyWord } from "@/data/vocabulary";
 
 export const VOCABULARY_GROUP_SIZE = 10;
 
-export const ACTIVE_VOCABULARY_GROUP_WINDOW = 3;
-
 export type VocabularyWordGroup = {
   number: number;
   words: VocabularyWord[];
@@ -45,40 +43,6 @@ export function groupVocabularyWords(
     groups[groups.length - 1].words.push(...last.words);
   }
   return groups;
-}
-
-export function isVocabularyWordGroupComplete(
-  group: VocabularyWordGroup,
-  knownWordIds: ReadonlySet<string>,
-): boolean {
-  return (
-    group.words.length > 0 &&
-    group.words.every((word) => knownWordIds.has(word.id))
-  );
-}
-
-export function getUnlockedVocabularyGroupCount(
-  groups: readonly VocabularyWordGroup[],
-  knownWordIds: ReadonlySet<string>,
-): number {
-  const completed = groups.reduce(
-    (count, group) =>
-      isVocabularyWordGroupComplete(group, knownWordIds) ? count + 1 : count,
-    0,
-  );
-  return Math.min(groups.length, ACTIVE_VOCABULARY_GROUP_WINDOW + completed);
-}
-
-export function isVocabularyGroupUnlocked(
-  groups: readonly VocabularyWordGroup[],
-  groupNumber: number,
-  knownWordIds: ReadonlySet<string>,
-): boolean {
-  const index = groups.findIndex((group) => group.number === groupNumber);
-  if (index < 0) {
-    return false;
-  }
-  return index < getUnlockedVocabularyGroupCount(groups, knownWordIds);
 }
 
 export function vocabularyKnownIdsFromStatuses(

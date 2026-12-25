@@ -2,12 +2,12 @@
 
 import { useTranslations } from "next-intl";
 import { ArrowUpLeft, BookA } from "lucide-react";
-import type { VocabularyLevel } from "@/data/vocabulary";
 import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
-import { SkillLevelBackLink } from "@/components/features/dashboard/SkillLevelPicker";
+import { SkillLevelBackLink } from "@/components/features/dashboard/SkillLevelLinks";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
 import {
+  isOnlyVocabularyCategory,
   vocabularyCategoryParentPath,
   vocabularyCategoryPath,
 } from "@/lib/vocabularyPaths";
@@ -15,9 +15,6 @@ import {
 type VocabularyCategoryHeaderProps = {
   title: string;
   titleEn?: string;
-  index: number;
-  wordCount: number;
-  level?: VocabularyLevel;
   categoryId?: string;
   showBackToGroups?: boolean;
 };
@@ -25,23 +22,18 @@ type VocabularyCategoryHeaderProps = {
 export function VocabularyCategoryHeader({
   title,
   titleEn,
-  index,
-  wordCount,
-  level,
   categoryId,
   showBackToGroups = false,
 }: VocabularyCategoryHeaderProps) {
   const t = useTranslations("Vocabulary");
   const secondaryTitle = getDistinctSecondaryTitle(title, titleEn);
-  const details = t("categorySubtitleDetails", { index, count: wordCount });
-  const subtitle = level ? t("categorySubtitle", { level, details }) : details;
+  const isOnly = categoryId ? isOnlyVocabularyCategory(categoryId) : false;
 
   return (
     <SectionPageHeading
       id="vocabulary-category-heading"
       title={title}
       titleEn={secondaryTitle ?? undefined}
-      subtitle={subtitle}
       icon={BookA}
       iconClassName="border-teal-500/30 bg-teal-500/12 text-teal-800 dark:text-teal-200"
       action={
@@ -63,7 +55,7 @@ export function VocabularyCategoryHeader({
                 ? vocabularyCategoryParentPath(categoryId)
                 : "/vocabulary"
             }
-            label={t("backToVocabulary")}
+            label={t(isOnly ? "backToWordClasses" : "backToVocabulary")}
           />
         </div>
       }

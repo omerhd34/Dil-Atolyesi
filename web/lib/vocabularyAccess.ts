@@ -1,5 +1,6 @@
 import {
   VOCABULARY_LEVEL_ORDER,
+  VOCABULARY_WORD_CLASS_ORDER,
   getVocabularyCategoriesByLevel,
   vocabularyCategories,
   type VocabularyCategory,
@@ -8,9 +9,6 @@ import {
 } from "@/data/vocabulary";
 import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
 import { isLevelWithinPlacement } from "@/lib/placementStorage";
-import { vocabularySectionPercent } from "@/lib/vocabularySectionProgress";
-
-export const ACTIVE_VOCABULARY_WINDOW = 3;
 
 function findVocabularyCategory(
   categoryId: string,
@@ -135,18 +133,14 @@ export function getVocabularyLevelStats(
   );
 }
 
-export function getVocabularyWordClassStats(
-  wordClass: VocabularyWordClass,
-  knownWordIds: ReadonlySet<string>,
-): VocabularyProgressStats & { levelCount: number } {
-  const categories = vocabularyCategories.filter(
-    (category) => category.wordClass === wordClass,
+export function getVocabularyWordClassesForLevel(
+  level: VocabularyLevel,
+): VocabularyWordClass[] {
+  return VOCABULARY_WORD_CLASS_ORDER.filter((wordClass) =>
+    getVocabularyCategoriesForLevel(level, wordClass).some(
+      (category) => category.words.length > 0,
+    ),
   );
-  const levels = new Set(categories.map((category) => category.level));
-  return {
-    ...computeVocabularyStats(categories, knownWordIds),
-    levelCount: levels.size,
-  };
 }
 
 export function isVocabularyLevelComplete(
@@ -194,6 +188,15 @@ export function canAccessVocabularyLevel(
   return isVocabularyLevelComplete(previous, knownWordIds, wordClass);
 }
 
+export function canEnterVocabularyLevel(
+  level: VocabularyLevel,
+  knownWordIds: ReadonlySet<string>,
+): boolean {
+  return getVocabularyWordClassesForLevel(level).some((wordClass) =>
+    canAccessVocabularyLevel(level, knownWordIds, wordClass),
+  );
+}
+
 export function canAccessVocabularyCategoryLevel(
   categoryId: string,
   knownWordIds: ReadonlySet<string>,
@@ -206,56 +209,6 @@ export function canAccessVocabularyCategoryLevel(
     category.level,
     knownWordIds,
     category.wordClass,
-  );
-}
-
-export function getUnlockedVocabularyCategoryCountInLevel(
-  level: VocabularyLevel,
-  knownWordIds: ReadonlySet<string>,
-  wordClass?: VocabularyWordClass,
-): number {
-  if (!canAccessVocabularyLevel(level, knownWordIds, wordClass)) {
-    return 0;
-  }
-
-  const categories = getVocabularyCategoriesForLevel(level, wordClass);
-  const completed = categories.filter(
-    (category) =>
-      isVocabularyCategoryComplete(category, knownWordIds) ||
-      vocabularySectionPercent(category, knownWordIds) >= 100,
-  ).length;
-  return Math.min(categories.length, ACTIVE_VOCABULARY_WINDOW + completed);
-}
-
-export function canAccessVocabularyCategory(
-  categoryId: string,
-  knownWordIds: ReadonlySet<string>,
-): boolean {
-  const category = findVocabularyCategory(categoryId);
-  if (!category?.level) {
-    return false;
-  }
-
-  if (!canAccessVocabularyCategoryLevel(categoryId, knownWordIds)) {
-    return false;
-  }
-
-  if (UNLOCK_ALL_CONTENT) {
-    return true;
-  }
-
-  const index = getVocabularyCategoryIndexInLevel(categoryId);
-  if (index < 0) {
-    return false;
-  }
-
-  return (
-    index <
-    getUnlockedVocabularyCategoryCountInLevel(
-      category.level,
-      knownWordIds,
-      category.wordClass,
-    )
   );
 }
 
@@ -282,29 +235,9 @@ export function canAccessVocabularyCategoryByProgress(
   if (!category?.level) {
     return false;
   }
-  if (
-    !canAccessVocabularyLevelByProgress(
-      category.level,
-      knownWordIds,
-      category.wordClass,
-    )
-  ) {
-    return false;
-  }
-  const categories = getVocabularyCategoriesForLevel(
+  return canAccessVocabularyLevelByProgress(
     category.level,
+    knownWordIds,
     category.wordClass,
-  );
-  const index = categories.findIndex((item) => item.id === categoryId);
-  if (index < 0) {
-    return false;
-  }
-  const completed = categories.filter(
-    (item) =>
-      isVocabularyCategoryComplete(item, knownWordIds) ||
-      vocabularySectionPercent(item, knownWordIds) >= 100,
-  ).length;
-  return (
-    index < Math.min(categories.length, ACTIVE_VOCABULARY_WINDOW + completed)
   );
 }

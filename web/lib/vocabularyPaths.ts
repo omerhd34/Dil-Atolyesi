@@ -64,25 +64,42 @@ export function vocabularySectionSlug(category: VocabularyCategory): string {
     .replace(/[^A-Za-z0-9]+/g, "");
 }
 
-export function vocabularyWordClassPath(wordClass: VocabularyWordClass): string {
-  return `${VOCABULARY_BASE_PATH}/${wordClass}`;
+export function getOnlyVocabularyCategory(
+  level: VocabularyLevel,
+  wordClass: VocabularyWordClass,
+): VocabularyCategory | null {
+  const categories = getVocabularyCategoriesByLevel(level, wordClass);
+  return categories.length === 1 ? categories[0] : null;
+}
+
+export function isOnlyVocabularyCategory(categoryId: string): boolean {
+  const category = getVocabularyCategoryById(categoryId);
+  return Boolean(
+    category?.level &&
+    category.wordClass &&
+    getOnlyVocabularyCategory(category.level, category.wordClass),
+  );
 }
 
 export function vocabularyLevelPath(
   level: VocabularyLevel,
   wordClass?: VocabularyWordClass | null,
 ): string {
+  const levelPath = `${VOCABULARY_BASE_PATH}/${level}`;
   if (!wordClass) {
-    return VOCABULARY_BASE_PATH;
+    return levelPath;
   }
-  return `${vocabularyWordClassPath(wordClass)}/${level}`;
+  const only = getOnlyVocabularyCategory(level, wordClass);
+  return only
+    ? `${levelPath}/${wordClass}/${vocabularySectionSlug(only)}`
+    : `${levelPath}/${wordClass}`;
 }
 
 function categoryBasePath(category: VocabularyCategory): string | null {
   if (!category.level || !category.wordClass) {
     return null;
   }
-  return `${vocabularyLevelPath(category.level, category.wordClass)}/${vocabularySectionSlug(category)}`;
+  return `${VOCABULARY_BASE_PATH}/${category.level}/${category.wordClass}/${vocabularySectionSlug(category)}`;
 }
 
 export function vocabularyCategoryPath(categoryId: string): string {
@@ -109,7 +126,10 @@ export function vocabularyCategoryParentPath(categoryId: string): string {
   if (!category?.level) {
     return VOCABULARY_BASE_PATH;
   }
-  return vocabularyLevelPath(category.level, category.wordClass);
+  return vocabularyLevelPath(
+    category.level,
+    isOnlyVocabularyCategory(categoryId) ? null : category.wordClass,
+  );
 }
 
 export function findVocabularyCategoryBySlug(

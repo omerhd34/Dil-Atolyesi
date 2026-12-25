@@ -2,6 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import type { VocabularyCategoryViewSkeletonVariant } from "@/lib/vocabulary/categoryViewSkeletonVariant";
+import { StopPathSkeleton } from "@/components/features/path/StopPathSkeleton";
 import { LoadingStatus } from "@/components/ui/loading/LoadingStatus";
 import { Skeleton } from "@/components/ui/skeleton";
 import { cn } from "@/lib/utils";
@@ -35,15 +36,14 @@ export function VocabularyCategoryTabsSkeleton({
 
 export function VocabularyCategoryHeaderSkeleton() {
   return (
-    <div className="flex items-start gap-3" aria-hidden>
+    <div className="flex items-center gap-3" aria-hidden>
       <Skeleton className="size-11 shrink-0 rounded-2xl" />
-      <div className="flex min-w-0 flex-1 items-start justify-between gap-3">
+      <div className="flex min-w-0 flex-1 items-center justify-between gap-3">
         <div className="min-w-0 space-y-2">
           <div className="flex items-center gap-2.5">
             <Skeleton className="h-8 w-40 rounded-lg" />
             <Skeleton className="h-5 w-24 rounded-md" />
           </div>
-          <Skeleton className="h-5 w-64 max-w-full rounded-md" />
         </div>
         <Skeleton className="h-8 w-36 shrink-0 rounded-lg" />
       </div>
@@ -60,37 +60,10 @@ function SectionHeadingSkeleton() {
   );
 }
 
-const GROUP_CHIP_WIDTHS = ["w-12", "w-14", "w-10", "w-16", "w-12", "w-14"];
-
-export function VocabularyGroupGridSkeleton({ count = 9 }: { count?: number }) {
+export function VocabularyGroupGridSkeleton({ count = 6 }: { count?: number }) {
   return (
-    <div className="w-full space-y-4" aria-hidden>
-      <SectionHeadingSkeleton />
-      <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-        {Array.from({ length: count }, (_, index) => (
-          <li
-            key={index}
-            className="flex flex-col gap-4 rounded-xl border border-border bg-background/50 p-5 dark:bg-brand-950/40"
-          >
-            <Skeleton className="h-7 w-44 max-w-full rounded-md" />
-            <div className="flex gap-1.5 overflow-hidden [mask-image:linear-gradient(to_right,black_75%,transparent)]">
-              {GROUP_CHIP_WIDTHS.map((width, chipIndex) => (
-                <Skeleton
-                  key={chipIndex}
-                  className={cn("h-6 shrink-0 rounded-full", width)}
-                />
-              ))}
-            </div>
-            <div className="space-y-2">
-              <div className="flex items-center justify-between">
-                <Skeleton className="h-4 w-20 rounded-md" />
-                <Skeleton className="h-4 w-24 rounded-md" />
-              </div>
-              <Skeleton className="h-1.5 w-full rounded-full" />
-            </div>
-          </li>
-        ))}
-      </ul>
+    <div className="w-full" aria-hidden>
+      <StopPathSkeleton cards count={Math.min(count, 12)} />
     </div>
   );
 }
@@ -251,15 +224,17 @@ export function VocabularyExerciseTypesSkeleton({
 type VocabularyCategoryViewSkeletonProps = {
   label: string;
   variant?: VocabularyCategoryViewSkeletonVariant;
+  groupCount?: number;
 };
 
 function VocabularyCategoryViewSkeletonBody({
   label,
   variant = "groups",
+  groupCount,
 }: VocabularyCategoryViewSkeletonProps) {
-  return variant === "groups" ? (
+  return variant === "groups" && groupCount !== 1 ? (
     <div className="space-y-8">
-      <VocabularyGroupGridSkeleton />
+      <VocabularyGroupGridSkeleton count={groupCount} />
     </div>
   ) : (
     <div className="space-y-6">

@@ -240,7 +240,6 @@ export function VerbsSection() {
         id="verbs-heading"
         title={t("verbsTitle")}
         titleEn={t("verbsTitleEn")}
-        subtitle={t("verbsSubtitle")}
         icon={ListTree}
         iconClassName="border-sky-500/30 bg-sky-500/12 text-sky-800 dark:text-sky-200"
       />

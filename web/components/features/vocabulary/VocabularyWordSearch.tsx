@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import { SpeakEnglishTitleButton } from "@/components/ui/SpeakEnglishTitleButton";
 import { useVocabularyUiStore } from "@/store/vocabularyUiStore";
-import { VOCABULARY_WORD_CLASS_STYLE } from "@/components/features/dashboard/VocabularyWordClassCard";
+import { VOCABULARY_WORD_CLASS_STYLE } from "@/components/features/vocabulary/wordClassStyle";
 import {
   VOCABULARY_LEVEL_ORDER,
   type VocabularyLevel,
@@ -21,7 +21,6 @@ import {
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { Link } from "@/i18n/navigation";
 import { canAccessVocabularyCategoryByProgress } from "@/lib/vocabularyAccess";
-import { isVocabularyGroupUnlocked } from "@/lib/vocabulary/wordGroups";
 import {
   findVocabularySearchMatch,
   parseVocabularySearchQuery,
@@ -90,7 +89,6 @@ export function createVocabularyUnlockChecker(
   knownWordIds: ReadonlySet<string>,
 ) {
   const categoryCache = new Map<string, boolean>();
-  const groupCache = new Map<string, boolean>();
   return (entry: VocabularySearchEntry): boolean => {
     const { category } = entry;
     let categoryOpen = categoryCache.get(category.id);
@@ -101,20 +99,7 @@ export function createVocabularyUnlockChecker(
       );
       categoryCache.set(category.id, categoryOpen);
     }
-    if (!categoryOpen) {
-      return false;
-    }
-    const groupKey = `${category.id}:${entry.groupNumber}`;
-    let groupOpen = groupCache.get(groupKey);
-    if (groupOpen === undefined) {
-      groupOpen = isVocabularyGroupUnlocked(
-        entry.groups,
-        entry.groupNumber,
-        knownWordIds,
-      );
-      groupCache.set(groupKey, groupOpen);
-    }
-    return groupOpen;
+    return categoryOpen;
   };
 }
 
@@ -529,7 +514,7 @@ function VocabularyWordSearchResultItem({
         <div className="mt-auto flex items-center gap-3 border-t border-(--glass-line) pt-2.5 text-xs">
           <p className="min-w-0 flex-1 truncate text-brand-600 dark:text-brand-300">
             <span className="font-medium text-brand-800 dark:text-brand-100">
-              {category.title}
+              {t(`vocabularyWordClasses.${category.wordClass}.singular`)}
             </span>
             <span className="mx-1.5 opacity-50">·</span>
             {t("vocabularySearchGroup", { number: entry.groupNumber })}

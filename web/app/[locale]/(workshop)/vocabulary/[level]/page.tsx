@@ -4,16 +4,16 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { VocabularySection } from "@/components/features/dashboard/VocabularySection";
 import { WorkshopSectionShell } from "@/components/features/dashboard/WorkshopSectionShell";
-import { VOCABULARY_WORD_CLASS_ORDER } from "@/data/vocabulary";
+import { VOCABULARY_LEVEL_ORDER } from "@/data/vocabulary";
 import { redirect } from "@/i18n/navigation";
 import {
   legacyVocabularyCategoryPath,
-  parseVocabularyWordClassParam,
-  vocabularyWordClassPath,
+  parseVocabularyLevelParam,
+  vocabularyLevelPath,
 } from "@/lib/vocabularyPaths";
 
 type PageProps = {
-  params: Promise<{ locale: string; wordClass: string }>;
+  params: Promise<{ locale: string; level: string }>;
   searchParams: Promise<{
     group?: string | string[];
     tab?: string | string[];
@@ -21,47 +21,44 @@ type PageProps = {
 };
 
 export function generateStaticParams() {
-  return VOCABULARY_WORD_CLASS_ORDER.map((wordClass) => ({ wordClass }));
+  return VOCABULARY_LEVEL_ORDER.map((level) => ({ level }));
 }
 
 export async function generateMetadata({ params }: PageProps) {
-  const { locale, wordClass } = await params;
+  const { locale, level } = await params;
   const t = await getTranslations({ locale, namespace: "Dashboard" });
   const tMeta = await getTranslations({ locale, namespace: "Meta" });
-  const activeWordClass = parseVocabularyWordClassParam(wordClass);
-  const title = activeWordClass
-    ? t(`vocabularyWordClasses.${activeWordClass}.name`)
+  const activeLevel = parseVocabularyLevelParam(level);
+  const title = activeLevel
+    ? `${t("vocabularyTitle")} ${activeLevel}`
     : t("vocabularyTitle");
 
   return { title: tMeta("pageTitle", { title }) };
 }
 
-export default async function VocabularyWordClassPage({
+export default async function VocabularyLevelPage({
   params,
   searchParams,
 }: PageProps) {
-  const { locale, wordClass } = await params;
+  const { locale, level } = await params;
   setRequestLocale(locale);
-  const activeWordClass = parseVocabularyWordClassParam(wordClass);
+  const activeLevel = parseVocabularyLevelParam(level);
 
-  if (!activeWordClass) {
-    const legacyPath = legacyVocabularyCategoryPath(
-      wordClass,
-      await searchParams,
-    );
+  if (!activeLevel) {
+    const legacyPath = legacyVocabularyCategoryPath(level, await searchParams);
     if (legacyPath) {
       redirect({ href: legacyPath, locale });
     }
     notFound();
   }
 
-  if (activeWordClass !== wordClass) {
-    redirect({ href: vocabularyWordClassPath(activeWordClass), locale });
+  if (activeLevel !== level) {
+    redirect({ href: vocabularyLevelPath(activeLevel), locale });
   }
 
   return (
     <WorkshopSectionShell showStatsBar={false}>
-      <VocabularySection activeWordClass={activeWordClass} activeLevel={null} />
+      <VocabularySection activeLevel={activeLevel} activeWordClass={null} />
     </WorkshopSectionShell>
   );
 }
