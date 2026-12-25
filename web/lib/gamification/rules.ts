@@ -8,7 +8,7 @@ export const NRG = {
   PER_JETON: 1000,
   HEARTBEAT_TICK_SEC: 30,
   PER_ANSWER: 1,
-  START: 50,
+  START: 100,
 } as const;
 
 export const NRG_SPEND_KINDS = [
@@ -69,7 +69,35 @@ export function previewNrgCollectAmount(
 export const HINT_JETON_COST = 1;
 
 export const DAILY_TASKS = ["vocabulary", "grammar", "skills", "game"] as const;
-export const DAILY_TASK_BONUS = { xp: 200 } as const;
+export const DAILY_TASK_BONUS = { xp: 200, jetons: 1 } as const;
+export const TOPIC_EXAM_JETONS = 1;
+export const LEVEL_EXAM_JETONS = 10;
+
+export type JetonReward = { sourceKey: string; jetons: number };
+
+export function examJetonReward(
+  reason: string,
+  sourceKey: string,
+): JetonReward | null {
+  if (reason === "GRAMMAR_TOPIC_EXAM") {
+    const topicId = /^grammar:topic-exam:(\d{1,3})(?!\d)/.exec(sourceKey)?.[1];
+    return topicId
+      ? { sourceKey: `exam:topic:${topicId}`, jetons: TOPIC_EXAM_JETONS }
+      : null;
+  }
+  if (reason === "GRAMMAR_LEVEL_EXAM") {
+    const level = /^grammar:(?:level:|level-exam:exam-)([abc][12])/i.exec(
+      sourceKey,
+    )?.[1];
+    return level
+      ? {
+          sourceKey: `exam:level:${level.toLowerCase()}`,
+          jetons: LEVEL_EXAM_JETONS,
+        }
+      : null;
+  }
+  return null;
+}
 
 export const STREAK_MILESTONE_REWARDS = [
   { days: 7, jetons: 5 },

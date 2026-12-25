@@ -15,6 +15,7 @@ export type GamificationState = {
   nrg: number;
   nrgMax: number;
   jetons: number;
+  jetonsEarned: number;
   pendingCollects: number;
   collectsToday: number;
   collectCap: number;

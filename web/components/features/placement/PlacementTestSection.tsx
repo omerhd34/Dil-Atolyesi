@@ -26,6 +26,10 @@ import { resolvePlacementLevel } from "@/lib/placement/resolvePlacementLevel";
 import { pauseSpeaking } from "@/lib/speakText";
 import { writePlacementLevel } from "@/lib/placementStorage";
 import { CEFR_LEVEL_BADGE_CLASS, CEFR_LEVEL_ORDER } from "@/lib/topicAccess";
+import { NrgEntryNotice } from "@/components/features/nrg/NrgEntryNotice";
+import { useNrgGate } from "@/hooks/useNrgGate";
+import { requiredNrgForQuestions } from "@/lib/gamification/rules";
+import { trySpendNrg } from "@/store/nrgStore";
 import { cn } from "@/lib/utils";
 
 type Phase = "intro" | "test" | "result";
@@ -79,6 +83,7 @@ export function PlacementTestSection() {
   const t = useTranslations("Placement");
   const tLevels = useTranslations("Dashboard");
   const savedLevel = usePlacementLevel();
+  const { busy, checkRequirement } = useNrgGate();
   const [phase, setPhase] = useState<Phase>("intro");
   const [index, setIndex] = useState(0);
   const [draft, setDraft] = useState<PlacementAnswer | null>(null);
@@ -99,6 +104,7 @@ export function PlacementTestSection() {
 
   const question = placementQuestions[index];
   const total = placementQuestions.length;
+  const requiredNrg = requiredNrgForQuestions(total);
   const levelName = resultLevel
     ? tLevels(`vocabularyLevels.${resultLevel}.name`)
     : "";
@@ -119,7 +125,10 @@ export function PlacementTestSection() {
     setPhase("result");
   }
 
-  function start() {
+  async function start() {
+    if (!(await checkRequirement(requiredNrg))) {
+      return;
+    }
     finishedRef.current = false;
     setAnswers({});
     setIndex(0);
@@ -147,7 +156,7 @@ export function PlacementTestSection() {
   }, [phase, deadline]);
 
   function revealChoice(answer: PlacementAnswer) {
-    if (revealed || !question) {
+    if (revealed || !question || !trySpendNrg()) {
       return;
     }
     setDraft(answer);
@@ -157,6 +166,9 @@ export function PlacementTestSection() {
 
   function checkFill() {
     if (revealed || !question || question.type !== "fill_blank") {
+      return;
+    }
+    if (!trySpendNrg()) {
       return;
     }
     const value = draft?.kind === "text" ? draft.value : "";
@@ -281,7 +293,13 @@ export function PlacementTestSection() {
               </CardContent>
             </Card>
           </div>
-          <Button type="button" className="w-fit" onClick={start}>
+          <NrgEntryNotice amount={requiredNrg} mode="requirement" />
+          <Button
+            type="button"
+            className="w-fit"
+            disabled={busy}
+            onClick={() => void start()}
+          >
             <BoldMessageText text={savedLevel ? t("retake") : t("start")} />
             <ArrowRight className="size-4" aria-hidden />
           </Button>
@@ -366,6 +384,7 @@ export function PlacementTestSection() {
                 />
               </p>
             </div>
+            <NrgEntryNotice amount={requiredNrg} mode="requirement" />
             <div className="flex flex-wrap gap-2">
               <ButtonLink href={skillLevelPath("/grammar", resultLevel)}>
                 <BoldMessageText
@@ -373,7 +392,12 @@ export function PlacementTestSection() {
                 />
                 <ArrowRight className="size-4" aria-hidden />
               </ButtonLink>
-              <Button type="button" variant="outline" onClick={start}>
+              <Button
+                type="button"
+                variant="outline"
+                disabled={busy}
+                onClick={() => void start()}
+              >
                 <BoldMessageText text={t("retake")} />
               </Button>
             </div>

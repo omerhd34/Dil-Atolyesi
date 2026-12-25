@@ -10,10 +10,6 @@ let awardChain: Promise<void> = Promise.resolve();
 
 const SILENT_XP_REASONS: ReadonlySet<PointsEventReason> = new Set([
   "VOCABULARY_WORDS_TIME",
-  "GRAMMAR_LESSON_TIME",
-  "READING_LESSON_TIME",
-  "LISTENING_LESSON_TIME",
-  "WRITING_LESSON_TIME",
   "SPEAKING_LESSON_TIME",
 ]);
 

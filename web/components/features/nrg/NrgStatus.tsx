@@ -21,6 +21,24 @@ export function NrgStatus() {
   const busy = useNrgStore((s) => s.busy);
   const setDialogOpen = useNrgStore((s) => s.setDialogOpen);
   const lastInput = useRef(Date.now());
+  const lastJetonsEarned = useRef<number | undefined>(undefined);
+  const jetonsEarned = data?.jetonsEarned;
+
+  useEffect(() => {
+    const previous = lastJetonsEarned.current;
+    lastJetonsEarned.current = jetonsEarned;
+    if (
+      previous === undefined ||
+      jetonsEarned === undefined ||
+      jetonsEarned <= previous
+    ) {
+      return;
+    }
+    toast.add({
+      type: "success",
+      title: g("jetonEarned", { count: jetonsEarned - previous }),
+    });
+  }, [g, jetonsEarned]);
 
   useEffect(() => {
     const mark = () => {

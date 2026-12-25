@@ -13,6 +13,7 @@ import {
   weekKeyOf,
   weeklyRankJetonReward,
   xpMultiplier,
+  type JetonReward,
   type NrgSpendKind,
 } from "@/lib/gamification/rules";
 
@@ -30,7 +31,7 @@ async function loadProfile(tx: Tx, userId: string) {
       select: { nrg: true },
     });
     return tx.gamificationProfile.create({
-      data: { userId, dayKey, nrg: user?.nrg ?? NRG.START },
+      data: { userId, dayKey, nrg: Math.max(user?.nrg ?? 0, NRG.START) },
     });
   }
   if (existing.dayKey !== dayKey) {
@@ -96,11 +97,16 @@ async function addXp(
 export async function getState(userId: string) {
   return (await getPrisma()).$transaction(async (tx) => {
     const p = await loadProfile(tx, userId);
+    const earned = await tx.jetonEvent.aggregate({
+      where: { userId, amount: { gt: 0 } },
+      _sum: { amount: true },
+    });
     return {
       xp: p.xp,
       nrg: p.nrg,
       nrgMax: NRG.MAX,
       jetons: await jetonBalance(tx, userId),
+      jetonsEarned: earned._sum.amount ?? 0,
       pendingCollects: p.pendingCollects,
       collectsToday: p.collectsToday,
       collectCap: NRG.DAILY_COLLECT_CAP,
@@ -206,11 +212,20 @@ export async function awardXp(
     contentKey: string;
     baseXp: number;
     dailyTask?: string;
+    jetonReward?: JetonReward | null;
   },
 ) {
   return (await getPrisma()).$transaction(async (tx) => {
     const p = await loadProfile(tx, userId);
     const xp = await addXp(tx, userId, input.contentKey, input.baseXp);
+    if (input.jetonReward) {
+      await grantJetons(
+        tx,
+        userId,
+        input.jetonReward.jetons,
+        input.jetonReward.sourceKey,
+      );
+    }
     const data: Prisma.GamificationProfileUpdateInput = {};
     let bonus = false;
     if (
@@ -228,6 +243,12 @@ export async function awardXp(
           1,
         );
         if (xpAdded > 0) bonus = true;
+        await grantJetons(
+          tx,
+          userId,
+          DAILY_TASK_BONUS.jetons,
+          `daily-tasks:${p.dayKey}`,
+        );
       }
     }
     if (Object.keys(data).length)

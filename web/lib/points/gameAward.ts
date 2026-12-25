@@ -21,6 +21,10 @@ export async function awardGameSession(
   if (!isGameWin(correct, total)) {
     return;
   }
+  await awardPointsActivityAsync(
+    "GAME_COMPLETE",
+    `game:mastery:${gameId}:${level.toLowerCase()}`,
+  );
   const result = await awardPointsActivityAsync(
     "GAME_WIN",
     `game:win:${gameId}:${crypto.randomUUID()}`,

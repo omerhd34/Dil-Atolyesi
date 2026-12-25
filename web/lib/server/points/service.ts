@@ -14,6 +14,7 @@ import {
 } from "@/lib/server/points/periods";
 import { grantStreakJetons } from "@/lib/server/nrg/service";
 import { awardXp } from "@/lib/server/gamification";
+import { examJetonReward } from "@/lib/gamification/rules";
 import { gamificationMetaForReason } from "@/lib/points/gamificationMeta";
 import { syncAchievementMilestoneRewards } from "@/lib/server/achievements/milestoneRewards";
 
@@ -61,6 +62,7 @@ async function persistPointsEvent(
       await awardXp(userId, {
         contentKey: sourceKey,
         baseXp: xpAmount,
+        jetonReward: examJetonReward(reason, sourceKey),
         ...meta,
       });
     }
