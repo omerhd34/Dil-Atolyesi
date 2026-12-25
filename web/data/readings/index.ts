@@ -7,6 +7,7 @@ export type {
   ReadingReferenceQuestion,
   ReadingTextBody,
   ReadingSection,
+  ReadingSectionSummary,
   ReadingShortAnswerQuestion,
   ReadingSubsection,
   ReadingTextHighlight,
@@ -18,6 +19,5 @@ export {
   getReadingSectionById,
   getReadingSectionIndexInLevel,
   getReadingSectionsByLevel,
-  getReadingSpeakText,
   readingSections,
 } from "@/lib/readingContent";

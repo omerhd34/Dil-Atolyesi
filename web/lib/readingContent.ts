@@ -1,5 +1,8 @@
-import { a1ReadingSections } from "@/data/readings/a1/sections";
-import type { ReadingLevel, ReadingSection } from "@/data/readings/types";
+import { readingCatalog } from "@/data/readings/catalog";
+import type {
+  ReadingLevel,
+  ReadingSectionSummary,
+} from "@/data/readings/types";
 
 export const READING_LEVEL_ORDER: ReadingLevel[] = [
   "A1",
@@ -10,19 +13,19 @@ export const READING_LEVEL_ORDER: ReadingLevel[] = [
   "C2",
 ];
 
-const sectionsById = new Map<string, ReadingSection>(
-  a1ReadingSections.map((section) => [section.id, section]),
+export const readingSections: ReadingSectionSummary[] = readingCatalog;
+
+const sectionsById = new Map<string, ReadingSectionSummary>(
+  readingSections.map((section) => [section.id, section]),
 );
 
-export const readingSections: ReadingSection[] = a1ReadingSections;
-
-export function getReadingSectionById(id: string): ReadingSection | null {
+export function getReadingSectionById(id: string): ReadingSectionSummary | null {
   return sectionsById.get(id) ?? null;
 }
 
 export function getReadingSectionsByLevel(
   level: ReadingLevel,
-): ReadingSection[] {
+): ReadingSectionSummary[] {
   return readingSections.filter((section) => section.level === level);
 }
 
@@ -37,7 +40,7 @@ export function getReadingSectionIndexInLevel(sectionId: string): number {
 
 export function getNextReadingSection(
   sectionId: string,
-): ReadingSection | null {
+): ReadingSectionSummary | null {
   const section = getReadingSectionById(sectionId);
   if (!section) {
     return null;
@@ -48,22 +51,4 @@ export function getNextReadingSection(
     return null;
   }
   return levelSections[index + 1];
-}
-
-export function getReadingSpeakText(section: ReadingSection): string {
-  const parts: string[] = [];
-  if (section.body.intro) {
-    parts.push(section.body.intro);
-  }
-  for (const paragraph of section.body.paragraphs) {
-    parts.push(paragraph.en);
-  }
-  if (section.subsections) {
-    for (const subsection of section.subsections) {
-      for (const paragraph of subsection.paragraphs) {
-        parts.push(paragraph.en);
-      }
-    }
-  }
-  return parts.join(" ");
 }

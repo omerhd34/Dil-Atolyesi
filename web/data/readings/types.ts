@@ -86,3 +86,8 @@ export type ReadingSection = {
   glossary?: ReadingWordGlossary;
   practice: ReadingExerciseBlock;
 };
+
+export type ReadingSectionSummary = Pick<
+  ReadingSection,
+  "id" | "level" | "title" | "titleEn"
+>;

@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import type { ReadingSection } from "@/data/readings/types";
+import type { ReadingSectionSummary } from "@/data/readings/types";
 import {
   READING_PROGRESS_EVENT,
   isReadingListened,
@@ -14,7 +14,7 @@ export function passagePercent(sectionId: string): number {
   return readingSectionPercent(sectionId);
 }
 
-export function useReadingSectionPercent(section: ReadingSection): number {
+export function useReadingSectionPercent(section: ReadingSectionSummary): number {
   const compute = useCallback(() => passagePercent(section.id), [section.id]);
 
   const [percent, setPercent] = useState(0);

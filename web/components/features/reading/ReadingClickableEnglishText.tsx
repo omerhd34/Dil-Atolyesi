@@ -9,6 +9,7 @@ import type { ReadingWordLookupResult } from "@/lib/reading/readingWordLookup";
 import {
   splitTextByHighlights,
   tokenizeEnglishText,
+  type EnglishTextToken,
 } from "@/lib/reading/tokenizeEnglishText";
 import { READING_WORD_SURFACE_HIGHLIGHT_CLASS } from "@/lib/reading/readingSpeakHighlight";
 import { READING_SPEAK_WORD_ACTIVE_STYLE } from "@/lib/reading/readingSpeakWordActiveStyle";
@@ -29,6 +30,36 @@ type ReadingClickableEnglishTextProps = {
   activeTokenId?: string | null;
   onActiveTokenIdChange?: (tokenId: string | null) => void;
 };
+
+function keepPunctuationWithWords(
+  tokens: EnglishTextToken[],
+  nodes: ReactNode[],
+): ReactNode[] {
+  const grouped: ReactNode[] = [];
+  let index = 0;
+
+  while (index < tokens.length) {
+    const start = index;
+    while (index < tokens.length && tokens[index].value.trim() !== "") {
+      index += 1;
+    }
+    if (index - start > 1) {
+      grouped.push(
+        <span key={`${tokens[start].id}-group`} className="whitespace-nowrap">
+          {nodes.slice(start, index)}
+        </span>,
+      );
+    } else if (index > start) {
+      grouped.push(nodes[start]);
+    }
+    if (index < tokens.length) {
+      grouped.push(nodes[index]);
+      index += 1;
+    }
+  }
+
+  return grouped;
+}
 
 export function ReadingClickableEnglishText({
   text,
@@ -199,7 +230,10 @@ export function ReadingClickableEnglishText({
       );
     }
 
-    return { nodes, nextLocalWordIndex: localWordIndex };
+    return {
+      nodes: keepPunctuationWithWords(tokens, nodes),
+      nextLocalWordIndex: localWordIndex,
+    };
   }
 
   let runningLocalWordIndex = 0;
