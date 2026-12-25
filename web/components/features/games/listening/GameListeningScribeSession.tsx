@@ -1,27 +1,36 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { ListChecks } from "lucide-react";
+import { useState } from "react";
 import { useTranslations } from "next-intl";
+import { Check } from "lucide-react";
 import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
 import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
-import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
+import { Button } from "@/components/ui/Button";
 import type { GameListeningScribeRound } from "@/data/games/types";
 import {
   canListeningScribeRetryEdit,
-  canListeningScribeSubmitCheck,
   isListeningScribeCorrect,
   isListeningScribeInputLocked,
   LISTENING_SCRIBE_MAX_ATTEMPTS,
   scribeAnswerFromRound,
 } from "@/lib/games/listeningScribe";
+import {
+  GAME_INPUT_CLASS,
+  GAME_INPUT_FOCUS_CLASS,
+  gameCardClass,
+} from "@/components/features/games/shared/gameCardStyles";
 import { cn } from "@/lib/utils";
+import { useReportRound } from "@/components/features/games/shared/GameSessionResults";
+import { useAutoAdvance } from "@/hooks/useAutoAdvance";
+import { useRoundState } from "@/hooks/useRoundState";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type GameListeningScribeSessionProps = {
   rounds: GameListeningScribeRound[];
 };
+
+const INITIAL_PLAY = { writtenAnswer: "", checked: false, attempts: 0 };
 
 export function GameListeningScribeSession({
   rounds,
@@ -29,19 +38,32 @@ export function GameListeningScribeSession({
   const t = useTranslations("Games");
   const tTopic = useTranslations("Topic");
   const [index, setIndex] = useState(0);
-  const [writtenAnswer, setWrittenAnswer] = useState("");
-  const [checked, setChecked] = useState(false);
-  const [attempts, setAttempts] = useState(0);
+  const [{ writtenAnswer, checked, attempts }, updatePlay] = useRoundState(
+    index,
+    INITIAL_PLAY,
+  );
   const [hintOpen, setHintOpen] = useState(false);
 
   const round = rounds[index];
 
-  useEffect(() => {
-    setWrittenAnswer("");
-    setChecked(false);
-    setAttempts(0);
-    setHintOpen(false);
-  }, [round?.id]);
+  useReportRound(
+    index,
+    round && checked && isListeningScribeCorrect(round, writtenAnswer)
+      ? true
+      : attempts >= LISTENING_SCRIBE_MAX_ATTEMPTS
+        ? false
+        : null,
+  );
+
+  useAutoAdvance({
+    ready:
+      checked &&
+      round !== undefined &&
+      isListeningScribeCorrect(round, writtenAnswer),
+    index,
+    total: rounds.length,
+    goTo,
+  });
 
   if (!round) {
     return null;
@@ -54,23 +76,24 @@ export function GameListeningScribeSession({
     isCorrect,
     LISTENING_SCRIBE_MAX_ATTEMPTS,
   );
+  const canCheck = !checked && !locked && writtenAnswer.trim().length > 0;
   const attemptsLeft = LISTENING_SCRIBE_MAX_ATTEMPTS - attempts;
   const displayAnswer = scribeAnswerFromRound(round);
 
   function goTo(nextIndex: number) {
     setIndex(nextIndex);
-    setWrittenAnswer("");
-    setChecked(false);
-    setAttempts(0);
     setHintOpen(false);
   }
 
   function handleCheck() {
-    if (!writtenAnswer.trim() || locked) {
+    if (!canCheck) {
       return;
     }
-    setChecked(true);
-    setAttempts((value) => value + 1);
+    updatePlay((previous) => ({
+      ...previous,
+      checked: true,
+      attempts: previous.attempts + 1,
+    }));
   }
 
   return (
@@ -122,7 +145,7 @@ export function GameListeningScribeSession({
           <input
             type="text"
             value={writtenAnswer}
-            disabled={locked}
+            readOnly={locked}
             onChange={(event) => {
               const next = event.target.value;
               const canRetry = canListeningScribeRetryEdit(
@@ -131,32 +154,30 @@ export function GameListeningScribeSession({
                 isCorrect,
                 LISTENING_SCRIBE_MAX_ATTEMPTS,
               );
-              setWrittenAnswer(next);
-              if (canRetry) {
-                setChecked(false);
-              }
+              const solved = isListeningScribeCorrect(round, next);
+              updatePlay((previous) => ({
+                writtenAnswer: next,
+                checked: solved || (previous.checked && !canRetry),
+                attempts: previous.attempts + (solved ? 1 : 0),
+              }));
             }}
             placeholder={tTopic("listeningWritePlaceholder")}
+            enterKeyHint="done"
             autoComplete="off"
             spellCheck={false}
             className={cn(
-              "h-11 rounded-lg border bg-surface px-3 text-brand-950 outline-none transition-colors",
-              "placeholder:text-brand-600/60 focus:ring-2",
-              "dark:bg-brand-900 dark:text-brand-100 dark:placeholder:text-brand-400/70",
-              checked &&
-                isCorrect &&
-                "border-emerald-500/60 focus:border-emerald-500 focus:ring-emerald-500/20",
-              checked &&
-                !isCorrect &&
-                "border-red-500/60 focus:border-red-500 focus:ring-red-500/20",
-              !checked &&
-                "border-brand-400/70 focus:border-brand-800 focus:ring-brand-800/20 dark:border-brand-600 dark:focus:border-brand-400 dark:focus:ring-brand-400/20",
+              gameCardClass(
+                !checked ? "idle" : isCorrect ? "correct" : "wrong",
+              ),
+              GAME_INPUT_CLASS,
+              "h-15 cursor-text px-5 text-lg placeholder:text-muted-foreground read-only:cursor-default",
+              !checked && GAME_INPUT_FOCUS_CLASS,
             )}
           />
         </label>
 
         {checked && isCorrect ? (
-          <p className="text-sm font-medium text-emerald-800 dark:text-emerald-200">
+          <p className="rounded-xl border border-emerald-500/50 bg-emerald-500/10 px-4 py-3 text-sm font-medium text-emerald-900 dark:text-emerald-100">
             {<BoldMessageText text={t("mcGameCorrect")} />}
           </p>
         ) : null}
@@ -172,21 +193,16 @@ export function GameListeningScribeSession({
 
         <ExerciseStepNav
           canGoPrevious={index > 0}
-          canGoNext={index < rounds.length - 1 && checked}
+          canGoNext={index < rounds.length - 1}
           onPrevious={() => goTo(index - 1)}
           onNext={() => goTo(index + 1)}
           nextLabel={t("nextRound")}
         >
-          {canListeningScribeSubmitCheck(
-            attempts,
-            checked,
-            isCorrect,
-            LISTENING_SCRIBE_MAX_ATTEMPTS,
-          ) ? (
-            <ExerciseCheckButton type="submit" disabled={!writtenAnswer.trim()}>
-              <ListChecks className="size-4" aria-hidden />
-              {<BoldMessageText text={t("checkAnswer")} />}
-            </ExerciseCheckButton>
+          {!locked ? (
+            <Button type="submit" disabled={!canCheck}>
+              <Check className="size-4" aria-hidden />
+              {t("checkAnswer")}
+            </Button>
           ) : null}
         </ExerciseStepNav>
       </form>

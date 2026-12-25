@@ -5,7 +5,10 @@ import { useTranslations } from "next-intl";
 import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
 import { HangmanFigure } from "@/components/features/games/vocabulary/HangmanFigure";
 import { HangmanLetterSlots } from "@/components/features/games/vocabulary/HangmanLetterSlots";
-import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
+import {
+  GAME_SESSION_CARD_CLASS,
+  isLargeGamePrompt,
+} from "@/components/features/games/shared/gameSessionLayout";
 import { LessonBoldText } from "@/components/features/topics/LessonBoldText";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import { Button } from "@/components/ui/Button";
@@ -18,19 +21,32 @@ import {
   isHangmanCorrectLetter,
   normalizeHangmanAnswer,
 } from "@/lib/games/hangman";
+import { gameCardClass } from "@/components/features/games/shared/gameCardStyles";
 import { cn } from "@/lib/utils";
+import { useReportRound } from "@/components/features/games/shared/GameSessionResults";
+import { useAutoAdvance } from "@/hooks/useAutoAdvance";
+import { useRoundState } from "@/hooks/useRoundState";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type GameHangmanSessionProps = {
   rounds: GameHangmanRound[];
 };
 
+type HangmanPlay = {
+  guessed: Set<string>;
+  mistakes: number;
+};
+
+const INITIAL_PLAY: HangmanPlay = { guessed: new Set(), mistakes: 0 };
+
 export function GameHangmanSession({ rounds }: GameHangmanSessionProps) {
   const t = useTranslations("Games");
   const [index, setIndex] = useState(0);
   const [hintOpen, setHintOpen] = useState(false);
-  const [guessed, setGuessed] = useState<Set<string>>(() => new Set());
-  const [mistakes, setMistakes] = useState(0);
+  const [{ guessed, mistakes }, updatePlay] = useRoundState(
+    index,
+    INITIAL_PLAY,
+  );
   const round = rounds[index];
 
   const won = useMemo(() => {
@@ -43,6 +59,15 @@ export function GameHangmanSession({ rounds }: GameHangmanSessionProps) {
   const lost = mistakes >= HANGMAN_MAX_MISTAKES;
   const finished = won || lost;
 
+  useReportRound(index, finished ? won : null);
+
+  useAutoAdvance({
+    ready: won,
+    index,
+    total: rounds.length,
+    goTo,
+  });
+
   if (!round) {
     return null;
   }
@@ -54,23 +79,16 @@ export function GameHangmanSession({ rounds }: GameHangmanSessionProps) {
     if (finished || guessed.has(letter)) {
       return;
     }
-    const next = new Set(guessed);
-    next.add(letter);
-    setGuessed(next);
-    if (!isHangmanCorrectLetter(round.answer, letter)) {
-      setMistakes((count) => count + 1);
-    }
-  }
-
-  function resetRoundState() {
-    setGuessed(new Set());
-    setMistakes(0);
+    const missed = !isHangmanCorrectLetter(round.answer, letter);
+    updatePlay((previous) => ({
+      guessed: new Set(previous.guessed).add(letter),
+      mistakes: previous.mistakes + (missed ? 1 : 0),
+    }));
   }
 
   function goTo(nextIndex: number) {
     setIndex(nextIndex);
     setHintOpen(false);
-    resetRoundState();
   }
 
   return (
@@ -79,21 +97,15 @@ export function GameHangmanSession({ rounds }: GameHangmanSessionProps) {
         roundNumber={index + 1}
         totalRounds={rounds.length}
         stepLabel={t("hangmanStepPrompt")}
+        prompt={promptText ? <LessonBoldText text={promptText} /> : null}
+        promptLarge={isLargeGamePrompt(promptText)}
+        listenText={finished ? round.answer : null}
         hintText={extraHint}
         hintOpen={hintOpen}
         onHintToggle={() => setHintOpen((v) => !v)}
       />
 
-      {promptText ? (
-        <div
-          role="note"
-          className="rounded-2xl border border-brand-300/50 bg-brand-50/90 px-4 py-3 text-sm leading-relaxed text-brand-950 dark:border-brand-600/40 dark:bg-brand-950/35 dark:text-brand-50"
-        >
-          <LessonBoldText text={promptText} />
-        </div>
-      ) : null}
-
-      <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
+      <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-center lg:gap-16">
         <div className="flex flex-col items-center gap-3 sm:flex-row sm:items-end sm:justify-center lg:flex-col">
           <HangmanFigure
             mistakes={mistakes}
@@ -130,16 +142,17 @@ export function GameHangmanSession({ rounds }: GameHangmanSessionProps) {
           answer={round.answer}
           guessed={guessed}
           finished={finished}
+          won={won}
         />
       </div>
 
       <div
-        className="flex flex-col gap-1.5"
+        className="flex flex-col gap-2.5"
         role="group"
         aria-label={t("hangmanKeyboardAria")}
       >
         {HANGMAN_KEYBOARD_ROWS.map((row) => (
-          <div key={row} className="flex flex-wrap justify-center gap-1.5">
+          <div key={row} className="flex justify-center gap-1 sm:gap-1.5">
             {row.split("").map((letter) => {
               const used = guessed.has(letter);
               const correct =
@@ -152,13 +165,17 @@ export function GameHangmanSession({ rounds }: GameHangmanSessionProps) {
                   variant="unstyled"
                   disabled={finished || used}
                   className={cn(
-                    "flex min-h-10 w-9 items-center justify-center rounded-lg border px-0 text-center text-sm font-semibold transition-colors sm:w-10",
-                    correct &&
-                      "border-emerald-500/50 bg-emerald-500/15 text-emerald-900 dark:text-emerald-100",
-                    wrong &&
-                      "border-rose-500/45 bg-rose-500/12 text-rose-900 dark:text-rose-100",
-                    !used &&
-                      "border-border bg-background/80 hover:bg-muted/60 disabled:opacity-100",
+                    gameCardClass(
+                      correct
+                        ? "correct"
+                        : wrong
+                          ? "wrong"
+                          : finished
+                            ? "muted"
+                            : "idle",
+                      !finished && !used,
+                    ),
+                    "flex h-11 min-w-0 max-w-11 flex-1 items-center justify-center rounded-xl text-center text-base font-semibold",
                   )}
                   onClick={() => handleGuess(letter)}
                 >

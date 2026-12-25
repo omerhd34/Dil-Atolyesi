@@ -5,6 +5,7 @@ export type GameWordOrderRound = {
   promptTr: string;
   words: string[];
   answer: string[];
+  alternatives?: string[];
   hint?: string;
 };
 
@@ -79,8 +80,18 @@ export type GameListeningScribeRound = {
   hint?: string;
 };
 
+export type GameSentenceRepairRound = {
+  id: string;
+  prompt: string;
+  answer: string;
+  acceptedAnswers?: string[];
+  speakText?: string;
+  hint: string;
+};
+
 export type GamePack =
   | { kind: "word-order"; rounds: GameWordOrderRound[] }
+  | { kind: "sentence-repair"; rounds: GameSentenceRepairRound[] }
   | { kind: "listening-scribe"; rounds: GameListeningScribeRound[] }
   | { kind: "multiple-choice"; rounds: MultipleChoiceExercise[] }
   | { kind: "error-hunt"; rounds: GameErrorHuntRound[] }

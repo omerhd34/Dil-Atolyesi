@@ -55,12 +55,3 @@ export function canListeningScribeRetryEdit(
 ): boolean {
   return checked && !correct && attempts < maxAttempts;
 }
-
-export function canListeningScribeSubmitCheck(
-  attempts: number,
-  checked: boolean,
-  correct: boolean,
-  maxAttempts: number,
-): boolean {
-  return attempts < maxAttempts && !(checked && correct);
-}

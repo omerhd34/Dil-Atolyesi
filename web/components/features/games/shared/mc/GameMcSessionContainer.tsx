@@ -5,6 +5,8 @@ import { GameMcSession } from "@/components/features/games/shared/mc/GameMcSessi
 import { GameReadingDetailPrompt } from "@/components/features/games/reading/GameReadingDetailPrompt";
 import { GameTransformationPrompt } from "@/components/features/games/grammar/GameTransformationPrompt";
 import type { GameId } from "@/data/games/catalog";
+import { turkishTenseName } from "@/data/games/content/tenseLabels";
+import { gameMcListenText } from "@/lib/games/gameMcListenText";
 import type { MultipleChoiceExercise } from "@/data/grammar/types";
 
 const MC_GAME_COPY: Record<
@@ -73,6 +75,14 @@ export function GameMcSessionContainer({
   return (
     <GameMcSession
       rounds={rounds}
+      optionsClassName={
+        gameId === "tense-finder"
+          ? "grid-cols-1 sm:grid-cols-2 lg:grid-flow-col lg:grid-cols-3 lg:grid-rows-4"
+          : undefined
+      }
+      getOptionHint={gameId === "tense-finder" ? turkishTenseName : undefined}
+      stepPromptHidden={gameId === "tense-finder"}
+      getListenText={(exercise) => gameMcListenText(gameId, exercise)}
       listenBeforeAnswer={MC_GAME_LISTEN_BEFORE.has(gameId)}
       revealSpokenTextAfterCheck={MC_GAME_REVEAL_SPOKEN.has(gameId)}
       copy={{

@@ -1,16 +1,17 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ListChecks } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
 import { VocabularyWordImage } from "@/components/features/vocabulary/VocabularyWordImage";
 import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
-import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
 import { InstantMultipleChoiceOptions } from "@/components/features/exercises/InstantMultipleChoiceOptions";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import type { GamePictureWordRound } from "@/data/games/types";
 import { cn } from "@/lib/utils";
+import { useReportRound } from "@/components/features/games/shared/GameSessionResults";
+import { useAutoAdvance } from "@/hooks/useAutoAdvance";
+import { useRoundState } from "@/hooks/useRoundState";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type GamePictureWordSessionProps = {
@@ -23,8 +24,8 @@ export function GamePictureWordSession({
   const t = useTranslations("Games");
   const tTopic = useTranslations("Topic");
   const [index, setIndex] = useState(0);
-  const [selected, setSelected] = useState<number | null>(null);
-  const [checked, setChecked] = useState(false);
+  const [selected, updateSelected] = useRoundState<number | null>(index, null);
+  const checked = selected !== null;
   const [hintOpen, setHintOpen] = useState(false);
 
   const round = rounds[index];
@@ -32,6 +33,18 @@ export function GamePictureWordSession({
   useEffect(() => {
     setHintOpen(false);
   }, [round?.id]);
+
+  useReportRound(
+    index,
+    selected === null || !round ? null : selected === round.correctIndex,
+  );
+
+  useAutoAdvance({
+    ready: checked,
+    index,
+    total: rounds.length,
+    goTo,
+  });
 
   if (!round) {
     return null;
@@ -43,16 +56,7 @@ export function GamePictureWordSession({
 
   function goTo(nextIndex: number) {
     setIndex(nextIndex);
-    setSelected(null);
-    setChecked(false);
     setHintOpen(false);
-  }
-
-  function handleCheck() {
-    if (selected === null || checked) {
-      return;
-    }
-    setChecked(true);
   }
 
   return (
@@ -61,6 +65,7 @@ export function GamePictureWordSession({
         roundNumber={index + 1}
         totalRounds={rounds.length}
         stepLabel={t("pictureWordStepPrompt")}
+        listenText={checked ? round.wordEn : null}
         hintText={hintText}
         hintOpen={hintOpen}
         onHintToggle={() => setHintOpen((value) => !value)}
@@ -81,6 +86,7 @@ export function GamePictureWordSession({
       </p>
 
       <InstantMultipleChoiceOptions
+        appearance="card"
         options={round.options}
         correctIndex={round.correctIndex}
         selected={selected}
@@ -89,7 +95,7 @@ export function GamePictureWordSession({
           if (checked) {
             return;
           }
-          setSelected(optionIndex);
+          updateSelected(() => optionIndex);
         }}
         labelledBy={selectPromptId}
         optionsAriaLabel={tTopic("optionsAria")}
@@ -97,11 +103,7 @@ export function GamePictureWordSession({
       />
 
       {checked && !isCorrect ? (
-        <p
-          className="text-sm font-medium text-muted-foreground"
-          role="status"
-          aria-live="polite"
-        >
+        <p className="sr-only" role="status" aria-live="polite">
           <BoldMessageText
             text={t("mcGameWrong", {
               answer: round.options[round.correctIndex] ?? "",
@@ -115,28 +117,13 @@ export function GamePictureWordSession({
         </p>
       ) : null}
 
-      <form
-        className="space-y-4"
-        onSubmit={(event) => {
-          event.preventDefault();
-          handleCheck();
-        }}
-      >
-        <ExerciseStepNav
-          canGoPrevious={index > 0}
-          canGoNext={index < rounds.length - 1 && checked}
-          onPrevious={() => goTo(index - 1)}
-          onNext={() => goTo(index + 1)}
-          nextLabel={t("nextRound")}
-        >
-          {!checked ? (
-            <ExerciseCheckButton type="submit" disabled={selected === null}>
-              <ListChecks className="size-4" aria-hidden />
-              {<BoldMessageText text={t("checkAnswer")} />}
-            </ExerciseCheckButton>
-          ) : null}
-        </ExerciseStepNav>
-      </form>
+      <ExerciseStepNav
+        canGoPrevious={index > 0}
+        canGoNext={index < rounds.length - 1 && checked}
+        onPrevious={() => goTo(index - 1)}
+        onNext={() => goTo(index + 1)}
+        nextLabel={t("nextRound")}
+      />
     </div>
   );
 }

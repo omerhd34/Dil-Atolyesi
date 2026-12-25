@@ -25,7 +25,7 @@ export function buildGamePack(gameId: GameId, level: CefrLevel): GamePack {
     case "sentence-build":
       return { kind: "word-order", rounds: sentenceBuildByLevel[level] };
     case "sentence-repair":
-      return { kind: "multiple-choice", rounds: sentenceRepairByLevel[level] };
+      return { kind: "sentence-repair", rounds: sentenceRepairByLevel[level] };
     case "tense-finder":
       return { kind: "multiple-choice", rounds: tenseFinderByLevel[level] };
     case "tense-changer":

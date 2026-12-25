@@ -1,7 +1,7 @@
 import type { GamePack } from "@/data/games/types";
 import { shuffleRandom } from "@/lib/seededRandom";
 
-export const GAME_SESSION_ROUND_LIMIT = 10;
+export const GAME_SESSION_ROUND_LIMIT = 15;
 
 export function limitGamePackRounds<P extends GamePack>(
   pack: P,

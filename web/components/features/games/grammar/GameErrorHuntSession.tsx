@@ -8,7 +8,11 @@ import { GameSessionHeader } from "@/components/features/games/shared/GameSessio
 import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import type { GameErrorHuntRound } from "@/data/games/types";
+import { gameCardClass } from "@/components/features/games/shared/gameCardStyles";
 import { cn } from "@/lib/utils";
+import { useReportRound } from "@/components/features/games/shared/GameSessionResults";
+import { useAutoAdvance } from "@/hooks/useAutoAdvance";
+import { useRoundState } from "@/hooks/useRoundState";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type GameErrorHuntSessionProps = {
@@ -18,9 +22,26 @@ type GameErrorHuntSessionProps = {
 export function GameErrorHuntSession({ rounds }: GameErrorHuntSessionProps) {
   const t = useTranslations("Games");
   const [index, setIndex] = useState(0);
-  const [pickedIndex, setPickedIndex] = useState<number | null>(null);
+  const [pickedIndex, updatePickedIndex] = useRoundState<number | null>(
+    index,
+    null,
+  );
   const [hintOpen, setHintOpen] = useState(false);
   const round = rounds[index];
+
+  useReportRound(
+    index,
+    pickedIndex === null || !round
+      ? null
+      : pickedIndex === round.errorTokenIndex,
+  );
+
+  useAutoAdvance({
+    ready: pickedIndex !== null && pickedIndex === round?.errorTokenIndex,
+    index,
+    total: rounds.length,
+    goTo,
+  });
 
   if (!round) {
     return null;
@@ -35,12 +56,11 @@ export function GameErrorHuntSession({ rounds }: GameErrorHuntSessionProps) {
     if (revealed) {
       return;
     }
-    setPickedIndex(tokenIndex);
+    updatePickedIndex(() => tokenIndex);
   }
 
   function goTo(nextIndex: number) {
     setIndex(nextIndex);
-    setPickedIndex(null);
     setHintOpen(false);
   }
 
@@ -55,7 +75,7 @@ export function GameErrorHuntSession({ rounds }: GameErrorHuntSessionProps) {
         hintOpen={hintOpen}
         onHintToggle={() => setHintOpen((v) => !v)}
       />
-      <div className="flex flex-wrap gap-2">
+      <div className="flex flex-wrap gap-2.5">
         {round.tokens.map((token, tokenIndex) => {
           const isTarget = tokenIndex === round.errorTokenIndex;
           const isPicked = tokenIndex === pickedIndex;
@@ -67,12 +87,17 @@ export function GameErrorHuntSession({ rounds }: GameErrorHuntSessionProps) {
               onClick={() => handlePick(tokenIndex)}
               disabled={revealed}
               className={cn(
-                "rounded-lg border px-3 py-2 text-sm font-medium transition-colors",
-                revealed && isTarget
-                  ? "border-emerald-500/50 bg-emerald-500/15 text-emerald-900 dark:text-emerald-100"
-                  : revealed && isPicked && !isTarget
-                    ? "border-rose-500/50 bg-rose-500/15 text-rose-900 dark:text-rose-100"
-                    : "border-border bg-background/80 hover:bg-muted/60",
+                gameCardClass(
+                  !revealed
+                    ? "idle"
+                    : isTarget
+                      ? "correct"
+                      : isPicked
+                        ? "wrong"
+                        : "muted",
+                  !revealed,
+                ),
+                "inline-flex min-h-14 items-center px-5 py-2.5 text-xl font-semibold leading-snug tracking-tight sm:text-2xl",
               )}
             >
               {token}

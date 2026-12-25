@@ -9,12 +9,14 @@ type HangmanLetterSlotsProps = {
   answer: string;
   guessed: Set<string>;
   finished: boolean;
+  won: boolean;
 };
 
 export function HangmanLetterSlots({
   answer,
   guessed,
   finished,
+  won,
 }: HangmanLetterSlotsProps) {
   const chars = hangmanDisplayChars(answer);
 
@@ -49,8 +51,9 @@ export function HangmanLetterSlots({
           >
             <span
               className={cn(
-                "w-full text-center font-mono text-2xl font-semibold tabular-nums transition-colors",
+                "w-full text-center text-3xl font-semibold tabular-nums transition-colors",
                 revealed ? "text-foreground" : "text-transparent select-none",
+                won && "text-emerald-700 dark:text-emerald-300",
                 finished &&
                   !guessed.has(lower) &&
                   "text-rose-700 dark:text-rose-300",
@@ -61,12 +64,12 @@ export function HangmanLetterSlots({
             </span>
             <span
               className={cn(
-                "h-0.5 w-full rounded-full",
+                "h-1 w-full rounded-full",
                 revealed
                   ? "bg-emerald-500/70"
                   : finished
                     ? "bg-rose-500/60"
-                    : "bg-border",
+                    : "bg-brand-300 dark:bg-brand-600",
               )}
             />
           </div>

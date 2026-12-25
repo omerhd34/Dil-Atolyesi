@@ -1,17 +1,21 @@
 "use client";
 
 import { useEffect, useState, type ReactNode } from "react";
-import { ListChecks } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { LessonBoldText } from "@/components/features/topics/LessonBoldText";
 import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
-import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
-import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
+import {
+  GAME_SESSION_CARD_CLASS,
+  isLargeGamePrompt,
+} from "@/components/features/games/shared/gameSessionLayout";
 import { InstantMultipleChoiceOptions } from "@/components/features/exercises/InstantMultipleChoiceOptions";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import type { MultipleChoiceExercise } from "@/data/grammar/types";
 import { multipleChoiceSpeakText } from "@/lib/exerciseSpeakText";
 import { cn } from "@/lib/utils";
+import { useReportRound } from "@/components/features/games/shared/GameSessionResults";
+import { useAutoAdvance } from "@/hooks/useAutoAdvance";
+import { useRoundState } from "@/hooks/useRoundState";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const LISTENING_CATCH_FEEDBACK_LABEL_CLASS =
@@ -29,7 +33,10 @@ type GameMcSessionProps = {
   rounds: MultipleChoiceExercise[];
   copy: GameMcSessionCopy;
   optionsClassName?: string;
+  getOptionHint?: (option: string) => string | null;
+  stepPromptHidden?: boolean;
   renderPrompt?: (exercise: MultipleChoiceExercise) => ReactNode;
+  getListenText?: (exercise: MultipleChoiceExercise) => string | null;
   listenBeforeAnswer?: boolean;
   revealSpokenTextAfterCheck?: boolean;
 };
@@ -38,15 +45,18 @@ export function GameMcSession({
   rounds,
   copy,
   optionsClassName,
+  getOptionHint,
+  stepPromptHidden = false,
   renderPrompt,
+  getListenText = multipleChoiceSpeakText,
   listenBeforeAnswer = false,
   revealSpokenTextAfterCheck = false,
 }: GameMcSessionProps) {
   const t = useTranslations("Games");
   const tTopic = useTranslations("Topic");
   const [index, setIndex] = useState(0);
-  const [selected, setSelected] = useState<number | null>(null);
-  const [checked, setChecked] = useState(false);
+  const [selected, updateSelected] = useRoundState<number | null>(index, null);
+  const checked = selected !== null;
   const [hintOpen, setHintOpen] = useState(false);
 
   const exercise = rounds[index];
@@ -55,12 +65,24 @@ export function GameMcSession({
     setHintOpen(false);
   }, [exercise?.id]);
 
+  useReportRound(
+    index,
+    selected === null || !exercise ? null : selected === exercise.correctIndex,
+  );
+
+  useAutoAdvance({
+    ready: checked,
+    index,
+    total: rounds.length,
+    goTo,
+  });
+
   if (!exercise) {
     return null;
   }
 
   const isCorrect = checked && selected === exercise.correctIndex;
-  const listenWord = multipleChoiceSpeakText(exercise);
+  const listenWord = getListenText(exercise);
   const showListen = listenWord && (listenBeforeAnswer || checked);
   const selectPromptId = `${exercise.id}-mc-prompt`;
   const hintText = exercise.hint?.trim() ?? "";
@@ -73,16 +95,7 @@ export function GameMcSession({
 
   function goTo(nextIndex: number) {
     setIndex(nextIndex);
-    setSelected(null);
-    setChecked(false);
     setHintOpen(false);
-  }
-
-  function handleCheck() {
-    if (selected === null || checked) {
-      return;
-    }
-    setChecked(true);
   }
 
   return (
@@ -96,8 +109,9 @@ export function GameMcSession({
         <GameSessionHeader
           roundNumber={index + 1}
           totalRounds={rounds.length}
-          stepLabel={copy.stepPrompt}
+          stepLabel={stepPromptHidden ? null : copy.stepPrompt}
           prompt={promptNode}
+          promptLarge={!renderPrompt && isLargeGamePrompt(promptText)}
           listenText={showListen ? listenWord : null}
           hintText={hintText}
           hintOpen={hintOpen}
@@ -105,7 +119,9 @@ export function GameMcSession({
         />
 
         <InstantMultipleChoiceOptions
+          appearance="card"
           options={exercise.options}
+          getOptionHint={getOptionHint}
           correctIndex={exercise.correctIndex}
           selected={selected}
           revealed={checked}
@@ -113,7 +129,7 @@ export function GameMcSession({
             if (checked) {
               return;
             }
-            setSelected(optionIndex);
+            updateSelected(() => optionIndex);
           }}
           labelledBy={selectPromptId}
           optionsAriaLabel={tTopic("optionsAria")}
@@ -135,11 +151,7 @@ export function GameMcSession({
       ) : null}
 
       {checked && !isCorrect && !revealSpokenTextAfterCheck ? (
-        <p
-          className="text-sm font-medium text-muted-foreground"
-          role="status"
-          aria-live="polite"
-        >
+        <p className="sr-only" role="status" aria-live="polite">
           <BoldMessageText
             text={t(copy.wrongKey, {
               answer: exercise.options[exercise.correctIndex] ?? "",
@@ -153,28 +165,13 @@ export function GameMcSession({
         </p>
       ) : null}
 
-      <form
-        className="space-y-4"
-        onSubmit={(event) => {
-          event.preventDefault();
-          handleCheck();
-        }}
-      >
-        <ExerciseStepNav
-          canGoPrevious={index > 0}
-          canGoNext={index < rounds.length - 1 && checked}
-          onPrevious={() => goTo(index - 1)}
-          onNext={() => goTo(index + 1)}
-          nextLabel={t("nextRound")}
-        >
-          {!checked ? (
-            <ExerciseCheckButton type="submit" disabled={selected === null}>
-              <ListChecks className="size-4" aria-hidden />
-              {<BoldMessageText text={t("checkAnswer")} />}
-            </ExerciseCheckButton>
-          ) : null}
-        </ExerciseStepNav>
-      </form>
+      <ExerciseStepNav
+        canGoPrevious={index > 0}
+        canGoNext={index < rounds.length - 1 && checked}
+        onPrevious={() => goTo(index - 1)}
+        onNext={() => goTo(index + 1)}
+        nextLabel={t("nextRound")}
+      />
     </div>
   );
 }

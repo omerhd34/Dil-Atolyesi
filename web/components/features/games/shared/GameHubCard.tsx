@@ -66,7 +66,7 @@ export function GameHubCard({ game }: GameHubCardProps) {
                 ) : null}
               </div>
               <CardDescription className="m-0 text-sm leading-snug">
-                {description}
+                <BoldMessageText text={description} />
               </CardDescription>
             </div>
             <span

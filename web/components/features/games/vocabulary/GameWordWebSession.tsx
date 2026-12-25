@@ -1,16 +1,17 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { ListChecks } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { LessonBoldText } from "@/components/features/topics/LessonBoldText";
 import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
 import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
-import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
 import { InstantMultipleChoiceOptions } from "@/components/features/exercises/InstantMultipleChoiceOptions";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
 import type { GameWordWebRound } from "@/data/games/types";
 import { cn } from "@/lib/utils";
+import { useReportRound } from "@/components/features/games/shared/GameSessionResults";
+import { useAutoAdvance } from "@/hooks/useAutoAdvance";
+import { useRoundState } from "@/hooks/useRoundState";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const BLANK_TOKEN = "___";
@@ -43,17 +44,15 @@ function WordWebPrompt({
   );
 
   return (
-    <div className="space-y-2 text-center">
-      <p className="text-xl font-semibold leading-snug text-foreground sm:text-2xl">
-        <span
-          className="mr-1 inline-block align-bottom tracking-widest"
-          aria-hidden
-        >
-          {blankDisplay}
-        </span>
-        {parts[1] ? <LessonBoldText text={parts[1].trim()} /> : null}
-      </p>
-    </div>
+    <p>
+      <span
+        className="mr-1 inline-block align-bottom tracking-widest"
+        aria-hidden
+      >
+        {blankDisplay}
+      </span>
+      {parts[1] ? <LessonBoldText text={parts[1].trim()} /> : null}
+    </p>
   );
 }
 
@@ -61,10 +60,22 @@ export function GameWordWebSession({ rounds }: GameWordWebSessionProps) {
   const t = useTranslations("Games");
   const tTopic = useTranslations("Topic");
   const [index, setIndex] = useState(0);
-  const [selected, setSelected] = useState<number | null>(null);
-  const [checked, setChecked] = useState(false);
+  const [selected, updateSelected] = useRoundState<number | null>(index, null);
+  const checked = selected !== null;
 
   const round = rounds[index];
+
+  useReportRound(
+    index,
+    selected === null || !round ? null : selected === round.correctIndex,
+  );
+
+  useAutoAdvance({
+    ready: checked,
+    index,
+    total: rounds.length,
+    goTo,
+  });
 
   if (!round) {
     return null;
@@ -75,15 +86,6 @@ export function GameWordWebSession({ rounds }: GameWordWebSessionProps) {
 
   function goTo(nextIndex: number) {
     setIndex(nextIndex);
-    setSelected(null);
-    setChecked(false);
-  }
-
-  function handleCheck() {
-    if (selected === null || checked) {
-      return;
-    }
-    setChecked(true);
   }
 
   return (
@@ -92,30 +94,33 @@ export function GameWordWebSession({ rounds }: GameWordWebSessionProps) {
         roundNumber={index + 1}
         totalRounds={rounds.length}
         stepLabel={t("wordWebStepPrompt")}
+        prompt={
+          <div className="space-y-1.5">
+            <WordWebPrompt
+              patternEn={round.patternEn}
+              answerEn={round.options[round.correctIndex] ?? ""}
+            />
+            <p className="text-lg font-medium tracking-normal text-muted-foreground">
+              <BoldMessageText text={round.meaningTr} />
+            </p>
+          </div>
+        }
+        promptLarge
+        listenText={
+          checked
+            ? round.patternEn
+                .replace(BLANK_TOKEN, round.options[round.correctIndex] ?? "")
+                .replaceAll("**", "")
+            : null
+        }
       />
-
-      <div className="overflow-hidden rounded-2xl border border-border/70 bg-background/40 shadow-sm">
-        <div className="px-4 py-4 sm:px-5 sm:py-5">
-          <WordWebPrompt
-            patternEn={round.patternEn}
-            answerEn={round.options[round.correctIndex] ?? ""}
-          />
-        </div>
-        <div
-          role="note"
-          className="border-t border-brand-300/40 bg-brand-50/95 px-4 py-3.5 text-center sm:px-5 sm:py-4 dark:border-brand-600/35 dark:bg-brand-950/45"
-        >
-          <p className="text-lg font-semibold leading-snug text-brand-950 sm:text-xl dark:text-brand-50">
-            <BoldMessageText text={round.meaningTr} />
-          </p>
-        </div>
-      </div>
 
       <p id={selectPromptId} className="sr-only">
         {<BoldMessageText text={t("wordWebStepPrompt")} />} {round.meaningTr}
       </p>
 
       <InstantMultipleChoiceOptions
+        appearance="card"
         options={round.options}
         correctIndex={round.correctIndex}
         selected={selected}
@@ -124,7 +129,7 @@ export function GameWordWebSession({ rounds }: GameWordWebSessionProps) {
           if (checked) {
             return;
           }
-          setSelected(optionIndex);
+          updateSelected(() => optionIndex);
         }}
         labelledBy={selectPromptId}
         optionsAriaLabel={tTopic("optionsAria")}
@@ -132,11 +137,7 @@ export function GameWordWebSession({ rounds }: GameWordWebSessionProps) {
       />
 
       {checked && !isCorrect ? (
-        <p
-          className="text-sm font-medium text-muted-foreground"
-          role="status"
-          aria-live="polite"
-        >
+        <p className="sr-only" role="status" aria-live="polite">
           <BoldMessageText
             text={t("mcGameWrong", {
               answer: round.options[round.correctIndex] ?? "",
@@ -150,28 +151,13 @@ export function GameWordWebSession({ rounds }: GameWordWebSessionProps) {
         </p>
       ) : null}
 
-      <form
-        className="space-y-4"
-        onSubmit={(event) => {
-          event.preventDefault();
-          handleCheck();
-        }}
-      >
-        <ExerciseStepNav
-          canGoPrevious={index > 0}
-          canGoNext={index < rounds.length - 1 && checked}
-          onPrevious={() => goTo(index - 1)}
-          onNext={() => goTo(index + 1)}
-          nextLabel={t("nextRound")}
-        >
-          {!checked ? (
-            <ExerciseCheckButton type="submit" disabled={selected === null}>
-              <ListChecks className="size-4" aria-hidden />
-              {<BoldMessageText text={t("checkAnswer")} />}
-            </ExerciseCheckButton>
-          ) : null}
-        </ExerciseStepNav>
-      </form>
+      <ExerciseStepNav
+        canGoPrevious={index > 0}
+        canGoNext={index < rounds.length - 1 && checked}
+        onPrevious={() => goTo(index - 1)}
+        onNext={() => goTo(index + 1)}
+        nextLabel={t("nextRound")}
+      />
     </div>
   );
 }

@@ -8,9 +8,13 @@ import { GameSessionHeader } from "@/components/features/games/shared/GameSessio
 import {
   GAME_ROUND_PILL_CLASS,
   GAME_SESSION_CARD_CLASS,
+  isLargeGamePrompt,
 } from "@/components/features/games/shared/gameSessionLayout";
 import { Button } from "@/components/ui/Button";
 import type { MultipleChoiceExercise } from "@/data/grammar/types";
+import { NrgEntryNotice } from "@/components/features/nrg/NrgEntryNotice";
+import { useNrgGate } from "@/hooks/useNrgGate";
+import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
 import { shuffleRandom } from "@/lib/seededRandom";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
@@ -22,6 +26,7 @@ type GameSprintSessionProps = {
 
 export function GameSprintSession({ rounds }: GameSprintSessionProps) {
   const t = useTranslations("Games");
+  const { busy, payEntry } = useNrgGate();
   const [started, setStarted] = useState(false);
   const [secondsLeft, setSecondsLeft] = useState(SPRINT_SECONDS);
   const [score, setScore] = useState(0);
@@ -55,7 +60,10 @@ export function GameSprintSession({ rounds }: GameSprintSessionProps) {
     return stopTimer;
   }, [started, stopTimer]);
 
-  function handleStart() {
+  async function handleStart() {
+    if (!(await payEntry("sprint"))) {
+      return;
+    }
     setStarted(true);
     setSecondsLeft(SPRINT_SECONDS);
     setScore(0);
@@ -102,7 +110,16 @@ export function GameSprintSession({ rounds }: GameSprintSessionProps) {
           <p className="text-sm text-muted-foreground">
             {<BoldMessageText text={t("sprintInstruction")} />}
           </p>
-          <Button type="button" onClick={handleStart}>
+          <NrgEntryNotice
+            amount={NRG_SPEND_COSTS.sprint}
+            mode="cost"
+            className="self-start"
+          />
+          <Button
+            type="button"
+            disabled={busy}
+            onClick={() => void handleStart()}
+          >
             {<BoldMessageText text={t("sprintStart")} />}
           </Button>
         </>
@@ -122,6 +139,7 @@ export function GameSprintSession({ rounds }: GameSprintSessionProps) {
                 totalRounds={order.length}
                 stepLabel={t("sprintStepPrompt")}
                 prompt={current.prompt}
+                promptLarge={isLargeGamePrompt(current.prompt)}
                 listenText={null}
                 hintText={current.hint?.trim() ?? ""}
                 hintOpen={hintOpen}
@@ -129,6 +147,7 @@ export function GameSprintSession({ rounds }: GameSprintSessionProps) {
                 trailing={timerPill}
               />
               <InstantMultipleChoiceOptions
+                appearance="card"
                 options={current.options}
                 selected={null}
                 revealed={false}

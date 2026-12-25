@@ -1,21 +1,38 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { AlertCircle, ListChecks } from "lucide-react";
+import { useRef, useState } from "react";
 import { useTranslations } from "next-intl";
+import { Check, RotateCcw } from "lucide-react";
 import { GameSessionHeader } from "@/components/features/games/shared/GameSessionHeader";
-import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
-import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
-import { InstantMultipleChoiceOptions } from "@/components/features/exercises/InstantMultipleChoiceOptions";
+import {
+  GAME_INPUT_BOX_FOCUS_CLASS,
+  gameCardClass,
+} from "@/components/features/games/shared/gameCardStyles";
+import {
+  GAME_PROMPT_UNDERLINE_CLASS,
+  GAME_SESSION_CARD_CLASS,
+  isLargeGamePrompt,
+} from "@/components/features/games/shared/gameSessionLayout";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
-import type { MultipleChoiceExercise } from "@/data/grammar/types";
-import { multipleChoiceSpeakText } from "@/lib/exerciseSpeakText";
-import { cn } from "@/lib/utils";
+import { Button } from "@/components/ui/Button";
+import { useReportRound } from "@/components/features/games/shared/GameSessionResults";
+import { useAutoAdvance } from "@/hooks/useAutoAdvance";
+import { useRoundState } from "@/hooks/useRoundState";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import type { GameSentenceRepairRound } from "@/data/games/types";
+import {
+  isSentenceRepairCorrect,
+  sentenceRepairFix,
+  SENTENCE_REPAIR_MAX_ATTEMPTS,
+  SENTENCE_REPAIR_MAX_LENGTH,
+} from "@/lib/games/sentenceRepair";
+import { cn } from "@/lib/utils";
 
 type GameSentenceRepairSessionProps = {
-  rounds: MultipleChoiceExercise[];
+  rounds: GameSentenceRepairRound[];
 };
+
+const INITIAL_PLAY = { writtenAnswer: "", checked: false, attempts: 0 };
 
 export function GameSentenceRepairSession({
   rounds,
@@ -23,41 +40,68 @@ export function GameSentenceRepairSession({
   const t = useTranslations("Games");
   const tTopic = useTranslations("Topic");
   const [index, setIndex] = useState(0);
-  const [selected, setSelected] = useState<number | null>(null);
-  const [checked, setChecked] = useState(false);
+  const [{ writtenAnswer, checked, attempts }, updatePlay] = useRoundState(
+    index,
+    INITIAL_PLAY,
+  );
   const [hintOpen, setHintOpen] = useState(false);
-  const exercise = rounds[index];
+  const inputRef = useRef<HTMLTextAreaElement>(null);
+  const round = rounds[index];
 
-  useEffect(() => {
-    setHintOpen(false);
-  }, [exercise?.id]);
+  useReportRound(
+    index,
+    round && checked && isSentenceRepairCorrect(round, writtenAnswer)
+      ? true
+      : attempts >= SENTENCE_REPAIR_MAX_ATTEMPTS
+        ? false
+        : null,
+  );
 
-  if (!exercise) {
+  useAutoAdvance({
+    ready:
+      checked &&
+      round !== undefined &&
+      isSentenceRepairCorrect(round, writtenAnswer),
+    index,
+    total: rounds.length,
+    goTo,
+  });
+
+  if (!round) {
     return null;
   }
 
-  const isCorrect = checked && selected === exercise.correctIndex;
-  const listenWord = multipleChoiceSpeakText(exercise);
-  const selectPromptId = `${exercise.id}-select-prompt`;
+  const isCorrect = checked && isSentenceRepairCorrect(round, writtenAnswer);
+  const isWrong = checked && !isCorrect;
+  const attemptsLeft = SENTENCE_REPAIR_MAX_ATTEMPTS - attempts;
+  const finished = isCorrect || attemptsLeft <= 0;
+  const canCheck = !checked && !finished && writtenAnswer.trim().length > 0;
+  const fix = sentenceRepairFix(round);
+  const feedbackId = `${round.id}-feedback`;
 
   function goTo(nextIndex: number) {
     setIndex(nextIndex);
-    setSelected(null);
-    setChecked(false);
     setHintOpen(false);
   }
 
-  const hintText = exercise?.hint?.trim() ?? "";
-  const wrongReason =
-    exercise.explanation?.trim() ||
-    exercise.hint?.trim() ||
-    t("sentenceRepairWrongFallback");
+  function handleReset() {
+    updatePlay((previous) => ({
+      ...previous,
+      writtenAnswer: "",
+      checked: false,
+    }));
+    inputRef.current?.focus();
+  }
 
   function handleCheck() {
-    if (selected === null || checked) {
+    if (!canCheck) {
       return;
     }
-    setChecked(true);
+    updatePlay((previous) => ({
+      ...previous,
+      checked: true,
+      attempts: previous.attempts + 1,
+    }));
   }
 
   return (
@@ -65,75 +109,15 @@ export function GameSentenceRepairSession({
       <GameSessionHeader
         roundNumber={index + 1}
         totalRounds={rounds.length}
-        stepLabel={t("sentenceRepairStepPrompt")}
-        listenText={checked ? listenWord : null}
-        hintText={hintText}
+        prompt={
+          <span className={GAME_PROMPT_UNDERLINE_CLASS}>{round.prompt}</span>
+        }
+        promptLarge={isLargeGamePrompt(round.prompt)}
+        listenText={finished ? (round.speakText ?? round.answer) : null}
+        hintText={round.hint}
         hintOpen={hintOpen}
-        onHintToggle={() => setHintOpen((v) => !v)}
+        onHintToggle={() => setHintOpen((value) => !value)}
       />
-
-      <div
-        className={cn(
-          "relative overflow-hidden rounded-2xl border border-red-400/30",
-          "bg-linear-to-br from-red-500/12 via-background/90 to-rose-500/6",
-          "shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)]",
-          "dark:border-red-500/25 dark:from-red-950/50 dark:via-background/50 dark:to-rose-950/20",
-        )}
-      >
-        <div
-          className="pointer-events-none absolute -right-8 -top-8 size-28 rounded-full bg-red-500/10 blur-2xl dark:bg-red-500/20"
-          aria-hidden
-        />
-        <div className="flex items-center gap-3 px-4 py-4 sm:px-5 sm:py-5">
-          <span
-            className="inline-flex size-10 shrink-0 items-center justify-center rounded-xl border border-red-500/25 bg-red-500/15 text-red-700 dark:text-red-300"
-            aria-hidden
-          >
-            <AlertCircle className="size-5" strokeWidth={2.25} />
-          </span>
-          <p
-            id={`${exercise.id}-incorrect`}
-            className="min-w-0 flex-1 text-lg font-semibold leading-snug tracking-tight text-brand-950 dark:text-brand-50"
-          >
-            {exercise.prompt}
-          </p>
-        </div>
-      </div>
-
-      <p id={selectPromptId} className="text-sm font-medium text-foreground">
-        <BoldMessageText text={t("sentenceRepairSelectPrompt")} />
-      </p>
-
-      <InstantMultipleChoiceOptions
-        options={exercise.options}
-        correctIndex={exercise.correctIndex}
-        selected={selected}
-        revealed={checked}
-        onSelect={(optionIndex) => {
-          if (checked) {
-            return;
-          }
-          setSelected(optionIndex);
-        }}
-        labelledBy={selectPromptId}
-        optionsAriaLabel={tTopic("optionsAria")}
-        className="grid-cols-1"
-      />
-
-      {checked && !isCorrect ? (
-        <p
-          className="text-sm leading-relaxed text-muted-foreground"
-          role="status"
-          aria-live="polite"
-        >
-          <BoldMessageText text={wrongReason} />
-        </p>
-      ) : null}
-      {checked && isCorrect ? (
-        <p className="sr-only" role="status" aria-live="polite">
-          {<BoldMessageText text={t("sentenceRepairCorrect")} />}
-        </p>
-      ) : null}
 
       <form
         className="space-y-4"
@@ -142,18 +126,120 @@ export function GameSentenceRepairSession({
           handleCheck();
         }}
       >
+        <div
+          className={cn(
+            gameCardClass(isCorrect ? "correct" : isWrong ? "wrong" : "idle"),
+            "transition-[background-color,box-shadow] duration-200",
+            !checked && GAME_INPUT_BOX_FOCUS_CLASS,
+          )}
+        >
+          <textarea
+            ref={inputRef}
+            rows={1}
+            maxLength={SENTENCE_REPAIR_MAX_LENGTH}
+            value={writtenAnswer}
+            readOnly={finished}
+            onChange={(event) => {
+              const next = event.target.value;
+              const solved = isSentenceRepairCorrect(round, next);
+              updatePlay((previous) => ({
+                writtenAnswer: next,
+                checked: solved,
+                attempts: previous.attempts + (solved ? 1 : 0),
+              }));
+            }}
+            onKeyDown={(event) => {
+              if (event.key === "Enter" && !event.nativeEvent.isComposing) {
+                event.preventDefault();
+                handleCheck();
+              }
+            }}
+            aria-label={t("sentenceRepairInputPlaceholder")}
+            aria-invalid={isWrong}
+            aria-describedby={feedbackId}
+            placeholder={t("sentenceRepairInputPlaceholder")}
+            lang="en"
+            enterKeyHint="done"
+            autoComplete="off"
+            autoCorrect="off"
+            autoCapitalize="sentences"
+            spellCheck={false}
+            className="field-sizing-content block min-h-15 w-full cursor-text resize-none bg-transparent px-5 py-4 text-lg caret-sky-500 outline-none placeholder:text-muted-foreground"
+          />
+
+          <div
+            id={feedbackId}
+            className={cn(
+              isCorrect
+                ? "sr-only"
+                : "flex flex-col gap-2 px-5 pb-4 text-base font-normal leading-relaxed text-foreground empty:hidden sm:flex-row sm:items-baseline sm:justify-between sm:gap-4",
+            )}
+            role="status"
+            aria-live="polite"
+          >
+            {isCorrect ? (
+              <p>
+                <BoldMessageText text={t("sentenceRepairCorrect")} />
+              </p>
+            ) : null}
+            {isWrong ? (
+              <div className="min-w-0 space-y-2">
+                {finished ? (
+                  <p>
+                    <BoldMessageText
+                      text={t("sentenceRepairAnswer", { answer: round.answer })}
+                    />
+                  </p>
+                ) : null}
+                <p>
+                  <BoldMessageText
+                    text={
+                      fix.kind === "replace"
+                        ? t("sentenceRepairFixReplace", fix)
+                        : fix.kind === "insert"
+                          ? t("sentenceRepairFixInsert", fix)
+                          : t("sentenceRepairFixRemove", fix)
+                    }
+                  />{" "}
+                  <BoldMessageText text={round.hint} />
+                </p>
+              </div>
+            ) : null}
+            {attempts > 0 && !finished ? (
+              <p className="ml-auto shrink-0 text-sm text-muted-foreground">
+                <BoldMessageText
+                  text={tTopic("listeningDictationAttemptsLeft", {
+                    remaining: attemptsLeft,
+                  })}
+                />
+              </p>
+            ) : null}
+          </div>
+        </div>
+
         <ExerciseStepNav
           canGoPrevious={index > 0}
-          canGoNext={index < rounds.length - 1 && checked}
+          canGoNext={index < rounds.length - 1 && finished}
           onPrevious={() => goTo(index - 1)}
           onNext={() => goTo(index + 1)}
           nextLabel={t("nextRound")}
         >
-          {!checked ? (
-            <ExerciseCheckButton type="submit" disabled={selected === null}>
-              <ListChecks className="size-4" aria-hidden />
-              {<BoldMessageText text={t("checkAnswer")} />}
-            </ExerciseCheckButton>
+          <Button
+            type="button"
+            variant="outline"
+            size="icon"
+            className="shrink-0"
+            disabled={finished || writtenAnswer.length === 0}
+            onClick={handleReset}
+            aria-label={t("tryAgain")}
+          >
+            <RotateCcw className="size-4" aria-hidden />
+          </Button>
+          {!finished ? (
+            <Button type="submit" disabled={!canCheck}>
+              <Check className="size-4" aria-hidden />
+              {t("checkAnswer")}
+            </Button>
           ) : null}
         </ExerciseStepNav>
       </form>

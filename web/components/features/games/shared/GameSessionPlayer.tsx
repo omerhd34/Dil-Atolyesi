@@ -1,11 +1,18 @@
 "use client";
 
-import { useMemo } from "react";
+import { useCallback, useMemo, useState } from "react";
 import type { GameId } from "@/data/games/catalog";
 import type { CefrLevel } from "@/data/grammar/cefrLevel";
 import type { GamePack } from "@/data/games/types";
 import { buildGamePack } from "@/data/games/content";
+import { useHydrated } from "@/hooks/useHydrated";
+import { awardGameSession } from "@/lib/points/gameAward";
 import { limitGamePackRounds } from "@/lib/games/limitGameSessionRounds";
+import { GAME_SESSION_CARD_CLASS } from "@/components/features/games/shared/gameSessionLayout";
+import { Skeleton } from "@/components/ui/skeleton";
+import { GameStartCard } from "@/components/features/games/shared/GameStartCard";
+import { useNrgGate } from "@/hooks/useNrgGate";
+import { GameSessionResults } from "@/components/features/games/shared/GameSessionResults";
 import { GameErrorHuntSession } from "@/components/features/games/grammar/GameErrorHuntSession";
 import { GameHangmanSession } from "@/components/features/games/vocabulary/GameHangmanSession";
 import { GameWordMatchSession } from "@/components/features/games/vocabulary/GameWordMatchSession";
@@ -40,16 +47,10 @@ function renderPack(pack: GamePack, gameId: GameId) {
     case "listening-scribe":
       return <GameListeningScribeSession rounds={pack.rounds} />;
     case "word-order":
-      return (
-        <GameWordOrderSession
-          rounds={pack.rounds}
-          stepPromptKey="wordOrderBuildPrompt"
-        />
-      );
+      return <GameWordOrderSession rounds={pack.rounds} />;
+    case "sentence-repair":
+      return <GameSentenceRepairSession rounds={pack.rounds} />;
     case "multiple-choice":
-      if (gameId === "sentence-repair") {
-        return <GameSentenceRepairSession rounds={pack.rounds} />;
-      }
       if (MC_GAME_IDS.has(gameId)) {
         return <GameMcSessionContainer gameId={gameId} rounds={pack.rounds} />;
       }
@@ -78,9 +79,36 @@ function renderPack(pack: GamePack, gameId: GameId) {
   }
 }
 
-export function GameSessionPlayer({ gameId, level }: GameSessionPlayerProps) {
+function GameSessionSkeleton() {
+  return (
+    <div className={GAME_SESSION_CARD_CLASS} aria-hidden>
+      <Skeleton className="h-9 w-2/3" />
+      <div className="space-y-3">
+        <Skeleton className="h-12 w-full" />
+        <Skeleton className="h-12 w-full" />
+        <Skeleton className="h-12 w-full" />
+      </div>
+    </div>
+  );
+}
+
+function GameSessionContent({
+  gameId,
+  level,
+  paid,
+  onRestart,
+}: GameSessionPlayerProps & { paid: boolean; onRestart: () => void }) {
+  const [started, setStarted] = useState(paid);
+  const { busy, payEntry } = useNrgGate();
   const pack = useMemo(
     () => limitGamePackRounds(buildGamePack(gameId, level)),
+    [gameId, level],
+  );
+
+  const handleComplete = useCallback(
+    (correct: number, total: number) => {
+      void awardGameSession(gameId, level, correct, total);
+    },
     [gameId, level],
   );
 
@@ -93,5 +121,54 @@ export function GameSessionPlayer({ gameId, level }: GameSessionPlayerProps) {
     return null;
   }
 
-  return renderPack(pack, gameId);
+  if (pack.kind === "sprint") {
+    return renderPack(pack, gameId);
+  }
+
+  if (!started && pack.rounds.length > 0) {
+    return (
+      <GameStartCard
+        roundCount={pack.rounds.length}
+        busy={busy}
+        onStart={() => {
+          void payEntry("game").then((ok) => {
+            if (ok) setStarted(true);
+          });
+        }}
+      />
+    );
+  }
+
+  return (
+    <GameSessionResults
+      total={pack.rounds.length}
+      restartBusy={busy}
+      onRestart={() => {
+        void payEntry("game").then((ok) => {
+          if (ok) onRestart();
+        });
+      }}
+      onComplete={handleComplete}
+    >
+      {renderPack(pack, gameId)}
+    </GameSessionResults>
+  );
+}
+
+export function GameSessionPlayer(props: GameSessionPlayerProps) {
+  const hydrated = useHydrated();
+  const [run, setRun] = useState(0);
+
+  if (!hydrated) {
+    return <GameSessionSkeleton />;
+  }
+
+  return (
+    <GameSessionContent
+      key={run}
+      {...props}
+      paid={run > 0}
+      onRestart={() => setRun((value) => value + 1)}
+    />
+  );
 }
