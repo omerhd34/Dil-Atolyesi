@@ -13,15 +13,8 @@ import { Button } from "@/components/ui/Button";
 import { useSpeechEnglishAccent } from "@/hooks/useSpeechEnglishAccent";
 import { useSpeechRate } from "@/hooks/useSpeechRate";
 import { useSpeechVoiceGender } from "@/hooks/useSpeechVoiceGender";
-import {
-  accentToSpeakLang,
-  SPEECH_ENGLISH_ACCENTS,
-} from "@/lib/speechEnglishAccent";
-import {
-  SPEECH_RATE_PRESETS,
-  SPEECH_VOICE_GENDERS,
-  speakText,
-} from "@/lib/speakText";
+import { SPEECH_ENGLISH_ACCENTS } from "@/lib/speechEnglishAccent";
+import { SPEECH_RATE_PRESETS, SPEECH_VOICE_GENDERS } from "@/lib/speakText";
 import { cn } from "@/lib/utils";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
@@ -228,7 +221,6 @@ export function ProfileSpeechSettings() {
   const t = useTranslations("Settings");
   const { gender, setGender } = useSpeechVoiceGender();
   const { accent, setAccent } = useSpeechEnglishAccent();
-  const sample = () => t("speechRatePreviewSample");
 
   return (
     <div className="flex flex-col gap-3 border-t border-border px-4 py-3.5">
@@ -240,10 +232,7 @@ export function ProfileSpeechSettings() {
           label: t(GENDER_LABEL_KEYS[option]),
           icon: GENDER_ICONS[option],
           selected: gender === option,
-          onSelect: () => {
-            setGender(option);
-            speakText(sample(), "en-US");
-          },
+          onSelect: () => setGender(option),
         }))}
       />
       <OptionGroup
@@ -255,10 +244,7 @@ export function ProfileSpeechSettings() {
           icon: ACCENT_ICONS[option],
           iconClassName: FLAG_ICON_CLASS,
           selected: accent === option,
-          onSelect: () => {
-            setAccent(option);
-            speakText(sample(), accentToSpeakLang(option));
-          },
+          onSelect: () => setAccent(option),
         }))}
       />
       <RateStepper />

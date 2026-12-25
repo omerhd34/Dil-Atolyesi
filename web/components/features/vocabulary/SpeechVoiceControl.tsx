@@ -2,14 +2,9 @@
 
 import { useTranslations } from "next-intl";
 import { Check, LetterF, LetterM, type LucideIcon } from "lucide-react";
-import { useBrowserSpeechVoices } from "@/hooks/useBrowserSpeechVoices";
 import { useSpeechVoiceGender } from "@/hooks/useSpeechVoiceGender";
 import { SPEECH_VOICE_GENDERS, speakText } from "@/lib/speakText";
-import { getTurkishFemaleMissingMessageKey } from "@/lib/browserSpeechHint";
-import {
-  hasTurkishFemaleSpeechVoice,
-  type SpeechVoiceGender,
-} from "@/lib/speechVoiceGender";
+import type { SpeechVoiceGender } from "@/lib/speechVoiceGender";
 import { cn } from "@/lib/utils";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
@@ -34,16 +29,12 @@ export function SpeechVoiceControl({
 }: SpeechVoiceControlProps) {
   const t = useTranslations("Settings");
   const { gender, setGender } = useSpeechVoiceGender();
-  const voices = useBrowserSpeechVoices();
-  const turkishFemaleLocal =
-    voices.length === 0 || hasTurkishFemaleSpeechVoice(voices);
 
   function previewGender() {
     speakText(t("speechRatePreviewSample"), "en-US");
   }
 
   const isSettings = variant === "settings";
-  const showBrowserHint = !isSettings && !turkishFemaleLocal;
 
   return (
     <fieldset
@@ -59,14 +50,6 @@ export function SpeechVoiceControl({
       <p className="text-sm leading-relaxed text-brand-600 dark:text-brand-400">
         {<BoldMessageText text={t("speechVoiceGenderHint")} />}
       </p>
-      {showBrowserHint ? (
-        <p
-          className="mb-3 rounded-lg border border-amber-500/35 bg-amber-500/10 px-3 py-2 text-xs leading-relaxed text-amber-950 dark:text-amber-100"
-          role="status"
-        >
-          <BoldMessageText text={t(getTurkishFemaleMissingMessageKey())} />
-        </p>
-      ) : null}
       <ul
         className={cn(
           "grid gap-3",

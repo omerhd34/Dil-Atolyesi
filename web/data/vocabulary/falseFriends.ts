@@ -1,12 +1,9 @@
-export type ConfusedSpeakLang = "en-US" | "tr-TR";
-
 export type FalseFriendEntry = {
   id: string;
   english: string;
   englishMeaningTr: string;
   turkishTrap: string;
-  confusedSpeak: string;
-  confusedSpeakLang?: ConfusedSpeakLang;
+  confusedSpeak?: string;
   trapNoteTr: string;
   exampleEn: string;
   exampleTr: string;
@@ -38,8 +35,6 @@ export const falseFriends: FalseFriendEntry[] = [
     english: "sympathetic",
     englishMeaningTr: "anlayışlı, sempati duyan",
     turkishTrap: "sympatik (likeable)",
-    confusedSpeak: "sympatik",
-    confusedSpeakLang: "tr-TR",
     trapNoteTr: "Türkçedeki “sympatik” için likeable / friendly daha uygundur.",
     exampleEn: "She was very sympathetic when I lost my job.",
     exampleTr: "İşimi kaybettiğimde çok anlayışlıydı.",
@@ -49,8 +44,6 @@ export const falseFriends: FalseFriendEntry[] = [
     english: "fabric",
     englishMeaningTr: "kumaş",
     turkishTrap: "fabrika (factory)",
-    confusedSpeak: "fabrika",
-    confusedSpeakLang: "tr-TR",
     trapNoteTr: "Üretim yeri için factory kullanılır.",
     exampleEn: "This dress is made of soft fabric.",
     exampleTr: "Bu elbise yumuşak bir kumaştan yapılmış.",
@@ -60,8 +53,6 @@ export const falseFriends: FalseFriendEntry[] = [
     english: "magazine",
     englishMeaningTr: "dergi",
     turkishTrap: "mağaza (shop)",
-    confusedSpeak: "mağaza",
-    confusedSpeakLang: "tr-TR",
     trapNoteTr: "Alışveriş yeri için shop / store.",
     exampleEn: "I bought this magazine at the airport.",
     exampleTr: "Bu dergiyi havalimanından aldım.",
@@ -122,8 +113,6 @@ export const falseFriends: FalseFriendEntry[] = [
     english: "moral",
     englishMeaningTr: "ahlaki",
     turkishTrap: "moral (morale, ruh hali)",
-    confusedSpeak: "moral",
-    confusedSpeakLang: "tr-TR",
     trapNoteTr: "Ruh hali için morale.",
     exampleEn: "It is a moral issue, not a legal one.",
     exampleTr: "Bu yasal değil, ahlaki bir mesele.",
@@ -143,8 +132,6 @@ export const falseFriends: FalseFriendEntry[] = [
     english: "appointment",
     englishMeaningTr: "randevu",
     turkishTrap: "appointment ≈ atama (job appointment)",
-    confusedSpeak: "atama",
-    confusedSpeakLang: "tr-TR",
     trapNoteTr: "İşe atama için position / hiring.",
     exampleEn: "I have a doctor's appointment at ten.",
     exampleTr: "Saat onda doktor randevum var.",
@@ -164,8 +151,6 @@ export const falseFriends: FalseFriendEntry[] = [
     english: "figure",
     englishMeaningTr: "rakam, şekil; sanmak",
     turkishTrap: "figür (statue / figure)",
-    confusedSpeak: "figür",
-    confusedSpeakLang: "tr-TR",
     trapNoteTr: "Bağlama göre number veya think anlamına gelir.",
     exampleEn: "Sales figures improved this quarter.",
     exampleTr: "Bu çeyrekte satış rakamları iyileşti.",

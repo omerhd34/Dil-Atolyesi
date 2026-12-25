@@ -13,7 +13,6 @@ import { SettingsLoading } from "@/components/features/settings/SettingsLoading"
 import { SettingsSection } from "@/components/features/settings/SettingsSection";
 import { DeleteAccountSection } from "@/components/features/settings/DeleteAccountSection";
 import { SpeechAccentControl } from "@/components/features/settings/SpeechAccentControl";
-import { SpeechBrowserVoiceHint } from "@/components/features/settings/SpeechBrowserVoiceHint";
 import { SpeechSettingsPanel } from "@/components/features/settings/SpeechSettingsPanel";
 import { SpeechRateControl } from "@/components/features/vocabulary/SpeechRateControl";
 import { SpeechVoiceControl } from "@/components/features/vocabulary/SpeechVoiceControl";
@@ -84,7 +83,6 @@ export function SettingsView() {
         icon={<Gauge className="size-5" aria-hidden />}
       >
         <div className="flex min-w-0 flex-col gap-4">
-          <SpeechBrowserVoiceHint />
           <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.5fr)] xl:items-stretch">
             <SpeechSettingsPanel>
               <SpeechVoiceControl variant="settings" />

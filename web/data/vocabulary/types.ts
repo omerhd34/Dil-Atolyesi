@@ -90,7 +90,6 @@ export type VocabularyCategory = {
   titleEn?: string;
   wordClass: VocabularyWordClass;
   level?: VocabularyLevel;
-  viewMinutes?: number;
   priority?: string[];
   words: VocabularyWord[];
 };

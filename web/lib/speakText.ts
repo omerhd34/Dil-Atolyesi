@@ -1,4 +1,3 @@
-import { isTurkishLetterNameSpeechChunk } from "@/lib/lessonSpeakText";
 import { getEnglishSpeakLang } from "@/lib/speechEnglishAccent";
 import {
   getSpeechVoiceGender,
@@ -372,10 +371,7 @@ function speakChunkSequence(
     flatChunkIndex += 1;
     const utterance = new SpeechSynthesisUtterance(chunk);
     utterance.lang = item.lang;
-    const letterChunk =
-      item.lang.toLowerCase().startsWith("tr") &&
-      isTurkishLetterNameSpeechChunk(chunk);
-    utterance.rate = letterChunk ? rate * 0.82 : rate;
+    utterance.rate = rate;
     utterance.voice = pickVoiceForGender(voices, item.gender, item.lang);
     if (chunkCharOffsets && callbacks?.onSpeechBoundary) {
       const chunkStart = chunkCharOffsets[utterChunkIndex] ?? 0;
@@ -440,9 +436,6 @@ export type SpeakPlaybackOptions = {
 export type SpeechPlaybackSnapshot = {
   itemIndex: number;
   chunkIndex: number;
-  canStepBack: boolean;
-  canStepForward: boolean;
-  hasProgress: boolean;
   paused: boolean;
   speaking: boolean;
 };
@@ -452,86 +445,6 @@ function notifyPlaybackChanged(): void {
     return;
   }
   window.dispatchEvent(new CustomEvent(SPEECH_PLAYBACK_CHANGED_EVENT));
-}
-
-function canStepBackInSequence(
-  items: SpeakSequenceItem[],
-  itemIndex: number,
-  chunkIndex: number,
-): boolean {
-  return itemIndex > 0 || chunkIndex > 0;
-}
-
-function canStepForwardInSequence(
-  items: SpeakSequenceItem[],
-  itemIndex: number,
-  chunkIndex: number,
-): boolean {
-  const item = items[itemIndex];
-  if (!item) {
-    return false;
-  }
-  if (chunkIndex < item.chunks.length - 1) {
-    return true;
-  }
-  return itemIndex < items.length - 1;
-}
-
-function stepSequencePosition(
-  items: SpeakSequenceItem[],
-  itemIndex: number,
-  chunkIndex: number,
-  delta: number,
-): { itemIndex: number; chunkIndex: number } | null {
-  if (delta === 0) {
-    return { itemIndex, chunkIndex };
-  }
-  let i = itemIndex;
-  let c = chunkIndex;
-  let remaining = Math.abs(delta);
-  const direction = delta > 0 ? 1 : -1;
-
-  while (remaining > 0) {
-    if (direction < 0) {
-      if (c > 0) {
-        c -= 1;
-        remaining -= 1;
-        continue;
-      }
-      if (i > 0) {
-        i -= 1;
-        const prev = items[i];
-        c = prev ? Math.max(0, prev.chunks.length - 1) : 0;
-        remaining -= 1;
-        continue;
-      }
-      return null;
-    }
-    const current = items[i];
-    if (!current) {
-      return null;
-    }
-    if (c < current.chunks.length - 1) {
-      c += 1;
-      remaining -= 1;
-      continue;
-    }
-    if (i < items.length - 1) {
-      i += 1;
-      c = 0;
-      remaining -= 1;
-      continue;
-    }
-    return null;
-  }
-  return { itemIndex: i, chunkIndex: c };
-}
-
-export function speakSequenceItemsFromDialogue(
-  lines: SpeakDialogueLine[],
-  lang: string,
-): SpeakSequenceItem[] {
-  return buildSpeakSequenceItems(lines, lang);
 }
 
 export function canResumeSpeech(resumeKey: string): boolean {
@@ -550,9 +463,6 @@ export function getSpeechPlaybackSnapshot(
   const empty: SpeechPlaybackSnapshot = {
     itemIndex: 0,
     chunkIndex: 0,
-    canStepBack: false,
-    canStepForward: false,
-    hasProgress: false,
     paused: false,
     speaking: false,
   };
@@ -589,117 +499,9 @@ export function getSpeechPlaybackSnapshot(
   return {
     itemIndex,
     chunkIndex,
-    canStepBack: canStepBackInSequence(items, itemIndex, chunkIndex),
-    canStepForward: canStepForwardInSequence(items, itemIndex, chunkIndex),
-    hasProgress:
-      itemIndex > 0 ||
-      chunkIndex > 0 ||
-      (speaking && resumeState?.fingerprint === resumeKey),
     paused,
     speaking,
   };
-}
-
-export function ensureSpeechPlaybackBookmark(
-  resumeKey: string,
-  items: SpeakSequenceItem[],
-  rate?: number,
-): void {
-  if (!resumeKey || items.length === 0) {
-    return;
-  }
-  if (
-    resumeState?.fingerprint === resumeKey ||
-    activePlaybackCursor?.fingerprint === resumeKey
-  ) {
-    return;
-  }
-  syncResumePosition(resumeKey, items, rate ?? getSpeechRate(), 0, 0, true);
-}
-
-export function adjustSpeechPlayback(
-  resumeKey: string,
-  delta: number,
-): boolean {
-  if (!resumeKey || delta === 0) {
-    return false;
-  }
-
-  let items: SpeakSequenceItem[] | null = null;
-  let itemIndex = 0;
-  let chunkIndex = 0;
-  let rate = getSpeechRate();
-
-  if (activePlaybackCursor?.fingerprint === resumeKey) {
-    items = activePlaybackCursor.items;
-    itemIndex = activePlaybackCursor.itemIndex;
-    chunkIndex = activePlaybackCursor.chunkIndex;
-    rate = activePlaybackCursor.rate;
-  } else if (resumeState?.fingerprint === resumeKey) {
-    items = resumeState.items;
-    itemIndex = resumeState.itemIndex;
-    chunkIndex = resumeState.chunkIndex;
-    rate = resumeState.rate;
-  }
-
-  if (!items) {
-    return false;
-  }
-
-  const next = stepSequencePosition(items, itemIndex, chunkIndex, delta);
-  if (!next) {
-    return false;
-  }
-
-  const wasSpeaking =
-    typeof window !== "undefined" &&
-    "speechSynthesis" in window &&
-    window.speechSynthesis.speaking;
-  if (wasSpeaking) {
-    if (activePlaybackCursor) {
-      resumeState = {
-        items: activePlaybackCursor.items,
-        rate: activePlaybackCursor.rate,
-        itemIndex: activePlaybackCursor.itemIndex,
-        chunkIndex: activePlaybackCursor.chunkIndex,
-        fingerprint: activePlaybackCursor.fingerprint,
-        paused: true,
-        completed: false,
-      };
-    }
-    cancelActiveSpeech(true);
-  }
-
-  syncResumePosition(
-    resumeKey,
-    items,
-    rate,
-    next.itemIndex,
-    next.chunkIndex,
-    true,
-  );
-  notifyPlaybackChanged();
-  return true;
-}
-
-export function resetSpeechPlayback(
-  resumeKey: string,
-  items: SpeakSequenceItem[],
-): void {
-  if (!resumeKey || items.length === 0) {
-    return;
-  }
-  const wasSpeaking =
-    typeof window !== "undefined" &&
-    "speechSynthesis" in window &&
-    window.speechSynthesis.speaking;
-  if (wasSpeaking && activePlaybackCursor?.fingerprint === resumeKey) {
-    pauseSpeaking();
-  } else if (wasSpeaking) {
-    cancelActiveSpeech(true);
-  }
-  syncResumePosition(resumeKey, items, getSpeechRate(), 0, 0, true);
-  notifyPlaybackChanged();
 }
 
 function startSpeechSequence(

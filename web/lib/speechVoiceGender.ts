@@ -85,35 +85,6 @@ function voiceQualityScore(voice: SpeechSynthesisVoice): number {
   return score;
 }
 
-function turkishFemaleVoiceBoost(voice: SpeechSynthesisVoice): number {
-  const label = `${voice.name} ${voice.voiceURI}`.toLowerCase();
-  let boost = 0;
-  if (/emel|yelda|turkish.*female|türkçe.*kadın/i.test(label)) {
-    boost += 10;
-  }
-  if (/natural|neural|online/i.test(label)) {
-    boost += 4;
-  }
-  if (!voice.localService) {
-    boost += 2;
-  }
-  return boost;
-}
-
-function localeGenderQualityBoost(
-  voice: SpeechSynthesisVoice,
-  lang: string,
-  gender: SpeechVoiceGender,
-): number {
-  if (isTurkishSpeechLocale(lang) && gender === "female") {
-    if (!voiceMatchesLocalePrefix(voice, "tr")) {
-      return 0;
-    }
-    return turkishFemaleVoiceBoost(voice);
-  }
-  return 0;
-}
-
 function localePreferenceScore(
   voice: SpeechSynthesisVoice,
   lang: string,
@@ -233,16 +204,8 @@ function localePrefixFromLang(lang: string): string {
   return base || "en";
 }
 
-function isTurkishSpeechLocale(lang: string): boolean {
-  return localePrefixFromLang(lang) === "tr";
-}
-
 function isEnglishSpeechLocale(lang: string): boolean {
   return localePrefixFromLang(lang) === "en";
-}
-
-function isLessonSpeechLocaleLocked(lang: string): boolean {
-  return isTurkishSpeechLocale(lang) || isEnglishSpeechLocale(lang);
 }
 
 function oppositeSpeechVoiceGender(
@@ -259,14 +222,11 @@ type ScoredSpeechVoice = {
 
 function scoreSpeechVoices(
   voices: SpeechSynthesisVoice[],
-  lang: string,
-  gender: SpeechVoiceGender,
 ): ScoredSpeechVoice[] {
   return voices.map((voice) => ({
     voice,
     classified: classifySpeechVoiceGender(voice.name, voice.voiceURI),
-    quality:
-      voiceQualityScore(voice) + localeGenderQualityBoost(voice, lang, gender),
+    quality: voiceQualityScore(voice),
   }));
 }
 
@@ -325,7 +285,7 @@ export function pickSpeechVoiceForLang(
   }
 
   const localePrefix = localePrefixFromLang(lang);
-  const scored = scoreSpeechVoices(voices, lang, gender);
+  const scored = scoreSpeechVoices(voices);
   let forLocale = scored.filter((entry) =>
     voiceMatchesLocalePrefix(entry.voice, localePrefix),
   );
@@ -351,9 +311,9 @@ export function pickSpeechVoiceForLang(
     return fromLocaleWithGender;
   }
 
-  const lessonLocaleLocked = isLessonSpeechLocaleLocked(lang);
+  const englishLocaleLocked = isEnglishSpeechLocale(lang);
 
-  if (!lessonLocaleLocked) {
+  if (!englishLocaleLocked) {
     const fromAnyLocaleWithGender = [...scored]
       .filter((entry) => entry.classified === gender)
       .sort((a, b) => compareScoredVoicesWithLocaleBias(a, b, lang));
@@ -371,7 +331,7 @@ export function pickSpeechVoiceForLang(
     return fromLocaleNeutral;
   }
 
-  if (lessonLocaleLocked && forLocale.length > 0) {
+  if (englishLocaleLocked && forLocale.length > 0) {
     return sortScoredVoices(forLocale, lang)[0]?.voice ?? null;
   }
 
@@ -387,48 +347,6 @@ export function pickEnglishSpeechVoice(
   gender: SpeechVoiceGender,
 ): SpeechSynthesisVoice | null {
   return pickSpeechVoiceForLang(voices, getEnglishSpeakLang(), gender);
-}
-
-export function getBrowserSpeechVoices(): SpeechSynthesisVoice[] {
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) {
-    return [];
-  }
-  return window.speechSynthesis.getVoices();
-}
-
-export function hasTurkishFemaleSpeechVoice(
-  voices: SpeechSynthesisVoice[],
-): boolean {
-  return voices.some(
-    (voice) =>
-      voiceMatchesLocalePrefix(voice, "tr") &&
-      classifySpeechVoiceGender(voice.name, voice.voiceURI) === "female",
-  );
-}
-
-export function warmSpeechSynthesisVoices(
-  onReady?: (voices: SpeechSynthesisVoice[]) => void,
-): () => void {
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) {
-    onReady?.([]);
-    return () => {};
-  }
-
-  const synth = window.speechSynthesis;
-  const emit = () => onReady?.(synth.getVoices());
-
-  emit();
-  synth.addEventListener("voiceschanged", emit);
-
-  const retryDelaysMs = [80, 250, 750, 2000];
-  const timers = retryDelaysMs.map((delay) => window.setTimeout(emit, delay));
-
-  return () => {
-    synth.removeEventListener("voiceschanged", emit);
-    for (const id of timers) {
-      window.clearTimeout(id);
-    }
-  };
 }
 
 export function getSpeechVoiceGender(): SpeechVoiceGender {

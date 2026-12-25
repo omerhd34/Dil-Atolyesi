@@ -47,10 +47,9 @@ export function FalseFriendsTable({ entries }: FalseFriendsTableProps) {
                 </div>
                 <p className="mt-1 text-xs text-muted-foreground md:hidden">
                   <span className="inline-flex items-center gap-1.5">
-                    <VerbFormSpeakButton
-                      form={entry.confusedSpeak}
-                      lang={entry.confusedSpeakLang ?? "en-US"}
-                    />
+                    {entry.confusedSpeak ? (
+                      <VerbFormSpeakButton form={entry.confusedSpeak} />
+                    ) : null}
                     <span>{entry.turkishTrap}</span>
                   </span>
                   : {entry.trapNoteTr}
@@ -61,10 +60,9 @@ export function FalseFriendsTable({ entries }: FalseFriendsTableProps) {
               </td>
               <td className="hidden px-4 py-3 align-top md:table-cell">
                 <div className="flex items-start gap-2 font-medium">
-                  <VerbFormSpeakButton
-                    form={entry.confusedSpeak}
-                    lang={entry.confusedSpeakLang ?? "en-US"}
-                  />
+                  {entry.confusedSpeak ? (
+                    <VerbFormSpeakButton form={entry.confusedSpeak} />
+                  ) : null}
                   <span>{entry.turkishTrap}</span>
                 </div>
                 <p className="mt-1 text-xs text-muted-foreground">
