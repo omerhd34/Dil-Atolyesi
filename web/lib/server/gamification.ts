@@ -5,12 +5,15 @@ import { getPrisma } from "@/lib/server/prisma";
 import {
   DAILY_TASKS,
   DAILY_TASK_BONUS,
+  HINT_JETON_COST,
   NRG,
+  NRG_SPEND_COSTS,
   istanbulParts,
   shiftDay,
   weekKeyOf,
   weeklyRankJetonReward,
   xpMultiplier,
+  type NrgSpendKind,
 } from "@/lib/gamification/rules";
 
 type Tx = Prisma.TransactionClient;
@@ -161,14 +164,26 @@ export async function collectNrg(userId: string) {
   });
 }
 
-export async function spendNrgForAnswer(userId: string) {
+export async function spendNrg(userId: string, kind: NrgSpendKind) {
+  const cost = NRG_SPEND_COSTS[kind];
   return (await getPrisma()).$transaction(async (tx) => {
     await loadProfile(tx, userId);
     const r = await tx.gamificationProfile.updateMany({
-      where: { userId, nrg: { gte: NRG.PER_ANSWER } },
-      data: { nrg: { decrement: NRG.PER_ANSWER } },
+      where: { userId, nrg: { gte: cost } },
+      data: { nrg: { decrement: cost } },
     });
     return { spent: r.count > 0 };
+  });
+}
+
+export async function spendJetonForHint(userId: string) {
+  return (await getPrisma()).$transaction(async (tx) => {
+    await tx.$queryRaw`SELECT id FROM User WHERE id = ${userId} FOR UPDATE`;
+    if ((await jetonBalance(tx, userId)) < HINT_JETON_COST) {
+      return { spent: false };
+    }
+    await grantJetons(tx, userId, -HINT_JETON_COST, `hint:${randomUUID()}`);
+    return { spent: true };
   });
 }
 

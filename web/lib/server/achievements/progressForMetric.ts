@@ -1,9 +1,9 @@
-import type { AchievementMetricKind } from "@/lib/achievements/types";
+import { parseGameAchievementId } from "@/lib/achievements/gameAchievements";
+import type { AchievementDefinition } from "@/lib/achievements/types";
 import type { AchievementMetricsSnapshot } from "@/lib/server/achievements/metrics";
 
 export function progressForMetric(
-  metric: AchievementMetricKind,
-  target: number,
+  { id, metric, target }: AchievementDefinition,
   metrics: AchievementMetricsSnapshot,
 ): number {
   switch (metric) {
@@ -51,6 +51,10 @@ export function progressForMetric(
       return Math.min(target, metrics.jetonEventsTotal);
     case "vocabulary_known":
       return Math.min(target, metrics.vocabularyKnown);
+    case "game_wins": {
+      const gameId = parseGameAchievementId(id)?.gameId;
+      return Math.min(target, metrics.gameWins.get(gameId ?? "") ?? 0);
+    }
     case "placeholder":
       return 0;
     default: {

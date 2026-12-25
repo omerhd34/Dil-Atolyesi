@@ -20,6 +20,7 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
+import { NrgEntryNotice } from "@/components/features/nrg/NrgEntryNotice";
 import { NRG, previewNrgCollectAmount } from "@/lib/gamification/rules";
 import { cn } from "@/lib/utils";
 import type { GamificationState } from "@/store/nrgStore";
@@ -32,6 +33,7 @@ type NrgSystemDialogProps = {
   onOpenChange: (open: boolean) => void;
   g: GamificationT;
   data: GamificationState;
+  requiredNrg: number | null;
   canCollect: boolean;
   canConvert: boolean;
   busy: boolean;
@@ -44,6 +46,7 @@ export function NrgSystemDialog({
   onOpenChange,
   g,
   data,
+  requiredNrg,
   canCollect,
   canConvert,
   busy,
@@ -80,6 +83,9 @@ export function NrgSystemDialog({
         </div>
 
         <div className="space-y-5 px-5 py-5 sm:px-6 sm:py-6">
+          {requiredNrg !== null ? (
+            <NrgEntryNotice amount={requiredNrg} mode="requirement" />
+          ) : null}
           <div className="grid gap-3 sm:grid-cols-2">
             <div className="rounded-2xl border border-sky-500/25 bg-sky-500/8 p-4 dark:bg-sky-500/10">
               <div className="flex items-center justify-between gap-2">

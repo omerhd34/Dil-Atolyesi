@@ -37,7 +37,24 @@ export type AchievementMetricsSnapshot = {
   playerLevel: number;
   jetonEventsTotal: number;
   vocabularyKnown: number;
+  gameWins: ReadonlyMap<string, number>;
 };
+
+function countGameWins(
+  events: ReadonlyArray<{ reason: PointsEventReason; sourceKey: string }>,
+): Map<string, number> {
+  const wins = new Map<string, number>();
+  for (const event of events) {
+    if (event.reason !== "GAME_WIN") {
+      continue;
+    }
+    const gameId = event.sourceKey.split(":")[2];
+    if (gameId) {
+      wins.set(gameId, (wins.get(gameId) ?? 0) + 1);
+    }
+  }
+  return wins;
+}
 
 async function effectiveStreak(
   currentStreak: number,
@@ -146,7 +163,9 @@ export async function loadAchievementMetrics(
       where: { userId },
       select: { currentStreak: true, lastActivityAt: true },
     }),
-    prisma.jetonEvent.count({ where: { userId } }),
+    prisma.jetonEvent.count({
+      where: { userId, NOT: { sourceKey: { startsWith: "hint:" } } },
+    }),
     prisma.userVocabularyWord.count({
       where: { userId, status: "KNOWN" },
     }),
@@ -217,5 +236,6 @@ export async function loadAchievementMetrics(
     playerLevel: playerLevelFromTotalXp(totalPoints),
     jetonEventsTotal,
     vocabularyKnown,
+    gameWins: countGameWins(pointsEventRows),
   };
 }

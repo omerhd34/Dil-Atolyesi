@@ -23,7 +23,7 @@ export async function syncAchievementMilestoneRewards(
       continue;
     }
 
-    const progress = progressForMetric(def.metric, def.target, metrics);
+    const progress = progressForMetric(def, metrics);
 
     if (def.milestones?.length) {
       for (const milestone of def.milestones) {

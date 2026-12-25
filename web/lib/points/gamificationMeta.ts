@@ -47,6 +47,9 @@ export function gamificationMetaForReason(
     }
     return { dailyTask: "skills" };
   }
+  if (reason === "GAME_COMPLETE") {
+    return { dailyTask: "game" };
+  }
   if (VOCABULARY_REASONS.has(reason)) {
     return { dailyTask: "vocabulary" };
   }

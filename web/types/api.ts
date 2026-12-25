@@ -158,6 +158,11 @@ export type VocabularyTestPayload = {
   practiceMinWords: number;
 };
 
+export type VocabularyTestReadinessPayload = {
+  ready: boolean;
+  wordCount: number;
+};
+
 export type VocabularyTestAnswerBody = {
   wordId: string;
   answer: string;

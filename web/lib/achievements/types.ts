@@ -20,6 +20,7 @@ export type AchievementMetricKind =
   | "player_level"
   | "jeton_events_total"
   | "vocabulary_known"
+  | "game_wins"
   | "placeholder";
 
 export type AchievementMilestone = {

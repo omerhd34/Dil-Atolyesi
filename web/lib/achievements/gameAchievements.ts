@@ -61,6 +61,6 @@ export function gameAchievementDefinitions(): AchievementDefinition[] {
     target: finalTarget,
     rewardXp: finalRewardXp,
     milestones,
-    metric: "placeholder",
+    metric: "game_wins",
   }));
 }

@@ -27,6 +27,8 @@ export const POINTS_EVENT_REASONS = [
   "WRITING_CORRECT_ANSWER",
   "SPEAKING_CORRECT_ANSWER",
   "ACHIEVEMENT_MILESTONE",
+  "GAME_COMPLETE",
+  "GAME_WIN",
 ] as const;
 
 export type PointsEventReason = (typeof POINTS_EVENT_REASONS)[number];

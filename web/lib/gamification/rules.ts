@@ -11,6 +11,53 @@ export const NRG = {
   START: 50,
 } as const;
 
+export const NRG_SPEND_KINDS = [
+  "answer",
+  "game",
+  "sprint",
+  "wordQuiz",
+] as const;
+
+export type NrgSpendKind = (typeof NRG_SPEND_KINDS)[number];
+export type NrgEntryKind = Exclude<NrgSpendKind, "answer">;
+
+export const NRG_SPEND_COSTS: Record<NrgSpendKind, number> = {
+  answer: NRG.PER_ANSWER,
+  game: 15,
+  sprint: 20,
+  wordQuiz: 5,
+};
+
+export const LEVEL_EXAM_MIN_NRG = 100;
+export const VOCABULARY_TEST_MAX_REQUIRED_NRG = 100;
+export const VOCABULARY_TEST_QUESTIONS_PER_WORD = 4;
+
+export function requiredNrgForQuestions(questionCount: number): number {
+  return Math.min(NRG.MAX, Math.max(questionCount, 0) * NRG.PER_ANSWER);
+}
+
+export function requiredNrgForLevelExam(questionCount: number): number {
+  return Math.max(LEVEL_EXAM_MIN_NRG, requiredNrgForQuestions(questionCount));
+}
+
+export function remainingNrgForSlots(
+  questionCount: number,
+  slots: ReadonlyArray<{ checked: boolean }> | undefined,
+): number {
+  const checked =
+    slots && slots.length === questionCount
+      ? slots.filter((slot) => slot.checked).length
+      : 0;
+  return requiredNrgForQuestions(questionCount - checked);
+}
+
+export function requiredNrgForVocabularyTest(wordCount: number): number {
+  return Math.min(
+    VOCABULARY_TEST_MAX_REQUIRED_NRG,
+    requiredNrgForQuestions(wordCount * VOCABULARY_TEST_QUESTIONS_PER_WORD),
+  );
+}
+
 export function previewNrgCollectAmount(
   nrg: number,
   pendingCollects: number,
@@ -18,6 +65,8 @@ export function previewNrgCollectAmount(
   if (pendingCollects <= 0) return 0;
   return Math.min(NRG.COLLECT_AMOUNT, Math.max(NRG.MAX - nrg, 0));
 }
+
+export const HINT_JETON_COST = 1;
 
 export const DAILY_TASKS = ["vocabulary", "grammar", "skills", "game"] as const;
 export const DAILY_TASK_BONUS = { xp: 200 } as const;

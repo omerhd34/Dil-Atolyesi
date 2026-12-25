@@ -20,7 +20,7 @@ export async function getAchievementsForUser(
       def.id,
       metrics.leaderboardParticipants,
     );
-    const rawProgress = progressForMetric(def.metric, def.target, metrics);
+    const rawProgress = progressForMetric(def, metrics);
     const progress = active ? rawProgress : 0;
     const completed = active && progress >= def.target;
 

@@ -17,6 +17,7 @@ export function NrgStatus() {
   const authStatus = useAuthStore((s) => s.status);
   const data = useNrgStore((s) => s.data);
   const dialogOpen = useNrgStore((s) => s.dialogOpen);
+  const requiredNrg = useNrgStore((s) => s.requiredNrg);
   const busy = useNrgStore((s) => s.busy);
   const setDialogOpen = useNrgStore((s) => s.setDialogOpen);
   const lastInput = useRef(Date.now());
@@ -84,6 +85,7 @@ export function NrgStatus() {
           onOpenChange={setDialogOpen}
           g={g}
           data={data}
+          requiredNrg={requiredNrg}
           canCollect={data.pendingCollects > 0 && data.nrg < data.nrgMax}
           canConvert={data.nrg >= NRG.PER_JETON}
           busy={busy}

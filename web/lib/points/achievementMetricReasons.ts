@@ -7,6 +7,7 @@ export const ACHIEVEMENT_METRIC_REASONS = [
   "LISTENING_CORRECT_ANSWER",
   "WRITING_CORRECT_ANSWER",
   "SPEAKING_CORRECT_ANSWER",
+  "GAME_WIN",
 ] as const satisfies readonly PointsEventReason[];
 
 export type AchievementMetricReason =
