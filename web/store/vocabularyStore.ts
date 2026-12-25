@@ -3,6 +3,7 @@
 import { create } from "zustand";
 import { apiRequest } from "@/lib/apiClient";
 import { useAuthStore } from "@/store/authStore";
+import { dismissNotificationsOfType } from "@/lib/notificationsStorage";
 import type {
   CancelVocabularyStudyTimerPayload,
   KnownVocabularyWordsPayload,
@@ -448,6 +449,7 @@ export const useVocabularyStore = create<VocabularyState>((set, get) => ({
           accessToken: authToken(),
         },
       );
+      dismissNotificationsOfType("test_ready");
       get().invalidate(["all"]);
       void get().refetchInvalidated();
       const { useStreakStore } = await import("@/store/streakStore");

@@ -7,6 +7,7 @@ import {
   ArrowLeft,
   LayoutDashboard,
   Notebook,
+  Play,
   Plus,
   RotateCcw,
   Volume2,
@@ -29,6 +30,9 @@ import {
   type VocabularyTestItem,
 } from "@/lib/vocabulary/generateTestQuestions";
 import { writeLastVocabularyTestResult } from "@/lib/vocabularyTestResultStorage";
+import { NrgEntryNotice } from "@/components/features/nrg/NrgEntryNotice";
+import { useNrgGate } from "@/hooks/useNrgGate";
+import { requiredNrgForVocabularyTest } from "@/lib/gamification/rules";
 import { cn } from "@/lib/utils";
 import { trySpendNrg } from "@/store/nrgStore";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
@@ -51,6 +55,8 @@ export function VocabularyTestView() {
   const [expected, setExpected] = useState<string | null>(null);
   const [correctCount, setCorrectCount] = useState(0);
   const [finished, setFinished] = useState(false);
+  const [started, setStarted] = useState(false);
+  const { busy: gateBusy, checkRequirement } = useNrgGate();
   const [resultOpen, setResultOpen] = useState(false);
 
   const remainingMs = useCountdown(data?.nextDueAt);
@@ -72,7 +78,13 @@ export function VocabularyTestView() {
   const practiceAvailable = words.length >= practiceMinWords;
 
   useEffect(() => {
-    if (!wordKey || finished || sessionStarted || !practiceAvailable) {
+    if (
+      !started ||
+      !wordKey ||
+      finished ||
+      sessionStarted ||
+      !practiceAvailable
+    ) {
       return;
     }
 
@@ -86,7 +98,7 @@ export function VocabularyTestView() {
     setExpected(null);
     setResultOpen(false);
     setCorrectCount(0);
-  }, [wordKey, finished, sessionStarted, practiceAvailable, locale]);
+  }, [started, wordKey, finished, sessionStarted, practiceAvailable, locale]);
 
   async function handleCheck() {
     if (!question || checked) {
@@ -199,6 +211,7 @@ export function VocabularyTestView() {
               type="button"
               onClick={() => {
                 setItems([]);
+                setStarted(false);
                 setFinished(false);
               }}
             >
@@ -296,6 +309,37 @@ export function VocabularyTestView() {
           <ArrowLeft className="size-4" aria-hidden />
           {<BoldMessageText text={t("backToDashboard")} />}
         </ButtonLink>
+      </div>
+    );
+  }
+
+  if (!testInProgress && !started) {
+    const requiredNrg = requiredNrgForVocabularyTest(words.length);
+    return (
+      <div className="workshop-card mx-auto flex max-w-lg flex-col items-center gap-4 text-center">
+        <h2 className="page-title">{t("testStartTitle")}</h2>
+        <p className="page-subtitle mt-0">
+          <BoldMessageText text={t("testStartBody", { count: words.length })} />
+        </p>
+        <NrgEntryNotice amount={requiredNrg} mode="requirement" />
+        <div className="flex flex-wrap justify-center gap-2">
+          <Button
+            type="button"
+            disabled={gateBusy}
+            onClick={() => {
+              void checkRequirement(requiredNrg).then((ok) => {
+                if (ok) setStarted(true);
+              });
+            }}
+          >
+            <Play className="size-4" aria-hidden />
+            {t("testStartButton")}
+          </Button>
+          <ButtonLink href="/vocabulary/word-notebook" variant="outline">
+            <ArrowLeft className="size-4" aria-hidden />
+            {t("testBackToStudied")}
+          </ButtonLink>
+        </div>
       </div>
     );
   }

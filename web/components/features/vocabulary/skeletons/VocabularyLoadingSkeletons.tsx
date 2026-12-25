@@ -6,14 +6,28 @@ import { LoadingStatus } from "@/components/ui/loading/LoadingStatus";
 import { Skeleton } from "@/components/ui/skeleton";
 import { cn } from "@/lib/utils";
 
-export function VocabularyCategoryTabsSkeleton() {
+export function VocabularyCategoryTabsSkeleton({
+  withTitle = false,
+}: {
+  withTitle?: boolean;
+}) {
   return (
-    <div className="flex gap-1 border-b border-border" aria-hidden>
-      <div className="px-3 py-2">
-        <Skeleton className="h-6 w-24 rounded-md" />
-      </div>
-      <div className="px-3 py-2">
-        <Skeleton className="h-6 w-28 rounded-md" />
+    <div
+      className="flex flex-col gap-2 border-b border-border sm:flex-row-reverse sm:items-center sm:justify-between sm:gap-4"
+      aria-hidden
+    >
+      {withTitle ? (
+        <div className="px-3">
+          <Skeleton className="h-7 w-40 rounded-lg" />
+        </div>
+      ) : null}
+      <div className="mr-auto flex shrink-0 gap-1">
+        <div className="px-3 py-2">
+          <Skeleton className="h-6 w-24 rounded-md" />
+        </div>
+        <div className="px-3 py-2">
+          <Skeleton className="h-6 w-28 rounded-md" />
+        </div>
       </div>
     </div>
   );
@@ -165,9 +179,11 @@ export function VocabularyWordCardSkeleton({
 
 export function VocabularyWordPagerSkeleton() {
   return (
-    <div className="flex items-center justify-between gap-3" aria-hidden>
+    <div
+      className="flex items-center justify-between gap-3 sm:hidden"
+      aria-hidden
+    >
       <Skeleton className="h-9 w-36 rounded-full" />
-      <Skeleton className="h-4 w-12 rounded-md" />
       <Skeleton className="h-9 w-36 rounded-full" />
     </div>
   );
@@ -247,11 +263,7 @@ function VocabularyCategoryViewSkeletonBody({
     </div>
   ) : (
     <div className="space-y-6">
-      <div className="flex items-center gap-3" aria-hidden>
-        <Skeleton className="h-8 w-32 rounded-lg" />
-        <Skeleton className="h-7 w-48 rounded-lg" />
-      </div>
-      <VocabularyCategoryTabsSkeleton />
+      <VocabularyCategoryTabsSkeleton withTitle />
       {variant === "exercises" ? (
         <VocabularyExerciseTypesSkeleton />
       ) : (

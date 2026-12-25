@@ -132,6 +132,9 @@ export async function VocabularyCategoryRoutePage({
   const { category, groupNumber } = resolved;
   const t = await getTranslations("Vocabulary");
   const index = getVocabularyCategoryDisplayIndex(category.id);
+  const showBackToGroups =
+    groupNumber !== null &&
+    groupVocabularyWords(category.words, category.priority).length > 1;
 
   return (
     <div className={workshopVocabularyDetailPageClassName}>
@@ -142,6 +145,7 @@ export async function VocabularyCategoryRoutePage({
         wordCount={category.words.length}
         level={category.level}
         categoryId={category.id}
+        showBackToGroups={showBackToGroups}
       />
       <Suspense
         fallback={

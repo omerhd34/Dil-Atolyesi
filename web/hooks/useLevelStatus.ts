@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { useHydrated } from "@/hooks/useHydrated";
 import { EXERCISE_DRAFT_EVENT } from "@/lib/exerciseDraftStorage";
 import { LEVEL_EXAM_PROGRESS_EVENT } from "@/lib/levelExamProgressStorage";
 import { PASSED_LEVEL_EXAMS_CHANGED_EVENT } from "@/lib/levelExamStorage";
@@ -46,19 +47,6 @@ const LEVEL_STATUS_EVENTS = [
   VOCABULARY_ACTIVITY_EVENT,
   "storage",
 ] as const;
-
-function subscribeNoop(): () => void {
-  return () => {};
-}
-
-/** Sunucuda ve hydration sırasında false, sonrasında true. */
-function useHydrated(): boolean {
-  return useSyncExternalStore(
-    subscribeNoop,
-    () => true,
-    () => false,
-  );
-}
 
 /**
  * İlerleme localStorage'dan okunduğu için sunucu onu göremez. Hydration

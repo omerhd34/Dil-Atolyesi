@@ -20,6 +20,10 @@ import {
 import { markVocabularyActivity } from "@/lib/vocabularyActivityStorage";
 import { speakText } from "@/lib/speakText";
 import {
+  getHighlightSegments,
+  type HighlightLang,
+} from "@/lib/vocabulary/highlightTerms";
+import {
   getSimilarWords,
   getVocabularyWordElementId,
   scrollToVocabularyWord,
@@ -82,8 +86,6 @@ function VocabularySpeakIconButton({
 const highlightStrongClassName =
   "font-semibold text-brand-950 dark:text-brand-50";
 
-const BOLD_IN_SENTENCE = /\*\*([^*]+)\*\*/g;
-
 function splitMeanings(value: string): string[] {
   const parts: string[] = [];
   let depth = 0;
@@ -103,130 +105,20 @@ function splitMeanings(value: string): string[] {
   return cleaned.length > 0 ? cleaned : [value];
 }
 
-type HighlightLang = "en" | "tr";
-
-function escapeRegex(value: string): string {
-  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-}
-
-function englishTermPattern(term: string): string {
-  const words = term.split(/\s+/);
-  const first = words[0];
-  const rest = words.slice(1).map(escapeRegex);
-  const variants = new Set<string>([escapeRegex(first)]);
-  if (first.length > 2 && first.endsWith("e")) {
-    variants.add(escapeRegex(first.slice(0, -1)));
-  }
-  if (first.length > 2 && /[^aeiou]y$/i.test(first)) {
-    variants.add(`${escapeRegex(first.slice(0, -1))}(?:ie|i)`);
-  }
-  const head = `(?:${[...variants].join("|")})(?:s|es|ed|d|ing|ies|ied)?(?:n?['’]t|not)?`;
-  return [head, ...rest].join("\\s+");
-}
-
-function turkishTermPattern(term: string): string {
-  const words = term.split(/\s+/);
-  const last = words[words.length - 1];
-  const head = words.slice(0, -1).map(escapeRegex);
-  const infinitive = last.match(/^(.+?)(mek|mak)$/i);
-  let tail: string;
-  if (infinitive && infinitive[1].length >= 2) {
-    const stem = infinitive[1];
-    const lastChar = stem.slice(-1);
-    const stemBody = escapeRegex(stem.slice(0, -1));
-    const softened =
-      lastChar === "t"
-        ? "[td]"
-        : lastChar === "k"
-          ? "[kğ]"
-          : escapeRegex(lastChar);
-    tail = `${stemBody}${softened}\\p{L}*`;
-  } else {
-    tail = `${escapeRegex(last)}\\p{L}*`;
-  }
-  return [...head, tail].join("\\s+");
-}
-
-function buildHighlightRegex(
-  target: string,
-  lang: HighlightLang,
-): RegExp | null {
-  const terms = target
-    .split(/[,;/]/)
-    .map((term) => term.replace(/\([^)]*\)/g, "").trim())
-    .filter((term) => term.length > 1)
-    .sort((a, b) => b.length - a.length);
-  if (terms.length === 0) {
-    return null;
-  }
-  const patterns = terms.map((term) =>
-    lang === "en" ? englishTermPattern(term) : turkishTermPattern(term),
-  );
-  return new RegExp(
-    `(?<![\\p{L}\\p{N}])(${patterns.join("|")})(?![\\p{L}\\p{N}])`,
-    "giu",
-  );
-}
-
-function highlightPlainPart(
-  sentence: string,
-  target: string,
-  lang: HighlightLang,
-): ReactNode[] {
-  const regex = buildHighlightRegex(target, lang);
-  if (!regex) {
-    return [sentence];
-  }
-
-  const parts = sentence.split(regex);
-
-  return parts.map((part, partIndex) => {
-    if (partIndex % 2 === 1) {
-      return (
-        <strong
-          key={`${part}-${partIndex}`}
-          className={highlightStrongClassName}
-        >
-          {part}
-        </strong>
-      );
-    }
-    return <span key={`${part}-${partIndex}`}>{part}</span>;
-  });
-}
-
 function highlightWord(
   sentence: string,
   target: string,
   lang: HighlightLang,
 ): ReactNode {
-  if (!sentence.includes("**")) {
-    return <>{highlightPlainPart(sentence, target, lang)}</>;
-  }
-
-  const nodes: ReactNode[] = [];
-  let lastIndex = 0;
-
-  for (const match of sentence.matchAll(BOLD_IN_SENTENCE)) {
-    const index = match.index ?? 0;
-    if (index > lastIndex) {
-      nodes.push(
-        ...highlightPlainPart(sentence.slice(lastIndex, index), target, lang),
-      );
-    }
-    nodes.push(
-      <strong key={`bold-${index}`} className={highlightStrongClassName}>
-        {match[1]}
-      </strong>,
-    );
-    lastIndex = index + match[0].length;
-  }
-
-  if (lastIndex < sentence.length) {
-    nodes.push(...highlightPlainPart(sentence.slice(lastIndex), target, lang));
-  }
-
-  return <>{nodes}</>;
+  return getHighlightSegments(sentence, target, lang).map((segment, index) =>
+    segment.bold ? (
+      <strong key={index} className={highlightStrongClassName}>
+        {segment.text}
+      </strong>
+    ) : (
+      <span key={index}>{segment.text}</span>
+    ),
+  );
 }
 
 export function VocabularyWordCard({
@@ -497,7 +389,10 @@ export function VocabularyWordCard({
                 </Button>
 
                 {examplesOpen ? (
-                  <ul id={examplesSectionId} className="mt-3 space-y-3">
+                  <ul
+                      id={examplesSectionId}
+                      className="mt-3 grid grid-cols-1 gap-3 md:grid-cols-2"
+                    >
                     {word.examples.map((example, exampleIndex) => (
                       <li
                         key={`${word.id}-ex-${exampleIndex}`}

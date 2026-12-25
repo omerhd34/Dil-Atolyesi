@@ -184,7 +184,7 @@ export function VocabularyWordList({
             onNavigateToWord={goToWord}
           />
 
-          <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center justify-between gap-3 sm:hidden">
             <Button
               type="button"
               variant="outline"
@@ -195,9 +195,6 @@ export function VocabularyWordList({
               <ChevronLeft className="size-4" aria-hidden />
               {t("prevWord")}
             </Button>
-            <span className="text-sm font-medium tabular-nums text-brand-600 dark:text-brand-300">
-              {safeIndex + 1} / {words.length}
-            </span>
             <Button
               type="button"
               variant="outline"

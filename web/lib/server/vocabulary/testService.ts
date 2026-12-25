@@ -283,6 +283,11 @@ export async function answerVocabularyTestQuestion(
     throw new AppError(serverT("vocabulary.notDue"), 400, "NOT_DUE");
   }
 
+  await prisma.user.update({
+    where: { id: userId },
+    data: { vocabularyTestLastAnsweredAt: new Date() },
+  });
+
   const correct = isVocabularyTestAnswerCorrect(found.word, answer, testType);
   let passed = toPassed(existing);
   let newlyKnown = false;

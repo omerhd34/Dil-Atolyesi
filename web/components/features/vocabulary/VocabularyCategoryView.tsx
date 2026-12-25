@@ -3,7 +3,7 @@
 import { useEffect, useMemo, type ReactNode } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { resolveAppLocale } from "@/lib/i18n/appLocale";
-import { ArrowLeft, Lock } from "lucide-react";
+import { Lock } from "lucide-react";
 import type { VocabularyWord, VocabularyWordClass } from "@/data/vocabulary";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import {
@@ -226,28 +226,20 @@ export function VocabularyCategoryView({
 
   return (
     <div className="space-y-6">
-      {groups.length > 1 ? (
-        <div className="flex flex-col items-start gap-3">
-          <ButtonLink
-            href={categoryPath}
-            variant="outline"
-            size="sm"
-            className="gap-1.5"
-          >
-            <ArrowLeft className="size-4" aria-hidden />
-            {t("backToGroups")}
-          </ButtonLink>
-          <h2 className="font-display text-lg font-semibold text-brand-950 dark:text-brand-50">
-            {getVocabularyGroupTitle(
-              t,
-              wordClass,
-              activeGroup.number,
-              activeGroup.words.length,
-            )}
-          </h2>
-        </div>
-      ) : null}
-      <VocabularyCategoryTabs activeTab={tab} onChange={handleTabChange} />
+      <VocabularyCategoryTabs
+        activeTab={tab}
+        onChange={handleTabChange}
+        title={
+          groups.length > 1
+            ? getVocabularyGroupTitle(
+                t,
+                wordClass,
+                activeGroup.number,
+                activeGroup.words.length,
+              )
+            : undefined
+        }
+      />
       {tab === "words" ? (
         <VocabularyWordList
           key={activeGroup.number}

@@ -85,12 +85,13 @@ export function VocabularyWordJumpNav({
   }, [activeWordId]);
 
   const activeIndex = words.findIndex((word) => word.id === activeWordId);
-  const canCycle = words.length > 1;
+  const currentIndex = Math.max(activeIndex, 0);
 
   function selectByOffset(offset: -1 | 1) {
-    const base = activeIndex < 0 ? 0 : activeIndex;
-    const nextIndex = (base + offset + words.length) % words.length;
-    onSelect(words[nextIndex].id);
+    const nextWord = words[currentIndex + offset];
+    if (nextWord) {
+      onSelect(nextWord.id);
+    }
   }
 
   if (words.length === 0) {
@@ -110,7 +111,7 @@ export function VocabularyWordJumpNav({
           variant="unstyled"
           type="button"
           onClick={() => selectByOffset(-1)}
-          disabled={!canCycle}
+          disabled={currentIndex === 0}
           aria-label={t("prevWord")}
           className={cn(
             "word-jump-nav-control inline-flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-full border border-brand-200/80 bg-white text-brand-700 shadow-sm dark:border-brand-700 dark:bg-brand-900 dark:text-brand-200",
@@ -184,7 +185,7 @@ export function VocabularyWordJumpNav({
           variant="unstyled"
           type="button"
           onClick={() => selectByOffset(1)}
-          disabled={!canCycle}
+          disabled={currentIndex === words.length - 1}
           aria-label={t("nextWord")}
           className={cn(
             "word-jump-nav-control inline-flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-full border border-brand-200/80 bg-white text-brand-700 shadow-sm dark:border-brand-700 dark:bg-brand-900 dark:text-brand-200",

@@ -7,8 +7,8 @@ import {
   CircleCheck,
   CircleX,
   Hourglass,
+  Play,
   RotateCcw,
-  Volume2,
   X,
 } from "lucide-react";
 import type { VocabularyWord } from "@/data/vocabulary";
@@ -24,7 +24,7 @@ import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import {
   KNOW_WORD_QUIZ_LENGTH,
   generateKnowWordQuiz,
-  isKnowWordAnswerCorrect,
+  gradeKnowWordAnswer,
   type KnowWordQuizQuestion,
 } from "@/lib/vocabulary/knowWordQuiz";
 import {
@@ -33,8 +33,11 @@ import {
   readKnowWordQuizCooldownUntil,
   startKnowWordQuizCooldown,
 } from "@/lib/vocabulary/knowWordQuizCooldown";
-import { speakText } from "@/lib/speakText";
+import { NrgEntryNotice } from "@/components/features/nrg/NrgEntryNotice";
+import { useNrgGate } from "@/hooks/useNrgGate";
+import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
 import { cn } from "@/lib/utils";
+import { useNrgStore } from "@/store/nrgStore";
 
 type VocabularyKnowWordQuizProps = {
   open: boolean;
@@ -47,12 +50,12 @@ type VocabularyKnowWordQuizProps = {
 type Feedback = {
   correct: boolean;
   selectedIndex?: number;
-  typed?: string;
+  inputResults?: boolean[];
 };
 
 const CORRECT_ADVANCE_DELAY_MS = 700;
 
-type Phase = "question" | "failed" | "locked" | "passed";
+type Phase = "start" | "question" | "failed" | "locked" | "passed";
 
 export function VocabularyKnowWordQuiz({
   open,
@@ -94,18 +97,19 @@ function KnowWordQuizBody({
   onClose: () => void;
 }) {
   const t = useTranslations("Vocabulary");
+  const { busy, payEntry } = useNrgGate();
   const [questions, setQuestions] = useState(() =>
     generateKnowWordQuiz(word, pool),
   );
   const [index, setIndex] = useState(0);
   const [feedback, setFeedback] = useState<Feedback | null>(null);
-  const [typed, setTyped] = useState("");
+  const [typed, setTyped] = useState<string[]>([]);
   const [lockedUntil, setLockedUntil] = useState<number | null>(() =>
     readKnowWordQuizCooldownUntil(word.id),
   );
   const [now, setNow] = useState(() => Date.now());
   const [phase, setPhase] = useState<Phase>(() =>
-    lockedUntil !== null ? "locked" : "question",
+    lockedUntil !== null ? "locked" : "start",
   );
   const inputRef = useRef<HTMLInputElement>(null);
   const advanceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -131,9 +135,6 @@ function KnowWordQuizBody({
   useEffect(() => {
     if (phase !== "question") {
       return;
-    }
-    if (question.speak) {
-      speakText(question.speak);
     }
     if (question.mode === "write") {
       inputRef.current?.focus();
@@ -161,7 +162,7 @@ function KnowWordQuizBody({
       }
       setIndex((current) => current + 1);
       setFeedback(null);
-      setTyped("");
+      setTyped([]);
     }, CORRECT_ADVANCE_DELAY_MS);
   }
 
@@ -175,15 +176,21 @@ function KnowWordQuizBody({
     setNow(Date.now());
   }
 
-  function restart() {
-    if (!canRetry) {
+  async function begin() {
+    if (!canRetry || busy) {
+      return;
+    }
+    if (!(await payEntry("wordQuiz"))) {
+      if (useNrgStore.getState().dialogOpen) {
+        onClose();
+      }
       return;
     }
     setLockedUntil(null);
     setQuestions(generateKnowWordQuiz(word, pool));
     setIndex(0);
     setFeedback(null);
-    setTyped("");
+    setTyped([]);
     setPhase("question");
   }
 
@@ -208,7 +215,7 @@ function KnowWordQuizBody({
     }
     setIndex((current) => current + 1);
     setFeedback(null);
-    setTyped("");
+    setTyped([]);
   }
 
   function answerChoice(optionIndex: number) {
@@ -232,13 +239,41 @@ function KnowWordQuizBody({
       }
       return;
     }
-    if (!typed.trim()) {
+    const values = Array.from(
+      { length: question.inputCount },
+      (_, inputIndex) => typed[inputIndex] ?? "",
+    );
+    if (values.some((value) => !value.trim())) {
       return;
     }
+    const inputResults = gradeKnowWordAnswer(question, values);
     applyFeedback({
-      correct: isKnowWordAnswerCorrect(question, typed),
-      typed,
+      correct: inputResults.every(Boolean),
+      inputResults,
     });
+  }
+
+  if (phase === "start") {
+    return (
+      <div className="flex flex-col items-center gap-4 py-2 text-center">
+        <DialogTitle>{t("knowQuizTitle")}</DialogTitle>
+        <DialogDescription className="whitespace-pre-line">
+          <BoldMessageText
+            text={t("knowQuizSubtitle", { count: KNOW_WORD_QUIZ_LENGTH })}
+          />
+        </DialogDescription>
+        <NrgEntryNotice amount={NRG_SPEND_COSTS.wordQuiz} mode="cost" />
+        <Button
+          type="button"
+          className="rounded-full"
+          disabled={busy}
+          onClick={() => void begin()}
+        >
+          <Play className="size-4" aria-hidden />
+          {t("knowQuizStart")}
+        </Button>
+      </div>
+    );
   }
 
   if (phase === "passed") {
@@ -292,6 +327,9 @@ function KnowWordQuizBody({
             }
           />
         </DialogDescription>
+        {canRetry ? (
+          <NrgEntryNotice amount={NRG_SPEND_COSTS.wordQuiz} mode="cost" />
+        ) : null}
         <div className="flex flex-wrap justify-center gap-2">
           <Button
             type="button"
@@ -305,8 +343,8 @@ function KnowWordQuizBody({
           <Button
             type="button"
             className="rounded-full tabular-nums"
-            onClick={restart}
-            disabled={!canRetry}
+            onClick={() => void begin()}
+            disabled={!canRetry || busy}
           >
             {canRetry ? (
               <RotateCcw className="size-4" aria-hidden />
@@ -328,7 +366,7 @@ function KnowWordQuizBody({
     <div className="space-y-5">
       <DialogHeader>
         <DialogTitle>{t("knowQuizTitle")}</DialogTitle>
-        <DialogDescription>
+        <DialogDescription className="whitespace-pre-line">
           <BoldMessageText
             text={t("knowQuizSubtitle", { count: KNOW_WORD_QUIZ_LENGTH })}
           />
@@ -392,29 +430,55 @@ function KnowWordQuizBody({
         </ul>
       ) : (
         <form onSubmit={submitWrite} className="space-y-2">
-          <label htmlFor="know-quiz-input" className="sr-only">
-            {t("knowQuizInputLabel")}
-          </label>
-          <input
-            ref={inputRef}
-            id="know-quiz-input"
-            type="text"
-            autoComplete="off"
-            autoCapitalize="off"
-            spellCheck={false}
-            value={typed}
-            readOnly={Boolean(feedback)}
-            onChange={(event) => setTyped(event.target.value)}
-            placeholder={t("knowQuizInputPlaceholder")}
-            className={cn(
-              "h-12 w-full rounded-xl border border-brand-200 bg-white/80 px-4 text-base outline-none focus-visible:ring-2 focus-visible:ring-sky-500/40 dark:border-brand-800 dark:bg-brand-950/40",
-              feedback?.correct &&
-                "border-emerald-500/60 bg-emerald-500/10 dark:bg-emerald-400/10",
-              feedback &&
-                !feedback.correct &&
-                "border-rose-500/60 bg-rose-500/10 dark:bg-rose-400/10",
-            )}
-          />
+          {Array.from({ length: question.inputCount }, (_, inputIndex) => {
+            const inputId = `know-quiz-input-${inputIndex}`;
+            const result = feedback?.inputResults?.[inputIndex];
+            return (
+              <div key={inputId}>
+                <label htmlFor={inputId} className="sr-only">
+                  {question.inputCount > 1
+                    ? t("knowQuizInputLabelNumbered", {
+                        number: inputIndex + 1,
+                      })
+                    : t("knowQuizInputLabel")}
+                </label>
+                <input
+                  ref={inputIndex === 0 ? inputRef : undefined}
+                  id={inputId}
+                  type="text"
+                  autoComplete="off"
+                  autoCapitalize="off"
+                  spellCheck={false}
+                  value={typed[inputIndex] ?? ""}
+                  readOnly={Boolean(feedback)}
+                  onChange={(event) => {
+                    const value = event.target.value;
+                    setTyped((current) => {
+                      const nextValues = [...current];
+                      nextValues[inputIndex] = value;
+                      return nextValues;
+                    });
+                  }}
+                  placeholder={
+                    question.inputCount > 1
+                      ? t("knowQuizInputPlaceholderNumbered", {
+                          number: inputIndex + 1,
+                        })
+                      : t("knowQuizInputPlaceholder")
+                  }
+                  className={cn(
+                    "h-12 w-full rounded-xl border border-brand-200 bg-white/80 px-4 text-base outline-none focus-visible:ring-2 focus-visible:ring-sky-500/40 dark:border-brand-800 dark:bg-brand-950/40",
+                    feedback &&
+                      result &&
+                      "border-emerald-500/60 bg-emerald-500/10 dark:bg-emerald-400/10",
+                    feedback &&
+                      !result &&
+                      "border-rose-500/60 bg-rose-500/10 dark:bg-rose-400/10",
+                  )}
+                />
+              </div>
+            );
+          })}
           {feedback && !feedback.correct ? (
             <p className="text-sm text-brand-700 dark:text-brand-200">
               <BoldMessageText
@@ -427,7 +491,10 @@ function KnowWordQuizBody({
               <Button
                 type="submit"
                 className="rounded-full"
-                disabled={!typed.trim()}
+                disabled={Array.from(
+                  { length: question.inputCount },
+                  (_, inputIndex) => typed[inputIndex] ?? "",
+                ).some((value) => !value.trim())}
               >
                 <Check className="size-4" aria-hidden />
                 {t("knowQuizCheck")}
@@ -462,45 +529,23 @@ function QuestionPrompt({
   word: VocabularyWord;
 }) {
   const t = useTranslations("Vocabulary");
+  const isMulti = question.mode === "write" && question.inputCount > 1;
+  const key =
+    question.kind === "enToTrWrite" && isMulti
+      ? "enToTrWriteMulti"
+      : question.kind;
 
   return (
-    <div className="space-y-3 rounded-2xl border border-brand-200/80 bg-brand-50/60 p-4 dark:border-brand-800/70 dark:bg-brand-950/40">
+    <div className="rounded-2xl border border-brand-200/80 bg-brand-50/60 p-4 dark:border-brand-800/70 dark:bg-brand-950/40">
       <p className="text-base font-medium text-brand-950 dark:text-brand-50">
         <BoldMessageText
-          text={t(`knowQuizPrompt.${question.kind}`, {
+          text={t(`knowQuizPrompt.${key}`, {
             en: word.en,
             tr: word.tr,
+            count: question.mode === "write" ? question.inputCount : 1,
           })}
         />
       </p>
-      {question.sentence ? (
-        <div className="space-y-1">
-          <p className="font-display text-lg font-semibold text-brand-900 dark:text-brand-100">
-            {question.sentence}
-          </p>
-          {question.sentenceTr ? (
-            <p className="text-sm text-brand-600 dark:text-brand-300">
-              {question.sentenceTr}
-            </p>
-          ) : null}
-        </div>
-      ) : null}
-      {question.speak ? (
-        <Button
-          type="button"
-          variant="outline"
-          size="sm"
-          className="rounded-full"
-          onClick={() => {
-            if (question.speak) {
-              speakText(question.speak);
-            }
-          }}
-        >
-          <Volume2 className="size-4" aria-hidden />
-          {t("knowQuizListenAgain")}
-        </Button>
-      ) : null}
     </div>
   );
 }
