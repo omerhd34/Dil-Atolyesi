@@ -6,18 +6,7 @@ import { SkillLessonRewardBanner } from "@/components/features/points/SkillLesso
 import { WritingExercisesView } from "@/components/features/writing/WritingExercisesView";
 import { WritingModelView } from "@/components/features/writing/WritingModelView";
 import { useWritingSectionStatus } from "@/hooks/useWritingProgress";
-import {
-  resolveStudyMinutes,
-  WRITING_LESSON_TIME_MINUTES,
-  WRITING_PRACTICE_COMPLETE_XP,
-} from "@/lib/points/xpAmounts";
-import { useSkillViewCountdown } from "@/hooks/useSkillViewCountdown";
-import { toast } from "@/components/ui/toast";
-import { tryMarkWritingLevelPassed } from "@/lib/writingAccess";
-import {
-  isWritingSectionComplete,
-  noteWritingViewTimeReached,
-} from "@/lib/writingProgressStorage";
+import { WRITING_PRACTICE_COMPLETE_XP } from "@/lib/points/xpAmounts";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { WritingTipsSection } from "@/components/features/writing/WritingTipsSection";
 import {
@@ -36,25 +25,6 @@ type WritingSectionViewProps = {
 export function WritingSectionView({ section }: WritingSectionViewProps) {
   const t = useTranslations("Writing");
   const { practiceDone } = useWritingSectionStatus(section.id);
-  const viewMinutes = resolveStudyMinutes(
-    section.viewMinutes,
-    WRITING_LESSON_TIME_MINUTES,
-  );
-  const remainingTime = useSkillViewCountdown(
-    `writing:${section.id}`,
-    viewMinutes,
-    () => {
-      noteWritingViewTimeReached(section.id);
-      tryMarkWritingLevelPassed(section.level);
-      if (isWritingSectionComplete(section.id)) {
-        toast.add({
-          id: `writing-section-complete-${section.id}`,
-          type: "success",
-          title: t("sectionPassedTitle"),
-        });
-      }
-    },
-  );
 
   useEffect(() => {
     const tab = tabFromWritingLocationHash();
@@ -82,12 +52,9 @@ export function WritingSectionView({ section }: WritingSectionViewProps) {
             title={t("studyRewardTitle")}
             body={t("studyRewardBody", {
               percent: EXAM_PASS_PERCENT,
-              time: remainingTime,
             })}
             doneTitle={t("studyRewardDoneTitle")}
             doneBody={t("studyRewardDoneBody")}
-            remainingTime={remainingTime}
-            remainingLabel={t("remainingTime", { time: remainingTime })}
             xpLabel={t("studyRewardXp", {
               count: WRITING_PRACTICE_COMPLETE_XP,
             })}

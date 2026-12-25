@@ -3,10 +3,14 @@
 import { useCallback, useSyncExternalStore } from "react";
 import { EXERCISE_DRAFT_EVENT } from "@/lib/exerciseDraftStorage";
 import {
-  areGrammarTopicExercisesDone,
-  isGrammarLessonTimeComplete,
-} from "@/lib/topicItemAccess";
-import { TOPIC_PROGRESS_CHANGED_EVENT } from "@/lib/topicProgressStorage";
+  areTopicExercisesComplete,
+  getTopicProgressWeights,
+} from "@/lib/topicCardProgress";
+import { areGrammarTopicExercisesDone } from "@/lib/topicItemAccess";
+import {
+  isTopicExamPassed,
+  TOPIC_PROGRESS_CHANGED_EVENT,
+} from "@/lib/topicProgressStorage";
 
 function subscribe(onChange: () => void): () => void {
   window.addEventListener(TOPIC_PROGRESS_CHANGED_EVENT, onChange);
@@ -31,10 +35,24 @@ function useTopicCheck(
   return useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
 }
 
-export function useGrammarLessonComplete(topicId: string): boolean | null {
-  return useTopicCheck(topicId, isGrammarLessonTimeComplete);
-}
-
 export function useGrammarExercisesDone(topicId: string): boolean | null {
   return useTopicCheck(topicId, areGrammarTopicExercisesDone);
+}
+
+function hasPendingExercises(topicId: string): boolean {
+  return !areTopicExercisesComplete(topicId);
+}
+
+function hasPendingTest(topicId: string): boolean {
+  return (
+    getTopicProgressWeights(topicId).testPartCount > 0 &&
+    !isTopicExamPassed(topicId)
+  );
+}
+
+export function useGrammarPendingWork(topicId: string) {
+  return {
+    exercisesPending: useTopicCheck(topicId, hasPendingExercises) === true,
+    testPending: useTopicCheck(topicId, hasPendingTest) === true,
+  };
 }

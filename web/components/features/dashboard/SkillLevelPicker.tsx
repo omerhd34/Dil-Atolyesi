@@ -34,7 +34,7 @@ export function SkillLevelPicker({
   const t = useTranslations("Dashboard");
 
   return (
-    <div className="grid gap-4 md:grid-cols-2">
+    <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
       {items.map((item) => {
         const name = t(`vocabularyLevels.${item.level}.name`);
         const countText = countLabel(item.count);

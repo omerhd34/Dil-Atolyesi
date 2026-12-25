@@ -3,22 +3,14 @@ import {
   clientStorageEvent,
   migrateLocalStorageKey,
 } from "@/lib/clientStorageKeys";
-import { getVocabularyCategoryById } from "@/data/vocabulary";
 import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
 import { awardPointsActivityAsync } from "@/lib/points/award";
 import {
   minutesToMs,
-  resolveStudyMinutes,
   VOCABULARY_WORDS_TIME_MINUTES,
 } from "@/lib/points/xpAmounts";
 
-export function getVocabularyWordsRequiredMs(categoryId: string): number {
-  const minutes = resolveStudyMinutes(
-    getVocabularyCategoryById(categoryId)?.viewMinutes,
-    VOCABULARY_WORDS_TIME_MINUTES,
-  );
-  return minutesToMs(minutes);
-}
+const VOCABULARY_WORDS_REQUIRED_MS = minutesToMs(VOCABULARY_WORDS_TIME_MINUTES);
 
 const STORAGE_SUFFIX = "vocabulary-words-time";
 export const VOCABULARY_WORDS_TIME_CHANGED_EVENT = clientStorageEvent(
@@ -72,14 +64,15 @@ function writeAll(map: WordsTimeMap): void {
 }
 
 export function getVocabularyWordsViewMs(categoryId: string): number {
-  const requiredMs = getVocabularyWordsRequiredMs(categoryId);
   const viewMs = readAll()[categoryId]?.viewMs ?? 0;
-  return Math.min(requiredMs, Math.max(0, viewMs));
+  return Math.min(VOCABULARY_WORDS_REQUIRED_MS, Math.max(0, viewMs));
 }
 
 export function getVocabularyWordsViewRemainingMs(categoryId: string): number {
-  const requiredMs = getVocabularyWordsRequiredMs(categoryId);
-  return Math.max(0, requiredMs - getVocabularyWordsViewMs(categoryId));
+  return Math.max(
+    0,
+    VOCABULARY_WORDS_REQUIRED_MS - getVocabularyWordsViewMs(categoryId),
+  );
 }
 
 export function isVocabularyWordsTimeEarned(categoryId: string): boolean {
@@ -99,7 +92,6 @@ export function addVocabularyWordsViewMs(
   categoryId: string,
   deltaMs: number,
 ): VocabularyWordsTimeTickResult {
-  const requiredMs = getVocabularyWordsRequiredMs(categoryId);
   if (deltaMs <= 0) {
     return {
       complete: isVocabularyWordsTimeEarned(categoryId),
@@ -114,8 +106,11 @@ export function addVocabularyWordsViewMs(
     return { complete: true, newlyCompleted: false };
   }
 
-  const nextMs = Math.min(requiredMs, (current.viewMs ?? 0) + deltaMs);
-  const complete = nextMs >= requiredMs;
+  const nextMs = Math.min(
+    VOCABULARY_WORDS_REQUIRED_MS,
+    (current.viewMs ?? 0) + deltaMs,
+  );
+  const complete = nextMs >= VOCABULARY_WORDS_REQUIRED_MS;
   const newlyCompleted = !wasComplete && complete;
 
   writeAll({

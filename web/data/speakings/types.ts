@@ -72,7 +72,6 @@ export type SpeakingSection = {
   level: SpeakingLevel;
   title: string;
   titleEn: string;
-  viewMinutes?: number;
   summary?: string;
   summaryTr?: string;
   glossary?: ReadingWordGlossary;

@@ -16,17 +16,14 @@ import {
 import type { TopicTestPart } from "@/lib/topicExamDraftStorage";
 import { setGrammarTopicProgressReader } from "@/lib/points/sectionStudyAward";
 import {
-  getLessonViewRequiredMs,
   getTopicProgressRecord,
   isTopicExamPassed,
 } from "@/lib/topicProgressStorage";
 
-export const TOPIC_LESSON_SHARE = 40;
-export const TOPIC_EXERCISES_SHARE = 30;
-export const TOPIC_TEST_SHARE = 30;
+export const TOPIC_EXERCISES_SHARE = 50;
+export const TOPIC_TEST_SHARE = 50;
 
 export type TopicProgressWeights = {
-  lessonPercent: number;
   exercisesPercent: number;
   testPercent: number;
   exerciseTypeCount: number;
@@ -83,17 +80,6 @@ function availableTestParts(topicId: string): TopicTestPart[] {
   return parts;
 }
 
-function lessonPercent(topicId: string): number {
-  const requiredMs = getLessonViewRequiredMs(topicId);
-  const record = getTopicProgressRecord(topicId);
-  if (requiredMs <= 0) {
-    return record.lessonViewed ? 100 : 0;
-  }
-
-  const viewed = Math.max(0, record.lessonViewMs ?? 0);
-  return viewed >= requiredMs ? 100 : 0;
-}
-
 function pillarShareFromItemPercents(
   pillarPoints: number,
   itemPercents: readonly number[],
@@ -112,21 +98,23 @@ function pillarShareFromItemPercents(
 export function getTopicProgressWeights(topicId: string): TopicProgressWeights {
   const exerciseTypeCount = availableExerciseTypes(topicId).length;
   const testPartCount = availableTestParts(topicId).length;
-  const hasLesson = getTopicContent(topicId) !== undefined;
 
-  const lessonBase = hasLesson ? TOPIC_LESSON_SHARE : 0;
   const exercisesBase = exerciseTypeCount > 0 ? TOPIC_EXERCISES_SHARE : 0;
   const testBase = testPartCount > 0 ? TOPIC_TEST_SHARE : 0;
-  const baseTotal = lessonBase + exercisesBase + testBase;
+  const baseTotal = exercisesBase + testBase;
   const scale = baseTotal > 0 ? 100 / baseTotal : 0;
 
   return {
-    lessonPercent: lessonBase * scale,
     exercisesPercent: exercisesBase * scale,
     testPercent: testBase * scale,
     exerciseTypeCount,
     testPartCount,
   };
+}
+
+export function hasTopicProgressWork(topicId: string): boolean {
+  const { exerciseTypeCount, testPartCount } = getTopicProgressWeights(topicId);
+  return exerciseTypeCount > 0 || testPartCount > 0;
 }
 
 export function topicExerciseTypeWeightPercent(topicId: string): number {
@@ -146,26 +134,11 @@ export function topicTestPartWeightPercent(topicId: string): number {
   return testPercent / testPartCount;
 }
 
-function pointsFromPercent(share: number, percent: number): number {
-  const clamped = Math.min(100, Math.max(0, percent));
-  return share * (clamped / 100);
-}
-
 export function computeDisplayedTopicProgress(topicId: string): number {
   const content = getTopicContent(topicId);
   const record = getTopicProgressRecord(topicId);
-  const {
-    lessonPercent: lessonShare,
-    exercisesPercent,
-    testPercent,
-    exerciseTypeCount,
-    testPartCount,
-  } = getTopicProgressWeights(topicId);
-
-  const lessonPoints =
-    content !== undefined
-      ? pointsFromPercent(lessonShare, lessonPercent(topicId))
-      : 0;
+  const { exercisesPercent, testPercent, exerciseTypeCount, testPartCount } =
+    getTopicProgressWeights(topicId);
 
   const types = availableExerciseTypes(topicId);
   const typeProgress = computeExerciseTypeProgress({
@@ -182,7 +155,7 @@ export function computeDisplayedTopicProgress(topicId: string): number {
   const testPoints =
     testPartCount > 0 && isTopicExamPassed(topicId) ? testPercent : 0;
 
-  const total = lessonPoints + exercisePoints + testPoints;
+  const total = exercisePoints + testPoints;
   return Math.min(100, Math.max(0, Math.round(total)));
 }
 

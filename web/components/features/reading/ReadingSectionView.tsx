@@ -6,18 +6,7 @@ import { SkillLessonRewardBanner } from "@/components/features/points/SkillLesso
 import { ReadingExercisesView } from "@/components/features/reading/ReadingExercisesView";
 import { ReadingTextView } from "@/components/features/reading/ReadingTextView";
 import { useReadingSectionStatus } from "@/hooks/useReadingProgress";
-import {
-  READING_LESSON_TIME_MINUTES,
-  READING_PRACTICE_COMPLETE_XP,
-  resolveStudyMinutes,
-} from "@/lib/points/xpAmounts";
-import { useSkillViewCountdown } from "@/hooks/useSkillViewCountdown";
-import { toast } from "@/components/ui/toast";
-import { tryMarkReadingLevelPassed } from "@/lib/readingAccess";
-import {
-  isReadingSectionComplete,
-  noteReadingViewTimeReached,
-} from "@/lib/readingProgressStorage";
+import { READING_PRACTICE_COMPLETE_XP } from "@/lib/points/xpAmounts";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import {
   READING_SECTION_ANCHORS,
@@ -37,25 +26,6 @@ type ReadingSectionViewProps = {
 export function ReadingSectionView({ section }: ReadingSectionViewProps) {
   const t = useTranslations("Reading");
   const { practiceDone } = useReadingSectionStatus(section.id);
-  const viewMinutes = resolveStudyMinutes(
-    section.viewMinutes,
-    READING_LESSON_TIME_MINUTES,
-  );
-  const remainingTime = useSkillViewCountdown(
-    `reading:${section.id}`,
-    viewMinutes,
-    () => {
-      noteReadingViewTimeReached(section.id);
-      tryMarkReadingLevelPassed(section.level);
-      if (isReadingSectionComplete(section.id)) {
-        toast.add({
-          id: `reading-section-complete-${section.id}`,
-          type: "success",
-          title: t("sectionPassedTitle"),
-        });
-      }
-    },
-  );
 
   useEffect(() => {
     const tab = tabFromLocationHash();
@@ -83,12 +53,9 @@ export function ReadingSectionView({ section }: ReadingSectionViewProps) {
             title={t("studyRewardTitle")}
             body={t("studyRewardBody", {
               percent: EXAM_PASS_PERCENT,
-              time: remainingTime,
             })}
             doneTitle={t("studyRewardDoneTitle")}
             doneBody={t("studyRewardDoneBody")}
-            remainingTime={remainingTime}
-            remainingLabel={t("remainingTime", { time: remainingTime })}
             xpLabel={t("studyRewardXp", {
               count: READING_PRACTICE_COMPLETE_XP,
             })}

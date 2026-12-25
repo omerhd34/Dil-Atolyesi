@@ -8,12 +8,11 @@ import {
   isListeningPracticeDone,
   listeningSectionPercent,
 } from "@/lib/listeningProgressStorage";
-import { SKILL_VIEW_TIME_CHANGED_EVENT } from "@/lib/skillViewTimeStorage";
 
 export function useListeningSectionPercent(section: ListeningSection): number {
   const compute = useCallback(
-    () => listeningSectionPercent(section.id, section.viewMinutes),
-    [section.id, section.viewMinutes],
+    () => listeningSectionPercent(section.id),
+    [section.id],
   );
 
   const [percent, setPercent] = useState(0);
@@ -26,10 +25,8 @@ export function useListeningSectionPercent(section: ListeningSection): number {
     }
 
     window.addEventListener(LISTENING_PROGRESS_EVENT, onChange);
-    window.addEventListener(SKILL_VIEW_TIME_CHANGED_EVENT, onChange);
     return () => {
       window.removeEventListener(LISTENING_PROGRESS_EVENT, onChange);
-      window.removeEventListener(SKILL_VIEW_TIME_CHANGED_EVENT, onChange);
     };
   }, [compute]);
 
@@ -63,10 +60,8 @@ export function useListeningSectionStatus(sectionId: string) {
     }
 
     window.addEventListener(LISTENING_PROGRESS_EVENT, onChange);
-    window.addEventListener(SKILL_VIEW_TIME_CHANGED_EVENT, onChange);
     return () => {
       window.removeEventListener(LISTENING_PROGRESS_EVENT, onChange);
-      window.removeEventListener(SKILL_VIEW_TIME_CHANGED_EVENT, onChange);
     };
   }, [compute]);
 

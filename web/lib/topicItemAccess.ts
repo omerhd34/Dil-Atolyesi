@@ -15,12 +15,9 @@ import { UNLOCK_ALL_CONTENT } from "@/lib/contentLocks";
 import {
   areTopicExercisesComplete,
   computeDisplayedTopicProgress,
+  hasTopicProgressWork,
 } from "@/lib/topicCardProgress";
-import {
-  getTopicLessonViewRemainingMs,
-  isLessonWaitWaivedByExam,
-  isTopicExamPassed,
-} from "@/lib/topicProgressStorage";
+import { isTopicExamPassed } from "@/lib/topicProgressStorage";
 
 export { TOPIC_BATCH_INTERVAL };
 
@@ -31,7 +28,10 @@ function getRegularTopicsForLevel(level: CefrLevel) {
 }
 
 function isTopicComplete(topicId: string): boolean {
-  return computeDisplayedTopicProgress(topicId) >= 100;
+  return (
+    !hasTopicProgressWork(topicId) ||
+    computeDisplayedTopicProgress(topicId) >= 100
+  );
 }
 
 function isBatchComplete(level: CefrLevel, batchIndex: number): boolean {
@@ -166,20 +166,6 @@ export function canAccessGrammarTopicOrExam(topicId: string): boolean {
   }
 
   return canAccessGrammarTopic(topicId);
-}
-
-export function isGrammarLessonTimeComplete(topicId: string): boolean {
-  if (UNLOCK_ALL_CONTENT) {
-    return true;
-  }
-  const topic = getDashboardTopicById(topicId);
-  if (!topic || topic.isExam) {
-    return true;
-  }
-  return (
-    getTopicLessonViewRemainingMs(topicId) <= 0 ||
-    isLessonWaitWaivedByExam(topicId)
-  );
 }
 
 export function areGrammarTopicExercisesDone(topicId: string): boolean {

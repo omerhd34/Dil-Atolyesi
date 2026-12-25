@@ -1,15 +1,11 @@
-import { getListeningSectionById } from "@/lib/listeningContent";
-import { LISTENING_LESSON_TIME_MINUTES } from "@/lib/points/xpAmounts";
-import {
-  isSkillViewTimeComplete,
-  skillSectionPercent,
-} from "@/lib/skillSectionProgress";
 import type { ListeningLevel } from "@/data/listenings/types";
 import { awardPointsActivityAsync } from "@/lib/points/award";
 import { noteSkillSectionCompletion } from "@/lib/points/sectionStudyAward";
 
 const STORAGE_KEY = "eng_listening_progress_v1";
 const PASSED_EVENT = "listening-progress-changed";
+const LISTENING_AUDIO_SHARE = 50;
+const LISTENING_PRACTICE_SHARE = 50;
 
 export type ListeningProgressEntry = {
   listened?: boolean;
@@ -109,48 +105,14 @@ export function isListeningPracticeDone(sectionId: string): boolean {
   return readRaw()[sectionId]?.practiceDone === true;
 }
 
-export function isListeningViewTimeComplete(sectionId: string): boolean {
-  return isSkillViewTimeComplete(
-    `listening:${sectionId}`,
-    getListeningSectionById(sectionId)?.viewMinutes,
-    LISTENING_LESSON_TIME_MINUTES,
-  );
-}
-
 export function isListeningSectionComplete(sectionId: string): boolean {
+  return isListeningPracticeDone(sectionId) && isListeningListened(sectionId);
+}
+
+export function listeningSectionPercent(sectionId: string): number {
   return (
-    isListeningViewTimeComplete(sectionId) &&
-    isListeningPracticeDone(sectionId) &&
-    isListeningListened(sectionId)
-  );
-}
-
-/** Gerekli süre dolduğu an çağrılır; alıştırma önceden bittiyse bölümü tamamlar. */
-export function noteListeningViewTimeReached(sectionId: string): void {
-  const id = sectionId;
-  if (!isListeningPracticeDone(id)) {
-    return;
-  }
-  noteSkillSectionCompletion(
-    `listening:section:${id}`,
-    false,
-    isListeningSectionComplete(id),
-  );
-}
-
-export function listeningSectionPercent(
-  sectionId: string,
-  viewMinutes?: number,
-): number {
-  return skillSectionPercent(
-    viewMinutes === undefined
-      ? isListeningViewTimeComplete(sectionId)
-      : isSkillViewTimeComplete(
-          `listening:${sectionId}`,
-          viewMinutes,
-          LISTENING_LESSON_TIME_MINUTES,
-        ),
-    isListeningPracticeDone(sectionId),
+    (isListeningListened(sectionId) ? LISTENING_AUDIO_SHARE : 0) +
+    (isListeningPracticeDone(sectionId) ? LISTENING_PRACTICE_SHARE : 0)
   );
 }
 

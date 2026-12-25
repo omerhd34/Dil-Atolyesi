@@ -12,12 +12,11 @@ import {
   readWritingProgress,
   writingSectionPercent,
 } from "@/lib/writingProgressStorage";
-import { SKILL_VIEW_TIME_CHANGED_EVENT } from "@/lib/skillViewTimeStorage";
 
 export function useWritingSectionPercent(section: WritingSection): number {
   const compute = useCallback(
-    () => writingSectionPercent(section.id, section.viewMinutes),
-    [section.id, section.viewMinutes],
+    () => writingSectionPercent(section.id),
+    [section.id],
   );
 
   const [percent, setPercent] = useState(0);
@@ -30,10 +29,8 @@ export function useWritingSectionPercent(section: WritingSection): number {
     }
 
     window.addEventListener(WRITING_PROGRESS_EVENT, onChange);
-    window.addEventListener(SKILL_VIEW_TIME_CHANGED_EVENT, onChange);
     return () => {
       window.removeEventListener(WRITING_PROGRESS_EVENT, onChange);
-      window.removeEventListener(SKILL_VIEW_TIME_CHANGED_EVENT, onChange);
     };
   }, [compute]);
 
@@ -90,10 +87,8 @@ export function useWritingSectionStatus(sectionId: string) {
     }
 
     window.addEventListener(WRITING_PROGRESS_EVENT, onChange);
-    window.addEventListener(SKILL_VIEW_TIME_CHANGED_EVENT, onChange);
     return () => {
       window.removeEventListener(WRITING_PROGRESS_EVENT, onChange);
-      window.removeEventListener(SKILL_VIEW_TIME_CHANGED_EVENT, onChange);
     };
   }, [compute]);
 

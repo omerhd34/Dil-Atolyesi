@@ -200,7 +200,6 @@ export const a1SpeakingSections: SpeakingSection[] = [
     level: "A1",
     title: "Konuşma etkinliği",
     titleEn: "Speaking activity",
-    viewMinutes: 17,
     summary:
       "Plan an evening English speaking practice with a friend in a short chat.",
     summaryTr:

@@ -7,18 +7,7 @@ import { ListeningAudioView } from "@/components/features/listening/ListeningAud
 import { ListeningExercisesView } from "@/components/features/listening/ListeningExercisesView";
 import { useListeningSectionSpeak } from "@/hooks/useListeningSectionSpeak";
 import { useListeningSectionStatus } from "@/hooks/useListeningProgress";
-import {
-  LISTENING_LESSON_TIME_MINUTES,
-  LISTENING_PRACTICE_COMPLETE_XP,
-  resolveStudyMinutes,
-} from "@/lib/points/xpAmounts";
-import { useSkillViewCountdown } from "@/hooks/useSkillViewCountdown";
-import { toast } from "@/components/ui/toast";
-import { tryMarkListeningLevelPassed } from "@/lib/listeningAccess";
-import {
-  isListeningSectionComplete,
-  noteListeningViewTimeReached,
-} from "@/lib/listeningProgressStorage";
+import { LISTENING_PRACTICE_COMPLETE_XP } from "@/lib/points/xpAmounts";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import {
   LISTENING_SECTION_ANCHORS,
@@ -36,25 +25,6 @@ type ListeningSectionViewProps = {
 export function ListeningSectionView({ section }: ListeningSectionViewProps) {
   const t = useTranslations("Listening");
   const { listened, practiceDone } = useListeningSectionStatus(section.id);
-  const viewMinutes = resolveStudyMinutes(
-    section.viewMinutes,
-    LISTENING_LESSON_TIME_MINUTES,
-  );
-  const remainingTime = useSkillViewCountdown(
-    `listening:${section.id}`,
-    viewMinutes,
-    () => {
-      noteListeningViewTimeReached(section.id);
-      tryMarkListeningLevelPassed(section.level);
-      if (isListeningSectionComplete(section.id)) {
-        toast.add({
-          id: `listening-section-complete-${section.id}`,
-          type: "success",
-          title: t("sectionPassedTitle"),
-        });
-      }
-    },
-  );
   const tSkills = useTranslations("Skills");
   const speak = useListeningSectionSpeak(section);
   const [showTranscript, setShowTranscript] = useState(false);
@@ -86,12 +56,9 @@ export function ListeningSectionView({ section }: ListeningSectionViewProps) {
             title={t("studyRewardTitle")}
             body={t("studyRewardBody", {
               percent: EXAM_PASS_PERCENT,
-              time: remainingTime,
             })}
             doneTitle={t("studyRewardDoneTitle")}
             doneBody={t("studyRewardDoneBody")}
-            remainingTime={remainingTime}
-            remainingLabel={t("remainingTime", { time: remainingTime })}
             xpLabel={t("studyRewardXp", {
               count: LISTENING_PRACTICE_COMPLETE_XP,
             })}

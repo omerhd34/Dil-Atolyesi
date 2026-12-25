@@ -13,10 +13,7 @@ import { Button } from "@/components/ui/Button";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { CardFooter } from "@/components/ui/Card";
 import type { DashboardTopic } from "@/data/grammar/dashboardTopics";
-import {
-  useGrammarExercisesDone,
-  useGrammarLessonComplete,
-} from "@/hooks/useGrammarLessonComplete";
+import { useGrammarExercisesDone } from "@/hooks/useGrammarExercisesDone";
 import { useTopicProgress } from "@/hooks/useTopicProgress";
 import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
 import { EnglishUiHint } from "@/components/ui/EnglishUiHint";
@@ -50,9 +47,8 @@ export function TopicCard({ topic, index, locked = false }: TopicCardProps) {
   const titleEx = getDistinctSecondaryTitle(topic.titleEng, topic.titleEx);
   const tense = getTenseByTopicId(topic.id);
   const showTensesHubBadge = Boolean(tense) || isTensesHubTopic(topic.id);
-  const practiceLocked = useGrammarLessonComplete(topic.id) === false;
   const exercisesDone = useGrammarExercisesDone(topic.id);
-  const examLocked = practiceLocked || exercisesDone === false;
+  const examLocked = exercisesDone === false;
 
   return (
     <DashboardProgressCard
@@ -125,21 +121,14 @@ export function TopicCard({ topic, index, locked = false }: TopicCardProps) {
               </ButtonLink>
             </EnglishUiHint>
             <EnglishUiHint hint={t("exercisesHint")} wrapperClassName="w-full">
-              {practiceLocked ? (
-                <Button type="button" variant="outline" size="sm" disabled>
-                  <Lock className="text-current" aria-hidden />
-                  {<BoldMessageText text={t("exercises")} />}
-                </Button>
-              ) : (
-                <ButtonLink
-                  href={`/grammar/${topic.id}/exercises`}
-                  variant="outline"
-                  size="sm"
-                >
-                  <PencilLine className="text-current" aria-hidden />
-                  {<BoldMessageText text={t("exercises")} />}
-                </ButtonLink>
-              )}
+              <ButtonLink
+                href={`/grammar/${topic.id}/exercises`}
+                variant="outline"
+                size="sm"
+              >
+                <PencilLine className="text-current" aria-hidden />
+                {<BoldMessageText text={t("exercises")} />}
+              </ButtonLink>
             </EnglishUiHint>
             <EnglishUiHint hint={t("topicExamHint")} wrapperClassName="w-full">
               {examLocked ? (

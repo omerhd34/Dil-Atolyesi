@@ -15,7 +15,10 @@ import { getReadingSectionsByLevel } from "@/lib/readingContent";
 import { readingSectionPercent } from "@/lib/readingProgressStorage";
 import { getSpeakingSectionsByLevel } from "@/lib/speakingContent";
 import { speakingSectionPercent } from "@/lib/speakingProgressStorage";
-import { computeDisplayedTopicProgress } from "@/lib/topicCardProgress";
+import {
+  computeDisplayedTopicProgress,
+  hasTopicProgressWork,
+} from "@/lib/topicCardProgress";
 import {
   canAccessLevel,
   CEFR_LEVEL_ORDER,
@@ -65,7 +68,11 @@ function grammarPercents(
   passedExams: readonly CefrLevel[],
 ): number[] {
   const topicPercents = dashboardTopics
-    .filter((topic) => topic.level === level)
+    .filter(
+      (topic) =>
+        topic.level === level &&
+        (topic.isExam || hasTopicProgressWork(topic.id)),
+    )
     .map((topic) => {
       if (topic.isExam) {
         return isLevelExamPassed(level, passedExams)
@@ -93,19 +100,19 @@ function vocabularyPercents(
 
 function readingPercents(level: CefrLevel): number[] {
   return getReadingSectionsByLevel(level).map((section) =>
-    readingSectionPercent(section.id, section.viewMinutes),
+    readingSectionPercent(section.id),
   );
 }
 
 function listeningPercents(level: CefrLevel): number[] {
   return getListeningSectionsByLevel(level).map((section) =>
-    listeningSectionPercent(section.id, section.viewMinutes),
+    listeningSectionPercent(section.id),
   );
 }
 
 function writingPercents(level: CefrLevel): number[] {
   return getWritingSectionsByLevel(level).map((section) =>
-    writingSectionPercent(section.id, section.viewMinutes),
+    writingSectionPercent(section.id),
   );
 }
 
