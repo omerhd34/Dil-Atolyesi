@@ -130,10 +130,14 @@ export function parseContinueActivityFromPath(
     /^\/vocabulary\/([^/]+)\/([^/]+)\/([^/]+)(?:\/(\d+)(?:\/(exercises))?)?$/,
   );
   if (vocabularyCategoryMatch) {
-    const [, wordClassSegment, levelSegment, sectionSegment, group, exercises] =
+    const [, firstSegment, secondSegment, sectionSegment, group, exercises] =
       vocabularyCategoryMatch;
-    const wordClass = parseVocabularyWordClassParam(wordClassSegment);
-    const level = parseVocabularyLevelParam(levelSegment);
+    const level =
+      parseVocabularyLevelParam(firstSegment) ??
+      parseVocabularyLevelParam(secondSegment);
+    const wordClass =
+      parseVocabularyWordClassParam(secondSegment) ??
+      parseVocabularyWordClassParam(firstSegment);
     const category =
       wordClass && level
         ? findVocabularyCategoryBySlug(wordClass, level, sectionSegment)
