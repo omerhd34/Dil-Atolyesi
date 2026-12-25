@@ -1,5 +1,6 @@
 {
   "listen": "Dinle",
   "listenWord": "{word} kelimesini dinle",
+  "hintNoJeton": "İpucu için **{cost} Jeton** gerekiyor, hiç jetonun yok.",
   "hint": "İpucu"
 }

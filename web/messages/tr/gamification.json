@@ -1,4 +1,13 @@
 {
+  "gate": {
+    "cost": "Başlamak **{amount} güç** harcar.",
+    "requirement": "Başlamak için **{amount} güç** gerekli.",
+    "insufficient": "**{amount} güç** gerekli, sende **{current}** var.",
+    "tag": "{amount} güç gerekli",
+    "practiceTitle": "Alıştırmaya hazır mısın?",
+    "practiceBody": "Bu alıştırmada **{count}** soru var. Her cevap **1 güç** harcar.",
+    "practiceStart": "Alıştırmaya başla"
+  },
   "nrg": {
     "title": "Güç & Jeton Sistemi",
     "subtitle": "Aktifken güç biriktir, **Topla butonu** ile al; **1000 gücü** **Jeton**'a çevir.",
@@ -24,10 +33,10 @@
     "weeklyTop": "Haftalık ilk 5 sıralama",
     "weeklyRank": "Haftalık 5–10. sıralama",
     "nrg": "1000 Güç",
-    "note": "Jeton yalnız avatar alır; XP'ye ve sıralamaya etkisi yoktur.",
+    "note": "Jetonla avatar alır, sorularda ipucu açarsın (1 Jeton); XP'ye ve sıralamaya etkisi yoktur.",
     "details": "Ayrıntılar",
     "detailTitle": "Jeton ne işe yarar, nasıl kazanırım?",
-    "detailIntro": "Jetonlarla Dükkân'dan avatar ve Seri penceresinden **Seri Koruma** alırsın. XP'ye ve sıralamaya etkisi yoktur. Jetonu çalışarak kazanırsın:"
+    "detailIntro": "Jetonlarla Dükkân'dan avatar ve Seri penceresinden **Seri Koruma** alırsın; sorularda ipucu açmak **1 Jeton** harcar. XP'ye ve sıralamaya etkisi yoktur. Jetonu çalışarak kazanırsın:"
   },
   "dailyTasks": {
     "label": "Günlük görevler"

@@ -84,11 +84,11 @@
     },
     "nrg": {
       "question": "What is energy and how do I earn it?",
-      "answer": "**Energy** is what you spend when answering questions; each answer costs **1 energy**. A new account starts with **50 energy**. After **10 minutes** of activity in the app, you get **+100 energy** with **Collect**. The timer restarts after you collect; uncollected rewards do not add up. You can collect up to **100** times a day and hold up to **1000 energy**. Collecting while your storage is full does not add any energy."
+      "answer": "**Energy** is what you spend when answering questions; in lessons, skills and exams, each answer costs **1 energy**. Games charge energy at the start of a round: **15 energy**, or **20 energy** for the 60-second game. The short quiz that proves you know a word costs **5 energy**. To start an exercise or a topic exam you need as much energy as it has questions, and at least **100 energy** for a **proficiency exam**; this amount is not spent on entry, you only need to have it. The **placement test** needs no energy. A new account starts with **50 energy**. After **10 minutes** of activity in the app, you get **+100 energy** with **Collect**. The timer restarts after you collect; uncollected rewards do not add up. You can collect up to **100** times a day and hold up to **1000 energy**. Collecting while your storage is full does not add any energy."
     },
     "jeton": {
       "question": "What are tokens and how do I earn them?",
-      "answer": "**Tokens** are the workshop's reward currency. You convert **1000 energy** into **1 token** with **Get Token**. Streak rewards: **5 tokens** on day **7**, **10** on day **14**, **12** on day **21** and **18** on day **42**; after day **90**, **25 tokens** every **30** days. In the weekly **XP** ranking, **1st** place gets **15 tokens**, **2nd** gets **10**, **3rd** gets **5**, **4th** gets **4** and **5th–10th** get **2**. **Tokens** do not change your **XP** or your ranking score."
+      "answer": "**Tokens** are the workshop's reward currency. You convert **1000 energy** into **1 token** with **Get Token**. Streak rewards: **5 tokens** on day **7**, **10** on day **14**, **12** on day **21** and **18** on day **42**; after day **90**, **25 tokens** every **30** days. In the weekly **XP** ranking, **1st** place gets **15 tokens**, **2nd** gets **10**, **3rd** gets **5**, **4th** gets **4** and **5th–10th** get **2**. Opening a hint on a question costs **1 token**. **Tokens** do not change your **XP** or your ranking score."
     },
     "streak": {
       "question": "How do streaks work?",

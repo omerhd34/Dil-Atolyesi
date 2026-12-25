@@ -50,7 +50,7 @@
   "notifications": {
     "emailNotVerified": "E-posta adresi doğrulanmamış.",
     "emailDisabled": "E-posta bildirimi kapalı.",
-    "emailScheduledOnly": "Hatırlatma e-postaları yalnızca 13:00'te gönderilir."
+    "emailScheduledOnly": "Hatırlatma e-postaları yalnızca seçtiğin saatte gönderilir."
   },
   "vocabulary": {
     "categoryNotFound": "Kelime kategorisi bulunamadı.",
@@ -83,11 +83,33 @@
     "reminder": {
       "settingsHint": "Bildirim ayarlarını hesap ayarlarından kapatabilirsin.",
       "learnMissedDay": {
-        "subject": "{brand} — Bir gündür kelime seçilmedi.",
         "heading": "Bir gündür kelime seçilmedi.",
         "lead": "Yeni kelime seçmeden bir gün geçti. Çalışmaya devam etmek için kelime seç.",
         "eyebrow": "Öğrenme hatırlatması",
         "button": "Kelime seç"
+      },
+      "streakAtRisk": {
+        "heading": "{days} günlük serin tehlikede!",
+        "lead": "Bugün henüz çalışmadın. Serin bozulmasın diye Türkiye saatiyle gece yarısından önce kısa bir çalışma yap.",
+        "eyebrow": "Seri hatırlatması",
+        "button": "Çalışmaya başla"
+      },
+      "testReady": {
+        "heading": "Test zamanı!",
+        "lead": "Kelime defterinde {count} kelime alıştırmaya hazır. Kısa bir testle kendini dene.",
+        "eyebrow": "Test hatırlatması",
+        "button": "Alıştırma yap"
+      },
+      "studyBreak": {
+        "heading": "{days} gündür çalışmadın.",
+        "lead": "Kaldığın yerden devam et. Birkaç dakikalık kısa bir çalışma yeterli.",
+        "eyebrow": "Çalışma hatırlatması",
+        "button": "Devam et"
+      },
+      "combined": {
+        "heading": "Bugün için {count} hatırlatman var.",
+        "lead": "Açık olan hatırlatmaların aşağıda. İstediğinden başlayabilirsin.",
+        "eyebrow": "Günlük hatırlatma"
       }
     },
     "passwordReset": {

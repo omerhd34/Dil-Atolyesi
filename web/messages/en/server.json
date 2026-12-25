@@ -50,7 +50,7 @@
   "notifications": {
     "emailNotVerified": "The email address is not verified.",
     "emailDisabled": "Email notifications are turned off.",
-    "emailScheduledOnly": "Reminder emails are only sent at 13:00."
+    "emailScheduledOnly": "Reminder emails are only sent at the time you choose."
   },
   "vocabulary": {
     "categoryNotFound": "Vocabulary category not found.",
@@ -83,11 +83,33 @@
     "reminder": {
       "settingsHint": "You can turn off notifications in your account settings.",
       "learnMissedDay": {
-        "subject": "{brand} — No words chosen for a day.",
         "heading": "No words chosen for a day.",
         "lead": "A day has passed without choosing new words. Choose some words to keep studying.",
         "eyebrow": "Learning reminder",
         "button": "Choose words"
+      },
+      "streakAtRisk": {
+        "heading": "Your {days}-day streak is at risk!",
+        "lead": "You have not studied yet today. Do a short activity before midnight, Türkiye time, to keep your streak.",
+        "eyebrow": "Streak reminder",
+        "button": "Start studying"
+      },
+      "testReady": {
+        "heading": "Time for a test!",
+        "lead": "{count} words in your notebook are ready to practice. Try a short test.",
+        "eyebrow": "Test reminder",
+        "button": "Practice"
+      },
+      "studyBreak": {
+        "heading": "You have not studied for {days} days.",
+        "lead": "Pick up where you left off. A short session of a few minutes is enough.",
+        "eyebrow": "Study reminder",
+        "button": "Continue"
+      },
+      "combined": {
+        "heading": "You have {count} reminders for today.",
+        "lead": "Your reminders are below. Start with whichever you like.",
+        "eyebrow": "Daily reminder"
       }
     },
     "passwordReset": {

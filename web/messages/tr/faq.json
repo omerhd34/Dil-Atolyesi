@@ -84,11 +84,11 @@
     },
     "nrg": {
       "question": "Güç nedir ve nasıl kazanırım?",
-      "answer": "**Güç**, soru yanıtlarken harcadığın kaynaktır; her cevap **1 güç** gider. Yeni hesap **50 güç** ile açılır. Uygulamada aktifken **10 dakika** dolunca **Topla** ile **+100 güç** alırsın. Topladıktan sonra süre baştan sayılır; bekleyen hak birikmez. Günde en fazla **100** kez toplayabilir, en fazla **1000 güç** tutabilirsin. Depo doluyken toplama yeni güç eklemez."
+      "answer": "**Güç**, soru yanıtlarken harcadığın kaynaktır; ders, beceri ve sınav sorularında her cevap **1 güç** gider. Oyunlarda güç tur başında harcanır: **15 güç**, 60 saniyelik oyunda **20 güç**. Bildiğin bir kelimeyi kanıtladığın kısa test **5 güç** harcar. Alıştırmalara ve bölüm sınavlarına başlamak için soru sayısı kadar, **yeterlilik sınavı** için en az **100 güç** gerekir; bu miktar girişte harcanmaz, yalnızca hazır bulunmalıdır. **Seviye sınavı** güç istemez. Yeni hesap **50 güç** ile açılır. Uygulamada aktifken **10 dakika** dolunca **Topla** ile **+100 güç** alırsın. Topladıktan sonra süre baştan sayılır; bekleyen hak birikmez. Günde en fazla **100** kez toplayabilir, en fazla **1000 güç** tutabilirsin. Depo doluyken toplama yeni güç eklemez."
     },
     "jeton": {
       "question": "Jeton nedir ve nasıl kazanırım?",
-      "answer": "**Jeton**, atölyedeki ödül birimidir. **1000 gücü** **Jeton Al** ile **1 Jetona** çevirirsin. Seri ödülleri: **7.** günde **5**, **14.** günde **10**, **21.** günde **12**, **42.** günde **18 Jeton**; **90.** günden sonra her **30** günde **25 Jeton**. Haftalık **XP** sıralamasında **1.** sıra **15**, **2.** **10**, **3.** **5**, **4.** **4**, **5–10.** sıra **2 Jeton** alır. **Jeton**, **XP**’yi ve sıralamadaki puanını değiştirmez."
+      "answer": "**Jeton**, atölyedeki ödül birimidir. **1000 gücü** **Jeton Al** ile **1 Jetona** çevirirsin. Seri ödülleri: **7.** günde **5**, **14.** günde **10**, **21.** günde **12**, **42.** günde **18 Jeton**; **90.** günden sonra her **30** günde **25 Jeton**. Haftalık **XP** sıralamasında **1.** sıra **15**, **2.** **10**, **3.** **5**, **4.** **4**, **5–10.** sıra **2 Jeton** alır. Bir soruda ipucu açmak **1 Jeton** harcar. **Jeton**, **XP**’yi ve sıralamadaki puanını değiştirmez."
     },
     "streak": {
       "question": "Seri nasıl işler?",
