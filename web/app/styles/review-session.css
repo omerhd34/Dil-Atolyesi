@@ -1,0 +1,233 @@
+.review-hero {
+  --tone: #b45309;
+  --tone-light: #c2620c;
+  --tone-deep: #7c2d12;
+
+  padding-block: 1.25rem;
+}
+
+.review-hero .path-hero__mark {
+  right: 2rem;
+}
+
+.review-hero .path-hero__mark svg {
+  width: 11rem;
+  height: 11rem;
+}
+
+.review-hero__round {
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  color: #7c2d12;
+  font-size: 0.875rem;
+  font-weight: 700;
+  background: #fde68a;
+}
+
+.review-hero__topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem 0.5rem;
+  margin-top: 0.625rem;
+}
+
+.review-hero__topics li {
+  border-radius: 0.625rem;
+  padding: 0.25rem 0.625rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.35;
+  background: rgb(0 0 0 / 20%);
+}
+
+.review-stage {
+  --step-open: rgb(48 61 89 / 16%);
+  --step-current: #d97706;
+
+  display: flex;
+  min-height: 27rem;
+  flex-direction: column;
+}
+
+.dark .review-stage {
+  --step-open: rgb(255 255 255 / 16%);
+  --step-current: #fbbf24;
+}
+
+.review-stage__top {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.review-stage__track {
+  display: grid;
+  grid-template-columns: repeat(var(--steps), minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(2px, 0.4vw, 5px);
+  height: 1.25rem;
+}
+
+.review-stage__step {
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--step-open);
+}
+
+.review-stage__step[data-result="correct"] {
+  background: #10b981;
+}
+
+.review-stage__step[data-result="wrong"] {
+  background: #ef4444;
+}
+
+.review-stage__step[data-current="true"] {
+  height: 1.25rem;
+}
+
+.review-stage__step[data-current="true"][data-result="open"] {
+  background: var(--step-current);
+}
+
+.review-stage__form {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.review-stage__body {
+  display: grid;
+  width: 100%;
+  max-width: 48rem;
+  flex: 1;
+  align-content: center;
+  gap: 1.75rem;
+  margin-inline: auto;
+  padding-block: 2.5rem;
+}
+
+.review-stage .section-title {
+  font-size: clamp(1.375rem, 1.1rem + 1.1vw, 1.875rem);
+  line-height: 1.3;
+}
+
+.review-stage__answer {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.review-stage__listen {
+  display: grid;
+  width: 4rem;
+  height: 4rem;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 999px;
+  color: #fff;
+  background: #b45309;
+  box-shadow: inset 0 -4px 0 rgb(0 0 0 / 22%);
+  cursor: pointer;
+}
+
+.review-stage__listen:hover {
+  background: #92400e;
+}
+
+.review-stage__listen:focus-visible {
+  outline: 3px solid var(--step-current);
+  outline-offset: 3px;
+}
+
+.review-stage__input {
+  width: 100%;
+  min-width: 0;
+  height: 4rem;
+  border: 2px solid var(--brand-400);
+  border-radius: 1rem;
+  padding-inline: 1.25rem;
+  color: var(--foreground);
+  font-size: 1.25rem;
+  font-weight: 500;
+  background: #fff;
+  outline: none;
+}
+
+.dark .review-stage__input {
+  background: var(--background);
+}
+
+.review-stage__input::placeholder {
+  color: var(--muted-foreground);
+  font-weight: 400;
+}
+
+.review-stage__input:focus {
+  border-color: #0284c7;
+  box-shadow: 0 0 0 4px rgb(2 132 199 / 20%);
+}
+
+.review-stage__input[data-result="correct"] {
+  border-color: #10b981;
+}
+
+.review-stage__input[data-result="wrong"] {
+  border-color: #ef4444;
+}
+
+.review-stage__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.review-stage__primary {
+  min-width: 11rem;
+}
+
+@media (width < 640px) {
+  .review-hero .path-hero__coin {
+    align-self: flex-start;
+  }
+
+  .review-hero .path-hero__mark {
+    right: -3rem;
+  }
+
+  .review-stage {
+    min-height: 24rem;
+  }
+
+  .review-stage__body {
+    gap: 1.25rem;
+    padding-block: 1.75rem;
+  }
+
+  .review-stage__answer {
+    gap: 0.75rem;
+  }
+
+  .review-stage__listen,
+  .review-stage__input {
+    height: 3.5rem;
+  }
+
+  .review-stage__listen {
+    width: 3.5rem;
+  }
+
+  .review-stage__footer {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .review-stage__step {
+    transition:
+      height 0.25s ease-out,
+      background-color 0.25s ease-out;
+  }
+}

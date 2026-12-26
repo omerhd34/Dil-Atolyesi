@@ -61,7 +61,7 @@ export default async function CombinedExercisePage({ params }: PageProps) {
   }
 
   return (
-    <div className="mx-auto w-full max-w-7xl space-y-8 px-4 pt-0 pb-4 sm:px-6 sm:pb-6 lg:px-8 lg:pb-8">
+    <div className="mx-auto w-full max-w-7xl space-y-5 px-4 pt-0 pb-4 sm:px-6 sm:pb-6 lg:px-8 lg:pb-8">
       <CombinedExerciseAccessGate
         combinedId={combined.id}
         level={combined.level}

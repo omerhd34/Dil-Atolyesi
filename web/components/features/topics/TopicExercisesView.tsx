@@ -30,9 +30,7 @@ import type {
 } from "@/data/grammar/types";
 import { examPassCopy } from "@/lib/examPassThreshold";
 import { getGrammarTopicXp } from "@/lib/points/grammarXp";
-import {
-  VOCABULARY_EXERCISE_XP_BY_TYPE,
-} from "@/lib/points/xpAmounts";
+import { VOCABULARY_EXERCISE_XP_BY_TYPE } from "@/lib/points/xpAmounts";
 import { didPassExamScore, markLevelExamPassed } from "@/lib/levelExamStorage";
 import {
   LEVEL_EXAM_PROGRESS_EVENT,
@@ -58,6 +56,7 @@ import {
   getCompletedTopicExerciseTypes,
   unmarkTopicExerciseTypeCompleted,
 } from "@/lib/topicProgressStorage";
+import { useEarnedXp } from "@/hooks/useEarnedXp";
 import type { ExerciseOnComplete } from "@/hooks/useExerciseCompletionPoints";
 import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
 import {
@@ -83,9 +82,7 @@ import {
 } from "@/lib/exerciseTypeProgress";
 import { toTopicTestExercises } from "@/lib/topicExam";
 import { useNrgGate } from "@/hooks/useNrgGate";
-import {
-  NRG_SPEND_COSTS,
-} from "@/lib/gamification/rules";
+import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
 import { trySpendNrg } from "@/store/nrgStore";
 import {
   NrgSession,
@@ -271,6 +268,10 @@ export function TopicExercisesView({
       ),
     [exercises],
   );
+  const onlyMixed =
+    practiceMixed &&
+    mixedPracticeExercises.length > 0 &&
+    matchingPracticeExercises.length === 0;
   const mixedSessionKey =
     selectionKey && practiceMixed
       ? `${selectionKey}:${PRACTICE_MIXED_SESSION_SUFFIX}`
@@ -347,6 +348,16 @@ export function TopicExercisesView({
       (vocabularyCategoryId ? VOCABULARY_EXERCISE_XP_BY_TYPE : undefined)
     );
   }, [topicId, vocabularyCategoryId, xpByType]);
+  const earnedXpByType = useEarnedXp(
+    isExam
+      ? null
+      : topicId
+        ? `grammar:exercise-type:${topicId}`
+        : vocabularyCategoryId
+          ? `vocab:exercise-type:${vocabularyCategoryId}`
+          : null,
+    selectedType === null,
+  );
 
   useEffect(() => {
     if (vocabularyCategoryId !== null) {
@@ -421,6 +432,28 @@ export function TopicExercisesView({
     }
     restoredTopicRef.current = selectionKey;
 
+    if (onlyMixed && mixedSessionKey) {
+      const session = readLinearSession(mixedSessionKey);
+      const order = readLinearSessionOrder(mixedSessionKey);
+      if (
+        order?.length !== mixedPracticeExercises.length &&
+        (!session || linearSessionProgressPercent(session) === 0)
+      ) {
+        writeLinearSessionOrder(
+          mixedSessionKey,
+          createShuffledExerciseOrder(
+            mixedPracticeExercises,
+            crypto.randomUUID(),
+          ),
+        );
+        setSessionNonce((value) => value + 1);
+        setDraftVersion((value) => value + 1);
+      }
+      setSelectedType("mixed");
+      setSessionReady(true);
+      return;
+    }
+
     const saved = readSelectedExerciseType(selectionKey);
     if (practiceMixed) {
       const allowed = new Set<ExerciseType>(["mixed", "matching"]);
@@ -432,7 +465,15 @@ export function TopicExercisesView({
     const available = new Set<ExerciseType>(exercises.map((item) => item.type));
     setSelectedType(saved && available.has(saved) ? saved : null);
     setSessionReady(true);
-  }, [exercises, isExam, practiceMixed, selectionKey]);
+  }, [
+    exercises,
+    isExam,
+    mixedPracticeExercises,
+    mixedSessionKey,
+    onlyMixed,
+    practiceMixed,
+    selectionKey,
+  ]);
 
   useEffect(() => {
     if (!sessionReady || isExam || !selectionKey) {
@@ -1342,6 +1383,7 @@ export function TopicExercisesView({
           onSelect={selectExercise}
           typeDescOverrides={typeDescOverrides}
           xpByType={exerciseXpByType}
+          earnedXpByType={earnedXpByType}
         />
       );
     }
@@ -1358,15 +1400,17 @@ export function TopicExercisesView({
 
     return (
       <div className="space-y-4">
-        <Button
-          type="button"
-          variant="outline"
-          size="sm"
-          onClick={backToExerciseTypePicker}
-        >
-          <ArrowLeft className="size-4" aria-hidden />
-          {<BoldMessageText text={t("backToTypes")} />}
-        </Button>
+        {onlyMixed ? null : (
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            onClick={backToExerciseTypePicker}
+          >
+            <ArrowLeft className="size-4" aria-hidden />
+            {<BoldMessageText text={t("backToTypes")} />}
+          </Button>
+        )}
 
         {selectedType === "mixed" && mixedPracticeExercises.length > 0 ? (
           <>
@@ -1388,6 +1432,7 @@ export function TopicExercisesView({
               onComplete={handleMixedPracticeComplete}
               onRestart={handleMixedPracticeRestart}
               pointsScope={exercisePointsScope}
+              review={mixedPractice === true}
             />
           </>
         ) : null}
@@ -1451,6 +1496,7 @@ export function TopicExercisesView({
         onSelect={selectExercise}
         typeDescOverrides={typeDescOverrides}
         xpByType={exerciseXpByType}
+        earnedXpByType={earnedXpByType}
       />
     );
   }

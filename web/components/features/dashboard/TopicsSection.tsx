@@ -80,7 +80,8 @@ export function TopicsSection({ activeLevel }: TopicsSectionProps) {
         description={
           levelOpen
             ? t("grammarLevelIntro", {
-                nrg: NRG_SPEND_COSTS.skillSection,
+                nrg: NRG_SPEND_COSTS.grammarTopic,
+                exerciseNrg: NRG_SPEND_COSTS.exercise,
                 examNrg: NRG_SPEND_COSTS.topicExam,
                 xp: GRAMMAR_TOPIC_XP,
               })

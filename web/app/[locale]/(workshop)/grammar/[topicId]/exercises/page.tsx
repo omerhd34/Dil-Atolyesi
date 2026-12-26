@@ -5,6 +5,7 @@ import { cookies } from "next/headers";
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { TopicContentMissing } from "@/components/features/topics/TopicContentMissing";
+import { NrgSession } from "@/components/features/nrg/NrgSession";
 import { TopicExercisesView } from "@/components/features/topics/TopicExercisesView";
 import { TopicGrammarAccessGate } from "@/components/features/topics/TopicGrammarAccessGate";
 import { TopicLevelLocked } from "@/components/features/topics/TopicLevelLocked";
@@ -91,12 +92,14 @@ export default async function TopicExercisesPage({ params }: PageProps) {
             topicId={topic.id}
             level={topic.level}
           >
-            <TopicExercisesView
-              topicId={topic.id}
-              exercises={getTopicPracticeExercises(content)}
-              isExam={Boolean(topic.isExam)}
-              level={topic.level}
-            />
+            <NrgSession kind="exercise">
+              <TopicExercisesView
+                topicId={topic.id}
+                exercises={getTopicPracticeExercises(content)}
+                isExam={Boolean(topic.isExam)}
+                level={topic.level}
+              />
+            </NrgSession>
           </GrammarEntryGate>
         </TopicGrammarAccessGate>
       ) : (

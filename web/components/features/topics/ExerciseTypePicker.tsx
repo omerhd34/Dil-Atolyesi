@@ -30,6 +30,7 @@ type ExerciseTypePickerProps = {
   subtitle?: string;
   typeDescOverrides?: Partial<Record<ExerciseType, string>>;
   xpByType?: Partial<Record<ExerciseType, number>>;
+  earnedXpByType?: Partial<Record<ExerciseType, number>>;
   nrgByType?: Partial<Record<ExerciseType, number>>;
 };
 
@@ -107,6 +108,7 @@ export function ExerciseTypePicker({
   subtitle,
   typeDescOverrides,
   xpByType,
+  earnedXpByType,
   nrgByType,
 }: ExerciseTypePickerProps) {
   const t = useTranslations("Topic");
@@ -143,7 +145,8 @@ export function ExerciseTypePicker({
             ),
           );
           const done = percent >= completeAt;
-          const xp = xpByType?.[type];
+          const earnedXp = earnedXpByType?.[type];
+          const xp = earnedXp ?? xpByType?.[type];
 
           return (
             <li key={type}>
@@ -201,28 +204,37 @@ export function ExerciseTypePicker({
                       : (typeDescOverrides?.[type] ?? t(descKey))}
                   </span>
                 </span>
-                <NrgAmountTag amount={nrgByType?.[type]} />
                 <span className="mt-auto flex w-full items-center justify-between gap-3 pt-1">
-                  <span className="text-xs text-brand-500 dark:text-brand-500">
-                    {countLabel}
-                  </span>
-                  {xp !== undefined ? (
-                    <span
-                      className={cn(
-                        "inline-flex shrink-0 items-center gap-1 text-xs font-semibold tabular-nums",
-                        done
-                          ? "text-emerald-700 dark:text-emerald-300"
-                          : "text-sky-700 dark:text-sky-300",
-                      )}
-                    >
-                      <Sparkles className="size-3.5" aria-hidden />
-                      {
-                        <BoldMessageText
-                          text={t("typeXpReward", { count: xp })}
-                        />
-                      }
+                  <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                    <NrgAmountTag amount={nrgByType?.[type]} />
+                    <span className="text-xs text-brand-500 dark:text-brand-500">
+                      {countLabel}
                     </span>
-                  ) : null}
+                  </span>
+                  <span className="flex flex-wrap items-center justify-end gap-x-3 gap-y-1">
+                    {xp !== undefined ? (
+                      <span
+                        className={cn(
+                          "inline-flex shrink-0 items-center gap-1 text-xs font-semibold tabular-nums",
+                          done || earnedXp !== undefined
+                            ? "text-emerald-700 dark:text-emerald-300"
+                            : "text-sky-700 dark:text-sky-300",
+                        )}
+                      >
+                        <Sparkles className="size-3.5" aria-hidden />
+                        {
+                          <BoldMessageText
+                            text={t(
+                              earnedXp === undefined
+                                ? "typeXpReward"
+                                : "typeXpEarned",
+                              { count: xp },
+                            )}
+                          />
+                        }
+                      </span>
+                    ) : null}
+                  </span>
                 </span>
               </Button>
             </li>

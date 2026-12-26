@@ -1,6 +1,6 @@
 "use client";
 
-import { ListChecks, RotateCcw } from "lucide-react";
+import { ListChecks, RotateCcw, Volume2 } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useRef, type FormEvent } from "react";
 import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseCheckButton";
@@ -15,6 +15,7 @@ import {
 import { ExercisePercentBadge } from "@/components/features/topics/ExercisePercentBadge";
 import { ExerciseResultDialog } from "@/components/features/topics/ExerciseResultDialog";
 import { ExerciseStepNav } from "@/components/features/topics/ExerciseStepNav";
+import { ReviewQuestionStage } from "@/components/features/topics/ReviewQuestionStage";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import type {
@@ -81,6 +82,7 @@ type TopicMixedTestExercisesProps = {
   showHint?: boolean;
   liveProgressPercent?: boolean;
   pointsScope?: ExercisePointsScope;
+  review?: boolean;
 };
 
 function createMixedSlot(): MixedSlot {
@@ -198,6 +200,7 @@ export function TopicMixedTestExercises({
   showHint = false,
   liveProgressPercent = true,
   pointsScope,
+  review = false,
 }: TopicMixedTestExercisesProps) {
   const t = useTranslations("Topic");
   const startOver = useNrgStartOver();
@@ -345,6 +348,38 @@ export function TopicMixedTestExercises({
     handleAdvance(() => undefined);
   }
 
+  function handleRestart() {
+    if (onRestart?.() === false) {
+      return;
+    }
+    resetSession();
+  }
+
+  const answerResult = !current.checked
+    ? "open"
+    : isCorrect
+      ? "correct"
+      : "wrong";
+  const reviewStage = {
+    results: exercises.map((item, itemIndex) => {
+      const slot = slots[itemIndex];
+      if (!slot?.checked) {
+        return "open" as const;
+      }
+      return isSlotCorrect(item, slot)
+        ? ("correct" as const)
+        : ("wrong" as const);
+    }),
+    index,
+    checked: current.checked,
+    canGoPrevious,
+    canGoNext,
+    nextLabel: continueLabel,
+    onPrevious: handlePrevious,
+    onNext: handleNext,
+    onRestart: canRestart ? handleRestart : undefined,
+  };
+
   if (exercise.type === "matching") {
     const listeningQuestion = toListeningQuestion(exercise, showHint);
     const matchingInitialSession = matchingSessionFromSlot(current);
@@ -470,6 +505,80 @@ export function TopicMixedTestExercises({
       setResultOpen(true);
     }
 
+    function handleListeningChange(next: string) {
+      const canRetry = canListeningDictationRetryEdit(
+        listeningAttempts,
+        current.checked,
+        listeningAnswerCorrect,
+      );
+      updateCurrent({
+        answer: next,
+        ...(canRetry ? { checked: false } : {}),
+      });
+    }
+
+    if (review) {
+      return (
+        <>
+          <ReviewQuestionStage
+            {...reviewStage}
+            prompt={listeningExercise.prompt}
+            promptId={listeningPromptId}
+            canCheck={current.answer.trim() !== ""}
+            onCheck={handleListeningCheck}
+            notice={
+              listeningAttempts > 0 && !listeningAnswerCorrect ? (
+                <p className="text-base font-medium text-red-700 dark:text-red-300">
+                  <BoldMessageText
+                    text={
+                      listeningAttemptsLeft > 0
+                        ? t("listeningDictationAttemptsLeft", {
+                            remaining: listeningAttemptsLeft,
+                          })
+                        : t("listeningDictationNoAttemptsLeft")
+                    }
+                  />
+                </p>
+              ) : null
+            }
+          >
+            <div className="review-stage__answer">
+              <button
+                type="button"
+                className="review-stage__listen"
+                aria-label={t("reviewListen")}
+                onClick={() => speakText(listeningExercise.speakText)}
+              >
+                <Volume2 className="size-7" aria-hidden />
+              </button>
+              <input
+                type="text"
+                value={current.answer}
+                disabled={listeningLocked}
+                onChange={(event) => handleListeningChange(event.target.value)}
+                placeholder={t("listeningWritePlaceholder")}
+                aria-label={t("listeningWriteAria")}
+                autoComplete="off"
+                autoCapitalize="none"
+                spellCheck={false}
+                data-result={answerResult}
+                className="review-stage__input"
+              />
+            </div>
+          </ReviewQuestionStage>
+
+          <ExerciseResultDialog
+            open={resultOpen && current.checked}
+            variant={isCorrect ? "correct" : "incorrect"}
+            explanation={listeningExercise.explanation}
+            onOpenChange={setResultOpen}
+            onContinue={handleNext}
+            continueLabel={continueLabel}
+          />
+        </>
+      );
+    }
+
     return (
       <div className="mx-auto max-w-2xl space-y-4">
         <div className="flex items-center justify-between gap-3">
@@ -547,18 +656,7 @@ export function TopicMixedTestExercises({
                 type="text"
                 value={current.answer}
                 disabled={listeningLocked}
-                onChange={(event) => {
-                  const next = event.target.value;
-                  const canRetry = canListeningDictationRetryEdit(
-                    listeningAttempts,
-                    current.checked,
-                    listeningAnswerCorrect,
-                  );
-                  updateCurrent({
-                    answer: next,
-                    ...(canRetry ? { checked: false } : {}),
-                  });
-                }}
+                onChange={(event) => handleListeningChange(event.target.value)}
                 placeholder={t("listeningWritePlaceholder")}
                 autoComplete="off"
                 spellCheck={false}
@@ -676,6 +774,67 @@ export function TopicMixedTestExercises({
     : exercise.type === "fill_blank"
       ? fillBlankSpeakText(exercise)
       : null;
+
+  if (review) {
+    return (
+      <>
+        <ReviewQuestionStage
+          {...reviewStage}
+          prompt={exercise.prompt}
+          promptId={promptId}
+          hint={exercise.hint}
+          showHint={showHint}
+          actions={
+            current.checked && listenWord ? (
+              <ExerciseListenWordButton text={listenWord} />
+            ) : null
+          }
+          instant={isChoiceExercise(exercise)}
+          canCheck={canSubmitCheck()}
+          onCheck={handleCheck}
+        >
+          {isChoiceExercise(exercise) ? (
+            <InstantMultipleChoiceOptions
+              options={exercise.options}
+              correctIndex={exercise.correctIndex}
+              selected={current.selected}
+              revealed={current.checked}
+              onSelect={handleOptionSelect}
+              labelledBy={promptId}
+              optionsAriaLabel={t("optionsAria")}
+              appearance="card"
+              className="grid-cols-1 sm:grid-cols-2"
+            />
+          ) : (
+            <input
+              type="text"
+              value={current.answer}
+              disabled={current.checked}
+              onChange={(event) =>
+                updateCurrent({ answer: event.target.value })
+              }
+              placeholder={t("answerPlaceholder")}
+              aria-labelledby={promptId}
+              autoComplete="off"
+              autoCapitalize="none"
+              spellCheck={false}
+              data-result={answerResult}
+              className="review-stage__input"
+            />
+          )}
+        </ReviewQuestionStage>
+
+        <ExerciseResultDialog
+          open={resultOpen && current.checked}
+          variant={isCorrect ? "correct" : "incorrect"}
+          explanation={exercise.explanation}
+          onOpenChange={setResultOpen}
+          onContinue={handleNext}
+          continueLabel={continueLabel}
+        />
+      </>
+    );
+  }
 
   return (
     <div

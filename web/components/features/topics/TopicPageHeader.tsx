@@ -99,7 +99,7 @@ export function TopicPageHeader({
             <ArrowUpLeft className="size-4" aria-hidden />
             {<BoldMessageText text={t("backToTopics")} />}
           </ButtonLink>
-          {previousTopic && previousTopicHref ? (
+          {!isExam && previousTopic && previousTopicHref ? (
             <SectionEntryButton
               entry={grammarTopicEntry(previousTopic.id)}
               href={previousTopicHref}

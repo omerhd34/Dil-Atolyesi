@@ -42,6 +42,8 @@ import { examPassCopy } from "@/lib/examPassThreshold";
 import { getGrammarTopicXp } from "@/lib/points/grammarXp";
 import { GRAMMAR_LEVEL_EXAM_XP } from "@/lib/points/xpAmounts";
 import { NrgAmountTag } from "@/components/features/nrg/NrgAmountTag";
+import { cn } from "@/lib/utils";
+import { useEarnedXp } from "@/hooks/useEarnedXp";
 import { useNrgGate } from "@/hooks/useNrgGate";
 import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
 import { trySpendNrg } from "@/store/nrgStore";
@@ -165,6 +167,10 @@ export function TopicExamView({
   ]);
   const [ready, setReady] = useState(false);
   const [testStarted, setTestStarted] = useState(false);
+  const earnedXp = useEarnedXp(
+    isLevelExamTopicId(topicId) ? "grammar:level-exam" : "grammar:topic-exam",
+    !testStarted,
+  )?.[topicId];
   const [examPaid, setExamPaid] = useState(false);
   const [draft, setDraft] = useState<TopicExamDraft>(emptyTopicExamDraft());
   const [examPointsEarned, setExamPointsEarned] = useState<number | null>(null);
@@ -889,9 +895,23 @@ export function TopicExamView({
             />
           }
         </p>
-        <span className="absolute right-5 bottom-5 inline-flex items-center gap-1 text-xs font-semibold text-sky-700 tabular-nums sm:right-6 sm:bottom-6 dark:text-sky-300">
+        <span
+          className={cn(
+            "absolute right-5 bottom-5 inline-flex items-center gap-1 text-xs font-semibold tabular-nums sm:right-6 sm:bottom-6",
+            earnedXp === undefined
+              ? "text-sky-700 dark:text-sky-300"
+              : "text-emerald-700 dark:text-emerald-300",
+          )}
+        >
           <Sparkles className="size-3.5" aria-hidden />
-          {<BoldMessageText text={t("typeXpReward", { count: examXp })} />}
+          {
+            <BoldMessageText
+              text={t(
+                earnedXp === undefined ? "typeXpReward" : "typeXpEarned",
+                { count: earnedXp ?? examXp },
+              )}
+            />
+          }
         </span>
         {sessionInProgress ? null : (
           <span className="absolute bottom-5 left-5 inline-flex sm:bottom-6 sm:left-6">

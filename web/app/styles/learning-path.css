@@ -415,16 +415,31 @@ a.path-card:focus-visible {
 
 .path-node__progress {
   position: absolute;
-  inset: -7px -7px -12px;
-  border-radius: 999px;
-  padding: 4px;
+  inset: -9px;
+  border-radius: 50%;
   background: conic-gradient(
     var(--tone) calc(var(--progress) * 1%),
     var(--path-road-edge) 0
   );
-  mask:
-    linear-gradient(#000 0 0) content-box exclude,
-    linear-gradient(#000 0 0);
+  mask: radial-gradient(
+    closest-side,
+    transparent calc(100% - 5.5px),
+    #000 calc(100% - 5px)
+  );
+}
+
+.path-node__progress + .path-node__coin {
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 45%),
+    0 0 0 1px var(--path-road-edge),
+    0 2px 4px rgb(17 21 34 / 14%);
+}
+
+.dark .path-node__progress + .path-node__coin {
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 12%),
+    0 0 0 1px var(--path-road-edge),
+    0 2px 4px rgb(0 0 0 / 40%);
 }
 
 .path-node__check {
@@ -450,6 +465,10 @@ a.path-card:focus-visible {
   outline-offset: 5px;
 }
 
+.path-node:focus-visible .path-node__progress + .path-node__coin {
+  outline-offset: 11px;
+}
+
 @media (hover: hover) {
   .path-node:hover .path-node__label-title {
     color: var(--tone-ink);
@@ -470,6 +489,15 @@ a.path-card:focus-visible {
       inset 0 1px 0 rgb(255 255 255 / 25%),
       0 1px 0 var(--node-edge),
       0 6px 12px -6px rgb(17 21 34 / 35%);
+  }
+
+  .path-node:not(.path-node--static):active
+    .path-node__progress
+    + .path-node__coin {
+    transform: scale(0.95);
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 25%),
+      0 0 0 1px var(--path-road-edge);
   }
 }
 
