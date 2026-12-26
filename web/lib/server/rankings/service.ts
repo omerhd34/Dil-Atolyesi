@@ -54,14 +54,14 @@ async function loadTotalPointsByUser(
   return new Map(grouped.map((row) => [row.userId, row._sum.amount ?? 0]));
 }
 
-async function scoreMapGeneral(
-  period: RankingPeriodId,
+async function loadScores(
+  since?: Date,
+  until?: Date,
 ): Promise<Map<string, number>> {
   const prisma = await getPrisma();
-  const since = periodPointsSince(period);
   const grouped = await prisma.pointsEvent.groupBy({
     by: ["userId"],
-    ...(since ? { where: { createdAt: { gte: since } } } : {}),
+    where: { createdAt: { gte: since, lt: until } },
     _sum: { amount: true },
   });
   const scores = new Map<string, number>();
@@ -94,6 +94,16 @@ function sortScores(scores: Map<string, number>): Array<[string, number]> {
   return [...scores.entries()]
     .filter(([, score]) => score > 0)
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+}
+
+export async function getTopRankedUserIds(
+  since: Date,
+  until: Date,
+  limit: number,
+): Promise<string[]> {
+  return sortScores(await loadScores(since, until))
+    .slice(0, limit)
+    .map(([userId]) => userId);
 }
 
 function resolveMeRank(
@@ -164,7 +174,7 @@ export async function getRankingsForUser(
 ): Promise<RankingsPayload> {
   const prisma = await getPrisma();
 
-  const scores = await scoreMapGeneral(period);
+  const scores = await loadScores(periodPointsSince(period));
 
   const sorted = sortScores(scores);
   const totalPlayers = sorted.length;
