@@ -114,10 +114,10 @@ export const readingVerifyByLevel = buildMcByLevel({
     ),
     mc(
       "rv-a1-11",
-      "**Şahin opens his café at seven in the morning and makes fresh coffee for customers.**",
+      "**Şahin opens his cafe at seven in the morning and makes fresh coffee for customers.**",
       [
-        "Şahin opens the café at seven and makes coffee.",
-        "The café opens at midnight.",
+        "Şahin opens the cafe at seven and makes coffee.",
+        "The cafe opens at midnight.",
         "Şahin sells only sandwiches.",
         "Şahin never works in the morning.",
       ],
@@ -1278,7 +1278,7 @@ export const readingVerifyByLevel = buildMcByLevel({
         "Ömer upgraded his home network router over the weekend for better internet speed.",
         "Ömer bought a new computer.",
         "Ömer's internet connection remained broken.",
-        "Ömer worked from a public café.",
+        "Ömer worked from a public cafe.",
       ],
       0,
     ),

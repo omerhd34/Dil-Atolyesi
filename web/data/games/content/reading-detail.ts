@@ -70,7 +70,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a1-11",
-      "**Şahin opens the small café at seven in the morning. Şahin makes fresh coffee and sells sandwiches to hungry customers.**\n\nŞahin kafeyi saat kaçta açar?",
+      "**Şahin opens the small cafe at seven in the morning. Şahin makes fresh coffee and sells sandwiches to hungry customers.**\n\nŞahin kafeyi saat kaçta açar?",
       ["At seven", "At nine", "At noon", "At six"],
       0,
     ),
@@ -367,7 +367,7 @@ export const readingDetailByLevel = buildMcByLevel({
     mc(
       "rd-a2-5",
       "**Ömer works from home on Wednesdays. Ömer saves time on travel and eats lunch with his family instead of in a busy office canteen.**\n\nÖmer çarşambaları nereden çalışır?",
-      ["From home", "From a café", "From the airport", "From hospital"],
+      ["From home", "From a cafe", "From the airport", "From hospital"],
       0,
     ),
     mc(
@@ -383,7 +383,7 @@ export const readingDetailByLevel = buildMcByLevel({
     ),
     mc(
       "rd-a2-7",
-      "**Şahin and his friends rented bicycles last Sunday and rode along the river for three hours. They stopped at a small café for ice cream.**\n\nŞahin ve arkadaşları ne kiraladı?",
+      "**Şahin and his friends rented bicycles last Sunday and rode along the river for three hours. They stopped at a small cafe for ice cream.**\n\nŞahin ve arkadaşları ne kiraladı?",
       ["Bicycles", "Cars", "Boats", "Skis"],
       0,
     ),

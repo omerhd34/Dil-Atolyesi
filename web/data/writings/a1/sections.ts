@@ -16,7 +16,7 @@ export const a1WritingSections: WritingSection[] = [
       already: "zaten",
       as: "olarak, kadar",
       bad: "kötü",
-      café: "kafe",
+      cafe: "kafe",
       can: "-ebilmek",
       car: "araba",
       course: "tabii ki",
@@ -81,7 +81,7 @@ export const a1WritingSections: WritingSection[] = [
           id: "m4",
           sender: "me",
           time: "16:08",
-          text: "It's OK, don't worry. I'm in the café already so it's fine.",
+          text: "It's OK, don't worry. I'm in the cafe already so it's fine.",
           textTr: "Tamam, merak etme. Zaten kafedeyim, sorun yok.",
         },
         {

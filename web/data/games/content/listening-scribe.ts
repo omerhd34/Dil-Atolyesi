@@ -222,7 +222,7 @@ export const listeningScribeByLevel = fillGameLevels<GameListeningScribeRound>({
     },
     {
       id: "lscr-a2-32",
-      speakText: "Friends are going to meet at the café tonight.",
+      speakText: "Friends are going to meet at the cafe tonight.",
       hint: "Arkadaşlarin bu akşam kafede buluşma planını belirten cümle.",
     },
     {

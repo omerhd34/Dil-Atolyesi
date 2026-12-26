@@ -26,12 +26,12 @@ export const readingPlacementQuestions: readonly PlacementMultipleChoiceQuestion
     readingChoice(
       "r45",
       "A2",
-      "Ömer arranged to meet his cousin at the station at six. His train was delayed, and by the time he arrived it was almost seven. His cousin had waited for a while and then gone to a café nearby to keep warm.",
+      "Ömer arranged to meet his cousin at the station at six. His train was delayed, and by the time he arrived it was almost seven. His cousin had waited for a while and then gone to a cafe nearby to keep warm.",
       "Where was Ömer's cousin by the time he arrived?",
       [
         "Still waiting at the station",
         "At the station at six",
-        "In a café nearby",
+        "In a cafe nearby",
         "On the delayed train",
       ],
       2,
