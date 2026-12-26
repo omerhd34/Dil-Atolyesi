@@ -2,10 +2,8 @@
 
 import { create } from "zustand";
 import { apiRequest } from "@/lib/apiClient";
-import {
-  NRG_SPEND_COSTS,
-  type NrgSpendKind,
-} from "@/lib/gamification/rules";
+import { NRG_SPEND_COSTS, type NrgSpendKind } from "@/lib/gamification/rules";
+import { sectionUnlockSpendKind } from "@/lib/sectionEntry/scopes";
 import { useAuthStore } from "@/store/authStore";
 
 export type GamificationState = {
@@ -199,7 +197,11 @@ export const useNrgStore = create<NrgStoreState>((set, get) => ({
 
   payUnlock: async (section) =>
     authToken()
-      ? pay("/gamification/unlocks", { section }, "skillSection")
+      ? pay(
+          "/gamification/unlocks",
+          { section },
+          sectionUnlockSpendKind(section),
+        )
       : "error",
 
   clear: () => {

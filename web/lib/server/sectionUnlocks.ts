@@ -1,4 +1,5 @@
 import "server-only";
+import { sectionUnlockSpendKind } from "@/lib/sectionEntry/scopes";
 import { spendNrgOnce } from "@/lib/server/gamification";
 import { getPrisma } from "@/lib/server/prisma";
 import type { ProgressResetScope } from "@/validators/progress.schema";
@@ -14,7 +15,7 @@ export async function listSectionUnlocks(
 }
 
 export function unlockSection(userId: string, sectionKey: string) {
-  return spendNrgOnce(userId, "skillSection", {
+  return spendNrgOnce(userId, sectionUnlockSpendKind(sectionKey), {
     isPaid: async (tx) =>
       (await tx.sectionUnlock.count({ where: { userId, sectionKey } })) > 0,
     markPaid: async (tx) => {

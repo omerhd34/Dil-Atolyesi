@@ -85,7 +85,7 @@ export function NrgSystemDialog({
 
         <div className="space-y-5 px-5 py-5 sm:px-6 sm:py-6">
           {requiredNrg !== null ? (
-            <NrgEntryNotice amount={requiredNrg} mode="requirement" />
+            <NrgEntryNotice amount={requiredNrg} />
           ) : null}
           <div className="grid gap-3 sm:grid-cols-2">
             <div className="rounded-2xl border border-sky-500/25 bg-sky-500/8 p-4 dark:bg-sky-500/10">

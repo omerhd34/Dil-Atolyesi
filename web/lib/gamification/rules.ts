@@ -8,12 +8,13 @@ export const NRG = {
   PER_JETON: 1000,
   HEARTBEAT_TICK_SEC: 30,
   HEARTBEAT_MIN_GAP_SEC: 25,
-  START: 300,
+  START: 400,
 } as const;
 
 export const NRG_SPEND_KINDS = [
   "exercise",
   "skillSection",
+  "grammarTopic",
   "topicExam",
   "levelExam",
   "placement",
@@ -29,7 +30,8 @@ export type NrgSpendKind = (typeof NRG_SPEND_KINDS)[number];
 export const NRG_SPEND_COSTS: Record<NrgSpendKind, number> = {
   exercise: 25,
   skillSection: 25,
-  topicExam: 50,
+  grammarTopic: 150,
+  topicExam: 100,
   levelExam: 100,
   placement: 100,
   vocabularyTest: 50,

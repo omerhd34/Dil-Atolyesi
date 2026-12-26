@@ -8,15 +8,10 @@ import { useNrgStore } from "@/store/nrgStore";
 
 type NrgEntryNoticeProps = {
   amount: number;
-  mode: "cost" | "requirement";
   className?: string;
 };
 
-export function NrgEntryNotice({
-  amount,
-  mode,
-  className,
-}: NrgEntryNoticeProps) {
+export function NrgEntryNotice({ amount, className }: NrgEntryNoticeProps) {
   const t = useTranslations("Gamification");
   const nrg = useNrgStore((state) => state.data?.nrg);
 
@@ -27,7 +22,7 @@ export function NrgEntryNotice({
   const insufficient = nrg !== undefined && nrg < amount;
   const text = insufficient
     ? t("gate.insufficient", { amount, current: nrg })
-    : t(mode === "cost" ? "gate.cost" : "gate.requirement", { amount });
+    : t("gate.requirement", { amount });
 
   return (
     <p
