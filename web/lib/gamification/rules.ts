@@ -4,59 +4,40 @@ export const NRG = {
   MAX: 1000,
   COLLECT_AMOUNT: 100,
   COLLECT_INTERVAL_SEC: 10 * 60,
-  DAILY_COLLECT_CAP: 100,
+  DAILY_COLLECT_CAP: 20,
   PER_JETON: 1000,
   HEARTBEAT_TICK_SEC: 30,
-  PER_ANSWER: 1,
-  START: 100,
+  HEARTBEAT_MIN_GAP_SEC: 25,
+  START: 300,
 } as const;
 
 export const NRG_SPEND_KINDS = [
-  "answer",
+  "exercise",
+  "skillSection",
+  "topicExam",
+  "levelExam",
+  "placement",
+  "vocabularyTest",
   "game",
   "sprint",
   "wordQuiz",
+  "hint",
 ] as const;
 
 export type NrgSpendKind = (typeof NRG_SPEND_KINDS)[number];
-export type NrgEntryKind = Exclude<NrgSpendKind, "answer">;
 
 export const NRG_SPEND_COSTS: Record<NrgSpendKind, number> = {
-  answer: NRG.PER_ANSWER,
-  game: 15,
-  sprint: 20,
+  exercise: 25,
+  skillSection: 25,
+  topicExam: 50,
+  levelExam: 100,
+  placement: 100,
+  vocabularyTest: 50,
+  game: 25,
+  sprint: 10,
   wordQuiz: 5,
+  hint: 15,
 };
-
-export const LEVEL_EXAM_MIN_NRG = 100;
-export const VOCABULARY_TEST_MAX_REQUIRED_NRG = 100;
-export const VOCABULARY_TEST_QUESTIONS_PER_WORD = 4;
-
-export function requiredNrgForQuestions(questionCount: number): number {
-  return Math.min(NRG.MAX, Math.max(questionCount, 0) * NRG.PER_ANSWER);
-}
-
-export function requiredNrgForLevelExam(questionCount: number): number {
-  return Math.max(LEVEL_EXAM_MIN_NRG, requiredNrgForQuestions(questionCount));
-}
-
-export function remainingNrgForSlots(
-  questionCount: number,
-  slots: ReadonlyArray<{ checked: boolean }> | undefined,
-): number {
-  const checked =
-    slots && slots.length === questionCount
-      ? slots.filter((slot) => slot.checked).length
-      : 0;
-  return requiredNrgForQuestions(questionCount - checked);
-}
-
-export function requiredNrgForVocabularyTest(wordCount: number): number {
-  return Math.min(
-    VOCABULARY_TEST_MAX_REQUIRED_NRG,
-    requiredNrgForQuestions(wordCount * VOCABULARY_TEST_QUESTIONS_PER_WORD),
-  );
-}
 
 export function previewNrgCollectAmount(
   nrg: number,
@@ -66,9 +47,8 @@ export function previewNrgCollectAmount(
   return Math.min(NRG.COLLECT_AMOUNT, Math.max(NRG.MAX - nrg, 0));
 }
 
-export const HINT_JETON_COST = 1;
-
 export const DAILY_TASKS = ["vocabulary", "grammar", "skills", "game"] as const;
+export type DailyTask = (typeof DAILY_TASKS)[number];
 export const DAILY_TASK_BONUS = { xp: 200, jetons: 1 } as const;
 export const TOPIC_EXAM_JETONS = 1;
 export const LEVEL_EXAM_JETONS = 10;

@@ -1,8 +1,8 @@
 "use client";
 
 import { useCallback, useRef, useState } from "react";
-import { HINT_JETON_COST } from "@/lib/gamification/rules";
-import { useNrgStore } from "@/store/nrgStore";
+import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
+import { trySpendNrg, useNrgStore } from "@/store/nrgStore";
 
 type HintPayment = {
   payForHint: (questionKey: string) => boolean;
@@ -13,15 +13,19 @@ export function useHintPayment(): HintPayment {
   const paidRef = useRef(new Set<string>());
   const [deniedKey, setDeniedKey] = useState<string | null>(null);
   const canAfford = useNrgStore(
-    (state) => !state.data || state.data.jetons >= HINT_JETON_COST,
+    (state) => !state.data || state.data.nrg >= NRG_SPEND_COSTS.hint,
   );
 
   const payForHint = useCallback((questionKey: string) => {
     if (paidRef.current.has(questionKey)) {
       return true;
     }
-    if (!useNrgStore.getState().trySpendHint()) {
+    const { data } = useNrgStore.getState();
+    if (data && data.nrg < NRG_SPEND_COSTS.hint) {
       setDeniedKey(questionKey);
+      return false;
+    }
+    if (!trySpendNrg("hint")) {
       return false;
     }
     setDeniedKey(null);

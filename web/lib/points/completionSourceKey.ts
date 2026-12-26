@@ -4,9 +4,13 @@ export function withMetricCorrectCount(
   sourceKey: string,
   correctCount: number,
 ): string {
-  const base = sourceKey.replace(METRIC_SUFFIX, "");
+  const base = baseSourceKey(sourceKey);
   const metric = Math.max(0, Math.floor(correctCount));
   return `${base}~m${metric}`;
+}
+
+export function baseSourceKey(sourceKey: string): string {
+  return sourceKey.replace(METRIC_SUFFIX, "");
 }
 
 export function metricCorrectCountFromSourceKey(

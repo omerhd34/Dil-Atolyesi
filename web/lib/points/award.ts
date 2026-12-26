@@ -4,13 +4,13 @@ import type { PointsEventReason } from "@/lib/points/reasons";
 export type AwardPointsActivityResult = {
   awarded: boolean;
   amount: number;
+  activityRecorded?: boolean;
 };
 
 let awardChain: Promise<void> = Promise.resolve();
 
 const SILENT_XP_REASONS: ReadonlySet<PointsEventReason> = new Set([
   "VOCABULARY_WORDS_TIME",
-  "SPEAKING_LESSON_TIME",
 ]);
 
 export type AwardPointsActivityOptions = {
@@ -51,6 +51,14 @@ export async function awardPointsActivityAsync(
           },
         },
       );
+      if (data.activityRecorded) {
+        const { usePointsStore } = await import("@/store/pointsStore");
+        void usePointsStore.getState().fetchPoints({ force: true });
+        const { useStreakStore } = await import("@/store/streakStore");
+        void useStreakStore.getState().fetchStreak({ force: true });
+        const { useNrgStore } = await import("@/store/nrgStore");
+        void useNrgStore.getState().fetchState();
+      }
       if (data.awarded) {
         if (data.amount > 0) {
           const { usePointsStore } = await import("@/store/pointsStore");

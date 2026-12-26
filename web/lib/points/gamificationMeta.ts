@@ -1,7 +1,5 @@
-import { DAILY_TASKS } from "@/lib/gamification/rules";
+import type { DailyTask } from "@/lib/gamification/rules";
 import type { PointsEventReason } from "@/lib/points/reasons";
-
-type DailyTask = (typeof DAILY_TASKS)[number];
 
 export type PointsGamificationMeta = {
   dailyTask?: DailyTask;
@@ -42,10 +40,7 @@ export function gamificationMetaForReason(
     if (sourceKey?.startsWith("grammar:")) {
       return { dailyTask: "grammar" };
     }
-    if (sourceKey?.startsWith("vocabulary:")) {
-      return { dailyTask: "vocabulary" };
-    }
-    return { dailyTask: "skills" };
+    return { dailyTask: "vocabulary" };
   }
   if (reason === "GAME_COMPLETE") {
     return { dailyTask: "game" };

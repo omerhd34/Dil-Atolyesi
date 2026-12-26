@@ -4,7 +4,6 @@ import {
 } from "@/data/vocabulary";
 import { AppError } from "@/lib/server/AppError";
 import { getPrisma } from "@/lib/server/prisma";
-import { awardPoints } from "@/lib/server/points/service";
 import { recordStreakActivity } from "@/lib/server/streak/service";
 import { canAccessVocabularyCategoryLevel } from "@/lib/vocabularyAccess";
 import {
@@ -515,51 +514,7 @@ export async function setVocabularyWordStatus(
     },
   });
 
-  let xpAwarded: number | undefined;
-  if (status === "KNOWN") {
-    const sectionXp = await awardVocabularySectionIfComplete(
-      userId,
-      found.category.id,
-    );
-    if (sectionXp > 0) {
-      xpAwarded = (xpAwarded ?? 0) + sectionXp;
-    }
-  }
-
-  const payload = await getVocabularyStatusForUser(userId, found.category.id);
-  return {
-    ...payload,
-    ...(xpAwarded !== undefined ? { xpAwarded } : {}),
-  };
-}
-
-export async function awardVocabularySectionIfComplete(
-  userId: string,
-  categoryId: string,
-): Promise<number> {
-  const category = getVocabularyCategoryById(categoryId);
-  if (!category || category.words.length === 0) {
-    return 0;
-  }
-
-  const prisma = getPrisma();
-  const knownCount = await prisma.userVocabularyWord.count({
-    where: {
-      userId,
-      status: "KNOWN",
-      wordId: { in: category.words.map((word) => word.id) },
-    },
-  });
-  if (knownCount < category.words.length) {
-    return 0;
-  }
-
-  const xpResult = await awardPoints(
-    userId,
-    "SECTION_STUDY_COMPLETE",
-    `vocabulary:section:${categoryId}`,
-  );
-  return xpResult.awarded ? xpResult.amount : 0;
+  return getVocabularyStatusForUser(userId, found.category.id);
 }
 
 export async function startVocabularyStudyTimer(

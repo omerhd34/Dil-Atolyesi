@@ -3,7 +3,7 @@
 import { useCallback, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { toast } from "@/components/ui/toast";
-import type { NrgEntryKind } from "@/lib/gamification/rules";
+import type { NrgSpendKind } from "@/lib/gamification/rules";
 import { useNrgStore, type NrgEntryResult } from "@/store/nrgStore";
 
 export function useNrgGate() {
@@ -33,15 +33,14 @@ export function useNrgGate() {
   );
 
   const payEntry = useCallback(
-    (kind: NrgEntryKind) => run(() => useNrgStore.getState().payEntry(kind)),
+    (kind: NrgSpendKind) => run(() => useNrgStore.getState().payEntry(kind)),
     [run],
   );
 
-  const checkRequirement = useCallback(
-    (required: number) =>
-      run(() => useNrgStore.getState().checkRequirement(required)),
+  const payUnlock = useCallback(
+    (section: string) => run(() => useNrgStore.getState().payUnlock(section)),
     [run],
   );
 
-  return { busy, payEntry, checkRequirement };
+  return { busy, payEntry, payUnlock };
 }

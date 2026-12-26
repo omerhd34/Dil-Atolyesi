@@ -10,6 +10,8 @@ import { clearVocabularyActivityStorage } from "@/lib/vocabularyActivityStorage"
 import { clearLastVocabularyTestResult } from "@/lib/vocabularyTestResultStorage";
 import { clearPlacementLevel } from "@/lib/placementStorage";
 import { clearWritingProgressStorage } from "@/lib/writingProgressStorage";
+import { UNLOCK_SCOPES } from "@/lib/sectionEntry/scopes";
+import { clearSectionUnlocks } from "@/lib/sectionEntry/storage";
 import type { ProgressResetScope } from "@/validators/progress.schema";
 
 function clearGrammarClientProgress(): void {
@@ -18,11 +20,13 @@ function clearGrammarClientProgress(): void {
   clearTopicProgressStorage();
   clearExerciseDraftStorage();
   clearTopicExamDrafts();
+  clearSectionUnlocks("grammar");
 }
 
 function clearVocabularyClientProgress(): void {
   clearLastVocabularyTestResult();
   clearVocabularyActivityStorage();
+  clearSectionUnlocks("vocabulary");
 }
 
 export function clearClientProgressForScope(scope: ProgressResetScope): void {
@@ -35,15 +39,19 @@ export function clearClientProgressForScope(scope: ProgressResetScope): void {
       break;
     case "reading":
       clearReadingProgressStorage();
+      clearSectionUnlocks("reading");
       break;
     case "listening":
       clearListeningProgressStorage();
+      clearSectionUnlocks("listening");
       break;
     case "writing":
       clearWritingProgressStorage();
+      clearSectionUnlocks("writing");
       break;
     case "speaking":
       clearSpeakingProgressStorage();
+      clearSectionUnlocks("speaking");
       break;
     case "all":
       clearGrammarClientProgress();
@@ -52,6 +60,7 @@ export function clearClientProgressForScope(scope: ProgressResetScope): void {
       clearListeningProgressStorage();
       clearWritingProgressStorage();
       clearSpeakingProgressStorage();
+      UNLOCK_SCOPES.forEach(clearSectionUnlocks);
       clearPlacementLevel();
       break;
     default: {

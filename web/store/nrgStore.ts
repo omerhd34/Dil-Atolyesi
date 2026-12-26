@@ -3,10 +3,8 @@
 import { create } from "zustand";
 import { apiRequest } from "@/lib/apiClient";
 import {
-  HINT_JETON_COST,
-  NRG,
   NRG_SPEND_COSTS,
-  type NrgEntryKind,
+  type NrgSpendKind,
 } from "@/lib/gamification/rules";
 import { useAuthStore } from "@/store/authStore";
 
@@ -40,11 +38,9 @@ type NrgStoreState = {
   beat: () => Promise<void>;
   collect: () => Promise<void>;
   convert: () => Promise<void>;
-  trySpend: () => boolean;
-  payEntry: (kind: NrgEntryKind) => Promise<NrgEntryResult>;
-  checkRequirement: (required: number) => Promise<NrgEntryResult>;
-  ensureNrg: (required: number) => boolean;
-  trySpendHint: () => boolean;
+  trySpend: (kind: NrgSpendKind) => boolean;
+  payEntry: (kind: NrgSpendKind) => Promise<NrgEntryResult>;
+  payUnlock: (section: string) => Promise<NrgEntryResult>;
   clear: () => void;
 };
 
@@ -54,6 +50,39 @@ let lastBeatAt = 0;
 
 function authToken(): string | null {
   return useAuthStore.getState().accessToken;
+}
+
+async function pay(
+  path: string,
+  body: Record<string, string>,
+  kind: NrgSpendKind,
+): Promise<NrgEntryResult> {
+  pendingSpends += 1;
+  const payment = spendChain.then(async (): Promise<NrgEntryResult> => {
+    try {
+      const result = await apiRequest<{ spent: boolean }>(path, {
+        method: "POST",
+        accessToken: authToken(),
+        body,
+      });
+      return result.spent ? "ok" : "insufficient";
+    } catch {
+      return "error";
+    } finally {
+      pendingSpends -= 1;
+    }
+  });
+  spendChain = payment.then(() => undefined);
+
+  const result = await payment;
+  await useNrgStore.getState().fetchState();
+  if (result === "insufficient") {
+    useNrgStore.setState({
+      dialogOpen: true,
+      requiredNrg: NRG_SPEND_COSTS[kind],
+    });
+  }
+  return result;
 }
 
 export const useNrgStore = create<NrgStoreState>((set, get) => ({
@@ -132,17 +161,18 @@ export const useNrgStore = create<NrgStoreState>((set, get) => ({
     }
   },
 
-  trySpend: () => {
+  trySpend: (kind) => {
     const token = authToken();
     if (!token) return true;
 
+    const cost = NRG_SPEND_COSTS[kind];
     const { data } = get();
     if (data) {
-      if (data.nrg < NRG.PER_ANSWER) {
-        set({ dialogOpen: true });
+      if (data.nrg < cost) {
+        set({ dialogOpen: true, requiredNrg: cost });
         return false;
       }
-      set({ data: { ...data, nrg: data.nrg - NRG.PER_ANSWER } });
+      set({ data: { ...data, nrg: data.nrg - cost } });
     }
 
     pendingSpends += 1;
@@ -153,10 +183,10 @@ export const useNrgStore = create<NrgStoreState>((set, get) => ({
           {
             method: "POST",
             accessToken: token,
-            body: { kind: "answer" },
+            body: { kind },
           },
         );
-        if (!result.spent) set({ dialogOpen: true });
+        if (!result.spent) set({ dialogOpen: true, requiredNrg: cost });
       } catch {}
       pendingSpends -= 1;
       if (pendingSpends === 0) await get().fetchState();
@@ -164,73 +194,13 @@ export const useNrgStore = create<NrgStoreState>((set, get) => ({
     return true;
   },
 
-  payEntry: async (kind) => {
-    const token = authToken();
-    if (!token) return "ok";
+  payEntry: async (kind) =>
+    authToken() ? pay("/gamification/spend", { kind }, kind) : "ok",
 
-    pendingSpends += 1;
-    const payment = spendChain.then(async (): Promise<NrgEntryResult> => {
-      try {
-        const result = await apiRequest<{ spent: boolean }>(
-          "/gamification/spend",
-          { method: "POST", accessToken: token, body: { kind } },
-        );
-        return result.spent ? "ok" : "insufficient";
-      } catch {
-        return "error";
-      } finally {
-        pendingSpends -= 1;
-      }
-    });
-    spendChain = payment.then(() => undefined);
-
-    const result = await payment;
-    await get().fetchState();
-    if (result === "insufficient") {
-      set({ dialogOpen: true, requiredNrg: NRG_SPEND_COSTS[kind] });
-    }
-    return result;
-  },
-
-  checkRequirement: async (required) => {
-    if (!authToken() || required <= 0) return "ok";
-    await spendChain;
-    await get().fetchState();
-    const { data } = get();
-    if (!data) return "error";
-    return get().ensureNrg(required) ? "ok" : "insufficient";
-  },
-
-  ensureNrg: (required) => {
-    const { data } = get();
-    if (!authToken() || !data || data.nrg >= required) return true;
-    set({ dialogOpen: true, requiredNrg: required });
-    return false;
-  },
-
-  trySpendHint: () => {
-    const token = authToken();
-    if (!token) return true;
-
-    const { data } = get();
-    if (data) {
-      if (data.jetons < HINT_JETON_COST) return false;
-      set({ data: { ...data, jetons: data.jetons - HINT_JETON_COST } });
-    }
-
-    pendingSpends += 1;
-    spendChain = spendChain.then(async () => {
-      try {
-        await apiRequest("/gamification/hint", {
-          method: "POST",
-          accessToken: token,
-        });
-      } catch {}
-      pendingSpends -= 1;
-      if (pendingSpends === 0) await get().fetchState();
-    });
-    return true;
-  },
+  payUnlock: async (section) =>
+    authToken()
+      ? pay("/gamification/unlocks", { section }, "skillSection")
+      : "error",
 
   clear: () => {
     lastBeatAt = 0;
@@ -245,10 +215,6 @@ export const useNrgStore = create<NrgStoreState>((set, get) => ({
   },
 }));
 
-export function ensureNrg(required: number): boolean {
-  return useNrgStore.getState().ensureNrg(required);
-}
-
-export function trySpendNrg(): boolean {
-  return useNrgStore.getState().trySpend();
+export function trySpendNrg(kind: NrgSpendKind): boolean {
+  return useNrgStore.getState().trySpend(kind);
 }

@@ -1,11 +1,11 @@
 import type { VocabularyWord } from "@/data/vocabulary";
+import { createHash } from "node:crypto";
 import { getVocabularyWordById, vocabularyCategories } from "@/data/vocabulary";
 import { AppError } from "@/lib/server/AppError";
 import { getPrisma } from "@/lib/server/prisma";
 import { withMetricCorrectCount } from "@/lib/points/completionSourceKey";
 import { awardPoints } from "@/lib/server/points/service";
 import {
-  awardVocabularySectionIfComplete,
   releaseLearnSelections,
   startPendingNotebookStudy,
 } from "@/lib/server/vocabulary/service";
@@ -332,10 +332,10 @@ export async function answerVocabularyTestQuestion(
   const test = await getVocabularyTestForUser(userId);
 
   if (test.dueCount === 0 && test.words.length > 0) {
-    const batchKey = `vocab:test-complete:${test.words
-      .map((word) => word.id)
-      .sort()
-      .join(",")}`.slice(0, 191);
+    const wordIds = test.words.map((word) => word.id).sort();
+    const batchKey = `vocab:test-complete:${createHash("sha256")
+      .update(wordIds.join(","))
+      .digest("hex")}`;
     const totalCorrectTypes = test.words.reduce((sum, word) => {
       const passedTypes = Object.values(word.passed).filter(Boolean).length;
       return sum + passedTypes;
@@ -383,6 +383,5 @@ async function promoteWordToKnown(
   if (learnResult.awarded) {
     xp += learnResult.amount;
   }
-  xp += await awardVocabularySectionIfComplete(userId, categoryId);
   return xp > 0 ? xp : undefined;
 }

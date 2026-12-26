@@ -229,18 +229,6 @@ export type AwardPointsPayload = {
   amount: number;
 };
 
-export type NrgPayload = {
-  nrg: number;
-  maxNrg: number;
-  msUntilNext: number;
-  jetons: number;
-  dailyAnswers: number;
-};
-
-export type SpendNrgPayload = NrgPayload & {
-  spent: boolean;
-};
-
 export type {
   RankingListEntry,
   RankingsMeSummary,

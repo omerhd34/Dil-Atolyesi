@@ -182,9 +182,11 @@ Hata durumunda `success: false` ve `error` mesajı döner. Korunan uçlar geçer
 | `POST`            | `/vocabulary/test/complete` | Sınavı tamamlama                                                                           |
 | `POST` / `DELETE` | `/vocabulary/study-timer`   | Çalışma zamanlayıcısı                                                                      |
 | `GET`             | `/streak`                   | Günlük seri okuma (kayıt sunucuda: çalışma puanları + kelime zamanlayıcısı; oyunlar hariç) |
-| `GET`             | `/energy`                   | Güç, Jeton ve günlük cevap sayısı                                                          |
-| `POST`            | `/energy/spend`             | Cevap başına 1 güç harcama                                                                 |
-| `POST`            | `/energy/refill`            | Jeton ile gücü doldurma                                                                    |
+| `GET`             | `/gamification/state`       | Güç, Jeton, XP ve günlük görev durumu                                                      |
+| `POST`            | `/gamification/heartbeat`   | Aktif çalışma süresini işleme                                                              |
+| `POST`            | `/gamification/collect`     | Birikmiş gücü toplama                                                                      |
+| `POST`            | `/gamification/spend`       | Alıştırma, sınav veya oyun başlarken güç harcama                                           |
+| `POST`            | `/gamification/convert`     | 1000 gücü 1 Jetona çevirme                                                                 |
 | `POST`            | `/progress/reset`           | Öğrenim ilerlemesini sıfırlama                                                             |
 
 ### Diğer

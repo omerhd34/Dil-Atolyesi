@@ -6,7 +6,7 @@ import { withRequestLocale } from "@/lib/server/requestLocale";
 import { serverT } from "@/lib/server/serverMessages";
 
 const Body = z.object({
-  kind: z.enum(NRG_SPEND_KINDS).default("answer"),
+  kind: z.enum(NRG_SPEND_KINDS),
 });
 
 export const POST = withRequestLocale(async (request: Request) => {

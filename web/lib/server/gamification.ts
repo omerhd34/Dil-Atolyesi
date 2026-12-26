@@ -1,18 +1,22 @@
 import "server-only";
 import { randomUUID } from "node:crypto";
 import type { Prisma } from "@prisma/client";
+import { getStartOfWeekInTimeZone } from "@/lib/server/points/periods";
 import { getPrisma } from "@/lib/server/prisma";
+import { getTopRankedUserIds } from "@/lib/server/rankings/service";
 import {
+  WEEKLY_RANK_MID_MAX,
   DAILY_TASKS,
   DAILY_TASK_BONUS,
-  HINT_JETON_COST,
   NRG,
   NRG_SPEND_COSTS,
   istanbulParts,
+  reachedStreakRewards,
   shiftDay,
   weekKeyOf,
   weeklyRankJetonReward,
   xpMultiplier,
+  type DailyTask,
   type JetonReward,
   type NrgSpendKind,
 } from "@/lib/gamification/rules";
@@ -20,7 +24,12 @@ import {
 type Tx = Prisma.TransactionClient;
 const csv = (s: string) => (s ? s.split(",") : []);
 
+async function lockUser(tx: Tx, userId: string) {
+  await tx.$queryRaw`SELECT id FROM User WHERE id = ${userId} FOR UPDATE`;
+}
+
 async function loadProfile(tx: Tx, userId: string) {
+  await lockUser(tx, userId);
   const { dayKey } = istanbulParts(new Date());
   const existing = await tx.gamificationProfile.findUnique({
     where: { userId },
@@ -68,30 +77,29 @@ async function addXp(
   tx: Tx,
   userId: string,
   contentKey: string,
-  base: number,
-  mult = xpMultiplier(),
+  xp: number,
+  doubled: boolean,
 ) {
   const { dayKey } = istanbulParts(new Date());
-  const xp = base * mult;
   const r = await tx.xpEvent.createMany({
     data: [
       {
         userId,
         contentKey,
         xp,
-        doubled: mult === 2,
+        doubled,
         dayKey,
         weekKey: weekKeyOf(dayKey),
       },
     ],
     skipDuplicates: true,
   });
-  if (r.count === 0) return 0;
+  if (r.count === 0) return false;
   await tx.gamificationProfile.update({
     where: { userId },
     data: { xp: { increment: xp } },
   });
-  return xp;
+  return true;
 }
 
 export async function getState(userId: string) {
@@ -125,6 +133,10 @@ export async function heartbeat(userId: string) {
   return (await getPrisma()).$transaction(async (tx) => {
     const p = await loadProfile(tx, userId);
     const now = new Date();
+    const sinceLastBeat = now.getTime() - (p.lastBeatAt?.getTime() ?? 0);
+    if (sinceLastBeat < NRG.HEARTBEAT_MIN_GAP_SEC * 1000) {
+      return { earned: 0 };
+    }
     const room = Math.max(NRG.DAILY_COLLECT_CAP - p.collectsToday, 0);
     if (p.pendingCollects >= 1 || room === 0) {
       await tx.gamificationProfile.update({
@@ -170,26 +182,36 @@ export async function collectNrg(userId: string) {
   });
 }
 
-export async function spendNrg(userId: string, kind: NrgSpendKind) {
+async function spendInTx(tx: Tx, userId: string, kind: NrgSpendKind) {
   const cost = NRG_SPEND_COSTS[kind];
+  const r = await tx.gamificationProfile.updateMany({
+    where: { userId, nrg: { gte: cost } },
+    data: { nrg: { decrement: cost } },
+  });
+  return r.count > 0;
+}
+
+export async function spendNrg(userId: string, kind: NrgSpendKind) {
   return (await getPrisma()).$transaction(async (tx) => {
     await loadProfile(tx, userId);
-    const r = await tx.gamificationProfile.updateMany({
-      where: { userId, nrg: { gte: cost } },
-      data: { nrg: { decrement: cost } },
-    });
-    return { spent: r.count > 0 };
+    return { spent: await spendInTx(tx, userId, kind) };
   });
 }
 
-export async function spendJetonForHint(userId: string) {
+export async function spendNrgOnce(
+  userId: string,
+  kind: NrgSpendKind,
+  record: {
+    isPaid: (tx: Tx) => Promise<boolean>;
+    markPaid: (tx: Tx) => Promise<void>;
+  },
+) {
   return (await getPrisma()).$transaction(async (tx) => {
-    await tx.$queryRaw`SELECT id FROM User WHERE id = ${userId} FOR UPDATE`;
-    if ((await jetonBalance(tx, userId)) < HINT_JETON_COST) {
-      return { spent: false };
-    }
-    await grantJetons(tx, userId, -HINT_JETON_COST, `hint:${randomUUID()}`);
-    return { spent: true };
+    await loadProfile(tx, userId);
+    if (await record.isPaid(tx)) return { spent: true };
+    const spent = await spendInTx(tx, userId, kind);
+    if (spent) await record.markPaid(tx);
+    return { spent };
   });
 }
 
@@ -206,73 +228,103 @@ export async function convertNrg(userId: string) {
   });
 }
 
+async function completeDailyTask(tx: Tx, userId: string, task: DailyTask) {
+  const p = await loadProfile(tx, userId);
+  const current = csv(p.dailyTasks);
+  if (current.includes(task)) return;
+  const done = [...current, task];
+  await tx.gamificationProfile.update({
+    where: { userId },
+    data: { dailyTasks: done.join(",") },
+  });
+  if (done.length < DAILY_TASKS.length) return;
+
+  const bonusKey = `daily-bonus:${p.dayKey}`;
+  if (await addXp(tx, userId, bonusKey, DAILY_TASK_BONUS.xp, false)) {
+    await tx.pointsEvent.createMany({
+      data: [
+        {
+          userId,
+          reason: "ACHIEVEMENT_MILESTONE",
+          amount: DAILY_TASK_BONUS.xp,
+          sourceKey: bonusKey,
+        },
+      ],
+      skipDuplicates: true,
+    });
+  }
+  await grantJetons(
+    tx,
+    userId,
+    DAILY_TASK_BONUS.jetons,
+    `daily-tasks:${p.dayKey}`,
+  );
+}
+
 export async function awardXp(
+  tx: Tx,
   userId: string,
   input: {
     contentKey: string;
-    baseXp: number;
-    dailyTask?: string;
+    xp: number;
+    doubled: boolean;
+    dailyTask?: DailyTask;
     jetonReward?: JetonReward | null;
   },
 ) {
-  return (await getPrisma()).$transaction(async (tx) => {
-    const p = await loadProfile(tx, userId);
-    const xp = await addXp(tx, userId, input.contentKey, input.baseXp);
-    if (input.jetonReward) {
-      await grantJetons(
-        tx,
-        userId,
-        input.jetonReward.jetons,
-        input.jetonReward.sourceKey,
-      );
-    }
-    const data: Prisma.GamificationProfileUpdateInput = {};
-    let bonus = false;
-    if (
-      input.dailyTask &&
-      (DAILY_TASKS as readonly string[]).includes(input.dailyTask)
-    ) {
-      const done = [...new Set([...csv(p.dailyTasks), input.dailyTask])];
-      data.dailyTasks = done.join(",");
-      if (done.length === DAILY_TASKS.length) {
-        const xpAdded = await addXp(
-          tx,
-          userId,
-          `daily-bonus:${p.dayKey}`,
-          DAILY_TASK_BONUS.xp,
-          1,
-        );
-        if (xpAdded > 0) bonus = true;
-        await grantJetons(
-          tx,
-          userId,
-          DAILY_TASK_BONUS.jetons,
-          `daily-tasks:${p.dayKey}`,
-        );
-      }
-    }
-    if (Object.keys(data).length)
-      await tx.gamificationProfile.update({ where: { userId }, data });
-    return { xp, doubled: xp > 0 && xpMultiplier() === 2, dailyBonus: bonus };
+  await loadProfile(tx, userId);
+  await addXp(tx, userId, input.contentKey, input.xp, input.doubled);
+  if (input.jetonReward) {
+    await grantJetons(
+      tx,
+      userId,
+      input.jetonReward.jetons,
+      input.jetonReward.sourceKey,
+    );
+  }
+  if (input.dailyTask) {
+    await completeDailyTask(tx, userId, input.dailyTask);
+  }
+}
+
+export async function recordDailyTask(userId: string, task: DailyTask) {
+  await (
+    await getPrisma()
+  ).$transaction((tx) => completeDailyTask(tx, userId, task));
+}
+
+export async function grantStreakJetons(userId: string, currentStreak: number) {
+  const rewards = reachedStreakRewards(currentStreak);
+  if (rewards.length === 0) return;
+  await (
+    await getPrisma()
+  ).jetonEvent.createMany({
+    data: rewards.map((reward) => ({
+      userId,
+      amount: reward.jetons,
+      sourceKey: `streak:${reward.days}`,
+    })),
+    skipDuplicates: true,
   });
 }
 
 export async function settleWeeklyRanking() {
-  const week = weekKeyOf(shiftDay(istanbulParts(new Date()).dayKey, -7));
+  const now = new Date();
+  const week = weekKeyOf(shiftDay(istanbulParts(now).dayKey, -7));
+  const weekEnd = getStartOfWeekInTimeZone(now);
+  const weekStart = new Date(weekEnd.getTime() - 7 * 24 * 60 * 60 * 1000);
   const prisma = await getPrisma();
-  const rows = await prisma.xpEvent.groupBy({
-    by: ["userId"],
-    where: { weekKey: week },
-    _sum: { xp: true },
-    orderBy: { _sum: { xp: "desc" } },
-    take: 10,
-  });
+  const userIds = await getTopRankedUserIds(
+    weekStart,
+    weekEnd,
+    WEEKLY_RANK_MID_MAX,
+  );
   let rewarded = 0;
-  for (const [i, r] of rows.entries()) {
+  for (const [i, userId] of userIds.entries()) {
     const amount = weeklyRankJetonReward(i + 1);
     await prisma.$transaction(async (tx) => {
-      await loadProfile(tx, r.userId);
-      if (await grantJetons(tx, r.userId, amount, `weekly:${week}`)) rewarded++;
+      await loadProfile(tx, userId);
+      if (await grantJetons(tx, userId, amount, `weekly:${week}`)) rewarded++;
     });
   }
   return { week, rewarded };

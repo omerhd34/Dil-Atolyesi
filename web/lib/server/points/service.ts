@@ -1,10 +1,12 @@
-import { Prisma } from "@prisma/client";
 import {
   isPointsReasonEligibleForStreak,
+  isRepeatableReason,
   type PointsEventReason,
 } from "@/lib/points/reasons";
 import { isAchievementMetricReason } from "@/lib/points/achievementMetricReasons";
 import { resolveGrammarPointsAmount } from "@/lib/points/grammarXp";
+import { resolveVocabularyPointsAmount } from "@/lib/server/points/vocabularyXp";
+import { baseSourceKey } from "@/lib/points/completionSourceKey";
 import { resolvePointsAmount } from "@/lib/points/xpAmounts";
 import { getPrisma } from "@/lib/server/prisma";
 import { recordStreakActivity } from "@/lib/server/streak/service";
@@ -13,9 +15,12 @@ import {
   getStartOfMonthInTimeZone,
   getStartOfWeekInTimeZone,
 } from "@/lib/server/points/periods";
-import { grantStreakJetons } from "@/lib/server/nrg/service";
-import { awardXp } from "@/lib/server/gamification";
-import { examJetonReward } from "@/lib/gamification/rules";
+import {
+  awardXp,
+  grantStreakJetons,
+  recordDailyTask,
+} from "@/lib/server/gamification";
+import { examJetonReward, xpMultiplier } from "@/lib/gamification/rules";
 import { gamificationMetaForReason } from "@/lib/points/gamificationMeta";
 import { syncAchievementMilestoneRewards } from "@/lib/server/achievements/milestoneRewards";
 
@@ -29,54 +34,94 @@ export type PointsSummaryPayload = {
 export type AwardPointsResult = {
   awarded: boolean;
   amount: number;
+  activityRecorded?: boolean;
 };
+
+async function recordStudyDay(
+  userId: string,
+  reason: PointsEventReason,
+): Promise<void> {
+  if (!isPointsReasonEligibleForStreak(reason)) {
+    return;
+  }
+  const streak = await recordStreakActivity(userId);
+  await grantStreakJetons(userId, streak.currentStreak);
+}
+
+async function persistMetricEvent(
+  userId: string,
+  reason: PointsEventReason,
+  sourceKey: string,
+): Promise<AwardPointsResult> {
+  const created = await getPrisma().pointsEvent.createMany({
+    data: [{ userId, reason, amount: 0, sourceKey }],
+    skipDuplicates: true,
+  });
+  return { awarded: created.count > 0, amount: 0 };
+}
 
 async function persistPointsEvent(
   userId: string,
   reason: PointsEventReason,
   sourceKey: string,
-  xpAmount: number,
+  baseAmount: number,
 ): Promise<AwardPointsResult> {
-  const metricOnly = isAchievementMetricReason(reason);
-  if (!metricOnly && xpAmount <= 0) {
+  if (isAchievementMetricReason(reason)) {
+    return persistMetricEvent(userId, reason, sourceKey);
+  }
+  if (baseAmount <= 0) {
     return { awarded: false, amount: 0 };
   }
 
-  const storedAmount = metricOnly ? 0 : xpAmount;
+  const multiplier = xpMultiplier();
+  const amount = baseAmount * multiplier;
+  const baseKey = baseSourceKey(sourceKey);
 
-  const prisma = getPrisma();
-  try {
-    await prisma.pointsEvent.create({
-      data: {
+  const awarded = await getPrisma().$transaction(async (tx) => {
+    await tx.$queryRaw`SELECT id FROM User WHERE id = ${userId} FOR UPDATE`;
+    const existing = await tx.pointsEvent.findFirst({
+      where: {
         userId,
-        reason,
-        amount: storedAmount,
-        sourceKey,
+        OR: [
+          { sourceKey: baseKey },
+          { sourceKey: { startsWith: `${baseKey}~m` } },
+        ],
       },
+      select: { id: true },
     });
-    if (xpAmount > 0 && isPointsReasonEligibleForStreak(reason)) {
-      const streak = await recordStreakActivity(userId);
-      await grantStreakJetons(userId, streak.currentStreak);
+    if (existing) {
+      return false;
     }
-    if (xpAmount > 0) {
-      const meta = gamificationMetaForReason(reason, sourceKey);
-      await awardXp(userId, {
-        contentKey: sourceKey,
-        baseXp: xpAmount,
-        jetonReward: examJetonReward(reason, sourceKey),
-        ...meta,
-      });
-    }
-    return { awarded: true, amount: xpAmount };
-  } catch (error) {
-    if (
-      error instanceof Prisma.PrismaClientKnownRequestError &&
-      error.code === "P2002"
-    ) {
-      return { awarded: false, amount: 0 };
-    }
-    throw error;
+    await tx.pointsEvent.create({
+      data: { userId, reason, amount, sourceKey },
+    });
+    await awardXp(tx, userId, {
+      contentKey: sourceKey,
+      xp: amount,
+      doubled: multiplier === 2,
+      jetonReward: examJetonReward(reason, sourceKey),
+      ...gamificationMetaForReason(reason, sourceKey),
+    });
+    return true;
+  });
+
+  if (!awarded) {
+    return { awarded: false, amount: 0 };
   }
+  await recordStudyDay(userId, reason);
+  return { awarded: true, amount };
+}
+
+async function recordRepeatedActivity(
+  userId: string,
+  reason: PointsEventReason,
+  sourceKey: string,
+): Promise<void> {
+  const { dailyTask } = gamificationMetaForReason(reason, sourceKey);
+  if (dailyTask) {
+    await recordDailyTask(userId, dailyTask);
+  }
+  await recordStudyDay(userId, reason);
 }
 
 export async function awardPointsWithFixedAmount(
@@ -95,12 +140,27 @@ export async function awardPoints(
   correctCount?: number,
   exerciseType?: string,
 ): Promise<AwardPointsResult> {
+  if (reason === "SECTION_STUDY_COMPLETE") {
+    return { awarded: false, amount: 0 };
+  }
+  if (
+    reason === "SPEAKING_PRACTICE" &&
+    !/^speaking:practice:[^:]+$/.test(sourceKey)
+  ) {
+    return { awarded: false, amount: 0 };
+  }
   const xpAmount =
     resolveGrammarPointsAmount(reason, sourceKey) ??
+    resolveVocabularyPointsAmount(reason, sourceKey) ??
     resolvePointsAmount(reason, correctCount, exerciseType);
   const result = await persistPointsEvent(userId, reason, sourceKey, xpAmount);
   if (result.awarded) {
     await syncAchievementMilestoneRewards(userId);
+    return result;
+  }
+  if (isRepeatableReason(reason)) {
+    await recordRepeatedActivity(userId, reason, sourceKey);
+    return { ...result, activityRecorded: true };
   }
   return result;
 }

@@ -2,14 +2,14 @@
 
 import { useTranslations } from "next-intl";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
-import { HINT_JETON_COST } from "@/lib/gamification/rules";
+import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
 import { cn } from "@/lib/utils";
 
-type HintNoJetonNoticeProps = {
+type HintNoNrgNoticeProps = {
   className?: string;
 };
 
-export function HintNoJetonNotice({ className }: HintNoJetonNoticeProps) {
+export function HintNoNrgNotice({ className }: HintNoNrgNoticeProps) {
   const t = useTranslations("Exercises");
 
   return (
@@ -20,7 +20,7 @@ export function HintNoJetonNotice({ className }: HintNoJetonNoticeProps) {
         className,
       )}
     >
-      <BoldMessageText text={t("hintNoJeton", { cost: HINT_JETON_COST })} />
+      <BoldMessageText text={t("hintNoNrg", { cost: NRG_SPEND_COSTS.hint })} />
     </p>
   );
 }

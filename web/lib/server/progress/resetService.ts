@@ -1,5 +1,4 @@
 import mariadb from "mariadb";
-import { NRG, istanbulParts } from "@/lib/gamification/rules";
 import {
   resolveDatabaseConnection,
   resolveDatabaseHost,
@@ -7,6 +6,7 @@ import {
 } from "@/lib/server/databaseConnection";
 import { deletePointsForUser } from "@/lib/server/points/service";
 import { getPrisma } from "@/lib/server/prisma";
+import { deleteSectionUnlocks } from "@/lib/server/sectionUnlocks";
 import type { ProgressResetScope } from "@/validators/progress.schema";
 
 const USER_COLUMNS: Array<[string, string]> = [
@@ -110,68 +110,28 @@ async function resetVocabulary(userId: string): Promise<number> {
   return deleted.count;
 }
 
-async function resetTopics(userId: string): Promise<{
-  topicProgressDeleted: number;
-  streakReset: boolean;
-}> {
-  const prisma = getPrisma();
-
-  const deleted = await prisma.userProgress.deleteMany({
+async function resetTopics(userId: string): Promise<number> {
+  const deleted = await getPrisma().userProgress.deleteMany({
     where: { userId },
   });
+  return deleted.count;
+}
 
-  const streak = await prisma.streak.findUnique({
+async function resetStreak(userId: string): Promise<boolean> {
+  const updated = await getPrisma().streak.updateMany({
     where: { userId },
-    select: { id: true },
+    data: { currentStreak: 0, longestStreak: 0, lastActivityAt: null },
   });
-
-  if (streak) {
-    await prisma.streak.update({
-      where: { userId },
-      data: {
-        currentStreak: 0,
-        longestStreak: 0,
-        lastActivityAt: null,
-      },
-    });
-  }
-
-  return {
-    topicProgressDeleted: deleted.count,
-    streakReset: Boolean(streak),
-  };
+  return updated.count > 0;
 }
 
 async function resetGamificationEconomy(userId: string): Promise<void> {
   const prisma = getPrisma();
-  const { dayKey } = istanbulParts(new Date());
-
   await prisma.xpEvent.deleteMany({ where: { userId } });
   await prisma.jetonEvent.deleteMany({ where: { userId } });
-
-  await prisma.gamificationProfile.upsert({
+  await prisma.gamificationProfile.updateMany({
     where: { userId },
-    create: {
-      userId,
-      dayKey,
-      nrg: NRG.MAX,
-      xp: 0,
-      jetons: 0,
-      pendingCollects: 0,
-      activeSeconds: 0,
-      collectsToday: 0,
-      dailyTasks: "",
-    },
-    update: {
-      dayKey,
-      nrg: NRG.MAX,
-      xp: 0,
-      jetons: 0,
-      pendingCollects: 0,
-      activeSeconds: 0,
-      collectsToday: 0,
-      dailyTasks: "",
-    },
+    data: { xp: 0, jetons: 0, dailyTasks: "" },
   });
 }
 
@@ -184,18 +144,21 @@ export async function resetUserProgress(
   let streakReset = false;
   let pointsDeleted = 0;
 
+  await deleteSectionUnlocks(userId, scope);
+
   if (scope === "vocabulary" || scope === "all") {
     vocabularyDeleted = await resetVocabulary(userId);
   }
 
   if (scope === "grammar" || scope === "all") {
-    const topics = await resetTopics(userId);
-    topicProgressDeleted = topics.topicProgressDeleted;
-    streakReset = topics.streakReset;
+    topicProgressDeleted = await resetTopics(userId);
   }
 
-  pointsDeleted = await deletePointsForUser(userId);
-  await resetGamificationEconomy(userId);
+  if (scope === "all") {
+    streakReset = await resetStreak(userId);
+    pointsDeleted = await deletePointsForUser(userId);
+    await resetGamificationEconomy(userId);
+  }
 
   return {
     scope,

@@ -34,7 +34,25 @@ export const POINTS_EVENT_REASONS = [
 export type PointsEventReason = (typeof POINTS_EVENT_REASONS)[number];
 
 export const POINTS_REASONS_EXCLUDED_FROM_STREAK: readonly PointsEventReason[] =
-  [...ACHIEVEMENT_METRIC_REASONS];
+  [...ACHIEVEMENT_METRIC_REASONS, "ACHIEVEMENT_MILESTONE", "GAME_COMPLETE"];
+
+const REPEATABLE_REASONS: ReadonlySet<PointsEventReason> = new Set([
+  "VOCABULARY_TEST_COMPLETE",
+  "VOCABULARY_CATEGORY_EXERCISE",
+  "GRAMMAR_EXERCISE",
+  "GRAMMAR_TOPIC_EXAM",
+  "GRAMMAR_LEVEL_EXAM",
+  "READING_PRACTICE",
+  "READING_EXAM",
+  "LISTENING_PRACTICE",
+  "WRITING_PRACTICE",
+  "SPEAKING_PRACTICE",
+  "GAME_COMPLETE",
+]);
+
+export function isRepeatableReason(reason: PointsEventReason): boolean {
+  return REPEATABLE_REASONS.has(reason);
+}
 
 export function isPointsReasonEligibleForStreak(
   reason: PointsEventReason,
