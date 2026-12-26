@@ -7,10 +7,14 @@ import {
   EnglishTitleMark,
   SectionPageHeading,
 } from "@/components/features/dashboard/SectionPageHeading";
+import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { GameHubCard } from "@/components/features/games/shared/GameHubCard";
 import { GameSkillCategoryNav } from "@/components/features/games/shared/GameSkillCategoryNav";
 import { getGameCatalogSkillGroups } from "@/data/games/catalog";
 import { iconForGameSkillCategory } from "@/lib/gameSkillCategoryNav";
+import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
+import { GAME_WIN_MIN_RATIO } from "@/lib/points/gameAward";
+import { GAME_COMPLETE_XP } from "@/lib/points/xpAmounts";
 
 export function GamesSection() {
   const tSkills = useTranslations("Skills");
@@ -19,19 +23,30 @@ export function GamesSection() {
 
   return (
     <section id="games" aria-labelledby="games-heading" className="space-y-8">
-      <div className="flex flex-col gap-4 xl:flex-row xl:items-start xl:justify-between xl:gap-6">
-        <div className="min-w-0 xl:flex-1">
-          <SectionPageHeading
-            id="games-heading"
-            title={tSkills("games.tr")}
-            titleEn={tSkills("games.en")}
-            icon={Gamepad2}
-            iconClassName="border-red-500/30 bg-red-500/12 text-red-800 dark:text-red-200"
+      <div className="space-y-3">
+        <div className="flex flex-col gap-4 xl:flex-row xl:items-start xl:justify-between xl:gap-6">
+          <div className="min-w-0 xl:flex-1">
+            <SectionPageHeading
+              id="games-heading"
+              title={tSkills("games.tr")}
+              titleEn={tSkills("games.en")}
+              icon={Gamepad2}
+              iconClassName="border-red-500/30 bg-red-500/12 text-red-800 dark:text-red-200"
+            />
+          </div>
+          <div className="xl:shrink-0">
+            <GameSkillCategoryNav />
+          </div>
+        </div>
+        <p className="page-subtitle mt-0 text-pretty">
+          <BoldMessageText
+            text={tGames("hubIntro", {
+              nrg: NRG_SPEND_COSTS.game,
+              xp: GAME_COMPLETE_XP,
+              percent: Math.round(GAME_WIN_MIN_RATIO * 100),
+            })}
           />
-        </div>
-        <div className="xl:shrink-0">
-          <GameSkillCategoryNav />
-        </div>
+        </p>
       </div>
 
       <div className="space-y-10">

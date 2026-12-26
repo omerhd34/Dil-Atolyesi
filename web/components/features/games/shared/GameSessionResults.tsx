@@ -14,7 +14,7 @@ import { ArrowUpRight, RotateCcw, Trophy } from "lucide-react";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { Button } from "@/components/ui/Button";
 import { ButtonLink } from "@/components/ui/ButtonLink";
-import { NrgEntryNotice } from "@/components/features/nrg/NrgEntryNotice";
+import { NrgAmountTag } from "@/components/features/nrg/NrgAmountTag";
 import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
 
 type ReportRound = (index: number, correct: boolean) => void;
@@ -121,7 +121,7 @@ function GameSessionComplete({
   return (
     <div
       ref={panelRef}
-      className="workshop-card flex scroll-mb-6 flex-col items-center gap-4 p-6 text-center motion-safe:animate-in motion-safe:duration-300 motion-safe:fade-in-0 motion-safe:zoom-in-95 sm:p-8"
+      className="workshop-card relative flex scroll-mb-6 flex-col items-center gap-4 p-6 text-center motion-safe:animate-in motion-safe:duration-300 motion-safe:fade-in-0 motion-safe:zoom-in-95 sm:p-8"
     >
       <span className="inline-flex size-16 items-center justify-center rounded-full bg-amber-400/20 text-amber-600 shadow-(--glass-inset) dark:text-amber-300">
         <Trophy className="size-8" aria-hidden />
@@ -140,7 +140,6 @@ function GameSessionComplete({
           />
         </p>
       </div>
-      <NrgEntryNotice amount={NRG_SPEND_COSTS.game} mode="cost" />
       <div className="flex flex-wrap items-center justify-center gap-2">
         <Button
           type="button"
@@ -156,6 +155,9 @@ function GameSessionComplete({
           <ArrowUpRight className="size-4" aria-hidden />
         </ButtonLink>
       </div>
+      <span className="inline-flex self-start sm:absolute sm:bottom-6 sm:left-6">
+        <NrgAmountTag amount={NRG_SPEND_COSTS.game} />
+      </span>
     </div>
   );
 }

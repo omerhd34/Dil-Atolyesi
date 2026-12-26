@@ -30,7 +30,7 @@ import {
   type VocabularyTestItem,
 } from "@/lib/vocabulary/generateTestQuestions";
 import { writeLastVocabularyTestResult } from "@/lib/vocabularyTestResultStorage";
-import { NrgEntryNotice } from "@/components/features/nrg/NrgEntryNotice";
+import { NrgAmountTag } from "@/components/features/nrg/NrgAmountTag";
 import { useNrgGate } from "@/hooks/useNrgGate";
 import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
 import { cn } from "@/lib/utils";
@@ -319,7 +319,6 @@ export function VocabularyTestView() {
         <p className="page-subtitle mt-0">
           <BoldMessageText text={t("testStartBody", { count: words.length })} />
         </p>
-        <NrgEntryNotice amount={NRG_SPEND_COSTS.vocabularyTest} mode="requirement" />
         <div className="flex flex-wrap justify-center gap-2">
           <Button
             type="button"
@@ -338,6 +337,7 @@ export function VocabularyTestView() {
             {t("testBackToStudied")}
           </ButtonLink>
         </div>
+        <NrgAmountTag amount={NRG_SPEND_COSTS.vocabularyTest} />
       </div>
     );
   }

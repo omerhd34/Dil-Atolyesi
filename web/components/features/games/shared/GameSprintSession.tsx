@@ -12,7 +12,7 @@ import {
 } from "@/components/features/games/shared/gameSessionLayout";
 import { Button } from "@/components/ui/Button";
 import type { MultipleChoiceExercise } from "@/data/grammar/types";
-import { NrgEntryNotice } from "@/components/features/nrg/NrgEntryNotice";
+import { NrgAmountTag } from "@/components/features/nrg/NrgAmountTag";
 import { useNrgGate } from "@/hooks/useNrgGate";
 import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
 import { shuffleRandom } from "@/lib/seededRandom";
@@ -110,11 +110,6 @@ export function GameSprintSession({ rounds }: GameSprintSessionProps) {
           <p className="text-sm text-muted-foreground">
             {<BoldMessageText text={t("sprintInstruction")} />}
           </p>
-          <NrgEntryNotice
-            amount={NRG_SPEND_COSTS.sprint}
-            mode="cost"
-            className="self-start"
-          />
           <Button
             type="button"
             disabled={busy}
@@ -122,6 +117,9 @@ export function GameSprintSession({ rounds }: GameSprintSessionProps) {
           >
             {<BoldMessageText text={t("sprintStart")} />}
           </Button>
+          <div className="flex">
+            <NrgAmountTag amount={NRG_SPEND_COSTS.sprint} />
+          </div>
         </>
       ) : (
         <>

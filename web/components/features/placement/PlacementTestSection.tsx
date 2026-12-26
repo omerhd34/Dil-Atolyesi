@@ -5,7 +5,13 @@ import { useEffect, useRef, useState } from "react";
 import { PlacementListeningRate } from "@/components/features/placement/PlacementListeningRate";
 import { LessonSpeakButton } from "@/components/features/topics/LessonSpeakButton";
 import { useTranslations } from "next-intl";
-import { ArrowRight, ClipboardCheck, Clock, ListChecks, Zap } from "lucide-react";
+import {
+  ArrowRight,
+  ClipboardCheck,
+  Clock,
+  ListChecks,
+  Zap,
+} from "lucide-react";
 import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { Button } from "@/components/ui/Button";
 import { ButtonLink } from "@/components/ui/ButtonLink";
@@ -26,7 +32,7 @@ import { resolvePlacementLevel } from "@/lib/placement/resolvePlacementLevel";
 import { pauseSpeaking } from "@/lib/speakText";
 import { writePlacementLevel } from "@/lib/placementStorage";
 import { CEFR_LEVEL_BADGE_CLASS, CEFR_LEVEL_ORDER } from "@/lib/topicAccess";
-import { NrgEntryNotice } from "@/components/features/nrg/NrgEntryNotice";
+import { NrgAmountTag } from "@/components/features/nrg/NrgAmountTag";
 import { useNrgGate } from "@/hooks/useNrgGate";
 import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
 import { useNrgStore } from "@/store/nrgStore";
@@ -84,8 +90,7 @@ export function PlacementTestSection() {
   const tLevels = useTranslations("Dashboard");
   const tGate = useTranslations("Gamification");
   const nrg = useNrgStore((state) => state.data?.nrg);
-  const insufficientNrg =
-    nrg !== undefined && nrg < NRG_SPEND_COSTS.placement;
+  const insufficientNrg = nrg !== undefined && nrg < NRG_SPEND_COSTS.placement;
   const savedLevel = usePlacementLevel();
   const { busy, payEntry } = useNrgGate();
   const [phase, setPhase] = useState<Phase>("intro");
@@ -428,7 +433,6 @@ export function PlacementTestSection() {
                 />
               </p>
             </div>
-            <NrgEntryNotice amount={NRG_SPEND_COSTS.placement} mode="requirement" />
             <div className="flex flex-wrap gap-2">
               <ButtonLink href={skillLevelPath("/grammar", resultLevel)}>
                 <BoldMessageText
@@ -445,6 +449,7 @@ export function PlacementTestSection() {
                 <BoldMessageText text={t("retake")} />
               </Button>
             </div>
+            <NrgAmountTag amount={NRG_SPEND_COSTS.placement} />
           </CardContent>
         </Card>
       ) : null}

@@ -151,6 +151,7 @@ export function VocabularySection({
             ? t("vocabularyLevelIntro", {
                 size: VOCABULARY_GROUP_SIZE,
                 nrg: NRG_SPEND_COSTS.skillSection,
+                exerciseNrg: NRG_SPEND_COSTS.exercise,
                 xp: VOCABULARY_GROUP_XP,
               })
             : undefined

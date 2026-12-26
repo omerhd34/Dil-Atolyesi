@@ -33,7 +33,7 @@ import {
   readKnowWordQuizCooldownUntil,
   startKnowWordQuizCooldown,
 } from "@/lib/vocabulary/knowWordQuizCooldown";
-import { NrgEntryNotice } from "@/components/features/nrg/NrgEntryNotice";
+import { NrgAmountTag } from "@/components/features/nrg/NrgAmountTag";
 import { useNrgGate } from "@/hooks/useNrgGate";
 import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
 import { cn } from "@/lib/utils";
@@ -262,7 +262,6 @@ function KnowWordQuizBody({
             text={t("knowQuizSubtitle", { count: KNOW_WORD_QUIZ_LENGTH })}
           />
         </DialogDescription>
-        <NrgEntryNotice amount={NRG_SPEND_COSTS.wordQuiz} mode="cost" />
         <Button
           type="button"
           className="rounded-full"
@@ -272,6 +271,7 @@ function KnowWordQuizBody({
           <Play className="size-4" aria-hidden />
           {t("knowQuizStart")}
         </Button>
+        <NrgAmountTag amount={NRG_SPEND_COSTS.wordQuiz} />
       </div>
     );
   }
@@ -327,9 +327,6 @@ function KnowWordQuizBody({
             }
           />
         </DialogDescription>
-        {canRetry ? (
-          <NrgEntryNotice amount={NRG_SPEND_COSTS.wordQuiz} mode="cost" />
-        ) : null}
         <div className="flex flex-wrap justify-center gap-2">
           <Button
             type="button"
@@ -358,6 +355,7 @@ function KnowWordQuizBody({
                 })}
           </Button>
         </div>
+        {canRetry ? <NrgAmountTag amount={NRG_SPEND_COSTS.wordQuiz} /> : null}
       </div>
     );
   }

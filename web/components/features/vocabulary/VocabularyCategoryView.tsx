@@ -39,6 +39,7 @@ import {
 } from "@/store/api";
 import { useVocabularyUiStore } from "@/store/vocabularyUiStore";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import { NrgSession } from "@/components/features/nrg/NrgSession";
 import { SectionEntryGate } from "@/components/features/entry/SectionEntryGate";
 import { getVocabularyGroupXp } from "@/lib/points/vocabularyXp";
 import { vocabularyGroupEntry } from "@/lib/sectionEntry/vocabulary";
@@ -256,12 +257,14 @@ export function VocabularyCategoryView({
             </p>
           </div>
         ) : (
-          <TopicExercisesView
-            key={exerciseScopeId}
-            progressKey={vocabularyExerciseProgressKey(exerciseScopeId)}
-            exercises={exercises}
-            xpByType={exerciseXp}
-          />
+          <NrgSession kind="exercise">
+            <TopicExercisesView
+              key={exerciseScopeId}
+              progressKey={vocabularyExerciseProgressKey(exerciseScopeId)}
+              exercises={exercises}
+              xpByType={exerciseXp}
+            />
+          </NrgSession>
         )}
       </div>
     </SectionEntryGate>
