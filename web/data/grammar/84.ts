@@ -8,8 +8,6 @@ export const topicContent84: TopicContent = {
   titleEx: "Tell + To Infinitive, Ask + Not To",
   intro:
     "Emirler ve ricalar aktarılırken fiil **\\to\\** ile bağlanır: **\\Sit down!\\** cümlesi **\\He told me to sit down.\\** olur. Emirlerde **\\tell\\**, ricalarda **\\ask\\** kullanılır ve ikisinden sonra da kime söylendiği belirtilir. Olumsuzda **\\not\\**, **\\to\\** kelimesinden önce gelir: **\\She asked us not to wait.\\** Burada zaman kaydırması gerekmez, çünkü fiil mastar hâlindedir.",
-  testIntro:
-    "Bu test, **Dolaylı Emir ve Rica** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **17 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (4), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

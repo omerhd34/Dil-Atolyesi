@@ -8,8 +8,6 @@ export const topicContent45: TopicContent = {
   titleEx: "Too / Enough",
   intro:
     "**\\Too\\**, bir şeyin gereğinden fazla olduğunu söyler ve sıfattan önce gelir: **\\This coffee is too hot.\\** **\\Enough\\** ise yeterliliği anlatır ve sıfattan **sonra**, isimden **önce** durur: **\\warm enough\\**, **\\enough money\\**. **\\Very\\** ile **\\too\\** aynı şey değildir: **\\very hot\\** yalnızca çok sıcaktır, **\\too hot\\** ise içilemeyecek kadar sıcaktır.",
-  testIntro:
-    "Bu test, **Fazlalık ve Yeterlilik** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

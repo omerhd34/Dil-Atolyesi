@@ -8,8 +8,6 @@ export const topicContent72: TopicContent = {
   titleEx: "Will Be Doing, Will Have Done, By",
   intro:
     "Geleceğe iki farklı pencereden bakılabilir. **\\Will be doing\\**, o anda işin **sürüyor** olacağını söyler: **\\At nine, I will be working.\\** **\\Will have done\\** ise o ana kadar işin **bitmiş** olacağını bildirir: **\\By nine, I will have finished.\\** Burada **\\by\\** «en geç, -e kadar» anlamı taşır ve tamamlanma sınırını çizer.",
-  testIntro:
-    "Bu test, **İleri Gelecek Zaman Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **16 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (3), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

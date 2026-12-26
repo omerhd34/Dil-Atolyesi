@@ -8,8 +8,6 @@ export const topicContent68: TopicContent = {
   titleEx: "Past Simple, Past Continuous, When, While",
   intro:
     "**Past Simple** olup biten olayı, **Past Continuous** o sırada devam eden sahneyi anlatır. İkisi aynı cümlede buluştuğunda uzun eylem arka planda kalır, kısa eylem onu böler: **\\I was walking home when it started to rain.\\** Zaman seçimi anlamı da değiştirir: **\\When she arrived, we ate.\\** o geldikten sonra yediğimizi, **\\When she arrived, we were eating.\\** o geldiğinde zaten yemekte olduğumuzu söyler.",
-  testIntro:
-    "Bu test, **Past Simple vs Past Continuous** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **17 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (4), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

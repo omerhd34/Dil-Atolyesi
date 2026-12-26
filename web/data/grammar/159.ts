@@ -8,8 +8,6 @@ export const topicContent159: TopicContent = {
   titleEx: "Weather Permitting, All Things Considered",
   intro:
     "Bağımsız participle yapılarının kendi öznesi vardır ve ana cümleye dilbilgisel olarak bağlanmaz: **\\Weather permitting, we will eat outside.\\** (Hava izin verirse.) **\\All things considered\\** «her şey göz önüne alındığında», **\\that said\\** «bununla birlikte» demektir. Birçoğu kalıplaşmıştır; konuşmada da yazıda da kısa ve şık bir giriş ya da kapanış sağlar.",
-  testIntro:
-    "Bu test, **Bağımsız Participle Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

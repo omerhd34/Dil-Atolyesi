@@ -8,8 +8,6 @@ export const topicContent183: TopicContent = {
   titleEx: "Aspect Nuances, Narrative Time",
   intro:
     "Anlatıda zaman seçimi, olayların sırasından fazlasını söyler. Hikâye **Past Simple** ile ilerler, **Past Continuous** sahneyi kurar, **Past Perfect** geriye döner. Geçmiş bir olayı şimdiki zamanla anlatmak ise dinleyeni olayın içine çeker: **\\So I walk in, and he looks at me…\\** **\\I was wondering if…\\** cümlesindeki geçmiş biçim de zaman değil, nezaket mesafesi bildirir.",
-  testIntro:
-    "Bu test, **Zaman ve Görünüş İncelikleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

@@ -8,8 +8,6 @@ export const topicContent35: TopicContent = {
   titleEx: "Be Going To, Plans, Intentions, Evidence",
   intro:
     "**\\Be going to\\**, konuşmadan önce verilmiş kararları ve planları anlatır: **\\I am going to visit my family this weekend.\\** Gözle görülür bir işarete dayanan tahminlerde de kullanılır: **\\Look at the clouds! It is going to rain.\\** Kalıbı **\\am / is / are\\** + **\\going to\\** + yalın fiildir. Günlük konuşmada **\\gonna\\** diye kısaltıldığı sık duyulur.",
-  testIntro:
-    "Bu test, **Be Going To – Gelecek Planları ve Niyetleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

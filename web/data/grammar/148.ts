@@ -8,8 +8,6 @@ export const topicContent148: TopicContent = {
   titleEx: "Had, Were, Should, Inverted Conditional",
   intro:
     "**\\Had\\**, **\\were\\** ve **\\should\\** özneden önce gelerek **\\if\\** kelimesinin yerini tutabilir: **\\Had we known, we would have acted sooner.\\** Her biri farklı bir koşula aittir: **\\had\\** geçmişteki gerçekleşmemiş şarta, **\\were\\** varsayıma, **\\should\\** düşük bir ihtimale işaret eder. Olumsuzda kısaltma yapılmaz: **\\Had it not been for you…\\** doğrudur, **\\Hadn't it been\\** kullanılmaz. Resmî ve edebî bir ton taşır.",
-  testIntro:
-    "Bu test, **Devrik Koşul Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

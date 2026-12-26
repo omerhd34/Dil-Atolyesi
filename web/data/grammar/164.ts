@@ -8,8 +8,6 @@ export const topicContent164: TopicContent = {
   titleEx: "Inversion, Fronting, Emphasis",
   intro:
     "Devrik yapıda yardımcı fiil öznenin önüne geçer, cümle soru gibi dizilir ama soru sormaz: **\\Not only did he apologise, but he also paid.\\** Olumsuz ya da sınırlayıcı bir ifadenin başa alınması bu değişimi başlatır. **\\So\\** ve **\\such\\** ile de kurulur: **\\So strong was the wind that trees fell.\\** Konuşmaya dramatik, yazıya resmî ve etkili bir ton verir.",
-  testIntro:
-    "Bu test, **İleri Devrik Yapılar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

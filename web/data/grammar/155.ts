@@ -8,8 +8,6 @@ export const topicContent155: TopicContent = {
   titleEx: "Reported Speech, Patterns, That-Clause",
   intro:
     "Karmaşık aktarımda tek bir söz değil; fikirler, tepkiler ve niyetler de cümleye yerleşir. **\\That\\** cümleciği, soru cümleciği ve mastar kalıpları aynı cümlede birleşebilir: **\\She explained that she had been ill and asked whether she could leave.\\** Zaman kaydırması otomatik değildir; aktarılan bilgi hâlâ geçerliyse şimdiki zaman korunabilir. Fiil seçimi de aktaranın tavrını ele verir: **\\claim\\** kuşku, **\\point out\\** kabul sezdirir.",
-  testIntro:
-    "Bu test, **Karmaşık Aktarım Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

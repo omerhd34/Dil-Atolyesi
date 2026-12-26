@@ -8,8 +8,6 @@ export const topicContent80: TopicContent = {
   titleEx: "Present Passive, Past Passive, Future Passive, Be + V3",
   intro:
     "Edilgen cümlede eylemden etkilenen kişi ya da nesne özne konumuna geçer. Zaman ne olursa olsun kalıbın özü değişmez: **\\be\\** + **V3**. Yalnızca **\\be\\** fiili çekimlenir: **\\The office is cleaned.\\**, **\\The office was cleaned.\\**, **\\The office will be cleaned.\\** İşi yapan bilinmiyorsa, önemsizse ya da zaten belliyse edilgen tercih edilir; haberlerde, yönergelerde ve resmî yazılarda bu yüzden sık görülür.",
-  testIntro:
-    "Bu test, **Edilgen Yapı** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

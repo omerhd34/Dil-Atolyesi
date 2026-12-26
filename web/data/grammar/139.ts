@@ -8,8 +8,6 @@ export const topicContent139: TopicContent = {
   titleEx: "Anyway, Besides, In Conclusion, Mind You",
   intro:
     "Söylem belirteçleri cümleye yeni bilgi eklemez; konuşmanın nereye gittiğini haber verir. **\\Anyway\\** konuyu kapatır ya da asıl konuya döndürür, **\\besides\\** ek bir gerekçe getirir, **\\mind you\\** söylenene küçük bir karşı not düşer. **\\In conclusion\\** ise yazı ve sunumlarda sonuca geçildiğini duyurur. Türkçedeki «neyse, üstelik, gerçi» gibi kelimeler benzer bir iş görür.",
-  testIntro:
-    "Bu test, **Söylem Belirteçleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

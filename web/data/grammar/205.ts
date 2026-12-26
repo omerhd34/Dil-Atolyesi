@@ -8,8 +8,6 @@ export const topicContent205: TopicContent = {
   titleEx: "Collocations, Strong, Weak",
   intro:
     "Eşdizim (**collocation**), kelimelerin doğal olarak hangi kelimelerle yan yana geldiğidir. **\\Strong coffee\\** denir ama **\\powerful coffee\\** denmez; karar **\\make\\** ile, ödev **\\do\\** ile kullanılır: **\\make a decision\\**, **\\do homework\\**. Güçlü eşdizimlerde seçenek çok azdır: **\\bitterly cold\\**, **\\rancid butter\\**. Zayıf olanlarda kelime pek çok eşle kullanılabilir: **\\big house\\**. Dilbilgisi kusursuz bir cümleyi doğal yapan da çoğu zaman budur.",
-  testIntro:
-    "Bu test, **İleri Eşdizim Kalıpları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

@@ -217,7 +217,6 @@ export type TopicContent = {
   testFillBlankCount?: number;
   testOptionCount?: number;
   practiceMixed?: boolean;
-  testIntro?: string;
   lesson: TopicLesson;
   exercises?: TopicExercise[];
   exercisesMultipleChoice?: MultipleChoiceExercise[];

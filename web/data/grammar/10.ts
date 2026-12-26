@@ -8,8 +8,6 @@ export const topicContent10: TopicContent = {
   titleEx: "A, An, Some, Much, Many, A Lot Of, Lots Of",
   intro:
     "İngilizcede isimler iki gruba ayrılır. **Sayılabilenler** tek tek sayılır ve çoğul olabilir: **\\an apple, three apples\\**. **Sayılamayanlar** ise bir bütün olarak düşünülür, çoğul eki almaz: **\\water, rice, money\\**. Bu ayrım yanlarına gelecek kelimeyi belirler: **\\many\\** sayılabilenlerle, **\\much\\** sayılamayanlarla kullanılır; **\\some\\** ve **\\a lot of\\** ikisine de uyar. **\\Bread\\** ve **\\information\\** gibi isimlerin İngilizcede sayılamayan sayılması Türkçe konuşanları sık şaşırtır.",
-  testIntro:
-    "Bu test, **Sayılabilen & Sayılamayan İsimler** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **12 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

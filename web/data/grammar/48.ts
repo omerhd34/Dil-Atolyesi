@@ -8,8 +8,6 @@ export const topicContent48: TopicContent = {
   titleEx: "Both / Either / Neither",
   intro:
     "**\\Both\\**, **\\either\\** ve **\\neither\\**, iki kişi ya da iki şeyden söz ederken kullanılır. **\\Both\\** «her ikisi de», **\\either\\** «ikisinden biri», **\\neither\\** «ikisi de değil» demektir. **\\Both\\** çoğul isimle, diğer ikisi tekil isimle gelir: **\\both books\\**, **\\either book\\**, **\\neither book\\**. Eşleştirilmiş biçimleri de vardır: **\\both … and\\**, **\\either … or\\**, **\\neither … nor\\**.",
-  testIntro:
-    "Bu test, **Seçim ve Birliktelik Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

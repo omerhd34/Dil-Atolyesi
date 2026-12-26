@@ -8,8 +8,6 @@ export const topicContent113: TopicContent = {
   titleEx: "Might, Could, Ought To, Need, Dare",
   intro:
     "İleri düzeyde modal fiiller yalnızca izin ya da yetenek değil, konuşanın tavrını da taşır. **\\Ought to\\** **\\should\\** gibi tavsiye verir ama ahlaki bir ton ekler. **\\Might\\** ve **\\could\\** çekingen önerilerde kullanılır: **\\You might want to check that.\\** **\\Need\\** ve **\\dare\\** ise hem modal hem normal fiil gibi davranabilir: **\\You needn't worry\\** ve **\\You don't need to worry\\** ikisi de doğrudur.",
-  testIntro:
-    "Bu test, **İleri Modal Fiiller** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

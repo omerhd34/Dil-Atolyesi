@@ -8,8 +8,6 @@ export const topicContent33: TopicContent = {
   titleEx: "Yesterday, Last Week, Ago, In 2020, When I Was",
   intro:
     "Geçmiş zaman ifadeleri bir olayın tam olarak ne zaman olduğunu söyler: **\\yesterday\\** (dün), **\\last week\\** (geçen hafta), **\\in 2020\\** (2020'de), **\\when I was a child\\** (ben çocukken). **\\Ago\\** «önce» demektir ve sürenin ardından gelir: **\\two days ago\\**. Bu ifadeler genellikle cümlenin sonunda durur, vurgu için başa da alınabilir. **\\Last\\** ve **\\yesterday\\** önüne **\\in\\** ya da **\\on\\** gelmez.",
-  testIntro:
-    "Bu test, **Geçmiş Zaman İfadeleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

@@ -8,8 +8,6 @@ export const topicContent186: TopicContent = {
   titleEx: "Mixed, Implied, Advanced Conditionals",
   intro:
     "Karmaşık koşullarda şart; zaman karışımı, devrik yapı ya da gizli bir ifade içinde bulunabilir. **\\Had I listened, I wouldn't be here now.\\** hem devrik hem karmadır; **\\But for your help, we would have failed.\\** cümlesinde ise **\\if\\** hiç yoktur. **\\If it hadn't been for\\**, **\\supposing\\** ve **\\given\\** de aynı ağın parçalarıdır. Çözüm hep aynıdır: şartın ve sonucun hangi zamana ait olduğunu ayrı ayrı bulmak.",
-  testIntro:
-    "Bu test, **Karmaşık Koşul Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

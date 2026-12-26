@@ -8,8 +8,6 @@ export const topicContent64: TopicContent = {
   titleEx: "Have / Has + V3, Past Simple, For, Since",
   intro:
     "İki zaman da geçmişten söz eder, ama bakış açıları farklıdır. **Past Simple** bitmiş ve zamanı belli olayı anlatır: **\\I saw that film yesterday.\\** **Present Perfect** ise zamanı söylemeden bugünle bağ kurar: **\\I have seen that film.\\** **\\Yesterday, last week, in 2019\\** gibi bitmiş zaman ifadeleri yalnızca Past Simple ile kullanılır. Süregelen durumlarda da **\\I have lived here for ten years\\** denir, çünkü durum hâlâ devam etmektedir.",
-  testIntro:
-    "Bu test, **Present Perfect vs Past Simple** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

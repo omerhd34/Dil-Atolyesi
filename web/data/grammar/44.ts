@@ -8,8 +8,6 @@ export const topicContent44: TopicContent = {
   titleEx: "As ... As / Not As ... As",
   intro:
     "**\\As … as\\**, iki şeyin aynı derecede olduğunu söyler ve «kadar» anlamına gelir: **\\She is as tall as her brother.\\** (Kardeşi kadar uzun.) Araya giren sıfat veya zarf yalın kalır; **\\-er\\** ya da **\\more\\** almaz. Olumsuz biçimi **\\not as … as\\** eşitliği bozar: **\\Tea is not as strong as coffee.\\** «Daha az» demenin de en doğal yollarından biridir.",
-  testIntro:
-    "Bu test, **Eşitlik Karşılaştırmaları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

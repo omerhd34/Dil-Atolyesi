@@ -8,8 +8,6 @@ export const topicContent70: TopicContent = {
   titleEx: "Had + V3, Past Simple, By The Time",
   intro:
     "Geçmişteki iki olaydan hangisinin önce olduğunu göstermek gerektiğinde bu iki zaman birlikte çalışır: önce olan **Past Perfect**, sonra olan **Past Simple** ile anlatılır. **\\By the time we got there, the film had started.\\** cümlesinde film biz varmadan başlamıştır. Olaylar zaten sırayla anlatılıyorsa ya da **\\before / after\\** sırayı açıkça gösteriyorsa Past Simple çoğu zaman yeterlidir.",
-  testIntro:
-    "Bu test, **Past Perfect vs Past Simple** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **17 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (4), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

@@ -8,8 +8,6 @@ export const topicContent116: TopicContent = {
   titleEx: "Passive Modals, Get Passive, Have Something Done",
   intro:
     "Edilgen yapı yalnızca **\\be\\** + **V3** ile sınırlı değildir. Modallardan sonra **\\be\\** yalın kalır: **\\It must be done today.\\** **\\Get\\** ile kurulan edilgen daha konuşma dilindendir ve çoğunlukla beklenmedik ya da istenmeyen olaylarda duyulur: **\\He got fired.\\** **\\Have something done\\** ise başkasına yaptırılan işi anlatır: **\\We had the roof repaired.\\**",
-  testIntro:
-    "Bu test, **İleri Edilgen Yapılar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

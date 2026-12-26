@@ -8,8 +8,6 @@ export const topicContent62: TopicContent = {
   titleEx: "Have / Has + Past Participle, Ever, Never, Just",
   intro:
     "**Present Perfect**, geçmişte olan bir şeyi bugüne bağlar; olayın tam zamanı değil, deneyimi veya sonucu önemlidir. Kalıbı **\\have / has\\** + **V3** şeklindedir: **\\I have lost my key.\\** (Anahtarımı kaybettim, hâlâ yok.) **\\Ever\\** ve **\\never\\** hayat boyu deneyimleri, **\\just\\** az önce olanı anlatır. Türkçede tek bir karşılığı yoktur; cümleye göre **-di**, **-miş** ya da «hiç … -din mi» diye çevrilir.",
-  testIntro:
-    "Bu test, **Yakın Geçmiş Zaman** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

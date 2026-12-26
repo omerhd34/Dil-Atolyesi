@@ -8,8 +8,6 @@ export const topicContent133: TopicContent = {
   titleEx: "Pre-Modifiers, Post-Modifiers, Noun Phrase",
   intro:
     "İsim öbeğinin merkezinde tek bir isim vardır; geri kalan her şey onu açıklar. Ön niteleyiciler (belirleyici, sıfat, isim) önden, son niteleyiciler (edat öbeği, ilgi cümleciği) arkadan gelir: **\\the two old wooden chairs in the garden that we painted\\**. Türkçede açıklamaların neredeyse tamamı ismin önündedir; İngilizcede uzun olanlar arkaya geçer. Merkez ismi bulmak, uzun cümleleri çözmenin anahtarıdır.",
-  testIntro:
-    "Bu test, **Karmaşık İsim Öbekleri** konusunda öğrendiklerini ölçer. Test şu bölümlerden oluşur: **Çoktan Seçmeli** (2). Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

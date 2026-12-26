@@ -8,8 +8,6 @@ export const topicContent165: TopicContent = {
   titleEx: "Never, Seldom, Hardly, Scarcely",
   intro:
     "**\\Never\\**, **\\seldom\\**, **\\hardly\\** ve **\\scarcely\\** gibi olumsuz anlamlı zarflar cümlenin başına geldiğinde yardımcı fiil özneden önce söylenir: **\\Never have I seen such a view.\\** Cümlede yardımcı fiil yoksa **\\do / does / did\\** eklenir: **\\Seldom does he complain.\\** **\\Hardly … when\\** ve **\\no sooner … than\\** birbirini hemen izleyen iki olayı anlatır: **\\Hardly had we left when it started to rain.\\**",
-  testIntro:
-    "Bu test, **Olumsuz Zarflardan Sonra Devrik Yapı** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

@@ -8,8 +8,6 @@ export const topicContent94: TopicContent = {
   titleEx: "Look After, Give Up, Turn On, Phrasal Verbs",
   intro:
     "**Phrasal verb**, bir fiilin **\\up, on, after\\** gibi küçük bir kelimeyle birleşip yeni bir anlam kazanmasıdır. **\\Give\\** «vermek» demektir, **\\give up\\** ise «vazgeçmek»; **\\look\\** «bakmak», **\\look after\\** «ilgilenmek» anlamına gelir. Anlam çoğu zaman parçalardan tahmin edilemez, bu yüzden bütün olarak öğrenilir. Günlük konuşmada tek kelimelik resmî karşılıklarından çok daha sık duyulurlar.",
-  testIntro:
-    "Bu test, **Deyimsel Fiiller** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

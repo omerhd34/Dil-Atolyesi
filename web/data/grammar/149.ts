@@ -8,8 +8,6 @@ export const topicContent149: TopicContent = {
   titleEx: "Implied If, Otherwise, Or Else",
   intro:
     "Koşul bazen **\\if\\** hiç görünmeden de anlaşılır. **\\With more time, I would have done better.\\** cümlesinde şart **\\with\\** öbeğinin içine gizlenmiştir. **\\Otherwise\\** ve **\\or else\\** «yoksa» anlamıyla şartın gerçekleşmediği durumu gösterir: **\\I was ill; otherwise, I would have come.\\** **\\Without\\** ve **\\but for\\** da aynı işi görür. Bu cümleleri çözerken gizli kalan «eğer» kısmını zihinde tamamlamak yeterlidir.",
-  testIntro:
-    "Bu test, **Örtük Koşul Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

@@ -8,8 +8,6 @@ export const topicContent3: TopicContent = {
   titleEx: "Am, Is, Are",
   intro:
     "Türkçede **«öğrenciyim»** veya **«hazırsın»** derken kullandığın **-im, -sin, -dir** eklerinin işini İngilizcede ayrı bir fiil görür: **\\to be\\ (olmak)**. Bu fiil şimdiki zamanda özneye göre **\\am\\**, **\\is\\** veya **\\are\\** olur: **\\I am a student.\\** Olumsuz cümlede fiilden sonra **\\not\\** gelir, soruda ise fiil öznenin önüne geçer: **\\Are you ready?\\**",
-  testIntro:
-    "Bu test, **Olmak – Olumlu, Olumsuz ve Soru Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **19 soru** var: **Çoktan Seçmeli** (9), **Boşluk Doldurma** (5), **Doğru / Yanlış** (4) ve **Dinleme** (1). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

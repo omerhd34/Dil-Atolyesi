@@ -8,8 +8,6 @@ export const topicContent136: TopicContent = {
   titleEx: "All Of, None Of, Most Of, Few, Little",
   intro:
     "**\\All of, most of, none of\\** kalıpları belirli bir grubun ne kadarından söz edildiğini anlatır. **\\Of\\** kullanıldığında ismin önüne **\\the, my, these\\** gibi bir belirleyici ya da zamir gelir: **\\most of the students\\**, **\\all of them\\**. Genelleme yaparken **\\of\\** kullanılmaz: **\\most people\\**. **\\Few\\** ve **\\little\\** yetersizliği vurgular; **\\a few\\** ve **\\a little\\** ise az da olsa var olduğunu söyler.",
-  testIntro:
-    "Bu test, **İleri Miktar Belirteçleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

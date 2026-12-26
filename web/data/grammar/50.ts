@@ -8,8 +8,6 @@ export const topicContent50: TopicContent = {
   titleEx: "To, Into, Out Of, Across, Through, Along, Over",
   intro:
     "Hareket edatları bir yerden bir yere nasıl gidildiğini gösterir. **\\To\\** hedefi, **\\into\\** içeri girişi, **\\out of\\** dışarı çıkışı anlatır. **\\Across\\** bir yüzeyi karşıya geçmek, **\\through\\** bir şeyin içinden geçmek, **\\along\\** boyunca ilerlemek, **\\over\\** ise üzerinden aşmaktır: **\\walk across the street\\**, **\\drive through the tunnel\\**. Yol tariflerinde bu kelimeler sürekli karşına çıkar.",
-  testIntro:
-    "Bu test, **Hareket Edatları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

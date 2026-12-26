@@ -8,8 +8,6 @@ export const topicContent102: TopicContent = {
   titleEx: "Had Been + V-ing, All Day, Because",
   intro:
     "**Past Perfect Continuous**, geçmişteki bir andan önce başlamış ve o ana kadar sürmüş eylemi anlatır: **\\She was tired because she had been working all day.\\** Kalıbı **\\had been\\** + fiil + **\\-ing\\** şeklindedir ve Türkçeye çoğunlukla «-mekteydi, -yordu» diye çevrilir. **Past Perfect** tamamlanmış sonucu gösterirken bu zaman sürecin uzunluğunu öne çıkarır; bu yüzden geçmişteki bir durumun sebebini açıklamak için idealdir.",
-  testIntro:
-    "Bu test, **Geçmişte Süreklilik Bildiren Zaman** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **17 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (4), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

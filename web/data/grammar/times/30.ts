@@ -8,8 +8,6 @@ export const topicContent30: TopicContent = {
   titleEx: "Past Simple, Did, V2, Yesterday, Last Year",
   intro:
     "**Past Simple**, geçmişte olup bitmiş işleri anlatır ve Türkçedeki **-di** ekine karşılık gelir: **\\I watched a film yesterday.\\** Olumlu cümlede fiilin ikinci hâli (**V2**) kullanılır. Olumsuz ve soru cümlelerinde geçmiş anlamını **\\did\\** taşıdığı için fiil yalın hâline döner: **\\I didn't go.\\**, **\\Did you see it?\\** **\\Yesterday\\**, **\\last year\\** ve **\\two days ago\\** gibi ifadeler zamanı belirginleştirir.",
-  testIntro:
-    "Bu test, **Di'li Geçmiş Zaman** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **13 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (3), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

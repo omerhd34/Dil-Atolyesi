@@ -8,8 +8,6 @@ export const topicContent90: TopicContent = {
   titleEx: "Make, Let, Allow, Be Allowed To",
   intro:
     "**\\Make\\** zorlamayı, **\\let\\** izin vermeyi anlatır ve ikisinden sonra da fiil yalın gelir: **\\They made me wait.\\**, **\\She let me go.\\** **\\Allow\\** aynı izin anlamını taşır ama **\\to\\** ister: **\\They allowed me to leave.\\** Kişi izin alan tarafsa **\\be allowed to\\** kullanılır: **\\We are allowed to use phones.\\** **\\Make\\** edilgen olduğunda **\\to\\** geri gelir: **\\I was made to wait.\\**",
-  testIntro:
-    "Bu test, **Yaptırma ve İzin Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **13 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (3), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

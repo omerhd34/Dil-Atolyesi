@@ -8,8 +8,6 @@ export const topicContent19: TopicContent = {
   titleEx: "Me, You, Him, Her, It, Us, Them",
   intro:
     "Nesne zamirleri işi yapanı değil, işten etkileneni gösterir ve fiilden ya da edattan sonra gelir: **\\I love her.\\** (Onu seviyorum.), **\\Come with me.\\** (Benimle gel.) **\\Me, you, him, her, it, us, them\\** biçimlerinin her biri bir özne zamirine karşılık gelir. Türkçede «beni», «bana» ve «benimle» ayrı eklerle söylenir; İngilizcede hepsinde aynı **\\me\\** kullanılır.",
-  testIntro:
-    "Bu test, **Nesne Zamirleri** konusunda öğrendiklerini ölçer. Test şu bölümlerden oluşur: . Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

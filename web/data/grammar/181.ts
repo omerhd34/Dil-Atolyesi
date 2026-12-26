@@ -8,8 +8,6 @@ export const topicContent181: TopicContent = {
   titleEx: "Semicolon, Colon, Dash, Parentheses",
   intro:
     "Noktalama, konuşmadaki duraklamanın ve tonun yazıdaki karşılığıdır. **Noktalı virgül** yakın anlamlı iki bağımsız cümleyi bağlar: **\\It was late; we went home.\\** **İki nokta** açıklama ya da liste getirir. **Uzun çizgi** ani bir ekleme veya vurgu yaratır, **parantez** ise ikincil bilgiyi geri planda tutar. İki bağımsız cümleyi yalnızca virgülle ayırmak İngilizcede hata sayılır.",
-  testIntro:
-    "Bu test, **İleri Noktalama** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

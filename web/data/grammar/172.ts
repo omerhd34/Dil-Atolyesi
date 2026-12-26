@@ -8,8 +8,6 @@ export const topicContent172: TopicContent = {
   titleEx: "Concession, Purpose, Result Clauses",
   intro:
     "Zarf cümlecikleri ana cümleye amaç, sonuç, sebep, zaman ya da karşıtlık ekler. Amaç **\\so that\\** ve **\\in order that\\**, sonuç **\\so … that\\**, karşıtlık **\\although\\** ve **\\whereas\\** ile kurulur: **\\She left early so that she could catch the train.\\** **\\Lest\\** «-mesin diye» anlamı veren, oldukça resmî bir seçenektir. Başa gelen cümlecikten sonra virgül konur.",
-  testIntro:
-    "Bu test, **İleri Zarf Cümlecikleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **12 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

@@ -8,8 +8,6 @@ export const topicContent92: TopicContent = {
   titleEx: "Wish + Past Simple, Wish + Past Perfect",
   intro:
     "**\\Wish\\**, gerçeğin olduğundan farklı olmasını dilemektir ve Türkçedeki «keşke» anlamını verir. Şimdiki bir durum için **Past Simple**, geçmişteki bir olay için **Past Perfect** kullanılır: **\\I wish I had more time.\\** (Keşke daha çok vaktim olsa.), **\\I wish I had listened.\\** (Keşke dinleseydim.) Fiilin bir adım geçmişe kayması, dileğin gerçekle uyuşmadığını gösterir.",
-  testIntro:
-    "Bu test, **Wish Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **16 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (3), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

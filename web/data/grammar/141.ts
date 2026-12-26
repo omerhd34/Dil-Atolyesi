@@ -8,8 +8,6 @@ export const topicContent141: TopicContent = {
   titleEx: "-tion, -ment, -ness, Verb To Noun",
   intro:
     "İsimleştirme, bir eylemi ya da özelliği isme dönüştürür: **\\decide – decision\\**, **\\develop – development\\**, **\\kind – kindness\\**. **\\-tion\\** ve **\\-ment\\** genellikle fiillere, **\\-ness\\** sıfatlara eklenir. **\\They decided quickly\\** yerine **\\Their quick decision\\** denince dikkat kişiden kavrama kayar ve cümlede yeni bilgiye yer açılır. Akademik metinlerin yoğun ve nesnel tonu büyük ölçüde buradan gelir.",
-  testIntro:
-    "Bu test, **İsimleştirme** konusunda öğrendiklerini ölçer. Test şu bölümlerden oluşur: **Çoktan Seçmeli** (2). Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

@@ -8,8 +8,6 @@ export const topicContent191: TopicContent = {
   titleEx: "Clause Reduction, Ellipsis in Clauses",
   intro:
     "Kısaltma, okurun kendi tamamlayabileceği kelimeleri metinden çıkarır. **\\If it is necessary\\** yerine **\\if necessary\\**, **\\when you are in doubt\\** yerine **\\when in doubt\\** yazılır. Paralel cümlelerde ortak fiil de düşebilir: **\\Ömer ordered tea, and Nisa coffee.\\** Anlam tek biçimde geri kurulabiliyorsa kısaltma şıktır; birden fazla yorum doğuyorsa tam cümle daha iyidir.",
-  testIntro:
-    "Bu test, **İleri Cümlecik Kısaltmaları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

@@ -8,8 +8,6 @@ export const topicContent121: TopicContent = {
   titleEx: "-ing Clause, V3 Clause, While Doing",
   intro:
     "Participle cümlecikleri, aynı özneye sahip iki cümleden birini kısaltır. Etken anlamda **\\-ing\\**, edilgen anlamda **V3** kullanılır: **\\Walking home, I met Ömer.\\**, **\\Built in 1900, the house needs repairs.\\** Zaman, sebep ya da koşul ilişkisi bağlaçsız da anlaşılır; istenirse **\\while doing\\** gibi açıkça belirtilir. Kısaltılan bölümün öznesi ana cümlenin öznesiyle aynı olmalıdır, yoksa anlam komikleşir.",
-  testIntro:
-    "Bu test, **Participle Cümlecikleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

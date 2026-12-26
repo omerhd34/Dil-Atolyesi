@@ -8,8 +8,6 @@ export const topicContent134: TopicContent = {
   titleEx: "Zero Article, The, Generic, Geographical Names",
   intro:
     "Artikel seçimi, ismin dinleyen için belirli olup olmadığına bağlıdır. Genelleme yaparken çoğul ve sayılamayan isimler artikelsiz kalır: **\\Dogs are loyal.\\**, **\\Life is short.\\** Tür adı **\\the\\** ile de anlatılabilir: **\\The whale is a mammal.\\** Coğrafi adlarda ise yerleşik kurallar vardır: ülke, şehir ve tek dağlar çoğunlukla artikelsizdir; nehirler, okyanuslar ve sıradağlar **\\the\\** alır: **\\the Nile\\**, **\\the Alps\\**.",
-  testIntro:
-    "Bu test, **İleri Artikel Kullanımı** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

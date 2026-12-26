@@ -8,8 +8,6 @@ export const topicContent97: TopicContent = {
   titleEx: "Although, Despite, In Spite Of",
   intro:
     "Beklenenin tersine giden durumları anlatırken aynı «rağmen» anlamı iki farklı yapıyla kurulur. **\\Although\\** ardından tam cümle gelir: **\\Although it was raining, we went out.\\** **\\Despite\\** ve **\\in spite of\\** ardından ise isim ya da **\\-ing\\** gelir: **\\Despite the rain, we went out.\\** **\\Despite\\** kelimesinin yanına **\\of\\** eklenmez; **\\although\\** kullanılan cümlede ayrıca **\\but\\** da söylenmez.",
-  testIntro:
-    "Bu test, **Zıtlık Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **17 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (4), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

@@ -8,8 +8,6 @@ export const topicContent27: TopicContent = {
   titleEx: "Am, Is, Are + V-ing, Now, At The Moment, Right Now",
   intro:
     "Şimdiki zaman (**Present Continuous**), konuşma anında ya da bu aralar süren işleri anlatır: **\\I am reading now.\\** Kalıbı **\\am / is / are\\** + fiil + **\\-ing\\** şeklindedir ve Türkçedeki **-yor** ekine karşılık gelir. **\\Now\\**, **\\right now\\** ve **\\at the moment\\** en sık eşlik eden zaman ifadeleridir. **\\-ing\\** eklenirken bazı fiillerin yazımı değişir: **\\make – making\\**, **\\run – running\\**.",
-  testIntro:
-    "Bu test, **Şimdiki Zaman** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **16 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (3), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

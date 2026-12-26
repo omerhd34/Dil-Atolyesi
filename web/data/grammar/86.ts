@@ -8,8 +8,6 @@ export const topicContent86: TopicContent = {
   titleEx: "Who, Which, That, Defining",
   intro:
     "Tanımlayıcı ilgi cümlecikleri hangi kişi ya da nesneden söz edildiğini belirler; çıkarılırsa cümle eksik kalır: **\\The book that you lent me was great.\\** (Bana ödünç verdiğin kitap.) Kişiler için **\\who / that\\**, nesneler için **\\which / that\\** kullanılır ve virgül konmaz. İlgi zamiri cümleciğin nesnesiyse atılabilir: **\\the book you lent me\\**. Öznesiyse mutlaka söylenir.",
-  testIntro:
-    "Bu test, **Tanımlayıcı İlgi Cümlecikleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **16 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (3), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

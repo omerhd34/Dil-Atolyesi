@@ -8,8 +8,6 @@ export const topicContent69: TopicContent = {
   titleEx: "Had + Past Participle, Before, After",
   intro:
     "**Past Perfect**, geçmişteki bir olaydan daha önce olmuş olayı anlatır; bu yüzden «geçmişin geçmişi» diye anılır. Kalıbı bütün öznelerde **\\had\\** + **V3** şeklindedir: **\\The train had left when we arrived.\\** (Vardığımızda tren gitmişti.) Türkçedeki **-mişti** ekine çok yakındır. **\\Before\\**, **\\after\\** ve **\\already\\** gibi kelimeler olayların sırasını belirginleştirir.",
-  testIntro:
-    "Bu test, **Geçmişte Tamamlanmış Zaman** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **17 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (4), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

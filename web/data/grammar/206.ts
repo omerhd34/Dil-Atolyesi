@@ -8,8 +8,6 @@ export const topicContent206: TopicContent = {
   titleEx: "Precision, Word Choice, Syntax",
   intro:
     "Yakın anlamlı kelimeler nadiren tam eş anlamlıdır. **\\Slim\\**, **\\thin\\** ve **\\skinny\\** aynı bedeni anlatabilir, ama biri övgü, biri tarafsız, biri eleştiri gibi duyulur. Sözdiziminde de tek bir kelimenin yeri anlamı değiştirir: **\\Only I saw him\\**, **\\I only saw him\\** ve **\\I saw only him\\** farklı şeyler söyler. Hassasiyet, süslü kelimeyi değil, tam karşılığı olan kelimeyi bulmaktır.",
-  testIntro:
-    "Bu test, **Sözcüksel ve Sözdizimsel Hassasiyet** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

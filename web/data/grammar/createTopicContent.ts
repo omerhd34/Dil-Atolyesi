@@ -439,7 +439,6 @@ export function createTopicContentFromSeed(
     titleEng: seed.titleEng,
     titleEx: seed.titleEx,
     intro: `**${seed.title.trim()}** (${seed.titleEng.trim()}) konusuna giriş;.`,
-    testIntro: `${seed.title} bölümünü pekiştiren test. Başarılar.`,
     lesson: {
       parts: [
         {

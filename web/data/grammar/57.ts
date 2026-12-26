@@ -8,8 +8,6 @@ export const topicContent57: TopicContent = {
   titleEx: "Used To",
   intro:
     "**\\Used to\\**, geçmişte düzenli yapılan ya da bir süre doğru olan ama artık sürmeyen şeyleri anlatır: **\\I used to live in Izmir.\\** (Eskiden İzmir'de yaşardım.) Türkçedeki «eskiden …-erdim» anlamına karşılık gelir ve bugünle bir karşıtlık kurar. Ardından yalın fiil gelir. **\\Did\\** kullanıldığında **d** harfi düşer: **\\I didn't use to like coffee.\\**, **\\Did you use to play?\\**",
-  testIntro:
-    "Bu test, **Geçmiş Alışkanlıklar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

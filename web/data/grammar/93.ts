@@ -8,8 +8,6 @@ export const topicContent93: TopicContent = {
   titleEx: "Have Something Done, Get Someone To",
   intro:
     "Türkçede «saçımı kestirdim» derken işi bir başkasının yaptığını ek belirtir; İngilizcede bunu **\\have something done\\** kalıbı yapar: **\\I had my hair cut.\\** Nesne ortada, **V3** sonda durur. **\\I cut my hair\\** dersen saçını kendin kesmiş olursun. **\\Get someone to do\\** ise birini ikna ederek ya da rica ederek işi yaptırmaktır: **\\I got my brother to help me.\\**",
-  testIntro:
-    "Bu test, **Bir İşi Başkasına Yaptırma** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **12 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

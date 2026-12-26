@@ -8,8 +8,6 @@ export const topicContent8: TopicContent = {
   titleEx: "Have got / Has got",
   intro:
     "**\\Have got\\** ve **\\has got\\**, «bende var, sahibim» demenin özellikle İngiliz İngilizcesinde yaygın yoludur. Eşya, aile üyesi ve fiziksel özellik anlatırken kullanılır: **\\I have got a brother.\\**, **\\She has got blue eyes.\\** **\\He / she / it\\** ile **\\has got\\**, diğer öznelerle **\\have got\\** gelir. Olumsuzda **\\haven't got / hasn't got\\** kullanılır, soruda ise **\\have / has\\** başa geçer: **\\Have you got a pen?\\**",
-  testIntro:
-    "Bu test, **Sahiplik Bildirme** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **19 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (3), **Doğru / Yanlış** (6) ve **Dinleme** (3). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

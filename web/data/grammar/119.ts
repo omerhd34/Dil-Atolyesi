@@ -8,8 +8,6 @@ export const topicContent119: TopicContent = {
   titleEx: "Deny, Accuse, Apologise, Reporting Verbs",
   intro:
     "İyi bir aktarım, sözü kelimesi kelimesine tekrar etmek yerine konuşanın niyetini doğru fiille özetler: inkâr için **\\deny\\**, suçlama için **\\accuse\\**, özür için **\\apologise\\**. Her fiil kendi kalıbını getirir: **\\He denied breaking it.\\**, **\\She accused me of lying.\\**, **\\They apologised for being late.\\** Edattan sonra her zaman **\\-ing\\** gelir. Önceye ait bir eylemi netleştirmek için **\\having\\** + **V3** de kullanılabilir.",
-  testIntro:
-    "Bu test, **İleri Dolaylı Anlatım ve Reporting Verbs** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **15 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (4), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

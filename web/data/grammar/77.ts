@@ -8,8 +8,6 @@ export const topicContent77: TopicContent = {
   titleEx: "Must, Can't, May, Might, Could",
   intro:
     "Bir şeyi kesin bilmediğimizde elimizdeki ipuçlarından sonuç çıkarırız; İngilizcede bunun derecesini modal fiiller gösterir. **\\Must\\** «kesin öyledir», **\\can't\\** «öyle olamaz», **\\may / might / could\\** ise «olabilir» anlamı verir: **\\She must be tired.\\**, **\\He can't be serious.\\** Olumsuz çıkarımda **\\mustn't\\** değil **\\can't\\** kullanılır. Bu cümlelerde **\\must\\** zorunluluk değil, güçlü bir tahmin bildirir.",
-  testIntro:
-    "Bu test, **Çıkarım Bildiren Modallar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

@@ -8,8 +8,6 @@ export const topicContent202: TopicContent = {
   titleEx: "Rhetoric, Antithesis, Parallelism",
   intro:
     "Retorik, düşünceyi yalnızca doğru değil, etkili ve akılda kalıcı söyleme sanatıdır. **Paralellik** aynı yapıyı tekrarlayarak ritim kurar; **antitez** karşıt fikirleri yan yana getirir: **\\To err is human; to forgive, divine.\\** Üçlü sıralamalar, bilinçli tekrarlar ve cevabı beklenmeyen sorular da aynı amaca hizmet eder. Güçlü konuşmaların çoğu, dikkatle kurulmuş basit cümlelerden oluşur.",
-  testIntro:
-    "Bu test, **İleri Retorik Yapılar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

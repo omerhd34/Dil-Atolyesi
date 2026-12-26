@@ -8,8 +8,6 @@ export const topicContent21: TopicContent = {
   titleEx: "Slowly, Quickly, Well, Badly, Adverbs",
   intro:
     "Zarflar bir işin nasıl yapıldığını anlatır: **\\She speaks slowly.\\** (Yavaşça konuşuyor.) Çoğu zarf, sıfata **\\-ly\\** eklenerek yapılır: **\\quick – quickly\\**, **\\bad – badly\\**. **\\Good\\** sıfatının zarfı ise düzensizdir: **\\well\\**. Sıfat ismi, zarf ise fiili niteler; bu yüzden **\\a good singer\\** ama **\\She sings well\\** denir.",
-  testIntro:
-    "Bu test, **Zarflar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **12 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

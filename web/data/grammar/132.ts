@@ -8,8 +8,6 @@ export const topicContent132: TopicContent = {
   titleEx: "Question Tags, Aren't I, I Am Aren't I",
   intro:
     "Soru eklentilerinin temel kuralı basittir, ama bazı durumlar özel biçim ister. **\\I am\\** ile **\\aren't I\\** kullanılır: **\\I'm late, aren't I?\\** **\\Let's\\** sonrası **\\shall we\\**, emirlerden sonra **\\will you\\** gelir; **\\nobody\\** gibi olumsuz öznelerde eklenti olumlu olur. Ses tonu da anlam taşır: ses yükselirse gerçekten soruyorsundur, düşerse yalnızca onay bekliyorsundur.",
-  testIntro:
-    "Bu test, **İleri Soru Eklentileri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

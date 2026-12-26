@@ -8,8 +8,6 @@ export const topicContent110: TopicContent = {
   titleEx: "If Only, Wish, Regret",
   intro:
     "**\\If only\\**, **\\wish\\** ile aynı kurallara uyar ama duyguyu çok daha güçlü verir: **\\If only I had listened!\\** (Ah keşke dinleseydim!) Şimdiki durum için **Past Simple**, geçmiş için **Past Perfect**, değişmesini istediğimiz davranışlar için **\\would\\** kullanılır. Çoğu zaman sonucu söylenmeden, tek başına bir ünlem olarak kalır. **\\Only if\\** ile karıştırılmamalıdır; o «yalnızca … ise» demektir.",
-  testIntro:
-    "Bu test, **Keşke Yapısı** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **15 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (3), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

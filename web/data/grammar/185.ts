@@ -8,8 +8,6 @@ export const topicContent185: TopicContent = {
   titleEx: "Fixed Subjunctive, Be That As It May",
   intro:
     "Subjunctive, günümüz İngilizcesinde en çok kalıplaşmış ifadelerde yaşar. **\\Be that as it may\\** «her ne olursa olsun», **\\come what may\\** «ne olursa olsun», **\\suffice it to say\\** «şu kadarını söylemek yeter», **\\far be it from me\\** «bana düşmez ama» demektir. Bu ifadeler sözcük sözcük çözülmez ve değiştirilmez. Yerinde kullanıldıklarında konuşmaya ağırlık, bazen de hafif bir ironi katarlar.",
-  testIntro:
-    "Bu test, **İleri Subjunctive Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **7 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (1), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

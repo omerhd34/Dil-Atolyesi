@@ -8,8 +8,6 @@ export const topicContent61: TopicContent = {
   titleEx: "Could You Tell Me, What Time Is It, Indirect Questions",
   intro:
     "Dolaylı sorular, bir şeyi doğrudan sormak yerine kibar bir girişle sormayı sağlar: **\\Could you tell me where the station is?\\** **\\Do you know…?\\** ve **\\Could you tell me…?\\** kalıplarından sonra soru düzeni bozulur, düz cümle sırası gelir. Bu yüzden **\\where is the station\\** değil **\\where the station is\\** denir; **\\do / does / did\\** de kullanılmaz. Yabancılarla ve resmî ortamlarda çok daha nazik duyulur.",
-  testIntro:
-    "Bu test, **Dolaylı Sorular** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (4), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

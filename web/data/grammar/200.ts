@@ -8,8 +8,6 @@ export const topicContent200: TopicContent = {
   titleEx: "Discourse, Cohesion, Turn-Taking",
   intro:
     "Söylem, tek tek cümlelerin ötesinde konuşmanın ve metnin bütününü anlatır. Konuşmada söz sırası küçük işaretlerle yönetilir: **\\Well\\**, **\\Actually\\** ve **\\Can I just add…\\** söz almayı, **\\Anyway\\** kapanışı haber verir. Yazıda aynı işi paragraf düzeni, göndermeler ve bağlayıcılar yapar. Akıcılık hızlı konuşmak değil, dinleyenin nerede olduğunu her an bilmesini sağlamaktır.",
-  testIntro:
-    "Bu test, **İleri Söylem Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

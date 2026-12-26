@@ -8,8 +8,6 @@ export const topicContent161: TopicContent = {
   titleEx: "For Her To Leave, Infinitive Clause",
   intro:
     "Infinitive cümlecikleri amaç, sonuç, gereklilik ve değerlendirme bildirebilir. Eylemi yapan kişi **\\for\\** ile eklenir: **\\It is time for her to leave.\\**, **\\The box was too heavy for me to lift.\\** **\\Only to\\** beklenmedik bir sonucu anlatır: **\\He ran to the station, only to find the train gone.\\** Infinitive cümlenin öznesi de olabilir, ama uzun olduğunda yerini **\\it\\** alır: **\\It is hard to explain.\\**",
-  testIntro:
-    "Bu test, **İleri Infinitive Cümlecikleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **7 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (1), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

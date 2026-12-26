@@ -8,8 +8,6 @@ export const topicContent107: TopicContent = {
   titleEx: "Unless, Provided That, Supposing, Otherwise",
   intro:
     "Koşul bildiren ifadeler, şartın tonunu **\\if\\** kelimesinden daha ince ayarlar. **\\Unless\\** «-medikçe», **\\provided that\\** «-mesi koşuluyla» anlamı verir. **\\Supposing\\** dinleyeni bir varsayımı düşünmeye çağırır: **\\Supposing you lost your job, what would you do?\\** **\\Otherwise\\** ise şart yerine getirilmezse ne olacağını söyler: **\\Hurry up; otherwise, we'll miss the bus.\\**",
-  testIntro:
-    "Bu test, **İleri Koşul Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **18 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (5), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

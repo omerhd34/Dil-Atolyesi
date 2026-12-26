@@ -8,8 +8,6 @@ export const topicContent52: TopicContent = {
   titleEx: "Enjoy Doing, Decide To, Stop -ing, Verb Patterns",
   intro:
     "Her fiil, kendisinden sonra gelecek yapıyı da beraberinde getirir. **\\Enjoy, finish, avoid\\** fiillerinden sonra **\\-ing\\**, **\\decide, hope, plan\\** fiillerinden sonra **\\to\\** gelir: **\\They finished working.\\**, **\\She decided to leave.\\** **\\Stop\\** gibi bazı fiillerde seçim anlamı değiştirir: **\\stop smoking\\** sigarayı bırakmak, **\\stop to smoke\\** sigara içmek için durmaktır. Fiilleri kalıplarıyla birlikte öğrenmek bu yüzden önemlidir.",
-  testIntro:
-    "Bu test, **Fiil Kalıpları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

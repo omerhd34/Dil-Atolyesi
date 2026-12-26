@@ -8,8 +8,6 @@ export const topicContent188: TopicContent = {
   titleEx: "Focus, End-Focus, Prominence",
   intro:
     "İngilizce cümlede vurgu doğal olarak sona düşer; en yeni ve en önemli bilgi genellikle oradadır. Buna **end-focus** denir. **\\He gave Nisa a book\\** ile **\\He gave a book to Nisa\\** aynı olayı anlatır, ama ilki kitabı, ikincisi kişiyi öne çıkarır. Başa taşınan öge ise konuyu ya da karşıtlığı belirler. Edilgen, cleft ve devrik yapılar bu düzeni bilinçli kurmanın araçlarıdır.",
-  testIntro:
-    "Bu test, **Öne Taşıma ve Odaklama** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

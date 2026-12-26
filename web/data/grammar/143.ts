@@ -8,8 +8,6 @@ export const topicContent143: TopicContent = {
   titleEx: "Aspect, Ongoing, Completed, Habitual",
   intro:
     "Zaman (**tense**) olayın ne zaman gerçekleştiğini, görünüş (**aspect**) ise ona nasıl baktığımızı anlatır: süren, tamamlanmış ya da tekrarlanan bir eylem olarak. **\\I read the book\\**, **\\I was reading the book\\** ve **\\I had read the book\\** üçü de geçmiştedir, ama çizdikleri resim farklıdır. **\\She is always complaining\\** örneğinde ise continuous yapı alışkanlığa bir de sitem ekler.",
-  testIntro:
-    "Bu test, **İleri Zaman ve Görünüş Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

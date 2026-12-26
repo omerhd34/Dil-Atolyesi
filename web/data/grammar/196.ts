@@ -8,8 +8,6 @@ export const topicContent196: TopicContent = {
   titleEx: "Given, New, Topic, Focus",
   intro:
     "Her cümle, okurun zaten bildiği bir şeyden yeni bir şeye doğru yol alır. Bilinen bilgi (**given**) genellikle başta, yeni bilgi (**new**) sonda durur; **topic** neden söz edildiğini, **focus** ise asıl söylenmek isteneni gösterir. **\\A man came in. He was carrying a box.\\** dizisinde **\\a\\** yeniyi, **\\he\\** bilineni işaretler. Bu düzen bozulduğunda cümleler doğru olsa bile metin akmaz.",
-  testIntro:
-    "Bu test, **İleri Bilgi Yapısı** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

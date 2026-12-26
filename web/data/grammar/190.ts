@@ -8,8 +8,6 @@ export const topicContent190: TopicContent = {
   titleEx: "Embedded, Nested Clauses",
   intro:
     "İç içe cümleciklerde bir cümle başka bir cümlenin parçası olur, o da bir başkasının: **\\I think that the man who said he knew you was lying.\\** Çözmenin yolu, önce ana özne ile ana fiili bulmak, sonra katmanları birer birer açmaktır. Ortaya yerleştirilen cümlecikler okuru yorar, sona eklenenler daha kolay izlenir. Ustalık, derinliği okunabilirlikle dengelemektir.",
-  testIntro:
-    "Bu test, **İç İçe Geçmiş Cümlecikler** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **7 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (1), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

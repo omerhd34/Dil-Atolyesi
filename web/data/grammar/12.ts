@@ -8,8 +8,6 @@ export const topicContent12: TopicContent = {
   titleEx: "In, On, At, Under, Behind, Between, Next To",
   intro:
     "Yer edatları bir kişinin ya da nesnenin nerede olduğunu gösterir. Türkçede bu işi çoğunlukla **-de / -da** eki yapar; İngilizcede ise ismin önüne ayrı bir kelime gelir. **\\In\\** bir şeyin içini, **\\on\\** yüzeyini, **\\at\\** belirli bir noktayı anlatır: **\\in the box\\**, **\\on the table\\**, **\\at the door\\**. **\\Under\\** altında, **\\behind\\** arkasında, **\\between\\** iki şeyin arasında, **\\next to\\** ise yanında demektir.",
-  testIntro:
-    "Bu test, **Yer Edatları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **11 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {
@@ -56,7 +54,7 @@ export const topicContent12: TopicContent = {
             note: "behind",
           },
           {
-            en: "The shop is \\between\\ the bank and the café.",
+            en: "The shop is \\between\\ the bank and the cafe.",
             tr: "Dükkan banka ile kafe arasında.",
             note: "between",
           },
@@ -131,7 +129,7 @@ export const topicContent12: TopicContent = {
       subtopicId: "12-1",
       type: "multiple_choice",
       prompt:
-        '"The shop is between the bank and the café." ifadesinin Türkçesi hangisidir?',
+        '"The shop is between the bank and the cafe." ifadesinin Türkçesi hangisidir?',
       options: [
         "Ayakkabılar yatağın altında.",
         "İstasyonda buluşuyoruz.",
@@ -140,7 +138,7 @@ export const topicContent12: TopicContent = {
       ],
       correctIndex: 3,
       explanation: "Doğru çeviri: **Dükkan banka ile kafe arasında.**",
-      speakText: "The shop is between the bank and the café.",
+      speakText: "The shop is between the bank and the cafe.",
     },
     {
       id: "12-mc-6",
@@ -232,12 +230,12 @@ export const topicContent12: TopicContent = {
       subtopicId: "12-1",
       type: "fill_blank",
       prompt:
-        'Boşluğu doldur: **The shop is _____ the bank and the café.** ("Dükkan banka ile kafe arasında.")',
+        'Boşluğu doldur: **The shop is _____ the bank and the cafe.** ("Dükkan banka ile kafe arasında.")',
       answer: "between",
       acceptedAnswers: ["between"],
       explanation:
-        "Doğru cevap **between**: The shop is between the bank and the café. (between)",
-      speakText: "The shop is between the bank and the café.",
+        "Doğru cevap **between**: The shop is between the bank and the cafe. (between)",
+      speakText: "The shop is between the bank and the cafe.",
     },
     {
       id: "12-fb-4",
@@ -313,12 +311,12 @@ export const topicContent12: TopicContent = {
       subtopicId: "12-1",
       type: "true_false",
       prompt:
-        '"The shop is between the bank and the café." cümlesi ("Dükkan banka ile kafe arasında.") dilbilgisi açısından doğrudur.',
+        '"The shop is between the bank and the cafe." cümlesi ("Dükkan banka ile kafe arasında.") dilbilgisi açısından doğrudur.',
       options: ["Doğru", "Yanlış"],
       correctIndex: 0,
       explanation:
-        "Doğru: **The shop is between the bank and the café.** (between)",
-      speakText: "The shop is between the bank and the café.",
+        "Doğru: **The shop is between the bank and the cafe.** (between)",
+      speakText: "The shop is between the bank and the cafe.",
     },
     {
       id: "12-tf-6",
@@ -363,7 +361,7 @@ export const topicContent12: TopicContent = {
           right: "Benim yanında oturuyor.",
         },
         {
-          left: "The shop is between the bank and the café.",
+          left: "The shop is between the bank and the cafe.",
           right: "Dükkan banka ile kafe arasında.",
         },
       ],
@@ -403,7 +401,7 @@ export const topicContent12: TopicContent = {
           right: "Park okulun arkasında.",
         },
         {
-          left: "The shop is between the bank and the café.",
+          left: "The shop is between the bank and the cafe.",
           right: "Dükkan banka ile kafe arasında.",
         },
         {
@@ -423,7 +421,7 @@ export const topicContent12: TopicContent = {
       prompt: "İngilizce ifadeyi Türkçe karşılığıyla eşleştir.",
       pairs: [
         {
-          left: "The shop is between the bank and the café.",
+          left: "The shop is between the bank and the cafe.",
           right: "Dükkan banka ile kafe arasında.",
         },
         {
@@ -519,7 +517,7 @@ export const topicContent12: TopicContent = {
       prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "The shop is between the bank and the café.",
+          left: "The shop is between the bank and the cafe.",
           right: "Dükkan banka ile kafe arasında.",
         },
         {
@@ -551,7 +549,7 @@ export const topicContent12: TopicContent = {
           right: "Benim yanında oturuyor.",
         },
         {
-          left: "The shop is between the bank and the café.",
+          left: "The shop is between the bank and the cafe.",
           right: "Dükkan banka ile kafe arasında.",
         },
         {
@@ -571,7 +569,7 @@ export const topicContent12: TopicContent = {
           right: "Kedi kutunun içinde.",
         },
         {
-          left: "The shop is between the bank and the café.",
+          left: "The shop is between the bank and the cafe.",
           right: "Dükkan banka ile kafe arasında.",
         },
         {
@@ -623,7 +621,7 @@ export const topicContent12: TopicContent = {
           right: "Ayakkabılar yatağın altında.",
         },
         {
-          left: "The shop is between the bank and the café.",
+          left: "The shop is between the bank and the cafe.",
           right: "Dükkan banka ile kafe arasında.",
         },
         {
@@ -643,7 +641,7 @@ export const topicContent12: TopicContent = {
           right: "İstasyonda buluşuyoruz.",
         },
         {
-          left: "The shop is between the bank and the café.",
+          left: "The shop is between the bank and the cafe.",
           right: "Dükkan banka ile kafe arasında.",
         },
         {
@@ -663,7 +661,7 @@ export const topicContent12: TopicContent = {
       prompt: "Cümleleri anlamlarıyla eşleştir.",
       pairs: [
         {
-          left: "The shop is between the bank and the café.",
+          left: "The shop is between the bank and the cafe.",
           right: "Dükkan banka ile kafe arasında.",
         },
         {
@@ -748,7 +746,7 @@ export const topicContent12: TopicContent = {
         {
           number: 5,
           direction: "across",
-          text: 'The shop is _____ the bank and the café. ("Dükkan banka ile kafe arasında.")',
+          text: 'The shop is _____ the bank and the cafe. ("Dükkan banka ile kafe arasında.")',
           answer: "BETWEEN",
           row: 4,
           col: 0,
@@ -784,14 +782,14 @@ export const topicContent12: TopicContent = {
       subtopicId: "12-1",
       type: "listening",
       prompt: "Ses kaydındaki cümleyi yaz.",
-      speakText: "The shop is between the bank and the café.",
-      answer: "The shop is between the bank and the café.",
+      speakText: "The shop is between the bank and the cafe.",
+      answer: "The shop is between the bank and the cafe.",
       acceptedAnswers: [
-        "The shop is between the bank and the café.",
-        "The shop is between the bank and the café",
+        "The shop is between the bank and the cafe.",
+        "The shop is between the bank and the cafe",
       ],
       explanation:
-        'Duyulan cümle: **The shop is between the bank and the café.** ("Dükkan banka ile kafe arasında.")',
+        'Duyulan cümle: **The shop is between the bank and the cafe.** ("Dükkan banka ile kafe arasında.")',
     },
     {
       id: "12-listen-3",

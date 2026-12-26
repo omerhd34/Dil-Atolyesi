@@ -8,8 +8,6 @@ export const topicContent99: TopicContent = {
   titleEx: "Do / Does / Did + Base Verb",
   intro:
     "Olumlu bir cümlede **\\do\\**, **\\does\\** veya **\\did\\** normalde görünmez; göründüğünde vurgu yapar: **\\I do like it!\\** (Gerçekten beğendim!) Özellikle bir itirazı düzeltirken ya da söylediğini pekiştirirken kullanılır: **\\You didn't call. – I did call!\\** Çekimi yardımcı fiil üstlendiği için ana fiil yalın kalır: **\\She does know\\**, **\\She does knows\\** değil.",
-  testIntro:
-    "Bu test, **Vurgulu Do / Does / Did** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

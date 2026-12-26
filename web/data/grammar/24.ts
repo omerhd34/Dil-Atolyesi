@@ -8,8 +8,6 @@ export const topicContent24: TopicContent = {
   titleEx: "Would Like",
   intro:
     "**\\Would like\\**, «isterim, istiyorum» demenin kibar yoludur; aynı anlamdaki **\\want\\** kulağa daha doğrudan gelir. Ardından isim ya da **\\to\\** + fiil gelir: **\\I would like a coffee.\\**, **\\I'd like to pay.\\** Birine bir şey ikram ederken veya teklif ederken **\\Would you like…?\\** kullanılır. Restoranda, mağazada ve otelde en çok duyulan kalıplardan biridir.",
-  testIntro:
-    "Bu test, **İstek Bildirme** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

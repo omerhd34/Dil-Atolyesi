@@ -8,8 +8,6 @@ export const topicContent22: TopicContent = {
   titleEx: "Ömer's Car, Nisa's Book",
   intro:
     "İngilizcede sahiplik bildirmenin en kısa yolu, sahibin adına **\\'s\\** eklemektir: **\\Ömer's car\\** (Ömer'in arabası), **\\Nisa's book\\** (Nisa'nın kitabı). Türkçede hem sahip hem sahip olunan ek alır; İngilizcede ek yalnızca sahibe gelir. **-s** ile biten çoğul isimlerde sadece kesme işareti konur: **\\my parents' house\\**. Cansız varlıklarda ise çoğu zaman **\\of\\** tercih edilir: **\\the door of the house\\**.",
-  testIntro:
-    "Bu test, **İyelik Eki** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

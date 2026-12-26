@@ -8,8 +8,6 @@ export const topicContent117: TopicContent = {
   titleEx: "It Is Said That, He Is Said To, Is Believed To",
   intro:
     "Bir bilginin kaynağını vermeden ya da sorumluluğunu üstlenmeden aktarmak için edilgen aktarım kullanılır. İki biçimi vardır: **\\It is said that he is rich.\\** ve **\\He is said to be rich.\\** İkisi de «zengin olduğu söyleniyor» demektir. Aktarılan olay geçmişteyse **\\to have\\** + **V3** gelir: **\\She is believed to have left.\\** Haber dili ve akademik metinler bu mesafeli tonu sık kullanır.",
-  testIntro:
-    "Bu test, **Edilgen Aktarım Yapıları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **12 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (1), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

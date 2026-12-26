@@ -8,8 +8,6 @@ export const topicContent177: TopicContent = {
   titleEx: "Determiners, Quantifiers, Half Of",
   intro:
     "İleri düzeyde miktar ifadeleri, hem isimle hem fiille uyum ister. **\\Half of the money is\\** derken fiil sayılamayan isme, **\\half of the people are\\** derken çoğul isme uyar. **\\A number of\\** çoğul, **\\the number of\\** tekil fiil alır. **\\Every other\\** «iki günde bir» gibi aralık, **\\such\\** ve **\\what\\** ise vurgu bildirir. Birden fazla belirleyici sırayla dizilir: **\\all the other three books\\**.",
-  testIntro:
-    "Bu test, **İleri Belirleyiciler ve Miktar Belirteçleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

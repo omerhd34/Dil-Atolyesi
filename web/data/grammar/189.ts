@@ -8,8 +8,6 @@ export const topicContent189: TopicContent = {
   titleEx: "Cleft, Pseudo-Cleft, Emphasis",
   intro:
     "Vurgu cümleleri, okurun gözünü tam istediğin noktaya çevirir. **\\It was only then that I understood.\\** zamanı, **\\What matters is honesty.\\** kavramı, **\\All I want is some peace.\\** ise sınırlı bir isteği öne çıkarır. Tersine çevrilmiş biçimi de vardır: **\\Honesty is what matters.\\** Etkisi seyrek kullanıldığında güçlüdür; her cümlede vurgu varsa hiçbirinde yoktur.",
-  testIntro:
-    "Bu test, **İleri Vurgu Cümleleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

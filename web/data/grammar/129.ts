@@ -8,8 +8,6 @@ export const topicContent129: TopicContent = {
   titleEx: "Fronting, Topicalisation, Here Comes",
   intro:
     "İngilizcede cümle normalde özneyle başlar; başka bir öge başa alındığında dikkat ona çevrilir. Buna **öne taşıma** denir: **\\That film I have never seen.\\** Yer bildiren ifadeler öne geçtiğinde özne ile fiil de yer değiştirebilir: **\\Here comes the bus!\\**, **\\On the hill stood a castle.\\** Özne zamirse sıra bozulmaz: **\\Here it comes!\\**",
-  testIntro:
-    "Bu test, **Öne Taşıma** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

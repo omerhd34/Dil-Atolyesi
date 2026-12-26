@@ -8,8 +8,6 @@ export const topicContent51: TopicContent = {
   titleEx: "Verb + -ing, Verb + To Infinitive, Like Doing, Want To",
   intro:
     "İngilizcede iki fiil arka arkaya geldiğinde ikincisi ya **\\-ing\\** (**gerund**) ya da **\\to\\** + fiil (**infinitive**) biçimini alır. Hangisinin geleceğini ilk fiil belirler: **\\enjoy\\** ardından **\\-ing\\**, **\\want\\** ardından **\\to\\** gelir: **\\I enjoy reading.\\**, **\\I want to read.\\** **\\Like\\** ve **\\start\\** gibi bazı fiiller ikisiyle de kullanılabilir. Edatlardan sonra ise fiil **\\-ing\\** alır: **\\good at cooking\\**.",
-  testIntro:
-    "Bu test, **Gerund ve Mastar – Verb + -  ing / To + Verb** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

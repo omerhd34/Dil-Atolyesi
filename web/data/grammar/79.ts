@@ -8,8 +8,6 @@ export const topicContent79: TopicContent = {
   titleEx: "Should Have, Shouldn't Have, Regret",
   intro:
     "**\\Should have\\** + **V3**, geçmişte yapılması doğru olan ama yapılmamış şeyi anlatır: **\\I should have called you.\\** (Seni aramalıydım.) **\\Shouldn't have\\** ise yapılmış ama yapılmaması gereken içindir: **\\You shouldn't have said that.\\** Konuşan kendinden söz ediyorsa pişmanlık, başkasından söz ediyorsa eleştiri duyulur. Olay geride kaldığı için **\\should\\** gibi tavsiye değil, değerlendirme bildirir.",
-  testIntro:
-    "Bu test, **Geçmişte Tavsiye ve Pişmanlık** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

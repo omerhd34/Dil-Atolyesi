@@ -8,8 +8,6 @@ export const topicContent98: TopicContent = {
   titleEx: "So, Such, So That, Such That",
   intro:
     "**\\So\\** ve **\\such\\** bir özelliği güçlendirir; aralarındaki fark, ardından ne geldiğidir. **\\So\\** sıfat ya da zarfla, **\\such\\** ise isimle biten bir öbekle kullanılır: **\\so beautiful\\**, **\\such a beautiful day\\**. **\\That\\** eklendiğinde «o kadar … ki» anlamıyla sonuç bildirirler: **\\It was so cold that we went home.\\**, **\\It was such a cold day that we went home.\\**",
-  testIntro:
-    "Bu test, **Derece ve Vurgu** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

@@ -8,8 +8,6 @@ export const topicContent207: TopicContent = {
   titleEx: "Punctuation, Style, Typography",
   intro:
     "Kurallar noktalamanın nerede zorunlu olduğunu, üslup ise nerede seçim olduğunu söyler. Kısa cümleler ve noktalar gerilim yaratır, noktalı virgül düşünceleri dengeler, uzun çizgi okuru şaşırtır. **\\Let's eat, Grandma\\** ile **\\Let's eat Grandma\\** arasındaki tek virgül ise her şeyi değiştirir. İtalik, tırnak ve büyük harf gibi tipografik seçimler de tonu etkiler; önemli olan metin boyunca tutarlı kalmaktır.",
-  testIntro:
-    "Bu test, **İleri Noktalama ve Üslup** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

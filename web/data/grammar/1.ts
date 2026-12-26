@@ -12,8 +12,6 @@ export const topicContent1: TopicContent = {
   practiceMixed: false,
   testQuestionCount: 30,
   testOptionCount: 6,
-  testIntro:
-    "Bu test, **Alfabe & Ses Bilgisi** konusunda öğrendiklerini farklı soru türleriyle ölçer. Testte **Çoktan Seçmeli**, **Boşluk Doldurma**, **Doğru / Yanlış** ve **Dinleme** türlerinden toplam **33 soru** bulunmaktadır. Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

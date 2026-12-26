@@ -8,8 +8,6 @@ export const topicContent18: TopicContent = {
   titleEx: "What, Who, Where, When, Why, How, Which, Whose",
   intro:
     "Soru kelimeleri, «evet» ya da «hayır» ile cevaplanamayan, bilgi isteyen soruları başlatır. **\\What\\** neyi, **\\who\\** kimi, **\\where\\** yeri, **\\when\\** zamanı, **\\why\\** sebebi, **\\how\\** ise biçimi veya yolu sorar. **\\Which\\** belli seçenekler arasından seçim ister, **\\whose\\** sahibini öğrenmek içindir. Türkçede soru kelimesi cümlenin içinde durabilir; İngilizcede en başa gelir: **\\Where do you live?\\**",
-  testIntro:
-    "Bu test, **Temel Soru Kelimeleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **16 soru** var: **Çoktan Seçmeli** (7), **Boşluk Doldurma** (2), **Doğru / Yanlış** (5) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

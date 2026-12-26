@@ -8,8 +8,6 @@ export const topicContent100: TopicContent = {
   titleEx: "What To Do, How To Use, Where To Go",
   intro:
     "Soru kelimesinden sonra **\\to\\** + fiil getirmek, uzun bir cümleciği kısaltır: **\\I don't know what I should do\\** yerine **\\I don't know what to do.\\** denir. Türkçedeki «ne yapacağımı, nasıl kullanacağımı, nereye gideceğimi» anlamlarını verir. **\\Know, learn, decide, show, explain\\** gibi fiillerden sonra sık gelir: **\\She showed me how to use it.\\** **\\Why\\** bu kalıpta genellikle kullanılmaz.",
-  testIntro:
-    "Bu test, **Soru Kelimesi + Infinitive** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **12 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

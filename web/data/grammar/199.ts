@@ -8,8 +8,6 @@ export const topicContent199: TopicContent = {
   titleEx: "Ambiguity, Disambiguation, Scope",
   intro:
     "Bir cümle birden fazla şekilde anlaşılabiliyorsa ortada belirsizlik vardır. Bazen kaynağı kelimedir: **\\bank\\** hem banka hem nehir kıyısıdır. Bazen de yapıdır: **\\I saw the man with the telescope\\** cümlesinde teleskobun kimde olduğu belli değildir. **\\Every student read a book\\** ise kapsam sorunu taşır. Kelime sırası, noktalama, ek bilgi ya da yeniden yazım belirsizliği giderir; mizah ise ondan bilerek yararlanır.",
-  testIntro:
-    "Bu test, **Anlam Belirsizliği ve Giderilmesi** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

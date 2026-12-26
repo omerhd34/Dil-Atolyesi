@@ -6,8 +6,6 @@ export const topicContent2: TopicContent = {
   title: "Özne Zamirleri",
   titleEng: "Subject Pronouns",
   titleEx: "I, You, He, She, It, We, They",
-  testIntro:
-    "Bu test, **Özne Zamirleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **19 soru** var: **Çoktan Seçmeli** (9), **Boşluk Doldurma** (5), **Doğru / Yanlış** (4) ve **Dinleme** (1). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

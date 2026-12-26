@@ -8,8 +8,6 @@ export const topicContent157: TopicContent = {
   titleEx: "Preposition + Whom, Quantifiers + Of Whom",
   intro:
     "Resmî İngilizcede edat, ilgi zamirinin önüne geçer: **\\the person to whom I spoke\\**. Gündelik dilde aynı ifade **\\the person I spoke to\\** biçimindedir. Edattan sonra **\\who\\** ve **\\that\\** değil, **\\whom\\** ve **\\which\\** kullanılır. Miktar sözcükleri de aynı yapıya girer: **\\She has three sons, two of whom are doctors.\\** Böylece bir grubun ne kadarından söz edildiği tek cümlede anlatılır.",
-  testIntro:
-    "Bu test, **İleri İlgi Cümlecikleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

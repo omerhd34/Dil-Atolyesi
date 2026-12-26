@@ -651,6 +651,4 @@ export const topicContent4: TopicContent = {
       explanation: "Duyulan ifade: Your.",
     },
   ],
-  testIntro:
-    "Bu test, **İyelik Sıfatları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **28 soru** var: **Çoktan Seçmeli** (8), **Boşluk Doldurma** (8), **Doğru / Yanlış** (6) ve **Dinleme** (6). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
 };

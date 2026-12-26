@@ -8,8 +8,6 @@ export const topicContent59: TopicContent = {
   titleEx: "Isn't He, Aren't You, You're Late Aren't You, Tags",
   intro:
     "Soru eklentileri cümlenin sonuna gelen kısa sorulardır ve Türkçedeki «değil mi?» anlamını verir: **\\You're late, aren't you?\\** Türkçede ifade hep aynıdır, İngilizcede ise cümlenin yardımcı fiiline ve öznesine göre değişir. Cümle olumluysa eklenti olumsuz, cümle olumsuzsa eklenti olumlu olur: **\\She isn't here, is she?\\** Onay almak ve sohbeti sürdürmek için sık kullanılır.",
-  testIntro:
-    "Bu test, **Soru Eklentileri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

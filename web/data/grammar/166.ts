@@ -8,8 +8,6 @@ export const topicContent166: TopicContent = {
   titleEx: "It-Cleft, Wh-Cleft, What I Need Is",
   intro:
     "**Cleft** cümleler tek bir bilgiyi ikiye bölerek önemli parçayı ışığın altına alır. **\\It\\** ile kurulanlar düzeltme ve karşıtlık için uygundur: **\\It was Nisa who called.\\** (Arayan Nisa'ydı.) **\\What\\** ile kurulan **pseudo-cleft** ise merak uyandırıp vurguyu sona saklar: **\\What I need is a holiday.\\** Konuşmada sesle yapılan vurguyu, yazıda bu yapı sağlar.",
-  testIntro:
-    "Bu test, **İleri Cleft ve Pseudo-Cleft Cümleleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **14 soru** var: **Çoktan Seçmeli** (6), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

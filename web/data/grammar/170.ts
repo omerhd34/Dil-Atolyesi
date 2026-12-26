@@ -8,8 +8,6 @@ export const topicContent170: TopicContent = {
   titleEx: "Nominalisation, Abstract Nouns, Density",
   intro:
     "İleri isimleştirme, bütün bir olayı tek bir isim öbeğine sığdırır: **\\The government reduced taxes, and people were surprised\\** yerine **\\The reduction in taxes surprised people\\** yazılır. Soyut isimler neden–sonuç zincirlerini kolaylaştırır ve metni yoğunlaştırır. Fazlası ise cümleyi ağırlaştırır, kimin ne yaptığını gizler. İyi akademik yazı, isimlerle fiiller arasında denge kurar.",
-  testIntro:
-    "Bu test, **İleri İsimleştirme** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **8 soru** var: **Çoktan Seçmeli** (2), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

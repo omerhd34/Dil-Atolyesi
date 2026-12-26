@@ -8,8 +8,6 @@ export const topicContent6: TopicContent = {
   titleEx: "A, An, The",
   intro:
     "İngilizcede tekil ve sayılabilen bir isim genellikle tek başına kullanılmaz; önüne bir tanımlık alır. **\\A\\** ve **\\an\\** «herhangi bir» anlamı verir: **\\a book\\**, **\\an apple\\**. Seçimi harf değil **ses** belirler; bu yüzden **\\an hour\\** ama **\\a university\\** denir. **\\The\\** ise iki tarafın da bildiği, belirli bir şeyi gösterir: **\\I bought a book. The book is great.\\**",
-  testIntro:
-    "Bu test, **Tanımlıklar** konusunda öğrendiklerini ölçer. Test şu bölümlerden oluşur: . Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

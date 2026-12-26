@@ -8,8 +8,6 @@ export const topicContent14: TopicContent = {
   titleEx: "Open The Door, Don't Run, Let's Go, Please",
   intro:
     "Emir cümleleri yönerge vermek, uyarmak ve rica etmek için kullanılır. Özne söylenmez, cümle doğrudan fiilin yalın hâliyle başlar: **\\Open the door.\\** Olumsuzunda başa **\\don't\\** gelir: **\\Don't run.\\** **\\Please\\** eklemek emri kibar bir ricaya dönüştürür; **\\let's\\** ise konuşanı da işin içine katarak «hadi yapalım» anlamı verir: **\\Let's go.\\**",
-  testIntro:
-    "Bu test, **Emir Cümleleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **12 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (2), **Doğru / Yanlış** (3) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

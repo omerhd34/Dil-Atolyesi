@@ -8,8 +8,6 @@ export const topicContent63: TopicContent = {
   titleEx: "Since, For, Already, Yet, Just, Ever, Never",
   intro:
     "**Present Perfect** cümlelerinde anlamı çoğu zaman yanındaki küçük kelime belirler. **\\For\\** süreyi, **\\since\\** başlangıç noktasını verir: **\\for three years\\**, **\\since 2020\\**. **\\Already\\** beklenenden önce olanı, **\\yet\\** henüz olmayanı ya da olup olmadığını, **\\just\\** ise az önce olanı anlatır. **\\Already\\** ve **\\just\\** genellikle **\\have\\** ile fiil arasına girer, **\\yet\\** cümlenin sonunda durur.",
-  testIntro:
-    "Bu test, **Present Perfect Zaman İfadeleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

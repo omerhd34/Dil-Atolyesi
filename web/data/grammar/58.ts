@@ -8,8 +8,6 @@ export const topicContent58: TopicContent = {
   titleEx: "Be + V3, Present Passive, Past Passive, By",
   intro:
     "Edilgen yapıda önemli olan işi kimin yaptığı değil, işin neye yapıldığıdır: **\\The window was broken.\\** (Cam kırıldı.) Kalıbı **\\be\\** + **V3** şeklindedir; zamanı **\\be\\** fiili gösterir: **\\is made\\** şimdiyi, **\\was made\\** geçmişi anlatır. İşi yapan söylenmek istenirse **\\by\\** ile eklenir: **\\The book was written by Orwell.\\** Türkçedeki **-il / -in** ekleri aynı görevi yapar.",
-  testIntro:
-    "Bu test, **Temel Edilgen Yapı** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

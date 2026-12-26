@@ -8,8 +8,6 @@ export const topicContent15: TopicContent = {
   titleEx: "Can / Can't",
   intro:
     "**\\Can\\**, Türkçedeki **-ebilmek** ekinin karşılığıdır; yetenek ve izin bildirir: **\\I can swim.\\** (Yüzebilirim.) Olumsuzu **\\can't\\** biçimindedir ve hem yapamamayı hem de izin verilmediğini anlatır. **\\Can\\** hiçbir öznede değişmez, ardından gelen fiil de her zaman yalın kalır: **\\She can drive.\\** Soru sormak için başa geçer: **\\Can I sit here?\\**",
-  testIntro:
-    "Bu test, **Kipler: Yapabilmek & İzin** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **13 soru** var: **Çoktan Seçmeli** (5), **Boşluk Doldurma** (2), **Doğru / Yanlış** (4) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

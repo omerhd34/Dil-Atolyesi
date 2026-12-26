@@ -8,8 +8,6 @@ export const topicContent23: TopicContent = {
   titleEx: "And, But, Or, Because",
   intro:
     "Bağlaçlar kelimeleri ve cümleleri birbirine bağlar. **\\And\\** (ve) ekleme yapar, **\\but\\** (ama) zıtlık kurar, **\\or\\** (veya) seçenek sunar, **\\because\\** (çünkü) sebep bildirir: **\\I am tired because I worked all day.\\** Bu dört küçük kelime, kısa ve kopuk cümleleri tek bir akıcı cümleye dönüştürür.",
-  testIntro:
-    "Bu test, **Temel Bağlaçlar** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

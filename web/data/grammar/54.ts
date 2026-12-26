@@ -8,8 +8,6 @@ export const topicContent54: TopicContent = {
   titleEx: "If + Present, Will, First Conditional, Real Future",
   intro:
     "Birinci koşul, gerçekleşmesi mümkün bir şartı ve gelecekteki sonucunu anlatır: **\\If it rains, we will stay at home.\\** **\\If\\** tarafında geniş zaman, sonuç tarafında **\\will\\** + yalın fiil kullanılır. Şart geleceğe ait olsa bile **\\if\\** yanında **\\will\\** kullanılmaz; **\\if it will rain\\** yaygın bir hatadır. Planlar, uyarılar ve sözler çoğu zaman bu yapıyla kurulur.",
-  testIntro:
-    "Bu test, **Birinci Koşul** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **9 soru** var: **Çoktan Seçmeli** (3), **Boşluk Doldurma** (3), **Doğru / Yanlış** (2) ve **Dinleme** (1). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

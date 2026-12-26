@@ -8,8 +8,6 @@ export const topicContent26: TopicContent = {
   titleEx: "Base Form, Past Simple, Past Participle, V1, V2, V3",
   intro:
     "İngilizcede her fiilin üç temel biçimi vardır: **V1** (yalın hâl), **V2** (geçmiş hâl) ve **V3** (past participle). Düzenli fiillerde ikinci ve üçüncü biçim **\\-ed\\** ekiyle yapılır: **\\work – worked – worked\\**. Düzensiz fiiller ise kendine özgü değişir: **\\go – went – gone\\**, **\\see – saw – seen\\**. V2 geçmiş zaman cümlelerinde, V3 ise perfect zamanlarda ve edilgen yapıda kullanılır.",
-  testIntro:
-    "Bu test, **Fiillerin Temel Biçimleri** konusunda öğrendiklerini ölçer. Test şu bölümlerden oluşur: **Çoktan Seçmeli** (2). Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

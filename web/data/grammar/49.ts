@@ -8,8 +8,6 @@ export const topicContent49: TopicContent = {
   titleEx: "A Few, Few, A Little, Little, Too Much, Too Many, Enough",
   intro:
     "Küçük bir **\\a\\** anlamı tersine çevirebilir. **\\A few\\** ve **\\a little\\** «az ama yeterli», **\\few\\** ve **\\little\\** ise «yok denecek kadar az» demektir: **\\I have a few friends\\** olumlu, **\\I have few friends\\** üzgün bir cümledir. **\\Few\\** ailesi sayılabilen, **\\little\\** ailesi sayılamayan isimlerle kullanılır. **\\Too many\\** ve **\\too much\\** fazlalığı, **\\enough\\** ise yeterli miktarı anlatır.",
-  testIntro:
-    "Bu test, **İleri Miktar Belirteçleri** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

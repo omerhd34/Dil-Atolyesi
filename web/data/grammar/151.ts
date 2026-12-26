@@ -8,8 +8,6 @@ export const topicContent151: TopicContent = {
   titleEx: "Suggest That He Be, Insist That She Go",
   intro:
     "**Mandative subjunctive**, emir, öneri ve gereklilik bildiren kelimelerden sonraki **\\that\\** cümleciğinde görülür: **\\I suggest that he be informed.\\**, **\\It is essential that she go.\\** Fiil özneye ve zamana göre çekimlenmez; **\\-s\\** eki de almaz. Olumsuzda **\\not\\** doğrudan fiilin önüne gelir: **\\We ask that you not smoke.\\** İngiliz İngilizcesinde aynı anlam çoğu zaman **\\should\\** ile de kurulur.",
-  testIntro:
-    "Bu test, **Mandative Subjunctive** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {

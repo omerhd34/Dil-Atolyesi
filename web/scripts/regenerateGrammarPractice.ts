@@ -5,19 +5,6 @@ import { pathToFileURL } from "node:url";
 import { buildLessonPractice } from "@/data/grammar/buildLessonPractice";
 import { tsLiteral } from "@/data/grammar/createTopicContent";
 import type { TopicContent } from "@/data/grammar/types";
-import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
-import { TOPIC_TEST_SESSION_SIZE } from "@/lib/topicTestOrder";
-import {
-  resolveMixedTopicTest,
-  resolveTopicErrorCorrectionTest,
-  resolveTopicExamCrosswords,
-  resolveTopicExamExercises,
-  resolveTopicExamFillBlanks,
-  resolveTopicListeningTest,
-  topicTestUsesErrorCorrectionFormat,
-  topicTestUsesListeningFormat,
-  topicTestUsesMixedFormat,
-} from "@/lib/topicExam";
 
 const GRAMMAR_DIR = path.resolve(process.cwd(), "data/grammar");
 const HANDWRITTEN_PRACTICE = new Set(["1", "2", "3", "4"]);
@@ -63,100 +50,6 @@ function normalizeLesson<T extends PartLike>(node: T): T {
   };
 }
 
-const TEST_TYPE_LABELS: Record<string, string> = {
-  multiple_choice: "Çoktan Seçmeli",
-  fill_blank: "Boşluk Doldurma",
-  true_false: "Doğru / Yanlış",
-  listening: "Dinleme",
-  crossword: "Bulmaca",
-  error_correction: "Hata Düzeltme",
-};
-
-const TEST_TYPE_ORDER = [
-  "multiple_choice",
-  "fill_blank",
-  "true_false",
-  "listening",
-  "crossword",
-  "error_correction",
-];
-
-function joinTurkish(items: string[]): string {
-  if (items.length <= 1) {
-    return items[0] ?? "";
-  }
-  return `${items.slice(0, -1).join(", ")} ve ${items.at(-1)}`;
-}
-
-function describeCounts(counts: Map<string, number>): string {
-  return joinTurkish(
-    TEST_TYPE_ORDER.filter((type) => (counts.get(type) ?? 0) > 0).map(
-      (type) => `**${TEST_TYPE_LABELS[type]}** (${counts.get(type)})`,
-    ),
-  );
-}
-
-function describeTypes(counts: Map<string, number>): string {
-  return joinTurkish(
-    TEST_TYPE_ORDER.filter((type) => (counts.get(type) ?? 0) > 0).map(
-      (type) => `**${TEST_TYPE_LABELS[type]}**`,
-    ),
-  );
-}
-
-function countTypes(items: Array<{ type: string }>): Map<string, number> {
-  const counts = new Map<string, number>();
-  for (const item of items) {
-    counts.set(item.type, (counts.get(item.type) ?? 0) + 1);
-  }
-  return counts;
-}
-
-function buildTestIntro(content: TopicContent): string {
-  const topic = `**${content.title.trim()}**`;
-  const pass = `**%${EXAM_PASS_PERCENT}**`;
-  const closing =
-    "Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!";
-  if (topicTestUsesListeningFormat(content)) {
-    const total = Math.min(
-      resolveTopicListeningTest(content).length,
-      TOPIC_TEST_SESSION_SIZE,
-    );
-    return `Bu test, ${topic} konusunu kulağınla pekiştirmen için hazırlandı. **Dinleme** bölümünde toplam **${total} soru** var: her cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az ${pass} doğru yapman gerekir. ${closing}`;
-  }
-  if (topicTestUsesErrorCorrectionFormat(content)) {
-    const total = Math.min(
-      resolveTopicErrorCorrectionTest(content).length,
-      TOPIC_TEST_SESSION_SIZE,
-    );
-    return `Bu test, ${topic} konusunda yapılan tipik hataları fark edip edemediğini ölçer. **Hata Düzeltme** bölümünde toplam **${total} soru** var: her cümledeki yanlışı bulup düzelteceksin. Testi geçmek için en az ${pass} doğru yapman gerekir. ${closing}`;
-  }
-  if (topicTestUsesMixedFormat(content)) {
-    const pool = resolveMixedTopicTest(content);
-    const counts = countTypes(pool);
-    const listening =
-      (counts.get("listening") ?? 0) > 0
-        ? " **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın."
-        : "";
-    const sized =
-      pool.length > TOPIC_TEST_SESSION_SIZE
-        ? `Testte ${describeTypes(counts)} türlerinden toplam **${TOPIC_TEST_SESSION_SIZE} soru** bulunmaktadır.`
-        : `Toplam **${pool.length} soru** var: ${describeCounts(counts)}.`;
-    return `Bu test, ${topic} konusunda öğrendiklerini farklı soru türleriyle ölçer. ${sized} Sorular tek testte karışık sırayla gelir.${listening} Testi geçmek için en az ${pass} doğru yapman gerekir. ${closing}`;
-  }
-  const parts = new Map<string, number>([
-    ["multiple_choice", resolveTopicExamExercises(content).length],
-    ["fill_blank", resolveTopicExamFillBlanks(content).length],
-    ["crossword", resolveTopicExamCrosswords(content).length],
-  ]);
-  const partCount = [...parts.values()].filter((value) => value > 0).length;
-  const each =
-    partCount > 1
-      ? "Her bölümü ayrı ayrı çözersin; testi tamamlamak için her bölümde en az"
-      : "Testi geçmek için en az";
-  return `Bu test, ${topic} konusunda öğrendiklerini ölçer. Test şu bölümlerden oluşur: ${describeCounts(parts)}. ${each} ${pass} doğru yapman gerekir. ${closing}`;
-}
-
 function resolveFile(topicId: string): string | null {
   const direct = path.join(GRAMMAR_DIR, `${topicId}.ts`);
   if (existsSync(direct)) {
@@ -175,10 +68,9 @@ function rebuild(content: TopicContent): TopicContent {
     lesson: normalizeLesson(content.lesson),
   });
   if (HANDWRITTEN_PRACTICE.has(content.topicId)) {
-    return { ...fixed, testIntro: buildTestIntro(fixed) };
+    return fixed;
   }
   const practice = buildLessonPractice(fixed);
-  const built: TopicContent = { ...fixed, ...practice };
   return {
     topicId: fixed.topicId,
     level: fixed.level,
@@ -188,7 +80,6 @@ function rebuild(content: TopicContent): TopicContent {
     intro: fixed.intro,
     practiceMixed: fixed.practiceMixed,
     testOptionCount: fixed.testOptionCount,
-    testIntro: buildTestIntro(built),
     lesson: fixed.lesson,
     exercisesMultipleChoice: practice.exercisesMultipleChoice,
     exercisesFillBlank: practice.exercisesFillBlank,

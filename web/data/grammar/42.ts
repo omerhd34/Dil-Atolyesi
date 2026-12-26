@@ -8,8 +8,6 @@ export const topicContent42: TopicContent = {
   titleEx: "Bigger, Smaller, More, Less, -er Than, -ier Than",
   intro:
     "İki kişiyi veya nesneyi kıyaslarken sıfatın karşılaştırma biçimi kullanılır. Kısa sıfatlar **\\-er\\** alır: **\\bigger than\\**; **-y** ile bitenler **\\-ier\\** olur: **\\happier than\\**; uzun sıfatların önüne **\\more\\** gelir: **\\more expensive than\\**. **\\Good – better\\** ve **\\bad – worse\\** gibi birkaç sıfat düzensizdir. Türkçedeki «-den daha» anlamını **\\than\\** tamamlar: **\\My car is faster than yours.\\**",
-  testIntro:
-    "Bu test, **Karşılaştırma Sıfatları** konusunda öğrendiklerini farklı soru türleriyle ölçer. Toplam **10 soru** var: **Çoktan Seçmeli** (4), **Boşluk Doldurma** (2), **Doğru / Yanlış** (2) ve **Dinleme** (2). Sorular tek testte karışık sırayla gelir. **Dinleme** sorularında cümleyi dinleyip duyduğun gibi yazacaksın. Testi geçmek için en az **%90** doğru yapman gerekir. Takıldığın bir soru olursa ders bölümüne dönüp örnek cümlelere yeniden göz atabilirsin. Başarılar!",
   lesson: {
     parts: [
       {
