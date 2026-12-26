@@ -5,6 +5,7 @@ import {
 } from "@/lib/points/reasons";
 import { isAchievementMetricReason } from "@/lib/points/achievementMetricReasons";
 import { resolveGrammarPointsAmount } from "@/lib/points/grammarXp";
+import { isRewardableKey } from "@/lib/server/points/rewardKeys";
 import { resolveVocabularyPointsAmount } from "@/lib/server/points/vocabularyXp";
 import { baseSourceKey } from "@/lib/points/completionSourceKey";
 import { resolvePointsAmount } from "@/lib/points/xpAmounts";
@@ -140,13 +141,7 @@ export async function awardPoints(
   correctCount?: number,
   exerciseType?: string,
 ): Promise<AwardPointsResult> {
-  if (reason === "SECTION_STUDY_COMPLETE") {
-    return { awarded: false, amount: 0 };
-  }
-  if (
-    reason === "SPEAKING_PRACTICE" &&
-    !/^speaking:practice:[^:]+$/.test(sourceKey)
-  ) {
+  if (!isRewardableKey(reason, sourceKey)) {
     return { awarded: false, amount: 0 };
   }
   const xpAmount =

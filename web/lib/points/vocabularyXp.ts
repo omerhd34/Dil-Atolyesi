@@ -3,7 +3,7 @@ import type { ExerciseType } from "@/data/grammar/types";
 import { generateVocabularyExercises } from "@/lib/vocabulary/generateExercises";
 
 export const VOCABULARY_GROUP_XP = 100;
-const EXERCISES_SHARE = 0.5;
+export const VOCABULARY_GROUP_EXERCISE_XP = 10;
 
 export type VocabularyGroupXp = {
   exercises: Partial<Record<ExerciseType, number>>;
@@ -30,13 +30,13 @@ export function getVocabularyGroupXp(
       generateVocabularyExercises(words, scopeId).map((item) => item.type),
     ),
   ];
-  const exercisePool =
-    types.length > 0 ? Math.round(VOCABULARY_GROUP_XP * EXERCISES_SHARE) : 0;
   return {
-    exercises: splitXp(types, exercisePool),
+    exercises: Object.fromEntries(
+      types.map((type) => [type, VOCABULARY_GROUP_EXERCISE_XP]),
+    ),
     words: splitXp(
       words.map((word) => word.id),
-      VOCABULARY_GROUP_XP - exercisePool,
+      VOCABULARY_GROUP_XP - types.length * VOCABULARY_GROUP_EXERCISE_XP,
     ) as Record<string, number>,
   };
 }
