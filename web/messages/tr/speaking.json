@@ -2,7 +2,7 @@
   "documentTitle": "Dil Atölyesi - {title}",
   "documentTitlePractice": "Dil Atölyesi - {title} - Alıştırmalar",
   "dashboardSubtitle": "Örnek diyaloğu incele, satırları sesli çalış ve dört konuşma etkinliğini bitir. Hepsi tamamlanınca bölümü geçersin.",
-  "levelIntro": "Örnek diyaloğu incele, satırları sesli çalış ve konuşma etkinliklerini tamamla. Bir bölümü ilk kez açmak **{nrg} güç** harcar; açtığın bölüm sana açık kalır. Tüm etkinlikleri **en az %{percent}** doğrulukla bitirince **{xp} XP** kazanırsın.",
+  "levelIntro": "Örnek diyaloğu incele, satırları sesli çalış ve konuşma etkinliklerini tamamla. Bir bölümü ilk kez açarken **{nrg} güç** harcanır; açtığın bölüm sana açık kalır. Tüm etkinlikleri **en az %{percent}** doğrulukla bitirince **{xp} XP** kazanırsın.",
   "levelLockedHint": "{level} konuşmalarını açmak için önce {requiredLevel} seviyesindeki tüm bölümlerde örneği inceleyip alıştırmaları tamamlamalısın.",
   "sectionLabel": "{index}. BÖLÜM",
   "sectionNumber": "{index}. bölüm",

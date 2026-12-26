@@ -2,7 +2,7 @@
   "documentTitle": "Dil Atölyesi - {title}",
   "documentTitlePractice": "Dil Atölyesi - {title} - Alıştırmalar",
   "dashboardSubtitle": "Kaydı dikkatle dinle, ardından alıştırmaları tamamla. Duyduğunu sorularla pekiştirince bölümü geçersin.",
-  "levelIntro": "Kaydı dikkatle dinle, ardından alıştırmaları tamamla. Bir bölümü ilk kez açmak **{nrg} güç** harcar; açtığın bölüm sana açık kalır. Kaydı dinleyip soruları **en az %{percent}** doğrulukla cevaplayınca **{xp} XP** kazanırsın.",
+  "levelIntro": "Kaydı dikkatle dinle, ardından alıştırmaları tamamla. Bir bölümü ilk kez açarken **{nrg} güç** harcanır; açtığın bölüm sana açık kalır. Kaydı dinleyip soruları **en az %{percent}** doğrulukla cevaplayınca **{xp} XP** kazanırsın.",
   "levelLockedHint": "{level} Dinleme bölümlerini açmak için önce {requiredLevel} seviyesindeki tüm bölümlerde kaydı dinleyip alıştırmaları tamamlamalısın.",
   "sectionLabel": "{index}. BÖLÜM",
   "sectionNumber": "{index}. bölüm",

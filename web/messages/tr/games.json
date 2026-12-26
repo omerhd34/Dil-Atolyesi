@@ -1,4 +1,5 @@
 {
+  "hubIntro": "Öğrendiklerini kısa oyunlarla pekiştir. Her tura başlarken **{nrg} güç** harcanır. Bir oyunu bir seviyede ilk kez bitirdiğinde **{xp} XP**, ilk kez **en az %{percent}** doğruluğa ulaştığında **{xp} XP** daha kazanırsın.",
   "roundStartTitle": "Tura hazır mısın?",
   "roundStartBody": "Bu turda **{count}** soru bulunmaktadır. Güç yalnızca tura başlarken harcanır.",
   "skillCategoryNavAria": "Oyun bölümleri",

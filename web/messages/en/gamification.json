@@ -1,9 +1,8 @@
 {
   "gate": {
-    "cost": "Starting costs **{amount} energy**.",
     "requirement": "You need **{amount} energy** to start.",
     "insufficient": "You need **{amount} energy**, you have **{current}**.",
-    "tag": "{amount} energy needed"
+    "tag": "{amount} energy"
   },
   "nrg": {
     "readyNotificationTitle": "Your energy is ready to collect!",

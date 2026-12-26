@@ -1,4 +1,5 @@
 {
+  "hubIntro": "Practise what you have learned with short games. Starting a round costs **{nrg} energy**. You earn **{xp} XP** the first time you finish a game at a level, and another **{xp} XP** the first time you reach **at least {percent}%** accuracy.",
   "roundStartTitle": "Ready for a round?",
   "roundStartBody": "This round has {count, plural, one {**#** question} other {**#** questions}}. Energy is only spent when you start the round.",
   "skillCategoryNavAria": "Game sections",

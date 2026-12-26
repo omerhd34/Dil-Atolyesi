@@ -1,9 +1,8 @@
 {
   "gate": {
-    "cost": "Başlamak **{amount} güç** harcar.",
     "requirement": "Başlamak için **{amount} güç** gereklidir.",
     "insufficient": "**{amount} güç** gereklidir; mevcut gücün **{current}**.",
-    "tag": "{amount} güç gereklidir"
+    "tag": "{amount} güç"
   },
   "nrg": {
     "readyNotificationTitle": "Gücün toplanmaya hazır!",
