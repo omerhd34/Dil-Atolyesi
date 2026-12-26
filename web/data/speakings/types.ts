@@ -67,6 +67,15 @@ export type SpeakingExerciseBlock = {
   anagram?: SpeakingAnagramQuestion[];
 };
 
+export type SpeakingSectionSummary = {
+  id: string;
+  level: SpeakingLevel;
+  title: string;
+  titleEn: string;
+  summaryTr?: string;
+  messageIds: string[];
+};
+
 export type SpeakingSection = {
   id: string;
   level: SpeakingLevel;

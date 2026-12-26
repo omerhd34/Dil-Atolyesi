@@ -8,7 +8,14 @@ export type {
   SpeakingPromptItem,
   SpeakingRandomCardsExercise,
   SpeakingSection,
+  SpeakingSectionSummary,
   SpeakingWheelExercise,
 } from "@/data/speakings/types";
 
-export { a1SpeakingSections } from "@/data/speakings/a1/sections";
+export {
+  SPEAKING_LEVEL_ORDER,
+  getSpeakingSectionById,
+  getSpeakingSectionIndexInLevel,
+  getSpeakingSectionsByLevel,
+  speakingSections,
+} from "@/lib/speakingContent";

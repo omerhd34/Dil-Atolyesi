@@ -1,5 +1,8 @@
-import { a1SpeakingSections } from "@/data/speakings/a1/sections";
-import type { SpeakingLevel, SpeakingSection } from "@/data/speakings/types";
+import { speakingCatalog } from "@/data/speakings/catalog";
+import type {
+  SpeakingLevel,
+  SpeakingSectionSummary,
+} from "@/data/speakings/types";
 
 export const SPEAKING_LEVEL_ORDER: SpeakingLevel[] = [
   "A1",
@@ -10,19 +13,21 @@ export const SPEAKING_LEVEL_ORDER: SpeakingLevel[] = [
   "C2",
 ];
 
-const sectionsById = new Map<string, SpeakingSection>(
-  a1SpeakingSections.map((section) => [section.id, section]),
+export const speakingSections: SpeakingSectionSummary[] = speakingCatalog;
+
+const sectionsById = new Map<string, SpeakingSectionSummary>(
+  speakingSections.map((section) => [section.id, section]),
 );
 
-export const speakingSections: SpeakingSection[] = a1SpeakingSections;
-
-export function getSpeakingSectionById(id: string): SpeakingSection | null {
+export function getSpeakingSectionById(
+  id: string,
+): SpeakingSectionSummary | null {
   return sectionsById.get(id) ?? null;
 }
 
 export function getSpeakingSectionsByLevel(
   level: SpeakingLevel,
-): SpeakingSection[] {
+): SpeakingSectionSummary[] {
   return speakingSections.filter((section) => section.level === level);
 }
 
@@ -35,6 +40,17 @@ export function getSpeakingSectionIndexInLevel(sectionId: string): number {
   return levelSections.findIndex((item) => item.id === sectionId) + 1;
 }
 
-export function getSpeakingSpeakText(section: SpeakingSection): string {
-  return section.model.messages.map((message) => message.text).join(" ");
+export function getNextSpeakingSection(
+  sectionId: string,
+): SpeakingSectionSummary | null {
+  const section = getSpeakingSectionById(sectionId);
+  if (!section) {
+    return null;
+  }
+  const levelSections = getSpeakingSectionsByLevel(section.level);
+  const index = levelSections.findIndex((item) => item.id === sectionId);
+  if (index < 0 || index >= levelSections.length - 1) {
+    return null;
+  }
+  return levelSections[index + 1];
 }

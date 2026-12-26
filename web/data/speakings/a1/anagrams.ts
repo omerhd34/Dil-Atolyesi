@@ -104,7 +104,7 @@ export const A1_ANAGRAM_QUESTIONS: SpeakingAnagramQuestion[] = [
       { answer: "the", letters: ["t", "h", "e"] },
       {
         answer: "environment",
-        letters: ["n", "v", "i", "r", "o", "n", "m", "e", "n", "t"],
+        letters: ["e", "n", "v", "i", "r", "o", "n", "m", "e", "n", "t"],
       },
     ],
   },

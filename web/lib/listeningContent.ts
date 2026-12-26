@@ -1,5 +1,8 @@
-import { a1ListeningSections } from "@/data/listenings/a1/sections";
-import type { ListeningLevel, ListeningSection } from "@/data/listenings/types";
+import { listeningCatalog } from "@/data/listenings/catalog";
+import type {
+  ListeningLevel,
+  ListeningSectionSummary,
+} from "@/data/listenings/types";
 
 export const LISTENING_LEVEL_ORDER: ListeningLevel[] = [
   "A1",
@@ -10,19 +13,21 @@ export const LISTENING_LEVEL_ORDER: ListeningLevel[] = [
   "C2",
 ];
 
-const sectionsById = new Map<string, ListeningSection>(
-  a1ListeningSections.map((section) => [section.id, section]),
+export const listeningSections: ListeningSectionSummary[] = listeningCatalog;
+
+const sectionsById = new Map<string, ListeningSectionSummary>(
+  listeningSections.map((section) => [section.id, section]),
 );
 
-export const listeningSections: ListeningSection[] = a1ListeningSections;
-
-export function getListeningSectionById(id: string): ListeningSection | null {
+export function getListeningSectionById(
+  id: string,
+): ListeningSectionSummary | null {
   return sectionsById.get(id) ?? null;
 }
 
 export function getListeningSectionsByLevel(
   level: ListeningLevel,
-): ListeningSection[] {
+): ListeningSectionSummary[] {
   return listeningSections.filter((section) => section.level === level);
 }
 
@@ -37,7 +42,7 @@ export function getListeningSectionIndexInLevel(sectionId: string): number {
 
 export function getNextListeningSection(
   sectionId: string,
-): ListeningSection | null {
+): ListeningSectionSummary | null {
   const section = getListeningSectionById(sectionId);
   if (!section) {
     return null;
@@ -48,22 +53,4 @@ export function getNextListeningSection(
     return null;
   }
   return levelSections[index + 1];
-}
-
-export function getListeningSpeakText(section: ListeningSection): string {
-  const parts: string[] = [];
-  if (section.body.intro) {
-    parts.push(section.body.intro);
-  }
-  for (const paragraph of section.body.paragraphs) {
-    parts.push(paragraph.en);
-  }
-  if (section.subsections) {
-    for (const subsection of section.subsections) {
-      for (const paragraph of subsection.paragraphs) {
-        parts.push(paragraph.en);
-      }
-    }
-  }
-  return parts.join(" ");
 }

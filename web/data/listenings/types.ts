@@ -51,3 +51,8 @@ export type ListeningSection = {
   glossary?: ReadingWordGlossary;
   practice: ListeningExerciseBlock;
 };
+
+export type ListeningSectionSummary = Pick<
+  ListeningSection,
+  "id" | "level" | "title" | "titleEn"
+>;
