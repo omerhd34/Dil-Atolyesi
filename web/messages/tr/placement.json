@@ -8,6 +8,8 @@
   "stepQuestionsHint": "30 dil bilgisi, 14 kelime, 8 okuma ve 8 dinleme sorusu.",
   "stepStop": "60 dakika",
   "stepStopHint": "Süre bitince cevapladığın sorularla sonuç belirlenir.",
+  "stepPower": "{amount} güç",
+  "stepPowerHint": "Teste başlamak için gereklidir.",
   "levelPathTitle": "Seviye yolu",
   "questionProgress": "Soru {current} / {total}",
   "timeRemaining": "Kalan süre {time}",

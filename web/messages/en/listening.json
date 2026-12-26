@@ -2,6 +2,7 @@
   "documentTitle": "Dil Atölyesi - {title}",
   "documentTitlePractice": "Dil Atölyesi - {title} - Exercises",
   "dashboardSubtitle": "Listen to the recording carefully, then complete the exercises. You pass the section once you have reinforced what you heard with the questions.",
+  "levelIntro": "Listen to the recording carefully, then complete the exercises. Opening a section for the first time costs **{nrg} energy**; it then stays open for you. Listen to the recording and answer the questions with **at least {percent}%** accuracy to earn **{xp} XP**.",
   "levelLockedHint": "To unlock the {level} Listening sections, you must first listen to the recording and complete the exercises in every {requiredLevel} section.",
   "sectionLabel": "SECTION {index}",
   "sectionNumber": "Section {index}",

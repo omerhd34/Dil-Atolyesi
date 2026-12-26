@@ -1,6 +1,6 @@
 {
   "listen": "Listen",
   "listenWord": "Listen to {word}",
-  "hintNoJeton": "A hint costs **{cost} token** and you have no tokens.",
+  "hintNoNrg": "A hint costs **{cost} energy** and you do not have enough energy.",
   "hint": "Hint"
 }

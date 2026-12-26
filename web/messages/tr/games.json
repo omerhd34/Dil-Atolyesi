@@ -1,6 +1,6 @@
 {
   "roundStartTitle": "Tura hazır mısın?",
-  "roundStartBody": "Bu turda **{count}** soru var. Güç yalnızca tura başlarken harcanır.",
+  "roundStartBody": "Bu turda **{count}** soru bulunmaktadır. Güç yalnızca tura başlarken harcanır.",
   "skillCategoryNavAria": "Oyun bölümleri",
   "categoryGamesAria": "{category} oyunları",
   "play": "Oyna",

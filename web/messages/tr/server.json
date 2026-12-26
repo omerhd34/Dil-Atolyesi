@@ -1,9 +1,4 @@
 {
-  "nrg": {
-    "notEnoughJetons": "Yeterli Jeton yok.",
-    "alreadyFull": "Güç zaten dolu.",
-    "busy": "İşlem tamamlanamadı, tekrar dene."
-  },
   "common": {
     "userNotFound": "Kullanıcı bulunamadı.",
     "authRequired": "Oturum açmak gerekiyor.",
@@ -60,7 +55,7 @@
     "learnPeriodLocked": "Kelime öğrenme süresi kilitli.",
     "learnPeriodLimit": "Kelime öğrenme süresi sınırına ulaşıldı.",
     "studyCycleOpen": "Yeni bir sayaç başlatmadan önce mevcut çalışma turu bitirilip sınavı yapılmalıdır.",
-    "noPendingStudyWords": "Çalışma sayacını bekleyen kelime yok.",
+    "noPendingStudyWords": "Çalışma sayacını bekleyen kelime bulunmamaktadır.",
     "notInTest": "Kelime öğrenme sınavında değil.",
     "notDue": "Kelimenin sınav zamanı henüz gelmedi.",
     "testPrompt": "\"{word}\" kelimesinin İngilizcesi nedir?"
@@ -107,7 +102,7 @@
         "button": "Devam et"
       },
       "combined": {
-        "heading": "Bugün için {count} hatırlatman var.",
+        "heading": "Bugün için {count} hatırlatman bulunmaktadır.",
         "lead": "Açık olan hatırlatmaların aşağıda. İstediğinden başlayabilirsin.",
         "eyebrow": "Günlük hatırlatma"
       }

@@ -1,7 +1,6 @@
 {
   "title": "Energy and Tokens",
   "emptyTitle": "Out of energy",
-  "description": "Each answer costs {cost} energy. After 10 minutes of activity in the app, you get +100 energy with the Collect button in the Energy & Token System window; the timer restarts after you collect.",
   "nrg": "Energy",
   "jetons": "Tokens",
   "nrgAria": "Energy: {nrg} / {max}",

@@ -2,6 +2,7 @@
   "documentTitle": "Dil Atölyesi - {title}",
   "documentTitlePractice": "Dil Atölyesi - {title} - Exercises",
   "dashboardSubtitle": "Study the sample message, notice the patterns and complete the exercises to pass the writing section.",
+  "levelIntro": "Study the sample message, notice the patterns and complete the exercises. Opening a section for the first time costs **{nrg} energy**; it then stays open for you. Finish the exercises with **at least {percent}%** accuracy to earn **{xp} XP**.",
   "levelLockedHint": "To unlock the {level} Writing sections, you must first study the sample and complete the exercises in every {requiredLevel} section.",
   "sectionLabel": "SECTION {index}",
   "sectionNumber": "Section {index}",

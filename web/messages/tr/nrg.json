@@ -1,7 +1,6 @@
 {
   "title": "Güç ve Jeton",
   "emptyTitle": "Güç bitti",
-  "description": "Her cevap {cost} güç harcar. Uygulamada aktifken 10 dakika dolunca Güç ve Jeton Sistemi penceresinden Topla butonu ile +100 güç alırsın; süre topladıktan sonra yeniden başlar.",
   "nrg": "Güç",
   "jetons": "Jeton",
   "nrgAria": "Güç: {nrg} / {max}",

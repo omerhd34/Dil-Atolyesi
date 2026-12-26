@@ -1,9 +1,4 @@
 {
-  "nrg": {
-    "notEnoughJetons": "Not enough tokens.",
-    "alreadyFull": "Energy is already full.",
-    "busy": "The action could not be completed, try again."
-  },
   "common": {
     "userNotFound": "User not found.",
     "authRequired": "You need to log in.",

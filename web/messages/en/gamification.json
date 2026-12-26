@@ -3,10 +3,7 @@
     "cost": "Starting costs **{amount} energy**.",
     "requirement": "You need **{amount} energy** to start.",
     "insufficient": "You need **{amount} energy**, you have **{current}**.",
-    "tag": "{amount} energy needed",
-    "practiceTitle": "Ready to practise?",
-    "practiceBody": "This exercise has {count, plural, one {**#** question} other {**#** questions}}. Each answer costs **1 energy**.",
-    "practiceStart": "Start exercise"
+    "tag": "{amount} energy needed"
   },
   "nrg": {
     "readyNotificationTitle": "Your energy is ready to collect!",
@@ -36,10 +33,10 @@
     "weeklyTop": "Weekly top 5",
     "weeklyRank": "Weekly ranks 5–10",
     "nrg": "1000 Energy",
-    "note": "Tokens buy avatars and question hints (1 token each); they do not affect XP or rankings.",
+    "note": "Tokens buy avatars; they do not affect XP or rankings.",
     "details": "Details",
     "detailTitle": "What are tokens for, and how do I earn them?",
-    "detailIntro": "Use tokens to buy avatars from the Shop and **Streak Protection** from the Streak window; opening a hint on a question costs **1 token**. They do not affect XP or rankings. You earn tokens by studying:"
+    "detailIntro": "Use tokens to buy avatars from the Shop and **Streak Protection** from the Streak window. They do not affect XP or rankings. You earn tokens by studying:"
   },
   "dailyTasks": {
     "label": "Daily tasks"

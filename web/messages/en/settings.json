@@ -189,7 +189,7 @@
     },
     "all": {
       "title": "All",
-      "confirm": "All your learning progress will be deleted.",
+      "confirm": "All your learning progress, streak, XP and Token records will be deleted.",
       "success": "All learning progress has been reset."
     }
   },

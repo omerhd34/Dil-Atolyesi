@@ -2,6 +2,7 @@
   "documentTitle": "Dil Atölyesi - {title}",
   "documentTitlePractice": "Dil Atölyesi - {title} - Alıştırmalar",
   "dashboardSubtitle": "Örnek mesajı incele, kalıpları gör ve alıştırmaları tamamla. Böylece yazma bölümünü geçersin.",
+  "levelIntro": "Örnek mesajı incele, kalıpları gör ve alıştırmaları tamamla. Bir bölümü ilk kez açmak **{nrg} güç** harcar; açtığın bölüm sana açık kalır. Alıştırmaları **en az %{percent}** doğrulukla bitirince **{xp} XP** kazanırsın.",
   "levelLockedHint": "{level} Yazma bölümlerini açmak için önce {requiredLevel} seviyesindeki tüm bölümlerde örneği inceleyip alıştırmaları tamamlamalısın.",
   "sectionLabel": "{index}. BÖLÜM",
   "sectionNumber": "{index}. bölüm",

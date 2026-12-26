@@ -8,6 +8,8 @@
   "stepQuestionsHint": "30 grammar, 14 vocabulary, 8 reading and 8 listening questions.",
   "stepStop": "60 minutes",
   "stepStopHint": "When the time is up, your result is based on the questions you answered.",
+  "stepPower": "{amount} energy",
+  "stepPowerHint": "Required to start the test.",
   "levelPathTitle": "Level path",
   "questionProgress": "Question {current} / {total}",
   "timeRemaining": "Time left {time}",
