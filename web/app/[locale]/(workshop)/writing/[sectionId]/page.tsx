@@ -4,6 +4,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { SkillNextNav } from "@/components/features/skills/SkillNextNav";
 import { SkillSectionGate } from "@/components/features/skills/SkillSectionGate";
+import { WritingLevelGate } from "@/components/features/writing/WritingLevelGate";
 import { WritingLevelLocked } from "@/components/features/writing/WritingLevelLocked";
 import { WritingPageHeader } from "@/components/features/writing/WritingPageHeader";
 import { WritingSectionView } from "@/components/features/writing/WritingSectionView";
@@ -13,10 +14,8 @@ import {
   getNextWritingSection,
   writingSections,
 } from "@/lib/writingContent";
-import {
-  canAccessWritingLevel,
-  getRequiredWritingLevelToUnlock,
-} from "@/lib/writingAccess";
+import { getFullWritingSectionById } from "@/lib/writingFullContent";
+import { getRequiredWritingLevelToUnlock } from "@/lib/writingAccess";
 import { parseWritingSectionTab } from "@/lib/writingSectionTab";
 import { workshopDetailPageClassNameWide } from "@/lib/workshopPageLayout";
 
@@ -57,7 +56,7 @@ export default async function WritingSectionPage({
   const resolvedSearch = await searchParams;
   setRequestLocale(locale);
 
-  const section = getWritingSectionById(sectionId);
+  const section = getFullWritingSectionById(sectionId);
   if (!section) {
     notFound();
   }
@@ -67,7 +66,6 @@ export default async function WritingSectionPage({
 
   const index = getWritingSectionIndexInLevel(sectionId);
   const nextSection = getNextWritingSection(sectionId);
-  const unlocked = canAccessWritingLevel(section.level);
   const requiredLevel = getRequiredWritingLevelToUnlock(section.level);
 
   return (
@@ -78,12 +76,17 @@ export default async function WritingSectionPage({
         level={section.level}
         index={index}
       />
-      {!unlocked && requiredLevel ? (
-        <WritingLevelLocked
-          level={section.level}
-          requiredLevel={requiredLevel}
-        />
-      ) : (
+      <WritingLevelGate
+        level={section.level}
+        locked={
+          requiredLevel ? (
+            <WritingLevelLocked
+              level={section.level}
+              requiredLevel={requiredLevel}
+            />
+          ) : null
+        }
+      >
         <SkillSectionGate
           key={section.id}
           skill="writing"
@@ -92,7 +95,7 @@ export default async function WritingSectionPage({
         >
           <WritingSectionView section={section} />
         </SkillSectionGate>
-      )}
+      </WritingLevelGate>
       {nextSection ? (
         <SkillNextNav
           skill="writing"

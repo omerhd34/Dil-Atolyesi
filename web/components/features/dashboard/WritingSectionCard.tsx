@@ -3,13 +3,13 @@
 import { PenLine } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { StopCard } from "@/components/features/path/StopCards";
-import type { WritingSection } from "@/data/writings/types";
+import type { WritingSectionSummary } from "@/data/writings/types";
 import { useWritingSectionPercent } from "@/hooks/useWritingProgress";
 import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
 import { skillSectionEntry } from "@/lib/sectionEntry/skill";
 
 type WritingSectionCardProps = {
-  section: WritingSection;
+  section: WritingSectionSummary;
   index: number;
 };
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import type { WritingSection } from "@/data/writings/types";
+import type { WritingSectionSummary } from "@/data/writings/types";
 import {
   WRITING_PROGRESS_EVENT,
   isWritingModelListened,
@@ -13,7 +13,9 @@ import {
   writingSectionPercent,
 } from "@/lib/writingProgressStorage";
 
-export function useWritingSectionPercent(section: WritingSection): number {
+export function useWritingSectionPercent(
+  section: WritingSectionSummary,
+): number {
   const compute = useCallback(
     () => writingSectionPercent(section.id),
     [section.id],

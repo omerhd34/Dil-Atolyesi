@@ -1,5 +1,9 @@
-import { a1WritingSections } from "@/data/writings/a1/sections";
-import type { WritingLevel, WritingSection } from "@/data/writings/types";
+import { writingCatalog } from "@/data/writings/catalog";
+import type {
+  WritingLevel,
+  WritingSection,
+  WritingSectionSummary,
+} from "@/data/writings/types";
 
 export const WRITING_LEVEL_ORDER: WritingLevel[] = [
   "A1",
@@ -10,19 +14,21 @@ export const WRITING_LEVEL_ORDER: WritingLevel[] = [
   "C2",
 ];
 
-const sectionsById = new Map<string, WritingSection>(
-  a1WritingSections.map((section) => [section.id, section]),
+export const writingSections: WritingSectionSummary[] = writingCatalog;
+
+const sectionsById = new Map<string, WritingSectionSummary>(
+  writingSections.map((section) => [section.id, section]),
 );
 
-export const writingSections: WritingSection[] = a1WritingSections;
-
-export function getWritingSectionById(id: string): WritingSection | null {
+export function getWritingSectionById(
+  id: string,
+): WritingSectionSummary | null {
   return sectionsById.get(id) ?? null;
 }
 
 export function getWritingSectionsByLevel(
   level: WritingLevel,
-): WritingSection[] {
+): WritingSectionSummary[] {
   return writingSections.filter((section) => section.level === level);
 }
 
@@ -37,7 +43,7 @@ export function getWritingSectionIndexInLevel(sectionId: string): number {
 
 export function getNextWritingSection(
   sectionId: string,
-): WritingSection | null {
+): WritingSectionSummary | null {
   const section = getWritingSectionById(sectionId);
   if (!section) {
     return null;

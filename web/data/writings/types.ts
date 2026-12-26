@@ -65,6 +65,15 @@ export type WritingExerciseBlock = {
   task3?: WritingWordOrderQuestion[];
 };
 
+export type WritingSectionSummary = {
+  id: string;
+  level: WritingLevel;
+  title: string;
+  titleEn: string;
+  summary?: string;
+  summaryTr?: string;
+};
+
 export type WritingSection = {
   id: string;
   level: WritingLevel;

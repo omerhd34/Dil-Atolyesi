@@ -3,6 +3,7 @@ export type {
   WritingLevel,
   WritingModelChat,
   WritingSection,
+  WritingSectionSummary,
 } from "@/data/writings/types";
 
 export {
