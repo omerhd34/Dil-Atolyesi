@@ -3,8 +3,8 @@ import type { TopicContent } from "@/data/grammar/types";
 export const topicContent3: TopicContent = {
   topicId: "3",
   level: "A1",
-  title: "Olmak – Olumlu, Olumsuz ve Soru Yapıları",
-  titleEng: "To Be – Affirmative, Negative, Interrogative Forms",
+  title: "Olmak Fiili",
+  titleEng: "To Be Verb",
   titleEx: "Am, Is, Are",
   intro:
     "Türkçede **«öğrenciyim»** veya **«hazırsın»** derken kullandığın **-im, -sin, -dir** eklerinin işini İngilizcede ayrı bir fiil görür: **\\to be\\ (olmak)**. Bu fiil şimdiki zamanda özneye göre **\\am\\**, **\\is\\** veya **\\are\\** olur: **\\I am a student.\\** Olumsuz cümlede fiilden sonra **\\not\\** gelir, soruda ise fiil öznenin önüne geçer: **\\Are you ready?\\**",
