@@ -93,6 +93,7 @@ model User {
   jetonTx                       JetonTransaction[]
   gamificationProfiles          GamificationProfile[]
   xpEvents                      XpEvent[]
+  sectionUnlocks                SectionUnlock[]
 }
 
 model ReminderEmailDelivery {
@@ -327,6 +328,16 @@ model XpEvent {
 
   @@unique([userId, contentKey])
   @@index([weekKey, xp])
+}
+
+model SectionUnlock {
+  id         Int      @id @default(autoincrement())
+  userId     String
+  sectionKey String   @db.VarChar(160)
+  createdAt  DateTime @default(now())
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, sectionKey])
 }
 
 model JetonTransaction {
