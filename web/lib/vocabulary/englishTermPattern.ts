@@ -71,6 +71,22 @@ function getIrregularForms(word: string): string[] {
   return baseForms ? [...baseForms].map((form) => `${prefix}${form}`) : [];
 }
 
+let basesByIrregularForm: Map<string, string[]> | null = null;
+
+export function getIrregularVerbBases(form: string): string[] {
+  if (!basesByIrregularForm) {
+    basesByIrregularForm = new Map();
+    for (const [verb, forms] of irregularFormsByVerb) {
+      for (const item of forms) {
+        const bases = basesByIrregularForm.get(item) ?? [];
+        bases.push(verb);
+        basesByIrregularForm.set(item, bases);
+      }
+    }
+  }
+  return basesByIrregularForm.get(form.toLowerCase()) ?? [];
+}
+
 export function escapeRegex(value: string): string {
   return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }

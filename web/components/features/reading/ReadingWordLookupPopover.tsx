@@ -1,21 +1,12 @@
 "use client";
 
-import { useTranslations } from "next-intl";
-import { Copy, Volume2 } from "lucide-react";
-import {
-  Popover,
-  PopoverContent,
-  PopoverTrigger,
-} from "@/components/ui/popover";
-import { Badge } from "@/components/ui/Badge";
-import { Button } from "@/components/ui/Button";
 import type { CSSProperties } from "react";
+import { useTranslations } from "next-intl";
+import { VocabularyLookupPopover } from "@/components/features/vocabulary/VocabularyLookupPopover";
+import { PopoverTrigger } from "@/components/ui/popover";
 import type { ReadingWordLookupResult } from "@/lib/reading/readingWordLookup";
 import { READING_WORD_SURFACE_HIGHLIGHT_CLASS } from "@/lib/reading/readingSpeakHighlight";
-import { speakIconButtonClasses } from "@/lib/speakIconButton";
-import { speakText } from "@/lib/speakText";
 import { cn } from "@/lib/utils";
-import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type ReadingWordLookupPopoverProps = {
   tokenId: string;
@@ -28,6 +19,8 @@ type ReadingWordLookupPopoverProps = {
   speakHighlight?: boolean;
   speakHighlightStyle?: CSSProperties;
 };
+
+const PROPER_NAME_TRANSLATION = /\((?:isim|soyadı|özel ad|[^)]*\sadı)\)/;
 
 export function ReadingWordLookupPopover({
   tokenId,
@@ -44,28 +37,20 @@ export function ReadingWordLookupPopover({
   const display = lookup?.display ?? surface;
   const translation = lookup?.tr;
 
-  async function copyTranslation() {
-    if (!translation) {
-      return;
-    }
-    try {
-      await navigator.clipboard.writeText(translation);
-    } catch {
-      /* ignore */
-    }
-  }
-
-  function handleOpenChange(nextOpen: boolean) {
-    onOpenChange(nextOpen);
-    if (nextOpen) {
-      speakText(display, "en-US");
-    }
-  }
-
   return (
-    <Popover open={open} onOpenChange={handleOpenChange}>
+    <VocabularyLookupPopover
+      text={display}
+      spoken={display}
+      open={open}
+      onOpenChange={onOpenChange}
+      contextTranslation={translation}
+      skipVocabulary={
+        translation !== undefined && PROPER_NAME_TRANSLATION.test(translation)
+      }
+    >
       <PopoverTrigger
         type="button"
+        data-btn-motion="off"
         id={tokenId}
         className={cn(
           "cursor-pointer rounded-sm border-0 bg-transparent px-0.5 shadow-none transition-colors",
@@ -82,67 +67,6 @@ export function ReadingWordLookupPopover({
       >
         {surface}
       </PopoverTrigger>
-      <PopoverContent
-        side="top"
-        align="center"
-        sideOffset={10}
-        className={cn(
-          "z-200 w-[min(20rem,calc(100vw-2rem))] gap-3 rounded-2xl border border-border p-4",
-          "bg-white text-brand-950 shadow-xl ring-1 ring-black/5",
-          "dark:border-brand-700 dark:bg-brand-950 dark:text-brand-50 dark:ring-white/10",
-        )}
-      >
-        {lookup?.level ? (
-          <div className="flex flex-wrap items-center gap-1.5">
-            <Badge variant="secondary" className="rounded-full px-2 text-xs">
-              {lookup.level}
-            </Badge>
-          </div>
-        ) : null}
-
-        <div className="flex items-center justify-between gap-2">
-          <p className="font-display text-xl font-semibold text-brand-950 dark:text-brand-50">
-            {display}
-          </p>
-          <div className="flex shrink-0 items-center gap-1">
-            <Button
-              type="button"
-              size="icon-sm"
-              variant="ghost"
-              data-btn-motion="off"
-              className={speakIconButtonClasses()}
-              aria-label={t("listenWord")}
-              onClick={() => speakText(display)}
-            >
-              <Volume2 className="size-4" aria-hidden />
-            </Button>
-            <Button
-              type="button"
-              size="icon-sm"
-              variant="ghost"
-              disabled={!translation}
-              aria-label={t("copyTranslation")}
-              onClick={() => void copyTranslation()}
-            >
-              <Copy className="size-4" aria-hidden />
-            </Button>
-          </div>
-        </div>
-
-        {translation ? (
-          <p className="text-base font-medium text-sky-600 dark:text-sky-400">
-            {translation}
-          </p>
-        ) : (
-          <p className="text-sm text-muted-foreground">
-            {<BoldMessageText text={t("wordTranslationMissing")} />}
-          </p>
-        )}
-
-        <p className="border-t border-border pt-2 text-[10px] font-medium tracking-wide text-muted-foreground uppercase">
-          {<BoldMessageText text={t("wordDictionaryBrand")} />}
-        </p>
-      </PopoverContent>
-    </Popover>
+    </VocabularyLookupPopover>
   );
 }
