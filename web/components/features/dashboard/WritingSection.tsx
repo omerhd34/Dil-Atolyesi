@@ -22,6 +22,9 @@ import { canAccessWritingLevel } from "@/lib/writingAccess";
 import { useWritingLevelUnlockedCheck } from "@/hooks/useWritingLevelAccess";
 import { useClientSkillPercents } from "@/hooks/useClientSkillPercents";
 import { useRouter } from "@/i18n/navigation";
+import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
+import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
+import { WRITING_PRACTICE_COMPLETE_XP } from "@/lib/points/xpAmounts";
 import { writingLevelPercent } from "@/lib/levelStatus";
 import {
   WRITING_LEVEL_PASSED_EVENT,
@@ -68,6 +71,15 @@ export function WritingSection({ activeLevel }: WritingSectionProps) {
           levelOpen && activeLevel ? (
             <SkillLevelBackLink href="/writing" />
           ) : null
+        }
+        description={
+          levelOpen
+            ? tWriting("levelIntro", {
+                nrg: NRG_SPEND_COSTS.skillSection,
+                percent: EXAM_PASS_PERCENT,
+                xp: WRITING_PRACTICE_COMPLETE_XP,
+              })
+            : undefined
         }
       />
 

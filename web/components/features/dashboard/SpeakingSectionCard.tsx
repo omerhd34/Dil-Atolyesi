@@ -3,12 +3,13 @@
 import { Mic } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { StopCard } from "@/components/features/path/StopCards";
-import type { SpeakingSection } from "@/data/speakings/types";
+import type { SpeakingSectionSummary } from "@/data/speakings/types";
 import { useSpeakingSectionPercent } from "@/hooks/useSpeakingProgress";
 import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
+import { skillSectionEntry } from "@/lib/sectionEntry/skill";
 
 type SpeakingSectionCardProps = {
-  section: SpeakingSection;
+  section: SpeakingSectionSummary;
   index: number;
 };
 
@@ -30,6 +31,7 @@ export function SpeakingSectionCard({
         blurb: section.summaryTr,
         facts: [t("sectionNumber", { index })],
         href: `/speaking/${section.id}`,
+        entry: skillSectionEntry("speaking", section.id),
         percent,
         started: percent > 0,
         done: percent >= 100,

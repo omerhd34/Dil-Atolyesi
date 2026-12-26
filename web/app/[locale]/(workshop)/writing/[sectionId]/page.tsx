@@ -2,7 +2,8 @@ export const instant = false;
 
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
-import { NextSectionNav } from "@/components/features/topics/NextSectionNav";
+import { SkillNextNav } from "@/components/features/skills/SkillNextNav";
+import { SkillSectionGate } from "@/components/features/skills/SkillSectionGate";
 import { WritingLevelLocked } from "@/components/features/writing/WritingLevelLocked";
 import { WritingPageHeader } from "@/components/features/writing/WritingPageHeader";
 import { WritingSectionView } from "@/components/features/writing/WritingSectionView";
@@ -83,15 +84,22 @@ export default async function WritingSectionPage({
           requiredLevel={requiredLevel}
         />
       ) : (
-        <WritingSectionView section={section} />
+        <SkillSectionGate
+          key={section.id}
+          skill="writing"
+          sectionId={section.id}
+          level={section.level}
+        >
+          <WritingSectionView section={section} />
+        </SkillSectionGate>
       )}
-      <NextSectionNav
-        next={
-          nextSection
-            ? { href: `/writing/${nextSection.id}`, title: nextSection.title }
-            : null
-        }
-      />
+      {nextSection ? (
+        <SkillNextNav
+          skill="writing"
+          sectionId={nextSection.id}
+          title={nextSection.title}
+        />
+      ) : null}
     </div>
   );
 }

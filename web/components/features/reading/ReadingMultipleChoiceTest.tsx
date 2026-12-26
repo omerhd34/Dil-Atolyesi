@@ -19,8 +19,6 @@ import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { InstantMultipleChoiceOptions } from "@/components/features/exercises/InstantMultipleChoiceOptions";
 import { cn } from "@/lib/utils";
 import { recordReadingCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
-import { ensureNrg, trySpendNrg } from "@/store/nrgStore";
-import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 
@@ -103,7 +101,7 @@ export function ReadingMultipleChoiceTest({
 
   function handleSelect(questionIndex: number, optionIndex: number) {
     const current = slots[questionIndex];
-    if (current?.revealed || !trySpendNrg()) {
+    if (current?.revealed) {
       return;
     }
     const question = questions[questionIndex];
@@ -122,9 +120,6 @@ export function ReadingMultipleChoiceTest({
 
   function handleReset() {
     setSummaryOpen(false);
-    if (!ensureNrg(requiredNrgForQuestions(questions.length))) {
-      return;
-    }
     completionSentRef.current = false;
     setSlots(questions.map(() => null));
   }

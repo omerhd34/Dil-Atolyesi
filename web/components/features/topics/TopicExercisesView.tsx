@@ -63,6 +63,7 @@ import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
 import {
   EXERCISE_DRAFT_EVENT,
   clearCrosswordDraft,
+  readCrosswordDraft,
   clearLinearSession,
   readLinearSession,
   readLinearSessionOrder,
@@ -83,12 +84,14 @@ import {
 import { toTopicTestExercises } from "@/lib/topicExam";
 import { useNrgGate } from "@/hooks/useNrgGate";
 import {
-  NRG,
-  remainingNrgForSlots,
-  requiredNrgForLevelExam,
-  requiredNrgForQuestions,
+  NRG_SPEND_COSTS,
 } from "@/lib/gamification/rules";
-import { ensureNrg } from "@/store/nrgStore";
+import { trySpendNrg } from "@/store/nrgStore";
+import {
+  NrgSession,
+  useNrgSessionKind,
+  useNrgStartOver,
+} from "@/components/features/nrg/NrgSession";
 import { shuffleSeeded } from "@/lib/seededRandom";
 import { getNextLevel } from "@/lib/topicAccess";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
@@ -107,6 +110,7 @@ type TopicExercisesViewProps = {
   onExerciseSessionStart?: (type?: ExerciseType) => void;
   typeDescOverrides?: Partial<Record<ExerciseType, string>>;
   mixedPractice?: boolean;
+  xpByType?: Partial<Record<ExerciseType, number>>;
 };
 
 type LinearSessionInput = {
@@ -244,8 +248,11 @@ export function TopicExercisesView({
   onExerciseSessionStart,
   typeDescOverrides,
   mixedPractice,
+  xpByType,
 }: TopicExercisesViewProps) {
-  const { checkRequirement } = useNrgGate();
+  const { payEntry } = useNrgGate();
+  const chargesExercises = useNrgSessionKind() === "exercise";
+  const payRestart = useNrgStartOver();
   const t = useTranslations("Topic");
   const locale = resolveAppLocale(useLocale());
   const selectionKey = progressKey ?? topicId ?? null;
@@ -271,6 +278,9 @@ export function TopicExercisesView({
   const [selectedType, setSelectedType] = useState<ExerciseType | null>(null);
   const [sessionReady, setSessionReady] = useState(isExam);
   const [sessionNonce, setSessionNonce] = useState(0);
+  const [paidTypes, setPaidTypes] = useState<ReadonlySet<ExerciseType>>(
+    () => new Set(),
+  );
   const [progressReady, setProgressReady] = useState(false);
   const [draftVersion, setDraftVersion] = useState(0);
   const restoredTopicRef = useRef<string | null>(null);
@@ -283,6 +293,7 @@ export function TopicExercisesView({
   const [levelPartOutcome, setLevelPartOutcome] =
     useState<LevelExamPartOutcome | null>(null);
   const [levelExamPassed, setLevelExamPassed] = useState(false);
+  const [levelExamPaid, setLevelExamPaid] = useState(false);
   const [levelExamPointsEarned, setLevelExamPointsEarned] = useState<
     number | null
   >(null);
@@ -331,8 +342,11 @@ export function TopicExercisesView({
     if (topicId) {
       return getGrammarTopicXp(topicId).exercises;
     }
-    return vocabularyCategoryId ? VOCABULARY_EXERCISE_XP_BY_TYPE : undefined;
-  }, [topicId, vocabularyCategoryId]);
+    return (
+      xpByType ??
+      (vocabularyCategoryId ? VOCABULARY_EXERCISE_XP_BY_TYPE : undefined)
+    );
+  }, [topicId, vocabularyCategoryId, xpByType]);
 
   useEffect(() => {
     if (vocabularyCategoryId !== null) {
@@ -690,8 +704,8 @@ export function TopicExercisesView({
   );
 
   const restartLevelPart = useCallback(
-    (part: LevelExamPart, required: number): boolean => {
-      if (!level || !ensureNrg(required)) {
+    (part: LevelExamPart): boolean => {
+      if (!level || !trySpendNrg("levelExam")) {
         return false;
       }
       writeLevelExamPartProgress(level, part, { percent: 0, passed: false });
@@ -723,46 +737,60 @@ export function TopicExercisesView({
     );
   }
 
-  function freshLevelPartNrg(part: LevelExamPart): number {
-    const otherPartTouched =
-      level !== undefined &&
-      getLevelExamParts(level).some(
-        (item) => item !== part && isLevelPartTouched(item),
-      );
-    return otherPartTouched
-      ? requiredNrgForQuestions(levelExamCounts[part])
-      : requiredNrgForLevelExam(levelExamCounts[part]);
+  function isLevelPartPaid(part: LevelExamPart): boolean {
+    if (levelExamPaid || isLevelPartTouched(part)) {
+      return true;
+    }
+    if (!level) {
+      return false;
+    }
+    const parts = getLevelExamParts(level);
+    return (
+      parts.some(isLevelPartTouched) &&
+      !parts.every((item) => passedLevelParts.includes(item))
+    );
   }
 
   function levelPartNrg(part: LevelExamPart): number {
-    if (!isLevelPartTouched(part)) {
-      return freshLevelPartNrg(part);
+    return isLevelPartPaid(part) ? 0 : NRG_SPEND_COSTS.levelExam;
+  }
+
+  async function payLevelExam(part: LevelExamPart): Promise<boolean> {
+    if (isLevelPartPaid(part)) {
+      return true;
     }
-    if (part === "crossword") {
-      return passedLevelParts.includes(part) ? 0 : NRG.PER_ANSWER;
+    const ok = await payEntry("levelExam");
+    if (ok) {
+      setLevelExamPaid(true);
     }
-    return remainingNrgForSlots(
-      levelExamCounts[part],
-      readLinearSession(`level:${level}:${part}`)?.slots,
+    return ok;
+  }
+
+  function hasStartedPractice(type: ExerciseType): boolean {
+    if (!chargesExercises || paidTypes.has(type)) {
+      return true;
+    }
+    if (type === "crossword") {
+      const key = crosswordDraftKey(
+        topicId,
+        exercises.filter(
+          (item): item is CrosswordExercise => item.type === "crossword",
+        ),
+      );
+      return Boolean(key && readCrosswordDraft(key));
+    }
+    const sessionKey =
+      type === "mixed" ? mixedSessionKey : `${selectionKey}:${type}`;
+    const slots = sessionKey ? readLinearSession(sessionKey)?.slots : undefined;
+    return (
+      slots !== undefined &&
+      slots.length === counts[type] &&
+      slots.some((slot) => slot.checked)
     );
   }
 
   function practiceNrg(type: ExerciseType): number {
-    if (type === "crossword") {
-      const percent = typeProgress?.crossword ?? 0;
-      if (percent >= 100) {
-        return 0;
-      }
-      return percent > 0
-        ? NRG.PER_ANSWER
-        : requiredNrgForQuestions(counts.crossword);
-    }
-    const sessionKey =
-      type === "mixed" ? mixedSessionKey : `${selectionKey}:${type}`;
-    return remainingNrgForSlots(
-      counts[type],
-      sessionKey ? readLinearSession(sessionKey)?.slots : undefined,
-    );
+    return hasStartedPractice(type) ? 0 : NRG_SPEND_COSTS.exercise;
   }
 
   function practiceNrgByType(): Partial<Record<ExerciseType, number>> {
@@ -775,8 +803,13 @@ export function TopicExercisesView({
   }
 
   function selectExercise(type: ExerciseType) {
-    void checkRequirement(practiceNrg(type)).then((ok) => {
+    if (hasStartedPractice(type)) {
+      beginExerciseSession(type);
+      return;
+    }
+    void payEntry("exercise").then((ok) => {
       if (ok) {
+        setPaidTypes((current) => new Set([...current, type]));
         beginExerciseSession(type);
       }
     });
@@ -829,7 +862,7 @@ export function TopicExercisesView({
     if (!level || !levelExamSelected) {
       return;
     }
-    if (!ensureNrg(freshLevelPartNrg(levelExamSelected))) {
+    if (!trySpendNrg("levelExam")) {
       return;
     }
     setLevelPartOutcome(null);
@@ -941,7 +974,7 @@ export function TopicExercisesView({
   );
 
   function handleMixedPracticeRestart(): boolean {
-    if (!topicId || !ensureNrg(requiredNrgForQuestions(counts.mixed))) {
+    if (!topicId || !payRestart()) {
       return false;
     }
     unmarkTopicExerciseTypeCompleted(topicId, "mixed");
@@ -1048,10 +1081,10 @@ export function TopicExercisesView({
   }
 
   function handleSessionRestart(): boolean {
-    if (
-      selectedType &&
-      !ensureNrg(requiredNrgForQuestions(counts[selectedType]))
-    ) {
+    if (selectedType === "mixed" && practiceMixed) {
+      return handleMixedPracticeRestart();
+    }
+    if (selectedType && !payRestart()) {
       return false;
     }
     if (topicId && selectedType) {
@@ -1061,9 +1094,6 @@ export function TopicExercisesView({
       unmarkVocabularyExerciseTypeCompleted(vocabularyCategoryId, selectedType);
     }
     onExerciseSessionStart?.(selectedType ?? undefined);
-    if (selectedType === "mixed" && practiceMixed) {
-      return handleMixedPracticeRestart();
-    }
     if (selectionKey && selectedType) {
       clearLinearSession(`${selectionKey}:${selectedType}`);
       assignFreshExerciseOrder(selectedType);
@@ -1159,7 +1189,7 @@ export function TopicExercisesView({
               if (type !== "crossword" && type !== "fill_blank") {
                 return;
               }
-              void checkRequirement(levelPartNrg(type)).then((ok) => {
+              void payLevelExam(type).then((ok) => {
                 if (!ok) {
                   return;
                 }
@@ -1241,49 +1271,47 @@ export function TopicExercisesView({
           </div>
         ) : null}
 
-        {levelPartOutcome === null ? (
-          levelExamSelected === "crossword" ? (
-            <CrosswordExerciseView
-              key={`cw-${crosswordSessionKey}-${levelExamCrosswords[0]?.id ?? "cw"}`}
-              exercises={levelExamCrosswords}
-              draftKey={level ? `level:${level}:crossword` : null}
-              onProgress={handleCrosswordProgress}
-              onRestart={() =>
-                restartLevelPart("crossword", freshLevelPartNrg("crossword"))
-              }
-              onComplete={(result) =>
-                handleLevelExamPartComplete("crossword", result)
-              }
-            />
-          ) : (
-            <FillBlankExercises
-              key={`fb-${fillBlankSessionKey}-${levelExamFillBlanks[0]?.id ?? "fb"}`}
-              exercises={levelExamFillBlanks}
-              initialIndex={
-                levelFillDraft &&
-                levelFillDraft.slots.length === levelExamFillBlanks.length
-                  ? levelFillDraft.index
-                  : 0
-              }
-              initialSlots={
-                levelFillDraft &&
-                levelFillDraft.slots.length === levelExamFillBlanks.length
-                  ? levelFillDraft.slots.map((slot) => ({
-                      answer: slot.answer,
-                      checked: slot.checked,
-                    }))
-                  : undefined
-              }
-              onSessionChange={handleFillBlankSession}
-              onRestart={() =>
-                restartLevelPart("fill_blank", freshLevelPartNrg("fill_blank"))
-              }
-              onComplete={(result) =>
-                handleLevelExamPartComplete("fill_blank", result)
-              }
-            />
-          )
-        ) : null}
+        <NrgSession kind="levelExam">
+          {levelPartOutcome === null ? (
+            levelExamSelected === "crossword" ? (
+              <CrosswordExerciseView
+                key={`cw-${crosswordSessionKey}-${levelExamCrosswords[0]?.id ?? "cw"}`}
+                exercises={levelExamCrosswords}
+                draftKey={level ? `level:${level}:crossword` : null}
+                onProgress={handleCrosswordProgress}
+                onRestart={() => restartLevelPart("crossword")}
+                onComplete={(result) =>
+                  handleLevelExamPartComplete("crossword", result)
+                }
+              />
+            ) : (
+              <FillBlankExercises
+                key={`fb-${fillBlankSessionKey}-${levelExamFillBlanks[0]?.id ?? "fb"}`}
+                exercises={levelExamFillBlanks}
+                initialIndex={
+                  levelFillDraft &&
+                  levelFillDraft.slots.length === levelExamFillBlanks.length
+                    ? levelFillDraft.index
+                    : 0
+                }
+                initialSlots={
+                  levelFillDraft &&
+                  levelFillDraft.slots.length === levelExamFillBlanks.length
+                    ? levelFillDraft.slots.map((slot) => ({
+                        answer: slot.answer,
+                        checked: slot.checked,
+                      }))
+                    : undefined
+                }
+                onSessionChange={handleFillBlankSession}
+                onRestart={() => restartLevelPart("fill_blank")}
+                onComplete={(result) =>
+                  handleLevelExamPartComplete("fill_blank", result)
+                }
+              />
+            )
+          ) : null}
+        </NrgSession>
       </div>
     );
   }
@@ -1392,7 +1420,7 @@ export function TopicExercisesView({
                 );
               }}
               onRestart={() => {
-                if (!ensureNrg(requiredNrgForQuestions(counts.matching))) {
+                if (!payRestart()) {
                   return false;
                 }
                 if (topicId) {

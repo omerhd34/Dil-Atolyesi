@@ -1,5 +1,6 @@
 export const instant = false;
 
+import { GrammarEntryGate } from "@/components/features/grammar/GrammarEntryGate";
 import { cookies } from "next/headers";
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -67,11 +68,17 @@ export default async function CombinedExercisePage({ params }: PageProps) {
       >
         <CombinedExerciseHeader combined={combined} />
         {exercises.length > 0 ? (
-          <TopicExercisesView
+          <GrammarEntryGate
+            key={combinedExerciseStorageId(combined.id)}
             topicId={combinedExerciseStorageId(combined.id)}
-            exercises={exercises}
-            mixedPractice
-          />
+            level={combined.level}
+          >
+            <TopicExercisesView
+              topicId={combinedExerciseStorageId(combined.id)}
+              exercises={exercises}
+              mixedPractice
+            />
+          </GrammarEntryGate>
         ) : (
           <TopicContentMissing />
         )}

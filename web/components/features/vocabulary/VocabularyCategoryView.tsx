@@ -39,7 +39,12 @@ import {
 } from "@/store/api";
 import { useVocabularyUiStore } from "@/store/vocabularyUiStore";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import { SectionEntryGate } from "@/components/features/entry/SectionEntryGate";
+import { getVocabularyGroupXp } from "@/lib/points/vocabularyXp";
+import { vocabularyGroupEntry } from "@/lib/sectionEntry/vocabulary";
 import {
+  vocabularyCategoryParentPath,
+  vocabularyCategoryPath,
   vocabularyGroupExercisesPath,
   vocabularyGroupPath,
 } from "@/lib/vocabularyPaths";
@@ -99,7 +104,8 @@ export function VocabularyCategoryView({
     () => new Set((knownWords?.words ?? []).map((word) => word.id)),
     [knownWords],
   );
-  const { data: vocabularyStatus } = useVocabularyStatusQuery({ categoryId });
+  const { data: vocabularyStatus, isError: statusFailed } =
+    useVocabularyStatusQuery({ categoryId });
   const groupKnownWordIds = useMemo(() => {
     return (
       vocabularyKnownIdsFromStatuses(vocabularyStatus?.statuses) ?? knownWordIds
@@ -137,6 +143,13 @@ export function VocabularyCategoryView({
           )
         : [],
     [activeGroup, exerciseScopeId, groupKnownWordIds, locale],
+  );
+  const exerciseXp = useMemo(
+    () =>
+      activeGroup && exerciseScopeId
+        ? getVocabularyGroupXp(activeGroup.words, exerciseScopeId).exercises
+        : undefined,
+    [activeGroup, exerciseScopeId],
   );
   const allGroupWordsKnown = activeGroup
     ? vocabularyGroupExerciseWords(activeGroup.words, groupKnownWordIds)
@@ -187,41 +200,70 @@ export function VocabularyCategoryView({
     );
   }
 
-  return (
-    <div className="space-y-6">
-      <VocabularyCategoryTabs
-        activeTab={tab}
-        onChange={handleTabChange}
-        title={
-          groups.length > 1
-            ? getVocabularyGroupTitle(
-                t,
-                wordClass,
-                activeGroup.number,
-                activeGroup.words.length,
-              )
-            : undefined
-        }
+  if (!vocabularyStatus && !statusFailed) {
+    return (
+      <VocabularyCategoryViewSkeleton
+        label={t("statusLoading")}
+        variant={getVocabularyCategoryViewSkeletonVariant(
+          tab,
+          String(activeGroup.number),
+        )}
+        groupCount={groups.length}
       />
-      {tab === "words" ? (
-        <VocabularyWordList
-          key={activeGroup.number}
-          categoryId={categoryId}
-          words={activeGroup.words}
+    );
+  }
+
+  const groupStarted = activeGroup.words.some(
+    (word) =>
+      groupKnownWordIds.has(word.id) || vocabularyStatus?.statuses[word.id],
+  );
+
+  return (
+    <SectionEntryGate
+      key={exerciseScopeId}
+      entry={vocabularyGroupEntry(categoryId, activeGroup.number, groupStarted)}
+      parentHref={
+        groups.length > 1
+          ? vocabularyCategoryPath(categoryId)
+          : vocabularyCategoryParentPath(categoryId)
+      }
+    >
+      <div className="space-y-6">
+        <VocabularyCategoryTabs
+          activeTab={tab}
+          onChange={handleTabChange}
+          title={
+            groups.length > 1
+              ? getVocabularyGroupTitle(
+                  t,
+                  wordClass,
+                  activeGroup.number,
+                  activeGroup.words.length,
+                )
+              : undefined
+          }
         />
-      ) : allGroupWordsKnown ? (
-        <div className="rounded-2xl border border-dashed border-emerald-500/30 px-4 py-8 text-center">
-          <p className="page-subtitle mt-0">
-            <BoldMessageText text={t("exercisesAllKnown")} />
-          </p>
-        </div>
-      ) : (
-        <TopicExercisesView
-          key={exerciseScopeId}
-          progressKey={vocabularyExerciseProgressKey(exerciseScopeId)}
-          exercises={exercises}
-        />
-      )}
-    </div>
+        {tab === "words" ? (
+          <VocabularyWordList
+            key={activeGroup.number}
+            categoryId={categoryId}
+            words={activeGroup.words}
+          />
+        ) : allGroupWordsKnown ? (
+          <div className="rounded-2xl border border-dashed border-emerald-500/30 px-4 py-8 text-center">
+            <p className="page-subtitle mt-0">
+              <BoldMessageText text={t("exercisesAllKnown")} />
+            </p>
+          </div>
+        ) : (
+          <TopicExercisesView
+            key={exerciseScopeId}
+            progressKey={vocabularyExerciseProgressKey(exerciseScopeId)}
+            exercises={exercises}
+            xpByType={exerciseXp}
+          />
+        )}
+      </div>
+    </SectionEntryGate>
   );
 }

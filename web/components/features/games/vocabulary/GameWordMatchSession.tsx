@@ -75,7 +75,6 @@ export function GameWordMatchSession({ rounds }: GameWordMatchSessionProps) {
 
       <ListeningMatchingBlock
         appearance="card"
-        usesNrg={false}
         autoCheck
         key={round.id}
         initialSession={session}

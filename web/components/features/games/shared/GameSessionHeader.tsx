@@ -13,7 +13,7 @@ import {
   GAME_STEP_LABEL_CLASS,
 } from "@/components/features/games/shared/gameSessionLayout";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
-import { HintNoJetonNotice } from "@/components/features/exercises/HintNoJetonNotice";
+import { HintNoNrgNotice } from "@/components/features/exercises/HintNoNrgNotice";
 import { useHintPayment } from "@/hooks/useHintPayment";
 import { cn } from "@/lib/utils";
 
@@ -109,7 +109,7 @@ export function GameSessionHeader({
         </div>
       ) : null}
       {noticeVisible ? (
-        <HintNoJetonNotice className="order-last min-w-0 basis-full md:order-none md:basis-auto" />
+        <HintNoNrgNotice className="order-last min-w-0 basis-full md:order-none md:basis-auto" />
       ) : null}
       {listenText ? <ExerciseListenWordButton text={listenText} /> : null}
       {hasHint && onHintToggle ? (

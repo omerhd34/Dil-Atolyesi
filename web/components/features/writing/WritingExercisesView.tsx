@@ -1,10 +1,6 @@
 "use client";
 
-import {
-  WritingPracticeTest,
-  writingPracticeAnswerCount,
-} from "@/components/features/writing/WritingPracticeTest";
-import { NrgPracticeGate } from "@/components/features/nrg/NrgPracticeGate";
+import { WritingPracticeTest } from "@/components/features/writing/WritingPracticeTest";
 import type { WritingSection } from "@/data/writings/types";
 import { tryMarkWritingLevelPassed } from "@/lib/writingAccess";
 import {
@@ -35,13 +31,11 @@ export function WritingExercisesView({ section }: WritingExercisesViewProps) {
   }
 
   return (
-    <NrgPracticeGate questionCount={writingPracticeAnswerCount(section.practice)}>
-      <WritingPracticeTest
-        sectionId={section.id}
-        block={section.practice}
-        onAllTasksComplete={handleAllTasksComplete}
-        onPracticeReset={handlePracticeReset}
-      />
-    </NrgPracticeGate>
+    <WritingPracticeTest
+      sectionId={section.id}
+      block={section.practice}
+      onAllTasksComplete={handleAllTasksComplete}
+      onPracticeReset={handlePracticeReset}
+    />
   );
 }

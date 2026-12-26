@@ -24,9 +24,8 @@ import {
   isErrorCorrectionFullyCorrect,
 } from "@/lib/errorCorrection";
 import { cn } from "@/lib/utils";
-import { ensureNrg, trySpendNrg } from "@/store/nrgStore";
-import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import { useNrgStartOver } from "@/components/features/nrg/NrgSession";
 
 type ExerciseSessionResult = {
   correct: number;
@@ -92,6 +91,7 @@ export function ErrorCorrectionExercises({
   pointsScope,
 }: ErrorCorrectionExercisesProps) {
   const t = useTranslations("Topic");
+  const startOver = useNrgStartOver();
   const skipSessionSave = useRef(true);
   const {
     pointsEarned,
@@ -171,7 +171,7 @@ export function ErrorCorrectionExercises({
   });
 
   function handleRetry() {
-    if (!ensureNrg(requiredNrgForQuestions(exercises.length))) {
+    if (!startOver()) {
       return;
     }
     completionRecorded.current = false;
@@ -227,9 +227,6 @@ export function ErrorCorrectionExercises({
   function handleCheck(event?: FormEvent) {
     event?.preventDefault();
     if (!canCheck) {
-      return;
-    }
-    if (!trySpendNrg()) {
       return;
     }
     updateCurrent({ checked: true });

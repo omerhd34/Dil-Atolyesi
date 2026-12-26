@@ -35,6 +35,9 @@ import {
   VOCABULARY_BASE_PATH,
   vocabularyLevelPath,
 } from "@/lib/vocabularyPaths";
+import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
+import { VOCABULARY_GROUP_XP } from "@/lib/points/vocabularyXp";
+import { VOCABULARY_GROUP_SIZE } from "@/lib/vocabulary/wordGroups";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { usePlacementLevel } from "@/hooks/usePlacementLevel";
 import { useKnownVocabularyWordsQuery } from "@/store/api";
@@ -143,6 +146,15 @@ export function VocabularySection({
         icon={BookA}
         iconClassName="border-teal-500/30 bg-teal-500/12 text-teal-800 dark:text-teal-200"
         action={backLink}
+        description={
+          activeLevel
+            ? t("vocabularyLevelIntro", {
+                size: VOCABULARY_GROUP_SIZE,
+                nrg: NRG_SPEND_COSTS.skillSection,
+                xp: VOCABULARY_GROUP_XP,
+              })
+            : undefined
+        }
       />
 
       {activeLevel && activeWordClass ? (

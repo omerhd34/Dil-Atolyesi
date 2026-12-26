@@ -4,6 +4,8 @@ import type { CSSProperties, ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { ArrowRight, Trophy } from "lucide-react";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import type { SectionEntry } from "@/lib/sectionEntry/types";
+import { useSectionEntry } from "@/hooks/useSectionEntry";
 import { Link } from "@/i18n/navigation";
 
 type PathProgressCardProps = {
@@ -14,6 +16,7 @@ type PathProgressCardProps = {
   title: string;
   description: string;
   href?: string;
+  entry?: SectionEntry;
   started: boolean;
 };
 
@@ -25,9 +28,11 @@ export function PathProgressCard({
   title,
   description,
   href,
+  entry,
   started,
 }: PathProgressCardProps) {
   const t = useTranslations("Dashboard");
+  const { busy, handleClick } = useSectionEntry(entry, href ?? "");
 
   return (
     <div
@@ -55,7 +60,12 @@ export function PathProgressCard({
         </div>
 
         {href ? (
-          <Link href={href} className="path-cta w-full sm:w-auto">
+          <Link
+            href={href}
+            className="path-cta w-full sm:w-auto"
+            aria-busy={busy}
+            onClick={handleClick}
+          >
             {started ? t("pathContinue") : t("pathStart")}
             <span className="path-cta__icon" aria-hidden>
               <ArrowRight className="size-4" strokeWidth={2.75} />

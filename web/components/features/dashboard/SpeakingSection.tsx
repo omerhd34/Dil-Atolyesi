@@ -22,6 +22,9 @@ import { canAccessSpeakingLevel } from "@/lib/speakingAccess";
 import { useSpeakingLevelUnlockedCheck } from "@/hooks/useSpeakingLevelAccess";
 import { useClientSkillPercents } from "@/hooks/useClientSkillPercents";
 import { useRouter } from "@/i18n/navigation";
+import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
+import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
+import { SPEAKING_PRACTICE_COMPLETE_XP } from "@/lib/points/xpAmounts";
 import { speakingLevelPercent } from "@/lib/levelStatus";
 import {
   SPEAKING_LEVEL_PASSED_EVENT,
@@ -68,6 +71,15 @@ export function SpeakingSection({ activeLevel }: SpeakingSectionProps) {
           levelOpen && activeLevel ? (
             <SkillLevelBackLink href="/speaking" />
           ) : null
+        }
+        description={
+          levelOpen
+            ? tSpeaking("levelIntro", {
+                nrg: NRG_SPEND_COSTS.skillSection,
+                percent: EXAM_PASS_PERCENT,
+                xp: SPEAKING_PRACTICE_COMPLETE_XP,
+              })
+            : undefined
         }
       />
 

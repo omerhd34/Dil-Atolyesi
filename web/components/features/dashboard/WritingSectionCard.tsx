@@ -6,6 +6,7 @@ import { StopCard } from "@/components/features/path/StopCards";
 import type { WritingSection } from "@/data/writings/types";
 import { useWritingSectionPercent } from "@/hooks/useWritingProgress";
 import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
+import { skillSectionEntry } from "@/lib/sectionEntry/skill";
 
 type WritingSectionCardProps = {
   section: WritingSection;
@@ -30,6 +31,7 @@ export function WritingSectionCard({
         blurb: section.summaryTr,
         facts: [t("sectionNumber", { index })],
         href: `/writing/${section.id}`,
+        entry: skillSectionEntry("writing", section.id),
         percent,
         started: percent > 0,
         done: percent >= 100,

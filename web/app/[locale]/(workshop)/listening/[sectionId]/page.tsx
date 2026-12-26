@@ -2,7 +2,9 @@ export const instant = false;
 
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
-import { NextSectionNav } from "@/components/features/topics/NextSectionNav";
+import { SkillNextNav } from "@/components/features/skills/SkillNextNav";
+import { SkillSectionGate } from "@/components/features/skills/SkillSectionGate";
+import { ListeningLevelGate } from "@/components/features/listening/ListeningLevelGate";
 import { ListeningLevelLocked } from "@/components/features/listening/ListeningLevelLocked";
 import { ListeningPageHeader } from "@/components/features/listening/ListeningPageHeader";
 import { ListeningSectionView } from "@/components/features/listening/ListeningSectionView";
@@ -12,10 +14,8 @@ import {
   getNextListeningSection,
   listeningSections,
 } from "@/lib/listeningContent";
-import {
-  canAccessListeningLevel,
-  getRequiredListeningLevelToUnlock,
-} from "@/lib/listeningAccess";
+import { getFullListeningSectionById } from "@/lib/listeningFullContent";
+import { getRequiredListeningLevelToUnlock } from "@/lib/listeningAccess";
 import { parseListeningSectionTab } from "@/lib/listeningSectionTab";
 import { workshopDetailPageClassNameWide } from "@/lib/workshopPageLayout";
 
@@ -56,14 +56,13 @@ export default async function ListeningSectionPage({
   const resolvedSearch = await searchParams;
   setRequestLocale(locale);
 
-  const section = getListeningSectionById(sectionId);
+  const section = getFullListeningSectionById(sectionId);
   if (!section) {
     notFound();
   }
 
   const index = getListeningSectionIndexInLevel(sectionId);
   const nextSection = getNextListeningSection(sectionId);
-  const unlocked = canAccessListeningLevel(section.level);
   const requiredLevel = getRequiredListeningLevelToUnlock(section.level);
 
   return (
@@ -74,21 +73,33 @@ export default async function ListeningSectionPage({
         level={section.level}
         index={index}
       />
-      {!unlocked && requiredLevel ? (
-        <ListeningLevelLocked
-          level={section.level}
-          requiredLevel={requiredLevel}
-        />
-      ) : (
-        <ListeningSectionView section={section} />
-      )}
-      <NextSectionNav
-        next={
-          nextSection
-            ? { href: `/listening/${nextSection.id}`, title: nextSection.title }
-            : null
+      <ListeningLevelGate
+        level={section.level}
+        locked={
+          requiredLevel ? (
+            <ListeningLevelLocked
+              level={section.level}
+              requiredLevel={requiredLevel}
+            />
+          ) : null
         }
-      />
+      >
+        <SkillSectionGate
+          key={section.id}
+          skill="listening"
+          sectionId={section.id}
+          level={section.level}
+        >
+          <ListeningSectionView section={section} />
+        </SkillSectionGate>
+      </ListeningLevelGate>
+      {nextSection ? (
+        <SkillNextNav
+          skill="listening"
+          sectionId={nextSection.id}
+          title={nextSection.title}
+        />
+      ) : null}
     </div>
   );
 }

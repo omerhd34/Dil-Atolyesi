@@ -32,9 +32,8 @@ import {
 import { writeLastVocabularyTestResult } from "@/lib/vocabularyTestResultStorage";
 import { NrgEntryNotice } from "@/components/features/nrg/NrgEntryNotice";
 import { useNrgGate } from "@/hooks/useNrgGate";
-import { requiredNrgForVocabularyTest } from "@/lib/gamification/rules";
+import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
 import { cn } from "@/lib/utils";
-import { trySpendNrg } from "@/store/nrgStore";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 export function VocabularyTestView() {
@@ -56,7 +55,7 @@ export function VocabularyTestView() {
   const [correctCount, setCorrectCount] = useState(0);
   const [finished, setFinished] = useState(false);
   const [started, setStarted] = useState(false);
-  const { busy: gateBusy, checkRequirement } = useNrgGate();
+  const { busy: gateBusy, payEntry } = useNrgGate();
   const [resultOpen, setResultOpen] = useState(false);
 
   const remainingMs = useCountdown(data?.nextDueAt);
@@ -106,7 +105,7 @@ export function VocabularyTestView() {
     }
 
     const answer = question.inputMode === "text" ? textAnswer.trim() : selected;
-    if (!answer || !trySpendNrg()) {
+    if (!answer) {
       return;
     }
 
@@ -314,20 +313,19 @@ export function VocabularyTestView() {
   }
 
   if (!testInProgress && !started) {
-    const requiredNrg = requiredNrgForVocabularyTest(words.length);
     return (
       <div className="workshop-card mx-auto flex max-w-lg flex-col items-center gap-4 text-center">
         <h2 className="page-title">{t("testStartTitle")}</h2>
         <p className="page-subtitle mt-0">
           <BoldMessageText text={t("testStartBody", { count: words.length })} />
         </p>
-        <NrgEntryNotice amount={requiredNrg} mode="requirement" />
+        <NrgEntryNotice amount={NRG_SPEND_COSTS.vocabularyTest} mode="requirement" />
         <div className="flex flex-wrap justify-center gap-2">
           <Button
             type="button"
             disabled={gateBusy}
             onClick={() => {
-              void checkRequirement(requiredNrg).then((ok) => {
+              void payEntry("vocabularyTest").then((ok) => {
                 if (ok) setStarted(true);
               });
             }}

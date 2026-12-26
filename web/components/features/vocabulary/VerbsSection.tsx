@@ -13,6 +13,7 @@ import {
   type VocabularyCategoryTab,
 } from "@/components/features/vocabulary/VocabularyCategoryTabs";
 import { VerbsTable } from "@/components/features/vocabulary/VerbsTable";
+import { NrgSession } from "@/components/features/nrg/NrgSession";
 import { TopicExercisesView } from "@/components/features/topics/TopicExercisesView";
 import {
   allEnglishVerbs,
@@ -322,15 +323,17 @@ export function VerbsSection() {
           />
         </div>
       ) : (
-        <TopicExercisesView
-          progressKey={vocabularyExerciseProgressKey(VERBS_REFERENCE_ID)}
-          exercises={exercises}
-          showHints={false}
-          onExerciseSessionStart={refreshExerciseSet}
-          typeDescOverrides={{
-            matching: t("verbsFormMatchingDesc"),
-          }}
-        />
+        <NrgSession kind="exercise">
+          <TopicExercisesView
+            progressKey={vocabularyExerciseProgressKey(VERBS_REFERENCE_ID)}
+            exercises={exercises}
+            showHints={false}
+            onExerciseSessionStart={refreshExerciseSet}
+            typeDescOverrides={{
+              matching: t("verbsFormMatchingDesc"),
+            }}
+          />
+        </NrgSession>
       )}
     </section>
   );

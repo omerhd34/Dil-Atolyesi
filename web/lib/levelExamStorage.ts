@@ -143,6 +143,10 @@ export async function markLevelExamPassed(
 ): Promise<{ levels: CefrLevel[]; points: ExerciseCompleteOutcome }> {
   const current = readPassedLevelExams();
   if (current.includes(level)) {
+    void awardPointsActivityAsync(
+      "GRAMMAR_LEVEL_EXAM",
+      `grammar:level:${level}`,
+    );
     return { levels: current, points: { pointsAlreadyCounted: true } };
   }
   const next = [...current, level];

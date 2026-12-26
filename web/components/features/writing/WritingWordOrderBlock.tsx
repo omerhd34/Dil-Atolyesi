@@ -8,7 +8,6 @@ import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseChe
 import { Button } from "@/components/ui/Button";
 import type { WritingWordOrderQuestion } from "@/data/writings/types";
 import { cn } from "@/lib/utils";
-import { trySpendNrg } from "@/store/nrgStore";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type WritingWordOrderBlockProps = {
@@ -79,7 +78,7 @@ export function WritingWordOrderBlock({
 
   function handleCheck() {
     const filled = slots.every((slot) => slot !== null);
-    if (!filled || !trySpendNrg()) {
+    if (!filled) {
       return;
     }
     setRevealed(true);

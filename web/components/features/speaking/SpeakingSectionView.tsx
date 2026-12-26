@@ -9,7 +9,8 @@ import { SkillLessonRewardBanner } from "@/components/features/points/SkillLesso
 import { SpeakingExercisesView } from "@/components/features/speaking/SpeakingExercisesView";
 import { SpeakingModelView } from "@/components/features/speaking/SpeakingModelView";
 import { useSpeakingSectionStatus } from "@/hooks/useSpeakingProgress";
-import { SPEAKING_LESSON_TIME_XP } from "@/lib/points/xpAmounts";
+import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
+import { SPEAKING_PRACTICE_COMPLETE_XP } from "@/lib/points/xpAmounts";
 import { useTranslations } from "next-intl";
 import { SpeakingSectionTabs } from "@/components/features/speaking/SpeakingSectionTabs";
 import { useRouter } from "@/i18n/navigation";
@@ -34,7 +35,7 @@ function speakingSectionHref(
 
 export function SpeakingSectionView({ section }: SpeakingSectionViewProps) {
   const t = useTranslations("Speaking");
-  const { chatComplete } = useSpeakingSectionStatus(section.id);
+  const { practiceDone } = useSpeakingSectionStatus(section.id);
   const router = useRouter();
   const searchParams = useSearchParams();
   const tab = parseSpeakingSectionTab(searchParams.get("tab") ?? undefined);
@@ -60,16 +61,17 @@ export function SpeakingSectionView({ section }: SpeakingSectionViewProps) {
     <div className="space-y-8">
       <SpeakingSectionTabs activeTab={tab} onChange={handleTabChange} />
 
+      <SkillLessonRewardBanner
+        earned={practiceDone}
+        title={t("studyRewardTitle")}
+        body={t("studyRewardBody", { percent: EXAM_PASS_PERCENT })}
+        doneTitle={t("studyRewardDoneTitle")}
+        doneBody={t("studyRewardDoneBody")}
+        xpLabel={t("studyRewardXp", { count: SPEAKING_PRACTICE_COMPLETE_XP })}
+      />
+
       {tab === "model" ? (
         <div className="space-y-4">
-          <SkillLessonRewardBanner
-            earned={chatComplete}
-            title={t("studyRewardTitle")}
-            body={t("studyRewardBody")}
-            doneTitle={t("studyRewardDoneTitle")}
-            doneBody={t("studyRewardDoneBody")}
-            xpLabel={t("studyRewardXp", { count: SPEAKING_LESSON_TIME_XP })}
-          />
           <SpeakingModelView section={section} />
           <div className="flex justify-end pt-4">
             <Button

@@ -22,9 +22,8 @@ import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
 import { useCorrectAnswerMetricAward } from "@/hooks/useCorrectAnswerMetricAward";
 import { multipleChoiceSpeakText } from "@/lib/exerciseSpeakText";
 import { cn } from "@/lib/utils";
-import { ensureNrg, trySpendNrg } from "@/store/nrgStore";
-import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import { useNrgStartOver } from "@/components/features/nrg/NrgSession";
 
 export type ExerciseSessionResult = {
   correct: number;
@@ -86,6 +85,7 @@ export function MultipleChoiceExercises({
   pointsScope,
 }: MultipleChoiceExercisesProps) {
   const t = useTranslations("Topic");
+  const startOver = useNrgStartOver();
   const skipSessionSave = useRef(true);
   const {
     pointsEarned,
@@ -159,7 +159,7 @@ export function MultipleChoiceExercises({
     active: resultDialogOpen && isCorrect,
   });
   function handleRetry() {
-    if (!ensureNrg(requiredNrgForQuestions(exercises.length))) {
+    if (!startOver()) {
       return;
     }
     completionRecorded.current = false;
@@ -207,9 +207,6 @@ export function MultipleChoiceExercises({
     if (current.checked) {
       return;
     }
-    if (!trySpendNrg()) {
-      return;
-    }
     updateCurrent({ selected: optionIndex, checked: true });
     setResultOpen(true);
   }
@@ -217,9 +214,6 @@ export function MultipleChoiceExercises({
   function handleCheck(event?: FormEvent) {
     event?.preventDefault();
     if (current.selected === null || current.checked) {
-      return;
-    }
-    if (!trySpendNrg()) {
       return;
     }
     updateCurrent({ checked: true });

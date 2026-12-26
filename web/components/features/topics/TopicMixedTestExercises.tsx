@@ -45,9 +45,8 @@ import {
   LISTENING_DICTATION_MAX_ATTEMPTS,
 } from "@/lib/listeningDictation";
 import { cn } from "@/lib/utils";
-import { ensureNrg, trySpendNrg } from "@/store/nrgStore";
-import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import { useNrgStartOver } from "@/components/features/nrg/NrgSession";
 
 export type ExerciseSessionResult = {
   correct: number;
@@ -201,6 +200,7 @@ export function TopicMixedTestExercises({
   pointsScope,
 }: TopicMixedTestExercisesProps) {
   const t = useTranslations("Topic");
+  const startOver = useNrgStartOver();
   const skipSessionSave = useRef(true);
   const {
     pointsEarned,
@@ -259,7 +259,7 @@ export function TopicMixedTestExercises({
   }, [exercises, finished, runComplete, slots]);
 
   function handleRetry() {
-    if (!ensureNrg(requiredNrgForQuestions(exercises.length))) {
+    if (!startOver()) {
       return;
     }
     completionRecorded.current = false;
@@ -638,9 +638,6 @@ export function TopicMixedTestExercises({
     if (current.checked || !isChoiceExercise(exercise)) {
       return;
     }
-    if (!trySpendNrg()) {
-      return;
-    }
     updateCurrent({ selected: optionIndex, checked: true });
     setResultOpen(true);
   }
@@ -655,9 +652,6 @@ export function TopicMixedTestExercises({
         return;
       }
     } else if (current.selected === null) {
-      return;
-    }
-    if (!trySpendNrg()) {
       return;
     }
     updateCurrent({ checked: true });

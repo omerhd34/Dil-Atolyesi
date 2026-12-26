@@ -19,7 +19,9 @@ import {
   type VocabularyLevel,
 } from "@/data/vocabulary";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
-import { Link } from "@/i18n/navigation";
+import { SectionEntryLink } from "@/components/features/entry/SectionEntryLink";
+import { vocabularyGroupEntry } from "@/lib/sectionEntry/vocabulary";
+import { groupVocabularyWords } from "@/lib/vocabulary/wordGroups";
 import { canAccessVocabularyCategoryByProgress } from "@/lib/vocabularyAccess";
 import {
   findVocabularySearchMatch,
@@ -294,6 +296,21 @@ export function VocabularyWordSearchResults({
       }),
     [deferredQuery, deferredShowLocked, deferredLevels, isUnlocked],
   );
+  const startedGroups = useMemo(() => {
+    const started = new Set<string>();
+    const categories = new Set(result.entries.map((item) => item.category));
+    for (const category of categories) {
+      for (const group of groupVocabularyWords(
+        category.words,
+        category.priority,
+      )) {
+        if (group.words.some((word) => knownWordIds.has(word.id))) {
+          started.add(`${category.id}:${group.number}`);
+        }
+      }
+    }
+    return started;
+  }, [knownWordIds, result.entries]);
   const trimmed = parseVocabularySearchQuery(deferredQuery).text;
   const pending =
     deferredQuery !== query ||
@@ -390,6 +407,9 @@ export function VocabularyWordSearchResults({
                   query={deferredQuery}
                   unlocked={isUnlocked(entry)}
                   known={knownWordIds.has(entry.word.id)}
+                  started={startedGroups.has(
+                    `${entry.category.id}:${entry.groupNumber}`,
+                  )}
                 />
               </li>
             ))}
@@ -430,17 +450,24 @@ function VocabularyWordSearchResultItem({
   query,
   unlocked,
   known,
+  started,
 }: {
   entry: VocabularySearchEntry;
   query: string;
   unlocked: boolean;
   known: boolean;
+  started: boolean;
 }) {
   const t = useTranslations("Dashboard");
   const { word, category } = entry;
   const level = category.level;
   const style = VOCABULARY_WORD_CLASS_STYLE[category.wordClass];
   const Icon = style.icon;
+  const entryPoint = vocabularyGroupEntry(
+    category.id,
+    entry.groupNumber,
+    started,
+  );
   const href = `${vocabularyGroupPath(category.id, entry.groupNumber)}?word=${encodeURIComponent(word.id)}`;
 
   return (
@@ -473,12 +500,13 @@ function VocabularyWordSearchResultItem({
           <div className="min-w-0 flex-1">
             <h3 className="flex items-center gap-1.5 font-display text-xl leading-tight font-semibold tracking-tight text-brand-950 dark:text-brand-50">
               {unlocked ? (
-                <Link
+                <SectionEntryLink
+                  entry={entryPoint}
                   href={href}
                   className="truncate outline-none after:absolute after:inset-0 after:content-['']"
                 >
                   <HighlightedText text={word.en} query={query} />
-                </Link>
+                </SectionEntryLink>
               ) : (
                 <span className="truncate">
                   <HighlightedText text={word.en} query={query} />

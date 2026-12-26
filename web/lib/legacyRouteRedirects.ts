@@ -11,8 +11,60 @@ const WORD_CLASS_PARAM =
   ":wordClass(verbs|nouns|adjectives|adverbs|pronouns|prepositions|conjunctions|determiners|exclamations|numbers|phrases)";
 const LEVEL_PARAM = ":level(A1|A2|B1|B2|C1|C2)";
 
+const MERGED_VOCABULARY_SECTIONS = [
+  { wordClass: "verbs", slug: "MainVerbs" },
+  { wordClass: "nouns", slug: "Nouns" },
+  { wordClass: "adjectives", slug: "Adjectives" },
+  { wordClass: "phrases", slug: "Phrases" },
+] as const;
+
+function getMergedVocabularySectionRedirects() {
+  return MERGED_VOCABULARY_SECTIONS.flatMap(({ wordClass, slug }) =>
+    [
+      { source: "", destination: "" },
+      { source: `/${LOCALE_PARAM}`, destination: "/:locale" },
+    ].flatMap((prefix) => {
+      const source = `${prefix.source}/vocabulary/${LEVEL_PARAM}/${wordClass}/${slug}`;
+      const destination = `${prefix.destination}/vocabulary/:level/${wordClass}/${slug}`;
+      return [
+        {
+          source: `${source}1/:path*`,
+          destination: `${destination}/:path*`,
+          permanent: false,
+        },
+        {
+          source: `${source}:part([2-6])/:path*`,
+          destination,
+          permanent: false,
+        },
+      ];
+    }),
+  );
+}
+
 export function getLegacyRouteRedirects() {
   return [
+    ...getMergedVocabularySectionRedirects(),
+    {
+      source: "/vocabulary/A1/nouns/Nouns1/:path*",
+      destination: "/vocabulary/A1/nouns/Nouns/:path*",
+      permanent: false,
+    },
+    {
+      source: "/vocabulary/A1/nouns/Nouns2/:path*",
+      destination: "/vocabulary/A1/nouns/Nouns",
+      permanent: false,
+    },
+    {
+      source: `/${LOCALE_PARAM}/vocabulary/A1/nouns/Nouns1/:path*`,
+      destination: "/:locale/vocabulary/A1/nouns/Nouns/:path*",
+      permanent: false,
+    },
+    {
+      source: `/${LOCALE_PARAM}/vocabulary/A1/nouns/Nouns2/:path*`,
+      destination: "/:locale/vocabulary/A1/nouns/Nouns",
+      permanent: false,
+    },
     {
       source: `/vocabulary/${WORD_CLASS_PARAM}`,
       destination: "/vocabulary",

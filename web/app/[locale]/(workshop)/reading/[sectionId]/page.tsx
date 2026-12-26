@@ -2,9 +2,10 @@ export const instant = false;
 
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
-import { NextSectionNav } from "@/components/features/topics/NextSectionNav";
 import { ReadingLevelGate } from "@/components/features/reading/ReadingLevelGate";
 import { ReadingLevelLocked } from "@/components/features/reading/ReadingLevelLocked";
+import { SkillNextNav } from "@/components/features/skills/SkillNextNav";
+import { SkillSectionGate } from "@/components/features/skills/SkillSectionGate";
 import { ReadingPageHeader } from "@/components/features/reading/ReadingPageHeader";
 import { ReadingSectionView } from "@/components/features/reading/ReadingSectionView";
 import {
@@ -84,15 +85,22 @@ export default async function ReadingSectionPage({
           ) : null
         }
       >
-        <ReadingSectionView section={section} />
+        <SkillSectionGate
+          key={section.id}
+          skill="reading"
+          sectionId={section.id}
+          level={section.level}
+        >
+          <ReadingSectionView section={section} />
+        </SkillSectionGate>
       </ReadingLevelGate>
-      <NextSectionNav
-        next={
-          nextSection
-            ? { href: `/reading/${nextSection.id}`, title: nextSection.title }
-            : null
-        }
-      />
+      {nextSection ? (
+        <SkillNextNav
+          skill="reading"
+          sectionId={nextSection.id}
+          title={nextSection.title}
+        />
+      ) : null}
     </div>
   );
 }

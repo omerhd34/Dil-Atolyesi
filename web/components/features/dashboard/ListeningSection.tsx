@@ -22,6 +22,9 @@ import { canAccessListeningLevel } from "@/lib/listeningAccess";
 import { useListeningLevelUnlockedCheck } from "@/hooks/useListeningLevelAccess";
 import { useClientSkillPercents } from "@/hooks/useClientSkillPercents";
 import { useRouter } from "@/i18n/navigation";
+import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
+import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
+import { LISTENING_PRACTICE_COMPLETE_XP } from "@/lib/points/xpAmounts";
 import { listeningLevelPercent } from "@/lib/levelStatus";
 import {
   LISTENING_LEVEL_PASSED_EVENT,
@@ -68,6 +71,15 @@ export function ListeningSection({ activeLevel }: ListeningSectionProps) {
           levelOpen && activeLevel ? (
             <SkillLevelBackLink href="/listening" />
           ) : null
+        }
+        description={
+          levelOpen
+            ? tListening("levelIntro", {
+                nrg: NRG_SPEND_COSTS.skillSection,
+                percent: EXAM_PASS_PERCENT,
+                xp: LISTENING_PRACTICE_COMPLETE_XP,
+              })
+            : undefined
         }
       />
 

@@ -7,6 +7,7 @@ import { PathProgressCard } from "@/components/features/path/PathProgressCard";
 import { PathRoad } from "@/components/features/path/PathRoad";
 import { StopCards } from "@/components/features/path/StopCards";
 import { Link } from "@/i18n/navigation";
+import type { SectionEntry } from "@/lib/sectionEntry/types";
 import { cn } from "@/lib/utils";
 
 const FIRST_STOP_Y = 64;
@@ -24,6 +25,7 @@ export type PathStop = {
   facts: string[];
   sideFacts?: string[];
   href: string;
+  entry?: SectionEntry;
   percent: number;
   started: boolean;
   done: boolean;
@@ -78,6 +80,7 @@ export function StopPath({
         title={summary.title}
         description={summary.description}
         href={current?.href}
+        entry={current?.entry}
         started={stops.some((stop) => stop.started)}
       />
 

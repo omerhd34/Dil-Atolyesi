@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 import { StopPath } from "@/components/features/path/StopPath";
 import type { CefrLevel } from "@/data/grammar/dashboardTopics";
 import { usePlacementLevel } from "@/hooks/usePlacementLevel";
-import { skillLevelEntryPath } from "@/lib/cefrPaths";
+import { skillLevelPath } from "@/lib/cefrPaths";
 import { CEFR_LEVEL_ORDER } from "@/lib/topicAccess";
 
 export type SkillLevelPathItem = {
@@ -80,7 +80,7 @@ export function SkillLevelPath({
               t("skillLevelSectionCount", { count: item.count }))
             : t("skillLevelSoon"),
         ],
-        href: skillLevelEntryPath(basePath, item.level, item.sectionIds),
+        href: skillLevelPath(basePath, item.level),
         percent: item.percent,
         started: item.percent > 0,
         done: item.done,

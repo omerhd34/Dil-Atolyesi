@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { PlacementListeningRate } from "@/components/features/placement/PlacementListeningRate";
 import { LessonSpeakButton } from "@/components/features/topics/LessonSpeakButton";
 import { useTranslations } from "next-intl";
-import { ArrowRight, ClipboardCheck, Clock, ListChecks } from "lucide-react";
+import { ArrowRight, ClipboardCheck, Clock, ListChecks, Zap } from "lucide-react";
 import { SectionPageHeading } from "@/components/features/dashboard/SectionPageHeading";
 import { Button } from "@/components/ui/Button";
 import { ButtonLink } from "@/components/ui/ButtonLink";
@@ -28,8 +28,8 @@ import { writePlacementLevel } from "@/lib/placementStorage";
 import { CEFR_LEVEL_BADGE_CLASS, CEFR_LEVEL_ORDER } from "@/lib/topicAccess";
 import { NrgEntryNotice } from "@/components/features/nrg/NrgEntryNotice";
 import { useNrgGate } from "@/hooks/useNrgGate";
-import { requiredNrgForQuestions } from "@/lib/gamification/rules";
-import { trySpendNrg } from "@/store/nrgStore";
+import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
+import { useNrgStore } from "@/store/nrgStore";
 import { cn } from "@/lib/utils";
 
 type Phase = "intro" | "test" | "result";
@@ -82,8 +82,12 @@ function formatRemaining(ms: number): string {
 export function PlacementTestSection() {
   const t = useTranslations("Placement");
   const tLevels = useTranslations("Dashboard");
+  const tGate = useTranslations("Gamification");
+  const nrg = useNrgStore((state) => state.data?.nrg);
+  const insufficientNrg =
+    nrg !== undefined && nrg < NRG_SPEND_COSTS.placement;
   const savedLevel = usePlacementLevel();
-  const { busy, checkRequirement } = useNrgGate();
+  const { busy, payEntry } = useNrgGate();
   const [phase, setPhase] = useState<Phase>("intro");
   const [index, setIndex] = useState(0);
   const [draft, setDraft] = useState<PlacementAnswer | null>(null);
@@ -104,7 +108,6 @@ export function PlacementTestSection() {
 
   const question = placementQuestions[index];
   const total = placementQuestions.length;
-  const requiredNrg = requiredNrgForQuestions(total);
   const levelName = resultLevel
     ? tLevels(`vocabularyLevels.${resultLevel}.name`)
     : "";
@@ -126,7 +129,7 @@ export function PlacementTestSection() {
   }
 
   async function start() {
-    if (!(await checkRequirement(requiredNrg))) {
+    if (!(await payEntry("placement"))) {
       return;
     }
     finishedRef.current = false;
@@ -156,7 +159,7 @@ export function PlacementTestSection() {
   }, [phase, deadline]);
 
   function revealChoice(answer: PlacementAnswer) {
-    if (revealed || !question || !trySpendNrg()) {
+    if (revealed || !question) {
       return;
     }
     setDraft(answer);
@@ -166,9 +169,6 @@ export function PlacementTestSection() {
 
   function checkFill() {
     if (revealed || !question || question.type !== "fill_blank") {
-      return;
-    }
-    if (!trySpendNrg()) {
       return;
     }
     const value = draft?.kind === "text" ? draft.value : "";
@@ -239,6 +239,52 @@ export function PlacementTestSection() {
                       </li>
                     );
                   })}
+                  <li
+                    className={cn(
+                      "rounded-2xl px-3 py-3",
+                      insufficientNrg
+                        ? "bg-rose-500/10"
+                        : "bg-brand-500/6 dark:bg-white/5",
+                    )}
+                  >
+                    <span
+                      className={cn(
+                        "mb-2 flex size-8 items-center justify-center rounded-xl",
+                        insufficientNrg
+                          ? "bg-rose-500/12 text-rose-800 dark:text-rose-100"
+                          : "bg-sky-500/12 text-sky-800 dark:text-sky-100",
+                      )}
+                    >
+                      <Zap className="size-4" aria-hidden />
+                    </span>
+                    <p className="text-sm font-semibold text-brand-950 dark:text-brand-50">
+                      <BoldMessageText
+                        text={t("stepPower", {
+                          amount: NRG_SPEND_COSTS.placement,
+                        })}
+                      />
+                    </p>
+                    <p
+                      role="status"
+                      className={cn(
+                        "mt-1 text-sm",
+                        insufficientNrg
+                          ? "text-rose-900 dark:text-rose-100"
+                          : "text-brand-600 dark:text-brand-300",
+                      )}
+                    >
+                      <BoldMessageText
+                        text={
+                          insufficientNrg
+                            ? tGate("gate.insufficient", {
+                                amount: NRG_SPEND_COSTS.placement,
+                                current: nrg,
+                              })
+                            : t("stepPowerHint")
+                        }
+                      />
+                    </p>
+                  </li>
                 </ul>
                 {savedLevel ? (
                   <p className="text-sm text-brand-700 dark:text-brand-200">
@@ -258,7 +304,7 @@ export function PlacementTestSection() {
                 <p className="text-sm font-semibold text-brand-950 dark:text-brand-50">
                   <BoldMessageText text={t("levelPathTitle")} />
                 </p>
-                <ol className="grid grid-cols-2 gap-x-5 gap-y-6">
+                <ol className="grid flex-1 auto-rows-fr grid-cols-2 gap-3">
                   {CEFR_LEVEL_ORDER.map((level) => {
                     const reached =
                       savedLevel !== null &&
@@ -292,7 +338,6 @@ export function PlacementTestSection() {
               </CardContent>
             </Card>
           </div>
-          <NrgEntryNotice amount={requiredNrg} mode="requirement" />
           <Button
             type="button"
             className="w-fit"
@@ -383,7 +428,7 @@ export function PlacementTestSection() {
                 />
               </p>
             </div>
-            <NrgEntryNotice amount={requiredNrg} mode="requirement" />
+            <NrgEntryNotice amount={NRG_SPEND_COSTS.placement} mode="requirement" />
             <div className="flex flex-wrap gap-2">
               <ButtonLink href={skillLevelPath("/grammar", resultLevel)}>
                 <BoldMessageText

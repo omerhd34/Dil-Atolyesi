@@ -30,12 +30,10 @@ import { Button } from "@/components/ui/Button";
 import { shuffleIndicesSeeded } from "@/lib/shuffleIndices";
 import { gameCardClass } from "@/components/features/games/shared/gameCardStyles";
 import { cn } from "@/lib/utils";
-import { trySpendNrg } from "@/store/nrgStore";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 
 type ListeningMatchingBlockProps = {
-  usesNrg?: boolean;
   autoCheck?: boolean;
   question: ListeningMatchingQuestion;
   number?: number;
@@ -75,7 +73,6 @@ type PendingMatchSelection =
   | { side: "right"; index: number };
 
 export function ListeningMatchingBlock({
-  usesNrg = true,
   autoCheck = false,
   appearance = "default",
   question,
@@ -280,9 +277,6 @@ export function ListeningMatchingBlock({
 
   function handleCheck() {
     if (!allAssigned || revealed) {
-      return;
-    }
-    if (usesNrg && !trySpendNrg()) {
       return;
     }
     grade(assignments);

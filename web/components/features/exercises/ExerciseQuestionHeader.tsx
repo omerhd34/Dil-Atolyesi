@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 import { Lightbulb } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { LessonBoldText } from "@/components/features/topics/LessonBoldText";
-import { HintNoJetonNotice } from "@/components/features/exercises/HintNoJetonNotice";
+import { HintNoNrgNotice } from "@/components/features/exercises/HintNoNrgNotice";
 import { useHintPayment } from "@/hooks/useHintPayment";
 import { cn } from "@/lib/utils";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
@@ -104,7 +104,7 @@ export function ExerciseQuestionHeader({
           <div className="flex shrink-0 flex-wrap items-start justify-end gap-2">
             {actions}
             {hintVisible && !open && deniedKey === questionKey ? (
-              <HintNoJetonNotice className="max-w-56 sm:max-w-none" />
+              <HintNoNrgNotice className="max-w-56 sm:max-w-none" />
             ) : null}
             {hintVisible ? (
               <Button

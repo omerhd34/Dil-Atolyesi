@@ -22,6 +22,9 @@ import { canAccessReadingLevel } from "@/lib/readingAccess";
 import { useReadingLevelUnlockedCheck } from "@/hooks/useReadingLevelAccess";
 import { useClientSkillPercents } from "@/hooks/useClientSkillPercents";
 import { useRouter } from "@/i18n/navigation";
+import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
+import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
+import { READING_PRACTICE_COMPLETE_XP } from "@/lib/points/xpAmounts";
 import { readingLevelPercent } from "@/lib/levelStatus";
 import {
   READING_LEVEL_PASSED_EVENT,
@@ -64,6 +67,15 @@ export function ReadingSection({ activeLevel }: ReadingSectionProps) {
           levelOpen && activeLevel ? (
             <SkillLevelBackLink href="/reading" />
           ) : null
+        }
+        description={
+          levelOpen
+            ? tReading("levelIntro", {
+                nrg: NRG_SPEND_COSTS.skillSection,
+                percent: EXAM_PASS_PERCENT,
+                xp: READING_PRACTICE_COMPLETE_XP,
+              })
+            : undefined
         }
       />
 

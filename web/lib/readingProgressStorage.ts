@@ -1,7 +1,6 @@
 import type { ReadingLevel } from "@/data/readings/types";
 import { awardPointsActivityAsync } from "@/lib/points/award";
 import { withMetricCorrectCount } from "@/lib/points/completionSourceKey";
-import { noteSkillSectionCompletion } from "@/lib/points/sectionStudyAward";
 
 const STORAGE_KEY = "eng_reading_progress_v1";
 const PASSED_EVENT = "reading-progress-changed";
@@ -85,14 +84,6 @@ export function readReadingProgress(): ReadingProgressMap {
   return readRaw();
 }
 
-function awardReadingSectionIfComplete(id: string, wasComplete: boolean): void {
-  noteSkillSectionCompletion(
-    `reading:section:${id}`,
-    wasComplete,
-    isReadingSectionComplete(id),
-  );
-}
-
 function awardReadingPractice(id: string): void {
   void awardPointsActivityAsync("READING_PRACTICE", `reading:practice:${id}`);
 }
@@ -102,11 +93,9 @@ export function markReadingListened(sectionId: string): void {
   if (isReadingListened(id)) {
     return;
   }
-  const wasComplete = isReadingSectionComplete(id);
   const next = { ...readRaw() };
   next[id] = { ...next[id], listened: true };
   writeRaw(next);
-  awardReadingSectionIfComplete(id, wasComplete);
 }
 
 export function markReadingPracticeDone(
@@ -115,14 +104,13 @@ export function markReadingPracticeDone(
 ): void {
   const id = normalizeSectionId(sectionId);
   if (isReadingPracticeDone(id)) {
+    awardReadingPractice(id);
     return;
   }
-  const wasComplete = isReadingSectionComplete(id);
   const next = { ...readRaw() };
   next[id] = { ...next[id], practiceDone: true };
   writeRaw(next);
   awardReadingPractice(id);
-  awardReadingSectionIfComplete(id, wasComplete);
 }
 
 export function markReadingExamPassed(
@@ -133,7 +121,6 @@ export function markReadingExamPassed(
   if (isReadingExamPassed(id)) {
     return;
   }
-  const wasComplete = isReadingSectionComplete(id);
   const next = { ...readRaw() };
   next[id] = {
     ...next[id],
@@ -145,7 +132,6 @@ export function markReadingExamPassed(
     "READING_EXAM",
     withMetricCorrectCount(`reading:exam:${id}`, correctCount),
   );
-  awardReadingSectionIfComplete(id, wasComplete);
 }
 
 export function isReadingExamPassed(sectionId: string): boolean {

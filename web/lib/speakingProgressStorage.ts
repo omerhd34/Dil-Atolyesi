@@ -1,10 +1,6 @@
 import type { SpeakingLevel } from "@/data/speakings/types";
 import { getSpeakingSectionById } from "@/lib/speakingContent";
 import { awardPointsActivityAsync } from "@/lib/points/award";
-import {
-  awardSpeakingLessonTime,
-  noteSkillSectionCompletion,
-} from "@/lib/points/sectionStudyAward";
 
 const STORAGE_KEY = "eng_speaking_progress_v1";
 const PASSED_EVENT = "speaking-progress-changed";
@@ -23,7 +19,7 @@ function allModelMessageIdsForSection(sectionId: string): string[] {
   if (!section) {
     return [];
   }
-  return section.model.messages.map((message) => message.id);
+  return section.messageIds;
 }
 
 export type SpeakingProgressMap = Record<string, SpeakingProgressEntry>;
@@ -72,55 +68,28 @@ export function isSpeakingChatFullyPassed(sectionId: string): boolean {
   return allIds.every((id) => recorded.has(id));
 }
 
-function tryAwardSpeakingChatComplete(sectionId: string): void {
-  if (!isSpeakingChatFullyPassed(sectionId)) {
-    return;
-  }
-  awardSpeakingLessonTime(sectionId);
-}
-
-function awardSpeakingSectionIfComplete(
-  sectionId: string,
-  wasComplete: boolean,
-): void {
-  noteSkillSectionCompletion(
-    `speaking:section:${sectionId}`,
-    wasComplete,
-    isSpeakingSectionComplete(sectionId),
-  );
-}
-
 export function markSpeakingModelTranslationShown(sectionId: string): void {
-  const wasComplete = isSpeakingSectionComplete(sectionId);
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], modelTranslationShown: true };
   writeRaw(next);
-  awardSpeakingSectionIfComplete(sectionId, wasComplete);
 }
 
 export function markSpeakingModelListened(sectionId: string): void {
-  const wasComplete = isSpeakingSectionComplete(sectionId);
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], modelListened: true };
   writeRaw(next);
-  awardSpeakingSectionIfComplete(sectionId, wasComplete);
 }
 
 export function markSpeakingPracticeAllDone(sectionId: string): void {
-  const wasComplete = isSpeakingSectionComplete(sectionId);
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], practiceAllDone: true };
   writeRaw(next);
-  awardSpeakingSectionIfComplete(sectionId, wasComplete);
 }
 
-export function awardSpeakingPracticePart(
-  sectionId: string,
-  part: string,
-): void {
+function awardSpeakingPractice(sectionId: string): void {
   void awardPointsActivityAsync(
     "SPEAKING_PRACTICE",
-    `speaking:practice:${sectionId}:${part}`,
+    `speaking:practice:${sectionId}`,
   );
 }
 
@@ -129,9 +98,9 @@ export function markSpeakingPracticeDone(
   _correctCount: number,
 ): void {
   if (readRaw()[sectionId]?.practiceDone === true) {
+    awardSpeakingPractice(sectionId);
     return;
   }
-  const wasComplete = isSpeakingSectionComplete(sectionId);
   const next = { ...readRaw() };
   next[sectionId] = {
     ...next[sectionId],
@@ -139,7 +108,7 @@ export function markSpeakingPracticeDone(
     practiceDone: true,
   };
   writeRaw(next);
-  awardSpeakingSectionIfComplete(sectionId, wasComplete);
+  awardSpeakingPractice(sectionId);
 }
 
 export function clearSpeakingPracticeProgress(sectionId: string): void {
@@ -223,7 +192,6 @@ export function markSpeakingLinePassed(
   if (!allIds.includes(messageId)) {
     return;
   }
-  const wasComplete = isSpeakingSectionComplete(sectionId);
   const next = { ...readRaw() };
   const entry = next[sectionId] ?? {};
   const ids = new Set(entry.modelSpokenMessageIds ?? []);
@@ -236,8 +204,6 @@ export function markSpeakingLinePassed(
     ...(allSpoken ? { modelListened: true } : {}),
   };
   writeRaw(next);
-  tryAwardSpeakingChatComplete(sectionId);
-  awardSpeakingSectionIfComplete(sectionId, wasComplete);
 }
 
 /** @deprecated use markSpeakingLinePassed */

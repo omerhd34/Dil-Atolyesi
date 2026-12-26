@@ -38,10 +38,9 @@ import {
 import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
 import { useCorrectAnswerMetricAward } from "@/hooks/useCorrectAnswerMetricAward";
 import { cn } from "@/lib/utils";
-import { ensureNrg, trySpendNrg } from "@/store/nrgStore";
-import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { totalCrosswordClueCount } from "@/lib/exerciseTypeProgress";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import { useNrgStartOver } from "@/components/features/nrg/NrgSession";
 
 type CrosswordExerciseViewProps = {
   exercises: CrosswordExercise[];
@@ -200,6 +199,7 @@ export function CrosswordExerciseView({
   pointsScope,
 }: CrosswordExerciseViewProps) {
   const t = useTranslations("Topic");
+  const startOver = useNrgStartOver();
   const tExercises = useTranslations("Exercises");
   const storageKey =
     draftKey === null
@@ -445,10 +445,6 @@ export function CrosswordExerciseView({
 
     const allCorrect = isGridCorrect(exercise, solution, values);
 
-    if (!trySpendNrg()) {
-      return;
-    }
-
     setChecked(true);
     setIsCorrect(allCorrect);
     setResultOpen(true);
@@ -498,11 +494,7 @@ export function CrosswordExerciseView({
         ) : null}
         <ExerciseFinishedActions
           onRetry={() => {
-            if (
-              !ensureNrg(
-                requiredNrgForQuestions(totalCrosswordClueCount(exercises)),
-              )
-            ) {
+            if (!startOver()) {
               return;
             }
             completionRecorded.current = false;

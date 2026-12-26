@@ -3,9 +3,9 @@
 import type { CSSProperties } from "react";
 import { useTranslations } from "next-intl";
 import { Check, Lock } from "lucide-react";
+import { SectionEntryLink } from "@/components/features/entry/SectionEntryLink";
 import type { PathStop } from "@/components/features/path/StopPath";
 import { stopCardsGridClass } from "@/components/features/path/stopCardsLayout";
-import { Link } from "@/i18n/navigation";
 
 const CARD_CLASS =
   "path-card glass-surface flex h-full overflow-hidden rounded-[20px] sm:flex-col";
@@ -79,9 +79,13 @@ export function StopCard({ stop }: { stop: PathStop }) {
       {stop.locked ? (
         <div className={CARD_CLASS}>{content}</div>
       ) : (
-        <Link href={stop.href} className={CARD_CLASS}>
+        <SectionEntryLink
+          entry={stop.entry}
+          href={stop.href}
+          className={CARD_CLASS}
+        >
           {content}
-        </Link>
+        </SectionEntryLink>
       )}
     </li>
   );

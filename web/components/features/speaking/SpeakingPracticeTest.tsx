@@ -20,7 +20,6 @@ import { SpeakingRandomCardsBlock } from "@/components/features/speaking/Speakin
 import { SpeakingWheelBlock } from "@/components/features/speaking/SpeakingWheelBlock";
 import { Button } from "@/components/ui/Button";
 import {
-  SPEAKING_PRACTICE_COMPLETE_XP,
   SPEAKING_PRACTICE_MINUTES,
 } from "@/lib/points/xpAmounts";
 import { usePathname, useRouter } from "@/i18n/navigation";
@@ -35,12 +34,8 @@ import {
 import { Separator } from "@/components/ui/separator";
 import type { SpeakingExerciseBlock } from "@/data/speakings/types";
 import { cn } from "@/lib/utils";
-import { didPassExamScore, EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
-import { awardSpeakingPracticePart } from "@/lib/speakingProgressStorage";
+import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { recordSpeakingCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
-import { trySpendNrg } from "@/store/nrgStore";
-import { useNrgGate } from "@/hooks/useNrgGate";
-import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
@@ -73,7 +68,6 @@ export function SpeakingPracticeTest({
   onPracticeReset,
 }: SpeakingPracticeTestProps) {
   const t = useTranslations("Speaking");
-  const { checkRequirement } = useNrgGate();
   const router = useRouter();
   const pathname = usePathname();
   const anagram = block.anagram ?? [];
@@ -91,7 +85,6 @@ export function SpeakingPracticeTest({
 
   const [summaryOpen, setSummaryOpen] = useState(false);
   const completionSentRef = useRef(false);
-  const awardedPartsRef = useRef<Set<SpeakingExercisePart>>(new Set());
 
   const { correct, total, percent, allDone } = useMemo(() => {
     const totalItems = totalGradableItems(block);
@@ -143,7 +136,11 @@ export function SpeakingPracticeTest({
   }, [allDone]);
 
   useEffect(() => {
-    if (!allDone || completionSentRef.current) {
+    if (!allDone) {
+      completionSentRef.current = false;
+      return;
+    }
+    if (completionSentRef.current) {
       return;
     }
     completionSentRef.current = true;
@@ -209,43 +206,6 @@ export function SpeakingPracticeTest({
     wheelDone.size,
   ]);
 
-  useEffect(() => {
-    for (const part of availableParts) {
-      if (awardedPartsRef.current.has(part)) {
-        continue;
-      }
-      const total = exerciseCounts[part];
-      let correct = 0;
-      let answered = 0;
-      if (part === "wheel") {
-        correct = wheelDone.size;
-        answered = wheelDone.size;
-      } else if (part === "openBox") {
-        correct = boxDone.size;
-        answered = boxDone.size;
-      } else if (part === "randomCards") {
-        correct = cardsDone.size;
-        answered = cardsDone.size;
-      } else {
-        answered = anagramScores.filter((score) => score !== null).length;
-        correct = anagramScores.filter((score) => score === true).length;
-      }
-      if (answered < total || !didPassExamScore(correct, total)) {
-        continue;
-      }
-      awardedPartsRef.current.add(part);
-      awardSpeakingPracticePart(sectionId, part);
-    }
-  }, [
-    anagramScores,
-    availableParts,
-    boxDone,
-    cardsDone,
-    exerciseCounts,
-    sectionId,
-    wheelDone,
-  ]);
-
   function handleReset() {
     completionSentRef.current = false;
     setSummaryOpen(false);
@@ -305,7 +265,7 @@ export function SpeakingPracticeTest({
           exercise={block.wheel}
           completedIds={wheelDone}
           onMarkComplete={(id) => {
-            if (wheelDone.has(id) || !trySpendNrg()) {
+            if (wheelDone.has(id)) {
               return;
             }
             setWheelDone((prev) => new Set([...prev, id]));
@@ -334,7 +294,7 @@ export function SpeakingPracticeTest({
             setBoxOpened((prev) => new Set([...prev, id]));
           }}
           onMarkComplete={(id) => {
-            if (boxDone.has(id) || !trySpendNrg()) {
+            if (boxDone.has(id)) {
               return;
             }
             setBoxDone((prev) => new Set([...prev, id]));
@@ -361,7 +321,7 @@ export function SpeakingPracticeTest({
           exercise={block.randomCards}
           completedIds={cardsDone}
           onMarkComplete={(id) => {
-            if (cardsDone.has(id) || !trySpendNrg()) {
+            if (cardsDone.has(id)) {
               return;
             }
             setCardsDone((prev) => new Set([...prev, id]));
@@ -393,9 +353,6 @@ export function SpeakingPracticeTest({
                 question={question}
                 number={index + 1}
                 onGraded={(isCorrect) => {
-                  if (!trySpendNrg()) {
-                    return;
-                  }
                   setAnagramScores((prev) =>
                     prev.map((score, i) => (i === index ? isCorrect : score)),
                   );
@@ -416,17 +373,6 @@ export function SpeakingPracticeTest({
     });
   }
 
-  const nrgByPart: Record<SpeakingExercisePart, number> = {
-    wheel: requiredNrgForQuestions(exerciseCounts.wheel - wheelDone.size),
-    openBox: requiredNrgForQuestions(exerciseCounts.openBox - boxDone.size),
-    randomCards: requiredNrgForQuestions(
-      exerciseCounts.randomCards - cardsDone.size,
-    ),
-    anagram: requiredNrgForQuestions(
-      anagramScores.filter((score) => score === null).length,
-    ),
-  };
-
   const activePart = selectedPart
     ? practicePartConfigs.find((part) => part.key === selectedPart)
     : null;
@@ -438,13 +384,7 @@ export function SpeakingPracticeTest({
           available={availableParts}
           counts={exerciseCounts}
           progressPercents={progressPercents}
-          xp={SPEAKING_PRACTICE_COMPLETE_XP}
-          nrgByPart={nrgByPart}
-          onSelect={(part) => {
-            void checkRequirement(nrgByPart[part]).then((ok) => {
-              if (ok) setSelectedPart(part);
-            });
-          }}
+          onSelect={setSelectedPart}
         />
       ) : activePart ? (
         <div className="space-y-4">

@@ -22,7 +22,9 @@ import {
   getVocabularyWordClassesForLevel,
   isVocabularyCategoryComplete,
 } from "@/lib/vocabularyAccess";
+import { vocabularyCategoryEntry } from "@/lib/sectionEntry/vocabulary";
 import {
+  getOnlyVocabularyCategory,
   vocabularyCategoryPath,
   vocabularyLevelPath,
 } from "@/lib/vocabularyPaths";
@@ -132,6 +134,7 @@ export function VocabularyWordClassPath({
         const { icon: Icon, tone } =
           VOCABULARY_WORD_CLASS_STYLE[item.wordClass];
         const name = t(`vocabularyWordClasses.${item.wordClass}.name`);
+        const only = getOnlyVocabularyCategory(level, item.wordClass);
         return {
           key: item.wordClass,
           tone,
@@ -144,6 +147,9 @@ export function VocabularyWordClassPath({
           facts: [],
           sideFacts: [t("vocabularyLevelWordCount", { count: item.wordCount })],
           href: vocabularyLevelPath(level, item.wordClass),
+          entry: only
+            ? vocabularyCategoryEntry(only, item.knownCount > 0)
+            : undefined,
           percent: item.percent,
           started: item.knownCount > 0,
           done: item.done,
@@ -207,6 +213,10 @@ export function VocabularyCategoryPath({
         ),
         facts: [t("vocabularyLevelWordCount", { count: item.wordCount })],
         href: vocabularyCategoryPath(item.category.id),
+        entry: vocabularyCategoryEntry(
+          item.category,
+          item.percent > 0 || item.knownCount > 0,
+        ),
         percent: item.percent,
         started: item.percent > 0 || item.knownCount > 0,
         done: item.done,

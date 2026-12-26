@@ -15,17 +15,11 @@ export function TopicExamIntroSkeleton() {
       >
         <Skeleton className="absolute top-5 right-5 h-5 w-16 rounded-md sm:top-6 sm:right-6" />
         <Skeleton className="absolute right-5 bottom-5 h-4 w-14 rounded-md sm:right-6 sm:bottom-6" />
+        <Skeleton className="absolute bottom-5 left-5 h-4 w-28 rounded-md sm:bottom-6 sm:left-6" />
         <div className="flex flex-col items-center space-y-4 px-10 pt-1 pb-6 sm:px-16">
           <Skeleton className="size-12 rounded-full" />
           <Skeleton className="h-7 w-24 rounded-lg" />
-          <div className="flex w-full flex-col items-center gap-2.5">
-            <Skeleton className="h-4 w-full rounded-md" />
-            <Skeleton className="h-4 w-11/12 rounded-md" />
-            <Skeleton className="h-4 w-full rounded-md" />
-            <Skeleton className="h-4 w-10/12 rounded-md" />
-            <Skeleton className="h-4 w-11/12 rounded-md" />
-            <Skeleton className="h-4 w-1/2 rounded-md" />
-          </div>
+          <Skeleton className="h-4 w-10/12 rounded-md" />
           <Skeleton className="h-10 w-28 rounded-xl" />
         </div>
       </div>

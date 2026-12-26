@@ -6,6 +6,7 @@ import { StopCard } from "@/components/features/path/StopCards";
 import type { ReadingSectionSummary } from "@/data/readings/types";
 import { useReadingSectionPercent } from "@/hooks/useReadingProgress";
 import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
+import { skillSectionEntry } from "@/lib/sectionEntry/skill";
 
 type ReadingSectionCardProps = {
   section: ReadingSectionSummary;
@@ -29,6 +30,7 @@ export function ReadingSectionCard({
         titleEn: getDistinctSecondaryTitle(section.title, section.titleEn),
         facts: [t("sectionNumber", { index })],
         href: `/reading/${section.id}`,
+        entry: skillSectionEntry("reading", section.id),
         percent,
         started: percent > 0,
         done: percent >= 100,

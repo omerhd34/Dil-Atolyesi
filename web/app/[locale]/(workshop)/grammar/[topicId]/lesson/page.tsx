@@ -1,5 +1,6 @@
 export const instant = false;
 
+import { GrammarEntryGate } from "@/components/features/grammar/GrammarEntryGate";
 import { cookies } from "next/headers";
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -116,10 +117,16 @@ export default async function TopicLessonPage({ params }: PageProps) {
           lockedKind="topic"
           displayIndex={index}
         >
-          {isTenseTopicId(topic.id) ? (
-            <TenseLessonTimeline topicId={topic.id} />
-          ) : null}
-          <TopicLessonView lesson={content.lesson} intro={content.intro} />
+          <GrammarEntryGate
+            key={topic.id}
+            topicId={topic.id}
+            level={topic.level}
+          >
+            {isTenseTopicId(topic.id) ? (
+              <TenseLessonTimeline topicId={topic.id} />
+            ) : null}
+            <TopicLessonView lesson={content.lesson} intro={content.intro} />
+          </GrammarEntryGate>
         </TopicGrammarAccessGate>
       ) : (
         <TopicContentMissing />

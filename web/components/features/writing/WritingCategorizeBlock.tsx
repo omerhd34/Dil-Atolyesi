@@ -8,7 +8,6 @@ import { ExerciseCheckButton } from "@/components/features/exercises/ExerciseChe
 import { Button } from "@/components/ui/Button";
 import type { WritingCategorizeExercise } from "@/data/writings/types";
 import { cn } from "@/lib/utils";
-import { trySpendNrg } from "@/store/nrgStore";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 
@@ -239,7 +238,7 @@ export function WritingCategorizeBlock({
   }
 
   function handleCheck() {
-    if (!allAssigned || !trySpendNrg()) {
+    if (!allAssigned) {
       return;
     }
     setRevealed(true);

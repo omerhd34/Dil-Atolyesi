@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import type { ListeningSection } from "@/data/listenings/types";
+import type { ListeningSectionSummary } from "@/data/listenings/types";
 import {
   LISTENING_PROGRESS_EVENT,
   isListeningListened,
@@ -9,7 +9,9 @@ import {
   listeningSectionPercent,
 } from "@/lib/listeningProgressStorage";
 
-export function useListeningSectionPercent(section: ListeningSection): number {
+export function useListeningSectionPercent(
+  section: ListeningSectionSummary,
+): number {
   const compute = useCallback(
     () => listeningSectionPercent(section.id),
     [section.id],

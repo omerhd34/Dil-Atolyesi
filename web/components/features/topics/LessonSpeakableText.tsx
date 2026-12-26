@@ -1,8 +1,9 @@
 "use client";
 
-import type { KeyboardEvent } from "react";
+import { useState } from "react";
 import { useTranslations } from "next-intl";
-import { speakText } from "@/lib/speakText";
+import { VocabularyLookupPopover } from "@/components/features/vocabulary/VocabularyLookupPopover";
+import { PopoverTrigger } from "@/components/ui/popover";
 import { cn } from "@/lib/utils";
 
 type LessonSpeakableTextProps = {
@@ -17,28 +18,28 @@ export function LessonSpeakableText({
   className,
 }: LessonSpeakableTextProps) {
   const t = useTranslations("Topic");
-
-  function handleKeyDown(event: KeyboardEvent<HTMLSpanElement>) {
-    if (event.key !== "Enter" && event.key !== " ") {
-      return;
-    }
-    event.preventDefault();
-    speakText(spoken, "en-US");
-  }
+  const [open, setOpen] = useState(false);
 
   return (
-    <span
-      role="button"
-      tabIndex={0}
-      aria-label={t("speakItem", { text })}
-      onClick={() => speakText(spoken, "en-US")}
-      onKeyDown={handleKeyDown}
-      className={cn(
-        "cursor-pointer rounded-sm underline-offset-4 hover:underline focus-visible:ring-2 focus-visible:ring-sky-500/40 focus-visible:outline-none",
-        className,
-      )}
+    <VocabularyLookupPopover
+      text={text}
+      spoken={spoken}
+      open={open}
+      onOpenChange={setOpen}
     >
-      {text}
-    </span>
+      <PopoverTrigger
+        nativeButton={false}
+        render={<span />}
+        data-btn-motion="off"
+        aria-label={t("speakItem", { text })}
+        className={cn(
+          "cursor-pointer rounded-sm underline-offset-4 hover:underline focus-visible:ring-2 focus-visible:ring-sky-500/40 focus-visible:outline-none",
+          open && "underline",
+          className,
+        )}
+      >
+        {text}
+      </PopoverTrigger>
+    </VocabularyLookupPopover>
   );
 }

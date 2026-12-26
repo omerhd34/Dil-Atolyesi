@@ -20,8 +20,6 @@ import {
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { cn } from "@/lib/utils";
 import { recordReadingCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
-import { ensureNrg, trySpendNrg } from "@/store/nrgStore";
-import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const PASS_PERCENT = EXAM_PASS_PERCENT;
@@ -168,9 +166,7 @@ export function ReadingExerciseSection({
   const continueLabel = tTopic(nextLabelKey);
 
   function handleRestart() {
-    if (ensureNrg(requiredNrgForQuestions(items.length))) {
-      resetSession();
-    }
+    resetSession();
   }
 
   const answered = slots.filter((slot) => slot.checked).length;
@@ -208,9 +204,6 @@ export function ReadingExerciseSection({
   function handleCheck(event?: FormEvent) {
     event?.preventDefault();
     if (!item || !current || !canCheckItem(item, current) || current.checked) {
-      return;
-    }
-    if (!trySpendNrg()) {
       return;
     }
     updateCurrent({ checked: true });

@@ -9,6 +9,7 @@ import {
   vocabularyKnownIdsFromStatuses,
   type VocabularyWordGroup,
 } from "@/lib/vocabulary/wordGroups";
+import { vocabularyGroupEntry } from "@/lib/sectionEntry/vocabulary";
 import { vocabularyGroupPath } from "@/lib/vocabularyPaths";
 
 type VocabularyGroupGridProps = {
@@ -47,7 +48,7 @@ export function VocabularyGroupGrid({
   knownWordIds,
 }: VocabularyGroupGridProps) {
   const t = useTranslations("Vocabulary");
-  const { data } = useVocabularyStatusQuery({ categoryId });
+  const { data, isError } = useVocabularyStatusQuery({ categoryId });
   const groupKnownWordIds =
     vocabularyKnownIdsFromStatuses(data?.statuses) ?? knownWordIds;
   const tDashboard = useTranslations("Dashboard");
@@ -95,6 +96,13 @@ export function VocabularyGroupGrid({
             t("groupKnown", { known: knownCount, total: group.words.length }),
           ],
           href: vocabularyGroupPath(categoryId, group.number),
+          entry: vocabularyGroupEntry(
+            categoryId,
+            group.number,
+            knownCount > 0 ||
+              group.words.some((word) => Boolean(data?.statuses[word.id])),
+            !data && !isError,
+          ),
           percent: Math.round((knownCount / group.words.length) * 100),
           started: knownCount > 0,
           done,

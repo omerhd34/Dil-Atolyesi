@@ -11,6 +11,7 @@ import {
   PencilLine,
 } from "lucide-react";
 import type { CefrLevel } from "@/data/grammar/dashboardTopics";
+import { SectionEntryButton } from "@/components/features/entry/SectionEntryLink";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Link } from "@/i18n/navigation";
 import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
@@ -24,6 +25,7 @@ import {
   getAdjacentGrammarTopics,
   getGrammarTopicWorkshopHref,
 } from "@/lib/topicNavigation";
+import { grammarTopicEntry } from "@/lib/sectionEntry/grammar";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 import { useGrammarExercisesDone } from "@/hooks/useGrammarExercisesDone";
 
@@ -98,7 +100,8 @@ export function TopicPageHeader({
             {<BoldMessageText text={t("backToTopics")} />}
           </ButtonLink>
           {previousTopic && previousTopicHref ? (
-            <ButtonLink
+            <SectionEntryButton
+              entry={grammarTopicEntry(previousTopic.id)}
               href={previousTopicHref}
               variant="outline"
               size="sm"
@@ -109,12 +112,13 @@ export function TopicPageHeader({
               <span className="truncate">
                 {<BoldMessageText text={t("previousTopic")} />}
               </span>
-            </ButtonLink>
+            </SectionEntryButton>
           ) : null}
         </div>
         <div className="flex shrink-0 items-center gap-2">
           {nextTopic && nextTopicHref ? (
-            <ButtonLink
+            <SectionEntryButton
+              entry={grammarTopicEntry(nextTopic.id)}
               href={nextTopicHref}
               variant="outline"
               size="sm"
@@ -125,7 +129,7 @@ export function TopicPageHeader({
                 {<BoldMessageText text={t("nextTopic")} />}
               </span>
               <ArrowUpRight className="size-4 shrink-0" aria-hidden />
-            </ButtonLink>
+            </SectionEntryButton>
           ) : null}
         </div>
       </div>

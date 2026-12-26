@@ -2,8 +2,9 @@
 
 import { ArrowRight, Lock } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { ButtonLink } from "@/components/ui/ButtonLink";
+import { SectionEntryButton } from "@/components/features/entry/SectionEntryLink";
 import { useGrammarTopicLocked } from "@/hooks/useGrammarTopicLocked";
+import { grammarTopicEntry } from "@/lib/sectionEntry/grammar";
 import { speakIconButtonClasses } from "@/lib/speakIconButton";
 
 type TenseLessonLinkProps = {
@@ -30,7 +31,8 @@ export function TenseLessonLink({ topicId, title }: TenseLessonLinkProps) {
   }
 
   return (
-    <ButtonLink
+    <SectionEntryButton
+      entry={grammarTopicEntry(topicId)}
       href={`/grammar/${topicId}/lesson`}
       variant="ghost"
       size="icon-sm"
@@ -39,6 +41,6 @@ export function TenseLessonLink({ topicId, title }: TenseLessonLinkProps) {
       aria-label={t("openLessonAria", { title })}
     >
       <ArrowRight className="size-3.5" aria-hidden />
-    </ButtonLink>
+    </SectionEntryButton>
   );
 }

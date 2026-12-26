@@ -15,7 +15,7 @@ import type {
   SpeakingAnagramQuestion,
   SpeakingAnagramWord,
 } from "@/data/speakings/types";
-import { HintNoJetonNotice } from "@/components/features/exercises/HintNoJetonNotice";
+import { HintNoNrgNotice } from "@/components/features/exercises/HintNoNrgNotice";
 import { useHintPayment } from "@/hooks/useHintPayment";
 import { cn } from "@/lib/utils";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
@@ -191,7 +191,7 @@ export function SpeakingAnagramBlock({
           sentenceMeaningTr ? (
             <>
               {deniedKey === sentenceMeaningTr ? (
-                <HintNoJetonNotice className="max-w-56 sm:max-w-none" />
+                <HintNoNrgNotice className="max-w-56 sm:max-w-none" />
               ) : null}
               <Popover
                 open={sentenceHintVisible}

@@ -8,6 +8,7 @@ import {
 } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/Button";
+import { SectionEntryButton } from "@/components/features/entry/SectionEntryLink";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { getDashboardTopicById } from "@/data/grammar/dashboardTopics";
 import {
@@ -18,6 +19,7 @@ import {
   getAdjacentGrammarTopics,
   getGrammarTopicWorkshopHref,
 } from "@/lib/topicNavigation";
+import { grammarTopicEntry } from "@/lib/sectionEntry/grammar";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 type TopicAdjacentNavProps = {
@@ -82,7 +84,8 @@ export function TopicAdjacentNav({
         </Button>
       ) : null}
       {next ? (
-        <ButtonLink
+        <SectionEntryButton
+          entry={grammarTopicEntry(next.id)}
           href={getGrammarTopicWorkshopHref(next, "lesson")}
           variant="outline"
           size="sm"
@@ -91,7 +94,7 @@ export function TopicAdjacentNav({
         >
           {<BoldMessageText text={t("nextTopic")} />}
           <ArrowDownRight className="size-4" aria-hidden />
-        </ButtonLink>
+        </SectionEntryButton>
       ) : null}
     </nav>
   );

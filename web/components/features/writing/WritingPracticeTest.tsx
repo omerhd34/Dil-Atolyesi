@@ -26,8 +26,6 @@ import { Fragment, type ReactNode } from "react";
 import { cn } from "@/lib/utils";
 import { EXAM_PASS_PERCENT } from "@/lib/examPassThreshold";
 import { recordWritingCorrectAnswer } from "@/lib/points/correctAnswerMetricAward";
-import { ensureNrg, trySpendNrg } from "@/store/nrgStore";
-import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
 const PRACTICE_PASS_PERCENT = EXAM_PASS_PERCENT;
@@ -56,15 +54,6 @@ function totalGradableItems(block: WritingExerciseBlock): number {
   const task2 = block.task2?.length ?? 0;
   const task3 = block.task3?.length ?? 0;
   return categorizeCount + task1 + task2 + task3;
-}
-
-export function writingPracticeAnswerCount(block: WritingExerciseBlock): number {
-  return (
-    (block.categorize ? 1 : 0) +
-    (block.task1?.length ?? 0) +
-    (block.task2?.length ?? 0) +
-    (block.task3?.length ?? 0)
-  );
 }
 
 export function WritingPracticeTest({
@@ -171,9 +160,6 @@ export function WritingPracticeTest({
 
   function handleReset() {
     setSummaryOpen(false);
-    if (!ensureNrg(requiredNrgForQuestions(writingPracticeAnswerCount(block)))) {
-      return;
-    }
     completionSentRef.current = false;
     setCategorizeScore(null);
     setTask1Slots(task1.map(() => null));
@@ -268,9 +254,6 @@ export function WritingPracticeTest({
                   number={num}
                   slot={task1Slots[index]}
                   onSelect={(optionIndex) => {
-                    if (!trySpendNrg()) {
-                      return;
-                    }
                     const isCorrect = optionIndex === question.correctIndex;
                     setTask1Slots((prev) =>
                       prev.map((slot, i) =>
@@ -315,9 +298,6 @@ export function WritingPracticeTest({
                   number={num}
                   slot={task2Slots[index]}
                   onSelect={(optionIndex) => {
-                    if (!trySpendNrg()) {
-                      return;
-                    }
                     const isCorrect = optionIndex === question.correctIndex;
                     setTask2Slots((prev) =>
                       prev.map((slot, i) =>

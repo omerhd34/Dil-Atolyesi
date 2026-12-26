@@ -1,5 +1,6 @@
 export const instant = false;
 
+import { GrammarEntryGate } from "@/components/features/grammar/GrammarEntryGate";
 import { cookies } from "next/headers";
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -21,6 +22,7 @@ import {
 } from "@/lib/levelExamStorage";
 import { buildTopicPageMetadata } from "@/lib/server/topicPageMetadata";
 import { canAccessLevel, getRequiredLevelToUnlock } from "@/lib/topicAccess";
+import { cn } from "@/lib/utils";
 
 type PageProps = {
   params: Promise<{ locale: string; topicId: string }>;
@@ -63,7 +65,10 @@ export default async function TopicExercisesPage({ params }: PageProps) {
   const requiredLevel = getRequiredLevelToUnlock(topic.level);
 
   return (
-    <div className="mx-auto w-full max-w-7xl space-y-8 px-4 pt-0 pb-4 sm:px-6 sm:pb-6 lg:px-8 lg:pb-8">
+    <div className={cn(
+        "mx-auto w-full max-w-7xl px-4 pt-0 pb-4 sm:px-6 sm:pb-6 lg:px-8 lg:pb-8",
+        topic.isExam ? "space-y-3" : "space-y-8",
+      )}>
       <TopicPageHeader
         topicId={topic.id}
         title={topic.title}
@@ -81,12 +86,18 @@ export default async function TopicExercisesPage({ params }: PageProps) {
           lockedKind={topic.isExam ? "levelExam" : "topic"}
           displayIndex={topic.isExam ? undefined : index}
         >
-          <TopicExercisesView
+          <GrammarEntryGate
+            key={topic.id}
             topicId={topic.id}
-            exercises={getTopicPracticeExercises(content)}
-            isExam={Boolean(topic.isExam)}
             level={topic.level}
-          />
+          >
+            <TopicExercisesView
+              topicId={topic.id}
+              exercises={getTopicPracticeExercises(content)}
+              isExam={Boolean(topic.isExam)}
+              level={topic.level}
+            />
+          </GrammarEntryGate>
         </TopicGrammarAccessGate>
       ) : (
         <TopicContentMissing />

@@ -15,6 +15,8 @@ import { useClientSkillPercents } from "@/hooks/useClientSkillPercents";
 import { usePlacementLevel } from "@/hooks/usePlacementLevel";
 import { usePassedLevelExams } from "@/hooks/usePassedLevelExams";
 import { useRouter } from "@/i18n/navigation";
+import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
+import { GRAMMAR_TOPIC_XP } from "@/lib/points/grammarXp";
 import { grammarLevelPercent } from "@/lib/levelStatus";
 import { EXERCISE_DRAFT_EVENT } from "@/lib/exerciseDraftStorage";
 import { LEVEL_EXAM_PROGRESS_EVENT } from "@/lib/levelExamProgressStorage";
@@ -74,6 +76,15 @@ export function TopicsSection({ activeLevel }: TopicsSectionProps) {
           levelOpen && activeLevel ? (
             <SkillLevelBackLink href="/grammar" />
           ) : null
+        }
+        description={
+          levelOpen
+            ? t("grammarLevelIntro", {
+                nrg: NRG_SPEND_COSTS.skillSection,
+                examNrg: NRG_SPEND_COSTS.topicExam,
+                xp: GRAMMAR_TOPIC_XP,
+              })
+            : undefined
         }
       />
 

@@ -89,7 +89,17 @@ export async function markVocabularyExerciseTypeCompleted(
 
   const all = readAll();
   const current = all[categoryId] ?? [];
+  const sourceKey = withMetricCorrectCount(
+    `vocab:exercise-type:${categoryId}:${type}`,
+    session.correct,
+  );
   if (current.includes(type)) {
+    void awardPointsActivityAsync(
+      "VOCABULARY_CATEGORY_EXERCISE",
+      sourceKey,
+      undefined,
+      type,
+    );
     return { pointsAlreadyCounted: true };
   }
 
@@ -98,10 +108,6 @@ export async function markVocabularyExerciseTypeCompleted(
     [categoryId]: [...current, type],
   });
 
-  const sourceKey = withMetricCorrectCount(
-    `vocab:exercise-type:${categoryId}:${type}`,
-    session.correct,
-  );
   const result = await awardPointsActivityAsync(
     "VOCABULARY_CATEGORY_EXERCISE",
     sourceKey,

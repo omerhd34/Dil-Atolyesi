@@ -1,6 +1,5 @@
 import type { WritingLevel } from "@/data/writings/types";
 import { awardPointsActivityAsync } from "@/lib/points/award";
-import { noteSkillSectionCompletion } from "@/lib/points/sectionStudyAward";
 
 const STORAGE_KEY = "eng_writing_progress_v1";
 const PASSED_EVENT = "writing-progress-changed";
@@ -57,39 +56,22 @@ function awardWritingPractice(sectionId: string): void {
   );
 }
 
-function awardWritingSectionIfComplete(
-  sectionId: string,
-  wasComplete: boolean,
-): void {
-  noteSkillSectionCompletion(
-    `writing:section:${sectionId}`,
-    wasComplete,
-    isWritingSectionComplete(sectionId),
-  );
-}
-
 export function markWritingModelTranslationShown(sectionId: string): void {
-  const wasComplete = isWritingSectionComplete(sectionId);
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], modelTranslationShown: true };
   writeRaw(next);
-  awardWritingSectionIfComplete(sectionId, wasComplete);
 }
 
 export function markWritingModelListened(sectionId: string): void {
-  const wasComplete = isWritingSectionComplete(sectionId);
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], modelListened: true };
   writeRaw(next);
-  awardWritingSectionIfComplete(sectionId, wasComplete);
 }
 
 export function markWritingPracticeAllDone(sectionId: string): void {
-  const wasComplete = isWritingSectionComplete(sectionId);
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], practiceAllDone: true };
   writeRaw(next);
-  awardWritingSectionIfComplete(sectionId, wasComplete);
 }
 
 export function markWritingPracticeDone(
@@ -97,9 +79,9 @@ export function markWritingPracticeDone(
   _correctCount: number,
 ): void {
   if (readRaw()[sectionId]?.practiceDone === true) {
+    awardWritingPractice(sectionId);
     return;
   }
-  const wasComplete = isWritingSectionComplete(sectionId);
   const next = { ...readRaw() };
   next[sectionId] = {
     ...next[sectionId],
@@ -108,7 +90,6 @@ export function markWritingPracticeDone(
   };
   writeRaw(next);
   awardWritingPractice(sectionId);
-  awardWritingSectionIfComplete(sectionId, wasComplete);
 }
 
 export function clearWritingPracticeProgress(sectionId: string): void {

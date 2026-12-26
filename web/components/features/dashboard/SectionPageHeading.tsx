@@ -19,6 +19,7 @@ type SectionPageHeadingProps = {
   icon?: LucideIcon;
   iconClassName?: string;
   action?: ReactNode;
+  description?: string;
 };
 
 export function EnglishTitleMark({ children }: { children: ReactNode }) {
@@ -41,6 +42,7 @@ export function SectionPageHeading({
   icon: Icon,
   iconClassName,
   action,
+  description,
 }: SectionPageHeadingProps) {
   const secondaryTitle = getDistinctSecondaryTitle(title, titleEn);
   const heading = (
@@ -84,6 +86,11 @@ export function SectionPageHeading({
         </span>
         {heading}
       </div>
+      {description ? (
+        <p className="page-subtitle mt-0 max-w-3xl text-pretty">
+          <BoldMessageText text={description} />
+        </p>
+      ) : null}
     </header>
   );
 }

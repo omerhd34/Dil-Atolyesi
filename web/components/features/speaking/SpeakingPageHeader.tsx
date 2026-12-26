@@ -9,8 +9,7 @@ import { SpeakEnglishTitleButton } from "@/components/ui/SpeakEnglishTitleButton
 import { getDistinctSecondaryTitle } from "@/lib/bilingualTitle";
 import { getCefrLevelBadgeClass } from "@/lib/topicAccess";
 import { cn } from "@/lib/utils";
-import { skillSectionParentPath } from "@/lib/cefrPaths";
-import { getSpeakingSectionsByLevel } from "@/lib/speakingContent";
+import { skillLevelPath } from "@/lib/cefrPaths";
 import { workshopStickyToolbarRowClassName } from "@/lib/workshopPageLayout";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
 
@@ -34,11 +33,7 @@ export function SpeakingPageHeader({
     <header className="space-y-4">
       <div className={workshopStickyToolbarRowClassName}>
         <ButtonLink
-          href={skillSectionParentPath(
-            "/speaking",
-            level,
-            getSpeakingSectionsByLevel(level).length,
-          )}
+          href={skillLevelPath("/speaking", level)}
           variant="outline"
           size="sm"
         >

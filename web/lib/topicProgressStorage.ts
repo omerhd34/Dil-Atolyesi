@@ -4,11 +4,6 @@ import type { ExerciseCompleteOutcome } from "@/lib/exerciseCompleteOutcome";
 import { didPassExerciseScore } from "@/lib/examPassThreshold";
 import type { ExerciseSessionResult } from "@/hooks/useExerciseCompletionPoints";
 import { awardPointsActivityAsync } from "@/lib/points/award";
-import {
-  grammarTopicPercent,
-  noteGrammarTopicCompletion,
-} from "@/lib/points/sectionStudyAward";
-import "@/lib/topicCardProgress";
 import { withMetricCorrectCount } from "@/lib/points/completionSourceKey";
 import {
   clientStorageEvent,
@@ -95,10 +90,19 @@ export async function completeTopicExerciseTypeForPoints(
   const all = readAll();
   const current = all[topicId] ?? {};
   const completed = new Set(current.completedTypes ?? []);
+  const sourceKey = withMetricCorrectCount(
+    `grammar:exercise-type:${topicId}:${type}`,
+    session.correct,
+  );
   if (completed.has(type)) {
+    void awardPointsActivityAsync(
+      "GRAMMAR_EXERCISE",
+      sourceKey,
+      undefined,
+      type,
+    );
     return { pointsAlreadyCounted: true };
   }
-  const wasTopicPercent = grammarTopicPercent(topicId);
   completed.add(type);
   writeAll({
     ...all,
@@ -108,10 +112,6 @@ export async function completeTopicExerciseTypeForPoints(
     },
   });
 
-  const sourceKey = withMetricCorrectCount(
-    `grammar:exercise-type:${topicId}:${type}`,
-    session.correct,
-  );
   const result = await awardPointsActivityAsync(
     "GRAMMAR_EXERCISE",
     sourceKey,
@@ -119,7 +119,6 @@ export async function completeTopicExerciseTypeForPoints(
     type,
     { showXpOverlay: true },
   );
-  noteGrammarTopicCompletion(topicId, wasTopicPercent);
   if (result?.awarded && result.amount > 0) {
     return { pointsEarned: result.amount };
   }
@@ -170,7 +169,6 @@ export async function markTopicExamPassed(
   const all = readAll();
   const current = all[topicId] ?? {};
   const alreadyPassed = current.examPassed === true;
-  const wasTopicPercent = grammarTopicPercent(topicId);
   if (!alreadyPassed) {
     writeAll({
       ...all,
@@ -182,10 +180,6 @@ export async function markTopicExamPassed(
   }
 
   const correct = examResult?.correct ?? 0;
-
-  if (!isLevelExamTopicId(topicId)) {
-    noteGrammarTopicCompletion(topicId, wasTopicPercent);
-  }
 
   if (isLevelExamTopicId(topicId)) {
     const result = await awardPointsActivityAsync(

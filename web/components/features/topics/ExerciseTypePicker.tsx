@@ -120,7 +120,7 @@ export function ExerciseTypePicker({
       <div className="space-y-1">
         <h2 className="section-title">{title ?? t("chooseTypeTitle")}</h2>
         <p className="page-subtitle mt-0">
-          {subtitle ?? t("chooseTypeSubtitle")}
+          <BoldMessageText text={subtitle ?? t("chooseTypeSubtitle")} />
         </p>
       </div>
 

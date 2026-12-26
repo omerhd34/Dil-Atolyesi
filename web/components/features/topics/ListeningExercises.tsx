@@ -43,9 +43,8 @@ import {
 import { speakIconButtonClasses } from "@/lib/speakIconButton";
 import { speakText, stopSpeaking } from "@/lib/speakText";
 import { cn } from "@/lib/utils";
-import { ensureNrg, trySpendNrg } from "@/store/nrgStore";
-import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import { useNrgStartOver } from "@/components/features/nrg/NrgSession";
 
 type ExerciseSessionResult = {
   correct: number;
@@ -605,6 +604,7 @@ export function ListeningExercises({
   pointsScope,
 }: ListeningExercisesProps) {
   const t = useTranslations("Topic");
+  const startOver = useNrgStartOver();
   const [batchSectionKey, setBatchSectionKey] = useState(0);
   const skipSessionSave = useRef(true);
   const {
@@ -741,7 +741,7 @@ export function ListeningExercises({
         correct={correctCount}
         total={exercises.length}
         onRetry={() => {
-          if (ensureNrg(requiredNrgForQuestions(exercises.length))) {
+          if (startOver()) {
             resetAll();
           }
         }}
@@ -793,10 +793,6 @@ export function ListeningExercises({
 
     const complete = isVerbBatchComplete(exercise.verbListeningRows, nextRows);
 
-    if (complete && !trySpendNrg()) {
-      return;
-    }
-
     updateCurrent({
       verbRows: nextRows,
       ...(complete ? { checked: true } : {}),
@@ -822,10 +818,6 @@ export function ListeningExercises({
       return;
     }
     if (!current.writtenAnswer.trim()) {
-      return;
-    }
-
-    if (!trySpendNrg()) {
       return;
     }
 

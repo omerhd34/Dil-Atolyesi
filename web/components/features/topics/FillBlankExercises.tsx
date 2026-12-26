@@ -21,9 +21,8 @@ import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
 import { useCorrectAnswerMetricAward } from "@/hooks/useCorrectAnswerMetricAward";
 import { fillBlankSpeakText } from "@/lib/exerciseSpeakText";
 import { cn } from "@/lib/utils";
-import { ensureNrg, trySpendNrg } from "@/store/nrgStore";
-import { requiredNrgForQuestions } from "@/lib/gamification/rules";
 import { BoldMessageText } from "@/components/i18n/BoldMessageText";
+import { useNrgStartOver } from "@/components/features/nrg/NrgSession";
 
 type ExerciseSessionResult = {
   correct: number;
@@ -95,6 +94,7 @@ export function FillBlankExercises({
   pointsScope,
 }: FillBlankExercisesProps) {
   const t = useTranslations("Topic");
+  const startOver = useNrgStartOver();
   const skipSessionSave = useRef(true);
   const {
     pointsEarned,
@@ -169,7 +169,7 @@ export function FillBlankExercises({
   });
 
   function handleRetry() {
-    if (!ensureNrg(requiredNrgForQuestions(exercises.length))) {
+    if (!startOver()) {
       return;
     }
     completionRecorded.current = false;
@@ -217,9 +217,6 @@ export function FillBlankExercises({
   function handleCheck(event?: FormEvent) {
     event?.preventDefault();
     if (!current || !current.answer.trim() || current.checked) {
-      return;
-    }
-    if (!trySpendNrg()) {
       return;
     }
     updateCurrent({ checked: true });

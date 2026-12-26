@@ -2,18 +2,20 @@ export const instant = false;
 
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
+import { SkillNextNav } from "@/components/features/skills/SkillNextNav";
+import { SkillSectionGate } from "@/components/features/skills/SkillSectionGate";
+import { SpeakingLevelGate } from "@/components/features/speaking/SpeakingLevelGate";
 import { SpeakingLevelLocked } from "@/components/features/speaking/SpeakingLevelLocked";
 import { SpeakingPageHeader } from "@/components/features/speaking/SpeakingPageHeader";
 import { SpeakingSectionView } from "@/components/features/speaking/SpeakingSectionView";
 import {
+  getNextSpeakingSection,
   getSpeakingSectionById,
   getSpeakingSectionIndexInLevel,
   speakingSections,
 } from "@/lib/speakingContent";
-import {
-  canAccessSpeakingLevel,
-  getRequiredSpeakingLevelToUnlock,
-} from "@/lib/speakingAccess";
+import { getFullSpeakingSectionById } from "@/lib/speakingFullContent";
+import { getRequiredSpeakingLevelToUnlock } from "@/lib/speakingAccess";
 import { parseSpeakingSectionTab } from "@/lib/speakingSectionTab";
 import { workshopDetailPageClassName } from "@/lib/workshopPageLayout";
 
@@ -54,7 +56,7 @@ export default async function SpeakingSectionPage({
   const resolvedSearch = await searchParams;
   setRequestLocale(locale);
 
-  const section = getSpeakingSectionById(sectionId);
+  const section = getFullSpeakingSectionById(sectionId);
   if (!section) {
     notFound();
   }
@@ -63,7 +65,7 @@ export default async function SpeakingSectionPage({
   void tab;
 
   const index = getSpeakingSectionIndexInLevel(sectionId);
-  const unlocked = canAccessSpeakingLevel(section.level);
+  const nextSection = getNextSpeakingSection(sectionId);
   const requiredLevel = getRequiredSpeakingLevelToUnlock(section.level);
 
   return (
@@ -74,14 +76,33 @@ export default async function SpeakingSectionPage({
         level={section.level}
         index={index}
       />
-      {!unlocked && requiredLevel ? (
-        <SpeakingLevelLocked
+      <SpeakingLevelGate
+        level={section.level}
+        locked={
+          requiredLevel ? (
+            <SpeakingLevelLocked
+              level={section.level}
+              requiredLevel={requiredLevel}
+            />
+          ) : null
+        }
+      >
+        <SkillSectionGate
+          key={section.id}
+          skill="speaking"
+          sectionId={section.id}
           level={section.level}
-          requiredLevel={requiredLevel}
+        >
+          <SpeakingSectionView section={section} />
+        </SkillSectionGate>
+      </SpeakingLevelGate>
+      {nextSection ? (
+        <SkillNextNav
+          skill="speaking"
+          sectionId={nextSection.id}
+          title={nextSection.title}
         />
-      ) : (
-        <SpeakingSectionView section={section} />
-      )}
+      ) : null}
     </div>
   );
 }

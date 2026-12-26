@@ -1,10 +1,12 @@
 export const instant = false;
+import { GrammarEntryGate } from "@/components/features/grammar/GrammarEntryGate";
 import { cookies } from "next/headers";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { TopicContentMissing } from "@/components/features/topics/TopicContentMissing";
 import { TopicExamIntroSkeleton } from "@/components/features/topics/TopicExamIntroSkeleton";
 import { TopicExamView } from "@/components/features/topics/TopicExamView";
+import { NrgSession } from "@/components/features/nrg/NrgSession";
 import { TopicGrammarAccessGate } from "@/components/features/topics/TopicGrammarAccessGate";
 import { TopicLevelLocked } from "@/components/features/topics/TopicLevelLocked";
 import { TopicAdjacentNav } from "@/components/features/topics/TopicAdjacentNav";
@@ -140,16 +142,23 @@ export default async function TopicExamPage({ params }: PageProps) {
           requireExercises
           fallback={<TopicExamIntroSkeleton />}
         >
-          <TopicExamView
+          <GrammarEntryGate
+            key={topic.id}
             topicId={topic.id}
-            multipleChoice={testExercises}
-            fillBlanks={examFillBlanks}
-            crosswords={examCrosswords}
-            mixedTest={mixedTest}
-            listeningTest={listeningTest}
-            errorCorrectionTest={errorCorrectionTest}
-            testIntro={content.testIntro}
-          />
+            level={topic.level}
+          >
+            <NrgSession kind="topicExam">
+              <TopicExamView
+                topicId={topic.id}
+                multipleChoice={testExercises}
+                fillBlanks={examFillBlanks}
+                crosswords={examCrosswords}
+                mixedTest={mixedTest}
+                listeningTest={listeningTest}
+                errorCorrectionTest={errorCorrectionTest}
+              />
+            </NrgSession>
+          </GrammarEntryGate>
         </TopicGrammarAccessGate>
       ) : (
         <TopicContentMissing />

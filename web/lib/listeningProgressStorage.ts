@@ -1,6 +1,5 @@
 import type { ListeningLevel } from "@/data/listenings/types";
 import { awardPointsActivityAsync } from "@/lib/points/award";
-import { noteSkillSectionCompletion } from "@/lib/points/sectionStudyAward";
 
 const STORAGE_KEY = "eng_listening_progress_v1";
 const PASSED_EVENT = "listening-progress-changed";
@@ -49,17 +48,6 @@ export function readListeningProgress(): ListeningProgressMap {
   return readRaw();
 }
 
-function awardListeningSectionIfComplete(
-  sectionId: string,
-  wasComplete: boolean,
-): void {
-  noteSkillSectionCompletion(
-    `listening:section:${sectionId}`,
-    wasComplete,
-    isListeningSectionComplete(sectionId),
-  );
-}
-
 function awardListeningPractice(sectionId: string): void {
   if (!isListeningListened(sectionId) || !isListeningPracticeDone(sectionId)) {
     return;
@@ -74,12 +62,10 @@ export function markListeningListened(sectionId: string): void {
   if (isListeningListened(sectionId)) {
     return;
   }
-  const wasComplete = isListeningSectionComplete(sectionId);
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], listened: true };
   writeRaw(next);
   awardListeningPractice(sectionId);
-  awardListeningSectionIfComplete(sectionId, wasComplete);
 }
 
 export function markListeningPracticeDone(
@@ -87,14 +73,13 @@ export function markListeningPracticeDone(
   _correctCount: number,
 ): void {
   if (isListeningPracticeDone(sectionId)) {
+    awardListeningPractice(sectionId);
     return;
   }
-  const wasComplete = isListeningSectionComplete(sectionId);
   const next = { ...readRaw() };
   next[sectionId] = { ...next[sectionId], practiceDone: true };
   writeRaw(next);
   awardListeningPractice(sectionId);
-  awardListeningSectionIfComplete(sectionId, wasComplete);
 }
 
 export function isListeningListened(sectionId: string): boolean {

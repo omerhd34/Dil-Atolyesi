@@ -1,7 +1,6 @@
 import { getTopicContent } from "@/data/grammar";
 import { getTopicPracticeExercises } from "@/data/grammar/topicExercises";
 import { computeExerciseTypeProgress } from "@/lib/exerciseTypeProgress";
-import { setGrammarTopicProgressReader } from "@/lib/points/sectionStudyAward";
 import {
   availableExerciseTypes,
   availableTestParts,
@@ -113,5 +112,3 @@ export function areTopicExercisesComplete(topicId: string): boolean {
   });
   return types.every((type) => (typeProgress[type] ?? 0) >= 100);
 }
-
-setGrammarTopicProgressReader(computeDisplayedTopicProgress);

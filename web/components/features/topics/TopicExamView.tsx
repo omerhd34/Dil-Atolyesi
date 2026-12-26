@@ -33,15 +33,18 @@ import type {
 } from "@/data/grammar/types";
 import { isLevelExamTopicId } from "@/data/grammar/levelExamTopicIds";
 import type { ExercisePointsScope } from "@/hooks/useCorrectAnswerXpAward";
-import { clearCrosswordDraft } from "@/lib/exerciseDraftStorage";
+import {
+  clearCrosswordDraft,
+  readCrosswordDraft,
+} from "@/lib/exerciseDraftStorage";
 import { totalCrosswordClueCount } from "@/lib/exerciseTypeProgress";
 import { examPassCopy } from "@/lib/examPassThreshold";
 import { getGrammarTopicXp } from "@/lib/points/grammarXp";
 import { GRAMMAR_LEVEL_EXAM_XP } from "@/lib/points/xpAmounts";
-import { NrgEntryNotice } from "@/components/features/nrg/NrgEntryNotice";
+import { NrgAmountTag } from "@/components/features/nrg/NrgAmountTag";
 import { useNrgGate } from "@/hooks/useNrgGate";
-import { requiredNrgForQuestions } from "@/lib/gamification/rules";
-import { ensureNrg } from "@/store/nrgStore";
+import { NRG_SPEND_COSTS } from "@/lib/gamification/rules";
+import { trySpendNrg } from "@/store/nrgStore";
 import { didPassTopicExamScore } from "@/lib/topicExam";
 import {
   emptyTopicExamDraft,
@@ -73,7 +76,6 @@ type TopicExamViewProps = {
   mixedTest?: TopicTestExercise[];
   listeningTest?: ListeningExercise[];
   errorCorrectionTest?: ErrorCorrectionExercise[];
-  testIntro?: string;
 };
 
 type PartOutcome = "passed" | "failed";
@@ -124,10 +126,9 @@ export function TopicExamView({
   mixedTest = [],
   listeningTest = [],
   errorCorrectionTest = [],
-  testIntro,
 }: TopicExamViewProps) {
   const t = useTranslations("Topic");
-  const { busy: gateBusy, checkRequirement } = useNrgGate();
+  const { busy: gateBusy, payEntry } = useNrgGate();
   const examCrosswordDraftKey = `topic:${topicId}:exam:crossword`;
   const isMixedTest = mixedTest.length > 0;
   const isListeningTest = listeningTest.length > 0;
@@ -164,6 +165,7 @@ export function TopicExamView({
   ]);
   const [ready, setReady] = useState(false);
   const [testStarted, setTestStarted] = useState(false);
+  const [examPaid, setExamPaid] = useState(false);
   const [draft, setDraft] = useState<TopicExamDraft>(emptyTopicExamDraft());
   const [examPointsEarned, setExamPointsEarned] = useState<number | null>(null);
   const [examPointsAlreadyCounted, setExamPointsAlreadyCounted] =
@@ -312,6 +314,7 @@ export function TopicExamView({
     freshErrorCorrectionOrderRef.current = null;
     freshMultipleChoiceOrderRef.current = null;
     setTestStarted(false);
+    setExamPaid(false);
   }, [topicId]);
 
   useEffect(() => {
@@ -709,32 +712,46 @@ export function TopicExamView({
     }
   }
 
-  function freshPartNrg(part: TopicTestPart): number {
-    return requiredNrgForQuestions(partQuestionCount(part));
-  }
-
-  function resumePartNrg(part: TopicTestPart): number {
-    if (part === "crossword") {
-      return requiredNrgForQuestions(1);
-    }
-    const checked =
-      draft.parts[part]?.slots.filter((slot) => slot.checked).length ?? 0;
-    return requiredNrgForQuestions(partQuestionCount(part) - checked);
-  }
-
-  function pickedPartNrg(part: TopicTestPart): number {
+  function isPartStarted(part: TopicTestPart): boolean {
     const saved = draft.parts[part];
-    const hasSavedSlots =
+    if (testPartSessionStarted(part, saved)) {
+      return true;
+    }
+    if (part === "crossword") {
+      return readCrosswordDraft(examCrosswordDraftKey) !== null;
+    }
+    return (
       saved !== undefined &&
       saved.slots.length === partQuestionCount(part) &&
-      saved.slots.some((slot) => slot.checked);
-    return hasSavedSlots || testPartSessionStarted(part, saved)
-      ? resumePartNrg(part)
-      : freshPartNrg(part);
+      saved.slots.some((slot) => slot.checked)
+    );
+  }
+
+  function isPartPaid(part: TopicTestPart): boolean {
+    if (examPaid || isPartStarted(part)) {
+      return true;
+    }
+    return (
+      !allPassed &&
+      requiredParts.some(
+        (item) => draft.passedParts.includes(item) || isPartStarted(item),
+      )
+    );
+  }
+
+  async function payExam(alreadyPaid: boolean): Promise<boolean> {
+    if (alreadyPaid) {
+      return true;
+    }
+    const ok = await payEntry("topicExam");
+    if (ok) {
+      setExamPaid(true);
+    }
+    return ok;
   }
 
   function restartPart(part: TopicTestPart): boolean {
-    if (!ensureNrg(freshPartNrg(part))) {
+    if (!trySpendNrg("topicExam")) {
       return false;
     }
     clearPartPass(part);
@@ -815,7 +832,7 @@ export function TopicExamView({
             ) {
               return;
             }
-            void checkRequirement(pickedPartNrg(type)).then((ok) => {
+            void payExam(isPartPaid(type)).then((ok) => {
               if (!ok) {
                 return;
               }
@@ -859,8 +876,6 @@ export function TopicExamView({
             : orderedMultipleChoice.length;
 
   if (!showPicker && !testStarted) {
-    const freshNrg = freshPartNrg(activePart);
-    const startNrg = sessionInProgress ? resumePartNrg(activePart) : freshNrg;
     const examXp = isLevelExamTopicId(topicId)
       ? GRAMMAR_LEVEL_EXAM_XP
       : getGrammarTopicXp(topicId).test;
@@ -878,6 +893,11 @@ export function TopicExamView({
           <Sparkles className="size-3.5" aria-hidden />
           {<BoldMessageText text={t("typeXpReward", { count: examXp })} />}
         </span>
+        {sessionInProgress ? null : (
+          <span className="absolute bottom-5 left-5 inline-flex sm:bottom-6 sm:left-6">
+            <NrgAmountTag amount={NRG_SPEND_COSTS.topicExam} />
+          </span>
+        )}
         <div className="space-y-4 px-10 pt-1 pb-6 sm:px-16">
           <span className="mx-auto inline-flex size-12 items-center justify-center rounded-full bg-sky-500/15 text-sky-700 dark:bg-sky-400/15 dark:text-sky-300">
             <Play className="size-5" aria-hidden />
@@ -886,22 +906,19 @@ export function TopicExamView({
             {<BoldMessageText text={t("testStartTitle")} />}
           </h2>
           <p className="page-subtitle mt-0">
-            <LessonBoldText
-              text={testIntro ?? t("testSingleIntro", examPassCopy)}
-            />
+            <LessonBoldText text={t("testSingleIntro", examPassCopy)} />
           </p>
           {allPassed && !sessionInProgress ? (
             <p className="text-sm text-emerald-700 dark:text-emerald-300">
               {<BoldMessageText text={t("typeCompletedDesc")} />}
             </p>
           ) : null}
-          <NrgEntryNotice amount={startNrg} mode="requirement" />
           <div className="flex flex-wrap items-center justify-center gap-2">
             <Button
               type="button"
               disabled={gateBusy}
               onClick={async () => {
-                if (!(await checkRequirement(startNrg))) {
+                if (!(await payExam(sessionInProgress))) {
                   return;
                 }
                 if (!sessionInProgress) {
@@ -932,7 +949,7 @@ export function TopicExamView({
                 variant="outline"
                 disabled={gateBusy}
                 onClick={async () => {
-                  if (!(await checkRequirement(freshNrg))) {
+                  if (!(await payExam(false))) {
                     return;
                   }
                   clearPartPass(activePart);
@@ -967,9 +984,7 @@ export function TopicExamView({
         </Button>
       ) : (
         <p className="page-subtitle mt-0">
-          <LessonBoldText
-            text={testIntro ?? t("testSingleIntro", examPassCopy)}
-          />
+          <LessonBoldText text={t("testSingleIntro", examPassCopy)} />
         </p>
       )}
 

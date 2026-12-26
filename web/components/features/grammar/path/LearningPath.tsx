@@ -34,7 +34,7 @@ export function LearningPath({
         path={path}
         states={states}
         percent={percent}
-        currentState={currentKey ? states[currentKey] : undefined}
+        currentKey={currentKey}
       />
       <div>
         {path.units.map((unit, index) => (

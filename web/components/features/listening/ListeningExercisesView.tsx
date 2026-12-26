@@ -1,10 +1,6 @@
 "use client";
 
-import {
-  ListeningPracticeTest,
-  listeningPracticeAnswerCount,
-} from "@/components/features/listening/ListeningPracticeTest";
-import { NrgPracticeGate } from "@/components/features/nrg/NrgPracticeGate";
+import { ListeningPracticeTest } from "@/components/features/listening/ListeningPracticeTest";
 import type { ListeningSection } from "@/data/listenings/types";
 import type { ListeningSectionSpeak } from "@/hooks/useListeningSectionSpeak";
 import { useListeningSectionStatus } from "@/hooks/useListeningProgress";
@@ -38,14 +34,12 @@ export function ListeningExercisesView({
   }
 
   return (
-    <NrgPracticeGate questionCount={listeningPracticeAnswerCount(section.practice)}>
-      <ListeningPracticeTest
-        sectionId={section.id}
-        block={section.practice}
-        listened={listened}
-        speak={speak}
-        onComplete={handleComplete}
-      />
-    </NrgPracticeGate>
+    <ListeningPracticeTest
+      sectionId={section.id}
+      block={section.practice}
+      listened={listened}
+      speak={speak}
+      onComplete={handleComplete}
+    />
   );
 }
