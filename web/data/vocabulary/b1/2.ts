@@ -321,7 +321,7 @@ export const vocabularyCategory2: VocabularyCategory = {
           tr: "Şu videoya bir **bak**, çok komik.",
         },
         {
-          en: "You should check out the new café on Main Street.",
+          en: "You should check out the new cafe on Main Street.",
           tr: "Ana caddedeki yeni kafeye bir **uğramalısın**.",
         },
         {

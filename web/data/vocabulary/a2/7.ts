@@ -94,7 +94,7 @@ export const vocabularyCategory7: VocabularyCategory = {
           tr: "Nisa akşam yemeğinde **karşıma** oturdu.",
         },
         {
-          en: "There's a café opposite the station.",
+          en: "There's a cafe opposite the station.",
           tr: "İstasyonun karşısında bir kafe var.",
         },
         {

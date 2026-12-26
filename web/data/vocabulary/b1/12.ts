@@ -2,7 +2,7 @@ import type { VocabularyCategory } from "@/data/vocabulary/types";
 
 export const vocabularyCategory12: VocabularyCategory = {
   id: "12",
-  title: "İsimler 1",
+  title: "İsimler",
   wordClass: "nouns",
   words: [
     {
@@ -10607,6 +10607,31610 @@ export const vocabularyCategory12: VocabularyCategory = {
         {
           en: "Nisa forgot her hairdryer at the hotel.",
           tr: "Nisa saç kurutma makinesini otelde unuttu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-1",
+      en: "haircut",
+      tr: "saç kesimi",
+      nounType: "Countable Noun",
+      pronunciation: "heırkat",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "saç kesimi" },
+      ],
+      examples: [
+        {
+          en: "I need a haircut.",
+          tr: "**Saçımı kestirmem** lazım.",
+        },
+        {
+          en: "I like your new haircut.",
+          tr: "Yeni saç kesimini beğendim.",
+        },
+        {
+          en: "Ömer got a haircut yesterday.",
+          tr: "Ömer dün **saçını kestirdi**.",
+        },
+        {
+          en: "How much is a haircut?",
+          tr: "Saç kesimi ne kadar?",
+        },
+        {
+          en: "It's a short haircut.",
+          tr: "Kısa bir saç kesimi.",
+        },
+        {
+          en: "Ömer got a haircut before the wedding.",
+          tr: "Ömer düğünden önce saç kesimi yaptırdı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-2",
+      en: "hairdresser",
+      tr: "kuaför",
+      nounType: "Countable Noun",
+      pronunciation: "heırdresır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kuaför" },
+      ],
+      examples: [
+        {
+          en: "I'm going to the hairdresser.",
+          tr: "Kuaföre gidiyorum.",
+        },
+        {
+          en: "She's a hairdresser.",
+          tr: "Kuaför.",
+        },
+        {
+          en: "My hairdresser is very good.",
+          tr: "Kuaförüm çok iyi.",
+        },
+        {
+          en: "The hairdresser cut my hair.",
+          tr: "Kuaför saçımı kesti.",
+        },
+        {
+          en: "The hairdresser's is closed.",
+          tr: "Kuaför kapalı.",
+        },
+        {
+          en: "Nisa's hairdresser cut her hair too short.",
+          tr: "Nisa'nın kuaförü saçını fazla kısa kesti.",
+        },
+      ],
+    },
+    {
+      id: "12-2-3",
+      en: "hairstylist",
+      tr: "kuaför, saç stilisti",
+      nounType: "Countable Noun",
+      pronunciation: "heırstaylist",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kuaför, saç stilisti" },
+      ],
+      examples: [
+        {
+          en: "Nisa's a famous hairstylist.",
+          tr: "Nisa ünlü bir saç stilisti.",
+        },
+        {
+          en: "My hairstylist is great.",
+          tr: "Kuaförüm harika.",
+        },
+        {
+          en: "Ömer works as a hairstylist.",
+          tr: "Ömer kuaför olarak çalışıyor.",
+        },
+        {
+          en: "The hairstylist cut my hair short.",
+          tr: "Kuaför saçımı kısa kesti.",
+        },
+        {
+          en: "She went to the hairstylist.",
+          tr: "Kuaföre gitti.",
+        },
+        {
+          en: "The hairstylist changed Nisa's look completely.",
+          tr: "Saç stilisti Nisa'nın görünüşünü tamamen değiştirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-4",
+      en: "handkerchief",
+      tr: "mendil",
+      nounType: "Countable Noun",
+      pronunciation: "henkırçif",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "mendil" },
+      ],
+      examples: [
+        {
+          en: "Ömer took out a handkerchief.",
+          tr: "Ömer bir mendil çıkardı.",
+        },
+        {
+          en: "She wiped her eyes with a handkerchief.",
+          tr: "Gözlerini mendille sildi.",
+        },
+        {
+          en: "Do you have a handkerchief?",
+          tr: "Mendilin var mı?",
+        },
+        {
+          en: "It's a silk handkerchief.",
+          tr: "İpek bir mendil.",
+        },
+        {
+          en: "He gave her his handkerchief.",
+          tr: "Ona mendilini verdi.",
+        },
+        {
+          en: "Ömer always carries a clean handkerchief.",
+          tr: "Ömer her zaman temiz bir mendil taşır.",
+        },
+      ],
+    },
+    {
+      id: "12-2-5",
+      en: "harbor",
+      tr: "liman",
+      nounType: "Countable Noun",
+      pronunciation: "haarbır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "liman" },
+      ],
+      examples: [
+        {
+          en: "The boats are in the harbor.",
+          tr: "Tekneler limanda.",
+        },
+        {
+          en: "We walked around the harbor.",
+          tr: "Limanın etrafında yürüdük.",
+        },
+        {
+          en: "The ship left the harbor.",
+          tr: "Gemi limandan ayrıldı.",
+        },
+        {
+          en: "It's a beautiful harbor.",
+          tr: "Güzel bir liman.",
+        },
+        {
+          en: "There are many restaurants by the harbor.",
+          tr: "Limanın kenarında birçok restoran var.",
+        },
+        {
+          en: "Ömer watched the ships in the harbor.",
+          tr: "Ömer limandaki gemileri izledi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-6",
+      en: "headline",
+      tr: "manşet, başlık",
+      nounType: "Countable Noun",
+      pronunciation: "hedlayn",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "manşet, başlık" },
+      ],
+      examples: [
+        {
+          en: "Did you see the headlines?",
+          tr: "Manşetleri gördün mü?",
+        },
+        {
+          en: "The story made the headlines.",
+          tr: "Haber manşetlere çıktı.",
+        },
+        {
+          en: "Read the headline.",
+          tr: "Başlığı oku.",
+        },
+        {
+          en: "Here are today's headlines.",
+          tr: "İşte günün manşetleri.",
+        },
+        {
+          en: "The headline was shocking.",
+          tr: "Manşet şok ediciydi.",
+        },
+        {
+          en: "Nisa read the headline and bought the paper.",
+          tr: "Nisa manşeti okudu ve gazeteyi aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-7",
+      en: "heart attack",
+      tr: "kalp krizi",
+      nounType: "Countable Noun",
+      pronunciation: "haart ıtek",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kalp krizi" },
+      ],
+      examples: [
+        {
+          en: "He had a heart attack.",
+          tr: "Kalp krizi geçirdi.",
+        },
+        {
+          en: "She died of a heart attack.",
+          tr: "Kalp krizinden öldü.",
+        },
+        {
+          en: "Smoking can cause heart attacks.",
+          tr: "Sigara kalp krizine neden olabilir.",
+        },
+        {
+          en: "You almost gave me a heart attack!",
+          tr: "Az kalsın beni kalp krizi geçirtiyordun!",
+        },
+        {
+          en: "He's recovering from a heart attack.",
+          tr: "Kalp krizinden sonra iyileşiyor.",
+        },
+        {
+          en: "Ömer's grandfather had a heart attack last year.",
+          tr: "Ömer'in dedesi geçen yıl kalp krizi geçirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-8",
+      en: "heater",
+      tr: "ısıtıcı, soba",
+      nounType: "Countable Noun",
+      pronunciation: "hiitır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ısıtıcı, soba" },
+      ],
+      examples: [
+        {
+          en: "Turn on the heater.",
+          tr: "Isıtıcıyı aç.",
+        },
+        {
+          en: "The heater is broken.",
+          tr: "Isıtıcı bozuk.",
+        },
+        {
+          en: "We have an electric heater.",
+          tr: "Elektrikli bir ısıtıcımız var.",
+        },
+        {
+          en: "Sit near the heater.",
+          tr: "Sobanın yanına otur.",
+        },
+        {
+          en: "The water heater isn't working.",
+          tr: "**Şofben** çalışmıyor.",
+        },
+        {
+          en: "Turn on the heater, Ömer. It's freezing.",
+          tr: "Isıtıcıyı aç, Ömer. Hava buz gibi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-9",
+      en: "heel",
+      tr: "topuk, ökçe",
+      nounType: "Countable Noun",
+      pronunciation: "hiil",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "topuk" },
+        { partOfSpeech: "isim", tr: "ökçe" },
+      ],
+      examples: [
+        {
+          en: "My heel hurts.",
+          tr: "Topuğum ağrıyor.",
+        },
+        {
+          en: "Nisa wears high heels.",
+          tr: "Nisa yüksek topuklu giyiyor.",
+        },
+        {
+          en: "The heel of my shoe broke.",
+          tr: "Ayakkabımın topuğu kırıldı.",
+        },
+        {
+          en: "I have a blister on my heel.",
+          tr: "Topuğumda bir su kabarcığı var.",
+        },
+        {
+          en: "Nisa can't walk in heels.",
+          tr: "Nisa topuklu ayakkabıyla yürüyemiyor.",
+        },
+        {
+          en: "Nisa broke the heel of her shoe.",
+          tr: "Nisa'nın ayakkabısının topuğu kırıldı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-10",
+      en: "height",
+      tr: "boy, yükseklik",
+      nounType: "Countable Noun",
+      pronunciation: "hayt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "boy" },
+        { partOfSpeech: "isim", tr: "yükseklik" },
+      ],
+      examples: [
+        {
+          en: "What's your height?",
+          tr: "Boyun kaç?",
+        },
+        {
+          en: "The height of the building is 100 meters.",
+          tr: "Binanın yüksekliği 100 metre.",
+        },
+        {
+          en: "I'm afraid of heights.",
+          tr: "Yükseklik korkum var.",
+        },
+        {
+          en: "They're the same height.",
+          tr: "Aynı boydalar.",
+        },
+        {
+          en: "It's the height of the tourist season.",
+          tr: "Turizm sezonunun en yoğun **dönemi**.",
+        },
+        {
+          en: "Ömer and his father are the same height.",
+          tr: "Ömer ile babası aynı boyda.",
+        },
+      ],
+    },
+    {
+      id: "12-2-11",
+      en: "herb",
+      tr: "bitki, ot, baharat",
+      nounType: "Countable Noun",
+      pronunciation: "örb",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bitki, ot, baharat" },
+      ],
+      examples: [
+        {
+          en: "Add some fresh herbs.",
+          tr: "Biraz taze ot ekle.",
+        },
+        {
+          en: "Nisa grows herbs in her garden.",
+          tr: "Nisa bahçesinde şifalı otlar yetiştiriyor.",
+        },
+        {
+          en: "Mint is a herb.",
+          tr: "Nane bir bitkidir.",
+        },
+        {
+          en: "Use herbs instead of salt.",
+          tr: "Tuz yerine baharat kullan.",
+        },
+        {
+          en: "It's herb tea.",
+          tr: "Bitki çayı.",
+        },
+        {
+          en: "Basil is Nisa's favourite herb.",
+          tr: "Fesleğen Nisa'nın en sevdiği ottur.",
+        },
+      ],
+    },
+    {
+      id: "12-2-12",
+      en: "hero",
+      tr: "kahraman",
+      nounType: "Countable Noun",
+      pronunciation: "hiırou",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kahraman" },
+      ],
+      examples: [
+        {
+          en: "He's a real hero.",
+          tr: "Gerçek bir kahraman.",
+        },
+        {
+          en: "Nisa's my hero.",
+          tr: "Nisa benim kahramanım.",
+        },
+        {
+          en: "The hero of the story is a boy.",
+          tr: "Hikâyenin kahramanı bir çocuk.",
+        },
+        {
+          en: "He died a hero.",
+          tr: "Kahraman olarak öldü.",
+        },
+        {
+          en: "Firefighters are heroes.",
+          tr: "İtfaiyeciler kahramandır.",
+        },
+        {
+          en: "Ömer became a hero after saving the child.",
+          tr: "Ömer çocuğu kurtardıktan sonra kahraman oldu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-13",
+      en: "hit",
+      tr: "hit, popüler şarkı, vuruş",
+      nounType: "Countable Noun",
+      pronunciation: "hit",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hit, popüler şarkı" },
+        { partOfSpeech: "isim", tr: "vuruş" },
+      ],
+      examples: [
+        {
+          en: "The song was a big hit.",
+          tr: "Şarkı büyük bir hit oldu.",
+        },
+        {
+          en: "The film was a hit.",
+          tr: "Film büyük **ilgi** gördü.",
+        },
+        {
+          en: "That was a good hit.",
+          tr: "İyi bir vuruştu.",
+        },
+        {
+          en: "It's their latest hit.",
+          tr: "En son hit şarkıları.",
+        },
+        {
+          en: "The website gets many hits.",
+          tr: "Web sitesi çok **tıklanıyor**.",
+        },
+        {
+          en: "Nisa's first song was a big hit.",
+          tr: "Nisa'nın ilk şarkısı büyük bir hit oldu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-14",
+      en: "hole",
+      tr: "delik, çukur",
+      nounType: "Countable Noun",
+      pronunciation: "houl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "delik, çukur" },
+      ],
+      examples: [
+        {
+          en: "There's a hole in my sock.",
+          tr: "Çorabımda bir delik var.",
+        },
+        {
+          en: "The dog dug a hole.",
+          tr: "Köpek bir çukur kazdı.",
+        },
+        {
+          en: "There's a hole in the road.",
+          tr: "Yolda bir çukur var.",
+        },
+        {
+          en: "Fill the hole with sand.",
+          tr: "Çukuru kumla doldur.",
+        },
+        {
+          en: "The ball went into the hole.",
+          tr: "Top deliğe girdi.",
+        },
+        {
+          en: "There is a hole in Ömer's sock.",
+          tr: "Ömer'in çorabında bir delik var.",
+        },
+      ],
+    },
+    {
+      id: "12-2-15",
+      en: "honeymoon",
+      tr: "balayı",
+      nounType: "Countable Noun",
+      pronunciation: "hanimuun",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "balayı" },
+      ],
+      examples: [
+        {
+          en: "They went to Paris for their honeymoon.",
+          tr: "Balayı için Paris'e gittiler.",
+        },
+        {
+          en: "We're on our honeymoon.",
+          tr: "Balayındayız.",
+        },
+        {
+          en: "It was a wonderful honeymoon.",
+          tr: "Harika bir balayıydı.",
+        },
+        {
+          en: "Where did you go on your honeymoon?",
+          tr: "Balayına nereye gittiniz?",
+        },
+        {
+          en: "The honeymoon is over.",
+          tr: "Balayı bitti.",
+        },
+        {
+          en: "Ömer and Nisa spent their honeymoon in Venice.",
+          tr: "Ömer ve Nisa balayını Venedik'te geçirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-16",
+      en: "hope",
+      tr: "umut",
+      nounType: "Countable Noun",
+      pronunciation: "houp",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "umut" },
+      ],
+      examples: [
+        {
+          en: "There's still hope.",
+          tr: "Hâlâ umut var.",
+        },
+        {
+          en: "Don't give up hope.",
+          tr: "Umudunu kaybetme.",
+        },
+        {
+          en: "My hope is to become a doctor.",
+          tr: "Umudum doktor olmak.",
+        },
+        {
+          en: "We're full of hope.",
+          tr: "Umut doluyuz.",
+        },
+        {
+          en: "There's no hope.",
+          tr: "Hiç umut yok.",
+        },
+        {
+          en: "Nisa never lost hope.",
+          tr: "Nisa hiç umudunu kaybetmedi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-17",
+      en: "hostel",
+      tr: "hostel, pansiyon",
+      nounType: "Countable Noun",
+      pronunciation: "hostıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hostel, pansiyon" },
+      ],
+      examples: [
+        {
+          en: "We stayed in a hostel.",
+          tr: "Bir hostelde kaldık.",
+        },
+        {
+          en: "Hostels are cheap.",
+          tr: "Hosteller ucuz.",
+        },
+        {
+          en: "The hostel is full of students.",
+          tr: "Hostel öğrencilerle dolu.",
+        },
+        {
+          en: "It's a youth hostel.",
+          tr: "Bir gençlik **yurdu**.",
+        },
+        {
+          en: "The hostel has free wifi.",
+          tr: "Hostelde ücretsiz wifi var.",
+        },
+        {
+          en: "Ömer stayed in a cheap hostel in Berlin.",
+          tr: "Ömer Berlin'de ucuz bir hostelde kaldı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-18",
+      en: "hot dog",
+      tr: "sosisli sandviç",
+      nounType: "Countable Noun",
+      pronunciation: "hot dog",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sosisli sandviç" },
+      ],
+      examples: [
+        {
+          en: "I'd like a hot dog.",
+          tr: "Bir sosisli sandviç istiyorum.",
+        },
+        {
+          en: "We ate hot dogs at the game.",
+          tr: "Maçta **sosisli** yedik.",
+        },
+        {
+          en: "The children love hot dogs.",
+          tr: "Çocuklar **sosisliye** bayılır.",
+        },
+        {
+          en: "Two hot dogs, please.",
+          tr: "İki **sosisli**, lütfen.",
+        },
+        {
+          en: "Do you want mustard on your hot dog?",
+          tr: "**Sosislinde** hardal ister misin?",
+        },
+        {
+          en: "Ömer ate a hot dog at the game.",
+          tr: "Ömer maçta bir sosisli sandviç yedi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-19",
+      en: "hug",
+      tr: "kucaklama, sarılma",
+      nounType: "Countable Noun",
+      pronunciation: "hag",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kucaklama, sarılma" },
+      ],
+      examples: [
+        {
+          en: "Give me a hug.",
+          tr: "Sarıl bana.",
+        },
+        {
+          en: "She gave him a big hug.",
+          tr: "Ona sıkıca sarıldı.",
+        },
+        {
+          en: "I need a hug.",
+          tr: "Sarılmaya ihtiyacım var.",
+        },
+        {
+          en: "They said goodbye with a hug.",
+          tr: "Sarılarak vedalaştılar.",
+        },
+        {
+          en: "Hugs and kisses.",
+          tr: "**Sevgiler** ve öpücükler.",
+        },
+        {
+          en: "Nisa gave her grandmother a big hug.",
+          tr: "Nisa büyükannesine kocaman sarıldı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-20",
+      en: "human",
+      tr: "insan",
+      nounType: "Countable Noun",
+      pronunciation: "hyuumın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "insan" },
+      ],
+      examples: [
+        {
+          en: "Humans need water to live.",
+          tr: "İnsanların yaşamak için suya ihtiyacı var.",
+        },
+        {
+          en: "Dogs are friends of humans.",
+          tr: "Köpekler insanların dostudur.",
+        },
+        {
+          en: "We're only human.",
+          tr: "Sonuçta insanız.",
+        },
+        {
+          en: "All humans are equal.",
+          tr: "Tüm insanlar eşittir.",
+        },
+        {
+          en: "Humans have lived here for years.",
+          tr: "İnsanlar burada yıllardır yaşıyor.",
+        },
+        {
+          en: "No human has ever walked on Mars.",
+          tr: "Hiçbir insan Mars'ta yürümedi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-21",
+      en: "hut",
+      tr: "kulübe",
+      nounType: "Countable Noun",
+      pronunciation: "hat",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kulübe" },
+      ],
+      examples: [
+        {
+          en: "They live in a small hut.",
+          tr: "Küçük bir kulübede yaşıyorlar.",
+        },
+        {
+          en: "We stayed in a mountain hut.",
+          tr: "Bir dağ kulübesinde kaldık.",
+        },
+        {
+          en: "The hut is made of wood.",
+          tr: "Kulübe ahşaptan.",
+        },
+        {
+          en: "There's a hut on the beach.",
+          tr: "Sahilde bir kulübe var.",
+        },
+        {
+          en: "The farmer built a hut.",
+          tr: "Çiftçi bir kulübe yaptı.",
+        },
+        {
+          en: "Ömer built a small hut in the forest.",
+          tr: "Ömer ormanda küçük bir kulübe yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-22",
+      en: "illness",
+      tr: "hastalık",
+      nounType: "Countable Noun",
+      pronunciation: "ilnıs",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hastalık" },
+      ],
+      examples: [
+        {
+          en: "She has a serious illness.",
+          tr: "Ciddi bir hastalığı var.",
+        },
+        {
+          en: "He died after a long illness.",
+          tr: "Uzun bir hastalıktan sonra öldü.",
+        },
+        {
+          en: "Mental illness is common.",
+          tr: "Ruhsal hastalık yaygın.",
+        },
+        {
+          en: "I missed school because of illness.",
+          tr: "Hastalık yüzünden okulu kaçırdım.",
+        },
+        {
+          en: "The illness spread quickly.",
+          tr: "Hastalık hızla yayıldı.",
+        },
+        {
+          en: "Nisa missed two weeks of work because of illness.",
+          tr: "Nisa hastalık yüzünden iki hafta işe gidemedi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-23",
+      en: "improvement",
+      tr: "gelişme, iyileşme",
+      nounType: "Countable Noun",
+      pronunciation: "impruuvmınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gelişme, iyileşme" },
+      ],
+      examples: [
+        {
+          en: "There's been a big improvement.",
+          tr: "Büyük bir gelişme oldu.",
+        },
+        {
+          en: "Your English shows improvement.",
+          tr: "İngilizcende **ilerleme** var.",
+        },
+        {
+          en: "We need some improvements.",
+          tr: "Bazı iyileştirmelere ihtiyacımız var.",
+        },
+        {
+          en: "It's an improvement on the old one.",
+          tr: "Eskisinden **daha iyi**.",
+        },
+        {
+          en: "There's room for improvement.",
+          tr: "Gelişime açık.",
+        },
+        {
+          en: "The teacher saw a big improvement in Ömer's writing.",
+          tr: "Öğretmen Ömer'in yazısında büyük bir gelişme gördü.",
+        },
+      ],
+    },
+    {
+      id: "12-2-24",
+      en: "inch",
+      tr: "inç",
+      nounType: "Countable Noun",
+      pronunciation: "inç",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "inç" },
+      ],
+      examples: [
+        {
+          en: "It's six inches long.",
+          tr: "Altı inç uzunluğunda.",
+        },
+        {
+          en: "The snow is ten inches deep.",
+          tr: "Kar on inç derinliğinde.",
+        },
+        {
+          en: "An inch is about 2.5 centimeters.",
+          tr: "Bir inç yaklaşık 2,5 santimetredir.",
+        },
+        {
+          en: "He's grown two inches.",
+          tr: "İki inç uzadı.",
+        },
+        {
+          en: "Move it an inch to the left.",
+          tr: "**Biraz** sola kaydır.",
+        },
+        {
+          en: "Nisa cut an inch off her hair.",
+          tr: "Nisa saçını bir inç kısalttı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-25",
+      en: "indefinite article",
+      tr: "belirsiz tanımlık",
+      nounType: "Countable Noun",
+      pronunciation: "indefınıt aartikıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "belirsiz tanımlık" },
+      ],
+      examples: [
+        {
+          en: "\"A\" is the indefinite article.",
+          tr: "\"A\" belirsiz tanımlıktır.",
+        },
+        {
+          en: "Use the indefinite article here.",
+          tr: "Burada belirsiz tanımlık kullan.",
+        },
+        {
+          en: "\"An\" is also an indefinite article.",
+          tr: "\"An\" de belirsiz tanımlıktır.",
+        },
+        {
+          en: "Some nouns don't need an indefinite article.",
+          tr: "Bazı isimlerin belirsiz tanımlığa ihtiyacı yoktur.",
+        },
+        {
+          en: "Learn the indefinite articles.",
+          tr: "Belirsiz tanımlıkları öğren.",
+        },
+        {
+          en: "\"A\" is an indefinite article.",
+          tr: "\"A\" belirsiz bir tanımlıktır.",
+        },
+      ],
+    },
+    {
+      id: "12-2-26",
+      en: "industry",
+      tr: "sanayi, endüstri",
+      nounType: "Countable Noun",
+      pronunciation: "indıstri",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sanayi, endüstri" },
+      ],
+      examples: [
+        {
+          en: "Nisa works in the car industry.",
+          tr: "Nisa otomotiv **sektöründe** çalışıyor.",
+        },
+        {
+          en: "Tourism is a big industry here.",
+          tr: "Turizm burada büyük bir **sektör**.",
+        },
+        {
+          en: "The city has a lot of industry.",
+          tr: "Şehirde çok sanayi var.",
+        },
+        {
+          en: "The film industry is growing.",
+          tr: "Film **sektörü** büyüyor.",
+        },
+        {
+          en: "Heavy industry pollutes the air.",
+          tr: "Ağır sanayi havayı kirletiyor.",
+        },
+        {
+          en: "Ömer works in the car industry.",
+          tr: "Ömer otomobil sanayisinde çalışıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-27",
+      en: "infinitive",
+      tr: "mastar",
+      nounType: "Countable Noun",
+      pronunciation: "infinitiv",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "mastar" },
+      ],
+      examples: [
+        {
+          en: "\"To go\" is an infinitive.",
+          tr: "\"To go\" bir mastardır.",
+        },
+        {
+          en: "Use the infinitive after \"want\".",
+          tr: "\"Want\"tan sonra mastar kullan.",
+        },
+        {
+          en: "What's the infinitive of \"went\"?",
+          tr: "\"Went\"in mastarı ne?",
+        },
+        {
+          en: "Write the infinitive form.",
+          tr: "Mastar halini yaz.",
+        },
+        {
+          en: "It's an infinitive of purpose.",
+          tr: "Amaç bildiren bir mastar.",
+        },
+        {
+          en: "\"To swim\" is an infinitive, but \"swam\" is not.",
+          tr: "\"To swim\" bir mastardır ama \"swam\" değildir.",
+        },
+      ],
+    },
+    {
+      id: "12-2-28",
+      en: "ingredient",
+      tr: "malzeme, içerik",
+      nounType: "Countable Noun",
+      pronunciation: "ingriidiınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "malzeme, içerik" },
+      ],
+      examples: [
+        {
+          en: "What are the ingredients?",
+          tr: "Malzemeler neler?",
+        },
+        {
+          en: "Mix all the ingredients.",
+          tr: "Tüm malzemeleri karıştır.",
+        },
+        {
+          en: "Flour is the main ingredient.",
+          tr: "Ana malzeme un.",
+        },
+        {
+          en: "Check the ingredients on the box.",
+          tr: "Kutudaki içerikleri kontrol et.",
+        },
+        {
+          en: "You need five ingredients.",
+          tr: "Beş malzemeye ihtiyacın var.",
+        },
+        {
+          en: "Garlic is the main ingredient in Nisa's sauce.",
+          tr: "Nisa'nın sosundaki ana malzeme sarımsak.",
+        },
+      ],
+    },
+    {
+      id: "12-2-29",
+      en: "initial",
+      tr: "baş harf",
+      nounType: "Countable Noun",
+      pronunciation: "inişıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "baş harf" },
+      ],
+      examples: [
+        {
+          en: "Write your initials here.",
+          tr: "Baş harflerini buraya yaz.",
+        },
+        {
+          en: "Her initials are A.Y.",
+          tr: "Baş harfleri A.Y.",
+        },
+        {
+          en: "Ömer signed with his initials.",
+          tr: "Ömer baş harfleriyle imzaladı.",
+        },
+        {
+          en: "The bag has my initials on it.",
+          tr: "Çantanın üzerinde baş harflerim var.",
+        },
+        {
+          en: "What do the initials stand for?",
+          tr: "Baş harfler neyi temsil ediyor?",
+        },
+        {
+          en: "Ömer wrote his initials on the box.",
+          tr: "Ömer kutunun üzerine baş harflerini yazdı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-30",
+      en: "inquiry",
+      tr: "soruşturma, bilgi talebi",
+      nounType: "Countable Noun",
+      pronunciation: "inkwayıri",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "soruşturma" },
+        { partOfSpeech: "isim", tr: "bilgi talebi" },
+      ],
+      examples: [
+        {
+          en: "We got many inquiries about the job.",
+          tr: "İş hakkında çok bilgi talebi aldık.",
+        },
+        {
+          en: "There will be an inquiry into the accident.",
+          tr: "Kaza hakkında soruşturma yapılacak.",
+        },
+        {
+          en: "For inquiries, call this number.",
+          tr: "**Bilgi** için bu numarayı arayın.",
+        },
+        {
+          en: "The police made inquiries.",
+          tr: "Polis soruşturma yaptı.",
+        },
+        {
+          en: "Send your inquiries by email.",
+          tr: "**Sorularınızı** e-postayla gönderin.",
+        },
+        {
+          en: "Nisa made an inquiry about train times.",
+          tr: "Nisa tren saatleri hakkında bilgi talebinde bulundu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-31",
+      en: "instructor",
+      tr: "eğitmen",
+      nounType: "Countable Noun",
+      pronunciation: "instraktır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "eğitmen" },
+      ],
+      examples: [
+        {
+          en: "She's a driving instructor.",
+          tr: "Direksiyon eğitmeni.",
+        },
+        {
+          en: "The ski instructor was very good.",
+          tr: "Kayak eğitmeni çok iyiydi.",
+        },
+        {
+          en: "He's a yoga instructor.",
+          tr: "Yoga eğitmeni.",
+        },
+        {
+          en: "Listen to your instructor.",
+          tr: "Eğitmenini dinle.",
+        },
+        {
+          en: "The instructor showed us what to do.",
+          tr: "Eğitmen bize ne yapacağımızı gösterdi.",
+        },
+        {
+          en: "Nisa is a yoga instructor.",
+          tr: "Nisa bir yoga eğitmeni.",
+        },
+      ],
+    },
+    {
+      id: "12-2-32",
+      en: "intermission",
+      tr: "ara, perde arası",
+      nounType: "Countable Noun",
+      pronunciation: "intırmişın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ara, perde arası" },
+      ],
+      examples: [
+        {
+          en: "We had a drink during the intermission.",
+          tr: "Ara sırasında bir şeyler içtik.",
+        },
+        {
+          en: "There's a 15-minute intermission.",
+          tr: "15 dakikalık bir ara var.",
+        },
+        {
+          en: "The intermission is after the first act.",
+          tr: "Ara birinci perdeden sonra.",
+        },
+        {
+          en: "We left at the intermission.",
+          tr: "Arada çıktık.",
+        },
+        {
+          en: "The intermission was too short.",
+          tr: "Ara çok kısaydı.",
+        },
+        {
+          en: "Ömer bought popcorn during the intermission.",
+          tr: "Ömer arada patlamış mısır aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-33",
+      en: "interview",
+      tr: "mülakat, görüşme, röportaj",
+      nounType: "Countable Noun",
+      pronunciation: "intırvyuu",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "mülakat, görüşme" },
+        { partOfSpeech: "isim", tr: "röportaj" },
+      ],
+      examples: [
+        {
+          en: "I have a job interview tomorrow.",
+          tr: "Yarın iş görüşmem var.",
+        },
+        {
+          en: "Nisa gave an interview on TV.",
+          tr: "Nisa televizyonda röportaj verdi.",
+        },
+        {
+          en: "The interview went well.",
+          tr: "Mülakat iyi geçti.",
+        },
+        {
+          en: "He read the interview in the paper.",
+          tr: "Gazetedeki röportajı okudu.",
+        },
+        {
+          en: "I'm nervous about the interview.",
+          tr: "Mülakat için gerginim.",
+        },
+        {
+          en: "Nisa has a job interview tomorrow.",
+          tr: "Nisa'nın yarın bir iş görüşmesi var.",
+        },
+      ],
+    },
+    {
+      id: "12-2-34",
+      en: "invention",
+      tr: "buluş, icat",
+      nounType: "Countable Noun",
+      pronunciation: "invenşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "buluş, icat" },
+      ],
+      examples: [
+        {
+          en: "The phone was a great invention.",
+          tr: "Telefon harika bir icattı.",
+        },
+        {
+          en: "It's my own invention.",
+          tr: "Benim kendi buluşum.",
+        },
+        {
+          en: "The invention of the wheel changed the world.",
+          tr: "Tekerleğin icadı dünyayı değiştirdi.",
+        },
+        {
+          en: "Ömer has many inventions.",
+          tr: "Ömer'in birçok buluşu var.",
+        },
+        {
+          en: "What's the most important invention?",
+          tr: "En önemli icat hangisi?",
+        },
+        {
+          en: "Ömer thinks the wheel is the greatest invention.",
+          tr: "Ömer tekerleğin en büyük icat olduğunu düşünüyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-35",
+      en: "issue",
+      tr: "konu, mesele, sayı (dergi)",
+      nounType: "Countable Noun",
+      pronunciation: "işuu",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "konu, mesele" },
+        { partOfSpeech: "isim", tr: "sayı (dergi)" },
+      ],
+      examples: [
+        {
+          en: "It's an important issue.",
+          tr: "Önemli bir konu.",
+        },
+        {
+          en: "We discussed many issues.",
+          tr: "Birçok konuyu tartıştık.",
+        },
+        {
+          en: "Did you read the latest issue?",
+          tr: "Son sayıyı okudun mu?",
+        },
+        {
+          en: "Money is a big issue.",
+          tr: "Para büyük bir mesele.",
+        },
+        {
+          en: "That's not the issue.",
+          tr: "Mesele bu değil.",
+        },
+        {
+          en: "Nisa talked about the issue with her manager.",
+          tr: "Nisa konuyu müdürüyle konuştu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-36",
+      en: "item",
+      tr: "madde, öğe, ürün",
+      nounType: "Countable Noun",
+      pronunciation: "aytım",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "madde, öğe, ürün" },
+      ],
+      examples: [
+        {
+          en: "There are ten items on the list.",
+          tr: "Listede on madde var.",
+        },
+        {
+          en: "Check every item.",
+          tr: "Her ürünü kontrol et.",
+        },
+        {
+          en: "Nisa bought several items.",
+          tr: "Nisa birkaç ürün aldı.",
+        },
+        {
+          en: "It's an item of clothing.",
+          tr: "Bir giysi **parçası**.",
+        },
+        {
+          en: "The first item on the news.",
+          tr: "Haberlerin ilk maddesi.",
+        },
+        {
+          en: "Ömer crossed the last item off his list.",
+          tr: "Ömer listesindeki son maddeyi çizdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-37",
+      en: "jail",
+      tr: "hapishane, cezaevi",
+      nounType: "Countable Noun",
+      pronunciation: "ceyl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hapishane, cezaevi" },
+      ],
+      examples: [
+        {
+          en: "He went to jail for stealing.",
+          tr: "Hırsızlıktan **hapse** girdi.",
+        },
+        {
+          en: "She spent a year in jail.",
+          tr: "Bir yıl **hapiste** kaldı.",
+        },
+        {
+          en: "They put him in jail.",
+          tr: "Onu **hapse** attılar.",
+        },
+        {
+          en: "He escaped from jail.",
+          tr: "**Hapisten** kaçtı.",
+        },
+        {
+          en: "The jail is very old.",
+          tr: "Hapishane çok eski.",
+        },
+        {
+          en: "The thief spent three years in jail.",
+          tr: "Hırsız üç yılını hapishanede geçirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-38",
+      en: "jar",
+      tr: "kavanoz",
+      nounType: "Countable Noun",
+      pronunciation: "caar",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kavanoz" },
+      ],
+      examples: [
+        {
+          en: "I opened a jar of jam.",
+          tr: "Bir kavanoz reçel açtım.",
+        },
+        {
+          en: "Put the coins in the jar.",
+          tr: "Bozuk paraları kavanoza koy.",
+        },
+        {
+          en: "The jar is empty.",
+          tr: "Kavanoz boş.",
+        },
+        {
+          en: "She keeps cookies in a jar.",
+          tr: "Kurabiyeleri kavanozda saklıyor.",
+        },
+        {
+          en: "I can't open the jar.",
+          tr: "Kavanozu açamıyorum.",
+        },
+        {
+          en: "Nisa keeps honey in a glass jar.",
+          tr: "Nisa balı cam bir kavanozda saklar.",
+        },
+      ],
+    },
+    {
+      id: "12-2-39",
+      en: "jet",
+      tr: "jet uçağı",
+      nounType: "Countable Noun",
+      pronunciation: "cet",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "jet uçağı" },
+      ],
+      examples: [
+        {
+          en: "They flew by private jet.",
+          tr: "Özel **jetle** uçtular.",
+        },
+        {
+          en: "A jet flew over the house.",
+          tr: "Evin üzerinden bir **jet** uçtu.",
+        },
+        {
+          en: "It's a jumbo jet.",
+          tr: "Bir jumbo **jet**.",
+        },
+        {
+          en: "The jet landed safely.",
+          tr: "**Jet** güvenle indi.",
+        },
+        {
+          en: "Jets are very fast.",
+          tr: "**Jetler** çok hızlıdır.",
+        },
+        {
+          en: "A small jet flew over Ömer's house.",
+          tr: "Ömer'in evinin üzerinden küçük bir **jet** uçtu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-40",
+      en: "joke",
+      tr: "şaka, fıkra",
+      nounType: "Countable Noun",
+      pronunciation: "couk",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "şaka, fıkra" },
+      ],
+      examples: [
+        {
+          en: "Ömer told a funny joke.",
+          tr: "Ömer komik bir fıkra anlattı.",
+        },
+        {
+          en: "It was just a joke.",
+          tr: "Sadece bir şakaydı.",
+        },
+        {
+          en: "I don't get the joke.",
+          tr: "Şakayı anlamadım.",
+        },
+        {
+          en: "Nisa can't take a joke.",
+          tr: "Nisa şakadan anlamaz.",
+        },
+        {
+          en: "Don't make jokes about it.",
+          tr: "Bununla **dalga** geçme.",
+        },
+        {
+          en: "Nisa didn't understand Ömer's joke.",
+          tr: "Nisa, Ömer'in şakasını anlamadı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-41",
+      en: "journalist",
+      tr: "gazeteci",
+      nounType: "Countable Noun",
+      pronunciation: "cörnılist",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gazeteci" },
+      ],
+      examples: [
+        {
+          en: "She's a journalist.",
+          tr: "Gazeteci.",
+        },
+        {
+          en: "The journalist asked many questions.",
+          tr: "Gazeteci birçok soru sordu.",
+        },
+        {
+          en: "He works as a journalist for a newspaper.",
+          tr: "Bir gazetede gazeteci olarak çalışıyor.",
+        },
+        {
+          en: "Journalists were outside the house.",
+          tr: "Evin önünde gazeteciler vardı.",
+        },
+        {
+          en: "She wants to be a journalist.",
+          tr: "Gazeteci olmak istiyor.",
+        },
+        {
+          en: "Nisa is a journalist for a local newspaper.",
+          tr: "Nisa yerel bir gazetede gazeteci.",
+        },
+      ],
+    },
+    {
+      id: "12-2-42",
+      en: "judge",
+      tr: "hâkim, yargıç, jüri üyesi",
+      nounType: "Countable Noun",
+      pronunciation: "cac",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hâkim, yargıç" },
+        { partOfSpeech: "isim", tr: "jüri üyesi" },
+      ],
+      examples: [
+        {
+          en: "The judge sent him to prison.",
+          tr: "Hâkim onu hapse gönderdi.",
+        },
+        {
+          en: "She's a judge in the competition.",
+          tr: "Yarışmada jüri üyesi.",
+        },
+        {
+          en: "He's a good judge of character.",
+          tr: "İnsanları iyi **tanır**.",
+        },
+        {
+          en: "The judges gave her full marks.",
+          tr: "**Jüri** ona tam puan verdi.",
+        },
+        {
+          en: "The judge listened carefully.",
+          tr: "Hâkim dikkatle dinledi.",
+        },
+        {
+          en: "The judge listened to both sides.",
+          tr: "Hâkim iki tarafı da dinledi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-43",
+      en: "jump",
+      tr: "atlama, sıçrama",
+      nounType: "Countable Noun",
+      pronunciation: "camp",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "atlama, sıçrama" },
+      ],
+      examples: [
+        {
+          en: "That was a big jump!",
+          tr: "Büyük bir sıçramaydı!",
+        },
+        {
+          en: "Ömer won the long jump.",
+          tr: "Ömer uzun atlamayı kazandı.",
+        },
+        {
+          en: "There was a jump in prices.",
+          tr: "Fiyatlarda bir sıçrama oldu.",
+        },
+        {
+          en: "The horse made a jump.",
+          tr: "At bir atlayış yaptı.",
+        },
+        {
+          en: "It's the high jump next.",
+          tr: "Sırada yüksek atlama var.",
+        },
+        {
+          en: "Ömer won with a jump of six meters.",
+          tr: "Ömer altı metrelik bir atlamayla kazandı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-44",
+      en: "jungle",
+      tr: "orman (tropikal), cengel",
+      nounType: "Countable Noun",
+      pronunciation: "cangıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "orman (tropikal), cengel" },
+      ],
+      examples: [
+        {
+          en: "Tigers live in the jungle.",
+          tr: "Kaplanlar ormanda yaşar.",
+        },
+        {
+          en: "They got lost in the jungle.",
+          tr: "Ormanda kayboldular.",
+        },
+        {
+          en: "The jungle is hot and wet.",
+          tr: "Orman sıcak ve nemli.",
+        },
+        {
+          en: "It's a jungle out there!",
+          tr: "Dışarısı tam bir orman!",
+        },
+        {
+          en: "We walked through the jungle.",
+          tr: "Cengelin içinden yürüdük.",
+        },
+        {
+          en: "Nisa heard strange birds in the jungle.",
+          tr: "Nisa cengelde tuhaf kuşlar duydu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-45",
+      en: "kangaroo",
+      tr: "kanguru",
+      nounType: "Countable Noun",
+      pronunciation: "kengıruu",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kanguru" },
+      ],
+      examples: [
+        {
+          en: "Kangaroos live in Australia.",
+          tr: "Kangurular Avustralya'da yaşar.",
+        },
+        {
+          en: "We saw a kangaroo at the zoo.",
+          tr: "Hayvanat bahçesinde bir kanguru gördük.",
+        },
+        {
+          en: "Kangaroos can jump very far.",
+          tr: "Kangurular çok uzağa zıplayabilir.",
+        },
+        {
+          en: "The kangaroo has a baby in its pocket.",
+          tr: "Kangurunun kesesinde bir yavrusu var.",
+        },
+        {
+          en: "It's a big red kangaroo.",
+          tr: "Büyük kırmızı bir kanguru.",
+        },
+        {
+          en: "Ömer saw a kangaroo by the road in Australia.",
+          tr: "Ömer Avustralya'da yol kenarında bir kanguru gördü.",
+        },
+      ],
+    },
+    {
+      id: "12-2-46",
+      en: "keeper",
+      tr: "bekçi, kaleci",
+      nounType: "Countable Noun",
+      pronunciation: "kiipır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bekçi" },
+        { partOfSpeech: "isim", tr: "kaleci" },
+      ],
+      examples: [
+        {
+          en: "He's a keeper at the zoo.",
+          tr: "Hayvanat bahçesinde **bakıcı**.",
+        },
+        {
+          en: "The keeper fed the animals.",
+          tr: "**Bakıcı** hayvanları besledi.",
+        },
+        {
+          en: "Our keeper saved the ball.",
+          tr: "Kalecimiz topu kurtardı.",
+        },
+        {
+          en: "She's a shop keeper.",
+          tr: "Dükkân **sahibi**.",
+        },
+        {
+          en: "The keeper opened the gate.",
+          tr: "Bekçi kapıyı açtı.",
+        },
+        {
+          en: "The zoo keeper let Nisa feed the seals.",
+          tr: "Hayvanat bahçesi **bakıcısı** Nisa'nın fokları beslemesine izin verdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-47",
+      en: "kettle",
+      tr: "çaydanlık, su ısıtıcısı",
+      nounType: "Countable Noun",
+      pronunciation: "ketıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çaydanlık, su ısıtıcısı" },
+      ],
+      examples: [
+        {
+          en: "Put the kettle on.",
+          tr: "Çaydanlığı ocağa koy.",
+        },
+        {
+          en: "The kettle is boiling.",
+          tr: "Su ısıtıcısı kaynıyor.",
+        },
+        {
+          en: "We bought an electric kettle.",
+          tr: "Elektrikli bir su ısıtıcısı aldık.",
+        },
+        {
+          en: "Fill the kettle with water.",
+          tr: "Çaydanlığı suyla doldur.",
+        },
+        {
+          en: "The kettle is hot.",
+          tr: "Çaydanlık sıcak.",
+        },
+        {
+          en: "Put the kettle on, Ömer. I want some tea.",
+          tr: "Çaydanlığı ocağa koy, Ömer. Çay istiyorum.",
+        },
+      ],
+    },
+    {
+      id: "12-2-48",
+      en: "killer",
+      tr: "katil",
+      nounType: "Countable Noun",
+      pronunciation: "kilır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "katil" },
+      ],
+      examples: [
+        {
+          en: "The police caught the killer.",
+          tr: "Polis katili yakaladı.",
+        },
+        {
+          en: "He's a killer.",
+          tr: "O bir katil.",
+        },
+        {
+          en: "Heart disease is a big killer.",
+          tr: "Kalp hastalığı büyük bir **ölüm** nedeni.",
+        },
+        {
+          en: "The killer escaped.",
+          tr: "Katil kaçtı.",
+        },
+        {
+          en: "It's a film about a killer.",
+          tr: "Bir katil hakkında bir film.",
+        },
+        {
+          en: "The detective found the killer in the last chapter.",
+          tr: "Dedektif katili son bölümde buldu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-49",
+      en: "killing",
+      tr: "öldürme, cinayet",
+      nounType: "Countable Noun",
+      pronunciation: "kiling",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "öldürme, cinayet" },
+      ],
+      examples: [
+        {
+          en: "There were three killings this week.",
+          tr: "Bu hafta üç cinayet oldu.",
+        },
+        {
+          en: "The killing shocked the town.",
+          tr: "Cinayet kasabayı şoke etti.",
+        },
+        {
+          en: "The police are investigating the killing.",
+          tr: "Polis cinayeti soruşturuyor.",
+        },
+        {
+          en: "The killing of animals is cruel.",
+          tr: "Hayvanları öldürmek zalimce.",
+        },
+        {
+          en: "It was a terrible killing.",
+          tr: "Korkunç bir cinayetti.",
+        },
+        {
+          en: "The film is about a killing in a small town.",
+          tr: "Film küçük bir kasabadaki bir cinayet hakkında.",
+        },
+      ],
+    },
+    {
+      id: "12-2-50",
+      en: "kit",
+      tr: "takım, set, forma",
+      nounType: "Countable Noun",
+      pronunciation: "kit",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "takım, set" },
+        { partOfSpeech: "isim", tr: "forma" },
+      ],
+      examples: [
+        {
+          en: "I have a first-aid kit.",
+          tr: "İlk yardım **çantam** var.",
+        },
+        {
+          en: "Don't forget your football kit.",
+          tr: "Futbol formani unutma.",
+        },
+        {
+          en: "It's a tool kit.",
+          tr: "Bir alet takımı.",
+        },
+        {
+          en: "He bought a model kit.",
+          tr: "Bir maket seti aldı.",
+        },
+        {
+          en: "The team has a new kit.",
+          tr: "Takımın yeni bir forması var.",
+        },
+        {
+          en: "Ömer keeps a first-aid kit in his car.",
+          tr: "Ömer arabasında bir ilk yardım seti bulundurur.",
+        },
+      ],
+    },
+    {
+      id: "12-2-51",
+      en: "kitten",
+      tr: "yavru kedi",
+      nounType: "Countable Noun",
+      pronunciation: "kitın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yavru kedi" },
+      ],
+      examples: [
+        {
+          en: "Our cat had four kittens.",
+          tr: "Kedimiz dört **yavru** doğurdu.",
+        },
+        {
+          en: "The kitten is very cute.",
+          tr: "Yavru kedi çok tatlı.",
+        },
+        {
+          en: "Nisa has a black kitten.",
+          tr: "Nisa'nın siyah bir yavru kedisi var.",
+        },
+        {
+          en: "The kitten is playing with a ball.",
+          tr: "Yavru kedi topla oynuyor.",
+        },
+        {
+          en: "We gave the kittens away.",
+          tr: "Yavru kedileri sahiplendirdik.",
+        },
+        {
+          en: "Nisa gave the kitten some milk.",
+          tr: "Nisa yavru kediye biraz süt verdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-52",
+      en: "knee",
+      tr: "diz",
+      nounType: "Countable Noun",
+      pronunciation: "nii",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "diz" },
+      ],
+      examples: [
+        {
+          en: "I hurt my knee.",
+          tr: "Dizimi incittim.",
+        },
+        {
+          en: "She fell on her knees.",
+          tr: "Dizlerinin üstüne düştü.",
+        },
+        {
+          en: "My knee is swollen.",
+          tr: "Dizim şişti.",
+        },
+        {
+          en: "The water came up to my knees.",
+          tr: "Su dizlerime kadar çıktı.",
+        },
+        {
+          en: "Ömer has a bad knee.",
+          tr: "Ömer'in dizinde sorun var.",
+        },
+        {
+          en: "Ömer fell and cut his knee.",
+          tr: "Ömer düşüp dizini kesti.",
+        },
+      ],
+    },
+    {
+      id: "12-2-53",
+      en: "lab",
+      tr: "laboratuvar",
+      nounType: "Countable Noun",
+      pronunciation: "leb",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "laboratuvar" },
+      ],
+      examples: [
+        {
+          en: "We did an experiment in the lab.",
+          tr: "Laboratuvarda bir deney yaptık.",
+        },
+        {
+          en: "Nisa works in a science lab.",
+          tr: "Nisa bir bilim laboratuvarında çalışıyor.",
+        },
+        {
+          en: "The lab is on the second floor.",
+          tr: "Laboratuvar ikinci katta.",
+        },
+        {
+          en: "Lab results are ready.",
+          tr: "Laboratuvar sonuçları hazır.",
+        },
+        {
+          en: "The computer lab is open.",
+          tr: "Bilgisayar laboratuvarı açık.",
+        },
+        {
+          en: "Nisa spends all day in the lab.",
+          tr: "Nisa bütün gününü laboratuvarda geçirir.",
+        },
+      ],
+    },
+    {
+      id: "12-2-54",
+      en: "label",
+      tr: "etiket",
+      nounType: "Countable Noun",
+      pronunciation: "leybıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "etiket" },
+      ],
+      examples: [
+        {
+          en: "Read the label.",
+          tr: "Etiketi oku.",
+        },
+        {
+          en: "Put a label on the box.",
+          tr: "Kutuya bir etiket yapıştır.",
+        },
+        {
+          en: "The price is on the label.",
+          tr: "Fiyat etikette.",
+        },
+        {
+          en: "Check the label for ingredients.",
+          tr: "İçindekiler için etiketi kontrol et.",
+        },
+        {
+          en: "Nisa wears designer labels.",
+          tr: "Nisa **markalı** giyiniyor.",
+        },
+        {
+          en: "Ömer always reads the label on food.",
+          tr: "Ömer yiyeceklerin etiketini her zaman okur.",
+        },
+      ],
+    },
+    {
+      id: "12-2-55",
+      en: "laboratory",
+      tr: "laboratuvar",
+      nounType: "Countable Noun",
+      pronunciation: "lıborıtıri",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "laboratuvar" },
+      ],
+      examples: [
+        {
+          en: "Nisa works in a laboratory.",
+          tr: "Nisa bir laboratuvarda çalışıyor.",
+        },
+        {
+          en: "The laboratory is very modern.",
+          tr: "Laboratuvar çok modern.",
+        },
+        {
+          en: "They tested it in the laboratory.",
+          tr: "Laboratuvarda test ettiler.",
+        },
+        {
+          en: "It's a research laboratory.",
+          tr: "Bir araştırma laboratuvarı.",
+        },
+        {
+          en: "The laboratory is closed today.",
+          tr: "Laboratuvar bugün kapalı.",
+        },
+        {
+          en: "The laboratory sent Nisa her test results.",
+          tr: "Laboratuvar Nisa'ya test sonuçlarını gönderdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-56",
+      en: "ladder",
+      tr: "merdiven (seyyar)",
+      nounType: "Countable Noun",
+      pronunciation: "ledır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "merdiven (seyyar)" },
+      ],
+      examples: [
+        {
+          en: "Climb the ladder carefully.",
+          tr: "Merdivene dikkatle tırman.",
+        },
+        {
+          en: "He fell off the ladder.",
+          tr: "Merdivenden düştü.",
+        },
+        {
+          en: "We need a ladder.",
+          tr: "Bir merdivene ihtiyacımız var.",
+        },
+        {
+          en: "Hold the ladder for me.",
+          tr: "Merdiveni benim için tut.",
+        },
+        {
+          en: "The ladder is in the garage.",
+          tr: "Merdiven garajda.",
+        },
+        {
+          en: "Ömer climbed the ladder to clean the windows.",
+          tr: "Ömer camları temizlemek için merdivene çıktı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-57",
+      en: "lady",
+      tr: "hanımefendi, bayan",
+      nounType: "Countable Noun",
+      pronunciation: "leydi",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hanımefendi, bayan" },
+      ],
+      examples: [
+        {
+          en: "Who's that lady?",
+          tr: "O **hanım** kim?",
+        },
+        {
+          en: "Ladies and gentlemen!",
+          tr: "Bayanlar ve baylar!",
+        },
+        {
+          en: "Nisa's a very nice lady.",
+          tr: "Nisa çok iyi bir hanımefendi.",
+        },
+        {
+          en: "An old lady asked me the way.",
+          tr: "Yaşlı bir **kadın** bana yol sordu.",
+        },
+        {
+          en: "Where's the ladies' room?",
+          tr: "**Kadınlar** tuvaleti nerede?",
+        },
+        {
+          en: "A kind lady helped Nisa with her bags.",
+          tr: "Kibar bir hanımefendi Nisa'ya çantalarında yardım etti.",
+        },
+      ],
+    },
+    {
+      id: "12-2-58",
+      en: "landscape",
+      tr: "manzara, peyzaj",
+      nounType: "Countable Noun",
+      pronunciation: "lendskeyp",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "manzara, peyzaj" },
+      ],
+      examples: [
+        {
+          en: "The landscape is beautiful.",
+          tr: "Manzara çok güzel.",
+        },
+        {
+          en: "She paints landscapes.",
+          tr: "Manzara resimleri yapıyor.",
+        },
+        {
+          en: "The landscape is flat.",
+          tr: "**Arazi** düz.",
+        },
+        {
+          en: "We admired the landscape.",
+          tr: "Manzarayı hayranlıkla izledik.",
+        },
+        {
+          en: "It's a desert landscape.",
+          tr: "Bir çöl manzarası.",
+        },
+        {
+          en: "Nisa painted a landscape with mountains and a lake.",
+          tr: "Nisa dağlı ve göllü bir manzara resmi yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-59",
+      en: "laugh",
+      tr: "kahkaha, gülüş",
+      nounType: "Countable Noun",
+      pronunciation: "laaf",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kahkaha, gülüş" },
+      ],
+      examples: [
+        {
+          en: "Nisa has a nice laugh.",
+          tr: "Nisa'nın güzel bir gülüşü var.",
+        },
+        {
+          en: "We had a good laugh.",
+          tr: "Çok **güldük**.",
+        },
+        {
+          en: "He gave a loud laugh.",
+          tr: "Yüksek sesle **güldü**.",
+        },
+        {
+          en: "It was a laugh.",
+          tr: "Çok **eğlenceliydi**.",
+        },
+        {
+          en: "I heard laughs from the room.",
+          tr: "Odadan kahkahalar duydum.",
+        },
+        {
+          en: "Ömer has a very loud laugh.",
+          tr: "Ömer'in çok gürültülü bir kahkahası var.",
+        },
+      ],
+    },
+    {
+      id: "12-2-60",
+      en: "lawyer",
+      tr: "avukat",
+      nounType: "Countable Noun",
+      pronunciation: "loyır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "avukat" },
+      ],
+      examples: [
+        {
+          en: "She's a lawyer.",
+          tr: "Avukat.",
+        },
+        {
+          en: "I need a lawyer.",
+          tr: "Bir avukata ihtiyacım var.",
+        },
+        {
+          en: "Talk to your lawyer.",
+          tr: "Avukatınla konuş.",
+        },
+        {
+          en: "Ömer wants to be a lawyer.",
+          tr: "Ömer avukat olmak istiyor.",
+        },
+        {
+          en: "The lawyer spoke in court.",
+          tr: "Avukat mahkemede konuştu.",
+        },
+        {
+          en: "Ömer asked his lawyer for advice.",
+          tr: "Ömer avukatından tavsiye istedi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-61",
+      en: "leader",
+      tr: "lider, önder",
+      nounType: "Countable Noun",
+      pronunciation: "liidır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "lider, önder" },
+      ],
+      examples: [
+        {
+          en: "He's the leader of the group.",
+          tr: "Grubun lideri.",
+        },
+        {
+          en: "Nisa's a born leader.",
+          tr: "Nisa doğuştan lider.",
+        },
+        {
+          en: "The leaders met in Paris.",
+          tr: "Liderler Paris'te buluştu.",
+        },
+        {
+          en: "Who's the team leader?",
+          tr: "Ekip lideri kim?",
+        },
+        {
+          en: "He's the leader of the party.",
+          tr: "Partinin **genel başkanı**.",
+        },
+        {
+          en: "Nisa is a natural leader.",
+          tr: "Nisa doğuştan bir lider.",
+        },
+      ],
+    },
+    {
+      id: "12-2-62",
+      en: "leaf",
+      tr: "yaprak",
+      nounType: "Countable Noun",
+      pronunciation: "liif",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yaprak" },
+      ],
+      examples: [
+        {
+          en: "The leaves are green.",
+          tr: "Yapraklar yeşil.",
+        },
+        {
+          en: "Leaves fall in autumn.",
+          tr: "Yapraklar sonbaharda dökülür.",
+        },
+        {
+          en: "There's a leaf on your hair.",
+          tr: "Saçında bir yaprak var.",
+        },
+        {
+          en: "The tree lost its leaves.",
+          tr: "Ağaç yapraklarını döktü.",
+        },
+        {
+          en: "Turn over a new leaf.",
+          tr: "**Sayfa** çevir, yeni bir başlangıç yap.",
+        },
+        {
+          en: "A red leaf fell on Nisa's shoulder.",
+          tr: "Nisa'nın omzuna kırmızı bir yaprak düştü.",
+        },
+      ],
+    },
+    {
+      id: "12-2-63",
+      en: "league",
+      tr: "lig",
+      nounType: "Countable Noun",
+      pronunciation: "liig",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "lig" },
+      ],
+      examples: [
+        {
+          en: "Our team is top of the league.",
+          tr: "Takımımız ligin zirvesinde.",
+        },
+        {
+          en: "They play in the first league.",
+          tr: "Birinci ligde oynuyorlar.",
+        },
+        {
+          en: "He's in a different league.",
+          tr: "O başka bir **seviyede**.",
+        },
+        {
+          en: "Which team won the league?",
+          tr: "Ligi hangi takım kazandı?",
+        },
+        {
+          en: "It's a football league.",
+          tr: "Bir futbol ligi.",
+        },
+        {
+          en: "Ömer's team is at the top of the league.",
+          tr: "Ömer'in takımı ligin zirvesinde.",
+        },
+      ],
+    },
+    {
+      id: "12-2-64",
+      en: "lecture",
+      tr: "ders, konferans",
+      nounType: "Countable Noun",
+      pronunciation: "lekçır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ders, konferans" },
+      ],
+      examples: [
+        {
+          en: "I have a lecture at nine.",
+          tr: "Saat dokuzda dersim var.",
+        },
+        {
+          en: "The lecture was boring.",
+          tr: "Konferans sıkıcıydı.",
+        },
+        {
+          en: "Nisa gave a lecture on history.",
+          tr: "Nisa tarih üzerine bir konferans verdi.",
+        },
+        {
+          en: "Don't give me a lecture!",
+          tr: "Bana **nutuk** çekme!",
+        },
+        {
+          en: "The lecture hall is full.",
+          tr: "Konferans salonu dolu.",
+        },
+        {
+          en: "Nisa took notes during the lecture.",
+          tr: "Nisa ders sırasında not aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-65",
+      en: "length",
+      tr: "uzunluk, süre",
+      nounType: "Countable Noun",
+      pronunciation: "length",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "uzunluk" },
+        { partOfSpeech: "isim", tr: "süre" },
+      ],
+      examples: [
+        {
+          en: "What's the length of the room?",
+          tr: "Odanın uzunluğu ne?",
+        },
+        {
+          en: "The length of the film is two hours.",
+          tr: "Filmin süresi iki saat.",
+        },
+        {
+          en: "The river has a length of 500 km.",
+          tr: "Nehrin uzunluğu 500 km.",
+        },
+        {
+          en: "Nisa swam two lengths of the pool.",
+          tr: "Nisa havuzun **boyunu** iki kez yüzdü.",
+        },
+        {
+          en: "Measure the length.",
+          tr: "Uzunluğu ölç.",
+        },
+        {
+          en: "Ömer swam the whole length of the pool.",
+          tr: "Ömer havuzun bütün uzunluğunu yüzdü.",
+        },
+      ],
+    },
+    {
+      id: "12-2-66",
+      en: "lettuce",
+      tr: "marul",
+      nounType: "Countable Noun",
+      pronunciation: "letis",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "marul" },
+      ],
+      examples: [
+        {
+          en: "Wash the lettuce.",
+          tr: "Marulu yıka.",
+        },
+        {
+          en: "Add some lettuce to the sandwich.",
+          tr: "Sandviçe biraz marul ekle.",
+        },
+        {
+          en: "We grow lettuce in the garden.",
+          tr: "Bahçede marul yetiştiriyoruz.",
+        },
+        {
+          en: "It's a lettuce salad.",
+          tr: "Marul salatası.",
+        },
+        {
+          en: "Rabbits love lettuce.",
+          tr: "Tavşanlar marula bayılır.",
+        },
+        {
+          en: "Nisa washed the lettuce for the salad.",
+          tr: "Nisa salata için marulu yıkadı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-67",
+      en: "lie",
+      tr: "yalan",
+      nounType: "Countable Noun",
+      pronunciation: "lay",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yalan" },
+      ],
+      examples: [
+        {
+          en: "Don't tell lies.",
+          tr: "Yalan söyleme.",
+        },
+        {
+          en: "That's a lie!",
+          tr: "Bu bir yalan!",
+        },
+        {
+          en: "Ömer told me a lie.",
+          tr: "Ömer bana yalan söyledi.",
+        },
+        {
+          en: "It was a white lie.",
+          tr: "Beyaz bir yalandı.",
+        },
+        {
+          en: "I know it's a lie.",
+          tr: "Bunun yalan olduğunu biliyorum.",
+        },
+        {
+          en: "Ömer told a small lie to protect the surprise.",
+          tr: "Ömer sürprizi korumak için küçük bir yalan söyledi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-68",
+      en: "lighter",
+      tr: "çakmak",
+      nounType: "Countable Noun",
+      pronunciation: "laytır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çakmak" },
+      ],
+      examples: [
+        {
+          en: "Do you have a lighter?",
+          tr: "Çakmağın var mı?",
+        },
+        {
+          en: "He lit the candle with a lighter.",
+          tr: "Mumu çakmakla yaktı.",
+        },
+        {
+          en: "I lost my lighter.",
+          tr: "Çakmağımı kaybettim.",
+        },
+        {
+          en: "It's a gas lighter.",
+          tr: "Gazlı bir çakmak.",
+        },
+        {
+          en: "The lighter doesn't work.",
+          tr: "Çakmak çalışmıyor.",
+        },
+        {
+          en: "Ömer lit the candles with a lighter.",
+          tr: "Ömer mumları bir çakmakla yaktı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-69",
+      en: "limit",
+      tr: "sınır, limit",
+      nounType: "Countable Noun",
+      pronunciation: "limit",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sınır, limit" },
+      ],
+      examples: [
+        {
+          en: "The speed limit is 50.",
+          tr: "Hız sınırı 50.",
+        },
+        {
+          en: "There's a limit to my patience.",
+          tr: "Sabrımın bir sınırı var.",
+        },
+        {
+          en: "You can't go over the limit.",
+          tr: "Sınırı aşamazsın.",
+        },
+        {
+          en: "There's no age limit.",
+          tr: "Yaş sınırı yok.",
+        },
+        {
+          en: "I know my limits.",
+          tr: "Sınırlarımı biliyorum.",
+        },
+        {
+          en: "The speed limit here is fifty, Ömer.",
+          tr: "Burada hız sınırı elli, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-2-70",
+      en: "link",
+      tr: "bağlantı, link",
+      nounType: "Countable Noun",
+      pronunciation: "link",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bağlantı, link" },
+      ],
+      examples: [
+        {
+          en: "Click on the link.",
+          tr: "Bağlantıya tıkla.",
+        },
+        {
+          en: "Send me the link.",
+          tr: "Bana bağlantıyı gönder.",
+        },
+        {
+          en: "There's a link between smoking and cancer.",
+          tr: "Sigara ve kanser arasında bir bağlantı var.",
+        },
+        {
+          en: "The link doesn't work.",
+          tr: "Bağlantı çalışmıyor.",
+        },
+        {
+          en: "They have strong links with Europe.",
+          tr: "Avrupa ile güçlü **bağları** var.",
+        },
+        {
+          en: "Nisa sent me a link to the video.",
+          tr: "Nisa bana videonun bağlantısını gönderdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-71",
+      en: "lip",
+      tr: "dudak",
+      nounType: "Countable Noun",
+      pronunciation: "lip",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dudak" },
+      ],
+      examples: [
+        {
+          en: "Nisa has red lips.",
+          tr: "Nisa'nın kırmızı dudakları var.",
+        },
+        {
+          en: "My lips are dry.",
+          tr: "Dudaklarım kuru.",
+        },
+        {
+          en: "Ömer bit his lip.",
+          tr: "Ömer dudağını ısırdı.",
+        },
+        {
+          en: "She put on lipstick.",
+          tr: "**Ruj** sürdü.",
+        },
+        {
+          en: "He kissed her on the lips.",
+          tr: "Onu dudaklarından öptü.",
+        },
+        {
+          en: "Ömer has a cut on his lip.",
+          tr: "Ömer'in dudağında bir kesik var.",
+        },
+      ],
+    },
+    {
+      id: "12-2-72",
+      en: "liquid",
+      tr: "sıvı",
+      nounType: "Countable Noun",
+      pronunciation: "likwid",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sıvı" },
+      ],
+      examples: [
+        {
+          en: "Water is a liquid.",
+          tr: "Su bir sıvıdır.",
+        },
+        {
+          en: "Drink plenty of liquids.",
+          tr: "Bol sıvı tüket.",
+        },
+        {
+          en: "You can't take liquids on the plane.",
+          tr: "Uçağa sıvı götüremezsin.",
+        },
+        {
+          en: "The liquid is very hot.",
+          tr: "Sıvı çok sıcak.",
+        },
+        {
+          en: "It's a cleaning liquid.",
+          tr: "Bir temizlik sıvısı.",
+        },
+        {
+          en: "Nisa poured the hot liquid into a cup.",
+          tr: "Nisa sıcak sıvıyı bir fincana döktü.",
+        },
+      ],
+    },
+    {
+      id: "12-2-73",
+      en: "loan",
+      tr: "kredi, borç",
+      nounType: "Countable Noun",
+      pronunciation: "loun",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kredi, borç" },
+      ],
+      examples: [
+        {
+          en: "I need a loan from the bank.",
+          tr: "Bankadan krediye ihtiyacım var.",
+        },
+        {
+          en: "Ömer paid back the loan.",
+          tr: "Ömer krediyi geri ödedi.",
+        },
+        {
+          en: "We got a loan to buy a house.",
+          tr: "Ev almak için kredi çektik.",
+        },
+        {
+          en: "Can I have the loan of your car?",
+          tr: "Arabanı **ödünç** alabilir miyim?",
+        },
+        {
+          en: "The loan is for five years.",
+          tr: "Kredi beş yıllık.",
+        },
+        {
+          en: "Ömer got a loan to buy a house.",
+          tr: "Ömer ev almak için kredi aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-74",
+      en: "location",
+      tr: "yer, konum",
+      nounType: "Countable Noun",
+      pronunciation: "loukeyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yer, konum" },
+      ],
+      examples: [
+        {
+          en: "The hotel is in a good location.",
+          tr: "Otel iyi bir konumda.",
+        },
+        {
+          en: "What's your location?",
+          tr: "Konumun ne?",
+        },
+        {
+          en: "The film was shot on location.",
+          tr: "Film **mekânda** çekildi.",
+        },
+        {
+          en: "It's a secret location.",
+          tr: "Gizli bir yer.",
+        },
+        {
+          en: "Send me your location.",
+          tr: "Bana konumunu gönder.",
+        },
+        {
+          en: "Nisa's shop is in a perfect location.",
+          tr: "Nisa'nın dükkânı mükemmel bir konumda.",
+        },
+      ],
+    },
+    {
+      id: "12-2-75",
+      en: "lock",
+      tr: "kilit",
+      nounType: "Countable Noun",
+      pronunciation: "lok",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kilit" },
+      ],
+      examples: [
+        {
+          en: "The key is in the lock.",
+          tr: "Anahtar kilitte.",
+        },
+        {
+          en: "Change the locks.",
+          tr: "Kilitleri değiştir.",
+        },
+        {
+          en: "There's no lock on the door.",
+          tr: "Kapıda kilit yok.",
+        },
+        {
+          en: "The lock is broken.",
+          tr: "Kilit bozuk.",
+        },
+        {
+          en: "Ömer put a lock on his bike.",
+          tr: "Ömer bisikletine bir kilit taktı.",
+        },
+        {
+          en: "Ömer changed the lock on the front door.",
+          tr: "Ömer ön kapının kilidini değiştirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-76",
+      en: "logo",
+      tr: "logo",
+      nounType: "Countable Noun",
+      pronunciation: "lougou",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "logo" },
+      ],
+      examples: [
+        {
+          en: "The company changed its logo.",
+          tr: "Şirket logosunu değiştirdi.",
+        },
+        {
+          en: "The logo is on the T-shirt.",
+          tr: "Logo tişörtün üzerinde.",
+        },
+        {
+          en: "I designed a logo.",
+          tr: "Bir logo tasarladım.",
+        },
+        {
+          en: "Do you know this logo?",
+          tr: "Bu logoyu biliyor musun?",
+        },
+        {
+          en: "The logo is very simple.",
+          tr: "Logo çok sade.",
+        },
+        {
+          en: "Nisa designed a new logo for the company.",
+          tr: "Nisa şirket için yeni bir logo tasarladı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-77",
+      en: "look",
+      tr: "bakış, görünüş, moda",
+      nounType: "Countable Noun",
+      pronunciation: "luk",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bakış" },
+        { partOfSpeech: "isim", tr: "görünüş" },
+        { partOfSpeech: "isim", tr: "moda" },
+      ],
+      examples: [
+        {
+          en: "Have a look at this.",
+          tr: "Şuna bir **bak**.",
+        },
+        {
+          en: "Nisa gave me a strange look.",
+          tr: "Nisa bana tuhaf bir bakış attı.",
+        },
+        {
+          en: "I don't like the look of him.",
+          tr: "Görünüşünü beğenmedim.",
+        },
+        {
+          en: "Let me have a look.",
+          tr: "Bir **bakayım**.",
+        },
+        {
+          en: "I love the new look.",
+          tr: "Yeni **görünüme** bayıldım.",
+        },
+        {
+          en: "Take a look at Nisa's new shoes.",
+          tr: "Nisa'nın yeni ayakkabılarına bir **bak**.",
+        },
+      ],
+    },
+    {
+      id: "12-2-78",
+      en: "lottery",
+      tr: "piyango",
+      nounType: "Countable Noun",
+      pronunciation: "lotıri",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "piyango" },
+      ],
+      examples: [
+        {
+          en: "Ömer won the lottery.",
+          tr: "Ömer piyangoyu kazandı.",
+        },
+        {
+          en: "I bought a lottery ticket.",
+          tr: "Bir piyango bileti aldım.",
+        },
+        {
+          en: "Nisa plays the lottery every week.",
+          tr: "Nisa her hafta piyango oynuyor.",
+        },
+        {
+          en: "Life is a lottery.",
+          tr: "Hayat bir **şans oyunu**.",
+        },
+        {
+          en: "The lottery prize is huge.",
+          tr: "Piyango ikramiyesi çok büyük.",
+        },
+        {
+          en: "Ömer has never won the lottery.",
+          tr: "Ömer piyangoyu hiç kazanmadı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-79",
+      en: "lover",
+      tr: "sevgili, hayran",
+      nounType: "Countable Noun",
+      pronunciation: "lavır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sevgili" },
+        { partOfSpeech: "isim", tr: "hayran" },
+      ],
+      examples: [
+        {
+          en: "They're lovers.",
+          tr: "Sevgililer.",
+        },
+        {
+          en: "Nisa's a music lover.",
+          tr: "Nisa müzik **sever**.",
+        },
+        {
+          en: "He's a cat lover.",
+          tr: "Kedi **sever**.",
+        },
+        {
+          en: "The two lovers met in Paris.",
+          tr: "İki sevgili Paris'te buluştu.",
+        },
+        {
+          en: "It's a book for nature lovers.",
+          tr: "Doğa **severler** için bir kitap.",
+        },
+        {
+          en: "Nisa is a great lover of classical music.",
+          tr: "Nisa büyük bir klasik müzik hayranı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-80",
+      en: "ma'am",
+      tr: "hanımefendi",
+      nounType: "Countable Noun",
+      pronunciation: "mem",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hanımefendi" },
+      ],
+      examples: [
+        {
+          en: "Yes, ma'am.",
+          tr: "Evet, hanımefendi.",
+        },
+        {
+          en: "Can I help you, ma'am?",
+          tr: "Size yardımcı olabilir miyim hanımefendi?",
+        },
+        {
+          en: "Thank you, ma'am.",
+          tr: "Teşekkürler, hanımefendi.",
+        },
+        {
+          en: "Excuse me, ma'am.",
+          tr: "Affedersiniz, hanımefendi.",
+        },
+        {
+          en: "Good morning, ma'am.",
+          tr: "Günaydın, hanımefendi.",
+        },
+        {
+          en: "\"Can I help you, ma'am?\" the waiter asked.",
+          tr: "Garson \"Yardımcı olabilir miyim, hanımefendi?\" diye sordu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-81",
+      en: "madam",
+      tr: "hanımefendi",
+      nounType: "Countable Noun",
+      pronunciation: "medım",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hanımefendi" },
+      ],
+      examples: [
+        {
+          en: "Can I help you, madam?",
+          tr: "Size yardımcı olabilir miyim, hanımefendi?",
+        },
+        {
+          en: "Dear Sir or Madam,",
+          tr: "Sayın Yetkili,",
+        },
+        {
+          en: "This way, madam.",
+          tr: "Bu taraftan, hanımefendi.",
+        },
+        {
+          en: "Thank you, madam.",
+          tr: "Teşekkürler, hanımefendi.",
+        },
+        {
+          en: "Excuse me, madam.",
+          tr: "Affedersiniz, hanımefendi.",
+        },
+        {
+          en: "\"Your table is ready, madam,\" said the waiter.",
+          tr: "Garson \"Masanız hazır, hanımefendi\" dedi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-82",
+      en: "mall",
+      tr: "alışveriş merkezi",
+      nounType: "Countable Noun",
+      pronunciation: "mool",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "alışveriş merkezi" },
+      ],
+      examples: [
+        {
+          en: "Let's go to the mall.",
+          tr: "**AVM'ye** gidelim.",
+        },
+        {
+          en: "The mall has many shops.",
+          tr: "**AVM'de** birçok dükkân var.",
+        },
+        {
+          en: "We met at the mall.",
+          tr: "**AVM'de** buluştuk.",
+        },
+        {
+          en: "The mall is open until ten.",
+          tr: "**AVM** ona kadar açık.",
+        },
+        {
+          en: "It's a big shopping mall.",
+          tr: "Büyük bir alışveriş merkezi.",
+        },
+        {
+          en: "Nisa met Ömer at the mall.",
+          tr: "Nisa, Ömer'le alışveriş merkezinde buluştu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-83",
+      en: "marriage",
+      tr: "evlilik",
+      nounType: "Countable Noun",
+      pronunciation: "meric",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "evlilik" },
+      ],
+      examples: [
+        {
+          en: "They had a happy marriage.",
+          tr: "Mutlu bir evlilikleri vardı.",
+        },
+        {
+          en: "Their marriage lasted 50 years.",
+          tr: "Evlilikleri 50 yıl sürdü.",
+        },
+        {
+          en: "Nisa has two children from her first marriage.",
+          tr: "Nisa'nın ilk evliliğinden iki çocuğu var.",
+        },
+        {
+          en: "Marriage is a big step.",
+          tr: "Evlilik büyük bir adım.",
+        },
+        {
+          en: "The marriage ended in divorce.",
+          tr: "Evlilik boşanmayla sonuçlandı.",
+        },
+        {
+          en: "Ömer's parents have a happy marriage.",
+          tr: "Ömer'in anne babasının mutlu bir evliliği var.",
+        },
+      ],
+    },
+    {
+      id: "12-2-84",
+      en: "material",
+      tr: "malzeme, kumaş, materyal",
+      nounType: "Countable Noun",
+      pronunciation: "mıtiıriıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "malzeme" },
+        { partOfSpeech: "isim", tr: "kumaş" },
+        { partOfSpeech: "isim", tr: "materyal" },
+      ],
+      examples: [
+        {
+          en: "What material is it made of?",
+          tr: "Hangi malzemeden yapılmış?",
+        },
+        {
+          en: "Nisa bought some material for a dress.",
+          tr: "Nisa bir elbise için kumaş aldı.",
+        },
+        {
+          en: "We need teaching materials.",
+          tr: "Öğretim materyallerine ihtiyacımız var.",
+        },
+        {
+          en: "It's a strong material.",
+          tr: "Dayanıklı bir malzeme.",
+        },
+        {
+          en: "Building materials are expensive.",
+          tr: "İnşaat malzemeleri pahalı.",
+        },
+        {
+          en: "Nisa chose a soft material for the curtains.",
+          tr: "Nisa perdeler için yumuşak bir kumaş seçti.",
+        },
+      ],
+    },
+    {
+      id: "12-2-85",
+      en: "maximum",
+      tr: "azami, maksimum",
+      nounType: "Countable Noun",
+      pronunciation: "meksimım",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "azami, maksimum" },
+      ],
+      examples: [
+        {
+          en: "The maximum is 50 people.",
+          tr: "Azami 50 kişi.",
+        },
+        {
+          en: "Turn it up to the maximum.",
+          tr: "**Sonuna kadar** aç.",
+        },
+        {
+          en: "It costs a maximum of $100.",
+          tr: "**En fazla** 100 dolar tutuyor.",
+        },
+        {
+          en: "We worked to the maximum.",
+          tr: "**Elimizden geleni** yaptık.",
+        },
+        {
+          en: "What's the maximum speed?",
+          tr: "Azami hız ne?",
+        },
+        {
+          en: "Thirty students is the maximum for this class.",
+          tr: "Bu sınıf için azami sayı otuz öğrenci.",
+        },
+      ],
+    },
+    {
+      id: "12-2-86",
+      en: "meaning",
+      tr: "anlam",
+      nounType: "Countable Noun",
+      pronunciation: "miining",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "anlam" },
+      ],
+      examples: [
+        {
+          en: "What's the meaning of this word?",
+          tr: "Bu kelimenin anlamı ne?",
+        },
+        {
+          en: "The word has two meanings.",
+          tr: "Kelimenin iki anlamı var.",
+        },
+        {
+          en: "Life has no meaning without love.",
+          tr: "Sevgisiz hayatın anlamı yok.",
+        },
+        {
+          en: "I don't understand the meaning.",
+          tr: "Anlamını anlamıyorum.",
+        },
+        {
+          en: "Look up the meaning in a dictionary.",
+          tr: "Anlamını sözlükte ara.",
+        },
+        {
+          en: "Ömer looked up the meaning of the word.",
+          tr: "Ömer kelimenin anlamına baktı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-87",
+      en: "mess",
+      tr: "dağınıklık, karmaşa",
+      nounType: "Countable Noun",
+      pronunciation: "mes",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dağınıklık, karmaşa" },
+      ],
+      examples: [
+        {
+          en: "Your room is a mess!",
+          tr: "Odan **darmadağınık**!",
+        },
+        {
+          en: "Sorry about the mess.",
+          tr: "Dağınıklık için özür dilerim.",
+        },
+        {
+          en: "Clean up this mess.",
+          tr: "Bu dağınıklığı topla.",
+        },
+        {
+          en: "My life is a mess.",
+          tr: "Hayatım **karmakarışık**.",
+        },
+        {
+          en: "The kids made a mess.",
+          tr: "Çocuklar ortalığı **dağıttı**.",
+        },
+        {
+          en: "Nisa cleaned up the mess in the kitchen.",
+          tr: "Nisa mutfaktaki dağınıklığı topladı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-88",
+      en: "message board",
+      tr: "ilan panosu, mesaj panosu",
+      nounType: "Countable Noun",
+      pronunciation: "mesic boord",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ilan panosu, mesaj panosu" },
+      ],
+      examples: [
+        {
+          en: "I posted a question on the message board.",
+          tr: "Mesaj panosuna bir soru yazdım.",
+        },
+        {
+          en: "Read the message board.",
+          tr: "Mesaj panosunu oku.",
+        },
+        {
+          en: "The message board is online.",
+          tr: "Mesaj panosu çevrimiçi.",
+        },
+        {
+          en: "There are many messages on the board.",
+          tr: "**Panoda** çok mesaj var.",
+        },
+        {
+          en: "She runs a message board.",
+          tr: "Bir mesaj panosu yönetiyor.",
+        },
+        {
+          en: "Ömer posted a question on the message board.",
+          tr: "Ömer mesaj panosuna bir soru yazdı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-89",
+      en: "metal",
+      tr: "metal",
+      nounType: "Countable Noun",
+      pronunciation: "metıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "metal" },
+      ],
+      examples: [
+        {
+          en: "The box is made of metal.",
+          tr: "Kutu metalden yapılmış.",
+        },
+        {
+          en: "Gold is a metal.",
+          tr: "Altın bir metaldir.",
+        },
+        {
+          en: "It's a metal door.",
+          tr: "Metal bir kapı.",
+        },
+        {
+          en: "Metal gets hot in the sun.",
+          tr: "Metal güneşte ısınır.",
+        },
+        {
+          en: "Ömer listens to heavy metal.",
+          tr: "Ömer heavy metal dinliyor.",
+        },
+        {
+          en: "Ömer's old toys are made of metal.",
+          tr: "Ömer'in eski oyuncakları metalden yapılmış.",
+        },
+      ],
+    },
+    {
+      id: "12-2-90",
+      en: "method",
+      tr: "yöntem",
+      nounType: "Countable Noun",
+      pronunciation: "methıd",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yöntem" },
+      ],
+      examples: [
+        {
+          en: "What method do you use?",
+          tr: "Hangi yöntemi kullanıyorsun?",
+        },
+        {
+          en: "It's a new teaching method.",
+          tr: "Yeni bir öğretim yöntemi.",
+        },
+        {
+          en: "This method works well.",
+          tr: "Bu yöntem iyi işliyor.",
+        },
+        {
+          en: "We tried a different method.",
+          tr: "Farklı bir yöntem denedik.",
+        },
+        {
+          en: "Payment methods: cash or card.",
+          tr: "Ödeme yöntemleri: nakit veya kart.",
+        },
+        {
+          en: "Nisa uses a new teaching method.",
+          tr: "Nisa yeni bir öğretim yöntemi kullanıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-91",
+      en: "mile",
+      tr: "mil",
+      nounType: "Countable Noun",
+      pronunciation: "mayl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "mil" },
+      ],
+      examples: [
+        {
+          en: "It's two miles from here.",
+          tr: "Buradan iki mil uzakta.",
+        },
+        {
+          en: "We walked ten miles.",
+          tr: "On mil yürüdük.",
+        },
+        {
+          en: "The speed limit is 30 miles an hour.",
+          tr: "Hız sınırı saatte 30 mil.",
+        },
+        {
+          en: "Nisa lives miles away.",
+          tr: "Nisa çok **uzakta** yaşıyor.",
+        },
+        {
+          en: "A mile is about 1.6 kilometers.",
+          tr: "Bir mil yaklaşık 1,6 kilometredir.",
+        },
+        {
+          en: "Ömer ran the last mile in seven minutes.",
+          tr: "Ömer son mili yedi dakikada koştu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-92",
+      en: "millimeter",
+      tr: "milimetre",
+      nounType: "Countable Noun",
+      pronunciation: "milimiitır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "milimetre" },
+      ],
+      examples: [
+        {
+          en: "It's five millimeters thick.",
+          tr: "Beş milimetre kalınlığında.",
+        },
+        {
+          en: "The rain was ten millimeters.",
+          tr: "Yağış on milimetreydi.",
+        },
+        {
+          en: "A centimeter is ten millimeters.",
+          tr: "Bir santimetre on milimetredir.",
+        },
+        {
+          en: "Measure it in millimeters.",
+          tr: "Milimetre olarak ölç.",
+        },
+        {
+          en: "It moved a few millimeters.",
+          tr: "Birkaç milimetre kıpırdadı.",
+        },
+        {
+          en: "The screw is one millimeter too long.",
+          tr: "Vida bir milimetre fazla uzun.",
+        },
+      ],
+    },
+    {
+      id: "12-2-93",
+      en: "mind",
+      tr: "akıl, zihin",
+      nounType: "Countable Noun",
+      pronunciation: "maynd",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "akıl, zihin" },
+      ],
+      examples: [
+        {
+          en: "Nisa has a sharp mind.",
+          tr: "Nisa'nın keskin bir **zekâsı** var.",
+        },
+        {
+          en: "I changed my mind.",
+          tr: "**Fikrimi** değiştirdim.",
+        },
+        {
+          en: "What's on your mind?",
+          tr: "Aklından ne geçiyor?",
+        },
+        {
+          en: "Keep it in mind.",
+          tr: "Bunu aklında tut.",
+        },
+        {
+          en: "Ömer's out of his mind.",
+          tr: "Ömer aklını kaçırmış.",
+        },
+        {
+          en: "Many questions came to Ömer's mind.",
+          tr: "Ömer'in aklına birçok soru geldi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-94",
+      en: "minimum",
+      tr: "asgari, minimum",
+      nounType: "Countable Noun",
+      pronunciation: "minimım",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "asgari, minimum" },
+      ],
+      examples: [
+        {
+          en: "The minimum is 18 years.",
+          tr: "Asgari yaş 18.",
+        },
+        {
+          en: "Keep the noise to a minimum.",
+          tr: "Gürültüyü **en aza** indir.",
+        },
+        {
+          en: "You need a minimum of 50 points.",
+          tr: "**En az** 50 puana ihtiyacın var.",
+        },
+        {
+          en: "It costs a minimum of $10.",
+          tr: "**En az** 10 dolar tutuyor.",
+        },
+        {
+          en: "We did the minimum.",
+          tr: "Asgari olanı yaptık.",
+        },
+        {
+          en: "Ömer sleeps a minimum of seven hours.",
+          tr: "Ömer asgari yedi saat uyur.",
+        },
+      ],
+    },
+    {
+      id: "12-2-95",
+      en: "mix",
+      tr: "karışım",
+      nounType: "Countable Noun",
+      pronunciation: "miks",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "karışım" },
+      ],
+      examples: [
+        {
+          en: "It's a mix of old and new.",
+          tr: "Eski ve yeninin karışımı.",
+        },
+        {
+          en: "Buy a cake mix.",
+          tr: "Hazır kek karışımı al.",
+        },
+        {
+          en: "There's a good mix of people.",
+          tr: "İyi bir insan karışımı var.",
+        },
+        {
+          en: "It's a mix of styles.",
+          tr: "Tarzların bir karışımı.",
+        },
+        {
+          en: "The class is a good mix.",
+          tr: "Sınıf iyi bir karışım.",
+        },
+        {
+          en: "Nisa's garden is a mix of flowers and vegetables.",
+          tr: "Nisa'nın bahçesi çiçek ve sebzelerin karışımı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-96",
+      en: "modal (verb)",
+      tr: "kip fiili",
+      nounType: "Countable Noun",
+      pronunciation: "moudıl vörb",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kip fiili" },
+      ],
+      examples: [
+        {
+          en: "\"Can\" is a modal verb.",
+          tr: "\"Can\" bir kip fiilidir.",
+        },
+        {
+          en: "Modal verbs don't change.",
+          tr: "**Kip fiilleri** değişmez.",
+        },
+        {
+          en: "Use a modal verb here.",
+          tr: "Burada bir kip fiili kullan.",
+        },
+        {
+          en: "\"Must\" and \"should\" are modals.",
+          tr: "\"Must\" ve \"should\" **kip fiilleridir**.",
+        },
+        {
+          en: "Learn the modal verbs.",
+          tr: "**Kip fiillerini** öğren.",
+        },
+        {
+          en: "\"Can\" and \"must\" are modal verbs.",
+          tr: "\"Can\" ve \"must\" **kip fiilleridir**.",
+        },
+      ],
+    },
+    {
+      id: "12-2-97",
+      en: "monster",
+      tr: "canavar",
+      nounType: "Countable Noun",
+      pronunciation: "monstır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "canavar" },
+      ],
+      examples: [
+        {
+          en: "The children are afraid of monsters.",
+          tr: "Çocuklar canavarlardan korkuyor.",
+        },
+        {
+          en: "It's a film about a sea monster.",
+          tr: "Bir deniz canavarı hakkında bir film.",
+        },
+        {
+          en: "Ömer's a monster!",
+          tr: "Ömer bir canavar!",
+        },
+        {
+          en: "The monster lived in a cave.",
+          tr: "Canavar bir mağarada yaşıyordu.",
+        },
+        {
+          en: "There's no monster under your bed.",
+          tr: "Yatağının altında canavar yok.",
+        },
+        {
+          en: "Nisa's son thinks there is a monster under his bed.",
+          tr: "Nisa'nın oğlu yatağının altında bir canavar olduğunu sanıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-98",
+      en: "monument",
+      tr: "anıt",
+      nounType: "Countable Noun",
+      pronunciation: "monyumınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "anıt" },
+      ],
+      examples: [
+        {
+          en: "We visited an old monument.",
+          tr: "Eski bir anıtı ziyaret ettik.",
+        },
+        {
+          en: "There's a monument in the square.",
+          tr: "Meydanda bir anıt var.",
+        },
+        {
+          en: "It's a monument to the soldiers.",
+          tr: "Askerler için bir anıt.",
+        },
+        {
+          en: "The monument is very famous.",
+          tr: "Anıt çok ünlü.",
+        },
+        {
+          en: "They built a monument.",
+          tr: "Bir anıt diktiler.",
+        },
+        {
+          en: "There is a stone monument in the square.",
+          tr: "Meydanda taş bir anıt var.",
+        },
+      ],
+    },
+    {
+      id: "12-2-99",
+      en: "mood",
+      tr: "ruh hali, keyif",
+      nounType: "Countable Noun",
+      pronunciation: "muud",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ruh hali, keyif" },
+      ],
+      examples: [
+        {
+          en: "She's in a good mood.",
+          tr: "Keyfi yerinde.",
+        },
+        {
+          en: "I'm in a bad mood.",
+          tr: "Keyfim yok.",
+        },
+        {
+          en: "I'm not in the mood for a party.",
+          tr: "Parti **havasında** değilim.",
+        },
+        {
+          en: "His mood changes quickly.",
+          tr: "Ruh hali çabuk değişiyor.",
+        },
+        {
+          en: "The music put me in a good mood.",
+          tr: "Müzik keyfimi yerine getirdi.",
+        },
+        {
+          en: "Ömer is in a good mood today.",
+          tr: "Ömer bugün keyifli bir ruh hâlinde.",
+        },
+      ],
+    },
+    {
+      id: "12-2-100",
+      en: "mosquito",
+      tr: "sivrisinek",
+      nounType: "Countable Noun",
+      pronunciation: "mıskiitou",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sivrisinek" },
+      ],
+      examples: [
+        {
+          en: "I was bitten by a mosquito.",
+          tr: "Beni sivrisinek ısırdı.",
+        },
+        {
+          en: "There are many mosquitoes here.",
+          tr: "Burada çok sivrisinek var.",
+        },
+        {
+          en: "Mosquitoes carry diseases.",
+          tr: "Sivrisinekler hastalık taşır.",
+        },
+        {
+          en: "Close the window, there are mosquitoes.",
+          tr: "Pencereyi kapat, sivrisinekler var.",
+        },
+        {
+          en: "I hate mosquitoes.",
+          tr: "Sivrisineklerden nefret ederim.",
+        },
+        {
+          en: "A mosquito kept Nisa awake all night.",
+          tr: "Bir sivrisinek Nisa'yı bütün gece uyutmadı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-101",
+      en: "murder",
+      tr: "cinayet",
+      nounType: "Countable Noun",
+      pronunciation: "mördır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "cinayet" },
+      ],
+      examples: [
+        {
+          en: "There was a murder in the town.",
+          tr: "Kasabada bir cinayet işlendi.",
+        },
+        {
+          en: "He was arrested for murder.",
+          tr: "Cinayetten tutuklandı.",
+        },
+        {
+          en: "The police are investigating the murder.",
+          tr: "Polis cinayeti soruşturuyor.",
+        },
+        {
+          en: "It's a murder mystery.",
+          tr: "Bir cinayet gizemi.",
+        },
+        {
+          en: "She was found guilty of murder.",
+          tr: "Cinayetten suçlu bulundu.",
+        },
+        {
+          en: "The police are trying to solve the murder.",
+          tr: "Polis cinayeti çözmeye çalışıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-102",
+      en: "murderer",
+      tr: "katil",
+      nounType: "Countable Noun",
+      pronunciation: "mördırır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "katil" },
+      ],
+      examples: [
+        {
+          en: "The murderer was caught.",
+          tr: "Katil yakalandı.",
+        },
+        {
+          en: "He's a murderer.",
+          tr: "O bir katil.",
+        },
+        {
+          en: "The police are looking for the murderer.",
+          tr: "Polis katili arıyor.",
+        },
+        {
+          en: "The murderer went to prison.",
+          tr: "Katil hapse girdi.",
+        },
+        {
+          en: "Who is the murderer?",
+          tr: "Katil kim?",
+        },
+        {
+          en: "In the novel, the murderer is the gardener.",
+          tr: "Romanda katil bahçıvandır.",
+        },
+      ],
+    },
+    {
+      id: "12-2-103",
+      en: "musician",
+      tr: "müzisyen",
+      nounType: "Countable Noun",
+      pronunciation: "myuuzişın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "müzisyen" },
+      ],
+      examples: [
+        {
+          en: "He's a talented musician.",
+          tr: "Yetenekli bir müzisyen.",
+        },
+        {
+          en: "Nisa wants to be a musician.",
+          tr: "Nisa müzisyen olmak istiyor.",
+        },
+        {
+          en: "The musicians played all night.",
+          tr: "Müzisyenler bütün gece çaldı.",
+        },
+        {
+          en: "He's a famous musician.",
+          tr: "Ünlü bir müzisyen.",
+        },
+        {
+          en: "There are musicians in the street.",
+          tr: "Sokakta müzisyenler var.",
+        },
+        {
+          en: "Nisa's brother is a street musician.",
+          tr: "Nisa'nın erkek kardeşi sokak müzisyeni.",
+        },
+      ],
+    },
+    {
+      id: "12-2-104",
+      en: "mustache",
+      tr: "bıyık",
+      nounType: "Countable Noun",
+      pronunciation: "mıstaaş",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bıyık" },
+      ],
+      examples: [
+        {
+          en: "Ömer has a mustache.",
+          tr: "Ömer'in bıyığı var.",
+        },
+        {
+          en: "Ömer shaved off his mustache.",
+          tr: "Ömer bıyığını kesti.",
+        },
+        {
+          en: "My father has a big mustache.",
+          tr: "Babamın büyük bir bıyığı var.",
+        },
+        {
+          en: "A man with a mustache.",
+          tr: "Bıyıklı bir adam.",
+        },
+        {
+          en: "Ömer grew a mustache.",
+          tr: "Ömer bıyık bıraktı.",
+        },
+        {
+          en: "Ömer grew a mustache during the holiday.",
+          tr: "Ömer tatilde bıyık bıraktı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-105",
+      en: "mystery",
+      tr: "gizem",
+      nounType: "Countable Noun",
+      pronunciation: "mistıri",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gizem" },
+      ],
+      examples: [
+        {
+          en: "It's a mystery to me.",
+          tr: "Benim için bir **muamma**.",
+        },
+        {
+          en: "She loves mystery novels.",
+          tr: "Gizem romanlarına bayılıyor.",
+        },
+        {
+          en: "The police solved the mystery.",
+          tr: "Polis gizemi çözdü.",
+        },
+        {
+          en: "It's still a mystery.",
+          tr: "Hâlâ bir **sır**.",
+        },
+        {
+          en: "There's a mystery about him.",
+          tr: "Onda gizemli bir hava var.",
+        },
+        {
+          en: "How the cat got out is a mystery to Nisa.",
+          tr: "Kedinin nasıl çıktığı Nisa için bir gizem.",
+        },
+      ],
+    },
+    {
+      id: "12-2-106",
+      en: "neighborhood",
+      tr: "mahalle, semt",
+      nounType: "Countable Noun",
+      pronunciation: "neybırhud",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "mahalle, semt" },
+      ],
+      examples: [
+        {
+          en: "We live in a quiet neighborhood.",
+          tr: "Sakin bir mahallede yaşıyoruz.",
+        },
+        {
+          en: "Is there a bank in the neighborhood?",
+          tr: "Mahallede banka var mı?",
+        },
+        {
+          en: "It's a nice neighborhood.",
+          tr: "Güzel bir semt.",
+        },
+        {
+          en: "The whole neighborhood came.",
+          tr: "Bütün mahalle geldi.",
+        },
+        {
+          en: "She grew up in this neighborhood.",
+          tr: "Bu mahallede büyüdü.",
+        },
+        {
+          en: "Ömer knows everyone in the neighborhood.",
+          tr: "Ömer mahalledeki herkesi tanır.",
+        },
+      ],
+    },
+    {
+      id: "12-2-107",
+      en: "nephew",
+      tr: "erkek yeğen",
+      nounType: "Countable Noun",
+      pronunciation: "nefyuu",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "erkek yeğen" },
+      ],
+      examples: [
+        {
+          en: "My nephew is ten.",
+          tr: "Erkek yeğenim on yaşında.",
+        },
+        {
+          en: "I bought a gift for my nephew.",
+          tr: "**Yeğenime** bir hediye aldım.",
+        },
+        {
+          en: "Nisa has two nephews.",
+          tr: "Nisa'nın iki erkek yeğeni var.",
+        },
+        {
+          en: "My nephew lives in London.",
+          tr: "**Yeğenim** Londra'da yaşıyor.",
+        },
+        {
+          en: "He's my sister's son, my nephew.",
+          tr: "Kız kardeşimin oğlu, **yeğenim**.",
+        },
+        {
+          en: "Nisa taught her nephew to swim.",
+          tr: "Nisa erkek yeğenine yüzmeyi öğretti.",
+        },
+      ],
+    },
+    {
+      id: "12-2-108",
+      en: "net",
+      tr: "ağ, file, internet",
+      nounType: "Countable Noun",
+      pronunciation: "net",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ağ, file" },
+        { partOfSpeech: "isim", tr: "internet" },
+      ],
+      examples: [
+        {
+          en: "The fisherman threw his net.",
+          tr: "Balıkçı ağını attı.",
+        },
+        {
+          en: "The ball hit the net.",
+          tr: "Top fileye çarptı.",
+        },
+        {
+          en: "I found it on the net.",
+          tr: "İnternette buldum.",
+        },
+        {
+          en: "There's a net over the bed.",
+          tr: "Yatağın üzerinde bir **cibinlik** var.",
+        },
+        {
+          en: "The goal net is torn.",
+          tr: "Kale filesi yırtık.",
+        },
+        {
+          en: "The ball hit the net and fell.",
+          tr: "Top fileye çarpıp düştü.",
+        },
+      ],
+    },
+    {
+      id: "12-2-109",
+      en: "nickname",
+      tr: "takma ad, lakap",
+      nounType: "Countable Noun",
+      pronunciation: "nikneym",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "takma ad, lakap" },
+      ],
+      examples: [
+        {
+          en: "What's your nickname?",
+          tr: "Lakabın ne?",
+        },
+        {
+          en: "His nickname is \"Speedy\".",
+          tr: "Lakabı \"Hızlı\".",
+        },
+        {
+          en: "She got the nickname at school.",
+          tr: "Bu lakabı okulda aldı.",
+        },
+        {
+          en: "Everyone calls him by his nickname.",
+          tr: "Herkes ona lakabıyla seslenir.",
+        },
+        {
+          en: "I don't like my nickname.",
+          tr: "Lakabımı sevmiyorum.",
+        },
+        {
+          en: "Ömer's nickname at school was \"Professor\".",
+          tr: "Ömer'in okuldaki takma adı \"Profesör\"dü.",
+        },
+      ],
+    },
+    {
+      id: "12-2-110",
+      en: "niece",
+      tr: "kız yeğen",
+      nounType: "Countable Noun",
+      pronunciation: "niis",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kız yeğen" },
+      ],
+      examples: [
+        {
+          en: "My niece is a student.",
+          tr: "Kız yeğenim öğrenci.",
+        },
+        {
+          en: "I bought a doll for my niece.",
+          tr: "Kız yeğenime bir bebek aldım.",
+        },
+        {
+          en: "Nisa has three nieces.",
+          tr: "Nisa'nın üç kız yeğeni var.",
+        },
+        {
+          en: "My niece is getting married.",
+          tr: "Kız yeğenim evleniyor.",
+        },
+        {
+          en: "He's visiting his niece.",
+          tr: "Kız yeğenini ziyaret ediyor.",
+        },
+        {
+          en: "Ömer's niece is learning to read.",
+          tr: "Ömer'in kız yeğeni okumayı öğreniyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-111",
+      en: "nightclub",
+      tr: "gece kulübü",
+      nounType: "Countable Noun",
+      pronunciation: "naytklab",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gece kulübü" },
+      ],
+      examples: [
+        {
+          en: "Let's go to a nightclub.",
+          tr: "Bir gece kulübüne gidelim.",
+        },
+        {
+          en: "Nisa works in a nightclub.",
+          tr: "Nisa bir gece kulübünde çalışıyor.",
+        },
+        {
+          en: "The nightclub opens at eleven.",
+          tr: "Gece kulübü on birde açılıyor.",
+        },
+        {
+          en: "There are many nightclubs in the city.",
+          tr: "Şehirde birçok gece kulübü var.",
+        },
+        {
+          en: "We danced at the nightclub.",
+          tr: "Gece kulübünde dans ettik.",
+        },
+        {
+          en: "There is a noisy nightclub near Nisa's flat.",
+          tr: "Nisa'nın dairesinin yakınında gürültülü bir gece kulübü var.",
+        },
+      ],
+    },
+    {
+      id: "12-2-112",
+      en: "nightmare",
+      tr: "kâbus",
+      nounType: "Countable Noun",
+      pronunciation: "naytmeır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kâbus" },
+      ],
+      examples: [
+        {
+          en: "I had a nightmare.",
+          tr: "Kâbus gördüm.",
+        },
+        {
+          en: "The trip was a nightmare.",
+          tr: "Yolculuk kâbus gibiydi.",
+        },
+        {
+          en: "Nisa wakes up with nightmares.",
+          tr: "Nisa kâbuslarla uyanıyor.",
+        },
+        {
+          en: "It was a nightmare!",
+          tr: "Tam bir kâbustu!",
+        },
+        {
+          en: "The traffic is a nightmare.",
+          tr: "Trafik bir kâbus.",
+        },
+        {
+          en: "Ömer woke up from a nightmare.",
+          tr: "Ömer bir kâbustan uyandı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-113",
+      en: "novel",
+      tr: "roman",
+      nounType: "Countable Noun",
+      pronunciation: "novıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "roman" },
+      ],
+      examples: [
+        {
+          en: "I'm reading a novel.",
+          tr: "Bir roman okuyorum.",
+        },
+        {
+          en: "Nisa wrote her first novel.",
+          tr: "Nisa ilk romanını yazdı.",
+        },
+        {
+          en: "It's a famous novel.",
+          tr: "Ünlü bir roman.",
+        },
+        {
+          en: "The novel is very long.",
+          tr: "Roman çok uzun.",
+        },
+        {
+          en: "He loves crime novels.",
+          tr: "Polisiye romanlara bayılıyor.",
+        },
+        {
+          en: "Nisa is writing her first novel.",
+          tr: "Nisa ilk romanını yazıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-114",
+      en: "object",
+      tr: "nesne, cisim",
+      nounType: "Countable Noun",
+      pronunciation: "obcikt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "nesne, cisim" },
+      ],
+      examples: [
+        {
+          en: "What's that object?",
+          tr: "O nesne ne?",
+        },
+        {
+          en: "Find the object of the sentence.",
+          tr: "Cümlenin nesnesini bul.",
+        },
+        {
+          en: "There's a strange object in the sky.",
+          tr: "Gökyüzünde tuhaf bir cisim var.",
+        },
+        {
+          en: "It's a small metal object.",
+          tr: "Küçük metal bir nesne.",
+        },
+        {
+          en: "The object of the game is to win.",
+          tr: "Oyunun **amacı** kazanmak.",
+        },
+        {
+          en: "Ömer saw a strange object in the sky.",
+          tr: "Ömer gökyüzünde tuhaf bir cisim gördü.",
+        },
+      ],
+    },
+    {
+      id: "12-2-115",
+      en: "occasion",
+      tr: "durum, fırsat, özel gün",
+      nounType: "Countable Noun",
+      pronunciation: "ıkeyjın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "durum, fırsat" },
+        { partOfSpeech: "isim", tr: "özel gün" },
+      ],
+      examples: [
+        {
+          en: "It's a special occasion.",
+          tr: "Özel bir gün.",
+        },
+        {
+          en: "I've met him on several occasions.",
+          tr: "Onunla birkaç **kez** karşılaştım.",
+        },
+        {
+          en: "We dress up for special occasions.",
+          tr: "Özel günlerde şık giyiniriz.",
+        },
+        {
+          en: "It was a happy occasion.",
+          tr: "Mutlu bir **gündü**.",
+        },
+        {
+          en: "What's the occasion?",
+          tr: "Hayırdır, ne **kutluyoruz**?",
+        },
+        {
+          en: "Nisa keeps this dress for special occasions.",
+          tr: "Nisa bu elbiseyi özel günler için saklıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-116",
+      en: "offense",
+      tr: "suç, kırgınlık",
+      nounType: "Countable Noun",
+      pronunciation: "ıfens",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "suç" },
+        { partOfSpeech: "isim", tr: "kırgınlık" },
+      ],
+      examples: [
+        {
+          en: "It's a criminal offense.",
+          tr: "Bu bir suç.",
+        },
+        {
+          en: "Ömer committed a serious offense.",
+          tr: "Ömer ciddi bir suç işledi.",
+        },
+        {
+          en: "No offense, but I don't like it.",
+          tr: "**Alınma** ama beğenmedim.",
+        },
+        {
+          en: "She took offense at his words.",
+          tr: "Sözlerine **alındı**.",
+        },
+        {
+          en: "It's his first offense.",
+          tr: "İlk suçu.",
+        },
+        {
+          en: "Driving without a licence is a serious offense.",
+          tr: "Ehliyetsiz araç kullanmak ciddi bir suçtur.",
+        },
+      ],
+    },
+    {
+      id: "12-2-117",
+      en: "officer",
+      tr: "memur, subay, polis",
+      nounType: "Countable Noun",
+      pronunciation: "ofisır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "memur" },
+        { partOfSpeech: "isim", tr: "subay" },
+        { partOfSpeech: "isim", tr: "polis" },
+      ],
+      examples: [
+        {
+          en: "The police officer helped me.",
+          tr: "Polis memuru bana yardım etti.",
+        },
+        {
+          en: "He's an officer in the army.",
+          tr: "Orduda subay.",
+        },
+        {
+          en: "She's a customs officer.",
+          tr: "Gümrük memuru.",
+        },
+        {
+          en: "The officer asked for my passport.",
+          tr: "Memur pasaportumu istedi.",
+        },
+        {
+          en: "He's a senior officer.",
+          tr: "Kıdemli bir subay.",
+        },
+        {
+          en: "The officer checked Ömer's passport.",
+          tr: "Memur Ömer'in pasaportunu kontrol etti.",
+        },
+      ],
+    },
+    {
+      id: "12-2-118",
+      en: "olive",
+      tr: "zeytin",
+      nounType: "Countable Noun",
+      pronunciation: "oliv",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "zeytin" },
+      ],
+      examples: [
+        {
+          en: "I like black olives.",
+          tr: "Siyah zeytin severim.",
+        },
+        {
+          en: "Olive oil is healthy.",
+          tr: "Zeytinyağı sağlıklıdır.",
+        },
+        {
+          en: "We had cheese and olives for breakfast.",
+          tr: "Kahvaltıda peynir ve zeytin yedik.",
+        },
+        {
+          en: "They grow olives here.",
+          tr: "Burada zeytin yetiştiriyorlar.",
+        },
+        {
+          en: "Add some olives to the salad.",
+          tr: "Salataya biraz zeytin ekle.",
+        },
+        {
+          en: "Nisa put an olive on top of the pizza.",
+          tr: "Nisa pizzanın üstüne bir zeytin koydu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-119",
+      en: "operation",
+      tr: "ameliyat, operasyon",
+      nounType: "Countable Noun",
+      pronunciation: "opıreyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ameliyat" },
+        { partOfSpeech: "isim", tr: "operasyon" },
+      ],
+      examples: [
+        {
+          en: "She had an operation on her knee.",
+          tr: "Dizinden ameliyat oldu.",
+        },
+        {
+          en: "The operation was successful.",
+          tr: "Ameliyat başarılıydı.",
+        },
+        {
+          en: "It's a big operation.",
+          tr: "Büyük bir operasyon.",
+        },
+        {
+          en: "The police are planning an operation.",
+          tr: "Polis bir operasyon planlıyor.",
+        },
+        {
+          en: "He's recovering from the operation.",
+          tr: "Ameliyattan sonra iyileşiyor.",
+        },
+        {
+          en: "Ömer had an operation on his knee.",
+          tr: "Ömer dizinden ameliyat oldu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-120",
+      en: "opinion",
+      tr: "fikir, görüş",
+      nounType: "Countable Noun",
+      pronunciation: "ıpinyın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "fikir, görüş" },
+      ],
+      examples: [
+        {
+          en: "What's your opinion?",
+          tr: "Senin fikrin ne?",
+        },
+        {
+          en: "In my opinion, he's right.",
+          tr: "**Bence** haklı.",
+        },
+        {
+          en: "Nisa has strong opinions.",
+          tr: "Nisa'nın güçlü görüşleri var.",
+        },
+        {
+          en: "I asked for his opinion.",
+          tr: "Fikrini sordum.",
+        },
+        {
+          en: "Everyone has a different opinion.",
+          tr: "Herkesin farklı bir fikri var.",
+        },
+        {
+          en: "What is your opinion of the film, Nisa?",
+          tr: "Film hakkındaki görüşün nedir, Nisa?",
+        },
+      ],
+    },
+    {
+      id: "12-2-121",
+      en: "opportunity",
+      tr: "fırsat",
+      nounType: "Countable Noun",
+      pronunciation: "opırtyuuniti",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "fırsat" },
+      ],
+      examples: [
+        {
+          en: "It's a great opportunity.",
+          tr: "Harika bir fırsat.",
+        },
+        {
+          en: "Don't miss this opportunity.",
+          tr: "Bu fırsatı kaçırma.",
+        },
+        {
+          en: "I had the opportunity to travel.",
+          tr: "Seyahat etme fırsatım oldu.",
+        },
+        {
+          en: "Take every opportunity.",
+          tr: "Her fırsatı değerlendir.",
+        },
+        {
+          en: "There are many job opportunities.",
+          tr: "Birçok iş fırsatı var.",
+        },
+        {
+          en: "Ömer had the opportunity to study in Japan.",
+          tr: "Ömer'in Japonya'da okuma fırsatı oldu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-122",
+      en: "opposite",
+      tr: "zıt, karşıt",
+      nounType: "Countable Noun",
+      pronunciation: "opızit",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "zıt, karşıt" },
+      ],
+      examples: [
+        {
+          en: "What's the opposite of \"big\"?",
+          tr: "\"Big\"in zıttı ne?",
+        },
+        {
+          en: "She's the opposite of her sister.",
+          tr: "Kız kardeşinin tam **tersi**.",
+        },
+        {
+          en: "Hot is the opposite of cold.",
+          tr: "Sıcak soğuğun zıttıdır.",
+        },
+        {
+          en: "They're complete opposites.",
+          tr: "Tamamen zıtlar.",
+        },
+        {
+          en: "I think the opposite.",
+          tr: "Ben tam **tersini** düşünüyorum.",
+        },
+        {
+          en: "\"Hot\" is the opposite of \"cold\".",
+          tr: "\"Sıcak\", \"soğuk\"un zıttıdır.",
+        },
+      ],
+    },
+    {
+      id: "12-2-123",
+      en: "option",
+      tr: "seçenek",
+      nounType: "Countable Noun",
+      pronunciation: "opşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "seçenek" },
+      ],
+      examples: [
+        {
+          en: "We have two options.",
+          tr: "İki seçeneğimiz var.",
+        },
+        {
+          en: "There's no other option.",
+          tr: "Başka seçenek yok.",
+        },
+        {
+          en: "What are my options?",
+          tr: "Seçeneklerim neler?",
+        },
+        {
+          en: "It's a good option.",
+          tr: "İyi bir seçenek.",
+        },
+        {
+          en: "Choose an option from the menu.",
+          tr: "Menüden bir seçenek seç.",
+        },
+        {
+          en: "Nisa has only two options.",
+          tr: "Nisa'nın yalnızca iki seçeneği var.",
+        },
+      ],
+    },
+    {
+      id: "12-2-124",
+      en: "orchestra",
+      tr: "orkestra",
+      nounType: "Countable Noun",
+      pronunciation: "oorkıstrı",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "orkestra" },
+      ],
+      examples: [
+        {
+          en: "Nisa plays in an orchestra.",
+          tr: "Nisa bir orkestrada çalıyor.",
+        },
+        {
+          en: "The orchestra played Mozart.",
+          tr: "Orkestra Mozart çaldı.",
+        },
+        {
+          en: "It's a symphony orchestra.",
+          tr: "Bir senfoni orkestrası.",
+        },
+        {
+          en: "The orchestra has 80 musicians.",
+          tr: "Orkestrada 80 müzisyen var.",
+        },
+        {
+          en: "We went to an orchestra concert.",
+          tr: "Bir orkestra konserine gittik.",
+        },
+        {
+          en: "Nisa plays the violin in an orchestra.",
+          tr: "Nisa bir orkestrada keman çalıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-125",
+      en: "organization",
+      tr: "kuruluş, örgüt, organizasyon",
+      nounType: "Countable Noun",
+      pronunciation: "oorgınayzeyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kuruluş, örgüt" },
+        { partOfSpeech: "isim", tr: "organizasyon" },
+      ],
+      examples: [
+        {
+          en: "Nisa works for a charity organization.",
+          tr: "Nisa bir yardım kuruluşunda çalışıyor.",
+        },
+        {
+          en: "It's an international organization.",
+          tr: "Uluslararası bir kuruluş.",
+        },
+        {
+          en: "The organization of the event was good.",
+          tr: "Etkinliğin organizasyonu iyiydi.",
+        },
+        {
+          en: "He joined the organization.",
+          tr: "Örgüte katıldı.",
+        },
+        {
+          en: "It's a non-profit organization.",
+          tr: "Kâr amacı gütmeyen bir kuruluş.",
+        },
+        {
+          en: "Ömer works for an animal rights organization.",
+          tr: "Ömer bir hayvan hakları kuruluşunda çalışıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-126",
+      en: "oven",
+      tr: "fırın",
+      nounType: "Countable Noun",
+      pronunciation: "avın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "fırın" },
+      ],
+      examples: [
+        {
+          en: "Put the cake in the oven.",
+          tr: "Pastayı fırına koy.",
+        },
+        {
+          en: "The oven is hot.",
+          tr: "Fırın sıcak.",
+        },
+        {
+          en: "Heat the oven to 180 degrees.",
+          tr: "Fırını 180 dereceye ısıt.",
+        },
+        {
+          en: "We have a gas oven.",
+          tr: "Gazlı bir fırınımız var.",
+        },
+        {
+          en: "Take the bread out of the oven.",
+          tr: "Ekmeği fırından çıkar.",
+        },
+        {
+          en: "Nisa took the bread out of the oven.",
+          tr: "Nisa ekmeği fırından çıkardı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-127",
+      en: "owner",
+      tr: "sahip",
+      nounType: "Countable Noun",
+      pronunciation: "ounır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sahip" },
+      ],
+      examples: [
+        {
+          en: "Who's the owner of this car?",
+          tr: "Bu arabanın sahibi kim?",
+        },
+        {
+          en: "She's the owner of the shop.",
+          tr: "Dükkânın sahibi.",
+        },
+        {
+          en: "The dog found its owner.",
+          tr: "Köpek sahibini buldu.",
+        },
+        {
+          en: "He's a hotel owner.",
+          tr: "Otel sahibi.",
+        },
+        {
+          en: "The owner is not here.",
+          tr: "Sahibi burada değil.",
+        },
+        {
+          en: "Ömer returned the wallet to its owner.",
+          tr: "Ömer cüzdanı sahibine geri verdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-128",
+      en: "palace",
+      tr: "saray",
+      nounType: "Countable Noun",
+      pronunciation: "pelıs",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "saray" },
+      ],
+      examples: [
+        {
+          en: "We visited Topkapı Palace.",
+          tr: "Topkapı Sarayı'nı ziyaret ettik.",
+        },
+        {
+          en: "The king lives in a palace.",
+          tr: "Kral bir sarayda yaşıyor.",
+        },
+        {
+          en: "The palace is very old.",
+          tr: "Saray çok eski.",
+        },
+        {
+          en: "It's a beautiful palace.",
+          tr: "Güzel bir saray.",
+        },
+        {
+          en: "The palace has 300 rooms.",
+          tr: "Sarayın 300 odası var.",
+        },
+        {
+          en: "The king's palace has two hundred rooms.",
+          tr: "Kralın sarayında iki yüz oda var.",
+        },
+      ],
+    },
+    {
+      id: "12-2-129",
+      en: "pan",
+      tr: "tava, tencere",
+      nounType: "Countable Noun",
+      pronunciation: "pen",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tava, tencere" },
+      ],
+      examples: [
+        {
+          en: "Heat the oil in a pan.",
+          tr: "Yağı bir tavada ısıt.",
+        },
+        {
+          en: "The pan is hot.",
+          tr: "Tava sıcak.",
+        },
+        {
+          en: "Put the pan on the stove.",
+          tr: "Tencereyi ocağa koy.",
+        },
+        {
+          en: "Wash the pans.",
+          tr: "Tavaları yıka.",
+        },
+        {
+          en: "Nisa cooked eggs in a pan.",
+          tr: "Nisa tavada yumurta pişirdi.",
+        },
+        {
+          en: "Ömer melted the butter in a pan.",
+          tr: "Ömer tereyağını bir tavada eritti.",
+        },
+      ],
+    },
+    {
+      id: "12-2-130",
+      en: "paragraph",
+      tr: "paragraf",
+      nounType: "Countable Noun",
+      pronunciation: "perıgraaf",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "paragraf" },
+      ],
+      examples: [
+        {
+          en: "Read the first paragraph.",
+          tr: "İlk paragrafı oku.",
+        },
+        {
+          en: "Write two paragraphs.",
+          tr: "İki paragraf yaz.",
+        },
+        {
+          en: "The paragraph is too long.",
+          tr: "Paragraf çok uzun.",
+        },
+        {
+          en: "Start a new paragraph.",
+          tr: "Yeni bir paragrafa başla.",
+        },
+        {
+          en: "The last paragraph is important.",
+          tr: "Son paragraf önemli.",
+        },
+        {
+          en: "Read the first paragraph, Nisa.",
+          tr: "İlk paragrafı oku, Nisa.",
+        },
+      ],
+    },
+    {
+      id: "12-2-131",
+      en: "parrot",
+      tr: "papağan",
+      nounType: "Countable Noun",
+      pronunciation: "perıt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "papağan" },
+      ],
+      examples: [
+        {
+          en: "The parrot can talk.",
+          tr: "Papağan konuşabiliyor.",
+        },
+        {
+          en: "Nisa has a green parrot.",
+          tr: "Nisa'nın yeşil bir papağanı var.",
+        },
+        {
+          en: "Parrots live a long time.",
+          tr: "Papağanlar uzun yaşar.",
+        },
+        {
+          en: "The parrot repeated my words.",
+          tr: "Papağan sözlerimi tekrarladı.",
+        },
+        {
+          en: "Parrots are colorful birds.",
+          tr: "Papağanlar renkli kuşlardır.",
+        },
+        {
+          en: "Ömer's parrot can say ten words.",
+          tr: "Ömer'in papağanı on kelime söyleyebiliyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-132",
+      en: "pass",
+      tr: "geçiş kartı, paso, pas, geçme",
+      nounType: "Countable Noun",
+      pronunciation: "paas",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "geçiş kartı, paso" },
+        { partOfSpeech: "isim", tr: "pas" },
+        { partOfSpeech: "isim", tr: "geçme" },
+      ],
+      examples: [
+        {
+          en: "Show your pass at the door.",
+          tr: "Kapıda geçiş kartını göster.",
+        },
+        {
+          en: "He made a good pass.",
+          tr: "İyi bir pas verdi.",
+        },
+        {
+          en: "I got a pass in the exam.",
+          tr: "Sınavı **geçtim**.",
+        },
+        {
+          en: "Nisa has a bus pass.",
+          tr: "Nisa'nın otobüs pasosu var.",
+        },
+        {
+          en: "It's a mountain pass.",
+          tr: "Bir dağ **geçidi**.",
+        },
+        {
+          en: "Nisa showed her bus pass to the driver.",
+          tr: "Nisa şoföre otobüs pasosunu gösterdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-133",
+      en: "password",
+      tr: "şifre, parola",
+      nounType: "Countable Noun",
+      pronunciation: "paaswörd",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "şifre, parola" },
+      ],
+      examples: [
+        {
+          en: "Enter your password.",
+          tr: "Şifreni gir.",
+        },
+        {
+          en: "I forgot my password.",
+          tr: "Şifremi unuttum.",
+        },
+        {
+          en: "Change your password often.",
+          tr: "Şifreni sık sık değiştir.",
+        },
+        {
+          en: "Don't tell anyone your password.",
+          tr: "Şifreni kimseye söyleme.",
+        },
+        {
+          en: "The password is wrong.",
+          tr: "Şifre yanlış.",
+        },
+        {
+          en: "Ömer forgot his password again.",
+          tr: "Ömer şifresini yine unuttu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-134",
+      en: "patient",
+      tr: "hasta",
+      nounType: "Countable Noun",
+      pronunciation: "peyşınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hasta" },
+      ],
+      examples: [
+        {
+          en: "The doctor has many patients.",
+          tr: "Doktorun çok hastası var.",
+        },
+        {
+          en: "The patient is getting better.",
+          tr: "Hasta iyileşiyor.",
+        },
+        {
+          en: "She's a patient in this hospital.",
+          tr: "Bu hastanede hasta.",
+        },
+        {
+          en: "The nurse helped the patient.",
+          tr: "Hemşire hastaya yardım etti.",
+        },
+        {
+          en: "There are ten patients waiting.",
+          tr: "On hasta bekliyor.",
+        },
+        {
+          en: "The doctor saw her last patient at six.",
+          tr: "Doktor son hastasına altıda baktı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-135",
+      en: "pattern",
+      tr: "desen, örüntü, kalıp",
+      nounType: "Countable Noun",
+      pronunciation: "petırn",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "desen" },
+        { partOfSpeech: "isim", tr: "örüntü, kalıp" },
+      ],
+      examples: [
+        {
+          en: "I like the pattern on your shirt.",
+          tr: "Gömleğindeki deseni beğendim.",
+        },
+        {
+          en: "There's a pattern in his behavior.",
+          tr: "Davranışlarında bir örüntü var.",
+        },
+        {
+          en: "It's a flower pattern.",
+          tr: "Çiçek deseni.",
+        },
+        {
+          en: "Follow the pattern.",
+          tr: "Kalıbı takip et.",
+        },
+        {
+          en: "Sleep patterns change with age.",
+          tr: "Uyku **düzeni** yaşla değişir.",
+        },
+        {
+          en: "Nisa's scarf has a flower pattern.",
+          tr: "Nisa'nın atkısının çiçek deseni var.",
+        },
+      ],
+    },
+    {
+      id: "12-2-136",
+      en: "pea",
+      tr: "bezelye",
+      nounType: "Countable Noun",
+      pronunciation: "pii",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bezelye" },
+      ],
+      examples: [
+        {
+          en: "I don't like peas.",
+          tr: "Bezelye sevmem.",
+        },
+        {
+          en: "Add some peas to the rice.",
+          tr: "Pilava biraz bezelye ekle.",
+        },
+        {
+          en: "Peas are green.",
+          tr: "Bezelyeler yeşildir.",
+        },
+        {
+          en: "We grow peas in the garden.",
+          tr: "Bahçede bezelye yetiştiriyoruz.",
+        },
+        {
+          en: "They're like two peas in a pod.",
+          tr: "Bir elmanın iki yarısı gibiler.",
+        },
+        {
+          en: "A single pea rolled off Ömer's plate.",
+          tr: "Ömer'in tabağından tek bir bezelye yuvarlandı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-137",
+      en: "peach",
+      tr: "şeftali",
+      nounType: "Countable Noun",
+      pronunciation: "piiç",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "şeftali" },
+      ],
+      examples: [
+        {
+          en: "I'd like a peach.",
+          tr: "Bir şeftali istiyorum.",
+        },
+        {
+          en: "The peaches are ripe.",
+          tr: "Şeftaliler olgun.",
+        },
+        {
+          en: "She made peach jam.",
+          tr: "Şeftali reçeli yaptı.",
+        },
+        {
+          en: "Peaches are sweet.",
+          tr: "Şeftaliler tatlıdır.",
+        },
+        {
+          en: "We have a peach tree.",
+          tr: "Bir şeftali ağacımız var.",
+        },
+        {
+          en: "Nisa ate a sweet, ripe peach.",
+          tr: "Nisa tatlı, olgun bir şeftali yedi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-138",
+      en: "peak",
+      tr: "zirve, doruk",
+      nounType: "Countable Noun",
+      pronunciation: "piik",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "zirve, doruk" },
+      ],
+      examples: [
+        {
+          en: "We reached the peak.",
+          tr: "Zirveye ulaştık.",
+        },
+        {
+          en: "The mountain peaks are covered in snow.",
+          tr: "Dağ zirveleri karla kaplı.",
+        },
+        {
+          en: "She's at the peak of her career.",
+          tr: "Kariyerinin zirvesinde.",
+        },
+        {
+          en: "Traffic is bad at peak times.",
+          tr: "**Yoğun** saatlerde trafik kötü.",
+        },
+        {
+          en: "It's the peak season.",
+          tr: "**Yüksek** sezon.",
+        },
+        {
+          en: "Ömer reached the peak before noon.",
+          tr: "Ömer zirveye öğleden önce ulaştı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-139",
+      en: "peanut",
+      tr: "yer fıstığı",
+      nounType: "Countable Noun",
+      pronunciation: "piinat",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yer fıstığı" },
+      ],
+      examples: [
+        {
+          en: "I'm allergic to peanuts.",
+          tr: "Yer fıstığına alerjim var.",
+        },
+        {
+          en: "Ömer likes peanut butter.",
+          tr: "Ömer **fıstık** ezmesini seviyor.",
+        },
+        {
+          en: "We ate peanuts at the bar.",
+          tr: "Barda **fıstık** yedik.",
+        },
+        {
+          en: "A bag of peanuts, please.",
+          tr: "Bir paket **fıstık**, lütfen.",
+        },
+        {
+          en: "Elephants love peanuts.",
+          tr: "Filler **fıstığa** bayılır.",
+        },
+        {
+          en: "Nisa gave a peanut to the squirrel.",
+          tr: "Nisa sincaba bir yer fıstığı verdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-140",
+      en: "pedestrian",
+      tr: "yaya",
+      nounType: "Countable Noun",
+      pronunciation: "pıdestriın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yaya" },
+      ],
+      examples: [
+        {
+          en: "The car hit a pedestrian.",
+          tr: "Araba bir yayaya çarptı.",
+        },
+        {
+          en: "This street is for pedestrians only.",
+          tr: "Bu sokak sadece yayalar için.",
+        },
+        {
+          en: "Pedestrians must be careful.",
+          tr: "Yayalar dikkatli olmalı.",
+        },
+        {
+          en: "Use the pedestrian crossing.",
+          tr: "Yaya geçidini kullan.",
+        },
+        {
+          en: "There are many pedestrians in the square.",
+          tr: "Meydanda çok yaya var.",
+        },
+        {
+          en: "Ömer stopped the car for a pedestrian.",
+          tr: "Ömer bir yaya için arabayı durdurdu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-141",
+      en: "penguin",
+      tr: "penguen",
+      nounType: "Countable Noun",
+      pronunciation: "pengwin",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "penguen" },
+      ],
+      examples: [
+        {
+          en: "Penguins can't fly.",
+          tr: "Penguenler uçamaz.",
+        },
+        {
+          en: "We saw penguins at the zoo.",
+          tr: "Hayvanat bahçesinde penguen gördük.",
+        },
+        {
+          en: "Penguins live in cold places.",
+          tr: "Penguenler soğuk yerlerde yaşar.",
+        },
+        {
+          en: "The penguin is swimming.",
+          tr: "Penguen yüzüyor.",
+        },
+        {
+          en: "Penguins are black and white.",
+          tr: "Penguenler siyah beyazdır.",
+        },
+        {
+          en: "The penguin slid across the ice.",
+          tr: "Penguen buzun üzerinde kaydı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-142",
+      en: "penny",
+      tr: "peni, sent",
+      nounType: "Countable Noun",
+      pronunciation: "peni",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "peni, sent" },
+      ],
+      examples: [
+        {
+          en: "It costs ten pennies.",
+          tr: "On sent tutuyor.",
+        },
+        {
+          en: "I don't have a penny.",
+          tr: "Beş **kuruşum** yok.",
+        },
+        {
+          en: "He found a penny on the street.",
+          tr: "Sokakta bir sent buldu.",
+        },
+        {
+          en: "It was worth every penny.",
+          tr: "Her **kuruşuna** değdi.",
+        },
+        {
+          en: "Save your pennies.",
+          tr: "**Kuruşlarını** biriktir.",
+        },
+        {
+          en: "Ömer saved every penny for the trip.",
+          tr: "Ömer gezi için her peniyi biriktirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-143",
+      en: "performance",
+      tr: "performans, gösteri",
+      nounType: "Countable Noun",
+      pronunciation: "pırfoormıns",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "performans" },
+        { partOfSpeech: "isim", tr: "gösteri" },
+      ],
+      examples: [
+        {
+          en: "Her performance was excellent.",
+          tr: "Performansı mükemmeldi.",
+        },
+        {
+          en: "We went to an evening performance.",
+          tr: "Akşam gösterisine gittik.",
+        },
+        {
+          en: "The team's performance was poor.",
+          tr: "Takımın performansı zayıftı.",
+        },
+        {
+          en: "The car's performance is good.",
+          tr: "Arabanın performansı iyi.",
+        },
+        {
+          en: "The performance starts at eight.",
+          tr: "Gösteri sekizde başlıyor.",
+        },
+        {
+          en: "Nisa gave a wonderful performance last night.",
+          tr: "Nisa dün gece harika bir performans sergiledi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-144",
+      en: "performer",
+      tr: "sanatçı, icracı",
+      nounType: "Countable Noun",
+      pronunciation: "pırfoormır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sanatçı, icracı" },
+      ],
+      examples: [
+        {
+          en: "She's a great performer.",
+          tr: "Harika bir sanatçı.",
+        },
+        {
+          en: "The performers bowed.",
+          tr: "Sanatçılar selam verdi.",
+        },
+        {
+          en: "Street performers entertained us.",
+          tr: "Sokak sanatçıları bizi eğlendirdi.",
+        },
+        {
+          en: "He's a talented performer.",
+          tr: "Yetenekli bir icracı.",
+        },
+        {
+          en: "The performers were nervous.",
+          tr: "Sanatçılar gergindi.",
+        },
+        {
+          en: "A street performer made Ömer laugh.",
+          tr: "Bir sokak sanatçısı Ömer'i güldürdü.",
+        },
+      ],
+    },
+    {
+      id: "12-2-145",
+      en: "period",
+      tr: "dönem, süre, nokta, adet dönemi",
+      nounType: "Countable Noun",
+      pronunciation: "piıriıd",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dönem, süre" },
+        { partOfSpeech: "isim", tr: "nokta" },
+        { partOfSpeech: "isim", tr: "adet dönemi" },
+      ],
+      examples: [
+        {
+          en: "It was a difficult period.",
+          tr: "Zor bir dönemdi.",
+        },
+        {
+          en: "Put a period at the end of the sentence.",
+          tr: "Cümlenin sonuna nokta koy.",
+        },
+        {
+          en: "We have five periods today.",
+          tr: "Bugün beş **ders** saatimiz var.",
+        },
+        {
+          en: "The offer is for a short period.",
+          tr: "Teklif kısa bir süre için.",
+        },
+        {
+          en: "It's from the Ottoman period.",
+          tr: "Osmanlı dönemine ait.",
+        },
+        {
+          en: "Nisa lived in Spain for a short period.",
+          tr: "Nisa kısa bir süre İspanya'da yaşadı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-146",
+      en: "pharmacy",
+      tr: "eczane",
+      nounType: "Countable Noun",
+      pronunciation: "faarmısi",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "eczane" },
+      ],
+      examples: [
+        {
+          en: "Is there a pharmacy near here?",
+          tr: "Yakında eczane var mı?",
+        },
+        {
+          en: "I bought it at the pharmacy.",
+          tr: "Eczaneden aldım.",
+        },
+        {
+          en: "The pharmacy is open 24 hours.",
+          tr: "Eczane 24 saat açık.",
+        },
+        {
+          en: "Nisa works in a pharmacy.",
+          tr: "Nisa bir eczanede çalışıyor.",
+        },
+        {
+          en: "Take this to the pharmacy.",
+          tr: "Bunu eczaneye götür.",
+        },
+        {
+          en: "The pharmacy near Ömer's house is open all night.",
+          tr: "Ömer'in evinin yakınındaki eczane bütün gece açık.",
+        },
+      ],
+    },
+    {
+      id: "12-2-147",
+      en: "photocopy",
+      tr: "fotokopi",
+      nounType: "Countable Noun",
+      pronunciation: "foutoukopi",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "fotokopi" },
+      ],
+      examples: [
+        {
+          en: "Make a photocopy of this page.",
+          tr: "Bu sayfanın fotokopisini çek.",
+        },
+        {
+          en: "I need two photocopies.",
+          tr: "İki fotokopiye ihtiyacım var.",
+        },
+        {
+          en: "The photocopy isn't clear.",
+          tr: "Fotokopi net değil.",
+        },
+        {
+          en: "Bring a photocopy of your passport.",
+          tr: "Pasaportunun fotokopisini getir.",
+        },
+        {
+          en: "Photocopies cost ten cents.",
+          tr: "Fotokopiler on sent.",
+        },
+        {
+          en: "Nisa made a photocopy of her passport.",
+          tr: "Nisa pasaportunun fotokopisini çekti.",
+        },
+      ],
+    },
+    {
+      id: "12-2-148",
+      en: "phrasal verb",
+      tr: "deyimsel fiil, öbek fiil",
+      nounType: "Countable Noun",
+      pronunciation: "freyzıl vörb",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "deyimsel fiil, öbek fiil" },
+      ],
+      examples: [
+        {
+          en: "\"Give up\" is a phrasal verb.",
+          tr: "\"Give up\" bir öbek fiildir.",
+        },
+        {
+          en: "Phrasal verbs are difficult.",
+          tr: "Öbek fiiller zor.",
+        },
+        {
+          en: "Learn ten phrasal verbs a day.",
+          tr: "Günde on öbek fiil öğren.",
+        },
+        {
+          en: "Use a phrasal verb here.",
+          tr: "Burada bir öbek fiil kullan.",
+        },
+        {
+          en: "What does this phrasal verb mean?",
+          tr: "Bu öbek fiil ne anlama geliyor?",
+        },
+        {
+          en: "\"Give up\" is a common phrasal verb.",
+          tr: "\"Give up\" yaygın bir deyimsel fiildir.",
+        },
+      ],
+    },
+    {
+      id: "12-2-149",
+      en: "phrase",
+      tr: "ifade, söz öbeği",
+      nounType: "Countable Noun",
+      pronunciation: "freyz",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ifade, söz öbeği" },
+      ],
+      examples: [
+        {
+          en: "Learn some useful phrases.",
+          tr: "Bazı faydalı ifadeler öğren.",
+        },
+        {
+          en: "It's a common phrase.",
+          tr: "Yaygın bir ifade.",
+        },
+        {
+          en: "What does this phrase mean?",
+          tr: "Bu ifade ne anlama geliyor?",
+        },
+        {
+          en: "Nisa used a funny phrase.",
+          tr: "Nisa komik bir ifade kullandı.",
+        },
+        {
+          en: "I bought a phrase book.",
+          tr: "Bir konuşma **kılavuzu** aldım.",
+        },
+        {
+          en: "Ömer learned a few useful phrases in Greek.",
+          tr: "Ömer Yunanca birkaç yararlı ifade öğrendi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-150",
+      en: "pie",
+      tr: "turta",
+      nounType: "Countable Noun",
+      pronunciation: "pay",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "turta" },
+      ],
+      examples: [
+        {
+          en: "She made an apple pie.",
+          tr: "Elmalı turta yaptı.",
+        },
+        {
+          en: "Would you like some pie?",
+          tr: "Biraz turta ister misin?",
+        },
+        {
+          en: "It's a meat pie.",
+          tr: "Etli bir **börek**.",
+        },
+        {
+          en: "The pie is in the oven.",
+          tr: "Turta fırında.",
+        },
+        {
+          en: "It's as easy as pie.",
+          tr: "Çocuk **oyuncağı**.",
+        },
+        {
+          en: "Nisa baked an apple pie for Ömer.",
+          tr: "Nisa, Ömer'e elmalı turta pişirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-151",
+      en: "pile",
+      tr: "yığın, küme",
+      nounType: "Countable Noun",
+      pronunciation: "payl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yığın, küme" },
+      ],
+      examples: [
+        {
+          en: "There's a pile of books on the table.",
+          tr: "Masada bir kitap yığını var.",
+        },
+        {
+          en: "Put the clothes in a pile.",
+          tr: "Kıyafetleri bir yığın yap.",
+        },
+        {
+          en: "I have piles of work.",
+          tr: "Yığınla işim var.",
+        },
+        {
+          en: "A pile of dirty dishes.",
+          tr: "Bir yığın kirli bulaşık.",
+        },
+        {
+          en: "The pile fell over.",
+          tr: "Yığın devrildi.",
+        },
+        {
+          en: "There is a pile of books on Nisa's desk.",
+          tr: "Nisa'nın masasında bir kitap yığını var.",
+        },
+      ],
+    },
+    {
+      id: "12-2-152",
+      en: "pill",
+      tr: "hap",
+      nounType: "Countable Noun",
+      pronunciation: "pil",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hap" },
+      ],
+      examples: [
+        {
+          en: "Take one pill a day.",
+          tr: "Günde bir hap al.",
+        },
+        {
+          en: "She takes sleeping pills.",
+          tr: "Uyku hapı alıyor.",
+        },
+        {
+          en: "I can't swallow pills.",
+          tr: "Hap yutamıyorum.",
+        },
+        {
+          en: "Take the pills with water.",
+          tr: "Hapları suyla al.",
+        },
+        {
+          en: "Ömer forgot his pills.",
+          tr: "Ömer haplarını unuttu.",
+        },
+        {
+          en: "Ömer takes one pill after breakfast.",
+          tr: "Ömer kahvaltıdan sonra bir hap alır.",
+        },
+      ],
+    },
+    {
+      id: "12-2-153",
+      en: "pin",
+      tr: "toplu iğne, raptiye, rozet",
+      nounType: "Countable Noun",
+      pronunciation: "pin",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "toplu iğne, raptiye" },
+        { partOfSpeech: "isim", tr: "rozet" },
+      ],
+      examples: [
+        {
+          en: "I need a pin.",
+          tr: "Bir toplu iğneye ihtiyacım var.",
+        },
+        {
+          en: "Nisa has a pin on her jacket.",
+          tr: "Nisa'nın ceketinde bir rozet var.",
+        },
+        {
+          en: "Put the paper on the board with a pin.",
+          tr: "Kâğıdı panoya raptiyeyle tak.",
+        },
+        {
+          en: "I stepped on a pin.",
+          tr: "Bir **iğneye** bastım.",
+        },
+        {
+          en: "It's as clean as a new pin.",
+          tr: "Pırıl pırıl.",
+        },
+        {
+          en: "Nisa held the paper up with a pin.",
+          tr: "Nisa kâğıdı bir raptiyeyle tutturdu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-154",
+      en: "pineapple",
+      tr: "ananas",
+      nounType: "Countable Noun",
+      pronunciation: "paynepıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ananas" },
+      ],
+      examples: [
+        {
+          en: "I love pineapple.",
+          tr: "Ananası çok severim.",
+        },
+        {
+          en: "Cut the pineapple into pieces.",
+          tr: "Ananası parçalara kes.",
+        },
+        {
+          en: "Pineapple juice, please.",
+          tr: "Ananas suyu, lütfen.",
+        },
+        {
+          en: "Pineapples grow in hot countries.",
+          tr: "Ananas sıcak ülkelerde yetişir.",
+        },
+        {
+          en: "Add pineapple to the pizza.",
+          tr: "Pizzaya ananas ekle.",
+        },
+        {
+          en: "Ömer cut the pineapple into thin slices.",
+          tr: "Ömer ananası ince dilimler hâlinde kesti.",
+        },
+      ],
+    },
+    {
+      id: "12-2-155",
+      en: "pipe",
+      tr: "boru, pipo",
+      nounType: "Countable Noun",
+      pronunciation: "payp",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "boru" },
+        { partOfSpeech: "isim", tr: "pipo" },
+      ],
+      examples: [
+        {
+          en: "The water pipe is broken.",
+          tr: "Su borusu patladı.",
+        },
+        {
+          en: "He smokes a pipe.",
+          tr: "Pipo içiyor.",
+        },
+        {
+          en: "The gas comes through a pipe.",
+          tr: "Gaz bir borudan geliyor.",
+        },
+        {
+          en: "The pipes froze in winter.",
+          tr: "Borular kışın dondu.",
+        },
+        {
+          en: "Fix the pipe under the sink.",
+          tr: "Lavabonun altındaki boruyu tamir et.",
+        },
+        {
+          en: "Ömer fixed the broken water pipe.",
+          tr: "Ömer kırık su borusunu tamir etti.",
+        },
+      ],
+    },
+    {
+      id: "12-2-156",
+      en: "pirate",
+      tr: "korsan",
+      nounType: "Countable Noun",
+      pronunciation: "payrıt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "korsan" },
+      ],
+      examples: [
+        {
+          en: "The pirates stole the gold.",
+          tr: "Korsanlar altını çaldı.",
+        },
+        {
+          en: "Ömer dressed as a pirate.",
+          tr: "Ömer korsan kılığına girdi.",
+        },
+        {
+          en: "It's a film about pirates.",
+          tr: "Korsanlar hakkında bir film.",
+        },
+        {
+          en: "The pirate ship had black flags.",
+          tr: "Korsan gemisinin siyah bayrakları vardı.",
+        },
+        {
+          en: "Pirates attacked the ship.",
+          tr: "Korsanlar gemiye saldırdı.",
+        },
+        {
+          en: "The boy dressed as a pirate for the party.",
+          tr: "Çocuk parti için korsan kılığına girdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-157",
+      en: "planet",
+      tr: "gezegen",
+      nounType: "Countable Noun",
+      pronunciation: "plenit",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gezegen" },
+      ],
+      examples: [
+        {
+          en: "Earth is a planet.",
+          tr: "Dünya bir gezegendir.",
+        },
+        {
+          en: "There are eight planets.",
+          tr: "Sekiz gezegen var.",
+        },
+        {
+          en: "Mars is called the red planet.",
+          tr: "Mars'a kızıl gezegen denir.",
+        },
+        {
+          en: "We must protect our planet.",
+          tr: "Gezegenimizi korumalıyız.",
+        },
+        {
+          en: "Is there life on other planets?",
+          tr: "Başka gezegenlerde yaşam var mı?",
+        },
+        {
+          en: "Nisa's favourite planet is Saturn.",
+          tr: "Nisa'nın en sevdiği gezegen Satürn.",
+        },
+      ],
+    },
+    {
+      id: "12-2-158",
+      en: "plug",
+      tr: "fiş, tıkaç",
+      nounType: "Countable Noun",
+      pronunciation: "plag",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "fiş" },
+        { partOfSpeech: "isim", tr: "tıkaç" },
+      ],
+      examples: [
+        {
+          en: "Put the plug in the socket.",
+          tr: "Fişi prize tak.",
+        },
+        {
+          en: "Pull out the plug.",
+          tr: "Fişi çek.",
+        },
+        {
+          en: "The bath plug is lost.",
+          tr: "Küvet tıkacı kayıp.",
+        },
+        {
+          en: "This plug doesn't fit.",
+          tr: "Bu fiş uymuyor.",
+        },
+        {
+          en: "I need an adapter for the plug.",
+          tr: "Fiş için bir adaptöre ihtiyacım var.",
+        },
+        {
+          en: "Pull out the plug before you clean it, Ömer.",
+          tr: "Temizlemeden önce fişi çek, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-2-159",
+      en: "poem",
+      tr: "şiir",
+      nounType: "Countable Noun",
+      pronunciation: "pouim",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "şiir" },
+      ],
+      examples: [
+        {
+          en: "Nisa wrote a poem.",
+          tr: "Nisa bir şiir yazdı.",
+        },
+        {
+          en: "Read the poem aloud.",
+          tr: "Şiiri yüksek sesle oku.",
+        },
+        {
+          en: "It's a love poem.",
+          tr: "Bir aşk şiiri.",
+        },
+        {
+          en: "I learned the poem by heart.",
+          tr: "Şiiri ezberledim.",
+        },
+        {
+          en: "The poem is very short.",
+          tr: "Şiir çok kısa.",
+        },
+        {
+          en: "Nisa wrote a poem for her mother.",
+          tr: "Nisa annesi için bir şiir yazdı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-160",
+      en: "poet",
+      tr: "şair",
+      nounType: "Countable Noun",
+      pronunciation: "pouit",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "şair" },
+      ],
+      examples: [
+        {
+          en: "Nazım Hikmet is a famous poet.",
+          tr: "Nazım Hikmet ünlü bir şair.",
+        },
+        {
+          en: "Nisa wants to be a poet.",
+          tr: "Nisa şair olmak istiyor.",
+        },
+        {
+          en: "The poet read his poems.",
+          tr: "Şair şiirlerini okudu.",
+        },
+        {
+          en: "Ömer's a great poet.",
+          tr: "Ömer büyük bir şair.",
+        },
+        {
+          en: "Poets write about love.",
+          tr: "Şairler aşkı yazar.",
+        },
+        {
+          en: "Ömer's grandfather was a village poet.",
+          tr: "Ömer'in dedesi bir köy şairiydi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-161",
+      en: "point",
+      tr: "nokta, puan, amaç",
+      nounType: "Countable Noun",
+      pronunciation: "poynt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "nokta" },
+        { partOfSpeech: "isim", tr: "puan" },
+        { partOfSpeech: "isim", tr: "amaç" },
+      ],
+      examples: [
+        {
+          en: "That's a good point.",
+          tr: "İyi bir nokta.",
+        },
+        {
+          en: "Our team got three points.",
+          tr: "Takımımız üç puan aldı.",
+        },
+        {
+          en: "What's the point of doing this?",
+          tr: "Bunu yapmanın **anlamı** ne?",
+        },
+        {
+          en: "At that point, I left.",
+          tr: "O noktada ayrıldım.",
+        },
+        {
+          en: "Get to the point.",
+          tr: "**Sadede** gel.",
+        },
+        {
+          en: "Nisa's team won by one point.",
+          tr: "Nisa'nın takımı bir puanla kazandı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-162",
+      en: "politician",
+      tr: "politikacı, siyasetçi",
+      nounType: "Countable Noun",
+      pronunciation: "polıtişın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "politikacı, siyasetçi" },
+      ],
+      examples: [
+        {
+          en: "He's a famous politician.",
+          tr: "Ünlü bir politikacı.",
+        },
+        {
+          en: "Politicians make promises.",
+          tr: "Politikacılar vaatlerde bulunur.",
+        },
+        {
+          en: "She wants to be a politician.",
+          tr: "Siyasetçi olmak istiyor.",
+        },
+        {
+          en: "People don't trust politicians.",
+          tr: "İnsanlar politikacılara güvenmiyor.",
+        },
+        {
+          en: "The politician gave a speech.",
+          tr: "Politikacı bir konuşma yaptı.",
+        },
+        {
+          en: "The politician promised to build new schools.",
+          tr: "Politikacı yeni okullar yapmaya söz verdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-163",
+      en: "population",
+      tr: "nüfus",
+      nounType: "Countable Noun",
+      pronunciation: "popyuleyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "nüfus" },
+      ],
+      examples: [
+        {
+          en: "What's the population of Istanbul?",
+          tr: "İstanbul'un nüfusu ne?",
+        },
+        {
+          en: "The population is growing.",
+          tr: "Nüfus artıyor.",
+        },
+        {
+          en: "The town has a small population.",
+          tr: "Kasabanın nüfusu az.",
+        },
+        {
+          en: "Half the population lives in cities.",
+          tr: "Nüfusun yarısı şehirlerde yaşıyor.",
+        },
+        {
+          en: "The world population is over 8 billion.",
+          tr: "Dünya nüfusu 8 milyarı aşıyor.",
+        },
+        {
+          en: "The population of Ömer's village is only 200.",
+          tr: "Ömer'in köyünün nüfusu yalnızca 200.",
+        },
+      ],
+    },
+    {
+      id: "12-2-164",
+      en: "port",
+      tr: "liman",
+      nounType: "Countable Noun",
+      pronunciation: "poort",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "liman" },
+      ],
+      examples: [
+        {
+          en: "The ship arrived at the port.",
+          tr: "Gemi limana vardı.",
+        },
+        {
+          en: "Izmir is a big port.",
+          tr: "İzmir büyük bir liman.",
+        },
+        {
+          en: "The port is busy.",
+          tr: "Liman yoğun.",
+        },
+        {
+          en: "We left port at noon.",
+          tr: "Öğlen limandan ayrıldık.",
+        },
+        {
+          en: "It's a fishing port.",
+          tr: "Bir balıkçı limanı.",
+        },
+        {
+          en: "The ship arrived at the port in the morning.",
+          tr: "Gemi limana sabah vardı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-165",
+      en: "position",
+      tr: "konum, pozisyon, durum",
+      nounType: "Countable Noun",
+      pronunciation: "pızişın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "konum, pozisyon" },
+        { partOfSpeech: "isim", tr: "durum" },
+      ],
+      examples: [
+        {
+          en: "Put the chair in the right position.",
+          tr: "Sandalyeyi doğru konuma koy.",
+        },
+        {
+          en: "Nisa has a good position in the company.",
+          tr: "Nisa'nın şirkette iyi bir pozisyonu var.",
+        },
+        {
+          en: "What position do you play?",
+          tr: "Hangi **mevkide** oynuyorsun?",
+        },
+        {
+          en: "I'm not in a position to help.",
+          tr: "Yardım edecek durumda değilim.",
+        },
+        {
+          en: "Sit in a comfortable position.",
+          tr: "Rahat bir pozisyonda otur.",
+        },
+        {
+          en: "Ömer slept in an uncomfortable position.",
+          tr: "Ömer rahatsız bir pozisyonda uyudu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-166",
+      en: "possibility",
+      tr: "olasılık, ihtimal",
+      nounType: "Countable Noun",
+      pronunciation: "posıbiliti",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "olasılık, ihtimal" },
+      ],
+      examples: [
+        {
+          en: "There's a possibility of rain.",
+          tr: "Yağmur ihtimali var.",
+        },
+        {
+          en: "It's a real possibility.",
+          tr: "Gerçek bir olasılık.",
+        },
+        {
+          en: "We discussed all the possibilities.",
+          tr: "Tüm olasılıkları tartıştık.",
+        },
+        {
+          en: "Is there any possibility he'll come?",
+          tr: "Gelme ihtimali var mı?",
+        },
+        {
+          en: "There are many possibilities.",
+          tr: "Birçok olasılık var.",
+        },
+        {
+          en: "There is a possibility of snow tonight.",
+          tr: "Bu gece kar olasılığı var.",
+        },
+      ],
+    },
+    {
+      id: "12-2-167",
+      en: "pot",
+      tr: "tencere, saksı, demlik",
+      nounType: "Countable Noun",
+      pronunciation: "pot",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tencere" },
+        { partOfSpeech: "isim", tr: "saksı" },
+        { partOfSpeech: "isim", tr: "demlik" },
+      ],
+      examples: [
+        {
+          en: "Put the pot on the stove.",
+          tr: "Tencereyi ocağa koy.",
+        },
+        {
+          en: "Nisa planted flowers in a pot.",
+          tr: "Nisa saksıya çiçek dikti.",
+        },
+        {
+          en: "Make a pot of tea.",
+          tr: "Bir demlik çay yap.",
+        },
+        {
+          en: "The pot is boiling.",
+          tr: "Tencere kaynıyor.",
+        },
+        {
+          en: "We bought new pots.",
+          tr: "Yeni tencereler aldık.",
+        },
+        {
+          en: "Nisa made a big pot of soup.",
+          tr: "Nisa büyük bir tencere çorba yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-168",
+      en: "prayer",
+      tr: "dua, namaz",
+      nounType: "Countable Noun",
+      pronunciation: "preır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dua" },
+        { partOfSpeech: "isim", tr: "namaz" },
+      ],
+      examples: [
+        {
+          en: "Nisa said a prayer.",
+          tr: "Nisa bir dua etti.",
+        },
+        {
+          en: "My prayers were answered.",
+          tr: "Dualarım kabul oldu.",
+        },
+        {
+          en: "It's time for prayer.",
+          tr: "Dua vakti.",
+        },
+        {
+          en: "They went to Friday prayers.",
+          tr: "Cuma namazına gittiler.",
+        },
+        {
+          en: "Our thoughts and prayers are with you.",
+          tr: "Dualarımız seninle.",
+        },
+        {
+          en: "Nisa said a prayer for her sick friend.",
+          tr: "Nisa hasta arkadaşı için bir dua etti.",
+        },
+      ],
+    },
+    {
+      id: "12-2-169",
+      en: "preposition",
+      tr: "edat, ilgeç",
+      nounType: "Countable Noun",
+      pronunciation: "prepızişın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "edat, ilgeç" },
+      ],
+      examples: [
+        {
+          en: "\"In\" is a preposition.",
+          tr: "\"In\" bir edattır.",
+        },
+        {
+          en: "Use the correct preposition.",
+          tr: "Doğru edatı kullan.",
+        },
+        {
+          en: "Prepositions are difficult.",
+          tr: "Edatlar zordur.",
+        },
+        {
+          en: "Which preposition goes here?",
+          tr: "Buraya hangi edat gelir?",
+        },
+        {
+          en: "Learn the prepositions of time.",
+          tr: "Zaman edatlarını öğren.",
+        },
+        {
+          en: "\"Under\" is a preposition of place.",
+          tr: "\"Under\" bir yer edatıdır.",
+        },
+      ],
+    },
+    {
+      id: "12-2-170",
+      en: "prescription",
+      tr: "reçete",
+      nounType: "Countable Noun",
+      pronunciation: "priskripşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "reçete" },
+      ],
+      examples: [
+        {
+          en: "The doctor gave me a prescription.",
+          tr: "Doktor bana reçete verdi.",
+        },
+        {
+          en: "You need a prescription for this medicine.",
+          tr: "Bu ilaç için reçete gerekiyor.",
+        },
+        {
+          en: "Take the prescription to the pharmacy.",
+          tr: "Reçeteyi eczaneye götür.",
+        },
+        {
+          en: "It's only available on prescription.",
+          tr: "Sadece reçeteyle satılıyor.",
+        },
+        {
+          en: "I lost my prescription.",
+          tr: "Reçetemi kaybettim.",
+        },
+        {
+          en: "The doctor wrote a prescription for Ömer.",
+          tr: "Doktor Ömer'e bir reçete yazdı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-171",
+      en: "presentation",
+      tr: "sunum",
+      nounType: "Countable Noun",
+      pronunciation: "prezınteyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sunum" },
+      ],
+      examples: [
+        {
+          en: "I have to give a presentation.",
+          tr: "Bir sunum yapmam gerekiyor.",
+        },
+        {
+          en: "Her presentation was very good.",
+          tr: "Sunumu çok iyiydi.",
+        },
+        {
+          en: "The presentation lasted an hour.",
+          tr: "Sunum bir saat sürdü.",
+        },
+        {
+          en: "Prepare a presentation about your country.",
+          tr: "Ülken hakkında bir sunum hazırla.",
+        },
+        {
+          en: "Presentation is important in cooking.",
+          tr: "Yemekte sunum önemli.",
+        },
+        {
+          en: "Nisa gave a presentation about her project.",
+          tr: "Nisa projesi hakkında bir sunum yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-172",
+      en: "priest",
+      tr: "rahip, papaz",
+      nounType: "Countable Noun",
+      pronunciation: "priist",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "rahip, papaz" },
+      ],
+      examples: [
+        {
+          en: "The priest married them.",
+          tr: "Rahip onları evlendirdi.",
+        },
+        {
+          en: "Ömer wants to be a priest.",
+          tr: "Ömer rahip olmak istiyor.",
+        },
+        {
+          en: "The priest spoke in church.",
+          tr: "Rahip kilisede konuştu.",
+        },
+        {
+          en: "Nisa asked the priest for advice.",
+          tr: "Nisa rahipten tavsiye istedi.",
+        },
+        {
+          en: "He's a Catholic priest.",
+          tr: "Katolik bir rahip.",
+        },
+        {
+          en: "The priest opened the church door.",
+          tr: "Rahip kilisenin kapısını açtı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-173",
+      en: "prince",
+      tr: "prens",
+      nounType: "Countable Noun",
+      pronunciation: "prins",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "prens" },
+      ],
+      examples: [
+        {
+          en: "The prince married a princess.",
+          tr: "Prens bir prensesle evlendi.",
+        },
+        {
+          en: "He's the son of the king, the prince.",
+          tr: "Kralın oğlu, prens.",
+        },
+        {
+          en: "The prince lives in a palace.",
+          tr: "Prens bir sarayda yaşıyor.",
+        },
+        {
+          en: "It's a story about a young prince.",
+          tr: "Genç bir prens hakkında bir hikâye.",
+        },
+        {
+          en: "The prince waved to the crowd.",
+          tr: "Prens kalabalığa el salladı.",
+        },
+        {
+          en: "The prince lived in a castle by the sea.",
+          tr: "Prens deniz kenarında bir kalede yaşıyordu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-174",
+      en: "princess",
+      tr: "prenses",
+      nounType: "Countable Noun",
+      pronunciation: "prinses",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "prenses" },
+      ],
+      examples: [
+        {
+          en: "Nisa dressed as a princess.",
+          tr: "Nisa prenses kılığına girdi.",
+        },
+        {
+          en: "The princess lives in a castle.",
+          tr: "Prenses bir şatoda yaşıyor.",
+        },
+        {
+          en: "Little girls love princesses.",
+          tr: "Küçük kızlar prenseslere bayılır.",
+        },
+        {
+          en: "The princess got married.",
+          tr: "Prenses evlendi.",
+        },
+        {
+          en: "It's a princess story.",
+          tr: "Bir prenses hikâyesi.",
+        },
+        {
+          en: "Nisa's daughter wants to be a princess.",
+          tr: "Nisa'nın kızı prenses olmak istiyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-175",
+      en: "prison",
+      tr: "hapishane, cezaevi",
+      nounType: "Countable Noun",
+      pronunciation: "prizın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hapishane, cezaevi" },
+      ],
+      examples: [
+        {
+          en: "He went to prison for ten years.",
+          tr: "On yıl **hapse** girdi.",
+        },
+        {
+          en: "She's in prison.",
+          tr: "**Hapiste**.",
+        },
+        {
+          en: "He escaped from prison.",
+          tr: "**Hapisten** kaçtı.",
+        },
+        {
+          en: "The prison is very old.",
+          tr: "Hapishane çok eski.",
+        },
+        {
+          en: "They sent him to prison.",
+          tr: "Onu **hapse** gönderdiler.",
+        },
+        {
+          en: "The old prison is now a museum.",
+          tr: "Eski hapishane şimdi bir müze.",
+        },
+      ],
+    },
+    {
+      id: "12-2-176",
+      en: "prisoner",
+      tr: "mahkûm, tutuklu",
+      nounType: "Countable Noun",
+      pronunciation: "prizınır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "mahkûm, tutuklu" },
+      ],
+      examples: [
+        {
+          en: "The prisoners escaped.",
+          tr: "Mahkûmlar kaçtı.",
+        },
+        {
+          en: "He was a prisoner of war.",
+          tr: "Savaş **esiriydi**.",
+        },
+        {
+          en: "The prisoner was released.",
+          tr: "Mahkûm serbest bırakıldı.",
+        },
+        {
+          en: "They took him prisoner.",
+          tr: "Onu **esir** aldılar.",
+        },
+        {
+          en: "Prisoners work in the kitchen.",
+          tr: "Mahkûmlar mutfakta çalışıyor.",
+        },
+        {
+          en: "The prisoner wrote a letter to his family.",
+          tr: "Mahkûm ailesine bir mektup yazdı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-177",
+      en: "product",
+      tr: "ürün",
+      nounType: "Countable Noun",
+      pronunciation: "prodakt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ürün" },
+      ],
+      examples: [
+        {
+          en: "This is a new product.",
+          tr: "Bu yeni bir ürün.",
+        },
+        {
+          en: "The company sells many products.",
+          tr: "Şirket birçok ürün satıyor.",
+        },
+        {
+          en: "Our products are natural.",
+          tr: "Ürünlerimiz doğal.",
+        },
+        {
+          en: "Dairy products are good for you.",
+          tr: "Süt ürünleri sana iyi gelir.",
+        },
+        {
+          en: "Check the product before you buy.",
+          tr: "Almadan önce ürünü kontrol et.",
+        },
+        {
+          en: "Ömer's company sells a new cleaning product.",
+          tr: "Ömer'in şirketi yeni bir temizlik ürünü satıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-178",
+      en: "profession",
+      tr: "meslek",
+      nounType: "Countable Noun",
+      pronunciation: "prıfeşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "meslek" },
+      ],
+      examples: [
+        {
+          en: "What's your profession?",
+          tr: "Mesleğin ne?",
+        },
+        {
+          en: "She's a teacher by profession.",
+          tr: "Mesleği öğretmenlik.",
+        },
+        {
+          en: "Medicine is a difficult profession.",
+          tr: "Tıp zor bir meslek.",
+        },
+        {
+          en: "Ömer loves his profession.",
+          tr: "Ömer mesleğini seviyor.",
+        },
+        {
+          en: "It's a well-paid profession.",
+          tr: "İyi kazandıran bir meslek.",
+        },
+        {
+          en: "Nisa is a teacher by profession.",
+          tr: "Nisa'nın mesleği öğretmenlik.",
+        },
+      ],
+    },
+    {
+      id: "12-2-179",
+      en: "professor",
+      tr: "profesör",
+      nounType: "Countable Noun",
+      pronunciation: "prıfesır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "profesör" },
+      ],
+      examples: [
+        {
+          en: "She's a professor at the university.",
+          tr: "Üniversitede profesör.",
+        },
+        {
+          en: "The professor gave a lecture.",
+          tr: "Profesör bir ders verdi.",
+        },
+        {
+          en: "Ask your professor.",
+          tr: "Profesörüne sor.",
+        },
+        {
+          en: "He's a professor of history.",
+          tr: "Tarih profesörü.",
+        },
+        {
+          en: "The professor is very strict.",
+          tr: "Profesör çok katı.",
+        },
+        {
+          en: "Ömer is a professor of history.",
+          tr: "Ömer bir tarih profesörü.",
+        },
+      ],
+    },
+    {
+      id: "12-2-180",
+      en: "promise",
+      tr: "söz, vaat",
+      nounType: "Countable Noun",
+      pronunciation: "promis",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "söz, vaat" },
+      ],
+      examples: [
+        {
+          en: "I made a promise.",
+          tr: "Söz verdim.",
+        },
+        {
+          en: "Keep your promise.",
+          tr: "Sözünü tut.",
+        },
+        {
+          en: "Ömer broke his promise.",
+          tr: "Ömer sözünü bozdu.",
+        },
+        {
+          en: "It's a promise.",
+          tr: "Söz.",
+        },
+        {
+          en: "Politicians make many promises.",
+          tr: "Politikacılar çok vaatte bulunur.",
+        },
+        {
+          en: "Ömer kept his promise to Nisa.",
+          tr: "Ömer, Nisa'ya verdiği sözü tuttu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-181",
+      en: "pronoun",
+      tr: "zamir",
+      nounType: "Countable Noun",
+      pronunciation: "prounaun",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "zamir" },
+      ],
+      examples: [
+        {
+          en: "\"He\" is a pronoun.",
+          tr: "\"He\" bir zamirdir.",
+        },
+        {
+          en: "Use a pronoun here.",
+          tr: "Burada bir zamir kullan.",
+        },
+        {
+          en: "Personal pronouns are easy.",
+          tr: "Şahıs zamirleri kolay.",
+        },
+        {
+          en: "Find the pronouns in the text.",
+          tr: "Metindeki zamirleri bul.",
+        },
+        {
+          en: "\"Mine\" is a possessive pronoun.",
+          tr: "\"Mine\" bir iyelik zamiridir.",
+        },
+        {
+          en: "\"She\" is a pronoun.",
+          tr: "\"She\" bir zamirdir.",
+        },
+      ],
+    },
+    {
+      id: "12-2-182",
+      en: "pullover",
+      tr: "kazak",
+      nounType: "Countable Noun",
+      pronunciation: "pulouvır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kazak" },
+      ],
+      examples: [
+        {
+          en: "Put on a pullover, it's cold.",
+          tr: "Bir kazak giy, hava soğuk.",
+        },
+        {
+          en: "Nisa knitted me a pullover.",
+          tr: "Nisa bana bir kazak ördü.",
+        },
+        {
+          en: "It's a wool pullover.",
+          tr: "Yün bir kazak.",
+        },
+        {
+          en: "I like your blue pullover.",
+          tr: "Mavi kazağını beğendim.",
+        },
+        {
+          en: "This pullover is too big.",
+          tr: "Bu kazak çok büyük.",
+        },
+        {
+          en: "Nisa knitted a blue pullover for Ömer.",
+          tr: "Nisa, Ömer'e mavi bir kazak ördü.",
+        },
+      ],
+    },
+    {
+      id: "12-2-183",
+      en: "pump",
+      tr: "pompa",
+      nounType: "Countable Noun",
+      pronunciation: "pamp",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "pompa" },
+      ],
+      examples: [
+        {
+          en: "Use a pump for the tires.",
+          tr: "Lastikler için pompa kullan.",
+        },
+        {
+          en: "The water pump is broken.",
+          tr: "Su pompası bozuk.",
+        },
+        {
+          en: "Ömer filled up at the gas pump.",
+          tr: "Ömer benzin pompasından depoyu doldurdu.",
+        },
+        {
+          en: "I need a bike pump.",
+          tr: "Bir bisiklet pompasına ihtiyacım var.",
+        },
+        {
+          en: "The pump isn't working.",
+          tr: "Pompa çalışmıyor.",
+        },
+        {
+          en: "Ömer borrowed a pump for his bicycle tire.",
+          tr: "Ömer bisiklet lastiği için bir pompa ödünç aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-184",
+      en: "pupil",
+      tr: "öğrenci (okul)",
+      nounType: "Countable Noun",
+      pronunciation: "pyuupıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "öğrenci (okul)" },
+      ],
+      examples: [
+        {
+          en: "The school has 500 pupils.",
+          tr: "Okulun 500 öğrencisi var.",
+        },
+        {
+          en: "She's a good pupil.",
+          tr: "İyi bir öğrenci.",
+        },
+        {
+          en: "The pupils are in the classroom.",
+          tr: "Öğrenciler sınıfta.",
+        },
+        {
+          en: "The teacher helped her pupils.",
+          tr: "Öğretmen öğrencilerine yardım etti.",
+        },
+        {
+          en: "Ömer was my pupil.",
+          tr: "Ömer benim öğrencimdi.",
+        },
+        {
+          en: "Nisa is the best pupil in the class.",
+          tr: "Nisa sınıftaki en iyi öğrenci.",
+        },
+      ],
+    },
+    {
+      id: "12-2-185",
+      en: "puppy",
+      tr: "yavru köpek",
+      nounType: "Countable Noun",
+      pronunciation: "papi",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yavru köpek" },
+      ],
+      examples: [
+        {
+          en: "We got a puppy.",
+          tr: "Bir yavru köpek aldık.",
+        },
+        {
+          en: "The puppy is very playful.",
+          tr: "Yavru köpek çok oyuncu.",
+        },
+        {
+          en: "Our dog had puppies.",
+          tr: "Köpeğimiz **yavruladı**.",
+        },
+        {
+          en: "The puppy sleeps a lot.",
+          tr: "Yavru köpek çok uyuyor.",
+        },
+        {
+          en: "What a cute puppy!",
+          tr: "Ne tatlı bir yavru köpek!",
+        },
+        {
+          en: "Ömer's puppy chewed his slippers.",
+          tr: "Ömer'in yavru köpeği terliklerini çiğnedi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-186",
+      en: "purpose",
+      tr: "amaç, maksat",
+      nounType: "Countable Noun",
+      pronunciation: "pörpıs",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "amaç, maksat" },
+      ],
+      examples: [
+        {
+          en: "What's the purpose of your visit?",
+          tr: "Ziyaretinin amacı ne?",
+        },
+        {
+          en: "Ömer did it on purpose.",
+          tr: "Ömer bunu **bilerek** yaptı.",
+        },
+        {
+          en: "The purpose of the meeting is to plan.",
+          tr: "Toplantının amacı plan yapmak.",
+        },
+        {
+          en: "Life needs a purpose.",
+          tr: "Hayatın bir amaca ihtiyacı var.",
+        },
+        {
+          en: "It serves no purpose.",
+          tr: "Hiçbir **işe** yaramıyor.",
+        },
+        {
+          en: "What is the purpose of this button, Ömer?",
+          tr: "Bu düğmenin amacı ne, Ömer?",
+        },
+      ],
+    },
+    {
+      id: "12-2-187",
+      en: "push",
+      tr: "itme, itiş",
+      nounType: "Countable Noun",
+      pronunciation: "puş",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "itme, itiş" },
+      ],
+      examples: [
+        {
+          en: "Give the door a push.",
+          tr: "Kapıyı **it**.",
+        },
+        {
+          en: "One more push!",
+          tr: "Bir itiş daha!",
+        },
+        {
+          en: "The car needs a push.",
+          tr: "Arabanın **itilmesi** gerekiyor.",
+        },
+        {
+          en: "She gave him a push.",
+          tr: "Onu **itti**.",
+        },
+        {
+          en: "It just needs a little push.",
+          tr: "Sadece biraz itme gerekiyor.",
+        },
+        {
+          en: "Ömer gave the heavy door a push.",
+          tr: "Ömer ağır kapıya bir itiş verdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-188",
+      en: "quantity",
+      tr: "miktar, nicelik",
+      nounType: "Countable Noun",
+      pronunciation: "kwontiti",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "miktar, nicelik" },
+      ],
+      examples: [
+        {
+          en: "We need a large quantity of water.",
+          tr: "Büyük miktarda suya ihtiyacımız var.",
+        },
+        {
+          en: "Check the quantity.",
+          tr: "Miktarı kontrol et.",
+        },
+        {
+          en: "They buy in large quantities.",
+          tr: "Büyük miktarlarda alıyorlar.",
+        },
+        {
+          en: "The quantity is too small.",
+          tr: "Miktar çok az.",
+        },
+        {
+          en: "Quality, not quantity.",
+          tr: "Nicelik değil, nitelik.",
+        },
+        {
+          en: "Nisa bought a large quantity of rice.",
+          tr: "Nisa büyük miktarda pirinç aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-189",
+      en: "question mark",
+      tr: "soru işareti",
+      nounType: "Countable Noun",
+      pronunciation: "kwesçın maark",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "soru işareti" },
+      ],
+      examples: [
+        {
+          en: "Put a question mark at the end.",
+          tr: "Sonuna soru işareti koy.",
+        },
+        {
+          en: "You forgot the question mark.",
+          tr: "Soru işaretini unuttun.",
+        },
+        {
+          en: "There's a question mark over his future.",
+          tr: "Geleceği **belirsiz**.",
+        },
+        {
+          en: "A question means a question mark.",
+          tr: "Soru, soru işareti demek.",
+        },
+        {
+          en: "Use a question mark after questions.",
+          tr: "Sorulardan sonra soru işareti kullan.",
+        },
+        {
+          en: "Ömer forgot the question mark at the end.",
+          tr: "Ömer sondaki soru işaretini unuttu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-190",
+      en: "questionnaire",
+      tr: "anket",
+      nounType: "Countable Noun",
+      pronunciation: "kwesçıneır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "anket" },
+      ],
+      examples: [
+        {
+          en: "Please fill in the questionnaire.",
+          tr: "Lütfen anketi doldurun.",
+        },
+        {
+          en: "The questionnaire has 20 questions.",
+          tr: "Ankette 20 soru var.",
+        },
+        {
+          en: "We sent questionnaires to our customers.",
+          tr: "Müşterilerimize anketler gönderdik.",
+        },
+        {
+          en: "It's an online questionnaire.",
+          tr: "Çevrimiçi bir anket.",
+        },
+        {
+          en: "Answer the questionnaire honestly.",
+          tr: "Anketi dürüstçe yanıtla.",
+        },
+        {
+          en: "Nisa filled in a questionnaire about her diet.",
+          tr: "Nisa beslenmesi hakkında bir anket doldurdu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-191",
+      en: "rail",
+      tr: "ray, tırabzan, demiryolu",
+      nounType: "Countable Noun",
+      pronunciation: "reyl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ray" },
+        { partOfSpeech: "isim", tr: "tırabzan" },
+        { partOfSpeech: "isim", tr: "demiryolu" },
+      ],
+      examples: [
+        {
+          en: "Hold on to the rail.",
+          tr: "Tırabzana tutun.",
+        },
+        {
+          en: "We traveled by rail.",
+          tr: "**Trenle** seyahat ettik.",
+        },
+        {
+          en: "The train came off the rails.",
+          tr: "Tren raydan çıktı.",
+        },
+        {
+          en: "Hang the towel on the rail.",
+          tr: "Havluyu **askıya** as.",
+        },
+        {
+          en: "Rail travel is popular.",
+          tr: "**Trenle** seyahat popüler.",
+        },
+        {
+          en: "Hold the rail on the stairs, Ömer.",
+          tr: "Merdivende tırabzanı tut, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-2-192",
+      en: "rainforest",
+      tr: "yağmur ormanı",
+      nounType: "Countable Noun",
+      pronunciation: "reyn forıst",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yağmur ormanı" },
+      ],
+      examples: [
+        {
+          en: "The Amazon is a rainforest.",
+          tr: "Amazon bir yağmur ormanıdır.",
+        },
+        {
+          en: "Many animals live in the rainforest.",
+          tr: "Yağmur ormanında birçok hayvan yaşar.",
+        },
+        {
+          en: "We must save the rainforests.",
+          tr: "**Yağmur ormanlarını** kurtarmalıyız.",
+        },
+        {
+          en: "It rains every day in the rainforest.",
+          tr: "Yağmur ormanında her gün yağmur yağar.",
+        },
+        {
+          en: "Rainforests are disappearing.",
+          tr: "**Yağmur ormanları** yok oluyor.",
+        },
+        {
+          en: "Thousands of animals live in the rainforest.",
+          tr: "Yağmur ormanında binlerce hayvan yaşar.",
+        },
+      ],
+    },
+    {
+      id: "12-2-193",
+      en: "range",
+      tr: "çeşit, yelpaze, aralık, sıradağ",
+      nounType: "Countable Noun",
+      pronunciation: "reync",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çeşit, yelpaze" },
+        { partOfSpeech: "isim", tr: "aralık" },
+        { partOfSpeech: "isim", tr: "sıradağ" },
+      ],
+      examples: [
+        {
+          en: "We sell a wide range of products.",
+          tr: "Geniş bir ürün yelpazesi satıyoruz.",
+        },
+        {
+          en: "The price range is $10–$50.",
+          tr: "Fiyat aralığı 10–50 dolar.",
+        },
+        {
+          en: "There's a mountain range to the north.",
+          tr: "Kuzeyde bir sıradağ var.",
+        },
+        {
+          en: "Children in the age range 5 to 10.",
+          tr: "5–10 yaş aralığındaki çocuklar.",
+        },
+        {
+          en: "It's out of my price range.",
+          tr: "Bütçemi aşıyor.",
+        },
+        {
+          en: "The shop has a wide range of shoes.",
+          tr: "Dükkânda geniş bir ayakkabı çeşidi var.",
+        },
+      ],
+    },
+    {
+      id: "12-2-194",
+      en: "reader",
+      tr: "okuyucu, okur",
+      nounType: "Countable Noun",
+      pronunciation: "riidır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "okuyucu, okur" },
+      ],
+      examples: [
+        {
+          en: "She's a fast reader.",
+          tr: "Hızlı **okuyan** biri.",
+        },
+        {
+          en: "The book has many readers.",
+          tr: "Kitabın çok okuru var.",
+        },
+        {
+          en: "Dear reader,",
+          tr: "Sevgili okur,",
+        },
+        {
+          en: "Ömer's a big reader.",
+          tr: "Ömer çok kitap okur.",
+        },
+        {
+          en: "Readers love her books.",
+          tr: "Okurlar kitaplarına bayılıyor.",
+        },
+        {
+          en: "Nisa is a fast reader.",
+          tr: "Nisa hızlı bir okuyucu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-195",
+      en: "recipe",
+      tr: "yemek tarifi",
+      nounType: "Countable Noun",
+      pronunciation: "resipi",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yemek tarifi" },
+      ],
+      examples: [
+        {
+          en: "Can you give me the recipe?",
+          tr: "Bana **tarifi** verebilir misin?",
+        },
+        {
+          en: "This is my grandmother's recipe.",
+          tr: "Bu büyükannemin **tarifi**.",
+        },
+        {
+          en: "Follow the recipe.",
+          tr: "**Tarife** uy.",
+        },
+        {
+          en: "I found a new recipe online.",
+          tr: "İnternette yeni bir **tarif** buldum.",
+        },
+        {
+          en: "It's an easy recipe.",
+          tr: "Kolay bir **tarif**.",
+        },
+        {
+          en: "Ömer followed his mother's recipe.",
+          tr: "Ömer annesinin **tarifini** uyguladı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-196",
+      en: "record",
+      tr: "kayıt, rekor, plak",
+      nounType: "Countable Noun",
+      pronunciation: "rekıırd",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kayıt" },
+        { partOfSpeech: "isim", tr: "rekor" },
+        { partOfSpeech: "isim", tr: "plak" },
+      ],
+      examples: [
+        {
+          en: "Nisa broke the world record.",
+          tr: "Nisa dünya rekorunu kırdı.",
+        },
+        {
+          en: "Keep a record of your spending.",
+          tr: "Harcamalarının kaydını tut.",
+        },
+        {
+          en: "Ömer collects old records.",
+          tr: "Ömer eski plaklar topluyor.",
+        },
+        {
+          en: "There's no record of it.",
+          tr: "Bunun kaydı yok.",
+        },
+        {
+          en: "It's a new record.",
+          tr: "Yeni bir rekor.",
+        },
+        {
+          en: "Ömer broke the school record in swimming.",
+          tr: "Ömer yüzmede okul rekorunu kırdı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-197",
+      en: "recording",
+      tr: "kayıt",
+      nounType: "Countable Noun",
+      pronunciation: "rikoording",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kayıt" },
+      ],
+      examples: [
+        {
+          en: "Listen to the recording.",
+          tr: "Kaydı dinle.",
+        },
+        {
+          en: "It's a recording of the concert.",
+          tr: "Konserin kaydı.",
+        },
+        {
+          en: "The recording isn't clear.",
+          tr: "Kayıt net değil.",
+        },
+        {
+          en: "They made a recording in the studio.",
+          tr: "Stüdyoda bir kayıt yaptılar.",
+        },
+        {
+          en: "Play the recording again.",
+          tr: "Kaydı tekrar çal.",
+        },
+        {
+          en: "Nisa made a recording of her grandmother's stories.",
+          tr: "Nisa büyükannesinin hikâyelerinin kaydını yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-198",
+      en: "refund",
+      tr: "para iadesi",
+      nounType: "Countable Noun",
+      pronunciation: "riifand",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "para iadesi" },
+      ],
+      examples: [
+        {
+          en: "Can I have a refund?",
+          tr: "Paramı **geri** alabilir miyim?",
+        },
+        {
+          en: "They gave me a full refund.",
+          tr: "Paramın tamamını **iade ettiler**.",
+        },
+        {
+          en: "No refunds without a receipt.",
+          tr: "Fişsiz **iade** yok.",
+        },
+        {
+          en: "I asked for a refund.",
+          tr: "Para iadesi istedim.",
+        },
+        {
+          en: "The refund will take five days.",
+          tr: "**İade** beş gün sürecek.",
+        },
+        {
+          en: "Ömer asked the shop for a refund.",
+          tr: "Ömer dükkândan para iadesi istedi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-199",
+      en: "region",
+      tr: "bölge",
+      nounType: "Countable Noun",
+      pronunciation: "riicın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bölge" },
+      ],
+      examples: [
+        {
+          en: "It's a beautiful region.",
+          tr: "Güzel bir bölge.",
+        },
+        {
+          en: "The Black Sea region is green.",
+          tr: "Karadeniz bölgesi yeşil.",
+        },
+        {
+          en: "It rains a lot in this region.",
+          tr: "Bu bölgede çok yağmur yağar.",
+        },
+        {
+          en: "The region is famous for wine.",
+          tr: "Bölge şarabıyla ünlü.",
+        },
+        {
+          en: "Which region are you from?",
+          tr: "Hangi bölgedensin?",
+        },
+        {
+          en: "This region is famous for its wine.",
+          tr: "Bu bölge şarabıyla ünlüdür.",
+        },
+      ],
+    },
+    {
+      id: "12-2-200",
+      en: "relation",
+      tr: "ilişki, akraba",
+      nounType: "Countable Noun",
+      pronunciation: "rileyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ilişki" },
+        { partOfSpeech: "isim", tr: "akraba" },
+      ],
+      examples: [
+        {
+          en: "There's no relation between the two.",
+          tr: "İkisi arasında bir ilişki yok.",
+        },
+        {
+          en: "She's a relation of mine.",
+          tr: "Benim bir akrabam.",
+        },
+        {
+          en: "Relations between the countries are good.",
+          tr: "Ülkeler arasındaki ilişkiler iyi.",
+        },
+        {
+          en: "Is he any relation to you?",
+          tr: "Seninle akrabalığı var mı?",
+        },
+        {
+          en: "They work in public relations.",
+          tr: "Halkla ilişkilerde çalışıyorlar.",
+        },
+        {
+          en: "Ömer studies the relation between sleep and health.",
+          tr: "Ömer uyku ile sağlık arasındaki ilişkiyi inceliyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-201",
+      en: "relationship",
+      tr: "ilişki",
+      nounType: "Countable Noun",
+      pronunciation: "rileyşınşip",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ilişki" },
+      ],
+      examples: [
+        {
+          en: "They have a good relationship.",
+          tr: "İyi bir ilişkileri var.",
+        },
+        {
+          en: "She's in a relationship.",
+          tr: "Bir ilişkisi var.",
+        },
+        {
+          en: "The relationship ended last year.",
+          tr: "İlişki geçen yıl bitti.",
+        },
+        {
+          en: "My relationship with my parents is close.",
+          tr: "Ailemle ilişkim yakın.",
+        },
+        {
+          en: "Relationships need work.",
+          tr: "İlişkiler emek ister.",
+        },
+        {
+          en: "Nisa has a close relationship with her sister.",
+          tr: "Nisa'nın kız kardeşiyle yakın bir ilişkisi var.",
+        },
+      ],
+    },
+    {
+      id: "12-2-202",
+      en: "relative",
+      tr: "akraba",
+      nounType: "Countable Noun",
+      pronunciation: "relıtiv",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "akraba" },
+      ],
+      examples: [
+        {
+          en: "We visited our relatives.",
+          tr: "Akrabalarımızı ziyaret ettik.",
+        },
+        {
+          en: "Nisa has relatives in Germany.",
+          tr: "Nisa'nın Almanya'da akrabaları var.",
+        },
+        {
+          en: "He's a close relative.",
+          tr: "Yakın bir akraba.",
+        },
+        {
+          en: "All my relatives came to the wedding.",
+          tr: "Bütün akrabalarım düğüne geldi.",
+        },
+        {
+          en: "Ömer lives with relatives.",
+          tr: "Ömer akrabalarıyla yaşıyor.",
+        },
+        {
+          en: "Ömer visited a distant relative in Germany.",
+          tr: "Ömer Almanya'da uzak bir akrabasını ziyaret etti.",
+        },
+      ],
+    },
+    {
+      id: "12-2-203",
+      en: "religion",
+      tr: "din",
+      nounType: "Countable Noun",
+      pronunciation: "ricın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "din" },
+      ],
+      examples: [
+        {
+          en: "What's your religion?",
+          tr: "Dinin ne?",
+        },
+        {
+          en: "There are many religions in the world.",
+          tr: "Dünyada birçok din var.",
+        },
+        {
+          en: "Religion is important to her.",
+          tr: "Din onun için önemli.",
+        },
+        {
+          en: "We don't talk about religion.",
+          tr: "Din konuşmayız.",
+        },
+        {
+          en: "She studies religion.",
+          tr: "Din bilimi okuyor.",
+        },
+        {
+          en: "People of every religion live in this city.",
+          tr: "Bu şehirde her dinden insan yaşıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-204",
+      en: "remote control",
+      tr: "uzaktan kumanda",
+      nounType: "Countable Noun",
+      pronunciation: "rimout kıntroul",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "uzaktan kumanda" },
+      ],
+      examples: [
+        {
+          en: "Where's the remote control?",
+          tr: "Uzaktan kumanda nerede?",
+        },
+        {
+          en: "Give me the remote control.",
+          tr: "**Kumandayı** ver.",
+        },
+        {
+          en: "The remote control needs batteries.",
+          tr: "**Kumandanın** pile ihtiyacı var.",
+        },
+        {
+          en: "He always has the remote control.",
+          tr: "**Kumanda** hep onda.",
+        },
+        {
+          en: "It's a remote control car.",
+          tr: "Uzaktan kumandalı bir araba.",
+        },
+        {
+          en: "Ömer can't find the remote control.",
+          tr: "Ömer uzaktan kumandayı bulamıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-205",
+      en: "repair",
+      tr: "tamir, onarım",
+      nounType: "Countable Noun",
+      pronunciation: "ripeır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tamir, onarım" },
+      ],
+      examples: [
+        {
+          en: "The car needs repairs.",
+          tr: "Arabanın tamire ihtiyacı var.",
+        },
+        {
+          en: "The road is under repair.",
+          tr: "Yol onarımda.",
+        },
+        {
+          en: "The repair cost $200.",
+          tr: "Tamir 200 dolar tuttu.",
+        },
+        {
+          en: "It's beyond repair.",
+          tr: "Tamir edilemez.",
+        },
+        {
+          en: "They did some repairs to the house.",
+          tr: "Evde bazı onarımlar yaptılar.",
+        },
+        {
+          en: "The repair of Nisa's car took a week.",
+          tr: "Nisa'nın arabasının tamiri bir hafta sürdü.",
+        },
+      ],
+    },
+    {
+      id: "12-2-206",
+      en: "reply",
+      tr: "yanıt, cevap",
+      nounType: "Countable Noun",
+      pronunciation: "riplay",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yanıt, cevap" },
+      ],
+      examples: [
+        {
+          en: "I'm waiting for a reply.",
+          tr: "Bir yanıt bekliyorum.",
+        },
+        {
+          en: "Nisa didn't send a reply.",
+          tr: "Nisa yanıt göndermedi.",
+        },
+        {
+          en: "Thanks for your quick reply.",
+          tr: "Hızlı yanıtın için teşekkürler.",
+        },
+        {
+          en: "There was no reply.",
+          tr: "Cevap gelmedi.",
+        },
+        {
+          en: "In reply to your letter...",
+          tr: "Mektubunuza cevaben...",
+        },
+        {
+          en: "Nisa is still waiting for a reply from Ömer.",
+          tr: "Nisa hâlâ Ömer'den bir yanıt bekliyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-207",
+      en: "report",
+      tr: "rapor, haber",
+      nounType: "Countable Noun",
+      pronunciation: "ripoort",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "rapor" },
+        { partOfSpeech: "isim", tr: "haber" },
+      ],
+      examples: [
+        {
+          en: "Write a report about the trip.",
+          tr: "Gezi hakkında bir rapor yaz.",
+        },
+        {
+          en: "I read a report in the newspaper.",
+          tr: "Gazetede bir haber okudum.",
+        },
+        {
+          en: "The school report was good.",
+          tr: "**Karne** iyiydi.",
+        },
+        {
+          en: "The report is due on Friday.",
+          tr: "Rapor cuma günü teslim.",
+        },
+        {
+          en: "There are reports of an accident.",
+          tr: "Bir kaza haberleri var.",
+        },
+        {
+          en: "Ömer wrote a report about the meeting.",
+          tr: "Ömer toplantı hakkında bir rapor yazdı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-208",
+      en: "reporter",
+      tr: "muhabir",
+      nounType: "Countable Noun",
+      pronunciation: "ripoortır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "muhabir" },
+      ],
+      examples: [
+        {
+          en: "She's a reporter for a newspaper.",
+          tr: "Bir gazetenin muhabiri.",
+        },
+        {
+          en: "Reporters asked many questions.",
+          tr: "Muhabirler çok soru sordu.",
+        },
+        {
+          en: "The reporter talked to the people.",
+          tr: "Muhabir insanlarla konuştu.",
+        },
+        {
+          en: "He wants to be a TV reporter.",
+          tr: "TV muhabiri olmak istiyor.",
+        },
+        {
+          en: "There were reporters outside.",
+          tr: "Dışarıda muhabirler vardı.",
+        },
+        {
+          en: "The reporter asked Nisa about her book.",
+          tr: "Muhabir Nisa'ya kitabını sordu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-209",
+      en: "request",
+      tr: "istek, talep, rica",
+      nounType: "Countable Noun",
+      pronunciation: "rikwest",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "istek, talep, rica" },
+      ],
+      examples: [
+        {
+          en: "I have a request.",
+          tr: "Bir ricam var.",
+        },
+        {
+          en: "We received your request.",
+          tr: "Talebinizi aldık.",
+        },
+        {
+          en: "They refused my request.",
+          tr: "İsteğimi reddettiler.",
+        },
+        {
+          en: "At her request, I called him.",
+          tr: "Onun isteği üzerine onu aradım.",
+        },
+        {
+          en: "Send a request by email.",
+          tr: "E-postayla bir talep gönder.",
+        },
+        {
+          en: "The band played a song at Nisa's request.",
+          tr: "Grup, Nisa'nın isteği üzerine bir şarkı çaldı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-210",
+      en: "rescue",
+      tr: "kurtarma",
+      nounType: "Countable Noun",
+      pronunciation: "reskyuu",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kurtarma" },
+      ],
+      examples: [
+        {
+          en: "The rescue took five hours.",
+          tr: "Kurtarma beş saat sürdü.",
+        },
+        {
+          en: "A rescue team arrived.",
+          tr: "Bir kurtarma ekibi geldi.",
+        },
+        {
+          en: "Ömer came to my rescue.",
+          tr: "Ömer **imdadıma** yetişti.",
+        },
+        {
+          en: "It was a dramatic rescue.",
+          tr: "Dramatik bir kurtarmaydı.",
+        },
+        {
+          en: "Rescue workers searched all night.",
+          tr: "Kurtarma görevlileri bütün gece aradı.",
+        },
+        {
+          en: "The rescue of the climbers took ten hours.",
+          tr: "Dağcıların kurtarılması on saat sürdü.",
+        },
+      ],
+    },
+    {
+      id: "12-2-211",
+      en: "reservation",
+      tr: "rezervasyon",
+      nounType: "Countable Noun",
+      pronunciation: "rezırveyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "rezervasyon" },
+      ],
+      examples: [
+        {
+          en: "I have a reservation.",
+          tr: "Rezervasyonum var.",
+        },
+        {
+          en: "I made a reservation for two.",
+          tr: "İki kişilik rezervasyon yaptım.",
+        },
+        {
+          en: "Can I change my reservation?",
+          tr: "Rezervasyonumu değiştirebilir miyim?",
+        },
+        {
+          en: "We need a reservation.",
+          tr: "Rezervasyona ihtiyacımız var.",
+        },
+        {
+          en: "I cancelled the reservation.",
+          tr: "Rezervasyonu iptal ettim.",
+        },
+        {
+          en: "Ömer made a reservation for two.",
+          tr: "Ömer iki kişilik rezervasyon yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-212",
+      en: "resort",
+      tr: "tatil yeri, tatil köyü",
+      nounType: "Countable Noun",
+      pronunciation: "rizoort",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tatil yeri, tatil köyü" },
+      ],
+      examples: [
+        {
+          en: "We stayed at a beach resort.",
+          tr: "Bir sahil tatil köyünde kaldık.",
+        },
+        {
+          en: "It's a ski resort.",
+          tr: "Bir kayak **merkezi**.",
+        },
+        {
+          en: "Bodrum is a popular resort.",
+          tr: "Bodrum popüler bir tatil yeri.",
+        },
+        {
+          en: "The resort has three pools.",
+          tr: "Tatil köyünün üç havuzu var.",
+        },
+        {
+          en: "As a last resort, call the police.",
+          tr: "Son **çare** olarak polisi ara.",
+        },
+        {
+          en: "Nisa stayed at a ski resort in the Alps.",
+          tr: "Nisa Alplerde bir kayak tatil yerinde kaldı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-213",
+      en: "result",
+      tr: "sonuç",
+      nounType: "Countable Noun",
+      pronunciation: "rizalt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sonuç" },
+      ],
+      examples: [
+        {
+          en: "The results are good.",
+          tr: "Sonuçlar iyi.",
+        },
+        {
+          en: "What was the result of the game?",
+          tr: "Maçın sonucu ne oldu?",
+        },
+        {
+          en: "As a result, he was late.",
+          tr: "Sonuç olarak geç kaldı.",
+        },
+        {
+          en: "I'm waiting for my exam results.",
+          tr: "Sınav sonuçlarımı bekliyorum.",
+        },
+        {
+          en: "The result was a surprise.",
+          tr: "Sonuç bir sürprizdi.",
+        },
+        {
+          en: "Ömer got his exam results by email.",
+          tr: "Ömer sınav sonuçlarını e-postayla aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-214",
+      en: "resume",
+      tr: "özgeçmiş",
+      nounType: "Countable Noun",
+      pronunciation: "rezımey",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "özgeçmiş" },
+      ],
+      examples: [
+        {
+          en: "Send us your resume.",
+          tr: "Bize özgeçmişini gönder.",
+        },
+        {
+          en: "My resume is two pages.",
+          tr: "Özgeçmişim iki sayfa.",
+        },
+        {
+          en: "Update your resume.",
+          tr: "Özgeçmişini güncelle.",
+        },
+        {
+          en: "Her resume is impressive.",
+          tr: "Özgeçmişi etkileyici.",
+        },
+        {
+          en: "Write your resume in English.",
+          tr: "Özgeçmişini İngilizce yaz.",
+        },
+        {
+          en: "Ömer sent his resume to ten companies.",
+          tr: "Ömer özgeçmişini on şirkete gönderdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-215",
+      en: "return",
+      tr: "dönüş, iade",
+      nounType: "Countable Noun",
+      pronunciation: "ritörn",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dönüş" },
+        { partOfSpeech: "isim", tr: "iade" },
+      ],
+      examples: [
+        {
+          en: "We're waiting for his return.",
+          tr: "Dönüşünü bekliyoruz.",
+        },
+        {
+          en: "I bought a return ticket.",
+          tr: "Gidiş-dönüş bilet aldım.",
+        },
+        {
+          en: "Happy returns!",
+          tr: "Nice yıllara!",
+        },
+        {
+          en: "On my return, I called her.",
+          tr: "**Döndüğümde** onu aradım.",
+        },
+        {
+          en: "The return of the book is late.",
+          tr: "Kitabın iadesi gecikti.",
+        },
+        {
+          en: "Nisa met her family on her return from Japan.",
+          tr: "Nisa Japonya'dan dönüşünde ailesiyle buluştu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-216",
+      en: "review",
+      tr: "eleştiri, inceleme, gözden geçirme",
+      nounType: "Countable Noun",
+      pronunciation: "rivyuu",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "eleştiri, inceleme" },
+        { partOfSpeech: "isim", tr: "gözden geçirme" },
+      ],
+      examples: [
+        {
+          en: "The film got good reviews.",
+          tr: "Film iyi eleştiriler aldı.",
+        },
+        {
+          en: "I read a review of the book.",
+          tr: "Kitap hakkında bir inceleme okudum.",
+        },
+        {
+          en: "We need a review of the rules.",
+          tr: "Kuralların gözden geçirilmesi gerek.",
+        },
+        {
+          en: "Write a review of the hotel.",
+          tr: "Otel hakkında bir **yorum** yaz.",
+        },
+        {
+          en: "The review was very positive.",
+          tr: "İnceleme çok olumluydu.",
+        },
+        {
+          en: "Nisa wrote a good review of the restaurant.",
+          tr: "Nisa restoran hakkında iyi bir inceleme yazdı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-217",
+      en: "reward",
+      tr: "ödül",
+      nounType: "Countable Noun",
+      pronunciation: "riwoord",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ödül" },
+      ],
+      examples: [
+        {
+          en: "There's a reward for finding the dog.",
+          tr: "Köpeği bulana ödül var.",
+        },
+        {
+          en: "She got a reward for her hard work.",
+          tr: "Sıkı çalışması için ödül aldı.",
+        },
+        {
+          en: "The police are offering a reward.",
+          tr: "Polis bir ödül veriyor.",
+        },
+        {
+          en: "It's a reward for good behavior.",
+          tr: "İyi davranışın ödülü.",
+        },
+        {
+          en: "What's the reward?",
+          tr: "Ödül ne?",
+        },
+        {
+          en: "Ömer offered a reward for his lost dog.",
+          tr: "Ömer kayıp köpeği için ödül vadetti.",
+        },
+      ],
+    },
+    {
+      id: "12-2-218",
+      en: "ride",
+      tr: "binme, yolculuk, gezinti",
+      nounType: "Countable Noun",
+      pronunciation: "rayd",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "binme, yolculuk, gezinti" },
+      ],
+      examples: [
+        {
+          en: "Let's go for a bike ride.",
+          tr: "Bisiklet gezintisine çıkalım.",
+        },
+        {
+          en: "Can you give me a ride home?",
+          tr: "Beni eve **bırakabilir** misin?",
+        },
+        {
+          en: "It's a short ride by bus.",
+          tr: "Otobüsle kısa bir **yol**.",
+        },
+        {
+          en: "The children went on the rides.",
+          tr: "Çocuklar oyuncaklara **bindi**.",
+        },
+        {
+          en: "We took a horse ride.",
+          tr: "At gezintisi yaptık.",
+        },
+        {
+          en: "Ömer gave Nisa a ride on his motorbike.",
+          tr: "Ömer, Nisa'yı motosikletiyle gezintiye çıkardı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-219",
+      en: "rider",
+      tr: "binici, sürücü",
+      nounType: "Countable Noun",
+      pronunciation: "raydır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "binici, sürücü" },
+      ],
+      examples: [
+        {
+          en: "She's a good rider.",
+          tr: "İyi bir binici.",
+        },
+        {
+          en: "The rider fell off the horse.",
+          tr: "Binici attan düştü.",
+        },
+        {
+          en: "Motorcycle riders must wear helmets.",
+          tr: "Motosiklet sürücüleri kask takmalı.",
+        },
+        {
+          en: "He's a famous rider.",
+          tr: "Ünlü bir binici.",
+        },
+        {
+          en: "The riders started the race.",
+          tr: "Biniciler yarışa başladı.",
+        },
+        {
+          en: "The horse and its rider jumped the fence.",
+          tr: "At ve binicisi çitin üzerinden atladı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-220",
+      en: "robot",
+      tr: "robot",
+      nounType: "Countable Noun",
+      pronunciation: "roubot",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "robot" },
+      ],
+      examples: [
+        {
+          en: "Robots do the work in the factory.",
+          tr: "Fabrikada işi robotlar yapıyor.",
+        },
+        {
+          en: "Ömer built a robot.",
+          tr: "Ömer bir robot yaptı.",
+        },
+        {
+          en: "It's a cleaning robot.",
+          tr: "Bir temizlik robotu.",
+        },
+        {
+          en: "Robots can't feel.",
+          tr: "Robotlar hissedemez.",
+        },
+        {
+          en: "The robot can talk.",
+          tr: "Robot konuşabiliyor.",
+        },
+        {
+          en: "Ömer built a small robot for the science fair.",
+          tr: "Ömer bilim fuarı için küçük bir robot yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-221",
+      en: "role",
+      tr: "rol, görev",
+      nounType: "Countable Noun",
+      pronunciation: "roul",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "rol, görev" },
+      ],
+      examples: [
+        {
+          en: "Nisa played the main role.",
+          tr: "Nisa **başrolü** oynadı.",
+        },
+        {
+          en: "What's your role in the company?",
+          tr: "Şirketteki görevin ne?",
+        },
+        {
+          en: "Parents play an important role.",
+          tr: "Ebeveynler önemli bir rol oynar.",
+        },
+        {
+          en: "Ömer got a role in a film.",
+          tr: "Ömer bir filmde rol aldı.",
+        },
+        {
+          en: "It's a difficult role.",
+          tr: "Zor bir rol.",
+        },
+        {
+          en: "Nisa plays the role of the queen.",
+          tr: "Nisa kraliçe rolünü oynuyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-222",
+      en: "roll",
+      tr: "rulo, küçük ekmek",
+      nounType: "Countable Noun",
+      pronunciation: "roul",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "rulo" },
+        { partOfSpeech: "isim", tr: "küçük ekmek" },
+      ],
+      examples: [
+        {
+          en: "A roll of toilet paper.",
+          tr: "Bir rulo tuvalet kâğıdı.",
+        },
+        {
+          en: "I had a cheese roll.",
+          tr: "Peynirli bir **sandviç** yedim.",
+        },
+        {
+          en: "Buy some bread rolls.",
+          tr: "Biraz küçük ekmek al.",
+        },
+        {
+          en: "A roll of film.",
+          tr: "Bir rulo film.",
+        },
+        {
+          en: "Nisa took the roll of paper.",
+          tr: "Nisa kâğıt rulosunu aldı.",
+        },
+        {
+          en: "Nisa ate a roll with cheese.",
+          tr: "Nisa peynirli küçük bir ekmek yedi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-223",
+      en: "romance",
+      tr: "aşk, romantizm, aşk hikâyesi",
+      nounType: "Countable Noun",
+      pronunciation: "roumens",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "aşk, romantizm" },
+        { partOfSpeech: "isim", tr: "aşk hikâyesi" },
+      ],
+      examples: [
+        {
+          en: "It was a holiday romance.",
+          tr: "Bir tatil aşkıydı.",
+        },
+        {
+          en: "She reads romance novels.",
+          tr: "Aşk romanları okuyor.",
+        },
+        {
+          en: "There's romance in the air.",
+          tr: "Havada aşk var.",
+        },
+        {
+          en: "Their romance began in Paris.",
+          tr: "Aşkları Paris'te başladı.",
+        },
+        {
+          en: "I love the romance of the city.",
+          tr: "Şehrin romantizmini seviyorum.",
+        },
+        {
+          en: "Nisa likes novels about romance.",
+          tr: "Nisa romantizm üzerine romanları sever.",
+        },
+      ],
+    },
+    {
+      id: "12-2-224",
+      en: "rose",
+      tr: "gül",
+      nounType: "Countable Noun",
+      pronunciation: "rouz",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gül" },
+      ],
+      examples: [
+        {
+          en: "He gave her a red rose.",
+          tr: "Ona kırmızı bir gül verdi.",
+        },
+        {
+          en: "Roses smell beautiful.",
+          tr: "Güller güzel kokar.",
+        },
+        {
+          en: "We have roses in the garden.",
+          tr: "Bahçede güllerimiz var.",
+        },
+        {
+          en: "A dozen roses, please.",
+          tr: "Bir düzine gül, lütfen.",
+        },
+        {
+          en: "Every rose has its thorn.",
+          tr: "Dikensiz gül olmaz.",
+        },
+        {
+          en: "Ömer gave Nisa a single red rose.",
+          tr: "Ömer, Nisa'ya tek bir kırmızı gül verdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-225",
+      en: "route",
+      tr: "güzergâh, yol",
+      nounType: "Countable Noun",
+      pronunciation: "ruut",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "güzergâh, yol" },
+      ],
+      examples: [
+        {
+          en: "What's the best route to the airport?",
+          tr: "Havaalanına en iyi yol hangisi?",
+        },
+        {
+          en: "The bus route goes past my house.",
+          tr: "Otobüs güzergâhı evimin önünden geçiyor.",
+        },
+        {
+          en: "We took the long route.",
+          tr: "Uzun yoldan gittik.",
+        },
+        {
+          en: "Plan your route.",
+          tr: "Güzergâhını planla.",
+        },
+        {
+          en: "It's a main route into the city.",
+          tr: "Şehre ana giriş yolu.",
+        },
+        {
+          en: "Nisa takes the shortest route to work.",
+          tr: "Nisa işe en kısa güzergâhtan gider.",
+        },
+      ],
+    },
+    {
+      id: "12-2-226",
+      en: "routine",
+      tr: "rutin, alışkanlık",
+      nounType: "Countable Noun",
+      pronunciation: "ruutiin",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "rutin, alışkanlık" },
+      ],
+      examples: [
+        {
+          en: "What's your daily routine?",
+          tr: "Günlük rutinin ne?",
+        },
+        {
+          en: "I need a new routine.",
+          tr: "Yeni bir rutine ihtiyacım var.",
+        },
+        {
+          en: "Exercise is part of my routine.",
+          tr: "Egzersiz rutinimin bir parçası.",
+        },
+        {
+          en: "It's just a routine check.",
+          tr: "Sadece rutin bir kontrol.",
+        },
+        {
+          en: "Children like routine.",
+          tr: "Çocuklar **düzeni** sever.",
+        },
+        {
+          en: "Reading before bed is part of Ömer's routine.",
+          tr: "Yatmadan önce okumak Ömer'in rutininin bir parçası.",
+        },
+      ],
+    },
+    {
+      id: "12-2-227",
+      en: "row",
+      tr: "sıra",
+      nounType: "Countable Noun",
+      pronunciation: "rou",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sıra" },
+      ],
+      examples: [
+        {
+          en: "We sat in the front row.",
+          tr: "Ön sırada oturduk.",
+        },
+        {
+          en: "A row of houses.",
+          tr: "Bir sıra ev.",
+        },
+        {
+          en: "It rained for three days in a row.",
+          tr: "Üç gün **üst üste** yağmur yağdı.",
+        },
+        {
+          en: "Stand in a row.",
+          tr: "Sıraya girin.",
+        },
+        {
+          en: "Our seats are in row F.",
+          tr: "Koltuklarımız F sırasında.",
+        },
+        {
+          en: "Nisa planted a row of tulips.",
+          tr: "Nisa bir sıra lale dikti.",
+        },
+      ],
+    },
+    {
+      id: "12-2-228",
+      en: "rug",
+      tr: "kilim, küçük halı",
+      nounType: "Countable Noun",
+      pronunciation: "rag",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kilim, küçük halı" },
+      ],
+      examples: [
+        {
+          en: "There's a rug on the floor.",
+          tr: "Yerde bir kilim var.",
+        },
+        {
+          en: "We bought a Turkish rug.",
+          tr: "Bir Türk kilimi aldık.",
+        },
+        {
+          en: "The dog sleeps on the rug.",
+          tr: "Köpek **halının** üzerinde uyuyor.",
+        },
+        {
+          en: "The rug is very old.",
+          tr: "Kilim çok eski.",
+        },
+        {
+          en: "Nisa put a rug by the bed.",
+          tr: "Nisa yatağın yanına küçük bir halı koydu.",
+        },
+        {
+          en: "The cat sleeps on Nisa's old rug.",
+          tr: "Kedi Nisa'nın eski kiliminin üzerinde uyur.",
+        },
+      ],
+    },
+    {
+      id: "12-2-229",
+      en: "ruin",
+      tr: "harabe, yıkıntı, yıkım",
+      nounType: "Countable Noun",
+      pronunciation: "ruuin",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "harabe, yıkıntı" },
+        { partOfSpeech: "isim", tr: "yıkım" },
+      ],
+      examples: [
+        {
+          en: "We visited the ruins of Ephesus.",
+          tr: "Efes harabelerini ziyaret ettik.",
+        },
+        {
+          en: "The castle is in ruins.",
+          tr: "Kale harabe halinde.",
+        },
+        {
+          en: "The war left the city in ruins.",
+          tr: "Savaş şehri **yerle bir** etti.",
+        },
+        {
+          en: "The old house is a ruin.",
+          tr: "Eski ev bir harabe.",
+        },
+        {
+          en: "Drinking led to his ruin.",
+          tr: "İçki onun yıkımına yol açtı.",
+        },
+        {
+          en: "Ömer visited the ruins of an ancient city.",
+          tr: "Ömer antik bir şehrin harabelerini gezdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-230",
+      en: "rule",
+      tr: "kural",
+      nounType: "Countable Noun",
+      pronunciation: "ruul",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kural" },
+      ],
+      examples: [
+        {
+          en: "Follow the rules.",
+          tr: "Kurallara uy.",
+        },
+        {
+          en: "It's against the rules.",
+          tr: "Kurallara aykırı.",
+        },
+        {
+          en: "What are the rules of the game?",
+          tr: "Oyunun kuralları neler?",
+        },
+        {
+          en: "He broke the rules.",
+          tr: "Kuralları çiğnedi.",
+        },
+        {
+          en: "As a rule, I get up early.",
+          tr: "**Genellikle** erken kalkarım.",
+        },
+        {
+          en: "Nisa explained the rules of the game.",
+          tr: "Nisa oyunun kurallarını açıkladı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-231",
+      en: "run",
+      tr: "koşu",
+      nounType: "Countable Noun",
+      pronunciation: "ran",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "koşu" },
+      ],
+      examples: [
+        {
+          en: "I go for a run every morning.",
+          tr: "Her sabah koşuya çıkarım.",
+        },
+        {
+          en: "It was a ten-kilometer run.",
+          tr: "On kilometrelik bir koşuydu.",
+        },
+        {
+          en: "Ömer scored a run.",
+          tr: "Ömer bir **sayı** yaptı.",
+        },
+        {
+          en: "In the long run, it's cheaper.",
+          tr: "Uzun **vadede** daha ucuz.",
+        },
+        {
+          en: "Let's go for a run.",
+          tr: "Koşuya çıkalım.",
+        },
+        {
+          en: "Ömer goes for a run before work.",
+          tr: "Ömer işten önce koşuya çıkar.",
+        },
+      ],
+    },
+    {
+      id: "12-2-232",
+      en: "sailor",
+      tr: "denizci",
+      nounType: "Countable Noun",
+      pronunciation: "seylır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "denizci" },
+      ],
+      examples: [
+        {
+          en: "Ömer was a sailor for 20 years.",
+          tr: "Ömer 20 yıl denizcilik yaptı.",
+        },
+        {
+          en: "The sailors were tired.",
+          tr: "Denizciler yorgundu.",
+        },
+        {
+          en: "She's a good sailor.",
+          tr: "İyi bir denizci.",
+        },
+        {
+          en: "The sailor tied the rope.",
+          tr: "Denizci halatı bağladı.",
+        },
+        {
+          en: "My grandfather was a sailor.",
+          tr: "Dedem denizciydi.",
+        },
+        {
+          en: "Ömer's uncle was a sailor for thirty years.",
+          tr: "Ömer'in amcası otuz yıl denizciydi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-233",
+      en: "salary",
+      tr: "maaş",
+      nounType: "Countable Noun",
+      pronunciation: "selıri",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "maaş" },
+      ],
+      examples: [
+        {
+          en: "What's your salary?",
+          tr: "Maaşın ne kadar?",
+        },
+        {
+          en: "Nisa has a good salary.",
+          tr: "Nisa'nın iyi bir maaşı var.",
+        },
+        {
+          en: "He got a salary increase.",
+          tr: "Maaş artışı aldı.",
+        },
+        {
+          en: "The salary is paid monthly.",
+          tr: "Maaş aylık ödenir.",
+        },
+        {
+          en: "Teachers' salaries are low.",
+          tr: "Öğretmen maaşları düşük.",
+        },
+        {
+          en: "Nisa saves part of her salary every month.",
+          tr: "Nisa her ay maaşının bir kısmını biriktirir.",
+        },
+      ],
+    },
+    {
+      id: "12-2-234",
+      en: "salesman",
+      tr: "satış elemanı, satıcı (erkek)",
+      nounType: "Countable Noun",
+      pronunciation: "seylzmın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "satış elemanı, satıcı (erkek)" },
+      ],
+      examples: [
+        {
+          en: "He's a car salesman.",
+          tr: "Araba satıcısı.",
+        },
+        {
+          en: "The salesman was very helpful.",
+          tr: "Satıcı çok yardımseverdi.",
+        },
+        {
+          en: "A salesman came to the door.",
+          tr: "Kapıya bir satıcı geldi.",
+        },
+        {
+          en: "He's a good salesman.",
+          tr: "İyi bir satıcı.",
+        },
+        {
+          en: "The salesman showed us the phones.",
+          tr: "Satıcı bize telefonları gösterdi.",
+        },
+        {
+          en: "The salesman showed Ömer three different phones.",
+          tr: "Satıcı Ömer'e üç farklı telefon gösterdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-235",
+      en: "saleswoman",
+      tr: "satış elemanı, satıcı (kadın)",
+      nounType: "Countable Noun",
+      pronunciation: "seylzwumın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "satış elemanı, satıcı (kadın)" },
+      ],
+      examples: [
+        {
+          en: "The saleswoman helped me.",
+          tr: "Satıcı kadın bana yardım etti.",
+        },
+        {
+          en: "She's a saleswoman in a shop.",
+          tr: "Bir mağazada satış elemanı.",
+        },
+        {
+          en: "Ask the saleswoman.",
+          tr: "Satıcı kadına sor.",
+        },
+        {
+          en: "The saleswoman was friendly.",
+          tr: "Satıcı kadın güler yüzlüydü.",
+        },
+        {
+          en: "Nisa works as a saleswoman.",
+          tr: "Nisa satış elemanı olarak çalışıyor.",
+        },
+        {
+          en: "Nisa works as a saleswoman in a shoe shop.",
+          tr: "Nisa bir ayakkabı mağazasında satış elemanı olarak çalışıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-236",
+      en: "salmon",
+      tr: "somon",
+      nounType: "Countable Noun",
+      pronunciation: "semın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "somon" },
+      ],
+      examples: [
+        {
+          en: "I had salmon for dinner.",
+          tr: "Akşam yemeğinde somon yedim.",
+        },
+        {
+          en: "Salmon is a healthy fish.",
+          tr: "Somon sağlıklı bir balıktır.",
+        },
+        {
+          en: "Smoked salmon is expensive.",
+          tr: "Füme somon pahalı.",
+        },
+        {
+          en: "Salmon swim up rivers.",
+          tr: "Somonlar nehirlerde akıntıya karşı yüzer.",
+        },
+        {
+          en: "Grill the salmon.",
+          tr: "Somonu ızgara yap.",
+        },
+        {
+          en: "Ömer grilled some salmon with lemon.",
+          tr: "Ömer limonlu somon ızgara yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-237",
+      en: "salon",
+      tr: "salon (kuaför vb.)",
+      nounType: "Countable Noun",
+      pronunciation: "selon",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "salon (kuaför vb.)" },
+      ],
+      examples: [
+        {
+          en: "She went to a beauty salon.",
+          tr: "Bir güzellik salonuna gitti.",
+        },
+        {
+          en: "Ömer works in a hair salon.",
+          tr: "Ömer bir kuaför salonunda çalışıyor.",
+        },
+        {
+          en: "The salon is closed on Monday.",
+          tr: "Salon pazartesi kapalı.",
+        },
+        {
+          en: "I booked an appointment at the salon.",
+          tr: "Salonda randevu aldım.",
+        },
+        {
+          en: "It's a nail salon.",
+          tr: "Bir tırnak salonu.",
+        },
+        {
+          en: "Nisa opened a hair salon in the town.",
+          tr: "Nisa kasabada bir kuaför salonu açtı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-238",
+      en: "sandal",
+      tr: "sandalet",
+      nounType: "Countable Noun",
+      pronunciation: "sendıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sandalet" },
+      ],
+      examples: [
+        {
+          en: "I wear sandals in summer.",
+          tr: "Yazın sandalet giyerim.",
+        },
+        {
+          en: "Nisa bought new sandals.",
+          tr: "Nisa yeni sandalet aldı.",
+        },
+        {
+          en: "These sandals are comfortable.",
+          tr: "Bu sandaletler rahat.",
+        },
+        {
+          en: "Take off your sandals.",
+          tr: "Sandaletlerini çıkar.",
+        },
+        {
+          en: "Ömer walked on the beach in sandals.",
+          tr: "Ömer sahilde sandaletle yürüdü.",
+        },
+        {
+          en: "Nisa lost one sandal in the sea.",
+          tr: "Nisa bir sandaletini denizde kaybetti.",
+        },
+      ],
+    },
+    {
+      id: "12-2-239",
+      en: "saucer",
+      tr: "fincan tabağı",
+      nounType: "Countable Noun",
+      pronunciation: "soosır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "fincan tabağı" },
+      ],
+      examples: [
+        {
+          en: "Put the cup on the saucer.",
+          tr: "Fincanı tabağına koy.",
+        },
+        {
+          en: "A cup and saucer.",
+          tr: "Bir fincan ve tabağı.",
+        },
+        {
+          en: "The saucer is broken.",
+          tr: "Fincan tabağı kırık.",
+        },
+        {
+          en: "Nisa gave the cat milk in a saucer.",
+          tr: "Nisa kediye **tabakta** süt verdi.",
+        },
+        {
+          en: "Flying saucers are in films.",
+          tr: "Uçan **daireler** filmlerde olur.",
+        },
+        {
+          en: "Nisa put the cup back on its saucer.",
+          tr: "Nisa fincanı tabağına geri koydu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-240",
+      en: "scene",
+      tr: "sahne, olay yeri, manzara",
+      nounType: "Countable Noun",
+      pronunciation: "siin",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sahne" },
+        { partOfSpeech: "isim", tr: "olay yeri" },
+        { partOfSpeech: "isim", tr: "manzara" },
+      ],
+      examples: [
+        {
+          en: "It's my favorite scene in the film.",
+          tr: "Filmde en sevdiğim sahne.",
+        },
+        {
+          en: "The police arrived at the scene.",
+          tr: "Polis olay yerine geldi.",
+        },
+        {
+          en: "The first scene is in a cafe.",
+          tr: "İlk sahne bir kafede.",
+        },
+        {
+          en: "It was a beautiful scene.",
+          tr: "Güzel bir manzaraydı.",
+        },
+        {
+          en: "Don't make a scene.",
+          tr: "**Olay** çıkarma.",
+        },
+        {
+          en: "The last scene of the film made Ömer cry.",
+          tr: "Filmin son sahnesi Ömer'i ağlattı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-241",
+      en: "scientist",
+      tr: "bilim insanı",
+      nounType: "Countable Noun",
+      pronunciation: "sayıntist",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bilim insanı" },
+      ],
+      examples: [
+        {
+          en: "She's a scientist.",
+          tr: "Bilim insanı.",
+        },
+        {
+          en: "Scientists found a new planet.",
+          tr: "**Bilim insanları** yeni bir gezegen buldu.",
+        },
+        {
+          en: "Ömer wants to be a scientist.",
+          tr: "Ömer bilim insanı olmak istiyor.",
+        },
+        {
+          en: "The scientist did an experiment.",
+          tr: "Bilim insanı bir deney yaptı.",
+        },
+        {
+          en: "Scientists say it's true.",
+          tr: "**Bilim insanları** bunun doğru olduğunu söylüyor.",
+        },
+        {
+          en: "Nisa wants to be a scientist.",
+          tr: "Nisa bilim insanı olmak istiyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-242",
+      en: "score",
+      tr: "skor, puan",
+      nounType: "Countable Noun",
+      pronunciation: "skoor",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "skor, puan" },
+      ],
+      examples: [
+        {
+          en: "What's the score?",
+          tr: "Skor ne?",
+        },
+        {
+          en: "The final score was 2–1.",
+          tr: "Son skor 2–1'di.",
+        },
+        {
+          en: "Nisa got a high score.",
+          tr: "Nisa yüksek puan aldı.",
+        },
+        {
+          en: "Keep the score.",
+          tr: "Skoru tut.",
+        },
+        {
+          en: "My test score was 90.",
+          tr: "Sınav puanım 90'dı.",
+        },
+        {
+          en: "The final score was three to one.",
+          tr: "Son skor üçe birdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-243",
+      en: "scream",
+      tr: "çığlık",
+      nounType: "Countable Noun",
+      pronunciation: "skriim",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çığlık" },
+      ],
+      examples: [
+        {
+          en: "I heard a scream.",
+          tr: "Bir çığlık duydum.",
+        },
+        {
+          en: "Nisa gave a loud scream.",
+          tr: "Nisa yüksek bir çığlık attı.",
+        },
+        {
+          en: "There were screams from the crowd.",
+          tr: "Kalabalıktan çığlıklar yükseldi.",
+        },
+        {
+          en: "It was a scream of fear.",
+          tr: "Korku çığlığıydı.",
+        },
+        {
+          en: "The scream woke me up.",
+          tr: "Çığlık beni uyandırdı.",
+        },
+        {
+          en: "Ömer heard a scream from upstairs.",
+          tr: "Ömer üst kattan bir çığlık duydu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-244",
+      en: "sculpture",
+      tr: "heykel",
+      nounType: "Countable Noun",
+      pronunciation: "skalpçır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "heykel" },
+      ],
+      examples: [
+        {
+          en: "There's a sculpture in the park.",
+          tr: "Parkta bir heykel var.",
+        },
+        {
+          en: "Nisa makes sculptures.",
+          tr: "Nisa heykel yapıyor.",
+        },
+        {
+          en: "It's a bronze sculpture.",
+          tr: "Bronz bir heykel.",
+        },
+        {
+          en: "The museum has many sculptures.",
+          tr: "Müzede birçok heykel var.",
+        },
+        {
+          en: "He studies sculpture.",
+          tr: "Heykel eğitimi alıyor.",
+        },
+        {
+          en: "Nisa made a sculpture of a horse.",
+          tr: "Nisa bir at heykeli yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-245",
+      en: "search",
+      tr: "arama",
+      nounType: "Countable Noun",
+      pronunciation: "sörç",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "arama" },
+      ],
+      examples: [
+        {
+          en: "The search for the child continues.",
+          tr: "Çocuğu arama çalışması sürüyor.",
+        },
+        {
+          en: "Do an internet search.",
+          tr: "İnternette arama yap.",
+        },
+        {
+          en: "They're in search of a new home.",
+          tr: "Yeni bir ev **arıyorlar**.",
+        },
+        {
+          en: "The search took hours.",
+          tr: "Arama saatler sürdü.",
+        },
+        {
+          en: "Type your search here.",
+          tr: "Aramanı buraya yaz.",
+        },
+        {
+          en: "The search for Ömer's keys took an hour.",
+          tr: "Ömer'in anahtarlarını arama bir saat sürdü.",
+        },
+      ],
+    },
+    {
+      id: "12-2-246",
+      en: "season",
+      tr: "mevsim, sezon",
+      nounType: "Countable Noun",
+      pronunciation: "siizın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "mevsim" },
+        { partOfSpeech: "isim", tr: "sezon" },
+      ],
+      examples: [
+        {
+          en: "What's your favorite season?",
+          tr: "En sevdiğin mevsim hangisi?",
+        },
+        {
+          en: "There are four seasons.",
+          tr: "Dört mevsim var.",
+        },
+        {
+          en: "It's the football season.",
+          tr: "Futbol sezonu.",
+        },
+        {
+          en: "Strawberries are in season.",
+          tr: "Çilek mevsimi.",
+        },
+        {
+          en: "The tourist season starts in May.",
+          tr: "Turizm sezonu mayısta başlıyor.",
+        },
+        {
+          en: "Spring is Nisa's favourite season.",
+          tr: "İlkbahar Nisa'nın en sevdiği mevsimdir.",
+        },
+      ],
+    },
+    {
+      id: "12-2-247",
+      en: "secondary school",
+      tr: "ortaokul, lise",
+      nounType: "Countable Noun",
+      pronunciation: "sekındıri skuul",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ortaokul, lise" },
+      ],
+      examples: [
+        {
+          en: "Nisa goes to secondary school.",
+          tr: "Nisa ortaokula gidiyor.",
+        },
+        {
+          en: "Ömer teaches at a secondary school.",
+          tr: "Ömer bir lisede öğretmenlik yapıyor.",
+        },
+        {
+          en: "I met her at secondary school.",
+          tr: "Onunla lisede tanıştım.",
+        },
+        {
+          en: "Secondary school starts at eleven.",
+          tr: "Ortaokul on bir yaşında başlıyor.",
+        },
+        {
+          en: "It's a big secondary school.",
+          tr: "Büyük bir lise.",
+        },
+        {
+          en: "Ömer teaches maths at a secondary school.",
+          tr: "Ömer bir lisede matematik öğretiyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-248",
+      en: "secret",
+      tr: "sır",
+      nounType: "Countable Noun",
+      pronunciation: "siikrıt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sır" },
+      ],
+      examples: [
+        {
+          en: "Can you keep a secret?",
+          tr: "Sır tutabilir misin?",
+        },
+        {
+          en: "It's a secret.",
+          tr: "Bu bir sır.",
+        },
+        {
+          en: "Nisa told me her secret.",
+          tr: "Nisa bana sırrını söyledi.",
+        },
+        {
+          en: "What's the secret of your success?",
+          tr: "Başarının sırrı ne?",
+        },
+        {
+          en: "Don't tell anyone our secret.",
+          tr: "Sırrımızı kimseye söyleme.",
+        },
+        {
+          en: "Nisa told Ömer a secret.",
+          tr: "Nisa, Ömer'e bir sır verdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-249",
+      en: "section",
+      tr: "bölüm, kısım",
+      nounType: "Countable Noun",
+      pronunciation: "sekşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bölüm, kısım" },
+      ],
+      examples: [
+        {
+          en: "Read section three.",
+          tr: "Üçüncü bölümü oku.",
+        },
+        {
+          en: "The sports section of the newspaper.",
+          tr: "Gazetenin spor bölümü.",
+        },
+        {
+          en: "It's in the children's section.",
+          tr: "Çocuk bölümünde.",
+        },
+        {
+          en: "The book has five sections.",
+          tr: "Kitabın beş bölümü var.",
+        },
+        {
+          en: "Cut the orange into sections.",
+          tr: "Portakalı **dilimlere** ayır.",
+        },
+        {
+          en: "Ömer read the sports section first.",
+          tr: "Ömer önce spor bölümünü okudu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-250",
+      en: "seller",
+      tr: "satıcı",
+      nounType: "Countable Noun",
+      pronunciation: "selır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "satıcı" },
+      ],
+      examples: [
+        {
+          en: "The seller wanted more money.",
+          tr: "Satıcı daha fazla para istedi.",
+        },
+        {
+          en: "He's a flower seller.",
+          tr: "**Çiçekçi**.",
+        },
+        {
+          en: "Contact the seller.",
+          tr: "Satıcıyla iletişime geç.",
+        },
+        {
+          en: "The book is a best seller.",
+          tr: "Kitap çok **satan** bir kitap.",
+        },
+        {
+          en: "The seller was very kind.",
+          tr: "Satıcı çok nazikti.",
+        },
+        {
+          en: "The seller gave Nisa a discount.",
+          tr: "Satıcı Nisa'ya indirim yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-251",
+      en: "sense",
+      tr: "duyu, his, anlam",
+      nounType: "Countable Noun",
+      pronunciation: "sens",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "duyu" },
+        { partOfSpeech: "isim", tr: "his" },
+        { partOfSpeech: "isim", tr: "anlam" },
+      ],
+      examples: [
+        {
+          en: "Nisa has a good sense of humor.",
+          tr: "Nisa'nın iyi bir mizah **anlayışı** var.",
+        },
+        {
+          en: "Dogs have a strong sense of smell.",
+          tr: "Köpeklerin güçlü bir koku alma duyusu var.",
+        },
+        {
+          en: "It doesn't make sense.",
+          tr: "**Mantıklı** değil.",
+        },
+        {
+          en: "I have no sense of direction.",
+          tr: "Hiç yön **duygum** yok.",
+        },
+        {
+          en: "In a sense, you're right.",
+          tr: "Bir anlamda haklısın.",
+        },
+        {
+          en: "Ömer has no sense of direction and always gets lost.",
+          tr: "Ömer'in yön **duygusu** yok, hep kaybolur.",
+        },
+      ],
+    },
+    {
+      id: "12-2-252",
+      en: "series",
+      tr: "dizi, seri",
+      nounType: "Countable Noun",
+      pronunciation: "siıriiz",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dizi" },
+        { partOfSpeech: "isim", tr: "seri" },
+      ],
+      examples: [
+        {
+          en: "I'm watching a new TV series.",
+          tr: "Yeni bir TV dizisi izliyorum.",
+        },
+        {
+          en: "There was a series of accidents.",
+          tr: "Bir dizi kaza oldu.",
+        },
+        {
+          en: "The book is part of a series.",
+          tr: "Kitap bir serinin parçası.",
+        },
+        {
+          en: "The series has ten episodes.",
+          tr: "Dizinin on bölümü var.",
+        },
+        {
+          en: "It's a comedy series.",
+          tr: "Bir komedi dizisi.",
+        },
+        {
+          en: "Ömer watched the whole series in two days.",
+          tr: "Ömer bütün diziyi iki günde izledi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-253",
+      en: "server",
+      tr: "sunucu, garson",
+      nounType: "Countable Noun",
+      pronunciation: "sörvır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sunucu" },
+        { partOfSpeech: "isim", tr: "garson" },
+      ],
+      examples: [
+        {
+          en: "The server is down.",
+          tr: "Sunucu çöktü.",
+        },
+        {
+          en: "The server brought our food.",
+          tr: "Garson yemeğimizi getirdi.",
+        },
+        {
+          en: "The website is on a new server.",
+          tr: "Web sitesi yeni bir sunucuda.",
+        },
+        {
+          en: "Tip the server.",
+          tr: "Garsona bahşiş ver.",
+        },
+        {
+          en: "The email server isn't working.",
+          tr: "E-posta sunucusu çalışmıyor.",
+        },
+        {
+          en: "The company's server is down, Ömer.",
+          tr: "Şirketin sunucusu çöktü, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-2-254",
+      en: "service",
+      tr: "hizmet, servis",
+      nounType: "Countable Noun",
+      pronunciation: "sörvis",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hizmet" },
+        { partOfSpeech: "isim", tr: "servis" },
+      ],
+      examples: [
+        {
+          en: "The service here is excellent.",
+          tr: "Buradaki hizmet mükemmel.",
+        },
+        {
+          en: "Is service included?",
+          tr: "Servis ücreti dahil mi?",
+        },
+        {
+          en: "The bus service is good.",
+          tr: "Otobüs **seferleri** iyi.",
+        },
+        {
+          en: "The car needs a service.",
+          tr: "Arabanın **bakıma** ihtiyacı var.",
+        },
+        {
+          en: "There's a church service on Sunday.",
+          tr: "Pazar günü kilisede **ayin** var.",
+        },
+        {
+          en: "The service at Nisa's hotel was excellent.",
+          tr: "Nisa'nın otelindeki hizmet mükemmeldi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-255",
+      en: "session",
+      tr: "oturum, seans",
+      nounType: "Countable Noun",
+      pronunciation: "seşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "oturum, seans" },
+      ],
+      examples: [
+        {
+          en: "The training session lasts an hour.",
+          tr: "Antrenman seansı bir saat sürüyor.",
+        },
+        {
+          en: "We had a long session.",
+          tr: "Uzun bir oturum yaptık.",
+        },
+        {
+          en: "The next session starts at two.",
+          tr: "Bir sonraki oturum ikide başlıyor.",
+        },
+        {
+          en: "It's a photo session.",
+          tr: "Bir fotoğraf **çekimi**.",
+        },
+        {
+          en: "I have a session with my therapist.",
+          tr: "Terapistimle bir seansım var.",
+        },
+        {
+          en: "Nisa has two training sessions a week.",
+          tr: "Nisa'nın haftada iki antrenman seansı var.",
+        },
+      ],
+    },
+    {
+      id: "12-2-256",
+      en: "shade",
+      tr: "gölge, ton",
+      nounType: "Countable Noun",
+      pronunciation: "şeyd",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gölge" },
+        { partOfSpeech: "isim", tr: "ton" },
+      ],
+      examples: [
+        {
+          en: "Let's sit in the shade.",
+          tr: "Gölgede oturalım.",
+        },
+        {
+          en: "It's 30 degrees in the shade.",
+          tr: "Gölgede 30 derece.",
+        },
+        {
+          en: "I like this shade of blue.",
+          tr: "Mavinin bu tonunu seviyorum.",
+        },
+        {
+          en: "The tree gives a lot of shade.",
+          tr: "Ağaç çok gölge yapıyor.",
+        },
+        {
+          en: "Pull down the shade.",
+          tr: "**Perdeyi** indir.",
+        },
+        {
+          en: "Ömer rested in the shade of a tree.",
+          tr: "Ömer bir ağacın gölgesinde dinlendi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-257",
+      en: "shadow",
+      tr: "gölge",
+      nounType: "Countable Noun",
+      pronunciation: "şedou",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gölge" },
+      ],
+      examples: [
+        {
+          en: "I saw a shadow on the wall.",
+          tr: "Duvarda bir gölge gördüm.",
+        },
+        {
+          en: "The tree's shadow is long.",
+          tr: "Ağacın gölgesi uzun.",
+        },
+        {
+          en: "Ömer's afraid of his own shadow.",
+          tr: "Ömer kendi gölgesinden korkuyor.",
+        },
+        {
+          en: "The shadows grow longer in the evening.",
+          tr: "Akşam gölgeler uzar.",
+        },
+        {
+          en: "Nisa has dark shadows under her eyes.",
+          tr: "Nisa'nın gözlerinin altında **morluklar** var.",
+        },
+        {
+          en: "The cat was chasing its own shadow.",
+          tr: "Kedi kendi gölgesini kovalıyordu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-258",
+      en: "shape",
+      tr: "şekil, biçim",
+      nounType: "Countable Noun",
+      pronunciation: "şeyp",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "şekil, biçim" },
+      ],
+      examples: [
+        {
+          en: "What shape is it?",
+          tr: "Ne şekilde?",
+        },
+        {
+          en: "It's a heart shape.",
+          tr: "Kalp şeklinde.",
+        },
+        {
+          en: "She's in good shape.",
+          tr: "**Formu** iyi.",
+        },
+        {
+          en: "The cake is in the shape of a star.",
+          tr: "Pasta yıldız şeklinde.",
+        },
+        {
+          en: "Squares and circles are shapes.",
+          tr: "Kareler ve daireler şekillerdir.",
+        },
+        {
+          en: "Nisa baked a cake in the shape of a heart.",
+          tr: "Nisa kalp şeklinde bir pasta pişirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-259",
+      en: "shark",
+      tr: "köpekbalığı",
+      nounType: "Countable Noun",
+      pronunciation: "şaark",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "köpekbalığı" },
+      ],
+      examples: [
+        {
+          en: "There are sharks in the sea.",
+          tr: "Denizde **köpekbalıkları** var.",
+        },
+        {
+          en: "Sharks have sharp teeth.",
+          tr: "**Köpekbalıklarının** keskin dişleri var.",
+        },
+        {
+          en: "We saw a shark from the boat.",
+          tr: "Tekneden bir köpekbalığı gördük.",
+        },
+        {
+          en: "It's a film about a shark.",
+          tr: "Bir köpekbalığı hakkında bir film.",
+        },
+        {
+          en: "Most sharks are not dangerous.",
+          tr: "Çoğu köpekbalığı tehlikeli değildir.",
+        },
+        {
+          en: "Ömer saw a shark from the boat.",
+          tr: "Ömer tekneden bir köpekbalığı gördü.",
+        },
+      ],
+    },
+    {
+      id: "12-2-260",
+      en: "sheet",
+      tr: "çarşaf, yaprak (kâğıt)",
+      nounType: "Countable Noun",
+      pronunciation: "şiit",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çarşaf" },
+        { partOfSpeech: "isim", tr: "yaprak (kâğıt)" },
+      ],
+      examples: [
+        {
+          en: "Change the sheets on the bed.",
+          tr: "Yatağın çarşaflarını değiştir.",
+        },
+        {
+          en: "Give me a sheet of paper.",
+          tr: "Bana bir yaprak kâğıt ver.",
+        },
+        {
+          en: "The sheets are clean.",
+          tr: "Çarşaflar temiz.",
+        },
+        {
+          en: "Write on a new sheet.",
+          tr: "Yeni bir **sayfaya** yaz.",
+        },
+        {
+          en: "She went as white as a sheet.",
+          tr: "**Kireç** gibi bembeyaz oldu.",
+        },
+        {
+          en: "Nisa wrote her name on a sheet of paper.",
+          tr: "Nisa bir kâğıt yaprağına adını yazdı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-261",
+      en: "shock",
+      tr: "şok",
+      nounType: "Countable Noun",
+      pronunciation: "şok",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "şok" },
+      ],
+      examples: [
+        {
+          en: "The news was a shock.",
+          tr: "Haber bir şoktu.",
+        },
+        {
+          en: "She's still in shock.",
+          tr: "Hâlâ şokta.",
+        },
+        {
+          en: "I got a shock from the wire.",
+          tr: "Telden **elektrik** çarptı.",
+        },
+        {
+          en: "It came as a shock to everyone.",
+          tr: "Herkes için şok oldu.",
+        },
+        {
+          en: "What a shock!",
+          tr: "Ne şok!",
+        },
+        {
+          en: "The news was a shock to Ömer.",
+          tr: "Haber Ömer için bir şok oldu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-262",
+      en: "shore",
+      tr: "kıyı, sahil",
+      nounType: "Countable Noun",
+      pronunciation: "şoor",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kıyı, sahil" },
+      ],
+      examples: [
+        {
+          en: "We walked along the shore.",
+          tr: "Kıyı boyunca yürüdük.",
+        },
+        {
+          en: "The boat came to shore.",
+          tr: "Tekne kıyıya geldi.",
+        },
+        {
+          en: "They live on the shore of a lake.",
+          tr: "Bir göl kıyısında yaşıyorlar.",
+        },
+        {
+          en: "The waves hit the shore.",
+          tr: "Dalgalar kıyıya vurdu.",
+        },
+        {
+          en: "We swam back to shore.",
+          tr: "Yüzerek kıyıya döndük.",
+        },
+        {
+          en: "Ömer swam back to the shore.",
+          tr: "Ömer kıyıya geri yüzdü.",
+        },
+      ],
+    },
+    {
+      id: "12-2-263",
+      en: "shoulder",
+      tr: "omuz",
+      nounType: "Countable Noun",
+      pronunciation: "şouldır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "omuz" },
+      ],
+      examples: [
+        {
+          en: "My shoulder hurts.",
+          tr: "Omzum ağrıyor.",
+        },
+        {
+          en: "Nisa put her bag on her shoulder.",
+          tr: "Nisa çantasını omzuna aldı.",
+        },
+        {
+          en: "Ömer has broad shoulders.",
+          tr: "Ömer'in geniş omuzları var.",
+        },
+        {
+          en: "Nisa cried on my shoulder.",
+          tr: "Nisa omzumda ağladı.",
+        },
+        {
+          en: "Ömer looked over his shoulder.",
+          tr: "Ömer omzunun üstünden baktı.",
+        },
+        {
+          en: "The bird sat on Nisa's shoulder.",
+          tr: "Kuş Nisa'nın omzuna kondu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-264",
+      en: "shout",
+      tr: "bağırış",
+      nounType: "Countable Noun",
+      pronunciation: "şaut",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bağırış" },
+      ],
+      examples: [
+        {
+          en: "I heard a shout.",
+          tr: "Bir bağırış duydum.",
+        },
+        {
+          en: "There were shouts from the street.",
+          tr: "Sokaktan bağırışlar geldi.",
+        },
+        {
+          en: "Nisa gave a shout of joy.",
+          tr: "Nisa sevinçle **bağırdı**.",
+        },
+        {
+          en: "Give me a shout when you're ready.",
+          tr: "Hazır olunca bana **seslen**.",
+        },
+        {
+          en: "His shout woke the baby.",
+          tr: "Bağırışı bebeği uyandırdı.",
+        },
+        {
+          en: "Ömer gave a shout of joy.",
+          tr: "Ömer bir sevinç bağırışı kopardı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-265",
+      en: "shrimp",
+      tr: "karides",
+      nounType: "Countable Noun",
+      pronunciation: "şrimp",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "karides" },
+      ],
+      examples: [
+        {
+          en: "I love shrimp.",
+          tr: "Karidese bayılırım.",
+        },
+        {
+          en: "Shrimp is expensive.",
+          tr: "Karides pahalı.",
+        },
+        {
+          en: "We had grilled shrimp.",
+          tr: "Izgara karides yedik.",
+        },
+        {
+          en: "Add the shrimp to the pasta.",
+          tr: "Karidesleri makarnaya ekle.",
+        },
+        {
+          en: "I'm allergic to shrimp.",
+          tr: "Karidese alerjim var.",
+        },
+        {
+          en: "Nisa ordered shrimp with garlic.",
+          tr: "Nisa sarımsaklı karides sipariş etti.",
+        },
+      ],
+    },
+    {
+      id: "12-2-266",
+      en: "sidewalk",
+      tr: "kaldırım",
+      nounType: "Countable Noun",
+      pronunciation: "saydwook",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kaldırım" },
+      ],
+      examples: [
+        {
+          en: "Walk on the sidewalk.",
+          tr: "Kaldırımda yürü.",
+        },
+        {
+          en: "The sidewalk is wet.",
+          tr: "Kaldırım ıslak.",
+        },
+        {
+          en: "Children played on the sidewalk.",
+          tr: "Çocuklar kaldırımda oynadı.",
+        },
+        {
+          en: "Don't park on the sidewalk.",
+          tr: "Kaldırıma park etme.",
+        },
+        {
+          en: "The sidewalk is very narrow.",
+          tr: "Kaldırım çok dar.",
+        },
+        {
+          en: "Ömer cleared the snow from the sidewalk.",
+          tr: "Ömer kaldırımdaki karı temizledi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-267",
+      en: "signature",
+      tr: "imza",
+      nounType: "Countable Noun",
+      pronunciation: "signıçır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "imza" },
+      ],
+      examples: [
+        {
+          en: "Put your signature here.",
+          tr: "İmzanı buraya at.",
+        },
+        {
+          en: "I need your signature.",
+          tr: "İmzana ihtiyacım var.",
+        },
+        {
+          en: "Is this your signature?",
+          tr: "Bu senin imzan mı?",
+        },
+        {
+          en: "The letter has no signature.",
+          tr: "Mektupta imza yok.",
+        },
+        {
+          en: "They collected 1,000 signatures.",
+          tr: "1.000 imza topladılar.",
+        },
+        {
+          en: "We need your signature here, Nisa.",
+          tr: "Buraya imzanız gerekiyor, Nisa.",
+        },
+      ],
+    },
+    {
+      id: "12-2-268",
+      en: "signpost",
+      tr: "yol levhası, tabela",
+      nounType: "Countable Noun",
+      pronunciation: "saynpoust",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yol levhası, tabela" },
+      ],
+      examples: [
+        {
+          en: "Follow the signposts.",
+          tr: "Tabelaları takip et.",
+        },
+        {
+          en: "The signpost says London.",
+          tr: "Tabelada Londra yazıyor.",
+        },
+        {
+          en: "There's no signpost here.",
+          tr: "Burada tabela yok.",
+        },
+        {
+          en: "We stopped at the signpost.",
+          tr: "Tabelada durduk.",
+        },
+        {
+          en: "The signpost points to the beach.",
+          tr: "Tabela plajı gösteriyor.",
+        },
+        {
+          en: "Ömer followed the signpost to the village.",
+          tr: "Ömer köye giden yol levhasını takip etti.",
+        },
+      ],
+    },
+    {
+      id: "12-2-269",
+      en: "sir",
+      tr: "efendim, beyefendi",
+      nounType: "Countable Noun",
+      pronunciation: "sör",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "efendim, beyefendi" },
+      ],
+      examples: [
+        {
+          en: "Can I help you, sir?",
+          tr: "Size yardımcı olabilir miyim, efendim?",
+        },
+        {
+          en: "Yes, sir.",
+          tr: "Evet, efendim.",
+        },
+        {
+          en: "Dear Sir,",
+          tr: "**Sayın** Bay,",
+        },
+        {
+          en: "Thank you, sir.",
+          tr: "Teşekkürler, beyefendi.",
+        },
+        {
+          en: "Excuse me, sir.",
+          tr: "Affedersiniz, beyefendi.",
+        },
+        {
+          en: "\"Is this your bag, sir?\" the guard asked.",
+          tr: "Görevli \"Bu sizin çantanız mı, efendim?\" diye sordu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-270",
+      en: "situation",
+      tr: "durum",
+      nounType: "Countable Noun",
+      pronunciation: "siçueyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "durum" },
+      ],
+      examples: [
+        {
+          en: "It's a difficult situation.",
+          tr: "Zor bir durum.",
+        },
+        {
+          en: "What would you do in my situation?",
+          tr: "Benim durumumda ne yapardın?",
+        },
+        {
+          en: "The situation is getting better.",
+          tr: "Durum iyileşiyor.",
+        },
+        {
+          en: "I understand your situation.",
+          tr: "Durumunu anlıyorum.",
+        },
+        {
+          en: "The political situation is bad.",
+          tr: "Siyasi durum kötü.",
+        },
+        {
+          en: "Nisa stayed calm in a difficult situation.",
+          tr: "Nisa zor bir durumda sakin kaldı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-271",
+      en: "ski",
+      tr: "kayak",
+      nounType: "Countable Noun",
+      pronunciation: "skii",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kayak" },
+      ],
+      examples: [
+        {
+          en: "I need new skis.",
+          tr: "Yeni kayağa ihtiyacım var.",
+        },
+        {
+          en: "Nisa put on her skis.",
+          tr: "Nisa kayaklarını taktı.",
+        },
+        {
+          en: "We rented skis.",
+          tr: "Kayak kiraladık.",
+        },
+        {
+          en: "The skis are in the car.",
+          tr: "Kayaklar arabada.",
+        },
+        {
+          en: "It's a ski resort.",
+          tr: "Bir kayak merkezi.",
+        },
+        {
+          en: "Ömer broke a ski on the mountain.",
+          tr: "Ömer dağda bir kayağını kırdı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-272",
+      en: "skill",
+      tr: "beceri, yetenek",
+      nounType: "Countable Noun",
+      pronunciation: "skil",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "beceri, yetenek" },
+      ],
+      examples: [
+        {
+          en: "Nisa has good computer skills.",
+          tr: "Nisa'nın iyi bilgisayar becerileri var.",
+        },
+        {
+          en: "Reading is an important skill.",
+          tr: "Okuma önemli bir beceri.",
+        },
+        {
+          en: "It takes skill to do that.",
+          tr: "Bunu yapmak beceri ister.",
+        },
+        {
+          en: "Ömer learned new skills.",
+          tr: "Ömer yeni beceriler öğrendi.",
+        },
+        {
+          en: "Communication skills are important.",
+          tr: "İletişim becerileri önemlidir.",
+        },
+        {
+          en: "Cooking is a useful skill, Ömer.",
+          tr: "Yemek yapmak yararlı bir beceridir, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-2-273",
+      en: "sleeve",
+      tr: "kol (giysi)",
+      nounType: "Countable Noun",
+      pronunciation: "sliiv",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kol (giysi)" },
+      ],
+      examples: [
+        {
+          en: "The shirt has long sleeves.",
+          tr: "Gömleğin uzun kolları var.",
+        },
+        {
+          en: "Roll up your sleeves.",
+          tr: "Kollarını sıva.",
+        },
+        {
+          en: "It's a short-sleeved dress.",
+          tr: "Kısa kollu bir elbise.",
+        },
+        {
+          en: "There's a hole in my sleeve.",
+          tr: "Kolumda bir delik var.",
+        },
+        {
+          en: "He wiped his nose on his sleeve.",
+          tr: "Burnunu koluna sildi.",
+        },
+        {
+          en: "Nisa has paint on her sleeve.",
+          tr: "Nisa'nın kolunda boya var.",
+        },
+      ],
+    },
+    {
+      id: "12-2-274",
+      en: "smell",
+      tr: "koku",
+      nounType: "Countable Noun",
+      pronunciation: "smel",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "koku" },
+      ],
+      examples: [
+        {
+          en: "What's that smell?",
+          tr: "Bu koku ne?",
+        },
+        {
+          en: "I love the smell of coffee.",
+          tr: "Kahve kokusunu severim.",
+        },
+        {
+          en: "There's a strange smell.",
+          tr: "Tuhaf bir koku var.",
+        },
+        {
+          en: "Dogs have a good sense of smell.",
+          tr: "Köpeklerin koku alma duyusu iyidir.",
+        },
+        {
+          en: "The smell of flowers is nice.",
+          tr: "Çiçeklerin kokusu güzel.",
+        },
+        {
+          en: "Ömer loves the smell of fresh bread.",
+          tr: "Ömer taze ekmek kokusunu çok sever.",
+        },
+      ],
+    },
+    {
+      id: "12-2-275",
+      en: "smile",
+      tr: "gülümseme",
+      nounType: "Countable Noun",
+      pronunciation: "smayl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gülümseme" },
+      ],
+      examples: [
+        {
+          en: "Nisa has a beautiful smile.",
+          tr: "Nisa'nın güzel bir gülümsemesi var.",
+        },
+        {
+          en: "Ömer gave me a smile.",
+          tr: "Ömer bana gülümsedi.",
+        },
+        {
+          en: "With a smile, she said yes.",
+          tr: "Gülümseyerek evet dedi.",
+        },
+        {
+          en: "Keep a smile on your face.",
+          tr: "Yüzünde bir gülümseme olsun.",
+        },
+        {
+          en: "Her smile makes me happy.",
+          tr: "Gülümsemesi beni mutlu ediyor.",
+        },
+        {
+          en: "Nisa greeted us with a warm smile.",
+          tr: "Nisa bizi sıcak bir gülümsemeyle karşıladı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-276",
+      en: "snowboard",
+      tr: "snowboard tahtası",
+      nounType: "Countable Noun",
+      pronunciation: "snouboord",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "snowboard tahtası" },
+      ],
+      examples: [
+        {
+          en: "I bought a new snowboard.",
+          tr: "Yeni bir **snowboard** aldım.",
+        },
+        {
+          en: "Ömer's learning to ride a snowboard.",
+          tr: "Ömer **snowboard** yapmayı öğreniyor.",
+        },
+        {
+          en: "The snowboard is in the car.",
+          tr: "**Snowboard** arabada.",
+        },
+        {
+          en: "Can I rent a snowboard?",
+          tr: "Bir **snowboard** kiralayabilir miyim?",
+        },
+        {
+          en: "Snowboards are popular with young people.",
+          tr: "**Snowboard** gençler arasında popüler.",
+        },
+        {
+          en: "Ömer got a snowboard for his birthday.",
+          tr: "Ömer'e doğum gününde bir snowboard tahtası alındı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-277",
+      en: "soap opera",
+      tr: "pembe dizi",
+      nounType: "Countable Noun",
+      pronunciation: "soup opırı",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "pembe dizi" },
+      ],
+      examples: [
+        {
+          en: "My mother watches soap operas.",
+          tr: "Annem pembe dizi izliyor.",
+        },
+        {
+          en: "It's a popular soap opera.",
+          tr: "Popüler bir pembe dizi.",
+        },
+        {
+          en: "The soap opera is on every day.",
+          tr: "Pembe dizi her gün yayınlanıyor.",
+        },
+        {
+          en: "She's an actress in a soap opera.",
+          tr: "Bir pembe dizide oyuncu.",
+        },
+        {
+          en: "My life is like a soap opera.",
+          tr: "Hayatım pembe dizi gibi.",
+        },
+        {
+          en: "Nisa's grandmother never misses her soap opera.",
+          tr: "Nisa'nın büyükannesi pembe dizisini hiç kaçırmaz.",
+        },
+      ],
+    },
+    {
+      id: "12-2-278",
+      en: "society",
+      tr: "toplum, dernek",
+      nounType: "Countable Noun",
+      pronunciation: "sısayıti",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "toplum" },
+        { partOfSpeech: "isim", tr: "dernek" },
+      ],
+      examples: [
+        {
+          en: "We live in a modern society.",
+          tr: "Modern bir toplumda yaşıyoruz.",
+        },
+        {
+          en: "Society is changing.",
+          tr: "Toplum değişiyor.",
+        },
+        {
+          en: "She's a member of the music society.",
+          tr: "Müzik derneğinin üyesi.",
+        },
+        {
+          en: "Crime is a problem for society.",
+          tr: "Suç toplum için bir sorun.",
+        },
+        {
+          en: "It's a multicultural society.",
+          tr: "Çok kültürlü bir toplum.",
+        },
+        {
+          en: "Technology has changed our society.",
+          tr: "Teknoloji toplumumuzu değiştirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-279",
+      en: "soldier",
+      tr: "asker",
+      nounType: "Countable Noun",
+      pronunciation: "soulcır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "asker" },
+      ],
+      examples: [
+        {
+          en: "Ömer's a soldier.",
+          tr: "Ömer asker.",
+        },
+        {
+          en: "The soldiers marched.",
+          tr: "Askerler yürüdü.",
+        },
+        {
+          en: "My brother is a soldier.",
+          tr: "Kardeşim asker.",
+        },
+        {
+          en: "Many soldiers died in the war.",
+          tr: "Savaşta birçok asker öldü.",
+        },
+        {
+          en: "The soldier saluted.",
+          tr: "Asker selam verdi.",
+        },
+        {
+          en: "The young soldier wrote home every week.",
+          tr: "Genç asker her hafta eve mektup yazardı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-280",
+      en: "solution",
+      tr: "çözüm",
+      nounType: "Countable Noun",
+      pronunciation: "sıluuşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çözüm" },
+      ],
+      examples: [
+        {
+          en: "We need a solution.",
+          tr: "Bir çözüme ihtiyacımız var.",
+        },
+        {
+          en: "There's no easy solution.",
+          tr: "Kolay bir çözüm yok.",
+        },
+        {
+          en: "She found a solution to the problem.",
+          tr: "Soruna bir çözüm buldu.",
+        },
+        {
+          en: "It's the best solution.",
+          tr: "En iyi çözüm bu.",
+        },
+        {
+          en: "Check the solutions at the back.",
+          tr: "Arkadaki çözümlere bak.",
+        },
+        {
+          en: "Nisa found a simple solution to the problem.",
+          tr: "Nisa soruna basit bir çözüm buldu.",
+        },
+      ],
+    },
+    {
+      id: "12-2-281",
+      en: "souvenir",
+      tr: "hatıra, hediyelik eşya",
+      nounType: "Countable Noun",
+      pronunciation: "suuvıniır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hatıra, hediyelik eşya" },
+      ],
+      examples: [
+        {
+          en: "I bought a souvenir.",
+          tr: "Bir hediyelik eşya aldım.",
+        },
+        {
+          en: "It's a souvenir from Paris.",
+          tr: "Paris'ten bir hatıra.",
+        },
+        {
+          en: "There's a souvenir shop here.",
+          tr: "Burada bir hediyelik eşya dükkânı var.",
+        },
+        {
+          en: "Keep it as a souvenir.",
+          tr: "Hatıra olarak sakla.",
+        },
+        {
+          en: "We bought souvenirs for our friends.",
+          tr: "Arkadaşlarımıza hediyelik eşya aldık.",
+        },
+        {
+          en: "Ömer brought Nisa a souvenir from Egypt.",
+          tr: "Ömer, Nisa'ya Mısır'dan bir hatıra getirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-2-282",
+      en: "speech",
+      tr: "konuşma, nutuk",
+      nounType: "Countable Noun",
+      pronunciation: "spiiç",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "konuşma, nutuk" },
+      ],
+      examples: [
+        {
+          en: "Ömer gave a speech.",
+          tr: "Ömer bir konuşma yaptı.",
+        },
+        {
+          en: "Her speech was very good.",
+          tr: "Konuşması çok iyiydi.",
+        },
+        {
+          en: "I have to make a speech at the wedding.",
+          tr: "Düğünde konuşma yapmam lazım.",
+        },
+        {
+          en: "Freedom of speech is important.",
+          tr: "**İfade** özgürlüğü önemlidir.",
+        },
+        {
+          en: "The speech lasted an hour.",
+          tr: "Konuşma bir saat sürdü.",
+        },
+        {
+          en: "Nisa's speech lasted ten minutes.",
+          tr: "Nisa'nın konuşması on dakika sürdü.",
+        },
+      ],
+    },
+    {
+      id: "12-2-283",
+      en: "speed",
+      tr: "hız",
+      nounType: "Countable Noun",
+      pronunciation: "spiid",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hız" },
+      ],
+      examples: [
+        {
+          en: "What's the speed limit?",
+          tr: "Hız sınırı ne?",
+        },
+        {
+          en: "He drove at high speed.",
+          tr: "Yüksek hızla sürdü.",
+        },
+        {
+          en: "The internet speed is slow.",
+          tr: "İnternet hızı yavaş.",
+        },
+        {
+          en: "The speed of light is very fast.",
+          tr: "Işık hızı çok yüksektir.",
+        },
+        {
+          en: "Reduce your speed.",
+          tr: "Hızını azalt.",
+        },
+        {
+          en: "The train moves at a speed of 300 kilometers an hour.",
+          tr: "Tren saatte 300 kilometre hızla gidiyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-284",
+      en: "spice",
+      tr: "baharat",
+      nounType: "Countable Noun",
+      pronunciation: "spays",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "baharat" },
+      ],
+      examples: [
+        {
+          en: "Add some spices.",
+          tr: "Biraz baharat ekle.",
+        },
+        {
+          en: "Turkish food has many spices.",
+          tr: "Türk yemeklerinde çok baharat var.",
+        },
+        {
+          en: "Cinnamon is a spice.",
+          tr: "Tarçın bir baharattır.",
+        },
+        {
+          en: "We bought spices at the market.",
+          tr: "Pazardan baharat aldık.",
+        },
+        {
+          en: "Variety is the spice of life.",
+          tr: "Çeşitlilik hayatın **tuzu biberidir**.",
+        },
+        {
+          en: "Cinnamon is Ömer's favourite spice.",
+          tr: "Tarçın Ömer'in en sevdiği baharat.",
+        },
+      ],
+    },
+    {
+      id: "12-2-285",
+      en: "spider",
+      tr: "örümcek",
+      nounType: "Countable Noun",
+      pronunciation: "spaydır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "örümcek" },
+      ],
+      examples: [
+        {
+          en: "There's a spider on the wall.",
+          tr: "Duvarda bir örümcek var.",
+        },
+        {
+          en: "I'm afraid of spiders.",
+          tr: "Örümceklerden korkarım.",
+        },
+        {
+          en: "The spider made a web.",
+          tr: "Örümcek bir ağ ördü.",
+        },
+        {
+          en: "Spiders have eight legs.",
+          tr: "Örümceklerin sekiz bacağı var.",
+        },
+        {
+          en: "Kill the spider!",
+          tr: "Örümceği öldür!",
+        },
+        {
+          en: "Nisa carried the spider outside in a glass.",
+          tr: "Nisa örümceği bir bardakla dışarı taşıdı.",
+        },
+      ],
+    },
+    {
+      id: "12-2-286",
+      en: "hair dryer",
+      tr: "saç kurutma makinesi",
+      nounType: "Countable Noun",
+      pronunciation: "heır drayır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "saç kurutma makinesi" },
+      ],
+      examples: [
+        {
+          en: "The hotel room has a hair dryer.",
+          tr: "Otel odasında saç kurutma makinesi var.",
+        },
+        {
+          en: "My hair dryer is broken.",
+          tr: "**Saç kurutma makinem** bozuk.",
+        },
+        {
+          en: "Nisa dried her hair with a hair dryer.",
+          tr: "Nisa saçını saç kurutma makinesiyle kuruttu.",
+        },
+        {
+          en: "Don't use the hair dryer near water.",
+          tr: "Saç kurutma makinesini suyun yanında kullanma.",
+        },
+        {
+          en: "I forgot to pack my hair dryer.",
+          tr: "**Saç kurutma makinemi** bavula koymayı unuttum.",
+        },
+        {
+          en: "Nisa's hair dryer makes a lot of noise.",
+          tr: "Nisa'nın saç kurutma makinesi çok ses çıkarıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-2-287",
+      en: "rain forest",
+      tr: "yağmur ormanı",
+      nounType: "Countable Noun",
+      pronunciation: "reyn forıst",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yağmur ormanı" },
+      ],
+      examples: [
+        {
+          en: "The Amazon is the largest rain forest in the world.",
+          tr: "Amazon dünyanın en büyük yağmur ormanıdır.",
+        },
+        {
+          en: "Many animals live in the rain forest.",
+          tr: "Yağmur ormanında birçok hayvan yaşar.",
+        },
+        {
+          en: "The rain forest is being destroyed.",
+          tr: "Yağmur ormanı yok ediliyor.",
+        },
+        {
+          en: "We walked through the rain forest.",
+          tr: "Yağmur ormanının içinden yürüdük.",
+        },
+        {
+          en: "It rains almost every day in the rain forest.",
+          tr: "Yağmur ormanında neredeyse her gün yağmur yağar.",
+        },
+        {
+          en: "Ömer saw colorful frogs in the rain forest.",
+          tr: "Ömer yağmur ormanında renkli kurbağalar gördü.",
+        },
+      ],
+    },
+    {
+      id: "12-3-1",
+      en: "spot",
+      tr: "benek, leke, yer, nokta, sivilce",
+      nounType: "Countable Noun",
+      pronunciation: "spot",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "benek, leke" },
+        { partOfSpeech: "isim", tr: "yer, nokta" },
+        { partOfSpeech: "isim", tr: "sivilce" },
+      ],
+      examples: [
+        {
+          en: "I have a spot on my face.",
+          tr: "Yüzümde bir sivilce var.",
+        },
+        {
+          en: "It's a nice spot for a picnic.",
+          tr: "Piknik için güzel bir yer.",
+        },
+        {
+          en: "The dog has black spots.",
+          tr: "Köpeğin siyah benekleri var.",
+        },
+        {
+          en: "There's a spot on your shirt.",
+          tr: "Gömleğinde bir leke var.",
+        },
+        {
+          en: "Ömer was on the spot.",
+          tr: "Ömer olay yerindeydi.",
+        },
+        {
+          en: "Nisa's dog has a black spot on its ear.",
+          tr: "Nisa'nın köpeğinin kulağında siyah bir benek var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-2",
+      en: "spy",
+      tr: "casus",
+      nounType: "Countable Noun",
+      pronunciation: "spay",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "casus" },
+      ],
+      examples: [
+        {
+          en: "Ömer was a spy.",
+          tr: "Ömer casustu.",
+        },
+        {
+          en: "The spy was caught.",
+          tr: "Casus yakalandı.",
+        },
+        {
+          en: "It's a spy film.",
+          tr: "Bir casus filmi.",
+        },
+        {
+          en: "Nisa worked as a spy.",
+          tr: "Nisa casus olarak çalıştı.",
+        },
+        {
+          en: "Spies use secret codes.",
+          tr: "Casuslar gizli şifreler kullanır.",
+        },
+        {
+          en: "In the film, the quiet neighbour is a spy.",
+          tr: "Filmde sessiz komşu bir casustur.",
+        },
+      ],
+    },
+    {
+      id: "12-3-3",
+      en: "stain",
+      tr: "leke",
+      nounType: "Countable Noun",
+      pronunciation: "steyn",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "leke" },
+      ],
+      examples: [
+        {
+          en: "There's a stain on the carpet.",
+          tr: "Halıda bir leke var.",
+        },
+        {
+          en: "The coffee stain won't come out.",
+          tr: "Kahve lekesi çıkmıyor.",
+        },
+        {
+          en: "Nisa has a stain on her dress.",
+          tr: "Nisa'nın elbisesinde bir leke var.",
+        },
+        {
+          en: "Remove the stain with soap.",
+          tr: "Lekeyi sabunla çıkar.",
+        },
+        {
+          en: "It's a red wine stain.",
+          tr: "Kırmızı şarap lekesi.",
+        },
+        {
+          en: "There is a coffee stain on Ömer's shirt.",
+          tr: "Ömer'in gömleğinde bir kahve lekesi var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-4",
+      en: "stall",
+      tr: "tezgâh, stant",
+      nounType: "Countable Noun",
+      pronunciation: "stool",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tezgâh, stant" },
+      ],
+      examples: [
+        {
+          en: "Nisa has a fruit stall at the market.",
+          tr: "Nisa'nın pazarda bir meyve tezgâhı var.",
+        },
+        {
+          en: "We bought it from a stall.",
+          tr: "Bir tezgâhtan aldık.",
+        },
+        {
+          en: "There are many stalls in the street.",
+          tr: "Sokakta birçok tezgâh var.",
+        },
+        {
+          en: "He runs a book stall.",
+          tr: "Bir kitap standı işletiyor.",
+        },
+        {
+          en: "The stall sells souvenirs.",
+          tr: "Tezgâh hediyelik eşya satıyor.",
+        },
+        {
+          en: "Nisa has a cheese stall at the market.",
+          tr: "Nisa'nın pazarda bir peynir tezgâhı var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-5",
+      en: "start",
+      tr: "başlangıç",
+      nounType: "Countable Noun",
+      pronunciation: "staart",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "başlangıç" },
+      ],
+      examples: [
+        {
+          en: "It was a good start.",
+          tr: "İyi bir başlangıçtı.",
+        },
+        {
+          en: "From the start, I liked her.",
+          tr: "**Baştan** beri onu sevdim.",
+        },
+        {
+          en: "We missed the start of the film.",
+          tr: "Filmin **başını** kaçırdık.",
+        },
+        {
+          en: "It's a fresh start.",
+          tr: "Yeni bir başlangıç.",
+        },
+        {
+          en: "The start of the race is at ten.",
+          tr: "Yarışın başlangıcı saat onda.",
+        },
+        {
+          en: "Ömer missed the start of the film.",
+          tr: "Ömer filmin başlangıcını kaçırdı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-6",
+      en: "state",
+      tr: "durum, eyalet, devlet",
+      nounType: "Countable Noun",
+      pronunciation: "steyt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "durum" },
+        { partOfSpeech: "isim", tr: "eyalet" },
+        { partOfSpeech: "isim", tr: "devlet" },
+      ],
+      examples: [
+        {
+          en: "The house is in a bad state.",
+          tr: "Ev kötü durumda.",
+        },
+        {
+          en: "Texas is a big state.",
+          tr: "Teksas büyük bir eyalet.",
+        },
+        {
+          en: "It's a state school.",
+          tr: "Bir devlet okulu.",
+        },
+        {
+          en: "She's in a state of shock.",
+          tr: "Şok **halinde**.",
+        },
+        {
+          en: "The United States has 50 states.",
+          tr: "ABD'nin 50 eyaleti var.",
+        },
+        {
+          en: "Texas is a large state in America.",
+          tr: "Teksas Amerika'da büyük bir eyalettir.",
+        },
+      ],
+    },
+    {
+      id: "12-3-7",
+      en: "statue",
+      tr: "heykel",
+      nounType: "Countable Noun",
+      pronunciation: "steçuu",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "heykel" },
+      ],
+      examples: [
+        {
+          en: "There's a statue in the square.",
+          tr: "Meydanda bir heykel var.",
+        },
+        {
+          en: "The Statue of Liberty is in New York.",
+          tr: "Özgürlük Heykeli New York'ta.",
+        },
+        {
+          en: "It's a bronze statue.",
+          tr: "Bronz bir heykel.",
+        },
+        {
+          en: "They built a statue of him.",
+          tr: "Onun heykelini diktiler.",
+        },
+        {
+          en: "The statue is very old.",
+          tr: "Heykel çok eski.",
+        },
+        {
+          en: "Nisa took a photo beside the statue.",
+          tr: "Nisa heykelin yanında fotoğraf çektirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-8",
+      en: "stay",
+      tr: "kalış, konaklama",
+      nounType: "Countable Noun",
+      pronunciation: "stey",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kalış, konaklama" },
+      ],
+      examples: [
+        {
+          en: "Enjoy your stay!",
+          tr: "Konaklamanızın tadını çıkarın!",
+        },
+        {
+          en: "We had a short stay in Rome.",
+          tr: "Roma'da kısa bir süre **kaldık**.",
+        },
+        {
+          en: "How was your stay?",
+          tr: "Konaklamanız nasıldı?",
+        },
+        {
+          en: "It was a two-week stay.",
+          tr: "İki haftalık bir konaklamaydı.",
+        },
+        {
+          en: "The hotel offers long stays.",
+          tr: "Otel uzun konaklamalar sunuyor.",
+        },
+        {
+          en: "Ömer enjoyed his stay in the mountains.",
+          tr: "Ömer dağlardaki konaklamasından keyif aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-9",
+      en: "step",
+      tr: "adım, basamak",
+      nounType: "Countable Noun",
+      pronunciation: "step",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "adım" },
+        { partOfSpeech: "isim", tr: "basamak" },
+      ],
+      examples: [
+        {
+          en: "Take a step forward.",
+          tr: "Bir adım öne çık.",
+        },
+        {
+          en: "Mind the step.",
+          tr: "Basamağa dikkat et.",
+        },
+        {
+          en: "It's the first step.",
+          tr: "İlk adım bu.",
+        },
+        {
+          en: "Follow these steps.",
+          tr: "Bu adımları izle.",
+        },
+        {
+          en: "Nisa sat on the steps.",
+          tr: "Nisa basamaklara oturdu.",
+        },
+        {
+          en: "Mind the step, Nisa.",
+          tr: "Basamağa dikkat et, Nisa.",
+        },
+      ],
+    },
+    {
+      id: "12-3-10",
+      en: "stick",
+      tr: "sopa, değnek, baston",
+      nounType: "Countable Noun",
+      pronunciation: "stik",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sopa, değnek" },
+        { partOfSpeech: "isim", tr: "baston" },
+      ],
+      examples: [
+        {
+          en: "The dog brought a stick.",
+          tr: "Köpek bir sopa getirdi.",
+        },
+        {
+          en: "Ömer walks with a stick.",
+          tr: "Ömer bastonla yürüyor.",
+        },
+        {
+          en: "Use a stick to make a fire.",
+          tr: "Ateş yakmak için **çubuk** kullan.",
+        },
+        {
+          en: "A stick of chewing gum.",
+          tr: "Bir **çubuk** sakız.",
+        },
+        {
+          en: "Hockey players use sticks.",
+          tr: "Hokey oyuncuları sopa kullanır.",
+        },
+        {
+          en: "Ömer threw a stick for the dog.",
+          tr: "Ömer köpeğe bir sopa attı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-11",
+      en: "stone",
+      tr: "taş",
+      nounType: "Countable Noun",
+      pronunciation: "stoun",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "taş" },
+      ],
+      examples: [
+        {
+          en: "Ömer threw a stone into the water.",
+          tr: "Ömer suya bir taş attı.",
+        },
+        {
+          en: "The house is made of stone.",
+          tr: "Ev taştan yapılmış.",
+        },
+        {
+          en: "There's a stone in my shoe.",
+          tr: "Ayakkabımda bir taş var.",
+        },
+        {
+          en: "It's a precious stone.",
+          tr: "Değerli bir taş.",
+        },
+        {
+          en: "Remove the stones from the cherries.",
+          tr: "Kirazların **çekirdeklerini** çıkar.",
+        },
+        {
+          en: "Nisa found a smooth white stone on the beach.",
+          tr: "Nisa plajda pürüzsüz beyaz bir taş buldu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-12",
+      en: "stranger",
+      tr: "yabancı",
+      nounType: "Countable Noun",
+      pronunciation: "streyncır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yabancı" },
+      ],
+      examples: [
+        {
+          en: "Don't talk to strangers.",
+          tr: "Yabancılarla konuşma.",
+        },
+        {
+          en: "A stranger asked me the way.",
+          tr: "Bir yabancı bana yol sordu.",
+        },
+        {
+          en: "I'm a stranger here.",
+          tr: "Buranın yabancısıyım.",
+        },
+        {
+          en: "She's a complete stranger.",
+          tr: "Tamamen yabancı biri.",
+        },
+        {
+          en: "They were strangers before.",
+          tr: "Önceden birbirlerine yabancıydılar.",
+        },
+        {
+          en: "A stranger helped Ömer find the station.",
+          tr: "Bir yabancı Ömer'in istasyonu bulmasına yardım etti.",
+        },
+      ],
+    },
+    {
+      id: "12-3-13",
+      en: "strawberry",
+      tr: "çilek",
+      nounType: "Countable Noun",
+      pronunciation: "strooberi",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çilek" },
+      ],
+      examples: [
+        {
+          en: "I love strawberries.",
+          tr: "Çileğe bayılırım.",
+        },
+        {
+          en: "Strawberries are red.",
+          tr: "Çilekler kırmızıdır.",
+        },
+        {
+          en: "She made strawberry jam.",
+          tr: "Çilek reçeli yaptı.",
+        },
+        {
+          en: "Strawberry ice cream, please.",
+          tr: "Çilekli dondurma, lütfen.",
+        },
+        {
+          en: "We picked strawberries.",
+          tr: "Çilek topladık.",
+        },
+        {
+          en: "Nisa put a strawberry on each cake.",
+          tr: "Nisa her pastanın üzerine bir çilek koydu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-14",
+      en: "stream",
+      tr: "dere, çay, akış",
+      nounType: "Countable Noun",
+      pronunciation: "striim",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dere, çay" },
+        { partOfSpeech: "isim", tr: "akış" },
+      ],
+      examples: [
+        {
+          en: "There's a small stream near the house.",
+          tr: "Evin yakınında küçük bir dere var.",
+        },
+        {
+          en: "The children played in the stream.",
+          tr: "Çocuklar derede oynadı.",
+        },
+        {
+          en: "A stream of people came out.",
+          tr: "Bir insan **akını** çıktı.",
+        },
+        {
+          en: "We crossed the stream.",
+          tr: "Dereyi geçtik.",
+        },
+        {
+          en: "There's a live stream of the concert.",
+          tr: "Konserin **canlı yayını** var.",
+        },
+        {
+          en: "Ömer drank cold water from the stream.",
+          tr: "Ömer dereden soğuk su içti.",
+        },
+      ],
+    },
+    {
+      id: "12-3-15",
+      en: "strike",
+      tr: "grev, vuruş",
+      nounType: "Countable Noun",
+      pronunciation: "strayk",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "grev" },
+        { partOfSpeech: "isim", tr: "vuruş" },
+      ],
+      examples: [
+        {
+          en: "The workers are on strike.",
+          tr: "İşçiler grevde.",
+        },
+        {
+          en: "There's a bus strike today.",
+          tr: "Bugün otobüs grevi var.",
+        },
+        {
+          en: "The strike lasted a week.",
+          tr: "Grev bir hafta sürdü.",
+        },
+        {
+          en: "They went on strike for more pay.",
+          tr: "Daha fazla ücret için greve gittiler.",
+        },
+        {
+          en: "It was a lightning strike.",
+          tr: "Bir yıldırım **düşmesiydi**.",
+        },
+        {
+          en: "The bus drivers are on strike this week.",
+          tr: "Otobüs şoförleri bu hafta grevde.",
+        },
+      ],
+    },
+    {
+      id: "12-3-16",
+      en: "stripe",
+      tr: "çizgi, şerit",
+      nounType: "Countable Noun",
+      pronunciation: "strayp",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çizgi, şerit" },
+      ],
+      examples: [
+        {
+          en: "The shirt has blue stripes.",
+          tr: "Gömleğin mavi çizgileri var.",
+        },
+        {
+          en: "Zebras have black and white stripes.",
+          tr: "Zebraların siyah beyaz çizgileri var.",
+        },
+        {
+          en: "I like stripes.",
+          tr: "Çizgili desenleri severim.",
+        },
+        {
+          en: "There's a red stripe on the flag.",
+          tr: "Bayrakta kırmızı bir şerit var.",
+        },
+        {
+          en: "It's a dress with stripes.",
+          tr: "Çizgili bir elbise.",
+        },
+        {
+          en: "Ömer's shirt has a blue stripe down the front.",
+          tr: "Ömer'in gömleğinin önünde mavi bir çizgi var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-17",
+      en: "studio",
+      tr: "stüdyo, atölye",
+      nounType: "Countable Noun",
+      pronunciation: "styuudiou",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "stüdyo" },
+        { partOfSpeech: "isim", tr: "atölye" },
+      ],
+      examples: [
+        {
+          en: "They recorded the song in a studio.",
+          tr: "Şarkıyı bir stüdyoda kaydettiler.",
+        },
+        {
+          en: "Nisa has an art studio.",
+          tr: "Nisa'nın bir sanat atölyesi var.",
+        },
+        {
+          en: "It's a TV studio.",
+          tr: "Bir TV stüdyosu.",
+        },
+        {
+          en: "Ömer lives in a studio apartment.",
+          tr: "Ömer stüdyo dairede yaşıyor.",
+        },
+        {
+          en: "The studio is on the top floor.",
+          tr: "Stüdyo en üst katta.",
+        },
+        {
+          en: "Nisa paints in a sunny studio.",
+          tr: "Nisa güneşli bir atölyede resim yapıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-18",
+      en: "study",
+      tr: "çalışma, araştırma, çalışma odası",
+      nounType: "Countable Noun",
+      pronunciation: "stadi",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çalışma, araştırma" },
+        { partOfSpeech: "isim", tr: "çalışma odası" },
+      ],
+      examples: [
+        {
+          en: "A new study shows coffee is good.",
+          tr: "Yeni bir araştırma kahvenin iyi olduğunu gösteriyor.",
+        },
+        {
+          en: "He's in his study.",
+          tr: "Çalışma odasında.",
+        },
+        {
+          en: "Nisa finished her studies.",
+          tr: "Nisa **eğitimini** tamamladı.",
+        },
+        {
+          en: "The study took five years.",
+          tr: "Araştırma beş yıl sürdü.",
+        },
+        {
+          en: "It's a study of birds.",
+          tr: "Kuşlar üzerine bir çalışma.",
+        },
+        {
+          en: "A new study shows that walking helps memory.",
+          tr: "Yeni bir araştırma, yürümenin hafızaya iyi geldiğini gösteriyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-19",
+      en: "style",
+      tr: "tarz, üslup, stil",
+      nounType: "Countable Noun",
+      pronunciation: "stayl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tarz, üslup, stil" },
+      ],
+      examples: [
+        {
+          en: "I like your style.",
+          tr: "Tarzını beğendim.",
+        },
+        {
+          en: "It's an old style of house.",
+          tr: "Eski tarz bir ev.",
+        },
+        {
+          en: "Her writing style is simple.",
+          tr: "Yazı üslubu sade.",
+        },
+        {
+          en: "Nisa has great style.",
+          tr: "Nisa'nın harika bir tarzı var.",
+        },
+        {
+          en: "It's out of style.",
+          tr: "**Modası** geçmiş.",
+        },
+        {
+          en: "Nisa has her own style of writing.",
+          tr: "Nisa'nın kendine has bir yazı tarzı var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-20",
+      en: "suggestion",
+      tr: "öneri",
+      nounType: "Countable Noun",
+      pronunciation: "sıcesçın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "öneri" },
+      ],
+      examples: [
+        {
+          en: "Do you have any suggestions?",
+          tr: "Önerin var mı?",
+        },
+        {
+          en: "That's a good suggestion.",
+          tr: "Bu iyi bir öneri.",
+        },
+        {
+          en: "I made a suggestion.",
+          tr: "Bir öneride bulundum.",
+        },
+        {
+          en: "We're open to suggestions.",
+          tr: "Önerilere açığız.",
+        },
+        {
+          en: "Thanks for your suggestion.",
+          tr: "Önerin için teşekkürler.",
+        },
+        {
+          en: "Ömer made a good suggestion at the meeting.",
+          tr: "Ömer toplantıda iyi bir öneride bulundu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-21",
+      en: "sum",
+      tr: "toplam, meblağ",
+      nounType: "Countable Noun",
+      pronunciation: "sam",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "toplam" },
+        { partOfSpeech: "isim", tr: "meblağ" },
+      ],
+      examples: [
+        {
+          en: "It's a large sum of money.",
+          tr: "Büyük bir para.",
+        },
+        {
+          en: "Do the sums.",
+          tr: "**Hesapları** yap.",
+        },
+        {
+          en: "The sum of 2 and 3 is 5.",
+          tr: "2 ile 3'ün toplamı 5.",
+        },
+        {
+          en: "Ömer paid a small sum.",
+          tr: "Ömer küçük bir **miktar** ödedi.",
+        },
+        {
+          en: "Nisa's good at sums.",
+          tr: "Nisa **hesapta** iyidir.",
+        },
+        {
+          en: "Nisa paid a large sum for the painting.",
+          tr: "Nisa tablo için yüklü bir meblağ ödedi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-22",
+      en: "sweatshirt",
+      tr: "sweatshirt, eşofman üstü",
+      nounType: "Countable Noun",
+      pronunciation: "swetşört",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sweatshirt, eşofman üstü" },
+      ],
+      examples: [
+        {
+          en: "I'm wearing a sweatshirt.",
+          tr: "Bir sweatshirt giyiyorum.",
+        },
+        {
+          en: "She bought a gray sweatshirt.",
+          tr: "Gri bir sweatshirt aldı.",
+        },
+        {
+          en: "Take a sweatshirt, it's cold.",
+          tr: "Bir sweatshirt al, hava soğuk.",
+        },
+        {
+          en: "It's a hooded sweatshirt.",
+          tr: "Kapüşonlu bir sweatshirt.",
+        },
+        {
+          en: "My sweatshirt is too big.",
+          tr: "Sweatshirtüm çok büyük.",
+        },
+        {
+          en: "Ömer wears a gray sweatshirt at the gym.",
+          tr: "Ömer spor salonunda gri bir sweatshirt giyer.",
+        },
+      ],
+    },
+    {
+      id: "12-3-23",
+      en: "swimmer",
+      tr: "yüzücü",
+      nounType: "Countable Noun",
+      pronunciation: "swimır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yüzücü" },
+      ],
+      examples: [
+        {
+          en: "She's a strong swimmer.",
+          tr: "Güçlü bir yüzücü.",
+        },
+        {
+          en: "He's a professional swimmer.",
+          tr: "Profesyonel bir yüzücü.",
+        },
+        {
+          en: "The swimmers dived into the pool.",
+          tr: "Yüzücüler havuza atladı.",
+        },
+        {
+          en: "I'm not a good swimmer.",
+          tr: "İyi bir yüzücü değilim.",
+        },
+        {
+          en: "The swimmer won a gold medal.",
+          tr: "Yüzücü altın madalya kazandı.",
+        },
+        {
+          en: "Nisa is the fastest swimmer in the club.",
+          tr: "Nisa kulübün en hızlı yüzücüsü.",
+        },
+      ],
+    },
+    {
+      id: "12-3-24",
+      en: "switch",
+      tr: "düğme, şalter",
+      nounType: "Countable Noun",
+      pronunciation: "swiç",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "düğme, şalter" },
+      ],
+      examples: [
+        {
+          en: "Where's the light switch?",
+          tr: "Işık düğmesi nerede?",
+        },
+        {
+          en: "Press the switch.",
+          tr: "Düğmeye bas.",
+        },
+        {
+          en: "The switch is on the wall.",
+          tr: "Düğme duvarda.",
+        },
+        {
+          en: "There's a switch on the back.",
+          tr: "Arkada bir düğme var.",
+        },
+        {
+          en: "It was a switch from coffee to tea.",
+          tr: "Kahveden çaya bir **geçişti**.",
+        },
+        {
+          en: "Ömer couldn't find the light switch in the dark.",
+          tr: "Ömer karanlıkta ışık düğmesini bulamadı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-25",
+      en: "system",
+      tr: "sistem",
+      nounType: "Countable Noun",
+      pronunciation: "sistım",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sistem" },
+      ],
+      examples: [
+        {
+          en: "The computer system is down.",
+          tr: "Bilgisayar sistemi çöktü.",
+        },
+        {
+          en: "We have a new system.",
+          tr: "Yeni bir sistemimiz var.",
+        },
+        {
+          en: "The education system is changing.",
+          tr: "Eğitim sistemi değişiyor.",
+        },
+        {
+          en: "The transport system is good.",
+          tr: "Ulaşım sistemi iyi.",
+        },
+        {
+          en: "It's the best system.",
+          tr: "En iyi sistem bu.",
+        },
+        {
+          en: "The hotel has a new computer system.",
+          tr: "Otelin yeni bir bilgisayar sistemi var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-26",
+      en: "tablet",
+      tr: "tablet, hap",
+      nounType: "Countable Noun",
+      pronunciation: "teblıt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tablet" },
+        { partOfSpeech: "isim", tr: "hap" },
+      ],
+      examples: [
+        {
+          en: "Take two tablets a day.",
+          tr: "Günde iki tablet al.",
+        },
+        {
+          en: "I read books on my tablet.",
+          tr: "Tabletimde kitap okuyorum.",
+        },
+        {
+          en: "Nisa bought a new tablet.",
+          tr: "Nisa yeni bir tablet aldı.",
+        },
+        {
+          en: "The tablets are in the cupboard.",
+          tr: "Haplar dolapta.",
+        },
+        {
+          en: "Children play games on tablets.",
+          tr: "Çocuklar tablette oyun oynuyor.",
+        },
+        {
+          en: "Nisa reads the news on her tablet.",
+          tr: "Nisa haberleri tabletinden okur.",
+        },
+      ],
+    },
+    {
+      id: "12-3-27",
+      en: "takeout",
+      tr: "paket yemek",
+      nounType: "Countable Noun",
+      pronunciation: "teykaut",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "paket yemek" },
+      ],
+      examples: [
+        {
+          en: "Let's get takeout tonight.",
+          tr: "Bu akşam paket yemek alalım.",
+        },
+        {
+          en: "We ordered Chinese takeout.",
+          tr: "Çin yemeği sipariş ettik.",
+        },
+        {
+          en: "Is this for here or takeout?",
+          tr: "Burada mı yiyeceksiniz, **paket** mi?",
+        },
+        {
+          en: "There's a takeout place near here.",
+          tr: "Yakında **paket servis** yapan bir yer var.",
+        },
+        {
+          en: "I'm tired of takeout.",
+          tr: "Paket yemekten bıktım.",
+        },
+        {
+          en: "Ömer was tired, so he ordered takeout.",
+          tr: "Ömer yorgundu, bu yüzden paket yemek söyledi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-28",
+      en: "talent",
+      tr: "yetenek",
+      nounType: "Countable Noun",
+      pronunciation: "telınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yetenek" },
+      ],
+      examples: [
+        {
+          en: "Nisa has a talent for music.",
+          tr: "Nisa'nın müziğe yeteneği var.",
+        },
+        {
+          en: "He's a young talent.",
+          tr: "Genç bir yetenek.",
+        },
+        {
+          en: "It's a talent show.",
+          tr: "Bir yetenek yarışması.",
+        },
+        {
+          en: "Everyone has a talent.",
+          tr: "Herkesin bir yeteneği var.",
+        },
+        {
+          en: "Nisa has many talents.",
+          tr: "Nisa'nın birçok yeteneği var.",
+        },
+        {
+          en: "Nisa has a talent for languages.",
+          tr: "Nisa'nın dillere yeteneği var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-29",
+      en: "talk",
+      tr: "konuşma, söyleşi",
+      nounType: "Countable Noun",
+      pronunciation: "took",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "konuşma" },
+        { partOfSpeech: "isim", tr: "söyleşi" },
+      ],
+      examples: [
+        {
+          en: "We had a long talk.",
+          tr: "Uzun bir konuşma yaptık.",
+        },
+        {
+          en: "She gave a talk on history.",
+          tr: "Tarih üzerine bir söyleşi yaptı.",
+        },
+        {
+          en: "I need to have a talk with you.",
+          tr: "Seninle konuşmam lazım.",
+        },
+        {
+          en: "The talks were successful.",
+          tr: "**Görüşmeler** başarılıydı.",
+        },
+        {
+          en: "It's just talk.",
+          tr: "**Lafta** kalıyor.",
+        },
+        {
+          en: "Ömer gave a talk about his trip to Africa.",
+          tr: "Ömer Afrika gezisi hakkında bir konuşma yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-30",
+      en: "talk show",
+      tr: "sohbet programı, talk show",
+      nounType: "Countable Noun",
+      pronunciation: "took şou",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sohbet programı, talk show" },
+      ],
+      examples: [
+        {
+          en: "She hosts a talk show.",
+          tr: "Bir sohbet programı sunuyor.",
+        },
+        {
+          en: "He was on a talk show.",
+          tr: "Bir sohbet programına çıktı.",
+        },
+        {
+          en: "I don't like talk shows.",
+          tr: "**Sohbet programlarını** sevmem.",
+        },
+        {
+          en: "The talk show is on at night.",
+          tr: "Sohbet programı gece yayında.",
+        },
+        {
+          en: "It's a popular talk show.",
+          tr: "Popüler bir sohbet programı.",
+        },
+        {
+          en: "The actor told a funny story on a talk show.",
+          tr: "Oyuncu bir sohbet programında komik bir hikâye anlattı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-31",
+      en: "taste",
+      tr: "tat, zevk",
+      nounType: "Countable Noun",
+      pronunciation: "teyst",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tat" },
+        { partOfSpeech: "isim", tr: "zevk" },
+      ],
+      examples: [
+        {
+          en: "I like the taste of chocolate.",
+          tr: "Çikolatanın tadını severim.",
+        },
+        {
+          en: "Have a taste of this.",
+          tr: "Bundan bir tat.",
+        },
+        {
+          en: "Nisa has good taste in clothes.",
+          tr: "Nisa'nın giyim konusunda iyi bir zevki var.",
+        },
+        {
+          en: "It has a strange taste.",
+          tr: "Tuhaf bir tadı var.",
+        },
+        {
+          en: "We have different tastes in music.",
+          tr: "Müzikte farklı zevklerimiz var.",
+        },
+        {
+          en: "Nisa doesn't like the taste of fish.",
+          tr: "Nisa balığın tadını sevmez.",
+        },
+      ],
+    },
+    {
+      id: "12-3-32",
+      en: "tax",
+      tr: "vergi",
+      nounType: "Countable Noun",
+      pronunciation: "teks",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "vergi" },
+      ],
+      examples: [
+        {
+          en: "We pay a lot of tax.",
+          tr: "Çok vergi ödüyoruz.",
+        },
+        {
+          en: "The price includes tax.",
+          tr: "Fiyata vergi dahil.",
+        },
+        {
+          en: "Taxes are going up.",
+          tr: "Vergiler artıyor.",
+        },
+        {
+          en: "It's a tax on cigarettes.",
+          tr: "Sigaraya konan bir vergi.",
+        },
+        {
+          en: "Ömer forgot to pay his taxes.",
+          tr: "Ömer vergilerini ödemeyi unuttu.",
+        },
+        {
+          en: "Ömer pays his taxes on time.",
+          tr: "Ömer vergilerini zamanında öder.",
+        },
+      ],
+    },
+    {
+      id: "12-3-33",
+      en: "tear",
+      tr: "gözyaşı",
+      nounType: "Countable Noun",
+      pronunciation: "tiır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gözyaşı" },
+      ],
+      examples: [
+        {
+          en: "Nisa had tears in her eyes.",
+          tr: "Nisa'nın gözlerinde **yaş** vardı.",
+        },
+        {
+          en: "He burst into tears.",
+          tr: "**Gözyaşlarına** boğuldu.",
+        },
+        {
+          en: "Tears ran down her face.",
+          tr: "**Gözyaşları** yüzünden aşağı aktı.",
+        },
+        {
+          en: "It brought tears to my eyes.",
+          tr: "Gözlerimi **yaşarttı**.",
+        },
+        {
+          en: "She left in tears.",
+          tr: "**Ağlayarak** çıktı.",
+        },
+        {
+          en: "A tear ran down Nisa's cheek.",
+          tr: "Nisa'nın yanağından bir gözyaşı süzüldü.",
+        },
+      ],
+    },
+    {
+      id: "12-3-34",
+      en: "technique",
+      tr: "teknik, yöntem",
+      nounType: "Countable Noun",
+      pronunciation: "tekniik",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "teknik, yöntem" },
+      ],
+      examples: [
+        {
+          en: "Ömer has a good technique.",
+          tr: "Ömer'in iyi bir tekniği var.",
+        },
+        {
+          en: "Learn new techniques.",
+          tr: "Yeni teknikler öğren.",
+        },
+        {
+          en: "It's a cooking technique.",
+          tr: "Bir pişirme tekniği.",
+        },
+        {
+          en: "Her technique is perfect.",
+          tr: "Tekniği mükemmel.",
+        },
+        {
+          en: "This technique is very old.",
+          tr: "Bu teknik çok eski.",
+        },
+        {
+          en: "Ömer learned a new swimming technique.",
+          tr: "Ömer yeni bir yüzme tekniği öğrendi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-35",
+      en: "temple",
+      tr: "tapınak",
+      nounType: "Countable Noun",
+      pronunciation: "tempıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tapınak" },
+      ],
+      examples: [
+        {
+          en: "We visited an old temple.",
+          tr: "Eski bir tapınağı ziyaret ettik.",
+        },
+        {
+          en: "The temple is 2,000 years old.",
+          tr: "Tapınak 2.000 yıllık.",
+        },
+        {
+          en: "It's a Greek temple.",
+          tr: "Bir Yunan tapınağı.",
+        },
+        {
+          en: "Take off your shoes in the temple.",
+          tr: "Tapınakta ayakkabılarını çıkar.",
+        },
+        {
+          en: "There are many temples in Japan.",
+          tr: "Japonya'da birçok tapınak var.",
+        },
+        {
+          en: "Nisa visited an old temple in Kyoto.",
+          tr: "Nisa Kyoto'da eski bir tapınağı gezdi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-36",
+      en: "tense",
+      tr: "zaman (dilbilgisi)",
+      nounType: "Countable Noun",
+      pronunciation: "tens",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "zaman (dilbilgisi)" },
+      ],
+      examples: [
+        {
+          en: "Use the past tense.",
+          tr: "Geçmiş zaman kullan.",
+        },
+        {
+          en: "What tense is this verb?",
+          tr: "Bu fiil hangi zamanda?",
+        },
+        {
+          en: "English has many tenses.",
+          tr: "İngilizcede birçok zaman var.",
+        },
+        {
+          en: "Learn the present tense first.",
+          tr: "Önce geniş zamanı öğren.",
+        },
+        {
+          en: "Change the sentence to the future tense.",
+          tr: "Cümleyi gelecek zamana çevir.",
+        },
+        {
+          en: "Which tense is used in this sentence, Nisa?",
+          tr: "Bu cümlede hangi zaman kullanılmış, Nisa?",
+        },
+      ],
+    },
+    {
+      id: "12-3-37",
+      en: "tent",
+      tr: "çadır",
+      nounType: "Countable Noun",
+      pronunciation: "tent",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çadır" },
+      ],
+      examples: [
+        {
+          en: "We slept in a tent.",
+          tr: "Çadırda uyuduk.",
+        },
+        {
+          en: "Put up the tent.",
+          tr: "Çadırı kur.",
+        },
+        {
+          en: "The tent is too small.",
+          tr: "Çadır çok küçük.",
+        },
+        {
+          en: "It rained on our tent all night.",
+          tr: "Bütün gece çadırımıza yağmur yağdı.",
+        },
+        {
+          en: "We bought a new tent.",
+          tr: "Yeni bir çadır aldık.",
+        },
+        {
+          en: "Ömer put up the tent in five minutes.",
+          tr: "Ömer çadırı beş dakikada kurdu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-38",
+      en: "thank you",
+      tr: "teşekkür",
+      nounType: "Countable Noun",
+      pronunciation: "thenk yuu",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "teşekkür" },
+      ],
+      examples: [
+        {
+          en: "Say thank you.",
+          tr: "Teşekkür et.",
+        },
+        {
+          en: "A big thank you to everyone.",
+          tr: "Herkese kocaman teşekkürler.",
+        },
+        {
+          en: "I sent a thank-you card.",
+          tr: "Bir teşekkür kartı gönderdim.",
+        },
+        {
+          en: "Nisa didn't even say thank you.",
+          tr: "Nisa teşekkür bile etmedi.",
+        },
+        {
+          en: "This is a thank you for your help.",
+          tr: "Bu yardımın için bir teşekkür.",
+        },
+        {
+          en: "This cake is a thank you for your help, Ömer.",
+          tr: "Bu pasta, yardımın için bir teşekkür, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-3-39",
+      en: "the first floor",
+      tr: "zemin kat (ABD), birinci kat",
+      nounType: "Countable Noun",
+      pronunciation: "zı först floor",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "zemin kat (ABD)" },
+        { partOfSpeech: "isim", tr: "birinci kat" },
+      ],
+      examples: [
+        {
+          en: "The kitchen is on the first floor.",
+          tr: "Mutfak zemin katta.",
+        },
+        {
+          en: "We live on the first floor.",
+          tr: "Zemin katta oturuyoruz.",
+        },
+        {
+          en: "The office is on the first floor.",
+          tr: "Ofis birinci katta.",
+        },
+        {
+          en: "Take the stairs to the first floor.",
+          tr: "Merdivenden birinci kata çık.",
+        },
+        {
+          en: "The first floor has three rooms.",
+          tr: "Zemin katta üç oda var.",
+        },
+        {
+          en: "Nisa's office is on the first floor.",
+          tr: "Nisa'nın ofisi birinci katta.",
+        },
+      ],
+    },
+    {
+      id: "12-3-40",
+      en: "the ground floor",
+      tr: "zemin kat",
+      nounType: "Countable Noun",
+      pronunciation: "zı graund floor",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "zemin kat" },
+      ],
+      examples: [
+        {
+          en: "The shop is on the ground floor.",
+          tr: "Dükkân zemin katta.",
+        },
+        {
+          en: "We live on the ground floor.",
+          tr: "Zemin katta oturuyoruz.",
+        },
+        {
+          en: "The reception is on the ground floor.",
+          tr: "Resepsiyon zemin katta.",
+        },
+        {
+          en: "The ground floor has a garden.",
+          tr: "Zemin katın bahçesi var.",
+        },
+        {
+          en: "Take the lift to the ground floor.",
+          tr: "Asansörle zemin kata in.",
+        },
+        {
+          en: "Ömer's shop is on the ground floor.",
+          tr: "Ömer'in dükkânı zemin katta.",
+        },
+      ],
+    },
+    {
+      id: "12-3-41",
+      en: "thief",
+      tr: "hırsız",
+      nounType: "Countable Noun",
+      pronunciation: "thiif",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hırsız" },
+      ],
+      examples: [
+        {
+          en: "The thief stole my bag.",
+          tr: "Hırsız çantamı çaldı.",
+        },
+        {
+          en: "Police caught the thief.",
+          tr: "Polis hırsızı yakaladı.",
+        },
+        {
+          en: "Thieves broke into the house.",
+          tr: "Hırsızlar eve girdi.",
+        },
+        {
+          en: "He's a car thief.",
+          tr: "Araba hırsızı.",
+        },
+        {
+          en: "Stop, thief!",
+          tr: "Durun, hırsız!",
+        },
+        {
+          en: "The thief climbed in through the window.",
+          tr: "Hırsız pencereden içeri girdi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-42",
+      en: "thought",
+      tr: "düşünce",
+      nounType: "Countable Noun",
+      pronunciation: "thoot",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "düşünce" },
+      ],
+      examples: [
+        {
+          en: "That's an interesting thought.",
+          tr: "İlginç bir düşünce.",
+        },
+        {
+          en: "What are your thoughts?",
+          tr: "Düşüncelerin neler?",
+        },
+        {
+          en: "I had a thought.",
+          tr: "**Aklıma** bir şey geldi.",
+        },
+        {
+          en: "Nisa was lost in thought.",
+          tr: "Nisa düşüncelere dalmıştı.",
+        },
+        {
+          en: "It's the thought that counts.",
+          tr: "Önemli olan düşünce.",
+        },
+        {
+          en: "Nisa smiled at the thought of summer.",
+          tr: "Nisa yaz düşüncesiyle gülümsedi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-43",
+      en: "thriller",
+      tr: "gerilim filmi/romanı",
+      nounType: "Countable Noun",
+      pronunciation: "thrilır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gerilim filmi/romanı" },
+      ],
+      examples: [
+        {
+          en: "I like thrillers.",
+          tr: "**Gerilim** filmlerini severim.",
+        },
+        {
+          en: "It's a great thriller.",
+          tr: "Harika bir gerilim romanı.",
+        },
+        {
+          en: "We watched a thriller last night.",
+          tr: "Dün gece bir gerilim filmi izledik.",
+        },
+        {
+          en: "She writes thrillers.",
+          tr: "**Gerilim** romanları yazıyor.",
+        },
+        {
+          en: "The thriller was very exciting.",
+          tr: "Gerilim filmi çok heyecanlıydı.",
+        },
+        {
+          en: "Ömer read the thriller in one night.",
+          tr: "Ömer gerilim romanını bir gecede okudu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-44",
+      en: "throat",
+      tr: "boğaz",
+      nounType: "Countable Noun",
+      pronunciation: "throut",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "boğaz" },
+      ],
+      examples: [
+        {
+          en: "I have a sore throat.",
+          tr: "Boğazım ağrıyor.",
+        },
+        {
+          en: "Something is stuck in my throat.",
+          tr: "Boğazıma bir şey takıldı.",
+        },
+        {
+          en: "Ömer cleared his throat.",
+          tr: "Ömer boğazını temizledi.",
+        },
+        {
+          en: "My throat is dry.",
+          tr: "Boğazım kuru.",
+        },
+        {
+          en: "She had a lump in her throat.",
+          tr: "Boğazı düğümlendi.",
+        },
+        {
+          en: "A fish bone got stuck in Ömer's throat.",
+          tr: "Ömer'in boğazına bir kılçık takıldı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-45",
+      en: "thumb",
+      tr: "başparmak",
+      nounType: "Countable Noun",
+      pronunciation: "tham",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "başparmak" },
+      ],
+      examples: [
+        {
+          en: "I hurt my thumb.",
+          tr: "Başparmağımı incittim.",
+        },
+        {
+          en: "Ömer gave me a thumbs up.",
+          tr: "Ömer bana başparmağını kaldırdı.",
+        },
+        {
+          en: "The baby sucks her thumb.",
+          tr: "Bebek **parmağını** emiyor.",
+        },
+        {
+          en: "I cut my thumb.",
+          tr: "Başparmağımı kestim.",
+        },
+        {
+          en: "Nisa has a ring on her thumb.",
+          tr: "Nisa'nın başparmağında bir yüzük var.",
+        },
+        {
+          en: "Nisa hit her thumb with a hammer.",
+          tr: "Nisa çekiçle başparmağına vurdu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-46",
+      en: "tiger",
+      tr: "kaplan",
+      nounType: "Countable Noun",
+      pronunciation: "taygır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kaplan" },
+      ],
+      examples: [
+        {
+          en: "Tigers are dangerous.",
+          tr: "Kaplanlar tehlikelidir.",
+        },
+        {
+          en: "We saw a tiger at the zoo.",
+          tr: "Hayvanat bahçesinde bir kaplan gördük.",
+        },
+        {
+          en: "Tigers have stripes.",
+          tr: "Kaplanların çizgileri var.",
+        },
+        {
+          en: "The tiger is a big cat.",
+          tr: "Kaplan büyük bir kedigildir.",
+        },
+        {
+          en: "Tigers live in Asia.",
+          tr: "Kaplanlar Asya'da yaşar.",
+        },
+        {
+          en: "The tiger slept under a tree all day.",
+          tr: "Kaplan bütün gün bir ağacın altında uyudu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-47",
+      en: "tip",
+      tr: "bahşiş, ipucu, uç",
+      nounType: "Countable Noun",
+      pronunciation: "tip",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bahşiş" },
+        { partOfSpeech: "isim", tr: "ipucu" },
+        { partOfSpeech: "isim", tr: "uç" },
+      ],
+      examples: [
+        {
+          en: "Leave a tip for the waiter.",
+          tr: "Garsona bahşiş bırak.",
+        },
+        {
+          en: "Can you give me some tips?",
+          tr: "Bana birkaç ipucu verebilir misin?",
+        },
+        {
+          en: "The tip of the pencil broke.",
+          tr: "Kalemin **ucu** kırıldı.",
+        },
+        {
+          en: "Here's a useful tip.",
+          tr: "İşte faydalı bir ipucu.",
+        },
+        {
+          en: "It's on the tip of my tongue.",
+          tr: "Dilimin **ucunda**.",
+        },
+        {
+          en: "Ömer left a good tip for the waiter.",
+          tr: "Ömer garsona iyi bir bahşiş bıraktı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-48",
+      en: "tissue",
+      tr: "kâğıt mendil, doku",
+      nounType: "Countable Noun",
+      pronunciation: "tişuu",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kâğıt mendil" },
+        { partOfSpeech: "isim", tr: "doku" },
+      ],
+      examples: [
+        {
+          en: "Do you have a tissue?",
+          tr: "Kâğıt mendilin var mı?",
+        },
+        {
+          en: "Nisa took a tissue from her bag.",
+          tr: "Nisa çantasından bir kâğıt mendil aldı.",
+        },
+        {
+          en: "A box of tissues.",
+          tr: "Bir kutu kâğıt mendil.",
+        },
+        {
+          en: "It damages the body tissue.",
+          tr: "Vücut dokusuna zarar veriyor.",
+        },
+        {
+          en: "Use a tissue when you sneeze.",
+          tr: "Hapşırırken **mendil** kullan.",
+        },
+        {
+          en: "Nisa gave the crying child a tissue.",
+          tr: "Nisa ağlayan çocuğa bir kâğıt mendil verdi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-49",
+      en: "title",
+      tr: "başlık, unvan",
+      nounType: "Countable Noun",
+      pronunciation: "taytıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "başlık" },
+        { partOfSpeech: "isim", tr: "unvan" },
+      ],
+      examples: [
+        {
+          en: "What's the title of the book?",
+          tr: "Kitabın **adı** ne?",
+        },
+        {
+          en: "Write a title for your essay.",
+          tr: "Kompozisyonun için bir başlık yaz.",
+        },
+        {
+          en: "Her title is Doctor.",
+          tr: "Unvanı doktor.",
+        },
+        {
+          en: "They won the title.",
+          tr: "**Şampiyonluğu** kazandılar.",
+        },
+        {
+          en: "The title of the song is \"Hello\".",
+          tr: "Şarkının **adı** \"Hello\".",
+        },
+        {
+          en: "Ömer can't remember the title of the book.",
+          tr: "Ömer kitabın başlığını hatırlayamıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-50",
+      en: "tongue",
+      tr: "dil",
+      nounType: "Countable Noun",
+      pronunciation: "tang",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dil" },
+      ],
+      examples: [
+        {
+          en: "Don't stick your tongue out.",
+          tr: "Dilini çıkarma.",
+        },
+        {
+          en: "I bit my tongue.",
+          tr: "Dilimi ısırdım.",
+        },
+        {
+          en: "Turkish is my mother tongue.",
+          tr: "Türkçe ana dilim.",
+        },
+        {
+          en: "The dog's tongue is pink.",
+          tr: "Köpeğin dili pembe.",
+        },
+        {
+          en: "Hold your tongue!",
+          tr: "Dilini tut!",
+        },
+        {
+          en: "The hot soup burned Ömer's tongue.",
+          tr: "Sıcak çorba Ömer'in dilini yaktı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-51",
+      en: "topic",
+      tr: "konu",
+      nounType: "Countable Noun",
+      pronunciation: "topik",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "konu" },
+      ],
+      examples: [
+        {
+          en: "What's the topic of the lesson?",
+          tr: "Dersin konusu ne?",
+        },
+        {
+          en: "Choose a topic for your essay.",
+          tr: "Kompozisyonun için bir konu seç.",
+        },
+        {
+          en: "Let's change the topic.",
+          tr: "Konuyu değiştirelim.",
+        },
+        {
+          en: "It's a popular topic.",
+          tr: "Popüler bir konu.",
+        },
+        {
+          en: "We discussed many topics.",
+          tr: "Birçok konuyu tartıştık.",
+        },
+        {
+          en: "Nisa chose an interesting topic for her talk.",
+          tr: "Nisa konuşması için ilginç bir konu seçti.",
+        },
+      ],
+    },
+    {
+      id: "12-3-52",
+      en: "total",
+      tr: "toplam",
+      nounType: "Countable Noun",
+      pronunciation: "toutıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "toplam" },
+      ],
+      examples: [
+        {
+          en: "The total is $50.",
+          tr: "Toplam 50 dolar.",
+        },
+        {
+          en: "What's the total?",
+          tr: "Toplam ne kadar?",
+        },
+        {
+          en: "In total, 100 people came.",
+          tr: "Toplamda 100 kişi geldi.",
+        },
+        {
+          en: "Add up the total.",
+          tr: "Toplamı hesapla.",
+        },
+        {
+          en: "The total cost was high.",
+          tr: "Toplam maliyet yüksekti.",
+        },
+        {
+          en: "The total came to forty dollars.",
+          tr: "Toplam kırk dolar tuttu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-53",
+      en: "tournament",
+      tr: "turnuva",
+      nounType: "Countable Noun",
+      pronunciation: "turnımınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "turnuva" },
+      ],
+      examples: [
+        {
+          en: "Nisa won the tennis tournament.",
+          tr: "Nisa tenis turnuvasını kazandı.",
+        },
+        {
+          en: "The tournament starts on Monday.",
+          tr: "Turnuva pazartesi başlıyor.",
+        },
+        {
+          en: "Ten teams are in the tournament.",
+          tr: "Turnuvada on takım var.",
+        },
+        {
+          en: "It's a chess tournament.",
+          tr: "Bir satranç turnuvası.",
+        },
+        {
+          en: "They lost in the tournament final.",
+          tr: "Turnuva finalinde kaybettiler.",
+        },
+        {
+          en: "Ömer won a tennis tournament in April.",
+          tr: "Ömer nisanda bir tenis turnuvası kazandı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-54",
+      en: "tower",
+      tr: "kule",
+      nounType: "Countable Noun",
+      pronunciation: "tauır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kule" },
+      ],
+      examples: [
+        {
+          en: "Galata Tower is in Istanbul.",
+          tr: "Galata Kulesi İstanbul'da.",
+        },
+        {
+          en: "We climbed the tower.",
+          tr: "Kuleye tırmandık.",
+        },
+        {
+          en: "The tower is very tall.",
+          tr: "Kule çok yüksek.",
+        },
+        {
+          en: "There's a clock tower in the square.",
+          tr: "Meydanda bir saat kulesi var.",
+        },
+        {
+          en: "The view from the tower is amazing.",
+          tr: "Kuleden manzara inanılmaz.",
+        },
+        {
+          en: "Nisa saw the whole city from the tower.",
+          tr: "Nisa kuleden bütün şehri gördü.",
+        },
+      ],
+    },
+    {
+      id: "12-3-55",
+      en: "track",
+      tr: "patika, parça (şarkı), pist, iz",
+      nounType: "Countable Noun",
+      pronunciation: "trek",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "patika" },
+        { partOfSpeech: "isim", tr: "parça (şarkı)" },
+        { partOfSpeech: "isim", tr: "pist" },
+        { partOfSpeech: "isim", tr: "iz" },
+      ],
+      examples: [
+        {
+          en: "We walked along a track.",
+          tr: "Bir patika boyunca yürüdük.",
+        },
+        {
+          en: "This is the best track on the album.",
+          tr: "Bu albümdeki en iyi parça.",
+        },
+        {
+          en: "The runners are on the track.",
+          tr: "Koşucular pistte.",
+        },
+        {
+          en: "We followed the animal tracks.",
+          tr: "Hayvan izlerini takip ettik.",
+        },
+        {
+          en: "The train left the track.",
+          tr: "Tren **raydan** çıktı.",
+        },
+        {
+          en: "Ömer followed the track through the forest.",
+          tr: "Ömer ormanın içindeki patikayı takip etti.",
+        },
+      ],
+    },
+    {
+      id: "12-3-56",
+      en: "traffic jam",
+      tr: "trafik sıkışıklığı",
+      nounType: "Countable Noun",
+      pronunciation: "trefik cem",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "trafik sıkışıklığı" },
+      ],
+      examples: [
+        {
+          en: "We were stuck in a traffic jam.",
+          tr: "Trafik sıkışıklığına takıldık.",
+        },
+        {
+          en: "There's a traffic jam on the bridge.",
+          tr: "Köprüde trafik sıkışıklığı var.",
+        },
+        {
+          en: "Traffic jams are common here.",
+          tr: "Burada trafik sıkışıklığı yaygın.",
+        },
+        {
+          en: "I was late because of a traffic jam.",
+          tr: "**Trafik** yüzünden geç kaldım.",
+        },
+        {
+          en: "The traffic jam lasted two hours.",
+          tr: "Trafik sıkışıklığı iki saat sürdü.",
+        },
+        {
+          en: "Nisa was stuck in a traffic jam for an hour.",
+          tr: "Nisa bir saat trafik sıkışıklığında kaldı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-57",
+      en: "trainer",
+      tr: "antrenör, eğitmen, spor ayakkabı",
+      nounType: "Countable Noun",
+      pronunciation: "treynır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "antrenör, eğitmen" },
+        { partOfSpeech: "isim", tr: "spor ayakkabı" },
+      ],
+      examples: [
+        {
+          en: "She's a personal trainer.",
+          tr: "Kişisel antrenör.",
+        },
+        {
+          en: "The trainer is very strict.",
+          tr: "Antrenör çok sert.",
+        },
+        {
+          en: "He's a dog trainer.",
+          tr: "Köpek eğitmeni.",
+        },
+        {
+          en: "I bought new trainers.",
+          tr: "Yeni spor ayakkabı aldım.",
+        },
+        {
+          en: "The trainer helped me lose weight.",
+          tr: "Antrenör kilo vermeme yardım etti.",
+        },
+        {
+          en: "Ömer's trainer made a new plan for him.",
+          tr: "Ömer'in antrenörü ona yeni bir plan hazırladı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-58",
+      en: "translation",
+      tr: "çeviri",
+      nounType: "Countable Noun",
+      pronunciation: "trensleyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çeviri" },
+      ],
+      examples: [
+        {
+          en: "Read the translation.",
+          tr: "Çeviriyi oku.",
+        },
+        {
+          en: "The translation is very good.",
+          tr: "Çeviri çok iyi.",
+        },
+        {
+          en: "She does translations.",
+          tr: "Çeviri yapıyor.",
+        },
+        {
+          en: "It's a translation from French.",
+          tr: "Fransızcadan bir çeviri.",
+        },
+        {
+          en: "Something was lost in translation.",
+          tr: "Çeviride bir şeyler kayboldu.",
+        },
+        {
+          en: "Nisa read a Turkish translation of the novel.",
+          tr: "Nisa romanın Türkçe çevirisini okudu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-59",
+      en: "travel agent",
+      tr: "seyahat acentesi",
+      nounType: "Countable Noun",
+      pronunciation: "trevıl eycınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "seyahat acentesi" },
+      ],
+      examples: [
+        {
+          en: "I booked the trip with a travel agent.",
+          tr: "Geziyi bir seyahat acentesiyle ayarladım.",
+        },
+        {
+          en: "She's a travel agent.",
+          tr: "Seyahat acentesi çalışanı.",
+        },
+        {
+          en: "Ask the travel agent.",
+          tr: "Seyahat acentesine sor.",
+        },
+        {
+          en: "The travel agent found a cheap flight.",
+          tr: "Seyahat acentesi ucuz bir uçuş buldu.",
+        },
+        {
+          en: "There's a travel agent on the corner.",
+          tr: "Köşede bir seyahat acentesi var.",
+        },
+        {
+          en: "The travel agent found Ömer a cheap flight.",
+          tr: "Seyahat acentesi Ömer'e ucuz bir uçuş buldu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-60",
+      en: "traveler",
+      tr: "gezgin, yolcu",
+      nounType: "Countable Noun",
+      pronunciation: "trevılır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gezgin, yolcu" },
+      ],
+      examples: [
+        {
+          en: "She's an experienced traveler.",
+          tr: "Deneyimli bir gezgin.",
+        },
+        {
+          en: "Travelers waited at the airport.",
+          tr: "Yolcular havaalanında bekledi.",
+        },
+        {
+          en: "He's a frequent traveler.",
+          tr: "Sık **seyahat eden** biri.",
+        },
+        {
+          en: "The hotel is popular with travelers.",
+          tr: "Otel gezginler arasında popüler.",
+        },
+        {
+          en: "Travelers need passports.",
+          tr: "Yolcuların pasaporta ihtiyacı var.",
+        },
+        {
+          en: "Nisa is an experienced traveler.",
+          tr: "Nisa deneyimli bir gezgindir.",
+        },
+      ],
+    },
+    {
+      id: "12-3-61",
+      en: "trend",
+      tr: "eğilim, trend, moda",
+      nounType: "Countable Noun",
+      pronunciation: "trend",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "eğilim, trend" },
+        { partOfSpeech: "isim", tr: "moda" },
+      ],
+      examples: [
+        {
+          en: "It's a new trend.",
+          tr: "Yeni bir trend.",
+        },
+        {
+          en: "Nisa follows fashion trends.",
+          tr: "Nisa moda trendlerini takip ediyor.",
+        },
+        {
+          en: "There's a trend toward healthy eating.",
+          tr: "Sağlıklı beslenmeye doğru bir eğilim var.",
+        },
+        {
+          en: "The trend is going up.",
+          tr: "Eğilim yükselişte.",
+        },
+        {
+          en: "He sets the trends.",
+          tr: "Trendleri o belirler.",
+        },
+        {
+          en: "Nisa doesn't follow every fashion trend.",
+          tr: "Nisa her moda trendini takip etmez.",
+        },
+      ],
+    },
+    {
+      id: "12-3-62",
+      en: "trick",
+      tr: "numara, hile, oyun",
+      nounType: "Countable Noun",
+      pronunciation: "trik",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "numara, hile" },
+        { partOfSpeech: "isim", tr: "oyun" },
+      ],
+      examples: [
+        {
+          en: "He did a magic trick.",
+          tr: "Bir sihirbazlık numarası yaptı.",
+        },
+        {
+          en: "It was a trick!",
+          tr: "Bir hileydi!",
+        },
+        {
+          en: "The dog can do tricks.",
+          tr: "Köpek numaralar yapabiliyor.",
+        },
+        {
+          en: "Trick or treat!",
+          tr: "Şeker mi **şaka** mı!",
+        },
+        {
+          en: "Nisa played a trick on me.",
+          tr: "Nisa bana bir oyun oynadı.",
+        },
+        {
+          en: "Ömer taught his dog a new trick.",
+          tr: "Ömer köpeğine yeni bir numara öğretti.",
+        },
+      ],
+    },
+    {
+      id: "12-3-63",
+      en: "truck",
+      tr: "kamyon",
+      nounType: "Countable Noun",
+      pronunciation: "trak",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kamyon" },
+      ],
+      examples: [
+        {
+          en: "A big truck stopped outside.",
+          tr: "Dışarıda büyük bir kamyon durdu.",
+        },
+        {
+          en: "Ömer drives a truck.",
+          tr: "Ömer kamyon sürüyor.",
+        },
+        {
+          en: "The truck is full of boxes.",
+          tr: "Kamyon kutularla dolu.",
+        },
+        {
+          en: "It's a fire truck.",
+          tr: "Bir itfaiye **aracı**.",
+        },
+        {
+          en: "The truck broke down.",
+          tr: "Kamyon bozuldu.",
+        },
+        {
+          en: "Ömer drives a truck for a furniture company.",
+          tr: "Ömer bir mobilya şirketi için kamyon kullanıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-64",
+      en: "trumpet",
+      tr: "trompet",
+      nounType: "Countable Noun",
+      pronunciation: "trampit",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "trompet" },
+      ],
+      examples: [
+        {
+          en: "Ömer plays the trumpet.",
+          tr: "Ömer trompet çalıyor.",
+        },
+        {
+          en: "I'm learning the trumpet.",
+          tr: "Trompet öğreniyorum.",
+        },
+        {
+          en: "The trumpet is very loud.",
+          tr: "Trompet çok gürültülü.",
+        },
+        {
+          en: "Nisa bought a trumpet.",
+          tr: "Nisa bir trompet aldı.",
+        },
+        {
+          en: "Ömer plays the trumpet in a band.",
+          tr: "Ömer bir grupta trompet çalıyor.",
+        },
+        {
+          en: "Nisa learned to play the trumpet at school.",
+          tr: "Nisa okulda trompet çalmayı öğrendi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-65",
+      en: "trunk",
+      tr: "ağaç gövdesi, bagaj, hortum (fil)",
+      nounType: "Countable Noun",
+      pronunciation: "trank",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ağaç gövdesi" },
+        { partOfSpeech: "isim", tr: "bagaj" },
+        { partOfSpeech: "isim", tr: "hortum (fil)" },
+      ],
+      examples: [
+        {
+          en: "Put the bags in the trunk.",
+          tr: "Çantaları bagaja koy.",
+        },
+        {
+          en: "The tree has a thick trunk.",
+          tr: "Ağacın kalın bir gövdesi var.",
+        },
+        {
+          en: "The elephant lifted its trunk.",
+          tr: "Fil hortumunu kaldırdı.",
+        },
+        {
+          en: "The trunk is full.",
+          tr: "Bagaj dolu.",
+        },
+        {
+          en: "We found an old trunk in the attic.",
+          tr: "Tavan arasında eski bir **sandık** bulduk.",
+        },
+        {
+          en: "Ömer put the bags in the trunk of the car.",
+          tr: "Ömer çantaları arabanın bagajına koydu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-66",
+      en: "tube",
+      tr: "tüp, boru",
+      nounType: "Countable Noun",
+      pronunciation: "tyuub",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tüp" },
+        { partOfSpeech: "isim", tr: "boru" },
+      ],
+      examples: [
+        {
+          en: "A tube of toothpaste.",
+          tr: "Bir tüp diş macunu.",
+        },
+        {
+          en: "The tube is empty.",
+          tr: "Tüp boş.",
+        },
+        {
+          en: "They put a tube in his nose.",
+          tr: "Burnuna bir tüp taktılar.",
+        },
+        {
+          en: "We took the tube in London.",
+          tr: "Londra'da **metroya** bindik.",
+        },
+        {
+          en: "It's a plastic tube.",
+          tr: "Plastik bir boru.",
+        },
+        {
+          en: "Water flows through this plastic tube.",
+          tr: "Su bu plastik borunun içinden akar.",
+        },
+      ],
+    },
+    {
+      id: "12-3-67",
+      en: "tunnel",
+      tr: "tünel",
+      nounType: "Countable Noun",
+      pronunciation: "tanıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tünel" },
+      ],
+      examples: [
+        {
+          en: "The train went through a tunnel.",
+          tr: "Tren bir tünelden geçti.",
+        },
+        {
+          en: "They're building a new tunnel.",
+          tr: "Yeni bir tünel inşa ediyorlar.",
+        },
+        {
+          en: "The tunnel is very long.",
+          tr: "Tünel çok uzun.",
+        },
+        {
+          en: "There's a tunnel under the sea.",
+          tr: "Denizin altında bir tünel var.",
+        },
+        {
+          en: "There's light at the end of the tunnel.",
+          tr: "Tünelin ucunda ışık var.",
+        },
+        {
+          en: "The train went into a dark tunnel.",
+          tr: "Tren karanlık bir tünele girdi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-68",
+      en: "turn",
+      tr: "sıra, dönüş",
+      nounType: "Countable Noun",
+      pronunciation: "törn",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sıra" },
+        { partOfSpeech: "isim", tr: "dönüş" },
+      ],
+      examples: [
+        {
+          en: "It's your turn.",
+          tr: "Sıra sende.",
+        },
+        {
+          en: "Take turns.",
+          tr: "Sırayla yapın.",
+        },
+        {
+          en: "Take the next turn on the left.",
+          tr: "Bir sonraki soldan **dön**.",
+        },
+        {
+          en: "Whose turn is it?",
+          tr: "Sıra kimde?",
+        },
+        {
+          en: "The road makes a sharp turn.",
+          tr: "Yol keskin bir dönüş yapıyor.",
+        },
+        {
+          en: "It's your turn to cook, Ömer.",
+          tr: "Yemek yapma sırası sende, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-3-69",
+      en: "twin",
+      tr: "ikiz",
+      nounType: "Countable Noun",
+      pronunciation: "twin",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ikiz" },
+      ],
+      examples: [
+        {
+          en: "They're twins.",
+          tr: "İkizler.",
+        },
+        {
+          en: "Nisa has a twin sister.",
+          tr: "Nisa'nın ikiz kız kardeşi var.",
+        },
+        {
+          en: "The twins look the same.",
+          tr: "İkizler aynı görünüyor.",
+        },
+        {
+          en: "I can't tell the twins apart.",
+          tr: "İkizleri ayırt edemiyorum.",
+        },
+        {
+          en: "We want a twin room.",
+          tr: "**İki** yataklı bir oda istiyoruz.",
+        },
+        {
+          en: "Nisa has a twin who lives in Canada.",
+          tr: "Nisa'nın Kanada'da yaşayan bir ikizi var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-70",
+      en: "uncountable noun",
+      tr: "sayılamayan isim",
+      nounType: "Countable Noun",
+      pronunciation: "ankauntıbıl naun",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sayılamayan isim" },
+      ],
+      examples: [
+        {
+          en: "\"Water\" is an uncountable noun.",
+          tr: "\"Water\" sayılamayan bir isimdir.",
+        },
+        {
+          en: "Uncountable nouns have no plural.",
+          tr: "Sayılamayan isimlerin çoğulu yoktur.",
+        },
+        {
+          en: "Use \"much\" with uncountable nouns.",
+          tr: "Sayılamayan isimlerle \"much\" kullan.",
+        },
+        {
+          en: "Is \"advice\" an uncountable noun?",
+          tr: "\"Advice\" sayılamayan bir isim mi?",
+        },
+        {
+          en: "Find the uncountable nouns.",
+          tr: "Sayılamayan isimleri bul.",
+        },
+        {
+          en: "\"Milk\" is an uncountable noun.",
+          tr: "\"Milk\" sayılamayan bir isimdir.",
+        },
+      ],
+    },
+    {
+      id: "12-3-71",
+      en: "union",
+      tr: "sendika, birlik",
+      nounType: "Countable Noun",
+      pronunciation: "yuuniın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sendika" },
+        { partOfSpeech: "isim", tr: "birlik" },
+      ],
+      examples: [
+        {
+          en: "She's a member of a union.",
+          tr: "Bir sendika üyesi.",
+        },
+        {
+          en: "The union wants more pay.",
+          tr: "Sendika daha fazla ücret istiyor.",
+        },
+        {
+          en: "The European Union.",
+          tr: "Avrupa Birliği.",
+        },
+        {
+          en: "The union called a strike.",
+          tr: "Sendika grev ilan etti.",
+        },
+        {
+          en: "It's a students' union.",
+          tr: "Bir öğrenci birliği.",
+        },
+        {
+          en: "Ömer joined the teachers' union.",
+          tr: "Ömer öğretmenler sendikasına katıldı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-72",
+      en: "unit",
+      tr: "ünite, birim",
+      nounType: "Countable Noun",
+      pronunciation: "yuunit",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ünite" },
+        { partOfSpeech: "isim", tr: "birim" },
+      ],
+      examples: [
+        {
+          en: "Read unit five.",
+          tr: "Beşinci üniteyi oku.",
+        },
+        {
+          en: "A meter is a unit of length.",
+          tr: "Metre bir uzunluk birimidir.",
+        },
+        {
+          en: "The book has ten units.",
+          tr: "Kitabın on ünitesi var.",
+        },
+        {
+          en: "He's in the police unit.",
+          tr: "Polis biriminde.",
+        },
+        {
+          en: "It's a kitchen unit.",
+          tr: "Bir mutfak **dolabı**.",
+        },
+        {
+          en: "Nisa's class is on unit five of the book.",
+          tr: "Nisa'nın sınıfı kitabın beşinci ünitesinde.",
+        },
+      ],
+    },
+    {
+      id: "12-3-73",
+      en: "user",
+      tr: "kullanıcı",
+      nounType: "Countable Noun",
+      pronunciation: "yuuzır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kullanıcı" },
+      ],
+      examples: [
+        {
+          en: "The website has a million users.",
+          tr: "Web sitesinin bir milyon kullanıcısı var.",
+        },
+        {
+          en: "Enter your user name.",
+          tr: "Kullanıcı adını gir.",
+        },
+        {
+          en: "It's easy for new users.",
+          tr: "Yeni kullanıcılar için kolay.",
+        },
+        {
+          en: "Users can change their password.",
+          tr: "Kullanıcılar şifrelerini değiştirebilir.",
+        },
+        {
+          en: "Drug users need help.",
+          tr: "Madde kullanıcılarının yardıma ihtiyacı var.",
+        },
+        {
+          en: "Every user needs a password.",
+          tr: "Her kullanıcının bir şifreye ihtiyacı var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-74",
+      en: "valley",
+      tr: "vadi",
+      nounType: "Countable Noun",
+      pronunciation: "veli",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "vadi" },
+      ],
+      examples: [
+        {
+          en: "The village is in a valley.",
+          tr: "Köy bir vadide.",
+        },
+        {
+          en: "There's a river in the valley.",
+          tr: "Vadide bir nehir var.",
+        },
+        {
+          en: "The valley is green.",
+          tr: "Vadi yeşil.",
+        },
+        {
+          en: "We looked down at the valley.",
+          tr: "Vadiye baktık.",
+        },
+        {
+          en: "It's a beautiful valley.",
+          tr: "Güzel bir vadi.",
+        },
+        {
+          en: "A small river runs through the valley.",
+          tr: "Vadiden küçük bir nehir geçer.",
+        },
+      ],
+    },
+    {
+      id: "12-3-75",
+      en: "van",
+      tr: "minibüs, kamyonet",
+      nounType: "Countable Noun",
+      pronunciation: "ven",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "minibüs, kamyonet" },
+      ],
+      examples: [
+        {
+          en: "They moved house in a van.",
+          tr: "Kamyonetle taşındılar.",
+        },
+        {
+          en: "Ömer drives a white van.",
+          tr: "Ömer beyaz bir minibüs sürüyor.",
+        },
+        {
+          en: "The van is full of boxes.",
+          tr: "Kamyonet kutularla dolu.",
+        },
+        {
+          en: "A delivery van stopped outside.",
+          tr: "Dışarıda bir dağıtım **aracı** durdu.",
+        },
+        {
+          en: "We rented a van.",
+          tr: "Bir kamyonet kiraladık.",
+        },
+        {
+          en: "Ömer delivers bread in a white van.",
+          tr: "Ömer beyaz bir kamyonetle ekmek dağıtır.",
+        },
+      ],
+    },
+    {
+      id: "12-3-76",
+      en: "variety",
+      tr: "çeşit, çeşitlilik",
+      nounType: "Countable Noun",
+      pronunciation: "vırayıti",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çeşit, çeşitlilik" },
+      ],
+      examples: [
+        {
+          en: "There's a variety of food.",
+          tr: "Çeşit çeşit yemek var.",
+        },
+        {
+          en: "They grow many varieties of apples.",
+          tr: "Birçok elma çeşidi yetiştiriyorlar.",
+        },
+        {
+          en: "I like variety in my work.",
+          tr: "İşimde çeşitlilik severim.",
+        },
+        {
+          en: "The shop has a wide variety.",
+          tr: "Dükkânda geniş bir çeşit var.",
+        },
+        {
+          en: "For a variety of reasons, I left.",
+          tr: "Çeşitli nedenlerle ayrıldım.",
+        },
+        {
+          en: "Nisa grows a new variety of tomato.",
+          tr: "Nisa yeni bir domates çeşidi yetiştiriyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-77",
+      en: "vase",
+      tr: "vazo",
+      nounType: "Countable Noun",
+      pronunciation: "veyz",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "vazo" },
+      ],
+      examples: [
+        {
+          en: "Put the flowers in a vase.",
+          tr: "Çiçekleri vazoya koy.",
+        },
+        {
+          en: "The vase is broken.",
+          tr: "Vazo kırık.",
+        },
+        {
+          en: "It's a glass vase.",
+          tr: "Cam bir vazo.",
+        },
+        {
+          en: "There's a vase on the table.",
+          tr: "Masada bir vazo var.",
+        },
+        {
+          en: "Nisa bought a blue vase.",
+          tr: "Nisa mavi bir vazo aldı.",
+        },
+        {
+          en: "Ömer put the roses in a tall vase.",
+          tr: "Ömer gülleri uzun bir vazoya koydu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-78",
+      en: "vegetarian",
+      tr: "vejetaryen",
+      nounType: "Countable Noun",
+      pronunciation: "vecıteıriın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "vejetaryen" },
+      ],
+      examples: [
+        {
+          en: "I'm a vegetarian.",
+          tr: "Vejetaryenim.",
+        },
+        {
+          en: "Vegetarians don't eat meat.",
+          tr: "Vejetaryenler et yemez.",
+        },
+        {
+          en: "She became a vegetarian last year.",
+          tr: "Geçen yıl vejetaryen oldu.",
+        },
+        {
+          en: "Is there food for vegetarians?",
+          tr: "Vejetaryenler için yemek var mı?",
+        },
+        {
+          en: "Many vegetarians eat fish.",
+          tr: "Birçok vejetaryen balık yer.",
+        },
+        {
+          en: "Nisa has been a vegetarian for ten years.",
+          tr: "Nisa on yıldır vejetaryen.",
+        },
+      ],
+    },
+    {
+      id: "12-3-79",
+      en: "vehicle",
+      tr: "araç, taşıt",
+      nounType: "Countable Noun",
+      pronunciation: "viıkıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "araç, taşıt" },
+      ],
+      examples: [
+        {
+          en: "Is this your vehicle?",
+          tr: "Bu senin aracın mı?",
+        },
+        {
+          en: "No vehicles allowed.",
+          tr: "Araç girişi yasaktır.",
+        },
+        {
+          en: "There are many vehicles on the road.",
+          tr: "Yolda çok araç var.",
+        },
+        {
+          en: "It's an electric vehicle.",
+          tr: "Elektrikli bir araç.",
+        },
+        {
+          en: "The vehicle broke down.",
+          tr: "Araç bozuldu.",
+        },
+        {
+          en: "No vehicle can enter this street at night.",
+          tr: "Bu sokağa geceleri hiçbir araç giremez.",
+        },
+      ],
+    },
+    {
+      id: "12-3-80",
+      en: "vet",
+      tr: "veteriner",
+      nounType: "Countable Noun",
+      pronunciation: "vet",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "veteriner" },
+      ],
+      examples: [
+        {
+          en: "Take the dog to the vet.",
+          tr: "Köpeği veterinere götür.",
+        },
+        {
+          en: "Nisa wants to be a vet.",
+          tr: "Nisa veteriner olmak istiyor.",
+        },
+        {
+          en: "The vet gave the cat an injection.",
+          tr: "Veteriner kediye iğne yaptı.",
+        },
+        {
+          en: "The vet is open on Saturday.",
+          tr: "Veteriner cumartesi açık.",
+        },
+        {
+          en: "He's a horse vet.",
+          tr: "At veterineri.",
+        },
+        {
+          en: "Ömer took his sick cat to the vet.",
+          tr: "Ömer hasta kedisini veterinere götürdü.",
+        },
+      ],
+    },
+    {
+      id: "12-3-81",
+      en: "video clip",
+      tr: "video klip",
+      nounType: "Countable Noun",
+      pronunciation: "vidiou klip",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "video klip" },
+      ],
+      examples: [
+        {
+          en: "Watch this video clip.",
+          tr: "Bu video klibi izle.",
+        },
+        {
+          en: "Nisa posted a video clip online.",
+          tr: "Nisa internete bir video klip koydu.",
+        },
+        {
+          en: "It's a short video clip.",
+          tr: "Kısa bir video klip.",
+        },
+        {
+          en: "The video clip went viral.",
+          tr: "Video klip viral oldu.",
+        },
+        {
+          en: "I made a video clip of the party.",
+          tr: "Partinin bir video klibini yaptım.",
+        },
+        {
+          en: "Nisa showed me a video clip of her baby.",
+          tr: "Nisa bana bebeğinin bir video klibini gösterdi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-82",
+      en: "virus",
+      tr: "virüs",
+      nounType: "Countable Noun",
+      pronunciation: "vayrıs",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "virüs" },
+      ],
+      examples: [
+        {
+          en: "I have a virus.",
+          tr: "Bir virüs kaptım.",
+        },
+        {
+          en: "My computer has a virus.",
+          tr: "Bilgisayarıma virüs bulaştı.",
+        },
+        {
+          en: "The virus spread quickly.",
+          tr: "Virüs hızla yayıldı.",
+        },
+        {
+          en: "It's a flu virus.",
+          tr: "Bir grip virüsü.",
+        },
+        {
+          en: "Protect your computer from viruses.",
+          tr: "Bilgisayarını virüslerden koru.",
+        },
+        {
+          en: "A virus spread quickly through the school.",
+          tr: "Bir virüs okulda hızla yayıldı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-83",
+      en: "visa",
+      tr: "vize",
+      nounType: "Countable Noun",
+      pronunciation: "viizı",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "vize" },
+      ],
+      examples: [
+        {
+          en: "Do I need a visa?",
+          tr: "Vizeye ihtiyacım var mı?",
+        },
+        {
+          en: "I got a visa for the US.",
+          tr: "ABD vizesi aldım.",
+        },
+        {
+          en: "My visa expires next month.",
+          tr: "Vizemin süresi gelecek ay doluyor.",
+        },
+        {
+          en: "Apply for a visa at the embassy.",
+          tr: "Büyükelçilikte vizeye başvur.",
+        },
+        {
+          en: "It's a student visa.",
+          tr: "Bir öğrenci vizesi.",
+        },
+        {
+          en: "Ömer needs a visa to travel to China.",
+          tr: "Ömer'in Çin'e gitmek için vizeye ihtiyacı var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-84",
+      en: "visit",
+      tr: "ziyaret",
+      nounType: "Countable Noun",
+      pronunciation: "vizit",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ziyaret" },
+      ],
+      examples: [
+        {
+          en: "Thanks for your visit.",
+          tr: "Ziyaretin için teşekkürler.",
+        },
+        {
+          en: "It's my first visit to Istanbul.",
+          tr: "İstanbul'a ilk ziyaretim.",
+        },
+        {
+          en: "We paid a visit to my aunt.",
+          tr: "Teyzemi ziyaret ettik.",
+        },
+        {
+          en: "The visit lasted an hour.",
+          tr: "Ziyaret bir saat sürdü.",
+        },
+        {
+          en: "The president is on a visit to Paris.",
+          tr: "Cumhurbaşkanı Paris'i ziyaret ediyor.",
+        },
+        {
+          en: "Nisa paid a visit to her old teacher.",
+          tr: "Nisa eski öğretmenine bir ziyarette bulundu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-85",
+      en: "voice",
+      tr: "ses",
+      nounType: "Countable Noun",
+      pronunciation: "voys",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ses" },
+      ],
+      examples: [
+        {
+          en: "Nisa has a beautiful voice.",
+          tr: "Nisa'nın güzel bir sesi var.",
+        },
+        {
+          en: "Don't raise your voice.",
+          tr: "Sesini yükseltme.",
+        },
+        {
+          en: "I lost my voice.",
+          tr: "Sesim kısıldı.",
+        },
+        {
+          en: "Speak in a quiet voice.",
+          tr: "Alçak sesle konuş.",
+        },
+        {
+          en: "I heard voices.",
+          tr: "Sesler duydum.",
+        },
+        {
+          en: "Ömer recognised Nisa's voice on the phone.",
+          tr: "Ömer telefonda Nisa'nın sesini tanıdı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-86",
+      en: "vote",
+      tr: "oy",
+      nounType: "Countable Noun",
+      pronunciation: "vout",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "oy" },
+      ],
+      examples: [
+        {
+          en: "Who got the most votes?",
+          tr: "En çok oyu kim aldı?",
+        },
+        {
+          en: "Let's take a vote.",
+          tr: "Oylama yapalım.",
+        },
+        {
+          en: "Every vote counts.",
+          tr: "Her oy önemlidir.",
+        },
+        {
+          en: "Women got the vote in 1934.",
+          tr: "Kadınlar 1934'te oy hakkı aldı.",
+        },
+        {
+          en: "Nisa won by ten votes.",
+          tr: "Nisa on oy farkla kazandı.",
+        },
+        {
+          en: "Nisa won the election by one vote.",
+          tr: "Nisa seçimi bir oyla kazandı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-87",
+      en: "vowel",
+      tr: "ünlü harf",
+      nounType: "Countable Noun",
+      pronunciation: "vauıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ünlü harf" },
+      ],
+      examples: [
+        {
+          en: "\"A\" is a vowel.",
+          tr: "\"A\" bir **ünlüdür**.",
+        },
+        {
+          en: "English has five vowels.",
+          tr: "İngilizcede beş ünlü harf var.",
+        },
+        {
+          en: "The word starts with a vowel.",
+          tr: "Kelime bir **ünlüyle** başlıyor.",
+        },
+        {
+          en: "Use \"an\" before a vowel.",
+          tr: "**Ünlüden** önce \"an\" kullan.",
+        },
+        {
+          en: "Vowels and consonants.",
+          tr: "**Ünlüler** ve ünsüzler.",
+        },
+        {
+          en: "The letter \"a\" is a vowel.",
+          tr: "\"A\" harfi bir ünlü harftir.",
+        },
+      ],
+    },
+    {
+      id: "12-3-88",
+      en: "wage",
+      tr: "ücret, maaş",
+      nounType: "Countable Noun",
+      pronunciation: "weyc",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ücret, maaş" },
+      ],
+      examples: [
+        {
+          en: "The wages are low.",
+          tr: "Ücretler düşük.",
+        },
+        {
+          en: "What's the minimum wage?",
+          tr: "Asgari ücret ne?",
+        },
+        {
+          en: "Ömer gets a weekly wage.",
+          tr: "Ömer haftalık ücret alıyor.",
+        },
+        {
+          en: "Workers want higher wages.",
+          tr: "İşçiler daha yüksek ücret istiyor.",
+        },
+        {
+          en: "Nisa saves part of her wage.",
+          tr: "Nisa maaşının bir kısmını biriktiriyor.",
+        },
+        {
+          en: "Ömer earns a good wage at the factory.",
+          tr: "Ömer fabrikada iyi bir ücret kazanıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-89",
+      en: "warning",
+      tr: "uyarı",
+      nounType: "Countable Noun",
+      pronunciation: "woorning",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "uyarı" },
+      ],
+      examples: [
+        {
+          en: "There's a warning on the box.",
+          tr: "Kutuda bir uyarı var.",
+        },
+        {
+          en: "He gave me a warning.",
+          tr: "Bana bir uyarı verdi.",
+        },
+        {
+          en: "It's a storm warning.",
+          tr: "Bir fırtına uyarısı.",
+        },
+        {
+          en: "They left without warning.",
+          tr: "Haber **vermeden** gittiler.",
+        },
+        {
+          en: "This is your last warning.",
+          tr: "Bu son uyarın.",
+        },
+        {
+          en: "Ömer ignored the warning on the door.",
+          tr: "Ömer kapıdaki uyarıyı dikkate almadı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-90",
+      en: "waterfall",
+      tr: "şelale",
+      nounType: "Countable Noun",
+      pronunciation: "wootırfool",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "şelale" },
+      ],
+      examples: [
+        {
+          en: "We visited a waterfall.",
+          tr: "Bir şelaleyi ziyaret ettik.",
+        },
+        {
+          en: "The waterfall is 50 meters high.",
+          tr: "Şelale 50 metre yüksekliğinde.",
+        },
+        {
+          en: "We swam under the waterfall.",
+          tr: "Şelalenin altında yüzdük.",
+        },
+        {
+          en: "It's a beautiful waterfall.",
+          tr: "Güzel bir şelale.",
+        },
+        {
+          en: "Niagara is a famous waterfall.",
+          tr: "Niagara ünlü bir şelaledir.",
+        },
+        {
+          en: "Nisa swam under the waterfall.",
+          tr: "Nisa şelalenin altında yüzdü.",
+        },
+      ],
+    },
+    {
+      id: "12-3-91",
+      en: "wave",
+      tr: "dalga, el sallama",
+      nounType: "Countable Noun",
+      pronunciation: "weyv",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dalga" },
+        { partOfSpeech: "isim", tr: "el sallama" },
+      ],
+      examples: [
+        {
+          en: "The waves are big today.",
+          tr: "Bugün dalgalar büyük.",
+        },
+        {
+          en: "Nisa gave me a wave.",
+          tr: "Nisa bana el salladı.",
+        },
+        {
+          en: "We swam in the waves.",
+          tr: "Dalgalarda yüzdük.",
+        },
+        {
+          en: "There's a heat wave.",
+          tr: "Bir sıcak hava dalgası var.",
+        },
+        {
+          en: "A wave of fear went through me.",
+          tr: "İçimden bir korku dalgası geçti.",
+        },
+        {
+          en: "A big wave knocked Ömer off his board.",
+          tr: "Büyük bir dalga Ömer'i tahtasından düşürdü.",
+        },
+      ],
+    },
+    {
+      id: "12-3-92",
+      en: "weather forecast",
+      tr: "hava tahmini",
+      nounType: "Countable Noun",
+      pronunciation: "wedhır foorkaast",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hava tahmini" },
+      ],
+      examples: [
+        {
+          en: "What's the weather forecast?",
+          tr: "Hava tahmini ne?",
+        },
+        {
+          en: "I watched the weather forecast.",
+          tr: "**Hava durumunu** izledim.",
+        },
+        {
+          en: "The weather forecast says rain.",
+          tr: "Hava tahminine göre yağmur yağacak.",
+        },
+        {
+          en: "The weather forecast was wrong.",
+          tr: "Hava tahmini yanlıştı.",
+        },
+        {
+          en: "Check the weather forecast before you go.",
+          tr: "Gitmeden önce **hava durumuna** bak.",
+        },
+        {
+          en: "The weather forecast says it will snow tomorrow.",
+          tr: "Hava tahmini yarın kar yağacağını söylüyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-93",
+      en: "web",
+      tr: "ağ, internet",
+      nounType: "Countable Noun",
+      pronunciation: "web",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ağ" },
+        { partOfSpeech: "isim", tr: "internet" },
+      ],
+      examples: [
+        {
+          en: "The spider made a web.",
+          tr: "Örümcek bir ağ ördü.",
+        },
+        {
+          en: "I found it on the web.",
+          tr: "İnternette buldum.",
+        },
+        {
+          en: "She designs web pages.",
+          tr: "**Web** sayfaları tasarlıyor.",
+        },
+        {
+          en: "It's a web of lies.",
+          tr: "Bir yalanlar ağı.",
+        },
+        {
+          en: "Search the web.",
+          tr: "İnternette ara.",
+        },
+        {
+          en: "Nisa found the recipe on the web.",
+          tr: "Nisa tarifi internette buldu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-94",
+      en: "webcam",
+      tr: "web kamerası",
+      nounType: "Countable Noun",
+      pronunciation: "webkem",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "web kamerası" },
+      ],
+      examples: [
+        {
+          en: "My webcam isn't working.",
+          tr: "**Web kameram** çalışmıyor.",
+        },
+        {
+          en: "We talked using a webcam.",
+          tr: "Web kamerası kullanarak konuştuk.",
+        },
+        {
+          en: "Turn on your webcam.",
+          tr: "**Web kameranı** aç.",
+        },
+        {
+          en: "The laptop has a webcam.",
+          tr: "Dizüstü bilgisayarda web kamerası var.",
+        },
+        {
+          en: "There's a webcam at the beach.",
+          tr: "Plajda bir web kamerası var.",
+        },
+        {
+          en: "Ömer bought a webcam for online lessons.",
+          tr: "Ömer çevrim içi dersler için bir web kamerası aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-95",
+      en: "wedding",
+      tr: "düğün",
+      nounType: "Countable Noun",
+      pronunciation: "weding",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "düğün" },
+      ],
+      examples: [
+        {
+          en: "We went to a wedding.",
+          tr: "Bir düğüne gittik.",
+        },
+        {
+          en: "Their wedding is in June.",
+          tr: "Düğünleri haziranda.",
+        },
+        {
+          en: "It was a beautiful wedding.",
+          tr: "Güzel bir düğündü.",
+        },
+        {
+          en: "Nisa wore a white wedding dress.",
+          tr: "Nisa beyaz bir **gelinlik** giydi.",
+        },
+        {
+          en: "I'm invited to the wedding.",
+          tr: "Düğüne davetliyim.",
+        },
+        {
+          en: "Two hundred people came to Nisa's wedding.",
+          tr: "Nisa'nın düğününe iki yüz kişi geldi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-96",
+      en: "welcome",
+      tr: "karşılama, hoş geldin",
+      nounType: "Countable Noun",
+      pronunciation: "welkım",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "karşılama, hoş geldin" },
+      ],
+      examples: [
+        {
+          en: "They gave us a warm welcome.",
+          tr: "Bizi sıcak bir şekilde karşıladılar.",
+        },
+        {
+          en: "It was a great welcome.",
+          tr: "Harika bir karşılamaydı.",
+        },
+        {
+          en: "We had a welcome party.",
+          tr: "Bir hoş geldin partisi yaptık.",
+        },
+        {
+          en: "Welcome to Turkey!",
+          tr: "Türkiye'ye hoş geldiniz!",
+        },
+        {
+          en: "Thanks for the welcome.",
+          tr: "Karşılama için teşekkürler.",
+        },
+        {
+          en: "The villagers gave Ömer a warm welcome.",
+          tr: "Köylüler Ömer'i sıcak bir karşılama ile ağırladı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-97",
+      en: "whale",
+      tr: "balina",
+      nounType: "Countable Noun",
+      pronunciation: "weyl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "balina" },
+      ],
+      examples: [
+        {
+          en: "We saw a whale.",
+          tr: "Bir balina gördük.",
+        },
+        {
+          en: "Whales are very big.",
+          tr: "Balinalar çok büyüktür.",
+        },
+        {
+          en: "The blue whale is the biggest animal.",
+          tr: "Mavi balina en büyük hayvandır.",
+        },
+        {
+          en: "Whales live in the ocean.",
+          tr: "Balinalar okyanusta yaşar.",
+        },
+        {
+          en: "We went whale watching.",
+          tr: "Balina izlemeye gittik.",
+        },
+        {
+          en: "Nisa saw a whale near the ship.",
+          tr: "Nisa geminin yakınında bir balina gördü.",
+        },
+      ],
+    },
+    {
+      id: "12-3-98",
+      en: "wheelchair",
+      tr: "tekerlekli sandalye",
+      nounType: "Countable Noun",
+      pronunciation: "wiilçeır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tekerlekli sandalye" },
+      ],
+      examples: [
+        {
+          en: "He's in a wheelchair.",
+          tr: "Tekerlekli sandalyede.",
+        },
+        {
+          en: "The building has wheelchair access.",
+          tr: "Binada tekerlekli sandalye erişimi var.",
+        },
+        {
+          en: "Nisa pushed the wheelchair.",
+          tr: "Nisa tekerlekli sandalyeyi itti.",
+        },
+        {
+          en: "Ömer uses a wheelchair.",
+          tr: "Ömer tekerlekli sandalye kullanıyor.",
+        },
+        {
+          en: "Is there a wheelchair at the airport?",
+          tr: "Havaalanında tekerlekli sandalye var mı?",
+        },
+        {
+          en: "Ömer pushed his grandfather's wheelchair.",
+          tr: "Ömer dedesinin tekerlekli sandalyesini itti.",
+        },
+      ],
+    },
+    {
+      id: "12-3-99",
+      en: "windshield",
+      tr: "ön cam",
+      nounType: "Countable Noun",
+      pronunciation: "windşiild",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ön cam" },
+      ],
+      examples: [
+        {
+          en: "The windshield is dirty.",
+          tr: "Ön cam kirli.",
+        },
+        {
+          en: "A stone hit the windshield.",
+          tr: "Ön cama bir taş çarptı.",
+        },
+        {
+          en: "Clean the windshield.",
+          tr: "Ön camı temizle.",
+        },
+        {
+          en: "The windshield is cracked.",
+          tr: "Ön cam çatlak.",
+        },
+        {
+          en: "There's ice on the windshield.",
+          tr: "Ön camda buz var.",
+        },
+        {
+          en: "A stone hit the windshield of Nisa's car.",
+          tr: "Nisa'nın arabasının ön camına bir taş çarptı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-100",
+      en: "wing",
+      tr: "kanat",
+      nounType: "Countable Noun",
+      pronunciation: "wing",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kanat" },
+      ],
+      examples: [
+        {
+          en: "The bird hurt its wing.",
+          tr: "Kuş kanadını incitti.",
+        },
+        {
+          en: "The plane has two wings.",
+          tr: "Uçağın iki kanadı var.",
+        },
+        {
+          en: "I'd like a seat over the wing.",
+          tr: "Kanat üstünde bir koltuk istiyorum.",
+        },
+        {
+          en: "Chicken wings are delicious.",
+          tr: "Tavuk kanatları lezzetli.",
+        },
+        {
+          en: "The hospital has a new wing.",
+          tr: "Hastanenin yeni bir **bölümü** var.",
+        },
+        {
+          en: "The bird has a broken wing.",
+          tr: "Kuşun bir kanadı kırık.",
+        },
+      ],
+    },
+    {
+      id: "12-3-101",
+      en: "workout",
+      tr: "antrenman, egzersiz",
+      nounType: "Countable Noun",
+      pronunciation: "wörkaut",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "antrenman, egzersiz" },
+      ],
+      examples: [
+        {
+          en: "I had a good workout.",
+          tr: "İyi bir antrenman yaptım.",
+        },
+        {
+          en: "Nisa does a workout every morning.",
+          tr: "Nisa her sabah egzersiz yapıyor.",
+        },
+        {
+          en: "The workout lasted an hour.",
+          tr: "Antrenman bir saat sürdü.",
+        },
+        {
+          en: "It's a hard workout.",
+          tr: "Zor bir antrenman.",
+        },
+        {
+          en: "Try this workout at home.",
+          tr: "Bu egzersizi evde dene.",
+        },
+        {
+          en: "Ömer drinks a lot of water after a workout.",
+          tr: "Ömer antrenmandan sonra çok su içer.",
+        },
+      ],
+    },
+    {
+      id: "12-3-102",
+      en: "worry",
+      tr: "endişe, kaygı",
+      nounType: "Countable Noun",
+      pronunciation: "wari",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "endişe, kaygı" },
+      ],
+      examples: [
+        {
+          en: "My biggest worry is money.",
+          tr: "En büyük endişem para.",
+        },
+        {
+          en: "Nisa has a lot of worries.",
+          tr: "Nisa'nın çok kaygısı var.",
+        },
+        {
+          en: "It's not a worry.",
+          tr: "Endişelenecek bir şey değil.",
+        },
+        {
+          en: "Worry kept him awake.",
+          tr: "Endişe onu uyutmadı.",
+        },
+        {
+          en: "Money is a constant worry.",
+          tr: "Para sürekli bir **dert**.",
+        },
+        {
+          en: "Money is not a worry for Nisa.",
+          tr: "Para Nisa için bir endişe değil.",
+        },
+      ],
+    },
+    {
+      id: "12-3-103",
+      en: "writer",
+      tr: "yazar",
+      nounType: "Countable Noun",
+      pronunciation: "raytır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yazar" },
+      ],
+      examples: [
+        {
+          en: "Nisa's a famous writer.",
+          tr: "Nisa ünlü bir yazar.",
+        },
+        {
+          en: "Ömer wants to be a writer.",
+          tr: "Ömer yazar olmak istiyor.",
+        },
+        {
+          en: "Orhan Pamuk is a Turkish writer.",
+          tr: "Orhan Pamuk bir Türk yazar.",
+        },
+        {
+          en: "The writer signed my book.",
+          tr: "Yazar kitabımı imzaladı.",
+        },
+        {
+          en: "Nisa's a good writer.",
+          tr: "Nisa iyi bir yazar.",
+        },
+        {
+          en: "Nisa is a famous writer of children's books.",
+          tr: "Nisa ünlü bir çocuk kitabı yazarı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-104",
+      en: "zone",
+      tr: "bölge, alan",
+      nounType: "Countable Noun",
+      pronunciation: "zoun",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bölge, alan" },
+      ],
+      examples: [
+        {
+          en: "It's a no-parking zone.",
+          tr: "Park yasak bölgesi.",
+        },
+        {
+          en: "We're in a different time zone.",
+          tr: "Farklı bir saat **dilimindeyiz**.",
+        },
+        {
+          en: "It's a war zone.",
+          tr: "Bir savaş bölgesi.",
+        },
+        {
+          en: "This is a quiet zone.",
+          tr: "Burası sessiz alan.",
+        },
+        {
+          en: "The city has a pedestrian zone.",
+          tr: "Şehrin bir yaya bölgesi var.",
+        },
+        {
+          en: "This is a no-parking zone, Ömer.",
+          tr: "Burası park yasağı olan bir bölge, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-3-105",
+      en: "access",
+      tr: "erişim, giriş",
+      nounType: "Uncountable Noun",
+      pronunciation: "ekses",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "erişim, giriş" },
+      ],
+      examples: [
+        {
+          en: "Do you have Internet access?",
+          tr: "İnternet erişimin var mı?",
+        },
+        {
+          en: "The building has wheelchair access.",
+          tr: "Binada tekerlekli sandalye girişi var.",
+        },
+        {
+          en: "Students have access to the library.",
+          tr: "Öğrencilerin kütüphaneye erişimi var.",
+        },
+        {
+          en: "Access is through the back door.",
+          tr: "Giriş arka kapıdan.",
+        },
+        {
+          en: "We need access to clean water.",
+          tr: "Temiz suya erişime ihtiyacımız var.",
+        },
+        {
+          en: "Nisa's room has access to the garden.",
+          tr: "Nisa'nın odasından bahçeye giriş var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-106",
+      en: "admission",
+      tr: "giriş, giriş ücreti, kabul",
+      nounType: "Uncountable Noun",
+      pronunciation: "ıdmişın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "giriş" },
+        { partOfSpeech: "isim", tr: "giriş ücreti" },
+        { partOfSpeech: "isim", tr: "kabul" },
+      ],
+      examples: [
+        {
+          en: "Admission is free.",
+          tr: "Giriş ücretsiz.",
+        },
+        {
+          en: "The admission price is $10.",
+          tr: "Giriş ücreti 10 dolar.",
+        },
+        {
+          en: "He got admission to the university.",
+          tr: "Üniversiteye kabul edildi.",
+        },
+        {
+          en: "No admission after 6 p.m.",
+          tr: "Akşam 6'dan sonra giriş yok.",
+        },
+        {
+          en: "Admission is for members only.",
+          tr: "Giriş sadece üyeler için.",
+        },
+        {
+          en: "Admission to the museum is ten dollars.",
+          tr: "Müzeye giriş on dolar.",
+        },
+      ],
+    },
+    {
+      id: "12-3-107",
+      en: "air conditioning",
+      tr: "klima",
+      nounType: "Uncountable Noun",
+      pronunciation: "eır kındişıning",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "klima" },
+      ],
+      examples: [
+        {
+          en: "The car has air conditioning.",
+          tr: "Arabada klima var.",
+        },
+        {
+          en: "Turn on the air conditioning.",
+          tr: "Klimayı aç.",
+        },
+        {
+          en: "The air conditioning isn't working.",
+          tr: "Klima çalışmıyor.",
+        },
+        {
+          en: "The hotel has air conditioning.",
+          tr: "Otelde klima var.",
+        },
+        {
+          en: "It's hot without air conditioning.",
+          tr: "Klimasız hava sıcak.",
+        },
+        {
+          en: "The air conditioning in Ömer's office is broken.",
+          tr: "Ömer'in ofisindeki klima bozuk.",
+        },
+      ],
+    },
+    {
+      id: "12-3-108",
+      en: "animation",
+      tr: "animasyon",
+      nounType: "Uncountable Noun",
+      pronunciation: "enimeyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "animasyon" },
+      ],
+      examples: [
+        {
+          en: "Ömer works in animation.",
+          tr: "Ömer animasyon alanında çalışıyor.",
+        },
+        {
+          en: "The film uses computer animation.",
+          tr: "Film bilgisayar animasyonu kullanıyor.",
+        },
+        {
+          en: "I love Japanese animation.",
+          tr: "Japon animasyonunu severim.",
+        },
+        {
+          en: "Nisa studies animation.",
+          tr: "Nisa animasyon okuyor.",
+        },
+        {
+          en: "The animation is excellent.",
+          tr: "Animasyon mükemmel.",
+        },
+        {
+          en: "Nisa works for an animation studio.",
+          tr: "Nisa bir animasyon stüdyosunda çalışıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-109",
+      en: "architecture",
+      tr: "mimari, mimarlık",
+      nounType: "Uncountable Noun",
+      pronunciation: "aarkitekçır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "mimari, mimarlık" },
+      ],
+      examples: [
+        {
+          en: "I love old architecture.",
+          tr: "Eski mimariyi severim.",
+        },
+        {
+          en: "Nisa studies architecture.",
+          tr: "Nisa mimarlık okuyor.",
+        },
+        {
+          en: "The city has beautiful architecture.",
+          tr: "Şehrin güzel bir mimarisi var.",
+        },
+        {
+          en: "It's modern architecture.",
+          tr: "Modern mimari.",
+        },
+        {
+          en: "The architecture is amazing.",
+          tr: "Mimari inanılmaz.",
+        },
+        {
+          en: "Ömer admires the architecture of old mosques.",
+          tr: "Ömer eski camilerin mimarisine hayrandır.",
+        },
+      ],
+    },
+    {
+      id: "12-3-110",
+      en: "attention",
+      tr: "dikkat, ilgi",
+      nounType: "Uncountable Noun",
+      pronunciation: "ıtenşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dikkat, ilgi" },
+      ],
+      examples: [
+        {
+          en: "Pay attention!",
+          tr: "Dikkat et!",
+        },
+        {
+          en: "Can I have your attention, please?",
+          tr: "Dikkatinizi rica edebilir miyim?",
+        },
+        {
+          en: "Nisa likes attention.",
+          tr: "Nisa ilgiyi sever.",
+        },
+        {
+          en: "Ömer needs medical attention.",
+          tr: "Ömer'in tıbbi **müdahaleye** ihtiyacı var.",
+        },
+        {
+          en: "The news caught my attention.",
+          tr: "Haber dikkatimi çekti.",
+        },
+        {
+          en: "Pay attention to the road, Ömer.",
+          tr: "Yola dikkat et, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-3-111",
+      en: "backpacking",
+      tr: "sırt çantasıyla gezme",
+      nounType: "Uncountable Noun",
+      pronunciation: "bekpeking",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sırt çantasıyla gezme" },
+      ],
+      examples: [
+        {
+          en: "We went backpacking in Europe.",
+          tr: "Avrupa'da **sırt çantasıyla** gezdik.",
+        },
+        {
+          en: "Backpacking is cheap.",
+          tr: "Sırt çantasıyla gezmek ucuz.",
+        },
+        {
+          en: "She loves backpacking.",
+          tr: "Sırt çantasıyla gezmeye bayılıyor.",
+        },
+        {
+          en: "They're going backpacking this summer.",
+          tr: "Bu yaz sırt çantasıyla gezmeye gidiyorlar.",
+        },
+        {
+          en: "Ömer wrote a book about backpacking.",
+          tr: "Ömer sırt çantasıyla gezme üzerine bir kitap yazdı.",
+        },
+        {
+          en: "Nisa went backpacking in South America.",
+          tr: "Nisa Güney Amerika'da **sırt çantasıyla** gezdi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-112",
+      en: "bacon",
+      tr: "domuz pastırması, beykın",
+      nounType: "Uncountable Noun",
+      pronunciation: "beykın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "domuz pastırması, beykın" },
+      ],
+      examples: [
+        {
+          en: "I had bacon and eggs.",
+          tr: "Beykın ve yumurta yedim.",
+        },
+        {
+          en: "Fry the bacon.",
+          tr: "Beykını kızart.",
+        },
+        {
+          en: "Do you like bacon?",
+          tr: "Beykın sever misin?",
+        },
+        {
+          en: "It's a bacon sandwich.",
+          tr: "Beykınlı sandviç.",
+        },
+        {
+          en: "The bacon is crispy.",
+          tr: "Beykın çıtır.",
+        },
+        {
+          en: "The hotel serves bacon and eggs for breakfast.",
+          tr: "Otel kahvaltıda beykın ve yumurta veriyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-113",
+      en: "baggage",
+      tr: "bagaj",
+      nounType: "Uncountable Noun",
+      pronunciation: "begic",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bagaj" },
+      ],
+      examples: [
+        {
+          en: "Where can I collect my baggage?",
+          tr: "Bagajımı nereden alabilirim?",
+        },
+        {
+          en: "I have too much baggage.",
+          tr: "Çok fazla bagajım var.",
+        },
+        {
+          en: "Your baggage is too heavy.",
+          tr: "Bagajın çok ağır.",
+        },
+        {
+          en: "Don't leave your baggage alone.",
+          tr: "Bagajını yalnız bırakma.",
+        },
+        {
+          en: "The baggage arrived late.",
+          tr: "Bagaj geç geldi.",
+        },
+        {
+          en: "Ömer's baggage is too heavy.",
+          tr: "Ömer'in bagajı çok ağır.",
+        },
+      ],
+    },
+    {
+      id: "12-3-114",
+      en: "beauty",
+      tr: "güzellik",
+      nounType: "Uncountable Noun",
+      pronunciation: "byuuti",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "güzellik" },
+      ],
+      examples: [
+        {
+          en: "The beauty of the place amazed us.",
+          tr: "Yerin güzelliği bizi şaşırttı.",
+        },
+        {
+          en: "She's a real beauty.",
+          tr: "Gerçek bir güzellik.",
+        },
+        {
+          en: "It's a beauty salon.",
+          tr: "Bir güzellik salonu.",
+        },
+        {
+          en: "Beauty is in the eye of the beholder.",
+          tr: "Güzellik bakanın gözündedir.",
+        },
+        {
+          en: "We enjoyed the natural beauty.",
+          tr: "Doğal güzelliğin tadını çıkardık.",
+        },
+        {
+          en: "Nisa was amazed by the beauty of the lake.",
+          tr: "Nisa gölün güzelliğine hayran kaldı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-115",
+      en: "beef",
+      tr: "sığır eti, dana eti",
+      nounType: "Uncountable Noun",
+      pronunciation: "biif",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sığır eti, dana eti" },
+      ],
+      examples: [
+        {
+          en: "We had beef for dinner.",
+          tr: "Akşam yemeğinde dana eti yedik.",
+        },
+        {
+          en: "I don't eat beef.",
+          tr: "Dana eti yemem.",
+        },
+        {
+          en: "It's a beef burger.",
+          tr: "**Dana etli** hamburger.",
+        },
+        {
+          en: "Cook the beef for two hours.",
+          tr: "Dana etini iki saat pişir.",
+        },
+        {
+          en: "Roast beef is my favourite.",
+          tr: "Rosto **dana** en sevdiğim.",
+        },
+        {
+          en: "Ömer cooked beef with potatoes.",
+          tr: "Ömer patatesli sığır eti pişirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-116",
+      en: "behavior",
+      tr: "davranış",
+      nounType: "Uncountable Noun",
+      pronunciation: "biheyvyır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "davranış" },
+      ],
+      examples: [
+        {
+          en: "His behavior was terrible.",
+          tr: "Davranışı berbattı.",
+        },
+        {
+          en: "Good behavior is important.",
+          tr: "İyi davranış önemlidir.",
+        },
+        {
+          en: "I don't understand her behavior.",
+          tr: "Davranışını anlamıyorum.",
+        },
+        {
+          en: "Children learn behavior from parents.",
+          tr: "Çocuklar davranışı ebeveynlerden öğrenir.",
+        },
+        {
+          en: "The teacher praised their behavior.",
+          tr: "Öğretmen davranışlarını övdü.",
+        },
+        {
+          en: "The teacher praised Nisa's good behavior.",
+          tr: "Öğretmen Nisa'nın iyi davranışını övdü.",
+        },
+      ],
+    },
+    {
+      id: "12-3-117",
+      en: "boxing",
+      tr: "boks",
+      nounType: "Uncountable Noun",
+      pronunciation: "boksing",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "boks" },
+      ],
+      examples: [
+        {
+          en: "He loves boxing.",
+          tr: "Boksa bayılıyor.",
+        },
+        {
+          en: "Boxing is a dangerous sport.",
+          tr: "Boks tehlikeli bir spor.",
+        },
+        {
+          en: "We watched a boxing match.",
+          tr: "Bir boks maçı izledik.",
+        },
+        {
+          en: "He's a boxing champion.",
+          tr: "Boks şampiyonu.",
+        },
+        {
+          en: "Nisa does boxing to keep fit.",
+          tr: "Nisa formda kalmak için boks yapıyor.",
+        },
+        {
+          en: "Ömer watches boxing with his father.",
+          tr: "Ömer babasıyla boks izler.",
+        },
+      ],
+    },
+    {
+      id: "12-3-118",
+      en: "broccoli",
+      tr: "brokoli",
+      nounType: "Uncountable Noun",
+      pronunciation: "brokıli",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "brokoli" },
+      ],
+      examples: [
+        {
+          en: "I don't like broccoli.",
+          tr: "Brokoli sevmem.",
+        },
+        {
+          en: "Broccoli is good for you.",
+          tr: "Brokoli sağlıklıdır.",
+        },
+        {
+          en: "We had chicken and broccoli.",
+          tr: "Tavuk ve brokoli yedik.",
+        },
+        {
+          en: "Steam the broccoli.",
+          tr: "Brokoliyi buharda pişir.",
+        },
+        {
+          en: "Children often don't like broccoli.",
+          tr: "Çocuklar genellikle brokoli sevmez.",
+        },
+        {
+          en: "Nisa steams broccoli for the children.",
+          tr: "Nisa çocuklar için buharda brokoli pişirir.",
+        },
+      ],
+    },
+    {
+      id: "12-3-119",
+      en: "care",
+      tr: "bakım, dikkat, özen",
+      nounType: "Uncountable Noun",
+      pronunciation: "keır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bakım" },
+        { partOfSpeech: "isim", tr: "dikkat, özen" },
+      ],
+      examples: [
+        {
+          en: "Take care!",
+          tr: "Kendine iyi **bak**!",
+        },
+        {
+          en: "Nisa takes good care of her children.",
+          tr: "Nisa çocuklarına iyi **bakıyor**.",
+        },
+        {
+          en: "Handle with care.",
+          tr: "Dikkatli taşıyın.",
+        },
+        {
+          en: "The baby needs a lot of care.",
+          tr: "Bebeğin çok bakıma ihtiyacı var.",
+        },
+        {
+          en: "He's in intensive care.",
+          tr: "Yoğun bakımda.",
+        },
+        {
+          en: "Old people need special care.",
+          tr: "Yaşlı insanların özel bakıma ihtiyacı vardır.",
+        },
+      ],
+    },
+    {
+      id: "12-3-120",
+      en: "central heating",
+      tr: "kalorifer, merkezi ısıtma",
+      nounType: "Uncountable Noun",
+      pronunciation: "sentrıl hiiting",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kalorifer, merkezi ısıtma" },
+      ],
+      examples: [
+        {
+          en: "The house has central heating.",
+          tr: "Evde merkezi ısıtma var.",
+        },
+        {
+          en: "Turn on the central heating.",
+          tr: "Kaloriferi aç.",
+        },
+        {
+          en: "The central heating isn't working.",
+          tr: "Kalorifer çalışmıyor.",
+        },
+        {
+          en: "We need central heating.",
+          tr: "Merkezi ısıtmaya ihtiyacımız var.",
+        },
+        {
+          en: "Central heating is expensive.",
+          tr: "Merkezi ısıtma pahalı.",
+        },
+        {
+          en: "Ömer's old house has no central heating.",
+          tr: "Ömer'in eski evinde merkezi ısıtma yok.",
+        },
+      ],
+    },
+    {
+      id: "12-3-121",
+      en: "chewing gum",
+      tr: "sakız",
+      nounType: "Uncountable Noun",
+      pronunciation: "çuuing gam",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sakız" },
+      ],
+      examples: [
+        {
+          en: "Do you have any chewing gum?",
+          tr: "Sakızın var mı?",
+        },
+        {
+          en: "Don't eat chewing gum in class.",
+          tr: "Derste sakız çiğneme.",
+        },
+        {
+          en: "There's chewing gum on my shoe.",
+          tr: "Ayakkabıma sakız yapışmış.",
+        },
+        {
+          en: "Ömer bought a pack of chewing gum.",
+          tr: "Ömer bir paket sakız aldı.",
+        },
+        {
+          en: "Chewing gum is bad for your teeth.",
+          tr: "Sakız dişlere zararlı.",
+        },
+        {
+          en: "There is chewing gum on Ömer's shoe.",
+          tr: "Ömer'in ayakkabısında sakız var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-122",
+      en: "common sense",
+      tr: "sağduyu",
+      nounType: "Uncountable Noun",
+      pronunciation: "komın sens",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sağduyu" },
+      ],
+      examples: [
+        {
+          en: "Use your common sense.",
+          tr: "Sağduyunu kullan.",
+        },
+        {
+          en: "Ömer has no common sense.",
+          tr: "Ömer'in hiç sağduyusu yok.",
+        },
+        {
+          en: "It's just common sense.",
+          tr: "Bu sadece sağduyu meselesi.",
+        },
+        {
+          en: "She has a lot of common sense.",
+          tr: "Çok sağduyulu.",
+        },
+        {
+          en: "Common sense tells us to wait.",
+          tr: "Sağduyu beklememizi söylüyor.",
+        },
+        {
+          en: "Use your common sense, Ömer.",
+          tr: "Sağduyunu kullan, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-3-123",
+      en: "communication",
+      tr: "iletişim",
+      nounType: "Uncountable Noun",
+      pronunciation: "kımyuunikeyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "iletişim" },
+      ],
+      examples: [
+        {
+          en: "Communication is important.",
+          tr: "İletişim önemlidir.",
+        },
+        {
+          en: "There's no communication between them.",
+          tr: "Aralarında iletişim yok.",
+        },
+        {
+          en: "She has good communication skills.",
+          tr: "İletişim becerileri iyi.",
+        },
+        {
+          en: "We use email for communication.",
+          tr: "İletişim için e-posta kullanıyoruz.",
+        },
+        {
+          en: "Communication has improved.",
+          tr: "İletişim gelişti.",
+        },
+        {
+          en: "Good communication is important in a team.",
+          tr: "Bir takımda iyi iletişim önemlidir.",
+        },
+      ],
+    },
+    {
+      id: "12-3-124",
+      en: "corn",
+      tr: "mısır",
+      nounType: "Uncountable Noun",
+      pronunciation: "koorn",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "mısır" },
+      ],
+      examples: [
+        {
+          en: "We had corn on the cob.",
+          tr: "Koçanda mısır yedik.",
+        },
+        {
+          en: "The farmer grows corn.",
+          tr: "Çiftçi mısır yetiştiriyor.",
+        },
+        {
+          en: "I like popcorn made from corn.",
+          tr: "Mısırdan yapılan patlamış mısırı severim.",
+        },
+        {
+          en: "Add some corn to the salad.",
+          tr: "Salataya biraz mısır ekle.",
+        },
+        {
+          en: "The corn is ready.",
+          tr: "Mısır hazır.",
+        },
+        {
+          en: "Nisa bought hot corn from a street seller.",
+          tr: "Nisa bir sokak satıcısından sıcak mısır aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-125",
+      en: "cotton",
+      tr: "pamuk",
+      nounType: "Uncountable Noun",
+      pronunciation: "kotın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "pamuk" },
+      ],
+      examples: [
+        {
+          en: "The shirt is made of cotton.",
+          tr: "Gömlek pamuktan yapılmış.",
+        },
+        {
+          en: "I prefer cotton clothes.",
+          tr: "Pamuklu kıyafetleri tercih ederim.",
+        },
+        {
+          en: "They grow cotton here.",
+          tr: "Burada pamuk yetiştiriyorlar.",
+        },
+        {
+          en: "It's a cotton T-shirt.",
+          tr: "Pamuklu bir tişört.",
+        },
+        {
+          en: "Use cotton wool to clean it.",
+          tr: "Temizlemek için pamuk kullan.",
+        },
+        {
+          en: "Ömer prefers cotton shirts in summer.",
+          tr: "Ömer yazın pamuk gömlekleri tercih eder.",
+        },
+      ],
+    },
+    {
+      id: "12-3-126",
+      en: "countryside",
+      tr: "kırsal bölge",
+      nounType: "Uncountable Noun",
+      pronunciation: "kantrisayd",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kırsal bölge" },
+      ],
+      examples: [
+        {
+          en: "I love the countryside.",
+          tr: "Kırsal bölgeyi severim.",
+        },
+        {
+          en: "They live in the countryside.",
+          tr: "**Kırsalda** yaşıyorlar.",
+        },
+        {
+          en: "The countryside is beautiful in spring.",
+          tr: "Kırsal bölge baharda çok güzel.",
+        },
+        {
+          en: "We went for a walk in the countryside.",
+          tr: "**Kırda** yürüyüşe çıktık.",
+        },
+        {
+          en: "Life in the countryside is quiet.",
+          tr: "**Kırsalda** hayat sakin.",
+        },
+        {
+          en: "Nisa rides her bike in the countryside.",
+          tr: "Nisa kırsal bölgede bisiklet sürer.",
+        },
+      ],
+    },
+    {
+      id: "12-3-127",
+      en: "credit",
+      tr: "kredi, takdir",
+      nounType: "Uncountable Noun",
+      pronunciation: "kredit",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kredi" },
+        { partOfSpeech: "isim", tr: "takdir" },
+      ],
+      examples: [
+        {
+          en: "Can I pay by credit card?",
+          tr: "Kredi kartıyla ödeyebilir miyim?",
+        },
+        {
+          en: "We bought the car on credit.",
+          tr: "Arabayı krediyle aldık.",
+        },
+        {
+          en: "She deserves the credit.",
+          tr: "Takdiri o hak ediyor.",
+        },
+        {
+          en: "I have credit on my phone.",
+          tr: "Telefonumda **kontör** var.",
+        },
+        {
+          en: "He got no credit for his work.",
+          tr: "Emeği takdir edilmedi.",
+        },
+        {
+          en: "Nisa bought the fridge on credit.",
+          tr: "Nisa buzdolabını krediyle aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-128",
+      en: "customs",
+      tr: "gümrük",
+      nounType: "Uncountable Noun",
+      pronunciation: "kastımz",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gümrük" },
+      ],
+      examples: [
+        {
+          en: "We went through customs.",
+          tr: "Gümrükten geçtik.",
+        },
+        {
+          en: "Customs took my bag.",
+          tr: "Gümrük çantamı aldı.",
+        },
+        {
+          en: "Do you have anything to declare at customs?",
+          tr: "Gümrükte beyan edecek bir şeyiniz var mı?",
+        },
+        {
+          en: "The customs officer checked my passport.",
+          tr: "Gümrük memuru pasaportumu kontrol etti.",
+        },
+        {
+          en: "We waited at customs for an hour.",
+          tr: "Gümrükte bir saat bekledik.",
+        },
+        {
+          en: "Ömer waited an hour at customs.",
+          tr: "Ömer gümrükte bir saat bekledi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-129",
+      en: "damage",
+      tr: "hasar, zarar",
+      nounType: "Uncountable Noun",
+      pronunciation: "demic",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hasar, zarar" },
+      ],
+      examples: [
+        {
+          en: "The storm caused a lot of damage.",
+          tr: "Fırtına çok hasara neden oldu.",
+        },
+        {
+          en: "There's no damage to the car.",
+          tr: "Arabada hasar yok.",
+        },
+        {
+          en: "Smoking does damage to your lungs.",
+          tr: "Sigara akciğerlerine zarar verir.",
+        },
+        {
+          en: "The damage was serious.",
+          tr: "Hasar ciddiydi.",
+        },
+        {
+          en: "Who will pay for the damage?",
+          tr: "Hasarı kim ödeyecek?",
+        },
+        {
+          en: "The storm did a lot of damage to Nisa's roof.",
+          tr: "Fırtına Nisa'nın çatısına çok hasar verdi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-130",
+      en: "development",
+      tr: "gelişme, gelişim",
+      nounType: "Uncountable Noun",
+      pronunciation: "divelıpmınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gelişme, gelişim" },
+      ],
+      examples: [
+        {
+          en: "The development of children is important.",
+          tr: "Çocukların gelişimi önemli.",
+        },
+        {
+          en: "There are new developments in the case.",
+          tr: "Davada yeni gelişmeler var.",
+        },
+        {
+          en: "The town needs development.",
+          tr: "Kasabanın gelişmeye ihtiyacı var.",
+        },
+        {
+          en: "It's a housing development.",
+          tr: "Bir **konut** projesi.",
+        },
+        {
+          en: "We're watching the developments.",
+          tr: "Gelişmeleri izliyoruz.",
+        },
+        {
+          en: "Play is important for a child's development.",
+          tr: "Oyun bir çocuğun gelişimi için önemlidir.",
+        },
+      ],
+    },
+    {
+      id: "12-3-131",
+      en: "dirt",
+      tr: "kir, toprak",
+      nounType: "Uncountable Noun",
+      pronunciation: "dört",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kir, toprak" },
+      ],
+      examples: [
+        {
+          en: "There's dirt on your shoes.",
+          tr: "Ayakkabılarında kir var.",
+        },
+        {
+          en: "The children played in the dirt.",
+          tr: "Çocuklar toprakta oynadı.",
+        },
+        {
+          en: "Wash the dirt off your hands.",
+          tr: "Ellerindeki kiri yıka.",
+        },
+        {
+          en: "It's a dirt road.",
+          tr: "Toprak bir yol.",
+        },
+        {
+          en: "The car was covered in dirt.",
+          tr: "Araba kirle kaplıydı.",
+        },
+        {
+          en: "Ömer washed the dirt off his boots.",
+          tr: "Ömer botlarındaki kiri yıkadı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-132",
+      en: "diving",
+      tr: "dalış",
+      nounType: "Uncountable Noun",
+      pronunciation: "dayving",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dalış" },
+      ],
+      examples: [
+        {
+          en: "We went diving in the Red Sea.",
+          tr: "Kızıldeniz'de dalışa gittik.",
+        },
+        {
+          en: "I love diving.",
+          tr: "Dalışı çok severim.",
+        },
+        {
+          en: "Diving is popular here.",
+          tr: "Burada dalış popüler.",
+        },
+        {
+          en: "She took diving lessons.",
+          tr: "Dalış dersleri aldı.",
+        },
+        {
+          en: "Scuba diving is exciting.",
+          tr: "Tüplü dalış heyecan verici.",
+        },
+        {
+          en: "Nisa went diving in the Red Sea.",
+          tr: "Nisa Kızıldeniz'de dalış yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-133",
+      en: "dust",
+      tr: "toz",
+      nounType: "Uncountable Noun",
+      pronunciation: "dast",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "toz" },
+      ],
+      examples: [
+        {
+          en: "The table is covered in dust.",
+          tr: "Masa tozla kaplı.",
+        },
+        {
+          en: "There's dust everywhere.",
+          tr: "Her yerde toz var.",
+        },
+        {
+          en: "Clean the dust off the books.",
+          tr: "Kitaplardaki tozu temizle.",
+        },
+        {
+          en: "I'm allergic to dust.",
+          tr: "Toza alerjim var.",
+        },
+        {
+          en: "The car left a cloud of dust.",
+          tr: "Araba arkasında bir toz bulutu bıraktı.",
+        },
+        {
+          en: "There was thick dust on Ömer's old books.",
+          tr: "Ömer'in eski kitaplarının üzerinde kalın bir toz vardı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-134",
+      en: "earth",
+      tr: "dünya, toprak",
+      nounType: "Uncountable Noun",
+      pronunciation: "örth",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dünya" },
+        { partOfSpeech: "isim", tr: "toprak" },
+      ],
+      examples: [
+        {
+          en: "The Earth goes around the sun.",
+          tr: "Dünya güneşin etrafında döner.",
+        },
+        {
+          en: "Life on Earth is wonderful.",
+          tr: "Dünyadaki yaşam harika.",
+        },
+        {
+          en: "Plant the seeds in the earth.",
+          tr: "Tohumları toprağa ek.",
+        },
+        {
+          en: "What on earth are you doing?",
+          tr: "Ne yapıyorsun allah aşkına?",
+        },
+        {
+          en: "The earth is wet after the rain.",
+          tr: "Yağmurdan sonra toprak ıslak.",
+        },
+        {
+          en: "The moon moves around the earth.",
+          tr: "Ay dünyanın etrafında döner.",
+        },
+      ],
+    },
+    {
+      id: "12-3-135",
+      en: "economics",
+      tr: "ekonomi (bilim)",
+      nounType: "Uncountable Noun",
+      pronunciation: "iikınomiks",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ekonomi (bilim)" },
+      ],
+      examples: [
+        {
+          en: "She studies economics.",
+          tr: "Ekonomi okuyor.",
+        },
+        {
+          en: "Ömer has a degree in economics.",
+          tr: "Ömer'in ekonomi diploması var.",
+        },
+        {
+          en: "Economics is difficult.",
+          tr: "Ekonomi zor.",
+        },
+        {
+          en: "She teaches economics.",
+          tr: "Ekonomi dersi veriyor.",
+        },
+        {
+          en: "I'm interested in economics.",
+          tr: "Ekonomiyle ilgileniyorum.",
+        },
+        {
+          en: "Nisa studied economics at university.",
+          tr: "Nisa üniversitede ekonomi okudu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-136",
+      en: "education",
+      tr: "eğitim",
+      nounType: "Uncountable Noun",
+      pronunciation: "edyukeyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "eğitim" },
+      ],
+      examples: [
+        {
+          en: "Education is very important.",
+          tr: "Eğitim çok önemlidir.",
+        },
+        {
+          en: "Nisa had a good education.",
+          tr: "Nisa iyi bir eğitim aldı.",
+        },
+        {
+          en: "Ömer works in education.",
+          tr: "Ömer eğitim alanında çalışıyor.",
+        },
+        {
+          en: "Education is free here.",
+          tr: "Burada eğitim ücretsiz.",
+        },
+        {
+          en: "They spend a lot on education.",
+          tr: "Eğitime çok para harcıyorlar.",
+        },
+        {
+          en: "Ömer believes that education changes lives.",
+          tr: "Ömer eğitimin hayatları değiştirdiğine inanır.",
+        },
+      ],
+    },
+    {
+      id: "12-3-137",
+      en: "employment",
+      tr: "istihdam, iş",
+      nounType: "Uncountable Noun",
+      pronunciation: "imploymınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "istihdam" },
+        { partOfSpeech: "isim", tr: "iş" },
+      ],
+      examples: [
+        {
+          en: "Nisa's looking for employment.",
+          tr: "Nisa iş arıyor.",
+        },
+        {
+          en: "Employment is rising.",
+          tr: "İstihdam artıyor.",
+        },
+        {
+          en: "Ömer's in full-time employment.",
+          tr: "Ömer **tam** zamanlı çalışıyor.",
+        },
+        {
+          en: "The factory gives employment to many people.",
+          tr: "Fabrika birçok insana iş veriyor.",
+        },
+        {
+          en: "It's an employment agency.",
+          tr: "Bir iş bulma ajansı.",
+        },
+        {
+          en: "The new factory will bring employment to the town.",
+          tr: "Yeni fabrika kasabaya istihdam getirecek.",
+        },
+      ],
+    },
+    {
+      id: "12-3-138",
+      en: "energy",
+      tr: "enerji",
+      nounType: "Uncountable Noun",
+      pronunciation: "enırci",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "enerji" },
+      ],
+      examples: [
+        {
+          en: "I don't have much energy today.",
+          tr: "Bugün pek enerjim yok.",
+        },
+        {
+          en: "Children have lots of energy.",
+          tr: "Çocukların çok enerjisi var.",
+        },
+        {
+          en: "We need clean energy.",
+          tr: "Temiz enerjiye ihtiyacımız var.",
+        },
+        {
+          en: "Solar energy is popular.",
+          tr: "Güneş enerjisi popüler.",
+        },
+        {
+          en: "Save energy.",
+          tr: "Enerji tasarrufu yap.",
+        },
+        {
+          en: "Nisa has a lot of energy in the morning.",
+          tr: "Nisa'nın sabahları çok enerjisi var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-139",
+      en: "engineering",
+      tr: "mühendislik",
+      nounType: "Uncountable Noun",
+      pronunciation: "encıniıring",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "mühendislik" },
+      ],
+      examples: [
+        {
+          en: "Nisa studies engineering.",
+          tr: "Nisa mühendislik okuyor.",
+        },
+        {
+          en: "Ömer works in engineering.",
+          tr: "Ömer mühendislik alanında çalışıyor.",
+        },
+        {
+          en: "It's a great piece of engineering.",
+          tr: "Harika bir mühendislik eseri.",
+        },
+        {
+          en: "Engineering is a good career.",
+          tr: "Mühendislik iyi bir meslek.",
+        },
+        {
+          en: "Ömer has a degree in engineering.",
+          tr: "Ömer'in mühendislik diploması var.",
+        },
+        {
+          en: "Ömer studies engineering in Ankara.",
+          tr: "Ömer Ankara'da mühendislik okuyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-140",
+      en: "entertainment",
+      tr: "eğlence",
+      nounType: "Uncountable Noun",
+      pronunciation: "entırteynmınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "eğlence" },
+      ],
+      examples: [
+        {
+          en: "There's live entertainment tonight.",
+          tr: "Bu akşam canlı eğlence var.",
+        },
+        {
+          en: "TV is my main entertainment.",
+          tr: "Ana eğlencem televizyon.",
+        },
+        {
+          en: "The hotel has entertainment for children.",
+          tr: "Otelde çocuklar için eğlence var.",
+        },
+        {
+          en: "Nisa works in the entertainment industry.",
+          tr: "Nisa eğlence sektöründe çalışıyor.",
+        },
+        {
+          en: "It's just for entertainment.",
+          tr: "Sadece eğlence için.",
+        },
+        {
+          en: "There was live entertainment at Nisa's hotel.",
+          tr: "Nisa'nın otelinde canlı eğlence vardı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-141",
+      en: "equipment",
+      tr: "ekipman, teçhizat",
+      nounType: "Uncountable Noun",
+      pronunciation: "ikwipmınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ekipman, teçhizat" },
+      ],
+      examples: [
+        {
+          en: "We need new equipment.",
+          tr: "Yeni ekipmana ihtiyacımız var.",
+        },
+        {
+          en: "The gym has modern equipment.",
+          tr: "Spor salonunda modern ekipman var.",
+        },
+        {
+          en: "Bring your sports equipment.",
+          tr: "Spor ekipmanını getir.",
+        },
+        {
+          en: "The equipment is expensive.",
+          tr: "Ekipman pahalı.",
+        },
+        {
+          en: "Office equipment is on sale.",
+          tr: "Ofis **malzemeleri** indirimde.",
+        },
+        {
+          en: "Ömer keeps his camping equipment in the garage.",
+          tr: "Ömer kamp ekipmanını garajda saklar.",
+        },
+      ],
+    },
+    {
+      id: "12-3-142",
+      en: "excitement",
+      tr: "heyecan",
+      nounType: "Uncountable Noun",
+      pronunciation: "iksaytmınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "heyecan" },
+      ],
+      examples: [
+        {
+          en: "The children were full of excitement.",
+          tr: "Çocuklar heyecan doluydu.",
+        },
+        {
+          en: "I couldn't sleep with excitement.",
+          tr: "Heyecandan uyuyamadım.",
+        },
+        {
+          en: "There was great excitement in the city.",
+          tr: "Şehirde büyük bir heyecan vardı.",
+        },
+        {
+          en: "Nisa jumped with excitement.",
+          tr: "Nisa heyecanla zıpladı.",
+        },
+        {
+          en: "What's all the excitement about?",
+          tr: "Bu heyecan da ne?",
+        },
+        {
+          en: "Nisa's eyes were bright with excitement.",
+          tr: "Nisa'nın gözleri heyecanla parlıyordu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-143",
+      en: "farming",
+      tr: "tarım, çiftçilik",
+      nounType: "Uncountable Noun",
+      pronunciation: "faarming",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tarım, çiftçilik" },
+      ],
+      examples: [
+        {
+          en: "Farming is hard work.",
+          tr: "Çiftçilik zor bir iş.",
+        },
+        {
+          en: "They live from farming.",
+          tr: "Tarımdan geçiniyorlar.",
+        },
+        {
+          en: "Modern farming uses machines.",
+          tr: "Modern tarım makine kullanıyor.",
+        },
+        {
+          en: "He's interested in organic farming.",
+          tr: "Organik tarımla ilgileniyor.",
+        },
+        {
+          en: "Farming is important here.",
+          tr: "Burada tarım önemli.",
+        },
+        {
+          en: "Most people in Ömer's village live from farming.",
+          tr: "Ömer'in köyündeki çoğu insan geçimini tarımdan sağlıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-144",
+      en: "fiction",
+      tr: "kurgu, roman türü",
+      nounType: "Uncountable Noun",
+      pronunciation: "fikşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kurgu, roman türü" },
+      ],
+      examples: [
+        {
+          en: "I like reading fiction.",
+          tr: "Kurgu okumayı severim.",
+        },
+        {
+          en: "It's a work of fiction.",
+          tr: "Bir kurgu eseri.",
+        },
+        {
+          en: "Science fiction is my favourite.",
+          tr: "Bilim kurgu en sevdiğim tür.",
+        },
+        {
+          en: "Truth is stranger than fiction.",
+          tr: "Gerçek kurgudan daha tuhaftır.",
+        },
+        {
+          en: "She writes children's fiction.",
+          tr: "Çocuk **edebiyatı** yazıyor.",
+        },
+        {
+          en: "Nisa reads more fiction than history.",
+          tr: "Nisa tarihten çok kurgu okur.",
+        },
+      ],
+    },
+    {
+      id: "12-3-145",
+      en: "fitness",
+      tr: "kondisyon, zindelik",
+      nounType: "Uncountable Noun",
+      pronunciation: "fitnıs",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kondisyon, zindelik" },
+      ],
+      examples: [
+        {
+          en: "Swimming is good for fitness.",
+          tr: "Yüzme kondisyon için iyidir.",
+        },
+        {
+          en: "Nisa goes to a fitness class.",
+          tr: "Nisa bir **fitness** dersine gidiyor.",
+        },
+        {
+          en: "He has a high level of fitness.",
+          tr: "Kondisyonu çok yüksek.",
+        },
+        {
+          en: "We have a fitness center.",
+          tr: "Bir **fitness** merkezimiz var.",
+        },
+        {
+          en: "Fitness is important for health.",
+          tr: "Zindelik sağlık için önemli.",
+        },
+        {
+          en: "Ömer goes to fitness classes twice a week.",
+          tr: "Ömer haftada iki kez kondisyon derslerine gider.",
+        },
+      ],
+    },
+    {
+      id: "12-3-146",
+      en: "flour",
+      tr: "un",
+      nounType: "Uncountable Noun",
+      pronunciation: "flauır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "un" },
+      ],
+      examples: [
+        {
+          en: "We need flour to make bread.",
+          tr: "Ekmek yapmak için una ihtiyacımız var.",
+        },
+        {
+          en: "Add 200 grams of flour.",
+          tr: "200 gram un ekle.",
+        },
+        {
+          en: "The flour is in the cupboard.",
+          tr: "Un dolapta.",
+        },
+        {
+          en: "There's flour on your face.",
+          tr: "Yüzünde un var.",
+        },
+        {
+          en: "Mix the flour and the eggs.",
+          tr: "Unu ve yumurtaları karıştır.",
+        },
+        {
+          en: "Nisa mixed the flour with warm water.",
+          tr: "Nisa unu ılık suyla karıştırdı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-147",
+      en: "flu",
+      tr: "grip",
+      nounType: "Uncountable Noun",
+      pronunciation: "fluu",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "grip" },
+      ],
+      examples: [
+        {
+          en: "I have the flu.",
+          tr: "Gribim.",
+        },
+        {
+          en: "She's in bed with flu.",
+          tr: "Grip yüzünden yatakta.",
+        },
+        {
+          en: "Flu is common in winter.",
+          tr: "Grip kışın yaygındır.",
+        },
+        {
+          en: "Get a flu shot.",
+          tr: "Grip aşısı ol.",
+        },
+        {
+          en: "Half the class has flu.",
+          tr: "Sınıfın yarısı gripli.",
+        },
+        {
+          en: "Ömer is at home with the flu.",
+          tr: "Ömer grip yüzünden evde.",
+        },
+      ],
+    },
+    {
+      id: "12-3-148",
+      en: "folk",
+      tr: "halk müziği",
+      nounType: "Uncountable Noun",
+      pronunciation: "fouk",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "halk müziği" },
+      ],
+      examples: [
+        {
+          en: "I like Turkish folk music.",
+          tr: "Türk halk müziğini severim.",
+        },
+        {
+          en: "She sings folk songs.",
+          tr: "**Halk** şarkıları söylüyor.",
+        },
+        {
+          en: "It's a folk dance.",
+          tr: "Bir **halk** dansı.",
+        },
+        {
+          en: "He plays folk and rock.",
+          tr: "Halk müziği ve rock çalıyor.",
+        },
+        {
+          en: "There's a folk festival in summer.",
+          tr: "Yazın bir halk müziği festivali var.",
+        },
+        {
+          en: "Nisa listens to folk on long drives.",
+          tr: "Nisa uzun yolculuklarda halk müziği dinler.",
+        },
+      ],
+    },
+    {
+      id: "12-3-149",
+      en: "fuel",
+      tr: "yakıt",
+      nounType: "Uncountable Noun",
+      pronunciation: "fyuuıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yakıt" },
+      ],
+      examples: [
+        {
+          en: "The car needs fuel.",
+          tr: "Arabanın yakıta ihtiyacı var.",
+        },
+        {
+          en: "Fuel prices are rising.",
+          tr: "Yakıt fiyatları artıyor.",
+        },
+        {
+          en: "We ran out of fuel.",
+          tr: "Yakıtımız bitti.",
+        },
+        {
+          en: "Wood is a fuel.",
+          tr: "Odun bir yakıttır.",
+        },
+        {
+          en: "This car uses less fuel.",
+          tr: "Bu araba daha az yakıt harcıyor.",
+        },
+        {
+          en: "Ömer's car uses very little fuel.",
+          tr: "Ömer'in arabası çok az yakıt harcıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-150",
+      en: "fur",
+      tr: "kürk, post",
+      nounType: "Uncountable Noun",
+      pronunciation: "för",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kürk, post" },
+      ],
+      examples: [
+        {
+          en: "The cat has soft fur.",
+          tr: "Kedinin yumuşak **tüyleri** var.",
+        },
+        {
+          en: "Nisa wore a fur coat.",
+          tr: "Nisa kürk bir palto giydi.",
+        },
+        {
+          en: "The dog's fur is black.",
+          tr: "Köpeğin **tüyü** siyah.",
+        },
+        {
+          en: "Animals grow thick fur in winter.",
+          tr: "Hayvanların kışın **tüyleri** kalınlaşır.",
+        },
+        {
+          en: "Fake fur is popular.",
+          tr: "Suni kürk popüler.",
+        },
+        {
+          en: "Nisa's cat has soft white fur.",
+          tr: "Nisa'nın kedisinin yumuşak beyaz bir kürkü var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-151",
+      en: "future",
+      tr: "gelecek",
+      nounType: "Uncountable Noun",
+      pronunciation: "fyuuçır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gelecek" },
+      ],
+      examples: [
+        {
+          en: "What are your plans for the future?",
+          tr: "Gelecek için planların neler?",
+        },
+        {
+          en: "Nobody knows the future.",
+          tr: "Kimse geleceği bilemez.",
+        },
+        {
+          en: "In the future, be more careful.",
+          tr: "Gelecekte daha dikkatli ol.",
+        },
+        {
+          en: "The future looks bright.",
+          tr: "Gelecek parlak görünüyor.",
+        },
+        {
+          en: "Use the future tense.",
+          tr: "Gelecek zaman kullan.",
+        },
+        {
+          en: "Ömer is planning his future.",
+          tr: "Ömer geleceğini planlıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-152",
+      en: "garbage",
+      tr: "çöp",
+      nounType: "Uncountable Noun",
+      pronunciation: "gaarbic",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çöp" },
+      ],
+      examples: [
+        {
+          en: "Take out the garbage.",
+          tr: "Çöpü çıkar.",
+        },
+        {
+          en: "Put it in the garbage.",
+          tr: "Çöpe at.",
+        },
+        {
+          en: "The garbage smells bad.",
+          tr: "Çöp kötü kokuyor.",
+        },
+        {
+          en: "The garbage is collected on Tuesday.",
+          tr: "Çöp salı günü toplanıyor.",
+        },
+        {
+          en: "There's garbage everywhere.",
+          tr: "Her yerde çöp var.",
+        },
+        {
+          en: "It's Ömer's job to take out the garbage.",
+          tr: "Çöpü çıkarmak Ömer'in işi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-153",
+      en: "graduation",
+      tr: "mezuniyet",
+      nounType: "Uncountable Noun",
+      pronunciation: "grecueyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "mezuniyet" },
+      ],
+      examples: [
+        {
+          en: "My graduation is in June.",
+          tr: "Mezuniyetim haziranda.",
+        },
+        {
+          en: "Her parents came to her graduation.",
+          tr: "Ailesi mezuniyetine geldi.",
+        },
+        {
+          en: "After graduation, he found a job.",
+          tr: "Mezuniyetten sonra iş buldu.",
+        },
+        {
+          en: "It's a graduation party.",
+          tr: "Bir mezuniyet partisi.",
+        },
+        {
+          en: "Nisa cried at her graduation.",
+          tr: "Nisa mezuniyetinde ağladı.",
+        },
+        {
+          en: "Nisa's parents came to her graduation.",
+          tr: "Nisa'nın anne babası mezuniyetine geldi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-154",
+      en: "gymnastics",
+      tr: "jimnastik",
+      nounType: "Uncountable Noun",
+      pronunciation: "cimnestiks",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "jimnastik" },
+      ],
+      examples: [
+        {
+          en: "Nisa does gymnastics.",
+          tr: "Nisa jimnastik yapıyor.",
+        },
+        {
+          en: "Gymnastics is a difficult sport.",
+          tr: "Jimnastik zor bir spor.",
+        },
+        {
+          en: "He's good at gymnastics.",
+          tr: "Jimnastikte iyi.",
+        },
+        {
+          en: "We watched gymnastics on TV.",
+          tr: "Televizyonda jimnastik izledik.",
+        },
+        {
+          en: "Nisa won a medal in gymnastics.",
+          tr: "Nisa jimnastikte madalya kazandı.",
+        },
+        {
+          en: "Nisa started gymnastics when she was five.",
+          tr: "Nisa jimnastiğe beş yaşında başladı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-155",
+      en: "handwriting",
+      tr: "el yazısı",
+      nounType: "Uncountable Noun",
+      pronunciation: "hendrayting",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "el yazısı" },
+      ],
+      examples: [
+        {
+          en: "Her handwriting is beautiful.",
+          tr: "El yazısı çok güzel.",
+        },
+        {
+          en: "I can't read your handwriting.",
+          tr: "**El yazını** okuyamıyorum.",
+        },
+        {
+          en: "His handwriting is bad.",
+          tr: "El yazısı kötü.",
+        },
+        {
+          en: "Write in your best handwriting.",
+          tr: "En güzel **el yazınla** yaz.",
+        },
+        {
+          en: "Is this your handwriting?",
+          tr: "Bu senin **el yazın** mı?",
+        },
+        {
+          en: "Nobody can read Ömer's handwriting.",
+          tr: "Ömer'in el yazısını kimse okuyamıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-156",
+      en: "happiness",
+      tr: "mutluluk",
+      nounType: "Uncountable Noun",
+      pronunciation: "hepinıs",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "mutluluk" },
+      ],
+      examples: [
+        {
+          en: "Money can't buy happiness.",
+          tr: "Para mutluluğu satın alamaz.",
+        },
+        {
+          en: "I wish you happiness.",
+          tr: "Sana mutluluk dilerim.",
+        },
+        {
+          en: "Her face was full of happiness.",
+          tr: "Yüzü mutlulukla doluydu.",
+        },
+        {
+          en: "Happiness is the most important thing.",
+          tr: "Mutluluk en önemli şeydir.",
+        },
+        {
+          en: "They found happiness together.",
+          tr: "Birlikte mutluluğu buldular.",
+        },
+        {
+          en: "Money doesn't always bring happiness.",
+          tr: "Para her zaman mutluluk getirmez.",
+        },
+      ],
+    },
+    {
+      id: "12-3-157",
+      en: "hardware",
+      tr: "donanım, hırdavat",
+      nounType: "Uncountable Noun",
+      pronunciation: "haardweır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "donanım" },
+        { partOfSpeech: "isim", tr: "hırdavat" },
+      ],
+      examples: [
+        {
+          en: "The computer hardware is old.",
+          tr: "Bilgisayar donanımı eski.",
+        },
+        {
+          en: "Ömer sells hardware.",
+          tr: "Ömer donanım satıyor.",
+        },
+        {
+          en: "It's a hardware store.",
+          tr: "Bir hırdavatçı.",
+        },
+        {
+          en: "We need new hardware.",
+          tr: "Yeni donanıma ihtiyacımız var.",
+        },
+        {
+          en: "Hardware and software.",
+          tr: "Donanım ve yazılım.",
+        },
+        {
+          en: "Ömer bought some nails at the hardware store.",
+          tr: "Ömer hırdavat dükkânından biraz çivi aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-158",
+      en: "housework",
+      tr: "ev işi",
+      nounType: "Uncountable Noun",
+      pronunciation: "hauswörk",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ev işi" },
+      ],
+      examples: [
+        {
+          en: "I hate housework.",
+          tr: "Ev işinden nefret ediyorum.",
+        },
+        {
+          en: "Who does the housework?",
+          tr: "**Ev işlerini** kim yapıyor?",
+        },
+        {
+          en: "She does all the housework.",
+          tr: "Bütün **ev işlerini** o yapıyor.",
+        },
+        {
+          en: "Housework takes a lot of time.",
+          tr: "**Ev işleri** çok zaman alıyor.",
+        },
+        {
+          en: "Ömer helps with the housework.",
+          tr: "Ömer **ev işlerine** yardım ediyor.",
+        },
+        {
+          en: "Ömer and Nisa share the housework.",
+          tr: "Ömer ve Nisa **ev işlerini** paylaşır.",
+        },
+      ],
+    },
+    {
+      id: "12-3-159",
+      en: "hunger",
+      tr: "açlık",
+      nounType: "Uncountable Noun",
+      pronunciation: "hangır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "açlık" },
+      ],
+      examples: [
+        {
+          en: "Many people die of hunger.",
+          tr: "Birçok insan açlıktan ölüyor.",
+        },
+        {
+          en: "I felt hunger.",
+          tr: "Açlık hissettim.",
+        },
+        {
+          en: "We must stop world hunger.",
+          tr: "Dünyadaki açlığı durdurmalıyız.",
+        },
+        {
+          en: "The baby cried with hunger.",
+          tr: "Bebek açlıktan ağladı.",
+        },
+        {
+          en: "Hunger is a big problem.",
+          tr: "Açlık büyük bir sorun.",
+        },
+        {
+          en: "Many animals die of hunger in winter.",
+          tr: "Kışın birçok hayvan açlıktan ölür.",
+        },
+      ],
+    },
+    {
+      id: "12-3-160",
+      en: "hurry",
+      tr: "acele",
+      nounType: "Uncountable Noun",
+      pronunciation: "hari",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "acele" },
+      ],
+      examples: [
+        {
+          en: "I'm in a hurry.",
+          tr: "Acelem var.",
+        },
+        {
+          en: "There's no hurry.",
+          tr: "Acele yok.",
+        },
+        {
+          en: "She left in a hurry.",
+          tr: "Aceleyle çıktı.",
+        },
+        {
+          en: "What's the hurry?",
+          tr: "Bu acele ne?",
+        },
+        {
+          en: "He's always in a hurry.",
+          tr: "Her zaman acelesi var.",
+        },
+        {
+          en: "Nisa was in a hurry and forgot her umbrella.",
+          tr: "Nisa'nın acelesi vardı ve şemsiyesini unuttu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-161",
+      en: "ice skating",
+      tr: "buz pateni",
+      nounType: "Uncountable Noun",
+      pronunciation: "ays skeyting",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "buz pateni" },
+      ],
+      examples: [
+        {
+          en: "We went ice skating.",
+          tr: "Buz patenine gittik.",
+        },
+        {
+          en: "Ice skating is fun.",
+          tr: "Buz pateni eğlenceli.",
+        },
+        {
+          en: "She's good at ice skating.",
+          tr: "Buz pateninde iyi.",
+        },
+        {
+          en: "There's an ice skating rink in the mall.",
+          tr: "AVM'de bir buz pateni pisti var.",
+        },
+        {
+          en: "He fell while ice skating.",
+          tr: "Buz pateni yaparken düştü.",
+        },
+        {
+          en: "Nisa goes ice skating every winter.",
+          tr: "Nisa her kış buz pateni yapmaya gider.",
+        },
+      ],
+    },
+    {
+      id: "12-3-162",
+      en: "imagination",
+      tr: "hayal gücü",
+      nounType: "Uncountable Noun",
+      pronunciation: "imecineyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hayal gücü" },
+      ],
+      examples: [
+        {
+          en: "Nisa has a great imagination.",
+          tr: "Nisa'nın harika bir hayal gücü var.",
+        },
+        {
+          en: "Use your imagination.",
+          tr: "Hayal gücünü kullan.",
+        },
+        {
+          en: "It's just your imagination.",
+          tr: "Sadece **hayal** ediyorsun.",
+        },
+        {
+          en: "Children have a lot of imagination.",
+          tr: "Çocukların hayal gücü geniştir.",
+        },
+        {
+          en: "The story shows great imagination.",
+          tr: "Hikâye büyük bir hayal gücü gösteriyor.",
+        },
+        {
+          en: "Nisa's daughter has a wonderful imagination.",
+          tr: "Nisa'nın kızının harika bir hayal gücü var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-163",
+      en: "immigration",
+      tr: "göç, pasaport kontrolü",
+      nounType: "Uncountable Noun",
+      pronunciation: "imigreyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "göç" },
+        { partOfSpeech: "isim", tr: "pasaport kontrolü" },
+      ],
+      examples: [
+        {
+          en: "We went through immigration.",
+          tr: "Pasaport kontrolünden geçtik.",
+        },
+        {
+          en: "Immigration is a big issue.",
+          tr: "Göç büyük bir mesele.",
+        },
+        {
+          en: "The immigration officer checked my passport.",
+          tr: "Göçmen bürosu memuru pasaportumu kontrol etti.",
+        },
+        {
+          en: "Immigration laws are strict.",
+          tr: "Göç yasaları katı.",
+        },
+        {
+          en: "There was a long queue at immigration.",
+          tr: "Pasaport kontrolünde uzun bir kuyruk vardı.",
+        },
+        {
+          en: "There was a long line at immigration.",
+          tr: "Pasaport kontrolünde uzun bir sıra vardı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-164",
+      en: "importance",
+      tr: "önem",
+      nounType: "Uncountable Noun",
+      pronunciation: "impoortıns",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "önem" },
+      ],
+      examples: [
+        {
+          en: "Don't forget the importance of sleep.",
+          tr: "Uykunun önemini unutma.",
+        },
+        {
+          en: "It's of great importance.",
+          tr: "Çok büyük önem taşıyor.",
+        },
+        {
+          en: "She knows the importance of education.",
+          tr: "Eğitimin önemini biliyor.",
+        },
+        {
+          en: "Money is of little importance to him.",
+          tr: "Para onun için pek önemli değil.",
+        },
+        {
+          en: "The importance of exercise is clear.",
+          tr: "Egzersizin önemi açık.",
+        },
+        {
+          en: "Ömer understands the importance of sleep.",
+          tr: "Ömer uykunun önemini biliyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-165",
+      en: "ink",
+      tr: "mürekkep",
+      nounType: "Uncountable Noun",
+      pronunciation: "ink",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "mürekkep" },
+      ],
+      examples: [
+        {
+          en: "Write in black ink.",
+          tr: "Siyah mürekkeple yaz.",
+        },
+        {
+          en: "The printer needs ink.",
+          tr: "Yazıcının mürekkebe ihtiyacı var.",
+        },
+        {
+          en: "There's ink on your shirt.",
+          tr: "Gömleğinde mürekkep var.",
+        },
+        {
+          en: "The pen has run out of ink.",
+          tr: "Kalemin mürekkebi bitti.",
+        },
+        {
+          en: "Blue ink, please.",
+          tr: "Mavi mürekkep, lütfen.",
+        },
+        {
+          en: "Nisa's pen has run out of ink.",
+          tr: "Nisa'nın kaleminin mürekkebi bitti.",
+        },
+      ],
+    },
+    {
+      id: "12-3-166",
+      en: "ironing",
+      tr: "ütüleme",
+      nounType: "Uncountable Noun",
+      pronunciation: "ayırning",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ütüleme" },
+      ],
+      examples: [
+        {
+          en: "I hate ironing.",
+          tr: "**Ütü** yapmaktan nefret ediyorum.",
+        },
+        {
+          en: "She does the ironing on Sundays.",
+          tr: "Pazar günleri **ütü** yapıyor.",
+        },
+        {
+          en: "There's a pile of ironing.",
+          tr: "Bir yığın ütülenecek çamaşır var.",
+        },
+        {
+          en: "Ironing takes a long time.",
+          tr: "**Ütü** yapmak uzun sürüyor.",
+        },
+        {
+          en: "Can you do the ironing?",
+          tr: "**Ütüyü** yapabilir misin?",
+        },
+        {
+          en: "Ömer does his ironing on Sundays.",
+          tr: "Ömer ütüleme işini pazar günleri yapar.",
+        },
+      ],
+    },
+    {
+      id: "12-3-167",
+      en: "jogging",
+      tr: "koşu, jogging",
+      nounType: "Uncountable Noun",
+      pronunciation: "coging",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "koşu, jogging" },
+      ],
+      examples: [
+        {
+          en: "I go jogging every morning.",
+          tr: "Her sabah koşuya çıkarım.",
+        },
+        {
+          en: "Jogging is good exercise.",
+          tr: "Koşu iyi bir egzersizdir.",
+        },
+        {
+          en: "She loves jogging in the park.",
+          tr: "Parkta **koşmaya** bayılıyor.",
+        },
+        {
+          en: "He started jogging last year.",
+          tr: "Geçen yıl **koşmaya** başladı.",
+        },
+        {
+          en: "Wear good shoes for jogging.",
+          tr: "Koşu için iyi ayakkabı giy.",
+        },
+        {
+          en: "Jogging in the park keeps Nisa healthy.",
+          tr: "Parkta koşu yapmak Nisa'yı sağlıklı tutuyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-168",
+      en: "knowledge",
+      tr: "bilgi",
+      nounType: "Uncountable Noun",
+      pronunciation: "nolic",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bilgi" },
+      ],
+      examples: [
+        {
+          en: "Nisa has a good knowledge of history.",
+          tr: "Nisa'nın iyi bir tarih bilgisi var.",
+        },
+        {
+          en: "Knowledge is power.",
+          tr: "Bilgi güçtür.",
+        },
+        {
+          en: "I have no knowledge of it.",
+          tr: "Bundan **haberim** yok.",
+        },
+        {
+          en: "Ömer has a lot of knowledge about cars.",
+          tr: "Ömer'in arabalar hakkında çok bilgisi var.",
+        },
+        {
+          en: "Test your knowledge.",
+          tr: "Bilgini test et.",
+        },
+        {
+          en: "Ömer has a good knowledge of plants.",
+          tr: "Ömer'in bitkiler hakkında iyi bir bilgisi var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-169",
+      en: "leisure",
+      tr: "boş zaman",
+      nounType: "Uncountable Noun",
+      pronunciation: "lejır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "boş zaman" },
+      ],
+      examples: [
+        {
+          en: "What do you do in your leisure time?",
+          tr: "Boş zamanlarında ne yaparsın?",
+        },
+        {
+          en: "We have more leisure now.",
+          tr: "Artık daha çok **boş** vaktimiz var.",
+        },
+        {
+          en: "There's a leisure centre near here.",
+          tr: "Yakında bir **eğlence** merkezi var.",
+        },
+        {
+          en: "Read it at your leisure.",
+          tr: "**Acele etmeden** oku.",
+        },
+        {
+          en: "Leisure activities are important.",
+          tr: "Boş zaman etkinlikleri önemli.",
+        },
+        {
+          en: "Nisa has little time for leisure.",
+          tr: "Nisa'nın dinlenmeye ayıracak pek boş zamanı yok.",
+        },
+      ],
+    },
+    {
+      id: "12-3-170",
+      en: "lightning",
+      tr: "şimşek, yıldırım",
+      nounType: "Uncountable Noun",
+      pronunciation: "laytning",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "şimşek, yıldırım" },
+      ],
+      examples: [
+        {
+          en: "There was thunder and lightning.",
+          tr: "Gök gürültüsü ve şimşek vardı.",
+        },
+        {
+          en: "The tree was hit by lightning.",
+          tr: "Ağaca yıldırım düştü.",
+        },
+        {
+          en: "I'm afraid of lightning.",
+          tr: "Şimşekten korkarım.",
+        },
+        {
+          en: "A flash of lightning lit the sky.",
+          tr: "Bir şimşek çakması gökyüzünü aydınlattı.",
+        },
+        {
+          en: "Ömer runs like lightning.",
+          tr: "Ömer şimşek gibi koşuyor.",
+        },
+        {
+          en: "Lightning hit the tree near Ömer's house.",
+          tr: "Ömer'in evinin yakınındaki ağaca yıldırım düştü.",
+        },
+      ],
+    },
+    {
+      id: "12-3-171",
+      en: "literature",
+      tr: "edebiyat",
+      nounType: "Uncountable Noun",
+      pronunciation: "litırıçır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "edebiyat" },
+      ],
+      examples: [
+        {
+          en: "She studies English literature.",
+          tr: "İngiliz edebiyatı okuyor.",
+        },
+        {
+          en: "I love Turkish literature.",
+          tr: "Türk edebiyatını severim.",
+        },
+        {
+          en: "It's a great work of literature.",
+          tr: "Büyük bir edebiyat eseri.",
+        },
+        {
+          en: "Ömer teaches literature.",
+          tr: "Ömer edebiyat öğretiyor.",
+        },
+        {
+          en: "Read some literature about it.",
+          tr: "Bununla ilgili biraz **kaynak** oku.",
+        },
+        {
+          en: "Nisa teaches English literature.",
+          tr: "Nisa İngiliz edebiyatı öğretiyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-172",
+      en: "love",
+      tr: "aşk, sevgi",
+      nounType: "Uncountable Noun",
+      pronunciation: "lav",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "aşk, sevgi" },
+      ],
+      examples: [
+        {
+          en: "I'm in love.",
+          tr: "**Âşığım**.",
+        },
+        {
+          en: "Nisa sent her love.",
+          tr: "Nisa sevgilerini gönderdi.",
+        },
+        {
+          en: "It was love at first sight.",
+          tr: "İlk görüşte aşktı.",
+        },
+        {
+          en: "Love is all you need.",
+          tr: "Tek ihtiyacın sevgi.",
+        },
+        {
+          en: "Lots of love, Ayşe.",
+          tr: "Sevgiler, Ayşe.",
+        },
+        {
+          en: "The song is about Ömer's love for his country.",
+          tr: "Şarkı Ömer'in ülkesine duyduğu sevgi hakkında.",
+        },
+      ],
+    },
+    {
+      id: "12-3-173",
+      en: "luxury",
+      tr: "lüks",
+      nounType: "Uncountable Noun",
+      pronunciation: "lakşıri",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "lüks" },
+      ],
+      examples: [
+        {
+          en: "They live in luxury.",
+          tr: "Lüks içinde yaşıyorlar.",
+        },
+        {
+          en: "It's a luxury hotel.",
+          tr: "Lüks bir otel.",
+        },
+        {
+          en: "A car is a luxury for me.",
+          tr: "Araba benim için bir lüks.",
+        },
+        {
+          en: "I can't afford luxuries.",
+          tr: "Lükslere param yetmez.",
+        },
+        {
+          en: "Nisa enjoys luxury.",
+          tr: "Nisa lüksten hoşlanıyor.",
+        },
+        {
+          en: "A long bath is a luxury for Nisa.",
+          tr: "Uzun bir banyo Nisa için bir lükstür.",
+        },
+      ],
+    },
+    {
+      id: "12-3-174",
+      en: "membership",
+      tr: "üyelik",
+      nounType: "Uncountable Noun",
+      pronunciation: "membırşip",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "üyelik" },
+      ],
+      examples: [
+        {
+          en: "How much is membership?",
+          tr: "Üyelik ne kadar?",
+        },
+        {
+          en: "My membership ends in May.",
+          tr: "Üyeliğim mayısta bitiyor.",
+        },
+        {
+          en: "Membership is free.",
+          tr: "Üyelik ücretsiz.",
+        },
+        {
+          en: "Nisa has a gym membership.",
+          tr: "Nisa'nın spor salonu üyeliği var.",
+        },
+        {
+          en: "Show your membership card.",
+          tr: "Üyelik kartını göster.",
+        },
+        {
+          en: "Ömer's gym membership ends in May.",
+          tr: "Ömer'in spor salonu üyeliği mayısta bitiyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-175",
+      en: "nightlife",
+      tr: "gece hayatı",
+      nounType: "Uncountable Noun",
+      pronunciation: "naytlayf",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gece hayatı" },
+      ],
+      examples: [
+        {
+          en: "The city has great nightlife.",
+          tr: "Şehrin harika bir gece hayatı var.",
+        },
+        {
+          en: "There's no nightlife here.",
+          tr: "Burada gece hayatı yok.",
+        },
+        {
+          en: "I don't care about nightlife.",
+          tr: "Gece hayatı umurumda değil.",
+        },
+        {
+          en: "The nightlife is very busy.",
+          tr: "Gece hayatı çok hareketli.",
+        },
+        {
+          en: "Istanbul is famous for its nightlife.",
+          tr: "İstanbul gece hayatıyla ünlü.",
+        },
+        {
+          en: "The city is famous for its nightlife.",
+          tr: "Şehir gece hayatıyla ünlü.",
+        },
+      ],
+    },
+    {
+      id: "12-3-176",
+      en: "northeast",
+      tr: "kuzeydoğu",
+      nounType: "Uncountable Noun",
+      pronunciation: "noorthiist",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kuzeydoğu" },
+      ],
+      examples: [
+        {
+          en: "The wind is from the northeast.",
+          tr: "Rüzgâr kuzeydoğudan esiyor.",
+        },
+        {
+          en: "They live in the northeast.",
+          tr: "Kuzeydoğuda yaşıyorlar.",
+        },
+        {
+          en: "The town is to the northeast.",
+          tr: "Kasaba kuzeydoğuda.",
+        },
+        {
+          en: "It's cold in the northeast.",
+          tr: "Kuzeydoğuda hava soğuk.",
+        },
+        {
+          en: "The storm came from the northeast.",
+          tr: "Fırtına kuzeydoğudan geldi.",
+        },
+        {
+          en: "Nisa's village is in the northeast.",
+          tr: "Nisa'nın köyü kuzeydoğuda.",
+        },
+      ],
+    },
+    {
+      id: "12-3-177",
+      en: "northwest",
+      tr: "kuzeybatı",
+      nounType: "Uncountable Noun",
+      pronunciation: "noorthwest",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kuzeybatı" },
+      ],
+      examples: [
+        {
+          en: "The wind is from the northwest.",
+          tr: "Rüzgâr kuzeybatıdan esiyor.",
+        },
+        {
+          en: "They live in the northwest.",
+          tr: "Kuzeybatıda yaşıyorlar.",
+        },
+        {
+          en: "The town is to the northwest.",
+          tr: "Kasaba kuzeybatıda.",
+        },
+        {
+          en: "It rains a lot in the northwest.",
+          tr: "Kuzeybatıda çok yağmur yağar.",
+        },
+        {
+          en: "We drove to the northwest.",
+          tr: "Kuzeybatıya doğru sürdük.",
+        },
+        {
+          en: "Ömer's train is going to the northwest.",
+          tr: "Ömer'in treni kuzeybatıya gidiyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-178",
+      en: "parking",
+      tr: "park etme, park yeri",
+      nounType: "Uncountable Noun",
+      pronunciation: "paarking",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "park etme, park yeri" },
+      ],
+      examples: [
+        {
+          en: "Parking is free.",
+          tr: "Park ücretsiz.",
+        },
+        {
+          en: "There's no parking here.",
+          tr: "Burada park yeri yok.",
+        },
+        {
+          en: "Is there parking at the hotel?",
+          tr: "Otelde **otopark** var mı?",
+        },
+        {
+          en: "Parking is difficult in the city.",
+          tr: "Şehirde park etmek zor.",
+        },
+        {
+          en: "He got a parking ticket.",
+          tr: "Park cezası aldı.",
+        },
+        {
+          en: "Parking is difficult in the city center.",
+          tr: "Şehir merkezinde park etmek zor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-179",
+      en: "pay",
+      tr: "maaş, ücret",
+      nounType: "Uncountable Noun",
+      pronunciation: "pey",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "maaş, ücret" },
+      ],
+      examples: [
+        {
+          en: "The pay is good.",
+          tr: "Maaş iyi.",
+        },
+        {
+          en: "They want more pay.",
+          tr: "Daha fazla ücret istiyorlar.",
+        },
+        {
+          en: "She got a pay rise.",
+          tr: "Maaş zammı aldı.",
+        },
+        {
+          en: "Pay day is Friday.",
+          tr: "Maaş günü cuma.",
+        },
+        {
+          en: "The pay is low.",
+          tr: "Ücret düşük.",
+        },
+        {
+          en: "Nisa likes her job, but the pay is low.",
+          tr: "Nisa işini seviyor ama maaşı düşük.",
+        },
+      ],
+    },
+    {
+      id: "12-3-180",
+      en: "peace",
+      tr: "barış, huzur",
+      nounType: "Uncountable Noun",
+      pronunciation: "piis",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "barış" },
+        { partOfSpeech: "isim", tr: "huzur" },
+      ],
+      examples: [
+        {
+          en: "We want peace.",
+          tr: "Barış istiyoruz.",
+        },
+        {
+          en: "The war ended and peace came.",
+          tr: "Savaş bitti ve barış geldi.",
+        },
+        {
+          en: "I need some peace and quiet.",
+          tr: "Biraz huzura ihtiyacım var.",
+        },
+        {
+          en: "Leave me in peace.",
+          tr: "Beni **rahat** bırak.",
+        },
+        {
+          en: "They signed a peace agreement.",
+          tr: "Barış anlaşması imzaladılar.",
+        },
+        {
+          en: "After the war, there was peace for fifty years.",
+          tr: "Savaştan sonra elli yıl barış vardı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-181",
+      en: "permission",
+      tr: "izin",
+      nounType: "Uncountable Noun",
+      pronunciation: "pırmişın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "izin" },
+      ],
+      examples: [
+        {
+          en: "You need permission to enter.",
+          tr: "Girmek için izin gerekiyor.",
+        },
+        {
+          en: "Ask your parents for permission.",
+          tr: "Ailenden izin iste.",
+        },
+        {
+          en: "Nisa gave me permission.",
+          tr: "Nisa bana izin verdi.",
+        },
+        {
+          en: "He left without permission.",
+          tr: "İzinsiz çıktı.",
+        },
+        {
+          en: "Do I have permission to use it?",
+          tr: "Kullanmak için iznim var mı?",
+        },
+        {
+          en: "Ömer asked for permission to leave early.",
+          tr: "Ömer erken çıkmak için izin istedi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-182",
+      en: "pleasure",
+      tr: "zevk, memnuniyet",
+      nounType: "Uncountable Noun",
+      pronunciation: "plejır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "zevk, memnuniyet" },
+      ],
+      examples: [
+        {
+          en: "It's a pleasure to meet you.",
+          tr: "Tanıştığıma **memnun oldum**.",
+        },
+        {
+          en: "\"Thank you.\" \"My pleasure.\"",
+          tr: "\"Teşekkürler.\" \"**Rica** ederim.\"",
+        },
+        {
+          en: "Nisa reads for pleasure.",
+          tr: "Nisa zevk için okuyor.",
+        },
+        {
+          en: "Are you here on business or pleasure?",
+          tr: "İş için mi buradasın, **tatil** için mi?",
+        },
+        {
+          en: "It gave me great pleasure.",
+          tr: "Bana büyük zevk verdi.",
+        },
+        {
+          en: "It was a pleasure to meet you, Nisa.",
+          tr: "Seninle tanışmak bir zevkti, Nisa.",
+        },
+      ],
+    },
+    {
+      id: "12-3-183",
+      en: "poetry",
+      tr: "şiir (genel)",
+      nounType: "Uncountable Noun",
+      pronunciation: "pouıtri",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "şiir (genel)" },
+      ],
+      examples: [
+        {
+          en: "I love reading poetry.",
+          tr: "Şiir okumayı severim.",
+        },
+        {
+          en: "Nisa writes poetry.",
+          tr: "Nisa şiir yazıyor.",
+        },
+        {
+          en: "It's a book of poetry.",
+          tr: "Bir şiir kitabı.",
+        },
+        {
+          en: "We study poetry at school.",
+          tr: "Okulda şiir çalışıyoruz.",
+        },
+        {
+          en: "Turkish poetry is beautiful.",
+          tr: "Türk şiiri çok güzel.",
+        },
+        {
+          en: "Nisa writes poetry in her free time.",
+          tr: "Nisa boş zamanlarında şiir yazar.",
+        },
+      ],
+    },
+    {
+      id: "12-3-184",
+      en: "politics",
+      tr: "siyaset, politika",
+      nounType: "Uncountable Noun",
+      pronunciation: "polıtiks",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "siyaset, politika" },
+      ],
+      examples: [
+        {
+          en: "I'm not interested in politics.",
+          tr: "Siyasetle ilgilenmiyorum.",
+        },
+        {
+          en: "He studies politics.",
+          tr: "Siyaset bilimi okuyor.",
+        },
+        {
+          en: "Nisa went into politics.",
+          tr: "Nisa siyasete girdi.",
+        },
+        {
+          en: "We don't talk about politics.",
+          tr: "Siyaset konuşmayız.",
+        },
+        {
+          en: "Politics is complicated.",
+          tr: "Siyaset karmaşık.",
+        },
+        {
+          en: "Ömer and his father always argue about politics.",
+          tr: "Ömer ve babası hep siyaset hakkında tartışır.",
+        },
+      ],
+    },
+    {
+      id: "12-3-185",
+      en: "pollution",
+      tr: "kirlilik",
+      nounType: "Uncountable Noun",
+      pronunciation: "pıluuşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kirlilik" },
+      ],
+      examples: [
+        {
+          en: "Air pollution is a big problem.",
+          tr: "Hava kirliliği büyük bir sorun.",
+        },
+        {
+          en: "Cars cause pollution.",
+          tr: "Arabalar kirliliğe yol açar.",
+        },
+        {
+          en: "We must stop pollution.",
+          tr: "Kirliliği durdurmalıyız.",
+        },
+        {
+          en: "The river is full of pollution.",
+          tr: "Nehir kirlilikle dolu.",
+        },
+        {
+          en: "Pollution is bad for our health.",
+          tr: "Kirlilik sağlığımıza zararlı.",
+        },
+        {
+          en: "Air pollution is a serious problem in this city.",
+          tr: "Hava kirliliği bu şehirde ciddi bir sorun.",
+        },
+      ],
+    },
+    {
+      id: "12-3-186",
+      en: "popcorn",
+      tr: "patlamış mısır",
+      nounType: "Uncountable Noun",
+      pronunciation: "popkoorn",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "patlamış mısır" },
+      ],
+      examples: [
+        {
+          en: "Let's buy some popcorn.",
+          tr: "Biraz patlamış mısır alalım.",
+        },
+        {
+          en: "I eat popcorn at the cinema.",
+          tr: "Sinemada patlamış mısır yerim.",
+        },
+        {
+          en: "The popcorn is salty.",
+          tr: "Patlamış mısır tuzlu.",
+        },
+        {
+          en: "She made popcorn at home.",
+          tr: "Evde patlamış mısır yaptı.",
+        },
+        {
+          en: "A large popcorn, please.",
+          tr: "Büyük bir patlamış mısır, lütfen.",
+        },
+        {
+          en: "Ömer ate all the popcorn before the film started.",
+          tr: "Ömer film başlamadan bütün patlamış mısırı yedi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-187",
+      en: "pork",
+      tr: "domuz eti",
+      nounType: "Uncountable Noun",
+      pronunciation: "poork",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "domuz eti" },
+      ],
+      examples: [
+        {
+          en: "I don't eat pork.",
+          tr: "Domuz eti yemem.",
+        },
+        {
+          en: "Pork is popular in Germany.",
+          tr: "Domuz eti Almanya'da popüler.",
+        },
+        {
+          en: "Is this pork or beef?",
+          tr: "Bu domuz eti mi sığır eti mi?",
+        },
+        {
+          en: "They had roast pork.",
+          tr: "**Domuz** rosto yediler.",
+        },
+        {
+          en: "Pork chops for dinner.",
+          tr: "Akşam yemeğinde **domuz** pirzola.",
+        },
+        {
+          en: "Nisa doesn't eat pork.",
+          tr: "Nisa domuz eti yemez.",
+        },
+      ],
+    },
+    {
+      id: "12-3-188",
+      en: "powder",
+      tr: "toz",
+      nounType: "Uncountable Noun",
+      pronunciation: "paudır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "toz" },
+      ],
+      examples: [
+        {
+          en: "It's a white powder.",
+          tr: "Beyaz bir toz.",
+        },
+        {
+          en: "Use washing powder.",
+          tr: "Çamaşır tozu kullan.",
+        },
+        {
+          en: "Add the powder to water.",
+          tr: "Tozu suya ekle.",
+        },
+        {
+          en: "Baby powder smells nice.",
+          tr: "Bebek **pudrası** güzel kokar.",
+        },
+        {
+          en: "Chili powder is hot.",
+          tr: "**Pul** biber acıdır.",
+        },
+        {
+          en: "Ömer mixed the powder with water.",
+          tr: "Ömer tozu suyla karıştırdı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-189",
+      en: "power",
+      tr: "güç, elektrik",
+      nounType: "Uncountable Noun",
+      pronunciation: "pauır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "güç" },
+        { partOfSpeech: "isim", tr: "elektrik" },
+      ],
+      examples: [
+        {
+          en: "The president has a lot of power.",
+          tr: "Başkanın çok gücü var.",
+        },
+        {
+          en: "There's no power in the house.",
+          tr: "Evde elektrik yok.",
+        },
+        {
+          en: "Solar power is clean.",
+          tr: "Güneş **enerjisi** temizdir.",
+        },
+        {
+          en: "Knowledge is power.",
+          tr: "Bilgi güçtür.",
+        },
+        {
+          en: "The power went off.",
+          tr: "Elektrik kesildi.",
+        },
+        {
+          en: "There was no power in Nisa's street last night.",
+          tr: "Dün gece Nisa'nın sokağında elektrik yoktu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-190",
+      en: "preparation",
+      tr: "hazırlık",
+      nounType: "Uncountable Noun",
+      pronunciation: "prepıreyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hazırlık" },
+      ],
+      examples: [
+        {
+          en: "The party needs a lot of preparation.",
+          tr: "Parti çok hazırlık gerektiriyor.",
+        },
+        {
+          en: "Preparation is the key to success.",
+          tr: "Başarının anahtarı hazırlıktır.",
+        },
+        {
+          en: "We made preparations for the trip.",
+          tr: "Yolculuk için hazırlık yaptık.",
+        },
+        {
+          en: "The preparations are finished.",
+          tr: "Hazırlıklar bitti.",
+        },
+        {
+          en: "Preparation time: 20 minutes.",
+          tr: "Hazırlık süresi: 20 dakika.",
+        },
+        {
+          en: "The preparation of this meal takes three hours.",
+          tr: "Bu yemeğin hazırlığı üç saat sürüyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-191",
+      en: "progress",
+      tr: "ilerleme",
+      nounType: "Uncountable Noun",
+      pronunciation: "prougres",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ilerleme" },
+      ],
+      examples: [
+        {
+          en: "You're making good progress.",
+          tr: "İyi ilerleme kaydediyorsun.",
+        },
+        {
+          en: "There's been no progress.",
+          tr: "Hiç ilerleme olmadı.",
+        },
+        {
+          en: "The work is in progress.",
+          tr: "Çalışma **devam ediyor**.",
+        },
+        {
+          en: "We're happy with your progress.",
+          tr: "İlerlemenden memnunuz.",
+        },
+        {
+          en: "Technology makes progress every year.",
+          tr: "Teknoloji her yıl ilerliyor.",
+        },
+        {
+          en: "Ömer is making good progress in Spanish.",
+          tr: "Ömer İspanyolcada iyi ilerleme kaydediyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-192",
+      en: "pronunciation",
+      tr: "telaffuz, söyleniş",
+      nounType: "Uncountable Noun",
+      pronunciation: "prınansieyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "telaffuz, söyleniş" },
+      ],
+      examples: [
+        {
+          en: "Her pronunciation is very good.",
+          tr: "Telaffuzu çok iyi.",
+        },
+        {
+          en: "English pronunciation is difficult.",
+          tr: "İngilizce telaffuz zor.",
+        },
+        {
+          en: "Check the pronunciation in a dictionary.",
+          tr: "Telaffuzu sözlükte kontrol et.",
+        },
+        {
+          en: "Practice your pronunciation.",
+          tr: "Telaffuzunu çalış.",
+        },
+        {
+          en: "What's the pronunciation of this word?",
+          tr: "Bu kelimenin telaffuzu nasıl?",
+        },
+        {
+          en: "Nisa practises her pronunciation every day.",
+          tr: "Nisa her gün telaffuz çalışır.",
+        },
+      ],
+    },
+    {
+      id: "12-3-193",
+      en: "property",
+      tr: "mülk, emlak, özellik",
+      nounType: "Uncountable Noun",
+      pronunciation: "propırti",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "mülk, emlak" },
+        { partOfSpeech: "isim", tr: "özellik" },
+      ],
+      examples: [
+        {
+          en: "This is private property.",
+          tr: "Burası özel mülk.",
+        },
+        {
+          en: "She owns a lot of property.",
+          tr: "Çok mülkü var.",
+        },
+        {
+          en: "Property prices are high.",
+          tr: "Emlak fiyatları yüksek.",
+        },
+        {
+          en: "Don't touch other people's property.",
+          tr: "Başkalarının **eşyasına** dokunma.",
+        },
+        {
+          en: "Plants have healing properties.",
+          tr: "Bitkilerin iyileştirici özellikleri var.",
+        },
+        {
+          en: "This land is the property of Ömer's family.",
+          tr: "Bu arazi Ömer'in ailesinin mülkü.",
+        },
+      ],
+    },
+    {
+      id: "12-3-194",
+      en: "public transportation",
+      tr: "toplu taşıma",
+      nounType: "Uncountable Noun",
+      pronunciation: "pablik trenspoorteyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "toplu taşıma" },
+      ],
+      examples: [
+        {
+          en: "I use public transportation.",
+          tr: "Toplu taşıma kullanıyorum.",
+        },
+        {
+          en: "Public transportation is cheap here.",
+          tr: "Burada toplu taşıma ucuz.",
+        },
+        {
+          en: "The city has good public transportation.",
+          tr: "Şehrin iyi bir toplu taşıması var.",
+        },
+        {
+          en: "Take public transportation to save money.",
+          tr: "Para biriktirmek için toplu taşıma kullan.",
+        },
+        {
+          en: "Public transportation is crowded in the morning.",
+          tr: "Toplu taşıma sabahları kalabalık.",
+        },
+        {
+          en: "Nisa sold her car and uses public transportation.",
+          tr: "Nisa arabasını sattı ve toplu taşıma kullanıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-195",
+      en: "punctuation",
+      tr: "noktalama",
+      nounType: "Uncountable Noun",
+      pronunciation: "pankçueyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "noktalama" },
+      ],
+      examples: [
+        {
+          en: "Check your punctuation.",
+          tr: "Noktalamanı kontrol et.",
+        },
+        {
+          en: "Punctuation is important.",
+          tr: "Noktalama önemlidir.",
+        },
+        {
+          en: "There's no punctuation in his messages.",
+          tr: "Mesajlarında hiç noktalama yok.",
+        },
+        {
+          en: "Learn the punctuation marks.",
+          tr: "Noktalama işaretlerini öğren.",
+        },
+        {
+          en: "Bad punctuation makes it hard to read.",
+          tr: "Kötü noktalama okumayı zorlaştırır.",
+        },
+        {
+          en: "Check your spelling and punctuation, Ömer.",
+          tr: "Yazımını ve noktalamanı kontrol et, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-3-196",
+      en: "quality",
+      tr: "kalite, nitelik",
+      nounType: "Uncountable Noun",
+      pronunciation: "kwoliti",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kalite" },
+        { partOfSpeech: "isim", tr: "nitelik" },
+      ],
+      examples: [
+        {
+          en: "The quality is very good.",
+          tr: "Kalite çok iyi.",
+        },
+        {
+          en: "We sell high quality products.",
+          tr: "Yüksek kaliteli ürünler satıyoruz.",
+        },
+        {
+          en: "Nisa has many good qualities.",
+          tr: "Nisa'nın birçok iyi niteliği var.",
+        },
+        {
+          en: "Quality is more important than quantity.",
+          tr: "Kalite nicelikten daha önemli.",
+        },
+        {
+          en: "The photo quality is poor.",
+          tr: "Fotoğraf kalitesi kötü.",
+        },
+        {
+          en: "The quality of Nisa's work is very high.",
+          tr: "Nisa'nın işinin kalitesi çok yüksek.",
+        },
+      ],
+    },
+    {
+      id: "12-3-197",
+      en: "recycling",
+      tr: "geri dönüşüm",
+      nounType: "Uncountable Noun",
+      pronunciation: "riisayklıng",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "geri dönüşüm" },
+      ],
+      examples: [
+        {
+          en: "Recycling is important.",
+          tr: "Geri dönüşüm önemlidir.",
+        },
+        {
+          en: "Put the bottles in the recycling.",
+          tr: "Şişeleri geri dönüşüme at.",
+        },
+        {
+          en: "We do a lot of recycling.",
+          tr: "Çok geri dönüşüm yapıyoruz.",
+        },
+        {
+          en: "There's a recycling bin outside.",
+          tr: "Dışarıda bir geri dönüşüm kutusu var.",
+        },
+        {
+          en: "Recycling helps the environment.",
+          tr: "Geri dönüşüm çevreye yardımcı olur.",
+        },
+        {
+          en: "Put the bottles in the recycling, Ömer.",
+          tr: "Şişeleri geri dönüşüme at, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-3-198",
+      en: "registration",
+      tr: "kayıt",
+      nounType: "Uncountable Noun",
+      pronunciation: "recistreyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kayıt" },
+      ],
+      examples: [
+        {
+          en: "Registration starts on Monday.",
+          tr: "Kayıt pazartesi başlıyor.",
+        },
+        {
+          en: "Registration is free.",
+          tr: "Kayıt ücretsiz.",
+        },
+        {
+          en: "Complete the registration form.",
+          tr: "Kayıt formunu doldur.",
+        },
+        {
+          en: "What's your car's registration number?",
+          tr: "Arabanın **plaka** numarası ne?",
+        },
+        {
+          en: "Online registration is easy.",
+          tr: "Çevrimiçi kayıt kolay.",
+        },
+        {
+          en: "Registration for Nisa's course starts on Monday.",
+          tr: "Nisa'nın kursu için kayıt pazartesi başlıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-199",
+      en: "relaxation",
+      tr: "dinlenme, rahatlama",
+      nounType: "Uncountable Noun",
+      pronunciation: "riilekseyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dinlenme, rahatlama" },
+      ],
+      examples: [
+        {
+          en: "I do yoga for relaxation.",
+          tr: "Rahatlamak için yoga yapıyorum.",
+        },
+        {
+          en: "You need some relaxation.",
+          tr: "Biraz dinlenmeye ihtiyacın var.",
+        },
+        {
+          en: "The hotel is a place of relaxation.",
+          tr: "Otel bir dinlenme yeri.",
+        },
+        {
+          en: "Music helps relaxation.",
+          tr: "Müzik rahatlamaya yardım eder.",
+        },
+        {
+          en: "Learn some relaxation techniques.",
+          tr: "Bazı rahatlama teknikleri öğren.",
+        },
+        {
+          en: "Ömer plays the piano for relaxation.",
+          tr: "Ömer rahatlama için piyano çalar.",
+        },
+      ],
+    },
+    {
+      id: "12-3-200",
+      en: "research",
+      tr: "araştırma",
+      nounType: "Uncountable Noun",
+      pronunciation: "risörç",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "araştırma" },
+      ],
+      examples: [
+        {
+          en: "She does research on cancer.",
+          tr: "Kanser üzerine araştırma yapıyor.",
+        },
+        {
+          en: "More research is needed.",
+          tr: "Daha fazla araştırma gerekiyor.",
+        },
+        {
+          en: "He's doing research for his book.",
+          tr: "Kitabı için araştırma yapıyor.",
+        },
+        {
+          en: "Research shows exercise is good.",
+          tr: "Araştırmalar egzersizin iyi olduğunu gösteriyor.",
+        },
+        {
+          en: "It's a research center.",
+          tr: "Bir araştırma merkezi.",
+        },
+        {
+          en: "Nisa is doing research on sea animals.",
+          tr: "Nisa deniz hayvanları üzerine araştırma yapıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-201",
+      en: "respect",
+      tr: "saygı",
+      nounType: "Uncountable Noun",
+      pronunciation: "rispekt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "saygı" },
+      ],
+      examples: [
+        {
+          en: "Show respect to older people.",
+          tr: "Yaşlılara saygı göster.",
+        },
+        {
+          en: "I have great respect for her.",
+          tr: "Ona büyük saygım var.",
+        },
+        {
+          en: "Ömer has no respect for the rules.",
+          tr: "Ömer'in kurallara hiç saygısı yok.",
+        },
+        {
+          en: "They treat everyone with respect.",
+          tr: "Herkese saygıyla davranıyorlar.",
+        },
+        {
+          en: "With respect, I disagree.",
+          tr: "Saygılarımla, katılmıyorum.",
+        },
+        {
+          en: "Ömer has great respect for his grandfather.",
+          tr: "Ömer'in dedesine büyük saygısı var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-202",
+      en: "sand",
+      tr: "kum",
+      nounType: "Uncountable Noun",
+      pronunciation: "send",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kum" },
+      ],
+      examples: [
+        {
+          en: "The children played in the sand.",
+          tr: "Çocuklar kumda oynadı.",
+        },
+        {
+          en: "The sand is hot.",
+          tr: "Kum sıcak.",
+        },
+        {
+          en: "There's sand in my shoes.",
+          tr: "Ayakkabılarımda kum var.",
+        },
+        {
+          en: "The beach has white sand.",
+          tr: "Plajın beyaz kumu var.",
+        },
+        {
+          en: "We built a castle in the sand.",
+          tr: "Kumdan bir kale yaptık.",
+        },
+        {
+          en: "Nisa's shoes were full of sand.",
+          tr: "Nisa'nın ayakkabıları kum doluydu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-203",
+      en: "scenery",
+      tr: "manzara, doğa görünümü",
+      nounType: "Uncountable Noun",
+      pronunciation: "siinıri",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "manzara, doğa görünümü" },
+      ],
+      examples: [
+        {
+          en: "The scenery is beautiful.",
+          tr: "Manzara çok güzel.",
+        },
+        {
+          en: "We stopped to look at the scenery.",
+          tr: "Manzarayı izlemek için durduk.",
+        },
+        {
+          en: "I need a change of scenery.",
+          tr: "Biraz **ortam** değişikliğine ihtiyacım var.",
+        },
+        {
+          en: "The mountain scenery is amazing.",
+          tr: "Dağ manzarası inanılmaz.",
+        },
+        {
+          en: "They painted the scenery for the play.",
+          tr: "Oyun için **dekorları** boyadılar.",
+        },
+        {
+          en: "Ömer stopped the car to enjoy the scenery.",
+          tr: "Ömer manzaranın tadını çıkarmak için arabayı durdurdu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-204",
+      en: "science fiction",
+      tr: "bilim kurgu",
+      nounType: "Uncountable Noun",
+      pronunciation: "sayıns fikşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bilim kurgu" },
+      ],
+      examples: [
+        {
+          en: "I love science fiction.",
+          tr: "Bilim kurguya bayılırım.",
+        },
+        {
+          en: "It's a science fiction film.",
+          tr: "Bir bilim kurgu filmi.",
+        },
+        {
+          en: "He writes science fiction.",
+          tr: "Bilim kurgu yazıyor.",
+        },
+        {
+          en: "Science fiction is about the future.",
+          tr: "Bilim kurgu gelecekle ilgilidir.",
+        },
+        {
+          en: "She reads science fiction books.",
+          tr: "Bilim kurgu kitapları okuyor.",
+        },
+        {
+          en: "Ömer has read hundreds of science fiction novels.",
+          tr: "Ömer yüzlerce bilim kurgu romanı okudu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-205",
+      en: "seaside",
+      tr: "deniz kenarı, sahil",
+      nounType: "Uncountable Noun",
+      pronunciation: "siisayd",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "deniz kenarı, sahil" },
+      ],
+      examples: [
+        {
+          en: "We went to the seaside.",
+          tr: "Deniz kenarına gittik.",
+        },
+        {
+          en: "They live by the seaside.",
+          tr: "Sahilde yaşıyorlar.",
+        },
+        {
+          en: "It's a seaside town.",
+          tr: "Bir sahil kasabası.",
+        },
+        {
+          en: "I love the seaside in summer.",
+          tr: "Yazın sahile bayılırım.",
+        },
+        {
+          en: "Let's have a holiday at the seaside.",
+          tr: "Sahilde bir tatil yapalım.",
+        },
+        {
+          en: "Nisa spent a day at the seaside.",
+          tr: "Nisa deniz kenarında bir gün geçirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-206",
+      en: "security",
+      tr: "güvenlik",
+      nounType: "Uncountable Noun",
+      pronunciation: "sikyurıti",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "güvenlik" },
+      ],
+      examples: [
+        {
+          en: "Security at the airport is strict.",
+          tr: "Havaalanında güvenlik sıkı.",
+        },
+        {
+          en: "Call security!",
+          tr: "Güvenliği çağır!",
+        },
+        {
+          en: "We went through security.",
+          tr: "Güvenlikten geçtik.",
+        },
+        {
+          en: "Job security is important.",
+          tr: "İş **güvencesi** önemlidir.",
+        },
+        {
+          en: "Ömer works in security.",
+          tr: "Ömer güvenlik alanında çalışıyor.",
+        },
+        {
+          en: "Security at the airport was very strict.",
+          tr: "Havalimanında güvenlik çok sıkıydı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-207",
+      en: "sex",
+      tr: "cinsiyet, cinsellik",
+      nounType: "Uncountable Noun",
+      pronunciation: "seks",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "cinsiyet" },
+        { partOfSpeech: "isim", tr: "cinsellik" },
+      ],
+      examples: [
+        {
+          en: "What sex is the baby?",
+          tr: "Bebeğin cinsiyeti ne?",
+        },
+        {
+          en: "Write your name, age and sex.",
+          tr: "Adını, yaşını ve cinsiyetini yaz.",
+        },
+        {
+          en: "They don't discriminate by sex.",
+          tr: "Cinsiyete göre ayrım yapmıyorlar.",
+        },
+        {
+          en: "The film has some sex scenes.",
+          tr: "Filmde bazı **cinsel** sahneler var.",
+        },
+        {
+          en: "Sex education is taught at school.",
+          tr: "Okulda **cinsel** eğitim veriliyor.",
+        },
+        {
+          en: "The doctor told the parents the sex of the baby.",
+          tr: "Doktor anne babaya bebeğin cinsiyetini söyledi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-208",
+      en: "sight",
+      tr: "görme, manzara, görüntü",
+      nounType: "Uncountable Noun",
+      pronunciation: "sayt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "görme" },
+        { partOfSpeech: "isim", tr: "manzara, görüntü" },
+      ],
+      examples: [
+        {
+          en: "She has good sight.",
+          tr: "Gözleri iyi **görüyor**.",
+        },
+        {
+          en: "It was a beautiful sight.",
+          tr: "Güzel bir manzaraydı.",
+        },
+        {
+          en: "We went to see the sights.",
+          tr: "**Görülecek yerleri** gezmeye gittik.",
+        },
+        {
+          en: "Get out of my sight!",
+          tr: "**Gözümün** önünden çekil!",
+        },
+        {
+          en: "It was love at first sight.",
+          tr: "İlk **görüşte** aşktı.",
+        },
+        {
+          en: "Ömer's grandfather is losing his sight.",
+          tr: "Ömer'in dedesi görme yetisini kaybediyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-209",
+      en: "silence",
+      tr: "sessizlik",
+      nounType: "Uncountable Noun",
+      pronunciation: "saylıns",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sessizlik" },
+      ],
+      examples: [
+        {
+          en: "There was silence in the room.",
+          tr: "Odada sessizlik vardı.",
+        },
+        {
+          en: "We sat in silence.",
+          tr: "**Sessizce** oturduk.",
+        },
+        {
+          en: "Silence, please!",
+          tr: "Sessizlik lütfen!",
+        },
+        {
+          en: "I love the silence of the mountains.",
+          tr: "Dağların sessizliğini severim.",
+        },
+        {
+          en: "There was a minute's silence.",
+          tr: "Bir dakikalık saygı duruşu yapıldı.",
+        },
+        {
+          en: "Nisa likes the silence of the forest.",
+          tr: "Nisa ormanın sessizliğini sever.",
+        },
+      ],
+    },
+    {
+      id: "12-3-210",
+      en: "silk",
+      tr: "ipek",
+      nounType: "Uncountable Noun",
+      pronunciation: "silk",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ipek" },
+      ],
+      examples: [
+        {
+          en: "It's a silk shirt.",
+          tr: "İpek bir gömlek.",
+        },
+        {
+          en: "Silk is expensive.",
+          tr: "İpek pahalı.",
+        },
+        {
+          en: "The dress is made of silk.",
+          tr: "Elbise ipekten yapılmış.",
+        },
+        {
+          en: "Silk feels soft.",
+          tr: "İpek yumuşak hissettirir.",
+        },
+        {
+          en: "Bursa is famous for silk.",
+          tr: "Bursa ipeğiyle ünlü.",
+        },
+        {
+          en: "Nisa bought a scarf made of silk.",
+          tr: "Nisa ipekten yapılmış bir eşarp aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-211",
+      en: "skin",
+      tr: "cilt, deri, kabuk",
+      nounType: "Uncountable Noun",
+      pronunciation: "skin",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "cilt, deri" },
+        { partOfSpeech: "isim", tr: "kabuk" },
+      ],
+      examples: [
+        {
+          en: "Nisa has soft skin.",
+          tr: "Nisa'nın yumuşak bir cildi var.",
+        },
+        {
+          en: "The sun is bad for your skin.",
+          tr: "Güneş cildine zararlı.",
+        },
+        {
+          en: "Remove the skin of the potato.",
+          tr: "Patatesin kabuğunu soy.",
+        },
+        {
+          en: "He has dark skin.",
+          tr: "Koyu **tenli**.",
+        },
+        {
+          en: "It's a skin cream.",
+          tr: "Bir cilt kremi.",
+        },
+        {
+          en: "Ömer's skin burns easily in the sun.",
+          tr: "Ömer'in cildi güneşte kolayca yanar.",
+        },
+      ],
+    },
+    {
+      id: "12-3-212",
+      en: "sleep",
+      tr: "uyku",
+      nounType: "Uncountable Noun",
+      pronunciation: "sliip",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "uyku" },
+      ],
+      examples: [
+        {
+          en: "I need some sleep.",
+          tr: "Biraz uykuya ihtiyacım var.",
+        },
+        {
+          en: "Did you have a good sleep?",
+          tr: "İyi **uyudun** mu?",
+        },
+        {
+          en: "I didn't get much sleep.",
+          tr: "Pek **uyuyamadım**.",
+        },
+        {
+          en: "Go to sleep.",
+          tr: "**Uyu**.",
+        },
+        {
+          en: "Nisa talks in her sleep.",
+          tr: "Nisa uykusunda konuşuyor.",
+        },
+        {
+          en: "Nisa needs eight hours of sleep.",
+          tr: "Nisa'nın sekiz saat uykuya ihtiyacı var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-213",
+      en: "smoke",
+      tr: "duman",
+      nounType: "Uncountable Noun",
+      pronunciation: "smouk",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "duman" },
+      ],
+      examples: [
+        {
+          en: "There's smoke coming from the kitchen.",
+          tr: "Mutfaktan duman çıkıyor.",
+        },
+        {
+          en: "I can smell smoke.",
+          tr: "Duman kokusu alıyorum.",
+        },
+        {
+          en: "The room was full of smoke.",
+          tr: "Oda dumanla doluydu.",
+        },
+        {
+          en: "Black smoke rose into the sky.",
+          tr: "Gökyüzüne kara duman yükseldi.",
+        },
+        {
+          en: "There's no smoke without fire.",
+          tr: "Ateş olmayan yerden duman çıkmaz.",
+        },
+        {
+          en: "Ömer saw black smoke above the factory.",
+          tr: "Ömer fabrikanın üzerinde siyah duman gördü.",
+        },
+      ],
+    },
+    {
+      id: "12-3-214",
+      en: "social networking",
+      tr: "sosyal ağ kullanımı",
+      nounType: "Uncountable Noun",
+      pronunciation: "souşıl netwörking",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sosyal ağ kullanımı" },
+      ],
+      examples: [
+        {
+          en: "Social networking is popular.",
+          tr: "Sosyal ağ kullanımı popüler.",
+        },
+        {
+          en: "Nisa spends hours on social networking sites.",
+          tr: "Nisa **sosyal ağ** sitelerinde saatler geçiriyor.",
+        },
+        {
+          en: "Social networking helps people connect.",
+          tr: "**Sosyal ağlar** insanların bağlantı kurmasına yardım eder.",
+        },
+        {
+          en: "It's a social networking app.",
+          tr: "Bir **sosyal ağ** uygulaması.",
+        },
+        {
+          en: "Social networking can be addictive.",
+          tr: "**Sosyal ağlar** bağımlılık yapabilir.",
+        },
+        {
+          en: "Nisa spends an hour a day on social networking.",
+          tr: "Nisa günde bir saatini sosyal ağ kullanımına harcıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-215",
+      en: "southeast",
+      tr: "güneydoğu",
+      nounType: "Uncountable Noun",
+      pronunciation: "sauthiist",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "güneydoğu" },
+      ],
+      examples: [
+        {
+          en: "The wind is from the southeast.",
+          tr: "Rüzgâr güneydoğudan esiyor.",
+        },
+        {
+          en: "They live in the southeast.",
+          tr: "Güneydoğuda yaşıyorlar.",
+        },
+        {
+          en: "The town is to the southeast.",
+          tr: "Kasaba güneydoğuda.",
+        },
+        {
+          en: "It's hot in the southeast.",
+          tr: "Güneydoğuda hava sıcak.",
+        },
+        {
+          en: "We drove southeast.",
+          tr: "Güneydoğuya doğru sürdük.",
+        },
+        {
+          en: "Ömer moved to the southeast for work.",
+          tr: "Ömer iş için güneydoğuya taşındı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-216",
+      en: "southwest",
+      tr: "güneybatı",
+      nounType: "Uncountable Noun",
+      pronunciation: "sauthwest",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "güneybatı" },
+      ],
+      examples: [
+        {
+          en: "The wind is from the southwest.",
+          tr: "Rüzgâr güneybatıdan esiyor.",
+        },
+        {
+          en: "They live in the southwest.",
+          tr: "Güneybatıda yaşıyorlar.",
+        },
+        {
+          en: "The beach is to the southwest.",
+          tr: "Plaj güneybatıda.",
+        },
+        {
+          en: "It's warm in the southwest.",
+          tr: "Güneybatıda hava ılık.",
+        },
+        {
+          en: "We went southwest.",
+          tr: "Güneybatıya gittik.",
+        },
+        {
+          en: "Nisa rented a cottage in the southwest.",
+          tr: "Nisa güneybatıda bir kır evi kiraladı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-217",
+      en: "spinach",
+      tr: "ıspanak",
+      nounType: "Uncountable Noun",
+      pronunciation: "spiniç",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ıspanak" },
+      ],
+      examples: [
+        {
+          en: "Spinach is good for you.",
+          tr: "Ispanak sağlıklıdır.",
+        },
+        {
+          en: "I don't like spinach.",
+          tr: "Ispanak sevmem.",
+        },
+        {
+          en: "Add some spinach to the salad.",
+          tr: "Salataya biraz ıspanak ekle.",
+        },
+        {
+          en: "Spinach has a lot of iron.",
+          tr: "Ispanakta çok demir var.",
+        },
+        {
+          en: "She made spinach pie.",
+          tr: "Ispanaklı börek yaptı.",
+        },
+        {
+          en: "Ömer made a salad with fresh spinach.",
+          tr: "Ömer taze ıspanakla salata yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-218",
+      en: "squash",
+      tr: "squash (spor), kabak",
+      nounType: "Uncountable Noun",
+      pronunciation: "skwoş",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "squash (spor)" },
+        { partOfSpeech: "isim", tr: "kabak" },
+      ],
+      examples: [
+        {
+          en: "Let's play squash.",
+          tr: "Squash oynayalım.",
+        },
+        {
+          en: "Ömer plays squash every week.",
+          tr: "Ömer her hafta squash oynuyor.",
+        },
+        {
+          en: "Squash is a fast game.",
+          tr: "Squash hızlı bir oyun.",
+        },
+        {
+          en: "We grew squash in the garden.",
+          tr: "Bahçede kabak yetiştirdik.",
+        },
+        {
+          en: "It's squash soup.",
+          tr: "Kabak çorbası.",
+        },
+        {
+          en: "Ömer plays squash with his boss on Mondays.",
+          tr: "Ömer pazartesileri patronuyla squash oynar.",
+        },
+      ],
+    },
+    {
+      id: "12-3-219",
+      en: "stress",
+      tr: "stres, vurgu",
+      nounType: "Uncountable Noun",
+      pronunciation: "stres",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "stres" },
+        { partOfSpeech: "isim", tr: "vurgu" },
+      ],
+      examples: [
+        {
+          en: "I'm under a lot of stress.",
+          tr: "Çok stres altındayım.",
+        },
+        {
+          en: "Stress is bad for your health.",
+          tr: "Stres sağlığına zararlı.",
+        },
+        {
+          en: "Exercise reduces stress.",
+          tr: "Egzersiz stresi azaltır.",
+        },
+        {
+          en: "Put the stress on the first syllable.",
+          tr: "Vurguyu ilk heceye koy.",
+        },
+        {
+          en: "Work causes stress.",
+          tr: "İş strese neden olur.",
+        },
+        {
+          en: "Yoga helps Nisa deal with stress.",
+          tr: "Yoga Nisa'nın stresle başa çıkmasına yardımcı oluyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-220",
+      en: "stuff",
+      tr: "şey, eşya",
+      nounType: "Uncountable Noun",
+      pronunciation: "staf",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "şey, eşya" },
+      ],
+      examples: [
+        {
+          en: "Put your stuff in the car.",
+          tr: "Eşyalarını arabaya koy.",
+        },
+        {
+          en: "I have a lot of stuff to do.",
+          tr: "Yapacak çok **işim** var.",
+        },
+        {
+          en: "What's this stuff?",
+          tr: "Bu şey ne?",
+        },
+        {
+          en: "She knows her stuff.",
+          tr: "**İşini** biliyor.",
+        },
+        {
+          en: "Don't touch my stuff.",
+          tr: "Eşyalarıma dokunma.",
+        },
+        {
+          en: "Ömer left his stuff at Nisa's house.",
+          tr: "Ömer eşyalarını Nisa'nın evinde bıraktı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-221",
+      en: "success",
+      tr: "başarı",
+      nounType: "Uncountable Noun",
+      pronunciation: "sıkses",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "başarı" },
+      ],
+      examples: [
+        {
+          en: "The party was a big success.",
+          tr: "Parti büyük bir başarıydı.",
+        },
+        {
+          en: "Success needs hard work.",
+          tr: "Başarı sıkı çalışma ister.",
+        },
+        {
+          en: "I wish you success.",
+          tr: "Sana başarılar dilerim.",
+        },
+        {
+          en: "The film was a success.",
+          tr: "Film başarılı oldu.",
+        },
+        {
+          en: "What's the secret of your success?",
+          tr: "Başarının sırrı ne?",
+        },
+        {
+          en: "Hard work is the secret of Nisa's success.",
+          tr: "Nisa'nın başarısının sırrı çok çalışmak.",
+        },
+      ],
+    },
+    {
+      id: "12-3-222",
+      en: "sunrise",
+      tr: "gün doğumu",
+      nounType: "Uncountable Noun",
+      pronunciation: "sanrayz",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gün doğumu" },
+      ],
+      examples: [
+        {
+          en: "We got up at sunrise.",
+          tr: "Gün doğumunda kalktık.",
+        },
+        {
+          en: "The sunrise was beautiful.",
+          tr: "Gün doğumu çok güzeldi.",
+        },
+        {
+          en: "We watched the sunrise.",
+          tr: "Gün doğumunu izledik.",
+        },
+        {
+          en: "They worked from sunrise to sunset.",
+          tr: "**Sabahtan** akşama kadar çalıştılar.",
+        },
+        {
+          en: "Sunrise is at six.",
+          tr: "Gün doğumu saat altıda.",
+        },
+        {
+          en: "Ömer woke up early to see the sunrise.",
+          tr: "Ömer gün doğumunu görmek için erken kalktı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-223",
+      en: "sunset",
+      tr: "gün batımı",
+      nounType: "Uncountable Noun",
+      pronunciation: "sanset",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gün batımı" },
+      ],
+      examples: [
+        {
+          en: "The sunset is beautiful here.",
+          tr: "Burada gün batımı çok güzel.",
+        },
+        {
+          en: "We watched the sunset.",
+          tr: "Gün batımını izledik.",
+        },
+        {
+          en: "Let's meet at sunset.",
+          tr: "Gün batımında buluşalım.",
+        },
+        {
+          en: "The sky is red at sunset.",
+          tr: "Gün batımında gökyüzü kızıl.",
+        },
+        {
+          en: "We walked on the beach at sunset.",
+          tr: "Gün batımında sahilde yürüdük.",
+        },
+        {
+          en: "Nisa painted the sunset over the bay.",
+          tr: "Nisa koyun üzerindeki gün batımını resmetti.",
+        },
+      ],
+    },
+    {
+      id: "12-3-224",
+      en: "sunshine",
+      tr: "güneş ışığı",
+      nounType: "Uncountable Noun",
+      pronunciation: "sanşayn",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "güneş ışığı" },
+      ],
+      examples: [
+        {
+          en: "Let's enjoy the sunshine.",
+          tr: "**Güneşin** tadını çıkaralım.",
+        },
+        {
+          en: "There will be sunshine tomorrow.",
+          tr: "Yarın **güneşli** olacak.",
+        },
+        {
+          en: "The children played in the sunshine.",
+          tr: "Çocuklar **güneşte** oynadı.",
+        },
+        {
+          en: "I love the sunshine.",
+          tr: "Güneş ışığını severim.",
+        },
+        {
+          en: "We had a week of sunshine.",
+          tr: "Bir hafta **güneşli** hava vardı.",
+        },
+        {
+          en: "The cat was sleeping in the sunshine.",
+          tr: "Kedi güneş ışığında uyuyordu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-225",
+      en: "support",
+      tr: "destek",
+      nounType: "Uncountable Noun",
+      pronunciation: "sıpoort",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "destek" },
+      ],
+      examples: [
+        {
+          en: "Thank you for your support.",
+          tr: "Desteğin için teşekkürler.",
+        },
+        {
+          en: "Nisa needs our support.",
+          tr: "Nisa'nın desteğimize ihtiyacı var.",
+        },
+        {
+          en: "The team has a lot of support.",
+          tr: "Takımın çok destekçisi var.",
+        },
+        {
+          en: "Call technical support.",
+          tr: "Teknik desteği ara.",
+        },
+        {
+          en: "He gave me support when I needed it.",
+          tr: "İhtiyacım olduğunda bana destek oldu.",
+        },
+        {
+          en: "Nisa thanked Ömer for his support.",
+          tr: "Nisa, Ömer'e desteği için teşekkür etti.",
+        },
+      ],
+    },
+    {
+      id: "12-3-226",
+      en: "teaching",
+      tr: "öğretmenlik, öğretim",
+      nounType: "Uncountable Noun",
+      pronunciation: "tiiçing",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "öğretmenlik" },
+        { partOfSpeech: "isim", tr: "öğretim" },
+      ],
+      examples: [
+        {
+          en: "Nisa's in teaching.",
+          tr: "Nisa öğretmenlik yapıyor.",
+        },
+        {
+          en: "I love teaching.",
+          tr: "Öğretmenliği seviyorum.",
+        },
+        {
+          en: "Teaching is a hard job.",
+          tr: "Öğretmenlik zor bir meslek.",
+        },
+        {
+          en: "The teaching here is excellent.",
+          tr: "Buradaki öğretim mükemmel.",
+        },
+        {
+          en: "He wants a career in teaching.",
+          tr: "Öğretmenlik kariyeri istiyor.",
+        },
+        {
+          en: "Ömer left banking and went into teaching.",
+          tr: "Ömer bankacılığı bırakıp öğretmenliğe geçti.",
+        },
+      ],
+    },
+    {
+      id: "12-3-227",
+      en: "technology",
+      tr: "teknoloji",
+      nounType: "Uncountable Noun",
+      pronunciation: "teknolıci",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "teknoloji" },
+      ],
+      examples: [
+        {
+          en: "Technology changes fast.",
+          tr: "Teknoloji hızla değişiyor.",
+        },
+        {
+          en: "We use new technology.",
+          tr: "Yeni teknoloji kullanıyoruz.",
+        },
+        {
+          en: "She works in technology.",
+          tr: "Teknoloji alanında çalışıyor.",
+        },
+        {
+          en: "Technology makes life easier.",
+          tr: "Teknoloji hayatı kolaylaştırır.",
+        },
+        {
+          en: "It's the latest technology.",
+          tr: "En son teknoloji.",
+        },
+        {
+          en: "Modern technology makes Nisa's work easier.",
+          tr: "Modern teknoloji Nisa'nın işini kolaylaştırıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-228",
+      en: "thunder",
+      tr: "gök gürültüsü",
+      nounType: "Uncountable Noun",
+      pronunciation: "thandır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gök gürültüsü" },
+      ],
+      examples: [
+        {
+          en: "I heard thunder.",
+          tr: "Gök gürültüsü duydum.",
+        },
+        {
+          en: "There was thunder and lightning.",
+          tr: "Gök gürültüsü ve şimşek vardı.",
+        },
+        {
+          en: "The dog is afraid of thunder.",
+          tr: "Köpek gök gürültüsünden korkuyor.",
+        },
+        {
+          en: "The thunder was very loud.",
+          tr: "Gök gürültüsü çok yüksekti.",
+        },
+        {
+          en: "A clap of thunder woke me up.",
+          tr: "Bir gök gürültüsü beni uyandırdı.",
+        },
+        {
+          en: "Ömer's dog is afraid of thunder.",
+          tr: "Ömer'in köpeği gök gürültüsünden korkar.",
+        },
+      ],
+    },
+    {
+      id: "12-3-229",
+      en: "toothpaste",
+      tr: "diş macunu",
+      nounType: "Uncountable Noun",
+      pronunciation: "tuuthpeyst",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "diş macunu" },
+      ],
+      examples: [
+        {
+          en: "We need toothpaste.",
+          tr: "Diş macununa ihtiyacımız var.",
+        },
+        {
+          en: "Put toothpaste on your toothbrush.",
+          tr: "Diş fırçana diş macunu sür.",
+        },
+        {
+          en: "This toothpaste tastes of mint.",
+          tr: "Bu diş macunu nane tadında.",
+        },
+        {
+          en: "The toothpaste is in the bathroom.",
+          tr: "Diş macunu banyoda.",
+        },
+        {
+          en: "Buy a tube of toothpaste.",
+          tr: "Bir tüp diş macunu al.",
+        },
+        {
+          en: "There is no toothpaste left, Ömer.",
+          tr: "Diş macunu kalmamış, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-3-230",
+      en: "tourism",
+      tr: "turizm",
+      nounType: "Uncountable Noun",
+      pronunciation: "turizım",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "turizm" },
+      ],
+      examples: [
+        {
+          en: "Tourism is important for Turkey.",
+          tr: "Turizm Türkiye için önemli.",
+        },
+        {
+          en: "Nisa works in tourism.",
+          tr: "Nisa turizmde çalışıyor.",
+        },
+        {
+          en: "Tourism brings money.",
+          tr: "Turizm para getirir.",
+        },
+        {
+          en: "The city depends on tourism.",
+          tr: "Şehir turizme bağlı.",
+        },
+        {
+          en: "Tourism is growing.",
+          tr: "Turizm büyüyor.",
+        },
+        {
+          en: "The island lives mainly from tourism.",
+          tr: "Ada geçimini başlıca turizmden sağlıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-231",
+      en: "trade",
+      tr: "ticaret",
+      nounType: "Uncountable Noun",
+      pronunciation: "treyd",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ticaret" },
+      ],
+      examples: [
+        {
+          en: "Trade between the countries is growing.",
+          tr: "Ülkeler arasındaki ticaret büyüyor.",
+        },
+        {
+          en: "He's in the car trade.",
+          tr: "Araba ticaretinde.",
+        },
+        {
+          en: "They do a lot of trade with Europe.",
+          tr: "Avrupa ile çok ticaret yapıyorlar.",
+        },
+        {
+          en: "World trade is important.",
+          tr: "Dünya ticareti önemli.",
+        },
+        {
+          en: "Nisa learned a trade.",
+          tr: "Nisa bir **zanaat** öğrendi.",
+        },
+        {
+          en: "Ömer's family is in the tea trade.",
+          tr: "Ömer'in ailesi çay ticareti yapıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-232",
+      en: "training",
+      tr: "eğitim, antrenman",
+      nounType: "Uncountable Noun",
+      pronunciation: "treyning",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "eğitim" },
+        { partOfSpeech: "isim", tr: "antrenman" },
+      ],
+      examples: [
+        {
+          en: "Nisa's in training for a marathon.",
+          tr: "Nisa bir maraton için antrenman yapıyor.",
+        },
+        {
+          en: "We had training at work.",
+          tr: "İşte eğitim aldık.",
+        },
+        {
+          en: "Training is every Tuesday.",
+          tr: "Antrenman her salı.",
+        },
+        {
+          en: "It's a training course.",
+          tr: "Bir eğitim kursu.",
+        },
+        {
+          en: "Ömer has no training.",
+          tr: "Ömer'in hiç eğitimi yok.",
+        },
+        {
+          en: "Nisa finished her training as a nurse.",
+          tr: "Nisa hemşirelik eğitimini bitirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-233",
+      en: "transportation",
+      tr: "ulaşım, taşıma",
+      nounType: "Uncountable Noun",
+      pronunciation: "trenspoorteyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ulaşım, taşıma" },
+      ],
+      examples: [
+        {
+          en: "Public transportation is good here.",
+          tr: "Burada toplu taşıma iyi.",
+        },
+        {
+          en: "What's the cheapest form of transportation?",
+          tr: "En ucuz ulaşım şekli ne?",
+        },
+        {
+          en: "The city needs better transportation.",
+          tr: "Şehrin daha iyi ulaşıma ihtiyacı var.",
+        },
+        {
+          en: "Transportation costs are high.",
+          tr: "Taşıma masrafları yüksek.",
+        },
+        {
+          en: "Is transportation included?",
+          tr: "Ulaşım dahil mi?",
+        },
+        {
+          en: "Bicycles are a cheap form of transportation.",
+          tr: "Bisiklet ucuz bir ulaşım biçimidir.",
+        },
+      ],
+    },
+    {
+      id: "12-3-234",
+      en: "trash",
+      tr: "çöp",
+      nounType: "Uncountable Noun",
+      pronunciation: "treş",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çöp" },
+      ],
+      examples: [
+        {
+          en: "Take out the trash.",
+          tr: "Çöpü çıkar.",
+        },
+        {
+          en: "Put it in the trash.",
+          tr: "Çöpe at.",
+        },
+        {
+          en: "The trash smells.",
+          tr: "Çöp kokuyor.",
+        },
+        {
+          en: "There's trash everywhere.",
+          tr: "Her yerde çöp var.",
+        },
+        {
+          en: "Don't throw trash on the street.",
+          tr: "Sokağa çöp atma.",
+        },
+        {
+          en: "Ömer picked up the trash on the beach.",
+          tr: "Ömer plajdaki çöpleri topladı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-235",
+      en: "travel",
+      tr: "seyahat, yolculuk",
+      nounType: "Uncountable Noun",
+      pronunciation: "trevıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "seyahat, yolculuk" },
+      ],
+      examples: [
+        {
+          en: "I love travel.",
+          tr: "Seyahati severim.",
+        },
+        {
+          en: "Travel is expensive.",
+          tr: "Seyahat pahalı.",
+        },
+        {
+          en: "Air travel is fast.",
+          tr: "Hava yolculuğu hızlıdır.",
+        },
+        {
+          en: "Nisa writes about travel.",
+          tr: "Nisa seyahat hakkında yazıyor.",
+        },
+        {
+          en: "Travel broadens the mind.",
+          tr: "Seyahat ufku genişletir.",
+        },
+        {
+          en: "Travel taught Nisa to be patient.",
+          tr: "Seyahat Nisa'ya sabırlı olmayı öğretti.",
+        },
+      ],
+    },
+    {
+      id: "12-3-236",
+      en: "trouble",
+      tr: "sorun, dert, zahmet",
+      nounType: "Uncountable Noun",
+      pronunciation: "trabıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sorun, dert" },
+        { partOfSpeech: "isim", tr: "zahmet" },
+      ],
+      examples: [
+        {
+          en: "What's the trouble?",
+          tr: "Sorun ne?",
+        },
+        {
+          en: "He's in trouble.",
+          tr: "Başı dertte.",
+        },
+        {
+          en: "I had trouble finding the house.",
+          tr: "Evi bulmakta **zorlandım**.",
+        },
+        {
+          en: "It's no trouble.",
+          tr: "Hiç zahmet değil.",
+        },
+        {
+          en: "The trouble is, I have no money.",
+          tr: "Sorun şu ki hiç param yok.",
+        },
+        {
+          en: "Ömer had trouble starting the car.",
+          tr: "Ömer arabayı çalıştırmakta sorun yaşadı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-237",
+      en: "tuna",
+      tr: "ton balığı",
+      nounType: "Uncountable Noun",
+      pronunciation: "tuunı",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ton balığı" },
+      ],
+      examples: [
+        {
+          en: "I had a tuna sandwich.",
+          tr: "**Ton balıklı** sandviç yedim.",
+        },
+        {
+          en: "Tuna is a big fish.",
+          tr: "Ton balığı büyük bir balıktır.",
+        },
+        {
+          en: "Add tuna to the salad.",
+          tr: "Salataya ton balığı ekle.",
+        },
+        {
+          en: "A can of tuna, please.",
+          tr: "Bir kutu ton balığı, lütfen.",
+        },
+        {
+          en: "Tuna is rich in protein.",
+          tr: "Ton balığı proteince zengindir.",
+        },
+        {
+          en: "Nisa ate a tuna salad for lunch.",
+          tr: "Nisa öğle yemeğinde **ton balıklı** salata yedi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-238",
+      en: "underwear",
+      tr: "iç çamaşırı",
+      nounType: "Uncountable Noun",
+      pronunciation: "andırweır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "iç çamaşırı" },
+      ],
+      examples: [
+        {
+          en: "Pack enough underwear.",
+          tr: "Yeterince iç çamaşırı koy.",
+        },
+        {
+          en: "She bought new underwear.",
+          tr: "Yeni iç çamaşırı aldı.",
+        },
+        {
+          en: "Your underwear is in the drawer.",
+          tr: "**İç çamaşırların** çekmecede.",
+        },
+        {
+          en: "Wash your underwear.",
+          tr: "**İç çamaşırlarını** yıka.",
+        },
+        {
+          en: "It's thermal underwear.",
+          tr: "Termal iç çamaşırı.",
+        },
+        {
+          en: "Ömer packed enough underwear for a week.",
+          tr: "Ömer bir haftalık iç çamaşırı koydu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-239",
+      en: "unemployment",
+      tr: "işsizlik",
+      nounType: "Uncountable Noun",
+      pronunciation: "animploymınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "işsizlik" },
+      ],
+      examples: [
+        {
+          en: "Unemployment is rising.",
+          tr: "İşsizlik artıyor.",
+        },
+        {
+          en: "Unemployment is a big problem.",
+          tr: "İşsizlik büyük bir sorun.",
+        },
+        {
+          en: "The unemployment rate is 10%.",
+          tr: "İşsizlik oranı %10.",
+        },
+        {
+          en: "Youth unemployment is high.",
+          tr: "Genç işsizliği yüksek.",
+        },
+        {
+          en: "He's on unemployment benefit.",
+          tr: "İşsizlik maaşı alıyor.",
+        },
+        {
+          en: "Unemployment is high among young people.",
+          tr: "Gençler arasında işsizlik yüksek.",
+        },
+      ],
+    },
+    {
+      id: "12-3-240",
+      en: "value",
+      tr: "değer",
+      nounType: "Uncountable Noun",
+      pronunciation: "velyuu",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "değer" },
+      ],
+      examples: [
+        {
+          en: "The value of the house went up.",
+          tr: "Evin değeri arttı.",
+        },
+        {
+          en: "It's good value for money.",
+          tr: "Parasına değer.",
+        },
+        {
+          en: "The ring has great value.",
+          tr: "Yüzüğün büyük bir değeri var.",
+        },
+        {
+          en: "Family values are important.",
+          tr: "Aile değerleri önemlidir.",
+        },
+        {
+          en: "What's the value of this painting?",
+          tr: "Bu tablonun değeri ne?",
+        },
+        {
+          en: "The value of Ömer's house has doubled.",
+          tr: "Ömer'in evinin değeri iki katına çıktı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-241",
+      en: "volume",
+      tr: "ses seviyesi, hacim, cilt",
+      nounType: "Uncountable Noun",
+      pronunciation: "volyuum",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ses seviyesi" },
+        { partOfSpeech: "isim", tr: "hacim" },
+        { partOfSpeech: "isim", tr: "cilt" },
+      ],
+      examples: [
+        {
+          en: "Turn the volume down.",
+          tr: "**Sesi** kıs.",
+        },
+        {
+          en: "Turn up the volume.",
+          tr: "**Sesi** aç.",
+        },
+        {
+          en: "What's the volume of the box?",
+          tr: "Kutunun hacmi ne?",
+        },
+        {
+          en: "It's the first volume of the book.",
+          tr: "Kitabın ilk cildi.",
+        },
+        {
+          en: "The volume of traffic is high.",
+          tr: "Trafik **yoğunluğu** fazla.",
+        },
+        {
+          en: "Turn down the volume, Ömer. The baby is asleep.",
+          tr: "Sesin seviyesini kıs, Ömer. Bebek uyuyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-242",
+      en: "waste",
+      tr: "israf, atık",
+      nounType: "Uncountable Noun",
+      pronunciation: "weyst",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "israf" },
+        { partOfSpeech: "isim", tr: "atık" },
+      ],
+      examples: [
+        {
+          en: "It's a waste of time.",
+          tr: "Zaman **kaybı**.",
+        },
+        {
+          en: "Don't waste money.",
+          tr: "Para israf etme.",
+        },
+        {
+          en: "Recycle your waste.",
+          tr: "Atıklarını geri dönüştür.",
+        },
+        {
+          en: "It's a waste of food.",
+          tr: "Yemek israfı.",
+        },
+        {
+          en: "Factories produce waste.",
+          tr: "Fabrikalar atık üretir.",
+        },
+        {
+          en: "This meeting is a waste of time.",
+          tr: "Bu toplantı zaman israfı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-243",
+      en: "weight",
+      tr: "ağırlık, kilo",
+      nounType: "Uncountable Noun",
+      pronunciation: "weyt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ağırlık, kilo" },
+      ],
+      examples: [
+        {
+          en: "What's your weight?",
+          tr: "Kilon kaç?",
+        },
+        {
+          en: "I want to lose weight.",
+          tr: "Kilo vermek istiyorum.",
+        },
+        {
+          en: "Ömer put on weight.",
+          tr: "Ömer kilo aldı.",
+        },
+        {
+          en: "The weight of the box is 10 kg.",
+          tr: "Kutunun ağırlığı 10 kg.",
+        },
+        {
+          en: "Nisa lifts weights at the gym.",
+          tr: "Nisa spor salonunda ağırlık kaldırıyor.",
+        },
+        {
+          en: "Ömer lost weight after he stopped eating sweets.",
+          tr: "Ömer tatlı yemeyi bırakınca kilo verdi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-244",
+      en: "wildlife",
+      tr: "yaban hayatı",
+      nounType: "Uncountable Noun",
+      pronunciation: "wayldlayf",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yaban hayatı" },
+      ],
+      examples: [
+        {
+          en: "The area is rich in wildlife.",
+          tr: "Bölge yaban hayatı açısından zengin.",
+        },
+        {
+          en: "We must protect wildlife.",
+          tr: "Yaban hayatını korumalıyız.",
+        },
+        {
+          en: "She takes photos of wildlife.",
+          tr: "Yaban hayatı fotoğrafları çekiyor.",
+        },
+        {
+          en: "It's a wildlife park.",
+          tr: "Bir yaban hayatı parkı.",
+        },
+        {
+          en: "Pollution harms wildlife.",
+          tr: "Kirlilik yaban hayatına zarar verir.",
+        },
+        {
+          en: "Nisa takes photos of the local wildlife.",
+          tr: "Nisa yöredeki yaban hayatının fotoğraflarını çeker.",
+        },
+      ],
+    },
+    {
+      id: "12-3-245",
+      en: "windsurfing",
+      tr: "rüzgâr sörfü",
+      nounType: "Uncountable Noun",
+      pronunciation: "windsörfing",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "rüzgâr sörfü" },
+      ],
+      examples: [
+        {
+          en: "I tried windsurfing.",
+          tr: "Rüzgâr sörfünü denedim.",
+        },
+        {
+          en: "Windsurfing is popular here.",
+          tr: "Burada rüzgâr sörfü popüler.",
+        },
+        {
+          en: "He goes windsurfing every summer.",
+          tr: "Her yaz rüzgâr sörfü yapıyor.",
+        },
+        {
+          en: "Windsurfing needs strong wind.",
+          tr: "Rüzgâr sörfü güçlü rüzgâr ister.",
+        },
+        {
+          en: "She took windsurfing lessons.",
+          tr: "Rüzgâr sörfü dersleri aldı.",
+        },
+        {
+          en: "Ömer tried windsurfing for the first time in Alaçatı.",
+          tr: "Ömer rüzgâr sörfünü ilk kez Alaçatı'da denedi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-246",
+      en: "worst",
+      tr: "en kötüsü",
+      nounType: "Uncountable Noun",
+      pronunciation: "wörst",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "en kötüsü" },
+      ],
+      examples: [
+        {
+          en: "The worst is over.",
+          tr: "En kötüsü geride kaldı.",
+        },
+        {
+          en: "Prepare for the worst.",
+          tr: "En kötüsüne hazırlan.",
+        },
+        {
+          en: "At worst, we'll be late.",
+          tr: "**En kötü** ihtimalle geç kalırız.",
+        },
+        {
+          en: "This is the worst of all.",
+          tr: "Bu hepsinin en kötüsü.",
+        },
+        {
+          en: "I always think the worst.",
+          tr: "Hep en kötüsünü düşünürüm.",
+        },
+        {
+          en: "All the hotels were bad, but this one was the worst.",
+          tr: "Bütün oteller kötüydü ama en kötüsü buydu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-247",
+      en: "yoga",
+      tr: "yoga",
+      nounType: "Uncountable Noun",
+      pronunciation: "yougı",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yoga" },
+      ],
+      examples: [
+        {
+          en: "I do yoga every morning.",
+          tr: "Her sabah yoga yapıyorum.",
+        },
+        {
+          en: "Yoga is relaxing.",
+          tr: "Yoga rahatlatıcıdır.",
+        },
+        {
+          en: "She teaches yoga.",
+          tr: "Yoga dersi veriyor.",
+        },
+        {
+          en: "I go to a yoga class.",
+          tr: "Bir yoga dersine gidiyorum.",
+        },
+        {
+          en: "Yoga is good for your body.",
+          tr: "Yoga vücuduna iyi gelir.",
+        },
+        {
+          en: "Nisa does yoga by the sea.",
+          tr: "Nisa deniz kenarında yoga yapar.",
+        },
+      ],
+    },
+    {
+      id: "12-3-248",
+      en: "youth",
+      tr: "gençlik",
+      nounType: "Uncountable Noun",
+      pronunciation: "yuuth",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gençlik" },
+      ],
+      examples: [
+        {
+          en: "In my youth, I played football.",
+          tr: "Gençliğimde futbol oynardım.",
+        },
+        {
+          en: "Nisa spent her youth in Izmir.",
+          tr: "Nisa gençliğini İzmir'de geçirdi.",
+        },
+        {
+          en: "It's a youth club.",
+          tr: "Bir gençlik kulübü.",
+        },
+        {
+          en: "The youth of today use phones.",
+          tr: "Günümüz **gençleri** telefon kullanıyor.",
+        },
+        {
+          en: "He's full of youth and energy.",
+          tr: "Gençlik ve enerji dolu.",
+        },
+        {
+          en: "In his youth, Ömer was a famous dancer.",
+          tr: "Ömer gençliğinde ünlü bir dansçıydı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-249",
+      en: "ability",
+      tr: "yetenek",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "ıbiliti",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yetenek" },
+      ],
+      examples: [
+        {
+          en: "Nisa has the ability to learn fast.",
+          tr: "Nisa'nın hızlı öğrenme yeteneği var.",
+        },
+        {
+          en: "Ömer has great musical ability.",
+          tr: "Ömer'in büyük bir müzik yeteneği var.",
+        },
+        {
+          en: "I believe in your ability.",
+          tr: "Yeteneğine inanıyorum.",
+        },
+        {
+          en: "Reading ability is important.",
+          tr: "Okuma **becerisi** önemli.",
+        },
+        {
+          en: "Everyone has different abilities.",
+          tr: "Herkesin farklı yetenekleri var.",
+        },
+        {
+          en: "Nisa has the ability to make people laugh.",
+          tr: "Nisa'nın insanları güldürme yeteneği var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-250",
+      en: "achievement",
+      tr: "başarı",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "ıçiivmınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "başarı" },
+      ],
+      examples: [
+        {
+          en: "It was a great achievement.",
+          tr: "Büyük bir başarıydı.",
+        },
+        {
+          en: "Winning the prize was her biggest achievement.",
+          tr: "Ödülü kazanmak en büyük başarısıydı.",
+        },
+        {
+          en: "Learning a language is an achievement.",
+          tr: "Bir dil öğrenmek bir başarıdır.",
+        },
+        {
+          en: "We celebrated his achievements.",
+          tr: "Başarılarını kutladık.",
+        },
+        {
+          en: "It gives you a sense of achievement.",
+          tr: "İnsana **başarma** duygusu veriyor.",
+        },
+        {
+          en: "Climbing that mountain was Ömer's greatest achievement.",
+          tr: "O dağa tırmanmak Ömer'in en büyük başarısıydı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-251",
+      en: "action",
+      tr: "eylem, hareket, aksiyon",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "ekşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "eylem, hareket" },
+        { partOfSpeech: "isim", tr: "aksiyon" },
+      ],
+      examples: [
+        {
+          en: "We need to take action now.",
+          tr: "Hemen harekete geçmeliyiz.",
+        },
+        {
+          en: "I like action films.",
+          tr: "Aksiyon filmlerini severim.",
+        },
+        {
+          en: "Actions speak louder than words.",
+          tr: "Söz değil, eylem önemlidir.",
+        },
+        {
+          en: "He's a man of action.",
+          tr: "Eylem adamı.",
+        },
+        {
+          en: "The police took quick action.",
+          tr: "Polis hızla harekete geçti.",
+        },
+        {
+          en: "Quick action saved the child's life.",
+          tr: "Hızlı hareket çocuğun hayatını kurtardı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-252",
+      en: "ambition",
+      tr: "hırs, hedef",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "embişın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hırs" },
+        { partOfSpeech: "isim", tr: "hedef" },
+      ],
+      examples: [
+        {
+          en: "Her ambition is to be a doctor.",
+          tr: "Hedefi doktor olmak.",
+        },
+        {
+          en: "Ömer has no ambition.",
+          tr: "Ömer'in hiç hırsı yok.",
+        },
+        {
+          en: "She's full of ambition.",
+          tr: "Hırs dolu.",
+        },
+        {
+          en: "It was my ambition to travel.",
+          tr: "Seyahat etmek **hayalimdi**.",
+        },
+        {
+          en: "He achieved his ambition.",
+          tr: "Hedefine ulaştı.",
+        },
+        {
+          en: "Nisa's ambition is to be a judge.",
+          tr: "Nisa'nın hedefi hâkim olmak.",
+        },
+      ],
+    },
+    {
+      id: "12-3-253",
+      en: "aspirin",
+      tr: "aspirin",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "esprin",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "aspirin" },
+      ],
+      examples: [
+        {
+          en: "Take an aspirin for your headache.",
+          tr: "Baş ağrın için bir aspirin al.",
+        },
+        {
+          en: "Do you have any aspirin?",
+          tr: "Aspirinin var mı?",
+        },
+        {
+          en: "I took two aspirins.",
+          tr: "İki aspirin aldım.",
+        },
+        {
+          en: "Aspirin is good for pain.",
+          tr: "Aspirin ağrıya iyi gelir.",
+        },
+        {
+          en: "Don't give aspirin to children.",
+          tr: "Çocuklara aspirin verme.",
+        },
+        {
+          en: "Ömer took an aspirin for his headache.",
+          tr: "Ömer baş ağrısı için bir aspirin aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-254",
+      en: "atmosphere",
+      tr: "atmosfer, ortam",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "etmısfiır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "atmosfer, ortam" },
+      ],
+      examples: [
+        {
+          en: "The restaurant has a nice atmosphere.",
+          tr: "Restoranın güzel bir atmosferi var.",
+        },
+        {
+          en: "The atmosphere was friendly.",
+          tr: "Ortam samimiydi.",
+        },
+        {
+          en: "The Earth's atmosphere protects us.",
+          tr: "Dünya'nın atmosferi bizi korur.",
+        },
+        {
+          en: "There was a tense atmosphere.",
+          tr: "Gergin bir ortam vardı.",
+        },
+        {
+          en: "I love the atmosphere here.",
+          tr: "Buradaki **havayı** seviyorum.",
+        },
+        {
+          en: "Nisa loves the friendly atmosphere at this cafe.",
+          tr: "Nisa bu kafenin samimi ortamını çok seviyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-255",
+      en: "cabbage",
+      tr: "lahana",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "kebic",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "lahana" },
+      ],
+      examples: [
+        {
+          en: "I don't like cabbage.",
+          tr: "Lahana sevmem.",
+        },
+        {
+          en: "She made cabbage soup.",
+          tr: "Lahana çorbası yaptı.",
+        },
+        {
+          en: "We grow cabbages in the garden.",
+          tr: "Bahçede lahana yetiştiriyoruz.",
+        },
+        {
+          en: "Cut the cabbage.",
+          tr: "Lahanayı doğra.",
+        },
+        {
+          en: "Red cabbage is good in salad.",
+          tr: "Kırmızı lahana salatada güzel olur.",
+        },
+        {
+          en: "Ömer grows cabbage and carrots.",
+          tr: "Ömer lahana ve havuç yetiştirir.",
+        },
+      ],
+    },
+    {
+      id: "12-3-256",
+      en: "cancer",
+      tr: "kanser",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "kensır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kanser" },
+      ],
+      examples: [
+        {
+          en: "He died of cancer.",
+          tr: "Kanserden öldü.",
+        },
+        {
+          en: "Smoking causes cancer.",
+          tr: "Sigara kansere neden olur.",
+        },
+        {
+          en: "She's fighting cancer.",
+          tr: "Kanserle savaşıyor.",
+        },
+        {
+          en: "They're doing cancer research.",
+          tr: "Kanser araştırması yapıyorlar.",
+        },
+        {
+          en: "It's a cancer hospital.",
+          tr: "Bir kanser hastanesi.",
+        },
+        {
+          en: "Nisa's aunt is recovering from cancer.",
+          tr: "Nisa'nın teyzesi kanserden iyileşiyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-257",
+      en: "charity",
+      tr: "hayır kurumu, hayır işi",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "çeriti",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hayır kurumu" },
+        { partOfSpeech: "isim", tr: "hayır işi" },
+      ],
+      examples: [
+        {
+          en: "Nisa works for a charity.",
+          tr: "Nisa bir hayır kurumunda çalışıyor.",
+        },
+        {
+          en: "We gave money to charity.",
+          tr: "Hayır kurumuna para bağışladık.",
+        },
+        {
+          en: "It's a children's charity.",
+          tr: "Bir çocuk yardım **kuruluşu**.",
+        },
+        {
+          en: "They raised money for charity.",
+          tr: "**Hayır** için para topladılar.",
+        },
+        {
+          en: "The concert is for charity.",
+          tr: "Konser **hayır** amaçlı.",
+        },
+        {
+          en: "Ömer gave his old clothes to charity.",
+          tr: "Ömer eski kıyafetlerini hayır kurumuna verdi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-258",
+      en: "chili",
+      tr: "acı biber",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "çili",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "acı biber" },
+      ],
+      examples: [
+        {
+          en: "This food has a lot of chili.",
+          tr: "Bu yemekte çok acı biber var.",
+        },
+        {
+          en: "I like chili.",
+          tr: "Acı biberi severim.",
+        },
+        {
+          en: "Add some chili powder.",
+          tr: "Biraz pul **biber** ekle.",
+        },
+        {
+          en: "She made chili con carne.",
+          tr: "**Chili con carne** yaptı.",
+        },
+        {
+          en: "Red chilies are very hot.",
+          tr: "Kırmızı acı biberler çok acıdır.",
+        },
+        {
+          en: "There is too much chili in this soup, Ömer.",
+          tr: "Bu çorbada çok fazla acı biber var, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-3-259",
+      en: "cod",
+      tr: "morina balığı",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "kod",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "morina balığı" },
+      ],
+      examples: [
+        {
+          en: "We had cod and chips.",
+          tr: "Morina balığı ve patates kızartması yedik.",
+        },
+        {
+          en: "Cod is a white fish.",
+          tr: "**Morina** beyaz bir balıktır.",
+        },
+        {
+          en: "Fresh cod is delicious.",
+          tr: "Taze **morina** çok lezzetli.",
+        },
+        {
+          en: "They catch cod in the North Sea.",
+          tr: "Kuzey Denizi'nde **morina** avlıyorlar.",
+        },
+        {
+          en: "I bought some cod.",
+          tr: "Biraz **morina** aldım.",
+        },
+        {
+          en: "Nisa fried some cod for dinner.",
+          tr: "Nisa akşam yemeği için biraz morina balığı kızarttı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-260",
+      en: "comedy",
+      tr: "komedi",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "komıdi",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "komedi" },
+      ],
+      examples: [
+        {
+          en: "I like comedies.",
+          tr: "Komedileri severim.",
+        },
+        {
+          en: "It's a romantic comedy.",
+          tr: "Romantik bir komedi.",
+        },
+        {
+          en: "He's a comedy actor.",
+          tr: "Komedi oyuncusu.",
+        },
+        {
+          en: "We watched a comedy on TV.",
+          tr: "Televizyonda bir komedi izledik.",
+        },
+        {
+          en: "The film is a comedy.",
+          tr: "Film bir komedi.",
+        },
+        {
+          en: "Ömer prefers comedy to horror.",
+          tr: "Ömer komediyi korkuya tercih eder.",
+        },
+      ],
+    },
+    {
+      id: "12-3-261",
+      en: "crime",
+      tr: "suç",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "kraym",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "suç" },
+      ],
+      examples: [
+        {
+          en: "Crime is a big problem here.",
+          tr: "Burada suç büyük bir sorun.",
+        },
+        {
+          en: "He committed a crime.",
+          tr: "Bir suç işledi.",
+        },
+        {
+          en: "It's a crime to steal.",
+          tr: "Hırsızlık suçtur.",
+        },
+        {
+          en: "The crime rate is low.",
+          tr: "Suç oranı düşük.",
+        },
+        {
+          en: "She writes crime novels.",
+          tr: "**Polisiye** romanlar yazıyor.",
+        },
+        {
+          en: "There is very little crime in Nisa's town.",
+          tr: "Nisa'nın kasabasında çok az suç işleniyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-262",
+      en: "culture",
+      tr: "kültür",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "kalçır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kültür" },
+      ],
+      examples: [
+        {
+          en: "I love Turkish culture.",
+          tr: "Türk kültürünü severim.",
+        },
+        {
+          en: "It's part of our culture.",
+          tr: "Kültürümüzün bir parçası.",
+        },
+        {
+          en: "Every country has its own culture.",
+          tr: "Her ülkenin kendi kültürü var.",
+        },
+        {
+          en: "She's interested in other cultures.",
+          tr: "Başka kültürlerle ilgileniyor.",
+        },
+        {
+          en: "The city is full of culture.",
+          tr: "Şehir kültür dolu.",
+        },
+        {
+          en: "Nisa is interested in Japanese culture.",
+          tr: "Nisa Japon kültürüyle ilgileniyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-263",
+      en: "death",
+      tr: "ölüm",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "deth",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ölüm" },
+      ],
+      examples: [
+        {
+          en: "His death was a shock.",
+          tr: "Ölümü bir şoktu.",
+        },
+        {
+          en: "She was sad after her father's death.",
+          tr: "Babasının ölümünden sonra üzgündü.",
+        },
+        {
+          en: "There were three deaths in the accident.",
+          tr: "Kazada üç ölüm oldu.",
+        },
+        {
+          en: "It's a matter of life and death.",
+          tr: "Ölüm kalım meselesi.",
+        },
+        {
+          en: "I was bored to death.",
+          tr: "Sıkıntıdan **öldüm**.",
+        },
+        {
+          en: "Ömer wrote a poem after the death of his dog.",
+          tr: "Ömer köpeğinin ölümünden sonra bir şiir yazdı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-264",
+      en: "defense",
+      tr: "savunma, müdafaa",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "difens",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "savunma, müdafaa" },
+      ],
+      examples: [
+        {
+          en: "Ömer plays in defense.",
+          tr: "Ömer **defansta** oynuyor.",
+        },
+        {
+          en: "The army is for the defense of the country.",
+          tr: "Ordu ülkenin savunması içindir.",
+        },
+        {
+          en: "She spoke in his defense.",
+          tr: "Onu savunmak için konuştu.",
+        },
+        {
+          en: "The body has natural defenses.",
+          tr: "Vücudun doğal savunmaları var.",
+        },
+        {
+          en: "It's the Ministry of Defense.",
+          tr: "Savunma Bakanlığı.",
+        },
+        {
+          en: "The city walls were built for defense.",
+          tr: "Şehir surları savunma için yapıldı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-265",
+      en: "delivery",
+      tr: "teslimat",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "dilivıri",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "teslimat" },
+      ],
+      examples: [
+        {
+          en: "Delivery is free.",
+          tr: "Teslimat ücretsiz.",
+        },
+        {
+          en: "When is the delivery?",
+          tr: "Teslimat ne zaman?",
+        },
+        {
+          en: "We're waiting for a delivery.",
+          tr: "Bir teslimat bekliyoruz.",
+        },
+        {
+          en: "The pizza delivery was late.",
+          tr: "Pizza teslimatı geç kaldı.",
+        },
+        {
+          en: "He's a delivery driver.",
+          tr: "**Kurye**.",
+        },
+        {
+          en: "Nisa is waiting for a delivery of furniture.",
+          tr: "Nisa bir mobilya teslimatı bekliyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-266",
+      en: "design",
+      tr: "tasarım",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "dizayn",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tasarım" },
+      ],
+      examples: [
+        {
+          en: "I like the design of this car.",
+          tr: "Bu arabanın tasarımını beğendim.",
+        },
+        {
+          en: "She studies fashion design.",
+          tr: "Moda tasarımı okuyor.",
+        },
+        {
+          en: "It's a new design.",
+          tr: "Yeni bir tasarım.",
+        },
+        {
+          en: "The design is simple.",
+          tr: "Tasarım sade.",
+        },
+        {
+          en: "Ömer works in web design.",
+          tr: "Ömer web tasarımında çalışıyor.",
+        },
+        {
+          en: "Ömer likes the simple design of this chair.",
+          tr: "Ömer bu sandalyenin sade tasarımını seviyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-267",
+      en: "drama",
+      tr: "drama, tiyatro, dram",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "draamı",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "drama, tiyatro" },
+        { partOfSpeech: "isim", tr: "dram" },
+      ],
+      examples: [
+        {
+          en: "Nisa studies drama.",
+          tr: "Nisa drama okuyor.",
+        },
+        {
+          en: "It's a TV drama.",
+          tr: "Bir TV **dizisi**.",
+        },
+        {
+          en: "There was a lot of drama at the party.",
+          tr: "Partide çok **olay** vardı.",
+        },
+        {
+          en: "I like drama films.",
+          tr: "Dram filmlerini severim.",
+        },
+        {
+          en: "He's a drama teacher.",
+          tr: "Drama öğretmeni.",
+        },
+        {
+          en: "Nisa studied drama in London.",
+          tr: "Nisa Londra'da tiyatro okudu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-268",
+      en: "duty",
+      tr: "görev, vergi",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "dyuuti",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "görev" },
+        { partOfSpeech: "isim", tr: "vergi" },
+      ],
+      examples: [
+        {
+          en: "It's my duty to help.",
+          tr: "Yardım etmek benim görevim.",
+        },
+        {
+          en: "The doctor is on duty tonight.",
+          tr: "Doktor bu gece **nöbetçi**.",
+        },
+        {
+          en: "You must pay duty on these goods.",
+          tr: "Bu mallar için vergi ödemelisin.",
+        },
+        {
+          en: "Nisa did her duty.",
+          tr: "Nisa görevini yaptı.",
+        },
+        {
+          en: "He's off duty.",
+          tr: "**İzinli**.",
+        },
+        {
+          en: "Ömer thinks voting is a duty.",
+          tr: "Ömer oy vermenin bir görev olduğunu düşünüyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-269",
+      en: "experience",
+      tr: "deneyim, tecrübe",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "ikspiıriıns",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "deneyim, tecrübe" },
+      ],
+      examples: [
+        {
+          en: "Do you have any experience?",
+          tr: "Hiç deneyimin var mı?",
+        },
+        {
+          en: "It was a great experience.",
+          tr: "Harika bir deneyimdi.",
+        },
+        {
+          en: "Nisa has ten years of experience.",
+          tr: "Nisa'nın on yıllık deneyimi var.",
+        },
+        {
+          en: "I learned from experience.",
+          tr: "Tecrübeyle öğrendim.",
+        },
+        {
+          en: "It was a terrible experience.",
+          tr: "Korkunç bir deneyimdi.",
+        },
+        {
+          en: "Nisa has five years of experience as a cook.",
+          tr: "Nisa'nın aşçı olarak beş yıllık deneyimi var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-270",
+      en: "interest",
+      tr: "ilgi, faiz",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "intrıst",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ilgi" },
+        { partOfSpeech: "isim", tr: "faiz" },
+      ],
+      examples: [
+        {
+          en: "Nisa has an interest in art.",
+          tr: "Nisa'nın sanata ilgisi var.",
+        },
+        {
+          en: "What are your interests?",
+          tr: "İlgi alanların neler?",
+        },
+        {
+          en: "I lost interest in the film.",
+          tr: "Filme ilgimi kaybettim.",
+        },
+        {
+          en: "The bank pays interest.",
+          tr: "Banka faiz ödüyor.",
+        },
+        {
+          en: "He showed interest in the job.",
+          tr: "İşe ilgi gösterdi.",
+        },
+        {
+          en: "Ömer shows no interest in football.",
+          tr: "Ömer futbola hiç ilgi göstermez.",
+        },
+      ],
+    },
+    {
+      id: "12-3-271",
+      en: "iron",
+      tr: "ütü, demir",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "ayırn",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ütü" },
+        { partOfSpeech: "isim", tr: "demir" },
+      ],
+      examples: [
+        {
+          en: "The iron is hot.",
+          tr: "Ütü sıcak.",
+        },
+        {
+          en: "I need an iron.",
+          tr: "Bir ütüye ihtiyacım var.",
+        },
+        {
+          en: "The gate is made of iron.",
+          tr: "Kapı demirden yapılmış.",
+        },
+        {
+          en: "Spinach has a lot of iron.",
+          tr: "Ispanakta çok demir var.",
+        },
+        {
+          en: "Turn off the iron.",
+          tr: "Ütüyü kapat.",
+        },
+        {
+          en: "Nisa's iron is too hot for silk.",
+          tr: "Nisa'nın ütüsü ipek için fazla sıcak.",
+        },
+      ],
+    },
+    {
+      id: "12-3-272",
+      en: "lamb",
+      tr: "kuzu, kuzu eti",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "lem",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kuzu" },
+        { partOfSpeech: "isim", tr: "kuzu eti" },
+      ],
+      examples: [
+        {
+          en: "We had lamb for dinner.",
+          tr: "Akşam yemeğinde kuzu eti yedik.",
+        },
+        {
+          en: "The lamb is with its mother.",
+          tr: "Kuzu annesiyle birlikte.",
+        },
+        {
+          en: "I like roast lamb.",
+          tr: "Kuzu rostoyu severim.",
+        },
+        {
+          en: "There are lambs in the field.",
+          tr: "Tarlada kuzular var.",
+        },
+        {
+          en: "Lamb is expensive.",
+          tr: "Kuzu eti pahalı.",
+        },
+        {
+          en: "The lamb followed Ömer around the farm.",
+          tr: "Kuzu çiftlikte Ömer'in peşinden dolaştı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-273",
+      en: "land",
+      tr: "kara, toprak, arazi, ülke",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "lend",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kara" },
+        { partOfSpeech: "isim", tr: "toprak, arazi" },
+        { partOfSpeech: "isim", tr: "ülke" },
+      ],
+      examples: [
+        {
+          en: "We saw land from the ship.",
+          tr: "Gemiden karayı gördük.",
+        },
+        {
+          en: "They bought some land.",
+          tr: "Biraz arazi aldılar.",
+        },
+        {
+          en: "The land is good for farming.",
+          tr: "Toprak tarıma elverişli.",
+        },
+        {
+          en: "It's a land of beauty.",
+          tr: "Güzellikler ülkesi.",
+        },
+        {
+          en: "Animals live on land and in water.",
+          tr: "Hayvanlar karada ve suda yaşar.",
+        },
+        {
+          en: "After ten days at sea, Ömer finally saw land.",
+          tr: "Denizde on günün ardından Ömer sonunda kara gördü.",
+        },
+      ],
+    },
+    {
+      id: "12-3-274",
+      en: "law",
+      tr: "kanun, yasa, hukuk",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "loo",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kanun, yasa" },
+        { partOfSpeech: "isim", tr: "hukuk" },
+      ],
+      examples: [
+        {
+          en: "It's against the law.",
+          tr: "Bu yasalara aykırı.",
+        },
+        {
+          en: "Nisa studies law.",
+          tr: "Nisa hukuk okuyor.",
+        },
+        {
+          en: "There's a new law.",
+          tr: "Yeni bir yasa var.",
+        },
+        {
+          en: "Everyone must obey the law.",
+          tr: "Herkes yasalara uymalı.",
+        },
+        {
+          en: "Ömer broke the law.",
+          tr: "Ömer yasayı çiğnedi.",
+        },
+        {
+          en: "Nisa studies law at university.",
+          tr: "Nisa üniversitede hukuk okuyor.",
+        },
+      ],
+    },
+    {
+      id: "12-3-275",
+      en: "turkey",
+      tr: "hindi",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "törki",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hindi" },
+      ],
+      examples: [
+        {
+          en: "We eat turkey at Thanksgiving.",
+          tr: "Şükran Günü'nde hindi yeriz.",
+        },
+        {
+          en: "The turkey is in the oven.",
+          tr: "Hindi fırında.",
+        },
+        {
+          en: "I had a turkey sandwich.",
+          tr: "Hindi etli sandviç yedim.",
+        },
+        {
+          en: "The farmer has turkeys.",
+          tr: "Çiftçinin hindileri var.",
+        },
+        {
+          en: "Turkey meat is healthy.",
+          tr: "Hindi eti sağlıklıdır.",
+        },
+        {
+          en: "Ömer cooked a turkey for the big dinner.",
+          tr: "Ömer büyük yemek için hindi pişirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-276",
+      en: "ages",
+      tr: "uzun zaman",
+      nounType: "Plural Noun",
+      pronunciation: "eyciz",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "uzun zaman" },
+      ],
+      examples: [
+        {
+          en: "I haven't seen you for ages!",
+          tr: "Seni uzun zamandır görmedim!",
+        },
+        {
+          en: "We waited for ages.",
+          tr: "Çok **uzun süre** bekledik.",
+        },
+        {
+          en: "It took ages to finish.",
+          tr: "Bitirmek çok **uzun** sürdü.",
+        },
+        {
+          en: "She's been gone for ages.",
+          tr: "Gideli **çok** oldu.",
+        },
+        {
+          en: "I've known him for ages.",
+          tr: "Onu çok uzun zamandır tanıyorum.",
+        },
+        {
+          en: "Nisa hasn't seen Ömer for ages.",
+          tr: "Nisa uzun zamandır Ömer'i görmedi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-277",
+      en: "cattle",
+      tr: "sığır, büyükbaş hayvan",
+      nounType: "Plural Noun",
+      pronunciation: "ketıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sığır, büyükbaş hayvan" },
+      ],
+      examples: [
+        {
+          en: "The farmer has a hundred cattle.",
+          tr: "Çiftçinin yüz büyükbaş hayvanı var.",
+        },
+        {
+          en: "Cattle are eating grass.",
+          tr: "Sığırlar ot yiyor.",
+        },
+        {
+          en: "They raise cattle.",
+          tr: "Sığır yetiştiriyorlar.",
+        },
+        {
+          en: "The cattle are in the field.",
+          tr: "Sığırlar tarlada.",
+        },
+        {
+          en: "It's a cattle farm.",
+          tr: "Bir sığır çiftliği.",
+        },
+        {
+          en: "Ömer's uncle keeps cattle and sheep.",
+          tr: "Ömer'in amcası sığır ve koyun besler.",
+        },
+      ],
+    },
+    {
+      id: "12-3-278",
+      en: "contents",
+      tr: "içindekiler",
+      nounType: "Plural Noun",
+      pronunciation: "kontents",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "içindekiler" },
+      ],
+      examples: [
+        {
+          en: "Look at the table of contents.",
+          tr: "İçindekiler tablosuna bak.",
+        },
+        {
+          en: "The contents of the box were broken.",
+          tr: "Kutunun içindekiler kırılmıştı.",
+        },
+        {
+          en: "She emptied the contents of her bag.",
+          tr: "Çantasının içindekileri boşalttı.",
+        },
+        {
+          en: "The contents page is at the front.",
+          tr: "İçindekiler sayfası başta.",
+        },
+        {
+          en: "Check the contents.",
+          tr: "İçindekileri kontrol et.",
+        },
+        {
+          en: "Nisa checked the contents page of the book.",
+          tr: "Nisa kitabın içindekiler sayfasına baktı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-279",
+      en: "extreme sports",
+      tr: "ekstrem sporlar",
+      nounType: "Plural Noun",
+      pronunciation: "ikstriim spoorts",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ekstrem sporlar" },
+      ],
+      examples: [
+        {
+          en: "He loves extreme sports.",
+          tr: "Ekstrem sporlara bayılıyor.",
+        },
+        {
+          en: "Extreme sports are dangerous.",
+          tr: "Ekstrem sporlar tehlikeli.",
+        },
+        {
+          en: "Skydiving is an extreme sport.",
+          tr: "Paraşütle atlama bir **ekstrem spordur**.",
+        },
+        {
+          en: "Nisa tried many extreme sports.",
+          tr: "Nisa birçok **ekstrem spor** denedi.",
+        },
+        {
+          en: "Extreme sports are popular with young people.",
+          tr: "Ekstrem sporlar gençler arasında popüler.",
+        },
+        {
+          en: "Ömer is a fan of extreme sports.",
+          tr: "Ömer ekstrem sporların hayranıdır.",
+        },
+      ],
+    },
+    {
+      id: "12-3-280",
+      en: "graphics",
+      tr: "grafik",
+      nounType: "Plural Noun",
+      pronunciation: "grefiks",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "grafik" },
+      ],
+      examples: [
+        {
+          en: "The game has great graphics.",
+          tr: "Oyunun harika grafikleri var.",
+        },
+        {
+          en: "Nisa works in computer graphics.",
+          tr: "Nisa bilgisayar grafiklerinde çalışıyor.",
+        },
+        {
+          en: "The graphics are amazing.",
+          tr: "Grafikler inanılmaz.",
+        },
+        {
+          en: "He designs graphics for websites.",
+          tr: "Web siteleri için grafik tasarlıyor.",
+        },
+        {
+          en: "The report has lots of graphics.",
+          tr: "Raporda çok grafik var.",
+        },
+        {
+          en: "The graphics in Ömer's new game are amazing.",
+          tr: "Ömer'in yeni oyunundaki grafikler harika.",
+        },
+      ],
+    },
+    {
+      id: "12-3-281",
+      en: "groceries",
+      tr: "market alışverişi, bakkaliye",
+      nounType: "Plural Noun",
+      pronunciation: "grousıriz",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "market alışverişi, bakkaliye" },
+      ],
+      examples: [
+        {
+          en: "I need to buy some groceries.",
+          tr: "Biraz market alışverişi yapmam lazım.",
+        },
+        {
+          en: "She carried the groceries home.",
+          tr: "**Alışverişi** eve taşıdı.",
+        },
+        {
+          en: "We spend a lot on groceries.",
+          tr: "Market alışverişine çok harcıyoruz.",
+        },
+        {
+          en: "Put the groceries in the kitchen.",
+          tr: "**Alışverişi** mutfağa koy.",
+        },
+        {
+          en: "They deliver groceries.",
+          tr: "**Market** ürünlerini eve getiriyorlar.",
+        },
+        {
+          en: "Nisa carried the groceries upstairs.",
+          tr: "Nisa market alışverişini yukarı taşıdı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-282",
+      en: "pantyhose",
+      tr: "külotlu çorap",
+      nounType: "Plural Noun",
+      pronunciation: "pentihouz",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "külotlu çorap" },
+      ],
+      examples: [
+        {
+          en: "Nisa wore black pantyhose.",
+          tr: "Nisa siyah külotlu çorap giydi.",
+        },
+        {
+          en: "My pantyhose are torn.",
+          tr: "Külotlu çorabım yırtık.",
+        },
+        {
+          en: "I bought new pantyhose.",
+          tr: "Yeni külotlu çorap aldım.",
+        },
+        {
+          en: "Pantyhose keep your legs warm.",
+          tr: "Külotlu çorap bacakları sıcak tutar.",
+        },
+        {
+          en: "These pantyhose are too small.",
+          tr: "Bu külotlu çorap çok küçük.",
+        },
+        {
+          en: "Nisa wears warm pantyhose in winter.",
+          tr: "Nisa kışın kalın külotlu çorap giyer.",
+        },
+      ],
+    },
+    {
+      id: "12-3-283",
+      en: "refreshments",
+      tr: "ikram, hafif yiyecek ve içecek",
+      nounType: "Plural Noun",
+      pronunciation: "rifreşmınts",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ikram, hafif yiyecek ve içecek" },
+      ],
+      examples: [
+        {
+          en: "Refreshments will be served.",
+          tr: "İkramlar sunulacak.",
+        },
+        {
+          en: "There are refreshments at the back.",
+          tr: "Arkada ikramlar var.",
+        },
+        {
+          en: "We stopped for refreshments.",
+          tr: "Bir şeyler **yiyip içmek** için durduk.",
+        },
+        {
+          en: "Light refreshments are free.",
+          tr: "Hafif ikramlar ücretsiz.",
+        },
+        {
+          en: "The refreshments were delicious.",
+          tr: "İkramlar lezzetliydi.",
+        },
+        {
+          en: "Refreshments will be served after Nisa's talk.",
+          tr: "Nisa'nın konuşmasından sonra ikram verilecek.",
+        },
+      ],
+    },
+    {
+      id: "12-3-284",
+      en: "underpants",
+      tr: "külot, don",
+      nounType: "Plural Noun",
+      pronunciation: "andırpents",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "külot, don" },
+      ],
+      examples: [
+        {
+          en: "Ömer bought new underpants.",
+          tr: "Ömer yeni külot aldı.",
+        },
+        {
+          en: "Your underpants are in the drawer.",
+          tr: "Külotların çekmecede.",
+        },
+        {
+          en: "Pack some clean underpants.",
+          tr: "Birkaç temiz külot koy.",
+        },
+        {
+          en: "These underpants are too small.",
+          tr: "Bu külotlar çok küçük.",
+        },
+        {
+          en: "Put on clean underpants.",
+          tr: "Temiz külot giy.",
+        },
+        {
+          en: "Ömer bought socks and underpants.",
+          tr: "Ömer çorap ve külot aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-285",
+      en: "aborigine",
+      tr: "yerli, bir yerin ilk halkından kişi, Aborijin (Avustralya yerlisi)",
+      nounType: "Countable Noun",
+      pronunciation: "ebıriciini",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yerli, bir yerin ilk halkından kişi" },
+        { partOfSpeech: "isim", tr: "Aborijin (Avustralya yerlisi)" },
+      ],
+      examples: [
+        {
+          en: "The aborigines lived here thousands of years ago.",
+          tr: "Yerliler binlerce yıl önce burada yaşadı.",
+        },
+        {
+          en: "She wrote a book about Australian aborigines.",
+          tr: "Avustralya yerlileri hakkında bir kitap yazdı.",
+        },
+        {
+          en: "The aborigines have their own languages.",
+          tr: "Yerlilerin kendi dilleri var.",
+        },
+        {
+          en: "Ömer learned stories from an aborigine.",
+          tr: "Ömer bir yerliden hikayeler öğrendi.",
+        },
+        {
+          en: "Aborigine art is famous around the world.",
+          tr: "Aborijin sanatı dünya çapında ünlüdür.",
+        },
+        {
+          en: "An aborigine told Nisa the story of the red rock.",
+          tr: "Bir Aborijin, Nisa'ya kızıl kayanın hikâyesini anlattı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-286",
+      en: "abundance",
+      tr: "bolluk, çokluk",
+      nounType: "Uncountable Noun",
+      pronunciation: "ıbandıns",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bolluk, çokluk" },
+      ],
+      examples: [
+        {
+          en: "There is an abundance of fruit this year.",
+          tr: "Bu yıl meyve bolluğu var.",
+        },
+        {
+          en: "The area has an abundance of wildlife.",
+          tr: "Bölgede **bol miktarda** yaban hayatı var.",
+        },
+        {
+          en: "Food was available in abundance.",
+          tr: "Yiyecek **bol miktarda** vardı.",
+        },
+        {
+          en: "They live in abundance.",
+          tr: "Bolluk içinde yaşıyorlar.",
+        },
+        {
+          en: "The garden has an abundance of flowers.",
+          tr: "Bahçede **çok sayıda** çiçek var.",
+        },
+        {
+          en: "There is an abundance of fruit in Ömer's garden.",
+          tr: "Ömer'in bahçesinde meyve bolluğu var.",
+        },
+      ],
+    },
+    {
+      id: "12-3-287",
+      en: "academy",
+      tr: "akademi, özel okul",
+      nounType: "Countable Noun",
+      pronunciation: "ıkedımi",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "akademi" },
+        { partOfSpeech: "isim", tr: "özel okul" },
+      ],
+      examples: [
+        {
+          en: "Ömer studies at a music academy.",
+          tr: "Ömer bir müzik akademisinde okuyor.",
+        },
+        {
+          en: "She joined a police academy.",
+          tr: "Polis akademisine katıldı.",
+        },
+        {
+          en: "The football academy trains young players.",
+          tr: "Futbol akademisi genç oyuncular yetiştiriyor.",
+        },
+        {
+          en: "The academy was founded in 1850.",
+          tr: "Akademi 1850'de kuruldu.",
+        },
+        {
+          en: "My sister goes to an art academy.",
+          tr: "Kız kardeşim bir sanat akademisine gidiyor.",
+        },
+        {
+          en: "Nisa studied at an art academy.",
+          tr: "Nisa bir sanat akademisinde okudu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-288",
+      en: "acknowledgment",
+      tr: "kabul, itiraf, teşekkür, alındı bildirimi",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "ıknalicmınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kabul, itiraf" },
+        { partOfSpeech: "isim", tr: "teşekkür, alındı bildirimi" },
+      ],
+      examples: [
+        {
+          en: "I got an acknowledgment of my letter.",
+          tr: "Mektubumun alındığına dair bir **bildirim** aldım.",
+        },
+        {
+          en: "His smile was an acknowledgment of his mistake.",
+          tr: "Gülümsemesi hatasını kabul ettiğini gösteriyordu.",
+        },
+        {
+          en: "The book has a page of acknowledgments.",
+          tr: "Kitapta bir teşekkür sayfası var.",
+        },
+        {
+          en: "Nisa nodded in acknowledgment.",
+          tr: "Nisa kabul ettiğini belirtmek için başını salladı.",
+        },
+        {
+          en: "We need an acknowledgment of the payment.",
+          tr: "Ödemenin alındığına dair bir **onaya** ihtiyacımız var.",
+        },
+        {
+          en: "Ömer got an acknowledgment of his application.",
+          tr: "Ömer başvurusunun alındı bildirimini aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-289",
+      en: "actress",
+      tr: "kadın oyuncu, aktris",
+      nounType: "Countable Noun",
+      pronunciation: "ektrıs",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kadın oyuncu, aktris" },
+      ],
+      examples: [
+        {
+          en: "She is a famous actress.",
+          tr: "O ünlü bir aktris.",
+        },
+        {
+          en: "The actress won an award.",
+          tr: "Aktris bir ödül kazandı.",
+        },
+        {
+          en: "My cousin wants to be an actress.",
+          tr: "Kuzenim **oyuncu** olmak istiyor.",
+        },
+        {
+          en: "The actress played the main role.",
+          tr: "Kadın oyuncu başrolü oynadı.",
+        },
+        {
+          en: "I met an actress at the airport.",
+          tr: "Havalimanında bir aktrisle tanıştım.",
+        },
+        {
+          en: "Nisa became an actress after university.",
+          tr: "Nisa üniversiteden sonra kadın oyuncu oldu.",
+        },
+      ],
+    },
+    {
+      id: "12-3-290",
+      en: "addressee",
+      tr: "alıcı (mektup vb.)",
+      nounType: "Countable Noun",
+      pronunciation: "edresii",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "alıcı (mektup vb.)" },
+      ],
+      examples: [
+        {
+          en: "Write the addressee's name on the envelope.",
+          tr: "Zarfın üzerine alıcının adını yaz.",
+        },
+        {
+          en: "The addressee was not at home.",
+          tr: "Alıcı evde değildi.",
+        },
+        {
+          en: "The letter was returned to the sender, not the addressee.",
+          tr: "Mektup alıcıya değil gönderene iade edildi.",
+        },
+        {
+          en: "Check the addressee's address carefully.",
+          tr: "Alıcının adresini dikkatlice kontrol et.",
+        },
+        {
+          en: "Only the addressee can open this letter.",
+          tr: "Bu mektubu sadece alıcı açabilir.",
+        },
+        {
+          en: "The addressee has moved to another city.",
+          tr: "Mektubun alıcısı başka bir şehre taşınmış.",
+        },
+      ],
+    },
+    {
+      id: "12-3-291",
+      en: "advert",
+      tr: "reklam, ilan",
+      nounType: "Countable Noun",
+      pronunciation: "edvört",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "reklam, ilan" },
+      ],
+      examples: [
+        {
+          en: "I saw an advert for a new car.",
+          tr: "Yeni bir araba reklamı gördüm.",
+        },
+        {
+          en: "Nisa put an advert in the paper.",
+          tr: "Nisa gazeteye ilan verdi.",
+        },
+        {
+          en: "There are too many adverts on TV.",
+          tr: "Televizyonda çok fazla reklam var.",
+        },
+        {
+          en: "The advert was very funny.",
+          tr: "Reklam çok komikti.",
+        },
+        {
+          en: "I found the job in an advert.",
+          tr: "İşi bir ilanda buldum.",
+        },
+        {
+          en: "Nisa put an advert in the local paper.",
+          tr: "Nisa yerel gazeteye ilan verdi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-292",
+      en: "aerobics",
+      tr: "aerobik",
+      nounType: "Uncountable Noun",
+      pronunciation: "eırobiks",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "aerobik" },
+      ],
+      examples: [
+        {
+          en: "Nisa does aerobics three times a week.",
+          tr: "Nisa haftada üç kez aerobik yapıyor.",
+        },
+        {
+          en: "I go to an aerobics class.",
+          tr: "Aerobik dersine gidiyorum.",
+        },
+        {
+          en: "Aerobics is good for your heart.",
+          tr: "Aerobik kalbin için iyidir.",
+        },
+        {
+          en: "They do aerobics to music.",
+          tr: "Müzik eşliğinde aerobik yapıyorlar.",
+        },
+        {
+          en: "The aerobics teacher is very energetic.",
+          tr: "Aerobik öğretmeni çok enerjik.",
+        },
+        {
+          en: "Nisa does aerobics twice a week.",
+          tr: "Nisa haftada iki kez aerobik yapar.",
+        },
+      ],
+    },
+    {
+      id: "12-3-293",
+      en: "antonym",
+      tr: "zıt anlamlı kelime",
+      nounType: "Countable Noun",
+      pronunciation: "entınim",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "zıt anlamlı kelime" },
+      ],
+      examples: [
+        {
+          en: "\"Hot\" is the antonym of \"cold\".",
+          tr: "\"Hot\" kelimesi \"cold\" kelimesinin **zıt anlamlısıdır**.",
+        },
+        {
+          en: "Find the antonyms of these words.",
+          tr: "Bu kelimelerin **zıt anlamlılarını** bul.",
+        },
+        {
+          en: "What is the antonym of \"happy\"?",
+          tr: "\"Happy\" kelimesinin **zıt anlamlısı** ne?",
+        },
+        {
+          en: "Antonyms help you learn new words.",
+          tr: "Zıt anlamlı kelimeler yeni kelimeler öğrenmene yardım eder.",
+        },
+        {
+          en: "\"Big\" and \"small\" are antonyms.",
+          tr: "\"Big\" ve \"small\" **zıt anlamlıdır**.",
+        },
+        {
+          en: "\"Big\" is an antonym of \"small\".",
+          tr: "\"Büyük\", \"küçük\"ün **zıt anlamlısıdır**.",
+        },
+      ],
+    },
+    {
+      id: "12-3-294",
+      en: "ape",
+      tr: "kuyruksuz maymun, insansı maymun",
+      nounType: "Countable Noun",
+      pronunciation: "eyp",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kuyruksuz maymun, insansı maymun" },
+      ],
+      examples: [
+        {
+          en: "Gorillas are apes.",
+          tr: "Goriller insansı maymunlardır.",
+        },
+        {
+          en: "The ape climbed the tree.",
+          tr: "**Maymun** ağaca tırmandı.",
+        },
+        {
+          en: "Apes are very intelligent.",
+          tr: "İnsansı maymunlar çok zekidir.",
+        },
+        {
+          en: "We saw apes at the zoo.",
+          tr: "Hayvanat bahçesinde **maymunlar** gördük.",
+        },
+        {
+          en: "Apes don't have tails.",
+          tr: "İnsansı maymunların kuyruğu yoktur.",
+        },
+        {
+          en: "The ape used a stick to get food.",
+          tr: "**Maymun** yiyecek almak için bir sopa kullandı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-295",
+      en: "arithmetic",
+      tr: "aritmetik, hesap",
+      nounType: "Uncountable Noun",
+      pronunciation: "ıritmıtik",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "aritmetik, hesap" },
+      ],
+      examples: [
+        {
+          en: "My son is good at arithmetic.",
+          tr: "Oğlum hesapta iyidir.",
+        },
+        {
+          en: "We did some simple arithmetic.",
+          tr: "Basit bir hesap yaptık.",
+        },
+        {
+          en: "Arithmetic is part of maths.",
+          tr: "Aritmetik matematiğin bir parçasıdır.",
+        },
+        {
+          en: "Check your arithmetic.",
+          tr: "Hesabını kontrol et.",
+        },
+        {
+          en: "Children learn arithmetic at primary school.",
+          tr: "Çocuklar ilkokulda aritmetik öğrenir.",
+        },
+        {
+          en: "Ömer was good at arithmetic as a child.",
+          tr: "Ömer çocukken aritmetikte iyiydi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-296",
+      en: "astronomer",
+      tr: "gökbilimci, astronom",
+      nounType: "Countable Noun",
+      pronunciation: "ıstranımır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gökbilimci, astronom" },
+      ],
+      examples: [
+        {
+          en: "The astronomer studies the stars.",
+          tr: "Gökbilimci yıldızları inceler.",
+        },
+        {
+          en: "An astronomer found a new planet.",
+          tr: "Bir astronom yeni bir gezegen buldu.",
+        },
+        {
+          en: "Nisa wants to be an astronomer.",
+          tr: "Nisa astronom olmak istiyor.",
+        },
+        {
+          en: "Astronomers use big telescopes.",
+          tr: "Gökbilimciler büyük teleskoplar kullanır.",
+        },
+        {
+          en: "The astronomer gave a talk about the moon.",
+          tr: "Astronom ay hakkında bir konuşma yaptı.",
+        },
+        {
+          en: "The astronomer discovered a new star.",
+          tr: "Gökbilimci yeni bir yıldız keşfetti.",
+        },
+      ],
+    },
+    {
+      id: "12-3-297",
+      en: "barman",
+      tr: "barmen",
+      nounType: "Countable Noun",
+      pronunciation: "baarmın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "barmen" },
+      ],
+      examples: [
+        {
+          en: "The barman made us two drinks.",
+          tr: "Barmen bize iki içecek hazırladı.",
+        },
+        {
+          en: "He works as a barman at night.",
+          tr: "Geceleri barmen olarak çalışıyor.",
+        },
+        {
+          en: "Ask the barman for the menu.",
+          tr: "Barmenden menüyü iste.",
+        },
+        {
+          en: "The barman was very friendly.",
+          tr: "Barmen çok güler yüzlüydü.",
+        },
+        {
+          en: "The barman cleaned the glasses.",
+          tr: "Barmen bardakları temizledi.",
+        },
+        {
+          en: "The barman gave Ömer a glass of water.",
+          tr: "Barmen Ömer'e bir bardak su verdi.",
+        },
+      ],
+    },
+    {
+      id: "12-3-298",
+      en: "barrel",
+      tr: "fıçı, varil, namlu",
+      nounType: "Countable Noun",
+      pronunciation: "berıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "fıçı, varil" },
+        { partOfSpeech: "isim", tr: "namlu" },
+      ],
+      examples: [
+        {
+          en: "The wine is kept in barrels.",
+          tr: "Şarap fıçılarda saklanır.",
+        },
+        {
+          en: "Oil costs eighty dollars a barrel.",
+          tr: "Petrolün varili seksen dolar.",
+        },
+        {
+          en: "They rolled the barrel into the shop.",
+          tr: "Fıçıyı dükkana yuvarladılar.",
+        },
+        {
+          en: "The barrel of the gun was long.",
+          tr: "Silahın namlusu uzundu.",
+        },
+        {
+          en: "There is rainwater in the barrel.",
+          tr: "Varilde yağmur suyu var.",
+        },
+        {
+          en: "Ömer collects rainwater in a barrel.",
+          tr: "Ömer yağmur suyunu bir fıçıda biriktirir.",
+        },
+      ],
+    },
+    {
+      id: "12-3-299",
+      en: "basin",
+      tr: "leğen, lavabo, havza",
+      nounType: "Countable Noun",
+      pronunciation: "beysın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "leğen, lavabo" },
+        { partOfSpeech: "isim", tr: "havza" },
+      ],
+      examples: [
+        {
+          en: "Wash your hands in the basin.",
+          tr: "Ellerini lavaboda yıka.",
+        },
+        {
+          en: "Nisa filled the basin with water.",
+          tr: "Nisa leğeni suyla doldurdu.",
+        },
+        {
+          en: "The river basin is very green.",
+          tr: "Nehir havzası çok yeşil.",
+        },
+        {
+          en: "There is a basin in the bathroom.",
+          tr: "Banyoda bir lavabo var.",
+        },
+        {
+          en: "Put the dirty plates in the basin.",
+          tr: "Kirli tabakları leğene koy.",
+        },
+        {
+          en: "Nisa washed her hands in the basin.",
+          tr: "Nisa ellerini lavaboda yıkadı.",
+        },
+      ],
+    },
+    {
+      id: "12-3-300",
+      en: "beast",
+      tr: "hayvan, canavar, vahşi kimse",
+      nounType: "Countable Noun",
+      pronunciation: "biist",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hayvan, canavar" },
+        { partOfSpeech: "isim", tr: "vahşi kimse" },
+      ],
+      examples: [
+        {
+          en: "The beast lived in the forest.",
+          tr: "Canavar ormanda yaşıyordu.",
+        },
+        {
+          en: "Lions are wild beasts.",
+          tr: "Aslanlar vahşi hayvanlardır.",
+        },
+        {
+          en: "\"Beauty and the Beast\" is a famous story.",
+          tr: "\"Güzel ve **Çirkin**\" ünlü bir hikayedir.",
+        },
+        {
+          en: "Ömer is a beast when he is angry.",
+          tr: "Ömer kızınca canavar gibi oluyor.",
+        },
+        {
+          en: "The farmer looked after his beasts.",
+          tr: "Çiftçi hayvanlarına baktı.",
+        },
+        {
+          en: "The story is about a beast that lives in a castle.",
+          tr: "Hikâye bir kalede yaşayan bir canavar hakkında.",
+        },
+      ],
+    },
+    {
+      id: "12-4-1",
+      en: "beaver",
+      tr: "kunduz",
+      nounType: "Countable Noun",
+      pronunciation: "biivır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kunduz" },
+      ],
+      examples: [
+        {
+          en: "The beaver built a dam.",
+          tr: "Kunduz bir set yaptı.",
+        },
+        {
+          en: "Beavers have big teeth.",
+          tr: "Kunduzların büyük dişleri var.",
+        },
+        {
+          en: "We saw a beaver in the river.",
+          tr: "Nehirde bir kunduz gördük.",
+        },
+        {
+          en: "Beavers live near water.",
+          tr: "Kunduzlar suya yakın yaşar.",
+        },
+        {
+          en: "The beaver is cutting a tree.",
+          tr: "Kunduz bir ağacı kemiriyor.",
+        },
+        {
+          en: "Ömer watched a beaver build a dam.",
+          tr: "Ömer bir kunduzun baraj yapışını izledi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-2",
+      en: "bedside",
+      tr: "yatak başı, başucu",
+      nounType: "Countable Noun",
+      pronunciation: "bedsayd",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yatak başı, başucu" },
+      ],
+      examples: [
+        {
+          en: "There is a lamp on the bedside table.",
+          tr: "Başucu masasında bir lamba var.",
+        },
+        {
+          en: "She sat at his bedside all night.",
+          tr: "Bütün gece başucunda oturdu.",
+        },
+        {
+          en: "I keep a book by my bedside.",
+          tr: "Başucumda bir kitap tutarım.",
+        },
+        {
+          en: "The doctor came to the patient's bedside.",
+          tr: "Doktor hastanın başucuna geldi.",
+        },
+        {
+          en: "My phone is on the bedside table.",
+          tr: "Telefonum **komodinin** üstünde.",
+        },
+        {
+          en: "Nisa keeps a lamp at her bedside.",
+          tr: "Nisa yatak başında bir lamba bulundurur.",
+        },
+      ],
+    },
+    {
+      id: "12-4-3",
+      en: "behalf",
+      tr: "(on behalf of) adına, namına",
+      nounType: "Uncountable Noun",
+      pronunciation: "bihaaf",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "(on behalf of) adına, namına" },
+      ],
+      examples: [
+        {
+          en: "I am writing on behalf of my company.",
+          tr: "Şirketim adına yazıyorum.",
+        },
+        {
+          en: "She accepted the award on his behalf.",
+          tr: "Ödülü onun adına aldı.",
+        },
+        {
+          en: "Thank you on behalf of all of us.",
+          tr: "Hepimiz adına teşekkür ederim.",
+        },
+        {
+          en: "Ömer spoke on behalf of the students.",
+          tr: "Ömer öğrenciler adına konuştu.",
+        },
+        {
+          en: "Don't worry on my behalf.",
+          tr: "**Benim için** endişelenme.",
+        },
+        {
+          en: "Nisa thanked everyone on behalf of the team.",
+          tr: "Nisa takım adına herkese teşekkür etti.",
+        },
+      ],
+    },
+    {
+      id: "12-4-4",
+      en: "bin",
+      tr: "çöp kutusu, kutu, sandık",
+      nounType: "Countable Noun",
+      pronunciation: "bin",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çöp kutusu" },
+        { partOfSpeech: "isim", tr: "kutu, sandık" },
+      ],
+      examples: [
+        {
+          en: "Put the rubbish in the bin.",
+          tr: "Çöpü çöp kutusuna at.",
+        },
+        {
+          en: "The bin is full.",
+          tr: "Çöp kutusu dolu.",
+        },
+        {
+          en: "Who emptied the bin?",
+          tr: "Çöp kutusunu kim boşalttı?",
+        },
+        {
+          en: "Keep the bread in the bread bin.",
+          tr: "Ekmeği ekmek kutusunda sakla.",
+        },
+        {
+          en: "There is a recycling bin outside.",
+          tr: "Dışarıda bir geri dönüşüm kutusu var.",
+        },
+        {
+          en: "Throw the paper in the bin, Ömer.",
+          tr: "Kâğıdı çöp kutusuna at, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-4-5",
+      en: "biochemistry",
+      tr: "biyokimya",
+      nounType: "Uncountable Noun",
+      pronunciation: "bayookemistri",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "biyokimya" },
+      ],
+      examples: [
+        {
+          en: "Nisa is studying biochemistry.",
+          tr: "Nisa biyokimya okuyor.",
+        },
+        {
+          en: "Biochemistry is a difficult subject.",
+          tr: "Biyokimya zor bir ders.",
+        },
+        {
+          en: "Ömer has a degree in biochemistry.",
+          tr: "Ömer'in biyokimya diploması var.",
+        },
+        {
+          en: "The biochemistry lab is on the third floor.",
+          tr: "Biyokimya laboratuvarı üçüncü katta.",
+        },
+        {
+          en: "Biochemistry studies life at the chemical level.",
+          tr: "Biyokimya yaşamı kimyasal düzeyde inceler.",
+        },
+        {
+          en: "Nisa got a degree in biochemistry.",
+          tr: "Nisa biyokimya diploması aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-6",
+      en: "bishop",
+      tr: "piskopos, (satranç) fil",
+      nounType: "Countable Noun",
+      pronunciation: "bişıp",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "piskopos" },
+        { partOfSpeech: "isim", tr: "(satranç) fil" },
+      ],
+      examples: [
+        {
+          en: "The bishop visited the church.",
+          tr: "Piskopos kiliseyi ziyaret etti.",
+        },
+        {
+          en: "The bishop gave a speech.",
+          tr: "Piskopos bir konuşma yaptı.",
+        },
+        {
+          en: "In chess, the bishop moves diagonally.",
+          tr: "Satrançta fil çapraz hareket eder.",
+        },
+        {
+          en: "I lost my bishop in the game.",
+          tr: "Oyunda filimi kaybettim.",
+        },
+        {
+          en: "The bishop wore a long robe.",
+          tr: "Piskopos uzun bir cüppe giydi.",
+        },
+        {
+          en: "Ömer lost his bishop early in the chess game.",
+          tr: "Ömer satranç oyununun başında filini kaybetti.",
+        },
+      ],
+    },
+    {
+      id: "12-4-7",
+      en: "blessing",
+      tr: "nimet, lütuf, dua, onay",
+      nounType: "Countable Noun",
+      pronunciation: "blesing",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "nimet, lütuf" },
+        { partOfSpeech: "isim", tr: "dua, onay" },
+      ],
+      examples: [
+        {
+          en: "Good health is a blessing.",
+          tr: "Sağlık bir nimettir.",
+        },
+        {
+          en: "The rain was a blessing for farmers.",
+          tr: "Yağmur çiftçiler için bir lütuftu.",
+        },
+        {
+          en: "They got married with their parents' blessing.",
+          tr: "Ebeveynlerinin onayıyla evlendiler.",
+        },
+        {
+          en: "The priest gave a blessing.",
+          tr: "Rahip dua etti.",
+        },
+        {
+          en: "It was a blessing in disguise.",
+          tr: "Bu, kılık değiştirmiş bir lütuftu.",
+        },
+        {
+          en: "Good neighbours are a real blessing.",
+          tr: "İyi komşular gerçek bir nimettir.",
+        },
+      ],
+    },
+    {
+      id: "12-4-8",
+      en: "booking",
+      tr: "rezervasyon, yer ayırtma",
+      nounType: "Countable Noun",
+      pronunciation: "buking",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "rezervasyon, yer ayırtma" },
+      ],
+      examples: [
+        {
+          en: "I made a booking for two people.",
+          tr: "İki kişilik rezervasyon yaptım.",
+        },
+        {
+          en: "Can I change my booking?",
+          tr: "Rezervasyonumu değiştirebilir miyim?",
+        },
+        {
+          en: "Online booking is very easy.",
+          tr: "İnternetten rezervasyon çok kolay.",
+        },
+        {
+          en: "We need to cancel our booking.",
+          tr: "Rezervasyonumuzu iptal etmemiz gerekiyor.",
+        },
+        {
+          en: "The hotel lost our booking.",
+          tr: "Otel rezervasyonumuzu kaybetti.",
+        },
+        {
+          en: "Ömer made a booking for Friday night.",
+          tr: "Ömer cuma gecesi için rezervasyon yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-9",
+      en: "boom",
+      tr: "patlama sesi, gümbürtü, hızlı büyüme, patlama",
+      nounType: "Countable Noun",
+      pronunciation: "buum",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "patlama sesi, gümbürtü" },
+        { partOfSpeech: "isim", tr: "hızlı büyüme, patlama" },
+      ],
+      examples: [
+        {
+          en: "We heard a loud boom.",
+          tr: "Yüksek bir gümbürtü duyduk.",
+        },
+        {
+          en: "There was a building boom in the city.",
+          tr: "Şehirde bir inşaat patlaması yaşandı.",
+        },
+        {
+          en: "The tourist boom brought money.",
+          tr: "Turizm patlaması para getirdi.",
+        },
+        {
+          en: "The boom of the guns scared us.",
+          tr: "Topların gümbürtüsü bizi korkuttu.",
+        },
+        {
+          en: "The baby boom happened after the war.",
+          tr: "Bebek patlaması savaştan sonra yaşandı.",
+        },
+        {
+          en: "Nisa heard a loud boom in the distance.",
+          tr: "Nisa uzaktan yüksek bir gümbürtü duydu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-10",
+      en: "boredom",
+      tr: "can sıkıntısı",
+      nounType: "Uncountable Noun",
+      pronunciation: "boordım",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "can sıkıntısı" },
+      ],
+      examples: [
+        {
+          en: "I ate out of boredom.",
+          tr: "Can sıkıntısından yedim.",
+        },
+        {
+          en: "The children complained of boredom.",
+          tr: "Çocuklar can sıkıntısından şikayet etti.",
+        },
+        {
+          en: "Reading helps fight boredom.",
+          tr: "Okumak can sıkıntısıyla mücadeleye yardımcı olur.",
+        },
+        {
+          en: "His face showed his boredom.",
+          tr: "Yüzü **sıkıldığını** gösteriyordu.",
+        },
+        {
+          en: "Boredom can make people tired.",
+          tr: "Can sıkıntısı insanları yorabilir.",
+        },
+        {
+          en: "Ömer started drawing out of boredom.",
+          tr: "Ömer can sıkıntısından resim çizmeye başladı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-11",
+      en: "brainstorming",
+      tr: "beyin fırtınası (yapma)",
+      nounType: "Uncountable Noun",
+      pronunciation: "breynstooming",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "beyin fırtınası (yapma)" },
+      ],
+      examples: [
+        {
+          en: "We did some brainstorming before writing.",
+          tr: "Yazmadan önce biraz beyin fırtınası yaptık.",
+        },
+        {
+          en: "Brainstorming helps us find ideas.",
+          tr: "Beyin fırtınası fikir bulmamıza yardım eder.",
+        },
+        {
+          en: "The team had a brainstorming session.",
+          tr: "Takım bir beyin fırtınası oturumu yaptı.",
+        },
+        {
+          en: "Let's start with brainstorming.",
+          tr: "Beyin fırtınasıyla başlayalım.",
+        },
+        {
+          en: "Brainstorming works best in groups.",
+          tr: "Beyin fırtınası en iyi gruplarda işe yarar.",
+        },
+        {
+          en: "Nisa's team had an hour of brainstorming.",
+          tr: "Nisa'nın ekibi bir saat beyin fırtınası yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-12",
+      en: "breeding",
+      tr: "yetiştirme, üretme, üreme",
+      nounType: "Uncountable Noun",
+      pronunciation: "briiding",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yetiştirme, üretme" },
+        { partOfSpeech: "isim", tr: "üreme" },
+      ],
+      examples: [
+        {
+          en: "Dog breeding is his hobby.",
+          tr: "Köpek yetiştirmek onun hobisi.",
+        },
+        {
+          en: "Spring is the breeding season for birds.",
+          tr: "İlkbahar kuşlar için üreme mevsimidir.",
+        },
+        {
+          en: "They work in horse breeding.",
+          tr: "At yetiştiriciliğinde çalışıyorlar.",
+        },
+        {
+          en: "The farm is famous for cattle breeding.",
+          tr: "Çiftlik sığır yetiştiriciliğiyle ünlü.",
+        },
+        {
+          en: "This lake is a breeding area for fish.",
+          tr: "Bu göl balıklar için bir üreme alanı.",
+        },
+        {
+          en: "Spring is the breeding season for many birds.",
+          tr: "İlkbahar birçok kuşun üreme mevsimidir.",
+        },
+      ],
+    },
+    {
+      id: "12-4-13",
+      en: "brotherhood",
+      tr: "kardeşlik, birlik, cemiyet",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "bradhırhud",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kardeşlik" },
+        { partOfSpeech: "isim", tr: "birlik, cemiyet" },
+      ],
+      examples: [
+        {
+          en: "They believe in peace and brotherhood.",
+          tr: "Barışa ve kardeşliğe inanıyorlar.",
+        },
+        {
+          en: "He joined a secret brotherhood.",
+          tr: "Gizli bir cemiyete katıldı.",
+        },
+        {
+          en: "There is a strong brotherhood between the players.",
+          tr: "Oyuncular arasında güçlü bir kardeşlik var.",
+        },
+        {
+          en: "The song is about human brotherhood.",
+          tr: "Şarkı insanlık kardeşliği hakkında.",
+        },
+        {
+          en: "The brotherhood meets every month.",
+          tr: "Cemiyet her ay toplanır.",
+        },
+        {
+          en: "There was a strong feeling of brotherhood in Ömer's team.",
+          tr: "Ömer'in takımında güçlü bir kardeşlik duygusu vardı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-14",
+      en: "buddy",
+      tr: "arkadaş, dost, kanka (gündelik)",
+      nounType: "Countable Noun",
+      pronunciation: "badi",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "arkadaş, dost, kanka (gündelik)" },
+      ],
+      examples: [
+        {
+          en: "Ömer's my best buddy.",
+          tr: "Ömer benim en iyi kankam.",
+        },
+        {
+          en: "Hey buddy, how are you?",
+          tr: "Selam dostum, nasılsın?",
+        },
+        {
+          en: "We were school buddies.",
+          tr: "Okul arkadaşıydık.",
+        },
+        {
+          en: "She went camping with her buddies.",
+          tr: "Arkadaşlarıyla kampa gitti.",
+        },
+        {
+          en: "Every new student gets a buddy.",
+          tr: "Her yeni öğrenciye bir arkadaş atanır.",
+        },
+        {
+          en: "Ömer went fishing with his old buddy.",
+          tr: "Ömer eski kankasıyla balığa gitti.",
+        },
+      ],
+    },
+    {
+      id: "12-4-15",
+      en: "bulletin",
+      tr: "bülten, haber bülteni, duyuru",
+      nounType: "Countable Noun",
+      pronunciation: "bulıtin",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bülten, haber bülteni" },
+        { partOfSpeech: "isim", tr: "duyuru" },
+      ],
+      examples: [
+        {
+          en: "We watched the news bulletin at six.",
+          tr: "Altıda haber bültenini izledik.",
+        },
+        {
+          en: "The school sends a weekly bulletin.",
+          tr: "Okul haftalık bir bülten gönderiyor.",
+        },
+        {
+          en: "Read the bulletin board for news.",
+          tr: "Haberler için **ilan panosunu** oku.",
+        },
+        {
+          en: "There was a special bulletin about the storm.",
+          tr: "Fırtına hakkında özel bir bülten vardı.",
+        },
+        {
+          en: "The club prints a monthly bulletin.",
+          tr: "Kulüp aylık bir bülten basıyor.",
+        },
+        {
+          en: "Nisa reads the school bulletin every Friday.",
+          tr: "Nisa her cuma okul bültenini okur.",
+        },
+      ],
+    },
+    {
+      id: "12-4-16",
+      en: "bureau",
+      tr: "büro, daire, (BrE) yazı masası",
+      nounType: "Countable Noun",
+      pronunciation: "byuuroo",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "büro, daire" },
+        { partOfSpeech: "isim", tr: "(BrE) yazı masası" },
+      ],
+      examples: [
+        {
+          en: "Nisa works at a travel bureau.",
+          tr: "Nisa bir seyahat bürosunda çalışıyor.",
+        },
+        {
+          en: "Ask at the information bureau.",
+          tr: "Danışma bürosuna sor.",
+        },
+        {
+          en: "The weather bureau gave a warning.",
+          tr: "Meteoroloji dairesi uyarı yaptı.",
+        },
+        {
+          en: "He keeps his papers in the bureau.",
+          tr: "Evraklarını yazı masasında tutuyor.",
+        },
+        {
+          en: "The bureau opens at nine.",
+          tr: "Büro dokuzda açılıyor.",
+        },
+        {
+          en: "Ömer works at the information bureau.",
+          tr: "Ömer danışma bürosunda çalışıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-4-17",
+      en: "caller",
+      tr: "arayan kişi, ziyaretçi",
+      nounType: "Countable Noun",
+      pronunciation: "koolır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "arayan kişi" },
+        { partOfSpeech: "isim", tr: "ziyaretçi" },
+      ],
+      examples: [
+        {
+          en: "The caller didn't give his name.",
+          tr: "Arayan kişi adını vermedi.",
+        },
+        {
+          en: "We had many callers today.",
+          tr: "Bugün birçok ziyaretçimiz oldu.",
+        },
+        {
+          en: "The radio show takes calls from callers.",
+          tr: "Radyo programı **dinleyicilerden** telefon alıyor.",
+        },
+        {
+          en: "Who was the caller?",
+          tr: "**Arayan** kimdi?",
+        },
+        {
+          en: "The caller hung up.",
+          tr: "**Arayan** telefonu kapattı.",
+        },
+        {
+          en: "The caller didn't leave a name for Nisa.",
+          tr: "Arayan kişi Nisa'ya bir isim bırakmadı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-18",
+      en: "calmness",
+      tr: "sakinlik, dinginlik",
+      nounType: "Uncountable Noun",
+      pronunciation: "kaamnıs",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sakinlik, dinginlik" },
+      ],
+      examples: [
+        {
+          en: "I like the calmness of the countryside.",
+          tr: "Kırsalın sakinliğini severim.",
+        },
+        {
+          en: "Nisa spoke with great calmness.",
+          tr: "Nisa büyük bir sakinlikle konuştu.",
+        },
+        {
+          en: "His calmness helped everyone.",
+          tr: "Onun sakinliği herkese yardımcı oldu.",
+        },
+        {
+          en: "The calmness of the sea was beautiful.",
+          tr: "Denizin **durgunluğu** çok güzeldi.",
+        },
+        {
+          en: "Yoga brings calmness to the mind.",
+          tr: "Yoga zihne dinginlik getirir.",
+        },
+        {
+          en: "Nisa's calmness helped everyone during the storm.",
+          tr: "Nisa'nın sakinliği fırtınada herkese yardımcı oldu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-19",
+      en: "canteen",
+      tr: "kantin, yemekhane, matara",
+      nounType: "Countable Noun",
+      pronunciation: "kentiin",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kantin, yemekhane" },
+        { partOfSpeech: "isim", tr: "matara" },
+      ],
+      examples: [
+        {
+          en: "We eat lunch in the school canteen.",
+          tr: "Öğle yemeğini okul kantininde yeriz.",
+        },
+        {
+          en: "The canteen food is cheap.",
+          tr: "Yemekhane yemekleri ucuz.",
+        },
+        {
+          en: "The soldier filled his canteen with water.",
+          tr: "Asker matarasını suyla doldurdu.",
+        },
+        {
+          en: "The canteen opens at noon.",
+          tr: "Kantin öğlen açılır.",
+        },
+        {
+          en: "Let's meet in the canteen.",
+          tr: "Kantinde buluşalım.",
+        },
+        {
+          en: "Ömer has lunch in the canteen.",
+          tr: "Ömer öğle yemeğini kantinde yer.",
+        },
+      ],
+    },
+    {
+      id: "12-4-20",
+      en: "capsule",
+      tr: "kapsül, (uzay) kapsül",
+      nounType: "Countable Noun",
+      pronunciation: "kepsyuul",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kapsül" },
+        { partOfSpeech: "isim", tr: "(uzay) kapsül" },
+      ],
+      examples: [
+        {
+          en: "Take one capsule after each meal.",
+          tr: "Her yemekten sonra bir kapsül al.",
+        },
+        {
+          en: "The space capsule landed in the sea.",
+          tr: "Uzay kapsülü denize indi.",
+        },
+        {
+          en: "The vitamins come in capsules.",
+          tr: "Vitaminler kapsül halinde geliyor.",
+        },
+        {
+          en: "They buried a time capsule.",
+          tr: "Bir zaman kapsülü gömdüler.",
+        },
+        {
+          en: "Swallow the capsule with water.",
+          tr: "Kapsülü suyla yut.",
+        },
+        {
+          en: "Nisa takes a vitamin capsule every day.",
+          tr: "Nisa her gün bir vitamin kapsülü alır.",
+        },
+      ],
+    },
+    {
+      id: "12-4-21",
+      en: "carton",
+      tr: "karton kutu",
+      nounType: "Countable Noun",
+      pronunciation: "kaartın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "karton kutu" },
+      ],
+      examples: [
+        {
+          en: "I bought a carton of milk.",
+          tr: "Bir **kutu** süt aldım.",
+        },
+        {
+          en: "The eggs come in a carton.",
+          tr: "Yumurtalar karton kutuda geliyor.",
+        },
+        {
+          en: "Put the juice carton in the fridge.",
+          tr: "Meyve suyu **kutusunu** buzdolabına koy.",
+        },
+        {
+          en: "The carton is empty.",
+          tr: "**Kutu** boş.",
+        },
+        {
+          en: "He drank the whole carton of orange juice.",
+          tr: "Bütün **kutu** portakal suyunu içti.",
+        },
+        {
+          en: "Nisa bought a carton of milk.",
+          tr: "Nisa bir karton kutu süt aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-22",
+      en: "cashpoint",
+      tr: "bankamatik, ATM",
+      nounType: "Countable Noun",
+      pronunciation: "keşpoynt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bankamatik, ATM" },
+      ],
+      examples: [
+        {
+          en: "Is there a cashpoint near here?",
+          tr: "Buralarda bankamatik var mı?",
+        },
+        {
+          en: "I took some money from the cashpoint.",
+          tr: "Bankamatikten biraz para çektim.",
+        },
+        {
+          en: "The cashpoint isn't working.",
+          tr: "Bankamatik çalışmıyor.",
+        },
+        {
+          en: "There's a long queue at the cashpoint.",
+          tr: "Bankamatikte uzun bir kuyruk var.",
+        },
+        {
+          en: "The cashpoint took my card.",
+          tr: "Bankamatik kartımı yuttu.",
+        },
+        {
+          en: "Ömer took out some money at the cashpoint.",
+          tr: "Ömer bankamatikten biraz para çekti.",
+        },
+      ],
+    },
+    {
+      id: "12-4-23",
+      en: "chariot",
+      tr: "savaş arabası, at arabası (eski)",
+      nounType: "Countable Noun",
+      pronunciation: "çeriıt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "savaş arabası, at arabası (eski)" },
+      ],
+      examples: [
+        {
+          en: "The king rode in a gold chariot.",
+          tr: "Kral altın bir savaş arabasıyla gitti.",
+        },
+        {
+          en: "Horses pulled the chariot.",
+          tr: "Atlar **arabayı** çekti.",
+        },
+        {
+          en: "They had chariot races in Rome.",
+          tr: "Roma'da savaş arabası yarışları yapılırdı.",
+        },
+        {
+          en: "The museum has an old chariot.",
+          tr: "Müzede eski bir savaş arabası var.",
+        },
+        {
+          en: "The chariot had two wheels.",
+          tr: "**Arabanın** iki tekerleği vardı.",
+        },
+        {
+          en: "Two white horses pulled the chariot.",
+          tr: "Savaş arabasını iki beyaz at çekiyordu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-24",
+      en: "chat show",
+      tr: "sohbet programı, talk şov",
+      nounType: "Countable Noun",
+      pronunciation: "çet şoo",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sohbet programı, talk şov" },
+      ],
+      examples: [
+        {
+          en: "She was a guest on a chat show.",
+          tr: "Bir sohbet programına konuk oldu.",
+        },
+        {
+          en: "I don't like chat shows.",
+          tr: "Talk şovları sevmem.",
+        },
+        {
+          en: "He hosts a popular chat show.",
+          tr: "Popüler bir sohbet programı sunuyor.",
+        },
+        {
+          en: "The chat show is on every night.",
+          tr: "Sohbet programı her gece yayında.",
+        },
+        {
+          en: "The actor talked about his film on a chat show.",
+          tr: "Oyuncu bir talk şovda filminden bahsetti.",
+        },
+        {
+          en: "Nisa was a guest on a TV chat show.",
+          tr: "Nisa bir televizyon sohbet programına konuk oldu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-25",
+      en: "chuckle",
+      tr: "kıkırdama, kıs kıs gülme",
+      nounType: "Countable Noun",
+      pronunciation: "çakıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kıkırdama, kıs kıs gülme" },
+      ],
+      examples: [
+        {
+          en: "Ömer gave a little chuckle.",
+          tr: "Ömer hafifçe kıkırdadı.",
+        },
+        {
+          en: "We heard a chuckle from the back.",
+          tr: "Arkadan bir kıkırdama duyduk.",
+        },
+        {
+          en: "Her story got a chuckle from everyone.",
+          tr: "Hikayesi herkesi **güldürdü**.",
+        },
+        {
+          en: "He read the letter with a chuckle.",
+          tr: "Mektubu **kıs kıs gülerek** okudu.",
+        },
+        {
+          en: "There were chuckles in the audience.",
+          tr: "Seyirciler arasında kıkırdamalar vardı.",
+        },
+        {
+          en: "Ömer read the message with a chuckle.",
+          tr: "Ömer mesajı kıkırdamayla okudu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-26",
+      en: "citizenship",
+      tr: "vatandaşlık",
+      nounType: "Uncountable Noun",
+      pronunciation: "sitizınşip",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "vatandaşlık" },
+      ],
+      examples: [
+        {
+          en: "Nisa has British citizenship.",
+          tr: "Nisa'nın İngiliz vatandaşlığı var.",
+        },
+        {
+          en: "Ömer applied for citizenship.",
+          tr: "Ömer vatandaşlık için başvurdu.",
+        },
+        {
+          en: "They teach citizenship at school.",
+          tr: "Okulda vatandaşlık dersi veriyorlar.",
+        },
+        {
+          en: "Can you have two citizenships?",
+          tr: "İki vatandaşlığın olabilir mi?",
+        },
+        {
+          en: "Ömer got citizenship after ten years.",
+          tr: "Ömer on yıl sonra vatandaşlık aldı.",
+        },
+        {
+          en: "Nisa applied for Canadian citizenship.",
+          tr: "Nisa Kanada vatandaşlığına başvurdu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-27",
+      en: "climber",
+      tr: "dağcı, tırmanıcı, sarmaşık bitki",
+      nounType: "Countable Noun",
+      pronunciation: "klaymır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dağcı, tırmanıcı" },
+        { partOfSpeech: "isim", tr: "sarmaşık bitki" },
+      ],
+      examples: [
+        {
+          en: "The climbers reached the top.",
+          tr: "Dağcılar zirveye ulaştı.",
+        },
+        {
+          en: "She is a good rock climber.",
+          tr: "İyi bir kaya tırmanıcısı.",
+        },
+        {
+          en: "Ivy is a climber.",
+          tr: "Sarmaşık tırmanıcı bir bitkidir.",
+        },
+        {
+          en: "Two climbers were lost on the mountain.",
+          tr: "İki dağcı dağda kayboldu.",
+        },
+        {
+          en: "The climber used ropes.",
+          tr: "Tırmanıcı halat kullandı.",
+        },
+        {
+          en: "The climber reached the top at sunrise.",
+          tr: "Dağcı zirveye gün doğumunda ulaştı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-28",
+      en: "coffin",
+      tr: "tabut",
+      nounType: "Countable Noun",
+      pronunciation: "kofin",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tabut" },
+      ],
+      examples: [
+        {
+          en: "The coffin was carried into the church.",
+          tr: "Tabut kiliseye taşındı.",
+        },
+        {
+          en: "They put flowers on the coffin.",
+          tr: "Tabutun üstüne çiçek koydular.",
+        },
+        {
+          en: "The coffin was made of wood.",
+          tr: "Tabut ahşaptandı.",
+        },
+        {
+          en: "Six men carried the coffin.",
+          tr: "Altı adam tabutu taşıdı.",
+        },
+        {
+          en: "The museum has an Egyptian coffin.",
+          tr: "Müzede bir Mısır tabutu var.",
+        },
+        {
+          en: "Nisa put a white rose on her grandfather's coffin.",
+          tr: "Nisa dedesinin tabutunun üzerine beyaz bir gül koydu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-29",
+      en: "columnist",
+      tr: "köşe yazarı",
+      nounType: "Countable Noun",
+      pronunciation: "kolımnist",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "köşe yazarı" },
+      ],
+      examples: [
+        {
+          en: "She is a newspaper columnist.",
+          tr: "Bir gazete köşe yazarı.",
+        },
+        {
+          en: "The columnist writes about politics.",
+          tr: "Köşe yazarı siyaset hakkında yazıyor.",
+        },
+        {
+          en: "I always read this columnist.",
+          tr: "Bu köşe yazarını hep okurum.",
+        },
+        {
+          en: "He became a columnist at thirty.",
+          tr: "Otuz yaşında köşe yazarı oldu.",
+        },
+        {
+          en: "The columnist got many letters.",
+          tr: "Köşe yazarı birçok mektup aldı.",
+        },
+        {
+          en: "Nisa is a columnist for a daily newspaper.",
+          tr: "Nisa günlük bir gazetede köşe yazarı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-30",
+      en: "comet",
+      tr: "kuyruklu yıldız",
+      nounType: "Countable Noun",
+      pronunciation: "komit",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kuyruklu yıldız" },
+      ],
+      examples: [
+        {
+          en: "We saw a comet in the sky.",
+          tr: "Gökyüzünde bir kuyruklu yıldız gördük.",
+        },
+        {
+          en: "The comet has a long tail.",
+          tr: "Kuyruklu yıldızın uzun bir kuyruğu var.",
+        },
+        {
+          en: "Comets are made of ice and dust.",
+          tr: "Kuyruklu yıldızlar buz ve tozdan oluşur.",
+        },
+        {
+          en: "The comet comes every 76 years.",
+          tr: "Kuyruklu yıldız her 76 yılda bir gelir.",
+        },
+        {
+          en: "Scientists are studying the comet.",
+          tr: "Bilim insanları kuyruklu yıldızı inceliyor.",
+        },
+        {
+          en: "Ömer watched the comet through his telescope.",
+          tr: "Ömer kuyruklu yıldızı teleskobundan izledi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-31",
+      en: "compound",
+      tr: "bileşik, yerleşke, çevrili alan",
+      nounType: "Countable Noun",
+      pronunciation: "kompaund",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bileşik" },
+        { partOfSpeech: "isim", tr: "yerleşke, çevrili alan" },
+      ],
+      examples: [
+        {
+          en: "Water is a compound of hydrogen and oxygen.",
+          tr: "Su hidrojen ve oksijenin bir bileşiğidir.",
+        },
+        {
+          en: "\"Bookshop\" is a compound word.",
+          tr: "\"Bookshop\" bileşik bir kelimedir.",
+        },
+        {
+          en: "They live in a compound with high walls.",
+          tr: "Yüksek duvarlı bir yerleşkede yaşıyorlar.",
+        },
+        {
+          en: "Salt is a chemical compound.",
+          tr: "Tuz kimyasal bir bileşiktir.",
+        },
+        {
+          en: "The guards protect the compound.",
+          tr: "Muhafızlar yerleşkeyi koruyor.",
+        },
+        {
+          en: "Only workers can enter the factory compound.",
+          tr: "Fabrika yerleşkesine yalnızca işçiler girebilir.",
+        },
+      ],
+    },
+    {
+      id: "12-4-32",
+      en: "copyright",
+      tr: "telif hakkı",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "kopirayt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "telif hakkı" },
+      ],
+      examples: [
+        {
+          en: "The book is protected by copyright.",
+          tr: "Kitap telif hakkıyla korunuyor.",
+        },
+        {
+          en: "Who owns the copyright?",
+          tr: "Telif hakkı kimde?",
+        },
+        {
+          en: "You can't copy it because of copyright.",
+          tr: "Telif hakkı nedeniyle onu kopyalayamazsın.",
+        },
+        {
+          en: "The copyright ends after seventy years.",
+          tr: "Telif hakkı yetmiş yıl sonra sona erer.",
+        },
+        {
+          en: "She has the copyright to the song.",
+          tr: "Şarkının telif hakkı onda.",
+        },
+        {
+          en: "Nisa owns the copyright of her songs.",
+          tr: "Şarkılarının telif hakkı Nisa'ya ait.",
+        },
+      ],
+    },
+    {
+      id: "12-4-33",
+      en: "courgette",
+      tr: "kabak (sakızkabağı)",
+      nounType: "Countable Noun",
+      pronunciation: "kuurjet",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kabak (sakızkabağı)" },
+      ],
+      examples: [
+        {
+          en: "I added courgettes to the soup.",
+          tr: "Çorbaya kabak ekledim.",
+        },
+        {
+          en: "Courgettes are green.",
+          tr: "Kabaklar yeşildir.",
+        },
+        {
+          en: "We grow courgettes in the garden.",
+          tr: "Bahçede kabak yetiştiriyoruz.",
+        },
+        {
+          en: "She made stuffed courgettes.",
+          tr: "Kabak dolması yaptı.",
+        },
+        {
+          en: "Cut the courgette into slices.",
+          tr: "Kabağı dilimle.",
+        },
+        {
+          en: "Nisa put a courgette in the soup.",
+          tr: "Nisa çorbaya bir kabak koydu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-34",
+      en: "creator",
+      tr: "yaratıcı, yaratan, mucit",
+      nounType: "Countable Noun",
+      pronunciation: "kriyeytır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yaratıcı, yaratan" },
+        { partOfSpeech: "isim", tr: "mucit" },
+      ],
+      examples: [
+        {
+          en: "He is the creator of the famous cartoon.",
+          tr: "Ünlü çizgi filmin yaratıcısı o.",
+        },
+        {
+          en: "The creator of the game is very young.",
+          tr: "Oyunun yaratıcısı çok genç.",
+        },
+        {
+          en: "Many people believe in a creator.",
+          tr: "Birçok insan bir yaratıcıya inanır.",
+        },
+        {
+          en: "Nisa met the creator of the show.",
+          tr: "Nisa programın yaratıcısıyla tanıştı.",
+        },
+        {
+          en: "The website's creator lives in Berlin.",
+          tr: "Web sitesinin yaratıcısı Berlin'de yaşıyor.",
+        },
+        {
+          en: "Ömer met the creator of the cartoon.",
+          tr: "Ömer çizgi filmin yaratıcısıyla tanıştı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-35",
+      en: "crow",
+      tr: "karga",
+      nounType: "Countable Noun",
+      pronunciation: "kroo",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "karga" },
+      ],
+      examples: [
+        {
+          en: "A crow is sitting on the roof.",
+          tr: "Çatıda bir karga oturuyor.",
+        },
+        {
+          en: "Crows are black birds.",
+          tr: "Kargalar siyah kuşlardır.",
+        },
+        {
+          en: "The crow took some bread.",
+          tr: "Karga biraz ekmek aldı.",
+        },
+        {
+          en: "Crows are very clever.",
+          tr: "Kargalar çok zekidir.",
+        },
+        {
+          en: "We heard crows in the morning.",
+          tr: "Sabah kargaları duyduk.",
+        },
+        {
+          en: "A black crow stole Ömer's sandwich.",
+          tr: "Siyah bir karga Ömer'in sandviçini çaldı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-36",
+      en: "daisy",
+      tr: "papatya",
+      nounType: "Countable Noun",
+      pronunciation: "deyzi",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "papatya" },
+      ],
+      examples: [
+        {
+          en: "Nisa picked some daisies.",
+          tr: "Nisa birkaç papatya topladı.",
+        },
+        {
+          en: "The field is full of daisies.",
+          tr: "Tarla papatyalarla dolu.",
+        },
+        {
+          en: "Daisies are white and yellow.",
+          tr: "Papatyalar beyaz ve sarıdır.",
+        },
+        {
+          en: "Nisa has a daisy in her hair.",
+          tr: "Nisa'nın saçında bir papatya var.",
+        },
+        {
+          en: "The children made daisy chains.",
+          tr: "Çocuklar papatyalardan zincir yaptı.",
+        },
+        {
+          en: "Nisa put a daisy in her hair.",
+          tr: "Nisa saçına bir papatya taktı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-37",
+      en: "dating",
+      tr: "flört etme, çıkma",
+      nounType: "Uncountable Noun",
+      pronunciation: "deyting",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "flört etme, çıkma" },
+      ],
+      examples: [
+        {
+          en: "Dating is hard for busy people.",
+          tr: "Meşgul insanlar için flört etmek zordur.",
+        },
+        {
+          en: "They met on a dating app.",
+          tr: "Bir flört uygulamasında tanıştılar.",
+        },
+        {
+          en: "She gave me dating advice.",
+          tr: "Bana flört tavsiyesi verdi.",
+        },
+        {
+          en: "He is not interested in dating.",
+          tr: "Biriyle çıkmakla ilgilenmiyor.",
+        },
+        {
+          en: "Online dating is very common now.",
+          tr: "İnternetten **tanışma** artık çok yaygın.",
+        },
+        {
+          en: "Ömer and Nisa have been dating for a year.",
+          tr: "Ömer ve Nisa bir yıldır **çıkıyor**.",
+        },
+      ],
+    },
+    {
+      id: "12-4-38",
+      en: "daze",
+      tr: "sersemlik, şaşkınlık",
+      nounType: "Uncountable Noun",
+      pronunciation: "deyz",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sersemlik, şaşkınlık" },
+      ],
+      examples: [
+        {
+          en: "Ömer walked around in a daze.",
+          tr: "Ömer **sersemlemiş** bir halde dolaştı.",
+        },
+        {
+          en: "After the accident, she was in a daze.",
+          tr: "Kazadan sonra **şaşkın** haldeydi.",
+        },
+        {
+          en: "I was in a daze after the news.",
+          tr: "Haberden sonra **şaşkına** döndüm.",
+        },
+        {
+          en: "The heat left me in a daze.",
+          tr: "Sıcak beni **sersemletti**.",
+        },
+        {
+          en: "They left the room in a daze.",
+          tr: "Odadan şaşkınlık içinde çıktılar.",
+        },
+        {
+          en: "Ömer walked around in a daze after the news.",
+          tr: "Ömer haberden sonra sersemlik içinde dolaştı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-39",
+      en: "debris",
+      tr: "enkaz, döküntü, moloz",
+      nounType: "Uncountable Noun",
+      pronunciation: "debrii",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "enkaz, döküntü, moloz" },
+      ],
+      examples: [
+        {
+          en: "The street was full of debris after the storm.",
+          tr: "Fırtınadan sonra sokak enkazla doluydu.",
+        },
+        {
+          en: "They cleared the debris from the road.",
+          tr: "Moloz yığınını yoldan temizlediler.",
+        },
+        {
+          en: "Space debris can hit satellites.",
+          tr: "Uzay **çöpleri** uydulara çarpabilir.",
+        },
+        {
+          en: "Workers removed the debris.",
+          tr: "İşçiler döküntüleri kaldırdı.",
+        },
+        {
+          en: "The debris of the plane was found in the sea.",
+          tr: "Uçağın enkazı denizde bulundu.",
+        },
+        {
+          en: "Workers cleared the debris from the road.",
+          tr: "İşçiler yoldaki molozu temizledi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-40",
+      en: "deed",
+      tr: "iş, eylem, tapu senedi",
+      nounType: "Countable Noun",
+      pronunciation: "diid",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "iş, eylem" },
+        { partOfSpeech: "isim", tr: "tapu senedi" },
+      ],
+      examples: [
+        {
+          en: "Ömer did a good deed today.",
+          tr: "Ömer bugün iyi bir iş yaptı.",
+        },
+        {
+          en: "They will remember his brave deeds.",
+          tr: "Cesur **davranışlarını** hatırlayacaklar.",
+        },
+        {
+          en: "His deeds were better than his words.",
+          tr: "**Yaptıkları** sözlerinden daha iyiydi.",
+        },
+        {
+          en: "She has the deed to the house.",
+          tr: "Evin **tapusu** onda.",
+        },
+        {
+          en: "Do one good deed every day.",
+          tr: "Her gün bir **iyilik** yap.",
+        },
+        {
+          en: "Nisa does a good deed every day.",
+          tr: "Nisa her gün iyi bir iş yapar.",
+        },
+      ],
+    },
+    {
+      id: "12-4-41",
+      en: "devotion",
+      tr: "bağlılık, sadakat, dindarlık",
+      nounType: "Uncountable Noun",
+      pronunciation: "divooşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bağlılık, sadakat" },
+        { partOfSpeech: "isim", tr: "dindarlık" },
+      ],
+      examples: [
+        {
+          en: "Her devotion to her family is great.",
+          tr: "Ailesine bağlılığı büyük.",
+        },
+        {
+          en: "Ömer showed great devotion to his work.",
+          tr: "Ömer işine büyük bir bağlılık gösterdi.",
+        },
+        {
+          en: "The dog's devotion to its owner is touching.",
+          tr: "Köpeğin sahibine sadakati dokunaklı.",
+        },
+        {
+          en: "They pray with devotion.",
+          tr: "Büyük bir dindarlıkla dua ediyorlar.",
+        },
+        {
+          en: "Teaching requires devotion.",
+          tr: "Öğretmenlik bağlılık gerektirir.",
+        },
+        {
+          en: "Ömer admired Nisa's devotion to her students.",
+          tr: "Ömer, Nisa'nın öğrencilerine bağlılığına hayrandı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-42",
+      en: "diameter",
+      tr: "çap",
+      nounType: "Countable Noun",
+      pronunciation: "dayemitır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çap" },
+      ],
+      examples: [
+        {
+          en: "The circle has a diameter of ten centimetres.",
+          tr: "Dairenin çapı on santimetre.",
+        },
+        {
+          en: "Measure the diameter of the pipe.",
+          tr: "Borunun çapını ölç.",
+        },
+        {
+          en: "The tree is two metres in diameter.",
+          tr: "Ağacın çapı iki metre.",
+        },
+        {
+          en: "What is the diameter of the earth?",
+          tr: "Dünyanın çapı ne kadar?",
+        },
+        {
+          en: "The pizza has a large diameter.",
+          tr: "Pizzanın çapı büyük.",
+        },
+        {
+          en: "The diameter of this plate is twenty centimeters.",
+          tr: "Bu tabağın çapı yirmi santimetre.",
+        },
+      ],
+    },
+    {
+      id: "12-4-43",
+      en: "diaper",
+      tr: "bebek bezi",
+      nounType: "Countable Noun",
+      pronunciation: "daypır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bebek bezi" },
+      ],
+      examples: [
+        {
+          en: "The baby needs a new diaper.",
+          tr: "Bebeğin yeni bir **beze** ihtiyacı var.",
+        },
+        {
+          en: "I changed the baby's diaper.",
+          tr: "Bebeğin bezini değiştirdim.",
+        },
+        {
+          en: "We bought a box of diapers.",
+          tr: "Bir kutu bebek bezi aldık.",
+        },
+        {
+          en: "Diapers are expensive.",
+          tr: "Bebek **bezleri** pahalı.",
+        },
+        {
+          en: "Where are the clean diapers?",
+          tr: "Temiz **bezler** nerede?",
+        },
+        {
+          en: "Ömer learned how to change a diaper.",
+          tr: "Ömer bebek bezi değiştirmeyi öğrendi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-44",
+      en: "diligence",
+      tr: "çalışkanlık, gayret, özen",
+      nounType: "Uncountable Noun",
+      pronunciation: "dilicıns",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çalışkanlık, gayret, özen" },
+      ],
+      examples: [
+        {
+          en: "She passed the exam through diligence.",
+          tr: "Sınavı çalışkanlığı sayesinde geçti.",
+        },
+        {
+          en: "His diligence impressed the teacher.",
+          tr: "Gayreti öğretmeni etkiledi.",
+        },
+        {
+          en: "The job requires diligence.",
+          tr: "Bu iş özen gerektirir.",
+        },
+        {
+          en: "They worked with great diligence.",
+          tr: "Büyük bir gayretle çalıştılar.",
+        },
+        {
+          en: "Diligence is the key to success.",
+          tr: "Çalışkanlık başarının anahtarıdır.",
+        },
+        {
+          en: "The teacher praised Nisa for her diligence.",
+          tr: "Öğretmen Nisa'yı çalışkanlığı için övdü.",
+        },
+      ],
+    },
+    {
+      id: "12-4-45",
+      en: "dioxide",
+      tr: "dioksit",
+      nounType: "Uncountable Noun",
+      pronunciation: "dayaksayd",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dioksit" },
+      ],
+      examples: [
+        {
+          en: "Cars produce carbon dioxide.",
+          tr: "Arabalar **karbondioksit** üretir.",
+        },
+        {
+          en: "Plants take in carbon dioxide.",
+          tr: "Bitkiler **karbondioksit** alır.",
+        },
+        {
+          en: "Carbon dioxide is a gas.",
+          tr: "**Karbondioksit** bir gazdır.",
+        },
+        {
+          en: "We breathe out carbon dioxide.",
+          tr: "**Karbondioksit** veririz.",
+        },
+        {
+          en: "Sulphur dioxide is bad for the air.",
+          tr: "Kükürt dioksit hava için zararlıdır.",
+        },
+        {
+          en: "Ömer's class learned how trees use carbon dioxide.",
+          tr: "Ömer'in sınıfı ağaçların **karbondioksiti** nasıl kullandığını öğrendi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-46",
+      en: "doc",
+      tr: "doktor (gündelik)",
+      nounType: "Countable Noun",
+      pronunciation: "dak",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "doktor (gündelik)" },
+      ],
+      examples: [
+        {
+          en: "I need to see the doc.",
+          tr: "Doktora görünmem gerek.",
+        },
+        {
+          en: "The doc said I'm fine.",
+          tr: "Doktor iyi olduğumu söyledi.",
+        },
+        {
+          en: "Thanks, doc!",
+          tr: "Sağ olun, doktor!",
+        },
+        {
+          en: "Have you been to the doc?",
+          tr: "Doktora gittin mi?",
+        },
+        {
+          en: "The doc gave me some pills.",
+          tr: "Doktor bana birkaç hap verdi.",
+        },
+        {
+          en: "\"Is it serious, doc?\" Ömer asked.",
+          tr: "Ömer \"Ciddi mi, doktor?\" diye sordu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-47",
+      en: "doze",
+      tr: "kestirme, şekerleme",
+      nounType: "Countable Noun",
+      pronunciation: "dooz",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kestirme, şekerleme" },
+      ],
+      examples: [
+        {
+          en: "I had a short doze after lunch.",
+          tr: "Öğle yemeğinden sonra kısa bir şekerleme yaptım.",
+        },
+        {
+          en: "He fell into a doze on the sofa.",
+          tr: "Kanepede **uyuklamaya** başladı.",
+        },
+        {
+          en: "Grandpa is having a doze.",
+          tr: "Dedem şekerleme yapıyor.",
+        },
+        {
+          en: "A short doze helps me relax.",
+          tr: "Kısa bir kestirme rahatlamama yardım eder.",
+        },
+        {
+          en: "Nisa woke up from her doze.",
+          tr: "Nisa şekerlemesinden uyandı.",
+        },
+        {
+          en: "Ömer had a short doze after lunch.",
+          tr: "Ömer öğle yemeğinden sonra kısa bir şekerleme yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-48",
+      en: "dude",
+      tr: "adam, ahbap (gündelik)",
+      nounType: "Countable Noun",
+      pronunciation: "duud",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "adam, ahbap (gündelik)" },
+      ],
+      examples: [
+        {
+          en: "Hey dude, what's up?",
+          tr: "Selam ahbap, naber?",
+        },
+        {
+          en: "He's a cool dude.",
+          tr: "Havalı bir adam.",
+        },
+        {
+          en: "Dude, that's amazing!",
+          tr: "**Dostum**, bu harika!",
+        },
+        {
+          en: "Who's that dude over there?",
+          tr: "Şuradaki adam kim?",
+        },
+        {
+          en: "The dudes went surfing.",
+          tr: "Adamlar sörfe gitti.",
+        },
+        {
+          en: "\"Hey dude, nice jacket!\" said Ömer.",
+          tr: "Ömer \"Hey ahbap, ceketin güzelmiş!\" dedi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-49",
+      en: "dustbin",
+      tr: "çöp tenekesi, çöp kutusu",
+      nounType: "Countable Noun",
+      pronunciation: "dastbin",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çöp tenekesi, çöp kutusu" },
+      ],
+      examples: [
+        {
+          en: "Throw it in the dustbin.",
+          tr: "Onu çöp kutusuna at.",
+        },
+        {
+          en: "The dustbin is outside the house.",
+          tr: "Çöp tenekesi evin dışında.",
+        },
+        {
+          en: "Empty the dustbin, please.",
+          tr: "Lütfen çöp kutusunu boşalt.",
+        },
+        {
+          en: "The dog knocked over the dustbin.",
+          tr: "Köpek çöp tenekesini devirdi.",
+        },
+        {
+          en: "The dustbins are collected on Monday.",
+          tr: "**Çöpler** pazartesi toplanır.",
+        },
+        {
+          en: "A fox was looking for food in Nisa's dustbin.",
+          tr: "Bir tilki Nisa'nın çöp tenekesinde yiyecek arıyordu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-50",
+      en: "duvet",
+      tr: "yorgan, nevresimli yorgan",
+      nounType: "Countable Noun",
+      pronunciation: "duuvey",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yorgan, nevresimli yorgan" },
+      ],
+      examples: [
+        {
+          en: "I need a warm duvet for winter.",
+          tr: "Kış için sıcak bir yorgana ihtiyacım var.",
+        },
+        {
+          en: "She changed the duvet cover.",
+          tr: "**Nevresimi** değiştirdi.",
+        },
+        {
+          en: "The duvet is very soft.",
+          tr: "Yorgan çok yumuşak.",
+        },
+        {
+          en: "He stayed under the duvet all morning.",
+          tr: "Bütün sabah yorganın altında kaldı.",
+        },
+        {
+          en: "We bought a new duvet.",
+          tr: "Yeni bir yorgan aldık.",
+        },
+        {
+          en: "Nisa bought a thick duvet for the winter.",
+          tr: "Nisa kış için kalın bir yorgan aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-51",
+      en: "dynasty",
+      tr: "hanedan",
+      nounType: "Countable Noun",
+      pronunciation: "dinısti",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hanedan" },
+      ],
+      examples: [
+        {
+          en: "The Ming dynasty ruled China.",
+          tr: "Ming hanedanı Çin'i yönetti.",
+        },
+        {
+          en: "The dynasty lasted three hundred years.",
+          tr: "Hanedan üç yüz yıl sürdü.",
+        },
+        {
+          en: "He was the last king of the dynasty.",
+          tr: "Hanedanın son kralıydı.",
+        },
+        {
+          en: "The family built a business dynasty.",
+          tr: "Aile bir iş hanedanı kurdu.",
+        },
+        {
+          en: "We studied old Egyptian dynasties.",
+          tr: "Eski Mısır hanedanlarını çalıştık.",
+        },
+        {
+          en: "The dynasty ruled the country for 300 years.",
+          tr: "Hanedan ülkeyi 300 yıl yönetti.",
+        },
+      ],
+    },
+    {
+      id: "12-4-52",
+      en: "eco",
+      tr: "çevre, ekoloji (kısaltma)",
+      nounType: "Uncountable Noun",
+      pronunciation: "iikoo",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çevre, ekoloji (kısaltma)" },
+      ],
+      examples: [
+        {
+          en: "The town is interested in eco projects.",
+          tr: "Kasaba çevre projeleriyle ilgileniyor.",
+        },
+        {
+          en: "They built an eco house.",
+          tr: "Çevre dostu bir ev yaptılar.",
+        },
+        {
+          en: "Eco products are popular now.",
+          tr: "Çevre dostu ürünler artık popüler.",
+        },
+        {
+          en: "She works for an eco group.",
+          tr: "Bir çevre grubu için çalışıyor.",
+        },
+        {
+          en: "We went on an eco holiday.",
+          tr: "Doğa **dostu** bir tatile gittik.",
+        },
+        {
+          en: "Nisa joined an eco club at school.",
+          tr: "Nisa okulda bir çevre kulübüne katıldı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-53",
+      en: "ecosystem",
+      tr: "ekosistem",
+      nounType: "Countable Noun",
+      pronunciation: "iikoosistım",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ekosistem" },
+      ],
+      examples: [
+        {
+          en: "Pollution damages the ecosystem.",
+          tr: "Kirlilik ekosisteme zarar verir.",
+        },
+        {
+          en: "The forest is a rich ecosystem.",
+          tr: "Orman zengin bir ekosistemdir.",
+        },
+        {
+          en: "Every animal is part of the ecosystem.",
+          tr: "Her hayvan ekosistemin bir parçasıdır.",
+        },
+        {
+          en: "The lake's ecosystem is in danger.",
+          tr: "Gölün ekosistemi tehlikede.",
+        },
+        {
+          en: "We studied the ocean ecosystem.",
+          tr: "Okyanus ekosistemini çalıştık.",
+        },
+        {
+          en: "A small lake is a complete ecosystem.",
+          tr: "Küçük bir göl başlı başına bir ekosistemdir.",
+        },
+      ],
+    },
+    {
+      id: "12-4-54",
+      en: "ecstasy",
+      tr: "kendinden geçme, büyük mutluluk",
+      nounType: "Uncountable Noun",
+      pronunciation: "ekstısi",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kendinden geçme, büyük mutluluk" },
+      ],
+      examples: [
+        {
+          en: "She was in ecstasy when she won.",
+          tr: "Kazandığında **sevinçten kendinden geçti**.",
+        },
+        {
+          en: "The fans screamed in ecstasy.",
+          tr: "Hayranlar **coşkuyla** çığlık attı.",
+        },
+        {
+          en: "Ömer looked at the cake in ecstasy.",
+          tr: "Ömer keke büyük bir mutlulukla baktı.",
+        },
+        {
+          en: "The music brought her pure ecstasy.",
+          tr: "Müzik ona saf bir **mutluluk** verdi.",
+        },
+        {
+          en: "They danced in ecstasy.",
+          tr: "**Coşku** içinde dans ettiler.",
+        },
+        {
+          en: "Ömer was in ecstasy when his team won.",
+          tr: "Takımı kazanınca Ömer büyük bir mutluluk içindeydi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-55",
+      en: "electron",
+      tr: "elektron",
+      nounType: "Countable Noun",
+      pronunciation: "ilektran",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "elektron" },
+      ],
+      examples: [
+        {
+          en: "An electron has a negative charge.",
+          tr: "Elektronun negatif yükü vardır.",
+        },
+        {
+          en: "Electrons move around the nucleus.",
+          tr: "Elektronlar çekirdeğin etrafında hareket eder.",
+        },
+        {
+          en: "We learned about electrons in physics.",
+          tr: "Fizikte elektronları öğrendik.",
+        },
+        {
+          en: "Atoms have protons and electrons.",
+          tr: "Atomlarda proton ve elektron vardır.",
+        },
+        {
+          en: "The electron is very small.",
+          tr: "Elektron çok küçüktür.",
+        },
+        {
+          en: "Nisa drew an electron in her science notebook.",
+          tr: "Nisa fen defterine bir elektron çizdi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-56",
+      en: "encyclopedia",
+      tr: "ansiklopedi",
+      nounType: "Countable Noun",
+      pronunciation: "insaykloopiidiyı",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ansiklopedi" },
+      ],
+      examples: [
+        {
+          en: "I looked it up in the encyclopedia.",
+          tr: "Ansiklopediden baktım.",
+        },
+        {
+          en: "We have a children's encyclopedia.",
+          tr: "Bir çocuk ansiklopedimiz var.",
+        },
+        {
+          en: "The encyclopedia has twenty books.",
+          tr: "Ansiklopedi yirmi ciltten oluşuyor.",
+        },
+        {
+          en: "He is a walking encyclopedia.",
+          tr: "O ayaklı bir ansiklopedi.",
+        },
+        {
+          en: "Online encyclopedias are very useful.",
+          tr: "Çevrimiçi ansiklopediler çok faydalıdır.",
+        },
+        {
+          en: "Ömer has an old encyclopedia in twenty volumes.",
+          tr: "Ömer'in yirmi ciltlik eski bir ansiklopedisi var.",
+        },
+      ],
+    },
+    {
+      id: "12-4-57",
+      en: "Englishman",
+      tr: "İngiliz erkek",
+      nounType: "Countable Noun",
+      pronunciation: "inglişmın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "İngiliz erkek" },
+      ],
+      examples: [
+        {
+          en: "He is an Englishman from London.",
+          tr: "Londralı bir **İngiliz**.",
+        },
+        {
+          en: "An Englishman opened a cafe here.",
+          tr: "Bir **İngiliz** burada bir kafe açtı.",
+        },
+        {
+          en: "The Englishman spoke a little Turkish.",
+          tr: "**İngiliz** biraz Türkçe konuşuyordu.",
+        },
+        {
+          en: "Nisa married an Englishman.",
+          tr: "Nisa bir **İngilizle** evlendi.",
+        },
+        {
+          en: "The Englishman loves tea.",
+          tr: "**İngiliz** adam çayı çok sever.",
+        },
+        {
+          en: "Nisa's neighbour is a friendly Englishman.",
+          tr: "Nisa'nın komşusu cana yakın bir **İngiliz**.",
+        },
+      ],
+    },
+    {
+      id: "12-4-58",
+      en: "enthusiast",
+      tr: "meraklı, hevesli kişi, tutkun",
+      nounType: "Countable Noun",
+      pronunciation: "inthuuziest",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "meraklı, hevesli kişi, tutkun" },
+      ],
+      examples: [
+        {
+          en: "He is a car enthusiast.",
+          tr: "Araba meraklısı.",
+        },
+        {
+          en: "The club is for music enthusiasts.",
+          tr: "Kulüp müzik tutkunları için.",
+        },
+        {
+          en: "She is a keen football enthusiast.",
+          tr: "Hevesli bir futbol meraklısı.",
+        },
+        {
+          en: "Many enthusiasts came to the show.",
+          tr: "Birçok meraklı gösteriye geldi.",
+        },
+        {
+          en: "Photography enthusiasts love this place.",
+          tr: "Fotoğraf meraklıları burayı çok sever.",
+        },
+        {
+          en: "Ömer is a train enthusiast.",
+          tr: "Ömer bir tren meraklısı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-59",
+      en: "eternity",
+      tr: "sonsuzluk, ebediyet",
+      nounType: "Uncountable Noun",
+      pronunciation: "itörnıti",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sonsuzluk, ebediyet" },
+      ],
+      examples: [
+        {
+          en: "We waited for an eternity.",
+          tr: "Bir **ömür** bekledik.",
+        },
+        {
+          en: "They promised to love each other for eternity.",
+          tr: "Birbirlerini **sonsuza dek** sevmeye söz verdiler.",
+        },
+        {
+          en: "The class seemed to last an eternity.",
+          tr: "Ders **sonsuza kadar** sürecekmiş gibi geldi.",
+        },
+        {
+          en: "Some people think about eternity.",
+          tr: "Bazı insanlar sonsuzluğu düşünür.",
+        },
+        {
+          en: "The photo will last for eternity.",
+          tr: "Fotoğraf **sonsuza dek** kalacak.",
+        },
+        {
+          en: "The wait at the hospital felt like an eternity to Nisa.",
+          tr: "Hastanedeki bekleyiş Nisa'ya sonsuzluk gibi geldi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-60",
+      en: "examiner",
+      tr: "sınav görevlisi, sınav yapan kişi, müfettiş",
+      nounType: "Countable Noun",
+      pronunciation: "igzeminır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sınav görevlisi, sınav yapan kişi" },
+        { partOfSpeech: "isim", tr: "müfettiş" },
+      ],
+      examples: [
+        {
+          en: "The examiner asked me some questions.",
+          tr: "Sınav yapan kişi bana bazı sorular sordu.",
+        },
+        {
+          en: "The driving examiner was very strict.",
+          tr: "Ehliyet sınavı görevlisi çok sertti.",
+        },
+        {
+          en: "The examiners marked the papers.",
+          tr: "**Sınav görevlileri** kağıtları okudu.",
+        },
+        {
+          en: "She is an English examiner.",
+          tr: "İngilizce sınav görevlisi.",
+        },
+        {
+          en: "The examiner checked the documents.",
+          tr: "Müfettiş belgeleri kontrol etti.",
+        },
+        {
+          en: "The examiner gave Ömer five more minutes.",
+          tr: "Sınav görevlisi Ömer'e beş dakika daha verdi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-61",
+      en: "excellence",
+      tr: "mükemmellik, üstünlük",
+      nounType: "Uncountable Noun",
+      pronunciation: "eksılıns",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "mükemmellik, üstünlük" },
+      ],
+      examples: [
+        {
+          en: "The school is known for excellence.",
+          tr: "Okul mükemmelliğiyle tanınır.",
+        },
+        {
+          en: "She received an award for excellence.",
+          tr: "**Üstün başarı** ödülü aldı.",
+        },
+        {
+          en: "We aim for excellence in our work.",
+          tr: "İşimizde mükemmelliği hedefliyoruz.",
+        },
+        {
+          en: "The hotel offers excellence in service.",
+          tr: "Otel hizmette mükemmellik sunuyor.",
+        },
+        {
+          en: "Excellence takes hard work.",
+          tr: "Mükemmellik sıkı çalışma gerektirir.",
+        },
+        {
+          en: "Nisa's school is known for its excellence in music.",
+          tr: "Nisa'nın okulu müzikteki mükemmelliğiyle tanınır.",
+        },
+      ],
+    },
+    {
+      id: "12-4-62",
+      en: "farewell",
+      tr: "veda, elveda",
+      nounType: "Countable Noun",
+      pronunciation: "feırwel",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "veda, elveda" },
+      ],
+      examples: [
+        {
+          en: "We had a farewell party for her.",
+          tr: "Onun için bir veda partisi düzenledik.",
+        },
+        {
+          en: "Ömer said farewell to his friends.",
+          tr: "Ömer arkadaşlarına veda etti.",
+        },
+        {
+          en: "It was a sad farewell.",
+          tr: "Hüzünlü bir vedaydı.",
+        },
+        {
+          en: "They gave him a farewell gift.",
+          tr: "Ona bir veda hediyesi verdiler.",
+        },
+        {
+          en: "Nisa waved farewell from the train.",
+          tr: "Nisa trenden el sallayarak veda etti.",
+        },
+        {
+          en: "Nisa's friends had a farewell dinner for her.",
+          tr: "Nisa'nın arkadaşları onun için bir veda yemeği düzenledi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-63",
+      en: "farmland",
+      tr: "tarım arazisi",
+      nounType: "Uncountable Noun",
+      pronunciation: "faarmlend",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tarım arazisi" },
+      ],
+      examples: [
+        {
+          en: "The village is surrounded by farmland.",
+          tr: "Köy **tarım arazileriyle** çevrili.",
+        },
+        {
+          en: "They sold their farmland.",
+          tr: "**Tarım arazilerini** sattılar.",
+        },
+        {
+          en: "Good farmland is hard to find.",
+          tr: "İyi tarım arazisi bulmak zor.",
+        },
+        {
+          en: "The river waters the farmland.",
+          tr: "Nehir tarım arazisini suluyor.",
+        },
+        {
+          en: "Cities are growing into farmland.",
+          tr: "Şehirler **tarım arazilerine** doğru büyüyor.",
+        },
+        {
+          en: "New houses are being built on farmland.",
+          tr: "Tarım arazisine yeni evler yapılıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-4-64",
+      en: "filling",
+      tr: "(diş) dolgu, (yemek) iç",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "filing",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "(diş) dolgu" },
+        { partOfSpeech: "isim", tr: "(yemek) iç" },
+      ],
+      examples: [
+        {
+          en: "I need a filling in my tooth.",
+          tr: "Dişime dolgu yaptırmam gerek.",
+        },
+        {
+          en: "The pie has an apple filling.",
+          tr: "Turtanın elmalı bir içi var.",
+        },
+        {
+          en: "The dentist gave me two fillings.",
+          tr: "Dişçi bana iki dolgu yaptı.",
+        },
+        {
+          en: "This cake has a chocolate filling.",
+          tr: "Bu kekin içi çikolatalı.",
+        },
+        {
+          en: "What filling do you want in your sandwich?",
+          tr: "Sandviçinin içinde ne istersin?",
+        },
+        {
+          en: "Nisa made pies with a cheese filling.",
+          tr: "Nisa peynirli iç ile börek yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-65",
+      en: "finding",
+      tr: "bulgu, sonuç",
+      nounType: "Countable Noun",
+      pronunciation: "faynding",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bulgu, sonuç" },
+      ],
+      examples: [
+        {
+          en: "The findings of the study were surprising.",
+          tr: "Araştırmanın bulguları şaşırtıcıydı.",
+        },
+        {
+          en: "They shared their findings with us.",
+          tr: "Bulgularını bizimle paylaştılar.",
+        },
+        {
+          en: "The main finding is clear.",
+          tr: "Ana bulgu açık.",
+        },
+        {
+          en: "The report shows new findings.",
+          tr: "Rapor yeni bulgular gösteriyor.",
+        },
+        {
+          en: "Scientists published their findings.",
+          tr: "Bilim insanları bulgularını yayımladı.",
+        },
+        {
+          en: "The scientist published her findings last month.",
+          tr: "Bilim insanı bulgularını geçen ay yayımladı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-66",
+      en: "first lady",
+      tr: "first lady, devlet başkanının eşi",
+      nounType: "Countable Noun",
+      pronunciation: "först leydi",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "first lady, devlet başkanının eşi" },
+      ],
+      examples: [
+        {
+          en: "The first lady visited a school.",
+          tr: "Devlet başkanının eşi bir okulu ziyaret etti.",
+        },
+        {
+          en: "Nisa was a popular first lady.",
+          tr: "Nisa sevilen bir first ladydi.",
+        },
+        {
+          en: "The first lady wore a blue dress.",
+          tr: "First lady mavi bir elbise giydi.",
+        },
+        {
+          en: "The first lady helps children's charities.",
+          tr: "First lady çocuk yardım kuruluşlarına destek oluyor.",
+        },
+        {
+          en: "They met the first lady at the event.",
+          tr: "Etkinlikte first lady ile tanıştılar.",
+        },
+        {
+          en: "The first lady visited Nisa's school.",
+          tr: "First lady Nisa'nın okulunu ziyaret etti.",
+        },
+      ],
+    },
+    {
+      id: "12-4-67",
+      en: "flock",
+      tr: "sürü (koyun, kuş), kalabalık",
+      nounType: "Countable Noun",
+      pronunciation: "flak",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sürü (koyun, kuş)" },
+        { partOfSpeech: "isim", tr: "kalabalık" },
+      ],
+      examples: [
+        {
+          en: "A flock of birds flew over us.",
+          tr: "Bir kuş sürüsü üzerimizden uçtu.",
+        },
+        {
+          en: "The farmer has a flock of sheep.",
+          tr: "Çiftçinin bir koyun sürüsü var.",
+        },
+        {
+          en: "A flock of tourists came into the shop.",
+          tr: "Bir turist kalabalığı dükkana girdi.",
+        },
+        {
+          en: "The flock moved across the field.",
+          tr: "Sürü tarlanın öbür tarafına geçti.",
+        },
+        {
+          en: "Birds of a feather flock together.",
+          tr: "Tencere yuvarlanmış kapağını bulmuş.",
+        },
+        {
+          en: "A flock of birds flew over Ömer's head.",
+          tr: "Ömer'in başının üzerinden bir kuş sürüsü uçtu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-68",
+      en: "fondness",
+      tr: "düşkünlük, sevgi",
+      nounType: "Uncountable Noun",
+      pronunciation: "fandnıs",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "düşkünlük, sevgi" },
+      ],
+      examples: [
+        {
+          en: "Nisa has a fondness for chocolate.",
+          tr: "Nisa'nın çikolataya düşkünlüğü var.",
+        },
+        {
+          en: "Ömer remembers his school days with fondness.",
+          tr: "Ömer okul günlerini sevgiyle hatırlıyor.",
+        },
+        {
+          en: "I have a fondness for old films.",
+          tr: "Eski filmlere **düşkünüm**.",
+        },
+        {
+          en: "Her fondness for animals is clear.",
+          tr: "Hayvan sevgisi açıkça belli.",
+        },
+        {
+          en: "They spoke of her with great fondness.",
+          tr: "Ondan büyük bir sevgiyle bahsettiler.",
+        },
+        {
+          en: "Ömer has a fondness for chocolate.",
+          tr: "Ömer'in çikolataya düşkünlüğü var.",
+        },
+      ],
+    },
+    {
+      id: "12-4-69",
+      en: "fortnight",
+      tr: "iki hafta, on beş gün",
+      nounType: "Countable Noun",
+      pronunciation: "foortnayt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "iki hafta, on beş gün" },
+      ],
+      examples: [
+        {
+          en: "I'm going on holiday for a fortnight.",
+          tr: "İki haftalığına tatile gidiyorum.",
+        },
+        {
+          en: "We meet once a fortnight.",
+          tr: "İki haftada bir buluşuruz.",
+        },
+        {
+          en: "She'll be back in a fortnight.",
+          tr: "On beş gün içinde dönecek.",
+        },
+        {
+          en: "The course lasts a fortnight.",
+          tr: "Kurs iki hafta sürüyor.",
+        },
+        {
+          en: "I haven't seen him for a fortnight.",
+          tr: "Onu iki haftadır görmedim.",
+        },
+        {
+          en: "Nisa spent a fortnight in Scotland.",
+          tr: "Nisa İskoçya'da iki hafta geçirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-70",
+      en: "fragment",
+      tr: "parça, kırıntı",
+      nounType: "Countable Noun",
+      pronunciation: "fregmınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "parça, kırıntı" },
+      ],
+      examples: [
+        {
+          en: "We found fragments of an old pot.",
+          tr: "Eski bir çömleğin parçalarını bulduk.",
+        },
+        {
+          en: "I only heard fragments of the conversation.",
+          tr: "Konuşmanın sadece bazı **kısımlarını** duydum.",
+        },
+        {
+          en: "Fragments of glass were on the floor.",
+          tr: "Yerde cam **kırıkları** vardı.",
+        },
+        {
+          en: "That's not a sentence, it's a fragment.",
+          tr: "Bu bir cümle değil, bir parça.",
+        },
+        {
+          en: "They found a fragment of bone.",
+          tr: "Bir kemik parçası buldular.",
+        },
+        {
+          en: "Ömer found a fragment of an old vase.",
+          tr: "Ömer eski bir vazonun parçasını buldu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-71",
+      en: "frequency",
+      tr: "sıklık, frekans",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "friikwınsi",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sıklık" },
+        { partOfSpeech: "isim", tr: "frekans" },
+      ],
+      examples: [
+        {
+          en: "The frequency of buses is every ten minutes.",
+          tr: "Otobüslerin sıklığı on dakikada bir.",
+        },
+        {
+          en: "Accidents happen here with great frequency.",
+          tr: "Burada kazalar çok **sık** oluyor.",
+        },
+        {
+          en: "The radio uses a high frequency.",
+          tr: "Radyo yüksek bir frekans kullanıyor.",
+        },
+        {
+          en: "Change the frequency to find the station.",
+          tr: "İstasyonu bulmak için frekansı değiştir.",
+        },
+        {
+          en: "We measured the frequency of the sound.",
+          tr: "Sesin frekansını ölçtük.",
+        },
+        {
+          en: "The frequency of the buses is a problem for Nisa.",
+          tr: "Otobüslerin sıklığı Nisa için bir sorun.",
+        },
+      ],
+    },
+    {
+      id: "12-4-72",
+      en: "freshman",
+      tr: "(lise, üniversite) birinci sınıf öğrencisi",
+      nounType: "Countable Noun",
+      pronunciation: "freşmın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "(lise, üniversite) birinci sınıf öğrencisi" },
+      ],
+      examples: [
+        {
+          en: "She is a freshman at college.",
+          tr: "Üniversitede birinci sınıf öğrencisi.",
+        },
+        {
+          en: "Freshmen live in the dorms.",
+          tr: "**Birinci sınıf öğrencileri** yurtta kalır.",
+        },
+        {
+          en: "He was a freshman last year.",
+          tr: "Geçen yıl **birinci sınıftaydı**.",
+        },
+        {
+          en: "The freshman class is very big.",
+          tr: "**Birinci sınıf** çok kalabalık.",
+        },
+        {
+          en: "Freshman year is exciting.",
+          tr: "Üniversitenin **ilk yılı** heyecan vericidir.",
+        },
+        {
+          en: "Ömer is a freshman at university.",
+          tr: "Ömer üniversitede birinci sınıf öğrencisi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-73",
+      en: "full stop",
+      tr: "nokta (noktalama işareti)",
+      nounType: "Countable Noun",
+      pronunciation: "ful stap",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "nokta (noktalama işareti)" },
+      ],
+      examples: [
+        {
+          en: "Put a full stop at the end of the sentence.",
+          tr: "Cümlenin sonuna nokta koy.",
+        },
+        {
+          en: "You forgot the full stop.",
+          tr: "Noktayı unuttun.",
+        },
+        {
+          en: "Every sentence needs a full stop.",
+          tr: "Her cümlenin bir noktaya ihtiyacı var.",
+        },
+        {
+          en: "I'm not going, full stop.",
+          tr: "Gitmiyorum, nokta.",
+        },
+        {
+          en: "Use a full stop, not a comma.",
+          tr: "Virgül değil nokta kullan.",
+        },
+        {
+          en: "Put a full stop at the end of the sentence, Ömer.",
+          tr: "Cümlenin sonuna nokta koy, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-4-74",
+      en: "gall",
+      tr: "küstahlık, yüzsüzlük, safra, öd",
+      nounType: "Uncountable Noun",
+      pronunciation: "gool",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "küstahlık, yüzsüzlük" },
+        { partOfSpeech: "isim", tr: "safra, öd" },
+      ],
+      examples: [
+        {
+          en: "Ömer had the gall to ask for more money.",
+          tr: "Ömer daha fazla para isteyecek kadar **yüzsüzdü**.",
+        },
+        {
+          en: "I can't believe her gall.",
+          tr: "Küstahlığına inanamıyorum.",
+        },
+        {
+          en: "Nisa had the gall to laugh at me.",
+          tr: "Nisa bana gülecek kadar **küstahtı**.",
+        },
+        {
+          en: "The doctor checked his gall bladder.",
+          tr: "Doktor safra kesesini kontrol etti.",
+        },
+        {
+          en: "What gall!",
+          tr: "Ne yüzsüzlük!",
+        },
+        {
+          en: "The man had the gall to ask Nisa for more money.",
+          tr: "Adam Nisa'dan daha fazla para isteme küstahlığını gösterdi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-75",
+      en: "gallon",
+      tr: "galon (yaklaşık 4,5 litre)",
+      nounType: "Countable Noun",
+      pronunciation: "gelın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "galon (yaklaşık 4,5 litre)" },
+      ],
+      examples: [
+        {
+          en: "The tank holds ten gallons.",
+          tr: "Depo on galon alıyor.",
+        },
+        {
+          en: "Petrol is sold by the gallon in the USA.",
+          tr: "ABD'de benzin galonla satılır.",
+        },
+        {
+          en: "He drank a gallon of water.",
+          tr: "Bir galon su içti.",
+        },
+        {
+          en: "We bought a gallon of milk.",
+          tr: "Bir galon süt aldık.",
+        },
+        {
+          en: "How many gallons does the car use?",
+          tr: "Araba kaç galon yakıyor?",
+        },
+        {
+          en: "Ömer's car needs a gallon of fuel for the trip.",
+          tr: "Ömer'in arabasına yolculuk için bir galon yakıt gerekiyor.",
+        },
+      ],
+    },
+    {
+      id: "12-4-76",
+      en: "ginger",
+      tr: "zencefil, kızıl (saç rengi)",
+      nounType: "Uncountable Noun",
+      pronunciation: "cincır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "zencefil" },
+        { partOfSpeech: "isim", tr: "kızıl (saç rengi)" },
+      ],
+      examples: [
+        {
+          en: "Add some ginger to the tea.",
+          tr: "Çaya biraz zencefil ekle.",
+        },
+        {
+          en: "Ginger is good for a sore stomach.",
+          tr: "Zencefil mide ağrısına iyi gelir.",
+        },
+        {
+          en: "Nisa has ginger hair.",
+          tr: "Nisa'nın kızıl saçları var.",
+        },
+        {
+          en: "I love ginger biscuits.",
+          tr: "Zencefilli bisküvileri severim.",
+        },
+        {
+          en: "Our cat is a ginger.",
+          tr: "Kedimiz **sarman**.",
+        },
+        {
+          en: "Nisa drinks ginger tea when she has a cold.",
+          tr: "Nisa üşütünce zencefil çayı içer.",
+        },
+      ],
+    },
+    {
+      id: "12-4-77",
+      en: "glint",
+      tr: "parıltı, ışıltı",
+      nounType: "Countable Noun",
+      pronunciation: "glint",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "parıltı, ışıltı" },
+      ],
+      examples: [
+        {
+          en: "There was a glint in her eye.",
+          tr: "Gözünde bir parıltı vardı.",
+        },
+        {
+          en: "I saw a glint of gold in the water.",
+          tr: "Suda altın bir parıltı gördüm.",
+        },
+        {
+          en: "The glint of the knife scared him.",
+          tr: "Bıçağın parıltısı onu korkuttu.",
+        },
+        {
+          en: "Ömer had a glint of humour in his eyes.",
+          tr: "Ömer'in gözlerinde mizahi bir ışıltı vardı.",
+        },
+        {
+          en: "The sun made a glint on the window.",
+          tr: "Güneş camda bir parıltı yarattı.",
+        },
+        {
+          en: "Ömer saw a glint of gold in the sand.",
+          tr: "Ömer kumda altın bir parıltı gördü.",
+        },
+      ],
+    },
+    {
+      id: "12-4-78",
+      en: "goddess",
+      tr: "tanrıça",
+      nounType: "Countable Noun",
+      pronunciation: "gadıs",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tanrıça" },
+      ],
+      examples: [
+        {
+          en: "Athena was the Greek goddess of wisdom.",
+          tr: "Athena Yunan bilgelik tanrıçasıydı.",
+        },
+        {
+          en: "The temple was built for a goddess.",
+          tr: "Tapınak bir tanrıça için inşa edildi.",
+        },
+        {
+          en: "She looked like a goddess.",
+          tr: "Bir tanrıçaya benziyordu.",
+        },
+        {
+          en: "The goddess of love was Aphrodite.",
+          tr: "Aşk tanrıçası Afrodit'ti.",
+        },
+        {
+          en: "They prayed to the goddess.",
+          tr: "Tanrıçaya dua ettiler.",
+        },
+        {
+          en: "Ömer saw a statue of a Roman goddess in the museum.",
+          tr: "Ömer müzede bir Roma tanrıçasının heykelini gördü.",
+        },
+      ],
+    },
+    {
+      id: "12-4-79",
+      en: "golfer",
+      tr: "golfçü",
+      nounType: "Countable Noun",
+      pronunciation: "galfır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "golfçü" },
+      ],
+      examples: [
+        {
+          en: "He is a professional golfer.",
+          tr: "Profesyonel bir golfçü.",
+        },
+        {
+          en: "The golfer hit the ball very far.",
+          tr: "Golfçü topa çok uzağa vurdu.",
+        },
+        {
+          en: "My father is a keen golfer.",
+          tr: "Babam hevesli bir golfçü.",
+        },
+        {
+          en: "Golfers play on a big field.",
+          tr: "Golfçüler büyük bir sahada oynar.",
+        },
+        {
+          en: "The young golfer won the cup.",
+          tr: "Genç golfçü kupayı kazandı.",
+        },
+        {
+          en: "Ömer's father is a keen golfer.",
+          tr: "Ömer'in babası hevesli bir golfçü.",
+        },
+      ],
+    },
+    {
+      id: "12-4-80",
+      en: "gorilla",
+      tr: "goril",
+      nounType: "Countable Noun",
+      pronunciation: "gırilı",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "goril" },
+      ],
+      examples: [
+        {
+          en: "The gorilla is very strong.",
+          tr: "Goril çok güçlüdür.",
+        },
+        {
+          en: "Gorillas live in Africa.",
+          tr: "Goriller Afrika'da yaşar.",
+        },
+        {
+          en: "We saw a baby gorilla at the zoo.",
+          tr: "Hayvanat bahçesinde bir yavru goril gördük.",
+        },
+        {
+          en: "Gorillas eat plants.",
+          tr: "Goriller bitki yer.",
+        },
+        {
+          en: "The gorilla beat its chest.",
+          tr: "Goril göğsünü dövdü.",
+        },
+        {
+          en: "The gorilla held its baby carefully.",
+          tr: "Goril yavrusunu dikkatle tuttu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-81",
+      en: "governor",
+      tr: "vali, yönetici, müdür",
+      nounType: "Countable Noun",
+      pronunciation: "gavırnır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "vali" },
+        { partOfSpeech: "isim", tr: "yönetici, müdür" },
+      ],
+      examples: [
+        {
+          en: "The governor visited the town.",
+          tr: "Vali kasabayı ziyaret etti.",
+        },
+        {
+          en: "He was elected governor of the state.",
+          tr: "Eyalet valisi seçildi.",
+        },
+        {
+          en: "The prison governor spoke to the press.",
+          tr: "Cezaevi müdürü basına konuştu.",
+        },
+        {
+          en: "The governor opened the new bridge.",
+          tr: "Vali yeni köprüyü açtı.",
+        },
+        {
+          en: "Nisa is on the board of governors.",
+          tr: "Nisa **yönetim kurulunda** yer alıyor.",
+        },
+        {
+          en: "Nisa wrote a letter to the governor about the school.",
+          tr: "Nisa okul hakkında valiye bir mektup yazdı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-82",
+      en: "gown",
+      tr: "uzun elbise, gece elbisesi, cüppe",
+      nounType: "Countable Noun",
+      pronunciation: "gaun",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "uzun elbise, gece elbisesi" },
+        { partOfSpeech: "isim", tr: "cüppe" },
+      ],
+      examples: [
+        {
+          en: "She wore a beautiful evening gown.",
+          tr: "Güzel bir gece elbisesi giydi.",
+        },
+        {
+          en: "The students wore gowns at graduation.",
+          tr: "Öğrenciler mezuniyette cüppe giydi.",
+        },
+        {
+          en: "The patient wore a hospital gown.",
+          tr: "Hasta bir hastane **önlüğü** giydi.",
+        },
+        {
+          en: "Her wedding gown was white.",
+          tr: "**Gelinliği** beyazdı.",
+        },
+        {
+          en: "The judge put on his gown.",
+          tr: "Hakim cüppesini giydi.",
+        },
+        {
+          en: "Nisa wore a long silver gown.",
+          tr: "Nisa uzun, gümüş rengi bir gece elbisesi giydi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-83",
+      en: "gratitude",
+      tr: "minnettarlık, şükran",
+      nounType: "Uncountable Noun",
+      pronunciation: "gretityuud",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "minnettarlık, şükran" },
+      ],
+      examples: [
+        {
+          en: "I want to show my gratitude.",
+          tr: "Minnettarlığımı göstermek istiyorum.",
+        },
+        {
+          en: "Nisa smiled with gratitude.",
+          tr: "Nisa minnettarlıkla gülümsedi.",
+        },
+        {
+          en: "He expressed his gratitude to the doctors.",
+          tr: "Doktorlara şükranlarını sundu.",
+        },
+        {
+          en: "We feel deep gratitude for your help.",
+          tr: "Yardımın için derin bir **minnet** duyuyoruz.",
+        },
+        {
+          en: "Gratitude makes people happier.",
+          tr: "Şükran duygusu insanları daha mutlu eder.",
+        },
+        {
+          en: "Nisa sent flowers to show her gratitude.",
+          tr: "Nisa minnettarlığını göstermek için çiçek gönderdi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-84",
+      en: "gravy",
+      tr: "et suyu sosu",
+      nounType: "Uncountable Noun",
+      pronunciation: "greyvi",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "et suyu sosu" },
+      ],
+      examples: [
+        {
+          en: "Would you like some gravy on your meat?",
+          tr: "Etinin üstüne biraz **sos** ister misin?",
+        },
+        {
+          en: "My grandmother makes great gravy.",
+          tr: "Büyükannem harika et **sosu** yapar.",
+        },
+        {
+          en: "Pour the gravy over the potatoes.",
+          tr: "**Sosu** patateslerin üstüne dök.",
+        },
+        {
+          en: "The gravy is too thick.",
+          tr: "**Sos** çok koyu.",
+        },
+        {
+          en: "We had chicken with gravy.",
+          tr: "**Soslu** tavuk yedik.",
+        },
+        {
+          en: "Ömer poured gravy over his potatoes.",
+          tr: "Ömer patateslerinin üzerine et suyu sosu döktü.",
+        },
+      ],
+    },
+    {
+      id: "12-4-85",
+      en: "greenhouse",
+      tr: "sera",
+      nounType: "Countable Noun",
+      pronunciation: "griinhaus",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sera" },
+      ],
+      examples: [
+        {
+          en: "They grow tomatoes in a greenhouse.",
+          tr: "Serada domates yetiştiriyorlar.",
+        },
+        {
+          en: "The greenhouse is warm inside.",
+          tr: "Seranın içi sıcak.",
+        },
+        {
+          en: "Greenhouse gases warm the planet.",
+          tr: "Sera gazları gezegeni ısıtır.",
+        },
+        {
+          en: "My father built a small greenhouse.",
+          tr: "Babam küçük bir sera yaptı.",
+        },
+        {
+          en: "The plants grow fast in the greenhouse.",
+          tr: "Bitkiler serada hızlı büyür.",
+        },
+        {
+          en: "Nisa grows cucumbers in a greenhouse.",
+          tr: "Nisa bir serada salatalık yetiştirir.",
+        },
+      ],
+    },
+    {
+      id: "12-4-86",
+      en: "ground floor",
+      tr: "zemin kat",
+      nounType: "Countable Noun",
+      pronunciation: "graund floor",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "zemin kat" },
+      ],
+      examples: [
+        {
+          en: "We live on the ground floor.",
+          tr: "Zemin katta oturuyoruz.",
+        },
+        {
+          en: "The shop is on the ground floor.",
+          tr: "Dükkan zemin katta.",
+        },
+        {
+          en: "The ground floor has a big kitchen.",
+          tr: "Zemin katta büyük bir mutfak var.",
+        },
+        {
+          en: "Take the lift to the ground floor.",
+          tr: "Asansörle zemin kata in.",
+        },
+        {
+          en: "The meeting room is on the ground floor.",
+          tr: "Toplantı odası zemin katta.",
+        },
+        {
+          en: "The kitchen is on the ground floor of Ömer's house.",
+          tr: "Mutfak Ömer'in evinin zemin katında.",
+        },
+      ],
+    },
+    {
+      id: "12-4-87",
+      en: "grouping",
+      tr: "gruplama, grup, topluluk",
+      nounType: "Countable Noun",
+      pronunciation: "gruuping",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gruplama" },
+        { partOfSpeech: "isim", tr: "grup, topluluk" },
+      ],
+      examples: [
+        {
+          en: "The teacher changed the student groupings.",
+          tr: "Öğretmen öğrenci gruplarını değiştirdi.",
+        },
+        {
+          en: "This grouping of words is useful.",
+          tr: "Kelimelerin bu şekilde gruplanması faydalı.",
+        },
+        {
+          en: "They formed a new political grouping.",
+          tr: "Yeni bir siyasi **oluşum** kurdular.",
+        },
+        {
+          en: "The grouping of animals is by type.",
+          tr: "Hayvanlar türlerine göre gruplanır.",
+        },
+        {
+          en: "Different groupings work better for different tasks.",
+          tr: "Farklı gruplamalar farklı görevlerde daha iyi işler.",
+        },
+        {
+          en: "The teacher changed the grouping of the students.",
+          tr: "Öğretmen öğrencilerin gruplamasını değiştirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-89",
+      en: "handshake",
+      tr: "tokalaşma, el sıkışma",
+      nounType: "Countable Noun",
+      pronunciation: "hendşeyk",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tokalaşma, el sıkışma" },
+      ],
+      examples: [
+        {
+          en: "Ömer has a strong handshake.",
+          tr: "Ömer güçlü bir şekilde tokalaşır.",
+        },
+        {
+          en: "They ended the meeting with a handshake.",
+          tr: "Toplantıyı tokalaşarak bitirdiler.",
+        },
+        {
+          en: "A handshake is a common greeting.",
+          tr: "El sıkışmak yaygın bir selamlaşmadır.",
+        },
+        {
+          en: "She greeted me with a warm handshake.",
+          tr: "Beni sıcak bir el sıkışmayla karşıladı.",
+        },
+        {
+          en: "The deal was made with a handshake.",
+          tr: "Anlaşma bir tokalaşmayla yapıldı.",
+        },
+        {
+          en: "Ömer has a firm handshake.",
+          tr: "Ömer'in güçlü bir tokalaşması vardır.",
+        },
+      ],
+    },
+    {
+      id: "12-4-90",
+      en: "harness",
+      tr: "koşum takımı, emniyet kemeri (tırmanma vb.)",
+      nounType: "Countable Noun",
+      pronunciation: "haarnıs",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "koşum takımı" },
+        { partOfSpeech: "isim", tr: "emniyet kemeri (tırmanma vb.)" },
+      ],
+      examples: [
+        {
+          en: "Put the harness on the horse.",
+          tr: "Koşum takımını ata tak.",
+        },
+        {
+          en: "Climbers wear a safety harness.",
+          tr: "Tırmanıcılar emniyet kemeri takar.",
+        },
+        {
+          en: "The dog has a red harness.",
+          tr: "Köpeğin kırmızı bir **göğüs tasması** var.",
+        },
+        {
+          en: "Check that your harness is tight.",
+          tr: "**Kemerinin** sıkı olduğundan emin ol.",
+        },
+        {
+          en: "The baby sat in a harness in the car.",
+          tr: "Bebek arabada emniyet kemeriyle oturdu.",
+        },
+        {
+          en: "Nisa checked her harness before the climb.",
+          tr: "Nisa tırmanıştan önce emniyet kemerini kontrol etti.",
+        },
+      ],
+    },
+    {
+      id: "12-4-91",
+      en: "haven",
+      tr: "sığınak, liman, güvenli yer",
+      nounType: "Countable Noun",
+      pronunciation: "heyvın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sığınak, liman, güvenli yer" },
+      ],
+      examples: [
+        {
+          en: "The library is a haven for students.",
+          tr: "Kütüphane öğrenciler için bir sığınak.",
+        },
+        {
+          en: "The island is a haven for birds.",
+          tr: "Ada kuşlar için güvenli bir yer.",
+        },
+        {
+          en: "Our garden is a haven of peace.",
+          tr: "Bahçemiz huzur dolu bir sığınak.",
+        },
+        {
+          en: "The boats sailed into the haven.",
+          tr: "Tekneler limana girdi.",
+        },
+        {
+          en: "The city is a safe haven for artists.",
+          tr: "Şehir sanatçılar için güvenli bir liman.",
+        },
+        {
+          en: "Nisa's garden is a haven for birds.",
+          tr: "Nisa'nın bahçesi kuşlar için bir sığınak.",
+        },
+      ],
+    },
+    {
+      id: "12-4-92",
+      en: "hearing",
+      tr: "işitme, duruşma",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "hiıring",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "işitme" },
+        { partOfSpeech: "isim", tr: "duruşma" },
+      ],
+      examples: [
+        {
+          en: "My grandfather has poor hearing.",
+          tr: "Dedemin işitmesi zayıf.",
+        },
+        {
+          en: "The court hearing is tomorrow.",
+          tr: "Mahkeme duruşması yarın.",
+        },
+        {
+          en: "Loud music can damage your hearing.",
+          tr: "Yüksek müzik işitmene zarar verebilir.",
+        },
+        {
+          en: "She wears a hearing aid.",
+          tr: "İşitme cihazı takıyor.",
+        },
+        {
+          en: "He asked for a fair hearing.",
+          tr: "Adil bir dinlenme hakkı istedi.",
+        },
+        {
+          en: "Ömer's grandfather has poor hearing.",
+          tr: "Ömer'in dedesinin işitmesi zayıf.",
+        },
+      ],
+    },
+    {
+      id: "12-4-93",
+      en: "herd",
+      tr: "sürü (büyük hayvanlar)",
+      nounType: "Countable Noun",
+      pronunciation: "hörd",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sürü (büyük hayvanlar)" },
+      ],
+      examples: [
+        {
+          en: "A herd of cows is in the field.",
+          tr: "Tarlada bir inek sürüsü var.",
+        },
+        {
+          en: "We saw a herd of elephants.",
+          tr: "Bir fil sürüsü gördük.",
+        },
+        {
+          en: "The herd moved to the river.",
+          tr: "Sürü nehre doğru gitti.",
+        },
+        {
+          en: "He looks after a herd of goats.",
+          tr: "Bir keçi sürüsüne bakıyor.",
+        },
+        {
+          en: "People sometimes follow the herd.",
+          tr: "İnsanlar bazen sürüyü takip eder.",
+        },
+        {
+          en: "A herd of elephants crossed the river.",
+          tr: "Bir fil sürüsü nehri geçti.",
+        },
+      ],
+    },
+    {
+      id: "12-4-94",
+      en: "HIV",
+      tr: "HIV (insan bağışıklık yetmezliği virüsü)",
+      nounType: "Uncountable Noun",
+      pronunciation: "eyç ay vii",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "HIV (insan bağışıklık yetmezliği virüsü)" },
+      ],
+      examples: [
+        {
+          en: "HIV is a serious virus.",
+          tr: "HIV ciddi bir virüstür.",
+        },
+        {
+          en: "Nisa works with people who have HIV.",
+          tr: "Nisa HIV taşıyan insanlarla çalışıyor.",
+        },
+        {
+          en: "There is a test for HIV.",
+          tr: "HIV için bir test var.",
+        },
+        {
+          en: "They teach students about HIV.",
+          tr: "Öğrencilere HIV hakkında bilgi veriyorlar.",
+        },
+        {
+          en: "HIV can be treated with medicine.",
+          tr: "HIV ilaçla tedavi edilebilir.",
+        },
+        {
+          en: "There is better treatment for HIV today.",
+          tr: "Bugün HIV için daha iyi bir tedavi var.",
+        },
+      ],
+    },
+    {
+      id: "12-4-95",
+      en: "identity card",
+      tr: "kimlik kartı",
+      nounType: "Countable Noun",
+      pronunciation: "aydentıti kaard",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kimlik kartı" },
+      ],
+      examples: [
+        {
+          en: "Please show your identity card.",
+          tr: "Lütfen kimlik kartınızı gösterin.",
+        },
+        {
+          en: "I lost my identity card.",
+          tr: "Kimlik kartımı kaybettim.",
+        },
+        {
+          en: "You need an identity card to vote.",
+          tr: "Oy vermek için kimlik kartı gerekir.",
+        },
+        {
+          en: "Her identity card has a photo.",
+          tr: "Kimlik kartında bir fotoğraf var.",
+        },
+        {
+          en: "He got a new identity card.",
+          tr: "Yeni bir kimlik kartı aldı.",
+        },
+        {
+          en: "Ömer showed his identity card at the gate.",
+          tr: "Ömer kapıda kimlik kartını gösterdi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-96",
+      en: "innovator",
+      tr: "yenilikçi, yenilik getiren kişi",
+      nounType: "Countable Noun",
+      pronunciation: "inıveytır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yenilikçi, yenilik getiren kişi" },
+      ],
+      examples: [
+        {
+          en: "He is a great innovator.",
+          tr: "O büyük bir yenilikçi.",
+        },
+        {
+          en: "The company is an innovator in technology.",
+          tr: "Şirket teknolojide yenilikçi.",
+        },
+        {
+          en: "Innovators change the world.",
+          tr: "Yenilikçiler dünyayı değiştirir.",
+        },
+        {
+          en: "Nisa was an innovator in fashion.",
+          tr: "Nisa modada **yenilik getiren** biriydi.",
+        },
+        {
+          en: "The young innovator won a prize.",
+          tr: "Genç yenilikçi bir ödül kazandı.",
+        },
+        {
+          en: "Nisa is an innovator in language teaching.",
+          tr: "Nisa dil öğretiminde bir yenilikçi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-97",
+      en: "inscription",
+      tr: "yazıt, kitabe, ithaf yazısı",
+      nounType: "Countable Noun",
+      pronunciation: "inskripşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yazıt, kitabe" },
+        { partOfSpeech: "isim", tr: "ithaf yazısı" },
+      ],
+      examples: [
+        {
+          en: "The inscription on the stone is very old.",
+          tr: "Taşın üzerindeki yazıt çok eski.",
+        },
+        {
+          en: "Can you read the inscription?",
+          tr: "Kitabeyi okuyabilir misin?",
+        },
+        {
+          en: "The ring has an inscription inside.",
+          tr: "Yüzüğün içinde bir **yazı** var.",
+        },
+        {
+          en: "There's an inscription in the front of the book.",
+          tr: "Kitabın başında bir ithaf yazısı var.",
+        },
+        {
+          en: "The inscription is in Latin.",
+          tr: "Yazıt Latince.",
+        },
+        {
+          en: "Ömer read the inscription on the old fountain.",
+          tr: "Ömer eski çeşmenin üzerindeki kitabeyi okudu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-98",
+      en: "interviewee",
+      tr: "görüşme yapılan kişi, mülakata giren kişi",
+      nounType: "Countable Noun",
+      pronunciation: "intırvyuuii",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "görüşme yapılan kişi, mülakata giren kişi" },
+      ],
+      examples: [
+        {
+          en: "The interviewee answered every question.",
+          tr: "Görüşme yapılan kişi her soruyu cevapladı.",
+        },
+        {
+          en: "The interviewee was very nervous.",
+          tr: "Mülakata giren kişi çok gergindi.",
+        },
+        {
+          en: "We had ten interviewees today.",
+          tr: "Bugün on **aday** ile görüştük.",
+        },
+        {
+          en: "The interviewee arrived early.",
+          tr: "**Görüşmeye gelen kişi** erken geldi.",
+        },
+        {
+          en: "The interviewee asked about the salary.",
+          tr: "**Aday** maaşı sordu.",
+        },
+        {
+          en: "Each interviewee answered ten questions.",
+          tr: "**Görüşme yapılan** her **kişi** on soruyu cevapladı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-99",
+      en: "isle",
+      tr: "ada (genellikle küçük)",
+      nounType: "Countable Noun",
+      pronunciation: "ayl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ada (genellikle küçük)" },
+      ],
+      examples: [
+        {
+          en: "They live on a small isle.",
+          tr: "Küçük bir adada yaşıyorlar.",
+        },
+        {
+          en: "The Isle of Man is in the Irish Sea.",
+          tr: "Man Adası İrlanda Denizi'ndedir.",
+        },
+        {
+          en: "We sailed to a quiet isle.",
+          tr: "Sakin bir adaya yelken açtık.",
+        },
+        {
+          en: "The isle has beautiful beaches.",
+          tr: "Adanın güzel plajları var.",
+        },
+        {
+          en: "Few people live on the isle.",
+          tr: "Adada az insan yaşıyor.",
+        },
+        {
+          en: "Nisa dreams of living on a small green isle.",
+          tr: "Nisa küçük yeşil bir adada yaşamayı hayal ediyor.",
+        },
+      ],
+    },
+    {
+      id: "12-4-100",
+      en: "ivory",
+      tr: "fildişi, fildişi rengi",
+      nounType: "Uncountable Noun",
+      pronunciation: "ayvıri",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "fildişi" },
+        { partOfSpeech: "isim", tr: "fildişi rengi" },
+      ],
+      examples: [
+        {
+          en: "Ivory comes from elephants' tusks.",
+          tr: "Fildişi fillerin dişlerinden gelir.",
+        },
+        {
+          en: "Selling ivory is illegal.",
+          tr: "Fildişi satmak yasa dışıdır.",
+        },
+        {
+          en: "She wore an ivory dress.",
+          tr: "Fildişi rengi bir elbise giydi.",
+        },
+        {
+          en: "The museum has old ivory statues.",
+          tr: "Müzede eski fildişi heykeller var.",
+        },
+        {
+          en: "The piano keys were made of ivory.",
+          tr: "Piyano tuşları fildişinden yapılmıştı.",
+        },
+        {
+          en: "Hunters kill elephants for their ivory.",
+          tr: "Avcılar filleri fildişi için öldürüyor.",
+        },
+      ],
+    },
+    {
+      id: "12-4-101",
+      en: "jade",
+      tr: "yeşim taşı, yeşim yeşili",
+      nounType: "Uncountable Noun",
+      pronunciation: "ceyd",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yeşim taşı" },
+        { partOfSpeech: "isim", tr: "yeşim yeşili" },
+      ],
+      examples: [
+        {
+          en: "Nisa has a jade necklace.",
+          tr: "Nisa'nın yeşim taşından bir kolyesi var.",
+        },
+        {
+          en: "Jade is a green stone.",
+          tr: "**Yeşim** yeşil bir taştır.",
+        },
+        {
+          en: "The statue is made of jade.",
+          tr: "Heykel yeşim taşından yapılmış.",
+        },
+        {
+          en: "Jade is popular in China.",
+          tr: "Yeşim taşı Çin'de popülerdir.",
+        },
+        {
+          en: "Ömer bought a jade ring.",
+          tr: "Ömer **yeşim** taşlı bir yüzük aldı.",
+        },
+        {
+          en: "Nisa has a ring made of jade.",
+          tr: "Nisa'nın yeşim taşından bir yüzüğü var.",
+        },
+      ],
+    },
+    {
+      id: "12-4-102",
+      en: "jumper",
+      tr: "kazak (BrE), atlayıcı",
+      nounType: "Countable Noun",
+      pronunciation: "campır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kazak (BrE)" },
+        { partOfSpeech: "isim", tr: "atlayıcı" },
+      ],
+      examples: [
+        {
+          en: "Put on a jumper, it's cold.",
+          tr: "Bir kazak giy, hava soğuk.",
+        },
+        {
+          en: "My grandmother knitted this jumper.",
+          tr: "Bu kazağı büyükannem ördü.",
+        },
+        {
+          en: "She is a good high jumper.",
+          tr: "İyi bir yüksek **atlamacı**.",
+        },
+        {
+          en: "This jumper is too big.",
+          tr: "Bu kazak çok büyük.",
+        },
+        {
+          en: "I like your blue jumper.",
+          tr: "Mavi kazağını beğendim.",
+        },
+        {
+          en: "Ömer put on a jumper because it was cold.",
+          tr: "Hava soğuk olduğu için Ömer bir kazak giydi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-103",
+      en: "latecomer",
+      tr: "geç gelen kişi",
+      nounType: "Countable Noun",
+      pronunciation: "leytkamır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "geç gelen kişi" },
+      ],
+      examples: [
+        {
+          en: "Latecomers can't enter the theatre.",
+          tr: "**Geç gelenler** tiyatroya giremez.",
+        },
+        {
+          en: "Ömer was a latecomer to the party.",
+          tr: "Ömer partiye **geç gelenlerdendi**.",
+        },
+        {
+          en: "The teacher waited for the latecomers.",
+          tr: "Öğretmen **geç gelenleri** bekledi.",
+        },
+        {
+          en: "She is a latecomer to music.",
+          tr: "Müziğe **geç başlayanlardan**.",
+        },
+        {
+          en: "Latecomers sat at the back.",
+          tr: "**Geç gelenler** arkaya oturdu.",
+        },
+        {
+          en: "One latecomer had to stand at the back.",
+          tr: "**Geç gelen** bir kişi arkada ayakta durmak zorunda kaldı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-104",
+      en: "librarian",
+      tr: "kütüphaneci",
+      nounType: "Countable Noun",
+      pronunciation: "laybreıriyın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kütüphaneci" },
+      ],
+      examples: [
+        {
+          en: "The librarian helped me find a book.",
+          tr: "Kütüphaneci kitap bulmama yardım etti.",
+        },
+        {
+          en: "She works as a school librarian.",
+          tr: "Okul kütüphanecisi olarak çalışıyor.",
+        },
+        {
+          en: "Ask the librarian.",
+          tr: "Kütüphaneciye sor.",
+        },
+        {
+          en: "The librarian told us to be quiet.",
+          tr: "Kütüphaneci sessiz olmamızı söyledi.",
+        },
+        {
+          en: "My aunt is a librarian.",
+          tr: "Teyzem kütüphaneci.",
+        },
+        {
+          en: "The librarian helped Nisa find the book.",
+          tr: "Kütüphaneci Nisa'nın kitabı bulmasına yardım etti.",
+        },
+      ],
+    },
+    {
+      id: "12-4-105",
+      en: "lifeguard",
+      tr: "cankurtaran",
+      nounType: "Countable Noun",
+      pronunciation: "layfgaard",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "cankurtaran" },
+      ],
+      examples: [
+        {
+          en: "The lifeguard saved a boy.",
+          tr: "Cankurtaran bir çocuğu kurtardı.",
+        },
+        {
+          en: "There is a lifeguard at the pool.",
+          tr: "Havuzda bir cankurtaran var.",
+        },
+        {
+          en: "Ömer works as a lifeguard in summer.",
+          tr: "Ömer yazın cankurtaran olarak çalışıyor.",
+        },
+        {
+          en: "Swim near the lifeguard.",
+          tr: "Cankurtaranın yakınında yüz.",
+        },
+        {
+          en: "The lifeguard blew his whistle.",
+          tr: "Cankurtaran düdüğünü öttürdü.",
+        },
+        {
+          en: "The lifeguard told Nisa to swim closer to the beach.",
+          tr: "Cankurtaran Nisa'ya plaja daha yakın yüzmesini söyledi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-106",
+      en: "likeness",
+      tr: "benzerlik, resim, portre",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "layknıs",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "benzerlik" },
+        { partOfSpeech: "isim", tr: "resim, portre" },
+      ],
+      examples: [
+        {
+          en: "There is a strong likeness between the sisters.",
+          tr: "Kız kardeşler arasında güçlü bir benzerlik var.",
+        },
+        {
+          en: "The painting is a good likeness of her.",
+          tr: "Tablo ona çok **benziyor**.",
+        },
+        {
+          en: "I can see the family likeness.",
+          tr: "Aile benzerliğini görebiliyorum.",
+        },
+        {
+          en: "The statue is a likeness of the king.",
+          tr: "Heykel kralın bir **tasviri**.",
+        },
+        {
+          en: "His likeness to his father is amazing.",
+          tr: "Babasına benzerliği şaşırtıcı.",
+        },
+        {
+          en: "There is a strong likeness between Nisa and her aunt.",
+          tr: "Nisa ile teyzesi arasında güçlü bir benzerlik var.",
+        },
+      ],
+    },
+    {
+      id: "12-4-107",
+      en: "lodge",
+      tr: "kulübe, dağ evi, bekçi kulübesi",
+      nounType: "Countable Noun",
+      pronunciation: "lac",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kulübe, dağ evi" },
+        { partOfSpeech: "isim", tr: "bekçi kulübesi" },
+      ],
+      examples: [
+        {
+          en: "We stayed in a ski lodge.",
+          tr: "Bir kayak kulübesinde kaldık.",
+        },
+        {
+          en: "The hunting lodge is in the forest.",
+          tr: "Av **köşkü** ormanda.",
+        },
+        {
+          en: "The guard sat in the lodge at the gate.",
+          tr: "Bekçi kapıdaki kulübede oturdu.",
+        },
+        {
+          en: "The lodge has a big fireplace.",
+          tr: "Dağ evinin büyük bir şöminesi var.",
+        },
+        {
+          en: "They rented a lodge by the lake.",
+          tr: "Göl kenarında bir kulübe kiraladılar.",
+        },
+        {
+          en: "Ömer slept in a hunting lodge.",
+          tr: "Ömer bir av kulübesinde uyudu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-108",
+      en: "lorry",
+      tr: "kamyon, tır (BrE)",
+      nounType: "Countable Noun",
+      pronunciation: "lori",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kamyon, tır (BrE)" },
+      ],
+      examples: [
+        {
+          en: "The lorry is carrying vegetables.",
+          tr: "Kamyon sebze taşıyor.",
+        },
+        {
+          en: "He is a lorry driver.",
+          tr: "Kamyon şoförü.",
+        },
+        {
+          en: "A lorry blocked the road.",
+          tr: "Bir tır yolu kapattı.",
+        },
+        {
+          en: "The lorry was very heavy.",
+          tr: "Kamyon çok ağırdı.",
+        },
+        {
+          en: "Lorries can't use this bridge.",
+          tr: "Kamyonlar bu köprüyü kullanamaz.",
+        },
+        {
+          en: "A lorry blocked Ömer's street.",
+          tr: "Bir kamyon Ömer'in sokağını kapattı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-109",
+      en: "loudspeaker",
+      tr: "hoparlör",
+      nounType: "Countable Noun",
+      pronunciation: "laudspiikır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hoparlör" },
+      ],
+      examples: [
+        {
+          en: "The news came over the loudspeaker.",
+          tr: "Haber hoparlörden duyuruldu.",
+        },
+        {
+          en: "The loudspeaker is too loud.",
+          tr: "Hoparlör çok yüksek.",
+        },
+        {
+          en: "They announced the train on the loudspeaker.",
+          tr: "Treni hoparlörden anons ettiler.",
+        },
+        {
+          en: "Ömer spoke through a loudspeaker.",
+          tr: "Ömer bir hoparlörden konuştu.",
+        },
+        {
+          en: "There are loudspeakers in every room.",
+          tr: "Her odada hoparlör var.",
+        },
+        {
+          en: "Nisa heard her name over the loudspeaker.",
+          tr: "Nisa hoparlörden adını duydu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-110",
+      en: "magician",
+      tr: "sihirbaz",
+      nounType: "Countable Noun",
+      pronunciation: "mıcişın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sihirbaz" },
+      ],
+      examples: [
+        {
+          en: "The magician pulled a rabbit from a hat.",
+          tr: "Sihirbaz şapkadan bir tavşan çıkardı.",
+        },
+        {
+          en: "We watched a magician at the party.",
+          tr: "Partide bir sihirbaz izledik.",
+        },
+        {
+          en: "Ömer wants to be a magician.",
+          tr: "Ömer sihirbaz olmak istiyor.",
+        },
+        {
+          en: "The magician did some card tricks.",
+          tr: "Sihirbaz birkaç kart numarası yaptı.",
+        },
+        {
+          en: "The children loved the magician.",
+          tr: "Çocuklar sihirbazı çok sevdi.",
+        },
+        {
+          en: "The magician pulled a rabbit out of his hat.",
+          tr: "Sihirbaz şapkasından bir tavşan çıkardı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-111",
+      en: "mailbox",
+      tr: "posta kutusu, e-posta kutusu",
+      nounType: "Countable Noun",
+      pronunciation: "meylbaks",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "posta kutusu" },
+        { partOfSpeech: "isim", tr: "e-posta kutusu" },
+      ],
+      examples: [
+        {
+          en: "I put the letter in the mailbox.",
+          tr: "Mektubu posta kutusuna attım.",
+        },
+        {
+          en: "Check your mailbox for the email.",
+          tr: "E-postayı görmek için gelen **kutuna** bak.",
+        },
+        {
+          en: "The mailbox is full.",
+          tr: "Posta kutusu dolu.",
+        },
+        {
+          en: "There's a mailbox at the corner.",
+          tr: "Köşede bir posta kutusu var.",
+        },
+        {
+          en: "My mailbox has many new messages.",
+          tr: "E-posta **kutumda** birçok yeni mesaj var.",
+        },
+        {
+          en: "Ömer found a letter in his mailbox.",
+          tr: "Ömer posta kutusunda bir mektup buldu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-112",
+      en: "maple",
+      tr: "akçaağaç",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "meypıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "akçaağaç" },
+      ],
+      examples: [
+        {
+          en: "The maple leaves turn red in autumn.",
+          tr: "Akçaağaç yaprakları sonbaharda kızarır.",
+        },
+        {
+          en: "We had pancakes with maple syrup.",
+          tr: "Akçaağaç şuruplu krep yedik.",
+        },
+        {
+          en: "The maple leaf is on Canada's flag.",
+          tr: "Akçaağaç yaprağı Kanada bayrağında.",
+        },
+        {
+          en: "There is a big maple in our garden.",
+          tr: "Bahçemizde büyük bir akçaağaç var.",
+        },
+        {
+          en: "The table is made of maple.",
+          tr: "Masa akçaağaçtan yapılmış.",
+        },
+        {
+          en: "The maple in Nisa's garden turns red in autumn.",
+          tr: "Nisa'nın bahçesindeki akçaağaç sonbaharda kızarır.",
+        },
+      ],
+    },
+    {
+      id: "12-4-113",
+      en: "marble",
+      tr: "mermer, bilye",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "maarbıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "mermer" },
+        { partOfSpeech: "isim", tr: "bilye" },
+      ],
+      examples: [
+        {
+          en: "The floor is made of marble.",
+          tr: "Zemin mermerden yapılmış.",
+        },
+        {
+          en: "The children are playing marbles.",
+          tr: "Çocuklar bilye oynuyor.",
+        },
+        {
+          en: "The statue is white marble.",
+          tr: "Heykel beyaz mermerden.",
+        },
+        {
+          en: "I found a blue marble under the sofa.",
+          tr: "Kanepenin altında mavi bir bilye buldum.",
+        },
+        {
+          en: "Marble is cold to touch.",
+          tr: "Mermer dokununca soğuktur.",
+        },
+        {
+          en: "The palace has floors of white marble.",
+          tr: "Sarayın zeminleri beyaz mermerden.",
+        },
+      ],
+    },
+    {
+      id: "12-4-114",
+      en: "mathematician",
+      tr: "matematikçi",
+      nounType: "Countable Noun",
+      pronunciation: "methımıtişın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "matematikçi" },
+      ],
+      examples: [
+        {
+          en: "She is a famous mathematician.",
+          tr: "Ünlü bir matematikçi.",
+        },
+        {
+          en: "The mathematician solved a hard problem.",
+          tr: "Matematikçi zor bir problemi çözdü.",
+        },
+        {
+          en: "He wants to be a mathematician.",
+          tr: "Matematikçi olmak istiyor.",
+        },
+        {
+          en: "Mathematicians love numbers.",
+          tr: "Matematikçiler sayıları sever.",
+        },
+        {
+          en: "The mathematician gave a lecture.",
+          tr: "Matematikçi bir konferans verdi.",
+        },
+        {
+          en: "Ömer's grandfather was a famous mathematician.",
+          tr: "Ömer'in dedesi ünlü bir matematikçiydi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-115",
+      en: "mathematics",
+      tr: "matematik",
+      nounType: "Uncountable Noun",
+      pronunciation: "methımetiks",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "matematik" },
+      ],
+      examples: [
+        {
+          en: "Mathematics is my favourite subject.",
+          tr: "Matematik en sevdiğim ders.",
+        },
+        {
+          en: "Ömer teaches mathematics at a university.",
+          tr: "Ömer bir üniversitede matematik öğretiyor.",
+        },
+        {
+          en: "She is very good at mathematics.",
+          tr: "Matematikte çok iyi.",
+        },
+        {
+          en: "Mathematics is used in many jobs.",
+          tr: "Matematik birçok meslekte kullanılır.",
+        },
+        {
+          en: "I have a mathematics exam tomorrow.",
+          tr: "Yarın matematik sınavım var.",
+        },
+        {
+          en: "Mathematics is Nisa's favourite subject.",
+          tr: "Matematik Nisa'nın en sevdiği ders.",
+        },
+      ],
+    },
+    {
+      id: "12-4-116",
+      en: "meditation",
+      tr: "meditasyon, derin düşünme",
+      nounType: "Uncountable Noun",
+      pronunciation: "mediteyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "meditasyon" },
+        { partOfSpeech: "isim", tr: "derin düşünme" },
+      ],
+      examples: [
+        {
+          en: "Nisa does meditation every morning.",
+          tr: "Nisa her sabah meditasyon yapıyor.",
+        },
+        {
+          en: "Meditation helps me relax.",
+          tr: "Meditasyon rahatlamama yardım eder.",
+        },
+        {
+          en: "Ömer learned meditation in India.",
+          tr: "Ömer Hindistan'da meditasyon öğrendi.",
+        },
+        {
+          en: "They have a meditation class on Friday.",
+          tr: "Cuma günü meditasyon dersleri var.",
+        },
+        {
+          en: "Meditation can reduce stress.",
+          tr: "Meditasyon stresi azaltabilir.",
+        },
+        {
+          en: "Nisa starts her day with meditation.",
+          tr: "Nisa güne meditasyonla başlar.",
+        },
+      ],
+    },
+    {
+      id: "12-4-117",
+      en: "Mediterranean",
+      tr: "Akdeniz",
+      nounType: "Proper Noun",
+      pronunciation: "medıtıreyniyın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "Akdeniz" },
+      ],
+      examples: [
+        {
+          en: "We went on holiday to the Mediterranean.",
+          tr: "Akdeniz'e tatile gittik.",
+        },
+        {
+          en: "The Mediterranean is a warm sea.",
+          tr: "Akdeniz sıcak bir denizdir.",
+        },
+        {
+          en: "Many countries are around the Mediterranean.",
+          tr: "Birçok ülke Akdeniz'in çevresinde.",
+        },
+        {
+          en: "They sailed across the Mediterranean.",
+          tr: "Akdeniz'i yelkenliyle geçtiler.",
+        },
+        {
+          en: "Fish from the Mediterranean is delicious.",
+          tr: "Akdeniz balığı çok lezzetli.",
+        },
+        {
+          en: "Ömer sailed around the Mediterranean.",
+          tr: "Ömer yelkenliyle Akdeniz'i dolaştı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-118",
+      en: "merchant",
+      tr: "tüccar",
+      nounType: "Countable Noun",
+      pronunciation: "mörçınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tüccar" },
+      ],
+      examples: [
+        {
+          en: "The merchant sold silk and spices.",
+          tr: "Tüccar ipek ve baharat sattı.",
+        },
+        {
+          en: "Ömer was a rich merchant.",
+          tr: "Ömer zengin bir tüccardı.",
+        },
+        {
+          en: "Merchants came to the city by ship.",
+          tr: "Tüccarlar şehre gemiyle geldi.",
+        },
+        {
+          en: "The wine merchant opened a new shop.",
+          tr: "Şarap tüccarı yeni bir dükkan açtı.",
+        },
+        {
+          en: "The merchant travelled for months.",
+          tr: "Tüccar aylarca seyahat etti.",
+        },
+        {
+          en: "Ömer's great-grandfather was a rich wool merchant.",
+          tr: "Ömer'in büyük dedesi zengin bir yün tüccarıydı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-119",
+      en: "mineral",
+      tr: "mineral, maden",
+      nounType: "Countable Noun",
+      pronunciation: "minırıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "mineral, maden" },
+      ],
+      examples: [
+        {
+          en: "Iron is a mineral.",
+          tr: "Demir bir mineraldir.",
+        },
+        {
+          en: "Fruit has many vitamins and minerals.",
+          tr: "Meyvede birçok vitamin ve mineral vardır.",
+        },
+        {
+          en: "I'd like a bottle of mineral water.",
+          tr: "Bir şişe maden suyu istiyorum.",
+        },
+        {
+          en: "The country is rich in minerals.",
+          tr: "Ülke maden bakımından zengin.",
+        },
+        {
+          en: "Your body needs minerals.",
+          tr: "Vücudunun minerallere ihtiyacı var.",
+        },
+        {
+          en: "Salt is a mineral.",
+          tr: "Tuz bir mineraldir.",
+        },
+      ],
+    },
+    {
+      id: "12-4-120",
+      en: "mischief",
+      tr: "yaramazlık, haylazlık, zarar",
+      nounType: "Uncountable Noun",
+      pronunciation: "misçif",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yaramazlık, haylazlık" },
+        { partOfSpeech: "isim", tr: "zarar" },
+      ],
+      examples: [
+        {
+          en: "The boys are always getting into mischief.",
+          tr: "Çocuklar hep yaramazlık yapıyor.",
+        },
+        {
+          en: "Keep the children out of mischief.",
+          tr: "Çocukları yaramazlıktan uzak tut.",
+        },
+        {
+          en: "There was mischief in his eyes.",
+          tr: "Gözlerinde bir haylazlık vardı.",
+        },
+        {
+          en: "The storm did a lot of mischief.",
+          tr: "Fırtına çok zarar verdi.",
+        },
+        {
+          en: "Our puppy is full of mischief.",
+          tr: "Yavru köpeğimiz çok **yaramaz**.",
+        },
+        {
+          en: "Nisa's little son is always getting into mischief.",
+          tr: "Nisa'nın küçük oğlu hep yaramazlık yapıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-4-121",
+      en: "mixing bowl",
+      tr: "karıştırma kabı",
+      nounType: "Countable Noun",
+      pronunciation: "miksing bool",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "karıştırma kabı" },
+      ],
+      examples: [
+        {
+          en: "Put the flour in a mixing bowl.",
+          tr: "Unu bir karıştırma kabına koy.",
+        },
+        {
+          en: "I need a large mixing bowl.",
+          tr: "Büyük bir karıştırma kabına ihtiyacım var.",
+        },
+        {
+          en: "Nisa broke the mixing bowl.",
+          tr: "Nisa karıştırma kabını kırdı.",
+        },
+        {
+          en: "Mix the eggs in the mixing bowl.",
+          tr: "Yumurtaları karıştırma kabında çırp.",
+        },
+        {
+          en: "Wash the mixing bowl after use.",
+          tr: "Karıştırma kabını kullandıktan sonra yıka.",
+        },
+        {
+          en: "Nisa put the eggs in a mixing bowl.",
+          tr: "Nisa yumurtaları bir karıştırma kabına koydu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-122",
+      en: "modal verb",
+      tr: "kip fiili, modal fiil",
+      nounType: "Countable Noun",
+      pronunciation: "moodıl vörb",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kip fiili, modal fiil" },
+      ],
+      examples: [
+        {
+          en: "\"Can\" is a modal verb.",
+          tr: "\"Can\" bir kip fiilidir.",
+        },
+        {
+          en: "Modal verbs don't take -s.",
+          tr: "**Kip fiilleri** -s eki almaz.",
+        },
+        {
+          en: "We studied modal verbs today.",
+          tr: "Bugün **kip fiillerini** çalıştık.",
+        },
+        {
+          en: "\"Must\" and \"should\" are modal verbs.",
+          tr: "\"Must\" ve \"should\" **kip fiilleridir**.",
+        },
+        {
+          en: "Use a modal verb to give advice.",
+          tr: "Tavsiye vermek için bir kip fiili kullan.",
+        },
+        {
+          en: "\"Should\" is a modal verb.",
+          tr: "\"Should\" bir kip fiilidir.",
+        },
+      ],
+    },
+    {
+      id: "12-4-123",
+      en: "modem",
+      tr: "modem",
+      nounType: "Countable Noun",
+      pronunciation: "moodem",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "modem" },
+      ],
+      examples: [
+        {
+          en: "The modem isn't working.",
+          tr: "Modem çalışmıyor.",
+        },
+        {
+          en: "Restart the modem.",
+          tr: "Modemi yeniden başlat.",
+        },
+        {
+          en: "We bought a new modem.",
+          tr: "Yeni bir modem aldık.",
+        },
+        {
+          en: "The modem's light is red.",
+          tr: "Modemin ışığı kırmızı.",
+        },
+        {
+          en: "The modem is next to the TV.",
+          tr: "Modem televizyonun yanında.",
+        },
+        {
+          en: "Ömer turned the modem off and on again.",
+          tr: "Ömer modemi kapatıp tekrar açtı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-124",
+      en: "moisture",
+      tr: "nem, rutubet",
+      nounType: "Uncountable Noun",
+      pronunciation: "moysçır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "nem, rutubet" },
+      ],
+      examples: [
+        {
+          en: "Plants need moisture to grow.",
+          tr: "Bitkilerin büyümek için neme ihtiyacı var.",
+        },
+        {
+          en: "This cream keeps moisture in your skin.",
+          tr: "Bu krem cildindeki nemi korur.",
+        },
+        {
+          en: "There is moisture on the windows.",
+          tr: "Camlarda **buğu** var.",
+        },
+        {
+          en: "Moisture can damage books.",
+          tr: "Rutubet kitaplara zarar verebilir.",
+        },
+        {
+          en: "The soil has little moisture.",
+          tr: "Toprakta az nem var.",
+        },
+        {
+          en: "Plants need light and moisture.",
+          tr: "Bitkilerin ışığa ve neme ihtiyacı vardır.",
+        },
+      ],
+    },
+    {
+      id: "12-4-125",
+      en: "molecule",
+      tr: "molekül",
+      nounType: "Countable Noun",
+      pronunciation: "malıkyuul",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "molekül" },
+      ],
+      examples: [
+        {
+          en: "A water molecule has three atoms.",
+          tr: "Bir su molekülünde üç atom vardır.",
+        },
+        {
+          en: "Molecules are very small.",
+          tr: "Moleküller çok küçüktür.",
+        },
+        {
+          en: "We studied molecules in chemistry.",
+          tr: "Kimyada molekülleri çalıştık.",
+        },
+        {
+          en: "The molecules move faster when hot.",
+          tr: "Moleküller ısınınca daha hızlı hareket eder.",
+        },
+        {
+          en: "Everything is made of molecules.",
+          tr: "Her şey moleküllerden oluşur.",
+        },
+        {
+          en: "Nisa made a model of a molecule with small balls.",
+          tr: "Nisa küçük toplarla bir molekül modeli yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-126",
+      en: "monk",
+      tr: "keşiş, rahip",
+      nounType: "Countable Noun",
+      pronunciation: "mank",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "keşiş, rahip" },
+      ],
+      examples: [
+        {
+          en: "The monk lives in a monastery.",
+          tr: "Keşiş bir manastırda yaşıyor.",
+        },
+        {
+          en: "Buddhist monks wear orange robes.",
+          tr: "Budist keşişler turuncu cüppe giyer.",
+        },
+        {
+          en: "The monks pray every morning.",
+          tr: "Keşişler her sabah dua eder.",
+        },
+        {
+          en: "He became a monk at twenty.",
+          tr: "Yirmi yaşında keşiş oldu.",
+        },
+        {
+          en: "The monk spoke very softly.",
+          tr: "Keşiş çok yumuşak bir sesle konuştu.",
+        },
+        {
+          en: "The old monk lives alone in the mountains.",
+          tr: "Yaşlı keşiş dağlarda yalnız yaşıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-4-127",
+      en: "moss",
+      tr: "yosun",
+      nounType: "Uncountable Noun",
+      pronunciation: "mos",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yosun" },
+      ],
+      examples: [
+        {
+          en: "The stones are covered with moss.",
+          tr: "Taşlar yosunla kaplı.",
+        },
+        {
+          en: "Moss grows in wet places.",
+          tr: "Yosun nemli yerlerde yetişir.",
+        },
+        {
+          en: "There is moss on the roof.",
+          tr: "Çatıda yosun var.",
+        },
+        {
+          en: "The forest floor was soft with moss.",
+          tr: "Orman zemini yosundan yumuşacıktı.",
+        },
+        {
+          en: "Moss is green and soft.",
+          tr: "Yosun yeşil ve yumuşaktır.",
+        },
+        {
+          en: "The stones by the river are covered with moss.",
+          tr: "Nehir kenarındaki taşlar yosunla kaplı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-128",
+      en: "motherland",
+      tr: "anavatan",
+      nounType: "Countable Noun",
+      pronunciation: "madhırlend",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "anavatan" },
+      ],
+      examples: [
+        {
+          en: "He returned to his motherland.",
+          tr: "Anavatanına döndü.",
+        },
+        {
+          en: "They love their motherland.",
+          tr: "Anavatanlarını seviyorlar.",
+        },
+        {
+          en: "Nisa misses her motherland.",
+          tr: "Nisa anavatanını özlüyor.",
+        },
+        {
+          en: "The song is about the motherland.",
+          tr: "Şarkı anavatan hakkında.",
+        },
+        {
+          en: "Soldiers protect the motherland.",
+          tr: "Askerler anavatanı korur.",
+        },
+        {
+          en: "Ömer wrote a song about his motherland.",
+          tr: "Ömer anavatanı hakkında bir şarkı yazdı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-129",
+      en: "motto",
+      tr: "slogan, düstur, ilke",
+      nounType: "Countable Noun",
+      pronunciation: "matoo",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "slogan, düstur, ilke" },
+      ],
+      examples: [
+        {
+          en: "Our school motto is \"Learn and grow\".",
+          tr: "Okulumuzun sloganı \"Öğren ve büyü\".",
+        },
+        {
+          en: "\"Never give up\" is my motto.",
+          tr: "\"Asla pes etme\" benim düsturum.",
+        },
+        {
+          en: "The family motto is on the wall.",
+          tr: "Aile ilkesi duvarda yazılı.",
+        },
+        {
+          en: "What is your motto in life?",
+          tr: "Hayattaki düsturun ne?",
+        },
+        {
+          en: "The club has a Latin motto.",
+          tr: "Kulübün Latince bir sloganı var.",
+        },
+        {
+          en: "\"Never give up\" is Nisa's motto.",
+          tr: "\"Asla pes etme\" Nisa'nın düsturudur.",
+        },
+      ],
+    },
+    {
+      id: "12-4-130",
+      en: "mountaintop",
+      tr: "dağ zirvesi, dağ tepesi",
+      nounType: "Countable Noun",
+      pronunciation: "mauntıntap",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dağ zirvesi, dağ tepesi" },
+      ],
+      examples: [
+        {
+          en: "We reached the mountaintop at noon.",
+          tr: "Öğlen dağın zirvesine ulaştık.",
+        },
+        {
+          en: "There is snow on the mountaintop.",
+          tr: "Dağın tepesinde kar var.",
+        },
+        {
+          en: "The view from the mountaintop is amazing.",
+          tr: "Dağ zirvesinden manzara muhteşem.",
+        },
+        {
+          en: "They built a hut on the mountaintop.",
+          tr: "Dağın tepesine bir kulübe yaptılar.",
+        },
+        {
+          en: "Clouds covered the mountaintop.",
+          tr: "Bulutlar dağın zirvesini kapladı.",
+        },
+        {
+          en: "Ömer took a photo from the mountaintop.",
+          tr: "Ömer dağ zirvesinden bir fotoğraf çekti.",
+        },
+      ],
+    },
+    {
+      id: "12-4-131",
+      en: "mule",
+      tr: "katır",
+      nounType: "Countable Noun",
+      pronunciation: "myuul",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "katır" },
+      ],
+      examples: [
+        {
+          en: "The mule carried our bags.",
+          tr: "Katır çantalarımızı taşıdı.",
+        },
+        {
+          en: "Mules are strong animals.",
+          tr: "Katırlar güçlü hayvanlardır.",
+        },
+        {
+          en: "He is as stubborn as a mule.",
+          tr: "Katır gibi inatçı.",
+        },
+        {
+          en: "Farmers use mules on the mountain.",
+          tr: "Çiftçiler dağda katır kullanır.",
+        },
+        {
+          en: "The mule walked slowly up the hill.",
+          tr: "Katır tepeye yavaşça yürüdü.",
+        },
+        {
+          en: "The mule refused to cross the bridge.",
+          tr: "Katır köprüyü geçmeyi reddetti.",
+        },
+      ],
+    },
+    {
+      id: "12-4-132",
+      en: "nationalist",
+      tr: "milliyetçi",
+      nounType: "Countable Noun",
+      pronunciation: "neşınılist",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "milliyetçi" },
+      ],
+      examples: [
+        {
+          en: "He is a strong nationalist.",
+          tr: "Koyu bir milliyetçi.",
+        },
+        {
+          en: "The nationalists won the election.",
+          tr: "Milliyetçiler seçimi kazandı.",
+        },
+        {
+          en: "She wrote about nationalists in history.",
+          tr: "Tarihteki milliyetçiler hakkında yazdı.",
+        },
+        {
+          en: "Nationalists want independence.",
+          tr: "Milliyetçiler bağımsızlık istiyor.",
+        },
+        {
+          en: "The nationalist leader gave a speech.",
+          tr: "Milliyetçi lider bir konuşma yaptı.",
+        },
+        {
+          en: "The nationalist gave a long speech.",
+          tr: "Milliyetçi uzun bir konuşma yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-133",
+      en: "nectar",
+      tr: "çiçek özü, nektar, meyve nektarı",
+      nounType: "Uncountable Noun",
+      pronunciation: "nektır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çiçek özü, nektar" },
+        { partOfSpeech: "isim", tr: "meyve nektarı" },
+      ],
+      examples: [
+        {
+          en: "Bees collect nectar from flowers.",
+          tr: "Arılar çiçeklerden nektar toplar.",
+        },
+        {
+          en: "Butterflies drink nectar.",
+          tr: "Kelebekler nektar içer.",
+        },
+        {
+          en: "I bought a bottle of peach nectar.",
+          tr: "Bir şişe şeftali nektarı aldım.",
+        },
+        {
+          en: "The flower is full of nectar.",
+          tr: "Çiçek nektarla dolu.",
+        },
+        {
+          en: "Hummingbirds love nectar.",
+          tr: "Sinek kuşları nektarı çok sever.",
+        },
+        {
+          en: "Ömer bought a bottle of peach nectar.",
+          tr: "Ömer bir şişe şeftali nektarı aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-134",
+      en: "ness",
+      tr: "burun (deniz kıyısında çıkıntı)",
+      nounType: "Countable Noun",
+      pronunciation: "nes",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "burun (deniz kıyısında çıkıntı)" },
+      ],
+      examples: [
+        {
+          en: "The lighthouse stands on the ness.",
+          tr: "Deniz feneri burunda duruyor.",
+        },
+        {
+          en: "We walked along the ness.",
+          tr: "Burun boyunca yürüdük.",
+        },
+        {
+          en: "The ship sailed past the ness.",
+          tr: "Gemi burnun önünden geçti.",
+        },
+        {
+          en: "Birds nest on the ness.",
+          tr: "Kuşlar burunda yuva yapar.",
+        },
+        {
+          en: "The ness goes far into the sea.",
+          tr: "Burun denize doğru uzanıyor.",
+        },
+        {
+          en: "Ömer has always wanted to see Loch Ness.",
+          tr: "Ömer her zaman Loch **Ness'i** görmek istemiştir.",
+        },
+      ],
+    },
+    {
+      id: "12-4-135",
+      en: "newcomer",
+      tr: "yeni gelen, yeni başlayan",
+      nounType: "Countable Noun",
+      pronunciation: "nyuukamır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yeni gelen, yeni başlayan" },
+      ],
+      examples: [
+        {
+          en: "She is a newcomer to the town.",
+          tr: "Kasabaya **yeni gelmiş** biri.",
+        },
+        {
+          en: "Newcomers are always welcome here.",
+          tr: "Burada yeni gelenler hep hoş karşılanır.",
+        },
+        {
+          en: "He is a newcomer to the team.",
+          tr: "Takıma **yeni katıldı**.",
+        },
+        {
+          en: "The newcomer didn't know anyone.",
+          tr: "Yeni gelen kimseyi tanımıyordu.",
+        },
+        {
+          en: "This book is good for newcomers to cooking.",
+          tr: "Bu kitap yemek yapmaya yeni başlayanlar için iyi.",
+        },
+        {
+          en: "Nisa helped the newcomer find his desk.",
+          tr: "Nisa yeni gelenin masasını bulmasına yardım etti.",
+        },
+      ],
+    },
+    {
+      id: "12-4-136",
+      en: "noticeboard",
+      tr: "ilan panosu, duyuru panosu",
+      nounType: "Countable Noun",
+      pronunciation: "nootisboord",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ilan panosu, duyuru panosu" },
+      ],
+      examples: [
+        {
+          en: "Check the noticeboard for news.",
+          tr: "Haberler için ilan panosuna bak.",
+        },
+        {
+          en: "Nisa put a note on the noticeboard.",
+          tr: "Nisa ilan panosuna bir not astı.",
+        },
+        {
+          en: "The exam results are on the noticeboard.",
+          tr: "Sınav sonuçları duyuru panosunda.",
+        },
+        {
+          en: "The noticeboard is in the hall.",
+          tr: "İlan panosu koridorda.",
+        },
+        {
+          en: "I read about the trip on the noticeboard.",
+          tr: "Gezi hakkında duyuru panosunda okudum.",
+        },
+        {
+          en: "Ömer read about the trip on the noticeboard.",
+          tr: "Ömer geziyi ilan panosunda okudu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-137",
+      en: "nucleus",
+      tr: "çekirdek, merkez, öz",
+      nounType: "Countable Noun",
+      pronunciation: "nyuukliyıs",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çekirdek" },
+        { partOfSpeech: "isim", tr: "merkez, öz" },
+      ],
+      examples: [
+        {
+          en: "The nucleus is the centre of an atom.",
+          tr: "Çekirdek atomun merkezidir.",
+        },
+        {
+          en: "Every cell has a nucleus.",
+          tr: "Her hücrenin bir çekirdeği vardır.",
+        },
+        {
+          en: "These players are the nucleus of the team.",
+          tr: "Bu oyuncular takımın çekirdeğini oluşturuyor.",
+        },
+        {
+          en: "We looked at the nucleus under a microscope.",
+          tr: "Mikroskopta çekirdeğe baktık.",
+        },
+        {
+          en: "The family is the nucleus of society.",
+          tr: "Aile toplumun özüdür.",
+        },
+        {
+          en: "Every atom has a nucleus.",
+          tr: "Her atomun bir çekirdeği vardır.",
+        },
+      ],
+    },
+    {
+      id: "12-4-138",
+      en: "nutrient",
+      tr: "besin maddesi, besin öğesi",
+      nounType: "Countable Noun",
+      pronunciation: "nyuutriyınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "besin maddesi, besin öğesi" },
+      ],
+      examples: [
+        {
+          en: "Vegetables are full of nutrients.",
+          tr: "Sebzeler **besin öğeleriyle** doludur.",
+        },
+        {
+          en: "Plants take nutrients from the soil.",
+          tr: "Bitkiler topraktan **besin** alır.",
+        },
+        {
+          en: "Your body needs many nutrients.",
+          tr: "Vücudunun birçok besin öğesine ihtiyacı var.",
+        },
+        {
+          en: "This food has few nutrients.",
+          tr: "Bu yiyecekte az besin maddesi var.",
+        },
+        {
+          en: "Milk contains important nutrients.",
+          tr: "Süt önemli **besin öğeleri** içerir.",
+        },
+        {
+          en: "Iron is an important nutrient.",
+          tr: "Demir önemli bir besin maddesidir.",
+        },
+      ],
+    },
+    {
+      id: "12-4-139",
+      en: "oppression",
+      tr: "baskı, zulüm",
+      nounType: "Uncountable Noun",
+      pronunciation: "ıpreşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "baskı, zulüm" },
+      ],
+      examples: [
+        {
+          en: "The people suffered years of oppression.",
+          tr: "Halk yıllarca baskı altında acı çekti.",
+        },
+        {
+          en: "They fought against oppression.",
+          tr: "Zulme karşı savaştılar.",
+        },
+        {
+          en: "The book is about oppression and freedom.",
+          tr: "Kitap baskı ve özgürlük hakkında.",
+        },
+        {
+          en: "Oppression made them angry.",
+          tr: "Baskı onları öfkelendirdi.",
+        },
+        {
+          en: "No one should live under oppression.",
+          tr: "Kimse baskı altında yaşamamalı.",
+        },
+        {
+          en: "The people fought against oppression.",
+          tr: "Halk zulme karşı savaştı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-140",
+      en: "orbit",
+      tr: "yörünge",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "oorbit",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yörünge" },
+      ],
+      examples: [
+        {
+          en: "The earth's orbit around the sun takes a year.",
+          tr: "Dünyanın güneş etrafındaki yörüngesi bir yıl sürer.",
+        },
+        {
+          en: "The satellite is in orbit.",
+          tr: "Uydu yörüngede.",
+        },
+        {
+          en: "The moon is in orbit around the earth.",
+          tr: "Ay dünyanın yörüngesinde.",
+        },
+        {
+          en: "They sent a rocket into orbit.",
+          tr: "Yörüngeye bir roket gönderdiler.",
+        },
+        {
+          en: "The planet has a large orbit.",
+          tr: "Gezegenin geniş bir yörüngesi var.",
+        },
+        {
+          en: "The satellite is in orbit around Mars.",
+          tr: "Uydu Mars'ın yörüngesinde.",
+        },
+      ],
+    },
+    {
+      id: "12-4-141",
+      en: "organism",
+      tr: "organizma, canlı",
+      nounType: "Countable Noun",
+      pronunciation: "oorgınizım",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "organizma, canlı" },
+      ],
+      examples: [
+        {
+          en: "Bacteria are tiny organisms.",
+          tr: "Bakteriler küçük organizmalardır.",
+        },
+        {
+          en: "Every living organism needs water.",
+          tr: "Her canlı organizmanın suya ihtiyacı var.",
+        },
+        {
+          en: "The sea is full of organisms.",
+          tr: "Deniz canlılarla dolu.",
+        },
+        {
+          en: "Scientists found a new organism.",
+          tr: "Bilim insanları yeni bir organizma buldu.",
+        },
+        {
+          en: "A tree is a living organism.",
+          tr: "Ağaç canlı bir organizmadır.",
+        },
+        {
+          en: "Nisa saw a tiny organism under the microscope.",
+          tr: "Nisa mikroskop altında minicik bir organizma gördü.",
+        },
+      ],
+    },
+    {
+      id: "12-4-142",
+      en: "outlaw",
+      tr: "kanun kaçağı, haydut",
+      nounType: "Countable Noun",
+      pronunciation: "autloo",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kanun kaçağı, haydut" },
+      ],
+      examples: [
+        {
+          en: "Robin Hood was a famous outlaw.",
+          tr: "Robin Hood ünlü bir kanun kaçağıydı.",
+        },
+        {
+          en: "The outlaws hid in the mountains.",
+          tr: "Haydutlar dağlarda saklandı.",
+        },
+        {
+          en: "The sheriff caught the outlaw.",
+          tr: "Şerif kanun kaçağını yakaladı.",
+        },
+        {
+          en: "Ömer lived like an outlaw.",
+          tr: "Ömer bir haydut gibi yaşadı.",
+        },
+        {
+          en: "The film is about outlaws in the Wild West.",
+          tr: "Film Vahşi Batı'daki haydutlar hakkında.",
+        },
+        {
+          en: "The sheriff chased the outlaw across the desert.",
+          tr: "Şerif haydudu çöl boyunca kovaladı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-143",
+      en: "overwork",
+      tr: "aşırı çalışma",
+      nounType: "Uncountable Noun",
+      pronunciation: "oovırwörk",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "aşırı çalışma" },
+      ],
+      examples: [
+        {
+          en: "He got ill from overwork.",
+          tr: "Aşırı çalışmaktan hastalandı.",
+        },
+        {
+          en: "Overwork can cause stress.",
+          tr: "Aşırı çalışma strese yol açabilir.",
+        },
+        {
+          en: "She is tired from overwork.",
+          tr: "Aşırı çalışmaktan yorgun.",
+        },
+        {
+          en: "Doctors warned him about overwork.",
+          tr: "Doktorlar onu aşırı çalışma konusunda uyardı.",
+        },
+        {
+          en: "Overwork is common in big cities.",
+          tr: "Büyük şehirlerde aşırı çalışma yaygındır.",
+        },
+        {
+          en: "Ömer became ill from overwork.",
+          tr: "Ömer aşırı çalışmadan hastalandı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-144",
+      en: "packing",
+      tr: "bavul hazırlama, toplama, ambalaj",
+      nounType: "Uncountable Noun",
+      pronunciation: "peking",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bavul hazırlama, toplama" },
+        { partOfSpeech: "isim", tr: "ambalaj" },
+      ],
+      examples: [
+        {
+          en: "I haven't done my packing yet.",
+          tr: "Henüz bavulumu hazırlamadım.",
+        },
+        {
+          en: "Packing for a trip takes time.",
+          tr: "Bir gezi için eşya toplamak zaman alır.",
+        },
+        {
+          en: "The packing was too big for the small item.",
+          tr: "Ambalaj küçük ürün için fazla büyüktü.",
+        },
+        {
+          en: "She helped me with my packing.",
+          tr: "Eşyalarımı toplamama yardım etti.",
+        },
+        {
+          en: "Throw away the packing.",
+          tr: "Ambalajı at.",
+        },
+        {
+          en: "Nisa always does her packing at the last minute.",
+          tr: "Nisa bavul hazırlama işini hep son dakikada yapar.",
+        },
+      ],
+    },
+    {
+      id: "12-4-145",
+      en: "parcel",
+      tr: "paket, koli",
+      nounType: "Countable Noun",
+      pronunciation: "paarsıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "paket, koli" },
+      ],
+      examples: [
+        {
+          en: "I sent a parcel to my sister.",
+          tr: "Kız kardeşime bir paket gönderdim.",
+        },
+        {
+          en: "A parcel arrived for you.",
+          tr: "Sana bir koli geldi.",
+        },
+        {
+          en: "The parcel was very heavy.",
+          tr: "Paket çok ağırdı.",
+        },
+        {
+          en: "The postman delivered a parcel.",
+          tr: "Postacı bir paket getirdi.",
+        },
+        {
+          en: "Open the parcel carefully.",
+          tr: "Paketi dikkatlice aç.",
+        },
+        {
+          en: "Ömer sent Nisa a parcel of books.",
+          tr: "Ömer, Nisa'ya bir koli kitap gönderdi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-146",
+      en: "participle",
+      tr: "ortaç, sıfat-fiil",
+      nounType: "Countable Noun",
+      pronunciation: "paartisipıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ortaç, sıfat-fiil" },
+      ],
+      examples: [
+        {
+          en: "\"Gone\" is the past participle of \"go\".",
+          tr: "\"Gone\", \"go\" **fiilinin üçüncü halidir**.",
+        },
+        {
+          en: "Learn the past participles of these verbs.",
+          tr: "Bu fiillerin **üçüncü hallerini** öğren.",
+        },
+        {
+          en: "The present participle ends in -ing.",
+          tr: "Şimdiki zaman ortacı -ing ile biter.",
+        },
+        {
+          en: "Use a participle in this sentence.",
+          tr: "Bu cümlede bir ortaç kullan.",
+        },
+        {
+          en: "Some participles are irregular.",
+          tr: "Bazı ortaçlar düzensizdir.",
+        },
+        {
+          en: "\"Broken\" is the past participle of \"break\".",
+          tr: "\"Broken\", \"break\" fiilinin geçmiş zaman ortacıdır.",
+        },
+      ],
+    },
+    {
+      id: "12-4-147",
+      en: "phoenix",
+      tr: "anka kuşu, zümrüdüanka",
+      nounType: "Countable Noun",
+      pronunciation: "fiiniks",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "anka kuşu, zümrüdüanka" },
+      ],
+      examples: [
+        {
+          en: "The phoenix rose from the ashes.",
+          tr: "Anka kuşu küllerinden doğdu.",
+        },
+        {
+          en: "The city rose like a phoenix after the war.",
+          tr: "Şehir savaştan sonra anka kuşu gibi yeniden doğdu.",
+        },
+        {
+          en: "The phoenix is a story bird.",
+          tr: "Anka kuşu masallarda geçen bir kuştur.",
+        },
+        {
+          en: "There's a phoenix on the flag.",
+          tr: "Bayrakta bir anka kuşu var.",
+        },
+        {
+          en: "The phoenix is a symbol of new life.",
+          tr: "Anka kuşu yeni hayatın sembolüdür.",
+        },
+        {
+          en: "The phoenix rises from its own ashes.",
+          tr: "Anka kuşu kendi küllerinden doğar.",
+        },
+      ],
+    },
+    {
+      id: "12-4-148",
+      en: "piety",
+      tr: "dindarlık, takva",
+      nounType: "Uncountable Noun",
+      pronunciation: "payıti",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dindarlık, takva" },
+      ],
+      examples: [
+        {
+          en: "Nisa is known for her piety.",
+          tr: "Nisa dindarlığıyla tanınır.",
+        },
+        {
+          en: "The monk lived a life of piety.",
+          tr: "Keşiş takva dolu bir hayat sürdü.",
+        },
+        {
+          en: "His piety impressed everyone.",
+          tr: "Dindarlığı herkesi etkiledi.",
+        },
+        {
+          en: "They showed great piety.",
+          tr: "Büyük bir dindarlık gösterdiler.",
+        },
+        {
+          en: "Piety was important in that village.",
+          tr: "O köyde dindarlık önemliydi.",
+        },
+        {
+          en: "The old man was known for his piety.",
+          tr: "Yaşlı adam dindarlığıyla tanınırdı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-149",
+      en: "pocket money",
+      tr: "harçlık",
+      nounType: "Uncountable Noun",
+      pronunciation: "pakit mani",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "harçlık" },
+      ],
+      examples: [
+        {
+          en: "I get pocket money every week.",
+          tr: "Her hafta harçlık alırım.",
+        },
+        {
+          en: "Nisa saved her pocket money for a bike.",
+          tr: "Nisa bisiklet için harçlığını biriktirdi.",
+        },
+        {
+          en: "How much pocket money do you get?",
+          tr: "Ne kadar harçlık alıyorsun?",
+        },
+        {
+          en: "Ömer spent all his pocket money on sweets.",
+          tr: "Ömer bütün harçlığını şekere harcadı.",
+        },
+        {
+          en: "My parents give me pocket money.",
+          tr: "Ailem bana harçlık veriyor.",
+        },
+        {
+          en: "Ömer spent all his pocket money on comics.",
+          tr: "Ömer bütün harçlığını çizgi romana harcadı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-150",
+      en: "pollutant",
+      tr: "kirletici madde",
+      nounType: "Countable Noun",
+      pronunciation: "pıluutınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kirletici madde" },
+      ],
+      examples: [
+        {
+          en: "Cars produce many pollutants.",
+          tr: "Arabalar birçok kirletici madde üretir.",
+        },
+        {
+          en: "The river is full of pollutants.",
+          tr: "Nehir kirletici maddelerle dolu.",
+        },
+        {
+          en: "We must reduce pollutants in the air.",
+          tr: "Havadaki kirletici maddeleri azaltmalıyız.",
+        },
+        {
+          en: "Plastic is a big pollutant.",
+          tr: "Plastik büyük bir **kirleticidir**.",
+        },
+        {
+          en: "Factories release pollutants into the water.",
+          tr: "Fabrikalar suya kirletici madde bırakır.",
+        },
+        {
+          en: "This gas is a dangerous pollutant.",
+          tr: "Bu gaz tehlikeli bir kirletici maddedir.",
+        },
+      ],
+    },
+    {
+      id: "12-4-151",
+      en: "postman",
+      tr: "postacı",
+      nounType: "Countable Noun",
+      pronunciation: "poostmın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "postacı" },
+      ],
+      examples: [
+        {
+          en: "The postman comes every morning.",
+          tr: "Postacı her sabah gelir.",
+        },
+        {
+          en: "The postman brought a letter.",
+          tr: "Postacı bir mektup getirdi.",
+        },
+        {
+          en: "Our dog barks at the postman.",
+          tr: "Köpeğimiz postacıya havlar.",
+        },
+        {
+          en: "My uncle is a postman.",
+          tr: "Amcam postacı.",
+        },
+        {
+          en: "The postman knocked on the door.",
+          tr: "Postacı kapıyı çaldı.",
+        },
+        {
+          en: "The postman brought a card for Nisa.",
+          tr: "Postacı Nisa'ya bir kart getirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-152",
+      en: "primary school",
+      tr: "ilkokul",
+      nounType: "Countable Noun",
+      pronunciation: "praymıri skuul",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ilkokul" },
+      ],
+      examples: [
+        {
+          en: "My son goes to primary school.",
+          tr: "Oğlum ilkokula gidiyor.",
+        },
+        {
+          en: "She is a primary school teacher.",
+          tr: "İlkokul öğretmeni.",
+        },
+        {
+          en: "I met him at primary school.",
+          tr: "Onunla ilkokulda tanıştım.",
+        },
+        {
+          en: "The primary school is near our house.",
+          tr: "İlkokul evimizin yakınında.",
+        },
+        {
+          en: "Children start primary school at six.",
+          tr: "Çocuklar ilkokula altı yaşında başlar.",
+        },
+        {
+          en: "Ömer's daughter starts primary school this year.",
+          tr: "Ömer'in kızı bu yıl ilkokula başlıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-4-153",
+      en: "procrastination",
+      tr: "erteleme, ağırdan alma",
+      nounType: "Uncountable Noun",
+      pronunciation: "prıkrestıneyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "erteleme, ağırdan alma" },
+      ],
+      examples: [
+        {
+          en: "Procrastination is my biggest problem.",
+          tr: "Erteleme en büyük sorunum.",
+        },
+        {
+          en: "Stop procrastination and start working.",
+          tr: "Ertelemeyi bırak ve çalışmaya başla.",
+        },
+        {
+          en: "Procrastination causes stress.",
+          tr: "Erteleme strese neden olur.",
+        },
+        {
+          en: "Ömer lost time because of procrastination.",
+          tr: "Ömer ertelemeden dolayı zaman kaybetti.",
+        },
+        {
+          en: "Many students suffer from procrastination.",
+          tr: "Birçok öğrenci erteleme sorunu yaşar.",
+        },
+        {
+          en: "Procrastination is Ömer's worst habit.",
+          tr: "Erteleme Ömer'in en kötü alışkanlığı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-154",
+      en: "prohibition",
+      tr: "yasak, yasaklama",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "proohıbişın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yasak, yasaklama" },
+      ],
+      examples: [
+        {
+          en: "There is a prohibition on smoking here.",
+          tr: "Burada sigara içme yasağı var.",
+        },
+        {
+          en: "The prohibition of alcohol lasted years.",
+          tr: "Alkol yasağı yıllarca sürdü.",
+        },
+        {
+          en: "They announced a prohibition on fishing.",
+          tr: "Balık avlama yasağı ilan ettiler.",
+        },
+        {
+          en: "The prohibition was lifted last year.",
+          tr: "Yasak geçen yıl kaldırıldı.",
+        },
+        {
+          en: "Many people were against the prohibition.",
+          tr: "Birçok insan yasağa karşıydı.",
+        },
+        {
+          en: "There is a prohibition on smoking in the hospital.",
+          tr: "Hastanede sigara içme yasağı var.",
+        },
+      ],
+    },
+    {
+      id: "12-4-155",
+      en: "public transport",
+      tr: "toplu taşıma",
+      nounType: "Uncountable Noun",
+      pronunciation: "pablik trenspoort",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "toplu taşıma" },
+      ],
+      examples: [
+        {
+          en: "I use public transport every day.",
+          tr: "Her gün toplu taşıma kullanıyorum.",
+        },
+        {
+          en: "Public transport is cheap here.",
+          tr: "Burada toplu taşıma ucuz.",
+        },
+        {
+          en: "The city has good public transport.",
+          tr: "Şehrin iyi bir toplu taşıma sistemi var.",
+        },
+        {
+          en: "Take public transport to save money.",
+          tr: "Para biriktirmek için toplu taşıma kullan.",
+        },
+        {
+          en: "Public transport is busy in the morning.",
+          tr: "Toplu taşıma sabahları kalabalık.",
+        },
+        {
+          en: "Public transport is free for students.",
+          tr: "Toplu taşıma öğrencilere ücretsiz.",
+        },
+      ],
+    },
+    {
+      id: "12-4-156",
+      en: "quake",
+      tr: "deprem (kısaltma)",
+      nounType: "Countable Noun",
+      pronunciation: "kweyk",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "deprem (kısaltma)" },
+      ],
+      examples: [
+        {
+          en: "The quake damaged many houses.",
+          tr: "Deprem birçok eve zarar verdi.",
+        },
+        {
+          en: "We felt the quake at night.",
+          tr: "Depremi gece hissettik.",
+        },
+        {
+          en: "The quake lasted ten seconds.",
+          tr: "Deprem on saniye sürdü.",
+        },
+        {
+          en: "Many people lost their homes in the quake.",
+          tr: "Depremde birçok insan evini kaybetti.",
+        },
+        {
+          en: "There was a small quake this morning.",
+          tr: "Bu sabah küçük bir deprem oldu.",
+        },
+        {
+          en: "The quake lasted only a few seconds.",
+          tr: "Deprem yalnızca birkaç saniye sürdü.",
+        },
+      ],
+    },
+    {
+      id: "12-4-157",
+      en: "queue",
+      tr: "kuyruk, sıra",
+      nounType: "Countable Noun",
+      pronunciation: "kyuu",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kuyruk, sıra" },
+      ],
+      examples: [
+        {
+          en: "There is a long queue at the bank.",
+          tr: "Bankada uzun bir kuyruk var.",
+        },
+        {
+          en: "Please wait in the queue.",
+          tr: "Lütfen sırada bekleyin.",
+        },
+        {
+          en: "We stood in a queue for an hour.",
+          tr: "Bir saat kuyrukta bekledik.",
+        },
+        {
+          en: "Don't jump the queue!",
+          tr: "Sırayı kaynatma!",
+        },
+        {
+          en: "The queue moved slowly.",
+          tr: "Kuyruk yavaş ilerledi.",
+        },
+        {
+          en: "Nisa stood in the queue for an hour.",
+          tr: "Nisa bir saat kuyrukta bekledi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-158",
+      en: "railway",
+      tr: "demiryolu",
+      nounType: "Countable Noun",
+      pronunciation: "reylwey",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "demiryolu" },
+      ],
+      examples: [
+        {
+          en: "The railway goes along the coast.",
+          tr: "Demiryolu kıyı boyunca uzanıyor.",
+        },
+        {
+          en: "Ömer works for the railway.",
+          tr: "Ömer **demiryollarında** çalışıyor.",
+        },
+        {
+          en: "The railway station is very old.",
+          tr: "**Tren** istasyonu çok eski.",
+        },
+        {
+          en: "They built a new railway line.",
+          tr: "Yeni bir demiryolu hattı inşa ettiler.",
+        },
+        {
+          en: "Don't walk on the railway.",
+          tr: "Demiryolunda yürüme.",
+        },
+        {
+          en: "Ömer's grandfather worked on the railway.",
+          tr: "Ömer'in dedesi demiryolunda çalıştı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-159",
+      en: "rainfall",
+      tr: "yağış, yağış miktarı",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "reynfool",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yağış, yağış miktarı" },
+      ],
+      examples: [
+        {
+          en: "This area gets little rainfall.",
+          tr: "Bu bölge az yağış alır.",
+        },
+        {
+          en: "Heavy rainfall caused floods.",
+          tr: "Şiddetli yağış sellere neden oldu.",
+        },
+        {
+          en: "The rainfall was high this year.",
+          tr: "Bu yıl yağış miktarı yüksekti.",
+        },
+        {
+          en: "They measure the rainfall every day.",
+          tr: "Yağış miktarını her gün ölçüyorlar.",
+        },
+        {
+          en: "Rainfall is important for farmers.",
+          tr: "Yağış çiftçiler için önemlidir.",
+        },
+        {
+          en: "The rainfall was very low this summer.",
+          tr: "Bu yaz yağış çok azdı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-161",
+      en: "raspberry",
+      tr: "ahududu",
+      nounType: "Countable Noun",
+      pronunciation: "raazbıri",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ahududu" },
+      ],
+      examples: [
+        {
+          en: "I love raspberry jam.",
+          tr: "Ahududu reçelini severim.",
+        },
+        {
+          en: "She picked raspberries in the garden.",
+          tr: "Bahçede ahududu topladı.",
+        },
+        {
+          en: "The cake has raspberries on top.",
+          tr: "Kekin üstünde ahududu var.",
+        },
+        {
+          en: "Raspberries are red and sweet.",
+          tr: "Ahududular kırmızı ve tatlıdır.",
+        },
+        {
+          en: "I want a raspberry ice cream.",
+          tr: "Ahududulu dondurma istiyorum.",
+        },
+        {
+          en: "Nisa made raspberry jam.",
+          tr: "Nisa ahududu reçeli yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-162",
+      en: "ration",
+      tr: "pay, tayın, karne ile verilen miktar",
+      nounType: "Countable Noun",
+      pronunciation: "reşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "pay, tayın, karne ile verilen miktar" },
+      ],
+      examples: [
+        {
+          en: "Each soldier got a daily ration.",
+          tr: "Her asker günlük bir tayın aldı.",
+        },
+        {
+          en: "During the war, food was given in rations.",
+          tr: "Savaş sırasında yiyecek **karneyle** verildi.",
+        },
+        {
+          en: "That's your ration of sweets for today.",
+          tr: "Bu bugünkü şeker payın.",
+        },
+        {
+          en: "They had a small ration of water.",
+          tr: "Küçük bir su payları vardı.",
+        },
+        {
+          en: "The ration was not enough.",
+          tr: "Tayın yeterli değildi.",
+        },
+        {
+          en: "During the war, each family got a bread ration.",
+          tr: "Savaş sırasında her aile bir ekmek tayını alırdı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-163",
+      en: "reef",
+      tr: "resif, kayalık",
+      nounType: "Countable Noun",
+      pronunciation: "riif",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "resif, kayalık" },
+      ],
+      examples: [
+        {
+          en: "They went diving on the reef.",
+          tr: "Resifte dalış yaptılar.",
+        },
+        {
+          en: "The coral reef is full of fish.",
+          tr: "Mercan resifi balıklarla dolu.",
+        },
+        {
+          en: "The ship hit a reef.",
+          tr: "Gemi bir kayalığa çarptı.",
+        },
+        {
+          en: "The Great Barrier Reef is in Australia.",
+          tr: "Büyük Set Resifi Avustralya'dadır.",
+        },
+        {
+          en: "Pollution is killing the reefs.",
+          tr: "Kirlilik resifleri öldürüyor.",
+        },
+        {
+          en: "The boat hit a reef and sank.",
+          tr: "Tekne bir resife çarpıp battı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-164",
+      en: "remainder",
+      tr: "kalan, geri kalan kısım",
+      nounType: "Countable Noun",
+      pronunciation: "rimeyndır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kalan, geri kalan kısım" },
+      ],
+      examples: [
+        {
+          en: "I spent the remainder of the day at home.",
+          tr: "Günün geri kalanını evde geçirdim.",
+        },
+        {
+          en: "Ten divided by three leaves a remainder of one.",
+          tr: "On bölü üç, kalan bir.",
+        },
+        {
+          en: "The remainder of the money is in the bank.",
+          tr: "Paranın geri kalanı bankada.",
+        },
+        {
+          en: "Nisa ate half and saved the remainder.",
+          tr: "Nisa yarısını yedi, kalanını sakladı.",
+        },
+        {
+          en: "The remainder of the class went home.",
+          tr: "Sınıfın geri kalanı eve gitti.",
+        },
+        {
+          en: "Ömer spent the remainder of the day in bed.",
+          tr: "Ömer günün kalan kısmını yatakta geçirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-165",
+      en: "remembrance",
+      tr: "anma, hatıra",
+      nounType: "Uncountable Noun",
+      pronunciation: "rimembrıns",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "anma, hatıra" },
+      ],
+      examples: [
+        {
+          en: "They held a service in remembrance of the soldiers.",
+          tr: "Askerleri anmak için bir tören düzenlediler.",
+        },
+        {
+          en: "This tree was planted in remembrance of her.",
+          tr: "Bu ağaç onun **anısına** dikildi.",
+        },
+        {
+          en: "Remembrance Day is in November.",
+          tr: "Anma Günü kasım ayındadır.",
+        },
+        {
+          en: "Ömer wore a flower in remembrance.",
+          tr: "Ömer anma için yakasına bir çiçek taktı.",
+        },
+        {
+          en: "The statue stands in remembrance of the dead.",
+          tr: "Heykel ölenlerin **anısına** duruyor.",
+        },
+        {
+          en: "The town held a day of remembrance.",
+          tr: "Kasaba bir anma günü düzenledi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-166",
+      en: "retrospect",
+      tr: "(in retrospect) geriye dönüp bakınca",
+      nounType: "Uncountable Noun",
+      pronunciation: "retrıspekt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "(in retrospect) geriye dönüp bakınca" },
+      ],
+      examples: [
+        {
+          en: "In retrospect, I made a mistake.",
+          tr: "Geriye dönüp bakınca hata yaptığımı anlıyorum.",
+        },
+        {
+          en: "In retrospect, it was a good decision.",
+          tr: "Şimdi **düşününce**, iyi bir karardı.",
+        },
+        {
+          en: "Everything seems clear in retrospect.",
+          tr: "**Geriye bakınca** her şey açık görünüyor.",
+        },
+        {
+          en: "In retrospect, we should have left earlier.",
+          tr: "Geriye dönüp bakınca daha erken çıkmalıydık.",
+        },
+        {
+          en: "In retrospect, the trip was fun.",
+          tr: "Şimdi **düşününce**, gezi eğlenceliydi.",
+        },
+        {
+          en: "In retrospect, Nisa made the right decision.",
+          tr: "Geriye dönüp bakınca, Nisa doğru karar vermiş.",
+        },
+      ],
+    },
+    {
+      id: "12-4-167",
+      en: "reunification",
+      tr: "yeniden birleşme",
+      nounType: "Uncountable Noun",
+      pronunciation: "riiyuunifikeyşın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yeniden birleşme" },
+      ],
+      examples: [
+        {
+          en: "German reunification happened in 1990.",
+          tr: "Almanya'nın yeniden birleşmesi 1990'da oldu.",
+        },
+        {
+          en: "They hope for reunification.",
+          tr: "Yeniden birleşme umuyorlar.",
+        },
+        {
+          en: "Reunification was not easy.",
+          tr: "Yeniden birleşme kolay olmadı.",
+        },
+        {
+          en: "The families waited for reunification.",
+          tr: "Aileler **yeniden bir araya gelmeyi** bekledi.",
+        },
+        {
+          en: "The reunification of the country brought joy.",
+          tr: "Ülkenin yeniden birleşmesi sevinç getirdi.",
+        },
+        {
+          en: "The reunification of the family took ten years.",
+          tr: "Ailenin yeniden birleşmesi on yıl sürdü.",
+        },
+      ],
+    },
+    {
+      id: "12-4-168",
+      en: "revision",
+      tr: "tekrar, ders tekrarı, düzeltme",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "riviijın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tekrar, ders tekrarı" },
+        { partOfSpeech: "isim", tr: "düzeltme" },
+      ],
+      examples: [
+        {
+          en: "I'm doing revision for my exams.",
+          tr: "Sınavlarım için tekrar yapıyorum.",
+        },
+        {
+          en: "The book needs some revision.",
+          tr: "Kitabın biraz düzeltmeye ihtiyacı var.",
+        },
+        {
+          en: "She made a few revisions to the plan.",
+          tr: "Planda birkaç düzeltme yaptı.",
+        },
+        {
+          en: "Revision helps you remember.",
+          tr: "Tekrar yapmak hatırlamana yardım eder.",
+        },
+        {
+          en: "We have a revision class on Friday.",
+          tr: "Cuma günü tekrar dersimiz var.",
+        },
+        {
+          en: "Nisa did three hours of revision before the test.",
+          tr: "Nisa sınavdan önce üç saat ders tekrarı yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-169",
+      en: "roadside",
+      tr: "yol kenarı",
+      nounType: "Countable Noun",
+      pronunciation: "roodsayd",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yol kenarı" },
+      ],
+      examples: [
+        {
+          en: "We stopped at the roadside.",
+          tr: "Yol kenarında durduk.",
+        },
+        {
+          en: "There's a roadside cafe.",
+          tr: "Yol kenarında bir kafe var.",
+        },
+        {
+          en: "Flowers grow by the roadside.",
+          tr: "Yol kenarında çiçekler yetişir.",
+        },
+        {
+          en: "The car broke down at the roadside.",
+          tr: "Araba yol kenarında bozuldu.",
+        },
+        {
+          en: "They sell fruit at the roadside.",
+          tr: "Yol kenarında meyve satıyorlar.",
+        },
+        {
+          en: "Ömer bought cherries at the roadside.",
+          tr: "Ömer yol kenarından kiraz aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-170",
+      en: "rubbish",
+      tr: "çöp, saçmalık",
+      nounType: "Uncountable Noun",
+      pronunciation: "rabiş",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çöp" },
+        { partOfSpeech: "isim", tr: "saçmalık" },
+      ],
+      examples: [
+        {
+          en: "Put the rubbish in the bin.",
+          tr: "Çöpü çöp kutusuna at.",
+        },
+        {
+          en: "Don't talk rubbish!",
+          tr: "**Saçmalama**!",
+        },
+        {
+          en: "The street is full of rubbish.",
+          tr: "Sokak çöple dolu.",
+        },
+        {
+          en: "The film was rubbish.",
+          tr: "Film **berbattı**.",
+        },
+        {
+          en: "Take out the rubbish, please.",
+          tr: "Çöpü çıkar lütfen.",
+        },
+        {
+          en: "Ömer puts the rubbish out on Tuesdays.",
+          tr: "Ömer çöpü salı günleri dışarı çıkarır.",
+        },
+      ],
+    },
+    {
+      id: "12-4-171",
+      en: "runaway",
+      tr: "evden kaçan kişi, kaçak",
+      nounType: "Countable Noun",
+      pronunciation: "ranıwey",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "evden kaçan kişi, kaçak" },
+      ],
+      examples: [
+        {
+          en: "The police found the runaway.",
+          tr: "Polis **kaçan** çocuğu buldu.",
+        },
+        {
+          en: "Nisa was a runaway at fifteen.",
+          tr: "Nisa on beş yaşında evden **kaçmıştı**.",
+        },
+        {
+          en: "The shelter helps young runaways.",
+          tr: "Barınak evden **kaçan** gençlere yardım ediyor.",
+        },
+        {
+          en: "The runaway hid in the forest.",
+          tr: "Kaçak ormanda saklandı.",
+        },
+        {
+          en: "The film is about two runaways.",
+          tr: "Film iki kaçak hakkında.",
+        },
+        {
+          en: "The police found the young runaway at a bus station.",
+          tr: "Polis evden **kaçan** genci bir otogarda buldu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-172",
+      en: "safari",
+      tr: "safari",
+      nounType: "Countable Noun",
+      pronunciation: "sıfaari",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "safari" },
+      ],
+      examples: [
+        {
+          en: "We went on a safari in Kenya.",
+          tr: "Kenya'da safariye gittik.",
+        },
+        {
+          en: "On safari, we saw lions.",
+          tr: "Safaride aslanlar gördük.",
+        },
+        {
+          en: "The safari lasted three days.",
+          tr: "Safari üç gün sürdü.",
+        },
+        {
+          en: "They took photos on safari.",
+          tr: "Safaride fotoğraf çektiler.",
+        },
+        {
+          en: "A safari is an exciting holiday.",
+          tr: "Safari heyecan verici bir tatildir.",
+        },
+        {
+          en: "Nisa saw lions on safari in Kenya.",
+          tr: "Nisa Kenya'da safaride aslanlar gördü.",
+        },
+      ],
+    },
+    {
+      id: "12-4-173",
+      en: "saucepan",
+      tr: "tencere (saplı)",
+      nounType: "Countable Noun",
+      pronunciation: "soospın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tencere (saplı)" },
+      ],
+      examples: [
+        {
+          en: "Boil the water in a saucepan.",
+          tr: "Suyu bir tencerede kaynat.",
+        },
+        {
+          en: "The saucepan is on the cooker.",
+          tr: "Tencere ocakta.",
+        },
+        {
+          en: "She burned the milk in the saucepan.",
+          tr: "Sütü tencerede yaktı.",
+        },
+        {
+          en: "I need a bigger saucepan.",
+          tr: "Daha büyük bir tencereye ihtiyacım var.",
+        },
+        {
+          en: "Wash the saucepan after cooking.",
+          tr: "Yemekten sonra tencereyi yıka.",
+        },
+        {
+          en: "Ömer heated the milk in a saucepan.",
+          tr: "Ömer sütü bir tencerede ısıttı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-174",
+      en: "schoolmate",
+      tr: "okul arkadaşı",
+      nounType: "Countable Noun",
+      pronunciation: "skuulmeyt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "okul arkadaşı" },
+      ],
+      examples: [
+        {
+          en: "Ömer is my schoolmate.",
+          tr: "Ömer benim okul arkadaşım.",
+        },
+        {
+          en: "I met an old schoolmate yesterday.",
+          tr: "Dün eski bir okul arkadaşımla karşılaştım.",
+        },
+        {
+          en: "My schoolmates came to my party.",
+          tr: "**Okul arkadaşlarım** partime geldi.",
+        },
+        {
+          en: "Nisa invited her schoolmates.",
+          tr: "Nisa **okul arkadaşlarını** davet etti.",
+        },
+        {
+          en: "We were schoolmates for six years.",
+          tr: "Altı yıl okul arkadaşıydık.",
+        },
+        {
+          en: "Nisa met an old schoolmate on the train.",
+          tr: "Nisa trende eski bir okul arkadaşıyla karşılaştı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-175",
+      en: "schoolteacher",
+      tr: "okul öğretmeni",
+      nounType: "Countable Noun",
+      pronunciation: "skuultiiçır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "okul öğretmeni" },
+      ],
+      examples: [
+        {
+          en: "My mother is a schoolteacher.",
+          tr: "Annem okul öğretmeni.",
+        },
+        {
+          en: "The schoolteacher was very patient.",
+          tr: "Okul öğretmeni çok sabırlıydı.",
+        },
+        {
+          en: "Ömer worked as a schoolteacher for thirty years.",
+          tr: "Ömer otuz yıl okul öğretmeni olarak çalıştı.",
+        },
+        {
+          en: "The village has one schoolteacher.",
+          tr: "Köyün bir **öğretmeni** var.",
+        },
+        {
+          en: "Nisa wants to be a schoolteacher.",
+          tr: "Nisa okul öğretmeni olmak istiyor.",
+        },
+        {
+          en: "Ömer's mother was a schoolteacher in a village.",
+          tr: "Ömer'in annesi bir köyde okul öğretmeniydi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-176",
+      en: "seawater",
+      tr: "deniz suyu",
+      nounType: "Uncountable Noun",
+      pronunciation: "siiwootır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "deniz suyu" },
+      ],
+      examples: [
+        {
+          en: "Seawater is salty.",
+          tr: "Deniz suyu tuzludur.",
+        },
+        {
+          en: "You can't drink seawater.",
+          tr: "Deniz suyu içilmez.",
+        },
+        {
+          en: "They turn seawater into drinking water.",
+          tr: "Deniz suyunu içme suyuna dönüştürüyorlar.",
+        },
+        {
+          en: "The seawater is warm today.",
+          tr: "Deniz suyu bugün ılık.",
+        },
+        {
+          en: "Seawater is good for the skin.",
+          tr: "Deniz suyu cilde iyi gelir.",
+        },
+        {
+          en: "You can't drink seawater, Ömer.",
+          tr: "Deniz suyu içilmez, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-4-177",
+      en: "seaweed",
+      tr: "deniz yosunu",
+      nounType: "Uncountable Noun",
+      pronunciation: "siiwiid",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "deniz yosunu" },
+      ],
+      examples: [
+        {
+          en: "There is seaweed on the beach.",
+          tr: "Plajda deniz yosunu var.",
+        },
+        {
+          en: "In Japan, people eat seaweed.",
+          tr: "Japonya'da insanlar deniz yosunu yer.",
+        },
+        {
+          en: "The seaweed is green and slippery.",
+          tr: "Deniz yosunu yeşil ve kaygan.",
+        },
+        {
+          en: "Fish hide in the seaweed.",
+          tr: "Balıklar deniz yosununun içinde saklanır.",
+        },
+        {
+          en: "Sushi is wrapped in seaweed.",
+          tr: "Suşi deniz yosununa sarılır.",
+        },
+        {
+          en: "Nisa slipped on some wet seaweed.",
+          tr: "Nisa ıslak deniz yosununa basıp kaydı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-178",
+      en: "settler",
+      tr: "yerleşimci, göçmen",
+      nounType: "Countable Noun",
+      pronunciation: "setlır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yerleşimci, göçmen" },
+      ],
+      examples: [
+        {
+          en: "The first settlers arrived by ship.",
+          tr: "İlk yerleşimciler gemiyle geldi.",
+        },
+        {
+          en: "Settlers built farms on the land.",
+          tr: "Yerleşimciler araziye çiftlikler kurdu.",
+        },
+        {
+          en: "The town was founded by settlers.",
+          tr: "Kasaba yerleşimciler tarafından kuruldu.",
+        },
+        {
+          en: "Life was hard for the early settlers.",
+          tr: "İlk yerleşimciler için hayat zordu.",
+        },
+        {
+          en: "The settlers came from Europe.",
+          tr: "Yerleşimciler Avrupa'dan geldi.",
+        },
+        {
+          en: "The first settlers built their houses near the river.",
+          tr: "İlk yerleşimciler evlerini nehrin yakınına yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-179",
+      en: "sheriff",
+      tr: "şerif",
+      nounType: "Countable Noun",
+      pronunciation: "şerif",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "şerif" },
+      ],
+      examples: [
+        {
+          en: "The sheriff arrested the thief.",
+          tr: "Şerif hırsızı tutukladı.",
+        },
+        {
+          en: "Ömer was the town sheriff.",
+          tr: "Ömer kasabanın şerifiydi.",
+        },
+        {
+          en: "The sheriff rode a horse.",
+          tr: "Şerif ata biniyordu.",
+        },
+        {
+          en: "Call the sheriff!",
+          tr: "Şerifi çağır!",
+        },
+        {
+          en: "The sheriff wears a star.",
+          tr: "Şerif bir yıldız takar.",
+        },
+        {
+          en: "The sheriff locked the thief in a cell.",
+          tr: "Şerif hırsızı bir hücreye kilitledi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-180",
+      en: "shopper",
+      tr: "alışveriş yapan kişi, müşteri",
+      nounType: "Countable Noun",
+      pronunciation: "şapır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "alışveriş yapan kişi, müşteri" },
+      ],
+      examples: [
+        {
+          en: "The shop was full of shoppers.",
+          tr: "Dükkan **alışveriş yapanlarla** doluydu.",
+        },
+        {
+          en: "Shoppers waited for the sale.",
+          tr: "Müşteriler indirimi bekledi.",
+        },
+        {
+          en: "Christmas shoppers filled the streets.",
+          tr: "Noel **alışverişi yapanlar** sokakları doldurdu.",
+        },
+        {
+          en: "She is a smart shopper.",
+          tr: "Akıllı bir müşteri.",
+        },
+        {
+          en: "Online shoppers like fast delivery.",
+          tr: "İnternetten **alışveriş yapanlar** hızlı teslimatı sever.",
+        },
+        {
+          en: "A shopper left her bag at Ömer's checkout.",
+          tr: "Bir müşteri çantasını Ömer'in kasasında unuttu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-181",
+      en: "skyscraper",
+      tr: "gökdelen",
+      nounType: "Countable Noun",
+      pronunciation: "skayskreypır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gökdelen" },
+      ],
+      examples: [
+        {
+          en: "New York has many skyscrapers.",
+          tr: "New York'ta birçok gökdelen var.",
+        },
+        {
+          en: "Ömer works in a skyscraper.",
+          tr: "Ömer bir gökdelende çalışıyor.",
+        },
+        {
+          en: "The skyscraper has a hundred floors.",
+          tr: "Gökdelenin yüz katı var.",
+        },
+        {
+          en: "They are building a new skyscraper.",
+          tr: "Yeni bir gökdelen inşa ediyorlar.",
+        },
+        {
+          en: "The view from the skyscraper is amazing.",
+          tr: "Gökdelenden manzara muhteşem.",
+        },
+        {
+          en: "Nisa's office is at the top of a skyscraper.",
+          tr: "Nisa'nın ofisi bir gökdelenin tepesinde.",
+        },
+      ],
+    },
+    {
+      id: "12-4-182",
+      en: "snowstorm",
+      tr: "kar fırtınası, tipi",
+      nounType: "Countable Noun",
+      pronunciation: "snoostoorm",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kar fırtınası, tipi" },
+      ],
+      examples: [
+        {
+          en: "The snowstorm closed the roads.",
+          tr: "Kar fırtınası yolları kapattı.",
+        },
+        {
+          en: "We stayed at home during the snowstorm.",
+          tr: "Kar fırtınası sırasında evde kaldık.",
+        },
+        {
+          en: "There was a big snowstorm last night.",
+          tr: "Dün gece büyük bir tipi vardı.",
+        },
+        {
+          en: "The snowstorm lasted two days.",
+          tr: "Kar fırtınası iki gün sürdü.",
+        },
+        {
+          en: "Flights were cancelled because of the snowstorm.",
+          tr: "Kar fırtınası nedeniyle uçuşlar iptal edildi.",
+        },
+        {
+          en: "Ömer's plane was late because of a snowstorm.",
+          tr: "Ömer'in uçağı kar fırtınası yüzünden gecikti.",
+        },
+      ],
+    },
+    {
+      id: "12-4-183",
+      en: "sophomore",
+      tr: "(lise, üniversite) ikinci sınıf öğrencisi",
+      nounType: "Countable Noun",
+      pronunciation: "safımoor",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "(lise, üniversite) ikinci sınıf öğrencisi" },
+      ],
+      examples: [
+        {
+          en: "She is a sophomore in high school.",
+          tr: "Lisede ikinci sınıf öğrencisi.",
+        },
+        {
+          en: "He is a sophomore at college.",
+          tr: "Üniversitede **ikinci sınıfta**.",
+        },
+        {
+          en: "Sophomores take more difficult classes.",
+          tr: "**İkinci sınıf öğrencileri** daha zor dersler alır.",
+        },
+        {
+          en: "My sophomore year was fun.",
+          tr: "**İkinci sınıf** yılım eğlenceliydi.",
+        },
+        {
+          en: "The sophomore team won the game.",
+          tr: "**İkinci sınıf** takımı maçı kazandı.",
+        },
+        {
+          en: "Nisa is a sophomore in high school.",
+          tr: "Nisa lisede ikinci sınıf öğrencisi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-184",
+      en: "sponge",
+      tr: "sünger, pandispanya",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "spanc",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sünger" },
+        { partOfSpeech: "isim", tr: "pandispanya" },
+      ],
+      examples: [
+        {
+          en: "Wash the car with a sponge.",
+          tr: "Arabayı süngerle yıka.",
+        },
+        {
+          en: "The sponge is wet.",
+          tr: "Sünger ıslak.",
+        },
+        {
+          en: "She made a chocolate sponge.",
+          tr: "Çikolatalı bir pandispanya yaptı.",
+        },
+        {
+          en: "Children's minds are like sponges.",
+          tr: "Çocukların zihni sünger gibidir.",
+        },
+        {
+          en: "I need a new kitchen sponge.",
+          tr: "Yeni bir mutfak süngerine ihtiyacım var.",
+        },
+        {
+          en: "Ömer washed the car with a sponge.",
+          tr: "Ömer arabayı bir süngerle yıkadı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-185",
+      en: "sportsmanship",
+      tr: "sportmenlik",
+      nounType: "Uncountable Noun",
+      pronunciation: "spoortsmınşip",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sportmenlik" },
+      ],
+      examples: [
+        {
+          en: "Ömer showed good sportsmanship.",
+          tr: "Ömer iyi bir sportmenlik gösterdi.",
+        },
+        {
+          en: "Sportsmanship is important in every game.",
+          tr: "Sportmenlik her oyunda önemlidir.",
+        },
+        {
+          en: "The team won a prize for sportsmanship.",
+          tr: "Takım sportmenlik ödülü kazandı.",
+        },
+        {
+          en: "Shaking hands is a sign of sportsmanship.",
+          tr: "Tokalaşmak sportmenliğin bir göstergesidir.",
+        },
+        {
+          en: "Coaches teach sportsmanship to children.",
+          tr: "Antrenörler çocuklara sportmenliği öğretir.",
+        },
+        {
+          en: "Ömer won a prize for good sportsmanship.",
+          tr: "Ömer sportmenliğiyle bir ödül kazandı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-186",
+      en: "sticker",
+      tr: "çıkartma, etiket",
+      nounType: "Countable Noun",
+      pronunciation: "stikır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çıkartma, etiket" },
+      ],
+      examples: [
+        {
+          en: "My son loves stickers.",
+          tr: "Oğlum çıkartmaları çok sever.",
+        },
+        {
+          en: "There's a sticker on the box.",
+          tr: "Kutunun üstünde bir etiket var.",
+        },
+        {
+          en: "Nisa put stickers on her notebook.",
+          tr: "Nisa defterine çıkartmalar yapıştırdı.",
+        },
+        {
+          en: "The price sticker is on the back.",
+          tr: "Fiyat etiketi arkada.",
+        },
+        {
+          en: "The teacher gave me a gold sticker.",
+          tr: "Öğretmen bana altın bir çıkartma verdi.",
+        },
+        {
+          en: "Nisa's teacher put a gold sticker on her homework.",
+          tr: "Öğretmeni Nisa'nın ödevine altın renkli bir çıkartma yapıştırdı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-187",
+      en: "storyteller",
+      tr: "hikaye anlatıcısı, masalcı",
+      nounType: "Countable Noun",
+      pronunciation: "stooritelır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hikaye anlatıcısı, masalcı" },
+      ],
+      examples: [
+        {
+          en: "My grandfather is a great storyteller.",
+          tr: "Dedem harika bir hikaye anlatıcısı.",
+        },
+        {
+          en: "The storyteller sat by the fire.",
+          tr: "Masalcı ateşin yanına oturdu.",
+        },
+        {
+          en: "Children love the storyteller.",
+          tr: "Çocuklar hikaye anlatıcısını çok sever.",
+        },
+        {
+          en: "She is a good storyteller.",
+          tr: "İyi bir hikaye anlatıcısı.",
+        },
+        {
+          en: "The storyteller told an old legend.",
+          tr: "Masalcı eski bir efsane anlattı.",
+        },
+        {
+          en: "Ömer's grandmother is a wonderful storyteller.",
+          tr: "Ömer'in büyükannesi harika bir hikâye **anlatıcısı**.",
+        },
+      ],
+    },
+    {
+      id: "12-4-188",
+      en: "submarine",
+      tr: "denizaltı",
+      nounType: "Countable Noun",
+      pronunciation: "sabmıriin",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "denizaltı" },
+      ],
+      examples: [
+        {
+          en: "The submarine went under the water.",
+          tr: "Denizaltı suyun altına daldı.",
+        },
+        {
+          en: "Ömer served on a submarine.",
+          tr: "Ömer bir denizaltıda görev yaptı.",
+        },
+        {
+          en: "The submarine stayed underwater for weeks.",
+          tr: "Denizaltı haftalarca su altında kaldı.",
+        },
+        {
+          en: "We visited an old submarine.",
+          tr: "Eski bir denizaltıyı ziyaret ettik.",
+        },
+        {
+          en: "Submarines can go very deep.",
+          tr: "Denizaltılar çok derine inebilir.",
+        },
+        {
+          en: "The submarine stayed under water for a month.",
+          tr: "Denizaltı bir ay su altında kaldı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-189",
+      en: "sundial",
+      tr: "güneş saati",
+      nounType: "Countable Noun",
+      pronunciation: "sandayıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "güneş saati" },
+      ],
+      examples: [
+        {
+          en: "There is an old sundial in the garden.",
+          tr: "Bahçede eski bir güneş saati var.",
+        },
+        {
+          en: "A sundial uses the sun to tell the time.",
+          tr: "Güneş saati zamanı göstermek için güneşi kullanır.",
+        },
+        {
+          en: "The sundial doesn't work at night.",
+          tr: "Güneş saati gece çalışmaz.",
+        },
+        {
+          en: "They made a sundial at school.",
+          tr: "Okulda bir güneş saati yaptılar.",
+        },
+        {
+          en: "The sundial is made of stone.",
+          tr: "Güneş saati taştan yapılmış.",
+        },
+        {
+          en: "There is an old sundial in Nisa's garden.",
+          tr: "Nisa'nın bahçesinde eski bir güneş saati var.",
+        },
+      ],
+    },
+    {
+      id: "12-4-190",
+      en: "superstition",
+      tr: "batıl inanç, hurafe",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "suupırstişın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "batıl inanç, hurafe" },
+      ],
+      examples: [
+        {
+          en: "Some people think the number 13 is unlucky, but it is just superstition.",
+          tr: "Bazıları 13 sayısını uğursuz sanır ama bu sadece batıl inanç.",
+        },
+        {
+          en: "My grandmother has many superstitions.",
+          tr: "Büyükannemin birçok batıl inancı var.",
+        },
+        {
+          en: "It's a superstition that black cats are unlucky.",
+          tr: "Kara kedilerin uğursuz olduğu bir batıl inanç.",
+        },
+        {
+          en: "Ömer doesn't believe in superstition.",
+          tr: "Ömer batıl inançlara inanmaz.",
+        },
+        {
+          en: "Old superstitions are still alive in villages.",
+          tr: "Eski hurafeler köylerde hâlâ yaşıyor.",
+        },
+        {
+          en: "It is a superstition that black cats bring bad luck.",
+          tr: "Kara kedilerin uğursuzluk getirdiği bir batıl inançtır.",
+        },
+      ],
+    },
+    {
+      id: "12-4-191",
+      en: "swarm",
+      tr: "sürü (böcek), oğul (arı), kalabalık",
+      nounType: "Countable Noun",
+      pronunciation: "swoorm",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sürü (böcek), oğul (arı)" },
+        { partOfSpeech: "isim", tr: "kalabalık" },
+      ],
+      examples: [
+        {
+          en: "A swarm of bees flew into the garden.",
+          tr: "Bir arı oğulu bahçeye girdi.",
+        },
+        {
+          en: "A swarm of fans waited for the singer.",
+          tr: "Bir hayran kalabalığı şarkıcıyı bekledi.",
+        },
+        {
+          en: "There was a swarm of flies in the kitchen.",
+          tr: "Mutfakta bir sinek sürüsü vardı.",
+        },
+        {
+          en: "A swarm of locusts ate the crops.",
+          tr: "Bir çekirge sürüsü ekinleri yedi.",
+        },
+        {
+          en: "Swarms of tourists visit the city.",
+          tr: "Turist kalabalıkları şehri ziyaret ediyor.",
+        },
+        {
+          en: "A swarm of bees settled in Ömer's tree.",
+          tr: "Ömer'in ağacına bir arı sürüsü yerleşti.",
+        },
+      ],
+    },
+    {
+      id: "12-4-192",
+      en: "syndrome",
+      tr: "sendrom",
+      nounType: "Countable Noun",
+      pronunciation: "sindroom",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sendrom" },
+      ],
+      examples: [
+        {
+          en: "Ömer has Down syndrome.",
+          tr: "Ömer'in down sendromu var.",
+        },
+        {
+          en: "Doctors don't know the cause of the syndrome.",
+          tr: "Doktorlar sendromun nedenini bilmiyor.",
+        },
+        {
+          en: "Nisa has a rare syndrome.",
+          tr: "Nisa'nın nadir bir sendromu var.",
+        },
+        {
+          en: "The syndrome affects children.",
+          tr: "Sendrom çocukları etkiliyor.",
+        },
+        {
+          en: "Jet lag is a kind of syndrome.",
+          tr: "Jet lag bir tür sendromdur.",
+        },
+        {
+          en: "The doctor explained the syndrome to the family.",
+          tr: "Doktor sendromu aileye açıkladı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-193",
+      en: "takeaway",
+      tr: "paket yemek, paket servis yapan restoran",
+      nounType: "Countable Noun",
+      pronunciation: "teykıwey",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "paket yemek" },
+        { partOfSpeech: "isim", tr: "paket servis yapan restoran" },
+      ],
+      examples: [
+        {
+          en: "Let's get a takeaway tonight.",
+          tr: "Bu akşam paket yemek alalım.",
+        },
+        {
+          en: "There is a Chinese takeaway near here.",
+          tr: "Buralarda bir Çin **paket servis** restoranı var.",
+        },
+        {
+          en: "We ordered a pizza takeaway.",
+          tr: "**Paket** pizza siparişi verdik.",
+        },
+        {
+          en: "Takeaways are not very healthy.",
+          tr: "Paket yemekler pek sağlıklı değil.",
+        },
+        {
+          en: "The takeaway closes at midnight.",
+          tr: "**Paket servis** restoranı gece yarısı kapanıyor.",
+        },
+        {
+          en: "Nisa bought a Chinese takeaway on her way home.",
+          tr: "Nisa eve dönerken Çin paket yemeği aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-194",
+      en: "teammate",
+      tr: "takım arkadaşı",
+      nounType: "Countable Noun",
+      pronunciation: "tiimmeyt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "takım arkadaşı" },
+      ],
+      examples: [
+        {
+          en: "He passed the ball to his teammate.",
+          tr: "Topu takım arkadaşına attı.",
+        },
+        {
+          en: "My teammates are very good.",
+          tr: "**Takım arkadaşlarım** çok iyi.",
+        },
+        {
+          en: "Nisa thanked her teammates.",
+          tr: "Nisa **takım arkadaşlarına** teşekkür etti.",
+        },
+        {
+          en: "We have been teammates for years.",
+          tr: "Yıllardır takım arkadaşıyız.",
+        },
+        {
+          en: "His teammates cheered for him.",
+          tr: "**Takım arkadaşları** onu tezahüratla destekledi.",
+        },
+        {
+          en: "Ömer passed the ball to his teammate.",
+          tr: "Ömer topu takım arkadaşına attı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-195",
+      en: "teen",
+      tr: "genç, ergen (13-19 yaş)",
+      nounType: "Countable Noun",
+      pronunciation: "tiin",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "genç, ergen (13-19 yaş)" },
+      ],
+      examples: [
+        {
+          en: "Teens spend a lot of time online.",
+          tr: "Gençler internette çok vakit geçirir.",
+        },
+        {
+          en: "Nisa wrote a book for teens.",
+          tr: "Nisa gençler için bir kitap yazdı.",
+        },
+        {
+          en: "He started working in his teens.",
+          tr: "**On'lu yaşlarında** çalışmaya başladı.",
+        },
+        {
+          en: "The club is for teens.",
+          tr: "Kulüp gençler için.",
+        },
+        {
+          en: "Many teens love this singer.",
+          tr: "Birçok genç bu şarkıcıyı sever.",
+        },
+        {
+          en: "Nisa's son is a typical teen.",
+          tr: "Nisa'nın oğlu tipik bir ergen.",
+        },
+      ],
+    },
+    {
+      id: "12-4-196",
+      en: "telegram",
+      tr: "telgraf",
+      nounType: "Countable Noun",
+      pronunciation: "telıgrem",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "telgraf" },
+      ],
+      examples: [
+        {
+          en: "They sent a telegram to say they had arrived.",
+          tr: "Vardıklarını bildirmek için bir telgraf gönderdiler.",
+        },
+        {
+          en: "Telegrams were common in the past.",
+          tr: "Telgraflar geçmişte yaygındı.",
+        },
+        {
+          en: "Nisa got a telegram from the army.",
+          tr: "Nisa ordudan bir telgraf aldı.",
+        },
+        {
+          en: "The telegram had bad news.",
+          tr: "Telgrafta kötü haber vardı.",
+        },
+        {
+          en: "My grandfather kept an old telegram.",
+          tr: "Dedem eski bir telgrafı saklıyordu.",
+        },
+        {
+          en: "Ömer's grandmother still has the old telegram.",
+          tr: "Eski telgraf hâlâ Ömer'in büyükannesinde.",
+        },
+      ],
+    },
+    {
+      id: "12-4-197",
+      en: "teller",
+      tr: "veznedar, anlatıcı",
+      nounType: "Countable Noun",
+      pronunciation: "telır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "veznedar" },
+        { partOfSpeech: "isim", tr: "anlatıcı" },
+      ],
+      examples: [
+        {
+          en: "The bank teller counted the money.",
+          tr: "Banka veznedarı parayı saydı.",
+        },
+        {
+          en: "Ask the teller for help.",
+          tr: "Veznedardan yardım iste.",
+        },
+        {
+          en: "Nisa is a fortune teller.",
+          tr: "Nisa bir **falcı**.",
+        },
+        {
+          en: "The teller gave me a receipt.",
+          tr: "Veznedar bana bir makbuz verdi.",
+        },
+        {
+          en: "He is a good story teller.",
+          tr: "İyi bir hikaye anlatıcısı.",
+        },
+        {
+          en: "The bank teller counted Nisa's money twice.",
+          tr: "Banka veznedarı Nisa'nın parasını iki kez saydı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-198",
+      en: "tile",
+      tr: "fayans, karo, kiremit",
+      nounType: "Countable Noun",
+      pronunciation: "tayl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "fayans, karo" },
+        { partOfSpeech: "isim", tr: "kiremit" },
+      ],
+      examples: [
+        {
+          en: "The bathroom tiles are blue.",
+          tr: "Banyo fayansları mavi.",
+        },
+        {
+          en: "A tile fell off the roof.",
+          tr: "Çatıdan bir kiremit düştü.",
+        },
+        {
+          en: "We put new tiles in the kitchen.",
+          tr: "Mutfağa yeni fayans döşedik.",
+        },
+        {
+          en: "The floor tiles are cold.",
+          tr: "Yer karoları soğuk.",
+        },
+        {
+          en: "One tile is broken.",
+          tr: "Bir fayans kırık.",
+        },
+        {
+          en: "Ömer replaced a broken tile in the bathroom.",
+          tr: "Ömer banyodaki kırık bir fayansı değiştirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-199",
+      en: "tracksuit",
+      tr: "eşofman",
+      nounType: "Countable Noun",
+      pronunciation: "treksuut",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "eşofman" },
+      ],
+      examples: [
+        {
+          en: "Ömer always wears a tracksuit.",
+          tr: "Ömer hep eşofman giyer.",
+        },
+        {
+          en: "I bought a new tracksuit for running.",
+          tr: "Koşu için yeni bir eşofman aldım.",
+        },
+        {
+          en: "The team wore red tracksuits.",
+          tr: "Takım kırmızı eşofman giydi.",
+        },
+        {
+          en: "My tracksuit is very comfortable.",
+          tr: "Eşofmanım çok rahat.",
+        },
+        {
+          en: "She went to the gym in a tracksuit.",
+          tr: "Spor salonuna eşofmanla gitti.",
+        },
+        {
+          en: "Nisa wears a tracksuit at home.",
+          tr: "Nisa evde eşofman giyer.",
+        },
+      ],
+    },
+    {
+      id: "12-4-200",
+      en: "turbulence",
+      tr: "türbülans, çalkantı, karışıklık",
+      nounType: "Uncountable Noun",
+      pronunciation: "törbyulıns",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "türbülans" },
+        { partOfSpeech: "isim", tr: "çalkantı, karışıklık" },
+      ],
+      examples: [
+        {
+          en: "The plane went through some turbulence.",
+          tr: "Uçak biraz türbülansa girdi.",
+        },
+        {
+          en: "Please fasten your seat belts, there is turbulence.",
+          tr: "Lütfen kemerlerinizi bağlayın, türbülans var.",
+        },
+        {
+          en: "The country is in political turbulence.",
+          tr: "Ülke siyasi bir çalkantı içinde.",
+        },
+        {
+          en: "The turbulence made me feel sick.",
+          tr: "Türbülans midemi bulandırdı.",
+        },
+        {
+          en: "There was turbulence in the markets.",
+          tr: "Piyasalarda çalkantı vardı.",
+        },
+        {
+          en: "Nisa was afraid when the turbulence started.",
+          tr: "Türbülans başlayınca Nisa korktu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-201",
+      en: "turning",
+      tr: "sapak, dönemeç",
+      nounType: "Countable Noun",
+      pronunciation: "törning",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sapak, dönemeç" },
+      ],
+      examples: [
+        {
+          en: "Take the second turning on the left.",
+          tr: "Soldaki ikinci sapağa gir.",
+        },
+        {
+          en: "I missed the turning.",
+          tr: "Sapağı kaçırdım.",
+        },
+        {
+          en: "The hotel is at the next turning.",
+          tr: "Otel bir sonraki sapakta.",
+        },
+        {
+          en: "Turn right at the first turning.",
+          tr: "İlk sapaktan sağa dön.",
+        },
+        {
+          en: "It was a turning point in her life.",
+          tr: "Hayatında bir **dönüm** noktasıydı.",
+        },
+        {
+          en: "Take the second turning on the left, Ömer.",
+          tr: "Soldaki ikinci sapaktan dön, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-4-202",
+      en: "turtle",
+      tr: "kaplumbağa (deniz kaplumbağası)",
+      nounType: "Countable Noun",
+      pronunciation: "törtıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kaplumbağa (deniz kaplumbağası)" },
+      ],
+      examples: [
+        {
+          en: "We saw a turtle on the beach.",
+          tr: "Plajda bir kaplumbağa gördük.",
+        },
+        {
+          en: "Sea turtles lay eggs in the sand.",
+          tr: "Deniz kaplumbağaları kuma yumurta bırakır.",
+        },
+        {
+          en: "The turtle swam slowly.",
+          tr: "Kaplumbağa yavaşça yüzdü.",
+        },
+        {
+          en: "Turtles can live for a long time.",
+          tr: "Kaplumbağalar uzun süre yaşayabilir.",
+        },
+        {
+          en: "Plastic bags are dangerous for turtles.",
+          tr: "Plastik poşetler kaplumbağalar için tehlikelidir.",
+        },
+        {
+          en: "The turtle laid its eggs in the sand.",
+          tr: "Kaplumbağa yumurtalarını kuma bıraktı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-203",
+      en: "universe",
+      tr: "evren, kainat",
+      nounType: "Countable Noun",
+      pronunciation: "yuunivörs",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "evren, kainat" },
+      ],
+      examples: [
+        {
+          en: "The universe is very big.",
+          tr: "Evren çok büyük.",
+        },
+        {
+          en: "Are we alone in the universe?",
+          tr: "Evrende yalnız mıyız?",
+        },
+        {
+          en: "Scientists study the universe.",
+          tr: "Bilim insanları evreni inceler.",
+        },
+        {
+          en: "There are billions of stars in the universe.",
+          tr: "Evrende milyarlarca yıldız var.",
+        },
+        {
+          en: "The universe is still growing.",
+          tr: "Evren hâlâ genişliyor.",
+        },
+        {
+          en: "Nobody knows how big the universe is.",
+          tr: "Evrenin ne kadar büyük olduğunu kimse bilmiyor.",
+        },
+      ],
+    },
+    {
+      id: "12-4-204",
+      en: "vessel",
+      tr: "gemi, tekne, kap, damar",
+      nounType: "Countable Noun",
+      pronunciation: "vesıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "gemi, tekne" },
+        { partOfSpeech: "isim", tr: "kap" },
+        { partOfSpeech: "isim", tr: "damar" },
+      ],
+      examples: [
+        {
+          en: "The vessel sailed into the port.",
+          tr: "Gemi limana girdi.",
+        },
+        {
+          en: "Blood vessels carry blood around the body.",
+          tr: "Kan damarları kanı vücutta dolaştırır.",
+        },
+        {
+          en: "The water was kept in a clay vessel.",
+          tr: "Su kilden bir kapta saklanıyordu.",
+        },
+        {
+          en: "A fishing vessel was lost at sea.",
+          tr: "Bir balıkçı teknesi denizde kayboldu.",
+        },
+        {
+          en: "The museum has old drinking vessels.",
+          tr: "Müzede eski içki kapları var.",
+        },
+        {
+          en: "A large vessel entered the harbor.",
+          tr: "Limana büyük bir gemi girdi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-205",
+      en: "vice president",
+      tr: "başkan yardımcısı",
+      nounType: "Countable Noun",
+      pronunciation: "vays prezidınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "başkan yardımcısı" },
+      ],
+      examples: [
+        {
+          en: "The vice president met the students.",
+          tr: "Başkan yardımcısı öğrencilerle görüştü.",
+        },
+        {
+          en: "She is the vice president of the company.",
+          tr: "Şirketin başkan yardımcısı.",
+        },
+        {
+          en: "The vice president gave a speech.",
+          tr: "Başkan yardımcısı bir konuşma yaptı.",
+        },
+        {
+          en: "He was elected vice president.",
+          tr: "Başkan yardımcısı seçildi.",
+        },
+        {
+          en: "The vice president will travel to Japan.",
+          tr: "Başkan yardımcısı Japonya'ya gidecek.",
+        },
+        {
+          en: "Ömer became vice president of the chess club.",
+          tr: "Ömer satranç kulübünün başkan yardımcısı oldu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-206",
+      en: "wagon",
+      tr: "vagon, at arabası",
+      nounType: "Countable Noun",
+      pronunciation: "wegın",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "vagon" },
+        { partOfSpeech: "isim", tr: "at arabası" },
+      ],
+      examples: [
+        {
+          en: "The horse pulled the wagon.",
+          tr: "At **arabayı** çekti.",
+        },
+        {
+          en: "The train has ten wagons.",
+          tr: "Trenin on vagonu var.",
+        },
+        {
+          en: "They put the hay on the wagon.",
+          tr: "Samanı at arabasına yüklediler.",
+        },
+        {
+          en: "The children rode in a wagon.",
+          tr: "Çocuklar bir **arabaya** bindi.",
+        },
+        {
+          en: "The goods wagon was full of coal.",
+          tr: "Yük vagonu kömürle doluydu.",
+        },
+        {
+          en: "The horse pulled a wagon full of hay.",
+          tr: "At, saman dolu bir **arabayı** çekiyordu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-207",
+      en: "warranty",
+      tr: "garanti",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "worınti",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "garanti" },
+      ],
+      examples: [
+        {
+          en: "The TV has a two-year warranty.",
+          tr: "Televizyonun iki yıl garantisi var.",
+        },
+        {
+          en: "Is the phone still under warranty?",
+          tr: "Telefon hâlâ garantili mi?",
+        },
+        {
+          en: "The warranty doesn't cover water damage.",
+          tr: "Garanti su hasarını kapsamıyor.",
+        },
+        {
+          en: "Keep the warranty card.",
+          tr: "Garanti belgesini sakla.",
+        },
+        {
+          en: "The warranty ended last month.",
+          tr: "Garanti geçen ay bitti.",
+        },
+        {
+          en: "Nisa's laptop has a two-year warranty.",
+          tr: "Nisa'nın dizüstü bilgisayarının iki yıl garantisi var.",
+        },
+      ],
+    },
+    {
+      id: "12-4-208",
+      en: "washbowl",
+      tr: "lavabo, leğen",
+      nounType: "Countable Noun",
+      pronunciation: "waşbool",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "lavabo, leğen" },
+      ],
+      examples: [
+        {
+          en: "Wash your face in the washbowl.",
+          tr: "Yüzünü lavaboda yıka.",
+        },
+        {
+          en: "There is a washbowl in each room.",
+          tr: "Her odada bir lavabo var.",
+        },
+        {
+          en: "Nisa filled the washbowl with warm water.",
+          tr: "Nisa leğeni ılık suyla doldurdu.",
+        },
+        {
+          en: "The washbowl is made of white stone.",
+          tr: "Lavabo beyaz taştan yapılmış.",
+        },
+        {
+          en: "Clean the washbowl, please.",
+          tr: "Lavaboyu temizle lütfen.",
+        },
+        {
+          en: "Ömer filled the washbowl with warm water.",
+          tr: "Ömer leğeni ılık suyla doldurdu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-209",
+      en: "wax",
+      tr: "mum, balmumu, cila, ağda",
+      nounType: "Uncountable Noun",
+      pronunciation: "weks",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "mum, balmumu" },
+        { partOfSpeech: "isim", tr: "cila" },
+        { partOfSpeech: "isim", tr: "ağda" },
+      ],
+      examples: [
+        {
+          en: "The candle is made of wax.",
+          tr: "Mum balmumundan yapılmış.",
+        },
+        {
+          en: "Bees make wax.",
+          tr: "Arılar balmumu yapar.",
+        },
+        {
+          en: "He put wax on the car.",
+          tr: "Arabaya cila sürdü.",
+        },
+        {
+          en: "She went to the salon for a wax.",
+          tr: "Ağda için salona gitti.",
+        },
+        {
+          en: "There is wax in my ear.",
+          tr: "Kulağımda **kir** var.",
+        },
+        {
+          en: "Nisa makes candles from natural wax.",
+          tr: "Nisa doğal balmumundan mum yapar.",
+        },
+      ],
+    },
+    {
+      id: "12-4-210",
+      en: "wetland",
+      tr: "sulak alan, bataklık",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "wetlınd",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sulak alan, bataklık" },
+      ],
+      examples: [
+        {
+          en: "Many birds live in the wetlands.",
+          tr: "Birçok kuş sulak alanlarda yaşar.",
+        },
+        {
+          en: "The wetland is a protected area.",
+          tr: "Sulak alan koruma altında.",
+        },
+        {
+          en: "They are destroying the wetlands.",
+          tr: "Sulak alanları yok ediyorlar.",
+        },
+        {
+          en: "Wetlands help stop floods.",
+          tr: "Sulak alanlar selleri önlemeye yardım eder.",
+        },
+        {
+          en: "We walked through the wetland.",
+          tr: "Sulak alandan geçtik.",
+        },
+        {
+          en: "Many birds live in this wetland.",
+          tr: "Bu sulak alanda birçok kuş yaşar.",
+        },
+      ],
+    },
+    {
+      id: "12-4-211",
+      en: "windscreen",
+      tr: "ön cam (araba)",
+      nounType: "Countable Noun",
+      pronunciation: "windskriin",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ön cam (araba)" },
+      ],
+      examples: [
+        {
+          en: "A stone hit the windscreen.",
+          tr: "Ön cama bir taş çarptı.",
+        },
+        {
+          en: "Clean the windscreen, please.",
+          tr: "Ön camı temizle lütfen.",
+        },
+        {
+          en: "The windscreen is cracked.",
+          tr: "Ön cam çatlak.",
+        },
+        {
+          en: "There was snow on the windscreen.",
+          tr: "Ön camda kar vardı.",
+        },
+        {
+          en: "He put a parking ticket on my windscreen.",
+          tr: "Ön camıma bir park cezası bıraktı.",
+        },
+        {
+          en: "Ömer cleaned the ice off the windscreen.",
+          tr: "Ömer ön camdaki buzu temizledi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-212",
+      en: "wrapping",
+      tr: "ambalaj, paket kağıdı",
+      nounType: "Uncountable Noun",
+      pronunciation: "reping",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "ambalaj, paket kağıdı" },
+      ],
+      examples: [
+        {
+          en: "Take off the wrapping.",
+          tr: "Ambalajı çıkar.",
+        },
+        {
+          en: "I bought some wrapping paper.",
+          tr: "Biraz hediye paketi kağıdı aldım.",
+        },
+        {
+          en: "The wrapping is made of plastic.",
+          tr: "Ambalaj plastikten yapılmış.",
+        },
+        {
+          en: "The children tore the wrapping off their gifts.",
+          tr: "Çocuklar hediyelerinin **paketini** yırttı.",
+        },
+        {
+          en: "Too much wrapping is bad for the environment.",
+          tr: "Fazla ambalaj çevreye zararlıdır.",
+        },
+        {
+          en: "Nisa tore the wrapping off the present.",
+          tr: "Nisa hediyenin **paket kâğıdını** yırttı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-213",
+      en: "wristwatch",
+      tr: "kol saati",
+      nounType: "Countable Noun",
+      pronunciation: "ristwaç",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kol saati" },
+      ],
+      examples: [
+        {
+          en: "He wears a gold wristwatch.",
+          tr: "Altın bir kol saati takıyor.",
+        },
+        {
+          en: "My wristwatch stopped.",
+          tr: "Kol saatim durdu.",
+        },
+        {
+          en: "She gave him a wristwatch for his birthday.",
+          tr: "Doğum gününde ona kol saati hediye etti.",
+        },
+        {
+          en: "I check the time on my wristwatch.",
+          tr: "Saate kol saatimden bakarım.",
+        },
+        {
+          en: "This wristwatch is waterproof.",
+          tr: "Bu kol saati su geçirmez.",
+        },
+        {
+          en: "Ömer got a gold wristwatch from his father.",
+          tr: "Ömer'e babasından altın bir kol saati kaldı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-214",
+      en: "blush",
+      tr: "yüz kızarması, allık",
+      nounType: "Countable Noun",
+      pronunciation: "blaş",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yüz kızarması" },
+        { partOfSpeech: "isim", tr: "allık" },
+      ],
+      examples: [
+        {
+          en: "A blush spread across her face.",
+          tr: "Yüzüne bir **kızarıklık** yayıldı.",
+        },
+        {
+          en: "Ömer tried to hide his blush.",
+          tr: "Ömer yüzünün kızarmasını saklamaya çalıştı.",
+        },
+        {
+          en: "She put on a little blush before the party.",
+          tr: "Partiden önce biraz allık sürdü.",
+        },
+        {
+          en: "His comment brought a blush to my cheeks.",
+          tr: "Onun yorumu yanaklarımı **kızarttı**.",
+        },
+        {
+          en: "This blush is a soft pink colour.",
+          tr: "Bu allık yumuşak pembe renkte.",
+        },
+        {
+          en: "Nisa's blush showed that she was happy.",
+          tr: "Nisa'nın yüzünün kızarması mutlu olduğunu gösteriyordu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-215",
+      en: "bother",
+      tr: "zahmet, uğraş, sıkıntı, dert",
+      nounType: "Uncountable Noun",
+      pronunciation: "badhır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "zahmet, uğraş" },
+        { partOfSpeech: "isim", tr: "sıkıntı, dert" },
+      ],
+      examples: [
+        {
+          en: "It was no bother at all.",
+          tr: "Hiç zahmet olmadı.",
+        },
+        {
+          en: "I don't want to cause you any bother.",
+          tr: "Sana hiç zahmet vermek istemiyorum.",
+        },
+        {
+          en: "Cooking for ten people is a lot of bother.",
+          tr: "On kişiye yemek yapmak çok zahmetli.",
+        },
+        {
+          en: "We had a bit of bother with the car.",
+          tr: "Arabayla biraz **sorun** yaşadık.",
+        },
+        {
+          en: "Thanks for helping me, I know it was a bother.",
+          tr: "Yardım ettiğin için teşekkürler, zahmetli olduğunu biliyorum.",
+        },
+        {
+          en: "It's no bother to drive you home, Nisa.",
+          tr: "Seni eve bırakmak zahmet değil, Nisa.",
+        },
+      ],
+    },
+    {
+      id: "12-4-216",
+      en: "broadcast",
+      tr: "yayın (radyo, televizyon)",
+      nounType: "Countable Noun",
+      pronunciation: "broodkaast",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yayın (radyo, televizyon)" },
+      ],
+      examples: [
+        {
+          en: "We watched the live broadcast of the match.",
+          tr: "Maçın canlı yayınını izledik.",
+        },
+        {
+          en: "The news broadcast starts at eight.",
+          tr: "Haber yayını saat sekizde başlıyor.",
+        },
+        {
+          en: "The president's speech was a national broadcast.",
+          tr: "Başkanın konuşması ulusal bir yayındı.",
+        },
+        {
+          en: "I missed the radio broadcast this morning.",
+          tr: "Bu sabahki radyo yayınını kaçırdım.",
+        },
+        {
+          en: "The broadcast was stopped for a few minutes.",
+          tr: "Yayın birkaç dakikalığına kesildi.",
+        },
+        {
+          en: "Ömer listened to the live broadcast of the match.",
+          tr: "Ömer maçın canlı yayınını dinledi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-217",
+      en: "chase",
+      tr: "kovalama, takip",
+      nounType: "Countable Noun",
+      pronunciation: "çeys",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kovalama, takip" },
+      ],
+      examples: [
+        {
+          en: "The film ends with a car chase.",
+          tr: "Film bir araba kovalamacasıyla bitiyor.",
+        },
+        {
+          en: "The police gave chase to the thief.",
+          tr: "Polis hırsızı kovaladı.",
+        },
+        {
+          en: "The chase lasted almost an hour.",
+          tr: "Takip neredeyse bir saat sürdü.",
+        },
+        {
+          en: "The dog enjoyed the chase.",
+          tr: "Köpek kovalamaktan keyif aldı.",
+        },
+        {
+          en: "After a long chase, they caught him.",
+          tr: "Uzun bir kovalamacadan sonra onu yakaladılar.",
+        },
+        {
+          en: "The police caught the car after a long chase.",
+          tr: "Polis uzun bir kovalamacadan sonra arabayı yakaladı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-218",
+      en: "clip",
+      tr: "klips, ataş, toka, kısa film parçası, video klip",
+      nounType: "Countable Noun",
+      pronunciation: "klip",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "klips, ataş, toka" },
+        { partOfSpeech: "isim", tr: "kısa film parçası, video klip" },
+      ],
+      examples: [
+        {
+          en: "Use a clip to hold the papers together.",
+          tr: "Kağıtları bir arada tutmak için ataş kullan.",
+        },
+        {
+          en: "Nisa wore a clip in her hair.",
+          tr: "Nisa saçına bir toka taktı.",
+        },
+        {
+          en: "We watched a short clip from the film.",
+          tr: "Filmden kısa bir **parça** izledik.",
+        },
+        {
+          en: "Ömer shared a funny clip online.",
+          tr: "Ömer internette komik bir **video** paylaştı.",
+        },
+        {
+          en: "The news showed a clip of the accident.",
+          tr: "Haberler kazadan bir **görüntü** gösterdi.",
+        },
+        {
+          en: "Nisa held the papers together with a clip.",
+          tr: "Nisa kâğıtları bir ataşla tutturdu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-219",
+      en: "complement",
+      tr: "tamamlayıcı şey, (dilbilgisi) tümleç",
+      nounType: "Countable Noun",
+      pronunciation: "kamplımınt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tamamlayıcı şey" },
+        { partOfSpeech: "isim", tr: "(dilbilgisi) tümleç" },
+      ],
+      examples: [
+        {
+          en: "This wine is a perfect complement to the meal.",
+          tr: "Bu şarap yemeğin mükemmel bir tamamlayıcısı.",
+        },
+        {
+          en: "The two colours are a good complement to each other.",
+          tr: "İki renk birbirini güzel **tamamlıyor**.",
+        },
+        {
+          en: "In \"She is happy\", \"happy\" is a complement.",
+          tr: "\"She is happy\" cümlesinde \"happy\" bir tümleçtir.",
+        },
+        {
+          en: "Music is a nice complement to the dinner.",
+          tr: "Müzik akşam yemeğine güzel bir **eşlik**.",
+        },
+        {
+          en: "The hat is a great complement to her dress.",
+          tr: "Şapka elbisesini harika **tamamlıyor**.",
+        },
+        {
+          en: "This wine is a perfect complement to the fish.",
+          tr: "Bu şarap balık için mükemmel bir tamamlayıcı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-220",
+      en: "conduct",
+      tr: "davranış, tutum, yönetim, idare",
+      nounType: "Uncountable Noun",
+      pronunciation: "kandakt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "davranış, tutum" },
+        { partOfSpeech: "isim", tr: "yönetim, idare" },
+      ],
+      examples: [
+        {
+          en: "The school has strict rules about conduct.",
+          tr: "Okulun davranış konusunda katı kuralları var.",
+        },
+        {
+          en: "His conduct at the meeting was very rude.",
+          tr: "Toplantıdaki **tavrı** çok kabaydı.",
+        },
+        {
+          en: "Nisa received a prize for good conduct.",
+          tr: "Nisa iyi **hal** ödülü aldı.",
+        },
+        {
+          en: "The conduct of the election was fair.",
+          tr: "Seçimin **yürütülmesi** adildi.",
+        },
+        {
+          en: "We need a new code of conduct for staff.",
+          tr: "Çalışanlar için yeni bir davranış kuralları listesine ihtiyacımız var.",
+        },
+        {
+          en: "Ömer won a prize for good conduct at school.",
+          tr: "Ömer okulda iyi davranış ödülü kazandı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-221",
+      en: "count",
+      tr: "sayım, sayma, kont (soyluluk unvanı)",
+      nounType: "Countable Noun",
+      pronunciation: "kaunt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sayım, sayma" },
+        { partOfSpeech: "isim", tr: "kont (soyluluk unvanı)" },
+      ],
+      examples: [
+        {
+          en: "The final count showed 300 votes.",
+          tr: "Son sayım 300 oy gösterdi.",
+        },
+        {
+          en: "Hold your breath for a count of ten.",
+          tr: "Ona kadar **sayarken** nefesini tut.",
+        },
+        {
+          en: "I lost count of the times he called.",
+          tr: "Kaç kez aradığının **sayısını** unuttum.",
+        },
+        {
+          en: "The count lived in a big castle.",
+          tr: "Kont büyük bir şatoda yaşıyordu.",
+        },
+        {
+          en: "Let's do a quick count of the students.",
+          tr: "Öğrencileri hızlıca **sayalım**.",
+        },
+        {
+          en: "Nisa did a quick count of the chairs.",
+          tr: "Nisa sandalyelerin hızlı bir sayımını yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-222",
+      en: "dazzle",
+      tr: "göz kamaştırıcı parlaklık, ihtişam, büyüleyicilik",
+      nounType: "Uncountable Noun",
+      pronunciation: "dezıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "göz kamaştırıcı parlaklık" },
+        { partOfSpeech: "isim", tr: "ihtişam, büyüleyicilik" },
+      ],
+      examples: [
+        {
+          en: "The dazzle of the lights hurt my eyes.",
+          tr: "Işıkların **parlaklığı** gözlerimi acıttı.",
+        },
+        {
+          en: "We loved the dazzle of the city at night.",
+          tr: "Şehrin geceki ihtişamını çok sevdik.",
+        },
+        {
+          en: "The dazzle of the sun on the snow was strong.",
+          tr: "Güneşin kardaki **parıltısı** çok güçlüydü.",
+        },
+        {
+          en: "The show was full of dazzle and colour.",
+          tr: "Gösteri **ışıltı** ve renkle doluydu.",
+        },
+        {
+          en: "She was not fooled by the dazzle of fame.",
+          tr: "Şöhretin **parıltısına** kanmadı.",
+        },
+        {
+          en: "Nisa loved the dazzle of the city lights.",
+          tr: "Nisa şehir ışıklarının göz kamaştırıcı parlaklığına bayıldı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-223",
+      en: "dial",
+      tr: "kadran (saat, ölçü aleti), ayar düğmesi",
+      nounType: "Countable Noun",
+      pronunciation: "dayıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kadran (saat, ölçü aleti)" },
+        { partOfSpeech: "isim", tr: "ayar düğmesi" },
+      ],
+      examples: [
+        {
+          en: "The clock has a large white dial.",
+          tr: "Saatin büyük beyaz bir kadranı var.",
+        },
+        {
+          en: "Turn the dial to change the station.",
+          tr: "İstasyonu değiştirmek için **düğmeyi** çevir.",
+        },
+        {
+          en: "Old phones had a round dial.",
+          tr: "Eski telefonların yuvarlak bir kadranı vardı.",
+        },
+        {
+          en: "Look at the dial to check the speed.",
+          tr: "Hızı kontrol etmek için **göstergeye** bak.",
+        },
+        {
+          en: "The dial on the oven is broken.",
+          tr: "Fırının ayar düğmesi bozuk.",
+        },
+        {
+          en: "Ömer's watch has a black dial.",
+          tr: "Ömer'in saatinin siyah bir kadranı var.",
+        },
+      ],
+    },
+    {
+      id: "12-4-224",
+      en: "encounter",
+      tr: "karşılaşma, (beklenmedik) rastlaşma",
+      nounType: "Countable Noun",
+      pronunciation: "inkauntır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "karşılaşma" },
+        { partOfSpeech: "isim", tr: "(beklenmedik) rastlaşma" },
+      ],
+      examples: [
+        {
+          en: "It was my first encounter with snow.",
+          tr: "Bu benim karla ilk karşılaşmamdı.",
+        },
+        {
+          en: "Nisa told us about her encounter with a bear.",
+          tr: "Nisa bize bir ayıyla karşılaşmasını anlattı.",
+        },
+        {
+          en: "We had a brief encounter at the airport.",
+          tr: "Havalimanında kısa bir süre karşılaştık.",
+        },
+        {
+          en: "That encounter changed his life.",
+          tr: "O karşılaşma hayatını değiştirdi.",
+        },
+        {
+          en: "The two teams had a difficult encounter last year.",
+          tr: "İki takım geçen yıl zorlu bir **maç** yaptı.",
+        },
+        {
+          en: "Nisa wrote about her encounter with a bear.",
+          tr: "Nisa bir ayıyla karşılaşmasını yazdı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-225",
+      en: "fancy",
+      tr: "hoşlanma, heves, hayal, düş",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "fensi",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hoşlanma, heves" },
+        { partOfSpeech: "isim", tr: "hayal, düş" },
+      ],
+      examples: [
+        {
+          en: "He took a fancy to the little dog.",
+          tr: "Küçük köpeğe **ısındı**.",
+        },
+        {
+          en: "She had a sudden fancy for ice cream.",
+          tr: "Birden dondurma **canı çekti**.",
+        },
+        {
+          en: "It was just a fancy, not a real plan.",
+          tr: "Bu sadece bir hayaldi, gerçek bir plan değildi.",
+        },
+        {
+          en: "Children's books are full of fancy.",
+          tr: "Çocuk kitapları hayal gücüyle doludur.",
+        },
+        {
+          en: "Buy whatever takes your fancy.",
+          tr: "**Gözüne** ne **kestirirsen** onu al.",
+        },
+        {
+          en: "Ömer took a fancy to the little brown puppy.",
+          tr: "Ömer küçük kahverengi köpek yavrusuna **gönlünü kaptırdı**.",
+        },
+      ],
+    },
+    {
+      id: "12-4-226",
+      en: "fax",
+      tr: "faks",
+      nounType: "Countable Noun",
+      pronunciation: "feks",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "faks" },
+      ],
+      examples: [
+        {
+          en: "I sent the document by fax.",
+          tr: "Belgeyi faksla gönderdim.",
+        },
+        {
+          en: "Did you get my fax this morning?",
+          tr: "Bu sabah faksımı aldın mı?",
+        },
+        {
+          en: "The office still has an old fax machine.",
+          tr: "Ofiste hâlâ eski bir faks makinesi var.",
+        },
+        {
+          en: "Please send me a fax with the details.",
+          tr: "Lütfen bana ayrıntıları içeren bir faks gönder.",
+        },
+        {
+          en: "Nobody uses faxes much anymore.",
+          tr: "Artık kimse faksı pek kullanmıyor.",
+        },
+        {
+          en: "Nisa sent the form by fax.",
+          tr: "Nisa formu faksla gönderdi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-227",
+      en: "fellow",
+      tr: "adam, kişi, arkadaş, yoldaş, (üniversitede) araştırma bursiyeri",
+      nounType: "Countable Noun",
+      pronunciation: "felou",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "adam, kişi" },
+        { partOfSpeech: "isim", tr: "arkadaş, yoldaş" },
+        { partOfSpeech: "isim", tr: "(üniversitede) araştırma bursiyeri" },
+      ],
+      examples: [
+        {
+          en: "Ömer seems a nice fellow.",
+          tr: "Ömer iyi bir adama benziyor.",
+        },
+        {
+          en: "The old fellow sat on the bench all day.",
+          tr: "Yaşlı adam bütün gün bankta oturdu.",
+        },
+        {
+          en: "Nisa was a fellow of the university.",
+          tr: "Nisa üniversitenin araştırma bursiyeriydi.",
+        },
+        {
+          en: "Ömer helped his fellows in difficult times.",
+          tr: "Ömer zor zamanlarda arkadaşlarına yardım etti.",
+        },
+        {
+          en: "Poor fellow, he lost his wallet.",
+          tr: "Zavallı adam, cüzdanını kaybetmiş.",
+        },
+        {
+          en: "Ömer is a kind and honest fellow.",
+          tr: "Ömer nazik ve dürüst bir adam.",
+        },
+      ],
+    },
+    {
+      id: "12-4-228",
+      en: "fold",
+      tr: "kıvrım, kat yeri, katlama",
+      nounType: "Countable Noun",
+      pronunciation: "fould",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kıvrım, kat yeri" },
+        { partOfSpeech: "isim", tr: "katlama" },
+      ],
+      examples: [
+        {
+          en: "There is a fold in the middle of the page.",
+          tr: "Sayfanın ortasında bir **kat** izi var.",
+        },
+        {
+          en: "The dress hangs in soft folds.",
+          tr: "Elbise yumuşak kıvrımlarla dökülüyor.",
+        },
+        {
+          en: "Make a fold along the line.",
+          tr: "Çizgi boyunca bir katlama yap.",
+        },
+        {
+          en: "Money was hidden in the folds of the curtain.",
+          tr: "Para perdenin kıvrımlarına saklanmıştı.",
+        },
+        {
+          en: "Press the fold flat with your hand.",
+          tr: "Katlanan yeri elinle düzle.",
+        },
+        {
+          en: "Nisa cut the paper along the fold.",
+          tr: "Nisa kâğıdı kat yerinden kesti.",
+        },
+      ],
+    },
+    {
+      id: "12-4-229",
+      en: "general",
+      tr: "general (askeri rütbe)",
+      nounType: "Countable Noun",
+      pronunciation: "cenırıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "general (askeri rütbe)" },
+      ],
+      examples: [
+        {
+          en: "The general gave orders to the soldiers.",
+          tr: "General askerlere emir verdi.",
+        },
+        {
+          en: "Her grandfather was a general in the army.",
+          tr: "Büyükbabası orduda generaldi.",
+        },
+        {
+          en: "The general visited the troops.",
+          tr: "General birlikleri ziyaret etti.",
+        },
+        {
+          en: "Two generals met to discuss the plan.",
+          tr: "İki general planı görüşmek için buluştu.",
+        },
+        {
+          en: "He became a general at the age of fifty.",
+          tr: "Elli yaşında general oldu.",
+        },
+        {
+          en: "The general spoke to his soldiers.",
+          tr: "General askerleriyle konuştu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-230",
+      en: "giggle",
+      tr: "kıkırdama",
+      nounType: "Countable Noun",
+      pronunciation: "gigıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kıkırdama" },
+      ],
+      examples: [
+        {
+          en: "I heard a giggle from the next room.",
+          tr: "Yan odadan bir kıkırdama duydum.",
+        },
+        {
+          en: "The children could not stop their giggles.",
+          tr: "Çocuklar kıkırdamalarını durduramadı.",
+        },
+        {
+          en: "Nisa answered with a nervous giggle.",
+          tr: "Nisa gergin bir kıkırdamayla cevap verdi.",
+        },
+        {
+          en: "We had a good giggle about it later.",
+          tr: "Daha sonra buna epey **güldük**.",
+        },
+        {
+          en: "A giggle went around the class.",
+          tr: "Sınıfta bir kıkırdama dolaştı.",
+        },
+        {
+          en: "Nisa heard a giggle behind the curtain.",
+          tr: "Nisa perdenin arkasından bir kıkırdama duydu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-231",
+      en: "glide",
+      tr: "süzülme, kayma",
+      nounType: "Countable Noun",
+      pronunciation: "glayd",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "süzülme, kayma" },
+      ],
+      examples: [
+        {
+          en: "The bird made a slow glide over the lake.",
+          tr: "Kuş gölün üzerinde yavaşça süzüldü.",
+        },
+        {
+          en: "The dancer moved across the floor in a smooth glide.",
+          tr: "Dansçı pistte yumuşakça **kayarak** ilerledi.",
+        },
+        {
+          en: "The plane began its glide towards the runway.",
+          tr: "Uçak piste doğru süzülmeye başladı.",
+        },
+        {
+          en: "I love the glide of skates on ice.",
+          tr: "Patenlerin buz üzerinde kaymasına bayılırım.",
+        },
+        {
+          en: "The boat had a gentle glide through the water.",
+          tr: "Tekne suda yavaşça süzüldü.",
+        },
+        {
+          en: "The dancer crossed the stage in one smooth glide.",
+          tr: "Dansçı sahneyi tek bir akıcı süzülmeyle geçti.",
+        },
+      ],
+    },
+    {
+      id: "12-4-232",
+      en: "go",
+      tr: "deneme, girişim, (oyunda) sıra",
+      nounType: "Countable Noun",
+      pronunciation: "gou",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "deneme, girişim" },
+        { partOfSpeech: "isim", tr: "(oyunda) sıra" },
+      ],
+      examples: [
+        {
+          en: "Can I have a go on your bike?",
+          tr: "Bisikletini bir deneyebilir miyim?",
+        },
+        {
+          en: "It's your go now.",
+          tr: "Şimdi sıra sende.",
+        },
+        {
+          en: "She passed the exam at the first go.",
+          tr: "Sınavı ilk denemede geçti.",
+        },
+        {
+          en: "Let's give it a go.",
+          tr: "Hadi bir deneyelim.",
+        },
+        {
+          en: "I'll have another go tomorrow.",
+          tr: "Yarın bir kez daha deneyeceğim.",
+        },
+        {
+          en: "Can I have a go, Ömer?",
+          tr: "Ben de bir deneme yapabilir miyim, Ömer?",
+        },
+      ],
+    },
+    {
+      id: "12-4-233",
+      en: "hatch",
+      tr: "kapak, ambar ağzı, (gemi, uçak) ara bölme kapısı",
+      nounType: "Countable Noun",
+      pronunciation: "heç",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kapak, ambar ağzı" },
+        { partOfSpeech: "isim", tr: "(gemi, uçak) ara bölme kapısı" },
+      ],
+      examples: [
+        {
+          en: "He opened the hatch and climbed down.",
+          tr: "Kapağı açtı ve aşağı indi.",
+        },
+        {
+          en: "The hatch on the ship was closed.",
+          tr: "Gemideki ambar kapağı kapalıydı.",
+        },
+        {
+          en: "Food was passed through a small hatch.",
+          tr: "Yemek küçük bir pencereden **uzatıldı**.",
+        },
+        {
+          en: "The astronauts opened the hatch of the spacecraft.",
+          tr: "Astronotlar uzay aracının kapağını açtı.",
+        },
+        {
+          en: "There is a hatch to the attic in the ceiling.",
+          tr: "Tavanda çatı katına açılan bir kapak var.",
+        },
+        {
+          en: "The sailor opened the hatch and climbed out.",
+          tr: "Denizci ambar kapağını açıp dışarı çıktı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-234",
+      en: "haunt",
+      tr: "sık gidilen yer, uğrak yeri",
+      nounType: "Countable Noun",
+      pronunciation: "hoont",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sık gidilen yer, uğrak yeri" },
+      ],
+      examples: [
+        {
+          en: "This cafe is a favourite haunt of students.",
+          tr: "Bu kafe öğrencilerin en sevdiği uğrak yeri.",
+        },
+        {
+          en: "He went back to his old haunts in the city.",
+          tr: "Şehirdeki eski **uğrak** yerlerine geri döndü.",
+        },
+        {
+          en: "The beach is a popular haunt for surfers.",
+          tr: "Plaj sörfçülerin popüler bir uğrak yeri.",
+        },
+        {
+          en: "That bar was once his favourite haunt.",
+          tr: "O bar bir zamanlar en sevdiği **mekandı**.",
+        },
+        {
+          en: "The park is a haunt of birdwatchers.",
+          tr: "Park kuş gözlemcilerinin uğrak yeri.",
+        },
+        {
+          en: "This cafe is Nisa's favourite haunt.",
+          tr: "Bu kafe Nisa'nın en sevdiği uğrak yeri.",
+        },
+      ],
+    },
+    {
+      id: "12-4-235",
+      en: "hop",
+      tr: "sekme, zıplama, kısa yolculuk",
+      nounType: "Countable Noun",
+      pronunciation: "hap",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sekme, zıplama" },
+        { partOfSpeech: "isim", tr: "kısa yolculuk" },
+      ],
+      examples: [
+        {
+          en: "The rabbit moved away with a hop.",
+          tr: "Tavşan bir zıplamayla uzaklaştı.",
+        },
+        {
+          en: "It's just a short hop to the next town.",
+          tr: "Bir sonraki kasabaya kısa bir **yol**.",
+        },
+        {
+          en: "The child made a little hop over the puddle.",
+          tr: "Çocuk su birikintisinin üzerinden küçük bir sekmeyle geçti.",
+        },
+        {
+          en: "Paris is a quick hop by plane from London.",
+          tr: "Paris, Londra'dan uçakla kısa bir yolculuk.",
+        },
+        {
+          en: "With one hop, the bird was on the branch.",
+          tr: "Kuş tek zıplamayla dalın üzerindeydi.",
+        },
+        {
+          en: "Ömer crossed the stream with one hop.",
+          tr: "Ömer dereyi tek bir zıplamayla geçti.",
+        },
+      ],
+    },
+    {
+      id: "12-4-236",
+      en: "mount",
+      tr: "dağ (dağ adlarında), binek hayvanı, çerçeve, altlık",
+      nounType: "Countable Noun",
+      pronunciation: "maunt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "dağ (dağ adlarında)" },
+        { partOfSpeech: "isim", tr: "binek hayvanı" },
+        { partOfSpeech: "isim", tr: "çerçeve, altlık" },
+      ],
+      examples: [
+        {
+          en: "Mount Everest is the highest mountain in the world.",
+          tr: "Everest Dağı dünyanın en yüksek dağıdır.",
+        },
+        {
+          en: "The soldier jumped onto his mount.",
+          tr: "Asker **atına** atladı.",
+        },
+        {
+          en: "The picture needs a new mount.",
+          tr: "Resmin yeni bir **paspartuya** ihtiyacı var.",
+        },
+        {
+          en: "We climbed Mount Ararat last summer.",
+          tr: "Geçen yaz Ağrı Dağı'na tırmandık.",
+        },
+        {
+          en: "The camera is on a metal mount.",
+          tr: "Kamera metal bir **ayağın** üzerinde.",
+        },
+        {
+          en: "Ömer wants to climb Mount Ararat.",
+          tr: "Ömer Ağrı Dağı'na tırmanmak istiyor.",
+        },
+      ],
+    },
+    {
+      id: "12-4-237",
+      en: "nod",
+      tr: "baş sallama, başla onaylama",
+      nounType: "Countable Noun",
+      pronunciation: "nad",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "baş sallama, başla onaylama" },
+      ],
+      examples: [
+        {
+          en: "Ömer gave me a nod and smiled.",
+          tr: "Ömer bana **başıyla** selam verip gülümsedi.",
+        },
+        {
+          en: "Nisa answered with a nod.",
+          tr: "Nisa başını sallayarak cevap verdi.",
+        },
+        {
+          en: "The manager gave a nod of approval.",
+          tr: "Müdür **başıyla** onay verdi.",
+        },
+        {
+          en: "With a small nod, he left the room.",
+          tr: "Hafifçe başını sallayıp odadan çıktı.",
+        },
+        {
+          en: "A nod from the teacher meant we could start.",
+          tr: "Öğretmenin baş sallaması başlayabileceğimiz anlamına geliyordu.",
+        },
+        {
+          en: "Ömer gave Nisa a nod across the room.",
+          tr: "Ömer odanın öbür ucundan Nisa'ya başını salladı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-238",
+      en: "oral",
+      tr: "sözlü sınav",
+      nounType: "Countable Noun",
+      pronunciation: "ooırıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "sözlü sınav" },
+      ],
+      examples: [
+        {
+          en: "I have my English oral tomorrow.",
+          tr: "Yarın İngilizce sözlü sınavım var.",
+        },
+        {
+          en: "The oral lasted fifteen minutes.",
+          tr: "Sözlü sınav on beş dakika sürdü.",
+        },
+        {
+          en: "She was nervous before her French oral.",
+          tr: "Fransızca **sözlüsünden** önce gergindi.",
+        },
+        {
+          en: "He passed the written test but failed the oral.",
+          tr: "Yazılıyı geçti ama **sözlüden** kaldı.",
+        },
+        {
+          en: "Students practise in pairs for the oral.",
+          tr: "Öğrenciler sözlü sınav için ikili çalışıyor.",
+        },
+        {
+          en: "Nisa has her French oral on Thursday.",
+          tr: "Nisa'nın Fransızca sözlü sınavı perşembe günü.",
+        },
+      ],
+    },
+    {
+      id: "12-4-239",
+      en: "paddle",
+      tr: "kısa kürek, kano küreği, (sığ suda) yalınayak yürüme",
+      nounType: "Countable Noun",
+      pronunciation: "pedıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kısa kürek, kano küreği" },
+        { partOfSpeech: "isim", tr: "(sığ suda) yalınayak yürüme" },
+      ],
+      examples: [
+        {
+          en: "Ömer lost his paddle in the river.",
+          tr: "Ömer **küreğini** nehirde kaybetti.",
+        },
+        {
+          en: "Hold the paddle with both hands.",
+          tr: "**Küreği** iki elinle tut.",
+        },
+        {
+          en: "The children went for a paddle in the sea.",
+          tr: "Çocuklar denizde yalınayak yürümeye gitti.",
+        },
+        {
+          en: "Each canoe has two paddles.",
+          tr: "Her kanoda iki **kürek** var.",
+        },
+        {
+          en: "A table tennis paddle is also called a bat.",
+          tr: "Masa tenisi **raketine** bat da denir.",
+        },
+        {
+          en: "Ömer dropped his paddle in the river.",
+          tr: "Ömer **küreğini** nehre düşürdü.",
+        },
+      ],
+    },
+    {
+      id: "12-4-240",
+      en: "patrol",
+      tr: "devriye, devriye gezme",
+      nounType: "Countable Noun",
+      pronunciation: "pıtroul",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "devriye" },
+        { partOfSpeech: "isim", tr: "devriye gezme" },
+      ],
+      examples: [
+        {
+          en: "A police patrol stopped our car.",
+          tr: "Bir polis devriyesi arabamızı durdurdu.",
+        },
+        {
+          en: "Soldiers are on patrol near the border.",
+          tr: "Askerler sınırın yakınında devriye geziyor.",
+        },
+        {
+          en: "The night patrol found nothing unusual.",
+          tr: "Gece devriyesi olağandışı bir şey bulmadı.",
+        },
+        {
+          en: "A patrol boat moved along the coast.",
+          tr: "Bir devriye botu kıyı boyunca ilerledi.",
+        },
+        {
+          en: "Security guards make a patrol every hour.",
+          tr: "Güvenlik görevlileri her saat devriye atıyor.",
+        },
+        {
+          en: "Two police officers were on patrol near the park.",
+          tr: "İki polis memuru parkın yakınında devriye geziyordu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-241",
+      en: "percent",
+      tr: "yüzde, yüzdelik oran",
+      nounType: "Countable Noun",
+      pronunciation: "pırsent",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yüzde, yüzdelik oran" },
+      ],
+      examples: [
+        {
+          en: "A large percent of the students passed.",
+          tr: "Öğrencilerin büyük bir yüzdesi geçti.",
+        },
+        {
+          en: "What percent of your salary do you save?",
+          tr: "Maaşının yüzde kaçını biriktiriyorsun?",
+        },
+        {
+          en: "Only a small percent of people voted.",
+          tr: "İnsanların sadece küçük bir yüzdesi oy kullandı.",
+        },
+        {
+          en: "The price went up by ten percent.",
+          tr: "Fiyat yüzde on arttı.",
+        },
+        {
+          en: "Ninety percent of the work is done.",
+          tr: "İşin yüzde doksanı bitti.",
+        },
+        {
+          en: "Sixty percent of Nisa's students are girls.",
+          tr: "Nisa'nın öğrencilerinin yüzde altmışı kız.",
+        },
+      ],
+    },
+    {
+      id: "12-4-242",
+      en: "pick",
+      tr: "seçim, tercih, en iyisi, seçkin olanı, kazma, (gitar) pena",
+      nounType: "Countable Noun",
+      pronunciation: "pik",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "seçim, tercih" },
+        { partOfSpeech: "isim", tr: "en iyisi, seçkin olanı" },
+        { partOfSpeech: "isim", tr: "kazma" },
+        { partOfSpeech: "isim", tr: "(gitar) pena" },
+      ],
+      examples: [
+        {
+          en: "Take your pick of the cakes.",
+          tr: "Pastalardan istediğini **seç**.",
+        },
+        {
+          en: "This film is my pick of the week.",
+          tr: "Bu film bu haftaki seçimim.",
+        },
+        {
+          en: "The workers broke the ground with a pick.",
+          tr: "İşçiler toprağı kazmayla kırdı.",
+        },
+        {
+          en: "He plays the guitar with a pick.",
+          tr: "Gitarı pena ile çalıyor.",
+        },
+        {
+          en: "These apples are the pick of the harvest.",
+          tr: "Bu elmalar hasadın **en iyileri**.",
+        },
+        {
+          en: "Take your pick, Ömer: tea or coffee?",
+          tr: "Seçim senin, Ömer: çay mı kahve mi?",
+        },
+      ],
+    },
+    {
+      id: "12-4-243",
+      en: "press",
+      tr: "basın, basma, sıkma",
+      nounType: "Uncountable Noun",
+      pronunciation: "pres",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "basın" },
+        { partOfSpeech: "isim", tr: "basma, sıkma" },
+      ],
+      examples: [
+        {
+          en: "The press wrote about the scandal.",
+          tr: "Basın skandal hakkında yazdı.",
+        },
+        {
+          en: "The minister spoke to the press.",
+          tr: "Bakan basına konuştu.",
+        },
+        {
+          en: "Freedom of the press is important.",
+          tr: "Basın özgürlüğü önemlidir.",
+        },
+        {
+          en: "The film got good reviews in the press.",
+          tr: "Film basında iyi eleştiriler aldı.",
+        },
+        {
+          en: "Give the button a quick press.",
+          tr: "Düğmeye hızlıca **bas**.",
+        },
+        {
+          en: "The press wrote a lot about Nisa's book.",
+          tr: "Basın Nisa'nın kitabı hakkında çok yazdı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-244",
+      en: "refuse",
+      tr: "çöp, atık",
+      nounType: "Uncountable Noun",
+      pronunciation: "refyuus",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "çöp, atık" },
+      ],
+      examples: [
+        {
+          en: "Refuse is collected every Monday.",
+          tr: "Çöpler her pazartesi toplanıyor.",
+        },
+        {
+          en: "The streets were full of refuse after the festival.",
+          tr: "Festivalden sonra sokaklar çöple doluydu.",
+        },
+        {
+          en: "Put the refuse in black bags.",
+          tr: "Atıkları siyah poşetlere koy.",
+        },
+        {
+          en: "The city built a new refuse centre.",
+          tr: "Şehir yeni bir atık merkezi kurdu.",
+        },
+        {
+          en: "Refuse collection is free in our town.",
+          tr: "Kasabamızda çöp toplama ücretsiz.",
+        },
+        {
+          en: "The city collects refuse twice a week.",
+          tr: "Belediye çöpleri haftada iki kez toplar.",
+        },
+      ],
+    },
+    {
+      id: "12-4-245",
+      en: "register",
+      tr: "kayıt defteri, liste, yoklama, (dil) üslup, dil düzeyi",
+      nounType: "Countable Noun",
+      pronunciation: "recistır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kayıt defteri, liste" },
+        { partOfSpeech: "isim", tr: "yoklama" },
+        { partOfSpeech: "isim", tr: "(dil) üslup, dil düzeyi" },
+      ],
+      examples: [
+        {
+          en: "The teacher took the register.",
+          tr: "Öğretmen yoklama aldı.",
+        },
+        {
+          en: "Please sign the hotel register.",
+          tr: "Lütfen otel kayıt defterini imzalayın.",
+        },
+        {
+          en: "Her name is not on the register.",
+          tr: "Adı listede yok.",
+        },
+        {
+          en: "Formal letters use a formal register.",
+          tr: "Resmi mektuplarda resmi bir üslup kullanılır.",
+        },
+        {
+          en: "The register of voters is updated every year.",
+          tr: "Seçmen **kütüğü** her yıl güncellenir.",
+        },
+        {
+          en: "The teacher marked Ömer's name in the register.",
+          tr: "Öğretmen yoklama defterinde Ömer'in adını işaretledi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-246",
+      en: "safeguard",
+      tr: "güvence, koruma önlemi",
+      nounType: "Countable Noun",
+      pronunciation: "seyfgaard",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "güvence, koruma önlemi" },
+      ],
+      examples: [
+        {
+          en: "The law is a safeguard against unfair treatment.",
+          tr: "Yasa haksız muameleye karşı bir güvencedir.",
+        },
+        {
+          en: "We need safeguards to protect children online.",
+          tr: "Çocukları internette korumak için **önlemlere** ihtiyacımız var.",
+        },
+        {
+          en: "Backups are a safeguard against data loss.",
+          tr: "Yedekler veri kaybına karşı bir **korumadır**.",
+        },
+        {
+          en: "The contract includes several safeguards.",
+          tr: "Sözleşme birçok güvence içeriyor.",
+        },
+        {
+          en: "A strong password is a simple safeguard.",
+          tr: "Güçlü bir şifre basit bir **korumadır**.",
+        },
+        {
+          en: "A strong password is a good safeguard.",
+          tr: "Güçlü bir şifre iyi bir koruma önlemidir.",
+        },
+      ],
+    },
+    {
+      id: "12-4-247",
+      en: "single",
+      tr: "(müzik) single, tekli şarkı, tek yön bilet, tek kişilik oda",
+      nounType: "Countable Noun",
+      pronunciation: "singıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "(müzik) single, tekli şarkı" },
+        { partOfSpeech: "isim", tr: "tek yön bilet" },
+        { partOfSpeech: "isim", tr: "tek kişilik oda" },
+      ],
+      examples: [
+        {
+          en: "Their new single is number one.",
+          tr: "Yeni tekli şarkıları bir numara.",
+        },
+        {
+          en: "A single to London, please.",
+          tr: "Londra'ya **tek yön** bir bilet, lütfen.",
+        },
+        {
+          en: "I booked a single for two nights.",
+          tr: "İki gece için tek kişilik oda ayırttım.",
+        },
+        {
+          en: "The band released a single last month.",
+          tr: "Grup geçen ay bir **tekli** çıkardı.",
+        },
+        {
+          en: "How much is a single to Oxford?",
+          tr: "Oxford'a tek yön bilet ne kadar?",
+        },
+        {
+          en: "The band's new single comes out on Friday.",
+          tr: "Grubun yeni single'ı cuma günü çıkıyor.",
+        },
+      ],
+    },
+    {
+      id: "12-4-248",
+      en: "slight",
+      tr: "hakaret, aşağılama, küçümseme",
+      nounType: "Countable Noun",
+      pronunciation: "slayt",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hakaret, aşağılama, küçümseme" },
+      ],
+      examples: [
+        {
+          en: "She took his comment as a slight.",
+          tr: "Onun yorumunu bir hakaret olarak algıladı.",
+        },
+        {
+          en: "It was not meant as a slight.",
+          tr: "Bu bir aşağılama amacı taşımıyordu.",
+        },
+        {
+          en: "He never forgot that slight.",
+          tr: "O küçümsenmeyi hiç unutmadı.",
+        },
+        {
+          en: "Not inviting her was a slight on her family.",
+          tr: "Onu davet etmemek ailesine karşı bir **saygısızlıktı**.",
+        },
+        {
+          en: "I felt the slight but said nothing.",
+          tr: "Küçümsendiğimi hissettim ama bir şey demedim.",
+        },
+        {
+          en: "Ömer took the joke as a slight.",
+          tr: "Ömer şakayı bir hakaret olarak aldı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-249",
+      en: "slip",
+      tr: "kayma, ufak hata, dil sürçmesi, kağıt parçası, fiş",
+      nounType: "Countable Noun",
+      pronunciation: "slip",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "kayma" },
+        { partOfSpeech: "isim", tr: "ufak hata, dil sürçmesi" },
+        { partOfSpeech: "isim", tr: "kağıt parçası, fiş" },
+      ],
+      examples: [
+        {
+          en: "One slip on the ice and he fell.",
+          tr: "Buzda bir kayma ve düştü.",
+        },
+        {
+          en: "It was just a slip of the tongue.",
+          tr: "Sadece bir dil sürçmesiydi.",
+        },
+        {
+          en: "Write your name on this slip of paper.",
+          tr: "Adını bu kağıt parçasına yaz.",
+        },
+        {
+          en: "Keep the receipt slip for the shop.",
+          tr: "Mağaza için fişi sakla.",
+        },
+        {
+          en: "A small slip can cost you the game.",
+          tr: "Küçük bir **hata** sana oyunu kaybettirebilir.",
+        },
+        {
+          en: "Nisa wrote the address on a slip of paper.",
+          tr: "Nisa adresi bir kâğıt **parçasına** yazdı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-250",
+      en: "sneeze",
+      tr: "hapşırık, hapşırma",
+      nounType: "Countable Noun",
+      pronunciation: "sniiz",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hapşırık, hapşırma" },
+      ],
+      examples: [
+        {
+          en: "I heard a loud sneeze behind me.",
+          tr: "Arkamda yüksek bir hapşırık duydum.",
+        },
+        {
+          en: "Cover your mouth when you have a sneeze.",
+          tr: "Hapşırırken ağzını kapat.",
+        },
+        {
+          en: "His sneezes woke up the baby.",
+          tr: "Hapşırıkları bebeği uyandırdı.",
+        },
+        {
+          en: "One sneeze and the papers flew away.",
+          tr: "Bir hapşırık ve kağıtlar uçup gitti.",
+        },
+        {
+          en: "She tried to stop a sneeze during the concert.",
+          tr: "Konser sırasında bir hapşırığı tutmaya çalıştı.",
+        },
+        {
+          en: "Ömer's loud sneeze woke the baby.",
+          tr: "Ömer'in gürültülü hapşırığı bebeği uyandırdı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-251",
+      en: "sparkle",
+      tr: "parıltı, ışıltı, canlılık, neşe",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "spaarkıl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "parıltı, ışıltı" },
+        { partOfSpeech: "isim", tr: "canlılık, neşe" },
+      ],
+      examples: [
+        {
+          en: "I love the sparkle of the stars.",
+          tr: "Yıldızların parıltısını seviyorum.",
+        },
+        {
+          en: "There was a sparkle in her eyes.",
+          tr: "Gözlerinde bir ışıltı vardı.",
+        },
+        {
+          en: "The diamond has a beautiful sparkle.",
+          tr: "Elmasın güzel bir parıltısı var.",
+        },
+        {
+          en: "The party needed a bit more sparkle.",
+          tr: "Partiye biraz daha canlılık lazımdı.",
+        },
+        {
+          en: "He lost his sparkle after the illness.",
+          tr: "Hastalıktan sonra neşesini kaybetti.",
+        },
+        {
+          en: "There was a sparkle in Nisa's eyes.",
+          tr: "Nisa'nın gözlerinde bir ışıltı vardı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-252",
+      en: "split",
+      tr: "yarık, çatlak, bölünme, ayrılık",
+      nounType: "Countable Noun",
+      pronunciation: "split",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "yarık, çatlak" },
+        { partOfSpeech: "isim", tr: "bölünme, ayrılık" },
+      ],
+      examples: [
+        {
+          en: "There is a split in my jeans.",
+          tr: "Kotumda bir **yırtık** var.",
+        },
+        {
+          en: "The split in the party was big news.",
+          tr: "Partideki bölünme büyük haberdi.",
+        },
+        {
+          en: "Water came in through a split in the wood.",
+          tr: "Su tahtadaki bir çatlaktan içeri girdi.",
+        },
+        {
+          en: "Their split surprised everyone.",
+          tr: "Ayrılıkları herkesi şaşırttı.",
+        },
+        {
+          en: "We agreed on a fifty-fifty split of the money.",
+          tr: "Paranın yarı yarıya **bölüşülmesinde** anlaştık.",
+        },
+        {
+          en: "There is a split in Ömer's trousers.",
+          tr: "Ömer'in pantolonunda bir yarık var.",
+        },
+      ],
+    },
+    {
+      id: "12-4-253",
+      en: "take",
+      tr: "(film) çekim, sahne çekimi, bakış açısı, yorum",
+      nounType: "Countable Noun",
+      pronunciation: "teyk",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "(film) çekim, sahne çekimi" },
+        { partOfSpeech: "isim", tr: "bakış açısı, yorum" },
+      ],
+      examples: [
+        {
+          en: "The director needed ten takes for this scene.",
+          tr: "Yönetmen bu sahne için on çekime ihtiyaç duydu.",
+        },
+        {
+          en: "They got it right on the first take.",
+          tr: "İlk çekimde doğru yaptılar.",
+        },
+        {
+          en: "What's your take on the new plan?",
+          tr: "Yeni plan hakkında ne **düşünüyorsun**?",
+        },
+        {
+          en: "The singer recorded the song in one take.",
+          tr: "Şarkıcı şarkıyı tek **seferde** kaydetti.",
+        },
+        {
+          en: "Nisa has an interesting take on the story.",
+          tr: "Nisa'nın hikayeye ilginç bir bakış açısı var.",
+        },
+        {
+          en: "The actor got it right on the third take.",
+          tr: "Oyuncu üçüncü çekimde doğru yaptı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-254",
+      en: "tease",
+      tr: "şakacı, takılan kişi, takılma, şaka",
+      nounType: "Countable Noun",
+      pronunciation: "tiiz",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "şakacı, takılan kişi" },
+        { partOfSpeech: "isim", tr: "takılma, şaka" },
+      ],
+      examples: [
+        {
+          en: "Don't be such a tease!",
+          tr: "Bu kadar takılma!",
+        },
+        {
+          en: "My brother is a terrible tease.",
+          tr: "Erkek kardeşim çok fena takılır.",
+        },
+        {
+          en: "It was only a tease, don't be angry.",
+          tr: "Sadece bir şakaydı, kızma.",
+        },
+        {
+          en: "Nisa is a bit of a tease with her friends.",
+          tr: "Nisa arkadaşlarına biraz takılmayı sever.",
+        },
+        {
+          en: "His teases sometimes hurt people.",
+          tr: "Takılmaları bazen insanları kırıyor.",
+        },
+        {
+          en: "Don't be such a tease, Ömer.",
+          tr: "Bu kadar takılan biri olma, Ömer.",
+        },
+      ],
+    },
+    {
+      id: "12-4-255",
+      en: "tick",
+      tr: "onay işareti (✓), tik tak sesi, kene",
+      nounType: "Countable Noun",
+      pronunciation: "tik",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "onay işareti (✓)" },
+        { partOfSpeech: "isim", tr: "tik tak sesi" },
+        { partOfSpeech: "isim", tr: "kene" },
+      ],
+      examples: [
+        {
+          en: "Put a tick next to the correct answer.",
+          tr: "Doğru cevabın yanına bir onay işareti koy.",
+        },
+        {
+          en: "I could hear the tick of the clock.",
+          tr: "Saatin **tik takını** duyabiliyordum.",
+        },
+        {
+          en: "The dog had a tick on its ear.",
+          tr: "Köpeğin kulağında bir kene vardı.",
+        },
+        {
+          en: "She got ten ticks in her homework.",
+          tr: "Ödevinde on doğru **işareti** aldı.",
+        },
+        {
+          en: "I'll be back in a tick.",
+          tr: "**Hemen** dönerim.",
+        },
+        {
+          en: "The teacher put a tick next to Nisa's answer.",
+          tr: "Öğretmen Nisa'nın cevabının yanına onay işareti koydu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-256",
+      en: "trigger",
+      tr: "tetik, tetikleyici, başlatan etken",
+      nounType: "Countable Noun",
+      pronunciation: "trigır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "tetik" },
+        { partOfSpeech: "isim", tr: "tetikleyici, başlatan etken" },
+      ],
+      examples: [
+        {
+          en: "He pulled the trigger.",
+          tr: "Tetiği çekti.",
+        },
+        {
+          en: "Keep your finger off the trigger.",
+          tr: "Parmağını tetikten uzak tut.",
+        },
+        {
+          en: "Stress can be a trigger for headaches.",
+          tr: "Stres baş ağrısını tetikleyen bir etken olabilir.",
+        },
+        {
+          en: "The price rise was the trigger for the protests.",
+          tr: "Fiyat artışı protestoları başlatan etkendi.",
+        },
+        {
+          en: "Dust is a common trigger for allergies.",
+          tr: "Toz alerjiler için yaygın bir tetikleyicidir.",
+        },
+        {
+          en: "Loud noise is a trigger for Nisa's headaches.",
+          tr: "Yüksek ses Nisa'nın baş ağrıları için bir tetikleyici.",
+        },
+      ],
+    },
+    {
+      id: "12-4-257",
+      en: "trim",
+      tr: "(saç) uç alma, kısaltma, kenar süsü, şerit",
+      nounType: "Countable Noun",
+      pronunciation: "trim",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "(saç) uç alma, kısaltma" },
+        { partOfSpeech: "isim", tr: "kenar süsü, şerit" },
+      ],
+      examples: [
+        {
+          en: "I just need a trim, not a new haircut.",
+          tr: "Sadece **uç aldırmam** lazım, yeni bir kesim değil.",
+        },
+        {
+          en: "The hedge needs a trim.",
+          tr: "Çitin **budanması** gerekiyor.",
+        },
+        {
+          en: "The coat has a fur trim.",
+          tr: "Montun kürk bir kenar süsü var.",
+        },
+        {
+          en: "She went to the hairdresser for a trim.",
+          tr: "Saçlarının **uçlarını aldırmak** için kuaföre gitti.",
+        },
+        {
+          en: "The car has a silver trim.",
+          tr: "Arabanın gümüş renkli bir şeridi var.",
+        },
+        {
+          en: "Nisa asked the hairdresser for a trim.",
+          tr: "Nisa kuaförden saçının uçlarından almasını istedi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-258",
+      en: "upstairs",
+      tr: "üst kat",
+      nounType: "Uncountable Noun",
+      pronunciation: "apsteırz",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "üst kat" },
+      ],
+      examples: [
+        {
+          en: "The upstairs of the house is very cold.",
+          tr: "Evin üst katı çok soğuk.",
+        },
+        {
+          en: "We painted the upstairs last week.",
+          tr: "Geçen hafta üst katı boyadık.",
+        },
+        {
+          en: "The upstairs has three bedrooms.",
+          tr: "Üst katta üç yatak odası var.",
+        },
+        {
+          en: "They rented the upstairs to a student.",
+          tr: "Üst katı bir öğrenciye kiraladılar.",
+        },
+        {
+          en: "The upstairs was quiet all night.",
+          tr: "Üst kat bütün gece sessizdi.",
+        },
+        {
+          en: "The upstairs of Ömer's house is very cold.",
+          tr: "Ömer'in evinin üst katı çok soğuk.",
+        },
+      ],
+    },
+    {
+      id: "12-4-259",
+      en: "while",
+      tr: "süre, bir süre",
+      nounType: "Countable Noun",
+      pronunciation: "vayl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "süre, bir süre" },
+      ],
+      examples: [
+        {
+          en: "I waited for a while.",
+          tr: "Bir süre bekledim.",
+        },
+        {
+          en: "It took a long while to finish.",
+          tr: "Bitirmesi uzun **zaman** aldı.",
+        },
+        {
+          en: "Let's sit here for a while.",
+          tr: "Bir süre burada oturalım.",
+        },
+        {
+          en: "I haven't seen him in a while.",
+          tr: "Onu bir süredir görmedim.",
+        },
+        {
+          en: "She'll be back in a little while.",
+          tr: "**Birazdan** geri gelecek.",
+        },
+        {
+          en: "Sit with me for a while, Nisa.",
+          tr: "Bir süre benimle otur, Nisa.",
+        },
+      ],
+    },
+    {
+      id: "12-4-260",
+      en: "whisper",
+      tr: "fısıltı",
+      nounType: "Countable Noun",
+      pronunciation: "visper",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "fısıltı" },
+      ],
+      examples: [
+        {
+          en: "Nisa spoke in a whisper.",
+          tr: "Nisa fısıltıyla konuştu.",
+        },
+        {
+          en: "I heard a whisper behind the door.",
+          tr: "Kapının arkasında bir fısıltı duydum.",
+        },
+        {
+          en: "His voice dropped to a whisper.",
+          tr: "Sesi fısıltıya dönüştü.",
+        },
+        {
+          en: "There were whispers about a new manager.",
+          tr: "Yeni bir müdür hakkında fısıltılar vardı.",
+        },
+        {
+          en: "The whisper of the wind was calming.",
+          tr: "Rüzgarın fısıltısı rahatlatıcıydı.",
+        },
+        {
+          en: "Ömer spoke in a whisper.",
+          tr: "Ömer fısıltıyla konuştu.",
+        },
+      ],
+    },
+    {
+      id: "12-4-261",
+      en: "whole",
+      tr: "bütün, tamamı",
+      nounType: "Countable Noun",
+      pronunciation: "houl",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "bütün, tamamı" },
+      ],
+      examples: [
+        {
+          en: "Two halves make a whole.",
+          tr: "İki yarım bir bütün eder.",
+        },
+        {
+          en: "The whole of the city was dark.",
+          tr: "Şehrin tamamı karanlıktı.",
+        },
+        {
+          en: "Nisa read the whole of the book in a day.",
+          tr: "Nisa kitabın tamamını bir günde okudu.",
+        },
+        {
+          en: "We must look at the problem as a whole.",
+          tr: "Soruna bir bütün olarak bakmalıyız.",
+        },
+        {
+          en: "The parts work together as a whole.",
+          tr: "Parçalar bir bütün olarak birlikte çalışır.",
+        },
+        {
+          en: "Nisa spent the whole of the summer in Italy.",
+          tr: "Nisa yazın tamamını İtalya'da geçirdi.",
+        },
+      ],
+    },
+    {
+      id: "12-4-262",
+      en: "wonder",
+      tr: "hayranlık, şaşkınlık, harika, mucize",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "wandır",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "hayranlık, şaşkınlık" },
+        { partOfSpeech: "isim", tr: "harika, mucize" },
+      ],
+      examples: [
+        {
+          en: "The children looked at the sky in wonder.",
+          tr: "Çocuklar hayranlıkla gökyüzüne baktı.",
+        },
+        {
+          en: "The pyramids are one of the wonders of the world.",
+          tr: "Piramitler dünyanın harikalarından biridir.",
+        },
+        {
+          en: "It's no wonder you are tired.",
+          tr: "Yorgun olmana **şaşmamalı**.",
+        },
+        {
+          en: "The new medicine worked wonders.",
+          tr: "Yeni ilaç harikalar yarattı.",
+        },
+        {
+          en: "Nisa has a sense of wonder about nature.",
+          tr: "Nisa'nın doğaya karşı bir hayranlık duygusu var.",
+        },
+        {
+          en: "Ömer looked at the stars in wonder.",
+          tr: "Ömer yıldızlara hayranlıkla baktı.",
+        },
+      ],
+    },
+    {
+      id: "12-4-263",
+      en: "wrap",
+      tr: "şal, örtü, dürüm, ambalaj kağıdı",
+      nounType: "Countable/Uncountable Noun",
+      pronunciation: "rep",
+      partOfSpeech: ["isim"],
+      meanings: [
+        { partOfSpeech: "isim", tr: "şal, örtü" },
+        { partOfSpeech: "isim", tr: "dürüm" },
+        { partOfSpeech: "isim", tr: "ambalaj kağıdı" },
+      ],
+      examples: [
+        {
+          en: "Nisa wore a warm wrap over her dress.",
+          tr: "Nisa elbisesinin üzerine sıcak bir şal aldı.",
+        },
+        {
+          en: "I had a chicken wrap for lunch.",
+          tr: "Öğle yemeğinde tavuk dürüm yedim.",
+        },
+        {
+          en: "Buy some gift wrap for the present.",
+          tr: "Hediye için biraz ambalaj kağıdı al.",
+        },
+        {
+          en: "Keep the food under plastic wrap.",
+          tr: "Yemeği **streç filmin** altında sakla.",
+        },
+        {
+          en: "The wrap kept her warm on the boat.",
+          tr: "Şal teknede onu sıcak tuttu.",
+        },
+        {
+          en: "Ömer had a chicken wrap for lunch.",
+          tr: "Ömer öğle yemeğinde tavuk dürüm yedi.",
         },
       ],
     },

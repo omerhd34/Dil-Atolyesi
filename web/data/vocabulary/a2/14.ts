@@ -1886,7 +1886,7 @@ export const vocabularyCategory14: VocabularyCategory = {
           tr: "Her şey her zamanki gibiydi.",
         },
         {
-          en: "We met at the café as usual.",
+          en: "We met at the cafe as usual.",
           tr: "Her zamanki gibi kafede buluştuk.",
         },
         {

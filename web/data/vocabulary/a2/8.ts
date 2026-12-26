@@ -262,7 +262,7 @@ export const vocabularyCategory8: VocabularyCategory = {
           tr: "Olduğun yerde kal!",
         },
         {
-          en: "This is the café where we first met.",
+          en: "This is the cafe where we first met.",
           tr: "İlk **tanıştığımız** kafe burası.",
         },
         {

@@ -343,7 +343,7 @@ export const vocabularyCategory7: VocabularyCategory = {
       ],
       examples: [
         {
-          en: "The bank is between the café and the post office.",
+          en: "The bank is between the cafe and the post office.",
           tr: "Banka kafe ile postanenin arasında.",
         },
         {

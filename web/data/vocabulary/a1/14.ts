@@ -1591,7 +1591,7 @@ export const vocabularyCategory14: VocabularyCategory = {
           tr: "Partide çok çocuk vardı.",
         },
         {
-          en: "Is there a café here?",
+          en: "Is there a cafe here?",
           tr: "Burada kafe var mı?",
         },
         {

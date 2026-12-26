@@ -179,7 +179,7 @@ export const vocabularyCategory2: VocabularyCategory = {
           tr: "Böyle devam edersen hasta olursun.",
         },
         {
-          en: "We carried on our conversation in the café.",
+          en: "We carried on our conversation in the cafe.",
           tr: "Sohbetimize kafede devam ettik.",
         },
         {
@@ -253,7 +253,7 @@ export const vocabularyCategory2: VocabularyCategory = {
           tr: "Çok samimi biri **izlenimi verdi**.",
         },
         {
-          en: "We came across a nice café on our walk.",
+          en: "We came across a nice cafe on our walk.",
           tr: "Yürüyüşte hoş bir kafeye denk geldik.",
         },
         {
@@ -1288,7 +1288,7 @@ export const vocabularyCategory2: VocabularyCategory = {
           tr: "Tırtıl kelebeğe dönüştü.",
         },
         {
-          en: "The small café turned into a big business.",
+          en: "The small cafe turned into a big business.",
           tr: "Küçük kafe büyük bir işletmeye dönüştü.",
         },
         {
