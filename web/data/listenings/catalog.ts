@@ -152,6 +152,24 @@ export const listeningCatalog: ListeningSectionSummary[] = [
     titleEn: "Happy Birthday, Emma",
   },
   {
+    id: "a1-listening-at-the-cinema",
+    level: "A1",
+    title: "Sinemada",
+    titleEn: "At the Cinema",
+  },
+  {
+    id: "a1-listening-a-call-to-the-dentist",
+    level: "A1",
+    title: "Diş Hekimine Telefon",
+    titleEn: "A Call to the Dentist",
+  },
+  {
+    id: "a1-listening-my-sisters-wedding",
+    level: "A1",
+    title: "Ablamın Düğünü",
+    titleEn: "My Sister's Wedding",
+  },
+  {
     id: "a2-listening-a-delayed-flight",
     level: "A2",
     title: "Geciken Uçuş",
@@ -300,6 +318,24 @@ export const listeningCatalog: ListeningSectionSummary[] = [
     level: "A2",
     title: "Bozuk Asansör",
     titleEn: "The Broken Lift",
+  },
+  {
+    id: "a2-listening-renting-a-boat",
+    level: "A2",
+    title: "Tekne Kiralama",
+    titleEn: "Renting a Boat",
+  },
+  {
+    id: "a2-listening-the-night-market",
+    level: "A2",
+    title: "Gece Pazarı",
+    titleEn: "The Night Market",
+  },
+  {
+    id: "a2-listening-the-new-timetable",
+    level: "A2",
+    title: "Yeni Ders Programı",
+    titleEn: "The New Timetable",
   },
   {
     id: "b1-listening-a-podcast-about-habits",
@@ -452,6 +488,24 @@ export const listeningCatalog: ListeningSectionSummary[] = [
     titleEn: "Starting a Small Business",
   },
   {
+    id: "b1-listening-the-hospital-clown",
+    level: "B1",
+    title: "Hastane Palyaçosu",
+    titleEn: "The Hospital Clown",
+  },
+  {
+    id: "b1-listening-a-walk-along-the-old-railway",
+    level: "B1",
+    title: "Eski Demiryolunda Yürüyüş",
+    titleEn: "A Walk Along the Old Railway",
+  },
+  {
+    id: "b1-listening-the-wrong-number",
+    level: "B1",
+    title: "Yanlış Numara",
+    titleEn: "The Wrong Number",
+  },
+  {
     id: "b2-listening-the-night-shift",
     level: "B2",
     title: "Gece Vardiyası",
@@ -600,6 +654,24 @@ export const listeningCatalog: ListeningSectionSummary[] = [
     level: "B2",
     title: "Uzun Yaşamın Sırrı",
     titleEn: "The Secret of Long Life",
+  },
+  {
+    id: "b2-listening-the-science-of-yawning",
+    level: "B2",
+    title: "Esnemenin Bilimi",
+    titleEn: "The Science of Yawning",
+  },
+  {
+    id: "b2-listening-the-professional-taster",
+    level: "B2",
+    title: "Profesyonel Tadımcı",
+    titleEn: "The Professional Taster",
+  },
+  {
+    id: "b2-listening-the-bridge-that-sang",
+    level: "B2",
+    title: "Şarkı Söyleyen Köprü",
+    titleEn: "The Bridge That Sang",
   },
   {
     id: "c1-listening-the-illusion-of-being-right",
@@ -752,6 +824,24 @@ export const listeningCatalog: ListeningSectionSummary[] = [
     titleEn: "The Understudy",
   },
   {
+    id: "c1-listening-the-negotiator",
+    level: "C1",
+    title: "Müzakereci",
+    titleEn: "The Negotiator",
+  },
+  {
+    id: "c1-listening-what-the-weather-does-to-us",
+    level: "C1",
+    title: "Hava Bize Ne Yapar?",
+    titleEn: "What the Weather Does to Us",
+  },
+  {
+    id: "c1-listening-finishing-someone-elses-book",
+    level: "C1",
+    title: "Başkasının Kitabını Bitirmek",
+    titleEn: "Finishing Someone Else's Book",
+  },
+  {
     id: "c2-listening-the-blindness-of-expertise",
     level: "C2",
     title: "Uzmanlığın Körlüğü",
@@ -900,5 +990,23 @@ export const listeningCatalog: ListeningSectionSummary[] = [
     level: "C2",
     title: "Dönemin Son Dersi",
     titleEn: "The Last Lecture of Term",
+  },
+  {
+    id: "c2-listening-the-auctioneers-pause",
+    level: "C2",
+    title: "Müzayedecinin Duraksaması",
+    titleEn: "The Auctioneer's Pause",
+  },
+  {
+    id: "c2-listening-on-losing-an-accent",
+    level: "C2",
+    title: "Bir Aksanı Yitirmek",
+    titleEn: "On Losing an Accent",
+  },
+  {
+    id: "c2-listening-the-lock-keeper",
+    level: "C2",
+    title: "Kapak Bekçisi",
+    titleEn: "The Lock-Keeper",
   },
 ];

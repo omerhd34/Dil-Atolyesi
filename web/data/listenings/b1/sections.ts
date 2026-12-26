@@ -3158,4 +3158,401 @@ export const b1ListeningSections: ListeningSection[] = [
       ],
     },
   },
+  {
+    id: "b1-listening-the-hospital-clown",
+    level: "B1",
+    title: "Hastane Palyaçosu",
+    titleEn: "The Hospital Clown",
+    body: {
+      glossary: {
+        accountant: "muhasebeci",
+        clown: "palyaço",
+        drew: "çizdi",
+        imagine: "sanmak",
+        injections: "iğne",
+        knock: "kapıyı çalmak",
+        nose: "burun",
+        opposite: "tersi",
+        quiet: "sessiz",
+        refuse: "reddetmek",
+        spoon: "kaşık",
+        terribly: "korkunç derecede",
+      },
+      paragraphs: [
+        {
+          number: 1,
+          en: "My name is Oscar, and I've been a hospital clown for nine years. People imagine that I run into rooms making a lot of noise, but it's the opposite. I always knock first and ask, \"May I come in?\" In a hospital, children can't refuse their medicine or their injections, but they can say no to me. For many of them, that's the best part of the day.",
+          tr: "Adım Oscar ve dokuz yıldır hastane palyaçosuyum. İnsanlar odalara gürültüyle daldığımı sanıyor ama tam tersi. Her zaman önce kapıyı çalar ve \"Girebilir miyim?\" diye sorarım. Hastanede çocuklar ilaçlarını veya iğnelerini reddedemez ama bana hayır diyebilirler. Çoğu için bu, günün en güzel anıdır.",
+        },
+        {
+          number: 2,
+          en: "I used to be an accountant. One winter, I broke my leg and spent a month in hospital, where I was terribly bored. The man in the next bed made us laugh with a spoon and a paper cup. When I got better, I took a two-year course and left my office for good.",
+          tr: "Eskiden muhasebeciydim. Bir kış bacağımı kırdım ve hastanede bir ay geçirdim, orada korkunç sıkıldım. Yan yataktaki adam bir kaşık ve bir kâğıt bardakla bizi güldürüyordu. İyileşince iki yıllık bir kursa gittim ve ofisimi temelli bıraktım.",
+        },
+        {
+          number: 3,
+          en: "The hardest thing isn't being funny. It's knowing when to be quiet. Last week, a girl didn't want jokes, so we just drew fish together for half an hour. When I left, she put a red nose on one of them.",
+          tr: "En zoru komik olmak değil. Ne zaman susacağını bilmek. Geçen hafta bir kız şaka istemedi, biz de yarım saat birlikte balık çizdik. Ben çıkarken balıklardan birine kırmızı bir burun koydu.",
+        },
+      ],
+    },
+    practice: {
+      listenChoice: [
+        {
+          id: "l-clip-1",
+          prompt: "What does Oscar do before he enters a room?",
+          options: [
+            "He asks for permission",
+            "He talks to the parents",
+            "He puts on a costume",
+            "He plays some music",
+          ],
+          correctIndex: 0,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-2",
+          prompt: "Why do children enjoy saying no to him?",
+          options: [
+            "They don't like clowns",
+            "They are too tired to play",
+            "They have few choices there",
+            "They want to sleep",
+          ],
+          correctIndex: 2,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-3",
+          prompt: "What gave him the idea for his job?",
+          options: [
+            "A doctor's advice",
+            "A film about hospitals",
+            "A clown in a circus",
+            "A funny patient",
+          ],
+          correctIndex: 3,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-4",
+          prompt: "What is difficult about the work, in his opinion?",
+          options: [
+            "Making adults laugh",
+            "Knowing when not to joke",
+            "Working long hours",
+            "Learning to draw",
+          ],
+          correctIndex: 1,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+      ],
+      trueFalse: [
+        {
+          id: "l-tf-1",
+          statement: "Oscar usually enters rooms loudly.",
+          answer: false,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-tf-2",
+          statement: "Oscar once worked in an office.",
+          answer: true,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-tf-3",
+          statement: "The girl asked him to tell a joke.",
+          answer: false,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+      ],
+      matching: [
+        {
+          id: "l-match-26",
+          prompt: "Match each item with the correct detail from the recording.",
+          hint: "Kaydın tamamını dinle.",
+          pairs: [
+            {
+              left: "Nine years",
+              right: "Time as a clown",
+            },
+            {
+              left: "One month",
+              right: "His hospital stay",
+            },
+            {
+              left: "Two years",
+              right: "The clown course",
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
+    id: "b1-listening-a-walk-along-the-old-railway",
+    level: "B1",
+    title: "Eski Demiryolunda Yürüyüş",
+    titleEn: "A Walk Along the Old Railway",
+    body: {
+      glossary: {
+        bats: "yarasalar",
+        coal: "kömür",
+        except: "dışında",
+        grew: "büyüdü, bitti",
+        path: "yol",
+        railway: "demiryolu",
+        retired: "emekli",
+        rubbish: "çöp",
+        runs: "işletiyor",
+        torches: "el fenerleri",
+        tunnel: "tünel",
+        valley: "vadi",
+        volunteers: "gönüllüler",
+      },
+      paragraphs: [
+        {
+          number: 1,
+          en: "Good morning, everyone, and thanks for coming. The path we're walking on today was a railway line until 1964. Trains carried coal, milk and, on Sundays, families going to the sea. When the line closed, people said that the valley would die. For twenty years, nothing grew here except rubbish.",
+          tr: "Herkese günaydın, geldiğiniz için teşekkürler. Bugün yürüdüğümüz yol 1964'e kadar bir demiryolu hattıydı. Trenler kömür, süt ve pazar günleri denize giden aileleri taşıyordu. Hat kapanınca insanlar vadinin öleceğini söyledi. Yirmi yıl boyunca burada çöpten başka bir şey bitmedi.",
+        },
+        {
+          number: 2,
+          en: "Then a retired train driver called Harold Webb began cleaning one hundred metres every month. At first he worked alone. After a local newspaper wrote about him, more than sixty volunteers joined him. The path you can see was finished in only three summers.",
+          tr: "Sonra Harold Webb adında emekli bir makinist her ay yüz metre temizlemeye başladı. Başta yalnız çalıştı. Yerel bir gazete onun hakkında yazınca altmıştan fazla gönüllü ona katıldı. Gördüğünüz yol yalnızca üç yazda tamamlandı.",
+        },
+        {
+          number: 3,
+          en: "In a few minutes, we'll go through a tunnel, so please switch on your torches and keep your voices low. About two hundred bats live there. After that, we'll stop at the old station, which is now a cafe. Harold's daughter runs it, and she still sells tea in railway cups.",
+          tr: "Birkaç dakika sonra bir tünelden geçeceğiz, lütfen el fenerlerinizi açın ve alçak sesle konuşun. Orada yaklaşık iki yüz yarasa yaşıyor. Ardından artık kafe olan eski istasyonda duracağız. Orayı Harold'ın kızı işletiyor ve çayı hâlâ demiryolu bardaklarında satıyor.",
+        },
+      ],
+    },
+    practice: {
+      listenChoice: [
+        {
+          id: "l-clip-1",
+          prompt: "What did the trains carry on Sundays?",
+          options: [
+            "Families",
+            "Milk",
+            "Coal",
+            "Newspapers",
+          ],
+          correctIndex: 0,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-2",
+          prompt: "What made other people help Harold?",
+          options: [
+            "A TV programme",
+            "A letter from the council",
+            "A free cafe",
+            "A newspaper story",
+          ],
+          correctIndex: 3,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-3",
+          prompt: "How long did it take to finish the path?",
+          options: [
+            "Twenty years",
+            "Sixty days",
+            "Three summers",
+            "One month",
+          ],
+          correctIndex: 2,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-4",
+          prompt: "Why should the walkers be quiet in the tunnel?",
+          options: [
+            "Because it is dangerous",
+            "Because of the bats",
+            "Because people are working",
+            "Because of the trains",
+          ],
+          correctIndex: 1,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+      ],
+      trueFalse: [
+        {
+          id: "l-tf-1",
+          statement: "The railway closed in 1964.",
+          answer: true,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-tf-2",
+          statement: "Harold was a journalist.",
+          answer: false,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-tf-3",
+          statement: "The old station is now a cafe.",
+          answer: true,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+      ],
+      matching: [
+        {
+          id: "l-match-27",
+          prompt: "Match each item with the correct detail from the recording.",
+          hint: "Kaydın tamamını dinle.",
+          pairs: [
+            {
+              left: "Harold Webb",
+              right: "Cleaned the line",
+            },
+            {
+              left: "Harold's daughter",
+              right: "Runs the cafe",
+            },
+            {
+              left: "Two hundred bats",
+              right: "Live in the tunnel",
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
+    id: "b1-listening-the-wrong-number",
+    level: "B1",
+    title: "Yanlış Numara",
+    titleEn: "The Wrong Number",
+    body: {
+      glossary: {
+        accident: "kaza",
+        certainly: "kesinlikle",
+        embarrassed: "utanmış",
+        exchanged: "karşılıklı gönderdi",
+        explained: "açıkladı",
+        form: "form",
+        ignored: "görmezden geldi",
+        nurse: "hemşire",
+        replied: "cevap verdi",
+        strange: "tuhaf",
+        suddenly: "birden",
+        text: "mesaj",
+      },
+      paragraphs: [
+        {
+          number: 1,
+          en: "A few years ago, I got a text from a number I didn't know. It said, \"Grandma, I passed! I'm going to be a nurse!\" I'm a forty-year-old man, and I'm certainly nobody's grandma. I could have ignored it, but the message was so happy that I replied, \"Congratulations! I think you've got the wrong number, but well done!\"",
+          tr: "Birkaç yıl önce bilmediğim bir numaradan mesaj aldım. \"Büyükanne, geçtim! Hemşire olacağım!\" yazıyordu. Ben kırk yaşında bir adamım ve kesinlikle kimsenin büyükannesi değilim. Görmezden gelebilirdim ama mesaj o kadar mutluydu ki \"Tebrikler! Sanırım yanlış numara ama aferin!\" diye cevap yazdım.",
+        },
+        {
+          number: 2,
+          en: "The girl, whose name was Holly, was very embarrassed. She explained that her grandmother had just changed her phone. We exchanged a few friendly messages, and I forgot about it. Then, last spring, I had an accident on my bike and was taken to hospital.",
+          tr: "Adı Holly olan kız çok utandı. Büyükannesinin telefonunu yeni değiştirdiğini açıkladı. Birkaç dostça mesaj yazdık ve ben bunu unuttum. Sonra geçen bahar bisikletle kaza geçirdim ve hastaneye götürüldüm.",
+        },
+        {
+          number: 3,
+          en: "A young nurse was looking after me. While she was checking my phone number on the form, she suddenly stopped. \"This is going to sound strange,\" she said, \"but are you my grandma?\" We laughed so much that the doctor came in to see what was wrong. Holly's real grandma sent me a cake.",
+          tr: "Bana genç bir hemşire bakıyordu. Formdaki telefon numaramı kontrol ederken birden durdu. \"Bu tuhaf gelecek,\" dedi, \"ama siz benim büyükannem misiniz?\" O kadar güldük ki doktor neyin ters gittiğine bakmak için içeri girdi. Holly'nin gerçek büyükannesi bana bir pasta gönderdi.",
+        },
+      ],
+    },
+    practice: {
+      listenChoice: [
+        {
+          id: "l-clip-1",
+          prompt: "Why did the man answer the message?",
+          options: [
+            "He was a nurse too",
+            "It was full of joy",
+            "It asked a question",
+            "He knew the girl",
+          ],
+          correctIndex: 1,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-2",
+          prompt: "Why did Holly use the wrong number?",
+          options: [
+            "She had lost her phone",
+            "Her friend gave it to her",
+            "Her grandmother had a new phone",
+            "She was in a hurry that morning",
+          ],
+          correctIndex: 2,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-3",
+          prompt: "Why did the man go to hospital?",
+          options: [
+            "He had a job there",
+            "He was visiting a friend",
+            "He felt ill at work",
+            "He fell while cycling",
+          ],
+          correctIndex: 3,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-4",
+          prompt: "How did Holly recognise him?",
+          options: [
+            "By his number",
+            "By his name",
+            "By his photo",
+            "By his voice",
+          ],
+          correctIndex: 0,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+      ],
+      trueFalse: [
+        {
+          id: "l-tf-1",
+          statement: "The message was about a wedding.",
+          answer: false,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-tf-2",
+          statement: "The man and Holly wrote to each other a few times.",
+          answer: true,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-tf-3",
+          statement: "The doctor was angry with them.",
+          answer: false,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+      ],
+      matching: [
+        {
+          id: "l-match-28",
+          prompt: "Match each item with the correct detail from the recording.",
+          hint: "Kaydın tamamını dinle.",
+          pairs: [
+            {
+              left: "Holly",
+              right: "Became a nurse",
+            },
+            {
+              left: "The man",
+              right: "Had an accident",
+            },
+            {
+              left: "The grandma",
+              right: "Sent a cake",
+            },
+          ],
+        },
+      ],
+    },
+  },
 ];

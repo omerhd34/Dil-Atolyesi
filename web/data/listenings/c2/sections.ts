@@ -3200,4 +3200,407 @@ export const c2ListeningSections: ListeningSection[] = [
       ],
     },
   },
+  {
+    id: "c2-listening-the-auctioneers-pause",
+    level: "C2",
+    title: "Müzayedecinin Duraksaması",
+    titleEn: "The Auctioneer's Pause",
+    body: {
+      glossary: {
+        ashamed: "utanan",
+        auctioneer: "müzayedeci",
+        bid: "teklif",
+        careless: "özensiz",
+        desperate: "çaresiz",
+        glance: "göz atmak",
+        hammer: "çekiç",
+        insufferable: "çekilmez",
+        lap: "kucak",
+        merely: "yalnızca",
+        mildly: "hafifçe",
+        paddle: "numara levhası",
+        pillar: "sütun",
+        regret: "pişmanlık",
+        seldom: "nadiren",
+        suppose: "sanmak",
+        yacht: "yat",
+      },
+      paragraphs: [
+        {
+          number: 1,
+          en: "People suppose that an auctioneer is paid to talk. Any fool with a hammer can talk. What I'm paid for is the silence just before the hammer falls, and I've spent the better part of thirty years learning how long it ought to be. Two seconds looks careless; five looks desperate. Somewhere in between lies a yacht.",
+          tr: "İnsanlar müzayedecinin konuşmak için para aldığını sanır. Eline çekiç alan her budala konuşabilir. Bana ödeme yapılan şey, çekiç inmeden hemen önceki sessizliktir ve otuz yılın büyük bölümünü bunun ne kadar sürmesi gerektiğini öğrenerek geçirdim. İki saniye özensiz, beş saniye çaresiz görünür. İkisinin arasında bir yerde bir yat yatar.",
+        },
+        {
+          number: 2,
+          en: "In that silence, nobody is thinking about the painting any more. They're thinking about the gentleman in the third row, and how insufferable he'll be if he gets it. I never mention him, naturally. I merely glance in his direction, as one might glance at the weather, and the lady by the pillar raises her paddle as though it had been her own idea.",
+          tr: "O sessizlikte artık kimse tabloyu düşünmez. Üçüncü sıradaki beyi ve tabloyu o alırsa ne kadar çekilmez olacağını düşünürler. Elbette ondan hiç söz etmem. Yalnızca havaya bakar gibi onun tarafına şöyle bir bakarım ve sütunun yanındaki hanım, sanki kendi fikriymiş gibi numarasını kaldırır.",
+        },
+        {
+          number: 3,
+          en: "Am I ashamed of it? Mildly, on Sundays. But I've noticed that nobody ever rings to complain that they paid too much. The ones who ring, sometimes years later, are those who stopped one bid too soon. Regret, I've come to think, is seldom about what we spent. It's about the hand we kept in our lap.",
+          tr: "Bundan utanıyor muyum? Pazarları, hafifçe. Ama kimsenin fazla ödediğinden şikâyet etmek için aramadığını fark ettim. Arayanlar, bazen yıllar sonra, bir teklif erken bırakanlardır. Pişmanlığın nadiren harcadığımızla ilgili olduğunu düşünmeye başladım. Kucağımızda tuttuğumuz elle ilgilidir.",
+        },
+      ],
+    },
+    practice: {
+      listenChoice: [
+        {
+          id: "l-clip-1",
+          prompt: "What does the speaker regard as the real skill?",
+          options: [
+            "Talking rapidly",
+            "Handling the hammer",
+            "Valuing paintings",
+            "Timing a silence",
+          ],
+          correctIndex: 3,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-2",
+          prompt: "What drives the bidding at the decisive moment?",
+          options: [
+            "Rivalry",
+            "Love of art",
+            "The auctioneer's praise",
+            "Financial calculation",
+          ],
+          correctIndex: 0,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-3",
+          prompt: "How does the speaker influence the lady by the pillar?",
+          options: [
+            "By a whispered hint",
+            "By lowering the price",
+            "By an apparently casual look",
+            "By naming her rival",
+          ],
+          correctIndex: 2,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-4",
+          prompt: "Which buyers tend to get in touch later?",
+          options: [
+            "Those who won everything",
+            "Those who gave up too early",
+            "Those who bought a fake",
+            "Those who overpaid",
+          ],
+          correctIndex: 1,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+      ],
+      trueFalse: [
+        {
+          id: "l-tf-1",
+          statement: "A five-second pause suggests confidence.",
+          answer: false,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-tf-2",
+          statement: "The speaker avoids mentioning the rival bidder.",
+          answer: true,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-tf-3",
+          statement: "The speaker feels deeply guilty about the job.",
+          answer: false,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+      ],
+      matching: [
+        {
+          id: "l-match-26",
+          prompt: "Match each item with the correct detail from the recording.",
+          hint: "Kaydın tamamını dinle.",
+          pairs: [
+            {
+              left: "Two seconds",
+              right: "Seems careless",
+            },
+            {
+              left: "Five seconds",
+              right: "Seems desperate",
+            },
+            {
+              left: "The hand in the lap",
+              right: "An image of regret",
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
+    id: "c2-listening-on-losing-an-accent",
+    level: "C2",
+    title: "Bir Aksanı Yitirmek",
+    titleEn: "On Losing an Accent",
+    body: {
+      glossary: {
+        altered: "değiştirmek",
+        certain: "belli",
+        compliment: "iltifat",
+        damage: "hasar",
+        fraction: "küçük bölüm",
+        insidious: "sinsi",
+        mislay: "bir yerde unutmak",
+        tune: "ezgi",
+        vowels: "ünlü (ses)",
+        wondering: "merak etmek",
+      },
+      paragraphs: [
+        {
+          number: 1,
+          en: "I couldn't tell you the day I lost my accent. One doesn't mislay it like an umbrella. I'd gone south at eighteen with vowels you could have built a wall with, and by thirty, taxi drivers were asking me which part of London I was from. I took it as a compliment, which tells you how far the damage had gone.",
+          tr: "Aksanımı hangi gün yitirdiğimi söyleyemem. İnsan onu şemsiye gibi bir yerde unutmuyor. On sekizimde, duvar örülecek kadar sağlam ünlülerle güneye gitmiştim; otuzuma geldiğimde taksi şoförleri Londra'nın neresinden olduğumu soruyordu. Bunu iltifat saydım; hasarın ne kadar ilerlediğini buradan anlayın.",
+        },
+        {
+          number: 2,
+          en: "Nobody had asked me to change. That's the insidious part. There was just a certain pause after I'd spoken in meetings, a fraction of a second in which people listened to the tune and missed the words. So I altered the tune. It seemed a small price for being heard, and small prices are the ones we never add up.",
+          tr: "Kimse değişmemi istememişti. İşin sinsi yanı bu. Toplantılarda ben konuştuktan sonra yalnızca belli bir duraksama oluyordu; insanların ezgiyi dinleyip sözleri kaçırdığı, saniyenin küçük bir bölümü. Ben de ezgiyi değiştirdim. Duyulmak için küçük bir bedel gibi geldi ve küçük bedeller hiç toplamadıklarımızdır.",
+        },
+        {
+          number: 3,
+          en: "Then my mother fell ill, and I was on the phone to her every evening. After a week or so, my husband looked up from his book and asked who on earth I'd been talking to, because he'd never heard that woman before. I had. I'd been wondering for years where she'd got to.",
+          tr: "Sonra annem hastalandı ve her akşam onunla telefondaydım. Bir hafta kadar sonra kocam kitabından başını kaldırıp kiminle konuştuğumu sordu, çünkü o kadını daha önce hiç duymamıştı. Ben duymuştum. Yıllardır nereye kaybolduğunu merak ediyordum.",
+        },
+      ],
+    },
+    practice: {
+      listenChoice: [
+        {
+          id: "l-clip-1",
+          prompt: "Why does the speaker mention taxi drivers?",
+          options: [
+            "To complain about life in London",
+            "To explain a journey",
+            "To show the change was complete",
+            "To praise their hearing",
+          ],
+          correctIndex: 2,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-2",
+          prompt: "What prompted the speaker to change?",
+          options: [
+            "A wish to become an actor",
+            "A course in public speaking",
+            "A direct request from a manager",
+            "A subtle reaction from colleagues",
+          ],
+          correctIndex: 3,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-3",
+          prompt: "What is implied about \"small prices\"?",
+          options: [
+            "They are easily refunded",
+            "Their total goes unnoticed",
+            "They matter only to the poor",
+            "They are always worth paying",
+          ],
+          correctIndex: 1,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-4",
+          prompt: "Who is \"that woman\"?",
+          options: [
+            "The speaker's former self",
+            "The speaker's elderly mother",
+            "A stranger on the phone",
+            "A nurse",
+          ],
+          correctIndex: 0,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+      ],
+      trueFalse: [
+        {
+          id: "l-tf-1",
+          statement: "The speaker remembers exactly when the accent disappeared.",
+          answer: false,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-tf-2",
+          statement: "Nobody openly criticised the way the speaker talked.",
+          answer: true,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-tf-3",
+          statement: "The husband recognised the voice at once.",
+          answer: false,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+      ],
+      matching: [
+        {
+          id: "l-match-27",
+          prompt: "Match each item with the correct detail from the recording.",
+          hint: "Kaydın tamamını dinle.",
+          pairs: [
+            {
+              left: "The umbrella",
+              right: "Something lost in a moment",
+            },
+            {
+              left: "The tune",
+              right: "The speaker's accent",
+            },
+            {
+              left: "The phone calls",
+              right: "Brought the accent back",
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
+    id: "c2-listening-the-lock-keeper",
+    level: "C2",
+    title: "Kapak Bekçisi",
+    titleEn: "The Lock-Keeper",
+    body: {
+      glossary: {
+        automating: "otomatikleştirmek",
+        bend: "dönemeç",
+        brokers: "borsacı",
+        cabinet: "kabine",
+        cargo: "yük",
+        gates: "kapak",
+        heron: "balıkçıl",
+        holidaymakers: "tatilci",
+        impatience: "sabırsızlık",
+        lock: "kanal kapağı",
+        motorway: "otoyol",
+        proposed: "düşünmek, önermek",
+        puns: "kelime oyunu",
+        rather: "oldukça",
+        scarlet: "kıpkırmızı",
+        surgeons: "cerrah",
+      },
+      paragraphs: [
+        {
+          number: 1,
+          en: "The canal hasn't carried cargo since 1962, and I'm still here to let nothing through. That's unfair: there are holidaymakers, from May onwards, in boats named after puns. They come round the bend at walking pace, scarlet with impatience, and ask me whether there's a quicker way. I always say yes. There's a motorway.",
+          tr: "Kanaldan 1962'den beri yük geçmedi ve ben hâlâ hiçbir şeyi geçirmemek için buradayım. Haksızlık ettim: Mayıstan itibaren adları kelime oyunu olan teknelerle tatilciler geliyor. Dönemeçten yürüme hızıyla, sabırsızlıktan kıpkırmızı çıkıyor ve daha hızlı bir yol olup olmadığını soruyorlar. Hep evet derim. Otoyol var.",
+        },
+        {
+          number: 2,
+          en: "A lock can't be hurried, you see. The water rises at the rate it rises. I've had surgeons, brokers, a cabinet minister once, all standing on that wall with nothing whatever to do for eleven minutes. For the first three, they look at their phones. Around the fifth, they notice the heron. By the ninth, they're telling me about their fathers.",
+          tr: "Kanal kapağı aceleye gelmez. Su, yükseldiği hızda yükselir. Cerrahlar, borsacılar, bir keresinde bir bakan; hepsi şu duvarın üstünde on bir dakika boyunca yapacak hiçbir şeyleri olmadan durdu. İlk üç dakika telefonlarına bakarlar. Beşinci dakika civarında balıkçılı fark ederler. Dokuzuncuya gelince bana babalarını anlatıyorlardır.",
+        },
+        {
+          number: 3,
+          en: "There's talk of automating the gates. A young man came with a tablet and informed me that he could get it down to six minutes. I don't doubt it. I asked him what he proposed to do with the other five, and he laughed, politely, and wrote something down. I rather hope it was the question.",
+          tr: "Kapakların otomatikleştirileceği söyleniyor. Genç bir adam tabletle geldi ve süreyi altı dakikaya indirebileceğini bildirdi. Şüphem yok. Kalan beş dakikayla ne yapmayı düşündüğünü sordum; kibarca güldü ve bir şey not aldı. Umarım soruyu yazmıştır.",
+        },
+      ],
+    },
+    practice: {
+      listenChoice: [
+        {
+          id: "l-clip-1",
+          prompt: "What is the tone of the motorway remark?",
+          options: [
+            "Dry humour",
+            "Real helpfulness",
+            "Bitter anger",
+            "Confusion",
+          ],
+          correctIndex: 0,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-2",
+          prompt: "What happens to visitors as the lock fills?",
+          options: [
+            "They help with the gates",
+            "They grow more impatient",
+            "They fall asleep",
+            "They gradually open up",
+          ],
+          correctIndex: 3,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-3",
+          prompt: "Why are surgeons and a minister mentioned?",
+          options: [
+            "They own the boats",
+            "Even the powerful must wait",
+            "They complained the most",
+            "They know the keeper well",
+          ],
+          correctIndex: 1,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-4",
+          prompt: "What does the keeper's question to the young man imply?",
+          options: [
+            "The tablet is inaccurate",
+            "The visitors will demand refunds",
+            "The time saved may be worth less than the wait",
+            "The work can't be automated",
+          ],
+          correctIndex: 2,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+      ],
+      trueFalse: [
+        {
+          id: "l-tf-1",
+          statement: "Goods are still transported on the canal.",
+          answer: false,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-tf-2",
+          statement: "Visitors usually begin by checking their phones.",
+          answer: true,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-tf-3",
+          statement: "The keeper doubts that the process can be made faster.",
+          answer: false,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+      ],
+      matching: [
+        {
+          id: "l-match-28",
+          prompt: "Match each item with the correct detail from the recording.",
+          hint: "Kaydın tamamını dinle.",
+          pairs: [
+            {
+              left: "The third minute",
+              right: "Still on the phone",
+            },
+            {
+              left: "The fifth minute",
+              right: "Noticing a bird",
+            },
+            {
+              left: "The ninth minute",
+              right: "Talking about family",
+            },
+          ],
+        },
+      ],
+    },
+  },
 ];

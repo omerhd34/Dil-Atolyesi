@@ -3179,4 +3179,412 @@ export const c1ListeningSections: ListeningSection[] = [
       ],
     },
   },
+  {
+    id: "c1-listening-the-negotiator",
+    level: "C1",
+    title: "Müzakereci",
+    titleEn: "The Negotiator",
+    body: {
+      glossary: {
+        ally: "müttefik",
+        argument: "tartışma",
+        demanded: "talep etmek",
+        exhausting: "yorucu",
+        fuel: "yakıt",
+        hostages: "rehine",
+        invariably: "değişmez biçimde",
+        negotiating: "müzakere etmek",
+        principle: "ilke",
+        rage: "öfke",
+        retired: "emekli",
+        shouting: "bağırmak",
+        siege: "kuşatma",
+        sustain: "sürdürmek",
+        tempo: "tempo",
+        whereas: "oysa",
+      },
+      paragraphs: [
+        {
+          number: 1,
+          en: "I spent twenty-two years negotiating with people who had taken hostages, and I'm invariably asked for the clever phrase that ended a siege. There wasn't one. If you had listened to the recordings, you'd have been bored to tears. For hours on end, I'd say very little beyond \"Go on\" or \"That sounds exhausting.\"",
+          tr: "Yirmi iki yıl boyunca rehine alan insanlarla müzakere ettim ve bana değişmez biçimde bir kuşatmayı bitiren o zekice cümle sorulur. Öyle bir cümle yoktu. Kayıtları dinleseydiniz sıkıntıdan patlardınız. Saatler boyunca \"Devam et\" ya da \"Bu çok yorucu olmalı\" dışında pek bir şey söylemezdim.",
+        },
+        {
+          number: 2,
+          en: "What films get wrong is the tempo. They show a race against the clock, whereas time was my greatest ally. People can't sustain rage; the body simply runs out of fuel. By the sixth hour, someone who had demanded a helicopter would be asking for a sandwich, and a sandwich is something you can actually talk about.",
+          tr: "Filmlerin yanlış gösterdiği şey tempodur. Zamana karşı bir yarış gösterirler, oysa zaman benim en büyük müttefikimdi. İnsanlar öfkeyi sürdüremez, bedenin yakıtı biter. Altıncı saate gelindiğinde helikopter istemiş olan biri sandviç istiyor olurdu ve sandviç gerçekten konuşulabilecek bir şeydir.",
+        },
+        {
+          number: 3,
+          en: "I'm retired now, and I've tried to use all this at home, with mixed results. My daughter once told me, mid-argument, to stop saying that things sounded exhausting. Still, I'd stand by the principle. Most people who are shouting aren't trying to win. They're checking whether anybody's there.",
+          tr: "Artık emekliyim ve bütün bunları evde kullanmayı denedim, sonuçlar karışık. Kızım bir keresinde tartışmanın ortasında her şeyin yorucu olduğunu söylemeyi bırakmamı istedi. Yine de ilkenin arkasındayım. Bağıran insanların çoğu kazanmaya çalışmıyor. Orada kimse var mı diye yokluyorlar.",
+        },
+      ],
+    },
+    practice: {
+      listenChoice: [
+        {
+          id: "l-clip-1",
+          prompt: "How does the speaker describe the recordings?",
+          options: [
+            "Dull",
+            "Shocking",
+            "Unreliable",
+            "Amusing",
+          ],
+          correctIndex: 0,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-2",
+          prompt: "Why was time on the negotiator's side?",
+          options: [
+            "Hostages could escape",
+            "Demands were met one by one",
+            "Anger is hard to maintain",
+            "Help was on its way",
+          ],
+          correctIndex: 2,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-3",
+          prompt: "What does the sandwich illustrate?",
+          options: [
+            "Negotiators must eat",
+            "Food should be refused",
+            "Hunger makes people violent",
+            "Requests become realistic",
+          ],
+          correctIndex: 3,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-4",
+          prompt: "What does the speaker believe about people who shout?",
+          options: [
+            "They enjoy conflict",
+            "They want to know they are heard",
+            "They are certain of winning",
+            "They should be left alone",
+          ],
+          correctIndex: 1,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+      ],
+      trueFalse: [
+        {
+          id: "l-tf-1",
+          statement: "A single clever phrase usually ended a siege.",
+          answer: false,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-tf-2",
+          statement: "Films misrepresent the pace of negotiations.",
+          answer: true,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-tf-3",
+          statement: "The technique worked perfectly at home.",
+          answer: false,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+      ],
+      matching: [
+        {
+          id: "l-match-26",
+          prompt: "Match each item with the correct detail from the recording.",
+          hint: "Kaydın tamamını dinle.",
+          pairs: [
+            {
+              left: "A helicopter",
+              right: "An early demand",
+            },
+            {
+              left: "A sandwich",
+              right: "A later request",
+            },
+            {
+              left: "The daughter",
+              right: "Objected to a phrase",
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
+    id: "c1-listening-what-the-weather-does-to-us",
+    level: "C1",
+    title: "Hava Bize Ne Yapar?",
+    titleEn: "What the Weather Does to Us",
+    body: {
+      glossary: {
+        aggression: "saldırganlık",
+        colleagues: "iş arkadaşı",
+        commute: "işe gidiş",
+        content: "mutlu",
+        convinced: "emin",
+        explanation: "açıklama",
+        hesitating: "duraksamak",
+        modest: "küçük, mütevazı",
+        notice: "fark etmek",
+        overstate: "abartmak",
+        rated: "değerlendirmek",
+        seasonal: "mevsimsel",
+        seize: "(seize on) sarılmak",
+        trivial: "önemsiz",
+        unpacking: "kolileri açmak",
+        virtually: "neredeyse",
+        visibly: "görünür biçimde",
+      },
+      paragraphs: [
+        {
+          number: 1,
+          en: "Ask anyone whether sunshine makes them happier and they'll say yes without hesitating. When researchers go looking for the effect, however, it's surprisingly modest. In one well-known study, people in the American Midwest were convinced that Californians must be more content. Californians agreed. Yet when each group rated its own life, there was virtually no difference.",
+          tr: "Kime güneşin onu daha mutlu edip etmediğini sorsanız duraksamadan evet der. Oysa araştırmacılar bu etkiyi aradığında şaşırtıcı ölçüde küçük olduğunu görüyor. Tanınmış bir çalışmada Amerika'nın Ortabatı'sında yaşayanlar Kaliforniyalıların daha mutlu olması gerektiğinden emindi. Kaliforniyalılar da aynı fikirdeydi. Ama her grup kendi hayatını değerlendirdiğinde neredeyse hiç fark yoktu.",
+        },
+        {
+          number: 2,
+          en: "The explanation is that we notice weather mainly when we're asked about it. Comparing two places, we seize on whatever differs most visibly and forget the things that fill an ordinary Tuesday: the commute, the colleagues, the washing-up. Those are much the same under any sky.",
+          tr: "Bunun açıklaması, havayı çoğunlukla sorulduğunda fark etmemiz. İki yeri karşılaştırırken en göze çarpan farka sarılıyor, sıradan bir salıyı dolduran şeyleri unutuyoruz: işe gidiş, iş arkadaşları, bulaşık. Bunlar her gökyüzünün altında aşağı yukarı aynıdır.",
+        },
+        {
+          number: 3,
+          en: "I don't want to overstate the case. For people with seasonal depression, dark winters are no trivial matter, and extreme heat has been linked with aggression. But if you're thinking of moving somewhere sunny in order to become a different person, my advice would be to look carefully at who'll be unpacking the boxes.",
+          tr: "Durumu abartmak istemem. Mevsimsel depresyonu olanlar için karanlık kışlar önemsiz bir mesele değildir ve aşırı sıcak saldırganlıkla ilişkilendirilmiştir. Ama başka biri olmak için güneşli bir yere taşınmayı düşünüyorsanız tavsiyem, kolileri kimin açacağına dikkatle bakmanız olurdu.",
+        },
+      ],
+    },
+    practice: {
+      listenChoice: [
+        {
+          id: "l-clip-1",
+          prompt: "What did both groups in the study believe?",
+          options: [
+            "Californians were happier",
+            "Weather was irrelevant",
+            "Midwesterners were happier",
+            "Happiness can't be measured",
+          ],
+          correctIndex: 0,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-2",
+          prompt: "Why do we overrate the weather when we compare places?",
+          options: [
+            "It affects our commute every single day",
+            "Weather reports mislead us",
+            "It is the most obvious difference",
+            "We remember our holidays",
+          ],
+          correctIndex: 2,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-3",
+          prompt: "What does the speaker acknowledge?",
+          options: [
+            "The well-known study was badly designed",
+            "Heat makes people calmer",
+            "Winters are getting darker",
+            "Some people are seriously affected",
+          ],
+          correctIndex: 3,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+        {
+          id: "l-clip-4",
+          prompt: "What does the remark about \"unpacking the boxes\" imply?",
+          options: [
+            "Moving is always hard work",
+            "You will still be yourself",
+            "Friends won't help you",
+            "Sunny places are crowded",
+          ],
+          correctIndex: 1,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+      ],
+      trueFalse: [
+        {
+          id: "l-tf-1",
+          statement: "The two groups were about equally satisfied.",
+          answer: true,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-tf-2",
+          statement: "Daily routines vary greatly with the climate.",
+          answer: false,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-tf-3",
+          statement: "The speaker recommends moving to a sunny place.",
+          answer: false,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+      ],
+      matching: [
+        {
+          id: "l-match-27",
+          prompt: "Match each item with the correct detail from the recording.",
+          hint: "Kaydın tamamını dinle.",
+          pairs: [
+            {
+              left: "An ordinary Tuesday",
+              right: "Hardly depends on weather",
+            },
+            {
+              left: "Dark winters",
+              right: "Hard for some people",
+            },
+            {
+              left: "Extreme heat",
+              right: "Linked with aggression",
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
+    id: "c1-listening-finishing-someone-elses-book",
+    level: "C1",
+    title: "Başkasının Kitabını Bitirmek",
+    titleEn: "Finishing Someone Else's Book",
+    body: {
+      glossary: {
+        birdseed: "kuş yemi",
+        claimed: "iddia etmek",
+        convenient: "kolaycı, elverişli",
+        critics: "eleştirmen",
+        funeral: "cenaze",
+        haunted: "peşini bırakmamak",
+        murderer: "katil",
+        novelist: "romancı",
+        plot: "olay örgüsü",
+        polished: "özenle işlenmiş",
+        published: "yayımlamak",
+        regretted: "pişman olmak",
+        scatter: "saçmak",
+        sparingly: "az",
+        suspect: "şüpheli",
+      },
+      paragraphs: [
+        {
+          number: 1,
+          en: "When the novelist Edith Marsh died, she left behind three hundred polished pages, a shoebox of notes, and a murderer she hadn't named. Her family asked me to finish the book. I accepted within the hour, and I've regretted it, on and off, ever since.",
+          tr: "Romancı Edith Marsh öldüğünde geride üç yüz özenle işlenmiş sayfa, bir ayakkabı kutusu dolusu not ve adını koymadığı bir katil bıraktı. Ailesi benden kitabı bitirmemi istedi. Bir saat dolmadan kabul ettim ve o günden beri ara ara pişman oluyorum.",
+        },
+        {
+          number: 2,
+          en: "The plot was the least of my worries. What haunted me was her commas. She used them sparingly, and I scatter them like birdseed. For six months, I copied out her pages by hand every morning, not to learn what she'd say, but to learn when she'd breathe. I also discovered that one of her notes said, simply, \"Not the gardener!\" So that was one suspect fewer.",
+          tr: "Olay örgüsü endişelerimin en küçüğüydü. Peşimi bırakmayan, virgülleriydi. O az kullanırdı, bense kuş yemi gibi saçarım. Altı ay boyunca her sabah sayfalarını elle kopyaladım; ne söyleyeceğini değil, nerede nefes alacağını öğrenmek için. Notlarından birinde yalnızca \"Bahçıvan değil!\" yazdığını da keşfettim. Böylece bir şüpheli eksildi.",
+        },
+        {
+          number: 3,
+          en: "When it was published, critics claimed they could tell exactly where I'd taken over. They were confident, and they all named different pages. Her sister was the only one who got it right. She said Edith would never have let it rain at a funeral. \"Far too convenient,\" she told me, and of course she was right.",
+          tr: "Yayımlandığında eleştirmenler tam olarak nerede devraldığımı anlayabildiklerini iddia etti. Kendilerinden emindiler ve hepsi farklı sayfa söyledi. Doğru bilen tek kişi kız kardeşiydi. Edith'in bir cenazede asla yağmur yağdırmayacağını söyledi. \"Fazlasıyla kolaycı,\" dedi bana ve elbette haklıydı.",
+        },
+      ],
+    },
+    practice: {
+      listenChoice: [
+        {
+          id: "l-clip-1",
+          prompt: "What was missing from the manuscript?",
+          options: [
+            "The family's approval",
+            "The opening chapters",
+            "The title",
+            "The identity of the killer",
+          ],
+          correctIndex: 3,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-2",
+          prompt: "Why did the speaker copy out the pages?",
+          options: [
+            "To preserve the paper",
+            "To uncover the plot",
+            "To absorb her rhythm",
+            "To correct her punctuation",
+          ],
+          correctIndex: 2,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-clip-3",
+          prompt: "What was ironic about the critics?",
+          options: [
+            "They were sure but disagreed",
+            "They praised the wrong author",
+            "They blamed the family",
+            "They hadn't read the book",
+          ],
+          correctIndex: 0,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+        {
+          id: "l-clip-4",
+          prompt: "What gave the speaker away to Edith's sister?",
+          options: [
+            "An unusual word",
+            "A cliched detail",
+            "A missing comma",
+            "A spelling mistake",
+          ],
+          correctIndex: 1,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+      ],
+      trueFalse: [
+        {
+          id: "l-tf-1",
+          statement: "The speaker thought for weeks before accepting.",
+          answer: false,
+          hint: "Birinci paragrafı dinle.",
+        },
+        {
+          id: "l-tf-2",
+          statement: "The speaker naturally uses many commas.",
+          answer: true,
+          hint: "İkinci paragrafı dinle.",
+        },
+        {
+          id: "l-tf-3",
+          statement: "The critics agreed on a single page.",
+          answer: false,
+          hint: "Üçüncü paragrafı dinle.",
+        },
+      ],
+      matching: [
+        {
+          id: "l-match-28",
+          prompt: "Match each item with the correct detail from the recording.",
+          hint: "Kaydın tamamını dinle.",
+          pairs: [
+            {
+              left: "The shoebox",
+              right: "Full of notes",
+            },
+            {
+              left: "The gardener",
+              right: "Cleared of suspicion",
+            },
+            {
+              left: "The funeral",
+              right: "Rain that seemed too easy",
+            },
+          ],
+        },
+      ],
+    },
+  },
 ];
