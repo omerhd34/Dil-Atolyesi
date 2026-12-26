@@ -8,21 +8,6 @@ Yapay zeka destekli alıştırmalarla adım adım İngilizce öğrenmeyi hedefle
 
 ---
 
-## İçindekiler
-
-- [Özellikler](#özellikler)
-- [Teknoloji yığını](#teknoloji-yığını)
-- [Depo yapısı](#depo-yapısı)
-- [Gereksinimler](#gereksinimler)
-- [Hızlı başlangıç](#hızlı-başlangıç)
-- [Ortam değişkenleri](#ortam-değişkenleri)
-- [NPM komutları](#npm-komutları)
-- [REST API](#rest-api)
-- [Mimari notlar](#mimari-notlar)
-- [Üretim dağıtımı](#üretim-dağıtımı)
-
----
-
 ## Özellikler
 
 | Alan                                  | Açıklama                                                                                                                           |
@@ -30,6 +15,8 @@ Yapay zeka destekli alıştırmalarla adım adım İngilizce öğrenmeyi hedefle
 | **Dil bilgisi**                       | Konu anlatımları, alıştırmalar (çoktan seçmeli, boşluk doldurma, dinleme, karışık sınav), birleşik egzersizler ve seviye sınavları |
 | **Kelime**                            | Kategori bazlı kelime listeleri, günlük kota, bilinen kelimeler, fiil tabloları, kelime sınavı                                     |
 | **Okuma / dinleme / yazma / konuşma** | Seviye kilitleri, pratik ve sınav modları, yerel ilerleme ve taslak saklama                                                        |
+| **Oyunlar**                           | Kelime, dil bilgisi, okuma ve dinleme oyunları (adam asmaca, kelime eşleştirme, hata avı, cümle kurma vb.)                         |
+| **Ödül sistemi**                      | XP, Güç ve Jeton; günlük görevler, seri ödülleri, başarımlar, haftalık sıralama ve avatar dükkânı                                  |
 | **Atölye**                            | Dashboard, seri (streak), bildirimler, kaldığın yerden devam, ayarlar ve ilerleme sıfırlama                                        |
 | **Kimlik doğrulama**                  | Kayıt, e-posta doğrulama, JWT access + refresh, profil ve avatar yönetimi                                                          |
 | **Tema & erişilebilirlik**            | Açık / koyu / sistem teması, mobil öncelikli arayüz, shadcn/ui bileşenleri                                                         |
@@ -58,172 +45,43 @@ Yapay zeka destekli alıştırmalarla adım adım İngilizce öğrenmeyi hedefle
 
 ```
 eng_web/
-└── web/                          # Tek uygulama (frontend + backend)
+└── web/                      # Tek uygulama (arayüz + API)
     ├── app/
-    │   ├── [locale]/             # Locale tabanlı sayfalar (/tr/...)
-    │   │   ├── (workshop)/        # Dashboard, grammar, vocabulary, skills (kök URL'ler)
-    │   │   ├── register → dilAtolyesi/hesap, verify-email, ...
-    │   └── api/v1/                 # REST API
+    │   ├── [locale]/         # Dil tabanlı sayfalar (/tr/...)
+    │   │   ├── (workshop)/   # Panel, dersler, beceriler, oyunlar, sıralama, ayarlar
+    │   │   └── ...           # Kayıt, hesap, paketler, iletişim, SSS vb.
+    │   ├── api/v1/           # REST API
+    │   └── styles/           # Bölümlere ayrılmış CSS dosyaları
     ├── components/
-    │   ├── ui/                     # shadcn primitifleri
-    │   ├── layout/                 # Navbar, footer, tema
-    │   └── features/               # Özellik bileşenleri
-    ├── data/                       # Konu, kelime, okuma, dinleme, ... içeriği
-    ├── lib/                        # İstemci yardımcıları
-    │   └── server/                 # Prisma, JWT, mail (yalnız sunucu)
-    ├── messages/tr/                # UI metinleri, ad alanı başına bir JSON
-    │   └── index.ts                # tr mesajlarını birleştirir
-    ├── prisma/schema.prisma        # Veri modeli
-    └── store/                      # Zustand mağazaları
+    │   ├── brand/            # Marka bileşenleri
+    │   ├── features/         # Özellik bileşenleri
+    │   ├── i18n/             # Çeviri metni bileşenleri
+    │   ├── icons/            # İkonlar
+    │   ├── layout/           # Sayfa düzeni
+    │   ├── providers/        # React sağlayıcıları
+    │   └── ui/               # shadcn/ui bileşenleri
+    ├── data/                 # Ders, kelime, okuma, dinleme, yazma, konuşma ve oyun içerikleri
+    ├── hooks/                # React hook'ları
+    ├── i18n/                 # Çoklu dil yapılandırması
+    ├── lib/                  # Yardımcı modüller
+    │   └── server/           # Yalnızca sunucuda çalışan kod
+    ├── messages/             # Arayüz metinleri
+    │   ├── en/
+    │   └── tr/
+    ├── prisma/               # Veri modeli ve migration'lar
+    ├── public/               # Statik dosyalar
+    ├── scripts/              # Yardımcı betikler
+    ├── store/                # Zustand mağazaları
+    ├── types/                # TypeScript tipleri
+    └── validators/           # Doğrulama şemaları
 ```
 
 Backend ayrı bir sunucu değildir; tüm API `web/app/api/v1` altındaki Next.js Route Handler'larıdır.
 
 ---
 
-## Gereksinimler
+## Telif hakkı
 
-- **Node.js** 20 veya üzeri
-- **MySQL** 8+ veya uyumlu MariaDB
-- Kayıt akışı için çalışan bir **SMTP** hesabı (geliştirmede isteğe bağlı, doğrulama maili için gerekli)
+© 2026 Ömer Halis Demir. Tüm hakları saklıdır.
 
----
-
-## Hızlı başlangıç
-
-```bash
-cd web
-cp .env.example .env.local
-# .env.local içinde DATABASE_* ve JWT_* değerlerini doldurun
-npm install
-npx prisma generate
-npx prisma migrate dev
-npm run prisma:seed-levels    # opsiyonel: A1–C2 seviye kayıtları
-npm run dev
-```
-
-| Adres                                 | Açıklama          |
-| ------------------------------------- | ----------------- |
-| `http://localhost:3000/tr`            | Varsayılan arayüz |
-| `http://localhost:3000/api/v1/health` | Sağlık kontrolü   |
-
-Veritabanı boşsa önce migration çalıştırın. Atölye ve kelime API'leri için kayıtlı ve **e-postası doğrulanmış** bir kullanıcı gerekir.
-
----
-
-## Ortam değişkenleri
-
-Şablon: `web/.env.example` → kopyalayın: `web/.env.local`
-
-| Değişken                                                | Açıklama                                                       |
-| ------------------------------------------------------- | -------------------------------------------------------------- |
-| `NEXT_PUBLIC_API_URL`                                   | İstemci API tabanı (genelde `/api/v1`)                         |
-| `APP_URL`                                               | Doğrulama linkleri için kök URL (örn. `http://localhost:3000`) |
-| `DATABASE_URL`                                          | Prisma bağlantı dizesi (`mysql://...`)                         |
-| `DATABASE_HOST` / `PORT` / `USER` / `PASSWORD` / `NAME` | MariaDB adapter alanları                                       |
-| `JWT_ACCESS_SECRET` / `JWT_REFRESH_SECRET`              | En az 32 karakter; üretimde güçlü rastgele değer               |
-| `JWT_ACCESS_EXPIRES_IN` / `JWT_REFRESH_EXPIRES_IN`      | örn. `15m` / `7d`                                              |
-| `COOKIE_SECURE`                                         | HTTPS ortamında `true`                                         |
-| `SMTP_*`                                                | Kayıt sonrası e-posta doğrulama                                |
-
-Gizli dosyaları repoya eklemeyin.
-
----
-
-## NPM komutları
-
-`web/` dizininde:
-
-| Komut                        | Açıklama                             |
-| ---------------------------- | ------------------------------------ |
-| `npm run dev`                | Geliştirme sunucusu                  |
-| `npm run build`              | `prisma generate` + üretim derlemesi |
-| `npm run start`              | Üretim sunucusu                      |
-| `npm run lint`               | ESLint                               |
-| `npm run prisma:migrate`     | Şema migration                       |
-| `npm run prisma:studio`      | Prisma Studio                        |
-| `npm run prisma:seed-levels` | CEFR seviye seed                     |
-
----
-
-## REST API
-
-Tüm uçlar `/api/v1` öneki altındadır. Yanıt gövdesi tutarlıdır:
-
-```json
-{ "success": true, "data": { ... }, "error": null }
-```
-
-Hata durumunda `success: false` ve `error` mesajı döner. Korunan uçlar geçerli access token (Bearer veya çerez akışına göre) gerektirir.
-
-### Kimlik doğrulama
-
-| Method                   | Path                 | Açıklama                                   |
-| ------------------------ | -------------------- | ------------------------------------------ |
-| `POST`                   | `/auth/register`     | Kayıt; doğrulama e-postası gönderir        |
-| `POST`                   | `/auth/verify-email` | E-posta belirteci ile hesabı etkinleştirir |
-| `POST`                   | `/auth/login`        | Giriş (yalnız doğrulanmış hesap)           |
-| `POST`                   | `/auth/refresh`      | Access token yenileme                      |
-| `POST`                   | `/auth/logout`       | Çıkış                                      |
-| `GET` / `PATCH`          | `/auth/me`           | Oturumdaki kullanıcı / profil güncelleme   |
-| `POST`                   | `/auth/me/password`  | Şifre değiştirme                           |
-| `GET` / `PUT` / `DELETE` | `/auth/me/avatar`    | Avatar okuma / yükleme / silme             |
-
-### Kelime & ilerleme
-
-| Method            | Path                        | Açıklama                                                                                   |
-| ----------------- | --------------------------- | ------------------------------------------------------------------------------------------ |
-| `GET`             | `/vocabulary/status`        | Kelime durumları                                                                           |
-| `PUT`             | `/vocabulary/status`        | Kelime durumu güncelleme                                                                   |
-| `GET`             | `/vocabulary/known`         | Bilinen kelimeler                                                                          |
-| `GET`             | `/vocabulary/studied-today` | Bugün çalışılan kelimeler                                                                  |
-| `GET`             | `/vocabulary/test`          | Aktif kelime sınavı                                                                        |
-| `POST`            | `/vocabulary/test/answer`   | Sınav cevabı                                                                               |
-| `POST`            | `/vocabulary/test/complete` | Sınavı tamamlama                                                                           |
-| `POST` / `DELETE` | `/vocabulary/study-timer`   | Çalışma zamanlayıcısı                                                                      |
-| `GET`             | `/streak`                   | Günlük seri okuma (kayıt sunucuda: çalışma puanları + kelime zamanlayıcısı; oyunlar hariç) |
-| `GET`             | `/gamification/state`       | Güç, Jeton, XP ve günlük görev durumu                                                      |
-| `POST`            | `/gamification/heartbeat`   | Aktif çalışma süresini işleme                                                              |
-| `POST`            | `/gamification/collect`     | Birikmiş gücü toplama                                                                      |
-| `POST`            | `/gamification/spend`       | Alıştırma, sınav veya oyun başlarken güç harcama                                           |
-| `POST`            | `/gamification/convert`     | 1000 gücü 1 Jetona çevirme                                                                 |
-| `POST`            | `/progress/reset`           | Öğrenim ilerlemesini sıfırlama                                                             |
-
-### Diğer
-
-| Method | Path      | Açıklama                 |
-| ------ | --------- | ------------------------ |
-| `GET`  | `/health` | Uygulama sağlık kontrolü |
-
----
-
-## Mimari notlar
-
-**i18n** — UI metinleri `messages/tr/` altında ad alanına göre ayrılmış JSON dosyalarında durur; `messages/tr/index.ts` bunları birleştirir. Vurgu: `**kalın**` (Grammar dersleriyle aynı); render: `<BoldMessageText text={t("key")} />` veya `<RichText messageKey="..." />`.
-
-**İçerik vs. veritabanı** — Ders konuları, okuma metinleri ve benzeri statik içerik `web/data/` altında versiyonlanır. Prisma modelleri (`User`, `UserVocabularyWord`, `Streak`, `UserProgress`, `Course`, …) kullanıcıya özel durumu ve genişleme için kurs yapısını tutar.
-
-**İstemci ilerlemesi** — Birçok beceri (Grammar sınavı, okuma, dinleme vb.) tarayıcıda `localStorage` taslakları ve yardımcı modüllerle (`lib/*ProgressStorage.ts`, `lib/topicExamDraftStorage.ts`) yönetilir; sunucu tarafında kelime ve seri senkronize edilir.
-
-**Güvenlik** — Sunucuya özel kod yalnız `lib/server/` altında import edilmelidir. JWT sırları ve veritabanı bilgisi yalnız ortam değişkenlerinden okunur.
-
-**UI** — Yeni buton, dialog vb. için önce `components/ui` içinde shadcn bileşenini kontrol edin; eksikse `npx shadcn@latest add <bileşen>` (`web/` içinden).
-
----
-
-## Üretim dağıtımı
-
-1. Vercel (veya benzeri) projesinde kök dizin olarak `web` seçin.
-2. Ortam değişkenlerini ortamınızdan tanımlayın (`DATABASE_URL`, JWT, SMTP, `APP_URL`, `COOKIE_SECURE=true`).
-3. Build komutu: `npm run build` (package.json zaten `prisma generate` içerir).
-4. Migration'ları hedef veritabanında çalıştırın (`prisma migrate deploy`).
-
-MySQL bağlantısının sunucudan erişilebilir olduğundan ve `APP_URL` değerinin kullanıcıya giden doğrulama linkleriyle eşleştiğinden emin olun.
-
----
-
-## Katkı
-
-Küçük, odaklı değişiklikler ve anlamlı commit mesajları tercih edilir. TypeScript strict, Zod ile API girdi doğrulama ve mevcut klasör convention'larına uyum beklenir.
-
-Sorular veya hata bildirimi için depo sahibiyle iletişime geçin.
+Bu depodaki kod, ders içerikleri, metinler ve görseller yazılı izin alınmadan kopyalanamaz, değiştirilemez, dağıtılamaz ve ticari ya da kişisel amaçla kullanılamaz. Üçüncü taraf kütüphaneler kendi lisanslarına tabidir.
